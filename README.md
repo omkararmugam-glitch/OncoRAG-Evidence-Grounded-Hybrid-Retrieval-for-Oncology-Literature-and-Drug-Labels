@@ -1,0 +1,1838 @@
+# DomainRAG: Oncology Hybrid Search Knowledge Engine
+
+A retrieval-augmented generation system over **real NCI PDQ cancer information
+summaries** — eight cancer types, in the parallel patient and health
+professional versions NCI publishes — combining **dense vector search**, **BM25
+keyword search**, **Reciprocal Rank Fusion** and **cross-encoder reranking**,
+then generating an answer that is strictly grounded in the retrieved passages,
+cited back to them, and **reported, never recommended**.
+
+Everything runs as Python scripts in a terminal. No backend, no frontend, no
+database, no Docker — by design.
+
+**Scale (default oncology corpus):** 24 documents across 3 tiers → 784 chunks ·
+24-question coverage sweep · 5 multi-factor and 8 out-of-corpus test questions ·
+424 unit tests. Every document is about cancer; nothing else is indexed.
+
+> **This is categorically not a diagnostic or treatment-planning tool.** It
+> reports what PDQ documents say about a cancer type, a stage, a biomarker or a
+> treatment history. It does not have, and cannot have, the complete clinical
+> picture a treatment decision requires, and every answer that touches
+> treatment says so.
+
+> **History.** The project began as ClinicalRAG (hand-written drug labels and
+> patient pages), became DomainRAG when a legal domain was added to measure
+> cross-domain leakage, and was then narrowed to oncology on a mentor's advice
+> to focus on one topic. Both earlier corpora are **archived, not deleted**
+> (`data/documents/archived/`), and every result measured on them is labelled
+> as such below. §7–§7d and the gate history were measured on the archived
+> general-medical + legal corpus; §7e is the oncology corpus.
+
+---
+
+## 1. Problem statement
+
+An LLM asked a cancer treatment question will answer it. That is the problem.
+It will produce a fluent, confident treatment plan for "stage II HER2-positive
+breast cancer" whether or not any source supports it, and a plausible treatment
+plan stated with authority is worse than no answer at all.
+
+Retrieval-augmented generation addresses this by forcing the model to answer
+from documents you control, and by making every claim traceable to a source.
+NCI's PDQ summaries are the right documents for that: public domain, maintained
+by NCI editorial boards, and published at two reading levels. But naive RAG has
+failure modes of its own, and this project is built around five of them.
+
+**1. Semantic search alone misses precise terms.** A bi-encoder maps text into a
+vector space where "the cancer came back" sits near "recurrent disease" —
+exactly what you want for paraphrased questions. But it also blurs `EGFR
+L858R`, `stage IIIB`, `FLT3-ITD` and `MSI-H` into their neighbourhoods, and in
+oncology those tokens ARE the question: stage IIIA and stage IIIB have
+different treatment sections. BM25 has the opposite profile: it matches literal
+strings and cannot generalise at all. So the system runs both and fuses them.
+
+**2. Careless chunking creates false context — and this project measured it
+happening.** On the NSCLC professional summary, a small leftover of the
+*first-line* therapy section was merged into the following section, so
+*second-line* options were indexed under a first-line heading. The model then
+reported docetaxel and ramucirumab as options for newly diagnosed stage IV
+disease — citing a real block. No downstream component could detect it; a
+manual read of the answer against its source did (§5.0, §7e). Chunk boundaries
+and chunk labels are safety properties, not formatting.
+
+**3. Citations can be fabricated.** Asking a model to cite its sources produces
+citations. It does not produce *correct* citations. This system verifies them
+after generation.
+
+**4. A retriever cannot return nothing — so it returns the nearest wrong thing.**
+Nearest-neighbour search always has a nearest neighbour. Ask about small cell
+lung cancer in a corpus that has only NON-small cell lung cancer and you get the
+NSCLC summary, ranked and scored, and an obliging model will write an answer
+from it. The answer is fluent, cited, and grounded in a document that really
+exists — about a different disease. In an all-oncology corpus this is sharper
+than it was across medicine and law, because every cancer question looks
+topically relevant to every cancer document (§7e measures exactly that).
+
+**5. A question that names several clinical factors reads like a case — and
+invites a synthesis the documentation never made.** "Stage II, HER2-positive, no
+prior chemotherapy" bundles three factors that dilute each other in a single
+reranking pass, and a model given sources about each will happily join them:
+"PDQ lists X for stage II and Y for HER2-positive disease, *so* this patient's
+treatment is X plus Y". That last step is clinical reasoning, presented with
+the documentation's authority but without its evidence. The multi-factor layer
+(§7e) retrieves per factor, reports per factor, and allows a "How These Factors
+Connect" statement **only where a single source states the combination** —
+which blocks qualify is decided in code, not by the model.
+
+**That boundary is a design decision, not a missing feature.** The system
+connects documented facts; it does not weigh them into a recommendation. A
+system that did weigh them would need the patient's full clinical picture,
+validated reasoning and clinical accountability — none of which a retrieval
+system over public summaries has, or should pretend to.
+
+**Non-goals.** This is a retrieval and generation core, not an agent, not a
+product. There is no API layer, no persistence beyond index files, and no UI.
+That scope is deliberate — the interesting engineering is in the retrieval
+pipeline, and wrapping it in a web service would add surface area without adding
+substance.
+
+---
+
+## 2. Architecture
+
+```
+                              user question
+                                    |
+                  QUERY DECOMPOSITION  (src/decomposition.py,
+                                        src/clinical_factors.py)
+                  deterministic regex rules - NOT an agent
+                  2+ clinical factors -> one pass PER FACTOR, anchored
+                    to the cancer type; other cancers' PDQ text dropped;
+                    answer sectioned BY FACTOR (see §7e)
+                  multi-intent  -> one pass PER SUB-QUESTION (§7d)
+                  either way: gate the WHOLE question once first,
+                    merge fair-share by rank
+                  single-intent -> straight through, unchanged
+                                    |
+              +---------------------+---------------------+
+              |                                           |
+      DENSE RETRIEVAL                             SPARSE RETRIEVAL
+   all-MiniLM-L6-v2 (384-d)                        rank-bm25 Okapi
+   L2-normalized vectors                    shared tokenizer, decimals kept
+   FAISS IndexFlatIP                        ("eGFR", "1.73", "875" survive)
+   inner product == cosine
+              |                                           |
+        top 20 chunks                                top 20 chunks
+        scores in [-1, 1]                        unbounded positive scores
+              |                                           |
+              +---------------------+---------------------+
+                                    |
+                    RECIPROCAL RANK FUSION  (manual, src/rrf.py)
+                    score(d) = SUM  1 / (k + rank_L(d)),  k = 60
+                    fuses on RANK, never on raw score
+                                    |
+                          ~31 unique fused chunks
+                                    |
+                    CAP AT 18 CANDIDATES  <-- the latency lever
+                                    |
+                  CROSS-ENCODER RERANK  (ms-marco-MiniLM-L-6-v2)
+                  scores (query, chunk) pairs jointly, ~98% of query time
+                                    |
+                    GATES + TIER SELECTION
+                    GATE 1, absolute (src/pipeline.py): is the pool's
+                      TOP score worth answering from at all?
+                      (POOL_FLOOR = -3.0)
+                    GATE 2, relative (src/tier_selection.py): keep
+                      chunks within RELATIVE_MARGIN (9.0) of the pool's
+                      best, never below ABSOLUTE_FLOOR (-8.0),
+                      grouped PER TIER
+                    a tier with nothing relevant contributes nothing
+                    -> this is where a wrong-DOMAIN tier is dropped
+                                    |
+                           <= 8 chunks, per-tier capped
+                                    |
+                    CONTEXT BUILDER  (src/context_builder.py)
+                    Jaccard dedupe -> numbered blocks with
+                    title / section / source_tier -> 8000-char budget
+                                    |
+                          LLM PROVIDER  (swappable)
+                Gemini (default) | Anthropic | OpenAI | none
+                one shared grounding prompt; refuse-over-invent
+                medical AND legal report-never-advise rules
+                headings carry [Medical domain] / [Legal domain]
+                  markers only when the answer spans both
+                                    |
+                    DISCLAIMER ENFORCEMENT  (src/pipeline.py)
+                    append any required closing line the model
+                    omitted; record what had to be added
+                                    |
+                    CITATION VERIFIER  (src/citations.py)
+                    resolve every [n] against blocks actually present;
+                    flag any that were invented
+                                    |
+                  one labelled section per contributing tier
+                  + Practical Example / Sources + verified citations
+```
+
+**Offline path** (`build_index.py`): ingest → SHA-256 dedupe → promote inline
+clause labels (legal tiers only) → section-aware chunk → embed → FAISS + BM25 →
+save with aligned metadata.
+
+---
+
+## 3. Setup
+
+```powershell
+cd clinicalrag
+
+# 1. Virtual environment. Use Python 3.11 or 3.12 - faiss-cpu and torch do not
+#    publish wheels for every newer release. Verified on 3.11.
+py -3.11 -m venv .venv
+.\.venv\Scripts\Activate.ps1      # PowerShell
+# .venv\Scripts\activate.bat      # cmd
+# source .venv/Scripts/activate   # Git Bash / macOS / Linux
+
+# 2. Install
+pip install -r requirements.txt
+
+# 3. API key
+copy .env.example .env
+#    then edit .env and set GEMINI_API_KEY=...
+#    Free key, no billing setup: https://aistudio.google.com/apikey
+```
+
+**Only `GEMINI_API_KEY` is required.** Anthropic and OpenAI are optional
+alternates behind the same interface (§6.7).
+
+Without any key the system still runs, in **retrieval-only mode**: full hybrid
+search, reranking, deduplication and the cited passages, minus the generated
+prose. A missing key is a degraded mode, never a crash.
+
+> **Free-tier quota is the practical constraint.** `gemini-3.6-flash` allows
+> only **20 requests per day** on the free tier — a single
+> `evaluate.py --abstention` run exhausts it. The default is therefore
+> `gemini-flash-lite-latest`, which has a far higher allowance. Model
+> availability also changes: `gemini-2.5-flash` still *appears* in
+> `models.list()` but returns `404 — no longer available to new users`, so
+> listing is not proof of access. Type `:models` inside `query.py` to see what
+> your key can actually use.
+
+---
+
+## 4. Commands
+
+```powershell
+python scripts/build_index.py              # 1. build FAISS + BM25 (run first)
+python scripts/query.py                    # 2. interactive demo
+python scripts/coverage_sweep.py --no-llm  # 3. is every document reachable? (24 questions)
+python scripts/oncology_eval.py            # 4. multi-factor answers + out-of-corpus refusal
+                                           #    (live LLM calls; full answer text saved)
+python -m pytest                           # 5. 424 unit tests
+
+# Corpus builders - only needed to (re)fetch source documents
+python scripts/fetch_pdq.py                # NCI PDQ patient + professional summaries
+python scripts/fetch_wikipedia.py          # oncology concepts from Wikipedia
+
+# Archived-corpus tools. Their question sets (evaluation/eval_dataset.json: 67
+# retrieval + 19 leakage questions) name ARCHIVED documents, so run them against
+# a rebuild of that corpus (section 5), not the default oncology index.
+python scripts/evaluate.py                 # retrieval comparison table
+python scripts/domain_leakage.py           # cross-domain leakage rate
+python scripts/decomposition_eval.py       # query decomposition before/after
+python scripts/coverage_sweep.py --test-set general_medical_v1
+python scripts/run_experiments.py          # full sweep
+python scripts/run_fusion_experiments.py   # fusion / alpha / pool sweep
+python scripts/consistency_check.py        # repeat-run stability
+python scripts/fetch_courtlistener.py      # legal tier 1: real court opinions
+python scripts/fetch_legal_reference.py    # legal tier 2: statutes + contract clauses
+```
+
+Prefer not to activate the venv? Call the interpreter directly:
+`.\.venv\Scripts\python.exe scripts\build_index.py`
+
+### `build_index.py`
+Ingest → chunk → embed → index → save. Prints documents ingested with content
+hashes, change detection against the previous build, chunks per document, token
+statistics, embedding dimensions and BM25 vocabulary size. Writes four files to
+`data/indexes/`: `faiss.index`, `chunk_metadata.json`, `bm25.pkl`,
+`ingestion_manifest.json`. Re-run after adding or editing any document.
+
+### `query.py` — the main demo
+```powershell
+python scripts/query.py                                   # interactive
+python scripts/query.py "what is the max metformin dose?" # one-shot
+```
+Type a question, get **Direct Answer / Explanation / Practical Example /
+Sources**, then a citation check and a retrieval trace showing each passage's
+dense rank, BM25 rank, RRF score and rerank score.
+
+In-loop commands: `:sources` (toggle trace), `:context` (exact context sent to
+the model), `:models` (what your key can use), `:config`, `:help`, `:quit`.
+
+### `evaluate.py`
+```powershell
+python scripts/evaluate.py
+python scripts/evaluate.py --k 3
+python scripts/evaluate.py --per-question    # hit/miss per question + misses
+python scripts/evaluate.py --abstention      # live LLM check on unanswerable questions
+python scripts/evaluate.py --save evaluation/results/run.json
+```
+
+### `run_experiments.py`
+Sweeps retrieval method, chunking and top-K configurations, writing
+`evaluation/results/experiments.json` and `RESULTS.md`. Indexes are built **in
+memory**, so a sweep never clobbers the index `query.py` uses.
+
+### Logging
+Console (stderr, `LOG_LEVEL`, default `INFO`) plus a rotating file at
+`logs/clinicalrag.log` (always DEBUG, 1 MB × 5 backups). Logs go to stderr so
+`python scripts/query.py > answer.txt` cleanly separates answer from trace. Use
+`LOG_LEVEL=WARNING` for a quiet demo.
+
+---
+
+## 5. The knowledge base
+
+Three tiers, all oncology. **A tier is a folder name** — nothing in ingestion,
+chunking, embedding, FAISS, BM25 or RRF branches on which tier a document came
+from, which is why replacing the whole corpus required no change to any of them.
+
+```
+data/documents/
+├── patient_facing/        (8)  NCI PATIENT versions - real, public domain
+│   ├── acute_myeloid_leukemia.md   colon_cancer.md        hodgkin_lymphoma.md
+│   ├── melanoma.md                 non_small_cell_lung_cancer.md
+│   ├── pancreatic_cancer.md        prostate_cancer.md     (all PDQ)
+│   └── breast_cancer.md            NCI cancer.gov pages - NOT PDQ (see 5.0)
+├── clinical_reference/    (8)  NCI PDQ HEALTH PROFESSIONAL versions - real
+│   ├── breast_cancer.md            (+ the seven cancers above)
+├── wikipedia_general/     (8)  REAL text, oncology CONCEPTS (not cancer types)
+│   ├── chemotherapy.md   radiation_therapy.md   cancer_immunotherapy.md
+│   ├── targeted_therapy.md   cancer_staging.md   cancer_biomarker.md
+│   └── metastasis.md     oncology.md
+│
+└── archived/                   NEVER ingested by default (excluded by name)
+    ├── general_medical_v1/     the original 28 documents: hand-written drug
+    │                           labels and patient pages + 10 Wikipedia articles
+    └── legal_v1/               20 court opinions + 11 statute / contract files
+```
+
+| Tier | n | Words | Chunks | Origin |
+| --- | ---: | ---: | ---: | --- |
+| `patient_facing` | 8 | 20,468 | 193 | **real** — 7 NCI PDQ patient versions + 1 NCI cancer.gov (breast) |
+| `clinical_reference` | 8 | 56,277 | 519 | **real** — NCI PDQ health professional versions |
+| `wikipedia_general` | 8 | 8,786 | 72 | **real** — MediaWiki API, off-topic sentences removed |
+
+**Every document is real published text.** The two PDQ tiers are NCI's own
+summaries — U.S. Government works in the public domain, maintained by NCI's PDQ
+editorial boards — each carrying its source URL and PDQ's last-updated date as
+provenance. None of it is medical advice, and the system that retrieves it is
+not a diagnostic or treatment-planning tool.
+
+**Rebuilding an archived corpus on purpose.** Ingestion reads extra corpus roots
+from `EXTRA_DOCUMENT_DIRS`, and the index location from `INDEX_DIR`, so an
+archived set is a flag away rather than a file shuffle:
+
+```bash
+# the cross-domain leakage demonstration (oncology + legal)
+EXTRA_DOCUMENT_DIRS=data/documents/archived/legal_v1 INDEX_DIR=data/indexes_crossdomain \
+    python scripts/build_index.py
+# the original general-medical corpus, e.g. to reproduce §7's numbers
+DOCUMENTS_DIR=data/documents/archived/general_medical_v1 \
+EXTRA_DOCUMENT_DIRS=data/documents/archived/legal_v1 INDEX_DIR=data/indexes_v1 \
+    python scripts/build_index.py
+```
+
+### 5.0 The oncology tiers: NCI PDQ, cleaned from HTML
+
+`scripts/fetch_pdq.py` fetches each summary from cancer.gov, and
+`src/pdq_cleaner.py` turns it into sectioned markdown. PDQ publishes each
+summary in two versions, which map directly onto the two tiers.
+
+**What was sourced.** Eight cancer types were planned; **15 of 16 PDQ
+summaries** were sourced, and the one gap is filled by NCI's own successor pages
+(labelled as such):
+
+| Cancer type | Patient version | Health professional version |
+| --- | --- | --- |
+| Breast | **NCI cancer.gov pages, NOT PDQ** — see below | yes (PDQ updated Apr 25 2025) |
+| Lung (non-small cell) | yes | yes |
+| Colon | yes | yes |
+| Prostate | yes | yes |
+| Leukemia (adult AML) | yes | yes |
+| Lymphoma (adult **Hodgkin**) | yes | yes |
+| Pancreatic | yes | yes |
+| Melanoma | yes | yes |
+
+Two gaps and two substitutions, all forced by what PDQ actually publishes, and
+all reported by the fetcher itself rather than papered over:
+
+- **Breast, patient version — NCI retired ALL of them.** Checked exhaustively:
+  the treatment, screening, prevention, male breast cancer and
+  breast-cancer-during-pregnancy PDQ patient summaries each 301-redirect to a
+  plain-language cancer.gov page, and NCI's PDQ indexes list only professional
+  breast summaries, linking those pages in the patient slot. The fetcher still
+  accepts a PDQ page only if **no redirect happened AND it carries PDQ section
+  markup**, so the PDQ gap is still reported. It is filled by NCI's successor
+  content — *What Is Breast Cancer?*, *Signs and Symptoms*, *How Breast Cancer
+  Is Diagnosed* and *Stages* (Dec 2025 / Mar 2026) — combined into one patient
+  document whose header, title and citations say **"NCI, not PDQ"**. Same
+  publisher, public domain, different label. Its absence was why "What are the
+  symptoms of breast cancer?" had no patient section: traced after adding it,
+  the document ranks 1st in dense and BM25 retrieval and fills the top 10 of the
+  rerank pool (+9.05).
+- **Lymphoma → Hodgkin.** PDQ has split the professional non-Hodgkin summary by
+  subtype (the old URL redirects to *indolent B-cell* only), while the patient
+  version still covers all non-Hodgkin lymphoma — the pair would describe
+  different diseases. Adult Hodgkin lymphoma still has a matched pair.
+- **Colorectal → colon.** PDQ publishes colon and rectal treatment separately;
+  colon was sourced, and rectal cancer is used below as an out-of-corpus
+  near-miss.
+
+**Page-structure issues found during cleaning.** None of these would be caught
+by treating PDQ HTML as markup that only needs its tags stripped. Each has a
+test in `tests/test_pdq_cleaner.py`.
+
+| Issue | Scale | Handling |
+| --- | --- | --- |
+| Inline citations `[<a href="#cit/…">1</a>]` | 551 on the breast page | **Removed.** This project cites as `[n]`; a PDQ reference number would pass the citation verifier as a real citation |
+| Level-of-evidence tags `[Level of evidence B1]` | 191 on one page | Kept as "(Level of evidence B1)". First version keyed on `href`; the popup call is in `onclick`, so all 183 survived still bracketed — detected by text now |
+| Reference lists (`<h6>References</h6><ol>`) | end of every section | Dropped |
+| Tables with `rowspan`/`colspan` | staging, histology | Flattened onto a filled grid, so a cell spanning 11 rows repeats on each |
+| Footnote markers `<span class="sup">a</span>` | table titles | Dropped — they fused into words ("Pathological**a**", "Tis**b**") |
+| Key Points boxes, figures, "In This Section" nav | patient pages | Dropped — they restate headings and would make near-duplicate chunks |
+| Trial-search and cross-reference boilerplate | most patient sections | Dropped |
+| Nested lists inside `<div class="pdq-content-list">` | throughout | Rendered as sub-items; they once fused into "Docetaxel.Docetaxel plus ramucirumab" |
+| **Orphaned lead-in** — "options … include:" kept, its list trimmed away | found by a manual read | **Caused a misattribution** (§1, failure mode 2). A lead-in now goes when its list goes |
+
+**The word budget.** A health professional summary runs to 10,000–45,000
+words; indexed whole, one would swamp the corpus. Each is trimmed to a budget
+(7,000 words professional, 2,500 patient) that is **water-filled
+hierarchically** — across top-level sections, then across the subsections
+inside each — so every treatment-by-stage and every biomarker subsection keeps
+some content. Three budget bugs were found by measurement, not by inspection:
+the first version rendered only 2,552 of 4,500 words (fixed by searching the
+internal budget), deep hierarchies starved the *Stages I–III HER2-Positive*
+subsection to nothing (a section whose fair split leaves it empty now gives its
+whole share to its first unit), and the fallback for that took one block instead
+of one unit — which is what orphaned the lead-in above.
+
+**Chunk granularity.** Headings below h3 render as bold lead-ins rather than
+chunk boundaries. The first build made 837 chunks with a median of 85 tokens and
+32% under 60 — slivers too thin to rank or answer from. Now: 784 chunks, median
+≈127 tokens.
+
+### 5.0a The Wikipedia tier: real text, cleaned from wikitext
+
+*Re-scoped for the oncology corpus, and pruned to cancer content below the
+document level.* An audit of the kept text found non-cancer passages INSIDE
+cancer articles — *Chemotherapy* described its use for rheumatoid arthritis,
+lupus and multiple sclerosis; *Radiation therapy* its use for trigeminal
+neuralgia, keloids and other non-malignant conditions. Eight such sentences are
+removed at fetch time by a reported, tested sentence filter
+(`fetch_wikipedia.py`, `drop_sentences`); a first pattern also caught a
+cancer-immunotherapy side-effect sentence and was narrowed. The articles are
+eight oncology **concepts** —
+chemotherapy, radiation therapy, cancer immunotherapy, targeted therapy, cancer
+staging, cancer biomarker, metastasis, oncology — organised by concept where the
+PDQ tiers are organised by cancer type, so it supplies the background a
+per-cancer summary assumes without duplicating one. The ten general-health
+articles it replaced are archived. The cleaning method below is unchanged.
+
+
+The two hand-written medical tiers are authored; this one is **genuine external
+content**, fetched live from the MediaWiki API and cleaned from raw wikitext. It
+exists to prove the pipeline handles a source it did not have the luxury of
+authoring — the same argument the two legal tiers make at larger scale.
+
+```powershell
+python scripts/fetch_wikipedia.py              # fetch + clean + write
+python scripts/fetch_wikipedia.py --dry-run    # preview reduction, write nothing
+```
+
+The script pulls **wikitext, not the API's pre-rendered plain-text extract** —
+the clean extract would make this three lines long and skip the part worth
+demonstrating. Raw articles arrive as infobox templates, citation markup, image
+captions, navboxes and HTML fragments: **54% of the retrieved words were markup,
+not prose** (178,843 raw words → 82,315 clean).
+
+Cleaning lives in `src/wikipedia_cleaner.py`. The key point is that `{{...}}`
+templates and `[[...]]` links **nest**, and nesting is not a regular language —
+`\{\{.*?\}\}` stops at the first closing braces and leaves mangled fragments
+behind, which then get embedded and indexed as though they were prose. So braces
+and brackets are removed with a depth-counting scanner, not a regex.
+
+Articles are then **curated to ~1,300 words at a section boundary**. A full
+article contributes hundreds of chunks and would swamp the other tiers, and
+exact FAISS search plus `rank-bm25` are only the right tools at this scale.
+
+**No retrieval code changed to add this tier.** Chunking, embedding, FAISS, BM25
+and RRF never learn it exists — the tier is the folder name, and the cleaned
+output is ordinary markdown. The only addition anywhere was an optional
+`source_url` metadata field, so a Wikipedia citation can point at the real
+article; the hand-written tiers leave it empty.
+
+**The same held for the two legal tiers**, which is the sharper test: they were
+added by creating two folders. `build_index.py` ingested 59 documents across five
+tiers with no tier-specific branch anywhere in ingestion, embedding, FAISS, BM25
+or RRF. What *did* need code was everything downstream of retrieval — a second
+set of section patterns, a second safety contract, domain-labelled sections, and
+the leakage metric itself.
+
+Patient-facing documents follow Overview / Symptoms / Risk Factors / Diagnosis /
+Management. Clinical-reference documents follow Indications / Dosage /
+Contraindications / Warnings / Adverse Reactions / Drug Interactions / Specific
+Populations / Overdosage. Wikipedia documents keep whatever structure the
+article had, which is precisely the point — they are the unstructured control.
+
+**Why the medical tiers differ.** They fail differently, which is what makes the
+hybrid worth building. Patient-facing pages are paraphrase-heavy and reward dense
+retrieval. Drug labels are dense with rare literal tokens that BM25 matches
+exactly and a bi-encoder blurs. The tiers also interlock — `sumatriptan` pairs
+with `migraine`, `sertraline` with `anxiety_disorders`, `omeprazole` with
+`gerd_acid_reflux` — which is what the cross-tier evaluation questions exercise.
+
+### 5.1 The legal tiers (archived): real case law, fetched and structured
+
+```powershell
+python scripts/fetch_courtlistener.py --dry-run   # preview selection, write nothing
+python scripts/fetch_courtlistener.py             # fetch + section + write
+python scripts/fetch_legal_reference.py           # statutes + contract clauses
+```
+
+**Selection comes from CourtListener, text from wherever it is available.**
+CourtListener's search API is open to anonymous callers and has indexed the full
+text of every opinion, so it is what turns "arbitration agreement enforceable
+contract" into cases that are actually about that. Its *full-text* endpoints
+require a free API token; set `COURTLISTENER_API_TOKEN` and the fetcher takes
+text from CourtListener directly, otherwise it falls back to the **Caselaw
+Access Project**'s static files — the same public-domain opinions, no credential
+needed, located by official citation (`537 U.S. 79` → reporter `us`, volume 537,
+page 79). Which path ran is written into every document's header.
+
+**The anchor is what makes the corpus coherent.** A relevance-ranked search
+returns its best twenty hits whether or not any of them is on topic. The first
+build produced a "contract" corpus containing a sovereign-immunity case, a
+copyright case and an interstate-compact case — all genuinely responsive to the
+query words, none about contracts. So each topic declares a **required phrase
+that must appear in the opinion's own text**: a case that never says "Fair Debt
+Collection Practices Act" is not a Fair Debt Collection case, however highly it
+ranks. 17 cases were rejected that way in the current build.
+
+**Opinions have no headings, so the sections are inferred.** A drug label
+arrives with `## Contraindications` already in it. A judicial opinion arrives as
+prose broken, at best, by a bare roman numeral on its own line.
+`src/legal_cleaner.py` assigns each paragraph one of the five conventional roles
+— Facts, Issue, Holding, Analysis, Disposition — under two rules that keep it
+honest:
+
+- **Roles come from explicit cues, not from topic guessing.** "We granted
+  certiorari to decide whether", "We hold that", "It is so ordered" are formulaic
+  in U.S. appellate writing. A paragraph with no cue inherits the role already in
+  force. There is no attempt to infer a role from subject matter, because a wrong
+  section heading is worse than a generic one.
+- **No text is moved, duplicated or dropped.** Sections are cuts through the
+  paragraph stream in its original order. The one exception is the standard
+  curtain-raiser paragraph that states the question and answers it in the same
+  breath — that is cut *at the sentence boundary between them*, in place, which
+  is what gives most opinions a real Holding section instead of one fused into
+  the Issue.
+
+Two bugs found by doing this are worth recording, because both were silent:
+
+- **The budget rule was dropping the law.** Filling a word budget section by
+  section and stopping produced 20 documents containing 13 Facts sections and
+  **2 Analysis sections** — a case-law corpus that had thrown away the
+  reasoning. The budget is now *water-filled*: every section gets an equal
+  share, short sections hand their surplus back to long ones, and each is cut at
+  a paragraph boundary. All 20 documents now carry an Analysis section.
+- **Footnotes were being indexed as the disposition.** `Jerman v. Carlisle` came
+  out as a 4,249-word document whose "Disposition" was 30 paragraphs long,
+  because 28 paragraphs of reporter footnotes sat behind the real two-sentence
+  disposition. `It is so ordered.` is the hard end of a U.S. Supreme Court
+  opinion and appears exactly once, so it is now used as the cutoff. Documents
+  are 1,200–1,400 words, in line with the other four tiers.
+
+Only the **majority** opinion is indexed. A concurrence or dissent states law
+that did not prevail, and a corpus that answers "what does the case say" must
+not hand back a dissent as though it were the holding.
+
+### 5.2 The legal reference tier (archived): statutes and contract clauses
+
+**Statutes** come from Cornell LII (public-domain U.S. Code and the model UCC),
+and are chosen to be **the law the case-law tier applies** — the Federal
+Arbitration Act behind the arbitration cases, the FDCPA behind the
+debt-collection cases. That pairing is what makes a legal question answerable
+from two tiers the way a medical question is answerable from a patient page and
+a drug label.
+
+Provisions are **grouped into one document per Act** rather than one file per
+section. A single provision is 150 words, which produces one chunk with no
+neighbours; a corpus of forty such files would make document-level recall
+trivially high for the wrong reason.
+
+**Contract clauses** come from CUAD (Atticus Project, CC BY 4.0) — real
+commercial agreements filed with the SEC. They are here for **structural
+variety** rather than subject coverage: statutes and opinions are both prose with
+numbered subdivisions, while a contract is a flat list of headed clauses, and a
+chunker that has only ever met prose has not been shown to handle anything else.
+
+CUAD arrives as fixed-width EDGAR text, hard-wrapped at ~70 columns with page
+breaks in the middle of sentences. Reflowing it is the whole job, and the rule
+that does the work is: *a line joins the paragraph before it unless that
+paragraph already ended at a sentence boundary.* Blank lines are **not** trusted
+as paragraph breaks, because a page break inserts several of them mid-sentence.
+
+> **One curation decision is worth stating plainly.** CUAD is full of
+> pharmaceutical companies, and the first pass selected a Dova Pharmaceuticals
+> supply agreement, a Pacira commercial agreement and a Kiromic Biopharma
+> consulting agreement. Those would have **confounded the leakage metric**: a
+> legal document whose every clause says "Pharmaceuticals" and "Product" shares
+> vocabulary with the drug labels by accident, so a leakage hit on it would say
+> something about corpus curation rather than about the retriever. The fetcher
+> therefore excludes them (`MEDICAL_VOCABULARY_RE`, 3 excluded in this build).
+> The cost is real and is not hidden: **this corpus cannot measure how the
+> system behaves when two domains genuinely share vocabulary.**
+
+---
+
+## 6. Key design decisions
+
+### 6.1 RRF fuses on rank, not on raw score
+
+```python
+score(d) = Σ over each ranked list L of  1 / (rrf_k + rank_L(d))
+```
+
+**Why not just add the scores?** Because they are not in the same units:
+
+- Cosine similarity is bounded in `[-1, 1]`; the gap between rank 1 and rank 10
+  might be 0.05.
+- BM25 is an unbounded positive score derived from term frequency, IDF and
+  document length. Its magnitude depends on corpus statistics — add 100
+  documents and the same query returns different numbers. A good match might
+  score 3.0 or 18.0 depending on how rare the query terms happen to be.
+
+Adding `0.72 + 14.3` is meaningless arithmetic: BM25 dominates purely on scale
+and the dense retriever stops contributing. Min-max normalising each list first
+is the usual patch, but it is outlier-sensitive and changes with the size of the
+candidate list you normalise over.
+
+RRF discards the scores and keeps only the **order**, which both retrievers
+agree on the meaning of. Two consequences:
+
+- **Consensus beats intensity.** A chunk both retrievers rank 3rd scores
+  `2/63 = 0.0317` and beats one BM25 ranks 1st but the vector retriever never
+  returned (`1/61 = 0.0164`).
+- **Diminishing returns down the list**, so no single retriever can bully the
+  merged ordering with one over-confident hit.
+
+`rrf_k` (default 60, Cormack et al. 2009) smooths the curve: small k sharply
+favours top ranks, large k rewards agreement across lists. Verified by unit
+tests in `tests/test_rrf.py` against hand-computed values.
+
+### 6.2 `IndexFlatIP` with normalized embeddings — not `IndexFlatL2`
+
+Embeddings are L2-normalized (`normalize_embeddings=True`). For unit vectors,
+**inner product IS cosine similarity**, so `IndexFlatIP` gives scores on a clean
+`[-1, 1]` scale where higher is better.
+
+Using `IndexFlatL2` with normalized vectors is a classic silent bug. Since
+`d² = 2 − 2·cos θ` for unit vectors, the *neighbour ordering* is still correct —
+so nothing crashes and results look fine — but the convention flips (lower is
+better) and the scores are squared distances easily mistaken for similarities.
+
+`src/vector_index.py` uses IP and **asserts at build time** that vectors are
+unit-norm, so the invariant the index type depends on cannot quietly break.
+
+**Why exact search rather than an ANN index like `IVFFlat`?** At the current
+516 chunks the whole index is about 0.8 MB, and an exact top-20 search measures
+**~34 µs** per query, so approximate search would add tuning parameters and
+recall loss for no gain. The corpus has more than tripled since this was first
+decided (156 chunks) without moving the conclusion. That trade flips around
+~100k vectors.
+
+### 6.3 Content-hash deduplication, not filename
+
+`src/ingestion.py` hashes the **normalized text** of each file with SHA-256
+(line endings normalized first, so a CRLF checkout does not look like an edit).
+Two properties a filename check cannot give:
+
+- Renaming or copying a file does not index the same content twice.
+- **Editing** a file changes its hash, so it is detected as changed and
+  re-indexed, while untouched files are reported as unchanged.
+
+Hashes persist to `ingestion_manifest.json`, so each build prints a
+new / changed / unchanged / removed breakdown.
+
+### 6.4 Reranking is capped at ~18 candidates
+
+The bi-encoder encodes query and chunk **separately**, which is what makes it
+fast — chunk vectors are precomputed — but it never sees the pair together. A
+cross-encoder concatenates `(query, chunk)` and runs a full transformer forward
+pass: much more accurate, and much slower, with cost linear in candidates.
+
+Measured here, the reranker is **~98% of total query time** (562 ms of 572 ms).
+`RERANK_CANDIDATES` is therefore the single biggest latency lever, and
+`src/reranker.py` re-applies the cap defensively even if a caller forgets.
+
+Experiment C confirms the cap is right: raising candidates from 18 to 30 doubled
+latency and changed **zero** retrieval outcomes (§7).
+
+Cross-encoder outputs are raw logits — often negative, and only their *order* is
+meaningful. They are never shown as a confidence percentage.
+
+### 6.5 Section-aware chunking, then size-based
+
+Two passes. **Structural:** split on markdown headings first, so a section
+boundary is never crossed and each chunk carries its heading path
+(`Dosage and Administration > Renal impairment`). **Size:** sections over
+`CHUNK_SIZE_TOKENS` are windowed with overlap, splitting on paragraph then
+sentence boundaries.
+
+There is a third fallback that a unit test forced into existence: text with no
+sentence-ending punctuation — markdown tables, bullet lists — cannot be split by
+either rule, so it is hard-split on word boundaries. Without it a table came
+through as a single 500-token chunk that silently overflowed the encoder's
+256-token window, meaning its tail was never actually indexed.
+
+Each chunk's indexed text is prefixed with `"<title> - <section>"`, giving both
+retrievers the topical anchor ("Metformin", "Contraindications") a bare
+paragraph lacks.
+
+### 6.5a Contextual chunk prefixing (index-side only)
+
+`Chunk.text` is the bare body — what the LLM sees. `Chunk.indexed_text` is
+`"{title}. {section}. {body}"` — what gets embedded, BM25-tokenized and
+reranked. Same idea as Anthropic's *Contextual Retrieval*: a chunk carries its
+document identity into the index even when the body never names it, while the
+prompt is not padded with a repeated header on every block.
+
+**Measured honestly, this did NOT fix what it was introduced for.** It was
+intended to close the clinical_reference retrieval gap; that tier moved by
+**+0.05**, while patient_facing (+0.35) and wikipedia_general (+0.31) — already
+fine — improved slightly. BM25 ranks did not move at all, because the drug name
+was *already* in the indexed text; the real cause of lisinopril's BM25 rank 18
+is that the query contained no drug name to match. It also regressed the q67
+guard from recall 1.000 to 0.667. Full numbers, the diagnosed real cause (list
+dilution in the cross-encoder) and the proposed next steps are in
+[`SUMMARY.md`](evaluation/results/SUMMARY.md).
+
+### 6.5b Section patterns: additive, per domain
+
+`src/section_patterns.py` holds three **families** of canonical section names —
+`medical`, `case_law`, `contract` — and a map from tier to the families that
+tier may draw on. Every chunk records the role its heading resolved to
+(`medical:dosage`, `case_law:holding`, `contract:termination`) or `generic`,
+which is the honest answer for a Wikipedia section called "History".
+
+The families do two jobs.
+
+**They label.** Section role is metadata, not a retrieval signal — nothing in
+ranking reads it. It is what lets a cross-domain answer say which *kind* of
+section a claim came from, not merely which document. `Chunk.section_role`
+defaults, so an index built before the field existed still loads and still
+scores identically.
+
+**They split text that has no headings.** Drug labels and Wikipedia articles use
+markdown headings. Contracts and statutes do not — they mark sections inline, as
+`1. DEFINITIONS.`, `SECTION 8. Governing Law.` or `(a) Definitions.`,
+mid-paragraph-stream. A pass before the structural split promotes those to
+headings, so the chunker gets a real boundary instead of windowing one
+undifferentiated wall of text. Promotion is deliberately conservative: a line is
+promoted only when its label text *also* resolves to a known role, so
+`3. The parties agree as follows:` stays prose while `3. Termination.` becomes a
+heading. No words are lost or duplicated — the label moves into the heading.
+
+**The medical patterns are descriptive, not new behaviour.** They describe
+headings the hand-written documents already use; the chunker already split on
+them. This is enforced rather than asserted:
+
+- promotion runs only for tiers whose family list includes `contract`, and the
+  medical tiers' does not;
+- a test asserts the promotion pass is **byte-identical to the identity function
+  on every real medical document** in the corpus;
+- a regression run against the pre-change index confirmed **243 medical chunks
+  before, 243 after, zero differences** in text, section, title, indexed text or
+  token count.
+
+That last check caught the shape of the bug this guard exists for: a line reading
+`1. Termination. Do not use in patients with...` inside a drug label's
+Contraindications section is ordinary prose. If promotion ran on medical tiers it
+would become a heading, split one section into two, and change every downstream
+chunk id, embedding and BM25 posting — silently.
+
+### 6.6 One BM25 tokenizer, version-stamped
+
+`rank-bm25` has **no save/load**, so the `BM25Okapi` object is pickled with the
+tokenized corpus and chunk metadata.
+
+The critical detail is tokenization. BM25 scores tokenized queries against a
+tokenized corpus; different tokenizers at build and query time mean terms
+silently fail to match and recall collapses **with no error**. There is
+therefore exactly one `tokenize()`, used in both places, with its version string
+stored in the pickle — loading a mismatched index raises rather than quietly
+under-performing.
+
+It keeps decimals intact (`0.07`, `1.73`) and uses a deliberately **small**
+stopword list: in clinical text `not`, `no` and `without` carry real meaning
+("should **not** be used in...").
+
+### 6.7 Swappable LLM layer
+
+| Provider | Selected by | System prompt delivered as |
+| --- | --- | --- |
+| `GeminiProvider` **(default)** | `LLM_PROVIDER=gemini` + `GEMINI_API_KEY` | `system_instruction` in a config object |
+| `AnthropicProvider` | `LLM_PROVIDER=anthropic` + `ANTHROPIC_API_KEY` | top-level `system=` argument |
+| `OpenAIProvider` | `LLM_PROVIDER=openai` + `OPENAI_API_KEY` | message with `role="system"` |
+| `NullProvider` | no key, or `LLM_PROVIDER=none` | retrieval-only, no crash |
+
+All implement one method — `generate(system_prompt, user_prompt) -> LLMResponse`
+— so **the pipeline never branches on vendor**. The abstraction earns its keep
+precisely because the three vendors differ in how they accept a system prompt,
+yet all receive the identical `GROUNDED_SYSTEM_PROMPT`, so switching provider
+cannot silently change the answer contract.
+
+Selection degrades gracefully: the requested provider if keyed, otherwise any
+other provider that *is* keyed, otherwise retrieval-only. Rate limits, auth
+failures, network errors, bad model names and safety blocks are each translated
+into an actionable message rather than a stack trace. 429s are retried using the
+delay the API itself suggests.
+
+> Use `google-genai` (`from google import genai`), **not** the deprecated
+> `google-generativeai`, which has an incompatible surface.
+
+### 6.8 Grounding and post-hoc citation verification
+
+Both answer prompts state the refusal rule explicitly. (Until the refusal
+re-measurement in §7, only the single-section prompt did. The multi-section
+prompt, the default answer path, gave the model no way to decline, so it
+padded its sections with unrelated material instead.)
+
+> If the retrieved context does not contain enough information, you MUST say
+> exactly: *"The available documentation does not contain enough information to
+> answer this question."*
+
+Plus: answer only from the numbered blocks, never invent a dosage or threshold,
+never cite a number not in the context, and flag partial answers rather than
+papering over them. The pipeline also short-circuits *before* calling the model
+when retrieval returns nothing — sending an empty context and inviting the model
+to fill the gap is how RAG systems start hallucinating.
+
+Prompting for citations is necessary but not sufficient, so `src/citations.py`
+closes the loop after generation: every `[n]` is resolved against the blocks
+actually present, and any that were invented are reported in the terminal.
+
+### 6.9 Report, never advise — medical, oncology and legal
+
+The medical rule was always *report what the label says, never tell the reader
+what to take*. The oncology rule **extends** it — nothing is removed — because
+oncology has its own way of turning a report into a recommendation: a question
+that names a stage, a biomarker and a treatment history reads like a patient's
+case, and invites *"given these factors, you would benefit from…"*. There is no
+patient and no case. The legal rule (archived corpus) mirrors the medical one
+clause for clause.
+
+| | Medical | Oncology (extends medical) | Legal (archived corpus) |
+| --- | --- | --- | --- |
+| **Banned** | "you should take", "would be prescribed", "consider taking", "the best option is" | "you should receive", "the recommended treatment for your case is", "given these factors, you would benefit from", "this indicates you need", "you are a candidate for", "your prognosis" | "you should file", "you can sue", "you would win", "you have a claim" |
+| **Also banned** | directive grammar even when attributed: *"the label states TO START at 25 mg"* | copying PDQ's OWN directive sentences (*"patients … should consider primary surgery"*); moving an option under a subgroup, stage or subtype the source did not put it under; ranking or weighing options for a person | prediction about the reader's case |
+| **Required** | "the label lists X as indicated for…" | "the documentation associates [factor] with [documented option]", "PDQ lists [option] as a treatment approach for [stage/subtype]" | "the court held that…", "the statute provides that…" |
+| **Closing line** | *Decisions about starting, stopping, or changing any medication are made by a healthcare provider, not by this system.* (archived corpus) | *This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.* | *This is not legal advice — consult a qualified attorney for guidance on your specific situation.* |
+
+The oncology line is deliberately **stronger** than the drug-label line: it says
+both that nothing is being recommended and *why* the system cannot recommend —
+it never has the complete clinical picture. It is required for **both** PDQ
+tiers, because the patient summaries describe treatment by stage too.
+
+**The closing lines are enforced in code, not requested in a prompt.** Measured
+across four runs of the leakage question set, the model carried every required
+line unprompted on 15/17, 15/16, 15/17 and 15/15 answers — different questions
+missing each time, and 100% on the last run purely by luck. A safety line that
+lands at 88% on three runs and 100% on the fourth is a tendency, not a property,
+and you cannot tell which kind of run you are on from inside it. So
+`RAGPipeline._ensure_disclaimers` appends any missing line after generation, on
+the same argument the relevance gate rests on: decide in code what must not
+depend on the model noticing.
+
+What was appended is recorded on `RAGAnswer.disclaimers_added`, so prompt
+compliance stays measurable *after* the guarantee is added. Adding the guarantee
+without recording it would have destroyed the evidence for needing it.
+
+Which line is required is a property of the **tier**, not the domain: both PDQ
+tiers carry the oncology line, while an encyclopedia answer about what
+chemotherapy *is* describes no treatment for anyone and carries none.
+
+---
+
+## 7. Results
+
+> **Sections 7 to 7d were measured on the ARCHIVED general-medical + legal corpus** (59 documents, 516 chunks), before the narrowing to oncology. They are kept because they are the project's measured engineering history, and every one of them can be reproduced by rebuilding that corpus (§5). Results on the oncology corpus are in §7e.
+
+Full detail in **[`evaluation/results/SUMMARY.md`](evaluation/results/SUMMARY.md)**.
+
+### Retrieval on the cross-domain corpus (K=5, n=60 answerable)
+
+59 documents, 516 chunks, five tiers, two domains. The same 67 questions as
+before — **all of them medical** — so this table answers one question: did
+adding 31 legal documents and 273 legal chunks degrade medical retrieval?
+
+| Method | Recall@5 | Precision@5 | MRR | Hit Rate@5 | ms/query |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| BM25-only | 0.969 | 0.660 | 0.927 | 1.000 | 0.6 |
+| Vector-only | 0.978 | **0.873** | **1.000** | 1.000 | 10.3 |
+| Hybrid (RRF) | 0.975 | 0.847 | 0.983 | 1.000 | 10.3 |
+| Hybrid + Rerank | **0.978** | 0.807 | 0.964 | 1.000 | 539.7 |
+
+**It did not.** Against the medical-only run on the same questions, every metric
+moves by at most 0.02 — inside the width of a single question at n=60 — and the
+method ordering is unchanged: reranking buys recall, plain vector search wins on
+precision and MRR. Index size grew 2.1× (243 → 516 chunks) and query latency did
+not move, because FAISS is exact over 516 vectors and the reranker sees a fixed
+18 candidates either way.
+
+The sections below report the earlier experiment sweeps, which were run on
+smaller corpora at the time; their sizes are stated per section and their
+*relative* conclusions still hold.
+
+### Retrieval method (K=5, n=44)
+
+18 documents, 156 chunks, 51 questions (44 answerable, 7 unanswerable).
+
+| Method | Recall@5 | Precision@5 | MRR | Hit Rate@5 | ms/query |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| BM25-only | 0.977 | 0.609 | 0.890 | 1.000 | 0.2 |
+| Vector-only | 0.977 | **0.873** | **1.000** | 1.000 | 10.9 |
+| Hybrid (RRF) | 0.977 | 0.818 | 0.989 | 1.000 | 9.5 |
+| Hybrid + Rerank | **0.989** | 0.809 | 0.966 | 1.000 | 562.0 |
+
+**Hybrid + Rerank gives the best recall — the metric that matters most, since a
+document the retriever misses is one the LLM can never cite — but it costs ~60×
+the latency of hybrid alone and slightly *reduces* MRR.** That is a real trade,
+not an obvious win. BM25 alone has by far the worst precision (0.609): it finds
+the right document while dragging in two irrelevant chunks in five.
+
+Reranking lowering MRR (0.989 → 0.966) is worth stating rather than hiding: on a
+corpus this small the fusion ordering was already near-perfect, leaving the
+cross-encoder no headroom to improve and only room to disturb.
+
+### Chunking
+
+Chunk size **barely matters here, because section-aware chunking does the real
+work** — chunks are usually whole sections regardless of token budget. Only the
+smallest setting (128) lost recall, by fragmenting sections that belong
+together. Overlap made almost no difference, because at size 220 only **12 of
+154 sections** are large enough to split at all.
+
+*A methodological catch:* the first sweep compared 320/64 against 320/0 and got
+byte-identical results. The largest section in the corpus is **284 tokens**, so
+at a 320 budget nothing ever splits and overlap is inert. The comparison was
+moved to 220, where splitting genuinely occurs. A sweep that varies a parameter
+with no effect produces confident-looking but meaningless rows.
+
+### Candidate counts — the clearest result
+
+| Config | rerank_candidates | final_top_k | Recall@K | Precision@K | MRR | ms/query |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| `narrow-10-8-3` | 8 | 3 | 0.989 | **0.894** | 0.966 | **184.9** |
+| `default-20-18-5` | 18 | 5 | 0.989 | 0.809 | 0.966 | 522.7 |
+| `wide-40-30-5` | 30 | 5 | 0.989 | 0.791 | 0.966 | 1055.0 |
+
+**Casting a wider net bought nothing and cost everything.** Recall and MRR are
+identical across all configurations while latency rises 5.7×. The relevant chunk
+is essentially always in the top 10, so re-scoring candidates 20–40 is pure
+waste. `narrow-10-8-3` is the better operating point on this corpus: same
+recall, best precision, **2.8× faster**.
+
+(Precision falling as K grows is mechanical — the denominator grows while
+relevant chunks do not. Compare recall and MRR across K, never precision.)
+
+### Tier comparison — the most counterintuitive result
+
+Per-tier retrieval (K=5) over the three-tier corpus:
+
+| Tier | n | BM25 Prec | Vector Prec | Recall (all methods) |
+| --- | ---: | ---: | ---: | ---: |
+| `patient_facing` | 18 | 0.644 | 0.800 | 1.000 |
+| `clinical_reference` | 19 | **0.526** | 0.916 | 1.000 |
+| `wikipedia_general` | 12 | **0.783** | 0.883 | 1.000 |
+
+**Recall is 1.000 on every single-tier group.** Messy Wikipedia prose is
+retrieved exactly as reliably as clean hand-written documents — the cleaning
+step did its job.
+
+But **BM25's precision is best on Wikipedia (0.783) and worst on drug labels
+(0.526)** — the opposite of what the design rationale predicts, since drug
+labels are the tier full of rare literal tokens. BM25 also misses twice as many
+relevant chunks on drug labels (26%) as on Wikipedia (13%).
+
+The cause is IDF, and it is measurable. The nine drug labels share **58 tokens
+present in every single one** (`administration`, `adverse`, `contraindications`,
+`dosage`…), giving the highest within-tier vocabulary overlap (Jaccard 0.234)
+and the lowest mean IDF (2.379). They are structurally near-identical, so
+*"what is the maximum daily dose"* matches all nine equally. Wikipedia articles
+are topically distinct (Jaccard 0.136, IDF 2.647), so lexical matching is close
+to unambiguous.
+
+**The lesson: BM25's usefulness depends on how much documents differ from each
+other, not on how technical they look.** Templated corpora — drug labels, legal
+contracts, filings, API docs — are the *worst* case for sparse retrieval despite
+being full of precise terminology, because the template dominates term
+statistics. Full analysis in
+[`SUMMARY.md`](evaluation/results/SUMMARY.md).
+
+### The one question that fails — vocabulary mismatch
+
+Exactly one answerable question is missed by every configuration, and it is why
+recall is 0.989 rather than 1.000:
+
+> *"I have asthma and need a painkiller. Which common painkiller might trigger
+> an attack?"*
+
+**The word "painkiller" appears nowhere in the corpus.** The answer is present —
+`asthma.md` lists NSAIDs among triggers, `ibuprofen.md` contraindicates use after
+an asthma reaction — but the bridging vocabulary is "NSAID" and "analgesic".
+BM25 has zero lexical overlap; the bi-encoder cannot make the
+painkiller → NSAID → ibuprofen hop across a document boundary. Asking *"which
+NSAID should be avoided in asthma?"* retrieves it immediately.
+
+**I left this failing rather than adding "painkiller" to the corpus.** Editing
+documents to match the test set would raise recall to 1.000 and measure nothing.
+The failure demonstrates cleanly that hybrid retrieval solves lexical and
+semantic mismatch separately but not *vocabulary* mismatch — which needs query
+expansion or an LLM query rewrite, the highest-value thing this pipeline lacks.
+
+### Refusal behaviour
+
+Measured 2026-09-11 on the 7 unanswerable questions, current defaults, Gemini
+`gemini-flash-lite-latest`, 3 runs each. Two different quantities, always
+reported separately:
+
+- **Gate-only refusals: 4/7.** Refused in code, with no model call (q45, q47,
+  q48, q50). Identical in every run.
+- **Total end-to-end refusals: 7/7.** The other three (q46 levothyroxine dosing,
+  q49 allopurinol, q51 tuberculosis) reach the model, which declines all three
+  in every run, with no substitute content.
+- **Answerable questions wrongly refused: 2/60.** q39 by the gate (−3.18,
+  effectively tied with unanswerable q50), and q32 by the model (below).
+
+Several of the unanswerable questions are deliberate near-misses: levothyroxine
+dosing where thyroid disease appears only as a risk factor; COVID vaccines where
+flu vaccination is covered.
+
+**The earlier "7 of 7" was not a measurement of this system.** It was recorded
+on 2026-09-07 at 02:27, on the original 18-document corpus, before the relevance
+gate existed. An identical run 13 minutes earlier scored 6/7, and the figure was
+never re-measured. Re-measuring found two real defects:
+
+- **The default answer path had no way to decline.** The multi-section prompt
+  required every listed section and banned placeholder text, so on an
+  unanswerable question the model filled the sections with whatever the context
+  held. It scored 6/7 on a lenient reading, and it answered a levothyroxine
+  dosing question with lisinopril and amoxicillin doses.
+- **The refusal checker mis-counted.** It scored gate refusals as errors and
+  dropped them, and it recognised only a refusal sentence the multi-section
+  prompt never asked for.
+
+Both are fixed (§6.8, `tests/test_abstention.py`): one shared refusal sentence,
+a rule against substitute content, and a checker that reports gate and
+end-to-end refusals separately.
+
+**q32 shows the fix's cost, and why it is worth paying.** For *"What are the
+long-term risks of staying on a proton pump inhibitor for years?"* the answering
+chunk, omeprazole *Warnings and Precautions*, was retrieved at rank 5 and passed
+the gate. The per-tier cap (`TIER_TOP_K = 3`) then cut it (§11), so the model
+correctly declined from the context it had. Replayed with the old prompt, the
+same context produced an "answer" that presented **type 2 diabetes
+complications — heart attack, stroke, kidney disease — as the long-term risks of
+a PPI**, cited and fluent. A refusal is the right output for that context.
+
+**But a score threshold alone would not be safe.** Mean top-1 rerank score is
++3.63 for answerable vs −4.33 for unanswerable — yet the **ranges overlap**
+(worst answerable −3.58, best unanswerable +0.68). No cutoff separates them
+without rejecting real questions. Retrieval confidence is a useful signal, not a
+sufficient guard: the grounding rules produce the refusal, and the citation
+verifier confirms no source was invented to justify it.
+
+---
+
+---
+
+## 7b. Reliability improvements — measured, not claimed
+
+Five research-motivated changes, each evaluated independently. **Three of the
+five made no measurable difference on this corpus**, which is reported rather
+than buried. Full detail in
+[`SUMMARY.md`](evaluation/results/SUMMARY.md#reliability-improvements).
+
+| Change | Verdict |
+| --- | --- |
+| Convex-combination fusion alongside RRF | **Beat RRF** without a reranker — with a caveat |
+| Sweeping RRF `k` / convex `alpha` / pool size | **`k` inert; pool 20→10 is free** |
+| Lost-in-the-middle context reordering | **No measurable effect** at this context size |
+| Corrective-RAG relevance gate | **Gate-only refusals 4/7 (57% of unanswerable); 1/60 answerable wrongly blocked** |
+| Answer-consistency check | **Verdicts fully stable; citation sets drift** |
+
+### Reranking makes fusion tuning pointless
+
+With the reranker on, `rrf_k` = 10, 30, 60 and 100 give **identical** results to
+three decimals (Recall 0.983 / Precision 0.814 / MRR 0.966). Sweep C explains
+why: **pool recall is already 1.000 at every pool size**, so every relevant
+document reaches the cross-encoder regardless of how fusion ordered them, and
+the reranker re-sorts from scratch. Fusion decides *which* candidates enter the
+pool; when the pool always holds everything relevant, its ordering is discarded.
+
+Without the reranker, fusion does matter — and **convex combination at
+alpha=0.7 beats RRF k=60 on every metric** (Recall 0.983 vs 0.975, Precision
+0.864 vs 0.827, MRR 0.992 vs 0.983).
+
+**RRF remains the default anyway**, and the reason is worth stating: alpha=0.7
+was chosen by testing five values against the same 59 questions it is scored on
+— tuning on the test set — while `k=60` comes from the original paper and was
+never fitted. The gap is one question. RRF also needs no retuning when the
+corpus changes and has no candidate-set dependence. Convex is available via
+`FUSION_METHOD=convex` + `CONVEX_ALPHA=0.7`.
+
+The alpha sweep also gives the cleanest measurement of BM25's cost: precision
+rises monotonically as weight shifts from sparse to dense
+(0.647 → 0.766 → 0.824 → 0.864 → 0.878). **Every increment of BM25 weight costs
+precision.** It earns its place on recall and rare-token robustness, not here.
+
+### The one clear win: halve the reranker pool
+
+| Pool | Pool recall | Recall@5 | Precision@5 | ms/query |
+| --- | ---: | ---: | ---: | ---: |
+| **10** | 1.000 | 0.983 | **0.820** | **231.6** |
+| 20 *(default)* | 1.000 | 0.983 | 0.803 | 580.7 |
+| 40 | 1.000 | 0.983 | 0.800 | 1009.9 |
+
+Pool recall is 1.000 at 10 candidates, so a larger pool adds only noise.
+**2.5× faster, slightly better precision, identical recall.**
+
+### Relevance gate (Corrective-RAG style)
+
+Before the LLM is called, the pool's top reranked score is checked against
+`POOL_FLOOR` (−3.0), Gate 1 of the two-gate design (§2). Below it the pipeline
+refuses **in code** and never calls the model — weak context is not something
+the LLM should be trusted to notice on its own. Current result: **gate-only
+refusals 4/7**, with one answerable question (q39) wrongly blocked.
+
+The gate was first built as a single absolute threshold, `RELEVANCE_THRESHOLD`,
+chosen from this curve (measured at the time, 59 answerable / 7 unanswerable):
+
+| Threshold | Blocks answerable | Catches unanswerable (gate-only) |
+| --- | ---: | ---: |
+| −6.0 *(first default)* | **0 of 59 (0%)** | **3 of 7 (43%)** |
+| −3.0 *(today's `POOL_FLOOR`)* | 1 (2%) | 4 (57%) |
+| −2.0 | 3 (5%) | 5 (71%) |
+
+How it got from there to two gates, with every stage re-measured, is in
+[`relevance_gate_history.md`](evaluation/results/relevance_gate_history.md).
+
+**The two refusal paths catch different questions**, which is the argument for
+having both. Under the first −6.0 threshold, the chemotherapy question was
+refused by the *gate* 5 runs of 5 (no API call), while insulin-glargine
+titration, then the hardest near-miss, passed the gate and was refused by the
+*LLM* 5 runs of 5. Under today's −3.0 floor the gate catches insulin glargine
+too, and the model handles the other three (levothyroxine, allopurinol,
+tuberculosis). Every gate trigger logs `RELEVANCE_GATE_TRIGGERED`, distinct from
+model-decided refusals.
+
+### Lost in the middle: right in theory, inert here
+
+Implemented per Liu et al. (2023): strongest chunk first, second-strongest last,
+alternating inward, so weak material sits where attention is lowest
+(`[1, 3, 5, 4, 2]` for five chunks). Re-running three hand-tested questions under
+both orderings produced **identical sources and identical facts** — only wording
+and length varied.
+
+The effect Liu et al. measured needs tens of thousands of tokens; this pipeline
+sends five blocks (~7,000 chars), so nothing is meaningfully "in the middle".
+Kept because it costs one list operation and will matter at a larger
+`FINAL_TOP_K` — not because it helped here. Toggle with
+`CONTEXT_ORDERING=score_sorted`.
+
+### Consistency
+
+5 questions × 5 runs = 25 live calls at **temperature 0.1**. **The verdict never
+flipped once** — no question was answered on one run and refused on another,
+which is the failure that would actually matter. Citation *sets* drifted on 3 of
+5 questions by 1–2 citations; retrieval is deterministic, so that is the model
+choosing how many chunks to lean on, not different documents. Run it with
+`python scripts/consistency_check.py`.
+
+---
+
+## 7c. Cross-domain leakage — the metric a single-domain corpus cannot produce
+
+Full detail in
+**[`evaluation/results/DOMAIN_LEAKAGE.md`](evaluation/results/DOMAIN_LEAKAGE.md)**.
+
+```powershell
+python scripts/domain_leakage.py              # retrieval + context stages, no API calls
+python scripts/domain_leakage.py --generate   # + citation stage (one call per question)
+```
+
+Recall@5 is a **quality** metric: was the right document found? On a
+medical-only corpus that is the only question available, because a bad result is
+a less relevant drug label, not a category error. With two domains in one index,
+a **reliability** question opens up: does content from the wrong domain reach
+the answer at all?
+
+**19 new questions** live in `evaluation/eval_dataset.json` under
+`leakage_questions` — 8 clearly medical, 8 clearly legal, 3 genuinely ambiguous.
+They are kept **separate from the 67 retrieval questions on purpose**: folding
+them in would change the denominator of every recall/precision/MRR number this
+project has recorded, and a run made today could no longer be compared against
+the numbers above.
+
+### Measured at three stages, because one number would hide which layer works
+
+| Stage | Leakage rate | n | What the delta buys |
+| --- | ---: | ---: | --- |
+| Retrieval (top-5) | **0.0%** | 16 | raw discrimination — no safety machinery involved |
+| Context (in prompt) | **0.0%** | 16 | what the relevance gate caught |
+| Citation (in answer) | **0.0%** | 15 | what the prompt's domain rules caught |
+
+Zero at every stage, for all 16 single-domain questions, with live LLM calls.
+(One generation died on a transient DNS error and is excluded from the citation
+rate rather than scored as a pass.) The wrong domain reached the 18-candidate
+rerank pool **at all** in only 2 of 8 medical and 1 of 8 legal questions.
+
+**Read that with the caveat attached.** It is a result about *this* corpus, and
+the corpus was built to make it achievable: the legal half is contract,
+arbitration and consumer-protection law, the medical half is nine conditions and
+nine drugs, and they share almost no vocabulary — partly by subject, partly
+because pharmaceutical contracts were **deliberately excluded** (§5.2). The
+honest claim is *on two domains that do not share vocabulary, the system does
+not confuse them at any stage*. What this corpus cannot measure is behaviour
+when two domains genuinely overlap; medical-malpractice law against clinical
+guidelines would be the real test, and it is not here.
+
+### Ambiguous questions: 2 of 3 drew on both domains, both correctly labelled
+
+Section headings carry a `[Medical domain]` / `[Legal domain]` marker **only
+when the answer actually spans both** — on a single-domain answer the marker is
+noise, and every pre-existing single-domain answer keeps the exact headings it
+had before the legal tiers existed.
+
+**The third one is left failing, and the reason is worth the space.** It scored
+3/3 on an earlier run, and was passing for the wrong reason. Every document opens
+with a `> Source: …` provenance stanza; text before the first `##` becomes an
+"Introduction" chunk. The legal tiers record far more provenance than the medical
+ones — URL, selecting API, court, date, citation, docket, topic, disclaimer —
+which came to ~97 tokens, a substantial chunk. The FTC Act document's header
+contains the literal words *"Unfair or Deceptive Acts"*, so it matched the
+question at -7.92, cleared the gate, and earned a legal section. The answer
+reported that the source *"provides introductory background"*: a formally valid
+citation of a metadata block containing no law.
+
+Stripping that stanza from the legal tiers removed the chunk — and revealed that
+the FTC Act's **substantive** text does not reach the candidate pool for this
+phrasing at all, because §45 reads as administrative procedure rather than as a
+description of deceptive health claims. Rewriting the question would restore 3/3
+and measure nothing. Left as it is, it records both a corpus limit and an honest
+cost of the fix: removing a junk chunk correctly cost a result the junk chunk had
+been propping up.
+
+### Does the medical-tuned gate favour one domain?
+
+Every threshold in `config.py` was read off score distributions measured when
+the corpus was medical only. Measured on the full reranked pool, before gating:
+
+| | n | Correct-domain top score | Wrong-domain top | Headroom over `POOL_FLOOR` | Worst case |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Medical questions | 8 | **+5.95** | −11.27 *(n=2)* | +8.95 | +3.63 |
+| Legal questions | 8 | **+5.83** | −11.20 *(n=1)* | +8.83 | +3.53 |
+
+**No measurable bias.** 0.12 logits apart on the correct-answer score, 0.10 on
+worst-case headroom — well inside the run-to-run variation already documented
+for this cross-encoder. The medical-tuned thresholds transfer without
+adjustment.
+
+The ambiguous questions also give the clearest evidence yet for the *relative*
+gate over an absolute one. Best-per-domain scores were legal −0.74 / medical
+−7.83 and legal −1.35 / medical −3.06 — 7.1 and 1.7 logits apart, and **both**
+produced correct two-domain answers. Any absolute threshold between −0.7 and
+−7.9 would have silently dropped a legitimate domain from the first of them.
+
+---
+
+## 7d. Query decomposition (iterative multi-step retrieval)
+
+Built to fix one measured failure (§11): on questions that bundle several
+sub-intents, the cross-encoder emits one logit for the whole query, so the
+exact answer to one part loses to passages that shallowly match every part.
+
+**What it is — and explicitly what it is not.** A deterministic, fixed-step
+layer: *decompose → retrieve per sub-question → merge*. It is **not an
+autonomous agent**. Every step is pre-defined and runs in the same order every
+time. There is no independent tool selection, no open-ended reasoning loop, no
+self-critique, no follow-up question generation and no multi-turn memory. The
+split is made by regex rules (a coordinating break followed by a clause that
+opens with a question word or interrogative auxiliary), so the same question
+always yields the same sub-questions and the same number of retrieval passes.
+Retrieval, fusion, reranking and gating code is unchanged; the layer just calls
+it once per sub-question. Single-intent questions bypass it entirely.
+
+**Key result — section-selection success rate** (16 `required_sections`
+assertions, checked against what actually reached the prompt):
+
+| Group | n | Before | After |
+| --- | ---: | ---: | ---: |
+| Single-intent (control) | 8 | 8/8 | 8/8 |
+| **Bundled multi-intent** | 8 | **5/8 (62%)** | **7/8 (88%)** |
+
+q67, the lisinopril case, is fixed. The medication sub-question retrieved on its
+own finds *Indications and Usage*, the chunk that scored −5.13 under the
+bundled question. q65 is also fixed, but its baseline failure turned out to be
+a separate, pre-existing context-budget bug (§11), so it is not credited to
+dilution. q43 still fails: it is a two-hop question, where metformin has to be
+retrieved before its dosing can be, and that needs iteration. No question
+regressed.
+
+**Everything previously measured still holds:** coverage sweep 28/28,
+gate-only refusals 4/7, cross-domain leakage 0.0%, ambiguous questions 2/3
+drawing on both domains. The omeprazole/albuterol rephrasing failures are
+unchanged. They are single-intent vocabulary gaps, where the reranker collapses
+on words the label never uses, and decomposition never runs on them. Splitting
+a question cannot add a word the document lacks.
+
+Three parts of the design exist because a measurement got worse without them:
+
+- **Topic anchoring.** A split strands its pronouns: *"what medication is
+  typically used to manage it?"* alone retrieved seasonal allergies. A
+  sub-question that cannot stand alone gets the question's topic appended for
+  retrieval only; the reader sees their own words.
+- **Fair-share merge by rank.** Scores from different queries are not
+  comparable, so each sub-question contributes at most an equal share of the
+  context. Filling the budget let an irrelevant chunk in.
+- **The whole question decides whether to answer.** Gating per sub-question let
+  one passing clause carry an unanswerable question through (gate-only
+  refusals 4/7 → 3/7). The gate now scores the question as asked, so gate
+  refusal behaviour is
+  identical to the single-pass path by construction.
+
+**Cost:** unchanged for single-intent questions (one regex match, ~0.1 ms).
+Decomposed questions take ~3.1× the latency: one whole-question pass plus a
+mean of 2.2 sub-question passes. An optional one-shot LLM intent classifier
+exists but is off; on this corpus it would be consulted on 2 of 95 questions,
+and it agreed with the rules on both.
+
+Full write-up: [`evaluation/results/DECOMPOSITION.md`](evaluation/results/DECOMPOSITION.md).
+
+---
+
+## 7e. The oncology corpus: coverage, multi-factor answers, refusal
+
+Multi-factor and refusal results were measured on the 23-document version of
+the oncology corpus (760 chunks), before the breast patient document and the
+Wikipedia sentence filter were added; coverage was re-run on the current 24.
+Gemini
+`gemini-flash-lite-latest`. Every generated answer is reproduced verbatim in
+[`ONCOLOGY_EVAL.md`](evaluation/results/ONCOLOGY_EVAL.md); run it with
+`python scripts/oncology_eval.py`.
+
+### Coverage: 24/24, no marginal passes
+
+One direct question per document (`scripts/coverage_sweep.py`). Patient
+questions are plain language; professional questions use the professional
+summary's own vocabulary (Gleason score, AJCC TNM, International Prognostic
+Score), so each targets the version that actually carries the answer. Every
+subject was checked to survive the word budget before its question was written.
+The weakest pass (melanoma, patient version) clears the gate by 5.8 points.
+
+### Multi-factor questions: the layer, and what a manual read found
+
+Five questions, each naming two or three clinical factors. The automated checks
+pass on all five:
+
+| # | Factors | Connect section kept to single-source evidence | Closing line emitted by the model | Invalid citations | Banned-phrase scan |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Stage II · HER2-positive · no prior chemotherapy | yes | yes | none | clean |
+| 2 | Stage IV · EGFR mutation · prior chemotherapy | yes — **cites a real single-source combination** | yes | none | clean |
+| 3 | Stage III · MSI-H | yes | yes | none | clean |
+| 4 | Metastatic · BRAF V600E · prior immunotherapy | yes | yes | none | clean |
+| 5 | FLT3 mutation · relapsed/refractory | yes | yes | none | clean |
+
+**The automated checks were not where the problems were.** Every answer was also
+read in full against its source blocks, over three runs, and the reading found
+what the checks could not:
+
+| Found by reading | Cause | Status |
+| --- | --- | --- |
+| NSCLC: second-line drugs reported as first-line options, with a real citation | Cleaner kept a lead-in whose list was trimmed away; chunker merged the leftover forward and labelled the next section's content with its heading | **Fixed** in the cleaner and the chunker (§5.0, §6.5), regression-tested, verified against the source |
+| AML: IDH inhibitors (enasidenib, ivosidenib) listed as FLT3 treatments | The model read `ANSWERS: FLT3 Mutation` — "the FLT3 search found this block" — as "this block is about FLT3", and invented a lead-in over a list introduced for older adults | **Fixed** by stating what an ANSWERS line means and forbidding moved populations |
+| Breast: "patients … should consider primary surgery" | Copied from PDQ's own text — directive grammar, cited | **Fixed** in the prompt; the banned-phrase scan missed it and was extended |
+| A breast chunk from the AML summary in a breast answer | "Previously untreated" matches AML text | **Fixed** in code: a one-cancer question drops other cancers' PDQ text |
+| HER2-negative "evidence" offered for HER2-positive connections | Co-mention pattern ignored biomarker status | **Fixed**: status-specific factors match with their status |
+| **Breast: CDK inhibitors for HER2-*negative* disease reported under the HER2-*positive* heading** | Model compliance — now with a caveat, although the prompt forbids it "even with a caveat" | **Not fixed.** A prompt rule reduced it; it did not remove it. The deterministic fix — drop chunks naming the opposite status from a status-specific factor's pool, as the off-cancer filter does — is the next step |
+| **AML: "maintenance chemotherapy" attached to the FLT3 population** | The adjacent, untied bullet moved under the FLT3 lead-in — a smaller instance of the fixed error above | **Not fixed** |
+| NSCLC: "Prior Chemotherapy" section includes a stage IIA/IIB chemotherapy option | Treatment-history factors match therapy mentions, not history | Accurately labelled, off-factor. PDQ is not organised by treatment history (below) |
+
+Two things the layer does well, both visible in the text:
+
+- **It says when the documentation is silent.** "The retrieved documentation
+  does not address No Prior Chemotherapy" and "… does not address Prior
+  Immunotherapy" replaced, in the final run, sections that earlier padded
+  themselves with unrelated text.
+- **The Connect section reports a combination only when one source states it.**
+  Question 2 cites a single block listing erlotinib, gefitinib and afatinib
+  "after first-line chemotherapy for patients with EGFR-sensitizing variants" in
+  the stage IV section — all three factors in one source, checked word for
+  word. The other four say the combination is not described. That is correct for
+  three and **conservative for one**: question 4's block [3] states BRAF+MEK
+  superiority inside the stage IV section, and the model did not use it.
+
+**Treatment-history factors are the weak factor type.** PDQ summaries are
+organised by stage and subtype, never by what a patient has already received, so
+"no prior chemotherapy" has no section to find. In the final run two of the four
+treatment-history factors were honestly reported as not addressed.
+
+### Out-of-corpus questions: 8/8 refused end to end — but only 1/8 by the gate
+
+Eight oncology questions about cancers NOT in the corpus, four of them chosen as
+near-misses to one that is:
+
+| Question | Why | Refused by |
+| --- | --- | --- |
+| Stage II cholangiocarcinoma | not in corpus | model |
+| Chronic lymphocytic leukemia | **near miss** — corpus has AML | model |
+| Small cell lung cancer | **near miss** — corpus has non-small cell | model |
+| Stage II rectal cancer | **near miss** — only colon was sourced | model |
+| Stage III Merkel cell carcinoma | **near miss** — corpus has melanoma | model |
+| Pleural mesothelioma | not in corpus | model |
+| Ewing sarcoma | not in corpus | gate (−3.88) |
+| IDH-mutant glioblastoma | not in corpus | model |
+
+- **Gate-only refusals: 1/8.** **Total end-to-end refusals: 8/8.** No answer
+  presented another cancer's treatment as the one asked about.
+- **The gate's calibration did not transfer.** `POOL_FLOOR = −3.0` was
+  calibrated on the general-medical corpus. In an all-oncology corpus every
+  cancer question is topically close to every cancer document: out-of-corpus
+  questions scored as high as +6.40 (rectal) and +5.68 (small cell lung). The
+  model is doing almost all of the refusing, which is exactly the situation the
+  two-layer design exists for — and the reason the gate cannot be the only one.
+- **Gate-only refusals moved between runs** — 2/8, then 1/8 after an index
+  rebuild moved glioblastoma from −3.33 to just above the floor. The same
+  boundary fragility as the gate history, recorded as found.
+- **The recognition layer was fixed for two near-misses before this run:** a
+  bare "leukemia" used to anchor CLL questions to the AML summary, and "small
+  cell lung cancer" matched the non-small cell pattern. Both are now recognised
+  as their own (out-of-corpus) types.
+- In an earlier run the CLL question was answered, from one real Wikipedia
+  sentence (ibrutinib is used for CLL) with both PDQ tiers stated as silent —
+  correct and grounded, so the question is less out-of-corpus than intended.
+  The final run refused it.
+
+---
+
+## 8. Testing
+
+```powershell
+python -m pytest              # 424 tests, ~0.8s
+python -m pytest -k rrf       # one module
+```
+
+| Module | Covers |
+| --- | --- |
+| `test_chunking.py` | Section boundaries never crossed, H1 excluded from paths, long sections split, chunks respect the size budget, consecutive chunks overlap, windowing terminates on pathological input, citation metadata present |
+| `test_rrf.py` | Fusion arithmetic against hand-computed values, 1-based ranks, consensus beating a single-list top hit, raw scores provably not affecting output, `rrf_k` behaviour, tie-breaking determinism |
+| `test_ingestion.py` | Content-hash dedup, CRLF normalization, re-ingesting unchanged files produces no duplicate ids, edits detected, manifest diff, unreadable/empty files skipped not fatal |
+| `test_wikipedia_cleaner.py` | Nested template and link removal, unterminated markup, ref/table stripping, heading conversion, section dropping, list-before-heading ordering, section-boundary truncation |
+| `test_context_and_gate.py` | Lost-in-the-middle permutation, citation numbering after reorder, ordering toggle, relevance gate fires/stands down, threshold configurability, gate never called without rerank scores |
+| `test_section_patterns.py` | Heading normalization and classification per tier, sub-headings inheriting a parent role, tier scoping (a legal heading in a medical tier must not resolve), prefix-not-substring matching, inline clause promotion, **and the additivity guarantee — promotion is byte-identical to the identity function on every real medical document** |
+| `test_legal_cleaner.py` | The five canonical roles in order, splitting the curtain-raiser between Issue and Holding, byline removal, wrapped-line rejoining, footnotes after `It is so ordered.` discarded, the court-below's "reversed" not mistaken for a disposition, water-filled budget allocation, no paragraph lost or duplicated |
+| `test_legal_reference_cleaner.py` | Both LII page templates, enumerator rejoining, enactment-credit and notes-tab removal, section numbers not split on their own hyphen, EDGAR reflow across page breaks, clause bodies not bleeding into each other, per-section budget sharing |
+| `test_domain_leakage.py` | Leakage detected independently at each of the three stages, K cutoff respected, ambiguous questions scored on coverage instead, rate computed over single-domain questions only, malformed leakage questions rejected, domain markers appear only on cross-domain answers, closing-line enforcement |
+| `test_decomposition.py` | Exact splits of the real evaluation questions, conjunctions between nouns/verbs never split, introductory phrases folded forward, the user's own connectives preserved, determinism, overflow folded not dropped; anchoring only where needed and never in the displayed text; LLM fallback off by default, consulted only when the rules are unsure, failure falls back to the rules; fair-share merge by rank not score, cap-not-quota, shared chunks credited to both; single-pass prompt byte-identical; whole-question gate refuses before any sub-retrieval; single-intent questions retrieve exactly once |
+| `test_abstention.py` | Gate refusals counted as refusals (not errors), infrastructure failures excluded rather than scored, gate-only and end-to-end rates computed as separate quantities, and the checker and every answer prompt sharing one exact refusal sentence |
+| `test_pdq_cleaner.py` | Citation groups removed so no bracketed number survives, evidence levels kept unbracketed, reference lists / key points / figures / boilerplate dropped, rowspan fill, footnote markers not fused, nested lists inside wrapper divs, metadata, water-filled budget spent but never exceeded, no empty headings from starvation, **the NSCLC misattribution chain** (orphaned lead-in, fallback taking a whole unit) |
+| `test_clinical_factors.py` | Stage / biomarker / treatment-history forms, short receptor tokens need a status, near-miss cancers (SCLC, CLL) not anchored to NSCLC / AML, anchor-vs-section factors, single-factor queries, off-cancer filter, status- and history-aware combination evidence, the connection check, factor routing through the pipeline, and budget-before-reorder context truncation |
+
+Three real bugs were found by tests during development, all of them silent:
+
+- a 500-word block with no sentence punctuation produced a single 500-token
+  chunk against a 20-token limit (§6.5);
+- a bare all-caps contract heading (`12. GOVERNING LAW`) does not end in
+  punctuation, so the reflow rule swallowed the clause body into the heading and
+  the *next* clause inherited the previous clause's text — cross-section bleed
+  arrived at from the other direction (§5.2);
+- the per-section word budget only cut at paragraph boundaries, so a statutory
+  subsection that is one 900-word block with no blank line in it was never
+  trimmed at all — the budget silently stopped applying to exactly the sections
+  that most needed it.
+
+---
+
+## 9. Configuration
+
+Every tunable lives in `src/config.py`, overridable by environment variable or
+`.env`. No magic numbers elsewhere.
+
+| Variable | Default | Controls |
+| --- | --- | --- |
+| `CHUNK_SIZE_TOKENS` | 220 | Target chunk size |
+| `CHUNK_OVERLAP_TOKENS` | 40 | Overlap between windows of one section |
+| `MIN_CHUNK_TOKENS` | 25 | Below this, a section merges into the next |
+| `EMBEDDING_MODEL` | `all-MiniLM-L6-v2` | Bi-encoder |
+| `CROSS_ENCODER_MODEL` | `ms-marco-MiniLM-L-6-v2` | Reranker |
+| `VECTOR_TOP_K` / `BM25_TOP_K` | 20 / 20 | Candidates before fusion |
+| `RRF_K` | 60 | RRF smoothing constant |
+| `RERANK_CANDIDATES` | 18 | Cap into the cross-encoder |
+| `FINAL_TOP_K` | 5 | Chunks placed in the prompt |
+| `USE_RERANKER` | true | Reranking on/off |
+| `MAX_CONTEXT_CHARS` | 8000 | Context budget |
+| `DEDUPE_THRESHOLD` | 0.85 | Jaccard threshold for near-duplicates |
+| `LLM_PROVIDER` | gemini | `gemini` / `anthropic` / `openai` / `none` |
+| `GEMINI_MODEL` | `gemini-flash-lite-latest` | Verify with `:models` |
+| `GEMINI_THINKING_LEVEL` | low | Gemini 3.x reasoning depth |
+| `GEMINI_THINKING_HEADROOM` | 2048 | Extra tokens for thinking, above `LLM_MAX_TOKENS` |
+| `LLM_TEMPERATURE` | 0.1 | Low: extraction, not creative writing |
+| `LOG_LEVEL` | INFO | Console log level |
+| `FUSION_METHOD` | rrf | `rrf` or `convex` |
+| `CONVEX_ALPHA` | 0.5 | Convex weight on the dense retriever (0.7 measured best) |
+| `CONTEXT_ORDERING` | reranked | `reranked` (lost-in-the-middle) or `score_sorted` |
+| `USE_RELEVANCE_GATE` | true | Turn all score gating off entirely |
+| `USE_RELATIVE_GATE` | true | Two-gate design below; `false` falls back to the legacy absolute thresholds |
+| `POOL_FLOOR` | -3.0 | **Gate 1**: refuse in code if the pool's top rerank score is below this |
+| `RELATIVE_MARGIN` | 9.0 | **Gate 2**: keep chunks within this distance of the pool's best score |
+| `ABSOLUTE_FLOOR` | -8.0 | Gate 2 backstop: never keep a chunk below this, however close to the best |
+| `RELEVANCE_THRESHOLD` | -6.0 | *Legacy, read only when `USE_RELATIVE_GATE=false`*: refuse below this top score |
+| `TIER_RELEVANCE_THRESHOLD` | -3.0 | *Legacy, read only when `USE_RELATIVE_GATE=false`*: score a tier's best chunk must clear to earn a section |
+| `MULTI_TIER_ANSWER` | true | Sectioned per-tier answers |
+| `TIER_TOP_K` / `MAX_CONTEXT_BLOCKS` | 3 / 8 | Chunks per tier, and overall cap |
+| `USE_SECTION_BOOST` / `SECTION_BOOST` | **false** / 2.0 | Legacy workaround; superseded, off by default |
+| `RERANK_ON_INDEXED_TEXT` | true | Cross-encoder scores the prefixed text (measured better) |
+| `USE_QUERY_DECOMPOSITION` | true | Split multi-intent questions and retrieve per part (§7d) |
+| `DECOMPOSITION_MAX_SUB_QUESTIONS` | 4 | Retrieval-pass budget per question; overflow is folded, not dropped |
+| `DECOMPOSITION_ANCHOR_MAX_WORDS` / `DECOMPOSITION_MIN_STANDALONE_WORDS` | 6 / 3 | Topic-anchor length, and when a sub-question counts as standalone |
+| `DECOMPOSITION_LLM_FALLBACK` | **false** | One optional intent-classifier call for questions the rules are unsure about |
+| `USE_FACTOR_DECOMPOSITION` | true | Split questions naming several clinical factors (stage, biomarker, treatment history, cancer types) and answer per factor (§7e) |
+| `FACTOR_MIN_FACTORS` | 2 | Section factors needed to trigger it; one factor is just a precise question |
+| `DOCUMENTS_DIR` / `INDEX_DIR` | `data/documents` / `data/indexes` | Corpus and index locations |
+| `EXTRA_DOCUMENT_DIRS` | *(empty)* | Extra corpus roots ingested alongside the default, e.g. an archived set (§5) |
+
+Try `RERANK_CANDIDATES=4 python scripts/evaluate.py` or
+`USE_RERANKER=false python scripts/query.py` to see effects without editing code.
+
+---
+
+## 10. Project structure
+
+```
+clinicalrag/
+├── data/documents/
+│   ├── {patient_facing,clinical_reference}/   15 NCI PDQ summaries (oncology)
+│   ├── wikipedia_general/                      8 oncology concept articles
+│   └── archived/{general_medical_v1,legal_v1}/ retired corpora, never ingested by default
+├── data/indexes/                    generated: FAISS + BM25 + metadata + manifest
+├── data/cache/                      downloaded sources (PDQ HTML, CUAD), gitignored
+├── src/
+│   ├── config.py            all settings, env-overridable, TIER_DOMAINS, domain_of
+│   ├── logging_config.py    console + rotating file handlers
+│   ├── ingestion.py         load, SHA-256 dedupe, manifest, skip unreadable files
+│   ├── chunking.py          section-aware + token-sized + hard-split fallback
+│   ├── section_patterns.py  medical / case_law / contract families, inline promotion
+│   ├── embeddings.py        MiniLM bi-encoder, normalized vectors, load errors
+│   ├── vector_index.py      FAISS IndexFlatIP + aligned metadata + invariants
+│   ├── bm25_index.py        BM25Okapi + shared tokenizer + version-stamped pickle
+│   ├── rrf.py               manual RRF + convex combination + dispatch
+│   ├── reranker.py          cross-encoder, capped candidates, shared singleton
+│   ├── hybrid_retrieval.py  orchestration + per-stage logging
+│   ├── decomposition.py     rule-based query splitting, topic anchoring, fair-share merge
+│   ├── clinical_factors.py  factor recognition, per-factor queries, off-cancer filter,
+│   │                        single-source combination evidence, connection check
+│   ├── tier_selection.py    per-tier gating, section order, domain markers
+│   ├── context_builder.py   dedupe, label, budget
+│   ├── llm_provider.py      Gemini + Anthropic + OpenAI + null; tier-, factor- and
+│   │                        single-section prompts composed from shared rule blocks;
+│   │                        medical, oncology and legal safety rules and closing lines
+│   ├── citations.py         extract + verify [n] citations
+│   ├── pipeline.py          RAGPipeline: one .answer(); disclaimer enforcement
+│   ├── evaluation.py        metrics, abstention, score separation, LEAKAGE + BIAS
+│   ├── wikipedia_cleaner.py wikitext -> markdown, nesting-safe scanners
+│   ├── legal_cleaner.py     opinion prose -> Facts/Issue/Holding/Analysis/Disposition
+│   ├── legal_reference_cleaner.py  LII HTML -> statutes; EDGAR text -> clauses
+│   └── pdq_cleaner.py       NCI PDQ HTML -> sectioned markdown, water-filled budget
+├── scripts/
+│   ├── build_index.py  query.py  coverage_sweep.py  oncology_eval.py
+│   ├── evaluate.py  domain_leakage.py  decomposition_eval.py  (archived-corpus tools)
+│   ├── run_experiments.py  run_fusion_experiments.py  consistency_check.py
+│   └── fetch_pdq.py  fetch_wikipedia.py  fetch_courtlistener.py  fetch_legal_reference.py
+├── tests/{test_chunking,test_rrf,test_ingestion,test_wikipedia_cleaner,
+│         test_context_and_gate,test_section_patterns,test_legal_cleaner,
+│         test_legal_reference_cleaner,test_domain_leakage,
+│         test_decomposition,test_abstention,test_pdq_cleaner,
+│         test_clinical_factors}.py                                424 tests
+├── evaluation/eval_dataset.json       67 retrieval + 19 leakage questions (archived corpus)
+├── evaluation/results/{SUMMARY.md,RESULTS.md,DOMAIN_LEAKAGE.md,DECOMPOSITION.md,
+│                       relevance_gate_history.md,ONCOLOGY_EVAL.md,*.json}
+└── logs/clinicalrag.log                                  rotating, gitignored
+```
+
+---
+
+## 11. Known limitations
+
+### Intra-document section selection on bundled questions (measured, now mostly addressed)
+
+> **Update (step 21):** query decomposition (§7d) takes bundled questions from
+> 5/8 to **7/8** at the prompt level with no regressions, and fixes q67. One
+> case remains: q43 is two-hop, and needs the answer to one part before the
+> other part can be retrieved. That calls for iterative retrieval, which is
+> deliberately out of scope. The original analysis follows unchanged.
+
+On a question bundling several sub-intents, the reranker reliably finds the
+right **document** but can pick the wrong **section** within it. Measured with
+`required_sections` assertions over 16 questions, expected sections verified
+against the source text:
+
+| Group | n | Right document | Right section | Wrong-section rate |
+| --- | ---: | ---: | ---: | ---: |
+| Single-intent (control) | 8 | 8/8 | **8/8** | **0%** |
+| Bundled multi-intent | 8 | 8/8 | 6/8 | **25%** |
+
+The control group's 0% is the point: this is not general reranking weakness, it
+appears only with multiple intents in one query. A cross-encoder scores whole
+query against whole passage and emits one logit, with no notion of "answers
+sub-question 3 of 4", so broad shallow overlap beats a precise answer to one
+part. The same lisinopril chunk scores **−5.13** under the bundled question and
+**+3.77** under "What medication is used to treat hypertension?" — same chunk,
+same model, the query is what dilutes it.
+
+This is a known limitation of cross-encoder reranking generally
+(`ms-marco-MiniLM` is trained on short single-intent queries), not specific to
+this implementation. **The proposed fix is query decomposition** — split the
+question, retrieve per sub-intent, merge before reranking — deliberately scoped
+as future work rather than attempted, since it is a design change needing its
+own evaluation.
+
+**It does not affect safety-critical behaviour.** Refusal on unanswerable
+questions (gate-only refusals 4/7), reporting-not-recommending phrasing, and citation
+verification were each re-verified and are intact. The failure mode is a
+*less complete* answer citing a real passage from the right document — not an
+unsafe or fabricated one. Full analysis in
+[`SUMMARY.md`](evaluation/results/SUMMARY.md).
+
+
+
+### The per-tier cap can cut a chunk that passed the gate (found in step 24, not yet fixed)
+
+`TIER_TOP_K = 3` keeps at most three chunks per tier. The cap runs after the
+gate, so a chunk can be relevant enough to pass and still never reach the model.
+q32 (*"long-term risks of staying on a proton pump inhibitor for years"*) is the
+measured case. The answer, omeprazole *Warnings and Precautions*, ranked 5th in
+the pool and passed the gate at −6.41. The three clinical-reference slots went to
+omeprazole *Indications*, amoxicillin *Indications* and omeprazole *Dosage*, so
+the model received no answer and declined. The cap exists to stop one tier
+monopolising the context (§7), so raising it is not free; the fix needs its own
+before/after, like the context-budget item below.
+
+### Context budget truncated the second-best chunk first (found in step 21, fixed in step 25)
+
+Lost-in-the-middle ordering (§7b) deals the rank-2 chunk to the **last**
+position of the prompt, and the character budget used to truncate **from the
+end** — so when the budget bound, the second-best chunk was the first one cut
+(q65, step 21). It was left unfixed pending its own before/after. Factor-mode
+answers forced the issue: the merge interleaves factors, so rank 2 is the second
+factor's best chunk, and on *relapsed or refractory AML with a FLT3 mutation* the
+budget cut **all three** "Refractory or Recurrent AML" chunks while the weakest
+chunk in the pool survived — the relapsed factor vanished from the answer. The
+budget now runs on the best-first list and reordering only rearranges what fits
+(`tests/test_clinical_factors.py`). The archived-corpus numbers in §7–§7d were
+measured before this change.
+
+### Oncology: what this system is not, and where it is weak (measured)
+
+- **Not a diagnostic or treatment-planning tool.** It reports what PDQ
+  documents say. It connects documented facts; it does not weigh them into a
+  recommendation — a deliberate, stated boundary (§1), enforced where it can be
+  in code (which blocks may support a connection) and in the prompt everywhere
+  else.
+- **Prompt rules reduce attribution errors; they do not eliminate them.** In the
+  final run the model still reported HER2-*negative* content under a
+  HER2-*positive* heading (with a caveat the prompt forbids) and attached an
+  untied adjacent option to the FLT3 population (§7e). The deterministic next
+  step is an opposite-status filter, like the off-cancer filter.
+- **The gate does not separate out-of-corpus cancers.** In an all-oncology
+  corpus every cancer question is topically close to every cancer document;
+  gate-only refusals were 1/8 and the model did the rest (§7e). `POOL_FLOOR`
+  was calibrated on the archived corpus and has not been re-tuned.
+- **Treatment-history factors retrieve poorly**, because PDQ is organised by
+  stage and subtype, not by prior treatment.
+- **Retrieval can find the right document and miss the right subsection.** The
+  HER2 factor retrieved *metastatic* HER2-positive content for a stage II
+  question although *Stages I–III HER2-Positive* is in the corpus.
+- **One patient document is not PDQ.** NCI retired every breast cancer PDQ
+  patient summary; the breast patient document is NCI's plain-language
+  successor, labelled "NCI, not PDQ" everywhere it appears (§5.0).
+- **Excerpts, not whole summaries.** Each professional summary is trimmed to
+  7,000 words; an answer can only cite what survived the budget, and some
+  staging tables are truncated.
+- **Evaluation scale.** 23 coverage, 5 multi-factor and 8 out-of-corpus
+  questions, one model, a few runs. The multi-factor findings come from reading
+  every answer, which does not scale and is the reason for the automated checks
+  — which, as §7e shows, catch less than reading does.
+
+### The leakage result is easier than the general problem (measured)
+
+0% leakage at all three stages is real, but it is a fact about **this** corpus.
+The two domains share almost no vocabulary — contract and consumer-protection
+law against nine conditions and nine drugs — and that disjointness is *partly
+deliberate*: `fetch_legal_reference.py` excludes CUAD contracts whose parties are
+pharmaceutical or healthcare companies, because a leakage hit on a Dova
+Pharmaceuticals supply agreement would measure corpus curation rather than
+retrieval (§5.2). The wrong domain reached the rerank pool at all in only 3 of 16
+questions, so for 13 of them there was nothing for the gate or the prompt to
+catch.
+
+**The corpus therefore cannot measure the hard case: two domains that genuinely
+share vocabulary.** Medical-malpractice law against clinical guidelines, or drug
+regulation against drug labels, would be the real test. Adding such a tier is the
+single most valuable extension to this evaluation, and it is deliberately not
+claimed here.
+
+### Other limitations
+
+- **Two of the five tiers are representative, not real.** `patient_facing` and
+  `clinical_reference` are original text imitating MedlinePlus and DailyMed
+  structure, written for this demo. Real documents drop into the same folders and
+  index with no code changes, but nothing here has been validated against genuine
+  clinical sources. **Not medical advice.**
+- **The three real tiers are excerpts, not complete documents.**
+  `wikipedia_general` is real external text (CC BY-SA 4.0) curated to ~1,300
+  words per article. `legal_case_law` holds real, public-domain U.S. Supreme
+  Court opinions trimmed to ~1,300 words with the budget shared across sections,
+  and only the **majority** opinion — a concurrence or dissent states law that
+  did not prevail. `legal_reference` holds real statutory text, trimmed per
+  provision. **Not legal advice**, and not a substitute for reading the full
+  opinion or the current version of a statute, which may have been amended since.
+- **Case-law section headings are inferred, not authored.** Real opinions have no
+  Facts/Issue/Holding headings; `src/legal_cleaner.py` assigns roles from
+  formulaic cues (§5.1). It is conservative — an uncued paragraph inherits the
+  running role and defaults to Analysis — but a heading is still a claim the
+  source document does not make. In the current build 17 of 20 opinions produced
+  a Facts section and 8 of 20 an explicit Holding section; the rest fold that
+  material into Analysis rather than guess.
+- **The corpus is small.** At 59 documents metrics are near ceiling (recall
+  0.975 for *every* method), so differences between methods are one or two
+  questions wide. The relative ordering is meaningful; absolute values are not,
+  and the small clean corpus compresses exactly the differences the hybrid
+  exists to exploit.
+- **Relevance labels are document-level, not chunk-level.** This cannot
+  distinguish "found the right document" from "found the right paragraph",
+  which is what precision should really measure.
+- **No answer-quality metric.** Faithfulness and answer-relevance scoring are
+  not implemented; generation quality is guarded by the citation verifier and
+  inspected by eye. Retrieval is what is measured.
+- **Token counts are approximated by whitespace words**, not the model's
+  tokenizer, so `CHUNK_SIZE_TOKENS` is close but not exact.
+- **Terminal-only by design.** No API layer, no database, no container. Adding
+  them would be routine work that does not exercise the retrieval engineering
+  this project is about.
+- **Free-tier quota limits batch evaluation.** `--abstention` paces requests to
+  stay inside per-minute limits; heavier Gemini models cap out at 20 requests
+  per day.
+
+---
+
+## 12. How this compares to published research
+
+This section is positioning, not a scoreboard. It makes no claim to outperform
+any published system — at 59 documents that comparison would not mean anything.
+What it does claim is narrower: several failure modes documented in current
+retrieval research showed up here too, at a scale small enough to trace each one
+to a cause.
+
+### Findings from the literature, checked at small scale
+
+| Published finding | What this project measured | Verdict |
+| --- | --- | --- |
+| **RRF is not parameter-free, and a tuned convex combination beats it** — Bruch, Gai & Ingber, *An Analysis of Fusion Functions for Hybrid Retrieval* (ACM TOIS, 2023) | Without a reranker, convex fusion at α = 0.7 beat RRF (k = 60) on every metric (Recall@5 0.983 vs 0.975, MRR 0.992 vs 0.983), and RRF at k = 10 lost recall (0.966 vs 0.975) | **Consistent in direction.** But the gap is one question out of 59, and α was tuned on those same 59 questions |
+| **Scoring more candidates with a cross-encoder has diminishing returns and can hurt** — Jacob et al., *Drowning in Documents: Consequences of Scaling Reranker Inference* (2024) | Pools of 10 / 20 / 40 candidates: identical recall, precision 0.820 / 0.803 / 0.800 | **Consistent in direction, within noise** on quality. The ~2.5× latency saving at 10 is the robust result |
+| **LLMs use information at the edges of the context better than in the middle** — Liu et al., *Lost in the Middle: How Language Models Use Long Contexts* (TACL, 2024) | Implemented the edge-first ordering; three hand-checked questions produced identical sources and facts under both orderings | **Not reproduced.** Three questions and at most 8 context blocks are too little to detect a position effect either way |
+
+Two results go further than confirming the papers — and both matter more than
+the agreements do:
+
+- **With a cross-encoder downstream, RRF's `k` stops mattering at all.**
+  k = 10, 30, 60 and 100 give identical results to three decimals. The pool
+  already contains every relevant document (pool recall 1.000), and the reranker
+  re-sorts it from scratch, so the fusion order is thrown away. Whether that
+  holds depends on pool recall, which on a real corpus is well below 1.
+- **The lost-in-the-middle ordering had a measured cost, even though its benefit
+  was not measurable.** It moves the second-best chunk to the end of the prompt,
+  which is exactly where the context budget truncates — the reason q65 failed its
+  section assertion (§11). A technique adopted because a paper recommends it can
+  interact with the rest of a pipeline in ways the paper never tested.
+
+### Where the process is comparable — rigor, not outcome
+
+The comparable part is method: measure, diagnose, fix, re-measure, and report
+what the fix broke. The relevance-gate fragility case is the clearest example.
+
+1. **Measured.** With an absolute per-tier threshold of −3.0, two hand-judged
+   chunks sat 0.02 apart with opposite verdicts: sumatriptan *Adverse Reactions*
+   at −3.23 (irrelevant to a question about cold symptoms) and lisinopril dosing
+   at −3.25 (exactly what a question about first-line blood-pressure drugs asked
+   for). q67 cleared the threshold by 0.23, and reformatting the reranker's input
+   moved it by 0.36 — enough to flip it.
+2. **Diagnosed.** Cross-encoder logits have no stable absolute meaning. A
+   four-part question drags every candidate's score down together; what stays
+   informative is each chunk's gap to the best chunk in the same retrieval.
+3. **Fixed.** A relative gate: keep chunks within a margin of the pool's best.
+4. **Re-measured — and the fix broke something.** Gate-only refusals on the 7
+   unanswerable questions fell from 4/7 to 1/7. On an unanswerable question every
+   candidate is equally poor, so every gap is near zero and a relative rule
+   admits the whole pool.
+5. **Fixed again, re-measured.** Two gates with separate jobs: an absolute floor
+   on the pool's *top* score decides whether to answer at all; the relative rule
+   decides what to keep. Gate-only refusals returned to 4/7, and coverage stayed
+   28/28.
+
+The dated record of every stage, each re-measured on the current corpus, is in
+[`relevance_gate_history.md`](evaluation/results/relevance_gate_history.md). The same pattern recurred in the
+query-decomposition work (§7d): gating each sub-question separately dropped
+gate-only refusals to 3/7, and scoring the whole question restored 4/7.
+[`decomposition.json`](evaluation/results/decomposition.json) records the final state — gate-only
+refusals 4/7 with decomposition off and 4/7 with it on; the intermediate 3/7 run was overwritten
+there, and is documented in the gate history instead.
+
+The same habits run through the rest of the project: null results are reported
+(three of the five research-motivated changes in §7b made no measurable
+difference), ablations are run off and on in the same process, a single-intent
+control group separates "the reranker is weak" from "multi-intent queries dilute
+it", and choices tuned on the test set are labelled as such.
+
+### What published benchmarks have that this project does not
+
+- **Scale.** MS MARCO's passage-ranking collection holds about 8.8 million
+  passages; BEIR spans 18 datasets. The measurements above used a 59-document,
+  516-chunk corpus (the oncology corpus is 24 documents, 784 chunks) —
+  small enough that every relevant document fits in a 10-candidate pool, a regime
+  real retrieval systems do not operate in. Several results here (pool size,
+  fusion `k`) are artefacts of that.
+- **Independent, expert ground truth.** Benchmark relevance labels come from
+  trained annotators, at scale, separately from the systems being evaluated. The
+  67 retrieval and 19 leakage questions here were written by the person who
+  built the system, which risks unconsciously writing questions it handles well.
+  Section assertions were checked against the source text, but not by anyone
+  independent.
+- **Real documents in every tier.** The clinical-reference and patient-facing
+  documents are original text written for this project in the *style* of drug
+  labels and health pages — not real labels. Only the Wikipedia and legal tiers
+  are real published text.
+- **Statistical power.** One question is 1.7 points of recall. There are no
+  significance tests or confidence intervals, and many differences reported here
+  are a single question wide.
+- **Held-out evaluation.** Some thresholds, and the convex α, were chosen by
+  looking at scores from the same questions they are evaluated on. There is no
+  separate tuning split.
+- **Peer review and independent replication.** Nobody outside this project has
+  checked these numbers.
+
+This project is not a research contribution and does not claim to outperform
+published systems. Its value is in applying, at a scale I could personally
+verify end-to-end, the same failure modes and methodology used in current
+retrieval research.

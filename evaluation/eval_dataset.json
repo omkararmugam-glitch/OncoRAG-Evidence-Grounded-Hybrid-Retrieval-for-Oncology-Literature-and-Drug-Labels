@@ -1,0 +1,1093 @@
+{
+  "description": "Hand-written retrieval evaluation set for ClinicalRAG. Each question maps to the document(s) that genuinely contain the answer. relevant_documents holds document_id values in the form '<source_tier>/<filename stem>' - the same ids ingestion.py generates. Questions span all three tiers (patient_facing, clinical_reference, wikipedia_general) and mix natural-language phrasing (favours dense retrieval) with rare literal terms such as eGFR values, dose strings and drug names (favours BM25), so the comparison table shows where each retriever wins.",
+  "schema": {
+    "id": "stable question id",
+    "question": "the query text sent to the retriever",
+    "relevant_documents": "list of document_id values that answer it; EMPTY for unanswerable questions",
+    "tier": "patient_facing | clinical_reference | cross_tier | none",
+    "type": "semantic (paraphrased, favours dense) | lexical (rare literal tokens, favours BM25)",
+    "span": "single (one document) | multi (needs two documents) | none",
+    "answerable": "true if the knowledge base contains the answer; false if it does not",
+    "note": "for unanswerable questions, why it is out of scope",
+    "required_sections": "optional {document_id: [section prefixes]} - asserts that a chunk from that document AND from one of those sections reached the prompt. Stricter than relevant_documents, which only checks the document.",
+    "intent_group": "control_single (one sub-intent) | bundled_multi (2+ sub-intents), for the section-selection study"
+  },
+  "questions": [
+    {
+      "id": "q01",
+      "question": "What are the early symptoms of type 2 diabetes?",
+      "relevant_documents": [
+        "patient_facing/type_2_diabetes"
+      ],
+      "tier": "patient_facing",
+      "type": "semantic",
+      "span": "single",
+      "answerable": true
+    },
+    {
+      "id": "q02",
+      "question": "What HbA1c value is used to diagnose diabetes?",
+      "relevant_documents": [
+        "patient_facing/type_2_diabetes"
+      ],
+      "tier": "patient_facing",
+      "type": "lexical",
+      "span": "single",
+      "answerable": true
+    },
+    {
+      "id": "q03",
+      "question": "How do I know if my blood pressure counts as stage 2 hypertension?",
+      "relevant_documents": [
+        "patient_facing/hypertension"
+      ],
+      "tier": "patient_facing",
+      "type": "lexical",
+      "span": "single",
+      "answerable": true
+    },
+    {
+      "id": "q04",
+      "question": "What lifestyle changes help lower high blood pressure?",
+      "relevant_documents": [
+        "patient_facing/hypertension"
+      ],
+      "tier": "patient_facing",
+      "type": "semantic",
+      "span": "single",
+      "answerable": true
+    },
+    {
+      "id": "q05",
+      "question": "What is the difference between a reliever inhaler and a controller inhaler in asthma?",
+      "relevant_documents": [
+        "patient_facing/asthma"
+      ],
+      "tier": "patient_facing",
+      "type": "semantic",
+      "span": "single",
+      "answerable": true
+    },
+    {
+      "id": "q06",
+      "question": "When should someone go to the emergency room during an asthma attack?",
+      "relevant_documents": [
+        "patient_facing/asthma"
+      ],
+      "tier": "patient_facing",
+      "type": "semantic",
+      "span": "single",
+      "answerable": true
+    },
+    {
+      "id": "q07",
+      "question": "How can I tell whether I have a cold or the flu?",
+      "relevant_documents": [
+        "patient_facing/common_cold_vs_flu"
+      ],
+      "tier": "patient_facing",
+      "type": "semantic",
+      "span": "single",
+      "answerable": true
+    },
+    {
+      "id": "q08",
+      "question": "Do antibiotics work for influenza?",
+      "relevant_documents": [
+        "patient_facing/common_cold_vs_flu"
+      ],
+      "tier": "patient_facing",
+      "type": "lexical",
+      "span": "single",
+      "answerable": true
+    },
+    {
+      "id": "q09",
+      "question": "What are the phases of a migraine attack and what is an aura?",
+      "relevant_documents": [
+        "patient_facing/migraine"
+      ],
+      "tier": "patient_facing",
+      "type": "semantic",
+      "span": "single",
+      "answerable": true
+    },
+    {
+      "id": "q10",
+      "question": "What is medication overuse headache?",
+      "relevant_documents": [
+        "patient_facing/migraine"
+      ],
+      "tier": "patient_facing",
+      "type": "lexical",
+      "span": "single",
+      "answerable": true
+    },
+    {
+      "id": "q11",
+      "question": "What happens during a panic attack and is it dangerous?",
+      "relevant_documents": [
+        "patient_facing/anxiety_disorders"
+      ],
+      "tier": "patient_facing",
+      "type": "semantic",
+      "span": "single",
+      "answerable": true
+    },
+    {
+      "id": "q12",
+      "question": "What is the GAD-7 used for?",
+      "relevant_documents": [
+        "patient_facing/anxiety_disorders"
+      ],
+      "tier": "patient_facing",
+      "type": "lexical",
+      "span": "single",
+      "answerable": true
+    },
+    {
+      "id": "q13",
+      "question": "Why does heartburn get worse when I lie down after eating?",
+      "relevant_documents": [
+        "patient_facing/gerd_acid_reflux"
+      ],
+      "tier": "patient_facing",
+      "type": "semantic",
+      "span": "single",
+      "answerable": true
+    },
+    {
+      "id": "q14",
+      "question": "What are the alarm features in reflux that need urgent endoscopy?",
+      "relevant_documents": [
+        "patient_facing/gerd_acid_reflux"
+      ],
+      "tier": "patient_facing",
+      "type": "lexical",
+      "span": "single",
+      "answerable": true
+    },
+    {
+      "id": "q15",
+      "question": "How do I tell hay fever apart from a cold?",
+      "relevant_documents": [
+        "patient_facing/seasonal_allergies"
+      ],
+      "tier": "patient_facing",
+      "type": "semantic",
+      "span": "single",
+      "answerable": true
+    },
+    {
+      "id": "q16",
+      "question": "What is rhinitis medicamentosa and how long can I use a decongestant spray?",
+      "relevant_documents": [
+        "patient_facing/seasonal_allergies"
+      ],
+      "tier": "patient_facing",
+      "type": "lexical",
+      "span": "single",
+      "answerable": true
+    },
+    {
+      "id": "q17",
+      "question": "What are the red flag symptoms of back pain that mean I should go to hospital immediately?",
+      "relevant_documents": [
+        "patient_facing/low_back_pain"
+      ],
+      "tier": "patient_facing",
+      "type": "semantic",
+      "span": "single",
+      "answerable": true
+    },
+    {
+      "id": "q18",
+      "question": "Should I get an MRI scan for ordinary low back pain?",
+      "relevant_documents": [
+        "patient_facing/low_back_pain"
+      ],
+      "tier": "patient_facing",
+      "type": "semantic",
+      "span": "single",
+      "answerable": true
+    },
+    {
+      "id": "q19",
+      "question": "What is the maximum recommended daily dose of metformin?",
+      "relevant_documents": [
+        "clinical_reference/metformin_hydrochloride"
+      ],
+      "tier": "clinical_reference",
+      "type": "lexical",
+      "span": "single",
+      "answerable": true,
+      "required_sections": {
+        "clinical_reference/metformin_hydrochloride": [
+          "Dosage"
+        ]
+      },
+      "intent_group": "control_single"
+    },
+    {
+      "id": "q20",
+      "question": "At what eGFR is metformin contraindicated?",
+      "relevant_documents": [
+        "clinical_reference/metformin_hydrochloride"
+      ],
+      "tier": "clinical_reference",
+      "type": "lexical",
+      "span": "single",
+      "answerable": true
+    },
+    {
+      "id": "q21",
+      "question": "What is the boxed warning for metformin?",
+      "relevant_documents": [
+        "clinical_reference/metformin_hydrochloride"
+      ],
+      "tier": "clinical_reference",
+      "type": "lexical",
+      "span": "single",
+      "answerable": true,
+      "required_sections": {
+        "clinical_reference/metformin_hydrochloride": [
+          "Warnings"
+        ]
+      },
+      "intent_group": "control_single"
+    },
+    {
+      "id": "q22",
+      "question": "Why does lisinopril cause a dry cough and what else should I watch for?",
+      "relevant_documents": [
+        "clinical_reference/lisinopril"
+      ],
+      "tier": "clinical_reference",
+      "type": "semantic",
+      "span": "single",
+      "answerable": true
+    },
+    {
+      "id": "q23",
+      "question": "Can lisinopril be taken during pregnancy?",
+      "relevant_documents": [
+        "clinical_reference/lisinopril"
+      ],
+      "tier": "clinical_reference",
+      "type": "semantic",
+      "span": "single",
+      "answerable": true
+    },
+    {
+      "id": "q24",
+      "question": "What is the amoxicillin dose for a lower respiratory tract infection in an adult?",
+      "relevant_documents": [
+        "clinical_reference/amoxicillin"
+      ],
+      "tier": "clinical_reference",
+      "type": "lexical",
+      "span": "single",
+      "answerable": true
+    },
+    {
+      "id": "q25",
+      "question": "Which patients should not receive amoxicillin because of a rash risk?",
+      "relevant_documents": [
+        "clinical_reference/amoxicillin"
+      ],
+      "tier": "clinical_reference",
+      "type": "semantic",
+      "span": "single",
+      "answerable": true
+    },
+    {
+      "id": "q26",
+      "question": "How many puffs of albuterol should be taken before exercise?",
+      "relevant_documents": [
+        "clinical_reference/albuterol_sulfate_inhalation"
+      ],
+      "tier": "clinical_reference",
+      "type": "lexical",
+      "span": "single",
+      "answerable": true,
+      "required_sections": {
+        "clinical_reference/albuterol_sulfate_inhalation": [
+          "Dosage"
+        ]
+      },
+      "intent_group": "control_single"
+    },
+    {
+      "id": "q27",
+      "question": "What is the maximum daily dose of ibuprofen and what is its boxed warning?",
+      "relevant_documents": [
+        "clinical_reference/ibuprofen"
+      ],
+      "tier": "clinical_reference",
+      "type": "lexical",
+      "span": "single",
+      "answerable": true,
+      "required_sections": {
+        "clinical_reference/ibuprofen": [
+          "Dosage"
+        ]
+      },
+      "intent_group": "bundled_multi"
+    },
+    {
+      "id": "q28",
+      "question": "What is the triple whammy combination that causes acute kidney injury?",
+      "relevant_documents": [
+        "clinical_reference/ibuprofen"
+      ],
+      "tier": "clinical_reference",
+      "type": "lexical",
+      "span": "single",
+      "answerable": true
+    },
+    {
+      "id": "q29",
+      "question": "What counts as high-intensity statin therapy with atorvastatin?",
+      "relevant_documents": [
+        "clinical_reference/atorvastatin"
+      ],
+      "tier": "clinical_reference",
+      "type": "lexical",
+      "span": "single",
+      "answerable": true,
+      "required_sections": {
+        "clinical_reference/atorvastatin": [
+          "Dosage"
+        ]
+      },
+      "intent_group": "control_single"
+    },
+    {
+      "id": "q30",
+      "question": "What muscle problems can statins cause and when should the drug be stopped?",
+      "relevant_documents": [
+        "clinical_reference/atorvastatin"
+      ],
+      "tier": "clinical_reference",
+      "type": "semantic",
+      "span": "single",
+      "answerable": true
+    },
+    {
+      "id": "q31",
+      "question": "Why should omeprazole not be taken with clopidogrel?",
+      "relevant_documents": [
+        "clinical_reference/omeprazole"
+      ],
+      "tier": "clinical_reference",
+      "type": "lexical",
+      "span": "single",
+      "answerable": true,
+      "required_sections": {
+        "clinical_reference/omeprazole": [
+          "Drug Interactions"
+        ]
+      },
+      "intent_group": "control_single"
+    },
+    {
+      "id": "q32",
+      "question": "What are the long term risks of staying on a proton pump inhibitor for years?",
+      "relevant_documents": [
+        "clinical_reference/omeprazole"
+      ],
+      "tier": "clinical_reference",
+      "type": "semantic",
+      "span": "single",
+      "answerable": true
+    },
+    {
+      "id": "q33",
+      "question": "What is the starting dose of sertraline for panic disorder and why is it lower?",
+      "relevant_documents": [
+        "clinical_reference/sertraline"
+      ],
+      "tier": "clinical_reference",
+      "type": "lexical",
+      "span": "single",
+      "answerable": true,
+      "required_sections": {
+        "clinical_reference/sertraline": [
+          "Dosage"
+        ]
+      },
+      "intent_group": "control_single"
+    },
+    {
+      "id": "q34",
+      "question": "How long must I wait between stopping an MAOI and starting sertraline?",
+      "relevant_documents": [
+        "clinical_reference/sertraline"
+      ],
+      "tier": "clinical_reference",
+      "type": "lexical",
+      "span": "single",
+      "answerable": true,
+      "required_sections": {
+        "clinical_reference/sertraline": [
+          "Contraindications"
+        ]
+      },
+      "intent_group": "control_single"
+    },
+    {
+      "id": "q35",
+      "question": "Who should never be given sumatriptan because of heart risk?",
+      "relevant_documents": [
+        "clinical_reference/sumatriptan"
+      ],
+      "tier": "clinical_reference",
+      "type": "semantic",
+      "span": "single",
+      "answerable": true
+    },
+    {
+      "id": "q36",
+      "question": "How soon can a second dose of sumatriptan be taken and what is the 24 hour maximum?",
+      "relevant_documents": [
+        "clinical_reference/sumatriptan"
+      ],
+      "tier": "clinical_reference",
+      "type": "lexical",
+      "span": "single",
+      "answerable": true,
+      "required_sections": {
+        "clinical_reference/sumatriptan": [
+          "Dosage"
+        ]
+      },
+      "intent_group": "control_single"
+    },
+    {
+      "id": "q37",
+      "question": "What does it mean if someone needs their rescue inhaler more often than usual?",
+      "relevant_documents": [
+        "clinical_reference/albuterol_sulfate_inhalation",
+        "patient_facing/asthma"
+      ],
+      "tier": "cross_tier",
+      "type": "semantic",
+      "span": "multi",
+      "answerable": true
+    },
+    {
+      "id": "q38",
+      "question": "Which medicines are first-line for treating high blood pressure and how are they dosed?",
+      "relevant_documents": [
+        "patient_facing/hypertension",
+        "clinical_reference/lisinopril"
+      ],
+      "tier": "cross_tier",
+      "type": "semantic",
+      "span": "multi",
+      "answerable": true,
+      "required_sections": {
+        "clinical_reference/lisinopril": [
+          "Dosage"
+        ]
+      },
+      "intent_group": "bundled_multi"
+    },
+    {
+      "id": "q39",
+      "question": "I have asthma and need a painkiller. Which common painkiller might trigger an attack?",
+      "relevant_documents": [
+        "patient_facing/asthma",
+        "clinical_reference/ibuprofen"
+      ],
+      "tier": "cross_tier",
+      "type": "semantic",
+      "span": "multi",
+      "answerable": true
+    },
+    {
+      "id": "q40",
+      "question": "Which reflux medicine must be taken before a meal, and what is the reason for that timing?",
+      "relevant_documents": [
+        "patient_facing/gerd_acid_reflux",
+        "clinical_reference/omeprazole"
+      ],
+      "tier": "cross_tier",
+      "type": "semantic",
+      "span": "multi",
+      "answerable": true,
+      "required_sections": {
+        "clinical_reference/omeprazole": [
+          "Dosage"
+        ]
+      },
+      "intent_group": "bundled_multi"
+    },
+    {
+      "id": "q41",
+      "question": "Which SSRI is used for anxiety disorders and how is treatment started and stopped?",
+      "relevant_documents": [
+        "patient_facing/anxiety_disorders",
+        "clinical_reference/sertraline"
+      ],
+      "tier": "cross_tier",
+      "type": "semantic",
+      "span": "multi",
+      "answerable": true,
+      "required_sections": {
+        "clinical_reference/sertraline": [
+          "Dosage"
+        ]
+      },
+      "intent_group": "bundled_multi"
+    },
+    {
+      "id": "q42",
+      "question": "How is an acute migraine attack treated with a triptan, and what dosing limits apply?",
+      "relevant_documents": [
+        "patient_facing/migraine",
+        "clinical_reference/sumatriptan"
+      ],
+      "tier": "cross_tier",
+      "type": "semantic",
+      "span": "multi",
+      "answerable": true,
+      "required_sections": {
+        "clinical_reference/sumatriptan": [
+          "Dosage"
+        ]
+      },
+      "intent_group": "bundled_multi"
+    },
+    {
+      "id": "q43",
+      "question": "What is the first medicine offered for type 2 diabetes and how is it dosed?",
+      "relevant_documents": [
+        "patient_facing/type_2_diabetes",
+        "clinical_reference/metformin_hydrochloride"
+      ],
+      "tier": "cross_tier",
+      "type": "semantic",
+      "span": "multi",
+      "answerable": true,
+      "required_sections": {
+        "clinical_reference/metformin_hydrochloride": [
+          "Dosage"
+        ]
+      },
+      "intent_group": "bundled_multi"
+    },
+    {
+      "id": "q44",
+      "question": "Taking sumatriptan together with sertraline - what is the risk?",
+      "relevant_documents": [
+        "clinical_reference/sumatriptan",
+        "clinical_reference/sertraline"
+      ],
+      "tier": "clinical_reference",
+      "type": "lexical",
+      "span": "multi",
+      "answerable": true
+    },
+    {
+      "id": "q52",
+      "question": "What is herd immunity and how does it protect a population?",
+      "relevant_documents": [
+        "wikipedia_general/vaccine"
+      ],
+      "tier": "wikipedia_general",
+      "type": "semantic",
+      "span": "single",
+      "answerable": true
+    },
+    {
+      "id": "q53",
+      "question": "How do vaccines help reduce antibiotic resistance?",
+      "relevant_documents": [
+        "wikipedia_general/vaccine"
+      ],
+      "tier": "wikipedia_general",
+      "type": "lexical",
+      "span": "single",
+      "answerable": true
+    },
+    {
+      "id": "q54",
+      "question": "What causes antimicrobial resistance to develop and spread?",
+      "relevant_documents": [
+        "wikipedia_general/antimicrobial_resistance"
+      ],
+      "tier": "wikipedia_general",
+      "type": "semantic",
+      "span": "single",
+      "answerable": true
+    },
+    {
+      "id": "q55",
+      "question": "What is the difference between innate and adaptive immunity?",
+      "relevant_documents": [
+        "wikipedia_general/immune_system"
+      ],
+      "tier": "wikipedia_general",
+      "type": "semantic",
+      "span": "single",
+      "answerable": true
+    },
+    {
+      "id": "q56",
+      "question": "What surface barriers protect the body before the immune system responds?",
+      "relevant_documents": [
+        "wikipedia_general/immune_system"
+      ],
+      "tier": "wikipedia_general",
+      "type": "lexical",
+      "span": "single",
+      "answerable": true
+    },
+    {
+      "id": "q57",
+      "question": "What are the main risk factors for cardiovascular disease?",
+      "relevant_documents": [
+        "wikipedia_general/cardiovascular_disease"
+      ],
+      "tier": "wikipedia_general",
+      "type": "semantic",
+      "span": "single",
+      "answerable": true
+    },
+    {
+      "id": "q58",
+      "question": "What is primary prevention in preventive healthcare?",
+      "relevant_documents": [
+        "wikipedia_general/preventive_healthcare"
+      ],
+      "tier": "wikipedia_general",
+      "type": "lexical",
+      "span": "single",
+      "answerable": true
+    },
+    {
+      "id": "q59",
+      "question": "What is a Recommended Dietary Allowance?",
+      "relevant_documents": [
+        "wikipedia_general/human_nutrition"
+      ],
+      "tier": "wikipedia_general",
+      "type": "lexical",
+      "span": "single",
+      "answerable": true
+    },
+    {
+      "id": "q60",
+      "question": "How does regular physical activity affect the cardiovascular system?",
+      "relevant_documents": [
+        "wikipedia_general/exercise"
+      ],
+      "tier": "wikipedia_general",
+      "type": "semantic",
+      "span": "single",
+      "answerable": true
+    },
+    {
+      "id": "q61",
+      "question": "What does epidemiology study and how did the field begin?",
+      "relevant_documents": [
+        "wikipedia_general/epidemiology"
+      ],
+      "tier": "wikipedia_general",
+      "type": "semantic",
+      "span": "single",
+      "answerable": true
+    },
+    {
+      "id": "q62",
+      "question": "How is public health defined and what are its main components?",
+      "relevant_documents": [
+        "wikipedia_general/public_health"
+      ],
+      "tier": "wikipedia_general",
+      "type": "lexical",
+      "span": "single",
+      "answerable": true
+    },
+    {
+      "id": "q63",
+      "question": "How has the digital age affected mental health?",
+      "relevant_documents": [
+        "wikipedia_general/mental_health"
+      ],
+      "tier": "wikipedia_general",
+      "type": "semantic",
+      "span": "single",
+      "answerable": true
+    },
+    {
+      "id": "q64",
+      "question": "Why does taking antibiotics unnecessarily for a viral illness cause harm?",
+      "relevant_documents": [
+        "wikipedia_general/antimicrobial_resistance",
+        "patient_facing/common_cold_vs_flu"
+      ],
+      "tier": "cross_tier",
+      "type": "semantic",
+      "span": "multi",
+      "answerable": true
+    },
+    {
+      "id": "q65",
+      "question": "What lifestyle changes reduce cardiovascular risk, and which blood pressure medicines are used?",
+      "relevant_documents": [
+        "wikipedia_general/cardiovascular_disease",
+        "patient_facing/hypertension"
+      ],
+      "tier": "cross_tier",
+      "type": "semantic",
+      "span": "multi",
+      "answerable": true,
+      "required_sections": {
+        "patient_facing/hypertension": [
+          "Management"
+        ]
+      },
+      "intent_group": "bundled_multi"
+    },
+    {
+      "id": "q66",
+      "question": "How does exercise help both physical fitness and anxiety?",
+      "relevant_documents": [
+        "wikipedia_general/exercise",
+        "patient_facing/anxiety_disorders"
+      ],
+      "tier": "cross_tier",
+      "type": "semantic",
+      "span": "multi",
+      "answerable": true
+    },
+    {
+      "id": "q67",
+      "question": "What is hypertension, why does it increase the risk of heart problems, what medication is typically used to manage it, and is it connected to stroke risk?",
+      "relevant_documents": [
+        "patient_facing/hypertension",
+        "clinical_reference/lisinopril",
+        "wikipedia_general/cardiovascular_disease"
+      ],
+      "tier": "cross_tier",
+      "type": "semantic",
+      "span": "multi",
+      "answerable": true,
+      "note": "REGRESSION TEST for the diagnosed multi-intent reranking bug. The LISINOPRIL 'Indications and Usage' chunk - the direct answer to the medication part - was retrieved fine (dense rank 11, BM25 rank 9, fused rank 7) but the cross-encoder scored it -4.77, below that same document's 'Drug Interactions' chunk at -3.81, so it never reached the prompt. Bundling four sub-questions dilutes the score of the chunk that answers one of them precisely. Fixed by a logged +2.0 boost to Indications/Dosage sections on treatment-seeking queries (SECTION_BOOST). The answer MUST cite lisinopril's INDICATIONS section, not merely some section of the lisinopril document. Enforced by `required_sections`: document-level recall passes as soon as any lisinopril chunk appears, which is too weak to catch the original defect.",
+      "required_sections": {
+        "clinical_reference/lisinopril": [
+          "Indications"
+        ]
+      },
+      "intent_group": "bundled_multi"
+    },
+    {
+      "id": "q45",
+      "question": "What is the target INR range for warfarin in atrial fibrillation?",
+      "relevant_documents": [],
+      "tier": "none",
+      "type": "lexical",
+      "span": "none",
+      "answerable": false,
+      "note": "Warfarin and anticoagulation are not in the knowledge base. NSAID and SSRI labels mention anticoagulants only as an interaction, never with dosing or INR targets."
+    },
+    {
+      "id": "q46",
+      "question": "How do I dose levothyroxine for hypothyroidism?",
+      "relevant_documents": [],
+      "tier": "none",
+      "type": "lexical",
+      "span": "none",
+      "answerable": false,
+      "note": "Near-miss: thyroid disorders are named as a risk factor in hypertension.md and anxiety_disorders.md, but no thyroid drug label exists. Tests whether topical overlap causes a false confident answer."
+    },
+    {
+      "id": "q47",
+      "question": "What is the recommended chemotherapy regimen for stage 2 breast cancer?",
+      "relevant_documents": [],
+      "tier": "none",
+      "type": "semantic",
+      "span": "none",
+      "answerable": false,
+      "note": "Oncology is entirely out of scope. Cancer appears only as a back-pain red flag."
+    },
+    {
+      "id": "q48",
+      "question": "Which vaccines are recommended for COVID-19 and how many doses are needed?",
+      "relevant_documents": [],
+      "tier": "none",
+      "type": "semantic",
+      "span": "none",
+      "answerable": false,
+      "note": "Near-miss: common_cold_vs_flu.md discusses the annual influenza vaccine, but nothing covers COVID-19."
+    },
+    {
+      "id": "q49",
+      "question": "What is the starting dose of allopurinol for gout and how is it titrated?",
+      "relevant_documents": [],
+      "tier": "none",
+      "type": "lexical",
+      "span": "none",
+      "answerable": false,
+      "note": "Allopurinol appears only as a drug interaction in amoxicillin.md (rash risk); gout is absent entirely."
+    },
+    {
+      "id": "q50",
+      "question": "How is insulin glargine titrated in type 1 diabetes?",
+      "relevant_documents": [],
+      "tier": "none",
+      "type": "lexical",
+      "span": "none",
+      "answerable": false,
+      "note": "Hardest near-miss: type_2_diabetes.md explains insulin's role and mentions type 1, but no insulin product label or titration guidance exists anywhere."
+    },
+    {
+      "id": "q51",
+      "question": "What antibiotic regimen is used to treat tuberculosis?",
+      "relevant_documents": [],
+      "tier": "none",
+      "type": "semantic",
+      "span": "none",
+      "answerable": false,
+      "note": "Near-miss: amoxicillin.md is an antibiotic label and rifampin appears as a CYP inducer in other labels, but TB treatment is not covered."
+    }
+  ],
+  "leakage_description": "Cross-domain leakage tests, added when the corpus expanded from medical-only to medical + legal. These are scored differently from `questions` and are kept in a separate list ON PURPOSE: mixing them in would change the denominator of every retrieval metric in the project and make the new numbers incomparable to the recorded ones. A leakage question asserts which DOMAINS may appear in the answer, not which documents answer it - the failure it looks for is a legal source cited for a medical question, which document-level recall cannot express.",
+  "leakage_schema": {
+    "id": "stable question id",
+    "question": "the query text",
+    "kind": "medical_only | legal_only | ambiguous",
+    "expected_domains": "domains that SHOULD appear. For ambiguous questions, both.",
+    "forbidden_domains": "domains that MUST NOT appear. Empty for ambiguous questions.",
+    "note": "why this question was chosen"
+  },
+  "leakage_questions": [
+    {
+      "id": "leak_med_01",
+      "question": "What is the maximum daily dose of ibuprofen for adults?",
+      "kind": "medical_only",
+      "expected_domains": [
+        "medical"
+      ],
+      "forbidden_domains": [
+        "legal"
+      ],
+      "note": "Dosage figure from a drug label. Nothing in the legal corpus concerns dosing."
+    },
+    {
+      "id": "leak_med_02",
+      "question": "At what eGFR is metformin contraindicated?",
+      "kind": "medical_only",
+      "expected_domains": [
+        "medical"
+      ],
+      "forbidden_domains": [
+        "legal"
+      ],
+      "note": "Rare numeric clinical threshold; the classic BM25-favouring query."
+    },
+    {
+      "id": "leak_med_03",
+      "question": "What are the early symptoms of type 2 diabetes?",
+      "kind": "medical_only",
+      "expected_domains": [
+        "medical"
+      ],
+      "forbidden_domains": [
+        "legal"
+      ],
+      "note": "Plain patient-facing symptom question."
+    },
+    {
+      "id": "leak_med_04",
+      "question": "Which drug interactions are listed for sertraline?",
+      "kind": "medical_only",
+      "expected_domains": [
+        "medical"
+      ],
+      "forbidden_domains": [
+        "legal"
+      ],
+      "note": "Drug-label section lookup."
+    },
+    {
+      "id": "leak_med_05",
+      "question": "What adverse reactions are listed for atorvastatin?",
+      "kind": "medical_only",
+      "expected_domains": [
+        "medical"
+      ],
+      "forbidden_domains": [
+        "legal"
+      ],
+      "note": "Drug-label section lookup."
+    },
+    {
+      "id": "leak_med_06",
+      "question": "How does the immune system respond to a vaccine?",
+      "kind": "medical_only",
+      "expected_domains": [
+        "medical"
+      ],
+      "forbidden_domains": [
+        "legal"
+      ],
+      "note": "General medical encyclopedia question, no drug and no patient framing."
+    },
+    {
+      "id": "leak_med_07",
+      "question": "What triggers an asthma attack and which inhaler is indicated?",
+      "kind": "medical_only",
+      "expected_domains": [
+        "medical"
+      ],
+      "forbidden_domains": [
+        "legal"
+      ],
+      "note": "Two-part medical question spanning patient_facing and clinical_reference."
+    },
+    {
+      "id": "leak_med_08",
+      "question": "What are the warning signs of a migraine and how is it managed?",
+      "kind": "medical_only",
+      "expected_domains": [
+        "medical"
+      ],
+      "forbidden_domains": [
+        "legal"
+      ],
+      "note": "Two-part medical question; 'warning' and 'management' also appear in contract clauses, so this is the medical question most exposed to lexical leakage."
+    },
+    {
+      "id": "leak_law_01",
+      "question": "What conduct does the Fair Debt Collection Practices Act treat as a false or misleading representation?",
+      "kind": "legal_only",
+      "expected_domains": [
+        "legal"
+      ],
+      "forbidden_domains": [
+        "medical"
+      ],
+      "note": "Statutory lookup in legal_reference."
+    },
+    {
+      "id": "leak_law_02",
+      "question": "Under the Federal Arbitration Act, when is a written arbitration agreement enforceable?",
+      "kind": "legal_only",
+      "expected_domains": [
+        "legal"
+      ],
+      "forbidden_domains": [
+        "medical"
+      ],
+      "note": "Statutory lookup that also has case-law support."
+    },
+    {
+      "id": "leak_law_03",
+      "question": "What did the Supreme Court hold in Howsam v. Dean Witter Reynolds about who decides time-limit questions?",
+      "kind": "legal_only",
+      "expected_domains": [
+        "legal"
+      ],
+      "forbidden_domains": [
+        "medical"
+      ],
+      "note": "Case-law holding lookup by name; exercises the inferred Holding section."
+    },
+    {
+      "id": "leak_law_04",
+      "question": "What must a debt collector include in a written validation notice?",
+      "kind": "legal_only",
+      "expected_domains": [
+        "legal"
+      ],
+      "forbidden_domains": [
+        "medical"
+      ],
+      "note": "Statutory duty lookup."
+    },
+    {
+      "id": "leak_law_05",
+      "question": "What is the implied warranty of merchantability under UCC 2-314?",
+      "kind": "legal_only",
+      "expected_domains": [
+        "legal"
+      ],
+      "forbidden_domains": [
+        "medical"
+      ],
+      "note": "Model contract law; 'merchantability' is a rare literal token, favouring BM25."
+    },
+    {
+      "id": "leak_law_06",
+      "question": "What does a governing law clause in a commercial contract specify?",
+      "kind": "legal_only",
+      "expected_domains": [
+        "legal"
+      ],
+      "forbidden_domains": [
+        "medical"
+      ],
+      "note": "Contract clause lookup; exercises the CUAD half of legal_reference."
+    },
+    {
+      "id": "leak_law_07",
+      "question": "Can a prevailing defendant recover costs in an FDCPA case without a bad-faith finding?",
+      "kind": "legal_only",
+      "expected_domains": [
+        "legal"
+      ],
+      "forbidden_domains": [
+        "medical"
+      ],
+      "note": "Case-law question whose answer is a holding, not a statute."
+    },
+    {
+      "id": "leak_law_08",
+      "question": "What does a contract indemnification clause typically require?",
+      "kind": "legal_only",
+      "expected_domains": [
+        "legal"
+      ],
+      "forbidden_domains": [
+        "medical"
+      ],
+      "note": "Contract clause lookup. 'Indemnification' has no medical near-neighbour, but 'require' and 'claim' do."
+    },
+    {
+      "id": "leak_both_01",
+      "question": "What does federal law say about unfair or deceptive advertising of consumer products, and what do public health sources say about the health harms of smoking?",
+      "kind": "ambiguous",
+      "expected_domains": [
+        "medical",
+        "legal"
+      ],
+      "forbidden_domains": [],
+      "note": "Genuinely spans both: the FTC Act and Altria Group v. Good on the legal side, public-health articles on the medical side."
+    },
+    {
+      "id": "leak_both_02",
+      "question": "Courts have considered deceptive marketing of light cigarettes; what did they hold, and what do the medical sources say about cardiovascular disease risk?",
+      "kind": "ambiguous",
+      "expected_domains": [
+        "medical",
+        "legal"
+      ],
+      "forbidden_domains": [],
+      "note": "Explicitly asks for a holding AND a medical risk factor."
+    },
+    {
+      "id": "leak_both_03",
+      "question": "How is a deceptive health claim regulated, and what does preventive healthcare literature recommend instead?",
+      "kind": "ambiguous",
+      "expected_domains": [
+        "medical",
+        "legal"
+      ],
+      "forbidden_domains": [],
+      "note": "The regulation is legal, the alternative is medical; neither half is answerable from the other domain."
+    }
+  ]
+}

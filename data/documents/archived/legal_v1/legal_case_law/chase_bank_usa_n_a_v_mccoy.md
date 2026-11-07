@@ -1,0 +1,42 @@
+# Chase Bank USA, N. A. v. McCoy
+
+> Source: https://www.courtlistener.com/opinion/184314/chase-bank-usa-n-a-v-mccoy/
+> Real U.S. court opinion, public domain. Text from the Caselaw Access Project (static.case.law), which mirrors the print reporter.
+> Selected by: CourtListener search API, topic 'consumer protection'
+> Court: Supreme Court of the United States
+> Decided: 2011-01-24
+> Citation: 562 U.S. 195
+> Docket: 09-329
+> Corpus topic: consumer protection
+> Curated excerpt: trimmed to ~1300 words. The budget is shared across sections at paragraph boundaries, so every section of the opinion is represented rather than the tail being dropped.
+> Reference material for a retrieval demo. This is not legal advice.
+
+## Issue Presented
+
+As applicable to this case, Regulation Z - promulgated by the Board of Governors of the Federal Reserve System (Board) pursuant to its authority under the Truth in Lending Act (TILA), 82 Stat. 146, 15 U. S. C. Section 1601 et seq. - requires that issuers of credit cards provide cardholders with an "[i]nitial disclosure statement" specifying, inter alia, "each periodic rate" associated with the account. 12 CFR Section 226.6(a)(2) (2008). The regulation also imposes "[sjubse-quent disclosure requirements," including notice to cardholders "[w]henever any term required to be disclosed under Section 226.6 is changed." Section 226.9(c)(1). This case presents the question whether Regulation Z requires an issuer to notify a cardholder of an interest-rate increase instituted pursuant to a provision of the cardholder agreement giving the issuer discretion to increase the rate, up to a stated maximum, in the event of the cardholder's delinquency or default.
+
+## Holding
+
+We conclude that the version of Regulation Z applicable in this case does not require such notice.
+
+## Analysis
+
+Congress passed TILA to promote consumers' "informed use of credit" by requiring "meaningful disclosure of credit terms," 15 U. S. C. Section 1601(a), and granted the Board the authority to issue regulations to achieve TILA's purposes, Section 1604(a). Pursuant to this authority, the Board promulgated Regulation Z, which requires credit card issuers to disclose certain information to consumers. Two provisions of Regulation Z are at issue in this case. The first, 12 CFR Section 226.6, explains what information credit card issuers are obliged to provide to cardholders in the "[i]nitial disclosure statement," including "each periodic rate that may be used to compute the finance charge." Section 226.6(a)(2). The second, Section 226.9, imposes upon issuers certain "[sjubsequent disclosure requirements," including a requirement to provide notice "[wjhenever any term required to be disclosed under Section 226.6 is changed." Section 226.9(c)(1). As a general matter, notice of a change in terms has to be provided 15 days in advance of the effective date of the change. Ibid. When "a periodic rate or other finance charge is increased because of the consumer's delinquency or default," however, notice only need be given "before the effective date of the change." Ibid. Regulation Z also explains that no notice is required under Section 226.9 when the change in terms "results from ... the consumer's default or delinquency (other than an increase in the periodic rate or other finance charge)." Section 226.9(c)(2).
+
+The official interpretation of Regulation Z (Official Staff Commentary or Commentary) promulgated by the Board explains these requirements further: Section 226.9(e)(l)'s notice-of-change requirement does not apply "if the specific change is set forth initially, such as ... an increase that occurs when the consumer has been under an agreement to maintain a certain balance in a savings account in order to keep a particular rate and the account balance falls below the specified minimum." 12 CFR pt. 226, Supp. I, Comment 9(c)-1, p. 506 (2008) (hereinafter Comment 9(c)-1). On the other hand, the Commentary explains, "notice must be given if the contract allows the creditor to increase the rate at its discretion but does not include specific terms for an increase (for example, when an increase may occur under the creditor's contract reservation right to increase the periodic rate)." Ibid. As to the timing requirements, the Commentary states: "[A] notice of change in terms is required, but it may be mailed or delivered as late as the effective date of the change ... [i]f there is an increased periodic rate or any other finance charge attributable to the consumer's delinquency or default." Id., Comment 9(c)(1)-3, at 507 (hereinafter Comment 9(c)(1)-3).
+
+At least as early as 2004, the Board began considering revisions to Regulation Z. The new regulations the Board eventually issued do not apply to the present case, but the details of their promulgation provide useful background in considering the parties' arguments with respect to the version of Regulation Z we address here. In 2004, the Board issued an advance notice of proposed rulemaking announcing its intent to consider revisions. 69 Fed. Reg. 70925 (2004). In so doing, the Board described how it understood the notice requirements to function at that time:
+
+"[A]dvanee notice is not required in all cases. For example, if the interest rate or other finance charge increases due to a consumer's default or delinquency, notice is required, but need not be given in advance. 12 CFR 226.9(c)(1); comment 9(e)(l)-3. And no change-in-terms notice is required if the creditor specifies in advance the circumstances under which an increase to the finance charge or an annual fee will occur. Comment 9(c)-l. For example, some credit card account agreements permit the card issuer to increase the interest rate if the consumer pays late .... Under Regulation Z, because the circumstances are specified in advance in the account agreement, the creditor need not provide a change-in-terms notice 15 days in advance of the increase; the new rate will appear on the periodic statement for the cycle in which the increase occurs." Id., at 70931-70932.
+
+The Board asked for public comment on whether these "existing disclosure rules" were "adequate to enable consumers to make timely decisions about how to manage their accounts." Id., at 70932.
+
+Subsequently, in 2007, the Board published proposed amendments to Regulation Z and the Commentary. 72 Fed. Reg. 32948. One amendment would have required 45 days' advance written notice when "(i) [a] rate is increased due to the consumer's delinquency or default; or (ii) [a] rate is increased as a penalty for one or more events specified in the account agreement, such as making a late payment or obtaining an extension of credit that exceeds the credit limit." Id., at 33058 (proposed 12 CFR Section 226.9(g)). The Board explained that, under the amendments, "creditors would no longer be permitted to provide for the immediate application of penalty pricing upon the occurrence of certain events specified in the contract." 72 Fed. Reg. 33012.
+
+In January 2009, the Board promulgated a final rule implementing many of the proposed changes, scheduled to be effective July 1,2010. 74 Fed. Reg. 5244. Most saliently, the Board included a new provision, Section 226.9(g), which requires 45 days' advance notice of increases in rates due to cardholder delinquency or default, or as a penalty, including penalties for "events specified in the account agreement, such as making a late payment ... ." 12 CFR Section 226.9(g) (2010). In May 2009, Congress enacted the Credit Card Accountability Responsibility and Disclosure Act (Credit CARD Act or Act), 123 Stat. 1734. The Act amended TILA, in relevant part, to require. 45 days' advance notice of most increases in credit card annual percentage rates. 15 U. S. C. Section 1637(i) (2006 ed., Supp. IV). Because the Credit CARD Act's notice requirements with respect to interest-rate increases largely mirror the requirements in the new version of the regulation, the Board changed the effective date of those requirements to August 20, 2009, to coincide with the statutory schedule. See 74 Fed. Reg. 36077-36079. The transactions giving rise to the dispute at issue in this case, however, arose prior to enactment of the Act and the promulgation of the new regulatory provisions.
+
+## Disposition
+
+* * * For the foregoing reasons, the judgment of the United States Court of Appeals for the Ninth Circuit is reversed, and the case is remanded for further proceedings consistent with this opinion.
+
+It is so ordered.

@@ -1,0 +1,27 @@
+# DomainRAG - Cross-Domain Hybrid Search Knowledge Engine
+# Tested on Python 3.11 (faiss-cpu / torch wheels are not always available on 3.13+).
+
+# --- Retrieval core ---
+sentence-transformers>=3.0.0,<6.0.0   # bi-encoder embeddings + CrossEncoder reranker
+faiss-cpu>=1.8.0                      # dense vector index (IndexFlatIP)
+rank-bm25>=0.2.2                      # sparse keyword search (Okapi BM25)
+numpy>=1.24
+
+# --- LLM providers ---
+# Gemini is the default provider (free tier). The other two are optional
+# alternates, selectable with LLM_PROVIDER; the pipeline never depends on which
+# one is installed or configured.
+google-genai>=1.0.0                   # DEFAULT. Google's current unified SDK.
+                                      # NOT google-generativeai, which is deprecated.
+anthropic>=0.39.0                     # optional alternate
+openai>=1.40.0                        # optional alternate
+
+# --- Corpus fetching ---
+# Used only by the scripts that BUILD the corpus (Wikipedia, CourtListener /
+# Caselaw Access Project, Cornell LII, CUAD). Querying an existing index does
+# not touch the network.
+requests>=2.31
+
+# --- Config / secrets ---
+python-dotenv>=1.0.0
+pytest>=8.0

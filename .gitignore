@@ -1,0 +1,35 @@
+# Secrets - never commit
+.env
+
+# Generated indexes (rebuild with: python scripts/build_index.py)
+data/indexes/
+*.index
+*.pkl
+
+# Downloaded source archives (CUAD is 18 MB). Re-fetched on demand by
+# scripts/fetch_legal_reference.py; the cleaned markdown it produces IS
+# committed, the upstream bundle is not.
+data/cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Model cache
+.cache/
+hf_cache/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+logs/

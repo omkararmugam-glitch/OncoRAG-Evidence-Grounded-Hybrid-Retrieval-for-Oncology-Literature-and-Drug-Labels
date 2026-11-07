@@ -1,0 +1,314 @@
+{
+  "generated_at": "2026-09-07T09:51:11.892777+00:00",
+  "k": 5,
+  "n_documents": 18,
+  "n_questions": 51,
+  "n_answerable": 44,
+  "n_unanswerable": 7,
+  "environment": {
+    "python": "3.11.9",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "cross_encoder_model": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+    "rrf_k": 60
+  },
+  "experiment_a_methods": {
+    "chunks": 156,
+    "results": {
+      "bm25": {
+        "method": "bm25",
+        "label": "BM25-only",
+        "recall": 0.9772727272727273,
+        "precision": 0.6090909090909091,
+        "mrr": 0.8901515151515152,
+        "hit_rate": 1.0,
+        "ms_per_query": 0.23479772789869457,
+        "n_questions": 44
+      },
+      "vector": {
+        "method": "vector",
+        "label": "Vector-only",
+        "recall": 0.9772727272727273,
+        "precision": 0.8727272727272727,
+        "mrr": 1.0,
+        "hit_rate": 1.0,
+        "ms_per_query": 10.887468182111414,
+        "n_questions": 44
+      },
+      "hybrid": {
+        "method": "hybrid",
+        "label": "Hybrid (RRF)",
+        "recall": 0.9772727272727273,
+        "precision": 0.8181818181818183,
+        "mrr": 0.9886363636363636,
+        "hit_rate": 1.0,
+        "ms_per_query": 9.464318182091864,
+        "n_questions": 44
+      },
+      "hybrid_rerank": {
+        "method": "hybrid_rerank",
+        "label": "Hybrid + Rerank",
+        "recall": 0.9886363636363636,
+        "precision": 0.8090909090909093,
+        "mrr": 0.9659090909090909,
+        "hit_rate": 1.0,
+        "ms_per_query": 562.0102409090825,
+        "n_questions": 44
+      }
+    },
+    "score_separation": {
+      "method": "hybrid_rerank",
+      "answerable": {
+        "n": 44,
+        "mean_top_score": 3.626276209950447,
+        "min_top_score": -3.579336404800415
+      },
+      "unanswerable": {
+        "n": 7,
+        "mean_top_score": -4.332798412867954,
+        "max_top_score": 0.6806342601776123
+      },
+      "cleanly_separable": false
+    }
+  },
+  "experiment_b_chunking": [
+    {
+      "name": "small-128-20",
+      "chunk_size_tokens": 128,
+      "chunk_overlap_tokens": 20,
+      "n_chunks": 204,
+      "build_seconds": 2.43,
+      "results": {
+        "hybrid": {
+          "method": "hybrid",
+          "label": "Hybrid (RRF)",
+          "recall": 0.9659090909090909,
+          "precision": 0.859090909090909,
+          "mrr": 1.0,
+          "hit_rate": 1.0,
+          "ms_per_query": 9.635109091256956,
+          "n_questions": 44
+        },
+        "hybrid_rerank": {
+          "method": "hybrid_rerank",
+          "label": "Hybrid + Rerank",
+          "recall": 0.9772727272727273,
+          "precision": 0.8272727272727274,
+          "mrr": 0.9772727272727273,
+          "hit_rate": 1.0,
+          "ms_per_query": 329.59440227304265,
+          "n_questions": 44
+        }
+      }
+    },
+    {
+      "name": "default-220-40",
+      "chunk_size_tokens": 220,
+      "chunk_overlap_tokens": 40,
+      "n_chunks": 156,
+      "build_seconds": 2.0,
+      "results": {
+        "hybrid": {
+          "method": "hybrid",
+          "label": "Hybrid (RRF)",
+          "recall": 0.9772727272727273,
+          "precision": 0.8181818181818183,
+          "mrr": 0.9886363636363636,
+          "hit_rate": 1.0,
+          "ms_per_query": 9.854243181921035,
+          "n_questions": 44
+        },
+        "hybrid_rerank": {
+          "method": "hybrid_rerank",
+          "label": "Hybrid + Rerank",
+          "recall": 0.9886363636363636,
+          "precision": 0.8090909090909093,
+          "mrr": 0.9659090909090909,
+          "hit_rate": 1.0,
+          "ms_per_query": 529.1316340907624,
+          "n_questions": 44
+        }
+      }
+    },
+    {
+      "name": "no-overlap-220-0",
+      "chunk_size_tokens": 220,
+      "chunk_overlap_tokens": 0,
+      "n_chunks": 155,
+      "build_seconds": 1.92,
+      "results": {
+        "hybrid": {
+          "method": "hybrid",
+          "label": "Hybrid (RRF)",
+          "recall": 0.9772727272727273,
+          "precision": 0.8181818181818183,
+          "mrr": 1.0,
+          "hit_rate": 1.0,
+          "ms_per_query": 9.718397727490148,
+          "n_questions": 44
+        },
+        "hybrid_rerank": {
+          "method": "hybrid_rerank",
+          "label": "Hybrid + Rerank",
+          "recall": 0.9886363636363636,
+          "precision": 0.8181818181818185,
+          "mrr": 0.9772727272727273,
+          "hit_rate": 1.0,
+          "ms_per_query": 527.4856727271319,
+          "n_questions": 44
+        }
+      }
+    },
+    {
+      "name": "large-320-64",
+      "chunk_size_tokens": 320,
+      "chunk_overlap_tokens": 64,
+      "n_chunks": 142,
+      "build_seconds": 1.76,
+      "results": {
+        "hybrid": {
+          "method": "hybrid",
+          "label": "Hybrid (RRF)",
+          "recall": 0.9772727272727273,
+          "precision": 0.7954545454545454,
+          "mrr": 1.0,
+          "hit_rate": 1.0,
+          "ms_per_query": 9.823552272626495,
+          "n_questions": 44
+        },
+        "hybrid_rerank": {
+          "method": "hybrid_rerank",
+          "label": "Hybrid + Rerank",
+          "recall": 0.9886363636363636,
+          "precision": 0.7954545454545457,
+          "mrr": 0.9772727272727273,
+          "hit_rate": 1.0,
+          "ms_per_query": 639.535027272359,
+          "n_questions": 44
+        }
+      }
+    }
+  ],
+  "experiment_c_topk": [
+    {
+      "name": "narrow-10-8-3",
+      "vector_top_k": 10,
+      "bm25_top_k": 10,
+      "rerank_candidates": 8,
+      "final_top_k": 3,
+      "eval_k": 3,
+      "results": {
+        "hybrid": {
+          "method": "hybrid",
+          "label": "Hybrid (RRF)",
+          "recall": 0.9659090909090909,
+          "precision": 0.9090909090909091,
+          "mrr": 0.9886363636363636,
+          "hit_rate": 1.0,
+          "ms_per_query": 10.195606818094594,
+          "n_questions": 44
+        },
+        "hybrid_rerank": {
+          "method": "hybrid_rerank",
+          "label": "Hybrid + Rerank",
+          "recall": 0.9886363636363636,
+          "precision": 0.8939393939393938,
+          "mrr": 0.9659090909090909,
+          "hit_rate": 1.0,
+          "ms_per_query": 184.8619727276276,
+          "n_questions": 44
+        }
+      }
+    },
+    {
+      "name": "default-20-18-5",
+      "vector_top_k": 20,
+      "bm25_top_k": 20,
+      "rerank_candidates": 18,
+      "final_top_k": 5,
+      "eval_k": 5,
+      "results": {
+        "hybrid": {
+          "method": "hybrid",
+          "label": "Hybrid (RRF)",
+          "recall": 0.9772727272727273,
+          "precision": 0.8181818181818183,
+          "mrr": 0.9886363636363636,
+          "hit_rate": 1.0,
+          "ms_per_query": 9.738288636568043,
+          "n_questions": 44
+        },
+        "hybrid_rerank": {
+          "method": "hybrid_rerank",
+          "label": "Hybrid + Rerank",
+          "recall": 0.9886363636363636,
+          "precision": 0.8090909090909093,
+          "mrr": 0.9659090909090909,
+          "hit_rate": 1.0,
+          "ms_per_query": 522.6675045454282,
+          "n_questions": 44
+        }
+      }
+    },
+    {
+      "name": "wide-40-30-5",
+      "vector_top_k": 40,
+      "bm25_top_k": 40,
+      "rerank_candidates": 30,
+      "final_top_k": 5,
+      "eval_k": 5,
+      "results": {
+        "hybrid": {
+          "method": "hybrid",
+          "label": "Hybrid (RRF)",
+          "recall": 0.9772727272727273,
+          "precision": 0.831818181818182,
+          "mrr": 0.9886363636363636,
+          "hit_rate": 1.0,
+          "ms_per_query": 9.90813863609219,
+          "n_questions": 44
+        },
+        "hybrid_rerank": {
+          "method": "hybrid_rerank",
+          "label": "Hybrid + Rerank",
+          "recall": 0.9886363636363636,
+          "precision": 0.7909090909090911,
+          "mrr": 0.9659090909090909,
+          "hit_rate": 1.0,
+          "ms_per_query": 1055.0223000001013,
+          "n_questions": 44
+        }
+      }
+    },
+    {
+      "name": "wide-context-40-30-8",
+      "vector_top_k": 40,
+      "bm25_top_k": 40,
+      "rerank_candidates": 30,
+      "final_top_k": 8,
+      "eval_k": 8,
+      "results": {
+        "hybrid": {
+          "method": "hybrid",
+          "label": "Hybrid (RRF)",
+          "recall": 1.0,
+          "precision": 0.75,
+          "mrr": 0.9886363636363636,
+          "hit_rate": 1.0,
+          "ms_per_query": 11.151904545179358,
+          "n_questions": 44
+        },
+        "hybrid_rerank": {
+          "method": "hybrid_rerank",
+          "label": "Hybrid + Rerank",
+          "recall": 0.9886363636363636,
+          "precision": 0.6903409090909091,
+          "mrr": 0.9659090909090909,
+          "hit_rate": 1.0,
+          "ms_per_query": 1033.5895250001074,
+          "n_questions": 44
+        }
+      }
+    }
+  ]
+}

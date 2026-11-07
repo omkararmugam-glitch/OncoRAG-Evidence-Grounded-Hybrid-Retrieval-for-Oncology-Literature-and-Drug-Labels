@@ -1,0 +1,42 @@
+# Preventive healthcare
+
+> Source: https://en.wikipedia.org/wiki/Preventive_healthcare
+> Text adapted from Wikipedia (CC BY-SA 4.0), cleaned from wikitext for
+> the ClinicalRAG demo. Not medical advice.
+> Wikipedia revision id: 1367365562
+> Curated excerpt: leading sections only, trimmed to ~1300 words.
+
+Preventive healthcare or prophylaxis is the application of healthcare measures to prevent diseases. Disease and disability are affected by environmental factors, genetic predisposition, disease agents, and lifestyle choices, and are dynamic processes that begin before individuals realize they are affected. Disease prevention relies on anticipatory actions that can be categorized as primal, primary, secondary, and tertiary prevention. Preventative care can include services such as, screening tests to check for diseases, services like vaccines, dental cleanings, and education and counseling to help one make informed health related decisions.
+
+Each year, millions of people die of preventable causes. A 2004 study showed that about half of all deaths in the United States in 2000 were due to preventable behaviors and exposures. Leading causes included cardiovascular disease, chronic respiratory disease, unintentional injuries, diabetes, and certain infectious diseases. The study also estimated that 400,000 people die each year in the United States due to poor diet and a sedentary lifestyle. According to estimates made by the World Health Organization (WHO), about 55 million people died worldwide in 2011, and two-thirds of these died from non-communicable diseases, including cancer, diabetes, and chronic cardiovascular and lung diseases. This is an increase from the year 2000, during which 60% of deaths were attributed to these diseases.)
+
+Preventive healthcare is especially important given the worldwide rise in the prevalence of chronic diseases and deaths from these diseases. There are many methods for prevention of disease. One of them is prevention of teenage smoking through information giving. It is recommended that adults and children aim to visit their doctor for regular check-ups, even if they feel healthy, to perform disease screening, identify risk factors for disease, discuss tips for a healthy and balanced lifestyle, stay up to date with immunizations and boosters, and maintain a good relationship with a healthcare provider. In pediatrics, some common examples of primary prevention are encouraging parents to turn down the temperature of their home water heater in order to avoid scalding burns, encouraging children to wear bicycle helmets, and suggesting that people use the air quality index (AQI) to check the level of pollution in the outside air before engaging in sporting activities.
+
+Some common disease screenings include checking for hypertension (high blood pressure), hyperglycemia (high blood sugar, a risk factor for diabetes mellitus), hypercholesterolemia (high blood cholesterol), screening for colon cancer, depression, HIV and other common types of sexually transmitted disease such as chlamydia, syphilis, and gonorrhea, mammography (to screen for breast cancer), colorectal cancer screening, a Pap test (to check for cervical cancer), and screening for osteoporosis. Genetic testing can also be performed to screen for mutations that cause genetic disorders or predisposition to certain diseases such as breast or ovarian cancer. However, these measures are not affordable for every individual and the cost effectiveness of preventive healthcare is still a topic of debate.
+
+## Overview
+
+Preventive healthcare strategies are described as taking place at the primal, primary, secondary, and tertiary prevention levels.
+Although advocated as preventive medicine in the early twentieth century by Sara Josephine Baker, in the 1940s, Hugh R. Leavell and E. Gurney Clark coined the term primary prevention. They worked at the Harvard and Columbia University Schools of Public Health, respectively, and later expanded the levels to include secondary and tertiary prevention. Goldston (1987) notes that these levels might be better described as "prevention, treatment, and rehabilitation", although the terms primary, secondary, and tertiary prevention are still in use today. The concept of primal prevention has been created much more recently, in relation to the new developments in molecular biology over the last fifty years, more particularly in epigenetics, which point to the paramount importance of environmental conditions, both physical and affective, on the organism during its fetal and newborn life, or so-called primal period of life.
+
+### Primal and primordial preventions
+
+Primal prevention is health promotion par excellence. New knowledge in molecular biology, in particular epigenetics, points to how much affective as well as physical environment during fetal and newborn life may determine adult health. This way of promoting health consists mainly in providing future parents with pertinent, unbiased information on primal health and supporting them during their child's primal period of life (i.e., "from conception to first anniversary" according to definition by the Primal Health Research Centre, London). This includes adequate parental leave, ideally for both parents, with kin caregiving and financial help where needed.
+
+Primordial prevention refers to all measures designed to prevent the development of risk factors in the first place, early in life, and even preconception, as Ruth A. Etzel has described it "all population-level actions and measures that inhibit the emergence and establishment of adverse environmental, economic, and social conditions". This could be reducing air pollution or prohibiting endocrine-disrupting chemicals in food-handling equipment and food contact materials.
+
+### Primary prevention
+
+Primary prevention consists of traditional health promotion and "specific protection", to prevent a disease from developing in people who do not have the disease. Health promotion activities include prevention strategies such as health education and lifestyle medicine, and are current, non-clinical life choices such as eating nutritious meals and exercising often, that prevent lifestyle-related medical conditions, improve the quality of life, and create a sense of overall well-being. Preventing disease and creating overall well-being prolongs life expectancy. Health-promotional activities do not target a specific disease or condition but rather promote health and well-being on a very general level. On the other hand, specific protection targets a type or group of diseases, for example, through vaccination, administration of fluoride or iron to children, or administration of statin medications to people at high risk, and complements the goals of health promotion.
+
+#### Food
+
+Food is the most basic tool in preventive health care. Poor nutrition is linked to various chronic illnesses. Because of this, having a healthy diet and proper nutrition can be used to prevent illnesses.
+
+##### Access
+
+Some groups are at a disadvantage when it comes to health, not because of qualities they're born with but because of socioeconomic factors they experience in life. The 2011 National Health Interview Survey performed by the Centers for Disease Control was the first national survey to include questions about ability to pay for food. Difficulty with paying for food, medicine, or both is a problem facing 1 out of 3 Americans. If better food options were available through food banks, soup kitchens, and other resources for low-income people, obesity and the chronic conditions that come along with it would be better controlled. A food desert is an area with restricted access to healthy foods due to a lack of supermarkets within a reasonable distance. These are often low-income neighborhoods with the majority of residents lacking transportation. There have been several grassroots movements since 1995 to encourage urban gardening, using vacant lots to grow food cultivated by local residents. Mobile fresh markets are another resource for residents in a "food desert", which are specially outfitted buses bringing affordable fresh fruits and vegetables to low-income neighborhoods.
+
+##### Food education and guidance
+
+It has been proposed that healthy longevity diets are included in standard healthcare as switching from a "typical Western diet" could often extend life by a decade.

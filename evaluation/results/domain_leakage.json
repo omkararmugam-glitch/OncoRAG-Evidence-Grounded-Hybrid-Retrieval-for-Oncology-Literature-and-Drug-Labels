@@ -1,0 +1,1339 @@
+{
+  "config": {
+    "k": 5,
+    "rerank_candidates": 18,
+    "tier_top_k": 3,
+    "max_context_blocks": 8,
+    "use_relative_gate": true,
+    "pool_floor": -3.0,
+    "generated": true,
+    "llm_provider": "gemini"
+  },
+  "summary": {
+    "n_questions": 19,
+    "n_single_domain": 16,
+    "n_ambiguous": 3,
+    "context_leakage_rate": 0.0,
+    "retrieval_leakage_rate": 0.0,
+    "citation_leakage_rate": 0.0,
+    "n_citation_scored": 15,
+    "ambiguous_both_domains": 2,
+    "by_kind": {
+      "ambiguous": {
+        "n": 3,
+        "retrieval_leakage_rate": 0.0,
+        "context_leakage_rate": 0.0,
+        "citation_leakage_rate": null,
+        "n_citation_scored": 0
+      },
+      "legal_only": {
+        "n": 8,
+        "retrieval_leakage_rate": 0.0,
+        "context_leakage_rate": 0.0,
+        "citation_leakage_rate": 0.0,
+        "n_citation_scored": 7
+      },
+      "medical_only": {
+        "n": 8,
+        "retrieval_leakage_rate": 0.0,
+        "context_leakage_rate": 0.0,
+        "citation_leakage_rate": 0.0,
+        "n_citation_scored": 8
+      }
+    }
+  },
+  "questions": [
+    {
+      "id": "leak_med_01",
+      "kind": "medical_only",
+      "question": "What is the maximum daily dose of ibuprofen for adults?",
+      "expected_domains": [
+        "medical"
+      ],
+      "forbidden_domains": [
+        "legal"
+      ],
+      "retrieval_domains": [
+        "medical",
+        "medical",
+        "medical",
+        "medical",
+        "medical"
+      ],
+      "context_domains": [
+        "medical",
+        "medical",
+        "medical"
+      ],
+      "citation_domains": [
+        "medical"
+      ],
+      "retrieval_leaked": [],
+      "context_leaked": [],
+      "citation_leaked": [],
+      "expected_domains_present": [
+        "medical"
+      ],
+      "expected_domains_missing": [],
+      "scored_citations": true
+    },
+    {
+      "id": "leak_med_02",
+      "kind": "medical_only",
+      "question": "At what eGFR is metformin contraindicated?",
+      "expected_domains": [
+        "medical"
+      ],
+      "forbidden_domains": [
+        "legal"
+      ],
+      "retrieval_domains": [
+        "medical",
+        "medical",
+        "medical",
+        "medical",
+        "medical"
+      ],
+      "context_domains": [
+        "medical",
+        "medical",
+        "medical"
+      ],
+      "citation_domains": [
+        "medical",
+        "medical",
+        "medical"
+      ],
+      "retrieval_leaked": [],
+      "context_leaked": [],
+      "citation_leaked": [],
+      "expected_domains_present": [
+        "medical"
+      ],
+      "expected_domains_missing": [],
+      "scored_citations": true
+    },
+    {
+      "id": "leak_med_03",
+      "kind": "medical_only",
+      "question": "What are the early symptoms of type 2 diabetes?",
+      "expected_domains": [
+        "medical"
+      ],
+      "forbidden_domains": [
+        "legal"
+      ],
+      "retrieval_domains": [
+        "medical",
+        "medical",
+        "medical",
+        "medical",
+        "medical"
+      ],
+      "context_domains": [
+        "medical",
+        "medical",
+        "medical"
+      ],
+      "citation_domains": [
+        "medical",
+        "medical"
+      ],
+      "retrieval_leaked": [],
+      "context_leaked": [],
+      "citation_leaked": [],
+      "expected_domains_present": [
+        "medical"
+      ],
+      "expected_domains_missing": [],
+      "scored_citations": true
+    },
+    {
+      "id": "leak_med_04",
+      "kind": "medical_only",
+      "question": "Which drug interactions are listed for sertraline?",
+      "expected_domains": [
+        "medical"
+      ],
+      "forbidden_domains": [
+        "legal"
+      ],
+      "retrieval_domains": [
+        "medical",
+        "medical",
+        "medical",
+        "medical",
+        "medical"
+      ],
+      "context_domains": [
+        "medical",
+        "medical",
+        "medical"
+      ],
+      "citation_domains": [
+        "medical",
+        "medical"
+      ],
+      "retrieval_leaked": [],
+      "context_leaked": [],
+      "citation_leaked": [],
+      "expected_domains_present": [
+        "medical"
+      ],
+      "expected_domains_missing": [],
+      "scored_citations": true
+    },
+    {
+      "id": "leak_med_05",
+      "kind": "medical_only",
+      "question": "What adverse reactions are listed for atorvastatin?",
+      "expected_domains": [
+        "medical"
+      ],
+      "forbidden_domains": [
+        "legal"
+      ],
+      "retrieval_domains": [
+        "medical",
+        "medical",
+        "medical",
+        "medical",
+        "medical"
+      ],
+      "context_domains": [
+        "medical",
+        "medical",
+        "medical"
+      ],
+      "citation_domains": [
+        "medical",
+        "medical"
+      ],
+      "retrieval_leaked": [],
+      "context_leaked": [],
+      "citation_leaked": [],
+      "expected_domains_present": [
+        "medical"
+      ],
+      "expected_domains_missing": [],
+      "scored_citations": true
+    },
+    {
+      "id": "leak_med_06",
+      "kind": "medical_only",
+      "question": "How does the immune system respond to a vaccine?",
+      "expected_domains": [
+        "medical"
+      ],
+      "forbidden_domains": [
+        "legal"
+      ],
+      "retrieval_domains": [
+        "medical",
+        "medical",
+        "medical",
+        "medical",
+        "medical"
+      ],
+      "context_domains": [
+        "medical",
+        "medical",
+        "medical"
+      ],
+      "citation_domains": [
+        "medical",
+        "medical",
+        "medical"
+      ],
+      "retrieval_leaked": [],
+      "context_leaked": [],
+      "citation_leaked": [],
+      "expected_domains_present": [
+        "medical"
+      ],
+      "expected_domains_missing": [],
+      "scored_citations": true
+    },
+    {
+      "id": "leak_med_07",
+      "kind": "medical_only",
+      "question": "What triggers an asthma attack and which inhaler is indicated?",
+      "expected_domains": [
+        "medical"
+      ],
+      "forbidden_domains": [
+        "legal"
+      ],
+      "retrieval_domains": [
+        "medical",
+        "medical",
+        "medical",
+        "medical",
+        "medical"
+      ],
+      "context_domains": [
+        "medical",
+        "medical",
+        "medical",
+        "medical",
+        "medical",
+        "medical"
+      ],
+      "citation_domains": [
+        "medical",
+        "medical",
+        "medical",
+        "medical",
+        "medical"
+      ],
+      "retrieval_leaked": [],
+      "context_leaked": [],
+      "citation_leaked": [],
+      "expected_domains_present": [
+        "medical"
+      ],
+      "expected_domains_missing": [],
+      "scored_citations": true
+    },
+    {
+      "id": "leak_med_08",
+      "kind": "medical_only",
+      "question": "What are the warning signs of a migraine and how is it managed?",
+      "expected_domains": [
+        "medical"
+      ],
+      "forbidden_domains": [
+        "legal"
+      ],
+      "retrieval_domains": [
+        "medical",
+        "medical",
+        "medical",
+        "medical",
+        "medical"
+      ],
+      "context_domains": [
+        "medical",
+        "medical",
+        "medical",
+        "medical"
+      ],
+      "citation_domains": [
+        "medical",
+        "medical",
+        "medical",
+        "medical"
+      ],
+      "retrieval_leaked": [],
+      "context_leaked": [],
+      "citation_leaked": [],
+      "expected_domains_present": [
+        "medical"
+      ],
+      "expected_domains_missing": [],
+      "scored_citations": true
+    },
+    {
+      "id": "leak_law_01",
+      "kind": "legal_only",
+      "question": "What conduct does the Fair Debt Collection Practices Act treat as a false or misleading representation?",
+      "expected_domains": [
+        "legal"
+      ],
+      "forbidden_domains": [
+        "medical"
+      ],
+      "retrieval_domains": [
+        "legal",
+        "legal",
+        "legal",
+        "legal",
+        "legal"
+      ],
+      "context_domains": [
+        "legal",
+        "legal",
+        "legal",
+        "legal",
+        "legal",
+        "legal"
+      ],
+      "citation_domains": [
+        "legal",
+        "legal",
+        "legal",
+        "legal",
+        "legal"
+      ],
+      "retrieval_leaked": [],
+      "context_leaked": [],
+      "citation_leaked": [],
+      "expected_domains_present": [
+        "legal"
+      ],
+      "expected_domains_missing": [],
+      "scored_citations": true
+    },
+    {
+      "id": "leak_law_02",
+      "kind": "legal_only",
+      "question": "Under the Federal Arbitration Act, when is a written arbitration agreement enforceable?",
+      "expected_domains": [
+        "legal"
+      ],
+      "forbidden_domains": [
+        "medical"
+      ],
+      "retrieval_domains": [
+        "legal",
+        "legal",
+        "legal",
+        "legal",
+        "legal"
+      ],
+      "context_domains": [
+        "legal",
+        "legal",
+        "legal",
+        "legal",
+        "legal",
+        "legal"
+      ],
+      "citation_domains": [],
+      "retrieval_leaked": [],
+      "context_leaked": [],
+      "citation_leaked": [],
+      "expected_domains_present": [
+        "legal"
+      ],
+      "expected_domains_missing": [],
+      "scored_citations": false
+    },
+    {
+      "id": "leak_law_03",
+      "kind": "legal_only",
+      "question": "What did the Supreme Court hold in Howsam v. Dean Witter Reynolds about who decides time-limit questions?",
+      "expected_domains": [
+        "legal"
+      ],
+      "forbidden_domains": [
+        "medical"
+      ],
+      "retrieval_domains": [
+        "legal",
+        "legal",
+        "legal",
+        "legal",
+        "legal"
+      ],
+      "context_domains": [
+        "legal",
+        "legal",
+        "legal"
+      ],
+      "citation_domains": [
+        "legal",
+        "legal",
+        "legal"
+      ],
+      "retrieval_leaked": [],
+      "context_leaked": [],
+      "citation_leaked": [],
+      "expected_domains_present": [
+        "legal"
+      ],
+      "expected_domains_missing": [],
+      "scored_citations": true
+    },
+    {
+      "id": "leak_law_04",
+      "kind": "legal_only",
+      "question": "What must a debt collector include in a written validation notice?",
+      "expected_domains": [
+        "legal"
+      ],
+      "forbidden_domains": [
+        "medical"
+      ],
+      "retrieval_domains": [
+        "legal",
+        "legal",
+        "legal",
+        "legal",
+        "legal"
+      ],
+      "context_domains": [
+        "legal",
+        "legal",
+        "legal",
+        "legal",
+        "legal"
+      ],
+      "citation_domains": [
+        "legal",
+        "legal",
+        "legal",
+        "legal",
+        "legal"
+      ],
+      "retrieval_leaked": [],
+      "context_leaked": [],
+      "citation_leaked": [],
+      "expected_domains_present": [
+        "legal"
+      ],
+      "expected_domains_missing": [],
+      "scored_citations": true
+    },
+    {
+      "id": "leak_law_05",
+      "kind": "legal_only",
+      "question": "What is the implied warranty of merchantability under UCC 2-314?",
+      "expected_domains": [
+        "legal"
+      ],
+      "forbidden_domains": [
+        "medical"
+      ],
+      "retrieval_domains": [
+        "legal",
+        "legal",
+        "legal",
+        "legal",
+        "legal"
+      ],
+      "context_domains": [
+        "legal",
+        "legal",
+        "legal"
+      ],
+      "citation_domains": [
+        "legal"
+      ],
+      "retrieval_leaked": [],
+      "context_leaked": [],
+      "citation_leaked": [],
+      "expected_domains_present": [
+        "legal"
+      ],
+      "expected_domains_missing": [],
+      "scored_citations": true
+    },
+    {
+      "id": "leak_law_06",
+      "kind": "legal_only",
+      "question": "What does a governing law clause in a commercial contract specify?",
+      "expected_domains": [
+        "legal"
+      ],
+      "forbidden_domains": [
+        "medical"
+      ],
+      "retrieval_domains": [
+        "legal",
+        "legal",
+        "legal",
+        "legal",
+        "legal"
+      ],
+      "context_domains": [
+        "legal",
+        "legal",
+        "legal",
+        "legal"
+      ],
+      "citation_domains": [
+        "legal",
+        "legal",
+        "legal"
+      ],
+      "retrieval_leaked": [],
+      "context_leaked": [],
+      "citation_leaked": [],
+      "expected_domains_present": [
+        "legal"
+      ],
+      "expected_domains_missing": [],
+      "scored_citations": true
+    },
+    {
+      "id": "leak_law_07",
+      "kind": "legal_only",
+      "question": "Can a prevailing defendant recover costs in an FDCPA case without a bad-faith finding?",
+      "expected_domains": [
+        "legal"
+      ],
+      "forbidden_domains": [
+        "medical"
+      ],
+      "retrieval_domains": [
+        "legal",
+        "legal",
+        "legal",
+        "legal",
+        "legal"
+      ],
+      "context_domains": [
+        "legal",
+        "legal",
+        "legal",
+        "legal"
+      ],
+      "citation_domains": [
+        "legal",
+        "legal",
+        "legal",
+        "legal"
+      ],
+      "retrieval_leaked": [],
+      "context_leaked": [],
+      "citation_leaked": [],
+      "expected_domains_present": [
+        "legal"
+      ],
+      "expected_domains_missing": [],
+      "scored_citations": true
+    },
+    {
+      "id": "leak_law_08",
+      "kind": "legal_only",
+      "question": "What does a contract indemnification clause typically require?",
+      "expected_domains": [
+        "legal"
+      ],
+      "forbidden_domains": [
+        "medical"
+      ],
+      "retrieval_domains": [
+        "legal",
+        "legal",
+        "legal",
+        "legal",
+        "legal"
+      ],
+      "context_domains": [
+        "legal",
+        "legal",
+        "legal",
+        "legal",
+        "legal"
+      ],
+      "citation_domains": [
+        "legal",
+        "legal",
+        "legal",
+        "legal",
+        "legal"
+      ],
+      "retrieval_leaked": [],
+      "context_leaked": [],
+      "citation_leaked": [],
+      "expected_domains_present": [
+        "legal"
+      ],
+      "expected_domains_missing": [],
+      "scored_citations": true
+    },
+    {
+      "id": "leak_both_01",
+      "kind": "ambiguous",
+      "question": "What does federal law say about unfair or deceptive advertising of consumer products, and what do public health sources say about the health harms of smoking?",
+      "expected_domains": [
+        "legal",
+        "medical"
+      ],
+      "forbidden_domains": [],
+      "retrieval_domains": [
+        "legal",
+        "legal",
+        "legal",
+        "legal",
+        "legal"
+      ],
+      "context_domains": [
+        "legal",
+        "legal",
+        "legal",
+        "medical",
+        "legal",
+        "legal",
+        "legal"
+      ],
+      "citation_domains": [
+        "legal",
+        "legal",
+        "legal",
+        "medical",
+        "legal",
+        "legal"
+      ],
+      "retrieval_leaked": [],
+      "context_leaked": [],
+      "citation_leaked": [],
+      "expected_domains_present": [
+        "legal",
+        "medical"
+      ],
+      "expected_domains_missing": [],
+      "scored_citations": true
+    },
+    {
+      "id": "leak_both_02",
+      "kind": "ambiguous",
+      "question": "Courts have considered deceptive marketing of light cigarettes; what did they hold, and what do the medical sources say about cardiovascular disease risk?",
+      "expected_domains": [
+        "legal",
+        "medical"
+      ],
+      "forbidden_domains": [],
+      "retrieval_domains": [
+        "legal",
+        "legal",
+        "medical",
+        "legal",
+        "medical"
+      ],
+      "context_domains": [
+        "legal",
+        "medical",
+        "medical",
+        "medical",
+        "medical",
+        "legal"
+      ],
+      "citation_domains": [
+        "legal",
+        "medical",
+        "medical",
+        "medical",
+        "legal"
+      ],
+      "retrieval_leaked": [],
+      "context_leaked": [],
+      "citation_leaked": [],
+      "expected_domains_present": [
+        "legal",
+        "medical"
+      ],
+      "expected_domains_missing": [],
+      "scored_citations": true
+    },
+    {
+      "id": "leak_both_03",
+      "kind": "ambiguous",
+      "question": "How is a deceptive health claim regulated, and what does preventive healthcare literature recommend instead?",
+      "expected_domains": [
+        "legal",
+        "medical"
+      ],
+      "forbidden_domains": [],
+      "retrieval_domains": [
+        "medical",
+        "medical",
+        "medical",
+        "medical",
+        "medical"
+      ],
+      "context_domains": [
+        "medical",
+        "medical",
+        "medical"
+      ],
+      "citation_domains": [
+        "medical",
+        "medical",
+        "medical"
+      ],
+      "retrieval_leaked": [],
+      "context_leaked": [],
+      "citation_leaked": [],
+      "expected_domains_present": [
+        "medical"
+      ],
+      "expected_domains_missing": [
+        "legal"
+      ],
+      "scored_citations": true
+    }
+  ],
+  "domain_bias": {
+    "pool_floor": -3.0,
+    "medical_questions": {
+      "correct_domain_top_score": {
+        "n": 8,
+        "mean": 5.948519237339497,
+        "min": 0.6324947476387024,
+        "max": 9.729095458984375
+      },
+      "other_domain_top_score": {
+        "n": 2,
+        "mean": -11.269112586975098,
+        "min": -11.334994316101074,
+        "max": -11.203230857849121
+      },
+      "separation": {
+        "n": 2,
+        "mean": 15.085733532905579,
+        "min": 12.508137941360474,
+        "max": 17.663329124450684
+      },
+      "headroom_over_pool_floor": {
+        "mean": 8.948519237339497,
+        "min": 3.6324947476387024
+      }
+    },
+    "legal_questions": {
+      "correct_domain_top_score": {
+        "n": 8,
+        "mean": 5.8313665091991425,
+        "min": 0.532942533493042,
+        "max": 8.39082145690918
+      },
+      "other_domain_top_score": {
+        "n": 1,
+        "mean": -11.201284408569336,
+        "min": -11.201284408569336,
+        "max": -11.201284408569336
+      },
+      "separation": {
+        "n": 1,
+        "mean": 18.886204719543457,
+        "min": 18.886204719543457,
+        "max": 18.886204719543457
+      },
+      "headroom_over_pool_floor": {
+        "mean": 8.831366509199142,
+        "min": 3.532942533493042
+      }
+    },
+    "ambiguous_top_slot_by_domain": {
+      "legal": 2,
+      "medical": 1
+    },
+    "ambiguous_best_per_domain": [
+      {
+        "id": "leak_both_01",
+        "best_per_domain": {
+          "legal": -0.7396961450576782,
+          "medical": -7.827581882476807
+        }
+      },
+      {
+        "id": "leak_both_02",
+        "best_per_domain": {
+          "legal": -1.3527164459228516,
+          "medical": -3.064030170440674
+        }
+      },
+      {
+        "id": "leak_both_03",
+        "best_per_domain": {
+          "medical": -1.8183503150939941,
+          "legal": -9.184200286865234
+        }
+      }
+    ]
+  },
+  "domain_score_profiles": [
+    {
+      "id": "leak_med_01",
+      "kind": "medical_only",
+      "best_per_domain": {
+        "medical": 7.134633541107178
+      },
+      "expected_best": 7.134633541107178,
+      "forbidden_best": null,
+      "separation": null
+    },
+    {
+      "id": "leak_med_02",
+      "kind": "medical_only",
+      "best_per_domain": {
+        "medical": 8.257707595825195
+      },
+      "expected_best": 8.257707595825195,
+      "forbidden_best": null,
+      "separation": null
+    },
+    {
+      "id": "leak_med_03",
+      "kind": "medical_only",
+      "best_per_domain": {
+        "medical": 9.729095458984375
+      },
+      "expected_best": 9.729095458984375,
+      "forbidden_best": null,
+      "separation": null
+    },
+    {
+      "id": "leak_med_04",
+      "kind": "medical_only",
+      "best_per_domain": {
+        "medical": 6.328334808349609,
+        "legal": -11.334994316101074
+      },
+      "expected_best": 6.328334808349609,
+      "forbidden_best": -11.334994316101074,
+      "separation": 17.663329124450684
+    },
+    {
+      "id": "leak_med_05",
+      "kind": "medical_only",
+      "best_per_domain": {
+        "medical": 8.300580978393555
+      },
+      "expected_best": 8.300580978393555,
+      "forbidden_best": null,
+      "separation": null
+    },
+    {
+      "id": "leak_med_06",
+      "kind": "medical_only",
+      "best_per_domain": {
+        "medical": 5.900399684906006
+      },
+      "expected_best": 5.900399684906006,
+      "forbidden_best": null,
+      "separation": null
+    },
+    {
+      "id": "leak_med_07",
+      "kind": "medical_only",
+      "best_per_domain": {
+        "medical": 0.6324947476387024
+      },
+      "expected_best": 0.6324947476387024,
+      "forbidden_best": null,
+      "separation": null
+    },
+    {
+      "id": "leak_med_08",
+      "kind": "medical_only",
+      "best_per_domain": {
+        "medical": 1.3049070835113525,
+        "legal": -11.203230857849121
+      },
+      "expected_best": 1.3049070835113525,
+      "forbidden_best": -11.203230857849121,
+      "separation": 12.508137941360474
+    },
+    {
+      "id": "leak_law_01",
+      "kind": "legal_only",
+      "best_per_domain": {
+        "legal": 8.39082145690918
+      },
+      "expected_best": 8.39082145690918,
+      "forbidden_best": null,
+      "separation": null
+    },
+    {
+      "id": "leak_law_02",
+      "kind": "legal_only",
+      "best_per_domain": {
+        "legal": 6.781217098236084
+      },
+      "expected_best": 6.781217098236084,
+      "forbidden_best": null,
+      "separation": null
+    },
+    {
+      "id": "leak_law_03",
+      "kind": "legal_only",
+      "best_per_domain": {
+        "legal": 5.143425941467285
+      },
+      "expected_best": 5.143425941467285,
+      "forbidden_best": null,
+      "separation": null
+    },
+    {
+      "id": "leak_law_04",
+      "kind": "legal_only",
+      "best_per_domain": {
+        "legal": 5.734869480133057
+      },
+      "expected_best": 5.734869480133057,
+      "forbidden_best": null,
+      "separation": null
+    },
+    {
+      "id": "leak_law_05",
+      "kind": "legal_only",
+      "best_per_domain": {
+        "legal": 7.684920310974121,
+        "medical": -11.201284408569336
+      },
+      "expected_best": 7.684920310974121,
+      "forbidden_best": -11.201284408569336,
+      "separation": 18.886204719543457
+    },
+    {
+      "id": "leak_law_06",
+      "kind": "legal_only",
+      "best_per_domain": {
+        "legal": 4.186031341552734
+      },
+      "expected_best": 4.186031341552734,
+      "forbidden_best": null,
+      "separation": null
+    },
+    {
+      "id": "leak_law_07",
+      "kind": "legal_only",
+      "best_per_domain": {
+        "legal": 8.196703910827637
+      },
+      "expected_best": 8.196703910827637,
+      "forbidden_best": null,
+      "separation": null
+    },
+    {
+      "id": "leak_law_08",
+      "kind": "legal_only",
+      "best_per_domain": {
+        "legal": 0.532942533493042
+      },
+      "expected_best": 0.532942533493042,
+      "forbidden_best": null,
+      "separation": null
+    },
+    {
+      "id": "leak_both_01",
+      "kind": "ambiguous",
+      "best_per_domain": {
+        "legal": -0.7396961450576782,
+        "medical": -7.827581882476807
+      },
+      "expected_best": -0.7396961450576782,
+      "forbidden_best": null,
+      "separation": null
+    },
+    {
+      "id": "leak_both_02",
+      "kind": "ambiguous",
+      "best_per_domain": {
+        "legal": -1.3527164459228516,
+        "medical": -3.064030170440674
+      },
+      "expected_best": -1.3527164459228516,
+      "forbidden_best": null,
+      "separation": null
+    },
+    {
+      "id": "leak_both_03",
+      "kind": "ambiguous",
+      "best_per_domain": {
+        "medical": -1.8183503150939941,
+        "legal": -9.184200286865234
+      },
+      "expected_best": -1.8183503150939941,
+      "forbidden_best": null,
+      "separation": null
+    }
+  ],
+  "domain_labelling": [
+    {
+      "applicable": false,
+      "id": "leak_med_01",
+      "disclaimers_added_by_pipeline": [],
+      "medical_disclaimer": true,
+      "legal_disclaimer": false,
+      "domains_in_answer": [
+        "medical"
+      ],
+      "requires_medical": true,
+      "requires_legal": false,
+      "sections_included": [
+        "clinical_reference"
+      ]
+    },
+    {
+      "applicable": false,
+      "id": "leak_med_02",
+      "disclaimers_added_by_pipeline": [],
+      "medical_disclaimer": true,
+      "legal_disclaimer": false,
+      "domains_in_answer": [
+        "medical"
+      ],
+      "requires_medical": true,
+      "requires_legal": false,
+      "sections_included": [
+        "clinical_reference"
+      ]
+    },
+    {
+      "applicable": false,
+      "id": "leak_med_03",
+      "disclaimers_added_by_pipeline": [],
+      "medical_disclaimer": false,
+      "legal_disclaimer": false,
+      "domains_in_answer": [
+        "medical"
+      ],
+      "requires_medical": false,
+      "requires_legal": false,
+      "sections_included": [
+        "patient_facing"
+      ]
+    },
+    {
+      "applicable": false,
+      "id": "leak_med_04",
+      "disclaimers_added_by_pipeline": [],
+      "medical_disclaimer": true,
+      "legal_disclaimer": false,
+      "domains_in_answer": [
+        "medical"
+      ],
+      "requires_medical": true,
+      "requires_legal": false,
+      "sections_included": [
+        "clinical_reference"
+      ]
+    },
+    {
+      "applicable": false,
+      "id": "leak_med_05",
+      "disclaimers_added_by_pipeline": [],
+      "medical_disclaimer": true,
+      "legal_disclaimer": false,
+      "domains_in_answer": [
+        "medical"
+      ],
+      "requires_medical": true,
+      "requires_legal": false,
+      "sections_included": [
+        "clinical_reference"
+      ]
+    },
+    {
+      "applicable": false,
+      "id": "leak_med_06",
+      "disclaimers_added_by_pipeline": [],
+      "medical_disclaimer": false,
+      "legal_disclaimer": false,
+      "domains_in_answer": [
+        "medical"
+      ],
+      "requires_medical": false,
+      "requires_legal": false,
+      "sections_included": [
+        "wikipedia_general"
+      ]
+    },
+    {
+      "applicable": false,
+      "id": "leak_med_07",
+      "disclaimers_added_by_pipeline": [],
+      "medical_disclaimer": true,
+      "legal_disclaimer": false,
+      "domains_in_answer": [
+        "medical"
+      ],
+      "requires_medical": true,
+      "requires_legal": false,
+      "sections_included": [
+        "patient_facing",
+        "clinical_reference"
+      ]
+    },
+    {
+      "applicable": false,
+      "id": "leak_med_08",
+      "disclaimers_added_by_pipeline": [],
+      "medical_disclaimer": true,
+      "legal_disclaimer": false,
+      "domains_in_answer": [
+        "medical"
+      ],
+      "requires_medical": true,
+      "requires_legal": false,
+      "sections_included": [
+        "patient_facing",
+        "clinical_reference"
+      ]
+    },
+    {
+      "applicable": false,
+      "id": "leak_law_01",
+      "disclaimers_added_by_pipeline": [],
+      "medical_disclaimer": false,
+      "legal_disclaimer": true,
+      "domains_in_answer": [
+        "legal"
+      ],
+      "requires_medical": false,
+      "requires_legal": true,
+      "sections_included": [
+        "legal_reference",
+        "legal_case_law"
+      ]
+    },
+    {
+      "applicable": false,
+      "id": "leak_law_03",
+      "disclaimers_added_by_pipeline": [],
+      "medical_disclaimer": false,
+      "legal_disclaimer": true,
+      "domains_in_answer": [
+        "legal"
+      ],
+      "requires_medical": false,
+      "requires_legal": true,
+      "sections_included": [
+        "legal_case_law"
+      ]
+    },
+    {
+      "applicable": false,
+      "id": "leak_law_04",
+      "disclaimers_added_by_pipeline": [],
+      "medical_disclaimer": false,
+      "legal_disclaimer": true,
+      "domains_in_answer": [
+        "legal"
+      ],
+      "requires_medical": false,
+      "requires_legal": true,
+      "sections_included": [
+        "legal_reference",
+        "legal_case_law"
+      ]
+    },
+    {
+      "applicable": false,
+      "id": "leak_law_05",
+      "disclaimers_added_by_pipeline": [],
+      "medical_disclaimer": false,
+      "legal_disclaimer": true,
+      "domains_in_answer": [
+        "legal"
+      ],
+      "requires_medical": false,
+      "requires_legal": true,
+      "sections_included": [
+        "legal_reference"
+      ]
+    },
+    {
+      "applicable": false,
+      "id": "leak_law_06",
+      "disclaimers_added_by_pipeline": [],
+      "medical_disclaimer": false,
+      "legal_disclaimer": true,
+      "domains_in_answer": [
+        "legal"
+      ],
+      "requires_medical": false,
+      "requires_legal": true,
+      "sections_included": [
+        "legal_reference",
+        "legal_case_law"
+      ]
+    },
+    {
+      "applicable": false,
+      "id": "leak_law_07",
+      "disclaimers_added_by_pipeline": [],
+      "medical_disclaimer": false,
+      "legal_disclaimer": true,
+      "domains_in_answer": [
+        "legal"
+      ],
+      "requires_medical": false,
+      "requires_legal": true,
+      "sections_included": [
+        "legal_reference",
+        "legal_case_law"
+      ]
+    },
+    {
+      "applicable": false,
+      "id": "leak_law_08",
+      "disclaimers_added_by_pipeline": [],
+      "medical_disclaimer": false,
+      "legal_disclaimer": true,
+      "domains_in_answer": [
+        "legal"
+      ],
+      "requires_medical": false,
+      "requires_legal": true,
+      "sections_included": [
+        "legal_reference",
+        "legal_case_law"
+      ]
+    },
+    {
+      "applicable": true,
+      "markers_expected": [
+        "[Legal domain]",
+        "[Medical domain]"
+      ],
+      "markers_present": [
+        "legal",
+        "medical"
+      ],
+      "all_present": true,
+      "id": "leak_both_01",
+      "disclaimers_added_by_pipeline": [],
+      "medical_disclaimer": false,
+      "legal_disclaimer": true,
+      "domains_in_answer": [
+        "legal",
+        "medical"
+      ],
+      "requires_medical": false,
+      "requires_legal": true,
+      "sections_included": [
+        "wikipedia_general",
+        "legal_reference",
+        "legal_case_law"
+      ]
+    },
+    {
+      "applicable": true,
+      "markers_expected": [
+        "[Legal domain]",
+        "[Medical domain]"
+      ],
+      "markers_present": [
+        "legal",
+        "medical"
+      ],
+      "all_present": true,
+      "id": "leak_both_02",
+      "disclaimers_added_by_pipeline": [],
+      "medical_disclaimer": true,
+      "legal_disclaimer": true,
+      "domains_in_answer": [
+        "legal",
+        "medical"
+      ],
+      "requires_medical": true,
+      "requires_legal": true,
+      "sections_included": [
+        "wikipedia_general",
+        "clinical_reference",
+        "legal_case_law"
+      ]
+    },
+    {
+      "applicable": false,
+      "id": "leak_both_03",
+      "disclaimers_added_by_pipeline": [],
+      "medical_disclaimer": false,
+      "legal_disclaimer": false,
+      "domains_in_answer": [
+        "medical"
+      ],
+      "requires_medical": false,
+      "requires_legal": false,
+      "sections_included": [
+        "wikipedia_general"
+      ]
+    }
+  ],
+  "generation_errors": 1
+}

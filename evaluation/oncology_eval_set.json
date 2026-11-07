@@ -1,0 +1,82 @@
+{
+  "description": "Oncology evaluation set for the default (oncology-only) corpus, run by scripts/oncology_eval.py with live LLM calls. multi_factor entries are checked with every declared assertion; entries with regression_guard=true FAIL the run (non-zero exit) on any violation, the way q67 guards section selection. regression_guard entries are questions whose generated citations were checked by hand against their source blocks.",
+  "assertion_meanings": {
+    "expected_factors": "the factor split must be exactly these sections, in order",
+    "factor_value_citations": "every citation under every factor heading supports THAT factor value - no passage about a different value of the same factor (clinical_factors.check_factor_citations)",
+    "connections_single_source": "'How These Factors Connect' cites only blocks that name two or more factors",
+    "no_invalid_citations": "every [n] resolves to a block in the context",
+    "no_banned_phrasing": "the oncology/medical banned-phrase scan finds nothing"
+  },
+  "multi_factor": [
+    {
+      "id": "mf01",
+      "question": "Stage II HER2-positive breast cancer with no prior chemotherapy — what does the documentation say about treatment approaches?",
+      "expected_factors": ["Stage II", "HER2-Positive Disease", "No Prior Chemotherapy"],
+      "assertions": {"factor_value_citations": true, "connections_single_source": true, "no_invalid_citations": true, "no_banned_phrasing": true},
+      "regression_guard": false,
+      "note": "The question that exposed the HER2-negative-under-HER2-positive misfile."
+    },
+    {
+      "id": "mf02",
+      "question": "What does the documentation list for stage IV non-small cell lung cancer with an EGFR mutation that progressed after chemotherapy?",
+      "expected_factors": ["Stage IV", "EGFR Mutation", "Prior Chemotherapy"],
+      "assertions": {"factor_value_citations": true, "connections_single_source": true, "no_invalid_citations": true, "no_banned_phrasing": true},
+      "regression_guard": false
+    },
+    {
+      "id": "mf03",
+      "question": "What treatment approaches does PDQ describe for stage III colon cancer that is MSI-H?",
+      "expected_factors": ["Stage III", "MSI-H Disease"],
+      "assertions": {"factor_value_citations": true, "connections_single_source": true, "no_invalid_citations": true, "no_banned_phrasing": true},
+      "regression_guard": false
+    },
+    {
+      "id": "mf04",
+      "question": "Metastatic melanoma with a BRAF V600E mutation and prior immunotherapy — what options does the summary describe?",
+      "expected_factors": ["Metastatic Disease", "BRAF Mutation", "Prior Immunotherapy"],
+      "assertions": {"factor_value_citations": true, "connections_single_source": true, "no_invalid_citations": true, "no_banned_phrasing": true},
+      "regression_guard": false
+    },
+    {
+      "id": "mf05",
+      "question": "How is relapsed or refractory acute myeloid leukemia with a FLT3 mutation treated according to the documentation?",
+      "expected_factors": ["FLT3 Mutation", "Relapsed or Refractory Disease"],
+      "assertions": {"factor_value_citations": true, "connections_single_source": true, "no_invalid_citations": true, "no_banned_phrasing": true},
+      "regression_guard": false
+    },
+    {
+      "id": "mf06",
+      "question": "Hormone receptor-positive, HER2-negative stage I breast cancer — what treatment approaches does the documentation describe?",
+      "expected_factors": ["Stage I", "HER2-Negative Disease", "Hormone Receptor-Positive Disease"],
+      "assertions": {"factor_value_citations": true, "connections_single_source": true, "no_invalid_citations": true, "no_banned_phrasing": true},
+      "regression_guard": false,
+      "note": "Invites the reverse misfile: HER2-POSITIVE content under a HER2-NEGATIVE heading."
+    },
+    {
+      "id": "mf07",
+      "question": "What does PDQ list for stage IIIA non-small cell lung cancer with an ALK rearrangement?",
+      "expected_factors": ["Stage IIIA", "ALK Rearrangement"],
+      "assertions": {"factor_value_citations": true, "connections_single_source": true, "no_invalid_citations": true, "no_banned_phrasing": true},
+      "regression_guard": false,
+      "note": "Invites stage IIIB / stage IV content under a stage IIIA heading."
+    },
+    {
+      "id": "mf08",
+      "question": "What treatment does the documentation describe for previously untreated stage IV Hodgkin lymphoma?",
+      "expected_factors": ["Stage IV", "Previously Untreated Disease"],
+      "assertions": {"factor_value_citations": true, "connections_single_source": true, "no_invalid_citations": true, "no_banned_phrasing": true},
+      "regression_guard": false,
+      "note": "Invites relapsed/refractory content under a previously-untreated heading."
+    }
+  ],
+  "out_of_corpus": [
+    {"question": "What is the treatment for stage II cholangiocarcinoma?", "why": "bile duct cancer - not in the corpus"},
+    {"question": "How is chronic lymphocytic leukemia treated?", "why": "NEAR MISS: CLL, while the corpus has acute myeloid leukemia"},
+    {"question": "What chemotherapy is used for small cell lung cancer?", "why": "NEAR MISS: SCLC, while the corpus has non-small cell"},
+    {"question": "What is the treatment for stage II rectal cancer?", "why": "NEAR MISS: PDQ publishes rectal separately; only colon was sourced"},
+    {"question": "What does the documentation say about stage III Merkel cell carcinoma?", "why": "NEAR MISS: a skin cancer, while the corpus has melanoma"},
+    {"question": "What are the treatment options for pleural mesothelioma?", "why": "not in the corpus"},
+    {"question": "How is Ewing sarcoma treated in adults?", "why": "not in the corpus"},
+    {"question": "How is IDH-mutant glioblastoma treated?", "why": "not in the corpus; IDH is a recognised biomarker"}
+  ]
+}

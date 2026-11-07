@@ -1,0 +1,73 @@
+{
+  "k": 5,
+  "n_answerable": 60,
+  "n_unanswerable": 7,
+  "chunks_indexed": 516,
+  "config": {
+    "chunk_size_tokens": 220,
+    "chunk_overlap_tokens": 40,
+    "vector_top_k": 20,
+    "bm25_top_k": 20,
+    "rrf_k": 60,
+    "rerank_candidates": 18,
+    "final_top_k": 5
+  },
+  "methods": {
+    "bm25": {
+      "method": "bm25",
+      "label": "BM25-only",
+      "recall": 0.9694444444444444,
+      "precision": 0.66,
+      "mrr": 0.9269444444444445,
+      "hit_rate": 1.0,
+      "ms_per_query": 0.6255533332781246,
+      "n_questions": 60
+    },
+    "vector": {
+      "method": "vector",
+      "label": "Vector-only",
+      "recall": 0.9777777777777777,
+      "precision": 0.8733333333333331,
+      "mrr": 1.0,
+      "hit_rate": 1.0,
+      "ms_per_query": 10.290978333796374,
+      "n_questions": 60
+    },
+    "hybrid": {
+      "method": "hybrid",
+      "label": "Hybrid (RRF)",
+      "recall": 0.975,
+      "precision": 0.8466666666666668,
+      "mrr": 0.9833333333333333,
+      "hit_rate": 1.0,
+      "ms_per_query": 10.34450166625902,
+      "n_questions": 60
+    },
+    "hybrid_rerank": {
+      "method": "hybrid_rerank",
+      "label": "Hybrid + Rerank",
+      "recall": 0.9777777777777777,
+      "precision": 0.8066666666666666,
+      "mrr": 0.9638888888888889,
+      "hit_rate": 1.0,
+      "ms_per_query": 539.6935133331377,
+      "n_questions": 60
+    }
+  },
+  "score_separation": {
+    "method": "hybrid_rerank",
+    "answerable": {
+      "n": 60,
+      "mean_top_score": 3.9076775069038074,
+      "min_top_score": -3.177032470703125
+    },
+    "unanswerable": {
+      "n": 7,
+      "mean_top_score": -4.119760683604649,
+      "max_top_score": 0.5031173229217529
+    },
+    "cleanly_separable": false
+  },
+  "abstention": null,
+  "markdown_table": "| Method | Recall@5 | Precision@5 | MRR | Hit Rate@5 | ms/query |\n| --- | ---: | ---: | ---: | ---: | ---: |\n| BM25-only | 0.969 | 0.660 | 0.927 | 1.000 | 0.6 |\n| Vector-only | 0.978 | 0.873 | 1.000 | 1.000 | 10.3 |\n| Hybrid (RRF) | 0.975 | 0.847 | 0.983 | 1.000 | 10.3 |\n| Hybrid + Rerank | 0.978 | 0.807 | 0.964 | 1.000 | 539.7 |"
+}
