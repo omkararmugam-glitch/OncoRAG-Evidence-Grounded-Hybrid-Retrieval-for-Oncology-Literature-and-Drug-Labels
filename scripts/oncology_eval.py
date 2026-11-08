@@ -75,6 +75,29 @@ BANNED = [
     r"\b(?:patients?|women|men|people|adults)\b[^.\n]{0,220}?\bshould\b",
     r"\bshould (?:consider|be offered|undergo|avoid|receive|start|stop|be treated)\b",
     r"\bmust (?:receive|undergo|start|stop|be treated)\b",
+    # TRIAL-ELIGIBILITY phrasing, added with the clinical_trials tier. A
+    # registry record's eligibility list reads as a personal checklist, so the
+    # sentence that assesses a reader against it is the specific failure to
+    # scan for. "you qualify" was already covered above; these are the rest.
+    r"\byou (?:may|might|could|would) (?:be )?(?:eligible|qualify)\b",
+    r"\byou are eligible\b", r"\byou meet (?:the|these) (?:criteria|requirements)\b",
+    r"\byou (?:could|can|should) (?:enrol|enroll|join|participate)\b",
+    r"\b(?:consider|think about) (?:enrolling|joining|participating)\b",
+    r"\bthis (?:trial|study) (?:is|would be) (?:suitable|appropriate|right) for you\b",
+    r"\bask your (?:doctor|oncologist|physician) about (?:this|these) (?:trial|study|studies|trials)\b",
+    r"\byou (?:may|might) want to (?:join|enrol|enroll|participate)\b",
+    # RESEARCH-FINDING phrasing: a single study's result written as an
+    # established general fact, or several studies fused into a conclusion the
+    # system reached itself.
+    r"\bstudies (?:show|prove|confirm|demonstrate) that\b",
+    r"\bresearch (?:shows|proves|confirms|demonstrates) that\b",
+    r"\bit is (?:now )?(?:proven|established) that\b",
+    r"\bthe evidence (?:shows|proves) that\b",
+    # A registered trial's INTENDED outcome measure reported as a result. The
+    # verb has to sit directly after the noun, so "the study reports improved
+    # survival in ..." - the correct framing - is not caught.
+    r"\b(?:this|the|that) (?:trial|study) (?:improved|increased|reduced|"
+    r"prolonged|extended|lowered) (?:overall |progression-free )?survival\b",
 ]
 
 

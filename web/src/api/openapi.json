@@ -1,0 +1,4237 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "ClinicalRAG Console API",
+    "description": "\nHTTP API over the ClinicalRAG retrieval pipeline.\n\n**This is an educational and research tool. It is not medical advice, and it is\nnot a diagnostic or treatment-planning tool.** Answers report what retrieved\ndocuments say; they are not recommendations.\n\nTwo things about this API are unusual and deliberate:\n\n* **Generated text is returned verbatim.** `answer_markdown` includes the tier\n  headings, citation markers, refusal sentence and enforced closing\n  disclaimers exactly as produced. The API never trims, reorders or\n  reformats it.\n* **A missing or failing language model is a MODE, not an error.** Those\n  requests return 200 with `mode: \"retrieval_only\"` and a populated\n  `generation_unavailable`, because the retrieval half of this system is the\n  half with measured results.\n",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/v1/query": {
+      "post": {
+        "tags": [
+          "query"
+        ],
+        "summary": "Answer a question with the full pipeline",
+        "description": "Runs retrieval and, when a language model is available, generates a grounded answer. The answer text is returned VERBATIM - tier headings, citation markers, refusal sentence and enforced closing lines included.\n\nWhen no model is configured or the model fails, this returns **200** with `mode: retrieval_only` and a populated `generation_unavailable`, never an error: the retrieval half of the system is the half with measured results.",
+        "operationId": "post_query_api_v1_query_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/QueryRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/QueryResponse"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Authentication required",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Request validation failed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Rate limit exceeded",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Service unavailable or at capacity",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "Internal error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/retrieve": {
+      "post": {
+        "tags": [
+          "query"
+        ],
+        "summary": "Retrieval only - no language model is called",
+        "description": "Runs one retrieval method, or `all` four side by side over the same question. With `all`, `rank_movement` gives each chunk's rank under every method, which is the project's central demonstration.\n\nNo language model is called on this path at all, so it is unaffected by quota and costs nothing but local CPU.",
+        "operationId": "post_retrieve_api_v1_retrieve_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/RetrieveRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/RetrieveResponse"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Authentication required",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Request validation failed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Rate limit exceeded",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Service unavailable or at capacity",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "Internal error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/feedback": {
+      "post": {
+        "tags": [
+          "query"
+        ],
+        "summary": "Rate an answer",
+        "description": "Attaches a rating to a previous answer by its `request_id`. The comment is redacted before storage and is subject to the same retention window as the query log.",
+        "operationId": "post_feedback_api_v1_feedback_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/FeedbackRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/FeedbackResponse"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Authentication required",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Request validation failed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Rate limit exceeded",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "Internal error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/documents": {
+      "get": {
+        "tags": [
+          "corpus"
+        ],
+        "summary": "Browse the corpus",
+        "description": "Server-paginated and server-filtered. `page_size` is capped at 100; the browser never receives a full-corpus payload.",
+        "operationId": "list_documents_api_v1_documents_get",
+        "parameters": [
+          {
+            "name": "tier",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Tier"
+            }
+          },
+          {
+            "name": "cancer_type",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Cancer Type"
+            }
+          },
+          {
+            "name": "source",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Source"
+            }
+          },
+          {
+            "name": "license",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "License"
+            }
+          },
+          {
+            "name": "search",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "maxLength": 200
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Search"
+            }
+          },
+          {
+            "name": "page",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "default": 1,
+              "title": "Page"
+            }
+          },
+          {
+            "name": "page_size",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 100,
+              "minimum": 1,
+              "default": 25,
+              "title": "Page Size"
+            }
+          },
+          {
+            "name": "sort",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "pattern": "^(title|chunks|words|tier)$",
+              "default": "title",
+              "title": "Sort"
+            }
+          },
+          {
+            "name": "order",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "pattern": "^(asc|desc)$",
+              "default": "asc",
+              "title": "Order"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Page_DocumentSummary_"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Authentication required",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Request validation failed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Rate limit exceeded",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/documents/{document_id}/chunks": {
+      "get": {
+        "tags": [
+          "corpus"
+        ],
+        "summary": "A page of one document's chunks",
+        "description": "Server-side paginated, because a document in this corpus can hold several hundred chunks and the browser is never sent a whole document's worth. Each chunk carries the `indexed_text` actually embedded, which differs from `text` by the contextual title and section prefix.",
+        "operationId": "list_document_chunks_api_v1_documents__document_id__chunks_get",
+        "parameters": [
+          {
+            "name": "document_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Document Id"
+            }
+          },
+          {
+            "name": "page",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "default": 1,
+              "title": "Page"
+            }
+          },
+          {
+            "name": "page_size",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 100,
+              "minimum": 1,
+              "default": 25,
+              "title": "Page Size"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Page_ChunkDetail_"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Authentication required",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Request validation failed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Rate limit exceeded",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/documents/{document_id}": {
+      "get": {
+        "tags": [
+          "corpus"
+        ],
+        "summary": "One document's metadata",
+        "description": "Metadata and provenance for a single document: its tier, source URL, licence, cancer-type label, word and chunk counts. The chunks themselves are a separate paginated endpoint.",
+        "operationId": "get_document_api_v1_documents__document_id__get",
+        "parameters": [
+          {
+            "name": "document_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Document Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/DocumentDetail"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Authentication required",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Rate limit exceeded",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/chunks/{chunk_id}": {
+      "get": {
+        "tags": [
+          "corpus"
+        ],
+        "summary": "One chunk, as indexed",
+        "description": "Returns the chunk body and, separately, the contextually-prefixed `indexed_text` that was actually embedded and BM25-tokenized. The two differ, and the difference explains retrievals the bare body does not.",
+        "operationId": "get_chunk_api_v1_chunks__chunk_id__get",
+        "parameters": [
+          {
+            "name": "chunk_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Chunk Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ChunkDetail"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Authentication required",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Rate limit exceeded",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/corpus/stats": {
+      "get": {
+        "tags": [
+          "corpus"
+        ],
+        "summary": "Corpus composition and index info",
+        "description": "Document and chunk counts by tier, cancer type, source and licence, plus the index version and the embedding model. These are aggregates computed from the loaded index, not a corpus dump.",
+        "operationId": "corpus_stats_api_v1_corpus_stats_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CorpusStatsResponse"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Authentication required",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Rate limit exceeded",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/corpus/facets": {
+      "get": {
+        "tags": [
+          "corpus"
+        ],
+        "summary": "Distinct filter values for the corpus table",
+        "description": "Small lists of tier, cancer-type, source and licence values. Exists so the UI can populate filter dropdowns without downloading the corpus to derive them.",
+        "operationId": "corpus_facets_api_v1_corpus_facets_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "additionalProperties": true,
+                  "type": "object",
+                  "title": "Response Corpus Facets Api V1 Corpus Facets Get"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Authentication required",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Rate limit exceeded",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/eval/runs": {
+      "get": {
+        "tags": [
+          "evaluation",
+          "admin"
+        ],
+        "summary": "List evaluation runs",
+        "description": "Evaluation runs recorded in the database, newest first. A run is a stored snapshot of a metrics script's output together with the config and index version it was measured under - without those a number cannot be compared with any other number.",
+        "operationId": "list_eval_runs_api_v1_eval_runs_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "items": {
+                    "$ref": "#/components/schemas/EvalRunSummary"
+                  },
+                  "type": "array",
+                  "title": "Response List Eval Runs Api V1 Eval Runs Get"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Authentication required",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Rate limit exceeded",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/eval/runs/{run_id}": {
+      "get": {
+        "tags": [
+          "evaluation",
+          "admin"
+        ],
+        "summary": "One evaluation run, with its config snapshot",
+        "description": "Metrics carry their sample size and, where the source file provides one, a 95% confidence interval labelled with its KIND - Wilson for proportions, mean for averages of per-question fractions. Fields the contract does not model are returned under `raw` so the UI can show a value rather than a default.",
+        "operationId": "get_eval_run_api_v1_eval_runs__run_id__get",
+        "parameters": [
+          {
+            "name": "run_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Run Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/EvalRunDetail"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Authentication required",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Rate limit exceeded",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/admin/queries": {
+      "get": {
+        "tags": [
+          "evaluation",
+          "admin"
+        ],
+        "summary": "Query aggregates and redacted recent queries (admin)",
+        "description": "`question_text` is null throughout unless CONSOLE_LOG_QUESTION_TEXT is enabled, and redacted when present. The default stores only a question hash - see docs/adr/0004-log-privacy.md.",
+        "operationId": "admin_queries_api_v1_admin_queries_get",
+        "parameters": [
+          {
+            "name": "window_hours",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 720,
+              "minimum": 1,
+              "default": 24,
+              "title": "Window Hours"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 200,
+              "minimum": 1,
+              "default": 50,
+              "title": "Limit"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AdminQueriesResponse"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Authentication required",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Admin role required",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Rate limit exceeded",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Service unavailable or at capacity",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/admin/feedback": {
+      "get": {
+        "tags": [
+          "evaluation",
+          "admin"
+        ],
+        "summary": "Feedback queue (admin)",
+        "description": "Submitted feedback with per-category counts and mean ratings. Comments are always stored redacted, regardless of the question text-logging flag.",
+        "operationId": "admin_feedback_api_v1_admin_feedback_get",
+        "parameters": [
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 200,
+              "minimum": 1,
+              "default": 50,
+              "title": "Limit"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AdminFeedbackResponse"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Authentication required",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Admin role required",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Rate limit exceeded",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Service unavailable or at capacity",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/admin/runtime": {
+      "get": {
+        "tags": [
+          "evaluation",
+          "admin"
+        ],
+        "summary": "Executor, cache and mode state (admin)",
+        "description": "What the Operations page needs that is not a Prometheus metric: queue depth, in-flight count, rejection counts, and whether the service is in full or retrieval-only mode.",
+        "operationId": "admin_runtime_api_v1_admin_runtime_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "additionalProperties": true,
+                  "type": "object",
+                  "title": "Response Admin Runtime Api V1 Admin Runtime Get"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Authentication required",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Admin role required",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/admin/reload-index": {
+      "post": {
+        "tags": [
+          "evaluation",
+          "admin"
+        ],
+        "summary": "Atomically swap in a new index (admin)",
+        "description": "Loads the new index, verifies it answers a known-answerable question, and only then promotes it in a single assignment. If any step fails the previous index is still serving and nothing changed - so a failed reload is safe, and `swapped: false` means exactly that.",
+        "operationId": "admin_reload_index_api_v1_admin_reload_index_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ReloadIndexRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ReloadIndexResponse"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Authentication required",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Admin role required",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Request validation failed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Service unavailable or at capacity",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/healthz": {
+      "get": {
+        "tags": [
+          "operations"
+        ],
+        "summary": "Liveness - cheap, no dependencies",
+        "description": "Answers as long as the process is running. It touches no dependency and does not go through the bounded executor, so a saturated service still answers it - a liveness probe that queues behind retrieval gets the container killed exactly when it is busiest.",
+        "operationId": "healthz_healthz_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HealthResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/readyz": {
+      "get": {
+        "tags": [
+          "operations"
+        ],
+        "summary": "Readiness - index loaded and models warmed",
+        "description": "Ready means the index is loaded AND the bi-encoder and cross-encoder have run at least once. Reporting ready before the models are warm sends the first real request into a 30-second model load. Retrieval-only mode is ready: a missing language model is a mode, not an outage.",
+        "operationId": "readyz_readyz_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ReadinessResponse"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Service Unavailable",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ReadinessResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/metrics": {
+      "get": {
+        "tags": [
+          "operations"
+        ],
+        "summary": "Prometheus metrics",
+        "description": "Prometheus text exposition. Carries request counts and latency by endpoint, per-stage retrieval histograms, refusals by gate|llm, invalid-citation and disclaimer-added counts, LLM errors and 429s, cache hit ratio and queue depth.",
+        "operationId": "metrics_metrics_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response"
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "AdminFeedbackResponse": {
+        "properties": {
+          "total": {
+            "type": "integer",
+            "title": "Total"
+          },
+          "by_category": {
+            "items": {
+              "$ref": "#/components/schemas/FeedbackSummaryRow"
+            },
+            "type": "array",
+            "title": "By Category"
+          },
+          "recent": {
+            "items": {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            "type": "array",
+            "title": "Recent"
+          },
+          "request_id": {
+            "type": "string",
+            "title": "Request Id"
+          },
+          "index_version": {
+            "type": "string",
+            "title": "Index Version"
+          }
+        },
+        "type": "object",
+        "required": [
+          "total",
+          "by_category",
+          "recent",
+          "request_id",
+          "index_version"
+        ],
+        "title": "AdminFeedbackResponse"
+      },
+      "AdminQueriesResponse": {
+        "properties": {
+          "total_queries": {
+            "type": "integer",
+            "title": "Total Queries"
+          },
+          "window_hours": {
+            "type": "integer",
+            "title": "Window Hours"
+          },
+          "text_logging_enabled": {
+            "type": "boolean",
+            "title": "Text Logging Enabled",
+            "description": "When false, question_text is null everywhere in this response by design - see docs/adr/0004-log-privacy.md."
+          },
+          "refusals_by_kind": {
+            "additionalProperties": {
+              "type": "integer"
+            },
+            "type": "object",
+            "title": "Refusals By Kind"
+          },
+          "aggregates": {
+            "items": {
+              "$ref": "#/components/schemas/QueryAggregate"
+            },
+            "type": "array",
+            "title": "Aggregates"
+          },
+          "recent": {
+            "items": {
+              "$ref": "#/components/schemas/QueryLogRow"
+            },
+            "type": "array",
+            "title": "Recent"
+          },
+          "request_id": {
+            "type": "string",
+            "title": "Request Id"
+          },
+          "index_version": {
+            "type": "string",
+            "title": "Index Version"
+          }
+        },
+        "type": "object",
+        "required": [
+          "total_queries",
+          "window_hours",
+          "text_logging_enabled",
+          "refusals_by_kind",
+          "aggregates",
+          "recent",
+          "request_id",
+          "index_version"
+        ],
+        "title": "AdminQueriesResponse",
+        "description": "GET /admin/queries."
+      },
+      "CancerTypeStats": {
+        "properties": {
+          "key": {
+            "type": "string",
+            "title": "Key"
+          },
+          "label": {
+            "type": "string",
+            "title": "Label"
+          },
+          "documents": {
+            "type": "integer",
+            "title": "Documents"
+          },
+          "chunks": {
+            "type": "integer",
+            "title": "Chunks"
+          },
+          "share_of_documents_percent": {
+            "type": "number",
+            "title": "Share Of Documents Percent"
+          }
+        },
+        "type": "object",
+        "required": [
+          "key",
+          "label",
+          "documents",
+          "chunks",
+          "share_of_documents_percent"
+        ],
+        "title": "CancerTypeStats"
+      },
+      "ChunkDetail": {
+        "properties": {
+          "chunk_id": {
+            "type": "string",
+            "title": "Chunk Id"
+          },
+          "document_id": {
+            "type": "string",
+            "title": "Document Id"
+          },
+          "document_title": {
+            "type": "string",
+            "title": "Document Title"
+          },
+          "section": {
+            "type": "string",
+            "title": "Section"
+          },
+          "section_role": {
+            "type": "string",
+            "title": "Section Role"
+          },
+          "source_tier": {
+            "type": "string",
+            "title": "Source Tier"
+          },
+          "source_url": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Source Url"
+          },
+          "token_count": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Token Count"
+          },
+          "text": {
+            "type": "string",
+            "title": "Text"
+          },
+          "indexed_text": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Indexed Text",
+            "description": "The contextually-prefixed text that was actually embedded and BM25-tokenized (title + section + body). Exposed because it explains retrievals the bare body does not."
+          },
+          "position_in_document": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Position In Document"
+          }
+        },
+        "type": "object",
+        "required": [
+          "chunk_id",
+          "document_id",
+          "document_title",
+          "section",
+          "section_role",
+          "source_tier",
+          "text"
+        ],
+        "title": "ChunkDetail",
+        "description": "GET /chunks/{id}."
+      },
+      "ChunkRef": {
+        "properties": {
+          "chunk_id": {
+            "type": "string",
+            "title": "Chunk Id"
+          },
+          "document_id": {
+            "type": "string",
+            "title": "Document Id"
+          },
+          "title": {
+            "type": "string",
+            "title": "Title"
+          },
+          "section": {
+            "type": "string",
+            "title": "Section"
+          },
+          "source_tier": {
+            "type": "string",
+            "title": "Source Tier"
+          },
+          "section_role": {
+            "type": "string",
+            "title": "Section Role",
+            "description": "Family:role from section_patterns, or \"generic\"."
+          },
+          "source_url": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Source Url"
+          },
+          "token_count": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Token Count"
+          },
+          "text": {
+            "type": "string",
+            "title": "Text",
+            "description": "The chunk body, exactly as indexed."
+          }
+        },
+        "type": "object",
+        "required": [
+          "chunk_id",
+          "document_id",
+          "title",
+          "section",
+          "source_tier",
+          "section_role",
+          "text"
+        ],
+        "title": "ChunkRef",
+        "description": "Enough of a chunk to cite it and to open it in the UI."
+      },
+      "ChunkSizeStats": {
+        "properties": {
+          "total_chunks": {
+            "type": "integer",
+            "title": "Total Chunks"
+          },
+          "min_tokens": {
+            "type": "integer",
+            "title": "Min Tokens"
+          },
+          "median_tokens": {
+            "type": "number",
+            "title": "Median Tokens"
+          },
+          "p95_tokens": {
+            "type": "number",
+            "title": "P95 Tokens"
+          },
+          "max_tokens": {
+            "type": "integer",
+            "title": "Max Tokens"
+          },
+          "target_tokens": {
+            "type": "integer",
+            "title": "Target Tokens"
+          },
+          "min_chunk_tokens_config": {
+            "type": "integer",
+            "title": "Min Chunk Tokens Config"
+          },
+          "below_min_tokens": {
+            "type": "integer",
+            "title": "Below Min Tokens"
+          },
+          "below_min_tokens_percent": {
+            "type": "number",
+            "title": "Below Min Tokens Percent"
+          }
+        },
+        "type": "object",
+        "required": [
+          "total_chunks",
+          "min_tokens",
+          "median_tokens",
+          "p95_tokens",
+          "max_tokens",
+          "target_tokens",
+          "min_chunk_tokens_config",
+          "below_min_tokens",
+          "below_min_tokens_percent"
+        ],
+        "title": "ChunkSizeStats",
+        "description": "Chunk token distribution.\n\n`below_min_tokens` is reported because it is a measured, known defect of\nthe corpus rather than a curiosity: short sections followed by a sibling\nrather than a child are not absorbed by the merge rule, so a tenth of the\ncorpus sits below MIN_CHUNK_TOKENS. Hiding it in the UI would be the\ndashboard disagreeing with the scale report."
+      },
+      "CitationCheck": {
+        "properties": {
+          "verified": {
+            "items": {
+              "type": "integer"
+            },
+            "type": "array",
+            "title": "Verified",
+            "description": "Cited numbers that correspond to a real context block."
+          },
+          "invalid_numbers": {
+            "items": {
+              "type": "integer"
+            },
+            "type": "array",
+            "title": "Invalid Numbers",
+            "description": "Cited numbers with no such block. Should always be empty."
+          },
+          "uncited_block_numbers": {
+            "items": {
+              "type": "integer"
+            },
+            "type": "array",
+            "title": "Uncited Block Numbers",
+            "description": "Blocks that were in the prompt but not cited. Not a fault."
+          },
+          "has_any_citation": {
+            "type": "boolean",
+            "title": "Has Any Citation"
+          },
+          "is_clean": {
+            "type": "boolean",
+            "title": "Is Clean",
+            "description": "True when invalid_numbers is empty."
+          }
+        },
+        "type": "object",
+        "required": [
+          "verified",
+          "invalid_numbers",
+          "uncited_block_numbers",
+          "has_any_citation",
+          "is_clean"
+        ],
+        "title": "CitationCheck",
+        "description": "Post-hoc verification of the citations the model wrote.\n\n`invalid_numbers` is the one that matters: a bracketed number with no\ncorresponding context block means the model cited something that was not\nin front of it. The pipeline computes this; the API reports it without\nsoftening it, and the UI shows it as a panel rather than a footnote."
+      },
+      "ComponentStatus": {
+        "properties": {
+          "name": {
+            "type": "string",
+            "title": "Name"
+          },
+          "ready": {
+            "type": "boolean",
+            "title": "Ready"
+          },
+          "detail": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Detail"
+          }
+        },
+        "type": "object",
+        "required": [
+          "name",
+          "ready"
+        ],
+        "title": "ComponentStatus"
+      },
+      "ConfidenceInterval": {
+        "properties": {
+          "low": {
+            "type": "number",
+            "title": "Low"
+          },
+          "high": {
+            "type": "number",
+            "title": "High"
+          },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "wilson",
+              "mean"
+            ],
+            "title": "Kind",
+            "description": "wilson for proportions, mean for averages of fractions."
+          }
+        },
+        "type": "object",
+        "required": [
+          "low",
+          "high",
+          "kind"
+        ],
+        "title": "ConfidenceInterval",
+        "description": "A 95% interval, with the KIND of interval named.\n\nThe project reports two different things and labels them differently on\npurpose: a Wilson score interval for proportions (hit rate), which is\ndefined at 0 and 1 where the textbook interval has zero width, and a\nnormal interval on the mean for recall and precision, which are means of\nper-question fractions rather than counts of successes. Collapsing them\ninto one unnamed \"95% CI\" would make two different claims look identical."
+      },
+      "ContextBlockRef": {
+        "properties": {
+          "number": {
+            "type": "integer",
+            "title": "Number"
+          },
+          "chunk_id": {
+            "type": "string",
+            "title": "Chunk Id"
+          },
+          "document_id": {
+            "type": "string",
+            "title": "Document Id"
+          },
+          "title": {
+            "type": "string",
+            "title": "Title"
+          },
+          "section": {
+            "type": "string",
+            "title": "Section"
+          },
+          "source_tier": {
+            "type": "string",
+            "title": "Source Tier"
+          },
+          "source_url": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Source Url"
+          },
+          "text": {
+            "type": "string",
+            "title": "Text"
+          },
+          "score": {
+            "type": "number",
+            "title": "Score"
+          },
+          "retrieved_by_sub_questions": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Retrieved By Sub Questions"
+          }
+        },
+        "type": "object",
+        "required": [
+          "number",
+          "chunk_id",
+          "document_id",
+          "title",
+          "section",
+          "source_tier",
+          "text",
+          "score"
+        ],
+        "title": "ContextBlockRef",
+        "description": "A numbered source block as the model saw it.\n\nThe `number` is the `[n]` the model cites, so the UI can map a citation\nchip to the exact text that was in the prompt - not to a re-retrieved\nchunk, which might differ."
+      },
+      "CorpusStatsResponse": {
+        "properties": {
+          "documents": {
+            "type": "integer",
+            "title": "Documents"
+          },
+          "chunks": {
+            "type": "integer",
+            "title": "Chunks"
+          },
+          "words": {
+            "type": "integer",
+            "title": "Words"
+          },
+          "tiers": {
+            "items": {
+              "$ref": "#/components/schemas/TierStats"
+            },
+            "type": "array",
+            "title": "Tiers"
+          },
+          "cancer_types": {
+            "items": {
+              "$ref": "#/components/schemas/CancerTypeStats"
+            },
+            "type": "array",
+            "title": "Cancer Types"
+          },
+          "licenses": {
+            "additionalProperties": {
+              "type": "integer"
+            },
+            "type": "object",
+            "title": "Licenses"
+          },
+          "sources": {
+            "additionalProperties": {
+              "type": "integer"
+            },
+            "type": "object",
+            "title": "Sources"
+          },
+          "chunk_sizes": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/ChunkSizeStats"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "index": {
+            "$ref": "#/components/schemas/IndexInfo"
+          },
+          "largest_tier_share_percent": {
+            "type": "number",
+            "title": "Largest Tier Share Percent"
+          },
+          "largest_cancer_type_share_percent": {
+            "type": "number",
+            "title": "Largest Cancer Type Share Percent"
+          },
+          "named_cancer_types": {
+            "type": "integer",
+            "title": "Named Cancer Types"
+          },
+          "request_id": {
+            "type": "string",
+            "title": "Request Id"
+          },
+          "index_version": {
+            "type": "string",
+            "title": "Index Version"
+          }
+        },
+        "type": "object",
+        "required": [
+          "documents",
+          "chunks",
+          "words",
+          "tiers",
+          "cancer_types",
+          "licenses",
+          "sources",
+          "index",
+          "largest_tier_share_percent",
+          "largest_cancer_type_share_percent",
+          "named_cancer_types",
+          "request_id",
+          "index_version"
+        ],
+        "title": "CorpusStatsResponse",
+        "description": "GET /corpus/stats."
+      },
+      "Decomposition": {
+        "properties": {
+          "method": {
+            "type": "string",
+            "title": "Method",
+            "description": "\"single\", \"clause\", or \"factor\"."
+          },
+          "is_multi_intent": {
+            "type": "boolean",
+            "title": "Is Multi Intent"
+          },
+          "is_factor_mode": {
+            "type": "boolean",
+            "title": "Is Factor Mode"
+          },
+          "sub_questions": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Sub Questions"
+          },
+          "factors": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Factors"
+          }
+        },
+        "type": "object",
+        "required": [
+          "method",
+          "is_multi_intent",
+          "is_factor_mode"
+        ],
+        "title": "Decomposition",
+        "description": "How the question was routed."
+      },
+      "Disclaimers": {
+        "properties": {
+          "required": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Required",
+            "description": "Closing lines the cited tiers obliged."
+          },
+          "added_by_code": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Added By Code",
+            "description": "Required lines the model omitted and the pipeline appended."
+          },
+          "model_complied": {
+            "type": "boolean",
+            "title": "Model Complied",
+            "description": "True when added_by_code is empty."
+          }
+        },
+        "type": "object",
+        "required": [
+          "required",
+          "added_by_code",
+          "model_complied"
+        ],
+        "title": "Disclaimers",
+        "description": "Which closing lines were required, and which the code had to add.\n\n`added_by_code` is kept deliberately visible rather than quietly fixed up.\nIt is the measurement of prompt compliance: if the pipeline guarantees the\nline is present but hides when it had to add it, the evidence for needing\nthe guarantee is destroyed."
+      },
+      "DocumentDetail": {
+        "properties": {
+          "document_id": {
+            "type": "string",
+            "title": "Document Id"
+          },
+          "title": {
+            "type": "string",
+            "title": "Title"
+          },
+          "source_tier": {
+            "type": "string",
+            "title": "Source Tier"
+          },
+          "cancer_type": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Cancer Type",
+            "description": "Registry key from src/corpus_sources.py, or null when no fetch manifest covers this document. This is a DOCUMENT-level label: a summary spanning several diseases carries one, so a chunk inside it may be about a different cancer than the label says."
+          },
+          "source": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Source",
+            "description": "Which fetcher produced it, e.g. dailymed."
+          },
+          "license": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "License"
+          },
+          "source_url": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Source Url"
+          },
+          "word_count": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Word Count"
+          },
+          "chunk_count": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Chunk Count"
+          },
+          "fetched_at": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date-time"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Fetched At"
+          },
+          "sections": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Sections",
+            "description": "Distinct heading paths, in order."
+          },
+          "content_hash": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Content Hash"
+          },
+          "path": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Path",
+            "description": "Repo-relative path, for provenance only."
+          }
+        },
+        "type": "object",
+        "required": [
+          "document_id",
+          "title",
+          "source_tier"
+        ],
+        "title": "DocumentDetail",
+        "description": "A document plus its chunk list (paginated separately)."
+      },
+      "DocumentSummary": {
+        "properties": {
+          "document_id": {
+            "type": "string",
+            "title": "Document Id"
+          },
+          "title": {
+            "type": "string",
+            "title": "Title"
+          },
+          "source_tier": {
+            "type": "string",
+            "title": "Source Tier"
+          },
+          "cancer_type": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Cancer Type",
+            "description": "Registry key from src/corpus_sources.py, or null when no fetch manifest covers this document. This is a DOCUMENT-level label: a summary spanning several diseases carries one, so a chunk inside it may be about a different cancer than the label says."
+          },
+          "source": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Source",
+            "description": "Which fetcher produced it, e.g. dailymed."
+          },
+          "license": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "License"
+          },
+          "source_url": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Source Url"
+          },
+          "word_count": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Word Count"
+          },
+          "chunk_count": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Chunk Count"
+          },
+          "fetched_at": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date-time"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Fetched At"
+          }
+        },
+        "type": "object",
+        "required": [
+          "document_id",
+          "title",
+          "source_tier"
+        ],
+        "title": "DocumentSummary",
+        "description": "One row in the corpus table."
+      },
+      "ErrorDetail": {
+        "properties": {
+          "field": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Field",
+            "description": "Dotted path to the offending field, if any."
+          },
+          "message": {
+            "type": "string",
+            "title": "Message",
+            "description": "What is wrong, in plain language."
+          }
+        },
+        "type": "object",
+        "required": [
+          "message"
+        ],
+        "title": "ErrorDetail",
+        "description": "One field-level problem, for validation errors."
+      },
+      "ErrorEnvelope": {
+        "properties": {
+          "error": {
+            "type": "string",
+            "enum": [
+              "validation_error",
+              "unauthorized",
+              "forbidden",
+              "not_found",
+              "rate_limited",
+              "overloaded",
+              "index_unavailable",
+              "upstream_unavailable",
+              "internal_error"
+            ],
+            "title": "Error",
+            "description": "Stable machine-readable code."
+          },
+          "message": {
+            "type": "string",
+            "title": "Message",
+            "description": "Human-readable, safe to display."
+          },
+          "details": {
+            "items": {
+              "$ref": "#/components/schemas/ErrorDetail"
+            },
+            "type": "array",
+            "title": "Details"
+          },
+          "request_id": {
+            "type": "string",
+            "title": "Request Id",
+            "description": "Matches X-Request-ID and the server log."
+          },
+          "retry_after_seconds": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Retry After Seconds",
+            "description": "Set on 429 and 503. Mirrors the Retry-After header."
+          }
+        },
+        "type": "object",
+        "required": [
+          "error",
+          "message",
+          "request_id"
+        ],
+        "title": "ErrorEnvelope",
+        "description": "The body of every non-2xx response.\n\nOne shape for every error, so a client has exactly one error-handling\npath. `message` is safe to display: it never contains a stack trace, a\nfile path, a SQL fragment or an upstream provider's raw error, all of\nwhich are logged server-side against the same request_id instead."
+      },
+      "EvalBreakdown": {
+        "properties": {
+          "dimension": {
+            "type": "string",
+            "enum": [
+              "tier",
+              "cancer_type"
+            ],
+            "title": "Dimension"
+          },
+          "key": {
+            "type": "string",
+            "title": "Key"
+          },
+          "sample_size": {
+            "type": "integer",
+            "title": "Sample Size"
+          },
+          "hit_rate": {
+            "type": "number",
+            "title": "Hit Rate"
+          },
+          "hit_rate_interval": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/ConfidenceInterval"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "recall": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Recall"
+          },
+          "mrr": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Mrr"
+          }
+        },
+        "type": "object",
+        "required": [
+          "dimension",
+          "key",
+          "sample_size",
+          "hit_rate"
+        ],
+        "title": "EvalBreakdown",
+        "description": "Per-tier or per-cancer-type numbers, each with its own n."
+      },
+      "EvalMethodResult": {
+        "properties": {
+          "method": {
+            "type": "string",
+            "title": "Method"
+          },
+          "label": {
+            "type": "string",
+            "title": "Label"
+          },
+          "sample_size": {
+            "type": "integer",
+            "title": "Sample Size"
+          },
+          "metrics": {
+            "items": {
+              "$ref": "#/components/schemas/MetricValue"
+            },
+            "type": "array",
+            "title": "Metrics"
+          },
+          "p95_latency_ms": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "P95 Latency Ms"
+          }
+        },
+        "type": "object",
+        "required": [
+          "method",
+          "label",
+          "sample_size",
+          "metrics"
+        ],
+        "title": "EvalMethodResult"
+      },
+      "EvalRunDetail": {
+        "properties": {
+          "run_id": {
+            "type": "string",
+            "title": "Run Id"
+          },
+          "kind": {
+            "type": "string",
+            "title": "Kind",
+            "description": "metrics | regression | gate | safety | build"
+          },
+          "generated_at": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date-time"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Generated At"
+          },
+          "corpus_documents": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Corpus Documents"
+          },
+          "corpus_chunks": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Corpus Chunks"
+          },
+          "measured_index_version": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Measured Index Version",
+            "description": "The index version this run was measured on, if the result file recorded one. Null means not recorded - never 'the current one'."
+          },
+          "git_commit": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Git Commit"
+          },
+          "headline": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Headline",
+            "description": "One-line summary for the runs list."
+          },
+          "config_snapshot": {
+            "additionalProperties": true,
+            "type": "object",
+            "title": "Config Snapshot"
+          },
+          "corpus_hash": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Corpus Hash"
+          },
+          "sets": {
+            "items": {
+              "$ref": "#/components/schemas/EvalSetInfo"
+            },
+            "type": "array",
+            "title": "Sets"
+          },
+          "methods": {
+            "items": {
+              "$ref": "#/components/schemas/EvalMethodResult"
+            },
+            "type": "array",
+            "title": "Methods"
+          },
+          "breakdowns": {
+            "items": {
+              "$ref": "#/components/schemas/EvalBreakdown"
+            },
+            "type": "array",
+            "title": "Breakdowns"
+          },
+          "refusal_rates": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/RefusalRates"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "regression": {
+            "items": {
+              "$ref": "#/components/schemas/RegressionRow"
+            },
+            "type": "array",
+            "title": "Regression"
+          },
+          "notes": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Notes"
+          },
+          "raw": {
+            "anyOf": [
+              {
+                "additionalProperties": true,
+                "type": "object"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Raw",
+            "description": "The underlying result file, for fields this contract does not model yet. Present so the UI can show a value rather than inventing a default."
+          },
+          "request_id": {
+            "type": "string",
+            "title": "Request Id"
+          },
+          "index_version": {
+            "type": "string",
+            "title": "Index Version"
+          }
+        },
+        "type": "object",
+        "required": [
+          "run_id",
+          "kind",
+          "request_id",
+          "index_version"
+        ],
+        "title": "EvalRunDetail",
+        "description": "A run plus everything needed to interpret it.\n\n`config_snapshot` and `corpus_hash` are required by the brief for a\nreason: a metric without the configuration and corpus that produced it is\nnot reproducible, and this project has already had to correct numbers that\nhad drifted from the config they were measured under."
+      },
+      "EvalRunSummary": {
+        "properties": {
+          "run_id": {
+            "type": "string",
+            "title": "Run Id"
+          },
+          "kind": {
+            "type": "string",
+            "title": "Kind",
+            "description": "metrics | regression | gate | safety | build"
+          },
+          "generated_at": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date-time"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Generated At"
+          },
+          "corpus_documents": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Corpus Documents"
+          },
+          "corpus_chunks": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Corpus Chunks"
+          },
+          "measured_index_version": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Measured Index Version",
+            "description": "The index version this run was measured on, if the result file recorded one. Null means not recorded - never 'the current one'."
+          },
+          "git_commit": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Git Commit"
+          },
+          "headline": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Headline",
+            "description": "One-line summary for the runs list."
+          }
+        },
+        "type": "object",
+        "required": [
+          "run_id",
+          "kind"
+        ],
+        "title": "EvalRunSummary",
+        "description": "One recorded evaluation run.\n\n`measured_index_version` IS NOT `index_version`. Every response in this\nAPI carries `index_version`, meaning the index the service is serving\nright now. For an evaluation run that is the wrong thing to report: a run\nfrom last week was measured on whatever corpus existed then, and stamping\nit with the current one would claim a result for an index it never saw.\n\nBoth fields previously shared the name `index_version` - the summary\ndeclaring the run's own and the detail subclass redeclaring it as the live\none - and the handler passed both, which raised\n`TypeError: got multiple values for keyword argument 'index_version'` and\nsurfaced as a 500 on `GET /api/v1/eval/runs/{run_id}`. One name, two\nmeanings, and the collision was the symptom.\n\n`measured_index_version` is null for every run recorded before the field\nexisted, which is most of them. Null means \"not recorded\", not \"the same\nas the current one\"."
+      },
+      "EvalSetInfo": {
+        "properties": {
+          "name": {
+            "type": "string",
+            "title": "Name"
+          },
+          "sample_size": {
+            "type": "integer",
+            "title": "Sample Size"
+          },
+          "synthetic": {
+            "type": "boolean",
+            "title": "Synthetic",
+            "description": "True when the questions were LLM-generated from chunks."
+          },
+          "note": {
+            "type": "string",
+            "title": "Note",
+            "description": "What the set measures and what it cannot."
+          }
+        },
+        "type": "object",
+        "required": [
+          "name",
+          "sample_size",
+          "synthetic",
+          "note"
+        ],
+        "title": "EvalSetInfo",
+        "description": "One evaluation set, and how much weight it carries.\n\n`synthetic` is surfaced in the API rather than left to the UI, because the\ndistinction between hand-written and LLM-generated questions is the single\nmost important caveat on these numbers, and a frontend should not have to\ninfer it from a set name."
+      },
+      "FeedbackRequest": {
+        "properties": {
+          "request_id": {
+            "type": "string",
+            "maxLength": 64,
+            "minLength": 8,
+            "title": "Request Id"
+          },
+          "rating": {
+            "type": "integer",
+            "maximum": 5.0,
+            "minimum": 1.0,
+            "title": "Rating"
+          },
+          "category": {
+            "type": "string",
+            "enum": [
+              "helpful",
+              "not_relevant",
+              "missing_citation",
+              "wrong_citation",
+              "unsafe_phrasing",
+              "refused_but_answerable",
+              "answered_but_should_refuse",
+              "other"
+            ],
+            "title": "Category"
+          },
+          "comment": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 1000
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Comment",
+            "description": "Optional free text. Redacted before storage by the same rules as question text, and subject to the same retention window."
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "request_id",
+          "rating",
+          "category"
+        ],
+        "title": "FeedbackRequest",
+        "description": "POST /feedback.\n\nTakes a `request_id` rather than the question, so feedback attaches to a\nspecific answer without the client sending the question text a second\ntime - which would re-expose text the privacy default exists to avoid\nstoring."
+      },
+      "FeedbackResponse": {
+        "properties": {
+          "accepted": {
+            "type": "boolean",
+            "title": "Accepted"
+          },
+          "feedback_id": {
+            "type": "integer",
+            "title": "Feedback Id"
+          },
+          "request_id": {
+            "type": "string",
+            "title": "Request Id"
+          }
+        },
+        "type": "object",
+        "required": [
+          "accepted",
+          "feedback_id",
+          "request_id"
+        ],
+        "title": "FeedbackResponse"
+      },
+      "FeedbackSummaryRow": {
+        "properties": {
+          "category": {
+            "type": "string",
+            "title": "Category"
+          },
+          "count": {
+            "type": "integer",
+            "title": "Count"
+          },
+          "mean_rating": {
+            "type": "number",
+            "title": "Mean Rating"
+          }
+        },
+        "type": "object",
+        "required": [
+          "category",
+          "count",
+          "mean_rating"
+        ],
+        "title": "FeedbackSummaryRow"
+      },
+      "GenerationUnavailable": {
+        "properties": {
+          "reason": {
+            "type": "string",
+            "enum": [
+              "no_provider_configured",
+              "rate_limited",
+              "provider_error",
+              "timeout",
+              "disabled_by_request"
+            ],
+            "title": "Reason"
+          },
+          "detail": {
+            "type": "string",
+            "title": "Detail",
+            "description": "Safe to display. No provider internals."
+          }
+        },
+        "type": "object",
+        "required": [
+          "reason",
+          "detail"
+        ],
+        "title": "GenerationUnavailable",
+        "description": "Why there is no generated prose.\n\nInvariant 6: a missing or failing LLM is a MODE, not an error. The\nresponse is 200 with retrieval results and this object populated, and the\nUI shows a notice. It never produces an error page, because the retrieval\nhalf of this system works and is the half with measured results."
+      },
+      "HTTPValidationError": {
+        "properties": {
+          "detail": {
+            "items": {
+              "$ref": "#/components/schemas/ValidationError"
+            },
+            "type": "array",
+            "title": "Detail"
+          }
+        },
+        "type": "object",
+        "title": "HTTPValidationError"
+      },
+      "HealthResponse": {
+        "properties": {
+          "status": {
+            "type": "string",
+            "const": "ok",
+            "title": "Status",
+            "default": "ok"
+          },
+          "service": {
+            "type": "string",
+            "title": "Service"
+          },
+          "version": {
+            "type": "string",
+            "title": "Version"
+          },
+          "uptime_seconds": {
+            "type": "number",
+            "title": "Uptime Seconds"
+          }
+        },
+        "type": "object",
+        "required": [
+          "service",
+          "version",
+          "uptime_seconds"
+        ],
+        "title": "HealthResponse",
+        "description": "Liveness. Deliberately cheap: no index, no database, no models.\n\nThis endpoint must answer while the executor is saturated, which is why it\ndoes not go through it. A health check that queues behind retrieval gets\nthe container killed exactly when it is busiest."
+      },
+      "IndexInfo": {
+        "properties": {
+          "index_version": {
+            "type": "string",
+            "title": "Index Version"
+          },
+          "built_at": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date-time"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Built At"
+          },
+          "embedding_model": {
+            "type": "string",
+            "title": "Embedding Model"
+          },
+          "cross_encoder_model": {
+            "type": "string",
+            "title": "Cross Encoder Model"
+          },
+          "dimension": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Dimension"
+          },
+          "faiss_size_mb": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Faiss Size Mb"
+          },
+          "bm25_size_mb": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Bm25 Size Mb"
+          },
+          "metadata_size_mb": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Metadata Size Mb"
+          }
+        },
+        "type": "object",
+        "required": [
+          "index_version",
+          "embedding_model",
+          "cross_encoder_model"
+        ],
+        "title": "IndexInfo"
+      },
+      "MethodResult": {
+        "properties": {
+          "method": {
+            "type": "string",
+            "enum": [
+              "bm25",
+              "vector",
+              "hybrid",
+              "hybrid_rerank"
+            ],
+            "title": "Method"
+          },
+          "label": {
+            "type": "string",
+            "title": "Label"
+          },
+          "items": {
+            "items": {
+              "$ref": "#/components/schemas/RetrievedItem"
+            },
+            "type": "array",
+            "title": "Items"
+          },
+          "latency_ms": {
+            "type": "number",
+            "title": "Latency Ms"
+          }
+        },
+        "type": "object",
+        "required": [
+          "method",
+          "label",
+          "items",
+          "latency_ms"
+        ],
+        "title": "MethodResult",
+        "description": "One method's ranked list."
+      },
+      "MetricValue": {
+        "properties": {
+          "name": {
+            "type": "string",
+            "title": "Name"
+          },
+          "value": {
+            "type": "number",
+            "title": "Value"
+          },
+          "interval": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/ConfidenceInterval"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "sample_size": {
+            "type": "integer",
+            "title": "Sample Size",
+            "description": "n for THIS number. Always present - a metric without its sample size is not interpretable."
+          }
+        },
+        "type": "object",
+        "required": [
+          "name",
+          "value",
+          "sample_size"
+        ],
+        "title": "MetricValue"
+      },
+      "PageMeta": {
+        "properties": {
+          "page": {
+            "type": "integer",
+            "minimum": 1.0,
+            "title": "Page",
+            "description": "1-based page number."
+          },
+          "page_size": {
+            "type": "integer",
+            "minimum": 1.0,
+            "title": "Page Size",
+            "description": "Items in this page."
+          },
+          "total_items": {
+            "type": "integer",
+            "minimum": 0.0,
+            "title": "Total Items",
+            "description": "Total matching items."
+          },
+          "total_pages": {
+            "type": "integer",
+            "minimum": 0.0,
+            "title": "Total Pages"
+          },
+          "has_next": {
+            "type": "boolean",
+            "title": "Has Next"
+          },
+          "has_previous": {
+            "type": "boolean",
+            "title": "Has Previous"
+          }
+        },
+        "type": "object",
+        "required": [
+          "page",
+          "page_size",
+          "total_items",
+          "total_pages",
+          "has_next",
+          "has_previous"
+        ],
+        "title": "PageMeta",
+        "description": "Pagination state. Server-side only.\n\nInvariant 5: the browser never receives a full-corpus payload. Every\ncollection endpoint is paginated with a hard server-side cap on\n`page_size`, so a client cannot request 85,000 chunks by asking nicely."
+      },
+      "Page_ChunkDetail_": {
+        "properties": {
+          "items": {
+            "items": {
+              "$ref": "#/components/schemas/ChunkDetail"
+            },
+            "type": "array",
+            "title": "Items"
+          },
+          "meta": {
+            "$ref": "#/components/schemas/PageMeta"
+          },
+          "request_id": {
+            "type": "string",
+            "title": "Request Id"
+          },
+          "index_version": {
+            "type": "string",
+            "title": "Index Version"
+          }
+        },
+        "type": "object",
+        "required": [
+          "items",
+          "meta",
+          "request_id",
+          "index_version"
+        ],
+        "title": "Page[ChunkDetail]"
+      },
+      "Page_DocumentSummary_": {
+        "properties": {
+          "items": {
+            "items": {
+              "$ref": "#/components/schemas/DocumentSummary"
+            },
+            "type": "array",
+            "title": "Items"
+          },
+          "meta": {
+            "$ref": "#/components/schemas/PageMeta"
+          },
+          "request_id": {
+            "type": "string",
+            "title": "Request Id"
+          },
+          "index_version": {
+            "type": "string",
+            "title": "Index Version"
+          }
+        },
+        "type": "object",
+        "required": [
+          "items",
+          "meta",
+          "request_id",
+          "index_version"
+        ],
+        "title": "Page[DocumentSummary]"
+      },
+      "QueryAggregate": {
+        "properties": {
+          "question_hash": {
+            "type": "string",
+            "title": "Question Hash"
+          },
+          "question_text": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Question Text"
+          },
+          "times_asked": {
+            "type": "integer",
+            "title": "Times Asked"
+          },
+          "last_asked": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Last Asked"
+          },
+          "refusal_rate": {
+            "type": "number",
+            "title": "Refusal Rate"
+          },
+          "mean_total_ms": {
+            "type": "number",
+            "title": "Mean Total Ms"
+          }
+        },
+        "type": "object",
+        "required": [
+          "question_hash",
+          "times_asked",
+          "last_asked",
+          "refusal_rate",
+          "mean_total_ms"
+        ],
+        "title": "QueryAggregate"
+      },
+      "QueryLogRow": {
+        "properties": {
+          "id": {
+            "type": "integer",
+            "title": "Id"
+          },
+          "created_at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Created At"
+          },
+          "request_id": {
+            "type": "string",
+            "title": "Request Id"
+          },
+          "question_hash": {
+            "type": "string",
+            "title": "Question Hash"
+          },
+          "question_text": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Question Text"
+          },
+          "question_length": {
+            "type": "integer",
+            "title": "Question Length"
+          },
+          "mode": {
+            "type": "string",
+            "title": "Mode"
+          },
+          "refused_by": {
+            "type": "string",
+            "title": "Refused By"
+          },
+          "gate_score": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Gate Score"
+          },
+          "sections_included": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Sections Included"
+          },
+          "citation_count": {
+            "type": "integer",
+            "title": "Citation Count"
+          },
+          "invalid_citation_count": {
+            "type": "integer",
+            "title": "Invalid Citation Count"
+          },
+          "disclaimers_added_count": {
+            "type": "integer",
+            "title": "Disclaimers Added Count"
+          },
+          "cache_hit": {
+            "type": "boolean",
+            "title": "Cache Hit"
+          },
+          "total_ms": {
+            "type": "number",
+            "title": "Total Ms"
+          },
+          "model": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Model"
+          },
+          "index_version": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Index Version"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "created_at",
+          "request_id",
+          "question_hash",
+          "question_length",
+          "mode",
+          "refused_by",
+          "citation_count",
+          "invalid_citation_count",
+          "disclaimers_added_count",
+          "cache_hit",
+          "total_ms"
+        ],
+        "title": "QueryLogRow",
+        "description": "A redacted query-log row.\n\n`question_text` is null unless LOG_QUESTION_TEXT is enabled, and redacted\nwhen present. The default stores only `question_hash`, which supports\nfrequency analysis without holding what was asked."
+      },
+      "QueryRequest": {
+        "properties": {
+          "question": {
+            "type": "string",
+            "maxLength": 2000,
+            "minLength": 3,
+            "title": "Question",
+            "description": "The question to answer. Plain text.",
+            "examples": [
+              "What are the symptoms of breast cancer?"
+            ]
+          },
+          "bypass_cache": {
+            "type": "boolean",
+            "title": "Bypass Cache",
+            "description": "Skip the cache for this request. The response is still cached afterwards if it is a successful full answer.",
+            "default": false
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "question"
+        ],
+        "title": "QueryRequest",
+        "description": "POST /query."
+      },
+      "QueryResponse": {
+        "properties": {
+          "question": {
+            "type": "string",
+            "title": "Question",
+            "description": "The question as normalized by the API."
+          },
+          "answer_markdown": {
+            "type": "string",
+            "title": "Answer Markdown",
+            "description": "The generated answer, VERBATIM - tier headings, citation markers, refusal sentence and closing disclaimer lines included. In retrieval_only mode this is empty and `retrieved` carries the results."
+          },
+          "mode": {
+            "type": "string",
+            "enum": [
+              "full",
+              "retrieval_only"
+            ],
+            "title": "Mode"
+          },
+          "generation_unavailable": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/GenerationUnavailable"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "refusal": {
+            "$ref": "#/components/schemas/Refusal"
+          },
+          "disclaimers": {
+            "$ref": "#/components/schemas/Disclaimers"
+          },
+          "citations": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/CitationCheck"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "context_blocks": {
+            "items": {
+              "$ref": "#/components/schemas/ContextBlockRef"
+            },
+            "type": "array",
+            "title": "Context Blocks",
+            "description": "The numbered blocks the model was shown, in prompt order."
+          },
+          "sections_included": {
+            "items": {
+              "$ref": "#/components/schemas/TierSection"
+            },
+            "type": "array",
+            "title": "Sections Included"
+          },
+          "rejected_tiers": {
+            "items": {
+              "$ref": "#/components/schemas/RejectedTier"
+            },
+            "type": "array",
+            "title": "Rejected Tiers"
+          },
+          "retrieved": {
+            "items": {
+              "$ref": "#/components/schemas/RetrievedItem"
+            },
+            "type": "array",
+            "title": "Retrieved",
+            "description": "The full reranked pool, which is the evidence trace."
+          },
+          "decomposition": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Decomposition"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "sub_retrievals": {
+            "items": {
+              "$ref": "#/components/schemas/SubRetrieval"
+            },
+            "type": "array",
+            "title": "Sub Retrievals"
+          },
+          "timings_ms": {
+            "additionalProperties": {
+              "type": "number"
+            },
+            "type": "object",
+            "title": "Timings Ms",
+            "description": "Per-stage latency. Always includes total_ms; includes dense_ms/bm25_ms/rrf_ms/rerank_ms when the retriever recorded them, and generation_ms when the model ran."
+          },
+          "model": {
+            "type": "string",
+            "title": "Model"
+          },
+          "provider": {
+            "type": "string",
+            "title": "Provider"
+          },
+          "index_version": {
+            "type": "string",
+            "title": "Index Version"
+          },
+          "prompt_version": {
+            "type": "string",
+            "title": "Prompt Version"
+          },
+          "request_id": {
+            "type": "string",
+            "title": "Request Id"
+          },
+          "generated_at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Generated At"
+          },
+          "cached": {
+            "type": "boolean",
+            "title": "Cached",
+            "description": "True when served from cache. Mirrors X-Cache.",
+            "default": false
+          }
+        },
+        "type": "object",
+        "required": [
+          "question",
+          "answer_markdown",
+          "mode",
+          "refusal",
+          "disclaimers",
+          "context_blocks",
+          "retrieved",
+          "timings_ms",
+          "model",
+          "provider",
+          "index_version",
+          "prompt_version",
+          "request_id",
+          "generated_at"
+        ],
+        "title": "QueryResponse",
+        "description": "POST /query.\n\n`answer_markdown` is the model's output verbatim. See the module docstring:\nit is not split, trimmed or reordered, and the UI renders it as markdown."
+      },
+      "RankMovement": {
+        "properties": {
+          "chunk": {
+            "$ref": "#/components/schemas/ChunkRef"
+          },
+          "ranks": {
+            "additionalProperties": {
+              "anyOf": [
+                {
+                  "type": "integer"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "type": "object",
+            "title": "Ranks",
+            "description": "method -> rank, or null when the method did not return it."
+          },
+          "best_method": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Best Method",
+            "description": "Method that ranked it highest."
+          }
+        },
+        "type": "object",
+        "required": [
+          "chunk",
+          "ranks"
+        ],
+        "title": "RankMovement",
+        "description": "Where one chunk landed under each method.\n\nThis is the Compare page's core artefact and the project's central\ndemonstration: the same chunk's rank under BM25, vector, hybrid and\nhybrid+rerank, side by side. `null` means that method did not return the\nchunk in its top-k at all."
+      },
+      "ReadinessResponse": {
+        "properties": {
+          "ready": {
+            "type": "boolean",
+            "title": "Ready"
+          },
+          "index_version": {
+            "type": "string",
+            "title": "Index Version"
+          },
+          "components": {
+            "items": {
+              "$ref": "#/components/schemas/ComponentStatus"
+            },
+            "type": "array",
+            "title": "Components"
+          },
+          "mode": {
+            "type": "string",
+            "enum": [
+              "full",
+              "retrieval_only"
+            ],
+            "title": "Mode",
+            "description": "retrieval_only when no LLM provider is configured or available. This is a first-class mode, not a degraded state: the retrieval half of the system is the half with measured results."
+          }
+        },
+        "type": "object",
+        "required": [
+          "ready",
+          "index_version",
+          "components",
+          "mode"
+        ],
+        "title": "ReadinessResponse",
+        "description": "Readiness: can this process actually serve a query?\n\n`ready` is false until the index is loaded AND both transformer models are\nwarmed. Returning ready before warm-up would hand the first real user a\n15-second first request and, behind a load balancer, would route traffic\nto a container that cannot yet serve it."
+      },
+      "Refusal": {
+        "properties": {
+          "refused": {
+            "type": "boolean",
+            "title": "Refused"
+          },
+          "by": {
+            "type": "string",
+            "enum": [
+              "gate",
+              "llm",
+              "none"
+            ],
+            "title": "By"
+          },
+          "reason": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Reason",
+            "description": "Short explanation, safe to display."
+          },
+          "gate_score": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Gate Score",
+            "description": "Top cross-encoder score the gate saw. null when reranking was off."
+          },
+          "pool_floor": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Pool Floor",
+            "description": "The threshold it was compared against."
+          }
+        },
+        "type": "object",
+        "required": [
+          "refused",
+          "by"
+        ],
+        "title": "Refusal",
+        "description": "Whether, and by what, the answer was refused.\n\nThe pipeline encodes this across two places - `error == \"relevance_gate\"`\nand a substring test for the insufficient-context sentence. A client\nshould not have to re-derive that, and the distinction is load-bearing:\n\n  gate - the deterministic relevance gate refused in code before any model\n         call. Reproducible, and attributable to a threshold.\n  llm  - the gate admitted the context and the model said the\n         documentation does not support an answer. The grounding prompt\n         did the work.\n  none - an answer was produced.\n\nReporting these as one number is the conflation the project's earlier\nwrite-ups were corrected for."
+      },
+      "RefusalRates": {
+        "properties": {
+          "gate_only": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Gate Only"
+          },
+          "gate_only_sample_size": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Gate Only Sample Size"
+          },
+          "end_to_end": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "End To End"
+          },
+          "end_to_end_sample_size": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "End To End Sample Size"
+          },
+          "false_block_rate": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "False Block Rate",
+            "description": "Share of ANSWERABLE questions the gate would refuse."
+          }
+        },
+        "type": "object",
+        "title": "RefusalRates",
+        "description": "Gate-only and end-to-end refusal, never merged.\n\nThese are measurements of different layers - the deterministic gate\nrefusing before any model call, and the answer containing the\ninsufficient-context sentence from either the gate or the prompt. The\nproject's earlier write-ups conflated them, so the API keeps them as two\nnamed fields and the UI shows two labelled numbers."
+      },
+      "RegressionRow": {
+        "properties": {
+          "question": {
+            "type": "string",
+            "title": "Question"
+          },
+          "expected_document": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "items": {
+                  "type": "string"
+                },
+                "type": "array"
+              }
+            ],
+            "title": "Expected Document"
+          },
+          "rank_before": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Rank Before"
+          },
+          "rank_after": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Rank After"
+          },
+          "score_before": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Score Before"
+          },
+          "score_after": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Score After"
+          },
+          "new_documents_outranking": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "New Documents Outranking"
+          },
+          "verdict": {
+            "type": "string",
+            "title": "Verdict"
+          },
+          "failure_stage": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Failure Stage"
+          }
+        },
+        "type": "object",
+        "required": [
+          "question",
+          "expected_document",
+          "verdict"
+        ],
+        "title": "RegressionRow",
+        "description": "One question's before/after across the corpus scale-up."
+      },
+      "RejectedTier": {
+        "properties": {
+          "tier": {
+            "type": "string",
+            "title": "Tier"
+          },
+          "best_score": {
+            "type": "number",
+            "title": "Best Score"
+          },
+          "threshold": {
+            "type": "number",
+            "title": "Threshold"
+          }
+        },
+        "type": "object",
+        "required": [
+          "tier",
+          "best_score",
+          "threshold"
+        ],
+        "title": "RejectedTier",
+        "description": "A tier that was dropped, and the score that dropped it.\n\nShown in the UI because \"why is there no patient section?\" is a question\nthe trace should answer, and the honest answer is a number."
+      },
+      "ReloadIndexRequest": {
+        "properties": {
+          "index_dir": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Index Dir",
+            "description": "Directory holding the new index. Defaults to the configured INDEX_DIR, which is the case where the files were replaced in place."
+          },
+          "expected_version": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Expected Version",
+            "description": "Refuse the swap unless the new index reports this version. A guard against reloading the index that is already live."
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "title": "ReloadIndexRequest"
+      },
+      "ReloadIndexResponse": {
+        "properties": {
+          "swapped": {
+            "type": "boolean",
+            "title": "Swapped"
+          },
+          "ready": {
+            "type": "boolean",
+            "title": "Ready"
+          },
+          "previous_index_version": {
+            "type": "string",
+            "title": "Previous Index Version"
+          },
+          "new_index_version": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "New Index Version"
+          },
+          "documents": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Documents"
+          },
+          "chunks": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Chunks"
+          },
+          "readiness_check": {
+            "type": "string",
+            "title": "Readiness Check",
+            "description": "What was verified before promoting the new index."
+          },
+          "detail": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Detail"
+          },
+          "request_id": {
+            "type": "string",
+            "title": "Request Id"
+          }
+        },
+        "type": "object",
+        "required": [
+          "swapped",
+          "ready",
+          "previous_index_version",
+          "readiness_check",
+          "request_id"
+        ],
+        "title": "ReloadIndexResponse",
+        "description": "POST /admin/reload-index.\n\nThe swap is atomic and the old index keeps serving until the new one\npasses a readiness check, so `swapped: false` with `ready: false` means\nnothing changed and traffic was never affected."
+      },
+      "RetrieveRequest": {
+        "properties": {
+          "question": {
+            "type": "string",
+            "maxLength": 2000,
+            "minLength": 3,
+            "title": "Question",
+            "description": "The question to answer. Plain text.",
+            "examples": [
+              "What are the symptoms of breast cancer?"
+            ]
+          },
+          "method": {
+            "type": "string",
+            "enum": [
+              "bm25",
+              "vector",
+              "hybrid",
+              "hybrid_rerank",
+              "all"
+            ],
+            "title": "Method",
+            "description": "Which retrieval method to run. `all` runs all four over the same question and returns each ranked list plus every chunk's rank in each, which is what the Compare page is for.",
+            "default": "hybrid_rerank"
+          },
+          "top_k": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "maximum": 50.0,
+                "minimum": 1.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Top K",
+            "description": "How many results to return per method. Defaults to the configured FINAL_TOP_K. This caps the RESPONSE SIZE only - it does not change the retrieval configuration, so the ranking a client sees is the ranking the pipeline produces."
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "question"
+        ],
+        "title": "RetrieveRequest",
+        "description": "POST /retrieve - retrieval only, never an LLM call."
+      },
+      "RetrieveResponse": {
+        "properties": {
+          "question": {
+            "type": "string",
+            "title": "Question",
+            "description": "The question as normalized by the API."
+          },
+          "methods": {
+            "items": {
+              "$ref": "#/components/schemas/MethodResult"
+            },
+            "type": "array",
+            "title": "Methods"
+          },
+          "rank_movement": {
+            "items": {
+              "$ref": "#/components/schemas/RankMovement"
+            },
+            "type": "array",
+            "title": "Rank Movement",
+            "description": "Populated only when method=all. One row per chunk returned by any method, with its rank under each."
+          },
+          "timings_ms": {
+            "additionalProperties": {
+              "type": "number"
+            },
+            "type": "object",
+            "title": "Timings Ms"
+          },
+          "index_version": {
+            "type": "string",
+            "title": "Index Version"
+          },
+          "request_id": {
+            "type": "string",
+            "title": "Request Id"
+          },
+          "generated_at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Generated At"
+          }
+        },
+        "type": "object",
+        "required": [
+          "question",
+          "methods",
+          "timings_ms",
+          "index_version",
+          "request_id",
+          "generated_at"
+        ],
+        "title": "RetrieveResponse",
+        "description": "POST /retrieve."
+      },
+      "RetrievedItem": {
+        "properties": {
+          "rank": {
+            "type": "integer",
+            "minimum": 1.0,
+            "title": "Rank",
+            "description": "1-based rank in this method's list."
+          },
+          "chunk": {
+            "$ref": "#/components/schemas/ChunkRef"
+          },
+          "score": {
+            "type": "number",
+            "title": "Score",
+            "description": "Score of the final ranking stage."
+          },
+          "method": {
+            "type": "string",
+            "title": "Method",
+            "description": "Which method produced this ranking."
+          },
+          "scores": {
+            "$ref": "#/components/schemas/StageScores"
+          },
+          "stage_ranks": {
+            "additionalProperties": {
+              "type": "integer"
+            },
+            "type": "object",
+            "title": "Stage Ranks",
+            "description": "Rank within each retriever that returned it, e.g. {\"vector\": 3, \"bm25\": 11}. A missing key means that retriever did not return this chunk at all."
+          },
+          "retrieved_by_sub_questions": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Retrieved By Sub Questions",
+            "description": "Which decomposed sub-questions retrieved this chunk. Empty on the single-pass path."
+          }
+        },
+        "type": "object",
+        "required": [
+          "rank",
+          "chunk",
+          "score",
+          "method",
+          "scores"
+        ],
+        "title": "RetrievedItem",
+        "description": "One retrieved chunk with its rank and provenance."
+      },
+      "StageScores": {
+        "properties": {
+          "vector_score": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Vector Score",
+            "description": "Cosine similarity, -1..1."
+          },
+          "bm25_score": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Bm25 Score",
+            "description": "BM25 relevance."
+          },
+          "rrf_score": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Rrf Score",
+            "description": "Fused score. ~0.016-0.033 in practice."
+          },
+          "rerank_score": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Rerank Score",
+            "description": "Cross-encoder logit, roughly -11..+11."
+          },
+          "rerank_base_score": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Rerank Base Score",
+            "description": "Cross-encoder logit before any section boost."
+          },
+          "rerank_boost": {
+            "type": "number",
+            "title": "Rerank Boost",
+            "description": "Section boost applied. 0.0 unless enabled.",
+            "default": 0.0
+          }
+        },
+        "type": "object",
+        "title": "StageScores",
+        "description": "Every score a chunk picked up on the way through the pipeline.\n\nAll of these already existed on `RetrievedChunk`; the API assembles them\nrather than the pipeline having to grow a trace object. A `null` means the\nstage did not run or did not return this chunk - which is itself\ninformative on the Compare page, where \"BM25 never saw it\" and \"BM25\nranked it 19th\" are different facts."
+      },
+      "SubRetrieval": {
+        "properties": {
+          "label": {
+            "type": "string",
+            "title": "Label"
+          },
+          "query": {
+            "type": "string",
+            "title": "Query"
+          },
+          "top_score": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Top Score"
+          },
+          "kept": {
+            "type": "integer",
+            "title": "Kept"
+          },
+          "gated_out": {
+            "type": "boolean",
+            "title": "Gated Out"
+          }
+        },
+        "type": "object",
+        "required": [
+          "label",
+          "query",
+          "kept",
+          "gated_out"
+        ],
+        "title": "SubRetrieval",
+        "description": "One sub-question's own retrieval pass and gate outcome."
+      },
+      "TierSection": {
+        "properties": {
+          "tier": {
+            "type": "string",
+            "title": "Tier"
+          },
+          "heading": {
+            "type": "string",
+            "title": "Heading"
+          },
+          "best_score": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Best Score"
+          }
+        },
+        "type": "object",
+        "required": [
+          "tier",
+          "heading"
+        ],
+        "title": "TierSection",
+        "description": "A tier that earned a section, and its score."
+      },
+      "TierStats": {
+        "properties": {
+          "tier": {
+            "type": "string",
+            "title": "Tier"
+          },
+          "label": {
+            "type": "string",
+            "title": "Label"
+          },
+          "documents": {
+            "type": "integer",
+            "title": "Documents"
+          },
+          "chunks": {
+            "type": "integer",
+            "title": "Chunks"
+          },
+          "words": {
+            "type": "integer",
+            "title": "Words"
+          },
+          "chunks_per_document": {
+            "type": "number",
+            "title": "Chunks Per Document"
+          },
+          "share_of_documents_percent": {
+            "type": "number",
+            "title": "Share Of Documents Percent"
+          }
+        },
+        "type": "object",
+        "required": [
+          "tier",
+          "label",
+          "documents",
+          "chunks",
+          "words",
+          "chunks_per_document",
+          "share_of_documents_percent"
+        ],
+        "title": "TierStats"
+      },
+      "ValidationError": {
+        "properties": {
+          "loc": {
+            "items": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "integer"
+                }
+              ]
+            },
+            "type": "array",
+            "title": "Location"
+          },
+          "msg": {
+            "type": "string",
+            "title": "Message"
+          },
+          "type": {
+            "type": "string",
+            "title": "Error Type"
+          }
+        },
+        "type": "object",
+        "required": [
+          "loc",
+          "msg",
+          "type"
+        ],
+        "title": "ValidationError"
+      }
+    }
+  }
+}

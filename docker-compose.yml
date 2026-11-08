@@ -1,0 +1,200 @@
+# ClinicalRAG Console - local and single-VM deployment.
+#
+#   cp .env.example .env     # then edit it
+#   docker compose up -d --build
+#   open http://localhost:8080
+#
+# FOUR SERVICES AND ONE PUBLISHED PORT. Only `web` is published. The API,
+# Postgres and Redis are reachable only on the internal network, which is what
+# makes the API's trust in `X-Forwarded-For` safe: nginx is the only thing that
+# can set it. Publishing the API port for convenience would silently defeat
+# the per-IP rate limit, because a client could then claim any address.
+#
+# THE INDEX IS MOUNTED READ-ONLY. `:ro` is not caution, it is the design: the
+# pipeline is read-only at runtime (invariant 1), so a container that could
+# write to the index would be able to break the one artefact that is expensive
+# to rebuild. An index update is a new directory plus an atomic reload - see
+# docs/RUNBOOK.md §5.
+
+name: clinicalrag-console
+
+services:
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile.api
+    image: clinicalrag-api:${IMAGE_TAG:-local}
+    restart: unless-stopped
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    environment:
+      CONSOLE_ENVIRONMENT: ${CONSOLE_ENVIRONMENT:-production}
+      CONSOLE_DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-console}:${POSTGRES_PASSWORD:?POSTGRES_PASSWORD must be set}@postgres:5432/${POSTGRES_DB:-clinicalrag}
+      CONSOLE_REDIS_URL: redis://redis:6379/0
+      CONSOLE_CACHE_ENABLED: ${CONSOLE_CACHE_ENABLED:-true}
+      # These two are read by src/config.py (the pipeline's own settings),
+      # not by CONSOLE_* - the pipeline predates the service and keeps its own
+      # names. Set explicitly rather than relying on the in-image default,
+      # because the mount points below are what they must agree with.
+      INDEX_DIR: /app/data/indexes
+      DOCUMENTS_DIR: /app/data/documents
+      CONSOLE_CORS_ORIGINS: ${CONSOLE_CORS_ORIGINS:-http://localhost:8080}
+      CONSOLE_VIEWER_TOKEN_HASHES: ${CONSOLE_VIEWER_TOKEN_HASHES:-}
+      CONSOLE_ADMIN_TOKEN_HASHES: ${CONSOLE_ADMIN_TOKEN_HASHES:-}
+      CONSOLE_MAX_CONCURRENCY: ${CONSOLE_MAX_CONCURRENCY:-4}
+      CONSOLE_QUEUE_MAX: ${CONSOLE_QUEUE_MAX:-4}
+      CONSOLE_LOG_QUESTION_TEXT: ${CONSOLE_LOG_QUESTION_TEXT:-false}
+      CONSOLE_LOG_RETENTION_DAYS: ${CONSOLE_LOG_RETENTION_DAYS:-30}
+      CONSOLE_LOG_FORMAT: json
+      # The LLM key. Absent or empty is a supported configuration: the service
+      # runs in retrieval-only mode and says so in the UI.
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      LLM_PROVIDER: ${LLM_PROVIDER:-gemini}
+    volumes:
+      # Read-only index and corpus.
+      - ${INDEX_DIR:-./data/indexes}:/app/data/indexes:ro
+      - ${DOCUMENTS_DIR:-./data/documents}:/app/data/documents:ro
+      - ${MANIFESTS_DIR:-./data/manifests}:/app/data/manifests:ro
+      # Writable model cache, so a restart does not re-download ~90 MB of
+      # transformer weights. Named rather than bind-mounted: its contents are
+      # Hugging Face's layout, not something a human edits.
+      - hf_models:/models
+    expose:
+      - "8000"
+    deploy:
+      resources:
+        limits:
+          # The two models are ~2.4 GB resident and peak RSS measured under
+          # load was 2.68 GB, so 4 GB leaves headroom without letting a leak
+          # take the host down. CPUs match CONSOLE_MAX_CONCURRENCY: the
+          # cross-encoder is the bottleneck and it is CPU-bound.
+          memory: 4g
+          cpus: "4.0"
+        reservations:
+          memory: 3g
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost:8000/healthz"]
+      interval: 30s
+      timeout: 5s
+      # Long, because the models load at startup: ~36 s measured. A shorter
+      # period makes Docker restart the container during its own warm-up, in a
+      # loop that looks like a crash.
+      start_period: 120s
+      retries: 3
+    logging:
+      driver: json-file
+      options: { max-size: "20m", max-file: "5" }
+
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile.web
+    image: clinicalrag-web:${IMAGE_TAG:-local}
+    restart: unless-stopped
+    depends_on:
+      - api
+    ports:
+      - "${WEB_PORT:-8080}:8080"
+    deploy:
+      resources:
+        limits: { memory: 256m, cpus: "1.0" }
+    healthcheck:
+      test: ["CMD", "wget", "-q", "--spider", "http://localhost:8080/"]
+      interval: 30s
+      timeout: 3s
+      retries: 3
+    logging:
+      driver: json-file
+      options: { max-size: "20m", max-file: "3" }
+
+  postgres:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-console}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?POSTGRES_PASSWORD must be set}
+      POSTGRES_DB: ${POSTGRES_DB:-clinicalrag}
+      # Checksums catch silent corruption on the volume. Cheap here: the write
+      # volume is a few telemetry rows per query.
+      POSTGRES_INITDB_ARGS: "--data-checksums"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    expose:
+      - "5432"
+    deploy:
+      resources:
+        limits: { memory: 1g, cpus: "1.0" }
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-console} -d ${POSTGRES_DB:-clinicalrag}"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 20s
+    logging:
+      driver: json-file
+      options: { max-size: "20m", max-file: "3" }
+
+  redis:
+    image: redis:7-alpine
+    restart: unless-stopped
+    # `allkeys-lru` with a hard cap, because everything Redis holds here is
+    # disposable: cached answers and rate-limit counters. Eviction under
+    # pressure is correct behaviour - the service treats a miss as normal.
+    # `--save ""` disables RDB snapshots for the same reason: persisting a
+    # cache across restarts would mean an answer could outlive the index
+    # version it was keyed on only if that key were reused, which it is not,
+    # so the snapshot is pure I/O for no benefit.
+    command: >
+      redis-server
+      --maxmemory 256mb
+      --maxmemory-policy allkeys-lru
+      --save ""
+      --appendonly no
+    volumes:
+      - redis_data:/data
+    expose:
+      - "6379"
+    deploy:
+      resources:
+        limits: { memory: 384m, cpus: "0.5" }
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 3s
+      retries: 5
+    logging:
+      driver: json-file
+      options: { max-size: "10m", max-file: "2" }
+
+  # Runs `alembic upgrade head` once and exits. Separate from the API so that
+  # starting several API containers does not race several migrations against
+  # each other, and so a failed migration is a visibly failed container rather
+  # than an API that started with the wrong schema.
+  migrate:
+    build:
+      context: .
+      dockerfile: Dockerfile.api
+    image: clinicalrag-api:${IMAGE_TAG:-local}
+    restart: "no"
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      CONSOLE_DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-console}:${POSTGRES_PASSWORD:?POSTGRES_PASSWORD must be set}@postgres:5432/${POSTGRES_DB:-clinicalrag}
+      CONSOLE_ENVIRONMENT: ${CONSOLE_ENVIRONMENT:-production}
+      # The migration container needs no tokens and no LLM key; it is given
+      # the minimum that lets Settings validate.
+      CONSOLE_VIEWER_TOKEN_HASHES: ${CONSOLE_VIEWER_TOKEN_HASHES:-}
+      CONSOLE_ADMIN_TOKEN_HASHES: ${CONSOLE_ADMIN_TOKEN_HASHES:-}
+    command: ["alembic", "upgrade", "head"]
+    logging:
+      driver: json-file
+      options: { max-size: "10m", max-file: "2" }
+
+volumes:
+  postgres_data:
+  redis_data:
+  hf_models:

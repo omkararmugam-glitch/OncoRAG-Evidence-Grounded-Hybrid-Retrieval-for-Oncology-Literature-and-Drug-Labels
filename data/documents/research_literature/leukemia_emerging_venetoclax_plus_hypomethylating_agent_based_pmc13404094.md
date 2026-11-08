@@ -1,0 +1,37 @@
+# Emerging venetoclax plus hypomethylating agent-based triplet regimens in newly diagnosed acute myeloid leukemia: updates from the 2025 ASH Annual Meeting
+
+> Source: https://europepmc.org/article/PMC/PMC13404094
+> Open-access research article, full text from Europe PMC / PMC OA.
+> License: cc by (https://creativecommons.org/licenses/by/4.0/)
+> Journal: Experimental Hematology & Oncology; published 2026
+> DOI: 10.1186/s40164-026-00810-3
+> Curated excerpt: abstract, introduction, results, discussion and conclusions only. Methods, references, figures, tables, acknowledgements, author lists and funding statements removed.
+> Research findings, not clinical guidance. Not medical advice.
+
+## Abstract
+
+Venetoclax (VEN) combined with a hypomethylating agent (HMA) has become a standard-of-care frontline therapy for unfit patients with newly diagnosed acute myeloid leukemia (ND AML). The VIALE-A trial established the clinical benefit of VEN plus azacitidine (AZA), with a composite complete remission rate (CRc) of 66.4% and a median overall survival (OS) of 14.7 months. Nevertheless, remission durability remains heterogeneous, and the regimen is non-curative for many patients. Improving remission rates and long-term survival therefore remains an urgent unmet clinical need. VEN/HMA-based triplet regimens incorporating targeted agents are emerging as promising strategies in ND AML, particularly FLT3 inhibitor–based combinations reported at the 2025 American Society of Hematology (ASH) Annual Meeting. Notably, longer-term follow-up data from a study of gilteritinib plus VEN/AZA in patients with ND FLT3-mutated AML showed a median OS of 29.7 months. Additional VEN/HMA-based strategies, including combinations with menin inhibitors and other novel agents, are also being investigated. Here, we provide an overview of the latest clinical updates on VEN/HMA-based triplet regimens in ND AML presented at the 2025 ASH Annual Meeting.
+
+## VEN/HMA + FLT3 inhibitors
+
+Standard VEN plus azacitidine (AZA) showed suboptimal efficacy for unfit patients with FLT3-mutated ND AML. A phase II trial of gilteritinib (GILT) plus VEN/AZA reported a composite complete remission (CRc) rate of 96% and a multiparameter flow cytometry (MFC)-based measurable residual disease (MRD) negativity rate of 93%. After a median follow-up of 41.5 months, the median relapse-free survival (RFS) was 23.4 months and the median overall survival (OS) was 29.7 months, with 3-year RFS and OS rates of 43% and 46%, respectively. However, most patients required dose and treatment duration reductions due to myelosuppression. To optimize dosing, the randomized phase I/II VICEROY trial compared VEN at 200 mg versus 400 mg daily in combination with standard-dose AZA and GILT. Both cohorts achieved high CRc rates (90% vs. 91%), MFC-MRD negativity rates (85% vs. 57%) and 12-month OS rates (64% vs. 77%), leading to the selection of VEN 400 mg as the recommended phase 2 dose. A phase I/II study further assessed the all-oral regimen of ASTX727 (decitabine/cedazuridine), VEN and GILT in ND FLT3-mutated myeloid neoplasms. The CRc rate was 80%, including a complete remission (CR) rate of 67%, and the MFC-MRD negativity rate was 75%. Longer follow-up is needed to validate survival outcomes.
+
+In addition, GILT/VEN/AZA exerted potent activity in high-risk FLT3-wild-type AML, possibly via suppression of MCL-1 to enhance VEN-mediated apoptosis. Arora et al.  evaluated this regimen in 15 patients with ELN 2022 adverse-risk FLT3-wild-type AML, reporting a CRc rate of 53% and an MFC-MRD negativity rate of 71%. In this cohort, 60% of patients had TP53 mutations and 47% had therapy-related AML. Among patients with TP53-mutated AML, the CRc rate was 44%. With a median follow-up of 7.6 months, median RFS and OS were not reached.
+
+Overall, GILT/VEN/AZA triplet regimens appeared to improve upon the efficacy of conventional VEN/AZA, while rational dose and schedule optimization might help mitigate myelosuppression.
+
+## VEN/HMA + menin inhibitors
+
+Beyond FLT3 inhibitor–based triplet strategies, emerging evidence supported the rational incorporation of menin inhibitors into the VEN/HMA regimen. The phase II SAVE trial explored ASTX727, VEN and revumenib in ND menin-dependent AML and mixed-phenotype acute leukemia. The regimen yielded an overall response rate (ORR) of 94% (16/17) and a CR rate of 88% (14/16), with MFC-MRD negativity in all responders. All patients with KMT2A-rearranged AML achieved fluorescence in situ hybridization negativity. In patients with NPM1-mutated AML, molecular MRD clearance by next-generation sequencing (NGS) was observed in 44% of cases. At a median follow-up of 6 months, median event-free survival (EFS) and OS were not reached. Ziftomenib plus VEN/AZA was also investigated in 39 patients with ND NPM1-mutated AML. It had an ORR of 94% with a CRc rate of 84%. MRD negativity by NGS, reverse transcription quantitative polymerase chain reaction, or MFC was observed in 54% of patients with CRc. After a median follow-up of 16.3 weeks, median EFS and OS were not reached.
+
+Menin inhibitor/VEN/HMA triplets represented a rational strategy for menin-dependent AML, although longer follow-up was needed to confirm response durability and survival benefit.
+
+**VEN/HMA + other novel agents.** Several other VEN/HMA-based triplet strategies targeting broader leukemia vulnerabilities were also presented, including metabolic dependency, epigenetic regulation, immune activation and nuclear export. The arginine-degrading agent pegargiminase plus VEN/AZA produced a high CRc rate of 91.3% and a median OS of 19.1 months in older or unfit patients with ND AML, supporting further investigation of metabolic targeting with VEN/AZA.
+
+Iadademstat, a lysine-specific demethylase 1 inhibitor, plus VEN/AZA yielded an ORR of 100% and a CR rate of 88% in 8 patients, with an estimated 6-month OS rate of 88%. The most common grade ≥3 adverse events included febrile neutropenia, tumor lysis syndrome and xerostomia. However, the small sample size and limited follow-up warrant further investigation.
+
+ICT01, an anti-butyrophilin 3A monoclonal antibody that activates γ9δ2 T cells, was evaluated with VEN/AZA in 54 older or unfit patients with ND AML. The ICT01 10 mg cohort showed higher CRc rates (84% vs. 69%), CR rates (68% vs. 44%) and 9-month OS rates (74% vs. 56%) than the 75 mg cohort, with no dose-limiting toxicities reported, suggesting that γ9δ2 T-cell activation may enhance VEN/AZA activity.
+
+The XPO1 inhibitor selinexor plus VEN/AZA also showed preliminary activity, with a CRc rate of 80% and MFC-MRD negativity in 25 of 51 efficacy-evaluable patients.
+
+In conclusion, these studies support molecularly guided VEN/HMA-based triplet strategies in ND AML. GILT/VEN/AZA in FLT3-mutated AML achieved a CRc rate of up to 96% and a median OS of 29.7 months, while menin inhibitor–based triplets in NPM1-mutated AML reported CR rates of up to 88%; other triplets also showed substantial CRc rates of approximately 80–90%. These outcomes appear favorable compared with VIALE-A, supporting the rationale for adding third targeted agents to the VEN/HMA backbone. However, myelosuppression and infection remain key concerns. Future prospective trials, including ongoing studies evaluating IDH1 inhibitor–based triplet regimens, will be essential to optimize dosing, refine patient selection and confirm survival benefit.

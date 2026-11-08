@@ -542,6 +542,8 @@ TIER_LABELS = {
     "wikipedia_general": "Oncology concept background (Wikipedia)",
     "legal_case_law": "U.S. court opinion (case law)",
     "legal_reference": "Statutory and contract reference",
+    "research_literature": "Open-access research article (Europe PMC / PMC OA)",
+    "clinical_trials": "ClinicalTrials.gov study registry record",
 }
 
 # Which knowledge DOMAIN each tier belongs to. Tiers were always a provenance
@@ -558,6 +560,12 @@ TIER_DOMAINS = {
     "wikipedia_general": "medical",
     "legal_case_law": "legal",
     "legal_reference": "legal",
+    # Both scale-up tiers are medical-domain. The cross-domain leakage report
+    # counts an unlisted tier as `unknown` rather than guessing, so leaving
+    # them out would have shown every literature and trial citation as a
+    # domain the report could not name.
+    "research_literature": "medical",
+    "clinical_trials": "medical",
 }
 
 

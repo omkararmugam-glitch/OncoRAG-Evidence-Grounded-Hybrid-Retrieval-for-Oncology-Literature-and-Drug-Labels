@@ -119,10 +119,68 @@ CONTRACT_SECTIONS: dict[str, tuple[str, ...]] = {
     ),
 }
 
+# --------------------------------------------------------------------------
+# Family: research. The IMRaD structure an open-access journal article is
+# written in, as src/pmc_cleaner.py writes it out: the cleaner canonicalises
+# "1. Introduction", "Background" and "3.1 Results" onto a small set of
+# headings, and these are those headings plus the variants a publisher's own
+# wording survives as.
+#
+# `methods` is recognised but the body section is DROPPED at clean time (see
+# pmc_cleaner). It stays in this table for two reasons: a structured abstract
+# writes "Methods:" as a run-in that is kept, and a role that exists in the
+# vocabulary but never appears is a cheaper thing to explain than a heading
+# that classifies as generic for no visible reason.
+# --------------------------------------------------------------------------
+RESEARCH_SECTIONS: dict[str, tuple[str, ...]] = {
+    "abstract": ("abstract", "summary", "structured abstract", "key points"),
+    "introduction": ("introduction", "background", "background and objectives",
+                     "objectives", "rationale"),
+    "methods": ("methods", "materials and methods", "methods and materials",
+                "patients and methods", "study design", "statistical analysis",
+                "experimental procedures"),
+    "results": ("results", "findings", "results and discussion"),
+    "discussion": ("discussion", "interpretation", "comment"),
+    "conclusions": ("conclusions", "conclusion", "concluding remarks",
+                    "summary and conclusions", "implications"),
+    "limitations": ("limitations", "strengths and limitations"),
+}
+
+# --------------------------------------------------------------------------
+# Family: trial_record. The parts of a ClinicalTrials.gov registry record this
+# corpus indexes, as src/trials_cleaner.py writes them. These headings are
+# written by the cleaner, not by the registry, so the vocabulary is small and
+# exact - but the synonyms cover the phrasings a human-written trial summary
+# uses, because the patient_facing and clinical_reference tiers also discuss
+# trials and those headings should classify the same way.
+#
+# `eligibility` carries the most weight of any role in this file: it is the one
+# section in the corpus that reads like personal advice if it is quoted without
+# its frame, which is why the safety rules in llm_provider.py name it
+# specifically.
+# --------------------------------------------------------------------------
+TRIAL_RECORD_SECTIONS: dict[str, tuple[str, ...]] = {
+    "eligibility": ("eligibility criteria", "eligibility", "inclusion criteria",
+                    "exclusion criteria", "patient selection",
+                    "participant selection", "who can join"),
+    "interventions": ("interventions", "intervention", "study arms", "arms",
+                      "arms and interventions", "treatment arms", "study drug"),
+    "outcomes": ("outcome measures", "outcomes", "primary outcome",
+                 "primary outcomes", "secondary outcomes", "endpoints",
+                 "primary endpoint", "secondary endpoints"),
+    "trial_status": ("study status and design", "study status", "recruitment status",
+                     "trial status", "study design", "design"),
+    "conditions": ("conditions", "condition", "disease studied", "indication"),
+    "trial_summary": ("study summary", "brief summary", "detailed description",
+                      "study description", "purpose"),
+}
+
 FAMILIES: dict[str, dict[str, tuple[str, ...]]] = {
     "medical": MEDICAL_SECTIONS,
     "case_law": CASE_LAW_SECTIONS,
     "contract": CONTRACT_SECTIONS,
+    "research": RESEARCH_SECTIONS,
+    "trial_record": TRIAL_RECORD_SECTIONS,
 }
 
 # Which families a tier's documents may draw on. A tier missing from this map
@@ -135,6 +193,19 @@ TIER_FAMILIES: dict[str, tuple[str, ...]] = {
     "wikipedia_general": ("medical",),
     "legal_case_law": ("case_law",),
     "legal_reference": ("contract", "case_law"),
+    # The two tiers added at the 4,000-document scale-up. Each is listed with
+    # its OWN family first and `medical` second, because both document kinds
+    # carry medical headings too: a trial record's conditions section and a
+    # research article's discussion both talk about diagnosis and treatment,
+    # and an article whose heading is literally "Adverse Events" should
+    # classify as medical:adverse_reactions rather than falling to generic.
+    #
+    # The existing three tiers are NOT given the new families. That is what
+    # makes this change provably additive: a medical-tier heading is matched
+    # against exactly the table it was matched against before, in the same
+    # order, so no existing chunk's section_role can change.
+    "research_literature": ("research", "medical"),
+    "clinical_trials": ("trial_record", "medical"),
 }
 
 

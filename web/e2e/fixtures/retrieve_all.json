@@ -1,0 +1,402 @@
+{
+  "question": "What treatment options exist for stage II breast cancer?",
+  "methods": [
+    {
+      "method": "bm25",
+      "label": "BM25 only",
+      "items": [
+        {
+          "rank": 1,
+          "chunk": {
+            "chunk_id": "clinical_reference/breast_cancer::12",
+            "document_id": "clinical_reference/breast_cancer",
+            "title": "Breast Cancer Treatment (PDQ) - Health Professional Version",
+            "section": "Systemic Therapy for Stages I, II, and III Breast Cancer",
+            "source_tier": "clinical_reference",
+            "section_role": "medical:treatment",
+            "source_url": "https://www.cancer.gov/types/breast/hp/breast-treatment-pdq",
+            "token_count": 42,
+            "text": "The first decision regarding systemic therapy is whether it should be given before or after surgery."
+          },
+          "score": 8.1,
+          "method": "bm25",
+          "scores": {
+            "vector_score": 0.72,
+            "bm25_score": 11.4,
+            "rrf_score": 0.0325,
+            "rerank_score": 8.1,
+            "rerank_base_score": 8.1,
+            "rerank_boost": 0.0
+          },
+          "stage_ranks": {
+            "vector": 1,
+            "bm25": 2
+          },
+          "retrieved_by_sub_questions": []
+        },
+        {
+          "rank": 2,
+          "chunk": {
+            "chunk_id": "patient_facing/pdq_breast_treatment::4",
+            "document_id": "patient_facing/pdq_breast_treatment",
+            "title": "Breast Cancer Treatment (PDQ) - Patient Version",
+            "section": "Treatment Option Overview",
+            "source_tier": "patient_facing",
+            "section_role": "medical:treatment",
+            "source_url": "https://www.cancer.gov/types/breast/patient/breast-treatment-pdq",
+            "token_count": 42,
+            "text": "Different types of treatment are available for people with breast cancer."
+          },
+          "score": 7.1,
+          "method": "bm25",
+          "scores": {
+            "vector_score": 0.72,
+            "bm25_score": 11.4,
+            "rrf_score": 0.0325,
+            "rerank_score": 8.1,
+            "rerank_base_score": 8.1,
+            "rerank_boost": 0.0
+          },
+          "stage_ranks": {
+            "vector": 1,
+            "bm25": 2
+          },
+          "retrieved_by_sub_questions": []
+        }
+      ],
+      "latency_ms": 0.02
+    },
+    {
+      "method": "vector",
+      "label": "Vector only",
+      "items": [
+        {
+          "rank": 1,
+          "chunk": {
+            "chunk_id": "patient_facing/pdq_breast_treatment::4",
+            "document_id": "patient_facing/pdq_breast_treatment",
+            "title": "Breast Cancer Treatment (PDQ) - Patient Version",
+            "section": "Treatment Option Overview",
+            "source_tier": "patient_facing",
+            "section_role": "medical:treatment",
+            "source_url": "https://www.cancer.gov/types/breast/patient/breast-treatment-pdq",
+            "token_count": 42,
+            "text": "Different types of treatment are available for people with breast cancer."
+          },
+          "score": 7.1,
+          "method": "vector",
+          "scores": {
+            "vector_score": 0.72,
+            "bm25_score": 11.4,
+            "rrf_score": 0.0325,
+            "rerank_score": 8.1,
+            "rerank_base_score": 8.1,
+            "rerank_boost": 0.0
+          },
+          "stage_ranks": {
+            "vector": 1,
+            "bm25": 2
+          },
+          "retrieved_by_sub_questions": []
+        },
+        {
+          "rank": 2,
+          "chunk": {
+            "chunk_id": "clinical_trials/breast_a_study_nct01234567::0",
+            "document_id": "clinical_trials/breast_a_study_nct01234567",
+            "title": "A Study of X in Early Breast Cancer",
+            "section": "Eligibility Criteria",
+            "source_tier": "clinical_trials",
+            "section_role": "trial_record:eligibility",
+            "source_url": "https://clinicaltrials.gov/study/NCT01234567",
+            "token_count": 42,
+            "text": "Inclusion: histologically confirmed invasive breast carcinoma."
+          },
+          "score": 6.1,
+          "method": "vector",
+          "scores": {
+            "vector_score": 0.72,
+            "bm25_score": 11.4,
+            "rrf_score": 0.0325,
+            "rerank_score": 8.1,
+            "rerank_base_score": 8.1,
+            "rerank_boost": 0.0
+          },
+          "stage_ranks": {
+            "vector": 1,
+            "bm25": 2
+          },
+          "retrieved_by_sub_questions": []
+        }
+      ],
+      "latency_ms": 0.01
+    },
+    {
+      "method": "hybrid",
+      "label": "Hybrid (RRF)",
+      "items": [
+        {
+          "rank": 1,
+          "chunk": {
+            "chunk_id": "clinical_reference/breast_cancer::12",
+            "document_id": "clinical_reference/breast_cancer",
+            "title": "Breast Cancer Treatment (PDQ) - Health Professional Version",
+            "section": "Systemic Therapy for Stages I, II, and III Breast Cancer",
+            "source_tier": "clinical_reference",
+            "section_role": "medical:treatment",
+            "source_url": "https://www.cancer.gov/types/breast/hp/breast-treatment-pdq",
+            "token_count": 42,
+            "text": "The first decision regarding systemic therapy is whether it should be given before or after surgery."
+          },
+          "score": 8.1,
+          "method": "hybrid",
+          "scores": {
+            "vector_score": 0.72,
+            "bm25_score": 11.4,
+            "rrf_score": 0.0325,
+            "rerank_score": 8.1,
+            "rerank_base_score": 8.1,
+            "rerank_boost": 0.0
+          },
+          "stage_ranks": {
+            "vector": 1,
+            "bm25": 2
+          },
+          "retrieved_by_sub_questions": []
+        },
+        {
+          "rank": 2,
+          "chunk": {
+            "chunk_id": "patient_facing/pdq_breast_treatment::4",
+            "document_id": "patient_facing/pdq_breast_treatment",
+            "title": "Breast Cancer Treatment (PDQ) - Patient Version",
+            "section": "Treatment Option Overview",
+            "source_tier": "patient_facing",
+            "section_role": "medical:treatment",
+            "source_url": "https://www.cancer.gov/types/breast/patient/breast-treatment-pdq",
+            "token_count": 42,
+            "text": "Different types of treatment are available for people with breast cancer."
+          },
+          "score": 7.1,
+          "method": "hybrid",
+          "scores": {
+            "vector_score": 0.72,
+            "bm25_score": 11.4,
+            "rrf_score": 0.0325,
+            "rerank_score": 8.1,
+            "rerank_base_score": 8.1,
+            "rerank_boost": 0.0
+          },
+          "stage_ranks": {
+            "vector": 1,
+            "bm25": 2
+          },
+          "retrieved_by_sub_questions": []
+        },
+        {
+          "rank": 3,
+          "chunk": {
+            "chunk_id": "clinical_trials/breast_a_study_nct01234567::0",
+            "document_id": "clinical_trials/breast_a_study_nct01234567",
+            "title": "A Study of X in Early Breast Cancer",
+            "section": "Eligibility Criteria",
+            "source_tier": "clinical_trials",
+            "section_role": "trial_record:eligibility",
+            "source_url": "https://clinicaltrials.gov/study/NCT01234567",
+            "token_count": 42,
+            "text": "Inclusion: histologically confirmed invasive breast carcinoma."
+          },
+          "score": 6.1,
+          "method": "hybrid",
+          "scores": {
+            "vector_score": 0.72,
+            "bm25_score": 11.4,
+            "rrf_score": 0.0325,
+            "rerank_score": 8.1,
+            "rerank_base_score": 8.1,
+            "rerank_boost": 0.0
+          },
+          "stage_ranks": {
+            "vector": 1,
+            "bm25": 2
+          },
+          "retrieved_by_sub_questions": []
+        }
+      ],
+      "latency_ms": 0.01
+    },
+    {
+      "method": "hybrid_rerank",
+      "label": "Hybrid + rerank",
+      "items": [
+        {
+          "rank": 1,
+          "chunk": {
+            "chunk_id": "clinical_reference/breast_cancer::12",
+            "document_id": "clinical_reference/breast_cancer",
+            "title": "Breast Cancer Treatment (PDQ) - Health Professional Version",
+            "section": "Systemic Therapy for Stages I, II, and III Breast Cancer",
+            "source_tier": "clinical_reference",
+            "section_role": "medical:treatment",
+            "source_url": "https://www.cancer.gov/types/breast/hp/breast-treatment-pdq",
+            "token_count": 42,
+            "text": "The first decision regarding systemic therapy is whether it should be given before or after surgery."
+          },
+          "score": 8.1,
+          "method": "hybrid+rerank",
+          "scores": {
+            "vector_score": 0.72,
+            "bm25_score": 11.4,
+            "rrf_score": 0.0325,
+            "rerank_score": 8.1,
+            "rerank_base_score": 8.1,
+            "rerank_boost": 0.0
+          },
+          "stage_ranks": {
+            "vector": 1,
+            "bm25": 2
+          },
+          "retrieved_by_sub_questions": []
+        },
+        {
+          "rank": 2,
+          "chunk": {
+            "chunk_id": "patient_facing/pdq_breast_treatment::4",
+            "document_id": "patient_facing/pdq_breast_treatment",
+            "title": "Breast Cancer Treatment (PDQ) - Patient Version",
+            "section": "Treatment Option Overview",
+            "source_tier": "patient_facing",
+            "section_role": "medical:treatment",
+            "source_url": "https://www.cancer.gov/types/breast/patient/breast-treatment-pdq",
+            "token_count": 42,
+            "text": "Different types of treatment are available for people with breast cancer."
+          },
+          "score": 7.1,
+          "method": "hybrid+rerank",
+          "scores": {
+            "vector_score": 0.72,
+            "bm25_score": 11.4,
+            "rrf_score": 0.0325,
+            "rerank_score": 8.1,
+            "rerank_base_score": 8.1,
+            "rerank_boost": 0.0
+          },
+          "stage_ranks": {
+            "vector": 1,
+            "bm25": 2
+          },
+          "retrieved_by_sub_questions": []
+        },
+        {
+          "rank": 3,
+          "chunk": {
+            "chunk_id": "clinical_trials/breast_a_study_nct01234567::0",
+            "document_id": "clinical_trials/breast_a_study_nct01234567",
+            "title": "A Study of X in Early Breast Cancer",
+            "section": "Eligibility Criteria",
+            "source_tier": "clinical_trials",
+            "section_role": "trial_record:eligibility",
+            "source_url": "https://clinicaltrials.gov/study/NCT01234567",
+            "token_count": 42,
+            "text": "Inclusion: histologically confirmed invasive breast carcinoma."
+          },
+          "score": 6.1,
+          "method": "hybrid+rerank",
+          "scores": {
+            "vector_score": 0.72,
+            "bm25_score": 11.4,
+            "rrf_score": 0.0325,
+            "rerank_score": 8.1,
+            "rerank_base_score": 8.1,
+            "rerank_boost": 0.0
+          },
+          "stage_ranks": {
+            "vector": 1,
+            "bm25": 2
+          },
+          "retrieved_by_sub_questions": []
+        }
+      ],
+      "latency_ms": 0.01
+    }
+  ],
+  "rank_movement": [
+    {
+      "chunk": {
+        "chunk_id": "clinical_reference/breast_cancer::12",
+        "document_id": "clinical_reference/breast_cancer",
+        "title": "Breast Cancer Treatment (PDQ) - Health Professional Version",
+        "section": "Systemic Therapy for Stages I, II, and III Breast Cancer",
+        "source_tier": "clinical_reference",
+        "section_role": "medical:treatment",
+        "source_url": "https://www.cancer.gov/types/breast/hp/breast-treatment-pdq",
+        "token_count": 42,
+        "text": "The first decision regarding systemic therapy is whether it should be given before or after surgery."
+      },
+      "ranks": {
+        "bm25": 1,
+        "vector": null,
+        "hybrid": 1,
+        "hybrid_rerank": 1
+      },
+      "best_method": "bm25"
+    },
+    {
+      "chunk": {
+        "chunk_id": "patient_facing/pdq_breast_treatment::4",
+        "document_id": "patient_facing/pdq_breast_treatment",
+        "title": "Breast Cancer Treatment (PDQ) - Patient Version",
+        "section": "Treatment Option Overview",
+        "source_tier": "patient_facing",
+        "section_role": "medical:treatment",
+        "source_url": "https://www.cancer.gov/types/breast/patient/breast-treatment-pdq",
+        "token_count": 42,
+        "text": "Different types of treatment are available for people with breast cancer."
+      },
+      "ranks": {
+        "bm25": 2,
+        "vector": 1,
+        "hybrid": 2,
+        "hybrid_rerank": 2
+      },
+      "best_method": "vector"
+    },
+    {
+      "chunk": {
+        "chunk_id": "clinical_trials/breast_a_study_nct01234567::0",
+        "document_id": "clinical_trials/breast_a_study_nct01234567",
+        "title": "A Study of X in Early Breast Cancer",
+        "section": "Eligibility Criteria",
+        "source_tier": "clinical_trials",
+        "section_role": "trial_record:eligibility",
+        "source_url": "https://clinicaltrials.gov/study/NCT01234567",
+        "token_count": 42,
+        "text": "Inclusion: histologically confirmed invasive breast carcinoma."
+      },
+      "ranks": {
+        "bm25": null,
+        "vector": 2,
+        "hybrid": 3,
+        "hybrid_rerank": 3
+      },
+      "best_method": "vector"
+    }
+  ],
+  "timings_ms": {
+    "bm25_ms": 0.02,
+    "vector_ms": 0.01,
+    "hybrid_ms": 0.01,
+    "hybrid_dense_ms": 10.0,
+    "hybrid_bm25_ms": 20.0,
+    "hybrid_rrf_ms": 0.1,
+    "hybrid_rerank_ms": 0.01,
+    "hybrid_rerank_dense_ms": 10.0,
+    "hybrid_rerank_bm25_ms": 20.0,
+    "hybrid_rerank_rrf_ms": 0.1,
+    "hybrid_rerank_rerank_ms": 80.0,
+    "total_ms": 0.05
+  },
+  "index_version": "5ebca85c362e1f9a",
+  "request_id": "845aef7928f149d8",
+  "generated_at": "2026-11-08T19:43:59.380375Z"
+}

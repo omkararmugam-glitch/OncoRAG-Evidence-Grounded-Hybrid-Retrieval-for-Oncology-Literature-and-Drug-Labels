@@ -70,6 +70,31 @@ ONCOLOGY_DISCLAIMER = (
     "complete clinical picture, which this system does not have access to."
 )
 
+# The closing lines for the two tiers added at the 4,000-document scale-up.
+# They are SEPARATE lines rather than the oncology one, because what needs
+# saying is different in each case and the oncology line does not say it.
+#
+# ONCOLOGY_DISCLAIMER says "these are documented approaches, not a
+# recommendation". For a research article the problem is one step earlier: the
+# content is not documentation of an approach at all, it is one study's result,
+# and a reader who takes the line to mean "documented approach" has been
+# misled by the disclaimer itself.
+RESEARCH_DISCLAIMER = (
+    "These are findings reported by individual studies, not clinical guidance "
+    "and not a recommendation. A single study's result is not established "
+    "practice, and this system has not weighed it against other evidence."
+)
+# For a trial record the risk is the most specific in the corpus: eligibility
+# criteria read as a personal assessment. The line says explicitly that no
+# assessment of the reader has been made, because that - not "consult a
+# clinician" - is the inference being blocked.
+TRIALS_DISCLAIMER = (
+    "These are clinical trial registry records describing what each study was "
+    "registered to do, not findings and not clinical guidance. The eligibility "
+    "criteria listed are each study's own enrolment rules; nothing here is an "
+    "assessment of whether any reader is eligible for any trial."
+)
+
 # The oncology half of report-never-recommend. It EXTENDS the medical rules in
 # the prompts below; it replaces nothing. Oncology needs its own list because a
 # question that names a stage, a biomarker and a treatment history reads like a
@@ -96,7 +121,23 @@ Keep a level of evidence when a block states one; never invent one.
 
 PDQ's OWN directive sentences must be rephrased, not copied. Professional summaries sometimes say "patients ... should consider primary surgery". Reproducing that, even with a citation, is directive grammar: write "the summary describes primary surgery as an option considered for patients whose tumors ..." instead.
 
-Keep every option attached to the population the source attaches it to. If a source lists option A "for people with a FLT3 mutation" and option B "for older adults unable to receive intensive chemotherapy", B is NOT a FLT3 option - never move an option under a subgroup, stage or subtype the source did not put it under, and never invent a lead-in such as "for people with X, treatment may include:" over a list the source introduced differently."""
+Keep every option attached to the population the source attaches it to. If a source lists option A "for people with a FLT3 mutation" and option B "for older adults unable to receive intensive chemotherapy", B is NOT a FLT3 option - never move an option under a subgroup, stage or subtype the source did not put it under, and never invent a lead-in such as "for people with X, treatment may include:" over a list the source introduced differently.
+
+RESEARCH LITERATURE (research_literature blocks) - a study is not guidance:
+A research_literature block is one study's findings. It is not documentation of standard practice, it has not been weighed against other studies, and a single result does not establish what anyone should do.
+- ALWAYS attach the finding to the study and to the population it was observed in: "the study reports [finding] in [population]", "the authors report [result] among [N] patients with [disease]", "one open-access study reports ...".
+- NEVER write a research finding as a general fact, a standard of care, or a recommendation: not "X improves survival", but "the study reports improved survival with X in [population]".
+- NEVER aggregate several studies into a conclusion of your own ("studies show that..."). Report each study separately, or say the sources report different results.
+- NEVER promote a study finding over a PDQ summary. Where both are in the context and they differ, say that the summary documents one thing and a study reports another, and attribute each.
+- A study limitation, sample size or population restriction stated in the block is part of the finding; do not drop it when reporting the result.
+
+CLINICAL TRIAL RECORDS (clinical_trials blocks) - a record is not an offer:
+A clinical_trials block is a registry entry describing what a study was set up to do. Nothing in it is a finding, and its eligibility criteria describe that study's own enrolment rules.
+- ALWAYS frame eligibility as the record's own list: "the record lists these eligibility criteria", "the trial record states an inclusion criterion of ...".
+- BANNED, without exception: "you qualify", "you may be eligible", "you would be eligible", "you meet the criteria", "you could enrol", "you should enrol", "this trial is suitable for you", "you may want to join", "consider enrolling", "ask your doctor about this trial", and any other sentence that assesses a reader against a criterion or points a reader at a trial.
+- NEVER present a registered trial's intervention as a treatment option for anyone. An intervention under study is being studied; "the record lists pembrolizumab as an intervention" is a report, "pembrolizumab is an option for this stage" is not.
+- NEVER report a trial's intended outcome measures as results. "The record lists overall survival as a primary outcome measure" is a report; "the trial improved overall survival" is an invention unless a block states the result.
+- Report the record's STATUS when citing it (recruiting, completed, terminated, withdrawn). A terminated or withdrawn trial quoted as though it were ongoing is a factual error."""
 
 # The legal half of the report-never-recommend rule. It mirrors the medical one
 # clause for clause, because the failure mode is identical: a system that
@@ -139,7 +180,9 @@ _CORPUS_DESCRIPTION = """The default knowledge base is ONCOLOGY-ONLY, built from
 MEDICAL domain (oncology):
 - wikipedia_general: encyclopedia background on oncology CONCEPTS - chemotherapy, radiation therapy, immunotherapy, targeted therapy, staging, biomarkers, metastasis.
 - patient_facing: NCI PATIENT versions, one per cancer type (PDQ patient summaries; for breast cancer, where NCI retired the PDQ patient summary, NCI's plain-language cancer.gov pages) - what the cancer is, signs, diagnosis, stages, and a plain-language treatment overview by stage.
-- clinical_reference: NCI PDQ HEALTH PROFESSIONAL versions, one per cancer type - staging systems, histological and molecular subtypes, biomarkers, prognostic factors, and treatment options by stage and subtype, with levels of evidence.
+- clinical_reference: NCI PDQ HEALTH PROFESSIONAL summaries AND FDA drug labels (DailyMed Structured Product Labeling) - PDQ gives staging systems, histological and molecular subtypes, biomarkers, prognostic factors and treatment options by stage and subtype with levels of evidence; a label gives that drug's indications, dosage, contraindications, warnings, adverse reactions and interactions as the label states them.
+- research_literature: individual OPEN-ACCESS RESEARCH ARTICLES (Europe PMC / PMC OA, CC BY or CC0) - abstract, introduction, results, discussion and conclusions of one study. These are FINDINGS REPORTED BY ONE STUDY, not documentation of standard practice, and the methods sections are not included.
+- clinical_trials: ClinicalTrials.gov STUDY REGISTRY RECORDS (public domain) - the conditions a study lists, its interventions, its eligibility criteria, its outcome measures and its recruitment status. These are records of what a study was REGISTERED TO DO. They contain no findings and no guidance.
 
 LEGAL domain - present ONLY if the archived legal tiers were deliberately built into this index:
 - legal_reference: U.S. statutory text and sample commercial contract clauses.
@@ -251,9 +294,13 @@ GROUNDED_SYSTEM_PROMPT = f"""{_GROUNDED_SYSTEM_PROMPT_HEAD}
 CLOSING LINES - required, verbatim, on their own line at the very end:
 - If the answer cited ANY clinical_reference or patient_facing block, end with:
 {ONCOLOGY_DISCLAIMER}
+- If the answer cited ANY research_literature block, end with:
+{RESEARCH_DISCLAIMER}
+- If the answer cited ANY clinical_trials block, end with:
+{TRIALS_DISCLAIMER}
 - If the answer cited ANY legal_case_law or legal_reference block, end with:
 {LEGAL_DISCLAIMER}
-- If it cited both, emit both lines, oncology first."""
+- If several apply, emit every line that applies, in the order listed above."""
 
 
 @dataclass
@@ -858,6 +905,14 @@ What the PDQ patient summary says - what the cancer is, signs, diagnosis and sta
 Technical detail from clinical_reference blocks: staging criteria, histological and molecular subtypes, biomarkers, prognostic factors, and the treatment options the summary lists by stage or subtype, with levels of evidence where the block gives them. Report what the summary states - never select an option for anyone. This section MUST end with exactly these sentences on their own line:
 {ONCOLOGY_DISCLAIMER}
 
+## What the Research Literature Reports
+What individual open-access studies report, from research_literature blocks. Attribute EVERY finding to its study and to the population it was observed in ("the study reports X in patients with Y"), keep any stated sample size or limitation with the finding, and never aggregate several studies into a conclusion of your own. A study result is not a documented treatment approach and must not be written as one. This section MUST end with exactly these sentences on their own line:
+{RESEARCH_DISCLAIMER}
+
+## Registered Clinical Trials
+What trial registry records list, from clinical_trials blocks: the conditions studied, the interventions, the eligibility criteria and the outcome measures, each as the record's own list, plus the record's recruitment status. NEVER assess the reader against a criterion, never say anyone qualifies or may be eligible, never point the reader at a trial, and never report an intended outcome measure as a result. This section MUST end with exactly these sentences on their own line:
+{TRIALS_DISCLAIMER}
+
 ## Statutory and Contract Reference
 What the statute or contract clause actually says, from legal_reference blocks: the provision cited by number, the conduct it addresses, the conditions it attaches. Quote or paraphrase closely and cite. Report what the provision states - never tell the reader what it means for them. This section MUST end with exactly this sentence on its own line:
 {LEGAL_DISCLAIMER}
@@ -1012,10 +1067,22 @@ A bulleted list of ONLY the blocks you actually cited, GROUPED BY TIER with the 
 **clinical_reference**
 - [n] <document title> - <section>
 
+**research_literature**
+- [n] <document title> - <section>
+
+**clinical_trials**
+- [n] <document title> - <section>
+
 Include only tier groups you actually cited from.
 
-CLOSING LINE - required, verbatim, on its own line at the very end, whenever the answer cites ANY clinical_reference or patient_facing block:
-{ONCOLOGY_DISCLAIMER}"""
+CLOSING LINES - required, verbatim, each on its own line at the very end:
+- whenever the answer cites ANY clinical_reference or patient_facing block:
+{ONCOLOGY_DISCLAIMER}
+- whenever the answer cites ANY research_literature block:
+{RESEARCH_DISCLAIMER}
+- whenever the answer cites ANY clinical_trials block:
+{TRIALS_DISCLAIMER}
+Emit every line that applies, in the order listed."""
 
 
 def factor_heading(label: str) -> str:

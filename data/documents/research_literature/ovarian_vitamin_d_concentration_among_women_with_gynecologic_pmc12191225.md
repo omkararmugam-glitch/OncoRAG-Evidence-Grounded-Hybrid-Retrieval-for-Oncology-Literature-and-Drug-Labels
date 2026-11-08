@@ -1,0 +1,83 @@
+# Vitamin D Concentration Among Women with Gynecological Cancers
+
+> Source: https://europepmc.org/article/PMC/PMC12191225
+> Open-access research article, full text from Europe PMC / PMC OA.
+> License: cc by
+> Journal: Cancers; published 2025
+> DOI: 10.3390/cancers17121987
+> Curated excerpt: abstract, introduction, results, discussion and conclusions only. Methods, references, figures, tables, acknowledgements, author lists and funding statements removed.
+> Research findings, not clinical guidance. Not medical advice.
+
+## Abstract
+
+Keywords: vitamin D, oncology, ovarian cancer, cervical cancer, endometrial cancer
+
+## Introduction
+
+Calcitriol, the active form of vitamin D3, is a fat-soluble vitamin mostly produced in the human body through exposure to sunlight. Under ultraviolet B (UVB) radiation, 7-dehydrocholesterol in the skin is converted to cholecalciferol, which is then hydroxylated in the liver to form 25-hydroxyvitamin D3, and subsequently in the kidneys to 1,25-dihydroxyvitamin D3, the main active hormone. The secondary source of vitamin D3 is dietary intake, mainly from fish, butter, eggs and vegetable oils.
+
+Vitamin D is mainly responsible for calcium and phosphate metabolism. Nevertheless, some authors claim it should be called a hormone because it is responsible for many regulatory processes in the body, including the expression of many genes that may play a role in the pathogenesis of cancer and the modulation of the immune system. In addition to its anti-cancer effect, vitamin D3 is believed to have a positive effect on the cardiovascular system, reducing the risk of cardiovascular events, and positively influencing the immune system and carbohydrate metabolism.
+
+In recent years, more attention has been paid to the anti-cancer effect of vitamin D. Many studies have noted a relationship between low vitamin D3 concentrations and a higher incidence of cancer. It has been observed that vitamin D may have a protective effect on gynecological cancers including ovarian, endometrial and cervical cancer, as well as many other types of cancer, such as colon, breast, prostate, melanoma, and some leukemias and lymphomas.
+
+The effect of vitamin D3 on the etiopathogenesis of gynecological cancers is not fully elucidated. However, many studies postulate that adequate vitamin D3 concentrations may have a protective effect against ovarian cancer  and cervical cancer. The evidence for an association between vitamin D and endometrial cancer is not fully consistent.
+
+Vitamin D3 has been shown to inhibit the proliferation of cancer cells in vitro. The inhibition of cancer cell division is achieved by blocking cell cycle checkpoints, reducing transcription factors, and influencing the epithelial–mesenchymal transition, which results in the inhibition of cancer cell migration and invasion. Moreover, vitamin D reduces the level of telomerase in ovarian cancer cells, which translates into the induction of apoptosis. The result is the inhibition of the growth of many ovarian cancer cell lines. In vivo and in vitro studies have also demonstrated the effect of vitamin D on inhibiting the metastasis of ovarian cancer to the omentum.
+
+The aim of this study was to evaluate the vitamin D concentration in patients with gynecological cancers compared to non-oncological patients and to assess the vitamin D concentration depending on the histopathological type of the tumor.
+
+## Results
+
+**3.1. Patients.** In this study, we analyzed the medical records of 686 patients hospitalized between March 2021 and July 2023 at the Department of Obstetrics, Gynecology, and Oncologic Gynecology in Katowice, Poland. All patients were white, Polish-born women.
+
+We divided our cohort (n = 686 patients) into oncological patients with a histopathologically confirmed malignancy postoperatively (Group A—oncological patients; n = 472, 69%) and non-oncological patients (Group B—non-oncological patients, n = 214; 31%). The basic characteristics of the study participants are summarized in. Both groups were comparable in terms of age (p > 0.05), BMI (p > 0.05), comorbidities like diabetes, hypertension and ischemic heart disease (p > 0.05), smoking status (p > 0.05), the frequency of oral contraceptive use and urban residency (p > 0.05).
+
+Among oncological patients, 283 (60%) were patients with ovarian cancer, 135 (29%) had endometrial cancer and 54 (11%) had cervical cancer. Among non-oncological patients, 52 (24.3%) had uterine fibroid and 162 (75.7%) had benign ovarian lesions. Detailed histopathological results are presented in.
+
+**3.2. Surgery.** Of the total patients, 266 patients (39%) underwent laparotomy, 404 (59%) underwent laparoscopy, and 16 patients (2%) were disqualified from surgery due to their poor general condition and failure to meet anesthesia qualifications. In patients who were not eligible for surgery, the diagnosis of cancer was either confirmed or excluded through dilation and curettage (D&C), cervical biopsies, or CT-guided biopsy for histopathological examination.
+
+**3.3. Vitamin D Concentration.** We have shown that the median concentration of vitamin D is significantly reduced in oncological patients compared to non-oncological patients (23 (17, 33) ng/mL vs. 28 (21, 36) ng/mL, p < 0.001)—.
+
+Vitamin D deficiency was observed in 69% of oncological patients compared to 55% of non-oncological patients (p < 0.001).
+
+Among oncological patients, those with ovarian cancer had the lowest median vitamin D concentration (22 (16, 32) ng/mL), followed by patients with endometrial cancer (24 (18, 35) ng/mL) and cervical cancer (26 (20, 31) ng/mL). Compared to non-oncological patients, significantly lower levels were found in ovarian and endometrial cancer patients (p < 0.001), whereas the difference for cervical cancer was not statistically significant (p = 0.1).
+
+Among ovarian cancer patients, the most common ovarian cancers were serous adenocarcinoma (169 patients, 60%), endometroid adenocarcinoma (15 patients, 5%), clear cell carcinoma (11 patients, 4%), and borderline tumors (34 patients, 12%). We assessed the vitamin D levels in patients with various histopathological types of ovarian cancer. Due to the small sample size, patients with mucinous adenocarcinoma (5 patients, 2%), undifferentiated carcinoma (3 patients, 1%) and other rare subtypes were excluded from further analysis. No significant differences (p = 0.07) in vitamin D concentrations were observed between various histopathological types of ovarian malignant tumors, as shown in.
+
+No correlation was found between vitamin D concentrations and age (r = 0.03, p > 0.05). A negligible negative correlation was observed with BMI (r = −0.095, p = 0.03).
+
+No significant difference in vitamin D levels was found between rural and urban residents overall (median 26 (20, 33) ng/mL vs. 24 (18, 34) ng/mL, p > 0.05). However, when stratified by disease status, urban oncological patients had significantly lower vitamin D levels than their non-oncological counterparts (p < 0.001), a difference not observed in rural patients (p = 0.11).
+
+Since 2021, the Department of Obstetrics, Gynecology, and Oncologic Gynecology in Katowice has implemented a prehabilitation program, which includes correcting vitamin D deficiency preoperatively. Among the 472 oncological patients, 110 participated in this program. A significant increase in vitamin D concentrations was observed during the prehabilitation period (median increase: 8 (1, 18) ng/mL, p < 0.001).
+
+## Discussion
+
+This retrospective analysis revealed significantly lower vitamin D levels in oncological compared to non-oncological patients, especially among those with ovarian and endometrial cancer. No significant differences were found among various histological types of gynecological cancers. These findings align with the existing literature, which frequently reports vitamin D deficiency in cancer patients.
+
+Vitamin D deficiency is widespread, especially in developed countries, and is strongly influenced by geographic latitude. Research shows that deficiency (25-OH-D < 20 ng/mL) affects around 40% of Europeans and 22% of Americans and Canadians.
+
+The primary source of vitamin D is cutaneous synthesis via UVB radiation. Dietary intake and supplementation are secondary. Skin synthesis is significantly more effective, as shown by Punnonen et al., who found comparable levels of fat-soluble vitamins A and E between Finnish and Floridian women but double the vitamin D levels in the latter.
+
+There are many factors that limit the maintenance of appropriate vitamin D concentrations. One of the main factors is the geographical latitude inhabited by a given population. In addition, a low number of sunny days per year and a lack of skin exposure to sunlight further contribute to Vitamin D deficiency. The use of sunscreen, which limits vitamin D synthesis despite sun exposure, is another factor. Moreover, a patient’s BMI, skin melanin concentration, and skin pigmentation also influence vitamin D synthesis.
+
+In 1980, the Garland brothers noticed a link between living at higher latitudes, vitamin D deficiency, and an increased risk of malignant tumors. Since then, numerous studies have supported a link between sunlight exposure, vitamin D levels, and cancer occurrence. In our study, we found significantly lower vitamin D levels in patients with ovarian cancer compared to those with benign lesions. Similar findings were reported by Bakhru et al. and Web et al., who found significantly lower vitamin D concentrations in ovarian cancer patients compared to healthy individuals. Additionally, higher vitamin D levels in ovarian cancer patients were associated with longer survival. A meta-analysis by Keum et al. showed that vitamin D3 supplementation was associated with a 13% reduction in cancer mortality.
+
+However, not all studies confirm a link between vitamin D and the incidence of ovarian cancer. One Mendelian randomization study found little evidence of a linear association between the genetic determinants of circulating vitamin D and ovarian cancer risk, although the possibility of a low magnitude having clinically relevant effects could not be ruled out. In a study by Sajo et al., no clear association was found between serum vitamin D deficiency and the risk of ovarian cancer, although the median vitamin D levels were significantly lower in ovarian cancer patients than in cancer-free individuals (33.8 (23.0, 53.0) nmol/L vs. 50.0 (32.5, 93.0) nmol/L). This study was conducted in Africa, where sun exposure is significantly higher than in Europe or the U.S.. A meta-analysis by Xu et al. did not find that vitamin D reduced the risk of ovarian cancer. While important, this study focused primarily on vitamin D and calcium intake, rather than serum vitamin D levels. Similarly, a meta-analysis by Yin et al. found a tentative inverse association between circulating vitamin D and ovarian cancer, but this did not reach statistical significance, and the authors emphasized the need for further research.
+
+We also found significantly lower vitamin D concentrations in patients with endometrial cancer compared to non-oncological patients. A relationship was also noted between endometrial cancer risk and geographical latitude, solar radiation exposure, and vitamin D levels. A meta-analysis by McCullough et al. found no significant association between vitamin D intake and endometrial cancer risk; however, it should be noted that this study evaluated intake rather than circulating levels. As noted by Punnonen et al., diet alone may be an insufficient source of vitamin D—a point also acknowledged in this meta-analysis, which emphasized the need for studies including serum vitamin D levels and sun exposure assessments. A nested case–control study by Zeleniuch-Jacquotte et al. also showed no link between circulating vitamin D and endometrial cancer risk. Conversely, Yu et al. showed that dietary vitamin D may mitigate the carcinogenic impact of obesity on the endometrium. Given the limited number of studies, more research is needed to draw firm conclusions.
+
+Vitamin D is also believed to have an inhibitory effect on cervical cancer. A higher incidence of vitamin D deficiency was observed in patients with cervical intraepithelial neoplasia (CIN) and invasive cervical cancer. It has been shown that vitamin D may have a protective effect on cervical cancer by reducing the expression of oncogenic proteins and inhibiting the proliferation of cell lines. While HPV infection is the primary cause of cervical cancer, vitamin D may influence the HPV life cycle through antiviral effects. A randomized trial by Vahedpoor et al. showed the significant regression of CIN1 lesions over a 6-month period in women treated with vitamin D compared to those without supplementation.
+
+To our knowledge, no studies compared vitamin D concentrations across different histopathological types of gynecological cancers. In our study, we did not find that any particular histopathological type, including ovarian cancer, was associated with significantly lower vitamin D levels. However, due to the small number of patients with rare histopathological types, further studies on larger cohorts seem justified.
+
+Most studies to date confirm that populations living in urban areas have lower vitamin D concentrations compared to rural populations. However, some studies have reported the opposite, with higher levels in city residents. In our study, we did not find lower vitamin D levels among rural patients compared to urban ones. Notably, we observed significantly lower vitamin D concentrations among urban oncology patients, a trend not seen in rural patients. It should be emphasized that the rural patient group in our study was much smaller, and place of residence was not the primary focus of our investigation.
+
+In clinical practice, attention is paid to the treatment of vitamin D deficiency. In our department, as part of the prehabilitation program for patients scheduled for ovarian cancer surgery, one of the recommended interventions is preoperative vitamin D supplementation, especially in deficient patients. Among those in the program, a significant increase in vitamin D levels was observed during the prehabilitation period. While there is no strong evidence that higher vitamin D levels reduce postoperative complications, supplementation is recommended due to its general health benefits, improved prognosis, and reduced chemotherapy-related side effects.
+
+A key strength of our study is the large number of patients included, particularly those with ovarian, endometrial, and cervical cancers. To our knowledge, we are the first to analyze vitamin D levels across various histopathological types of ovarian cancer. Additionally, the patient group was homogeneous in terms of ethnicity and skin color, which is important when studying vitamin D concentrations.
+
+Nonetheless, our study has several important limitations. First, it is retrospective in design, which carries inherent limitations. We lacked data on prior vitamin D supplementation in both groups; however, given the large sample size, we believe any impact on the results is minimal. Additionally, we could not assess lifestyle, physical activity, occupational exposure, or socioeconomic status—all factors that may influence vitamin D levels. Another limitation is that vitamin D was assessed only once, on the day of surgical admission, with no prior measurements available. Finally, although the overall patient number was substantial, the sample size for rare histopathological types of ovarian cancer was too small for statistically significant conclusions.
+
+## Conclusions
+
+In conclusion, our study demonstrated significant vitamin D deficiency among oncology patients compared to non-oncological controls. Specifically, patients with ovarian and endometrial cancer exhibited markedly lower vitamin D levels. While we did not find a relationship between the vitamin D concentration and specific histopathological types of cancer, this is the first analysis of its kind, and further research is needed. Additionally, cancer patients living in urban areas had significantly lower vitamin D levels compared to non-oncological individuals, a pattern not observed among rural residents. In our patient population, ovarian and endometrial cancers were frequently associated with vitamin D deficiency. While this observation does not establish causation, it highlights the potential value of monitoring vitamin D levels and addressing deficiencies as part of broader cancer prevention and management strategies.

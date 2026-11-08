@@ -1,0 +1,110 @@
+# Outcomes and Toxicity of Stereotactic Radiotherapy in Non-small Cell Lung Cancer Patients With Interstitial Lung Disease: A Multicentre Cohort Study
+
+> Source: https://europepmc.org/article/PMC/PMC12743622
+> Open-access research article, full text from Europe PMC / PMC OA.
+> License: cc by
+> Journal: Cureus; published 2025
+> DOI: 10.7759/cureus.100124
+> Curated excerpt: abstract, introduction, results, discussion and conclusions only. Methods, references, figures, tables, acknowledgements, author lists and funding statements removed.
+> Research findings, not clinical guidance. Not medical advice.
+> Trimmed to ~3200 words.
+
+## Abstract
+
+Keywords: ild interstitial lung disease, lung sabr, non-small cell lung carcinoma (nsclc), radiation-induced toxicity, radio oncology
+
+## Introduction
+
+Lung cancer is the leading cause of cancer-related mortality globally, with non-small cell lung cancer (NSCLC) accounting for approximately 85% of all lung cancer cases. The burden of lung cancer remains substantial, with an estimated 2,480,700 new cases and over 1,817,500 deaths annually worldwide, with a 5-year survival rate of just 10-33% across all stages. Early-stage NSCLC (ES-NSCLC) typically refers to stages I and II disease, in which the tumour is confined to the lung and, in some cases, involves limited regional lymph nodes, but without distant metastasis. A curative approach may be surgical resection, though many patients are too comorbid.
+
+Stereotactic ablative body radiotherapy (SABR) has emerged as the preferred alternative in patients deemed inoperable. SABR delivers high-dose, targeted radiation in a limited number of fractions, with minimal exposure to surrounding tissue. Guidelines from the National Comprehensive Cancer Network (NCCN) recommend SABR not only for inoperable patients, but also increasingly support its use in operable patients who refuse surgery, or for whom surgery poses a significant risk. SABR provides acceptable overall survival (OS) and progression-free survival (PFS) with multiple prospective and retrospective studies reporting local control rates exceeding 68-95% at three years and OS of 37% at three years. Timmerman et al. reported a three-year local control rate of 98% in a phase II study involving inoperable ES-NSCLC patients, along with an OS rate of 55.8% at 3 years. These outcomes are particularly significant given the generally poor prognosis of untreated ES-NSCLC in inoperable patients. Importantly, SABR achieves these outcomes with minimal invasiveness and a relatively low toxicity profile.
+
+However, risks, such as radiation pneumonitis, rib fractures, and chest wall pain, must be acknowledged and mitigated through careful planning and adherence to dose constraints. Additional non-pulmonary toxicities also need to be considered, such as fatigue and dermal reactions. Studies have reported rates of severe toxicities as high as 16-27%, with pneumonitis being the most frequent grade 3 or greater toxicity (Common Terminology Criteria for Adverse Events (CTCAE) v5.0). Some have continued further, describing central tumour location, large planning target volume, and large gross target volume as prognostic factors for these severe toxicities. Despite these potential adverse effects, the high rates of tumour control, favourable survival outcomes, and improved quality of life have positioned SABR as a frontline treatment for ES-NSCLC.
+
+Interstitial lung disease (ILD) refers to a heterogeneous group of pulmonary disorders characterised by inflammation and fibrosis of the lung interstitium, leading to impaired gas exchange and progressive respiratory dysfunction. Common ILD subtypes include usual interstitial pneumonia (UIP), exposure-related ILD, and unclassifiable ILD. NSCLC patients with pre-existing ILD are at elevated risk for SABR-related toxicity, particularly radiation pneumonitis(RP), which may manifest more severely and with higher mortality than in patients without ILD. This increased susceptibility is likely due to the underlying fibrotic and inflammatory milieu present in ILD, which shares pathogenic features with RP, as well as their shared trigger of epithelial injury. SABR in those with ILD presents a heightened risk of radiation-induced lung injury, including grade 5 (CTCAE) toxicities. To reduce this risk, several measures have been developed and increasingly implemented in clinical practice. Key strategies include modification of the radiation dose and fractionation, careful patient selection, and the use of advanced treatment planning techniques. Reduced total doses and more protracted fractionation schedules (e.g., five or more fractions rather than three) have been employed to lower the biologically effective dose (BED) to surrounding lung tissue, thereby decreasing the risk of RP.
+
+The phase II, non-randomised control trial ASPIRE-ILD demonstrated that SABR can provide meaningful survival benefit in those with ES-NSCLC and ILD with acceptable rates of serious toxicity, by applying ILD-adapted dose constraints and conservative dose delivery. The trial yielded results of 79% one-year OS, 74% one-year PFS, 92% two-year local control, and only 8% grade 5 toxicities, with the risk of grades 3-5 toxicities at half of those reported in a 2017 systematic review. Palma et al. summarise that, “the toxic effect rates observed in [the] trial are within the range accepted in oncology in the delivery of curative-intent treatment”. However, on balance, alternative therapies to SABR should also be considered after careful consideration of the individual patient. We have selected ASPIRE-ILD as an important comparator due to its providing novel, prospective data in a patient population historically cautiously approached with SABR. In light of the evidence published by ASPIRE-ILD, we have subsequently conducted what is, to our knowledge, the first real-world cohort analysis of patients with both ES-NSCLC and ILD treated with SABR using modified fractionation protocols.
+
+## Results
+
+Between February 2020 and May 2025, a total of 13 patients with ES-NSCLC and ILD were identified from institutional radiotherapy databases. After applying the eligibility criteria, two patients were excluded due to the absence of radiographic evidence of ILD on HRCT. The final cohort comprised 11 patients who received SABR and were included in the analysis.
+
+All patients were labelled “Patient 1-11” and, for continuity, were referred to solely by their assigned number.
+
+All 11 patients had complete outcome data available. Ten patients (90.9%) completed the planned SABR course, while one patient (9.1%) discontinued treatment after two fractions due to acute toxicity. Survival status and toxicity outcomes were confirmed through hospital records and electronic documentation.
+
+The cohort included 11 patients with a median age of 79.9 years (73.3-90.0) at the time of initiation of radiotherapy. All patients had a confirmed diagnosis of stage I-II NSCLC and radiological evidence of ILD on HRCT. Most patients were male (n = 6, 54.5%). Median ILD GAP index was 3.0 (2.0-5.0).
+
+Idiopathic interstitial pneumonia (IIP) was observed in five patients (45.5%). ILD with a known cause or association was present in four patients (36.4%). Unclassifiable ILD was identified in two patients (18.2%).
+
+Exposure-related ILD (asbestos-related) was observed in two patients (18.2%). Connective tissue disease-associated ILD related to rheumatoid arthritis (CTD-ILD (RA)) with a UIP pattern was present in two patients (18.2%). Idiopathic pulmonary fibrosis (IPF) with a UIP pattern, including the combined pulmonary fibrosis and emphysema (CPFE) phenotype, was identified in four patients (36.4%), of whom two had a CPFE phenotype. Desquamative interstitial pneumonia (DIP), which was smoking-related and associated with a CPFE phenotype, was observed in one patient (9.1%). Unclassifiable ILD was identified in two patients (18.2%).
+
+The ECOG performance status was as follows: An ECOG performance status of 0-1 was observed in three patients (27.3%). An ECOG score of 2 was present in five patients (45.5%). An ECOG score of 3 was observed in three patients (27.3%).
+
+The median DLCO was 70.0% predicted (range, 22.0-84.0%). A DLCO value <40% predicted was observed in one patient (9.1%), while the remaining ten patients (90.9%) had DLCO values ≥40% predicted. The median forced expiratory volume in one second (FEV1) was 87.0% predicted (range, 51.0-99.0%), and the median forced vital capacity (FVC) was 89.0% predicted (range, 49.0-105.0%).
+
+SABR was delivered in five fractions in eight patients (72.7%) and in eight fractions in three patients (27.3%).
+
+There were no missing data for any of the key clinical, functional, or dosimetric variables. Table summarises the patient characteristics, ILD subtypes, and baseline lung function.
+
+In this cohort, all patients (n = 11) experienced a SABR-related toxicity. The median time to toxicity was three months (95% CI: 1.73-3). Grade ≥3 treatment-related toxicities occurred in four of 11 patients (36.4%). Patients with a grade ≥3 toxicity had an earlier median time to toxicity of 2.2 months, with three patients dying as a result of SABR-related toxicity. Figure denotes toxicity hazard as a result of SABR.
+
+Patient 6 discontinued after two of five planned SABR fractions and died 36 days later from radiation pneumonitis with lower respiratory tract infection. Patient 7 died 97 days post-SABR from radiation pneumonitis with recurrent pneumonia. Patient 9 died 232 days post-SABR from recurrent pneumonia with concurrent pulmonary fibrosis.
+
+Patient 5 developed decompensated heart failure 461 days post-SABR (Dmean heart 21.0 Gy; with a heart tolerance of 46 Gy). Patient 9 developed hypoxia requiring long-term oxygen therapy 162 days post-SABR.
+
+Events included pulmonary fibrosis (n = 6), radiation pneumonitis (n = 3), fatigue (n = 2), pneumonia (n = 2), chest wall pain (n = 1), atelectasis (n = 1), and bronchiectasis (n = 1).
+
+Adverse events by CTCAE v5.0 grade and time to onset are summarised in Table.
+
+After a median follow-up time of 21.9 months (95% CI: 12.3-21.9 months), the median PFS was 8.63 months (95% CI: 6.93-8.63 months) with four of the patients having either local or metastatic progression. The median OS was 16.3 months (95% CI: 7.03-16.3 months). The predicted percentage of patients alive one year post completion of treatment was 60.6%. Figure denotes the PFS and OS of the cohort.
+
+Local control was achieved in nine of 10 patients (90.0%), with Patient 6 excluded due to death prior to planned imaging. Local failure occurred in two patients (18.2%), both within the SABR high-dose region at 208 and 508 days, respectively.
+
+Four patients experienced progression of their disease. Regarding the total number of progression events, two patients experienced local recurrence, three developed regional progression involving precarinal or paratracheal lymph nodes, and one developed distant progression with brain metastases at 831 days. Progression events are summarised in Table, divided per patient.
+
+Given the small sample size (n = 11), formal multivariable modelling was not feasible. However, clinically meaningful subgroup analyses were performed to explore potential predictors of toxicity and survival.
+
+One patient (9.1%) had a DLCO <40%, while 10 patients (90.9%) had a DLCO ≥40%. One grade 5 toxicity occurred in the single patient (1/1) with DLCO <40%, while two occurred in the ten patients (2/10) with DLCO ≥40%. Fisher’s exact test did not demonstrate a statistically significant association between DLCO <40% and treatment-related death.
+
+Exposure-related ILD (asbestos-related) (n = 2; 2/11 patients): grade ≥3 toxicity was observed in two patients (0%).
+
+CTD-ILD (RA, UIP pattern) (n = 2; 2/11 patients): grade ≥3 toxicity was observed in one of two patients (50.0%), with two events in Patient 9 (one grade 3 and one grade 5).
+
+IPF (UIP pattern, including CPFE phenotype) (n = 4; 4/11 patients): grade ≥3 toxicity was observed in one of four patients (25.0%), consisting of one grade 5 event in Patient 7.
+
+DIP (smoking-related, CPFE phenotype) (n = 1; 1/11 patients): grade ≥3 toxicity was observed in one patient (100%), with one grade 5 event in Patient 6.
+
+Unclassifiable ILD (n = 2; 2/11 patients): grade ≥3 toxicity was observed in one of two patients (50.0%), with one grade 3 event in Patient 5.
+
+When grouped by major subtype, patients with IIP (IPF including UIP pattern and CPFE phenotype, DIP smoking related to CPFE phenotype) had grade ≥3 toxicity in 40.0% (2/5) of patients. Patients with ILD with a known cause (asbestos-related, CTD-ILD (RA) with UIP pattern) had grade ≥3 toxicity in 25.0% (1/4) of patients. Patients with unclassifiable ILD had grade ≥3 toxicity in 50.0% (1/2) of patients. Fisher’s exact test did not find a statistically significant association between ILD subtype and grade ≥3 toxicity.
+
+The cohort had a median BED of 33.2 Gy, an upper quartile of 49.3 Gy, and a lower quartile of 30.35 Gy. The distribution of the data can be seen in Table. BED was stratified by: BED > median, and BED < median. Our results showed that those patients whose BED exceeded the median did not have a statistically significant increased risk of grade ≥3 toxicity, which was assessed using Fisher’s exact test.
+
+Patients were also stratified according to the number of fractions, with 8/11 patients receiving SABR therapy delivered in five fractions (72.7%). Fisher's exact test did not demonstrate a statistically significant difference in the incidence of grade ≥3 toxicity and the fractionation schedule.
+
+When stratified by ECOG performance status, patients with an ECOG of 0-1 (3/11 patients) had no statistically significant increase in OS, PFS, or grade ≥3 toxicity risk. However, patients with a worse performance status did have an estimable median OS of 16.3 months (95% CI: 7.03-16.3 months).
+
+## Discussion
+
+This retrospective cohort study supports the potential consideration of delivering SABR in patients with ES-NSCLC and coexisting ILD, even in a population with high-risk features such as impaired pulmonary function and predominant UIP patterns. At a median follow-up of 21.9 months (95% CI: 12.3-21.9 months), the median OS was 16.3 months (95% CI: 7.03-16.3 months) and the median PFS was 8.63 months (95% CI: 6.93-8.63 months). Local control at first planned imaging was 90.0%. The predicted percentage of patients alive one year post completion of treatment was 60.6%.
+
+However, treatment-related toxicity was substantial: four of 11 patients (36.4%) experienced grade ≥3 toxicities, with three deaths (27.3%) attributed to radiation pneumonitis or pneumonia. Two of the three patients with a CPFE phenotype (66.7%) died within one year, although this only represented 40.0% (2/5) of IIP patients. The third death was a patient with CTD-ILD (RA) with a UIP pattern, which only represented 25.0% (1/4) of the ILD with a known cause major category. While DLCO <40% can be considered a high-risk threshold, our findings did not demonstrate a statistically significant association with treatment-related mortality in this cohort. However, low statistical power is noted due to the small sample size. These data support further prospective evaluation of modified SABR regimens in vulnerable populations.
+
+Several limitations constrain the generalisability and statistical robustness of this study. The small sample size (n = 11) limits statistical power, precludes multivariable modelling, and restricts inference beyond descriptive and univariable analyses. Although multicentre, as a retrospective study, it is inherently susceptible to selection bias, incomplete capture of confounders, and variability in documentation. While institutional standards were followed for imaging interpretation, SABR delivery, and toxicity grading, heterogeneity in ILD subtype diagnosis and management may persist. Furthermore, the absence of a comparator group (e.g., ILD-negative patients or alternative treatments) precludes direct comparisons of safety and efficacy. These findings should therefore be interpreted cautiously and regarded as hypothesis-generating rather than definitive.
+
+This study represents, to our knowledge, the first real-world cohort analysis to evaluate SABR outcomes in patients with ES-NSCLC and coexisting ILD following the ASPIRE-ILD recommendations. While ASPIRE-ILD offered critical prospective data supporting the use of modified SABR dose constraints in a carefully selected ILD population, our cohort captures outcomes in a broader clinical setting, including patients with DLCO <40%, poorer ECOG performance status, and diverse ILD subtypes such as CPFE, that would have likely been excluded from controlled trials. Furthermore, whilst ASPIRE-ILD participants were treated with a five-fraction regimen, this cohort was treated with either five or eight fractions, taking into account more vulnerable patients with ultracentral tumour location.
+
+Despite SABR protocols being largely aligned with ASPIRE-ILD recommendations (i.e., higher fraction regimen), treatment-related toxicity remained substantial: 36.4% of patients experienced grade ≥3 events, and 3 (27.3%) died from treatment-related causes. Although no subgroup analysis showed a significant association with severe toxicity or a change in OS, this cohort’s toxicity burden remained high. Underscoring the importance of risk stratification for physiologically impaired groups and reminding clinicians of the challenges of translating clinical trial protocols into routine practice. Furthermore, the lack of significance in a small and statistically limited cohort does not exclude the risk of morbidity or mortality. This study could have considered the utility of measuring DLCO both pre- and post-SABR as a supplementary indication of treatment-related morbidity. However, due to incomplete post-SABR data, this could not be meaningfully evaluated.
+
+Nonetheless, median OS was 16.3 months and local control rates were 90.0%, compared to a median OS of 25 months and local control of 92% within ASPIRE-ILD. Median OS in untreated NSCLC, even at early stages, was estimated at 13 months by Raz et al.. This demonstrates that, with careful implementation, meaningful disease control remains achievable in real-world high-risk cohorts. Importantly, 66.7% (2/3) of fatal toxicities occurred early, within six months of treatment, and the third occurred within nine months; the first two fatalities were from radiation pneumonitis with pneumonia, and the final fatality was from pneumonia alone. Mirroring the early toxicity window reported in ASPIRE-ILD. This pattern aligns with the established temporal progression of radiation-induced lung injury after SABR, in which acute inflammatory changes such as radiation pneumonitis typically emerge within the first few months and evolve into chronic fibrotic remodelling beyond approximately six months. Recognition of this six- to 12-month period as a critical window for post-treatment monitoring is particularly relevant for patients with coexisting ILD, who are at heightened risk of early and severe toxicity. The value of implementing a structured surveillance period following SABR should be recognised in real-world practice.
+
+Taken together, this data highlights the potential consideration of SABR in ILD patients with ES-NSCLC, but also the need for heightened caution in physiologically impaired patients. Future prospective studies should expand inclusion criteria to reflect real-world complexity and incorporate stratification models that integrate DLCO, ILD subtype, and performance status to optimise SABR delivery and minimise harm in this vulnerable population. Comprehensive real-world guidance should be synthesised to provide evidence-based direction on patient follow-up and risk stratification in ES-NSCLC patients with ILD undergoing SABR. Recommendations for a structured surveillance programme may include regular clinical assessments every three months during the first year post-treatment to monitor symptom burden and detect early respiratory changes. Scheduled CT imaging at approximately three to six months and again at 12 months to facilitate the identification of acute pneumonitic changes in the early phase and evolving fibrotic alterations later in the course. Pulmonary function testing, including spirometry and DLCO, to be performed at baseline, six months, and 12 months, in accordance with ATS/ERS standards.
+
+The heterogeneous and real-world demographics within our cohort included subgroups frequently excluded from prospective trials. Notably, individuals with DLCO <40%, ECOG performance status 2-3, and diverse ILD subtypes, including CPFE and unclassifiable forms, reflecting the complexity of patients encountered in routine clinical practice. To our knowledge, this is the first report to evaluate outcomes following the implementation of ASPIRE-ILD-informed fractionation schedules within an unselected, real-world ILD population.
+
+The design of this multicentre cohort enhances its relevance to everyday oncology practice, where rigid trial eligibility thresholds may not reflect clinical reality. Despite the modest sample size, our findings yield valuable hypothesis-generating evidence supporting the need for individualised treatment strategies in this high-risk group. Specifically, diffusion capacity, ILD subtype, and performance status should be considered in future stratification models. Validation in larger, multicentre cohorts will be essential to confirm these observations and guide risk-adapted SABR protocols in ILD-associated NSCLC.
+
+This study received no external funding. The authors declare that no commercial or financial relationships influenced the study design, data collection, analysis, interpretation, or manuscript preparation. The research was conducted independently as part of an institutional clinical service evaluation.
+
+## Conclusions

@@ -1,0 +1,101 @@
+{
+  "question": "What does the label state?",
+  "answer_markdown": "## What the Clinical Reference States\n\nThe documentation states that the first decision regarding systemic therapy is\nwhether it should be given before or after surgery [1].\n\n## What Patient-Facing Material Says\n\nPlain-language material describes the available types of treatment [2].\n\nThis describes documented treatment approaches, not a recommendation. Cancer\ntreatment decisions require an oncologist's evaluation of the complete\nclinical picture, which this system does not have access to.\n",
+  "mode": "full",
+  "generation_unavailable": null,
+  "refusal": {
+    "refused": false,
+    "by": "none",
+    "reason": null,
+    "gate_score": 8.1,
+    "pool_floor": -3.0
+  },
+  "disclaimers": {
+    "required": [
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to."
+    ],
+    "added_by_code": [],
+    "model_complied": true
+  },
+  "citations": {
+    "verified": [
+      1
+    ],
+    "invalid_numbers": [],
+    "uncited_block_numbers": [],
+    "has_any_citation": true,
+    "is_clean": true
+  },
+  "context_blocks": [
+    {
+      "number": 1,
+      "chunk_id": "clinical_reference/fake_doc::0",
+      "document_id": "clinical_reference/fake_doc",
+      "title": "Fake Document",
+      "section": "Indications and Usage",
+      "source_tier": "clinical_reference",
+      "source_url": "https://example.org/fake",
+      "text": "The documentation states an indication for a fake condition.",
+      "score": 8.1,
+      "retrieved_by_sub_questions": []
+    }
+  ],
+  "sections_included": [
+    {
+      "tier": "clinical_reference",
+      "heading": "Clinical Reference (PDQ Health Professional Version)",
+      "best_score": 8.1
+    },
+    {
+      "tier": "patient_facing",
+      "heading": "Patient Information (NCI Patient Version)",
+      "best_score": null
+    }
+  ],
+  "rejected_tiers": [],
+  "retrieved": [
+    {
+      "rank": 1,
+      "chunk": {
+        "chunk_id": "clinical_reference/fake_doc::0",
+        "document_id": "clinical_reference/fake_doc",
+        "title": "Fake Document",
+        "section": "Indications and Usage",
+        "source_tier": "clinical_reference",
+        "section_role": "medical:indications",
+        "source_url": "https://example.org/fake",
+        "token_count": 42,
+        "text": "The documentation states an indication for a fake condition."
+      },
+      "score": 8.1,
+      "method": "hybrid+rerank",
+      "scores": {
+        "vector_score": 0.72,
+        "bm25_score": 11.4,
+        "rrf_score": 0.0325,
+        "rerank_score": 8.1,
+        "rerank_base_score": 8.1,
+        "rerank_boost": 0.0
+      },
+      "stage_ranks": {
+        "vector": 1,
+        "bm25": 2
+      },
+      "retrieved_by_sub_questions": []
+    }
+  ],
+  "decomposition": null,
+  "sub_retrievals": [],
+  "timings_ms": {
+    "retrieval_ms": 120.0,
+    "generation_ms": 900.0,
+    "total_ms": 1020.0
+  },
+  "model": "fake-model",
+  "provider": "fake",
+  "index_version": "5ebca85c362e1f9a",
+  "prompt_version": "prm0000000000000",
+  "request_id": "a5d95f2cda754cca",
+  "generated_at": "2026-11-08T19:43:59.336500Z",
+  "cached": false
+}

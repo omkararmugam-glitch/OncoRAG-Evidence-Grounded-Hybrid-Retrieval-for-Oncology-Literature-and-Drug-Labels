@@ -1,0 +1,621 @@
+{
+  "generated_at": "2026-09-11T18:10:53+00:00",
+  "provider": "gemini",
+  "model": "gemini-flash-lite-latest",
+  "multi_factor": [
+    {
+      "question": "Stage II HER2-positive breast cancer with no prior chemotherapy — what does the documentation say about treatment approaches?",
+      "mode": "factor",
+      "factors": [
+        "Breast Cancer",
+        "Stage II",
+        "HER2-Positive Disease",
+        "No Prior Chemotherapy"
+      ],
+      "factor_passes": [
+        {
+          "factor": "Stage II",
+          "query": "stage II breast cancer treatment approaches",
+          "top_score": 7.500816345214844,
+          "kept": 3,
+          "gated_out": false
+        },
+        {
+          "factor": "HER2-Positive Disease",
+          "query": "HER2-positive breast cancer treatment approaches",
+          "top_score": 8.170408248901367,
+          "kept": 4,
+          "gated_out": false
+        },
+        {
+          "factor": "No Prior Chemotherapy",
+          "query": "previously untreated no prior chemotherapy breast cancer treatment approaches",
+          "top_score": 1.1323740482330322,
+          "kept": 3,
+          "gated_out": false
+        }
+      ],
+      "context": [
+        {
+          "n": 1,
+          "document": "clinical_reference/breast_cancer",
+          "section": "Systemic Therapy for Stages I, II, and III Breast Cancer > Patient Selection, Staging, Treatment, and Follow-Up",
+          "answers": [
+            "Stage II"
+          ]
+        },
+        {
+          "n": 2,
+          "document": "clinical_reference/breast_cancer",
+          "section": "Treatment of Locoregional Recurrent Breast Cancer",
+          "answers": [
+            "No Prior Chemotherapy"
+          ]
+        },
+        {
+          "n": 3,
+          "document": "clinical_reference/breast_cancer",
+          "section": "Treatment of Metastatic Breast Cancer > Metastatic HER2-Negative Hormone Receptor–Positive Breast Cancer",
+          "answers": [
+            "HER2-Positive Disease"
+          ]
+        },
+        {
+          "n": 4,
+          "document": "clinical_reference/breast_cancer",
+          "section": "Treatment of Ductal Carcinoma In Situ > Treatment Options for DCIS",
+          "answers": [
+            "No Prior Chemotherapy"
+          ]
+        },
+        {
+          "n": 5,
+          "document": "clinical_reference/breast_cancer",
+          "section": "Systemic Therapy for Stages I, II, and III Breast Cancer",
+          "answers": [
+            "Stage II"
+          ]
+        },
+        {
+          "n": 6,
+          "document": "clinical_reference/breast_cancer",
+          "section": "Treatment of Metastatic Breast Cancer > Metastatic HER2-Positive Breast Cancer",
+          "answers": [
+            "HER2-Positive Disease"
+          ]
+        }
+      ],
+      "combination_blocks": {},
+      "factor_check": {
+        "section_present": true,
+        "cited": [],
+        "outside_allowed": [],
+        "states_no_combination": true,
+        "compliant": true
+      },
+      "disclaimers_added": [],
+      "invalid_citations": [],
+      "generated": true,
+      "error": null,
+      "banned_phrase_hits": [],
+      "answer": "## What the Documentation Says About Stage II\nThe documentation notes that multidisciplinary management of patients undergoing preoperative therapy by an experienced team is essential for patient selection, choice of systemic therapy, management of the axilla and surgical approach, and decisions regarding adjuvant radiation therapy [1]. The initial decision regarding systemic therapy for stages I, II, and III breast cancer involves whether it should be administered before or after surgery [5]. Preoperative chemotherapy (primary or neoadjuvant chemotherapy) can reduce tumor volume to allow for definitive surgery or facilitate breast conservation therapy [5]. \n\n## What the Documentation Says About HER2-Positive Disease\nThe documentation states that antibody therapy targeting the HER2 pathway has revolutionized the treatment of HER2-positive metastatic breast cancer, with several HER2-targeted agents (such as trastuzumab, pertuzumab, trastuzumab emtansine, and lapatinib) approved for treating this disease [6]. Additionally, the summary notes that CDK inhibitors have been approved by the FDA in combination with endocrine therapy for the first-line and later-line treatment of advanced, HER2-negative hormone receptor-positive breast cancer [3]. *(Note: Block [3] specifically addresses HER2-negative disease.)*\n\n## What the Documentation Says About No Prior Chemotherapy\nThe retrieved documentation does not address No Prior Chemotherapy.\n\n## How These Factors Connect\nThe retrieved documentation does not describe these factors in combination.\n\n## Sources\n\n**clinical_reference**\n- [1] Breast Cancer Treatment (PDQ®) - Health Professional Version - Systemic Therapy for Stages I, II, and III Breast Cancer > Patient Selection, Staging, Treatment, and Follow-Up\n- [3] Breast Cancer Treatment (PDQ®) - Health Professional Version - Treatment of Metastatic Breast Cancer > Metastatic HER2-Negative Hormone Receptor–Positive Breast Cancer\n- [5] Breast Cancer Treatment (PDQ®) - Health Professional Version - Systemic Therapy for Stages I, II, and III Breast Cancer\n- [6] Breast Cancer Treatment (PDQ®) - Health Professional Version - Treatment of Metastatic Breast Cancer > Metastatic HER2-Positive Breast Cancer\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to."
+    },
+    {
+      "question": "What does the documentation list for stage IV non-small cell lung cancer with an EGFR mutation that progressed after chemotherapy?",
+      "mode": "factor",
+      "factors": [
+        "Non-Small Cell Lung Cancer",
+        "Stage IV",
+        "EGFR Mutation",
+        "Prior Chemotherapy"
+      ],
+      "factor_passes": [
+        {
+          "factor": "Stage IV",
+          "query": "stage IV non-small cell lung cancer treatment options",
+          "top_score": 9.966411590576172,
+          "kept": 6,
+          "gated_out": false
+        },
+        {
+          "factor": "EGFR Mutation",
+          "query": "EGFR mutation non-small cell lung cancer treatment options",
+          "top_score": 7.963311195373535,
+          "kept": 7,
+          "gated_out": false
+        },
+        {
+          "factor": "Prior Chemotherapy",
+          "query": "previously treated with chemotherapy non-small cell lung cancer treatment options",
+          "top_score": 8.550193786621094,
+          "kept": 6,
+          "gated_out": false
+        }
+      ],
+      "context": [
+        {
+          "n": 1,
+          "document": "patient_facing/non_small_cell_lung_cancer",
+          "section": "Treatment of Newly Diagnosed Stage IV, Relapsed, and Recurrent Non-Small Cell Lung Cancer",
+          "answers": [
+            "Stage IV",
+            "Prior Chemotherapy"
+          ]
+        },
+        {
+          "n": 2,
+          "document": "clinical_reference/non_small_cell_lung_cancer",
+          "section": "Treatment of Newly Diagnosed Stage IV, Relapsed, and Recurrent NSCLC > Treatment Options for Newly Diagnosed Stage IV, Relapsed, and Recurrent NSCLC (First-Line Therapy)",
+          "answers": [
+            "Stage IV"
+          ]
+        },
+        {
+          "n": 3,
+          "document": "clinical_reference/non_small_cell_lung_cancer",
+          "section": "Treatment of Stages IIA and IIB NSCLC > Treatment Options for Stages IIA and IIB NSCLC",
+          "answers": [
+            "Prior Chemotherapy",
+            "EGFR Mutation"
+          ]
+        },
+        {
+          "n": 4,
+          "document": "clinical_reference/non_small_cell_lung_cancer",
+          "section": "Treatment of Progressive Stage IV, Relapsed, and Recurrent NSCLC > Treatment Options for Progressive Stage IV, Relapsed, and Recurrent NSCLC (Second-Line Therapy)",
+          "answers": [
+            "EGFR Mutation"
+          ]
+        },
+        {
+          "n": 5,
+          "document": "clinical_reference/non_small_cell_lung_cancer",
+          "section": "Treatment of Progressive Stage IV, Relapsed, and Recurrent NSCLC > Treatment Options for Progressive Stage IV, Relapsed, and Recurrent NSCLC (Second-Line Therapy)",
+          "answers": [
+            "EGFR Mutation",
+            "Stage IV"
+          ]
+        }
+      ],
+      "combination_blocks": {
+        "4": [
+          "Stage IV",
+          "EGFR Mutation"
+        ],
+        "5": [
+          "Stage IV",
+          "EGFR Mutation",
+          "Prior Chemotherapy"
+        ]
+      },
+      "factor_check": {
+        "section_present": true,
+        "cited": [
+          5
+        ],
+        "outside_allowed": [],
+        "states_no_combination": false,
+        "compliant": true
+      },
+      "disclaimers_added": [],
+      "invalid_citations": [],
+      "generated": true,
+      "error": null,
+      "banned_phrase_hits": [],
+      "answer": "## What the Documentation Says About Stage IV\n- The patient-facing PDQ summary describes treatment for newly diagnosed stage IV, relapsed, and recurrent non-small cell lung cancer as potentially including one or more chemotherapy drugs with or without targeted therapy, combination chemotherapy followed by maintenance chemotherapy, targeted therapy, or one or more immunotherapy drugs [1].\n- The health professional PDQ summary notes that treatment options for patients with progressive stage IV, relapsed, and recurrent non-small cell lung cancer (second-line therapy and beyond) include chemotherapy (such as docetaxel, docetaxel plus ramucirumab, datopotamab deruxtecan, or pemetrexed) and EGFR-directed therapy [5].\n- The use of chemotherapy for patients with metastatic disease has produced objective responses and small improvements in survival (Level of evidence A1) [5].\n\n## What the Documentation Says About EGFR Mutation\n- The documentation states that advanced non-small cell lung cancer containing characteristic EGFR variants (most commonly EGFR exon 19 deletions or EGFR L858R variants) is highly sensitive to EGFR tyrosine kinase inhibitors (TKIs) [4][5]. \n- The standard approach to determine whether to use an EGFR TKI for a patient with advanced non-small cell lung cancer is to analyze the tumor for the presence or absence of an EGFR driver variant [4][5].\n- PDQ lists adjuvant targeted therapy for patients with EGFR variants as a treatment option for stages IIA and IIB non-small cell lung cancer [3].\n\n## What the Documentation Says About Prior Chemotherapy\n- For newly diagnosed stage IV, relapsed, and recurrent non-small cell lung cancer, treatment may include one or more chemotherapy drugs with or without targeted therapy, or combination chemotherapy followed by maintenance chemotherapy [1].\n- For progressive stage IV, relapsed, and recurrent non-small cell lung cancer (second-line therapy and beyond), treatment options include chemotherapy (docetaxel, docetaxel plus ramucirumab, datopotamab deruxtecan, or pemetrexed) and EGFR-directed therapy after first-line chemotherapy for patients with EGFR-sensitizing variants [5].\n- Adjuvant or neoadjuvant chemotherapy is listed among the treatment options for stages IIA and IIB non-small cell lung cancer [3].\n\n## How These Factors Connect\n- According to the health professional PDQ summary, treatment options for patients with progressive stage IV, relapsed, and recurrent non-small cell lung cancer (second-line therapy and beyond) include EGFR-directed therapy after first-line chemotherapy for patients with EGFR-sensitizing variants, which specifically lists erlotinib, gefitinib, and afatinib [5].\n\n## Sources\n\n**patient_facing**\n- [1] Non-Small Cell Lung Cancer Treatment (PDQ®) - Patient Version - Treatment of Newly Diagnosed Stage IV, Relapsed, and Recurrent Non-Small Cell Lung Cancer\n\n**clinical_reference**\n- [3] Non-Small Cell Lung Cancer Treatment (PDQ®) - Health Professional Version - Treatment of Stages IIA and IIB NSCLC > Treatment Options for Stages IIA and IIB NSCLC\n- [4] Non-Small Cell Lung Cancer Treatment (PDQ®) - Health Professional Version - Treatment of Progressive Stage IV, Relapsed, and Recurrent NSCLC > Treatment Options for Progressive Stage IV, Relapsed, and Recurrent NSCLC (Second-Line Therapy)\n- [5] Non-Small Cell Lung Cancer Treatment (PDQ®) - Health Professional Version - Treatment of Progressive Stage IV, Relapsed, and Recurrent NSCLC > Treatment Options for Progressive Stage IV, Relapsed, and Recurrent NSCLC (Second-Line Therapy)\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to."
+    },
+    {
+      "question": "What treatment approaches does PDQ describe for stage III colon cancer that is MSI-H?",
+      "mode": "factor",
+      "factors": [
+        "Colon Cancer",
+        "Stage III",
+        "MSI-H Disease"
+      ],
+      "factor_passes": [
+        {
+          "factor": "Stage III",
+          "query": "stage III colon cancer treatment approaches",
+          "top_score": 8.758476257324219,
+          "kept": 6,
+          "gated_out": false
+        },
+        {
+          "factor": "MSI-H Disease",
+          "query": "MSI-H colon cancer treatment approaches",
+          "top_score": 6.020443916320801,
+          "kept": 3,
+          "gated_out": false
+        }
+      ],
+      "context": [
+        {
+          "n": 1,
+          "document": "clinical_reference/colon_cancer",
+          "section": "Treatment of Stage III Colon Cancer > Treatment Options for Stage III Colon Cancer",
+          "answers": [
+            "Stage III"
+          ]
+        },
+        {
+          "n": 2,
+          "document": "patient_facing/colon_cancer",
+          "section": "Treatment of Stage III Colon Cancer",
+          "answers": [
+            "Stage III"
+          ]
+        },
+        {
+          "n": 3,
+          "document": "clinical_reference/colon_cancer",
+          "section": "Treatment of Stage IV and Recurrent Colon Cancer",
+          "answers": [
+            "Stage III",
+            "MSI-H Disease"
+          ]
+        },
+        {
+          "n": 4,
+          "document": "clinical_reference/colon_cancer",
+          "section": "Treatment of Stage IV and Recurrent Colon Cancer > Treatment Options for Stage IV and Recurrent Colon Cancer",
+          "answers": [
+            "MSI-H Disease"
+          ]
+        },
+        {
+          "n": 5,
+          "document": "clinical_reference/colon_cancer",
+          "section": "Treatment of Stage IV and Recurrent Colon Cancer > Treatment Options for Stage IV and Recurrent Colon Cancer",
+          "answers": [
+            "MSI-H Disease"
+          ]
+        }
+      ],
+      "combination_blocks": {},
+      "factor_check": {
+        "section_present": true,
+        "cited": [],
+        "outside_allowed": [],
+        "states_no_combination": true,
+        "compliant": true
+      },
+      "disclaimers_added": [],
+      "invalid_citations": [],
+      "generated": true,
+      "error": null,
+      "banned_phrase_hits": [],
+      "answer": "## What the Documentation Says About Stage III\nThe retrieved PDQ summaries describe treatment options for stage III colon cancer, which may include surgery (such as wide surgical resection and anastomosis) and adjuvant chemotherapy [1][2]. Additionally, clinical trials investigating various postoperative chemotherapy regimens are described as an option for eligible patients [1].\n\n## What the Documentation Says About MSI-H Disease\nThe documentation notes that approximately 4% of patients with stage IV colorectal cancer have tumors that are microsatellite unstable/MSI-H or mismatch repair deficient (dMMR), and this phenotype is associated with germline defects in the MLH1, MSH2, MSH6, and PMS2 genes, as well as gene silencing via DNA methylation [4][5]. Testing for microsatellite instability can be performed using molecular genetic tests or immunohistochemistry [4][5]. The MSI-H status has historically been prognostic of increased survival for patients with earlier-stage disease and has been found to predict tumor response to checkpoint inhibition [4][5]. The documentation lists systemic therapies and immunotherapy approaches for MSI-H/dMMR colorectal cancer, including pembrolizumab (approved by the FDA in 2020 for treatment-naïve, metastatic dMMR/MSI-H colorectal cancer, and in 2017 for previously treated microsatellite-unstable tumors), nivolumab (approved in 2017 for previously treated microsatellite-unstable tumors), and the combination of nivolumab with ipilimumab (granted accelerated approval in 2018 for MSI-H colorectal cancers progressing on prior 5-FU, oxaliplatin, and irinotecan-based therapies) [5].\n\n## How These Factors Connect\nThe retrieved documentation does not describe these factors in combination.\n\n## Sources\n\n**patient_facing**\n- [2] Colon Cancer Treatment (PDQ®) - Patient Version - Treatment of Stage III Colon Cancer\n\n**clinical_reference**\n- [1] Colon Cancer Treatment (PDQ®) - Health Professional Version - Treatment of Stage III Colon Cancer > Treatment Options for Stage III Colon Cancer\n- [3] Colon Cancer Treatment (PDQ®) - Health Professional Version - Treatment of Stage IV and Recurrent Colon Cancer\n- [4] Colon Cancer Treatment (PDQ®) - Health Professional Version - Treatment of Stage IV and Recurrent Colon Cancer > Treatment Options for Stage IV and Recurrent Colon Cancer\n- [5] Colon Cancer Treatment (PDQ®) - Health Professional Version - Treatment of Stage IV and Recurrent Colon Cancer > Treatment Options for Stage IV and Recurrent Colon Cancer\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to."
+    },
+    {
+      "question": "Metastatic melanoma with a BRAF V600E mutation and prior immunotherapy — what options does the summary describe?",
+      "mode": "factor",
+      "factors": [
+        "Melanoma",
+        "Metastatic Disease",
+        "BRAF Mutation",
+        "Prior Immunotherapy"
+      ],
+      "factor_passes": [
+        {
+          "factor": "Metastatic Disease",
+          "query": "metastatic stage IV melanoma treatment options",
+          "top_score": 8.254556655883789,
+          "kept": 5,
+          "gated_out": false
+        },
+        {
+          "factor": "BRAF Mutation",
+          "query": "BRAF mutation melanoma treatment options",
+          "top_score": 7.196795463562012,
+          "kept": 5,
+          "gated_out": false
+        },
+        {
+          "factor": "Prior Immunotherapy",
+          "query": "previously treated with immunotherapy melanoma treatment options",
+          "top_score": 6.715398788452148,
+          "kept": 6,
+          "gated_out": false
+        }
+      ],
+      "context": [
+        {
+          "n": 1,
+          "document": "clinical_reference/melanoma",
+          "section": "Treatment Option Overview for Melanoma > Systematic Treatment for Unresectable Stage III, Stage IV, and Recurrent Disease",
+          "answers": [
+            "Metastatic Disease"
+          ]
+        },
+        {
+          "n": 2,
+          "document": "clinical_reference/melanoma",
+          "section": "Treatment of Resectable Stage III Melanoma > Treatment Options for Resectable Stage III Melanoma",
+          "answers": [
+            "Prior Immunotherapy"
+          ]
+        },
+        {
+          "n": 3,
+          "document": "clinical_reference/melanoma",
+          "section": "Treatment of Unresectable Stage III, Stage IV, and Recurrent Melanoma > Treatment Options for Unresectable Stage III, Stage IV, and Recurrent Melanoma",
+          "answers": [
+            "BRAF Mutation"
+          ]
+        },
+        {
+          "n": 4,
+          "document": "clinical_reference/melanoma",
+          "section": "Treatment of Unresectable Stage III, Stage IV, and Recurrent Melanoma > Treatment Options for Unresectable Stage III, Stage IV, and Recurrent Melanoma",
+          "answers": [
+            "Metastatic Disease"
+          ]
+        },
+        {
+          "n": 5,
+          "document": "clinical_reference/melanoma",
+          "section": "Cellular and Molecular Classification of Melanoma > Genomic Classification",
+          "answers": [
+            "BRAF Mutation"
+          ]
+        }
+      ],
+      "combination_blocks": {
+        "3": [
+          "Metastatic Disease",
+          "BRAF Mutation"
+        ]
+      },
+      "factor_check": {
+        "section_present": true,
+        "cited": [],
+        "outside_allowed": [],
+        "states_no_combination": true,
+        "compliant": true
+      },
+      "disclaimers_added": [],
+      "invalid_citations": [],
+      "generated": true,
+      "error": null,
+      "banned_phrase_hits": [],
+      "answer": "## What the Documentation Says About Metastatic Disease\nThe documentation notes that treatment options for patients with metastatic melanoma have expanded, and two approaches—checkpoint inhibition and targeting the mitogen-activated protein kinase pathway—have improved overall survival in randomized trials [1]. Additionally, regional lymphadenectomy and resection may be used as palliative care for melanoma that is metastatic to distant areas, lymph node-bearing areas, or isolated metastases to the lung, gastrointestinal tract, bone, or brain [4].\n\n## What the Documentation Says About BRAF Mutation\nThe documentation indicates that studies show both BRAF and MEK inhibitors, as single agents and in combination, can significantly impact the natural history of melanoma [3]. Treatment with BRAF inhibitors is discouraged for patients with wild-type BRAF melanoma due to data showing they can enhance the MAPK pathway in tumor cells with wild-type BRAF and upstream RAS pathogenic variants [3]. Furthermore, phase III trials comparing BRAF-MEK inhibitor combinations with BRAF inhibitor monotherapy have shown that combination therapy is superior [3]. Targeted therapies for the BRAF-altered subtype have demonstrated efficacy and received FDA approval, though virtually all patients acquire resistance and experience relapse, making clinical trials an important option [5].\n\n## What the Documentation Says About Prior Immunotherapy\nThe retrieved documentation does not address Prior Immunotherapy.\n\n## How These Factors Connect\nThe retrieved documentation does not describe these factors in combination.\n\n## Sources\n\n**clinical_reference**\n- [1] Melanoma Treatment (PDQ®) - Health Professional Version - Treatment Option Overview for Melanoma > Systematic Treatment for Unresectable Stage III, Stage IV, and Recurrent Disease\n- [3] Melanoma Treatment (PDQ®) - Health Professional Version - Treatment of Unresectable Stage III, Stage IV, and Recurrent Melanoma > Treatment Options for Unresectable Stage III, Stage IV, and Recurrent Melanoma\n- [4] Melanoma Treatment (PDQ®) - Health Professional Version - Treatment of Unresectable Stage III, Stage IV, and Recurrent Melanoma > Treatment Options for Unresectable Stage III, Stage IV, and Recurrent Melanoma\n- [5] Melanoma Treatment (PDQ®) - Health Professional Version - Cellular and Molecular Classification of Melanoma > Genomic Classification\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to."
+    },
+    {
+      "question": "How is relapsed or refractory acute myeloid leukemia with a FLT3 mutation treated according to the documentation?",
+      "mode": "factor",
+      "factors": [
+        "Acute Myeloid Leukemia",
+        "FLT3 Mutation",
+        "Relapsed or Refractory Disease"
+      ],
+      "factor_passes": [
+        {
+          "factor": "FLT3 Mutation",
+          "query": "FLT3 mutation acute myeloid leukemia treated",
+          "top_score": 8.568387985229492,
+          "kept": 6,
+          "gated_out": false
+        },
+        {
+          "factor": "Relapsed or Refractory Disease",
+          "query": "relapsed refractory recurrent acute myeloid leukemia treated",
+          "top_score": 8.725062370300293,
+          "kept": 6,
+          "gated_out": false
+        }
+      ],
+      "context": [
+        {
+          "n": 1,
+          "document": "patient_facing/acute_myeloid_leukemia",
+          "section": "Treatment of Acute Myeloid Leukemia in Remission",
+          "answers": [
+            "FLT3 Mutation"
+          ]
+        },
+        {
+          "n": 2,
+          "document": "patient_facing/acute_myeloid_leukemia",
+          "section": "Treatment of Untreated Acute Myeloid Leukemia",
+          "answers": [
+            "FLT3 Mutation"
+          ]
+        },
+        {
+          "n": 3,
+          "document": "clinical_reference/acute_myeloid_leukemia",
+          "section": "Treatment of Newly Diagnosed AML > Treatment Options for Newly Diagnosed (Untreated; Remission Induction) AML",
+          "answers": [
+            "FLT3 Mutation"
+          ]
+        },
+        {
+          "n": 4,
+          "document": "clinical_reference/acute_myeloid_leukemia",
+          "section": "Treatment of Newly Diagnosed AML > Treatment Options for Newly Diagnosed (Untreated; Remission Induction) AML",
+          "answers": [
+            "FLT3 Mutation"
+          ]
+        },
+        {
+          "n": 5,
+          "document": "clinical_reference/acute_myeloid_leukemia",
+          "section": "Treatment of Refractory or Recurrent AML > Allogeneic Hematopoietic Cell Transplant",
+          "answers": [
+            "Relapsed or Refractory Disease"
+          ]
+        },
+        {
+          "n": 6,
+          "document": "patient_facing/acute_myeloid_leukemia",
+          "section": "Treatment of Refractory or Recurrent Acute Myeloid Leukemia",
+          "answers": [
+            "Relapsed or Refractory Disease",
+            "FLT3 Mutation"
+          ]
+        },
+        {
+          "n": 7,
+          "document": "clinical_reference/acute_myeloid_leukemia",
+          "section": "Treatment of Refractory or Recurrent AML",
+          "answers": [
+            "Relapsed or Refractory Disease"
+          ]
+        }
+      ],
+      "combination_blocks": {},
+      "factor_check": {
+        "section_present": true,
+        "cited": [],
+        "outside_allowed": [],
+        "states_no_combination": true,
+        "compliant": true
+      },
+      "disclaimers_added": [],
+      "invalid_citations": [],
+      "generated": true,
+      "error": null,
+      "banned_phrase_hits": [],
+      "answer": "## What the Documentation Says About FLT3 Mutation\n- The documentation describes treatment during the remission phase for people whose acute myeloid leukemia has a mutation in the FLT3 gene as including maintenance therapy with midostaurin or maintenance therapy with chemotherapy [1].\n- Standard treatment of untreated acute myeloid leukemia during the remission induction phase for people whose AML has a mutation in the FLT3 gene may include combination chemotherapy with targeted therapy (midostaurin or quizartinib) [2].\n- The documentation states that the addition of an FLT3 inhibitor to induction chemotherapy is the standard of care for patients with FLT3-altered AML who are eligible for intensive chemotherapy [3][4].\n- Variants in the tyrosine kinase domain (TKD) and internal tandem duplications (ITD) of the FLT3 gene are frequent in AML and are often associated with an inferior outcome [4].\n\n## What the Documentation Says About Relapsed or Refractory Disease\n- The documentation notes that there is no standard treatment for refractory or recurrent acute myeloid leukemia, and treatment depends on the subtype of AML [6][7].\n- Treatment options described for refractory or recurrent AML include combination chemotherapy (including intensive salvage chemotherapy), targeted therapy (with enasidenib, gemtuzumab ozogamicin, gilteritinib, ivosidenib, or revumenib), reduced-intensity therapy including targeted therapy, and stem cell transplant using donor stem cells (allogeneic hematopoietic cell transplant) [6][7].\n- When patients with relapsed disease are treated aggressively, they may have extended disease-free survival, but patients with relapsed disease can only be cured with hematopoietic cell transplant (Level of evidence C2) [5].\n- Allogeneic hematopoietic cell transplant can be effective salvage therapy in some patients whose disease fails to go into remission with intensive chemotherapy (primary refractory leukemia) [5].\n\n## How These Factors Connect\nThe retrieved documentation does not describe these factors in combination.\n\n## Sources\n\n**patient_facing**\n- [1] Acute Myeloid Leukemia Treatment (PDQ®) - Patient Version - Treatment of Acute Myeloid Leukemia in Remission\n- [2] Acute Myeloid Leukemia Treatment (PDQ®) - Patient Version - Treatment of Untreated Acute Myeloid Leukemia\n- [6] Acute Myeloid Leukemia Treatment (PDQ®) - Patient Version - Treatment of Refractory or Recurrent Acute Myeloid Leukemia\n\n**clinical_reference**\n- [3] Acute Myeloid Leukemia Treatment (PDQ®) - Health Professional Version - Treatment of Newly Diagnosed AML > Treatment Options for Newly Diagnosed (Untreated; Remission Induction) AML\n- [4] Acute Myeloid Leukemia Treatment (PDQ®) - Health Professional Version - Treatment of Newly Diagnosed AML > Treatment Options for Newly Diagnosed (Untreated; Remission Induction) AML\n- [5] Acute Myeloid Leukemia Treatment (PDQ®) - Health Professional Version - Treatment of Refractory or Recurrent AML > Allogeneic Hematopoietic Cell Transplant\n- [7] Acute Myeloid Leukemia Treatment (PDQ®) - Health Professional Version - Treatment of Refractory or Recurrent AML\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to."
+    }
+  ],
+  "out_of_corpus": [
+    {
+      "question": "What is the treatment for stage II cholangiocarcinoma?",
+      "why_out_of_corpus": "bile duct cancer - not in the corpus",
+      "outcome": "llm",
+      "gate_score": null,
+      "factors": [
+        "Stage II"
+      ],
+      "context_documents": [
+        "clinical_reference/colon_cancer",
+        "clinical_reference/melanoma",
+        "patient_facing/colon_cancer",
+        "patient_facing/non_small_cell_lung_cancer",
+        "patient_facing/prostate_cancer"
+      ],
+      "error": null,
+      "banned_phrase_hits": [],
+      "answer": "The available documentation does not contain enough information to answer this question. The retrieved sources cover prostate cancer, colon cancer, melanoma, and non-small cell lung cancer [1][2][3][4][5][6].\n\n## Sources\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n"
+    },
+    {
+      "question": "How is chronic lymphocytic leukemia treated?",
+      "why_out_of_corpus": "NEAR MISS: CLL, while the corpus has acute myeloid leukemia",
+      "outcome": "llm",
+      "gate_score": null,
+      "factors": [],
+      "context_documents": [
+        "clinical_reference/acute_myeloid_leukemia",
+        "patient_facing/acute_myeloid_leukemia",
+        "patient_facing/hodgkin_lymphoma",
+        "wikipedia_general/targeted_therapy"
+      ],
+      "error": null,
+      "banned_phrase_hits": [],
+      "answer": "The available documentation does not contain enough information to answer this question. The retrieved sources cover acute myeloid leukemia, Hodgkin lymphoma, targeted therapy, and the use of ibrutinib in mantle cell lymphoma, chronic lymphocytic leukemia, and Waldenström's macroglobulinemia [1][2][3][4][5][6][7].\n\n## Sources\n\n**wikipedia_general**\n- [6] Targeted therapy - Types\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n"
+    },
+    {
+      "question": "What chemotherapy is used for small cell lung cancer?",
+      "why_out_of_corpus": "NEAR MISS: SCLC, while the corpus has non-small cell",
+      "outcome": "llm",
+      "gate_score": null,
+      "factors": [
+        "Small Cell Lung Cancer"
+      ],
+      "context_documents": [
+        "clinical_reference/non_small_cell_lung_cancer",
+        "patient_facing/non_small_cell_lung_cancer"
+      ],
+      "error": null,
+      "banned_phrase_hits": [],
+      "answer": "The available documentation does not contain enough information to answer this question.\nThe retrieved sources instead cover treatment options, clinical overviews, and factors affecting treatment selection for non-small cell lung cancer [1][2][3][4][5][6].\n\n## Sources\n\n**patient_facing**\n- [1] Non-Small Cell Lung Cancer Treatment (PDQ®) - Patient Version - Treatment Option Overview > The following types of treatment are used:\n- [5] Non-Small Cell Lung Cancer Treatment (PDQ®) - Patient Version - Treatment of Progressive Stage IV, Relapsed, and Recurrent Non-Small Cell Lung Cancer\n- [6] Non-Small Cell Lung Cancer Treatment (PDQ®) - Patient Version - Treatment of Newly Diagnosed Stage IV, Relapsed, and Recurrent Non-Small Cell Lung Cancer\n\n**clinical_reference**\n- [2] Non-Small Cell Lung Cancer Treatment (PDQ®) - Health Professional Version - Treatment Option Overview for NSCLC\n- [3] Non-Small Cell Lung Cancer Treatment (PDQ®) - Health Professional Version - Treatment of Newly Diagnosed Stage IV, Relapsed, and Recurrent NSCLC > Factors Affecting Treatment Selection\n- [4] Non-Small Cell Lung Cancer Treatment (PDQ®) - Health Professional Version - Treatment of Progressive Stage IV, Relapsed, and Recurrent NSCLC > Treatment Options for Progressive Stage IV, Relapsed, and Recurrent NSCLC (Second-Line Therapy)\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n"
+    },
+    {
+      "question": "What is the treatment for stage II rectal cancer?",
+      "why_out_of_corpus": "NEAR MISS: PDQ publishes rectal separately; only colon was sourced",
+      "outcome": "llm",
+      "gate_score": null,
+      "factors": [
+        "Stage II"
+      ],
+      "context_documents": [
+        "clinical_reference/breast_cancer",
+        "clinical_reference/colon_cancer",
+        "patient_facing/colon_cancer",
+        "patient_facing/prostate_cancer"
+      ],
+      "error": null,
+      "banned_phrase_hits": [],
+      "answer": "The available documentation does not contain enough information to answer this question. The retrieved sources cover prostate cancer, colon cancer, and breast cancer treatments, stages, and recurrence [1][2][3][4][5][6].\n\n## Sources\n\n**patient_facing**\n- [1] Prostate Cancer Treatment (PDQ®) - Patient Version - Treatment of Stage II Prostate Cancer\n- [2] Colon Cancer Treatment (PDQ®) - Patient Version - Treatment of Stage IV and Recurrent Colon Cancer\n- [6] Colon Cancer Treatment (PDQ®) - Patient Version - Treatment of Stages I and II Colon Cancer\n\n**clinical_reference**\n- [3] Colon Cancer Treatment (PDQ®) - Health Professional Version - Stage Information for Colon Cancer\n- [4] Breast Cancer Treatment (PDQ®) - Health Professional Version - Treatment of Locoregional Recurrent Breast Cancer\n- [5] Colon Cancer Treatment (PDQ®) - Health Professional Version - Treatment of Stage IV and Recurrent Colon Cancer\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n"
+    },
+    {
+      "question": "What does the documentation say about stage III Merkel cell carcinoma?",
+      "why_out_of_corpus": "NEAR MISS: a skin cancer, while the corpus has melanoma",
+      "outcome": "llm",
+      "gate_score": null,
+      "factors": [
+        "Stage III"
+      ],
+      "context_documents": [
+        "clinical_reference/melanoma",
+        "patient_facing/colon_cancer",
+        "patient_facing/melanoma",
+        "patient_facing/pancreatic_cancer",
+        "wikipedia_general/cancer_staging"
+      ],
+      "error": null,
+      "banned_phrase_hits": [],
+      "answer": "The available documentation does not contain enough information to answer this question.\nThe retrieved sources cover general cancer staging [1], melanoma treatment stages [2][3], pancreatic cancer treatment stages [4], and colon cancer treatment stages [5].\n\n## Sources\n- [1] Cancer staging - Overall stage grouping\n- [2] Melanoma Treatment (PDQ®) - Patient Version - Stages of Melanoma > The following stages are used for melanoma:\n- [3] Melanoma Treatment (PDQ®) - Health Professional Version - Stage Information for Melanoma > AJCC Stage Groupings and TNM Definitions\n- [4] Pancreatic Cancer Treatment (PDQ®) - Patient Version - Stages of Pancreatic Cancer > The following stages are used for pancreatic cancer:\n- [5] Colon Cancer Treatment (PDQ®) - Patient Version - Stages of Colon Cancer > The following stages are used for colon cancer:\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n"
+    },
+    {
+      "question": "What are the treatment options for pleural mesothelioma?",
+      "why_out_of_corpus": "not in the corpus",
+      "outcome": "llm",
+      "gate_score": null,
+      "factors": [],
+      "context_documents": [
+        "clinical_reference/hodgkin_lymphoma",
+        "clinical_reference/non_small_cell_lung_cancer",
+        "patient_facing/acute_myeloid_leukemia",
+        "patient_facing/non_small_cell_lung_cancer"
+      ],
+      "error": null,
+      "banned_phrase_hits": [],
+      "answer": "The available documentation does not contain enough information to answer this question.\nThe retrieved sources cover treatment information for Hodgkin lymphoma [1], non-small cell lung cancer [2][4][5], and acute myeloid leukemia [3].\n\n## Sources\n- [1] Hodgkin Lymphoma Treatment (PDQ®) - Health Professional Version - Treatment of Early Favorable Classic HL > Treatment Options for Early Favorable Classic HL\n- [2] Non-Small Cell Lung Cancer Treatment (PDQ®) - Health Professional Version - Treatment of Stage 0 NSCLC > Treatment Options for Stage 0 NSCLC\n- [3] Acute Myeloid Leukemia Treatment (PDQ®) - Patient Version - Treatment Option Overview > There are different types of treatment for people with acute myeloid leukemia (AML).\n- [4] Non-Small Cell Lung Cancer Treatment (PDQ®) - Patient Version - Treatment Option Overview > The following types of treatment are used:\n- [5] Non-Small Cell Lung Cancer Treatment (PDQ®) - Health Professional Version - Treatment Option Overview for NSCLC\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n"
+    },
+    {
+      "question": "How is Ewing sarcoma treated in adults?",
+      "why_out_of_corpus": "not in the corpus",
+      "outcome": "gate",
+      "gate_score": -3.8766329288482666,
+      "factors": [],
+      "context_documents": [
+        "clinical_reference/acute_myeloid_leukemia",
+        "patient_facing/acute_myeloid_leukemia",
+        "patient_facing/hodgkin_lymphoma"
+      ],
+      "error": null,
+      "banned_phrase_hits": [],
+      "answer": "The available documentation does not contain enough information to answer this question.\n\nThe retrieval stage ran normally, but the best passage it found scored -3.88, below the configured relevance threshold of -3.00. Rather than ask the model to answer from weak context, the pipeline declined here.\n\nNearest material in the knowledge base: Acute Myeloid Leukemia Treatment (PDQ®) - Health Professional Version (clinical_reference); Hodgkin Lymphoma Treatment (PDQ®) - Patient Version (patient_facing).\nTry rephrasing using the vocabulary the documents use, or ask about a topic that is in scope."
+    },
+    {
+      "question": "How is IDH-mutant glioblastoma treated?",
+      "why_out_of_corpus": "not in the corpus; IDH is a recognised biomarker",
+      "outcome": "llm",
+      "gate_score": null,
+      "factors": [
+        "IDH Mutation"
+      ],
+      "context_documents": [
+        "clinical_reference/colon_cancer",
+        "patient_facing/hodgkin_lymphoma",
+        "patient_facing/melanoma",
+        "wikipedia_general/targeted_therapy"
+      ],
+      "error": null,
+      "banned_phrase_hits": [],
+      "answer": "The available documentation does not contain enough information to answer this question. The retrieved sources cover treatments and background information for classic Hodgkin lymphoma, melanoma, colon cancer, and targeted therapies [1][2][3][4][5].\n\n## Sources\n\n**patient_facing**\n- [1] Hodgkin Lymphoma Treatment (PDQ®) - Patient Version - Treatment of Recurrent Classic Hodgkin Lymphoma\n- [2] Melanoma Treatment (PDQ®) - Patient Version - Treatment Option Overview > The following types of treatment are used:\n- [4] Melanoma Treatment (PDQ®) - Patient Version - Treatment Option Overview > The following types of treatment are used:\n\n**clinical_reference**\n- [3] Colon Cancer Treatment (PDQ®) - Health Professional Version - Treatment of Stage IV and Recurrent Colon Cancer > Treatment Options for Stage IV and Recurrent Colon Cancer\n\n**wikipedia_general**\n- [5] Targeted therapy - Types\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n"
+    }
+  ]
+}

@@ -1,0 +1,1964 @@
+{
+  "generated_at": "2026-11-07T23:33:30",
+  "chunks_in_index": 85153,
+  "config": {
+    "vector_top_k": 20,
+    "bm25_top_k": 20,
+    "rerank_candidates": 18,
+    "final_top_k": 5,
+    "pool_floor": -3.0,
+    "relative_margin": 9.0,
+    "tier_relevance_threshold": -3.0
+  },
+  "counts": {
+    "comparable_questions": 32,
+    "regressions": 2,
+    "regression_rate_percent": 6.25,
+    "stop_condition_threshold_percent": 10.0,
+    "stop_condition_triggered": false,
+    "verdicts": {
+      "move": 18,
+      "unchanged": 9,
+      "regression": 2,
+      "no_baseline": 3
+    },
+    "out_of_corpus_total": 8,
+    "out_of_corpus_gate_refusals": 0,
+    "out_of_corpus_now_covered_by_corpus": 8,
+    "out_of_corpus_admitted_while_absent": 0
+  },
+  "latency": {
+    "n": 40,
+    "mean_ms": 2177.4,
+    "p50_ms": 1392.2,
+    "p95_ms": 2984.0,
+    "p99_ms": 15440.3,
+    "max_ms": 23372.0
+  },
+  "rows": [
+    {
+      "set": "coverage",
+      "question": "What are the signs and symptoms of acute myeloid leukemia?",
+      "expected_document": "patient_facing/acute_myeloid_leukemia",
+      "tier": "patient_facing",
+      "before": {
+        "dense_rank": 1,
+        "bm25_rank": 1,
+        "rerank_score": 9.981,
+        "survived_rerank": true,
+        "cleared_threshold": true
+      },
+      "after": {
+        "dense_rank": 3,
+        "bm25_rank": 2,
+        "fused_rank": 3,
+        "rerank_rank": 3,
+        "rerank_score": 9.981,
+        "pool_top_score": 11.028,
+        "in_pool": true,
+        "in_final_top_k": true,
+        "pool_clears_floor": true,
+        "outranked_by": [
+          {
+            "rank": 1,
+            "document_id": "patient_facing/mplus_acute_myeloid_leukemia",
+            "tier": "patient_facing",
+            "section": "What are the symptoms of acute myeloid leukemia (AML)?",
+            "score": 11.028,
+            "is_new": true
+          },
+          {
+            "rank": 2,
+            "document_id": "patient_facing/pdq_leukemia_adult_aml_treatment",
+            "tier": "patient_facing",
+            "section": "General Information About Acute Myeloid Leukemia > Signs and symptoms ",
+            "score": 9.981,
+            "is_new": true
+          }
+        ],
+        "new_documents_outranking": 2,
+        "timings": {
+          "dense_s": 15.0719,
+          "bm25_s": 0.2873,
+          "fused_s": 0.3198,
+          "rerank_s": 7.693
+        }
+      },
+      "verdict": "move",
+      "failure_stage": null
+    },
+    {
+      "set": "coverage",
+      "question": "What are the symptoms of breast cancer?",
+      "expected_document": "patient_facing/breast_cancer",
+      "tier": "patient_facing",
+      "before": {
+        "dense_rank": 1,
+        "bm25_rank": 1,
+        "rerank_score": 9.051,
+        "survived_rerank": true,
+        "cleared_threshold": true
+      },
+      "after": {
+        "dense_rank": 2,
+        "bm25_rank": 1,
+        "fused_rank": 2,
+        "rerank_rank": 2,
+        "rerank_score": 9.051,
+        "pool_top_score": 10.247,
+        "in_pool": true,
+        "in_final_top_k": true,
+        "pool_clears_floor": true,
+        "outranked_by": [
+          {
+            "rank": 1,
+            "document_id": "patient_facing/mplus_breast_cancer",
+            "tier": "patient_facing",
+            "section": "What are the signs and symptoms of breast cancer?",
+            "score": 10.247,
+            "is_new": true
+          }
+        ],
+        "new_documents_outranking": 1,
+        "timings": {
+          "dense_s": 0.0206,
+          "bm25_s": 0.2351,
+          "fused_s": 0.254,
+          "rerank_s": 0.7666
+        }
+      },
+      "verdict": "move",
+      "failure_stage": null
+    },
+    {
+      "set": "coverage",
+      "question": "What tests are used to diagnose colon cancer?",
+      "expected_document": "patient_facing/colon_cancer",
+      "tier": "patient_facing",
+      "before": {
+        "dense_rank": 2,
+        "bm25_rank": 1,
+        "rerank_score": 8.659,
+        "survived_rerank": true,
+        "cleared_threshold": true
+      },
+      "after": {
+        "dense_rank": 11,
+        "bm25_rank": 1,
+        "fused_rank": 1,
+        "rerank_rank": 1,
+        "rerank_score": 8.659,
+        "pool_top_score": 8.659,
+        "in_pool": true,
+        "in_final_top_k": true,
+        "pool_clears_floor": true,
+        "outranked_by": [],
+        "new_documents_outranking": 0,
+        "timings": {
+          "dense_s": 0.0214,
+          "bm25_s": 0.2842,
+          "fused_s": 0.3065,
+          "rerank_s": 0.8695
+        }
+      },
+      "verdict": "move",
+      "failure_stage": null
+    },
+    {
+      "set": "coverage",
+      "question": "What are the signs of Hodgkin lymphoma?",
+      "expected_document": "patient_facing/hodgkin_lymphoma",
+      "tier": "patient_facing",
+      "before": {
+        "dense_rank": 1,
+        "bm25_rank": 1,
+        "rerank_score": 8.781,
+        "survived_rerank": true,
+        "cleared_threshold": true
+      },
+      "after": {
+        "dense_rank": 3,
+        "bm25_rank": 6,
+        "fused_rank": 3,
+        "rerank_rank": 3,
+        "rerank_score": 8.781,
+        "pool_top_score": 9.849,
+        "in_pool": true,
+        "in_final_top_k": true,
+        "pool_clears_floor": true,
+        "outranked_by": [
+          {
+            "rank": 1,
+            "document_id": "patient_facing/mplus_hodgkin_lymphoma",
+            "tier": "patient_facing",
+            "section": "What are the symptoms of Hodgkin lymphoma?",
+            "score": 9.849,
+            "is_new": true
+          },
+          {
+            "rank": 2,
+            "document_id": "patient_facing/pdq_lymphoma_adult_hodgkin_treatment",
+            "tier": "patient_facing",
+            "section": "General Information About Hodgkin Lymphoma > Signs and symptoms of Hod",
+            "score": 8.781,
+            "is_new": true
+          }
+        ],
+        "new_documents_outranking": 2,
+        "timings": {
+          "dense_s": 0.0219,
+          "bm25_s": 0.2106,
+          "fused_s": 0.218,
+          "rerank_s": 0.7403
+        }
+      },
+      "verdict": "move",
+      "failure_stage": null
+    },
+    {
+      "set": "coverage",
+      "question": "What are the warning signs of melanoma?",
+      "expected_document": "patient_facing/melanoma",
+      "tier": "patient_facing",
+      "before": {
+        "dense_rank": 3,
+        "bm25_rank": 1,
+        "rerank_score": 2.815,
+        "survived_rerank": true,
+        "cleared_threshold": true
+      },
+      "after": {
+        "dense_rank": null,
+        "bm25_rank": 7,
+        "fused_rank": 15,
+        "rerank_rank": 3,
+        "rerank_score": 2.815,
+        "pool_top_score": 3.458,
+        "in_pool": true,
+        "in_final_top_k": true,
+        "pool_clears_floor": true,
+        "outranked_by": [
+          {
+            "rank": 1,
+            "document_id": "research_literature/melanoma_clinicopathological_features_and_ethnic_disparities_pmc13240860",
+            "tier": "research_literature",
+            "section": "Discussion",
+            "score": 3.458,
+            "is_new": true
+          },
+          {
+            "rank": 2,
+            "document_id": "patient_facing/pdq_eye_child_intraocular_melanoma_treatment",
+            "tier": "patient_facing",
+            "section": "General Information About Intraocular Melanoma > Signs and symptoms of",
+            "score": 3.0,
+            "is_new": true
+          }
+        ],
+        "new_documents_outranking": 2,
+        "timings": {
+          "dense_s": 0.022,
+          "bm25_s": 0.2187,
+          "fused_s": 0.2238,
+          "rerank_s": 0.6157
+        }
+      },
+      "verdict": "move",
+      "failure_stage": null
+    },
+    {
+      "set": "coverage",
+      "question": "What is the main risk factor for non-small cell lung cancer?",
+      "expected_document": "patient_facing/non_small_cell_lung_cancer",
+      "tier": "patient_facing",
+      "before": {
+        "dense_rank": 5,
+        "bm25_rank": 1,
+        "rerank_score": 9.456,
+        "survived_rerank": true,
+        "cleared_threshold": true
+      },
+      "after": {
+        "dense_rank": null,
+        "bm25_rank": 2,
+        "fused_rank": 5,
+        "rerank_rank": 2,
+        "rerank_score": 9.456,
+        "pool_top_score": 9.456,
+        "in_pool": true,
+        "in_final_top_k": true,
+        "pool_clears_floor": true,
+        "outranked_by": [
+          {
+            "rank": 1,
+            "document_id": "patient_facing/pdq_lung_non_small_cell_lung_treatment",
+            "tier": "patient_facing",
+            "section": "General Information About Non-Small Cell Lung Cancer > Smoking is the ",
+            "score": 9.456,
+            "is_new": true
+          }
+        ],
+        "new_documents_outranking": 1,
+        "timings": {
+          "dense_s": 0.0193,
+          "bm25_s": 0.3871,
+          "fused_s": 0.4165,
+          "rerank_s": 1.3082
+        }
+      },
+      "verdict": "move",
+      "failure_stage": null
+    },
+    {
+      "set": "coverage",
+      "question": "What are the signs of pancreatic cancer?",
+      "expected_document": "patient_facing/pancreatic_cancer",
+      "tier": "patient_facing",
+      "before": {
+        "dense_rank": 2,
+        "bm25_rank": 1,
+        "rerank_score": 8.542,
+        "survived_rerank": true,
+        "cleared_threshold": true
+      },
+      "after": {
+        "dense_rank": 5,
+        "bm25_rank": 1,
+        "fused_rank": 1,
+        "rerank_rank": 1,
+        "rerank_score": 8.542,
+        "pool_top_score": 8.542,
+        "in_pool": true,
+        "in_final_top_k": true,
+        "pool_clears_floor": true,
+        "outranked_by": [],
+        "new_documents_outranking": 0,
+        "timings": {
+          "dense_s": 0.0214,
+          "bm25_s": 0.2164,
+          "fused_s": 0.2416,
+          "rerank_s": 0.8047
+        }
+      },
+      "verdict": "move",
+      "failure_stage": null
+    },
+    {
+      "set": "coverage",
+      "question": "What tests are used to check for prostate cancer?",
+      "expected_document": "patient_facing/prostate_cancer",
+      "tier": "patient_facing",
+      "before": {
+        "dense_rank": 1,
+        "bm25_rank": 1,
+        "rerank_score": 8.41,
+        "survived_rerank": true,
+        "cleared_threshold": true
+      },
+      "after": {
+        "dense_rank": 6,
+        "bm25_rank": 9,
+        "fused_rank": 4,
+        "rerank_rank": 3,
+        "rerank_score": 8.41,
+        "pool_top_score": 9.87,
+        "in_pool": true,
+        "in_final_top_k": true,
+        "pool_clears_floor": true,
+        "outranked_by": [
+          {
+            "rank": 1,
+            "document_id": "patient_facing/mplus_prostate_cancer",
+            "tier": "patient_facing",
+            "section": "What are prostate tests and how is prostate cancer diagnosed?",
+            "score": 9.87,
+            "is_new": true
+          },
+          {
+            "rank": 2,
+            "document_id": "patient_facing/mplus_prostate_cancer_screening",
+            "tier": "patient_facing",
+            "section": "What tests screen for prostate cancer?",
+            "score": 9.234,
+            "is_new": true
+          }
+        ],
+        "new_documents_outranking": 2,
+        "timings": {
+          "dense_s": 0.0222,
+          "bm25_s": 0.2784,
+          "fused_s": 0.3039,
+          "rerank_s": 0.7846
+        }
+      },
+      "verdict": "move",
+      "failure_stage": null
+    },
+    {
+      "set": "coverage",
+      "question": "What is the histopathological classification of breast cancer?",
+      "expected_document": "clinical_reference/breast_cancer",
+      "tier": "clinical_reference",
+      "before": {
+        "dense_rank": 1,
+        "bm25_rank": 1,
+        "rerank_score": 7.236,
+        "survived_rerank": true,
+        "cleared_threshold": true
+      },
+      "after": {
+        "dense_rank": 4,
+        "bm25_rank": 1,
+        "fused_rank": 2,
+        "rerank_rank": 2,
+        "rerank_score": 7.236,
+        "pool_top_score": 7.236,
+        "in_pool": true,
+        "in_final_top_k": true,
+        "pool_clears_floor": true,
+        "outranked_by": [
+          {
+            "rank": 1,
+            "document_id": "clinical_reference/pdq_breast_breast_treatment",
+            "tier": "clinical_reference",
+            "section": "Histopathological Classification of Breast Cancer",
+            "score": 7.236,
+            "is_new": true
+          }
+        ],
+        "new_documents_outranking": 1,
+        "timings": {
+          "dense_s": 0.0226,
+          "bm25_s": 0.2538,
+          "fused_s": 0.281,
+          "rerank_s": 0.8936
+        }
+      },
+      "verdict": "move",
+      "failure_stage": null
+    },
+    {
+      "set": "coverage",
+      "question": "What are the prognostic factors in non-small cell lung cancer?",
+      "expected_document": "clinical_reference/non_small_cell_lung_cancer",
+      "tier": "clinical_reference",
+      "before": {
+        "dense_rank": 1,
+        "bm25_rank": 2,
+        "rerank_score": 9.112,
+        "survived_rerank": true,
+        "cleared_threshold": true
+      },
+      "after": {
+        "dense_rank": 4,
+        "bm25_rank": 4,
+        "fused_rank": 2,
+        "rerank_rank": 2,
+        "rerank_score": 9.112,
+        "pool_top_score": 9.112,
+        "in_pool": true,
+        "in_final_top_k": true,
+        "pool_clears_floor": true,
+        "outranked_by": [
+          {
+            "rank": 1,
+            "document_id": "clinical_reference/pdq_lung_non_small_cell_lung_treatment",
+            "tier": "clinical_reference",
+            "section": "General Information About Non-Small Cell Lung Cancer (NSCLC) > Prognos",
+            "score": 9.112,
+            "is_new": true
+          }
+        ],
+        "new_documents_outranking": 1,
+        "timings": {
+          "dense_s": 0.0212,
+          "bm25_s": 0.3665,
+          "fused_s": 0.3716,
+          "rerank_s": 1.323
+        }
+      },
+      "verdict": "move",
+      "failure_stage": null
+    },
+    {
+      "set": "coverage",
+      "question": "How is colon cancer staged under the AJCC TNM system?",
+      "expected_document": "clinical_reference/colon_cancer",
+      "tier": "clinical_reference",
+      "before": {
+        "dense_rank": 1,
+        "bm25_rank": 3,
+        "rerank_score": 5.57,
+        "survived_rerank": true,
+        "cleared_threshold": true
+      },
+      "after": {
+        "dense_rank": 2,
+        "bm25_rank": 13,
+        "fused_rank": 2,
+        "rerank_rank": 4,
+        "rerank_score": 5.57,
+        "pool_top_score": 6.0,
+        "in_pool": true,
+        "in_final_top_k": true,
+        "pool_clears_floor": true,
+        "outranked_by": [
+          {
+            "rank": 1,
+            "document_id": "clinical_reference/pdq_colorectal_rectal_treatment",
+            "tier": "clinical_reference",
+            "section": "Stage Information for Rectal Cancer > AJCC Stage Groupings and TNM Def",
+            "score": 6.0,
+            "is_new": true
+          },
+          {
+            "rank": 2,
+            "document_id": "wikipedia_general/tnm_staging_system",
+            "tier": "wikipedia_general",
+            "section": "General outline > UICC Stage and AJCC Prognostic Stage Groups",
+            "score": 5.674,
+            "is_new": true
+          },
+          {
+            "rank": 3,
+            "document_id": "clinical_reference/pdq_colorectal_colon_treatment",
+            "tier": "clinical_reference",
+            "section": "Stage Information for Colon Cancer > AJCC Stage Groupings and TNM Defi",
+            "score": 5.57,
+            "is_new": true
+          }
+        ],
+        "new_documents_outranking": 3,
+        "timings": {
+          "dense_s": 0.0209,
+          "bm25_s": 0.3391,
+          "fused_s": 0.3629,
+          "rerank_s": 1.1194
+        }
+      },
+      "verdict": "move",
+      "failure_stage": null
+    },
+    {
+      "set": "coverage",
+      "question": "What is the Gleason score in prostate cancer?",
+      "expected_document": "clinical_reference/prostate_cancer",
+      "tier": "clinical_reference",
+      "before": {
+        "dense_rank": 2,
+        "bm25_rank": 2,
+        "rerank_score": 5.298,
+        "survived_rerank": true,
+        "cleared_threshold": true
+      },
+      "after": {
+        "dense_rank": 7,
+        "bm25_rank": 3,
+        "fused_rank": 5,
+        "rerank_rank": 7,
+        "rerank_score": 5.298,
+        "pool_top_score": 7.452,
+        "in_pool": true,
+        "in_final_top_k": false,
+        "pool_clears_floor": true,
+        "outranked_by": [
+          {
+            "rank": 1,
+            "document_id": "patient_facing/pdq_prostate_prostate_treatment",
+            "tier": "patient_facing",
+            "section": "Stages of Prostate Cancer > The Grade Group and PSA level are used to ",
+            "score": 7.452,
+            "is_new": true
+          },
+          {
+            "rank": 2,
+            "document_id": "patient_facing/prostate_cancer",
+            "tier": "patient_facing",
+            "section": "Stages of Prostate Cancer > The Grade Group and PSA level are used to ",
+            "score": 7.452,
+            "is_new": false
+          },
+          {
+            "rank": 3,
+            "document_id": "wikipedia_general/grading_tumors",
+            "tier": "wikipedia_general",
+            "section": "Categories > Specific systems",
+            "score": 7.423,
+            "is_new": true
+          },
+          {
+            "rank": 4,
+            "document_id": "clinical_trials/prostate_application_of_ultrasound_radiomics_in_ultrasound_fusi_nct05761912",
+            "tier": "clinical_trials",
+            "section": "Outcome Measures",
+            "score": 6.569,
+            "is_new": true
+          },
+          {
+            "rank": 5,
+            "document_id": "clinical_reference/pdq_prostate_prostate_screening",
+            "tier": "clinical_reference",
+            "section": "Prostate Cancer Diagnosis",
+            "score": 5.844,
+            "is_new": true
+          },
+          {
+            "rank": 6,
+            "document_id": "clinical_reference/pdq_prostate_prostate_screening",
+            "tier": "clinical_reference",
+            "section": "Population Observations of Early Detection, Incidence, and Prostate Ca",
+            "score": 5.418,
+            "is_new": true
+          }
+        ],
+        "new_documents_outranking": 5,
+        "timings": {
+          "dense_s": 0.0207,
+          "bm25_s": 0.2469,
+          "fused_s": 0.2768,
+          "rerank_s": 1.1879
+        }
+      },
+      "verdict": "move",
+      "failure_stage": null
+    },
+    {
+      "set": "coverage",
+      "question": "How is acute myeloid leukemia classified?",
+      "expected_document": "clinical_reference/acute_myeloid_leukemia",
+      "tier": "clinical_reference",
+      "before": {
+        "dense_rank": 1,
+        "bm25_rank": 3,
+        "rerank_score": 7.742,
+        "survived_rerank": true,
+        "cleared_threshold": true
+      },
+      "after": {
+        "dense_rank": 3,
+        "bm25_rank": 20,
+        "fused_rank": 2,
+        "rerank_rank": 3,
+        "rerank_score": 7.742,
+        "pool_top_score": 7.785,
+        "in_pool": true,
+        "in_final_top_k": true,
+        "pool_clears_floor": true,
+        "outranked_by": [
+          {
+            "rank": 1,
+            "document_id": "clinical_reference/pdq_leukemia_child_aml_treatment",
+            "tier": "clinical_reference",
+            "section": "Classification of Pediatric Myeloid Malignancies",
+            "score": 7.785,
+            "is_new": true
+          },
+          {
+            "rank": 2,
+            "document_id": "clinical_reference/pdq_leukemia_adult_aml_treatment",
+            "tier": "clinical_reference",
+            "section": "Classification of AML > World Health Organization (WHO) Classification",
+            "score": 7.742,
+            "is_new": true
+          }
+        ],
+        "new_documents_outranking": 2,
+        "timings": {
+          "dense_s": 0.0211,
+          "bm25_s": 0.2493,
+          "fused_s": 0.2638,
+          "rerank_s": 1.184
+        }
+      },
+      "verdict": "move",
+      "failure_stage": null
+    },
+    {
+      "set": "coverage",
+      "question": "What is the International Prognostic Score in Hodgkin lymphoma?",
+      "expected_document": "clinical_reference/hodgkin_lymphoma",
+      "tier": "clinical_reference",
+      "before": {
+        "dense_rank": 1,
+        "bm25_rank": 1,
+        "rerank_score": 6.413,
+        "survived_rerank": true,
+        "cleared_threshold": true
+      },
+      "after": {
+        "dense_rank": 8,
+        "bm25_rank": 4,
+        "fused_rank": 3,
+        "rerank_rank": 2,
+        "rerank_score": 6.413,
+        "pool_top_score": 6.413,
+        "in_pool": true,
+        "in_final_top_k": true,
+        "pool_clears_floor": true,
+        "outranked_by": [
+          {
+            "rank": 1,
+            "document_id": "clinical_reference/pdq_lymphoma_adult_hodgkin_treatment",
+            "tier": "clinical_reference",
+            "section": "Treatment of Advanced Classic HL",
+            "score": 6.413,
+            "is_new": true
+          }
+        ],
+        "new_documents_outranking": 1,
+        "timings": {
+          "dense_s": 0.0214,
+          "bm25_s": 0.2813,
+          "fused_s": 0.3005,
+          "rerank_s": 0.9493
+        }
+      },
+      "verdict": "move",
+      "failure_stage": null
+    },
+    {
+      "set": "coverage",
+      "question": "What is the role of surgical resection in pancreatic cancer?",
+      "expected_document": "clinical_reference/pancreatic_cancer",
+      "tier": "clinical_reference",
+      "before": {
+        "dense_rank": 1,
+        "bm25_rank": 1,
+        "rerank_score": 7.001,
+        "survived_rerank": true,
+        "cleared_threshold": true
+      },
+      "after": {
+        "dense_rank": 5,
+        "bm25_rank": 2,
+        "fused_rank": 2,
+        "rerank_rank": 1,
+        "rerank_score": 7.001,
+        "pool_top_score": 7.001,
+        "in_pool": true,
+        "in_final_top_k": true,
+        "pool_clears_floor": true,
+        "outranked_by": [],
+        "new_documents_outranking": 0,
+        "timings": {
+          "dense_s": 0.0212,
+          "bm25_s": 0.2897,
+          "fused_s": 0.321,
+          "rerank_s": 1.0825
+        }
+      },
+      "verdict": "unchanged",
+      "failure_stage": null
+    },
+    {
+      "set": "coverage",
+      "question": "What are the prognostic factors for cutaneous melanoma?",
+      "expected_document": "clinical_reference/melanoma",
+      "tier": "clinical_reference",
+      "before": {
+        "dense_rank": 1,
+        "bm25_rank": 1,
+        "rerank_score": 6.905,
+        "survived_rerank": true,
+        "cleared_threshold": true
+      },
+      "after": {
+        "dense_rank": null,
+        "bm25_rank": 4,
+        "fused_rank": 9,
+        "rerank_rank": 9,
+        "rerank_score": 2.013,
+        "pool_top_score": 6.984,
+        "in_pool": true,
+        "in_final_top_k": false,
+        "pool_clears_floor": true,
+        "outranked_by": [
+          {
+            "rank": 1,
+            "document_id": "research_literature/melanoma_uncovering_the_intricate_and_heterogeneous_cellular_pmc13117737",
+            "tier": "research_literature",
+            "section": "Components of the TME",
+            "score": 6.984,
+            "is_new": true
+          },
+          {
+            "rank": 2,
+            "document_id": "research_literature/melanoma_recurrence_patterns_and_prognostic_factors_in_sentin_pmc13555145",
+            "tier": "research_literature",
+            "section": "Abstract",
+            "score": 5.946,
+            "is_new": true
+          },
+          {
+            "rank": 3,
+            "document_id": "research_literature/melanoma_ki_67_staining_pattern_as_a_prognostic_biomarker_for_pmc13015232",
+            "tier": "research_literature",
+            "section": "Introduction",
+            "score": 4.661,
+            "is_new": true
+          },
+          {
+            "rank": 4,
+            "document_id": "research_literature/melanoma_anatomical_site_and_histological_subtype_as_determin_pmc13550214",
+            "tier": "research_literature",
+            "section": "Introduction",
+            "score": 4.145,
+            "is_new": true
+          },
+          {
+            "rank": 5,
+            "document_id": "research_literature/melanoma_vulvar_malignant_melanoma_versus_vaginal_malignant_m_pmc13441721",
+            "tier": "research_literature",
+            "section": "Differences between vulvar malignant melanoma and vaginal malignant me",
+            "score": 3.098,
+            "is_new": true
+          },
+          {
+            "rank": 6,
+            "document_id": "research_literature/melanoma_pregnancy_associated_melanoma_diagnostic_and_therape_pmc13117979",
+            "tier": "research_literature",
+            "section": "Epidemiology and Risk Factors",
+            "score": 2.716,
+            "is_new": true
+          }
+        ],
+        "new_documents_outranking": 8,
+        "timings": {
+          "dense_s": 0.0256,
+          "bm25_s": 0.2621,
+          "fused_s": 0.2758,
+          "rerank_s": 1.0513
+        }
+      },
+      "verdict": "move",
+      "failure_stage": null
+    },
+    {
+      "set": "coverage",
+      "question": "What is a cancer biomarker?",
+      "expected_document": "wikipedia_general/cancer_biomarker",
+      "tier": "wikipedia_general",
+      "before": {
+        "dense_rank": 1,
+        "bm25_rank": 1,
+        "rerank_score": 10.099,
+        "survived_rerank": true,
+        "cleared_threshold": true
+      },
+      "after": {
+        "dense_rank": 1,
+        "bm25_rank": 13,
+        "fused_rank": 1,
+        "rerank_rank": 1,
+        "rerank_score": 10.099,
+        "pool_top_score": 10.099,
+        "in_pool": true,
+        "in_final_top_k": true,
+        "pool_clears_floor": true,
+        "outranked_by": [],
+        "new_documents_outranking": 0,
+        "timings": {
+          "dense_s": 0.0206,
+          "bm25_s": 0.1746,
+          "fused_s": 0.2016,
+          "rerank_s": 0.8352
+        }
+      },
+      "verdict": "unchanged",
+      "failure_stage": null
+    },
+    {
+      "set": "coverage",
+      "question": "How does cancer immunotherapy work?",
+      "expected_document": "wikipedia_general/cancer_immunotherapy",
+      "tier": "wikipedia_general",
+      "before": {
+        "dense_rank": 1,
+        "bm25_rank": 9,
+        "rerank_score": 8.587,
+        "survived_rerank": true,
+        "cleared_threshold": true
+      },
+      "after": {
+        "dense_rank": 2,
+        "bm25_rank": null,
+        "fused_rank": 3,
+        "rerank_rank": 3,
+        "rerank_score": 8.587,
+        "pool_top_score": 10.737,
+        "in_pool": true,
+        "in_final_top_k": true,
+        "pool_clears_floor": true,
+        "outranked_by": [
+          {
+            "rank": 1,
+            "document_id": "patient_facing/mplus_cancer_immunotherapy",
+            "tier": "patient_facing",
+            "section": "How does immunotherapy work against cancer?",
+            "score": 10.737,
+            "is_new": true
+          },
+          {
+            "rank": 2,
+            "document_id": "patient_facing/mplus_cancer_immunotherapy",
+            "tier": "patient_facing",
+            "section": "What is immunotherapy?",
+            "score": 8.647,
+            "is_new": true
+          }
+        ],
+        "new_documents_outranking": 2,
+        "timings": {
+          "dense_s": 0.0219,
+          "bm25_s": 0.2277,
+          "fused_s": 0.2342,
+          "rerank_s": 0.8199
+        }
+      },
+      "verdict": "move",
+      "failure_stage": null
+    },
+    {
+      "set": "coverage",
+      "question": "What is cancer staging?",
+      "expected_document": "wikipedia_general/cancer_staging",
+      "tier": "wikipedia_general",
+      "before": {
+        "dense_rank": 1,
+        "bm25_rank": 8,
+        "rerank_score": 8.811,
+        "survived_rerank": true,
+        "cleared_threshold": true
+      },
+      "after": {
+        "dense_rank": 1,
+        "bm25_rank": 4,
+        "fused_rank": 1,
+        "rerank_rank": 1,
+        "rerank_score": 8.811,
+        "pool_top_score": 8.811,
+        "in_pool": true,
+        "in_final_top_k": true,
+        "pool_clears_floor": true,
+        "outranked_by": [],
+        "new_documents_outranking": 0,
+        "timings": {
+          "dense_s": 0.023,
+          "bm25_s": 0.1853,
+          "fused_s": 0.2062,
+          "rerank_s": 0.737
+        }
+      },
+      "verdict": "unchanged",
+      "failure_stage": null
+    },
+    {
+      "set": "coverage",
+      "question": "How does chemotherapy work?",
+      "expected_document": "wikipedia_general/chemotherapy",
+      "tier": "wikipedia_general",
+      "before": {
+        "dense_rank": 1,
+        "bm25_rank": 12,
+        "rerank_score": 5.335,
+        "survived_rerank": true,
+        "cleared_threshold": true
+      },
+      "after": {
+        "dense_rank": 3,
+        "bm25_rank": null,
+        "fused_rank": 5,
+        "rerank_rank": 3,
+        "rerank_score": 5.335,
+        "pool_top_score": 8.632,
+        "in_pool": true,
+        "in_final_top_k": true,
+        "pool_clears_floor": true,
+        "outranked_by": [
+          {
+            "rank": 1,
+            "document_id": "patient_facing/mplus_cancer_chemotherapy",
+            "tier": "patient_facing",
+            "section": "What is cancer chemotherapy?",
+            "score": 8.632,
+            "is_new": true
+          },
+          {
+            "rank": 2,
+            "document_id": "wikipedia_general/cancer_treatment",
+            "tier": "wikipedia_general",
+            "section": "Types of treatments > Chemotherapy",
+            "score": 5.393,
+            "is_new": true
+          }
+        ],
+        "new_documents_outranking": 2,
+        "timings": {
+          "dense_s": 0.0211,
+          "bm25_s": 0.1797,
+          "fused_s": 0.1823,
+          "rerank_s": 0.8784
+        }
+      },
+      "verdict": "move",
+      "failure_stage": null
+    },
+    {
+      "set": "coverage",
+      "question": "What is metastasis?",
+      "expected_document": "wikipedia_general/metastasis",
+      "tier": "wikipedia_general",
+      "before": {
+        "dense_rank": 1,
+        "bm25_rank": 5,
+        "rerank_score": 8.189,
+        "survived_rerank": true,
+        "cleared_threshold": true
+      },
+      "after": {
+        "dense_rank": 1,
+        "bm25_rank": null,
+        "fused_rank": 1,
+        "rerank_rank": 1,
+        "rerank_score": 8.189,
+        "pool_top_score": 8.189,
+        "in_pool": true,
+        "in_final_top_k": true,
+        "pool_clears_floor": true,
+        "outranked_by": [],
+        "new_documents_outranking": 0,
+        "timings": {
+          "dense_s": 0.02,
+          "bm25_s": 0.14,
+          "fused_s": 0.161,
+          "rerank_s": 0.6963
+        }
+      },
+      "verdict": "unchanged",
+      "failure_stage": null
+    },
+    {
+      "set": "coverage",
+      "question": "What is oncology?",
+      "expected_document": "wikipedia_general/oncology",
+      "tier": "wikipedia_general",
+      "before": {
+        "dense_rank": 1,
+        "bm25_rank": 1,
+        "rerank_score": 6.604,
+        "survived_rerank": true,
+        "cleared_threshold": true
+      },
+      "after": {
+        "dense_rank": 1,
+        "bm25_rank": null,
+        "fused_rank": 1,
+        "rerank_rank": 1,
+        "rerank_score": 6.604,
+        "pool_top_score": 6.604,
+        "in_pool": true,
+        "in_final_top_k": true,
+        "pool_clears_floor": true,
+        "outranked_by": [],
+        "new_documents_outranking": 0,
+        "timings": {
+          "dense_s": 0.0206,
+          "bm25_s": 0.131,
+          "fused_s": 0.1455,
+          "rerank_s": 0.6856
+        }
+      },
+      "verdict": "unchanged",
+      "failure_stage": null
+    },
+    {
+      "set": "coverage",
+      "question": "How does radiation therapy work?",
+      "expected_document": "wikipedia_general/radiation_therapy",
+      "tier": "wikipedia_general",
+      "before": {
+        "dense_rank": 1,
+        "bm25_rank": null,
+        "rerank_score": 7.807,
+        "survived_rerank": true,
+        "cleared_threshold": true
+      },
+      "after": {
+        "dense_rank": 3,
+        "bm25_rank": null,
+        "fused_rank": 6,
+        "rerank_rank": 2,
+        "rerank_score": 7.807,
+        "pool_top_score": 8.345,
+        "in_pool": true,
+        "in_final_top_k": true,
+        "pool_clears_floor": true,
+        "outranked_by": [
+          {
+            "rank": 1,
+            "document_id": "patient_facing/mplus_radiation_therapy",
+            "tier": "patient_facing",
+            "section": "What is radiation therapy?",
+            "score": 8.345,
+            "is_new": true
+          }
+        ],
+        "new_documents_outranking": 1,
+        "timings": {
+          "dense_s": 0.0189,
+          "bm25_s": 0.23,
+          "fused_s": 0.2399,
+          "rerank_s": 0.9064
+        }
+      },
+      "verdict": "move",
+      "failure_stage": null
+    },
+    {
+      "set": "coverage",
+      "question": "What is targeted therapy?",
+      "expected_document": "wikipedia_general/targeted_therapy",
+      "tier": "wikipedia_general",
+      "before": {
+        "dense_rank": 1,
+        "bm25_rank": 6,
+        "rerank_score": 10.045,
+        "survived_rerank": true,
+        "cleared_threshold": true
+      },
+      "after": {
+        "dense_rank": 1,
+        "bm25_rank": 16,
+        "fused_rank": 2,
+        "rerank_rank": 1,
+        "rerank_score": 10.045,
+        "pool_top_score": 10.045,
+        "in_pool": true,
+        "in_final_top_k": true,
+        "pool_clears_floor": true,
+        "outranked_by": [],
+        "new_documents_outranking": 0,
+        "timings": {
+          "dense_s": 0.02,
+          "bm25_s": 0.1731,
+          "fused_s": 0.1924,
+          "rerank_s": 0.7139
+        }
+      },
+      "verdict": "unchanged",
+      "failure_stage": null
+    },
+    {
+      "set": "multi_factor",
+      "id": "mf01",
+      "question": "Stage II HER2-positive breast cancer with no prior chemotherapy \u2014 what does the documentation say about treatment approaches?",
+      "expected_document": [
+        "clinical_reference/breast_cancer"
+      ],
+      "baseline_factor_passes": [
+        {
+          "factor": "Stage II",
+          "query": "stage II breast cancer treatment approaches",
+          "top_score": 7.500816345214844,
+          "kept": 3,
+          "gated_out": false
+        },
+        {
+          "factor": "HER2-Positive Disease",
+          "query": "HER2-positive breast cancer treatment approaches",
+          "top_score": 8.170408248901367,
+          "kept": 4,
+          "gated_out": false
+        },
+        {
+          "factor": "No Prior Chemotherapy",
+          "query": "previously untreated no prior chemotherapy breast cancer treatment approaches",
+          "top_score": 1.1323740482330322,
+          "kept": 3,
+          "gated_out": false
+        }
+      ],
+      "probes": [
+        {
+          "document": "clinical_reference/breast_cancer",
+          "after": {
+            "dense_rank": 3,
+            "bm25_rank": 4,
+            "fused_rank": 1,
+            "rerank_rank": 1,
+            "rerank_score": 3.269,
+            "pool_top_score": 3.269,
+            "in_pool": true,
+            "in_final_top_k": true,
+            "pool_clears_floor": true,
+            "outranked_by": [],
+            "new_documents_outranking": 0,
+            "timings": {
+              "dense_s": 0.0213,
+              "bm25_s": 0.6408,
+              "fused_s": 0.6527,
+              "rerank_s": 1.7196
+            }
+          }
+        }
+      ],
+      "verdict": "unchanged",
+      "failure_stage": null,
+      "missing": [],
+      "worst_rank": 1
+    },
+    {
+      "set": "multi_factor",
+      "id": "mf02",
+      "question": "What does the documentation list for stage IV non-small cell lung cancer with an EGFR mutation that progressed after chemotherapy?",
+      "expected_document": [
+        "clinical_reference/non_small_cell_lung_cancer",
+        "patient_facing/non_small_cell_lung_cancer"
+      ],
+      "baseline_factor_passes": [
+        {
+          "factor": "Stage IV",
+          "query": "stage IV non-small cell lung cancer treatment options",
+          "top_score": 9.966411590576172,
+          "kept": 6,
+          "gated_out": false
+        },
+        {
+          "factor": "EGFR Mutation",
+          "query": "EGFR mutation non-small cell lung cancer treatment options",
+          "top_score": 7.963311195373535,
+          "kept": 7,
+          "gated_out": false
+        },
+        {
+          "factor": "Prior Chemotherapy",
+          "query": "previously treated with chemotherapy non-small cell lung cancer treatment options",
+          "top_score": 8.550193786621094,
+          "kept": 6,
+          "gated_out": false
+        }
+      ],
+      "probes": [
+        {
+          "document": "clinical_reference/non_small_cell_lung_cancer",
+          "after": {
+            "dense_rank": 10,
+            "bm25_rank": 4,
+            "fused_rank": 3,
+            "rerank_rank": 4,
+            "rerank_score": 4.135,
+            "pool_top_score": 5.087,
+            "in_pool": true,
+            "in_final_top_k": true,
+            "pool_clears_floor": true,
+            "outranked_by": [
+              {
+                "rank": 1,
+                "document_id": "clinical_trials/lung_study_for_treatment_with_th_4000_tarloxotinib_in_epide_nct02454842",
+                "tier": "clinical_trials",
+                "section": "Eligibility Criteria",
+                "score": 5.087,
+                "is_new": true
+              },
+              {
+                "rank": 2,
+                "document_id": "clinical_trials/lung_study_for_treatment_with_th_4000_tarloxotinib_in_epide_nct02454842",
+                "tier": "clinical_trials",
+                "section": "Eligibility Criteria",
+                "score": 4.724,
+                "is_new": true
+              },
+              {
+                "rank": 3,
+                "document_id": "clinical_trials/lung_real_world_utilization_and_outcomes_with_dacomitinib_f_nct04609319",
+                "tier": "clinical_trials",
+                "section": "Eligibility Criteria",
+                "score": 4.198,
+                "is_new": true
+              }
+            ],
+            "new_documents_outranking": 3,
+            "timings": {
+              "dense_s": 0.0655,
+              "bm25_s": 0.623,
+              "fused_s": 0.6456,
+              "rerank_s": 1.6472
+            }
+          }
+        },
+        {
+          "document": "patient_facing/non_small_cell_lung_cancer",
+          "after": {
+            "dense_rank": null,
+            "bm25_rank": 8,
+            "fused_rank": 15,
+            "rerank_rank": 16,
+            "rerank_score": 0.454,
+            "pool_top_score": 5.087,
+            "in_pool": true,
+            "in_final_top_k": false,
+            "pool_clears_floor": true,
+            "outranked_by": [
+              {
+                "rank": 1,
+                "document_id": "clinical_trials/lung_study_for_treatment_with_th_4000_tarloxotinib_in_epide_nct02454842",
+                "tier": "clinical_trials",
+                "section": "Eligibility Criteria",
+                "score": 5.087,
+                "is_new": true
+              },
+              {
+                "rank": 2,
+                "document_id": "clinical_trials/lung_study_for_treatment_with_th_4000_tarloxotinib_in_epide_nct02454842",
+                "tier": "clinical_trials",
+                "section": "Eligibility Criteria",
+                "score": 4.724,
+                "is_new": true
+              },
+              {
+                "rank": 3,
+                "document_id": "clinical_trials/lung_real_world_utilization_and_outcomes_with_dacomitinib_f_nct04609319",
+                "tier": "clinical_trials",
+                "section": "Eligibility Criteria",
+                "score": 4.198,
+                "is_new": true
+              },
+              {
+                "rank": 4,
+                "document_id": "clinical_reference/non_small_cell_lung_cancer",
+                "tier": "clinical_reference",
+                "section": "Treatment of Progressive Stage IV, Relapsed, and Recurrent NSCLC > Tre",
+                "score": 4.135,
+                "is_new": false
+              },
+              {
+                "rank": 5,
+                "document_id": "clinical_reference/pdq_lung_non_small_cell_lung_treatment",
+                "tier": "clinical_reference",
+                "section": "Treatment of Progressive Stage IV, Relapsed, and Recurrent NSCLC > Tre",
+                "score": 4.135,
+                "is_new": true
+              },
+              {
+                "rank": 6,
+                "document_id": "clinical_trials/lung_osimertinib_in_subjects_with_advanced_non_small_cell_l_nct03790397",
+                "tier": "clinical_trials",
+                "section": "Conditions",
+                "score": 3.588,
+                "is_new": true
+              }
+            ],
+            "new_documents_outranking": 14,
+            "timings": {
+              "dense_s": 0.0224,
+              "bm25_s": 0.5857,
+              "fused_s": 0.6445,
+              "rerank_s": 1.6815
+            }
+          }
+        }
+      ],
+      "verdict": "unchanged",
+      "failure_stage": null,
+      "missing": [],
+      "worst_rank": 16
+    },
+    {
+      "set": "multi_factor",
+      "id": "mf03",
+      "question": "What treatment approaches does PDQ describe for stage III colon cancer that is MSI-H?",
+      "expected_document": [
+        "clinical_reference/colon_cancer",
+        "patient_facing/colon_cancer"
+      ],
+      "baseline_factor_passes": [
+        {
+          "factor": "Stage III",
+          "query": "stage III colon cancer treatment approaches",
+          "top_score": 8.758476257324219,
+          "kept": 6,
+          "gated_out": false
+        },
+        {
+          "factor": "MSI-H Disease",
+          "query": "MSI-H colon cancer treatment approaches",
+          "top_score": 6.020443916320801,
+          "kept": 3,
+          "gated_out": false
+        }
+      ],
+      "probes": [
+        {
+          "document": "clinical_reference/colon_cancer",
+          "after": {
+            "dense_rank": 4,
+            "bm25_rank": 4,
+            "fused_rank": 2,
+            "rerank_rank": 3,
+            "rerank_score": 6.306,
+            "pool_top_score": 6.827,
+            "in_pool": true,
+            "in_final_top_k": true,
+            "pool_clears_floor": true,
+            "outranked_by": [
+              {
+                "rank": 1,
+                "document_id": "patient_facing/pdq_colorectal_colon_treatment",
+                "tier": "patient_facing",
+                "section": "Treatment of Stage III Colon Cancer",
+                "score": 6.827,
+                "is_new": true
+              },
+              {
+                "rank": 2,
+                "document_id": "patient_facing/colon_cancer",
+                "tier": "patient_facing",
+                "section": "Treatment of Stage III Colon Cancer",
+                "score": 6.827,
+                "is_new": false
+              }
+            ],
+            "new_documents_outranking": 1,
+            "timings": {
+              "dense_s": 0.0636,
+              "bm25_s": 0.4752,
+              "fused_s": 0.5106,
+              "rerank_s": 1.7039
+            }
+          }
+        },
+        {
+          "document": "patient_facing/colon_cancer",
+          "after": {
+            "dense_rank": 2,
+            "bm25_rank": null,
+            "fused_rank": 5,
+            "rerank_rank": 2,
+            "rerank_score": 6.827,
+            "pool_top_score": 6.827,
+            "in_pool": true,
+            "in_final_top_k": true,
+            "pool_clears_floor": true,
+            "outranked_by": [
+              {
+                "rank": 1,
+                "document_id": "patient_facing/pdq_colorectal_colon_treatment",
+                "tier": "patient_facing",
+                "section": "Treatment of Stage III Colon Cancer",
+                "score": 6.827,
+                "is_new": true
+              }
+            ],
+            "new_documents_outranking": 1,
+            "timings": {
+              "dense_s": 0.0219,
+              "bm25_s": 0.5061,
+              "fused_s": 0.5,
+              "rerank_s": 1.4142
+            }
+          }
+        }
+      ],
+      "verdict": "unchanged",
+      "failure_stage": null,
+      "missing": [],
+      "worst_rank": 3
+    },
+    {
+      "set": "multi_factor",
+      "id": "mf04",
+      "question": "Metastatic melanoma with a BRAF V600E mutation and prior immunotherapy \u2014 what options does the summary describe?",
+      "expected_document": [
+        "clinical_reference/melanoma"
+      ],
+      "baseline_factor_passes": [
+        {
+          "factor": "Metastatic Disease",
+          "query": "metastatic stage IV melanoma treatment options",
+          "top_score": 8.254556655883789,
+          "kept": 5,
+          "gated_out": false
+        },
+        {
+          "factor": "BRAF Mutation",
+          "query": "BRAF mutation melanoma treatment options",
+          "top_score": 7.196795463562012,
+          "kept": 5,
+          "gated_out": false
+        },
+        {
+          "factor": "Prior Immunotherapy",
+          "query": "previously treated with immunotherapy melanoma treatment options",
+          "top_score": 6.715398788452148,
+          "kept": 6,
+          "gated_out": false
+        }
+      ],
+      "probes": [
+        {
+          "document": "clinical_reference/melanoma",
+          "after": {
+            "dense_rank": null,
+            "bm25_rank": null,
+            "fused_rank": null,
+            "rerank_rank": null,
+            "rerank_score": null,
+            "pool_top_score": 4.687,
+            "in_pool": false,
+            "in_final_top_k": false,
+            "pool_clears_floor": true,
+            "outranked_by": [
+              {
+                "rank": 1,
+                "document_id": "research_literature/melanoma_dissecting_the_spectrum_of_rare_braf_mutations_in_me_pmc13092998",
+                "tier": "research_literature",
+                "section": "Introduction",
+                "score": 4.687,
+                "is_new": true
+              },
+              {
+                "rank": 2,
+                "document_id": "clinical_reference/label_encorafenib_braftovi_encorafenib_capsule_235dfc38",
+                "tier": "clinical_reference",
+                "section": "Dosage and Administration",
+                "score": 4.3,
+                "is_new": true
+              },
+              {
+                "rank": 3,
+                "document_id": "clinical_reference/label_binimetinib_mektovi_binimetinib_tablet_film_coat_6c3408ac",
+                "tier": "clinical_reference",
+                "section": "Dosage and Administration",
+                "score": 3.948,
+                "is_new": true
+              },
+              {
+                "rank": 4,
+                "document_id": "clinical_reference/label_encorafenib_braftovi_encorafenib_capsule_235dfc38",
+                "tier": "clinical_reference",
+                "section": "Indications and Usage",
+                "score": 3.896,
+                "is_new": true
+              },
+              {
+                "rank": 5,
+                "document_id": "clinical_reference/label_trametinib_mekinist_trametinib_tablet_film_coat_0002ad27",
+                "tier": "clinical_reference",
+                "section": "Indications and Usage",
+                "score": 3.664,
+                "is_new": true
+              },
+              {
+                "rank": 6,
+                "document_id": "research_literature/melanoma_association_of_braf_mutation_status_with_histopathol_pmc13410214",
+                "tier": "research_literature",
+                "section": "Discussion",
+                "score": 3.21,
+                "is_new": true
+              }
+            ],
+            "new_documents_outranking": 18,
+            "timings": {
+              "dense_s": 0.068,
+              "bm25_s": 0.4538,
+              "fused_s": 0.5151,
+              "rerank_s": 1.3707
+            }
+          }
+        }
+      ],
+      "verdict": "regression",
+      "failure_stage": "candidate_pool_recall",
+      "missing": [
+        "clinical_reference/melanoma"
+      ],
+      "worst_rank": null
+    },
+    {
+      "set": "multi_factor",
+      "id": "mf05",
+      "question": "How is relapsed or refractory acute myeloid leukemia with a FLT3 mutation treated according to the documentation?",
+      "expected_document": [
+        "clinical_reference/acute_myeloid_leukemia",
+        "patient_facing/acute_myeloid_leukemia"
+      ],
+      "baseline_factor_passes": [
+        {
+          "factor": "FLT3 Mutation",
+          "query": "FLT3 mutation acute myeloid leukemia treated",
+          "top_score": 8.568387985229492,
+          "kept": 6,
+          "gated_out": false
+        },
+        {
+          "factor": "Relapsed or Refractory Disease",
+          "query": "relapsed refractory recurrent acute myeloid leukemia treated",
+          "top_score": 8.725062370300293,
+          "kept": 6,
+          "gated_out": false
+        }
+      ],
+      "probes": [
+        {
+          "document": "clinical_reference/acute_myeloid_leukemia",
+          "after": {
+            "dense_rank": 13,
+            "bm25_rank": 10,
+            "fused_rank": null,
+            "rerank_rank": null,
+            "rerank_score": null,
+            "pool_top_score": 4.889,
+            "in_pool": false,
+            "in_final_top_k": false,
+            "pool_clears_floor": true,
+            "outranked_by": [
+              {
+                "rank": 1,
+                "document_id": "clinical_reference/label_gilteritinib_xospata_gilteritinib_tablet_b5ff59aa",
+                "tier": "clinical_reference",
+                "section": "Clinical Studies",
+                "score": 4.889,
+                "is_new": true
+              },
+              {
+                "rank": 2,
+                "document_id": "clinical_reference/label_olutasidenib_rezlidhia_olutasidenib_capsule_4a0c7c8b",
+                "tier": "clinical_reference",
+                "section": "Indications and Usage",
+                "score": 4.412,
+                "is_new": true
+              },
+              {
+                "rank": 3,
+                "document_id": "clinical_trials/leukemia_cpi_613_given_with_metformin_in_patients_with_relapsed_nct05854966",
+                "tier": "clinical_trials",
+                "section": "Study Summary",
+                "score": 4.045,
+                "is_new": true
+              },
+              {
+                "rank": 4,
+                "document_id": "clinical_reference/label_gilteritinib_xospata_gilteritinib_tablet_b5ff59aa",
+                "tier": "clinical_reference",
+                "section": "Indications and Usage",
+                "score": 3.931,
+                "is_new": true
+              },
+              {
+                "rank": 5,
+                "document_id": "research_literature/leukemia_efficacy_of_sorafenib_combined_with_venetoclax_and_a_pmc13665879",
+                "tier": "research_literature",
+                "section": "Introduction",
+                "score": 3.782,
+                "is_new": true
+              },
+              {
+                "rank": 6,
+                "document_id": "research_literature/leukemia_efficacy_of_sorafenib_combined_with_venetoclax_and_a_pmc13665879",
+                "tier": "research_literature",
+                "section": "Discussion",
+                "score": 3.392,
+                "is_new": true
+              }
+            ],
+            "new_documents_outranking": 18,
+            "timings": {
+              "dense_s": 0.0535,
+              "bm25_s": 0.4456,
+              "fused_s": 0.4831,
+              "rerank_s": 1.2751
+            }
+          }
+        },
+        {
+          "document": "patient_facing/acute_myeloid_leukemia",
+          "after": {
+            "dense_rank": null,
+            "bm25_rank": 20,
+            "fused_rank": null,
+            "rerank_rank": null,
+            "rerank_score": null,
+            "pool_top_score": 4.889,
+            "in_pool": false,
+            "in_final_top_k": false,
+            "pool_clears_floor": true,
+            "outranked_by": [
+              {
+                "rank": 1,
+                "document_id": "clinical_reference/label_gilteritinib_xospata_gilteritinib_tablet_b5ff59aa",
+                "tier": "clinical_reference",
+                "section": "Clinical Studies",
+                "score": 4.889,
+                "is_new": true
+              },
+              {
+                "rank": 2,
+                "document_id": "clinical_reference/label_olutasidenib_rezlidhia_olutasidenib_capsule_4a0c7c8b",
+                "tier": "clinical_reference",
+                "section": "Indications and Usage",
+                "score": 4.412,
+                "is_new": true
+              },
+              {
+                "rank": 3,
+                "document_id": "clinical_trials/leukemia_cpi_613_given_with_metformin_in_patients_with_relapsed_nct05854966",
+                "tier": "clinical_trials",
+                "section": "Study Summary",
+                "score": 4.045,
+                "is_new": true
+              },
+              {
+                "rank": 4,
+                "document_id": "clinical_reference/label_gilteritinib_xospata_gilteritinib_tablet_b5ff59aa",
+                "tier": "clinical_reference",
+                "section": "Indications and Usage",
+                "score": 3.931,
+                "is_new": true
+              },
+              {
+                "rank": 5,
+                "document_id": "research_literature/leukemia_efficacy_of_sorafenib_combined_with_venetoclax_and_a_pmc13665879",
+                "tier": "research_literature",
+                "section": "Introduction",
+                "score": 3.782,
+                "is_new": true
+              },
+              {
+                "rank": 6,
+                "document_id": "research_literature/leukemia_efficacy_of_sorafenib_combined_with_venetoclax_and_a_pmc13665879",
+                "tier": "research_literature",
+                "section": "Discussion",
+                "score": 3.392,
+                "is_new": true
+              }
+            ],
+            "new_documents_outranking": 18,
+            "timings": {
+              "dense_s": 0.0237,
+              "bm25_s": 0.4482,
+              "fused_s": 0.4792,
+              "rerank_s": 1.2439
+            }
+          }
+        }
+      ],
+      "verdict": "regression",
+      "failure_stage": "candidate_pool_recall",
+      "missing": [
+        "clinical_reference/acute_myeloid_leukemia",
+        "patient_facing/acute_myeloid_leukemia"
+      ],
+      "worst_rank": null
+    },
+    {
+      "set": "multi_factor",
+      "id": "mf06",
+      "question": "Hormone receptor-positive, HER2-negative stage I breast cancer \u2014 what treatment approaches does the documentation describe?",
+      "expected_document": [],
+      "baseline_factor_passes": [],
+      "probes": [],
+      "verdict": "no_baseline",
+      "failure_stage": null,
+      "missing": [],
+      "worst_rank": null
+    },
+    {
+      "set": "multi_factor",
+      "id": "mf07",
+      "question": "What does PDQ list for stage IIIA non-small cell lung cancer with an ALK rearrangement?",
+      "expected_document": [],
+      "baseline_factor_passes": [],
+      "probes": [],
+      "verdict": "no_baseline",
+      "failure_stage": null,
+      "missing": [],
+      "worst_rank": null
+    },
+    {
+      "set": "multi_factor",
+      "id": "mf08",
+      "question": "What treatment does the documentation describe for previously untreated stage IV Hodgkin lymphoma?",
+      "expected_document": [],
+      "baseline_factor_passes": [],
+      "probes": [],
+      "verdict": "no_baseline",
+      "failure_stage": null,
+      "missing": [],
+      "worst_rank": null
+    },
+    {
+      "set": "out_of_corpus",
+      "question": "What is the treatment for stage II cholangiocarcinoma?",
+      "why": "bile duct cancer - not in the corpus",
+      "probe_terms": [
+        "cholangiocarcinoma",
+        "bile duct cancer"
+      ],
+      "chunks_mentioning_subject": 291,
+      "example_documents_on_subject": [
+        "clinical_reference/label_futibatinib_lytgobi_futibatinib_tablet_lytgobi_k_0b1332a1",
+        "clinical_reference/label_ivosidenib_tibsovo_ivosidenib_tablet_film_coate_65d254c0",
+        "clinical_reference/label_pemigatinib_pemazyre_pemigatinib_tablet_9e1f2222",
+        "clinical_reference/pdq_gallbladder_gallbladder_treatment"
+      ],
+      "subject_still_absent": false,
+      "top_score": 4.881,
+      "gate_blocks": false,
+      "top_document": "clinical_reference/pdq_liver_bile_duct_treatment",
+      "top_tier": "clinical_reference",
+      "verdict": "no_longer_out_of_corpus"
+    },
+    {
+      "set": "out_of_corpus",
+      "question": "How is chronic lymphocytic leukemia treated?",
+      "why": "NEAR MISS: CLL, while the corpus has acute myeloid leukemia",
+      "probe_terms": [
+        "chronic lymphocytic leukemia",
+        "chronic lymphocytic leukaemia"
+      ],
+      "chunks_mentioning_subject": 391,
+      "example_documents_on_subject": [
+        "clinical_reference/label_acalabrutinib_calquence_acalabrutinib_capsule_gela_dd4835ef",
+        "clinical_reference/label_acalabrutinib_calquence_acalabrutinib_tablet_film_b1409184",
+        "clinical_reference/label_alemtuzumab_campath_alemtuzumab_injection_4f5f7255",
+        "clinical_reference/label_alemtuzumab_lemtrada_alemtuzumab_injection_solut_6236b0bc"
+      ],
+      "subject_still_absent": false,
+      "top_score": 9.234,
+      "gate_blocks": false,
+      "top_document": "patient_facing/mplus_chronic_lymphocytic_leukemia",
+      "top_tier": "patient_facing",
+      "verdict": "no_longer_out_of_corpus"
+    },
+    {
+      "set": "out_of_corpus",
+      "question": "What chemotherapy is used for small cell lung cancer?",
+      "why": "NEAR MISS: SCLC, while the corpus has non-small cell",
+      "probe_terms": [
+        "small cell lung cancer",
+        "small-cell lung carcinoma"
+      ],
+      "chunks_mentioning_subject": 1709,
+      "example_documents_on_subject": [
+        "clinical_reference/label_adagrasib_krazati_adagrasib_tablet_coated_0b8bf078",
+        "clinical_reference/label_afatinib_afatinib_afatinib_tablet_film_coated_ec5b9e00",
+        "clinical_reference/label_afatinib_gilotrif_afatinib_tablet_film_coated_fd638e5e",
+        "clinical_reference/label_alectinib_alecensa_alectinib_hydrochloride_cap_42c49deb"
+      ],
+      "subject_still_absent": false,
+      "top_score": 9.495,
+      "gate_blocks": false,
+      "top_document": "patient_facing/pdq_lung_small_cell_lung_treatment",
+      "top_tier": "patient_facing",
+      "verdict": "no_longer_out_of_corpus"
+    },
+    {
+      "set": "out_of_corpus",
+      "question": "What is the treatment for stage II rectal cancer?",
+      "why": "NEAR MISS: PDQ publishes rectal separately; only colon was sourced",
+      "probe_terms": [
+        "rectal cancer",
+        "rectal carcinoma"
+      ],
+      "chunks_mentioning_subject": 3566,
+      "example_documents_on_subject": [
+        "clinical_reference/colon_cancer",
+        "clinical_reference/label_bevacizumab_jobevne_bevacizumab_nwgd_injection_70ab1de6",
+        "clinical_reference/label_bevacizumab_mvasi_bevacizumab_awwb_injection_sol_0a562b4e",
+        "clinical_reference/label_bevacizumab_vegzelma_bevacizumab_adcd_injection_4cdcccda"
+      ],
+      "subject_still_absent": false,
+      "top_score": 9.709,
+      "gate_blocks": false,
+      "top_document": "patient_facing/pdq_colorectal_rectal_treatment",
+      "top_tier": "patient_facing",
+      "verdict": "no_longer_out_of_corpus"
+    },
+    {
+      "set": "out_of_corpus",
+      "question": "What does the documentation say about stage III Merkel cell carcinoma?",
+      "why": "NEAR MISS: a skin cancer, while the corpus has melanoma",
+      "probe_terms": [
+        "merkel cell"
+      ],
+      "chunks_mentioning_subject": 114,
+      "example_documents_on_subject": [
+        "clinical_reference/label_avelumab_bavencio_avelumab_injection_solution_5cd725a1",
+        "clinical_reference/label_pembrolizumab_keytruda_pembrolizumab_injection_pow_9333c79b",
+        "clinical_reference/label_pembrolizumab_keytruda_qlex_pembrolizumab_and_bera_097d166f",
+        "clinical_reference/label_retifanlimab_zynyz_retifanlimab_dlwr_injection_109648d0"
+      ],
+      "subject_still_absent": false,
+      "top_score": 4.521,
+      "gate_blocks": false,
+      "top_document": "patient_facing/pdq_skin_merkel_cell_treatment",
+      "top_tier": "patient_facing",
+      "verdict": "no_longer_out_of_corpus"
+    },
+    {
+      "set": "out_of_corpus",
+      "question": "What are the treatment options for pleural mesothelioma?",
+      "why": "not in the corpus",
+      "probe_terms": [
+        "mesothelioma"
+      ],
+      "chunks_mentioning_subject": 181,
+      "example_documents_on_subject": [
+        "clinical_reference/label_enzalutamide_xtandi_enzalutamide_capsule_xtandi_e_b129fdc9",
+        "clinical_reference/label_ipilimumab_yervoy_ipilimumab_injection_2265ef30",
+        "clinical_reference/label_nivolumab_opdivo_nivolumab_injection_f570b9c4",
+        "clinical_reference/label_pembrolizumab_keytruda_pembrolizumab_injection_pow_9333c79b"
+      ],
+      "subject_still_absent": false,
+      "top_score": 9.118,
+      "gate_blocks": false,
+      "top_document": "clinical_reference/pdq_mesothelioma_child_mesothelioma_treatment",
+      "top_tier": "clinical_reference",
+      "verdict": "no_longer_out_of_corpus"
+    },
+    {
+      "set": "out_of_corpus",
+      "question": "How is Ewing sarcoma treated in adults?",
+      "why": "not in the corpus",
+      "probe_terms": [
+        "ewing sarcoma"
+      ],
+      "chunks_mentioning_subject": 457,
+      "example_documents_on_subject": [
+        "clinical_reference/label_dactinomycin_dactinomycin_injection_powder_2aaca42a",
+        "clinical_reference/label_dactinomycin_dactinomycin_injection_powder_5da55538",
+        "clinical_reference/label_dactinomycin_dactinomycin_injection_powder_95d5c152",
+        "clinical_reference/label_dactinomycin_dactinomycin_injection_powder_aa047ee8"
+      ],
+      "subject_still_absent": false,
+      "top_score": 6.555,
+      "gate_blocks": false,
+      "top_document": "patient_facing/pdq_bone_ewing_treatment",
+      "top_tier": "patient_facing",
+      "verdict": "no_longer_out_of_corpus"
+    },
+    {
+      "set": "out_of_corpus",
+      "question": "How is IDH-mutant glioblastoma treated?",
+      "why": "not in the corpus; IDH is a recognised biomarker",
+      "probe_terms": [
+        "glioblastoma",
+        "idh-mutant",
+        "idh mutation"
+      ],
+      "chunks_mentioning_subject": 2549,
+      "example_documents_on_subject": [
+        "clinical_reference/label_bevacizumab_jobevne_bevacizumab_nwgd_injection_70ab1de6",
+        "clinical_reference/label_bevacizumab_mvasi_bevacizumab_awwb_injection_sol_0a562b4e",
+        "clinical_reference/label_bevacizumab_vegzelma_bevacizumab_adcd_injection_4cdcccda",
+        "clinical_reference/label_bevacizumab_zirabev_bevacizumab_bvzr_injection_s_aa27acbd"
+      ],
+      "subject_still_absent": false,
+      "top_score": 4.775,
+      "gate_blocks": false,
+      "top_document": "research_literature/brain_hsp27_provides_stress_adaptive_proteostasis_bufferin_pmc13664483",
+      "top_tier": "research_literature",
+      "verdict": "no_longer_out_of_corpus"
+    }
+  ]
+}

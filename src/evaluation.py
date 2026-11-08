@@ -24,7 +24,7 @@ import time
 from dataclasses import dataclass, field, asdict
 from pathlib import Path
 
-from .config import CONFIG, Config
+from .config import CONFIG
 from .logging_config import get_logger
 
 logger = get_logger(__name__)
@@ -146,6 +146,67 @@ def evaluate_question(retrieved: list, relevant: set[str], k: int) -> dict[str, 
 
 def mean(values: list[float]) -> float:
     return sum(values) / len(values) if values else 0.0
+
+
+# --------------------------------------------------------------------------
+# Confidence intervals
+# --------------------------------------------------------------------------
+# WHY WILSON AND NOT THE NORMAL APPROXIMATION.
+#
+# At 24 documents the evaluation set had 59 answerable questions and the
+# metrics were routinely 1.00 or 0.00. The textbook interval
+# p +/- 1.96*sqrt(p(1-p)/n) has width ZERO at p = 1.0, which reports "100% hit
+# rate, +/- 0" on 24 questions - a claim that is not merely imprecise but
+# false. At 4,000 documents the evaluation sets are bigger but still samples,
+# and the headline numbers are still near the boundaries, so the interval
+# has to behave there.
+#
+# The Wilson score interval is defined at p = 0 and p = 1, where it gives a
+# one-sided bound rather than nothing: 24/24 successes is 86.2%-100%, which is
+# the honest statement. It is also what makes "hybrid+rerank beats hybrid"
+# checkable - two metrics whose intervals overlap are not distinguishable at
+# this sample size, and saying so is part of reporting them.
+#
+# For MEAN-OF-PROPORTION metrics (recall and precision, which are per-question
+# fractions rather than successes), a binomial interval is not strictly
+# correct; `interval_for_mean` uses the standard error of the mean instead and
+# is labelled differently in the output, so the two are never confused.
+Z_95 = 1.959963984540054
+
+
+def wilson_interval(successes: int, trials: int, z: float = Z_95) -> tuple[float, float]:
+    """Wilson score interval for a proportion. Returns (low, high) in 0..1."""
+    if trials <= 0:
+        return (0.0, 0.0)
+    proportion = successes / trials
+    denominator = 1 + z * z / trials
+    centre = proportion + z * z / (2 * trials)
+    spread = z * ((proportion * (1 - proportion) / trials
+                   + z * z / (4 * trials * trials)) ** 0.5)
+    low = (centre - spread) / denominator
+    high = (centre + spread) / denominator
+    return (max(0.0, low), min(1.0, high))
+
+
+def interval_for_mean(values: list[float], z: float = Z_95) -> tuple[float, float]:
+    """Normal interval on the mean of per-question scores.
+
+    Used for recall and precision, which are averages of fractions rather than
+    counts of successes, so a binomial interval does not apply to them.
+    """
+    n = len(values)
+    if n == 0:
+        return (0.0, 0.0)
+    if n == 1:
+        return (values[0], values[0])
+    average = mean(values)
+    variance = sum((v - average) ** 2 for v in values) / (n - 1)
+    half = z * (variance / n) ** 0.5
+    return (max(0.0, average - half), min(1.0, average + half))
+
+
+def format_interval(low: float, high: float, digits: int = 3) -> str:
+    return f"[{low:.{digits}f}, {high:.{digits}f}]"
 
 
 @dataclass

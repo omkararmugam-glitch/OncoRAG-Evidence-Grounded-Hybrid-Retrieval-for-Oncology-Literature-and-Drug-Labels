@@ -1,0 +1,100 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+  Semantic colour tokens, defined once per theme.
+  Every foreground/background pair below meets WCAG AA (4.5:1 for body text,
+  3:1 for large text and UI borders) in BOTH themes. The e2e suite runs axe on
+  every page, so a contrast regression fails the build.
+*/
+:root {
+  --bg: #f8fafc;
+  --surface: #ffffff;
+  --surface-2: #f1f5f9;
+  --border: #cbd5e1;
+  --fg: #0f172a;
+  --muted: #475569;        /* 7.0:1 on --surface */
+  --accent: #1d4ed8;       /* 6.3:1 on --surface */
+  --accent-fg: #ffffff;
+  --warn: #92400e;         /* 6.4:1 on --surface */
+  --warn-fg: #fffbeb;
+  --danger: #b91c1c;       /* 6.1:1 on --surface */
+  --danger-fg: #ffffff;
+  --ok: #15803d;           /* 4.9:1 on --surface */
+  --ok-fg: #ffffff;
+}
+
+:root[data-theme="dark"] {
+  --bg: #0b1120;
+  --surface: #111827;
+  --surface-2: #1b2435;
+  --border: #334155;
+  --fg: #f1f5f9;
+  --muted: #a3b2c7;        /* 7.3:1 on --surface */
+  --accent: #7ba7ff;       /* 7.4:1 on --surface */
+  --accent-fg: #0b1120;
+  --warn: #fcd34d;         /* 11.0:1 on --surface */
+  --warn-fg: #1c1917;
+  --danger: #fca5a5;       /* 8.2:1 on --surface */
+  --danger-fg: #1c1917;
+  --ok: #6ee7a8;           /* 11.2:1 on --surface */
+  --ok-fg: #052e16;
+}
+
+html, body, #root { min-height: 100%; }
+
+body {
+  background: var(--bg);
+  color: var(--fg);
+  -webkit-font-smoothing: antialiased;
+}
+
+/*
+  A visible focus ring on everything focusable. The default ring is removed by
+  Tailwind's preflight in some browsers, and keyboard navigation is a hard
+  requirement - the e2e suite tabs through each page.
+*/
+*:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+/* Respect a reader who has asked for less motion. */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/*
+  Generated answers are rendered as markdown. These styles are PRESENTATION
+  ONLY: nothing here removes, reorders or truncates content. Invariant 2 is
+  about the text, and the text is passed through untouched - see
+  components/AnswerMarkdown.tsx.
+*/
+.answer-markdown { line-height: 1.65; }
+.answer-markdown h2 {
+  font-size: 1.05rem;
+  font-weight: 650;
+  margin: 1.4rem 0 0.5rem;
+  padding-bottom: 0.3rem;
+  border-bottom: 1px solid var(--border);
+}
+.answer-markdown h2:first-child { margin-top: 0; }
+.answer-markdown h3 { font-size: 0.97rem; font-weight: 600; margin: 1rem 0 0.35rem; }
+.answer-markdown p { margin: 0.6rem 0; }
+.answer-markdown ul, .answer-markdown ol { margin: 0.6rem 0 0.6rem 1.3rem; }
+.answer-markdown ul { list-style: disc; }
+.answer-markdown ol { list-style: decimal; }
+.answer-markdown li { margin: 0.25rem 0; }
+.answer-markdown strong { font-weight: 650; }
+.answer-markdown code {
+  font-family: var(--font-mono, ui-monospace), monospace;
+  font-size: 0.9em;
+  background: var(--surface-2);
+  padding: 0.1em 0.3em;
+  border-radius: 3px;
+}

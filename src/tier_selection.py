@@ -63,6 +63,35 @@ TIER_SECTIONS: list[tuple[str, str, str]] = [
         "How courts have decided the question: facts, issue, holding, "
         "reasoning, disposition.",
     ),
+    # Added at the 4,000-document scale-up, and placed LAST in the medical
+    # progression on purpose.
+    #
+    # The order of the medical sections is background -> patient -> clinical
+    # reference, i.e. increasing specificity and increasing authority, and
+    # these two continue that line in one direction while moving backwards in
+    # another. A PDQ summary is settled guidance. A journal article is a single
+    # study's findings, and a registry record is a study's intentions - neither
+    # is guidance at all, and both are easy to read as though they were. Put
+    # ahead of the PDQ section they would look like the headline answer; placed
+    # after it they read as what they are: what the literature reports and what
+    # is being investigated, after what the documentation establishes.
+    #
+    # The headings say so in their own words, which is the part a reader
+    # actually sees. "What the Research Literature Reports" is a claim about
+    # reports; "Registered Clinical Trials" is a claim about a registry.
+    (
+        "research_literature",
+        "What the Research Literature Reports",
+        "Findings reported by individual open-access studies: what was "
+        "observed, in which population. Single studies, not guidance.",
+    ),
+    (
+        "clinical_trials",
+        "Registered Clinical Trials",
+        "What trial records list: conditions studied, interventions, "
+        "eligibility criteria, outcome measures and recruitment status. "
+        "Records of studies, not findings and not guidance.",
+    ),
 ]
 
 TIER_ORDER = [tier for tier, _heading, _desc in TIER_SECTIONS]

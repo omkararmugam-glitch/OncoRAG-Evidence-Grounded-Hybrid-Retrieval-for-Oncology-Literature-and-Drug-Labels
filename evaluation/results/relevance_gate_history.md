@@ -15,11 +15,21 @@ change.
 
 ## How the dates and pointers were established
 
-**There are no commits to point to.** The project is not under version control
-(`clinicalrag/` is untracked in the only git repository on the machine), so no
-stage can be identified by a commit hash. Each stage is identified instead by
-the **configuration that reproduces it on the current code**. Every setting
-below is an environment variable read by `src/config.py`.
+**There are no commits to point to for the stages below.** When these gate
+designs were in use the project was not under version control, so none of them
+can be identified by a commit hash. Each stage is identified instead by the
+**configuration that reproduces it on the current code**. Every setting below
+is an environment variable read by `src/config.py`.
+
+> **This changed on 2026-11-07.** The project is now a git repository rooted at
+> `clinicalrag/`, and its pre-scale state is tagged **`v1-oncology-small`**
+> (commit `057f9fa`), captured at Part 0 of the 4,000-document scale-up. Gate
+> changes made from that point on *can* be identified by commit, and the
+> configuration-based identification below applies only to the stages that
+> predate the repository. The earlier sentence that this project "is not under
+> version control" was true when it was written and is kept here, corrected
+> rather than deleted, because the dating method it justifies is still what
+> the stages below rely on.
 
 **Dates come from the log files**, not from memory. Each gate design writes a
 distinctive line to `logs/clinicalrag.log*`, so the first and last appearance of
@@ -232,3 +242,73 @@ and 4/7 with it on.
 - **Some of the unanswerable questions are never caught in code.** q46, q49 and
   q51 have passed the gate at every stage. Refusing them is left to the
   grounding prompt, which is why both layers exist.
+
+---
+
+## Stage 6 — the 4,167-document corpus (2026-11-08)
+
+Measured by `scripts/gate_recalibration.py` on 241 answerable and 19
+unanswerable oncology questions against the 85,153-chunk index.
+Raw data: `evaluation/results/gate_recalibration.json`.
+
+### The calibration did not transfer, and the number did not move
+
+| | Pre-scale (59 questions, 24 documents) | At scale (241 questions, 4,167 documents) |
+|---|---|---|
+| `POOL_FLOOR` | -3.0 | -3.0 (unchanged) |
+| Worst answerable top score | -3.579 | **-0.342** |
+| Floor's position relative to it | 0.58 logits **above** → it blocked that question | 2.66 logits **below** → it blocks nothing |
+| Answerable questions blocked | 1 of 59 (1.7%) | **0 of 241** (0.0%, 95% CI 0.00–1.57%) |
+| Unanswerable caught by the gate | 4 of 7 (57%) | 11 of 19 (57.9%, 95% CI 36.3–76.9%) |
+
+The headline is the third row. **The constant is the same and the policy is
+not.** Cross-encoder scores rose with the corpus — there is simply more
+genuinely relevant material for a question to match — so a floor chosen to sit
+just above the weakest answerable question now sits well below it. Anyone
+reading `POOL_FLOOR = -3.0` in `config.py` and assuming it means what it meant
+at 24 documents would be wrong, and nothing in the number says so.
+
+### A strictly better floor exists and was not adopted
+
+The sweep found four floors that catch more unanswerable questions with no
+additional measured false block. Applying this file's own margin rule — at
+least 4× the 0.36-logit sensitivity recorded in Stage 5b, so 1.44 logits —
+leaves exactly one candidate:
+
+| Floor | Unanswerable caught | False blocks | Margin to worst answerable | Verdict |
+|---:|---|---|---|---|
+| -3.0 (current) | 11/19 (57.9%) | 0/241 | 2.66 logits | kept |
+| **-2.0** | **14/19 (73.7%)** | **0/241** | **1.66 logits** | recommended by the script |
+| -1.5 | 14/19 (73.7%) | 0/241 | 1.16 logits | inside the noise |
+| -1.0 | 15/19 (79.0%) | 0/241 | 0.66 logits | inside the noise |
+| 0.0 | 16/19 (84.2%) | 1/241 | -0.34 logits | blocks a real question |
+
+**The floor was still not moved.** The reason is a measurement the gate sweep
+cannot see: in the Part 7 end-to-end review, **all 9** unanswerable questions
+were refused, while the gate caught only 3. The remaining 6 were refused by
+the grounding prompt. So at -3.0 nothing unanswerable was answered, and moving
+to -2.0 would have prevented roughly 3 language-model calls rather than any
+wrong answer.
+
+That turns the case for -2.0 into a cost argument, and the cost argument has
+to pay for a measurable increase in false-block exposure: 1.66 logits of
+margin instead of 2.66, against a false-block rate whose only honest
+description at either floor is "0 observed, up to 1.57% at 95% confidence" —
+about 4 questions in 241. Buying API calls with that is the wrong direction
+for this gate, whose safety job is already demonstrably covered by the second
+layer.
+
+### What to do with this if you are the next person here
+
+1. If the corpus changes again, **re-measure before trusting the number.**
+   Stage 6 is the proof that the number does not carry its own meaning.
+2. If you want the gate to do more work, the thing to fix is not the floor.
+   The 6 unanswerable questions the gate misses are near-misses — questions
+   whose vocabulary genuinely matches indexed material about a different
+   entity. An absolute threshold on a single top score cannot separate those;
+   that is why the relative gate (`RELATIVE_MARGIN`) exists and why the
+   grounding prompt is the second layer rather than a backstop.
+3. The 19-question unanswerable set is **one short of the 20 the brief asked
+   for**, and every interval on it is correspondingly wide: 11/19 has a 95%
+   CI of 36.3–76.9%. Treat the gate-catch rate as an order of magnitude, not
+   a figure.

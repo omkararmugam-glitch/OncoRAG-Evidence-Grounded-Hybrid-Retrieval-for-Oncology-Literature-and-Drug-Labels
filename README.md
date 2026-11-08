@@ -1,18 +1,23 @@
 # DomainRAG: Oncology Hybrid Search Knowledge Engine
 
-A retrieval-augmented generation system over **real NCI PDQ cancer information
-summaries** — eight cancer types, in the parallel patient and health
-professional versions NCI publishes — combining **dense vector search**, **BM25
-keyword search**, **Reciprocal Rank Fusion** and **cross-encoder reranking**,
-then generating an answer that is strictly grounded in the retrieved passages,
-cited back to them, and **reported, never recommended**.
+A retrieval-augmented generation system over **real, published oncology
+sources** — NCI PDQ summaries in both the patient and health-professional
+versions, FDA drug labels, MedlinePlus health topics, open-access research
+articles and ClinicalTrials.gov registry records — combining **dense vector
+search**, **BM25 keyword search**, **Reciprocal Rank Fusion** and
+**cross-encoder reranking**, then generating an answer that is strictly
+grounded in the retrieved passages, cited back to them, and **reported, never
+recommended**.
 
 Everything runs as Python scripts in a terminal. No backend, no frontend, no
 database, no Docker — by design.
 
-**Scale (default oncology corpus):** 24 documents across 3 tiers → 784 chunks ·
-24-question coverage sweep · 5 multi-factor and 8 out-of-corpus test questions ·
-424 unit tests. Every document is about cancer; nothing else is indexed.
+**Scale (default oncology corpus):** 4,167 documents across 5 tiers → 85,153 chunks, 9,484,703 indexed words ·
+16 cancer types, largest 11.2% of the corpus ·
+24-question regression sweep · 150+ chunk-grounded, 22 unanswerable and 10
+multi-factor evaluation questions · 969 unit tests. Every document is
+about cancer; nothing else is indexed. Every document is real published text
+with its source URL and licence recorded. Numbers: [`SCALE_REPORT.md`](evaluation/results/SCALE_REPORT.md).
 
 > **This is categorically not a diagnostic or treatment-planning tool.** It
 > reports what PDQ documents say about a cancer type, a stage, a biomarker or a
@@ -227,7 +232,7 @@ python scripts/query.py                    # 2. interactive demo
 python scripts/coverage_sweep.py --no-llm  # 3. is every document reachable? (24 questions)
 python scripts/oncology_eval.py            # 4. multi-factor answers + out-of-corpus refusal
                                            #    (live LLM calls; full answer text saved)
-python -m pytest                           # 5. 424 unit tests
+python -m pytest                           # 5. 969 unit tests (plus 164 integration)
 
 # Corpus builders - only needed to (re)fetch source documents
 python scripts/fetch_pdq.py                # NCI PDQ patient + professional summaries
@@ -293,23 +298,25 @@ Console (stderr, `LOG_LEVEL`, default `INFO`) plus a rotating file at
 
 ## 5. The knowledge base
 
-Three tiers, all oncology. **A tier is a folder name** — nothing in ingestion,
+Five tiers, all oncology. **A tier is a folder name** — nothing in ingestion,
 chunking, embedding, FAISS, BM25 or RRF branches on which tier a document came
-from, which is why replacing the whole corpus required no change to any of them.
+from, which is why replacing the whole corpus, and later growing it by a factor
+of 170, required no change to any of them.
 
 ```
 data/documents/
-├── patient_facing/        (8)  NCI PATIENT versions - real, public domain
-│   ├── acute_myeloid_leukemia.md   colon_cancer.md        hodgkin_lymphoma.md
-│   ├── melanoma.md                 non_small_cell_lung_cancer.md
-│   ├── pancreatic_cancer.md        prostate_cancer.md     (all PDQ)
-│   └── breast_cancer.md            NCI cancer.gov pages - NOT PDQ (see 5.0)
-├── clinical_reference/    (8)  NCI PDQ HEALTH PROFESSIONAL versions - real
-│   ├── breast_cancer.md            (+ the seven cancers above)
-├── wikipedia_general/     (8)  REAL text, oncology CONCEPTS (not cancer types)
-│   ├── chemotherapy.md   radiation_therapy.md   cancer_immunotherapy.md
-│   ├── targeted_therapy.md   cancer_staging.md   cancer_biomarker.md
-│   └── metastasis.md     oncology.md
+├── patient_facing/      (  197)  NCI PDQ patient summaries + MedlinePlus
+│                                 health topics. Public domain.
+├── clinical_reference/  (  916)  NCI PDQ health-professional summaries +
+│                                 FDA Structured Product Labeling (DailyMed).
+│                                 Public domain.
+├── wikipedia_general/   (  254)  oncology CONCEPT articles - modalities, drug
+│                                 classes, biomarkers, staging, research method.
+│                                 CC BY-SA 4.0.
+├── research_literature/ ( 1400)  open-access journal articles via Europe PMC /
+│                                 PMC OA. CC BY / CC0 ONLY - see 13.1.
+├── clinical_trials/     ( 1400)  ClinicalTrials.gov study registry records.
+│                                 Public domain.
 │
 └── archived/                   NEVER ingested by default (excluded by name)
     ├── general_medical_v1/     the original 28 documents: hand-written drug
@@ -319,15 +326,35 @@ data/documents/
 
 | Tier | n | Words | Chunks | Origin |
 | --- | ---: | ---: | ---: | --- |
-| `patient_facing` | 8 | 20,468 | 193 | **real** — 7 NCI PDQ patient versions + 1 NCI cancer.gov (breast) |
-| `clinical_reference` | 8 | 56,277 | 519 | **real** — NCI PDQ health professional versions |
-| `wikipedia_general` | 8 | 8,786 | 72 | **real** — MediaWiki API, off-topic sentences removed |
+| `patient_facing` | 197 | 324,126 | 3,164 | **real** — NCI PDQ patient summaries, NCI cancer.gov pages, MedlinePlus topics |
+| `clinical_reference` | 916 | 3,568,686 | 31,430 | **real** — NCI PDQ health-professional summaries + FDA labels from DailyMed |
+| `wikipedia_general` | 254 | 273,933 | 2,341 | **real** — MediaWiki API, off-topic sentences removed |
+| `research_literature` | 1,400 | 3,851,987 | 31,880 | **real** — Europe PMC / PMC OA, CC BY and CC0 only |
+| `clinical_trials` | 1,400 | 1,465,971 | 16,338 | **real** — ClinicalTrials.gov API v2 |
+| **total** | **4,167** | **9,484,703** | **85,153** | |
 
-**Every document is real published text.** The two PDQ tiers are NCI's own
-summaries — U.S. Government works in the public domain, maintained by NCI's PDQ
-editorial boards — each carrying its source URL and PDQ's last-updated date as
-provenance. None of it is medical advice, and the system that retrieves it is
-not a diagnostic or treatment-planning tool.
+Chunks per document varies by an order of magnitude across tiers — 34
+for an FDA label, 12 for a trial record, 9 for a
+Wikipedia article — which is why **chunk count, not document count, is what
+drives retrieval load**. Both are reported everywhere.
+
+The corpus-balance figures are generated, not asserted:
+`python scripts/corpus_report.py` writes
+[`corpus_composition.json`](evaluation/results/corpus_composition.json) and
+checks the targets. Largest tier **33.6%** of documents, largest
+single cancer type **11.2%**, **16 named cancer
+types** plus a `general` bucket for documents that name no single disease.
+
+**Every document is real published text, and every document records where it
+came from.** Each one carries its source URL, its licence and the date it was
+fetched, in a per-tier manifest under `data/manifests/` — so "4,000 real
+documents" is a checkable claim rather than an assurance. The PDQ summaries,
+FDA labels, MedlinePlus topics and trial records are U.S. Government works in
+the public domain; the research articles are CC BY or CC0 and store the licence
+string that was checked; Wikipedia is CC BY-SA 4.0. **No document is synthetic
+or LLM-written.** None of it is medical advice, none of it has been reviewed by
+a clinician, and the system that retrieves it is not a diagnostic or
+treatment-planning tool.
 
 **Rebuilding an archived corpus on purpose.** Ingestion reads extra corpus roots
 from `EXTRA_DOCUMENT_DIRS`, and the index location from `INDEX_DIR`, so an
@@ -645,12 +672,31 @@ better) and the scores are squared distances easily mistaken for similarities.
 `src/vector_index.py` uses IP and **asserts at build time** that vectors are
 unit-norm, so the invariant the index type depends on cannot quietly break.
 
-**Why exact search rather than an ANN index like `IVFFlat`?** At the current
-516 chunks the whole index is about 0.8 MB, and an exact top-20 search measures
-**~34 µs** per query, so approximate search would add tuning parameters and
-recall loss for no gain. The corpus has more than tripled since this was first
-decided (156 chunks) without moving the conclusion. That trade flips around
-~100k vectors.
+**Why exact search rather than an ANN index like `IVFFlat` or HNSW?** The
+answer has survived three corpus sizes, and the reasoning is worth keeping in
+that order because the margin has genuinely narrowed:
+
+- **156 chunks** (the first general-medical corpus) — exact search was
+  obviously right.
+- **516 chunks** (the cross-domain corpus): the whole index was about 0.8 MB
+  and an exact top-20 search measured **~34 µs** per query. Approximate search
+  would have added tuning parameters and recall loss for no gain. The note at
+  the time said *"that trade flips around ~100k vectors"*.
+- **~85,600 chunks** (the current corpus, §13) — which is within sight of that
+  threshold, so it was re-measured rather than assumed. The per-stage figures
+  are in
+  [`evaluation/results/scale_latency.json`](evaluation/results/scale_latency.json)
+  and the decision is recorded in
+  [`SCALE_REPORT.md`](evaluation/results/SCALE_REPORT.md) §3.
+
+The conclusion still holds, for a reason that is not "it is fast enough":
+exact search has **no recall to trade away**. An ANN index buys latency with
+recall, and the FAISS stage is not what the latency budget is spent on — the
+cross-encoder is, and its cost depends on `RERANK_CANDIDATES`, not on corpus
+size. Switching to HNSW would therefore pay recall for a saving in the wrong
+place. The brief's condition for proposing it is explicit and still unmet: it
+requires a **measured recall comparison** first, and nothing in the
+measurement asks for one.
 
 ### 6.3 Content-hash deduplication, not filename
 
@@ -720,11 +766,13 @@ dilution in the cross-encoder) and the proposed next steps are in
 
 ### 6.5b Section patterns: additive, per domain
 
-`src/section_patterns.py` holds three **families** of canonical section names —
-`medical`, `case_law`, `contract` — and a map from tier to the families that
-tier may draw on. Every chunk records the role its heading resolved to
-(`medical:dosage`, `case_law:holding`, `contract:termination`) or `generic`,
-which is the honest answer for a Wikipedia section called "History".
+`src/section_patterns.py` holds five **families** of canonical section names —
+`medical`, `case_law`, `contract`, and `research` and `trial_record` added with
+the two scale-up tiers — and a map from tier to the families that tier may draw
+on. Every chunk records the role its heading resolved to (`medical:dosage`,
+`case_law:holding`, `contract:termination`, `research:conclusions`,
+`trial_record:eligibility`) or `generic`, which is the honest answer for a
+Wikipedia section called "History".
 
 The families do two jobs.
 
@@ -761,6 +809,37 @@ That last check caught the shape of the bug this guard exists for: a line readin
 Contraindications section is ordinary prose. If promotion ran on medical tiers it
 would become a heading, split one section into two, and change every downstream
 chunk id, embedding and BM25 posting — silently.
+
+**The two families added at the scale-up are additive on the same terms, and
+the same guard was re-run.** `research` covers the IMRaD headings an
+open-access article is written in (`abstract`, `introduction`, `methods`,
+`results`, `discussion`, `conclusions`, `limitations`) and `trial_record`
+covers the parts of a registry entry this corpus indexes (`eligibility`,
+`interventions`, `outcomes`, `trial_status`, `conditions`,
+`trial_summary`). Three things make them additive rather than merely
+*intended* to be:
+
+- the three original tiers' family lists are **unchanged**, so a medical
+  heading is matched against exactly the table it was matched against before,
+  in the same order — asserted per tier by
+  `tests/test_new_tiers.py::test_existing_tiers_do_not_use_new_families`;
+- a heading the new families define but the medical family does not
+  (`Eligibility Criteria`, `Outcome Measures`) still resolves to `generic` in a
+  medical tier, which is tested directly;
+- `test_existing_tiers_chunk_identically` re-derives the chunks of all **24**
+  pre-scale documents and compares **chunk id, document, tier, title, heading
+  path, body text, token count, the contextually-prefixed indexed text and
+  `section_role`** against the baseline captured at the `v1-oncology-small`
+  tag. `section_role` is in that list deliberately: it is the one field the new
+  families could plausibly change, so excluding it would be excluding the
+  thing under test.
+
+`research:methods` is in the vocabulary but will never appear on a body chunk,
+because `src/pmc_cleaner.py` drops the Methods section of every article (§13.1,
+and the limitation is stated in §11). It stays listed because a *structured
+abstract* writes "Methods:" as a run-in heading that is kept, and because a role
+that exists and never appears is cheaper to explain than a heading that
+resolves to `generic` for no visible reason.
 
 ### 6.6 One BM25 tokenizer, version-stamped
 
@@ -1070,7 +1149,7 @@ than buried. Full detail in
 | Convex-combination fusion alongside RRF | **Beat RRF** without a reranker — with a caveat |
 | Sweeping RRF `k` / convex `alpha` / pool size | **`k` inert; pool 20→10 is free** |
 | Lost-in-the-middle context reordering | **No measurable effect** at this context size |
-| Corrective-RAG relevance gate | **Gate-only refusals 4/7 (57% of unanswerable); 1/60 answerable wrongly blocked** |
+| Corrective-RAG relevance gate | **Gate-only refusals 4/7 (57% of unanswerable); 1/59 answerable wrongly blocked** (q39, top score −3.58) |
 | Answer-consistency check | **Verdicts fully stable; citation sets drift** |
 
 ### Reranking makes fusion tuning pointless
@@ -1430,7 +1509,7 @@ near-misses to one that is:
 ## 8. Testing
 
 ```powershell
-python -m pytest              # 424 tests, ~0.8s
+python -m pytest              # 805 fast tests, ~14s (164 integration tests deselected)
 python -m pytest -k rrf       # one module
 ```
 
@@ -1564,7 +1643,7 @@ clinicalrag/
 │         test_context_and_gate,test_section_patterns,test_legal_cleaner,
 │         test_legal_reference_cleaner,test_domain_leakage,
 │         test_decomposition,test_abstention,test_pdq_cleaner,
-│         test_clinical_factors}.py                                424 tests
+│         test_clinical_factors}.py                                805 tests
 ├── evaluation/eval_dataset.json       67 retrieval + 19 leakage questions (archived corpus)
 ├── evaluation/results/{SUMMARY.md,RESULTS.md,DOMAIN_LEAKAGE.md,DECOMPOSITION.md,
 │                       relevance_gate_history.md,ONCOLOGY_EVAL.md,*.json}
@@ -1695,19 +1774,59 @@ claimed here.
 
 ### Other limitations
 
-- **Two of the five tiers are representative, not real.** `patient_facing` and
-  `clinical_reference` are original text imitating MedlinePlus and DailyMed
-  structure, written for this demo. Real documents drop into the same folders and
-  index with no code changes, but nothing here has been validated against genuine
-  clinical sources. **Not medical advice.**
-- **The three real tiers are excerpts, not complete documents.**
-  `wikipedia_general` is real external text (CC BY-SA 4.0) curated to ~1,300
-  words per article. `legal_case_law` holds real, public-domain U.S. Supreme
-  Court opinions trimmed to ~1,300 words with the budget shared across sections,
-  and only the **majority** opinion — a concurrence or dissent states law that
-  did not prevail. `legal_reference` holds real statutory text, trimmed per
-  provision. **Not legal advice**, and not a substitute for reading the full
-  opinion or the current version of a statute, which may have been amended since.
+> **Superseded by the scale-up (§13).** The first two bullets below described
+> the *archived* v1 corpus, where two tiers were hand-written. Every tier of
+> the current corpus is real published text, so those bullets are corrected
+> here rather than deleted — a limitation that has been fixed is worth being
+> able to see was once true.
+
+- **~~Two of the five tiers are representative, not real.~~ No longer true.**
+  In the archived `general_medical_v1` corpus, `patient_facing` and
+  `clinical_reference` were original text imitating MedlinePlus and DailyMed
+  structure, written for the demo. **In the current corpus every document in
+  every tier is real published text** with its source URL and licence recorded
+  per document (§5, §13): NCI PDQ summaries and NCI cancer.gov pages, FDA
+  Structured Product Labeling from DailyMed, MedlinePlus health topics,
+  open-access journal articles from Europe PMC, ClinicalTrials.gov registry
+  records, and Wikipedia. Nothing has been validated by a clinician.
+  **Not medical advice.**
+- **Every tier holds excerpts, not complete documents.** This is unchanged and
+  applies to all five tiers. `patient_facing` and `clinical_reference` are
+  trimmed to a word budget per summary, and the FDA labels drop packaging
+  tables, NDC lists, how-supplied inventory and **all tabular data** — which
+  means a dose-modification table is absent rather than summarised.
+  `research_literature` keeps abstract, introduction, results, discussion and
+  conclusions and **drops the Methods section** of every article.
+  `clinical_trials` holds what each study was registered to do and **never its
+  results**. `wikipedia_general` is curated to ~1,300 words per article.
+  The archived legal tiers held only the **majority** opinion — a concurrence
+  or dissent states law that did not prevail — and trimmed statutory text per
+  provision. **Not legal advice**, and not a substitute for reading a full
+  opinion or the current version of a statute.
+- **Licence filtering shapes the literature tier, and the filter is visible.**
+  `research_literature` admits only CC BY, CC0 and public-domain articles;
+  CC BY-NC, CC BY-ND and CC BY-SA are rejected because the cleaning,
+  excerpting and redistribution this corpus does are not permitted under them.
+  That is a licence decision, not a quality one: it silently excludes
+  whatever is published under those licences, which is not a random sample of
+  the literature. Every admitted article stores the licence string that was
+  checked.
+- **Trial registry records are not clinical guidance, and reading them as such
+  is the sharpest risk in the corpus.** An eligibility criteria list reads like
+  a checklist a reader could apply to themselves. Three layers exist against
+  that — the document says so in its own header, the answer prompt bans "you
+  qualify" / "you may be eligible" outright, and a closing line states that no
+  assessment of any reader has been made — and none of them is a guarantee.
+- **A single study's finding is not evidence of practice.** The
+  `research_literature` tier is 1,400 individual articles that have not been
+  weighed against each other or against the PDQ summaries. The prompt requires
+  every finding to be attributed to its study and its population, and forbids
+  aggregating several into a conclusion; what it cannot do is tell a reader
+  which study to believe.
+- **No independent or expert review.** No clinician, oncologist, pharmacist or
+  medical librarian has reviewed the corpus, the answers or the evaluation
+  sets. Every safety judgement in this project is the author's own reading
+  against the author's own rules.
 - **Case-law section headings are inferred, not authored.** Real opinions have no
   Facts/Issue/Holding headings; `src/legal_cleaner.py` assigns roles from
   formulaic cues (§5.1). It is conservative — an uncued paragraph inherits the
@@ -1715,14 +1834,32 @@ claimed here.
   source document does not make. In the current build 17 of 20 opinions produced
   a Facts section and 8 of 20 an explicit Holding section; the rest fold that
   material into Analysis rather than guess.
-- **The corpus is small.** At 59 documents metrics are near ceiling (recall
-  0.975 for *every* method), so differences between methods are one or two
-  questions wide. The relative ordering is meaningful; absolute values are not,
-  and the small clean corpus compresses exactly the differences the hybrid
-  exists to exploit.
+- **~~The corpus is small.~~ Addressed, and it changed which numbers are
+  trustworthy.** On the archived 59-document corpus metrics were near ceiling
+  (recall 0.975 for *every* method), so method differences were one or two
+  questions wide. The corpus is now 4,000+ documents, which separates the
+  methods — but the *evaluation sets* are still samples, so differences are now
+  reported with 95% confidence intervals and two methods whose intervals
+  overlap are stated as indistinguishable rather than ranked (§13).
+- **The large evaluation set is synthetic.** Set (b) of the scale evaluation is
+  150+ questions that an LLM wrote from randomly sampled chunks, with the
+  source chunk as the only ground truth. It is labelled synthetic everywhere
+  it appears. Two biases follow by construction: a question written from a
+  passage inherits that passage's vocabulary, which flatters BM25 relative to
+  real queries; and at 4,000 documents other chunks often also answer the
+  question but score as wrong, so **precision@k on set (b) is a floor, not an
+  estimate**. The 30 lowest-confidence questions are written out for manual
+  checking in `evaluation/results/human_audit_sample.md`.
+- **The multi-factor set is small (10 questions) and will stay small.** Each
+  question names a cancer type plus a stage, a biomarker and a treatment
+  history, and each has to be written and verified by hand. Ten questions
+  cannot support a precise rate; they are read individually, which is why
+  §7 reports their full text rather than a score.
 - **Relevance labels are document-level, not chunk-level.** This cannot
   distinguish "found the right document" from "found the right paragraph",
-  which is what precision should really measure.
+  which is what precision should really measure. It also makes the 4,000+
+  document numbers *more* generous than chunk-level ones would be: a 20-chunk
+  FDA label counts as found if any one of its chunks is retrieved.
 - **No answer-quality metric.** Faithfulness and answer-relevance scoring are
   not implemented; generation quality is guarded by the citation verifier and
   inspected by eye. Retrieval is what is measured.
@@ -1819,13 +1956,15 @@ it", and choices tuned on the test set are labelled as such.
   built the system, which risks unconsciously writing questions it handles well.
   Section assertions were checked against the source text, but not by anyone
   independent.
-- **Real documents in every tier.** The clinical-reference and patient-facing
-  documents are original text written for this project in the *style* of drug
-  labels and health pages — not real labels. Only the Wikipedia and legal tiers
-  are real published text.
-- **Statistical power.** One question is 1.7 points of recall. There are no
-  significance tests or confidence intervals, and many differences reported here
-  are a single question wide.
+- **~~Real documents in every tier.~~ Addressed.** In the archived v1 corpus the
+  clinical-reference and patient-facing documents were original text written in
+  the *style* of drug labels and health pages. Every document in the current
+  corpus is real published text, including real FDA labels (§13).
+- **~~Statistical power.~~ Partly addressed.** On the archived corpus one
+  question was 1.7 points of recall and there were no confidence intervals. The
+  scale evaluation reports 95% intervals on every number and states when two
+  methods cannot be distinguished (§13) — but the sets are still samples, and
+  the hand-written ones are still small.
 - **Held-out evaluation.** Some thresholds, and the convex α, were chosen by
   looking at scores from the same questions they are evaluated on. There is no
   separate tuning split.
@@ -1836,3 +1975,168 @@ This project is not a research contribution and does not claim to outperform
 published systems. Its value is in applying, at a scale I could personally
 verify end-to-end, the same failure modes and methodology used in current
 retrieval research.
+
+---
+
+## 13. Scaling to 4,000+ documents
+
+The corpus went from **24 documents to over 4,000**, from three tiers to five,
+and from 784 chunks to tens of thousands. **Every number from that exercise
+lives in [`evaluation/results/SCALE_REPORT.md`](evaluation/results/SCALE_REPORT.md),
+which is generated from the measurement files rather than written by hand** —
+`scripts/scale_report.py` reads the JSON and emits the document. That split is
+deliberate: the previous review's carry-over list was almost entirely numbers
+that had been correct when they were written into prose and had since drifted,
+and prose cannot be re-derived. This section is the narrative; the report is
+the evidence.
+
+### 13.1 What was added, and from where
+
+Two new tiers, and three new sources feeding the existing ones. A tier is still
+just a folder name — ingestion, chunking, embedding, FAISS, BM25 and RRF are
+unchanged.
+
+| Tier | Source | Licence | Fetcher |
+| --- | --- | --- | --- |
+| `patient_facing` | NCI PDQ patient summaries (full catalogue) + MedlinePlus health topics | public domain | `fetch_pdq.py`, `fetch_pdq_catalog.py`, `fetch_medlineplus.py` |
+| `clinical_reference` | NCI PDQ health-professional summaries (full catalogue) + FDA Structured Product Labeling from DailyMed | public domain | `fetch_pdq_catalog.py`, `fetch_dailymed.py` |
+| `wikipedia_general` | oncology concept articles | CC BY-SA 4.0 | `fetch_wikipedia.py --expand` |
+| `research_literature` **(new)** | open-access journal articles via Europe PMC / PMC OA | **CC BY / CC0 only** | `fetch_europepmc.py` |
+| `clinical_trials` **(new)** | ClinicalTrials.gov study registry records | public domain | `fetch_clinicaltrials.py` |
+
+**No synthetic or LLM-written medical content.** Every document is real
+published text, and every one stores its source URL, its licence and the date
+it was fetched in a per-tier manifest under `data/manifests/`. The only
+LLM-generated text anywhere in the scale-up is the *questions* of evaluation
+set (b), which are labelled synthetic wherever they appear.
+
+### 13.2 What scaling forced to change in the code
+
+Four things that were free at 24 documents stopped being free. Each change was
+made because a measurement demanded it, and each one is recorded next to the
+measurement that justified it:
+
+- **Embedding is checkpointed and resumable** (`src/embeddings.py`). Tens of
+  thousands of chunks take tens of minutes and an interruption used to cost all
+  of it. The checkpoint is keyed to the model, the chunk count and a hash of
+  the chunk ids, because stale vectors are perfectly valid unit vectors and
+  nothing downstream would catch them.
+- **Fetchers are resumable, polite and skip-not-crash** (`src/corpus_fetch.py`).
+  Raw downloads are cached under `data/cache/` (gitignored); 429s and
+  connection failures are waited out; a malformed record is logged with its id
+  and the run continues. The Wikipedia fetcher needed this most: asking for
+  254 articles with the old code returned 49 and reported the other 41 batches
+  as failures.
+- **Europe PMC is fetched in shards.** Its full-text endpoint responds in 0.3 s
+  warm and 20–27 s cold, so 1,400 articles is close to four hours in one
+  process. Four processes over disjoint cancer types share the HTTP cache and
+  each keep their own politeness delay.
+- **`build_index.py` reports per-stage time and memory** and collapses its
+  per-document table above 60 documents, because 4,000 lines of scrollback is
+  not a build summary.
+
+### 13.3 What was deliberately *not* changed
+
+The brief was explicit that no speculative redesign was wanted, and the
+measurements supported leaving the retrieval core alone:
+
+- **FAISS stays exact** (`IndexFlatIP`). Exact search has no recall to trade
+  away, and the measured per-query cost is a small fraction of the latency
+  budget. HNSW would need a measured recall comparison before it could be
+  proposed, and nothing in the measurement asks for one.
+- **BM25 stays `rank-bm25`.** The brief names `bm25s` as a drop-in to evaluate
+  *if* BM25 misses the latency target. The report states whether it did, and
+  the comparison — same tokenizer, ranking agreement, not just speed — is run
+  only under that condition. A faster retriever that returns different
+  documents is a different system, not a drop-in.
+- **Chunking is untouched.** `tests/test_new_tiers.py` re-derives the 24
+  pre-scale documents' chunks and compares them **byte for byte** against the
+  baseline captured at the snapshot tag. The new section-pattern families are
+  additive: the three original tiers are matched against exactly the tables
+  they were matched against before.
+
+### 13.4 Reading the evidence honestly
+
+Three distinctions the report keeps and earlier write-ups did not:
+
+- **Gate-only refusal vs end-to-end refusal.** The deterministic gate refusing
+  before any model call, and the answer containing the insufficient-context
+  message (from the gate *or* the grounding prompt), are different
+  measurements of different layers. Both are reported, always labelled. The
+  earlier 7/7, 4/7 and 3/7 figures were these two numbers and an intermediate
+  run, conflated.
+- **Hand-written vs synthetic evaluation sets.** Never pooled into one
+  headline number, because the synthetic set is 150+ questions against the
+  hand-written set's 24 and is the weaker evidence of the two.
+- **A proportion vs a mean of fractions.** Hit rate gets a Wilson interval,
+  which is defined at 0 and 1 where the textbook interval has zero width and
+  would report "100%, ±0" on 24 questions. Recall and precision are means of
+  per-question fractions and get an interval on the mean. They are labelled
+  differently because they are different things.
+
+**What did not hold up at scale** has its own section in the report. It is not
+a summary of successes.
+
+### 13.5 A bug the scale-up introduced, and what found it
+
+Worth recording because every automated check in the project passed while it
+was live.
+
+`scripts/fetch_pdq_catalog.py` built its HTTP cache key from the filename
+stem — and `stem_for()` deliberately strips the `/patient/` and `/hp/` segment,
+because the two versions of a PDQ summary share a name inside their different
+tiers. The two requests therefore collided in the cache, and **115 of 197
+`patient_facing` documents ended up holding health-professional text**, which
+the answer format then rendered under a heading reading "Patient Information
+(NCI Patient Version)".
+
+What makes it instructive is the list of things that did not notice:
+
+- the HTTP layer saw a 200 and cached it;
+- the cleaner received genuine, valid PDQ markup;
+- **content-hash dedup structurally could not see it** — the two tiers trim to
+  different word budgets (2,500 against 7,000), so the patient copy was not
+  byte-identical to its professional twin, and the two `CorpusWriter`
+  instances hold separate hash sets anyway;
+- **the retrieval metrics were unaffected and would have stayed unaffected.**
+  The documents retrieved well. They were filed under a tier that
+  misdescribed them, and no recall-style metric asks whether a label is true.
+
+It was found by **reading a generated answer** in the Part 7 review: one
+answer cited a source under the patient heading whose own title said "Health
+Professional Version". That contradiction was visible only because Part 7
+prints the full text of every answer instead of a score — which is the
+argument for that part of the brief existing at all.
+
+Fixed by keying the cache on the full URL path, plus two content checks (the
+served page must not be the other version; the cleaned H1 must not name the
+other version). 315 documents were re-fetched and the index rebuilt.
+`tests/test_corpus_integrity.py` now asserts the properties that were false
+while it was live — including **no document text duplicated across tiers**,
+the check neither writer could perform.
+
+### 13.6 Carry-over items from the previous review
+
+Each one was **verified before being touched**, because three of the five
+turned out to be already correct and "fixing" a correct number is how drift
+gets introduced. The audit - what was checked, against which file, and what
+was recomputed - is in
+[`evaluation/results/CARRY_OVER_VERIFICATION.md`](evaluation/results/CARRY_OVER_VERIFICATION.md).
+
+Summary: the prompt leak was already fixed and is now re-tested at scale; the
+7/7 / 4/7 / 3/7 refusal figures were correct and already labelled, and the
+`config.py` gate curve reproduces `gate_scores.json` exactly; the diagram and
+the configuration table were already consistent; the section numbering was
+already in order. Two things were genuinely wrong and are fixed: a chunk count
+in §6.2 and the headline scale line were stale, and the §12 comparison table
+said "1/60 answerable wrongly blocked" where the measurement has 59 answerable
+questions. The gate history also claimed the project was not under version
+control, which Part 0 made false.
+
+What all of this argues for is the part that outlasts the fixes:
+`tests/test_readme_consistency.py` now asserts that the README's documented
+settings equal `config.py`'s live values, that the per-tier table and scale
+line match the generated corpus report, that every refusal figure carries a
+gate-only / end-to-end label, and that section numbers do not go backwards.
+Documentation drift was previously found in review; it is now found by
+`pytest`.

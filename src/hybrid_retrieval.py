@@ -14,6 +14,8 @@ which keeps the fusion logic testable without loading a cross-encoder.
 
 from __future__ import annotations
 
+import time
+
 from dataclasses import dataclass
 
 from .bm25_index import BM25Index
@@ -109,6 +111,10 @@ class HybridRetriever:
         query: str,
         top_k: int | None = None,
         use_reranker: bool | None = None,
+        vector_top_k: int | None = None,
+        bm25_top_k: int | None = None,
+        rerank_candidates: int | None = None,
+        stage_timings: dict[str, float] | None = None,
     ) -> list[RetrievedChunk]:
         """Dense + sparse, fused with RRF, optionally cross-encoder reranked.
 
@@ -121,17 +127,55 @@ class HybridRetriever:
                magnitude slower per candidate than the bi-encoder, so the
                candidate count is the dominant term in query latency.
             4. Optionally rerank, then return the final top_k.
+
+        OPTIONAL STAGE TIMINGS. `stage_timings`, when a dict is passed, is
+        filled with the wall time in milliseconds of each stage
+        (`dense_ms`, `bm25_ms`, `rrf_ms`, `rerank_ms`). It defaults to None,
+        in which case not even a timestamp is taken, so the default path is
+        unchanged.
+
+        It exists because the HTTP API reports per-stage latency and exports
+        it as histograms, and the pipeline previously recorded only an
+        aggregate `retrieval_ms` - which cannot answer "is the cross-encoder
+        the bottleneck?", the question an operator actually has. The timings
+        are purely OBSERVATIONAL: nothing in this method or anywhere else
+        branches on them, so switching them on cannot change a ranking.
+        `tests/service/test_additive_changes.py` asserts that results are
+        identical with the sink present and absent.
+
+        PER-CALL K OVERRIDES. `vector_top_k`, `bm25_top_k` and
+        `rerank_candidates` default to None and fall back to the configured
+        values, so every existing caller behaves exactly as before. They exist
+        because the scale-up has to answer "would doubling the candidate pool
+        recover the chunks a 4,000-document corpus pushed out of it?", and the
+        honest way to answer that is to run both settings against the same
+        loaded index in one process. Doing it through environment variables
+        would mean two runs, two model loads, and no guarantee the two runs saw
+        the same corpus.
         """
         top_k = top_k or self.config.final_top_k
         use_reranker = self.config.use_reranker if use_reranker is None else use_reranker
+        vector_top_k = vector_top_k or self.config.vector_top_k
+        bm25_top_k = bm25_top_k or self.config.bm25_top_k
+        rerank_candidates = rerank_candidates or self.config.rerank_candidates
 
-        vector_hits = self.retrieve_vector(query, self.config.vector_top_k)
-        bm25_hits = self.retrieve_bm25(query, self.config.bm25_top_k)
+        clock = time.perf_counter if stage_timings is not None else None
+
+        started = clock() if clock else 0.0
+        vector_hits = self.retrieve_vector(query, vector_top_k)
+        if stage_timings is not None:
+            stage_timings["dense_ms"] = (clock() - started) * 1000.0
+
+        started = clock() if clock else 0.0
+        bm25_hits = self.retrieve_bm25(query, bm25_top_k)
+        if stage_timings is not None:
+            stage_timings["bm25_ms"] = (clock() - started) * 1000.0
         logger.info(
             "Retrieval stage counts: dense=%d bm25=%d (query=%r)",
             len(vector_hits), len(bm25_hits), query[:80],
         )
 
+        fuse_started = clock() if clock else 0.0
         fused: list[FusedResult] = fuse(
             ranked_lists={
                 "vector": [(hit.chunk, hit.score) for hit in vector_hits],
@@ -142,6 +186,9 @@ class HybridRetriever:
             rrf_k=self.config.rrf_k,
             alpha=self.config.convex_alpha,
         )
+
+        if stage_timings is not None:
+            stage_timings["rrf_ms"] = (clock() - fuse_started) * 1000.0
 
         candidates = [
             RetrievedChunk(
@@ -170,11 +217,14 @@ class HybridRetriever:
             return candidates[:top_k]
 
         # Cap what reaches the cross-encoder (step 3 above).
-        capped = candidates[: self.config.rerank_candidates]
+        capped = candidates[:rerank_candidates]
+        rerank_started = clock() if clock else 0.0
         reranked = self._get_reranker().rerank(query, capped, top_k=top_k)
+        if stage_timings is not None:
+            stage_timings["rerank_ms"] = (clock() - rerank_started) * 1000.0
         logger.info(
             "Reranked %d candidates (cap=%d) -> returning top %d.",
-            len(capped), self.config.rerank_candidates, len(reranked),
+            len(capped), rerank_candidates, len(reranked),
         )
         return reranked
 

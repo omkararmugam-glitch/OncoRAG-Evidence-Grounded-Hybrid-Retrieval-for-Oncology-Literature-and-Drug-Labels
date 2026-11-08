@@ -1,0 +1,336 @@
+name: CI
+
+# Every job here corresponds to something that has actually broken in this
+# project at least once. The OpenAPI drift check is the clearest example: the
+# TypeScript client is generated from a checked-in schema snapshot, so a
+# backend field rename compiles on both sides and fails only in a browser.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  PYTHON_VERSION: "3.11"
+  NODE_VERSION: "22"
+
+jobs:
+  # ---------------------------------------------------------------- python
+  lint-python:
+    name: ruff + mypy
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+          cache: pip
+
+      - name: Install tooling
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install ruff==0.11.2 mypy==1.15.0
+          # mypy needs the runtime types to check against, but not torch: the
+          # service package does not import it directly, and installing it
+          # here would add ~200 MB to every lint run.
+          python -m pip install \
+            "fastapi==0.120.4" "pydantic==2.13.5" "pydantic-settings==2.13.1" \
+            "SQLAlchemy==2.0.46" "alembic==1.17.1" "redis==8.0.1" \
+            "prometheus-client==0.24.1" "orjson==3.11.4" "httpx==0.28.1" \
+            types-requests
+
+      # Scoped to the code written for the console. `src/`, `scripts/` and
+      # `tests/` predate the linter by the whole project and report ~200
+      # findings - overwhelmingly style, with no bug behind them. Turning them
+      # all green would produce a diff that buries every real change in this
+      # work, and this work is explicitly forbidden from touching pipeline
+      # behaviour. They are covered by their tests; new code is covered by
+      # both.
+      - name: ruff (service and load harness)
+        run: ruff check service/ loadtest/
+
+      # Unused imports and undefined names are real defects in any code, so
+      # those two rules DO run across everything.
+      - name: ruff F401/F821 (whole repository)
+        run: ruff check --select F401,F821 service/ src/ scripts/ tests/ loadtest/
+
+      - name: ruff format check
+        run: ruff format --check service/ loadtest/
+
+      # Typed strictly for the service only. src/ predates the type checker
+      # and is covered by its tests rather than by annotations; forcing strict
+      # mode on it would produce hundreds of findings with no bug behind them.
+      - name: mypy (service only)
+        run: mypy service/
+
+  test-python:
+    name: pytest (fast suite)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+          cache: pip
+
+      - name: Install
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install --index-url https://download.pytorch.org/whl/cpu "torch==2.6.0"
+          python -m pip install -r requirements-service.txt
+          python -m pip install pytest==9.1.1
+
+      # The `integration` marker is excluded by pytest.ini's addopts, because
+      # those tests need the real 85,000-chunk index and the real models. They
+      # cannot run in CI: the index is ~660 MB of build artefacts that are not
+      # in the repository, and building it takes ~36 minutes. The parity test
+      # is therefore a LOCAL gate, run before a release, and its result is
+      # recorded in the release notes. This is a real limitation and is stated
+      # in docs/DEPLOYMENT.md rather than papered over with a green tick.
+      - name: pytest
+        run: python -m pytest -q
+
+      - name: Confirm the integration tests were deselected, not deleted
+        run: |
+          python -m pytest -m integration --collect-only -q 2>&1 | tail -3
+          test "$(python -m pytest -m integration --collect-only -q 2>&1 | grep -c 'test_parity')" -gt 0 \
+            || (echo "the parity tests have gone missing" && exit 1)
+
+  migrations:
+    name: alembic up and down
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16-alpine
+        env:
+          POSTGRES_USER: console
+          POSTGRES_PASSWORD: ci-password
+          POSTGRES_DB: clinicalrag
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U console"
+          --health-interval 10s --health-timeout 5s --health-retries 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+          cache: pip
+
+      - name: Install
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install "SQLAlchemy==2.0.46" "alembic==1.17.1" \
+            "psycopg[binary]==3.2.12" "pydantic==2.13.5" "pydantic-settings==2.13.1"
+
+      # Up, then DOWN, then up again. A migration that cannot be reversed is
+      # not a rollback plan, and §10 of the runbook promises `alembic
+      # downgrade -1` works.
+      - name: upgrade / downgrade / upgrade
+        env:
+          CONSOLE_DATABASE_URL: postgresql+psycopg://console:ci-password@localhost:5432/clinicalrag
+          CONSOLE_ENVIRONMENT: development
+        run: |
+          alembic upgrade head
+          alembic downgrade base
+          alembic upgrade head
+
+      - name: Fail if the models have drifted from the migrations
+        env:
+          CONSOLE_DATABASE_URL: postgresql+psycopg://console:ci-password@localhost:5432/clinicalrag
+          CONSOLE_ENVIRONMENT: development
+        run: |
+          # An autogenerate against a fully migrated database must produce an
+          # EMPTY migration. Anything else means a model changed and nobody
+          # wrote the migration for it.
+          alembic revision --autogenerate -m "drift check" --rev-id driftcheck
+          if grep -qE '^\s+op\.(create|drop|add|alter)' migrations/versions/*driftcheck*.py; then
+            echo "::error::models have drifted from the migrations. Generated:"
+            cat migrations/versions/*driftcheck*.py
+            exit 1
+          fi
+          rm -f migrations/versions/*driftcheck*.py
+
+  # -------------------------------------------------------------- frontend
+  frontend:
+    name: lint + typecheck + vitest
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: web
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+
+      - name: Install
+        run: npm ci || npm install
+
+      - name: eslint
+        run: npm run lint
+
+      # `tsc --noEmit` is a separate step from the build because Vite only
+      # transpiles: without this, a type error ships.
+      - name: typecheck
+        run: npm run typecheck
+
+      - name: vitest
+        run: npm test
+
+      - name: build
+        run: npm run build
+
+  api-client-drift:
+    name: OpenAPI client is up to date
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+          cache: pip
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+
+      - name: Install python
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install --index-url https://download.pytorch.org/whl/cpu "torch==2.6.0"
+          python -m pip install -r requirements-service.txt
+
+      - name: Install node
+        working-directory: web
+        run: npm ci || npm install
+
+      # Three things must agree: the schema the SERVER produces, the snapshot
+      # checked in at web/src/api/openapi.json, and the generated
+      # web/src/api/schema.d.ts. Each step below regenerates one and diffs it.
+      - name: Dump the served schema
+        run: |
+          python - <<'PY'
+          import json, os, pathlib
+          os.environ.setdefault("CONSOLE_CACHE_ENABLED", "false")
+          from service.main import create_app
+          schema = create_app().openapi()
+          pathlib.Path("web/src/api/openapi.json").write_text(
+              json.dumps(schema, indent=2) + "\n", encoding="utf-8"
+          )
+          PY
+
+      - name: Regenerate the client
+        working-directory: web
+        run: npm run api:generate
+
+      - name: Fail if either has drifted
+        run: |
+          if ! git diff --quiet -- web/src/api/openapi.json web/src/api/schema.d.ts; then
+            echo "::error::the OpenAPI snapshot or the generated client is stale."
+            echo "Run, from web/:  npm run api:generate   (after dumping the schema)"
+            git --no-pager diff --stat -- web/src/api/openapi.json web/src/api/schema.d.ts
+            git --no-pager diff -- web/src/api/openapi.json | head -120
+            exit 1
+          fi
+
+  # ---------------------------------------------------------------- docker
+  docker:
+    name: images build
+    runs-on: ubuntu-latest
+    needs: [test-python, frontend]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: docker/setup-buildx-action@v3
+
+      # Built but not pushed: this job proves the Dockerfiles are valid and
+      # that the pinned dependency set resolves. Publishing is a release
+      # concern, not a per-commit one.
+      - name: Build API image
+        uses: docker/build-push-action@v6
+        with:
+          context: .
+          file: Dockerfile.api
+          push: false
+          load: true
+          tags: clinicalrag-api:ci
+          cache-from: type=gha
+          cache-to: type=gha,mode=max
+
+      - name: Build web image
+        uses: docker/build-push-action@v6
+        with:
+          context: .
+          file: Dockerfile.web
+          push: false
+          load: true
+          tags: clinicalrag-web:ci
+          cache-from: type=gha
+          cache-to: type=gha,mode=max
+
+      # The API image must come up and answer /healthz with no database, no
+      # Redis and no index. All three are optional-at-startup by design, and
+      # this is the check that keeps them optional.
+      - name: API container answers /healthz with nothing else running
+        run: |
+          docker run -d --name api-smoke -p 8000:8000 \
+            -e CONSOLE_ENVIRONMENT=development \
+            -e CONSOLE_CACHE_ENABLED=false \
+            -e CONSOLE_DATABASE_URL=sqlite+pysqlite:///./smoke.db \
+            clinicalrag-api:ci
+          for i in $(seq 1 60); do
+            if curl -fsS http://localhost:8000/healthz > /dev/null 2>&1; then
+              echo "healthy after ${i}s"
+              curl -s http://localhost:8000/healthz
+              docker rm -f api-smoke
+              exit 0
+            fi
+            sleep 1
+          done
+          echo "::error::/healthz never answered"
+          docker logs api-smoke
+          docker rm -f api-smoke
+          exit 1
+
+      - name: Web container serves the bundle and sets its headers
+        run: |
+          docker run -d --name web-smoke -p 8080:8080 clinicalrag-web:ci
+          for i in $(seq 1 30); do
+            if curl -fsS http://localhost:8080/ > /dev/null 2>&1; then break; fi
+            sleep 1
+          done
+          headers=$(curl -sI http://localhost:8080/)
+          echo "$headers"
+          for header in "X-Content-Type-Options" "X-Frame-Options" \
+                        "Content-Security-Policy" "Referrer-Policy"; do
+            echo "$headers" | grep -qi "$header" \
+              || (echo "::error::$header missing" && docker rm -f web-smoke && exit 1)
+          done
+          docker rm -f web-smoke
+
+  # ----------------------------------------------------------------- gate
+  ci-ok:
+    name: all checks
+    runs-on: ubuntu-latest
+    if: always()
+    needs: [lint-python, test-python, migrations, frontend, api-client-drift, docker]
+    steps:
+      # A single required check, so the branch protection rule does not have
+      # to be edited every time a job is added.
+      - name: Fail if any job did not succeed
+        run: |
+          echo '${{ toJSON(needs) }}'
+          echo '${{ toJSON(needs) }}' | grep -q '"result": "failure"' && exit 1
+          echo '${{ toJSON(needs) }}' | grep -q '"result": "cancelled"' && exit 1
+          exit 0

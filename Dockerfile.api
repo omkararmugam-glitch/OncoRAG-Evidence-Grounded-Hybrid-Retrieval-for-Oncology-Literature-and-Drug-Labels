@@ -1,0 +1,110 @@
+# ClinicalRAG Console - API image
+#
+# Multi-stage, CPU-only, non-root. Three decisions here are worth more than
+# their line count:
+#
+# CPU-ONLY TORCH, INSTALLED FROM THE CPU INDEX. The default `torch` wheel
+# carries the CUDA runtime and is ~2.5 GB; the CPU wheel is ~200 MB. This
+# service runs a 22 M-parameter bi-encoder and a 22 M-parameter cross-encoder
+# on a CPU VM, so the CUDA payload is pure image size and pure attack surface.
+# The extra index URL is therefore not an optimisation, it is the correct
+# dependency.
+#
+# THE MODELS ARE NOT BAKED IN. They are downloaded to a mounted HF cache
+# volume on first start (see docker-compose.yml). Baking them would add 90 MB
+# and, worse, pin them to the image: the index is built with a specific
+# embedding model, and a model that travels with the image can silently differ
+# from the one the index was built with. The cache volume makes the pairing
+# explicit and warm-up a documented deployment step.
+#
+# NO BUILD TOOLCHAIN IN THE FINAL IMAGE. The builder stage compiles whatever
+# needs compiling into a wheelhouse; the runtime stage installs from it and
+# never sees gcc.
+
+# ---------------------------------------------------------------- builder
+FROM python:3.11-slim-bookworm AS builder
+
+ENV PIP_DISABLE_PIP_VERSION_CHECK=1 \
+    PIP_NO_CACHE_DIR=1 \
+    PYTHONDONTWRITEBYTECODE=1
+
+RUN apt-get update \
+ && apt-get install -y --no-install-recommends build-essential \
+ && rm -rf /var/lib/apt/lists/*
+
+WORKDIR /build
+
+COPY requirements-service.txt ./
+
+# Torch first and alone, from the CPU index, so the resolver cannot pull the
+# CUDA build in as a transitive dependency of something else.
+RUN python -m venv /opt/venv \
+ && /opt/venv/bin/pip install --upgrade pip setuptools wheel \
+ && /opt/venv/bin/pip install \
+      --index-url https://download.pytorch.org/whl/cpu \
+      "torch==2.6.0" \
+ && /opt/venv/bin/pip install -r requirements-service.txt
+
+# ---------------------------------------------------------------- runtime
+FROM python:3.11-slim-bookworm AS runtime
+
+ENV PYTHONDONTWRITEBYTECODE=1 \
+    PYTHONUNBUFFERED=1 \
+    PATH="/opt/venv/bin:$PATH" \
+    # Where the bi-encoder and cross-encoder are cached. Mounted as a volume,
+    # so a container restart does not re-download 90 MB.
+    HF_HOME=/models \
+    TRANSFORMERS_OFFLINE=0 \
+    # One thread per worker for the torch intra-op pool. The service already
+    # runs several requests concurrently through its own bounded executor, so
+    # letting each torch call fan out to every core as well produces
+    # oversubscription: the threads contend and p95 gets worse. Concurrency is
+    # managed in one place, by CONSOLE_MAX_CONCURRENCY.
+    OMP_NUM_THREADS=1 \
+    MKL_NUM_THREADS=1 \
+    TOKENIZERS_PARALLELISM=false
+
+# curl is for the HEALTHCHECK below. It is the only thing added to the base.
+RUN apt-get update \
+ && apt-get install -y --no-install-recommends curl \
+ && rm -rf /var/lib/apt/lists/*
+
+COPY --from=builder /opt/venv /opt/venv
+
+# Non-root, with a fixed uid so the mounted volumes' ownership is predictable
+# across hosts.
+RUN groupadd --gid 10001 console \
+ && useradd --uid 10001 --gid console --no-create-home --shell /usr/sbin/nologin console \
+ && mkdir -p /models /app/data \
+ && chown -R console:console /models /app
+
+WORKDIR /app
+
+# src/ and service/ only. The corpus, the indexes, the evaluation scripts and
+# the fetchers are NOT in the image: the first two are mounted data, the rest
+# are development tooling that has no business in a serving container.
+COPY --chown=console:console src/ ./src/
+COPY --chown=console:console service/ ./service/
+COPY --chown=console:console alembic.ini ./
+COPY --chown=console:console migrations/ ./migrations/
+
+USER console
+
+EXPOSE 8000
+
+# Liveness only. /readyz additionally requires the models to be warm, which
+# takes ~40 s; using it here would make Docker kill the container during its
+# own startup. The start-period covers the model load, and the orchestrator's
+# readiness probe - not this - should point at /readyz.
+HEALTHCHECK --interval=30s --timeout=5s --start-period=90s --retries=3 \
+  CMD curl -fsS http://localhost:8000/healthz || exit 1
+
+# ONE WORKER PROCESS, DELIBERATELY. The models are ~2.4 GB resident and are
+# loaded per process, so a second worker doubles memory for no throughput
+# gain on a CPU-bound stage. Scale by running more containers; see
+# docs/adr/0006-concurrency-model.md.
+CMD ["uvicorn", "service.main:app", \
+     "--host", "0.0.0.0", "--port", "8000", \
+     "--workers", "1", \
+     "--log-config", "service/logging_uvicorn.json", \
+     "--timeout-keep-alive", "65"]

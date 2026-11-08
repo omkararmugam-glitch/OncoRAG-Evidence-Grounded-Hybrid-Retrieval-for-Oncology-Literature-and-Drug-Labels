@@ -1,0 +1,83 @@
+{
+  "question": "What does the label state?",
+  "answer_markdown": "",
+  "mode": "retrieval_only",
+  "generation_unavailable": {
+    "reason": "rate_limited",
+    "detail": "The language model is rate limited right now. Retrieval results are shown instead."
+  },
+  "refusal": {
+    "refused": false,
+    "by": "none",
+    "reason": null,
+    "gate_score": 8.1,
+    "pool_floor": -3.0
+  },
+  "disclaimers": {
+    "required": [],
+    "added_by_code": [],
+    "model_complied": true
+  },
+  "citations": null,
+  "context_blocks": [
+    {
+      "number": 1,
+      "chunk_id": "clinical_reference/fake_doc::0",
+      "document_id": "clinical_reference/fake_doc",
+      "title": "Fake Document",
+      "section": "Indications and Usage",
+      "source_tier": "clinical_reference",
+      "source_url": "https://example.org/fake",
+      "text": "The documentation states an indication for a fake condition.",
+      "score": 8.1,
+      "retrieved_by_sub_questions": []
+    }
+  ],
+  "sections_included": [],
+  "rejected_tiers": [],
+  "retrieved": [
+    {
+      "rank": 1,
+      "chunk": {
+        "chunk_id": "clinical_reference/fake_doc::0",
+        "document_id": "clinical_reference/fake_doc",
+        "title": "Fake Document",
+        "section": "Indications and Usage",
+        "source_tier": "clinical_reference",
+        "section_role": "medical:indications",
+        "source_url": "https://example.org/fake",
+        "token_count": 42,
+        "text": "The documentation states an indication for a fake condition."
+      },
+      "score": 8.1,
+      "method": "hybrid+rerank",
+      "scores": {
+        "vector_score": 0.72,
+        "bm25_score": 11.4,
+        "rrf_score": 0.0325,
+        "rerank_score": 8.1,
+        "rerank_base_score": 8.1,
+        "rerank_boost": 0.0
+      },
+      "stage_ranks": {
+        "vector": 1,
+        "bm25": 2
+      },
+      "retrieved_by_sub_questions": []
+    }
+  ],
+  "decomposition": null,
+  "sub_retrievals": [],
+  "timings_ms": {
+    "retrieval_ms": 120.0,
+    "generation_ms": 900.0,
+    "total_ms": 1020.0
+  },
+  "model": "fake-model",
+  "provider": "fake",
+  "index_version": "5ebca85c362e1f9a",
+  "prompt_version": "prm0000000000000",
+  "request_id": "409bf68df0064e92",
+  "generated_at": "2026-11-08T19:43:59.368454Z",
+  "cached": false
+}

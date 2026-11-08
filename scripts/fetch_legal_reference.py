@@ -29,7 +29,6 @@ data/cache/ and reused, so re-running this script is cheap and offline.
 from __future__ import annotations
 
 import argparse
-import io
 import json
 import re
 import sys

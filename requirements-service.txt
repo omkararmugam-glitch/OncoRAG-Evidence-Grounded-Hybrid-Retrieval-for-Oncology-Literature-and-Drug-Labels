@@ -1,0 +1,61 @@
+# ClinicalRAG Console - service dependencies, fully pinned.
+#
+# WHY THIS FILE IS SEPARATE FROM requirements.txt, AND WHY IT IS PINNED WHILE
+# THAT ONE IS NOT.
+#
+# requirements.txt is the research environment: it uses ranges because a
+# student working through the project should get current wheels, and because
+# the corpus fetchers and evaluation scripts are run interactively where a
+# surprise is visible immediately.
+#
+# This file builds a container that serves a safety-sensitive application. A
+# range here means two deployments of the same commit can contain different
+# code, so a bug reproduces on one host and not the other. Every version below
+# is the one the test suite, the parity test and the load test were run
+# against. `pip install -r` of this file is reproducible; `pip install -U` of
+# anything in it is a change that needs the suite re-run.
+#
+# TORCH IS NOT LISTED HERE. It is installed separately in Dockerfile.api from
+# the CPU-only index, because listing it here would let the resolver pull the
+# CUDA build (~2.5 GB) as a transitive dependency.
+
+# --- HTTP layer ---
+fastapi==0.120.4
+uvicorn[standard]==0.41.0
+pydantic==2.13.5
+pydantic-settings==2.13.1
+orjson==3.11.4                  # ORJSONResponse: the retrieval trace is a
+                                # large nested payload and stdlib json is a
+                                # measurable fraction of the response time.
+python-multipart==0.0.20        # form parsing; required by FastAPI's
+                                # request-validation path even though no
+                                # endpoint accepts a form.
+
+# --- Persistence ---
+SQLAlchemy==2.0.46
+alembic==1.17.1
+psycopg[binary]==3.2.12         # Postgres driver. The binary extra avoids
+                                # needing libpq-dev in the runtime image.
+redis==8.0.1                    # answer cache + rate-limit counters. Optional
+                                # at runtime: absent Redis disables the cache
+                                # and falls back to the in-process limiter.
+
+# --- Observability ---
+prometheus-client==0.24.1
+
+# --- Retrieval core (same libraries as requirements.txt, pinned) ---
+sentence-transformers==5.7.0
+faiss-cpu==1.15.0
+rank-bm25==0.2.2
+numpy==2.4.6
+transformers==5.16.1
+
+# --- LLM provider ---
+# Only the default. The optional alternates in requirements.txt (anthropic,
+# openai) are deliberately NOT in the serving image: an unused SDK is
+# dependency surface with no benefit, and the provider is selected by
+# configuration that production does not change.
+google-genai==2.22.0
+
+# --- Config ---
+python-dotenv==1.2.3

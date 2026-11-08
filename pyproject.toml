@@ -1,0 +1,88 @@
+# Tooling configuration. There is no build system section: this project is
+# not packaged or installed, it is run from its checkout.
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+extend-exclude = ["migrations/versions", "web", ".venv", "data"]
+
+[tool.ruff.lint]
+select = [
+    "E",      # pycodestyle
+    "F",      # pyflakes
+    "W",      # warnings
+    "I",      # import sorting
+    "B",      # bugbear
+    "UP",     # pyupgrade
+    "C4",     # comprehensions
+    "SIM",    # simplify
+    "RUF",    # ruff's own
+    "ASYNC",  # async pitfalls
+    "S",      # bandit-style security
+]
+ignore = [
+    "E501",    # line length is checked by the formatter, which knows about
+               # strings and comments it cannot split
+    "B008",    # function call in a default argument: this is exactly how
+               # FastAPI's Depends() is written
+    "SIM108",  # a ternary is not always clearer than an if/else
+    "S101",    # assert: the test suite is built on it
+    "RUF012",  # ClassVar annotations on mutable class attributes; noisy on
+               # pydantic models, which handle this themselves
+]
+
+[tool.ruff.lint.per-file-ignores]
+# Tests may reach into internals and use hardcoded values.
+"tests/**" = ["S105", "S106", "S311", "B011"]
+# The corpus fetchers build URLs from configuration and parse untrusted HTML
+# and XML; the relevant risks are handled explicitly in those modules and
+# documented there.
+"scripts/fetch_*.py" = ["S310", "S314"]
+"src/corpus_fetch.py" = ["S310"]
+"src/*_cleaner.py" = ["S314"]
+# The load harness starts subprocesses with constructed argument lists, which
+# is the point of it.
+# S311: `random.choice` picks which question to send - not a cryptographic use.
+# S310: the only URL opened is the localhost /readyz of the server this script
+#       started itself.
+"loadtest/**" = ["S603", "S607", "S404", "S311", "S310"]
+# `scripts/` is development tooling: prints, broad excepts and subprocess use
+# are appropriate there in a way they are not in the service.
+"scripts/**" = ["S603", "S607", "S404", "S310", "S314", "B904"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["src", "service"]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+# Format only the code written for the console. src/ and scripts/ were written
+# before the formatter was introduced and reformatting them wholesale would
+# produce a diff that buries every real change in this work; CI checks
+# formatting on service/ and loadtest/ only, matching this.
+exclude = ["src/**", "scripts/**", "tests/**", "migrations/**"]
+
+[tool.mypy]
+python_version = "3.11"
+files = ["service"]
+strict = true
+warn_unreachable = true
+# `src/` has no annotations and is covered by its tests. Following imports
+# into it under strict mode would report hundreds of "missing annotation"
+# findings in code this work is forbidden to change.
+follow_imports = "silent"
+
+[[tool.mypy.overrides]]
+module = [
+    "src.*",
+    "faiss.*",
+    "sentence_transformers.*",
+    "rank_bm25.*",
+    "transformers.*",
+    "google.genai.*",
+    "prometheus_client.*",
+]
+ignore_missing_imports = true
+# Calls into the pipeline cross into untyped code by design; the API's own
+# boundary types are what strict mode is protecting.
+disallow_untyped_calls = false

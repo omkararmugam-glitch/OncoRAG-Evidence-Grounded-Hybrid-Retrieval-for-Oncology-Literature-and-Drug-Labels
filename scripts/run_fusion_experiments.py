@@ -35,7 +35,6 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from src.config import CONFIG, configure_stdout
 from src.evaluation import (
     evaluate_method,
-    evaluate_question,
     load_eval_set,
     mean,
     save_json,

@@ -1,0 +1,207 @@
+"""
+POST /query and POST /retrieve.
+
+The two endpoints differ in cost by about three orders of magnitude, and the
+contract reflects that rather than hiding it:
+
+  /query     runs the pipeline and, if a model is available, generates prose.
+             Rate limited tightly, cached, logged, and the only endpoint that
+             can be affected by LLM quota.
+  /retrieve  never touches a provider. Cheap, uncached, loosely limited, and
+             the endpoint the Compare page hammers freely.
+
+Both run inside the bounded executor, because both are CPU-bound and neither
+is awaitable. See docs/adr/0006-concurrency-model.md.
+"""
+
+from __future__ import annotations
+
+from typing import Annotated, Any
+
+from fastapi import APIRouter, Depends, Request, Response
+
+from ...core.config import Settings, get_settings
+from ...core.errors import error_responses
+from ...core.logging import get_logger, get_request_id
+from ...core.metrics import llm_calls_total, llm_errors_total, record_answer_metrics
+from ...core.security import Principal, get_rate_limiter, require_viewer
+from ...repositories import logs as log_repo
+from ...schemas.query import (
+    FeedbackRequest,
+    FeedbackResponse,
+    QueryRequest,
+    QueryResponse,
+    RetrieveRequest,
+    RetrieveResponse,
+)
+from ...services import answer as answer_service
+from ...services import retrieval as retrieval_service
+from ...services.pipeline import MANAGER
+from ...state import get_cache, get_executor
+
+logger = get_logger(__name__)
+router = APIRouter(tags=["query"])
+
+
+@router.post(
+    "/query",
+    response_model=QueryResponse,
+    responses=error_responses(401, 422, 429, 503, 500),
+    summary="Answer a question with the full pipeline",
+    description=(
+        "Runs retrieval and, when a language model is available, generates a "
+        "grounded answer. The answer text is returned VERBATIM - tier "
+        "headings, citation markers, refusal sentence and enforced closing "
+        "lines included.\n\n"
+        "When no model is configured or the model fails, this returns **200** "
+        "with `mode: retrieval_only` and a populated `generation_unavailable`, "
+        "never an error: the retrieval half of the system is the half with "
+        "measured results."
+    ),
+)
+def post_query(
+    payload: QueryRequest,
+    request: Request,
+    response: Response,
+    settings: Annotated[Settings, Depends(get_settings)],
+    principal: Annotated[Principal, Depends(require_viewer)],
+) -> QueryResponse:
+    get_rate_limiter().check(request, "query", settings.rate_limit_query_per_minute)
+
+    state = MANAGER.state
+    cache = get_cache()
+    request_id = get_request_id()
+
+    key = cache.build_key(
+        question=payload.question,
+        config_hash=state.config_hash,
+        prompt_hash=state.prompt_hash,
+        model=state.model_name,
+        index_version=state.index_version,
+    )
+    lookup = cache.get(key, bypass=payload.bypass_cache)
+    response.headers["X-Cache"] = lookup.header_value
+
+    if lookup.hit and lookup.value is not None:
+        cached_response = QueryResponse.model_validate(lookup.value)
+        # The request id is this request's, not the one that produced the
+        # cached answer - a client correlating logs needs the id of the call
+        # it actually made. `generated_at` stays as it was, so the UI can show
+        # that the answer is not fresh.
+        cached_response = cached_response.model_copy(
+            update={"request_id": request_id, "cached": True}
+        )
+        log_repo.record_query(cached_response, question=payload.question, cached=True)
+        return cached_response
+
+    executor = get_executor()
+    stage_timings: dict[str, float] = {}
+
+    def run() -> Any:
+        return state.pipeline.answer(payload.question)
+
+    rag_answer = executor.run(run)
+
+    if rag_answer.generated:
+        llm_calls_total.labels(outcome="success").inc()
+    elif rag_answer.error == "relevance_gate":
+        # Not an LLM call at all: the gate refused before one was made.
+        pass
+    else:
+        llm_calls_total.labels(outcome="failed").inc()
+        detail = (rag_answer.error or "").lower()
+        if "429" in detail or "quota" in detail or "rate" in detail:
+            llm_errors_total.labels(kind="rate_limit").inc()
+        elif "timeout" in detail:
+            llm_errors_total.labels(kind="timeout").inc()
+        elif "no provider" in detail or "not available" in detail:
+            llm_errors_total.labels(kind="not_configured").inc()
+        else:
+            llm_errors_total.labels(kind="provider_error").inc()
+
+    built = answer_service.build_query_response(
+        rag_answer,
+        state=state,
+        request_id=request_id,
+        cached=False,
+        extra_timings=stage_timings,
+    )
+
+    record_answer_metrics(
+        refused_by=built.refusal.by,
+        invalid_citations=len(built.citations.invalid_numbers) if built.citations else 0,
+        verified_citations=len(built.citations.verified) if built.citations else 0,
+        disclaimers_added=len(built.disclaimers.added_by_code),
+        timings_ms=built.timings_ms,
+    )
+
+    cacheable, why = answer_service.is_cacheable(built)
+    if cacheable:
+        cache.set(key, built.model_dump(mode="json"))
+    else:
+        logger.debug("not_cached", extra={"reason": why})
+
+    log_repo.record_query(built, question=payload.question, cached=False)
+    return built
+
+
+@router.post(
+    "/retrieve",
+    response_model=RetrieveResponse,
+    responses=error_responses(401, 422, 429, 503, 500),
+    summary="Retrieval only - no language model is called",
+    description=(
+        "Runs one retrieval method, or `all` four side by side over the same "
+        "question. With `all`, `rank_movement` gives each chunk's rank under "
+        "every method, which is the project's central demonstration.\n\n"
+        "No language model is called on this path at all, so it is unaffected "
+        "by quota and costs nothing but local CPU."
+    ),
+)
+def post_retrieve(
+    payload: RetrieveRequest,
+    request: Request,
+    settings: Annotated[Settings, Depends(get_settings)],
+    principal: Annotated[Principal, Depends(require_viewer)],
+) -> RetrieveResponse:
+    get_rate_limiter().check(request, "read", settings.rate_limit_read_per_minute)
+    state = MANAGER.state
+    executor = get_executor()
+
+    def run() -> RetrieveResponse:
+        return retrieval_service.run_retrieval(
+            retriever=state.retriever,
+            question=payload.question,
+            method=payload.method,
+            top_k=payload.top_k,
+            index_version=state.index_version,
+            request_id=get_request_id(),
+        )
+
+    return executor.run(run)
+
+
+@router.post(
+    "/feedback",
+    response_model=FeedbackResponse,
+    responses=error_responses(401, 422, 429, 500),
+    summary="Rate an answer",
+    description=(
+        "Attaches a rating to a previous answer by its `request_id`. The "
+        "comment is redacted before storage and is subject to the same "
+        "retention window as the query log."
+    ),
+)
+def post_feedback(
+    payload: FeedbackRequest,
+    request: Request,
+    settings: Annotated[Settings, Depends(get_settings)],
+    principal: Annotated[Principal, Depends(require_viewer)],
+) -> FeedbackResponse:
+    get_rate_limiter().check(request, "read", settings.rate_limit_read_per_minute)
+    feedback_id = log_repo.record_feedback(payload, index_version=MANAGER.state.index_version)
+    return FeedbackResponse(
+        accepted=feedback_id is not None,
+        feedback_id=feedback_id or -1,
+        request_id=get_request_id(),
+    )

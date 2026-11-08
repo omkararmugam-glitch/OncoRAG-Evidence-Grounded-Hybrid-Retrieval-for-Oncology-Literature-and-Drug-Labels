@@ -33,13 +33,15 @@ from .decomposition import (
     decompose,
     merge_sub_retrievals,
 )
-from .tier_selection import TierSelection, select_by_tier
+from .tier_selection import select_by_tier
 from .hybrid_retrieval import HybridRetriever, RetrievedChunk
 from .logging_config import get_logger
 from .llm_provider import (
     GROUNDED_SYSTEM_PROMPT,
     LEGAL_DISCLAIMER,
     ONCOLOGY_DISCLAIMER,
+    RESEARCH_DISCLAIMER,
+    TRIALS_DISCLAIMER,
     FACTOR_SYSTEM_PROMPT,
     MULTI_TIER_SYSTEM_PROMPT,
     build_factor_user_prompt,
@@ -73,6 +75,14 @@ TIER_DISCLAIMERS: dict[str, str] = {
     "patient_facing": ONCOLOGY_DISCLAIMER,
     "legal_reference": LEGAL_DISCLAIMER,
     "legal_case_law": LEGAL_DISCLAIMER,
+    # The two scale-up tiers carry their OWN lines, not the oncology one. See
+    # the comments on RESEARCH_DISCLAIMER and TRIALS_DISCLAIMER: the oncology
+    # line says "documented treatment approaches, not a recommendation", and
+    # for a single study or a registry entry that framing is itself wrong - the
+    # content is not a documented approach. An answer citing both a PDQ
+    # summary and a trial record therefore ends with both lines.
+    "research_literature": RESEARCH_DISCLAIMER,
+    "clinical_trials": TRIALS_DISCLAIMER,
 }
 
 
@@ -135,6 +145,34 @@ class RAGAnswer:
     def was_decomposed(self) -> bool:
         return bool(self.decomposition and self.decomposition.is_multi_intent)
 
+    # ----------------------------------------------------------- refusal view
+    # ADDITIVE, READ-ONLY. Added for the HTTP API (service/), which has to
+    # report {by: gate|llm|none} in its contract.
+    #
+    # The information was always here, but spread across two places: `error ==
+    # "relevance_gate"` for the deterministic gate, and a substring test
+    # against INSUFFICIENT_CONTEXT_MESSAGE for the model refusing on its own.
+    # Any consumer wanting the distinction had to re-derive it, and the
+    # distinction is load-bearing - conflating gate-only and end-to-end
+    # refusal is the exact error the project's earlier write-ups were
+    # corrected for.
+    #
+    # Nothing in the pipeline reads this. It is a view over fields that are
+    # already set by the time an answer is returned.
+    @property
+    def refused_by(self) -> str:
+        """"gate", "llm", or "none"."""
+        if self.error == "relevance_gate":
+            return "gate"
+        marker = INSUFFICIENT_CONTEXT_MESSAGE.lower().rstrip(".")
+        if marker in (self.answer or "").lower():
+            return "llm"
+        return "none"
+
+    @property
+    def refused(self) -> bool:
+        return self.refused_by != "none"
+
     @property
     def retrieval_ms(self) -> float:
         return self.timings.get("retrieval_ms", 0.0)
@@ -156,6 +194,57 @@ class RAGPipeline:
         self.config = config
         self.retriever = retriever or HybridRetriever.load(config)
         self.provider = provider or get_llm_provider(config)
+
+    # --------------------------------------------------------- index version
+    # ADDITIVE, READ-ONLY. The API stamps every response with the index
+    # version and keys its cache on it, so that a rebuilt corpus cannot serve
+    # a cached answer about a corpus that no longer exists.
+    #
+    # DERIVED rather than stored, deliberately: writing a version into the
+    # index would mean changing scripts/build_index.py, and indexing is one of
+    # the things the console build is not allowed to touch. So the version is
+    # computed from artefacts that already exist - the per-document content
+    # hashes in the ingestion manifest, plus the chunk count and embedding
+    # model from the chunk metadata.
+    #
+    # That makes it change exactly when the index content changes, which is
+    # the property the cache needs, and it needs no new file and no new build
+    # step.
+    @property
+    def index_version(self) -> str:
+        """A short, deterministic id for the loaded index, or "unknown"."""
+        cached = getattr(self, "_index_version", None)
+        if cached is not None:
+            return cached
+        version = self._compute_index_version()
+        object.__setattr__(self, "_index_version", version)
+        return version
+
+    def _compute_index_version(self) -> str:
+        import hashlib
+        import json as _json
+        from pathlib import Path as _Path
+
+        try:
+            manifest = _json.loads(
+                _Path(self.config.manifest_path).read_text(encoding="utf-8")
+            )
+            documents = manifest.get("documents", {})
+            digest = hashlib.sha256()
+            for document_id in sorted(documents):
+                digest.update(document_id.encode("utf-8"))
+                digest.update(b"\x00")
+                digest.update(str(documents[document_id]).encode("utf-8"))
+                digest.update(b"\x00")
+            digest.update(str(len(self.retriever.vector_index)).encode("utf-8"))
+            digest.update(self.config.embedding_model.encode("utf-8"))
+            return digest.hexdigest()[:16]
+        except Exception:  # noqa: BLE001
+            # An unknown version is reported as such rather than guessed. The
+            # cache treats it as a distinct key space, so a missing manifest
+            # degrades to "no sharing between restarts", not to wrong answers.
+            logger.warning("Could not compute index_version; reporting 'unknown'.")
+            return "unknown"
 
     # ------------------------------------------------------------------ warm
     def warm_up(self) -> None:
