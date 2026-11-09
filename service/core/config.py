@@ -44,9 +44,22 @@ class Settings(BaseSettings):
     )
 
     # ---------------------------------------------------------------- app
-    environment: Literal["development", "staging", "production"] = "development"
-    service_name: str = "clinicalrag-console"
-    api_prefix: str = "/api/v1"
+    environment: Literal["development", "staging", "production"] = Field(
+        default="development",
+        description=(
+            "Deployment environment. `production` additionally requires bearer token hashes and disables the interactive docs unless re-enabled."
+        ),
+    )
+    service_name: str = Field(
+        default="clinicalrag-console",
+        description=("Service name reported in structured logs and metrics labels."),
+    )
+    api_prefix: str = Field(
+        default="/api/v1",
+        description=(
+            "URL prefix for the versioned API. Health and metrics endpoints are deliberately outside it so a load balancer probe does not move when the API version does."
+        ),
+    )
     docs_enabled: bool = Field(
         default=True,
         description=(
@@ -61,18 +74,50 @@ class Settings(BaseSettings):
     # 127.0.0.1 would be unreachable from outside it. What limits exposure is
     # the compose topology: only the web container publishes a port, and the
     # API is reachable only on the internal network.
-    host: str = "0.0.0.0"  # noqa: S104
-    port: int = Field(default=8000, ge=1, le=65535)
+    host: str = Field(
+        default="0.0.0.0",  # noqa: S104
+        description=(
+            "Interface to bind. Binds all interfaces because the process runs in a container; exposure is limited by the compose topology, not by this value."
+        ),
+    )
+    port: int = Field(
+        description=("Port the API listens on inside its container."), default=8000, ge=1, le=65535
+    )
 
     # -------------------------------------------------------- concurrency
     # See docs/adr/0006-concurrency-model.md. Defaults are deliberately small:
     # measured retrieval is ~0.7 s of CPU, so two concurrent requests already
     # saturate a modest container, and a bigger pool would only add queueing
     # that the client experiences as latency.
-    max_concurrency: int = Field(default=2, ge=1, le=32)
-    queue_max: int = Field(default=8, ge=1, le=256)
-    queue_timeout_seconds: float = Field(default=10.0, gt=0, le=120)
-    request_timeout_seconds: float = Field(default=120.0, gt=0)
+    max_concurrency: int = Field(
+        description=(
+            "Worker threads for CPU-bound pipeline work. Set to the container's CPU limit; above it the cross-encoder threads contend rather than adding throughput."
+        ),
+        default=2,
+        ge=1,
+        le=32,
+    )
+    queue_max: int = Field(
+        description=(
+            "Admission queue depth. Capacity is max_concurrency + queue_max; past that a request is shed with 503 and Retry-After rather than joining an unbounded queue. Keep small: the executor caps queue depth, not latency."
+        ),
+        default=8,
+        ge=1,
+        le=256,
+    )
+    queue_timeout_seconds: float = Field(
+        description=(
+            "How long a request waits for a worker before being shed. Governs waiting for admission, not time spent inside the pool."
+        ),
+        default=10.0,
+        gt=0,
+        le=120,
+    )
+    request_timeout_seconds: float = Field(
+        description=("Hard ceiling on one request, after which it is abandoned rather than held."),
+        default=120.0,
+        gt=0,
+    )
 
     # ------------------------------------------------------------ database
     database_url: str = Field(
@@ -82,13 +127,39 @@ class Settings(BaseSettings):
             "local development only, and `production` rejects it."
         ),
     )
-    db_pool_size: int = Field(default=5, ge=1, le=50)
-    db_echo: bool = False
+    db_pool_size: int = Field(
+        description=(
+            "SQLAlchemy connection pool size for the telemetry and corpus-projection database."
+        ),
+        default=5,
+        ge=1,
+        le=50,
+    )
+    db_echo: bool = Field(
+        default=False,
+        description=("Log every SQL statement. Development only; it is extremely verbose."),
+    )
 
     # --------------------------------------------------------------- cache
-    redis_url: str | None = None
-    cache_enabled: bool = True
-    cache_ttl_seconds: int = Field(default=86400, ge=60)
+    redis_url: str | None = Field(
+        default=None,
+        description=(
+            "Redis connection for the answer cache and rate-limit counters. Absent or unreachable disables the cache and falls back to a per-process limiter."
+        ),
+    )
+    cache_enabled: bool = Field(
+        default=True,
+        description=(
+            "Whether to use the answer cache at all. Disabled automatically when no Redis URL is configured."
+        ),
+    )
+    cache_ttl_seconds: int = Field(
+        description=(
+            "Answer-cache entry lifetime. A backstop only: the cache key includes the index version, config fingerprint, prompt version and model, so a rebuild or prompt edit invalidates entries immediately regardless of this value."
+        ),
+        default=86400,
+        ge=60,
+    )
 
     # ----------------------------------------------------------- security
     viewer_token_hashes: str = Field(
@@ -107,9 +178,26 @@ class Settings(BaseSettings):
     )
 
     # ------------------------------------------------------- rate limiting
-    rate_limit_enabled: bool = True
-    rate_limit_query_per_minute: int = Field(default=10, ge=1)
-    rate_limit_read_per_minute: int = Field(default=120, ge=1)
+    rate_limit_enabled: bool = Field(
+        default=True,
+        description=(
+            "Whether per-IP rate limiting is applied. Health and readiness endpoints are never rate limited."
+        ),
+    )
+    rate_limit_query_per_minute: int = Field(
+        description=(
+            "Per-IP limit for /query, which costs a language-model call against a shared quota. Deliberately much lower than the read limit."
+        ),
+        default=10,
+        ge=1,
+    )
+    rate_limit_read_per_minute: int = Field(
+        description=(
+            "Per-IP limit for /retrieve and the corpus browse endpoints, which cost local CPU only."
+        ),
+        default=120,
+        ge=1,
+    )
 
     # ------------------------------------------------------------ privacy
     log_question_text: bool = Field(
@@ -120,16 +208,46 @@ class Settings(BaseSettings):
             "information into the box."
         ),
     )
-    log_retention_days: int = Field(default=30, ge=1, le=3650)
-    retention_job_enabled: bool = True
+    log_retention_days: int = Field(
+        description=(
+            "Age at which query-log rows are deleted by the retention job. Feedback rows are not purged."
+        ),
+        default=30,
+        ge=1,
+        le=3650,
+    )
+    retention_job_enabled: bool = Field(
+        default=True,
+        description=(
+            "Whether the background retention job runs. Disabled in tests so a suite cannot delete rows it just wrote."
+        ),
+    )
 
     # ------------------------------------------------------------- limits
-    max_question_chars: int = Field(default=2000, ge=10, le=20000)
+    max_question_chars: int = Field(
+        description=(
+            "Maximum question length. Longer questions are rejected with 422 before any retrieval work is done."
+        ),
+        default=2000,
+        ge=10,
+        le=20000,
+    )
 
     # -------------------------------------------------------- observability
-    log_level: Literal["DEBUG", "INFO", "WARNING", "ERROR"] = "INFO"
-    log_format: Literal["json", "console"] = "json"
-    metrics_enabled: bool = True
+    log_level: Literal["DEBUG", "INFO", "WARNING", "ERROR"] = Field(
+        default="INFO",
+        description=("Minimum level for application logs."),
+    )
+    log_format: Literal["json", "console"] = Field(
+        default="json",
+        description=("`json` for a log aggregator, `console` for a readable local terminal."),
+    )
+    metrics_enabled: bool = Field(
+        default=True,
+        description=(
+            "Whether /metrics serves Prometheus exposition. Not proxied publicly: per-endpoint latency, refusal counts and queue depth are not public information."
+        ),
+    )
 
     # ----------------------------------------------------------- validators
     @field_validator("viewer_token_hashes", "admin_token_hashes")

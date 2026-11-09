@@ -1,0 +1,68 @@
+---
+id: limitations
+depth: large
+title: "Limitations and known defects"
+summary: "Everything unverified, missing, or measured to be wrong."
+audience: "engineers"
+last_verified: 2026-11-09
+depends_on: [limitations]
+---
+
+## Not validated
+
+No clinician has reviewed the corpus, the answers or the evaluation. There has
+been no independent expert review of any kind. No measurement on these pages
+substitutes for that.
+
+## Measured failures
+
+| What | Measured |
+|---|---|
+| Retrieval misses the expected document | {{eval.recall_at_5.hybrid_rerank}} of hand-written questions found it |
+| Questions that regressed when the corpus grew | {{eval.regression.rate}} |
+| Retrieval latency against its target | {{eval.latency.p95}} |
+| Gate false-block rate | {{eval.gate.false_block_rate}} |
+| Factor-value misfiles | 5 citations across 4 of 10 multi-factor answers |
+
+## Evaluation limits
+
+- One set is **synthetic** (199 model-written questions) and easier than real
+  ones. Always labelled; never pooled.
+- The **multi-factor set is small** (11 questions) and contains both
+  regressions.
+- The **unanswerable set has 19 questions**, one short of the 20 intended, so
+  rates measured on it have wide intervals.
+- No independent expert review of the question sets.
+
+## Corpus limits
+
+- **Research articles filtered by licence.** CC BY, CC0 and public domain
+  only; `nc`, `nd` and `sa` excluded. Relevant papers are absent for licence
+  reasons alone.
+- **Trial records are not clinical guidance.** They record what a study was
+  registered to do.
+- A **snapshot**, built {{index.built_at}}. No live update.
+- About a tenth of chunks fall below `MIN_CHUNK_TOKENS`
+  ({{config.MIN_CHUNK_TOKENS}}); the mechanism is identified and recorded in
+  `evaluation/results/chunk_size_audit.json` rather than fixed.
+
+## Operational limits
+
+- The free-tier language-model quota cannot sustain real traffic. `/query`
+  saturates at roughly two concurrent users on four CPU workers.
+- Single region, single VM, no autoscaling.
+- No SSO; two roles behind hashed bearer tokens.
+- The parity and integration suites cannot run in CI, because they need the
+  real index. They are a local release gate.
+
+## Calibration that did not transfer
+
+`POOL_FLOOR` is unchanged at {{config.POOL_FLOOR}} while the worst answerable
+question's score moved to {{eval.gate.worst_answerable}}. The same constant
+now implements a materially more permissive policy than the one it was chosen
+to implement. Recorded in
+`evaluation/results/relevance_gate_history.md`; the decision not to move it is
+recorded there too, with the measurement that argued against moving it.
+
+> Educational and research tool. Not medical advice, not for diagnosis or
+> treatment planning, and not clinically validated.

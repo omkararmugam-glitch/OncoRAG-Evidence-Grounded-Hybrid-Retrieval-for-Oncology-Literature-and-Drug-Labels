@@ -223,13 +223,22 @@ def test_test_count_claim_is_not_wildly_stale(readme):
         [sys.executable, "-m", "pytest", "--collect-only", "-q"],
         cwd=CONFIG.project_root, capture_output=True, text=True, timeout=600,
     )
-    collected = re.search(r"(\d+)\s+tests? collected", result.stdout)
-    if not collected:
-        collected = re.search(r"^(\d+)\s+tests?", result.stdout.strip().splitlines()[-1]) \
-            if result.stdout.strip() else None
-    if not collected:
-        pytest.skip(f"could not read a collected count from pytest: {result.stdout[-300:]}")
-    actual = int(collected.group(1))
+    # pytest prints "980/1154 tests collected (174 deselected)". Take the
+    # SELECTED count, not the total: the total includes the integration
+    # tests pytest.ini deselects, while the README's figure is a count of
+    # unit tests. Comparing the one with the other made this test fail for
+    # a README that was nearly right, and would have passed a README
+    # overstating the unit count by 15%.
+    selected = re.search(r"(\d+)/(\d+)\s+tests? collected", result.stdout)
+    if selected:
+        actual = int(selected.group(1))
+    else:
+        plain = re.search(r"(\d+)\s+tests? collected", result.stdout)
+        if not plain:
+            pytest.skip(
+                f"could not read a collected count from pytest: {result.stdout[-300:]}"
+            )
+        actual = int(plain.group(1))
     ratio = claimed / actual if actual else 0
     assert 0.85 <= ratio <= 1.15, (
         f"README claims {claimed} unit tests, pytest collects {actual}"

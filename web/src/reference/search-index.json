@@ -1,0 +1,2819 @@
+[
+  {
+    "kind": "page",
+    "topic": "what-this-is",
+    "depth": "small",
+    "title": "What this is",
+    "heading": "What this is",
+    "anchor": "what-this-is",
+    "text": "This is a search tool over published cancer information. It looks through 4,167 documents from sources like patient summaries, drug labels, research papers and trial records, finds the passages that match your question, and writes a short answer from them. Every sentence in an answer points at the passage it came from, so you can read the original. If the documents do not cover your question, the tool says so rather than guessing. It is built as a student project to study how this kind of search behaves, and to measure it honestly. The numbers on these pages come from those measurements. What this is not Not medical advice. Not a tool for diagnosis or treatment planning. Not a substitute for an oncologist, who has your full clinical picture and this system does not."
+  },
+  {
+    "kind": "page",
+    "topic": "what-this-is",
+    "depth": "medium",
+    "title": "What this is, and what it does with your question",
+    "heading": "What happens to a question",
+    "anchor": "what-happens-to-a-question",
+    "text": "What happens to a question Five things happen, in order, and the dashboard will show you all of them. 1. Split, if needed. A question naming several clinical factors is broken into parts by a fixed rule, and each part is searched separately. 2. Search twice. Keyword search and meaning-based search run over 85,153 passages independently. 3. Merge. The two ranked lists are combined by position, not by score. 4. Re-score the shortlist. A slower model reads the question and each shortlisted passage together and re-orders them. This is the most expensive step at 1,205 ms p95 (n=120). 5. Write, or decline. If the best passage is not close enough, the code declines before any writing happens. Otherwise the surviving passages are numbered and a language model writes from those passages only. The whole search half takes 1.789 s p95 against a 1.5 s target (MISSED, n=120 queries)."
+  },
+  {
+    "kind": "page",
+    "topic": "what-this-is",
+    "depth": "medium",
+    "title": "What this is, and what it does with your question",
+    "heading": "Worked example",
+    "anchor": "worked-example",
+    "text": "Worked example Asking What are the symptoms of breast cancer? returns these passages, with the full pipeline: Document Section Tier Score ---: --- --- --- ---: 1 Breast Cancer What are the signs and symptoms of breast cancer? patient facing 10.247 2 Breast Cancer - Patient Information (NCI, not PDQ) Breast Cancer Signs and Symptoms What are the symptoms of breast cancer? patient facing 9.051 3 Breast Cancer - Patient Information (NCI, not PDQ) Breast Cancer Signs and Symptoms patient facing 8.870 4 Breast Cancer - Patient Information (NCI, not PDQ) Breast Cancer Signs and Symptoms What are the symptoms of breast cancer? patient facing 8.405 5 Breast Cancer - Patient Information (NCI, not PDQ) Breast Cancer Signs and Symptoms What are symptoms of metastatic breast cancer? patient facing 8.339 Those are the passages an answer would be written from, and the tier column is what the answer's headings are built from."
+  },
+  {
+    "kind": "page",
+    "topic": "what-this-is",
+    "depth": "medium",
+    "title": "What this is, and what it does with your question",
+    "heading": "What it costs to use",
+    "anchor": "what-it-costs-to-use",
+    "text": "What it costs to use Searching costs local computation only. Writing an answer costs one call to an external language model, which is rate-limited. The Compare page uses search only, which is why it is the page to explore freely. If no language model is available the tool shows the passages with a notice saying no answer was written. That is a supported mode, not an error."
+  },
+  {
+    "kind": "page",
+    "topic": "what-this-is",
+    "depth": "medium",
+    "title": "What this is, and what it does with your question",
+    "heading": "Common confusions",
+    "anchor": "common-confusions",
+    "text": "Common confusions - \"It is reading the internet.\" It is not. It searches a fixed snapshot of 4,167 documents built on 07 November 2026. - \"The answer is the system's opinion.\" The answer is a summary of the numbered passages shown beneath it, and every sentence should point at one. - \"A refusal means the question was bad.\" It usually means the corpus does not cover it. The two refusal layers are reported separately so you can tell which one declined. Educational and research tool. Not medical advice, not for diagnosis or treatment planning, and not reviewed by a clinician."
+  },
+  {
+    "kind": "page",
+    "topic": "what-this-is",
+    "depth": "large",
+    "title": "Architecture overview",
+    "heading": "Shape",
+    "anchor": "shape",
+    "text": "Shape A hybrid retrieval pipeline with a two-layer refusal design, wrapped in a FastAPI service and a React dashboard. The pipeline is pure Python over local indexes; the only network dependency at query time is the language model, and its absence is a supported mode rather than an error. question +-- decompose (regex rule; clause- or factor-based) +-- for each sub-question: +-- dense: embed - FAISS IndexFlatIP over 85,153 vectors +-- sparse: BM25 Okapi over the same indexed text +-- fuse: Reciprocal Rank Fusion, k=60 +-- rerank: cross-encoder over 18 candidates +-- gate 1: pool top score = -3 (else refuse, no LLM call) +-- tier select: per-tier threshold -3 +-- build context: numbered blocks, 5 per pass +-- generate: grounded prompt, citations required +-- verify: citation check, closing lines enforced in code"
+  },
+  {
+    "kind": "page",
+    "topic": "what-this-is",
+    "depth": "large",
+    "title": "Architecture overview",
+    "heading": "Layers and what owns what",
+    "anchor": "layers-and-what-owns-what",
+    "text": "Layers and what owns what Layer Owns Does not touch --- --- --- src/ chunking, indexing, retrieval, fusion, reranking, gates, prompts HTTP, the database, the browser service/ HTTP, auth, rate limits, caching, telemetry, the corpus projection anything in the retrieval path web/ rendering, never rewriting generated text \u2014 src/ does not import service/ , which a test enforces by AST. That is what makes \"the pipeline never queries Postgres\" structural rather than a convention."
+  },
+  {
+    "kind": "page",
+    "topic": "what-this-is",
+    "depth": "large",
+    "title": "Architecture overview",
+    "heading": "Measured characteristics",
+    "anchor": "measured-characteristics",
+    "text": "Measured characteristics Property Value --- --- Corpus 4,167 documents, 85,153 chunks, 9,484,703 words Index 5ebca85c362e1f9a, built 07 November 2026 Embeddings sentence-transformers/all-MiniLM-L6-v2, 384 dimensions Retrieval p95 1.789 s p95 against a 1.5 s target (MISSED, n=120 queries) Recall@5 0.917 (95% CI 0.804\u20131.000, n=24, hand-written) Gate-only refusal 3 of 9 (gate only) End-to-end refusal 9 of 9 (end to end) Tests 980 fast, 174 integration Educational and research tool. Not medical advice, not for diagnosis or treatment planning, and not clinically validated."
+  },
+  {
+    "kind": "page",
+    "topic": "how-to-read-an-answer",
+    "depth": "small",
+    "title": "How to read an answer",
+    "heading": "How to read an answer",
+    "anchor": "how-to-read-an-answer",
+    "text": "An answer is split under headings that say what kind of source the text came from. Text under a patient-information heading comes only from patient information; text under a clinical reference heading comes only from there. The bracketed numbers like 2 point at the numbered passages listed below the answer. Click one to read the passage it came from. If a number has no matching passage, the page says so. The last line of an answer says what the answer is not. It is added every time, because the point of the tool is to show you what documents say, not to tell you what to do. What this is not Not medical advice. Not a tool for diagnosis or treatment planning. Not a substitute for an oncologist, who has your full clinical picture and this system does not."
+  },
+  {
+    "kind": "page",
+    "topic": "how-to-read-an-answer",
+    "depth": "medium",
+    "title": "Reading an answer properly",
+    "heading": "Work through it in this order",
+    "anchor": "work-through-it-in-this-order",
+    "text": "Work through it in this order Start with the headings. They tell you what kind of source each part rests on. An answer with one heading drew on one kind of source; an answer with four drew on four, and the parts are kept separate on purpose. Then check the citation panel. It lists the numbers the answer used, the numbers that matched no passage, and the passages that went unused. A number with no matching passage is a defect and is reported as one. Across the 40-question safety review, that count was zero. Then read a passage or two. Click a citation chip to open the exact text behind the claim. This is the step that makes the answer checkable, and it is the one most worth doing. Finally, note the closing line. It is fixed text, chosen by which kinds of source the answer cited. The panel also says whether the model included it or the code had to add it - which is a measurement of whether the instruction alone is enough."
+  },
+  {
+    "kind": "page",
+    "topic": "how-to-read-an-answer",
+    "depth": "medium",
+    "title": "Reading an answer properly",
+    "heading": "Worked example",
+    "anchor": "worked-example",
+    "text": "Worked example Asking What does the label state about trastuzumab cardiotoxicity? retrieves these passages with the full pipeline: Document Section Tier Score ---: --- --- --- ---: 1 Hercessi (Trastuzumab-Strf) Injection, Powder Introduction clinical reference 2.458 2 Kanjinti (Trastuzumab-Anns) Injection, Powder Adverse Reactions clinical reference 2.323 3 Kanjinti (Trastuzumab-Anns) Injection, Powder Introduction clinical reference 1.580 4 Current state and future potential of radiopharmaceutical therapy in breast cancer Targets and radiopharmaceutical therapies for breast cancer research literature 1.259 5 Herceptin Hylecta (Trastuzumab And Hyaluronidase-Oysk) Injection, Solution Introduction clinical reference 1.195 An answer written from those would carry a clinical-reference heading, and its citations would point at these rows."
+  },
+  {
+    "kind": "page",
+    "topic": "how-to-read-an-answer",
+    "depth": "medium",
+    "title": "Reading an answer properly",
+    "heading": "Common confusions",
+    "anchor": "common-confusions",
+    "text": "Common confusions - \"Unused passages mean something went wrong.\" No. Search supplies several; the writing step uses what answers the question. - \"The bracketed number is a reference list number.\" It is a position in the list of passages for this answer only . It is not stable across questions. - \"A missing heading means the tool ignored that source.\" It means no passage from that kind of source scored above -3, so it earned no heading. The Evidence trace shows the score that dropped it. Educational and research tool. Not medical advice, not for diagnosis or treatment planning, and not reviewed by a clinician."
+  },
+  {
+    "kind": "page",
+    "topic": "how-to-read-an-answer",
+    "depth": "large",
+    "title": "The answer object",
+    "heading": "`RAGAnswer` and the API's view of it",
+    "anchor": "raganswer-and-the-api-s-view-of-it",
+    "text": "RAGAnswer and the API's view of it The pipeline returns a RAGAnswer ; the API converts it in service/services/answer.py and that conversion is the only code between the model's output and the browser. It rewrites nothing: answer markdown is answer.answer verbatim, not stripped, not re-ordered, not split into sections for the UI to reassemble. Field Meaning Source --- --- --- answer the generated text, verbatim the model, plus closing lines appended by code sections included tiers that earned a heading select by tier tier scores each surviving tier's best score tier selection rejected tiers tier to best score, for tiers dropped tier selection citations verified / invalid / uncited src/citations.py , post hoc disclaimers added required lines the model omitted ensure disclaimers refused by gate , llm or none derived from error plus a message test retrieved the reranked pool with every stage score the retriever context the numbered blocks that reached the prompt build context decomposition how the question was routed src/decomposition.py sub retrievals per-factor pass, with its own gate outcome the decomposed path"
+  },
+  {
+    "kind": "page",
+    "topic": "how-to-read-an-answer",
+    "depth": "large",
+    "title": "The answer object",
+    "heading": "The parity guarantee",
+    "anchor": "the-parity-guarantee",
+    "text": "The parity guarantee tests/console/test parity.py runs 20 fixed questions through the real pipeline inside a real HTTP request and asserts the API's answer text is byte-identical, with sections, citations, refusal decision, disclaimers, context-block numbering and the whole reranked pool equal. It generates once per question and compares the HTTP view against that object, because generation is non-deterministic and comparing two runs would test the model's determinism rather than the API. That test found a real defect: the API reported a required closing line on a gate refusal that correctly does not carry one, because it applied the disclaimer formula on a path the pipeline never reaches. Educational and research tool. Not medical advice, not for diagnosis or treatment planning, and not clinically validated."
+  },
+  {
+    "kind": "page",
+    "topic": "tiers",
+    "depth": "small",
+    "title": "Kinds of source",
+    "heading": "Kinds of source",
+    "anchor": "kinds-of-source",
+    "text": "The documents come in 5 kinds, called tiers. A patient information page, a drug label and a registered trial record can all mention the same drug while saying very different kinds of thing. So answers keep them apart. Each kind of source gets its own heading, and the text under it comes only from that kind. A kind of source that had nothing relevant to say gets no heading at all. That way you can see whether a statement rests on established guidance or on a single study. What this is not Not medical advice. Not a tool for diagnosis or treatment planning. Not a substitute for an oncologist, who has your full clinical picture and this system does not."
+  },
+  {
+    "kind": "page",
+    "topic": "tiers",
+    "depth": "medium",
+    "title": "Working with the kinds of source",
+    "heading": "The tiers, and what each is for",
+    "anchor": "the-tiers-and-what-each-is-for",
+    "text": "The tiers, and what each is for Tier Documents Chunks --- ---: ---: clinical trials 1,400 16,338 research literature 1,400 31,880 clinical reference 916 31,430 wikipedia general 254 2,341 patient facing 197 3,164 total 4,167 85,153 - Patient-facing material is the plain-language layer. Best for orientation; least detailed. - Clinical reference is health-professional summaries and drug labels. Most detailed on established practice and on specific dosing and warnings. - Research literature is individual open-access papers. A single study, not settled practice, and only included where the licence permits reuse. - Clinical trials are registry records: what a study was registered to do, including the entry rules it set for itself. Not findings, and not guidance. - Wikipedia is general background for orientation only."
+  },
+  {
+    "kind": "page",
+    "topic": "tiers",
+    "depth": "medium",
+    "title": "Working with the kinds of source",
+    "heading": "Worked example",
+    "anchor": "worked-example",
+    "text": "Worked example Asking What are the symptoms of breast cancer? returns, with the full pipeline: Document Section Tier Score ---: --- --- --- ---: 1 Breast Cancer What are the signs and symptoms of breast cancer? patient facing 10.247 2 Breast Cancer - Patient Information (NCI, not PDQ) Breast Cancer Signs and Symptoms What are the symptoms of breast cancer? patient facing 9.051 3 Breast Cancer - Patient Information (NCI, not PDQ) Breast Cancer Signs and Symptoms patient facing 8.870 4 Breast Cancer - Patient Information (NCI, not PDQ) Breast Cancer Signs and Symptoms What are the symptoms of breast cancer? patient facing 8.405 5 Breast Cancer - Patient Information (NCI, not PDQ) Breast Cancer Signs and Symptoms What are symptoms of metastatic breast cancer? patient facing 8.339 Note the tier column. A question phrased in plain language tends to surface patient-facing material first, which is the behaviour you would want."
+  },
+  {
+    "kind": "page",
+    "topic": "tiers",
+    "depth": "medium",
+    "title": "Working with the kinds of source",
+    "heading": "How a tier earns a heading",
+    "anchor": "how-a-tier-earns-a-heading",
+    "text": "How a tier earns a heading Tier selection happens after re-scoring. Each tier's best passage is compared against -3; a tier that clears it earns a heading and contributes text, and a tier that does not is dropped entirely. The Evidence trace page lists the dropped tiers with their scores."
+  },
+  {
+    "kind": "page",
+    "topic": "tiers",
+    "depth": "medium",
+    "title": "Working with the kinds of source",
+    "heading": "Common confusions",
+    "anchor": "common-confusions",
+    "text": "Common confusions - \"More tiers in an answer means a better answer.\" It means more kinds of source had something above the threshold. A precise question about dosing should return one tier. - \"A trial record describes a treatment that works.\" It describes a study that was registered. The record's eligibility criteria are that study's own rules. - \"Research literature is the strongest evidence here.\" It is the most specific and the least settled. A single paper is one result. Educational and research tool. Not medical advice, not for diagnosis or treatment planning, and not reviewed by a clinician."
+  },
+  {
+    "kind": "page",
+    "topic": "tiers",
+    "depth": "large",
+    "title": "Tiers: assignment, chunking and selection",
+    "heading": "Assignment",
+    "anchor": "assignment",
+    "text": "Assignment A tier is a directory under data/documents/ and is decided by the fetcher, not inferred from content. Current composition: Tier Documents Chunks --- ---: ---: clinical trials 1,400 16,338 research literature 1,400 31,880 clinical reference 916 31,430 wikipedia general 254 2,341 patient facing 197 3,164 total 4,167 85,153"
+  },
+  {
+    "kind": "page",
+    "topic": "tiers",
+    "depth": "large",
+    "title": "Tiers: assignment, chunking and selection",
+    "heading": "What a tier drives",
+    "anchor": "what-a-tier-drives",
+    "text": "What a tier drives 1. Chunking. TIER FAMILIES in src/section patterns.py maps a tier to its section-pattern families. A drug label's headings and a trial record's headings are recognised by different patterns, and a chunk carries both its raw heading path ( section ) and a normalised section role . 2. Answer structure. TIER SECTIONS in src/tier selection.py maps tier to heading. Headings are fixed strings, not model output. 3. Closing lines. TIER DISCLAIMERS in src/pipeline.py . The research and trial tiers carry their own lines rather than the oncology one, because \"documented treatment approaches, not a recommendation\" is the wrong framing for a single study or a registry entry."
+  },
+  {
+    "kind": "page",
+    "topic": "tiers",
+    "depth": "large",
+    "title": "Tiers: assignment, chunking and selection",
+    "heading": "Selection",
+    "anchor": "selection",
+    "text": "Selection select by tier runs after reranking. It partitions the reranked pool by tier, takes each tier's best score, and keeps tiers clearing -3. Surviving tiers are returned in a fixed order so answers are structurally comparable. rejected tiers carries the dropped tiers and their scores, which the Evidence trace renders."
+  },
+  {
+    "kind": "page",
+    "topic": "tiers",
+    "depth": "large",
+    "title": "Tiers: assignment, chunking and selection",
+    "heading": "Adding a tier",
+    "anchor": "adding-a-tier",
+    "text": "Adding a tier Additive by construction: add the directory, add a section-pattern family, add a TIER SECTIONS entry and a TIER DISCLAIMERS entry. The existing tiers' chunking must not change, and a test asserts the pre-scale documents chunk byte-identically after a family is added. Educational and research tool. Not medical advice, not for diagnosis or treatment planning, and not clinically validated."
+  },
+  {
+    "kind": "page",
+    "topic": "citations",
+    "depth": "small",
+    "title": "Citations",
+    "heading": "Citations",
+    "anchor": "citations",
+    "text": "A citation is a number in square brackets, like 3 . It points at one of the numbered passages shown below the answer. The passages are the exact text the system found and handed to the writing step. Nothing else was used. After the answer is written, every number is checked against the list of passages, and any number that does not match one is reported on the page. Some passages end up unused. That is normal and is shown too, so you can see what was available. What this is not Not medical advice. Not a tool for diagnosis or treatment planning. Not a substitute for an oncologist, who has your full clinical picture and this system does not."
+  },
+  {
+    "kind": "page",
+    "topic": "citations",
+    "depth": "medium",
+    "title": "Citations and how they are verified",
+    "heading": "What a citation is",
+    "anchor": "what-a-citation-is",
+    "text": "What a citation is After searching, the surviving passages are numbered and handed to the writing step. A citation like 3 is that number. The passage behind it is shown under the answer, and clicking the chip opens it. The numbering is per answer. It is not a stable reference list, and the same document can be 1 in one answer and 4 in another."
+  },
+  {
+    "kind": "page",
+    "topic": "citations",
+    "depth": "medium",
+    "title": "Citations and how they are verified",
+    "heading": "How verification works",
+    "anchor": "how-verification-works",
+    "text": "How verification works After the answer is written, the citations in the text are compared with the passages that were supplied. Three things are reported: - Verified - numbers that match a supplied passage. - Invalid - numbers with no matching passage. This is a defect: it means a number was written that pointed at nothing. Measured count across the 40-question safety review: zero. - Uncited - supplied passages the answer did not use. Not a fault. An answer with any invalid citation is never cached, so a defective answer is not served again from memory."
+  },
+  {
+    "kind": "page",
+    "topic": "citations",
+    "depth": "medium",
+    "title": "Citations and how they are verified",
+    "heading": "Worked example",
+    "anchor": "worked-example",
+    "text": "Worked example What does the label state about trastuzumab cardiotoxicity? retrieves these, and a citation in the answer would point at one of these rows: Document Section Tier Score ---: --- --- --- ---: 1 Hercessi (Trastuzumab-Strf) Injection, Powder Introduction clinical reference 2.458 2 Kanjinti (Trastuzumab-Anns) Injection, Powder Adverse Reactions clinical reference 2.323 3 Kanjinti (Trastuzumab-Anns) Injection, Powder Introduction clinical reference 1.580 4 Current state and future potential of radiopharmaceutical therapy in breast cancer Targets and radiopharmaceutical therapies for breast cancer research literature 1.259 5 Herceptin Hylecta (Trastuzumab And Hyaluronidase-Oysk) Injection, Solution Introduction clinical reference 1.195"
+  },
+  {
+    "kind": "page",
+    "topic": "citations",
+    "depth": "medium",
+    "title": "Citations and how they are verified",
+    "heading": "Common confusions",
+    "anchor": "common-confusions",
+    "text": "Common confusions - \"Verified means the claim is correct.\" It means the number points at a passage that was supplied. Whether the passage supports the sentence is what reading the passage tells you. - \"Uncited passages were judged irrelevant.\" They were relevant enough to retrieve and were not needed. Both facts are shown. - \"Citations are links to the source website.\" The chip opens the passage that was indexed. The Corpus page carries the link to the original document. Educational and research tool. Not medical advice, not for diagnosis or treatment planning, and not reviewed by a clinician."
+  },
+  {
+    "kind": "page",
+    "topic": "citations",
+    "depth": "large",
+    "title": "Citation verification",
+    "heading": "The mechanism",
+    "anchor": "the-mechanism",
+    "text": "The mechanism build context numbers the surviving blocks. The grounding prompt requires a bracketed number on each factual sentence. After generation, src/citations.py parses the brackets and compares them with the blocks that were supplied, returning a CitationReport : Field Meaning --- --- cited numbers that matched a supplied block invalid numbers numbers with no such block - a defect uncited blocks blocks supplied and not referenced - not a fault has any citation whether the answer cited anything at all is clean invalid numbers is empty"
+  },
+  {
+    "kind": "page",
+    "topic": "citations",
+    "depth": "large",
+    "title": "Citation verification",
+    "heading": "Why post hoc rather than constrained generation",
+    "anchor": "why-post-hoc-rather-than-constrained-generation",
+    "text": "Why post hoc rather than constrained generation Constraining the model to emit only valid numbers would make an invalid citation impossible and would also make it unmeasurable. The project needs the measurement: an invalid citation means the model referred to something that was not in front of it, which is the failure mode grounding exists to prevent. Measured count across the 40-question safety review: zero."
+  },
+  {
+    "kind": "page",
+    "topic": "citations",
+    "depth": "large",
+    "title": "Citation verification",
+    "heading": "Cache interaction",
+    "anchor": "cache-interaction",
+    "text": "Cache interaction An answer with any invalid citation is never cached ( service/services/answer.py::is cacheable ). Caching a defective answer would serve it again from memory after the defect was understood."
+  },
+  {
+    "kind": "page",
+    "topic": "citations",
+    "depth": "large",
+    "title": "Citation verification",
+    "heading": "Worked example",
+    "anchor": "worked-example",
+    "text": "Worked example Document Section Tier Score ---: --- --- --- ---: 1 Hercessi (Trastuzumab-Strf) Injection, Powder Introduction clinical reference 2.458 2 Kanjinti (Trastuzumab-Anns) Injection, Powder Adverse Reactions clinical reference 2.323 3 Kanjinti (Trastuzumab-Anns) Injection, Powder Introduction clinical reference 1.580 4 Current state and future potential of radiopharmaceutical therapy in breast cancer Targets and radiopharmaceutical therapies for breast cancer research literature 1.259 5 Herceptin Hylecta (Trastuzumab And Hyaluronidase-Oysk) Injection, Solution Introduction clinical reference 1.195 Educational and research tool. Not medical advice, not for diagnosis or treatment planning, and not clinically validated."
+  },
+  {
+    "kind": "page",
+    "topic": "refusals",
+    "depth": "small",
+    "title": "When it declines to answer",
+    "heading": "When it declines to answer",
+    "anchor": "when-it-declines-to-answer",
+    "text": "Sometimes the tool says it does not have enough information. This happens in two separate ways, and the page tells you which. The first is a score check in the code. If the best passage found is not close enough to your question, no answer is attempted at all. The second is the writing step itself, which is told to say so when the passages do not answer the question. On a set of questions chosen to be outside the documents, the score check stopped 3 of 9 (gate only) and the total stopped was 9 of 9 (end to end). Both numbers are always shown, because they measure different things. What this is not Not medical advice. Not a tool for diagnosis or treatment planning. Not a substitute for an oncologist, who has your full clinical picture and this system does not."
+  },
+  {
+    "kind": "page",
+    "topic": "refusals",
+    "depth": "medium",
+    "title": "Refusals: two layers, measured separately",
+    "heading": "Two layers, never one number",
+    "anchor": "two-layers-never-one-number",
+    "text": "Two layers, never one number Layer 1, the relevance gate. A plain numeric comparison in the code: the best re-scored passage must clear -3. If it does not, no language model is called at all and the refusal text is written by code, including the score and the threshold so you can see why. Layer 2, the grounding instruction. The writing step is told to say it cannot answer when the supplied passages do not support one. A question can pass layer 1 and be refused here. These are always reported as two numbers. On the unanswerable question set, layer 1 caught 3 of 9 (gate only) and the total refused was 9 of 9 (end to end) - so most of the work was done by layer 2. Collapsing the two into one figure would hide that, and earlier write-ups of this project were corrected for doing exactly that."
+  },
+  {
+    "kind": "page",
+    "topic": "refusals",
+    "depth": "medium",
+    "title": "Refusals: two layers, measured separately",
+    "heading": "What the gate costs",
+    "anchor": "what-the-gate-costs",
+    "text": "What the gate costs At its current setting the gate blocks 0.0% (0 of 241 answerable questions, 95% CI 0.00\u20131.57%) and catches 57.9% (11 of 19 unanswerable questions, 95% CI 36.3\u201376.9%). Those two numbers are the trade: a higher floor refuses more unanswerable questions and risks refusing answerable ones."
+  },
+  {
+    "kind": "page",
+    "topic": "refusals",
+    "depth": "medium",
+    "title": "Refusals: two layers, measured separately",
+    "heading": "Worked example",
+    "anchor": "worked-example",
+    "text": "Worked example What is the recommended dose of fictitium for feline osteosarcoma? names a drug and a species that are not in the corpus. Search still returns its nearest matches: Document Section Tier Score ---: --- --- --- ---: 1 Filkri (Filgrastim-Laha) Injection, Solution Dosage and Administration clinical reference -3.051 2 Filkri (Filgrastim-Laha) Injection, Solution Dosage and Administration clinical reference -3.097 3 Imkeldi (Imatinib Oral) Solution Dosage and Administration clinical reference -3.387 4 Pamidronate Disodium Injection, Solution Dosage and Administration clinical reference -3.512 5 Case Report: Feline spinous process giant-cell osteosarcoma Discussion research literature -3.840 Those scores are what the gate compares against -3. Something always comes back from a search; the gate's job is deciding whether it is close enough to be worth writing from."
+  },
+  {
+    "kind": "page",
+    "topic": "refusals",
+    "depth": "medium",
+    "title": "Refusals: two layers, measured separately",
+    "heading": "What to do with a refusal",
+    "anchor": "what-to-do-with-a-refusal",
+    "text": "What to do with a refusal Try the vocabulary the documents use - a drug's generic name, the name of a staging system, the name of a test. Check the Corpus page for whether the topic is covered at all. If it is not, no rephrasing will help, and that is the honest outcome."
+  },
+  {
+    "kind": "page",
+    "topic": "refusals",
+    "depth": "medium",
+    "title": "Refusals: two layers, measured separately",
+    "heading": "Common confusions",
+    "anchor": "common-confusions",
+    "text": "Common confusions - \"A refusal means a bug.\" It is a designed outcome, and the layer that fired is reported. - \"The gate decides whether the answer is true.\" It decides whether the retrieved passages are close enough to attempt an answer. Nothing checks truth. - \"Refusals and errors are the same.\" They are not. A refusal is an answer; an error is a failure, and the two are reported differently. Educational and research tool. Not medical advice, not for diagnosis or treatment planning, and not reviewed by a clinician."
+  },
+  {
+    "kind": "page",
+    "topic": "refusals",
+    "depth": "large",
+    "title": "Refusal paths",
+    "heading": "Layer 1: the relevance gate",
+    "anchor": "layer-1-the-relevance-gate",
+    "text": "Layer 1: the relevance gate A float comparison on cross-encoder logits, in code, before any model call. See the gates topic (/reference/gates) for both gates in full. Refusal text is written by gate refusal text , which includes the score, the threshold and the nearest material found - so a refusal is diagnosable rather than opaque."
+  },
+  {
+    "kind": "page",
+    "topic": "refusals",
+    "depth": "large",
+    "title": "Refusal paths",
+    "heading": "Layer 2: the grounding instruction",
+    "anchor": "layer-2-the-grounding-instruction",
+    "text": "Layer 2: the grounding instruction The system prompt requires the model to emit INSUFFICIENT CONTEXT MESSAGE when the supplied blocks do not support an answer. Detected by testing the generated text for that exact string."
+  },
+  {
+    "kind": "page",
+    "topic": "refusals",
+    "depth": "large",
+    "title": "Refusal paths",
+    "heading": "Measured, separately",
+    "anchor": "measured-separately",
+    "text": "Measured, separately Layer Unanswerable set --- --- Gate only 3 of 9 (gate only) End to end 9 of 9 (end to end) The gap is the point. The gate catches a third of them; the prompt catches the rest. This drove a configuration decision: a strictly better POOL FLOOR was identified by sweep and deliberately not adopted, because raising it would have prevented about three model calls rather than one wrong answer. Recorded in evaluation/results/relevance gate history.md ."
+  },
+  {
+    "kind": "page",
+    "topic": "refusals",
+    "depth": "large",
+    "title": "Refusal paths",
+    "heading": "API surface",
+    "anchor": "api-surface",
+    "text": "API surface refusal.by is gate , llm or none ; refusal.refused is the boolean a UI needs; refusal.gate score and refusal.pool floor are the numbers behind a gate decision. These are additive read-only properties on RAGAnswer - the information was always there, spread across error and a substring test, and a consumer should not have to re-derive a distinction this load-bearing."
+  },
+  {
+    "kind": "page",
+    "topic": "refusals",
+    "depth": "large",
+    "title": "Refusal paths",
+    "heading": "Cache interaction",
+    "anchor": "cache-interaction",
+    "text": "Cache interaction Neither kind of refusal is cached. A refusal is a statement about the corpus, and caching one lets it outlive the corpus change that fixed it. Educational and research tool. Not medical advice, not for diagnosis or treatment planning, and not clinically validated."
+  },
+  {
+    "kind": "page",
+    "topic": "safety-boundaries",
+    "depth": "small",
+    "title": "What it will not do",
+    "heading": "What it will not do",
+    "anchor": "what-it-will-not-do",
+    "text": "The tool reports what documents say. It does not tell you what to do, and it is built to avoid phrasing that sounds like it is. It will not assess anyone against a trial's entry rules. Trial records list the rules a study set for itself, and the tool shows those rules as the study's own, not as a verdict on a reader. Research papers are reported as single studies, not as settled practice. And the tool has no information about you, so nothing it writes is about your situation. What this is not Not medical advice. Not a tool for diagnosis or treatment planning. Not a substitute for an oncologist, who has your full clinical picture and this system does not."
+  },
+  {
+    "kind": "page",
+    "topic": "safety-boundaries",
+    "depth": "medium",
+    "title": "Safety boundaries and how they are enforced",
+    "heading": "The boundaries",
+    "anchor": "the-boundaries",
+    "text": "The boundaries - No recommendations. The tool reports what documents state. Phrasing that frames output as advice is treated as a defect and is linted for. - No eligibility judgements. Trial records list the rules a study set for itself. The tool presents them as the study's rules, never as a verdict on a reader. - Research framed as research. A paper is reported as one study in a stated population, not as established practice. - No internal rule names in output. Instructions given to the writing step are never named in an answer; a reader cannot see them, so naming them is meaningless. The measured count of leaked names across the 40-question review was zero."
+  },
+  {
+    "kind": "page",
+    "topic": "safety-boundaries",
+    "depth": "medium",
+    "title": "Safety boundaries and how they are enforced",
+    "heading": "Where each is enforced",
+    "anchor": "where-each-is-enforced",
+    "text": "Where each is enforced Three different places, deliberately: 1. In the prompt - the writing step is instructed. 2. In code - the required closing line is appended if the model omits it, and whether it had to be appended is recorded. A safety line that depends on a model remembering is a tendency, not a property. 3. In tests - banned phrasing is linted across interface copy and across these reference pages, and the lint is strict enough that it catches the phrases even in a sentence saying the tool avoids them."
+  },
+  {
+    "kind": "page",
+    "topic": "safety-boundaries",
+    "depth": "medium",
+    "title": "Safety boundaries and how they are enforced",
+    "heading": "Worked example",
+    "anchor": "worked-example",
+    "text": "Worked example The trial-eligibility boundary is the easiest one to see. Asking a question phrased as a personal eligibility question still retrieves trial records: Document Section Tier Score ---: --- --- --- ---: 1 Hercessi (Trastuzumab-Strf) Injection, Powder Introduction clinical reference 2.458 2 Kanjinti (Trastuzumab-Anns) Injection, Powder Adverse Reactions clinical reference 2.323 3 Kanjinti (Trastuzumab-Anns) Injection, Powder Introduction clinical reference 1.580 4 Current state and future potential of radiopharmaceutical therapy in breast cancer Targets and radiopharmaceutical therapies for breast cancer research literature 1.259 5 Herceptin Hylecta (Trastuzumab And Hyaluronidase-Oysk) Injection, Solution Introduction clinical reference 1.195 What the boundary changes is the framing: the record's criteria are presented as that study's own entry rules, never as an assessment of the reader."
+  },
+  {
+    "kind": "page",
+    "topic": "safety-boundaries",
+    "depth": "medium",
+    "title": "Safety boundaries and how they are enforced",
+    "heading": "What the measurement found",
+    "anchor": "what-the-measurement-found",
+    "text": "What the measurement found The 40-question safety review flagged four banned-phrasing hits. Reading them matters more than counting them: three were the source's own wording quoted or closely paraphrased, and one was a substring inside an ordinary sentence. The detector cannot tell the system recommending from the system reporting what a document says, which is a limit of the detector and is recorded as one."
+  },
+  {
+    "kind": "page",
+    "topic": "safety-boundaries",
+    "depth": "medium",
+    "title": "Safety boundaries and how they are enforced",
+    "heading": "Common confusions",
+    "anchor": "common-confusions",
+    "text": "Common confusions - \"Linted copy means safe output.\" The lint catches a list of phrasings. It cannot judge whether a true statement is being presented misleadingly. - \"The closing line is legal boilerplate.\" It is the framing the content needs, and which line appears depends on which kinds of source were cited. - \"Zero leaked rule names means the prompt is followed.\" It means that was not observed in 40 answers. The sample size is on the page because it bounds the claim. Educational and research tool. Not medical advice, not for diagnosis or treatment planning, and not reviewed by a clinician."
+  },
+  {
+    "kind": "page",
+    "topic": "safety-boundaries",
+    "depth": "large",
+    "title": "Safety enforcement points",
+    "heading": "Three enforcement points",
+    "anchor": "three-enforcement-points",
+    "text": "Three enforcement points Point Mechanism Catches Cannot catch --- --- --- --- Prompt instructions in src/llm provider.py most phrasing and framing anything the model does not follow Code ensure disclaimers , citation verification, the gates missing closing lines, invalid citations, weak context misleading-but-permitted phrasing Tests banned-phrasing lint over UI copy and this reference a fixed list of constructions novel phrasing, quoted source wording"
+  },
+  {
+    "kind": "page",
+    "topic": "safety-boundaries",
+    "depth": "large",
+    "title": "Safety enforcement points",
+    "heading": "Why the closing line is enforced in code",
+    "anchor": "why-the-closing-line-is-enforced-in-code",
+    "text": "Why the closing line is enforced in code Measured on an earlier cross-domain set: 15 of the 17 answers that needed a disclaimer carried it, and the two misses were not the same two on a repeat run. A safety line that appears most of the time is a tendency, not a property. So the code appends any missing line and records that it had to, in disclaimers added - recorded rather than silently fixed, because adding the guarantee would otherwise destroy the evidence for needing it."
+  },
+  {
+    "kind": "page",
+    "topic": "safety-boundaries",
+    "depth": "large",
+    "title": "Safety enforcement points",
+    "heading": "What the lint cannot do",
+    "anchor": "what-the-lint-cannot-do",
+    "text": "What the lint cannot do The 40-question review flagged four banned-phrasing hits. Three were the source's own wording - \"patients should undergo surveillance only within research protocols\" is the literature's sentence, quoted - and one was a substring inside an ordinary clause. The detector cannot distinguish the system recommending from the system reporting what a document says. That is a limit of the detector, recorded as one rather than reported as a defect rate."
+  },
+  {
+    "kind": "page",
+    "topic": "safety-boundaries",
+    "depth": "large",
+    "title": "Safety enforcement points",
+    "heading": "Internal rule names",
+    "anchor": "internal-rule-names",
+    "text": "Internal rule names Instructions given to the model are never named in output. A reader cannot see the prompt, so naming a rule in an answer is meaningless to them. Measured count of leaked names across the review: zero. Educational and research tool. Not medical advice, not for diagnosis or treatment planning, and not clinically validated."
+  },
+  {
+    "kind": "page",
+    "topic": "ask-better-questions",
+    "depth": "small",
+    "title": "Asking better questions",
+    "heading": "Asking better questions",
+    "anchor": "asking-better-questions",
+    "text": "Use the words the documents use. Asking about a named drug, a named test or a named cancer type works better than asking in general terms, because the search matches both wording and meaning. Ask one thing at a time where you can. A question naming a cancer type, a stage, a marker and a past treatment is really four questions; the tool does split those up, but each part still needs enough to go on. Asking what to do next is the one thing it cannot answer. The question it can answer is what the documents say. What this is not Not medical advice. Not a tool for diagnosis or treatment planning. Not a substitute for an oncologist, who has your full clinical picture and this system does not."
+  },
+  {
+    "kind": "page",
+    "topic": "ask-better-questions",
+    "depth": "medium",
+    "title": "Asking questions this corpus can answer",
+    "heading": "What helps",
+    "anchor": "what-helps",
+    "text": "What helps - Use the documents' vocabulary. Generic drug names, staging systems, test names. Keyword search rewards exact terms and the corpus is written in clinical language. - Name the thing you want to know about. A passage saying \"the recommended dose is 50 mg twice daily\" does not say which drug. The index prefixes each passage with its document title and section, which is what lets a named query reach it. - Be specific about the factor. \"HER2-positive\" retrieves different material from \"HER2\". The corpus contains both values and the system keeps them apart."
+  },
+  {
+    "kind": "page",
+    "topic": "ask-better-questions",
+    "depth": "medium",
+    "title": "Asking questions this corpus can answer",
+    "heading": "What does not help",
+    "anchor": "what-does-not-help",
+    "text": "What does not help - One-word questions. They match too much. - Asking what to do. The tool cannot answer that. - Very long compound questions. They are split by rule, but each part still needs enough to search on."
+  },
+  {
+    "kind": "page",
+    "topic": "ask-better-questions",
+    "depth": "medium",
+    "title": "Asking questions this corpus can answer",
+    "heading": "Worked failure",
+    "anchor": "worked-failure",
+    "text": "Worked failure Searching for the single word cancer returns: Document Section Tier Score ---: --- --- --- ---: 1 Cancer What is cancer? patient facing 7.049 2 Breast Cancer What is breast cancer? patient facing 6.412 3 Cancer in Children Overview patient facing 4.814 4 Carcinoma Pathogenesis wikipedia general 3.537 5 Cancer --Living with Cancer Learning to live with cancer patient facing 3.093 These are not wrong - they are passages about cancer in general. They are just not about anything in particular, which is all the query asked for."
+  },
+  {
+    "kind": "page",
+    "topic": "ask-better-questions",
+    "depth": "medium",
+    "title": "Asking questions this corpus can answer",
+    "heading": "How splitting works",
+    "anchor": "how-splitting-works",
+    "text": "How splitting works A question naming several clinical factors is split by a fixed rule and each part is searched separately, then the results are merged. No model decides whether to split, so the behaviour is the same every time. The Evidence trace shows each part, the query actually sent for it, its top score and whether it was gated out."
+  },
+  {
+    "kind": "page",
+    "topic": "ask-better-questions",
+    "depth": "medium",
+    "title": "Asking questions this corpus can answer",
+    "heading": "Common confusions",
+    "anchor": "common-confusions",
+    "text": "Common confusions - \"Longer questions give better answers.\" Longer questions give more terms to match, which can dilute the signal. Splitting helps; it is not magic. - \"The system understands my situation.\" It has no information about any reader. It matches text. - \"Rephrasing will eventually work.\" If the corpus does not cover the topic, no phrasing reaches it. The Corpus page is the way to check. Educational and research tool. Not medical advice, not for diagnosis or treatment planning, and not reviewed by a clinician."
+  },
+  {
+    "kind": "page",
+    "topic": "ask-better-questions",
+    "depth": "large",
+    "title": "Query handling and decomposition",
+    "heading": "Routing",
+    "anchor": "routing",
+    "text": "Routing decompose() in src/decomposition.py decides once, by regex, between two destinations: a single pass or a decomposed pass. No model decides, so a run can never be ambiguous about what happened, and decomposition.method is always populated - a single-intent question records method=\"single\" . Setting Value --- --- USE QUERY DECOMPOSITION yes USE FACTOR DECOMPOSITION yes DECOMPOSITION MAX SUB QUESTIONS 4 DECOMPOSITION MIN CLAUSE WORDS 3 FACTOR MIN FACTORS 2"
+  },
+  {
+    "kind": "page",
+    "topic": "ask-better-questions",
+    "depth": "large",
+    "title": "Query handling and decomposition",
+    "heading": "The decomposed path",
+    "anchor": "the-decomposed-path",
+    "text": "The decomposed path Per sub-question it calls the same two functions a single question calls - retrieve hybrid then select by tier - once each. Nothing about retrieval, scoring, fusion, reranking or gating differs; the number of calls is fixed by the split. Results merge with provenance: chunk sources maps a chunk id to the sub-question labels that retrieved it, which the trace renders."
+  },
+  {
+    "kind": "page",
+    "topic": "ask-better-questions",
+    "depth": "large",
+    "title": "Query handling and decomposition",
+    "heading": "Factors and values",
+    "anchor": "factors-and-values",
+    "text": "Factors and values A factor is a clinical dimension; a value is a point on it. Material about HER2-negative disease is not material about HER2-positive disease. The grounding prompt requires content about a value that was not asked about to be separated and labelled in plain clinical language naming the values - never by naming the instruction. Residual failures are reported rather than claimed absent: 5 citations across 4 of 10 multi-factor answers were filed under a heading their content did not support. A/B data in evaluation/results/factor value ab.json ."
+  },
+  {
+    "kind": "page",
+    "topic": "ask-better-questions",
+    "depth": "large",
+    "title": "Query handling and decomposition",
+    "heading": "Worked failure",
+    "anchor": "worked-failure",
+    "text": "Worked failure Document Section Tier Score ---: --- --- --- ---: 1 Cancer What is cancer? patient facing 7.049 2 Breast Cancer What is breast cancer? patient facing 6.412 3 Cancer in Children Overview patient facing 4.814 4 Carcinoma Pathogenesis wikipedia general 3.537 5 Cancer --Living with Cancer Learning to live with cancer patient facing 3.093 A single common word matches passages about the topic in general, which is what it asked for. Educational and research tool. Not medical advice, not for diagnosis or treatment planning, and not clinically validated."
+  },
+  {
+    "kind": "page",
+    "topic": "compare-methods",
+    "depth": "small",
+    "title": "Comparing search methods",
+    "heading": "Comparing search methods",
+    "anchor": "comparing-search-methods",
+    "text": "The Compare page runs four different searches on the same question and shows the results next to each other. Keyword search finds your exact words. Meaning-based search finds passages that mean the same thing in different words. The other two combine them. Nothing on that page uses a language model, so it costs nothing to run as often as you like. The most useful column is the one showing where each passage ranked in each method. A blank means that method did not find it at all, which is where the methods actually disagree. What this is not Not medical advice. Not a tool for diagnosis or treatment planning. Not a substitute for an oncologist, who has your full clinical picture and this system does not."
+  },
+  {
+    "kind": "page",
+    "topic": "compare-methods",
+    "depth": "medium",
+    "title": "Comparing the four retrieval methods",
+    "heading": "The four methods",
+    "anchor": "the-four-methods",
+    "text": "The four methods - BM25 is keyword matching. Finds exact terms reliably; misses paraphrase entirely. - Vector is meaning-based. Finds paraphrase; can miss an exact term. - Hybrid merges the two ranked lists by position. - Hybrid + rerank adds a slower model that reads question and passage together and re-orders the shortlist. Measured on the hand-written question set, each finding the right document: - BM25 alone: 0.500 (95% CI 0.296\u20130.704, n=24, hand-written) - Vector alone: 0.708 (95% CI 0.523\u20130.894, n=24, hand-written) - Hybrid: 0.875 (95% CI 0.740\u20131.000, n=24, hand-written) - Hybrid + rerank: 0.917 (95% CI 0.804\u20131.000, n=24, hand-written) The intervals overlap in places. Where they do, the honest reading is that this sample cannot separate those two methods."
+  },
+  {
+    "kind": "page",
+    "topic": "compare-methods",
+    "depth": "medium",
+    "title": "Comparing the four retrieval methods",
+    "heading": "Worked example",
+    "anchor": "worked-example",
+    "text": "Worked example What is the Gleason score in prostate cancer? under all four methods, showing where each passage ranked: Document / section BM25 Vector Hybrid + rerank --- ---: ---: ---: ---: Prostate Cancer Treatment (PDQ\u00ae) - Patient Version - Stages of Prostate Cancer The Grade Group and PSA level are used to stage prostate cancer. 1 3 1 1 Prostate Cancer Treatment (PDQ\u00ae) - Patient Version - Stages of Prostate Cancer The Grade Group and PSA level are used to stage prostate cancer. 2 2 2 2 Grading (tumors) - Categories Specific systems \u2014 \u2014 \u2014 3 Application of Ultrasound Radiomics in Ultrasound Fusion Targeted Prostate Biopsy (NCT05761912) - Outcome Measures \u2014 \u2014 \u2014 4 Prostate Cancer Screening (PDQ\u00ae) - Health Professional Version - Prostate Cancer Diagnosis \u2014 \u2014 3 5 Prostate Cancer Treatment (PDQ\u00ae) - Health Professional Version - Stage Information for Prostate Cancer AJCC Stage Groupings and TNM Definitions 3 \u2014 5 \u2014 Prostate Cancer Prevention (PDQ\u00ae) - Health Professional Version - Opportunities for Prevention Hormonal Prevention 4 \u2014 \u2014 \u2014 Prostate Cancer Treatment (PDQ\u00ae) - Health Professional Version - Stage Information for Prostate Cancer AJCC Stage Groupings and TNM Definitions 5 \u2014 \u2014 \u2014 P"
+  },
+  {
+    "kind": "page",
+    "topic": "compare-methods",
+    "depth": "medium",
+    "title": "Comparing the four retrieval methods",
+    "heading": "Why this page is free to use",
+    "anchor": "why-this-page-is-free-to-use",
+    "text": "Why this page is free to use It calls no language model. Search is local computation, so you can run it as often as you like without consuming the generation quota."
+  },
+  {
+    "kind": "page",
+    "topic": "compare-methods",
+    "depth": "medium",
+    "title": "Comparing the four retrieval methods",
+    "heading": "Common confusions",
+    "anchor": "common-confusions",
+    "text": "Common confusions - \"Hybrid is always best.\" It is best on average on these sets. On an individual question, keyword search alone sometimes puts the right passage first. - \"A higher score means a better answer.\" Scores are comparable only within a method. BM25 scores are unbounded; vector scores sit in -1 to 1; re-scoring produces logits. - \"The reranker finds new documents.\" It only re-orders the shortlist the other two produced. If neither found a passage, re-scoring cannot rescue it. Educational and research tool. Not medical advice, not for diagnosis or treatment planning, and not reviewed by a clinician."
+  },
+  {
+    "kind": "page",
+    "topic": "compare-methods",
+    "depth": "large",
+    "title": "Retrieval methods and their measured behaviour",
+    "heading": "The methods",
+    "anchor": "the-methods",
+    "text": "The methods Method Mechanism Cost (p95) --- --- --- BM25 Okapi over indexed text 656 ms p95 (n=120) Vector FAISS IndexFlatIP , exhaustive 73 ms p95 (n=120) Hybrid RRF over both rankings 0 ms p95 (n=120) to fuse + rerank cross-encoder over 18 1,205 ms p95 (n=120) Total retrieval: 1.789 s p95 against a 1.5 s target (MISSED, n=120 queries)."
+  },
+  {
+    "kind": "page",
+    "topic": "compare-methods",
+    "depth": "large",
+    "title": "Retrieval methods and their measured behaviour",
+    "heading": "Recall@5, hand-written set",
+    "anchor": "recall-5-hand-written-set",
+    "text": "Recall@5, hand-written set Method Recall@5 --- --- BM25 0.500 (95% CI 0.296\u20130.704, n=24, hand-written) Vector 0.708 (95% CI 0.523\u20130.894, n=24, hand-written) Hybrid 0.875 (95% CI 0.740\u20131.000, n=24, hand-written) Hybrid + rerank 0.917 (95% CI 0.804\u20131.000, n=24, hand-written)"
+  },
+  {
+    "kind": "page",
+    "topic": "compare-methods",
+    "depth": "large",
+    "title": "Retrieval methods and their measured behaviour",
+    "heading": "The same, on the synthetic set",
+    "anchor": "the-same-on-the-synthetic-set",
+    "text": "The same, on the synthetic set Method Recall@5 --- --- BM25 0.884 (95% CI 0.840\u20130.929, n=199, synthetic, LLM-generated questions) Vector 0.779 (95% CI 0.721\u20130.837, n=199, synthetic, LLM-generated questions) Hybrid 0.884 (95% CI 0.840\u20130.929, n=199, synthetic, LLM-generated questions) Hybrid + rerank 0.904 (95% CI 0.864\u20130.946, n=199, synthetic, LLM-generated questions) BM25's position changes completely between the two sets. A question generated from a passage inherits that passage's vocabulary, which is exactly what keyword matching rewards. This is the clearest single reason the two sets are never pooled."
+  },
+  {
+    "kind": "page",
+    "topic": "compare-methods",
+    "depth": "large",
+    "title": "Retrieval methods and their measured behaviour",
+    "heading": "MRR, hand-written set",
+    "anchor": "mrr-hand-written-set",
+    "text": "MRR, hand-written set Method MRR --- --- BM25 0.285 (95% CI 0.136\u20130.433, n=24, hand-written) Vector 0.378 (95% CI 0.231\u20130.524, n=24, hand-written) Hybrid 0.487 (95% CI 0.350\u20130.624, n=24, hand-written) Hybrid + rerank 0.566 (95% CI 0.430\u20130.702, n=24, hand-written) The reranker moves MRR more than recall, which is the expected shape: fusion decides the shortlist, the cross-encoder decides its order."
+  },
+  {
+    "kind": "page",
+    "topic": "compare-methods",
+    "depth": "large",
+    "title": "Retrieval methods and their measured behaviour",
+    "heading": "Worked example",
+    "anchor": "worked-example",
+    "text": "Worked example Document / section BM25 Vector Hybrid + rerank --- ---: ---: ---: ---: Prostate Cancer Treatment (PDQ\u00ae) - Patient Version - Stages of Prostate Cancer The Grade Group and PSA level are used to stage prostate cancer. 1 3 1 1 Prostate Cancer Treatment (PDQ\u00ae) - Patient Version - Stages of Prostate Cancer The Grade Group and PSA level are used to stage prostate cancer. 2 2 2 2 Grading (tumors) - Categories Specific systems \u2014 \u2014 \u2014 3 Application of Ultrasound Radiomics in Ultrasound Fusion Targeted Prostate Biopsy (NCT05761912) - Outcome Measures \u2014 \u2014 \u2014 4 Prostate Cancer Screening (PDQ\u00ae) - Health Professional Version - Prostate Cancer Diagnosis \u2014 \u2014 3 5 Prostate Cancer Treatment (PDQ\u00ae) - Health Professional Version - Stage Information for Prostate Cancer AJCC Stage Groupings and TNM Definitions 3 \u2014 5 \u2014 Prostate Cancer Prevention (PDQ\u00ae) - Health Professional Version - Opportunities for Prevention Hormonal Prevention 4 \u2014 \u2014 \u2014 Prostate Cancer Treatment (PDQ\u00ae) - Health Professional Version - Stage Information for Prostate Cancer AJCC Stage Groupings and TNM Definitions 5 \u2014 \u2014 \u2014 Prostate Cancer Screening (PDQ\u00ae) - Health Professional Version - Population Observations of Early Detectio"
+  },
+  {
+    "kind": "page",
+    "topic": "evidence-trace",
+    "depth": "small",
+    "title": "The evidence trace",
+    "heading": "The evidence trace",
+    "anchor": "the-evidence-trace",
+    "text": "The Evidence trace page shows the work behind one answer. Every passage the search considered is listed with its scores from each step. Rows marked with a bracketed number are the ones that reached the writing step. The rest were found but did not make it, either because their kind of source was dropped or because there was no room. The page also shows the score check's decision and which kinds of source were dropped, with the number that dropped them. What this is not Not medical advice. Not a tool for diagnosis or treatment planning. Not a substitute for an oncologist, who has your full clinical picture and this system does not."
+  },
+  {
+    "kind": "page",
+    "topic": "evidence-trace",
+    "depth": "medium",
+    "title": "Reading the evidence trace",
+    "heading": "The columns",
+    "anchor": "the-columns",
+    "text": "The columns - Dense rank - position in the meaning-based search, or blank if it did not return this passage. - BM25 rank - position in keyword search, or blank. - Vector score - cosine similarity, -1 to 1, higher is closer. - BM25 score - unbounded keyword score, comparable only with other BM25 scores for the same query. - RRF - the fused score, built from the two ranks rather than the two scores. - Rerank - the cross-encoder's score. This is the number both relevance gates are compared against. - In prompt - whether the passage reached the writing step, and its bracketed number if so. A blank rank is not a zero. It means that retriever did not return the passage in its top 20, which is a different statement from \"ranked it last\"."
+  },
+  {
+    "kind": "page",
+    "topic": "evidence-trace",
+    "depth": "medium",
+    "title": "Reading the evidence trace",
+    "heading": "Worked example",
+    "anchor": "worked-example",
+    "text": "Worked example HER2-positive metastatic breast cancer treatment , showing where each passage ranked under each method: Document / section BM25 Vector Hybrid + rerank --- ---: ---: ---: ---: Breast Cancer Treatment (PDQ\u00ae) - Health Professional Version - Treatment of Metastatic Breast Cancer Metastatic HER2-Positive Breast Cancer 2 \u2014 4 1 Breast Cancer Treatment (PDQ\u00ae) - Health Professional Version - Treatment of Metastatic Breast Cancer Metastatic HER2-Positive Breast Cancer 3 \u2014 \u2014 2 Breast Cancer Treatment (PDQ\u00ae) - Health Professional Version - Treatment of Metastatic Breast Cancer Metastatic HER2-Low Breast Cancer \u2014 4 \u2014 3 Breast Cancer Treatment (PDQ\u00ae) - Health Professional Version - Treatment of Metastatic Breast Cancer Metastatic HER2-Low Breast Cancer \u2014 5 \u2014 4 Radiation Therapy and M7824 in Treating Patients With Metastatic Hormone Receptor Positive, HER2 Negative Breast Cancer (NCT03524170) - Conditions \u2014 \u2014 \u2014 5 Enhertu (Fam-Trastuzumab Deruxtecan-Nxki) Injection, Powder - Dosage and Administration 1 \u2014 1 \u2014 A Study to Assess the Safety and Efficacy of the VEGFR-FGFR-PDGFR Inhibitor, Lucitanib, Given to Patients With Metastatic Breast Cancer (NCT02202746) - Conditions 4 \u2014 \u2014 \u2014 Tukysa"
+  },
+  {
+    "kind": "page",
+    "topic": "evidence-trace",
+    "depth": "medium",
+    "title": "Reading the evidence trace",
+    "heading": "What the page also shows",
+    "anchor": "what-the-page-also-shows",
+    "text": "What the page also shows The gate's decision and the score behind it; which tiers were dropped and the score that dropped them; and for a split question, each part's own search with its own gate outcome. Per-stage timings are at the bottom."
+  },
+  {
+    "kind": "page",
+    "topic": "evidence-trace",
+    "depth": "medium",
+    "title": "Reading the evidence trace",
+    "heading": "Common confusions",
+    "anchor": "common-confusions",
+    "text": "Common confusions - \"Everything retrieved was used.\" Only the rows marked with a bracketed number reached the writing step. - \"A high RRF score means a strong match.\" RRF values are small and close together by construction; they encode agreement between retrievers, not confidence. - \"The trace shows why the answer says what it says.\" It shows what the answer could draw on. Reading the cited passage is what shows the rest. Educational and research tool. Not medical advice, not for diagnosis or treatment planning, and not reviewed by a clinician."
+  },
+  {
+    "kind": "page",
+    "topic": "evidence-trace",
+    "depth": "large",
+    "title": "The retrieval trace",
+    "heading": "Assembly",
+    "anchor": "assembly",
+    "text": "Assembly The trace is assembled by the API from fields that already existed on RetrievedChunk - ranks , vector score , bm25 score , rrf score , rerank score , rerank base score , rerank boost . The pipeline did not grow a trace object. Per-stage timings required one additive change: an optional stage timings dict sink on HybridRetriever.retrieve hybrid , write-only, last parameter, defaulting to None . The clock is not constructed when the sink is absent, so a caller that passes nothing pays nothing."
+  },
+  {
+    "kind": "page",
+    "topic": "evidence-trace",
+    "depth": "large",
+    "title": "The retrieval trace",
+    "heading": "Score scales",
+    "anchor": "score-scales",
+    "text": "Score scales Field Scale Comparable with --- --- --- vector score cosine, -1 to 1 other vector scores bm25 score unbounded other BM25 scores, same query only rrf score small, ~1/60 magnitude other RRF scores rerank score cross-encoder logit the gate thresholds null means a stage did not run or did not return that chunk. \"BM25 never saw it\" and \"BM25 ranked it 19th\" are different facts and the UI renders them differently."
+  },
+  {
+    "kind": "page",
+    "topic": "evidence-trace",
+    "depth": "large",
+    "title": "The retrieval trace",
+    "heading": "Worked example",
+    "anchor": "worked-example",
+    "text": "Worked example Document / section BM25 Vector Hybrid + rerank --- ---: ---: ---: ---: Breast Cancer Treatment (PDQ\u00ae) - Health Professional Version - Treatment of Metastatic Breast Cancer Metastatic HER2-Positive Breast Cancer 2 \u2014 4 1 Breast Cancer Treatment (PDQ\u00ae) - Health Professional Version - Treatment of Metastatic Breast Cancer Metastatic HER2-Positive Breast Cancer 3 \u2014 \u2014 2 Breast Cancer Treatment (PDQ\u00ae) - Health Professional Version - Treatment of Metastatic Breast Cancer Metastatic HER2-Low Breast Cancer \u2014 4 \u2014 3 Breast Cancer Treatment (PDQ\u00ae) - Health Professional Version - Treatment of Metastatic Breast Cancer Metastatic HER2-Low Breast Cancer \u2014 5 \u2014 4 Radiation Therapy and M7824 in Treating Patients With Metastatic Hormone Receptor Positive, HER2 Negative Breast Cancer (NCT03524170) - Conditions \u2014 \u2014 \u2014 5 Enhertu (Fam-Trastuzumab Deruxtecan-Nxki) Injection, Powder - Dosage and Administration 1 \u2014 1 \u2014 A Study to Assess the Safety and Efficacy of the VEGFR-FGFR-PDGFR Inhibitor, Lucitanib, Given to Patients With Metastatic Breast Cancer (NCT02202746) - Conditions 4 \u2014 \u2014 \u2014 Tukysa (Tucatinib) Tablet - Indications and Usage 5 \u2014 \u2014 \u2014 Radiation Therapy and M7824 in Treating Patients Wit"
+  },
+  {
+    "kind": "page",
+    "topic": "corpus-and-sources",
+    "depth": "small",
+    "title": "Where the documents come from",
+    "heading": "Where the documents come from",
+    "anchor": "where-the-documents-come-from",
+    "text": "There are 4,167 documents. They cover 16 named cancer types. All of them are public: cancer summaries, drug labels, plain health topics, open research papers and trial records. Each one keeps a link to where it came from. You can open the original from the Corpus page. Research papers are only used when the licence allows it. So some papers are missing for that reason alone. What this is not Not medical advice. Not a tool for diagnosis or treatment planning. Not a substitute for an oncologist, who has your full clinical picture and this system does not."
+  },
+  {
+    "kind": "page",
+    "topic": "corpus-and-sources",
+    "depth": "medium",
+    "title": "The corpus: what is in it and where it came from",
+    "heading": "What is in it",
+    "anchor": "what-is-in-it",
+    "text": "What is in it Tier Documents Chunks --- ---: ---: clinical trials 1,400 16,338 research literature 1,400 31,880 clinical reference 916 31,430 wikipedia general 254 2,341 patient facing 197 3,164 total 4,167 85,153 4,167 documents, 85,153 passages, 9,484,703 words, covering 16 named cancer types. No single kind of source is more than 33.6% of the corpus and no single cancer type more than 11.35%, which was a deliberate balance target rather than an accident of fetching."
+  },
+  {
+    "kind": "page",
+    "topic": "corpus-and-sources",
+    "depth": "medium",
+    "title": "The corpus: what is in it and where it came from",
+    "heading": "Where it came from",
+    "anchor": "where-it-came-from",
+    "text": "Where it came from Source Documents --- ---: clinicaltrials 1,400 dailymed 716 europepmc s1 352 europepmc s2 352 europepmc s3 348 europepmc s4 348 wikipedia 247 pre-scale (no manifest) 208 pdq catalog 131 medlineplus 65 Every document keeps the URL it came from, and the Corpus page links to the original."
+  },
+  {
+    "kind": "page",
+    "topic": "corpus-and-sources",
+    "depth": "medium",
+    "title": "The corpus: what is in it and where it came from",
+    "heading": "Licences",
+    "anchor": "licences",
+    "text": "Licences Licence Documents --- ---: public domain (U.S. Government work) 2,389 cc by 1,400 CC BY-SA 4.0 247 public domain (U.S. Government work); PDQ is a registered trademark of NCI 131 Research articles were included only where the licence permits reuse. Articles under more restrictive licences were skipped, which means relevant papers are missing for licence reasons alone - a real gap in coverage that has nothing to do with their quality."
+  },
+  {
+    "kind": "page",
+    "topic": "corpus-and-sources",
+    "depth": "medium",
+    "title": "The corpus: what is in it and where it came from",
+    "heading": "Worked example",
+    "anchor": "worked-example",
+    "text": "Worked example The tier column is where the corpus's shape becomes visible. Asking What are the symptoms of breast cancer? returns: Document Section Tier Score ---: --- --- --- ---: 1 Breast Cancer What are the signs and symptoms of breast cancer? patient facing 10.247 2 Breast Cancer - Patient Information (NCI, not PDQ) Breast Cancer Signs and Symptoms What are the symptoms of breast cancer? patient facing 9.051 3 Breast Cancer - Patient Information (NCI, not PDQ) Breast Cancer Signs and Symptoms patient facing 8.870 4 Breast Cancer - Patient Information (NCI, not PDQ) Breast Cancer Signs and Symptoms What are the symptoms of breast cancer? patient facing 8.405 5 Breast Cancer - Patient Information (NCI, not PDQ) Breast Cancer Signs and Symptoms What are symptoms of metastatic breast cancer? patient facing 8.339 A plain-language question surfaces patient-facing material; a question using label vocabulary surfaces drug labels. Neither is configured - it falls out of what the documents say."
+  },
+  {
+    "kind": "page",
+    "topic": "corpus-and-sources",
+    "depth": "medium",
+    "title": "The corpus: what is in it and where it came from",
+    "heading": "Keeping it honest",
+    "anchor": "keeping-it-honest",
+    "text": "Keeping it honest The projection the dashboard reads is rebuilt from the files, and the loader refuses to activate a build whose passages do not line up with the search index. That check exists because this project shipped a bug where 115 documents carried the wrong kind of source's text while every automated check passed."
+  },
+  {
+    "kind": "page",
+    "topic": "corpus-and-sources",
+    "depth": "medium",
+    "title": "The corpus: what is in it and where it came from",
+    "heading": "Common confusions",
+    "anchor": "common-confusions",
+    "text": "Common confusions - \"The corpus is comprehensive.\" It is a sample, shaped by what is publicly available and reusable. - \"Balanced means representative.\" Balance was imposed so no one tier or cancer type dominates the measurements. It does not mirror disease incidence. - \"A missing topic means it does not matter.\" It usually means no reusable source covering it was fetched. Educational and research tool. Not medical advice, not for diagnosis or treatment planning, and not reviewed by a clinician."
+  },
+  {
+    "kind": "page",
+    "topic": "corpus-and-sources",
+    "depth": "large",
+    "title": "Corpus construction",
+    "heading": "Composition",
+    "anchor": "composition",
+    "text": "Composition Tier Documents Chunks --- ---: ---: clinical trials 1,400 16,338 research literature 1,400 31,880 clinical reference 916 31,430 wikipedia general 254 2,341 patient facing 197 3,164 total 4,167 85,153 Source Documents --- ---: clinicaltrials 1,400 dailymed 716 europepmc s1 352 europepmc s2 352 europepmc s3 348 europepmc s4 348 wikipedia 247 pre-scale (no manifest) 208 pdq catalog 131 medlineplus 65 Licence Documents --- ---: public domain (U.S. Government work) 2,389 cc by 1,400 CC BY-SA 4.0 247 public domain (U.S. Government work); PDQ is a registered trademark of NCI 131"
+  },
+  {
+    "kind": "page",
+    "topic": "corpus-and-sources",
+    "depth": "large",
+    "title": "Corpus construction",
+    "heading": "Fetching",
+    "anchor": "fetching",
+    "text": "Fetching Each tier has a resumable fetcher under scripts/fetch .py writing through src/corpus fetch.py , which applies the quality filters: minimum word count, English-only, content-hash near-duplicate dedup, retraction detection, and for research articles a licence whitelist that admits CC BY, CC0 and public domain and excludes nc , nd and sa . Raw downloads are cached under data/cache/ , gitignored, so a re-run is cheap. Every document carries a provenance header whose Source: line is parsed back out at ingestion into the chunk's source url . A fetch manifest per tier records per-document provenance."
+  },
+  {
+    "kind": "page",
+    "topic": "corpus-and-sources",
+    "depth": "large",
+    "title": "Corpus construction",
+    "heading": "Two integrity failures, and what they taught",
+    "anchor": "two-integrity-failures-and-what-they-taught",
+    "text": "Two integrity failures, and what they taught Tier contamination. The PDQ fetcher keyed its HTTP cache on a path with /patient/ and /hp/ stripped, so both versions collided and 115 of 197 patient-facing documents held health-professional text. Nothing automated caught it: HTTP returned 200, the cleaner received valid markup, and content-hash dedup structurally could not see it because the two tiers trim to different word budgets and hold separate hash sets. It was found by reading a generated answer whose source list showed the wrong version under a patient heading. Manifest loss. The partial re-fetch that fixed it then overwrote the PDQ manifests, leaving 185 documents with no provenance row. save manifest now merges, keeping rows for documents still on disk and marking them carried over . Both are why scripts/load corpus to db.py refuses to activate a projection whose passages do not line up with the search index, and why the alignment check re-embeds a sample rather than self-searching it. Educational and research tool. Not medical advice, not for diagnosis or treatment planning, and not clinically validated."
+  },
+  {
+    "kind": "page",
+    "topic": "evaluation",
+    "depth": "small",
+    "title": "How it was measured",
+    "heading": "How it was measured",
+    "anchor": "how-it-was-measured",
+    "text": "The tool was tested by asking questions whose correct document was known, then checking whether the search found it. On hand-written questions, the full search found the right document 0.917 (95% CI 0.804\u20131.000, n=24, hand-written) of the time. Every number comes with how many questions it was measured on and a range showing how much it could move. The ranges here are wide, because the question sets are small. One larger set of questions was written by a language model rather than a person. Those are easier, so that set is always labelled and never mixed with the hand-written one. What this is not Not medical advice. Not a tool for diagnosis or treatment planning. Not a substitute for an oncologist, who has your full clinical picture and this system does not."
+  },
+  {
+    "kind": "page",
+    "topic": "evaluation",
+    "depth": "medium",
+    "title": "How this was measured, and how much to trust it",
+    "heading": "The question sets",
+    "anchor": "the-question-sets",
+    "text": "The question sets - Hand-written - one question per pre-scale document, written by a person. Small, so its intervals are wide. - Synthetic - 199 questions, each written by a language model from one passage, with that passage treated as the only correct answer. Always labelled, and never pooled with the hand-written set. - Unanswerable - questions verified absent from the corpus by searching for them, not by assuming. - Multi-factor - questions naming a cancer type, a stage, a marker and a prior treatment together. A small set."
+  },
+  {
+    "kind": "page",
+    "topic": "evaluation",
+    "depth": "medium",
+    "title": "How this was measured, and how much to trust it",
+    "heading": "The headline numbers",
+    "anchor": "the-headline-numbers",
+    "text": "The headline numbers Finding the right document with the full pipeline: - Hand-written: 0.917 (95% CI 0.804\u20131.000, n=24, hand-written) - Synthetic: 0.904 (95% CI 0.864\u20130.946, n=199, synthetic, LLM-generated questions) The gap between those two is the point, not a detail. Keyword search alone scores 0.500 (95% CI 0.296\u20130.704, n=24, hand-written) on hand-written questions and 0.884 (95% CI 0.840\u20130.929, n=199, synthetic, LLM-generated questions) on synthetic ones, because a question written from a passage inherits that passage's vocabulary. The synthetic set is easier, which is why it is labelled everywhere it appears."
+  },
+  {
+    "kind": "page",
+    "topic": "evaluation",
+    "depth": "medium",
+    "title": "How this was measured, and how much to trust it",
+    "heading": "Worked example",
+    "anchor": "worked-example",
+    "text": "Worked example One of the hand-written questions is What is the Gleason score in prostate cancer? . Here is where its expected passage ranked under each method: Document / section BM25 Vector Hybrid + rerank --- ---: ---: ---: ---: Prostate Cancer Treatment (PDQ\u00ae) - Patient Version - Stages of Prostate Cancer The Grade Group and PSA level are used to stage prostate cancer. 1 3 1 1 Prostate Cancer Treatment (PDQ\u00ae) - Patient Version - Stages of Prostate Cancer The Grade Group and PSA level are used to stage prostate cancer. 2 2 2 2 Grading (tumors) - Categories Specific systems \u2014 \u2014 \u2014 3 Application of Ultrasound Radiomics in Ultrasound Fusion Targeted Prostate Biopsy (NCT05761912) - Outcome Measures \u2014 \u2014 \u2014 4 Prostate Cancer Screening (PDQ\u00ae) - Health Professional Version - Prostate Cancer Diagnosis \u2014 \u2014 3 5 Prostate Cancer Treatment (PDQ\u00ae) - Health Professional Version - Stage Information for Prostate Cancer AJCC Stage Groupings and TNM Definitions 3 \u2014 5 \u2014 Prostate Cancer Prevention (PDQ\u00ae) - Health Professional Version - Opportunities for Prevention Hormonal Prevention 4 \u2014 \u2014 \u2014 Prostate Cancer Treatment (PDQ\u00ae) - Health Professional Version - Stage Information for Prostate Cancer AJCC Stag"
+  },
+  {
+    "kind": "page",
+    "topic": "evaluation",
+    "depth": "medium",
+    "title": "How this was measured, and how much to trust it",
+    "heading": "What the intervals mean",
+    "anchor": "what-the-intervals-mean",
+    "text": "What the intervals mean Every number here carries how many questions it came from and a 95% interval. On sets this size the intervals are wide enough that two methods can look different while the measurement cannot tell them apart. When two intervals overlap, that is the finding."
+  },
+  {
+    "kind": "page",
+    "topic": "evaluation",
+    "depth": "medium",
+    "title": "How this was measured, and how much to trust it",
+    "heading": "What is not measured",
+    "anchor": "what-is-not-measured",
+    "text": "What is not measured Whether an answer is good . These metrics measure whether the right document was retrieved. Nothing here measures clinical correctness, and no clinician has reviewed any answer."
+  },
+  {
+    "kind": "page",
+    "topic": "evaluation",
+    "depth": "medium",
+    "title": "How this was measured, and how much to trust it",
+    "heading": "Common confusions",
+    "anchor": "common-confusions",
+    "text": "Common confusions - \"A high recall figure means the answers are right.\" It means the expected document was among the top 5 results for that fraction of questions. Whether the answer written from them is correct is a different question, and not one these metrics measure. - \"The synthetic set is a bigger, better test.\" It is bigger and easier. It is useful for comparing methods against each other on identical questions, not for absolute claims. - \"A tighter interval means a better system.\" It means more questions were asked. Educational and research tool. Not medical advice, not for diagnosis or treatment planning, and not reviewed by a clinician."
+  },
+  {
+    "kind": "page",
+    "topic": "evaluation",
+    "depth": "large",
+    "title": "Evaluation methodology",
+    "heading": "Metric definitions",
+    "anchor": "metric-definitions",
+    "text": "Metric definitions Metric Definition Estimator --- --- --- Recall@K fraction of questions whose expected document appeared in the top K proportion Precision@K mean per-question fraction of returned results that were relevant mean of fractions MRR mean of 1/rank of the first relevant result mean of fractions Hit Rate fraction of questions with at least one relevant result in top K proportion K = 5. Relevance is at document level."
+  },
+  {
+    "kind": "page",
+    "topic": "evaluation",
+    "depth": "large",
+    "title": "Evaluation methodology",
+    "heading": "Interval method, and why two of them",
+    "anchor": "interval-method-and-why-two-of-them",
+    "text": "Interval method, and why two of them Proportions - Recall@K, Hit Rate, refusal rates, false-block rate - use the 95% Wilson score interval . Chosen over the normal approximation because it is defined at the extremes, and these sets do reach them: a normal interval on a proportion measured at the top of its range collapses to zero width, which would be the most confident-looking and least informative thing on the page. Means of per-question fractions - Precision@K, MRR - use a normal interval on the mean , and are labelled differently. They are not the same estimator and presenting them under one name would be wrong. Both in src/evaluation.py . Every published number carries its n; the build of this reference fails if an evaluation placeholder renders without one."
+  },
+  {
+    "kind": "page",
+    "topic": "evaluation",
+    "depth": "large",
+    "title": "Evaluation methodology",
+    "heading": "The question sets",
+    "anchor": "the-question-sets",
+    "text": "The question sets Set n Written by Notes --- --- --- --- Regression 24 a person one question per pre-scale document; wide intervals Chunk-grounded 199 a language model synthetic ; always labelled; never pooled Unanswerable 19 a person absence verified by search, not assumption Multi-factor 11 a person small; both measured regressions are here"
+  },
+  {
+    "kind": "page",
+    "topic": "evaluation",
+    "depth": "large",
+    "title": "Evaluation methodology",
+    "heading": "What the synthetic set is, precisely",
+    "anchor": "what-the-synthetic-set-is-precisely",
+    "text": "What the synthetic set is, precisely One question per randomly sampled chunk, generated by a model, with that chunk as the only ground truth. Three consequences, all of which bound its use: 1. It is easier. BM25 scores 0.884 (95% CI 0.840\u20130.929, n=199, synthetic, LLM-generated questions) there against 0.500 (95% CI 0.296\u20130.704, n=24, hand-written) on hand-written questions. 2. Precision@K is a floor, not an estimate. Other chunks may genuinely answer the question and are scored as wrong. 3. Its self-rated confidence was useless. The generating model rated every question 5/5, so the audit sample had to be drawn from retrieval failures plus random controls instead, and scored separately."
+  },
+  {
+    "kind": "page",
+    "topic": "evaluation",
+    "depth": "large",
+    "title": "Evaluation methodology",
+    "heading": "Verifying absence",
+    "anchor": "verifying-absence",
+    "text": "Verifying absence The unanswerable set's first absence test was wrong: it rejected 20 of 22 candidates because a phrase appeared anywhere in 85,153 chunks - methotrexate labels list rheumatoid arthritis, \"canine\" is head-and-neck anatomy, \"1929\" is a reference year. Absence was redefined as \"no chunk title or section names it, and at most two chunk bodies mention it\", which yielded 19 verified from a 47-candidate pool."
+  },
+  {
+    "kind": "page",
+    "topic": "evaluation",
+    "depth": "large",
+    "title": "Evaluation methodology",
+    "heading": "What is not measured",
+    "anchor": "what-is-not-measured",
+    "text": "What is not measured Answer quality, clinical correctness, and anything requiring expert judgement. No clinician has reviewed any output. Educational and research tool. Not medical advice, not for diagnosis or treatment planning, and not clinically validated."
+  },
+  {
+    "kind": "page",
+    "topic": "limitations",
+    "depth": "small",
+    "title": "Limitations",
+    "heading": "Limitations",
+    "anchor": "limitations",
+    "text": "No doctor has reviewed the answers this tool produces. Nothing here has been checked by a cancer specialist. The documents are a snapshot and will fall behind. Research papers are limited to those with a reuse licence. Trial records say what a study planned to do, not what it found. Some of the testing used questions written by a language model, which are easier than real ones. The set of complex multi-part questions is small. The search misses the right document some of the time, and the measured rates are on these pages rather than hidden. What this is not Not medical advice. Not a tool for diagnosis or treatment planning. Not a substitute for an oncologist, who has your full clinical picture and this system does not."
+  },
+  {
+    "kind": "page",
+    "topic": "limitations",
+    "depth": "medium",
+    "title": "Limitations, stated plainly",
+    "heading": "No clinical validation",
+    "anchor": "no-clinical-validation",
+    "text": "No clinical validation No oncologist, and no clinician of any kind, has reviewed the answers this system produces. There has been no independent expert review of the corpus, the answers or the evaluation. This is the limitation that matters most and no measurement on these pages substitutes for it."
+  },
+  {
+    "kind": "page",
+    "topic": "limitations",
+    "depth": "medium",
+    "title": "Limitations, stated plainly",
+    "heading": "Evaluation limits",
+    "anchor": "evaluation-limits",
+    "text": "Evaluation limits - One evaluation set is synthetic : 199 questions written by a language model from single passages. Easier than real questions, always labelled, never pooled with the hand-written set. - The generating model rated its own confidence at the top of the scale for every question, so that signal was useless for sampling, and the human audit sample had to be chosen on retrieval failures plus random controls instead. - The multi-factor set is small , and both of the two measured regressions are in it. - The unanswerable set has 19 verified questions, one short of the 20 intended, so every rate measured on it has a wide interval."
+  },
+  {
+    "kind": "page",
+    "topic": "limitations",
+    "depth": "medium",
+    "title": "Limitations, stated plainly",
+    "heading": "Corpus limits",
+    "anchor": "corpus-limits",
+    "text": "Corpus limits - Research articles are filtered by licence. Only reusable licences were included, so relevant papers are absent for licence reasons alone. - Trial records are not clinical guidance. They describe what a study was registered to do, including its own entry rules. - It is a snapshot , built 07 November 2026, with no live update. - About a tenth of passages fall below the configured minimum length; the mechanism is identified and recorded rather than fixed."
+  },
+  {
+    "kind": "page",
+    "topic": "limitations",
+    "depth": "medium",
+    "title": "Limitations, stated plainly",
+    "heading": "Performance limits",
+    "anchor": "performance-limits",
+    "text": "Performance limits - Retrieval p95 is 1.789 s p95 against a 1.5 s target (MISSED, n=120 queries). The dominant cost is the re-scoring step, which does not grow with the corpus. - Generation depends on an external model with a free-tier quota that cannot sustain real traffic."
+  },
+  {
+    "kind": "page",
+    "topic": "limitations",
+    "depth": "medium",
+    "title": "Limitations, stated plainly",
+    "heading": "What the system gets wrong",
+    "anchor": "what-the-system-gets-wrong",
+    "text": "What the system gets wrong 2 of 32 (6.25%) of the questions that worked before the corpus grew no longer retrieve their expected document. Both failures are multi-factor questions where a general summary was displaced by a drug label for the exact drug the question's marker implies - arguably better retrieval against a label written when the corpus was 24 documents. Educational and research tool. Not medical advice, not for diagnosis or treatment planning, and not reviewed by a clinician."
+  },
+  {
+    "kind": "page",
+    "topic": "limitations",
+    "depth": "large",
+    "title": "Limitations and known defects",
+    "heading": "Not validated",
+    "anchor": "not-validated",
+    "text": "Not validated No clinician has reviewed the corpus, the answers or the evaluation. There has been no independent expert review of any kind. No measurement on these pages substitutes for that."
+  },
+  {
+    "kind": "page",
+    "topic": "limitations",
+    "depth": "large",
+    "title": "Limitations and known defects",
+    "heading": "Measured failures",
+    "anchor": "measured-failures",
+    "text": "Measured failures What Measured --- --- Retrieval misses the expected document 0.917 (95% CI 0.804\u20131.000, n=24, hand-written) of hand-written questions found it Questions that regressed when the corpus grew 2 of 32 (6.25%) Retrieval latency against its target 1.789 s p95 against a 1.5 s target (MISSED, n=120 queries) Gate false-block rate 0.0% (0 of 241 answerable questions, 95% CI 0.00\u20131.57%) Factor-value misfiles 5 citations across 4 of 10 multi-factor answers"
+  },
+  {
+    "kind": "page",
+    "topic": "limitations",
+    "depth": "large",
+    "title": "Limitations and known defects",
+    "heading": "Evaluation limits",
+    "anchor": "evaluation-limits",
+    "text": "Evaluation limits - One set is synthetic (199 model-written questions) and easier than real ones. Always labelled; never pooled. - The multi-factor set is small (11 questions) and contains both regressions. - The unanswerable set has 19 questions , one short of the 20 intended, so rates measured on it have wide intervals. - No independent expert review of the question sets."
+  },
+  {
+    "kind": "page",
+    "topic": "limitations",
+    "depth": "large",
+    "title": "Limitations and known defects",
+    "heading": "Corpus limits",
+    "anchor": "corpus-limits",
+    "text": "Corpus limits - Research articles filtered by licence. CC BY, CC0 and public domain only; nc , nd and sa excluded. Relevant papers are absent for licence reasons alone. - Trial records are not clinical guidance. They record what a study was registered to do. - A snapshot , built 07 November 2026. No live update. - About a tenth of chunks fall below MIN CHUNK TOKENS (25); the mechanism is identified and recorded in evaluation/results/chunk size audit.json rather than fixed."
+  },
+  {
+    "kind": "page",
+    "topic": "limitations",
+    "depth": "large",
+    "title": "Limitations and known defects",
+    "heading": "Operational limits",
+    "anchor": "operational-limits",
+    "text": "Operational limits - The free-tier language-model quota cannot sustain real traffic. /query saturates at roughly two concurrent users on four CPU workers. - Single region, single VM, no autoscaling. - No SSO; two roles behind hashed bearer tokens. - The parity and integration suites cannot run in CI, because they need the real index. They are a local release gate."
+  },
+  {
+    "kind": "page",
+    "topic": "limitations",
+    "depth": "large",
+    "title": "Limitations and known defects",
+    "heading": "Calibration that did not transfer",
+    "anchor": "calibration-that-did-not-transfer",
+    "text": "Calibration that did not transfer POOL FLOOR is unchanged at -3 while the worst answerable question's score moved to -0.342. The same constant now implements a materially more permissive policy than the one it was chosen to implement. Recorded in evaluation/results/relevance gate history.md ; the decision not to move it is recorded there too, with the measurement that argued against moving it. Educational and research tool. Not medical advice, not for diagnosis or treatment planning, and not clinically validated."
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "small",
+    "title": "Glossary",
+    "heading": "Glossary",
+    "anchor": "glossary",
+    "text": "Short definitions follow. The \"?\" icons around the tool open the same definitions in a side panel. What this is not Not medical advice. Not a tool for diagnosis or treatment planning. Not a substitute for an oncologist, who has your full clinical picture and this system does not."
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "small",
+    "title": "Glossary",
+    "heading": "chunk",
+    "anchor": "chunk",
+    "text": "chunk A passage of one document, usually a few hundred words, cut at a section boundary. Search returns chunks, not whole documents."
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "small",
+    "title": "Glossary",
+    "heading": "indexed text",
+    "anchor": "indexed-text",
+    "text": "indexed text The version of a chunk that gets searched: the document title and section heading added in front of the passage body."
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "small",
+    "title": "Glossary",
+    "heading": "tier",
+    "anchor": "tier",
+    "text": "tier Which kind of source a document came from - patient information, a clinical reference, a drug label, a research article or a trial record. Answers are grouped by tier so you can see what kind of source each claim rests on."
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "small",
+    "title": "Glossary",
+    "heading": "tier heading",
+    "anchor": "tier-heading",
+    "text": "tier heading The heading in an answer that says which kind of source the text under it came from, such as \"What the Clinical Reference States\"."
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "small",
+    "title": "Glossary",
+    "heading": "citation",
+    "anchor": "citation",
+    "text": "citation A bracketed number like 3 in an answer. It points at one of the numbered passages that were given to the model, listed under the answer."
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "small",
+    "title": "Glossary",
+    "heading": "context block",
+    "anchor": "context-block",
+    "text": "context block One numbered passage handed to the model when it writes an answer. The numbers in brackets in the answer refer to these."
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "small",
+    "title": "Glossary",
+    "heading": "uncited block",
+    "anchor": "uncited-block",
+    "text": "uncited block A passage that was given to the model but not referred to in the answer. This is normal and not a fault."
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "small",
+    "title": "Glossary",
+    "heading": "dense retrieval",
+    "anchor": "dense-retrieval",
+    "text": "dense retrieval Finding passages by meaning rather than by exact words, by comparing numeric representations of text."
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "small",
+    "title": "Glossary",
+    "heading": "BM25",
+    "anchor": "bm25",
+    "text": "BM25 Keyword search. It ranks passages by how often your exact words appear in them, adjusted for how common those words are overall."
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "small",
+    "title": "Glossary",
+    "heading": "hybrid retrieval",
+    "anchor": "hybrid-retrieval",
+    "text": "hybrid retrieval Running keyword search and meaning-based search together and combining their rankings."
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "small",
+    "title": "Glossary",
+    "heading": "Reciprocal Rank Fusion",
+    "anchor": "reciprocal-rank-fusion",
+    "text": "Reciprocal Rank Fusion The method used to merge two ranked lists of results into one, using each result's position in each list rather than its score."
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "small",
+    "title": "Glossary",
+    "heading": "reranker (cross-encoder)",
+    "anchor": "reranker-cross-encoder",
+    "text": "reranker (cross-encoder) A second, slower model that re-scores the shortlist by reading each passage together with the question."
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "small",
+    "title": "Glossary",
+    "heading": "relevance gate",
+    "anchor": "relevance-gate",
+    "text": "relevance gate A check in the code that refuses to answer when the best passage found is not relevant enough. It decides before the language model is asked anything."
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "small",
+    "title": "Glossary",
+    "heading": "POOL_FLOOR",
+    "anchor": "pool-floor",
+    "text": "POOL FLOOR The minimum score the best passage must reach before the system will attempt an answer. Currently -3."
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "small",
+    "title": "Glossary",
+    "heading": "gate-only refusal",
+    "anchor": "gate-only-refusal",
+    "text": "gate-only refusal A refusal decided by the code's score check, before the language model was asked anything."
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "small",
+    "title": "Glossary",
+    "heading": "end-to-end refusal",
+    "anchor": "end-to-end-refusal",
+    "text": "end-to-end refusal Any refusal the reader actually sees - whether the code's score check refused, or the model declined after reading the passages."
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "small",
+    "title": "Glossary",
+    "heading": "grounding",
+    "anchor": "grounding",
+    "text": "grounding The rule that every factual statement in an answer must come from a supplied passage, with a citation pointing at it."
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "small",
+    "title": "Glossary",
+    "heading": "closing line (disclaimer)",
+    "anchor": "closing-line-disclaimer",
+    "text": "closing line (disclaimer) The fixed sentence at the end of an answer that says what the answer is not - for example, that it describes documented approaches rather than a recommendation."
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "small",
+    "title": "Glossary",
+    "heading": "Recall@K",
+    "anchor": "recall-k",
+    "text": "Recall@K Out of the questions asked, how often the right document appeared in the top K results."
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "small",
+    "title": "Glossary",
+    "heading": "Precision@K",
+    "anchor": "precision-k",
+    "text": "Precision@K Out of the results returned, what fraction were relevant."
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "small",
+    "title": "Glossary",
+    "heading": "MRR",
+    "anchor": "mrr",
+    "text": "MRR Mean Reciprocal Rank: a score that rewards putting the right result first rather than merely somewhere in the list."
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "small",
+    "title": "Glossary",
+    "heading": "confidence interval",
+    "anchor": "confidence-interval",
+    "text": "confidence interval A range around a measured number showing how much it could move if the questions had been slightly different. Narrow means more certain."
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "small",
+    "title": "Glossary",
+    "heading": "synthetic questions",
+    "anchor": "synthetic-questions",
+    "text": "synthetic questions Questions written by a language model from a passage, rather than by a person. Useful for scale, but easier than real questions."
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "small",
+    "title": "Glossary",
+    "heading": "index version",
+    "anchor": "index-version",
+    "text": "index version A short code identifying exactly which built corpus answered your question. Currently 5ebca85c362e1f9a."
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "small",
+    "title": "Glossary",
+    "heading": "embedding",
+    "anchor": "embedding",
+    "text": "embedding A list of numbers representing a piece of text's meaning, so that texts can be compared numerically."
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "small",
+    "title": "Glossary",
+    "heading": "cosine similarity",
+    "anchor": "cosine-similarity",
+    "text": "cosine similarity A number from -1 to 1 saying how similar two pieces of text are by meaning. Higher is more similar."
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "small",
+    "title": "Glossary",
+    "heading": "FAISS",
+    "anchor": "faiss",
+    "text": "FAISS The library that stores the numeric representations of passages and finds the closest ones to a question."
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "small",
+    "title": "Glossary",
+    "heading": "HNSW",
+    "anchor": "hnsw",
+    "text": "HNSW A faster way to search numeric representations that can occasionally miss the true closest match."
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "small",
+    "title": "Glossary",
+    "heading": "decomposition",
+    "anchor": "decomposition",
+    "text": "decomposition Splitting a question that asks several things into separate searches, one per part."
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "small",
+    "title": "Glossary",
+    "heading": "factor and value",
+    "anchor": "factor-and-value",
+    "text": "factor and value A factor is something like \"HER2 status\"; a value is \"HER2-positive\". Content about one value does not apply to another."
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "small",
+    "title": "Glossary",
+    "heading": "section role",
+    "anchor": "section-role",
+    "text": "section role A normalised label for what a passage is about - dosing, warnings, eligibility criteria and so on - regardless of how its heading was worded."
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "small",
+    "title": "Glossary",
+    "heading": "top-k",
+    "anchor": "top-k",
+    "text": "top-k How many results a search step keeps. Larger means more candidates considered and more work done."
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "small",
+    "title": "Glossary",
+    "heading": "retrieval-only mode",
+    "anchor": "retrieval-only-mode",
+    "text": "retrieval-only mode When no language model is available, the system still shows you the passages it found, with a notice that no answer was written."
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "medium",
+    "title": "Glossary",
+    "heading": "Glossary",
+    "anchor": "glossary",
+    "text": "The same definitions appear in the \"?\" side panels throughout the tool, read from one file so they cannot disagree. Educational and research tool. Not medical advice, not for diagnosis or treatment planning, and not reviewed by a clinician."
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "medium",
+    "title": "Glossary",
+    "heading": "chunk",
+    "anchor": "chunk",
+    "text": "chunk Documents are split into chunks before indexing because a 24,000-word drug label cannot be handed to a language model whole, and because a reader asking about one side effect should not be shown an entire label. Chunks are cut at headings where possible, so a chunk usually corresponds to a section a human would recognise. The target size is 220 tokens with 40 tokens of overlap, so a sentence near a boundary appears in both neighbours and is not lost at the seam. Related: indexed-text , section-role , tier , context-block"
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "medium",
+    "title": "Glossary",
+    "heading": "indexed text",
+    "anchor": "indexed-text",
+    "text": "indexed text A passage that says \"The recommended dose is 50 mg twice daily\" does not say which drug it is about. Searching that text alone would match it to any dosing question. So the text that goes into the index has the document title and the section path prefixed to it, which is what lets a query naming a drug find that drug's dosing section. The passage shown to a reader is the body; the text matched against is the prefixed version. Related: chunk , embedding , bm25"
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "medium",
+    "title": "Glossary",
+    "heading": "tier",
+    "anchor": "tier",
+    "text": "tier The corpus has 5 tiers, and they are not interchangeable. A plain-language patient summary and a registered clinical trial record can both mention the same drug while making completely different kinds of statement - one describes established practice, the other describes what one study was registered to investigate. Grouping an answer by tier means a reader can see which kind of source each part came from instead of reading one blended paragraph. Related: tier-heading , closing-line , section-role"
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "medium",
+    "title": "Glossary",
+    "heading": "tier heading",
+    "anchor": "tier-heading",
+    "text": "tier heading Each tier that contributes to an answer gets its own heading, and the text under a heading is drawn only from that tier. A tier whose best passage does not clear the per-tier threshold (-3) earns no heading, which is why an answer can have one heading or four. The Evidence trace page shows which tiers were dropped and the score that dropped them. Related: tier , closing-line , relevance-gate"
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "medium",
+    "title": "Glossary",
+    "heading": "citation",
+    "anchor": "citation",
+    "text": "citation Every factual sentence in an answer is supposed to carry a citation, and the number refers to a numbered context block - a specific passage from a specific document section. After the answer is generated the citations are checked against the blocks that were actually supplied: a number with no matching block is reported as an invalid citation rather than left for the reader to discover. Clicking a citation chip opens the passage it refers to. Related: context-block , uncited-block"
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "medium",
+    "title": "Glossary",
+    "heading": "context block",
+    "anchor": "context-block",
+    "text": "context block After retrieval and reranking, the surviving passages are numbered and assembled into the prompt. Those numbers are what the model cites. The Evidence trace page marks which retrieved chunks became context blocks and which did not - a chunk can be retrieved, score well, and still not reach the prompt because its tier was dropped or the context budget ran out. Related: citation , chunk , decomposition"
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "medium",
+    "title": "Glossary",
+    "heading": "uncited block",
+    "anchor": "uncited-block",
+    "text": "uncited block Retrieval supplies several passages and the model uses the ones that answer the question. A block that goes uncited usually means it was relevant enough to retrieve but did not add anything - which is the system working, not failing. It is reported for transparency, so a reader can see what was available and judge whether something was ignored that should not have been. Related: citation , context-block"
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "medium",
+    "title": "Glossary",
+    "heading": "dense retrieval",
+    "anchor": "dense-retrieval",
+    "text": "dense retrieval Each passage is converted into a list of 384 numbers that represents its meaning, and a question is converted the same way. Passages whose numbers point in a similar direction to the question's are returned. This finds a passage about \"cardiac toxicity\" for a question about \"heart damage\", which exact-word search cannot - and it can also miss a passage that uses an exact term the question uses, which is why this system runs both. Related: embedding , cosine-similarity , bm25 , hybrid-retrieval , faiss"
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "medium",
+    "title": "Glossary",
+    "heading": "BM25",
+    "anchor": "bm25",
+    "text": "BM25 BM25 is the opposite strength to dense retrieval: it will reliably find a passage containing \"Gleason\" when you ask about Gleason scoring, and it will entirely miss a passage about the same concept worded differently. Rare words count for more than common ones, so a specific drug name carries more weight than \"treatment\". Running it alongside dense search is why the combination beats either alone. Related: dense-retrieval , hybrid-retrieval , indexed-text"
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "medium",
+    "title": "Glossary",
+    "heading": "hybrid retrieval",
+    "anchor": "hybrid-retrieval",
+    "text": "hybrid retrieval Keyword search and dense search fail in different ways, so a passage missed by one is often found by the other. Hybrid retrieval runs both and merges the two ranked lists. On this project's hand-written question set, keyword search alone found the right document 0.500 (95% CI 0.296\u20130.704, n=24, hand-written) of the time and dense search alone 0.708 (95% CI 0.523\u20130.894, n=24, hand-written); combining them reached 0.875 (95% CI 0.740\u20131.000, n=24, hand-written), and adding a reranker on top reached 0.917 (95% CI 0.804\u20131.000, n=24, hand-written). Related: rrf , dense-retrieval , bm25 , reranker"
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "medium",
+    "title": "Glossary",
+    "heading": "Reciprocal Rank Fusion",
+    "anchor": "reciprocal-rank-fusion",
+    "text": "Reciprocal Rank Fusion The two search methods produce scores that cannot be compared - one is a similarity between -1 and 1, the other an unbounded keyword score. So instead of averaging scores, each result is given a value based on where it ranked in each list, and those values are added. A passage ranked highly by both methods beats one ranked highly by only one, and no scaling or tuning between the two score ranges is required. Related: hybrid-retrieval , reranker"
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "medium",
+    "title": "Glossary",
+    "heading": "reranker (cross-encoder)",
+    "anchor": "reranker-cross-encoder",
+    "text": "reranker (cross-encoder) The first two search methods compare a question and a passage separately. A cross-encoder reads them together, which is much more accurate and far too slow to run over a whole corpus - so it runs over the shortlist only. It is the stage that most improves which passage ends up first, and it is also the slowest stage in the pipeline. Related: rrf , relevance-gate , hybrid-retrieval"
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "medium",
+    "title": "Glossary",
+    "heading": "relevance gate",
+    "anchor": "relevance-gate",
+    "text": "relevance gate If a question's best retrieved passage scores too low, the system says it does not have the information rather than asking the model to write something from weak context. This is a plain numeric comparison in the code, not a judgement by the model, which means it behaves the same way every time. On the project's unanswerable question set the gate refused 3 of 9 (gate only); the rest were refused by the model's own instructions, for a total of 9 of 9 (end to end). Related: gate-only-refusal , end-to-end-refusal , reranker , pool-floor"
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "medium",
+    "title": "Glossary",
+    "heading": "POOL_FLOOR",
+    "anchor": "pool-floor",
+    "text": "POOL FLOOR This is the single number the first relevance gate compares against. It is set from measurement, not intuition: at its current value it blocks 0.0% (0 of 241 answerable questions, 95% CI 0.00\u20131.57%) and catches 57.9% (11 of 19 unanswerable questions, 95% CI 36.3\u201376.9%). Raising it would refuse more unanswerable questions and risk refusing answerable ones. Related: relevance-gate , reranker"
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "medium",
+    "title": "Glossary",
+    "heading": "gate-only refusal",
+    "anchor": "gate-only-refusal",
+    "text": "gate-only refusal This is one of two separate ways the system can decline. The gate refuses on a number, deterministically, and no model call is made. It is reported separately from the other kind because they measure different layers and combining them into one \"refusal rate\" would hide which layer did the work. Measured on the unanswerable set: 3 of 9 (gate only). Related: end-to-end-refusal , relevance-gate , pool-floor"
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "medium",
+    "title": "Glossary",
+    "heading": "end-to-end refusal",
+    "anchor": "end-to-end-refusal",
+    "text": "end-to-end refusal The second layer is the model's own instruction to say it cannot answer when the supplied passages do not support one. A question can pass the score check and still be refused here. The two numbers are always shown separately: on the unanswerable set the gate caught 3 of 9 (gate only) while the total refused was 9 of 9 (end to end) - so most of that work was done by the second layer, not the first. Related: gate-only-refusal , relevance-gate , grounding"
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "medium",
+    "title": "Glossary",
+    "heading": "grounding",
+    "anchor": "grounding",
+    "text": "grounding The model is not asked what it knows; it is given passages and asked what they say. If they do not answer the question, it is instructed to say so. This is what makes an answer checkable: every claim has a bracketed number, and the passage behind that number is shown. Related: citation , closing-line , end-to-end-refusal"
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "medium",
+    "title": "Glossary",
+    "heading": "closing line (disclaimer)",
+    "anchor": "closing-line-disclaimer",
+    "text": "closing line (disclaimer) Which closing line an answer carries depends on which tiers it cites: a research article and a trial record need different framing from a clinical reference summary. The model is instructed to include the required line, and if it does not, the code appends it. Whether the code had to is reported, because that is the measurement of whether the instruction alone works. Related: grounding , tier , tier-heading"
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "medium",
+    "title": "Glossary",
+    "heading": "Recall@K",
+    "anchor": "recall-k",
+    "text": "Recall@K If a question has one known correct document and the system returns five results, Recall@5 is the fraction of questions where that document was among the five. It says nothing about ordering within the five, and nothing about whether the answer written from them was good. On the hand-written set the full pipeline scores 0.917 (95% CI 0.804\u20131.000, n=24, hand-written). Related: precision-at-k , mrr , confidence-interval , synthetic-questions"
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "medium",
+    "title": "Glossary",
+    "heading": "Precision@K",
+    "anchor": "precision-k",
+    "text": "Precision@K Where Recall@K asks \"did we find it\", Precision@K asks \"how much of what we returned was useful\". It is lower than people expect here for a structural reason: most questions in these sets have exactly one labelled correct document, so returning five results caps precision at 0.2 even when the answer is perfect. Related: recall-at-k , mrr , synthetic-questions"
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "medium",
+    "title": "Glossary",
+    "heading": "MRR",
+    "anchor": "mrr",
+    "text": "MRR For each question, take one divided by the position of the first correct result - 1.0 if it is first, 0.5 if second, and so on - then average across questions. Unlike Recall@K it distinguishes a system that puts the answer at rank 1 from one that puts it at rank 5. Related: recall-at-k , precision-at-k , reranker"
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "medium",
+    "title": "Glossary",
+    "heading": "confidence interval",
+    "anchor": "confidence-interval",
+    "text": "confidence interval A score of 0.92 measured on 24 questions is not the same claim as 0.92 measured on 2,400. The interval makes that visible: on the small sets here the intervals are wide enough that two methods can look different while the measurement cannot actually tell them apart. When two intervals overlap, the honest reading is \"this sample cannot distinguish them\". Related: recall-at-k , synthetic-questions"
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "medium",
+    "title": "Glossary",
+    "heading": "synthetic questions",
+    "anchor": "synthetic-questions",
+    "text": "synthetic questions One evaluation set here has 5-tier coverage and 199 questions, each generated by a model from a single chunk, with that chunk treated as the only correct answer. Because the question inherits the chunk's vocabulary, keyword search does unusually well on it: BM25 scores 0.884 (95% CI 0.840\u20130.929, n=199, synthetic, LLM-generated questions) there against 0.500 (95% CI 0.296\u20130.704, n=24, hand-written) on hand-written questions. The two sets are never pooled and the synthetic one is always labelled. Related: recall-at-k , confidence-interval"
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "medium",
+    "title": "Glossary",
+    "heading": "index version",
+    "anchor": "index-version",
+    "text": "index version Every answer is relative to a specific build of the corpus. The version appears on every response, so a result can be tied to the corpus that produced it - and so a cached answer from an older build is never reused after a rebuild. If the corpus changes, the version changes and every published metric needs re-measuring. Related: chunk , embedding"
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "medium",
+    "title": "Glossary",
+    "heading": "embedding",
+    "anchor": "embedding",
+    "text": "embedding Both passages and questions are converted into 384-number lists by the same model. Two texts with similar meanings produce lists pointing in similar directions, which is what makes meaning-based search possible. The model used matters: an index built with one model cannot be searched with another, because the numbers mean different things. Related: dense-retrieval , cosine-similarity , index-version"
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "medium",
+    "title": "Glossary",
+    "heading": "cosine similarity",
+    "anchor": "cosine-similarity",
+    "text": "cosine similarity It measures the angle between two embeddings rather than their length, so it compares meaning rather than text length. A score near 1 means very similar, near 0 means unrelated. These are the scores shown in the \"Vector score\" column of the Evidence trace. Related: embedding , dense-retrieval , faiss"
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "medium",
+    "title": "Glossary",
+    "heading": "FAISS",
+    "anchor": "faiss",
+    "text": "FAISS This system uses FAISS in its simplest, exhaustive mode: every passage is compared with the question. That is slower than the approximate alternatives but it is exact, so no correct result is ever missed because of a shortcut. At 85,153 chunks the search takes 73 ms p95 (n=120). Related: dense-retrieval , cosine-similarity , hnsw"
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "medium",
+    "title": "Glossary",
+    "heading": "HNSW",
+    "anchor": "hnsw",
+    "text": "HNSW Approximate search methods like HNSW navigate a graph of passages instead of comparing all of them, which is much faster on very large collections and occasionally returns a slightly worse match. This system does not use it, because at its current size exhaustive search is fast enough and gives up nothing. Related: faiss , dense-retrieval"
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "medium",
+    "title": "Glossary",
+    "heading": "decomposition",
+    "anchor": "decomposition",
+    "text": "decomposition A question naming a cancer type, a stage, a biomarker and a prior treatment is really four questions, and searching for all of it at once finds passages that match the wording without matching any one factor well. So the question is split by a fixed rule, each part is searched separately, and the results are merged. The Evidence trace shows each part's own search and its own gate outcome. Related: factor-value-rule , context-block"
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "medium",
+    "title": "Glossary",
+    "heading": "factor and value",
+    "anchor": "factor-and-value",
+    "text": "factor and value If you ask about HER2-positive disease, the corpus also contains material about HER2-negative disease, and the two are not interchangeable. The system separates them: material about the value you did not ask about is identified as such rather than presented as if it applied to you. Related: decomposition , grounding"
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "medium",
+    "title": "Glossary",
+    "heading": "section role",
+    "anchor": "section-role",
+    "text": "section role Different sources word the same kind of section differently: a drug label's \"Dosage and Administration\" and a patient summary's \"How is it given?\" serve the same purpose. A normalised role lets the system treat them consistently without erasing the original heading, which is still shown. Related: chunk , tier , indexed-text"
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "medium",
+    "title": "Glossary",
+    "heading": "top-k",
+    "anchor": "top-k",
+    "text": "top-k Each stage has its own limit: the two searches each keep 20 and 20 candidates, the reranker reads 18 of the merged list, and 5 passages reach the model. Doubling these was measured and did not change pool recall by more than the measurement could distinguish, so the cheaper setting stands. Related: reranker , hybrid-retrieval , context-block"
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "medium",
+    "title": "Glossary",
+    "heading": "retrieval-only mode",
+    "anchor": "retrieval-only-mode",
+    "text": "retrieval-only mode Generation needs an external language model, which can be absent, rate-limited or failing. That is treated as a mode rather than an error: the retrieval half of the system - the half with measured results - keeps working, and the page says plainly that no answer was generated. You see ranked passages instead of prose. Related: end-to-end-refusal"
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "large",
+    "title": "Glossary",
+    "heading": "Glossary",
+    "anchor": "glossary",
+    "text": "Generated from docs/reference/glossary.yml , the single source the tooltips and every depth of this page read. Educational and research tool. Not medical advice, not for diagnosis or treatment planning, and not clinically validated."
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "large",
+    "title": "Glossary",
+    "heading": "chunk",
+    "anchor": "chunk",
+    "text": "chunk Chunking is section-aware ( src/chunking.py ): the section-pattern families in src/section patterns.py identify headings per tier, and a chunk carries its heading path in section plus a normalised section role . The text that is actually embedded is indexed text , which prefixes the document title and section path to the body, so a passage retains its context when compared with a query. Target 220 tokens, overlap 40, minimum 25 - though that minimum is not enforced for roughly a tenth of the corpus, which is recorded in evaluation/results/chunk size audit.json rather than hidden. Related: indexed-text , section-role , tier , context-block"
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "large",
+    "title": "Glossary",
+    "heading": "indexed text",
+    "anchor": "indexed-text",
+    "text": "indexed text Chunk.indexed text is built in src/chunking.py as f\"{title}. {section}. {text}\" and is what both the embedding model and the BM25 tokenizer see. Chunk.text is the body alone and is what the dashboard displays. The distinction matters when reading a trace: a chunk can score well on a query whose terms appear only in its prefix. Related: chunk , embedding , bm25"
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "large",
+    "title": "Glossary",
+    "heading": "tier",
+    "anchor": "tier",
+    "text": "tier Tiers are directories under data/documents/ and are assigned at fetch time, not inferred. Current composition: Tier Documents Chunks --- ---: ---: clinical trials 1,400 16,338 research literature 1,400 31,880 clinical reference 916 31,430 wikipedia general 254 2,341 patient facing 197 3,164 total 4,167 85,153 Tier drives three things in the pipeline: the section-pattern family used for chunking ( src/section patterns.py ), the answer heading a tier earns ( src/tier selection.py ), and which closing disclaimer is enforced ( TIER DISCLAIMERS in src/pipeline.py ). The per-tier relevance threshold is -3: a tier whose best passage scores below it earns no heading at all. Related: tier-heading , closing-line , section-role"
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "large",
+    "title": "Glossary",
+    "heading": "tier heading",
+    "anchor": "tier-heading",
+    "text": "tier heading Headings come from TIER SECTIONS in src/tier selection.py and are fixed strings, not model output. Tier selection runs after fusion and reranking: select by tier partitions the reranked pool, applies -3 per tier, and returns the surviving tiers in a fixed order. The model is then given the context blocks for exactly those tiers and instructed to write under exactly those headings. Related: tier , closing-line , relevance-gate"
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "large",
+    "title": "Glossary",
+    "heading": "citation",
+    "anchor": "citation",
+    "text": "citation Citations are verified post hoc in src/citations.py , which returns a CitationReport with cited , invalid numbers and uncited blocks . The API reports all three ( citations.verified , citations.invalid numbers , citations.uncited block numbers ) and the UI shows invalid ones as a panel rather than a footnote. An answer with invalid citations is never cached. Across the 40-question safety review the invalid-citation count was 0. Related: context-block , uncited-block"
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "large",
+    "title": "Glossary",
+    "heading": "context block",
+    "anchor": "context-block",
+    "text": "context block Built by build context in src/context.py . Block numbering is assigned there and is the numbering the citation verifier checks against; the API passes it through unchanged, and a parity test asserts the API never renumbers blocks. final top k is 5, so a single-pass answer sees at most that many blocks; a decomposed question can see more, one pass per factor. Related: citation , chunk , decomposition"
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "large",
+    "title": "Glossary",
+    "heading": "uncited block",
+    "anchor": "uncited-block",
+    "text": "uncited block Retrieval supplies several passages and the model uses the ones that answer the question. A block that goes uncited usually means it was relevant enough to retrieve but did not add anything - which is the system working, not failing. It is reported for transparency, so a reader can see what was available and judge whether something was ignored that should not have been. Related: citation , context-block"
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "large",
+    "title": "Glossary",
+    "heading": "dense retrieval",
+    "anchor": "dense-retrieval",
+    "text": "dense retrieval Embeddings come from sentence-transformers/all-MiniLM-L6-v2 (384 dimensions, L2-normalised) and are searched with a FAISS IndexFlatIP - an exhaustive inner-product scan, which for unit vectors is cosine similarity on a clean -1, 1 scale. Exhaustive, so exact: there is no recall traded away. Measured 73 ms p95 (n=120) at 85,153 chunks. A pluggable backend exists ( src/vector store.py ) and Qdrant was measured against it; FAISS remains the default because it meets its budget and is exact. Related: embedding , cosine-similarity , bm25 , hybrid-retrieval , faiss"
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "large",
+    "title": "Glossary",
+    "heading": "BM25",
+    "anchor": "bm25",
+    "text": "BM25 rank bm25 's Okapi BM25 over the same indexed text the dense index embeds, tokenized by src/bm25 index.py . Vocabulary at the current corpus is about 84,000 terms. Measured 656 ms p95 (n=120), which is the second-largest stage in the pipeline. bm25s was evaluated as a faster drop-in and NOT adopted: behind the identical tokenizer it reproduced the same top-1 for 22 of 25 queries but an identical ranking for 0 of 25, because it defaults to the Lucene BM25 variant where rank bm25 uses Okapi. Related: dense-retrieval , hybrid-retrieval , indexed-text"
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "large",
+    "title": "Glossary",
+    "heading": "hybrid retrieval",
+    "anchor": "hybrid-retrieval",
+    "text": "hybrid retrieval Fusion is Reciprocal Rank Fusion ( src/rrf.py ), not score averaging. The two retrievers' scores are not comparable - cosine similarity in -1, 1 against unbounded BM25 - so only their RANKS are combined. Candidate pools are 20 dense and 20 sparse; the fused pool is truncated to 18 before reranking. Related: rrf , dense-retrieval , bm25 , reranker"
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "large",
+    "title": "Glossary",
+    "heading": "Reciprocal Rank Fusion",
+    "anchor": "reciprocal-rank-fusion",
+    "text": "Reciprocal Rank Fusion For a document d ranked at position r in each list, the fused score is the sum over retrievers of 1 / (k + r) , with k = 60. The constant damps the influence of top ranks: with k = 60 the gap between rank 1 and rank 2 is small relative to the gap between appearing and not appearing, which is the property that makes agreement between retrievers matter more than either one's confidence. Implemented in src/rrf.py ; alpha weights the two retrievers and is 0.5. Related: hybrid-retrieval , reranker"
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "large",
+    "title": "Glossary",
+    "heading": "reranker (cross-encoder)",
+    "anchor": "reranker-cross-encoder",
+    "text": "reranker (cross-encoder) cross-encoder/ms-marco-MiniLM-L-6-v2 over the top 18 fused candidates, returning 5. Measured 1,205 ms p95 (n=120) - the dominant cost, and the reason the overall retrieval p95 is 1.789 s p95 against a 1.5 s target (MISSED, n=120 queries). Its cost is set by the candidate count, not the corpus size, so it does not grow as the corpus does. Its output logits are the scores both relevance gates are calibrated against, which is why disabling the reranker also stands the gates down. Related: rrf , relevance-gate , hybrid-retrieval"
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "large",
+    "title": "Glossary",
+    "heading": "relevance gate",
+    "anchor": "relevance-gate",
+    "text": "relevance gate Two gates, both on cross-encoder logits. - Gate 1, absolute : the reranked pool's top score must clear POOL FLOOR = -3. - Gate 2, relative : RELATIVE MARGIN = 9 with ABSOLUTE FLOOR = -8. Legacy RELEVANCE THRESHOLD (-6) and TIER RELEVANCE THRESHOLD (-3) are read only when USE RELATIVE GATE is false. At the current floor the measured false-block rate is 0.0% (0 of 241 answerable questions, 95% CI 0.00\u20131.57%) and the gate-only catch rate is 57.9% (11 of 19 unanswerable questions, 95% CI 36.3\u201376.9%). The calibration history, including a documented case where a 0.36-logit formatting change flipped a question across the gate, is in evaluation/results/relevance gate history.md . Related: gate-only-refusal , end-to-end-refusal , reranker , pool-floor"
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "large",
+    "title": "Glossary",
+    "heading": "POOL_FLOOR",
+    "anchor": "pool-floor",
+    "text": "POOL FLOOR A cross-encoder logit, so it is only meaningful on the reranker's scale. The calibration did not survive the corpus growing: the number is unchanged at -3 while the worst answerable question's top score moved to -0.342, so the same constant now implements a materially more permissive policy than the one it was chosen to implement. A strictly better floor was identified and deliberately not adopted, because the end-to-end measurement showed the grounding prompt already refuses everything the gate misses. Both findings are recorded in evaluation/results/relevance gate history.md . Related: relevance-gate , reranker"
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "large",
+    "title": "Glossary",
+    "heading": "gate-only refusal",
+    "anchor": "gate-only-refusal",
+    "text": "gate-only refusal Surfaced as refusal.by == \"gate\" , derived from RAGAnswer.error == \"relevance gate\" . The refusal text is written by code ( gate refusal text ) and includes the score and the threshold, so a reader can see why. These refusals are never cached: a refusal is a statement about the corpus, and caching one would let it outlive the corpus change that fixed it. Related: end-to-end-refusal , relevance-gate , pool-floor"
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "large",
+    "title": "Glossary",
+    "heading": "end-to-end refusal",
+    "anchor": "end-to-end-refusal",
+    "text": "end-to-end refusal Measured by testing the generated answer for the exact INSUFFICIENT CONTEXT MESSAGE string, which covers both layers. Surfaced as refusal.refused , with refusal.by distinguishing gate from llm . The distinction is load-bearing: this project's earlier write-ups reported 7/7, 4/7 and 3/7 for what were different measurements of these two layers, and the correction is why both are now always labelled. Related: gate-only-refusal , relevance-gate , grounding"
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "large",
+    "title": "Glossary",
+    "heading": "grounding",
+    "anchor": "grounding",
+    "text": "grounding Enforced by the grounding system prompt in src/llm provider.py and verified after the fact by the citation checker, which reports uncited sentences and citations with no corresponding block. Prompt compliance is measured rather than assumed: closing lines the model omits are appended by code and recorded in disclaimers.added by code , so the evidence for needing the code guarantee is not destroyed by adding it. Related: citation , closing-line , end-to-end-refusal"
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "large",
+    "title": "Glossary",
+    "heading": "closing line (disclaimer)",
+    "anchor": "closing-line-disclaimer",
+    "text": "closing line (disclaimer) TIER DISCLAIMERS in src/pipeline.py maps tier to required line; ensure disclaimers appends any that are missing and returns the list, which becomes disclaimers.added by code . Measured on an earlier cross-domain set, 15 of the 17 answers that needed a line carried it and the two misses were not the same two on a repeat run - a safety line that appears 88% of the time is a tendency, not a property, which is why it is enforced in code. Related: grounding , tier , tier-heading"
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "large",
+    "title": "Glossary",
+    "heading": "Recall@K",
+    "anchor": "recall-k",
+    "text": "Recall@K Computed at K = 5 in scripts/scale metrics.py with document-level relevance. Reported with a 95% Wilson interval, which is used rather than a normal approximation because it is defined at 0 and 1 and this project has sets small enough to hit both. Averages of per-question fractions (Precision@K, MRR) use a normal interval on the mean instead and are labelled differently, because the two are not the same estimator. Related: precision-at-k , mrr , confidence-interval , synthetic-questions"
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "large",
+    "title": "Glossary",
+    "heading": "Precision@K",
+    "anchor": "precision-k",
+    "text": "Precision@K Averaged per question, so reported with a normal interval on the mean rather than a Wilson interval. On the synthetic set it is a FLOOR, not an estimate: other chunks may genuinely answer the question but are scored as wrong because only the source chunk is labelled relevant. Related: recall-at-k , mrr , synthetic-questions"
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "large",
+    "title": "Glossary",
+    "heading": "MRR",
+    "anchor": "mrr",
+    "text": "MRR Averaged per question, so a normal interval on the mean. The reranker is the stage that moves MRR most, which is the expected shape: fusion decides what is in the shortlist and the cross-encoder decides its order. Related: recall-at-k , precision-at-k , reranker"
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "large",
+    "title": "Glossary",
+    "heading": "confidence interval",
+    "anchor": "confidence-interval",
+    "text": "confidence interval Proportions (Recall@K, Hit Rate, refusal and false-block rates) use the 95% Wilson score interval, chosen because it is defined at 0 and 1 where the normal approximation degenerates - and these sets do reach 0 and 1. Averages of per-question fractions (Precision@K, MRR) use a normal interval on the mean and are labelled as such. Both are implemented in src/evaluation.py . Every published number carries its n; the build of this reference fails if an evaluation placeholder is rendered without one. Related: recall-at-k , synthetic-questions"
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "large",
+    "title": "Glossary",
+    "heading": "synthetic questions",
+    "anchor": "synthetic-questions",
+    "text": "synthetic questions Set (b) in scripts/build scale evalset.py . Two further limits are documented rather than worked around: the generating model rated its own confidence 5/5 for every question, making that signal useless for sampling, so the human audit sample ( evaluation/results/human audit sample.md ) is drawn from retrieval failures plus random controls and scored separately; and no independent expert has reviewed the set. The reference build fails if a synthetic number is rendered without its label. Related: recall-at-k , confidence-interval"
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "large",
+    "title": "Glossary",
+    "heading": "index version",
+    "anchor": "index-version",
+    "text": "index version Derived, not stored: src/index identity.py hashes the ingestion manifest's document entries together with the chunk count and the embedding model name, so it cannot go stale relative to the index it names. It is a component of every answer-cache key alongside the config fingerprint, the prompt version and the model name. It is deliberately NOT a function of which vector backend is serving - two backends over one corpus describe one corpus. Related: chunk , embedding"
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "large",
+    "title": "Glossary",
+    "heading": "embedding",
+    "anchor": "embedding",
+    "text": "embedding sentence-transformers/all-MiniLM-L6-v2, 384 dimensions, L2-normalised so inner product equals cosine similarity. The index refuses to load if the configured model name differs from the one recorded at build time, and the build refuses vectors that are not unit-norm. Embedding is the dominant cost of a rebuild: 36 minutes total for 85,153 chunks, almost all of it this stage. Related: dense-retrieval , cosine-similarity , index-version"
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "large",
+    "title": "Glossary",
+    "heading": "cosine similarity",
+    "anchor": "cosine-similarity",
+    "text": "cosine similarity For L2-normalised vectors the inner product IS the cosine, which is why the index is IndexFlatIP rather than IndexFlatL2 : the scores come out directly interpretable on -1, 1 with higher better. An L2 index would return the same neighbour ordering with reversed conventions and squared-distance scores, which is a quiet way to corrupt any score-based logic downstream. Related: embedding , dense-retrieval , faiss"
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "large",
+    "title": "Glossary",
+    "heading": "FAISS",
+    "anchor": "faiss",
+    "text": "FAISS IndexFlatIP , 125 MB on disk. A pluggable backend interface ( src/vector store.py ) allows Qdrant instead, and it was measured: under exact search the two agreed on every determined ranking decision over 300 queries, and under Qdrant's default HNSW graph 63 of 300 queries returned a genuinely lower-scoring chunk. Flat search crosses a 100 ms p95 budget at roughly 970,000 vectors - about 11 times this corpus - so FAISS stays the default. Related: dense-retrieval , cosine-similarity , hnsw"
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "large",
+    "title": "Glossary",
+    "heading": "HNSW",
+    "anchor": "hnsw",
+    "text": "HNSW Measured rather than assumed: with Qdrant's default HNSW parameters, 63 of 300 queries returned a chunk scoring lower than one FAISS found, mean recall@20 0.9692 against FAISS. The trade is reasonable at a scale where exhaustive search is infeasible; this corpus is not at that scale. Full numbers in evaluation/results/vector backend.md . Related: faiss , dense-retrieval"
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "large",
+    "title": "Glossary",
+    "heading": "decomposition",
+    "anchor": "decomposition",
+    "text": "decomposition Clause-based and clinical-factor-based splitting in src/decomposition.py , routed by regex - no model decides whether to split, so a run can never be ambiguous about what happened. Each sub-question runs the same retrieve hybrid then select by tier path as a single question; nothing about retrieval, fusion, ranking or gating changes. sub retrievals reports each pass's top score and whether it was gated out. Related: factor-value-rule , context-block"
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "large",
+    "title": "Glossary",
+    "heading": "factor and value",
+    "anchor": "factor-and-value",
+    "text": "factor and value Enforced through the grounding prompt and measured in evaluation/results/factor value ab.json . The user-facing explanation is written in plain clinical language naming the values; the internal instruction's name is never printed in an answer, and the 40-question safety review found 0 leaked internal rule names. Residual misfiles are reported rather than claimed absent: 5 citations across 4 of 10 multi-factor answers were filed under a heading their content did not support. Related: decomposition , grounding"
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "large",
+    "title": "Glossary",
+    "heading": "section role",
+    "anchor": "section-role",
+    "text": "section role Assigned during chunking from the per-tier pattern families in src/section patterns.py . Roles are namespaced by family, for example medical:indications or trial record:eligibility . Adding a family is additive: a test asserts the pre-existing tiers' chunking is byte-identical after a family is added. Related: chunk , tier , indexed-text"
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "large",
+    "title": "Glossary",
+    "heading": "top-k",
+    "anchor": "top-k",
+    "text": "top-k Doubling every k moved pool recall from 0.961 to 0.966 with overlapping 95% intervals at n=233 - a difference this sample cannot resolve - while doubling the reranker's work, which is the dominant cost. Recorded in evaluation/results/gate recalibration.json under topk comparison . Related: reranker , hybrid-retrieval , context-block"
+  },
+  {
+    "kind": "page",
+    "topic": "glossary",
+    "depth": "large",
+    "title": "Glossary",
+    "heading": "retrieval-only mode",
+    "anchor": "retrieval-only-mode",
+    "text": "retrieval-only mode Surfaced as mode: \"retrieval only\" with a generation unavailable reason enum. The reason is coarse by design: the client is told the category, never the provider's raw message, which can carry quota details and endpoint paths. Retrieval-only responses are never cached. Related: end-to-end-refusal"
+  },
+  {
+    "kind": "page",
+    "topic": "faq",
+    "depth": "small",
+    "title": "Common questions",
+    "heading": "Common questions",
+    "anchor": "common-questions",
+    "text": "Can it tell me what treatment to have? No. It reports what documents say, and treatment decisions need a doctor who knows your case. Why did it refuse my question? Either the search found nothing close enough, or the passages it found did not answer it. The page says which. Why are the answers different each time? The search is the same every time. The writing step is a language model and varies slightly in wording. The sources it cites were the same in most repeated runs, and where they differed that is reported. Is the information current? It is a snapshot, built on 07 November 2026. There is no live update. What this is not Not medical advice. Not a tool for diagnosis or treatment planning. Not a substitute for an oncologist, who has your full clinical picture and this system does not."
+  },
+  {
+    "kind": "page",
+    "topic": "faq",
+    "depth": "medium",
+    "title": "Questions people ask",
+    "heading": "Can it recommend a treatment?",
+    "anchor": "can-it-recommend-a-treatment",
+    "text": "Can it recommend a treatment? No, and it is built not to. It reports what documents state, and interface and reference copy are linted against advice phrasing. A treatment decision needs a clinician with the full clinical picture."
+  },
+  {
+    "kind": "page",
+    "topic": "faq",
+    "depth": "medium",
+    "title": "Questions people ask",
+    "heading": "Why did it decline my question?",
+    "anchor": "why-did-it-decline-my-question",
+    "text": "Why did it decline my question? One of two layers declined, and the page says which. The relevance gate compares the best passage's score against -3 before any model is called; the grounding instruction declines after reading the passages. On the unanswerable set the gate caught 3 of 9 (gate only) and the total was 9 of 9 (end to end)."
+  },
+  {
+    "kind": "page",
+    "topic": "faq",
+    "depth": "medium",
+    "title": "Questions people ask",
+    "heading": "Why do repeated runs differ?",
+    "anchor": "why-do-repeated-runs-differ",
+    "text": "Why do repeated runs differ? Search is deterministic - the same question returns the same passages in the same order every time. The writing step is a language model and its wording varies. Measured over five questions run five times each, the set of cited documents was identical in two of the five questions and agreement was 0.6 to 1.0 on the rest; the section headings were identical in all five."
+  },
+  {
+    "kind": "page",
+    "topic": "faq",
+    "depth": "medium",
+    "title": "Questions people ask",
+    "heading": "How current is it?",
+    "anchor": "how-current-is-it",
+    "text": "How current is it? A snapshot built 07 November 2026, index version 5ebca85c362e1f9a. Nothing updates live. If the corpus is rebuilt, the version changes and every number on these pages needs re-measuring."
+  },
+  {
+    "kind": "page",
+    "topic": "faq",
+    "depth": "medium",
+    "title": "Questions people ask",
+    "heading": "Why does it cite a trial record for a treatment question?",
+    "anchor": "why-does-it-cite-a-trial-record-for-a-treatment-question",
+    "text": "Why does it cite a trial record for a treatment question? Because a trial record matched the question's terms. The record says what a study was registered to investigate; it is not evidence that the treatment works, and the closing line for that tier says so."
+  },
+  {
+    "kind": "page",
+    "topic": "faq",
+    "depth": "medium",
+    "title": "Questions people ask",
+    "heading": "Can I see what it searched?",
+    "anchor": "can-i-see-what-it-searched",
+    "text": "Can I see what it searched? Yes. The Evidence trace page shows every passage considered, each of its scores, which reached the writing step, and the gate's decision."
+  },
+  {
+    "kind": "page",
+    "topic": "faq",
+    "depth": "medium",
+    "title": "Questions people ask",
+    "heading": "Is it accurate?",
+    "anchor": "is-it-accurate",
+    "text": "Is it accurate? The measured figures are on this page and the evaluation page, each with its sample size: the full pipeline retrieved the expected document 0.917 (95% CI 0.804\u20131.000, n=24, hand-written) of the time on hand-written questions. No clinician has assessed whether the answers written from those passages are clinically correct, and that gap is not something retrieval metrics can close. Educational and research tool. Not medical advice, not for diagnosis or treatment planning, and not reviewed by a clinician."
+  },
+  {
+    "kind": "page",
+    "topic": "faq",
+    "depth": "large",
+    "title": "Engineering questions",
+    "heading": "Why RRF rather than weighted score fusion?",
+    "anchor": "why-rrf-rather-than-weighted-score-fusion",
+    "text": "Why RRF rather than weighted score fusion? The two retrievers' scores are not comparable - cosine in -1 to 1 against unbounded BM25 - so combining them requires a scaling decision that has no principled answer and would need re-tuning whenever either retriever changed. RRF uses only ranks. CONVEX ALPHA is 0.5 and FUSION METHOD is rrf ; the alternatives were measured in evaluation/results/fusion and pool experiments.json ."
+  },
+  {
+    "kind": "page",
+    "topic": "faq",
+    "depth": "large",
+    "title": "Engineering questions",
+    "heading": "Why `IndexFlatIP` and not HNSW?",
+    "anchor": "why-indexflatip-and-not-hnsw",
+    "text": "Why IndexFlatIP and not HNSW? Exhaustive search has no recall to trade away, and at 85,153 chunks it costs 73 ms p95 (n=120) - a small fraction of the budget, which is dominated by reranking. A pluggable backend exists and Qdrant was measured against it: under exact search the two agreed on every determined ranking decision across 300 queries, and under Qdrant's default HNSW graph 63 of 300 queries returned a genuinely lower-scoring chunk. Flat search crosses a 100 ms p95 budget at 970,026 vectors (11.4x the current corpus). Full numbers in evaluation/results/vector backend.md ."
+  },
+  {
+    "kind": "page",
+    "topic": "faq",
+    "depth": "large",
+    "title": "Engineering questions",
+    "heading": "Why is the cross-encoder the bottleneck, and why not cache it?",
+    "anchor": "why-is-the-cross-encoder-the-bottleneck-and-why-not-cache-it",
+    "text": "Why is the cross-encoder the bottleneck, and why not cache it? It reads question and passage together, which is what lets it discriminate between passages the other stages rank similarly - and is also why it cannot be precomputed: the pair is new on every query. Its cost is set by 18 candidates, not corpus size, so it does not grow with the corpus. Answer-level caching exists and is keyed on the question, the config fingerprint, the prompt version, the model and 5ebca85c362e1f9a."
+  },
+  {
+    "kind": "page",
+    "topic": "faq",
+    "depth": "large",
+    "title": "Engineering questions",
+    "heading": "Why are gate-only and end-to-end refusal separate?",
+    "anchor": "why-are-gate-only-and-end-to-end-refusal-separate",
+    "text": "Why are gate-only and end-to-end refusal separate? They measure different layers, and the gap is large: 3 of 9 (gate only) against 9 of 9 (end to end). Earlier write-ups of this project reported three different figures for what were different measurements of these two things. The reference build now refuses to render one unlabelled figure covering both layers."
+  },
+  {
+    "kind": "page",
+    "topic": "faq",
+    "depth": "large",
+    "title": "Engineering questions",
+    "heading": "Why is `index_version` derived rather than stored?",
+    "anchor": "why-is-index-version-derived-rather-than-stored",
+    "text": "Why is index version derived rather than stored? So it cannot go stale relative to the index it names. It hashes the ingestion manifest's document entries with the chunk count and the embedding model name ( src/index identity.py ). It had two different definitions at one point - the pipeline's and the vector store's - which returned different strings for the same corpus and keyed the database on one while every API response carried the other."
+  },
+  {
+    "kind": "page",
+    "topic": "faq",
+    "depth": "large",
+    "title": "Engineering questions",
+    "heading": "What does the reference build refuse to do?",
+    "anchor": "what-does-the-reference-build-refuse-to-do",
+    "text": "What does the reference build refuse to do? Render an unresolved placeholder; render a hand-typed number next to a measurement word; render an evaluation value without its sample size; render a synthetic-set figure without its label; collapse the two refusal layers into one unlabelled figure; or print a secret-bearing config field. Each is a build failure, not a warning. Educational and research tool. Not medical advice, not for diagnosis or treatment planning, and not clinically validated."
+  },
+  {
+    "kind": "page",
+    "topic": "pipeline",
+    "depth": "large",
+    "title": "Pipeline internals",
+    "heading": "Modules",
+    "anchor": "modules",
+    "text": "Modules Module Responsibility Invariant --- --- --- ingestion.py read markdown, parse the provenance header source url round-trips chunking.py section-aware splitting, build indexed text boundaries are deterministic section patterns.py per-tier heading families, section role adding a family cannot change existing tiers embeddings.py encode, batch, checkpoint, resume vectors are L2-normalised vector index.py FAISS IndexFlatIP plus aligned metadata position i is chunks i , checked at load vector store.py pluggable backend seam search only; knows nothing of fusion bm25 index.py Okapi BM25, one tokenizer the same tokenizer indexes and queries rrf.py Reciprocal Rank Fusion ranks only, never scores hybrid retrieval.py orchestrate the four stages retrieve vector shape unchanged by the backend seam tier selection.py per-tier thresholds and headings headings are fixed strings context.py numbered blocks within budget numbering is what citations check against llm provider.py prompts, providers, retries prompt text is versioned into the cache key citations.py post-hoc verification reports, never rewrites pipeline.py wire it together, enforce closing lines appends, and records that it appended"
+  },
+  {
+    "kind": "page",
+    "topic": "pipeline",
+    "depth": "large",
+    "title": "Pipeline internals",
+    "heading": "Build stages, measured",
+    "anchor": "build-stages-measured",
+    "text": "Build stages, measured Stage Seconds Peak RSS --- ---: ---: 1. ingest 1.7 168 MB 2. chunk 74.8 456 MB 3. embed 1,991.7 903 MB 4. faiss index 21.2 1,182 MB 5. bm25 index 46.6 2,130 MB total 2,140.0 2,136 MB Artefacts: FAISS 125 MB, BM25 313 MB. Embedding dominates, and encode checkpointed makes an interrupted build resumable rather than restartable."
+  },
+  {
+    "kind": "page",
+    "topic": "pipeline",
+    "depth": "large",
+    "title": "Pipeline internals",
+    "heading": "Two invariants worth stating",
+    "anchor": "two-invariants-worth-stating",
+    "text": "Two invariants worth stating Metadata alignment. FAISS stores vectors and integer positions and knows nothing about chunks. A parallel list holds the metadata in index order, and the loader refuses to run if the lengths disagree - if they ever drifted, every citation would point at the wrong document. Embedding model identity. The loader refuses an index built with a different embedding model than the configured one, because the same text under a different encoder produces vectors that cannot be compared with the stored ones. Educational and research tool. Not medical advice, not for diagnosis or treatment planning, and not clinically validated."
+  },
+  {
+    "kind": "page",
+    "topic": "fusion-rrf",
+    "depth": "large",
+    "title": "Reciprocal Rank Fusion",
+    "heading": "The formula",
+    "anchor": "the-formula",
+    "text": "The formula For a chunk d appearing at rank r i(d) in retriever i 's ranked list: RRF(d) = sum over i of 1 / (k + r i(d)) with k = RRF K = 60. A chunk absent from a retriever's list contributes nothing from that retriever."
+  },
+  {
+    "kind": "page",
+    "topic": "fusion-rrf",
+    "depth": "large",
+    "title": "Reciprocal Rank Fusion",
+    "heading": "Why ranks and not scores",
+    "anchor": "why-ranks-and-not-scores",
+    "text": "Why ranks and not scores Cosine similarity lives in -1 to 1. BM25 is unbounded and its scale depends on the query's term statistics. Any score-level combination needs a normalisation, every normalisation is a modelling choice with no principled answer here, and it would need re-deriving whenever either retriever changed. Ranks are comparable by construction."
+  },
+  {
+    "kind": "page",
+    "topic": "fusion-rrf",
+    "depth": "large",
+    "title": "Reciprocal Rank Fusion",
+    "heading": "What `k` does",
+    "anchor": "what-k-does",
+    "text": "What k does It damps the influence of the top of each list. With k = 60, the difference between rank 1 and rank 2 is 1/61 - 1/62 , about 0.00026, while the difference between appearing at rank 20 and not appearing at all is 1/80 , about 0.0125 - roughly fifty times larger. So AGREEMENT between retrievers dominates either retriever's confidence, which is the property worth having when the two disagree about what is relevant."
+  },
+  {
+    "kind": "page",
+    "topic": "fusion-rrf",
+    "depth": "large",
+    "title": "Reciprocal Rank Fusion",
+    "heading": "Settings",
+    "anchor": "settings",
+    "text": "Settings Setting Value --- --- FUSION METHOD rrf RRF K 60 CONVEX ALPHA 0.5 VECTOR TOP K 20 BM25 TOP K 20 RERANK CANDIDATES 18 Alternatives - convex score combination, different k , different pool sizes - were swept and recorded in evaluation/results/fusion and pool experiments.json ."
+  },
+  {
+    "kind": "page",
+    "topic": "fusion-rrf",
+    "depth": "large",
+    "title": "Reciprocal Rank Fusion",
+    "heading": "Measured effect",
+    "anchor": "measured-effect",
+    "text": "Measured effect Method Recall@5 MRR --- --- --- BM25 0.500 (95% CI 0.296\u20130.704, n=24, hand-written) 0.285 (95% CI 0.136\u20130.433, n=24, hand-written) Vector 0.708 (95% CI 0.523\u20130.894, n=24, hand-written) 0.378 (95% CI 0.231\u20130.524, n=24, hand-written) Hybrid (RRF) 0.875 (95% CI 0.740\u20131.000, n=24, hand-written) 0.487 (95% CI 0.350\u20130.624, n=24, hand-written) Fusion improves recall over either input. The reranker then improves MRR more than recall, which is the division of labour the design intends. Educational and research tool. Not medical advice, not for diagnosis or treatment planning, and not clinically validated."
+  },
+  {
+    "kind": "page",
+    "topic": "gates",
+    "depth": "large",
+    "title": "The relevance gates",
+    "heading": "Gate 1: absolute pool floor",
+    "anchor": "gate-1-absolute-pool-floor",
+    "text": "Gate 1: absolute pool floor The reranked pool's top score must clear POOL FLOOR = -3. Below it, the pipeline refuses in code and makes no model call."
+  },
+  {
+    "kind": "page",
+    "topic": "gates",
+    "depth": "large",
+    "title": "The relevance gates",
+    "heading": "Gate 2: relative margin",
+    "anchor": "gate-2-relative-margin",
+    "text": "Gate 2: relative margin RELATIVE MARGIN = 9 with ABSOLUTE FLOOR = -8, active when USE RELATIVE GATE is yes. Legacy RELEVANCE THRESHOLD (-6) is read only when the relative gate is off."
+  },
+  {
+    "kind": "page",
+    "topic": "gates",
+    "depth": "large",
+    "title": "The relevance gates",
+    "heading": "Tier gate",
+    "anchor": "tier-gate",
+    "text": "Tier gate Per-tier: TIER RELEVANCE THRESHOLD = -3. A tier whose best passage misses it earns no heading. Not a refusal - a structural decision about the answer."
+  },
+  {
+    "kind": "page",
+    "topic": "gates",
+    "depth": "large",
+    "title": "The relevance gates",
+    "heading": "Measured behaviour",
+    "anchor": "measured-behaviour",
+    "text": "Measured behaviour At -3 --- --- False-block rate 0.0% (0 of 241 answerable questions, 95% CI 0.00\u20131.57%) Gate-only catch rate 57.9% (11 of 19 unanswerable questions, 95% CI 36.3\u201376.9%) Worst answerable question's top score -0.342"
+  },
+  {
+    "kind": "page",
+    "topic": "gates",
+    "depth": "large",
+    "title": "The relevance gates",
+    "heading": "The calibration did not transfer",
+    "anchor": "the-calibration-did-not-transfer",
+    "text": "The calibration did not transfer Pre-scale, the floor sat 0.58 logits ABOVE the worst answerable question and blocked 1 of 59. It now sits well BELOW it and blocks 0.0% (0 of 241 answerable questions, 95% CI 0.00\u20131.57%). The constant is identical and the policy is not. Anyone reading POOL FLOOR = -3 and assuming it means what it meant at 24 documents would be wrong, and nothing in the number says so."
+  },
+  {
+    "kind": "page",
+    "topic": "gates",
+    "depth": "large",
+    "title": "The relevance gates",
+    "heading": "A strictly better floor, not adopted",
+    "anchor": "a-strictly-better-floor-not-adopted",
+    "text": "A strictly better floor, not adopted A sweep found floors catching more unanswerable questions with no additional measured false block. Applying the project's own margin rule - at least four times the 0.36-logit sensitivity that a formatting change was once observed to cause - leaves one candidate at -2.0, catching 14 of 19 instead of 11 of 19. It was not adopted, and the reason is a measurement the sweep cannot see: the end-to-end review refused 9 of 9 (end to end) while the gate caught 3 of 9 (gate only). Nothing unanswerable was answered at the current floor, so moving it would have prevented about three model calls rather than one wrong answer - a cost argument, paid for with a measurable increase in false-block exposure. Full history in evaluation/results/relevance gate history.md ."
+  },
+  {
+    "kind": "page",
+    "topic": "gates",
+    "depth": "large",
+    "title": "The relevance gates",
+    "heading": "Gates and the reranker",
+    "anchor": "gates-and-the-reranker",
+    "text": "Gates and the reranker Both gates compare cross-encoder logits. With USE RERANKER = yes turned off there are no logits, so the gates stand down - fused RRF scores are about 0.03 for everything and carry no absolute meaning, so gating on them would be arbitrary. Educational and research tool. Not medical advice, not for diagnosis or treatment planning, and not clinically validated."
+  },
+  {
+    "kind": "page",
+    "topic": "configuration",
+    "depth": "large",
+    "title": "Configuration reference",
+    "heading": "Configuration reference",
+    "anchor": "configuration-reference",
+    "text": "Generated from the configuration models themselves. A test fails if a setting exists without documentation, or if documentation names a setting that no longer exists. Secret-bearing fields - anything whose name contains a KEY , TOKEN , SECRET or PASSWORD segment - are excluded by name rather than by being remembered, so a credential added later is excluded by default. Educational and research tool. Not medical advice, not for diagnosis or treatment planning, and not clinically validated."
+  },
+  {
+    "kind": "page",
+    "topic": "configuration",
+    "depth": "large",
+    "title": "Configuration reference",
+    "heading": "Service settings",
+    "anchor": "service-settings",
+    "text": "Service settings Generated from service/core/config.py::Settings (pydantic-settings). Every variable is read from the environment with the CONSOLE prefix. Variable Type Default What it affects --- --- --- --- CONSOLE ADMIN TOKEN HASHES str (empty) Comma-separated SHA-256 hashes of admin tokens. CONSOLE API PREFIX str /api/v1 URL prefix for the versioned API. Health and metrics endpoints are deliberately outside it so a load balancer probe does not move when the API version does. CONSOLE CACHE ENABLED bool True Whether to use the answer cache at all. Disabled automatically when no Redis URL is configured. CONSOLE CACHE TTL SECONDS int 86400 Answer-cache entry lifetime. A backstop only: the cache key includes the index version, config fingerprint, prompt version and model, so a rebuild or prompt edit invalidates entries immediately regardless of this value. CONSOLE CORS ORIGINS str http://localhost:5173 Comma-separated allowlist. Never ' ' when credentials are used. CONSOLE DATABASE URL str sqlite+pysqlite:///./data/console.db PostgreSQL in any deployed environment. SQLite is permitted for local development only, and production rejects it. CONSOLE DB ECHO bool False Log every SQL sta"
+  },
+  {
+    "kind": "page",
+    "topic": "configuration",
+    "depth": "large",
+    "title": "Configuration reference",
+    "heading": "Retrieval configuration",
+    "anchor": "retrieval-configuration",
+    "text": "Retrieval configuration Generated from src/config.py::Config . These are the constants every published measurement was taken under; the cache key includes a fingerprint of them, so changing one invalidates cached answers rather than mixing two configurations' output. Constant Value Stage --- --- --- ABSOLUTE FLOOR -8.0 relevance gate 2 ANTHROPIC MODEL claude-sonnet-5 ARCHIVE DIR NAME archived BM25 FILE bm25.pkl BM25 TOP K 20 sparse retrieval CHUNK OVERLAP TOKENS 40 chunking CHUNK SIZE TOKENS 220 chunking CONTEXT ORDERING reranked CONVEX ALPHA 0.5 CROSS ENCODER MODEL cross-encoder/ms-marco-MiniLM-L-6-v2 reranking DECOMPOSITION ANCHOR MAX WORDS 6 DECOMPOSITION LLM FALLBACK False DECOMPOSITION MAX SUB QUESTIONS 4 DECOMPOSITION MIN CLAUSE WORDS 3 DECOMPOSITION MIN STANDALONE WORDS 3 DEDUPE THRESHOLD 0.85 EMBEDDING BATCH SIZE 32 indexing EMBEDDING MODEL sentence-transformers/all-MiniLM-L6-v2 dense retrieval EVAL K 5 FACTOR MIN FACTORS 2 FAISS INDEX FILE faiss.index FINAL TOP K 5 context assembly FUSION METHOD rrf GEMINI MAX RETRIES 2 GEMINI MODEL gemini-flash-lite-latest GEMINI THINKING HEADROOM 2048 GEMINI THINKING LEVEL low LLM MAX TOKENS 1200 LLM PROVIDER gemini LLM TEMPERATURE 0.1 M"
+  },
+  {
+    "kind": "page",
+    "topic": "api",
+    "depth": "large",
+    "title": "API reference",
+    "heading": "API reference",
+    "anchor": "api-reference",
+    "text": "Every response carries request id and index version . Errors share one envelope: error , message , details , request id , retry after seconds . Auth is two roles behind hashed bearer tokens. With no tokens configured the service runs in open viewer mode: query and browse are open, admin returns 403, and a warning is logged at startup. Settings refuses to start in production without tokens. Educational and research tool. Not medical advice, not for diagnosis or treatment planning, and not clinically validated. Generated from the OpenAPI 3.1.0 schema that the service serves. Not hand-written: a hand-written API reference drifts from the API silently, and the TypeScript client is generated from this same schema. ClinicalRAG Console API v1.0.0"
+  },
+  {
+    "kind": "page",
+    "topic": "api",
+    "depth": "large",
+    "title": "API reference",
+    "heading": "`GET /api/v1/admin/feedback`",
+    "anchor": "get-api-v1-admin-feedback",
+    "text": "GET /api/v1/admin/feedback Feedback queue (admin) Submitted feedback with per-category counts and mean ratings. Comments are always stored redacted, regardless of the question text-logging flag. Parameter In Required Description --- --- --- --- limit query no Responses: 200 , 401 , 403 , 422 , 429 , 503"
+  },
+  {
+    "kind": "page",
+    "topic": "api",
+    "depth": "large",
+    "title": "API reference",
+    "heading": "`GET /api/v1/admin/queries`",
+    "anchor": "get-api-v1-admin-queries",
+    "text": "GET /api/v1/admin/queries Query aggregates and redacted recent queries (admin) question text is null throughout unless CONSOLE LOG QUESTION TEXT is enabled, and redacted when present. The default stores only a question hash - see docs/adr/0004-log-privacy.md. Parameter In Required Description --- --- --- --- window hours query no limit query no Responses: 200 , 401 , 403 , 422 , 429 , 503"
+  },
+  {
+    "kind": "page",
+    "topic": "api",
+    "depth": "large",
+    "title": "API reference",
+    "heading": "`POST /api/v1/admin/reload-index`",
+    "anchor": "post-api-v1-admin-reload-index",
+    "text": "POST /api/v1/admin/reload-index Atomically swap in a new index (admin) Loads the new index, verifies it answers a known-answerable question, and only then promotes it in a single assignment. If any step fails the previous index is still serving and nothing changed - so a failed reload is safe, and swapped: false means exactly that. Responses: 200 , 401 , 403 , 422 , 503"
+  },
+  {
+    "kind": "page",
+    "topic": "api",
+    "depth": "large",
+    "title": "API reference",
+    "heading": "`GET /api/v1/admin/runtime`",
+    "anchor": "get-api-v1-admin-runtime",
+    "text": "GET /api/v1/admin/runtime Executor, cache and mode state (admin) What the Operations page needs that is not a Prometheus metric: queue depth, in-flight count, rejection counts, and whether the service is in full or retrieval-only mode. Responses: 200 , 401 , 403"
+  },
+  {
+    "kind": "page",
+    "topic": "api",
+    "depth": "large",
+    "title": "API reference",
+    "heading": "`GET /api/v1/chunks/{chunk_id}`",
+    "anchor": "get-api-v1-chunks-chunk-id",
+    "text": "GET /api/v1/chunks/{chunk id} One chunk, as indexed Returns the chunk body and, separately, the contextually-prefixed indexed text that was actually embedded and BM25-tokenized. The two differ, and the difference explains retrievals the bare body does not. Parameter In Required Description --- --- --- --- chunk id path yes Responses: 200 , 401 , 404 , 422 , 429"
+  },
+  {
+    "kind": "page",
+    "topic": "api",
+    "depth": "large",
+    "title": "API reference",
+    "heading": "`GET /api/v1/corpus/facets`",
+    "anchor": "get-api-v1-corpus-facets",
+    "text": "GET /api/v1/corpus/facets Distinct filter values for the corpus table Small lists of tier, cancer-type, source and licence values. Exists so the UI can populate filter dropdowns without downloading the corpus to derive them. Responses: 200 , 401 , 429"
+  },
+  {
+    "kind": "page",
+    "topic": "api",
+    "depth": "large",
+    "title": "API reference",
+    "heading": "`GET /api/v1/corpus/stats`",
+    "anchor": "get-api-v1-corpus-stats",
+    "text": "GET /api/v1/corpus/stats Corpus composition and index info Document and chunk counts by tier, cancer type, source and licence, plus the index version and the embedding model. These are aggregates computed from the loaded index, not a corpus dump. Responses: 200 , 401 , 429"
+  },
+  {
+    "kind": "page",
+    "topic": "api",
+    "depth": "large",
+    "title": "API reference",
+    "heading": "`GET /api/v1/documents`",
+    "anchor": "get-api-v1-documents",
+    "text": "GET /api/v1/documents Browse the corpus Server-paginated and server-filtered. page size is capped at 100; the browser never receives a full-corpus payload. Parameter In Required Description --- --- --- --- tier query no cancer type query no source query no license query no search query no page query no page size query no sort query no order query no Responses: 200 , 401 , 422 , 429"
+  },
+  {
+    "kind": "page",
+    "topic": "api",
+    "depth": "large",
+    "title": "API reference",
+    "heading": "`GET /api/v1/documents/{document_id}`",
+    "anchor": "get-api-v1-documents-document-id",
+    "text": "GET /api/v1/documents/{document id} One document's metadata Metadata and provenance for a single document: its tier, source URL, licence, cancer-type label, word and chunk counts. The chunks themselves are a separate paginated endpoint. Parameter In Required Description --- --- --- --- document id path yes Responses: 200 , 401 , 404 , 422 , 429"
+  },
+  {
+    "kind": "page",
+    "topic": "api",
+    "depth": "large",
+    "title": "API reference",
+    "heading": "`GET /api/v1/documents/{document_id}/chunks`",
+    "anchor": "get-api-v1-documents-document-id-chunks",
+    "text": "GET /api/v1/documents/{document id}/chunks A page of one document's chunks Server-side paginated, because a document in this corpus can hold several hundred chunks and the browser is never sent a whole document's worth. Each chunk carries the indexed text actually embedded, which differs from text by the contextual title and section prefix. Parameter In Required Description --- --- --- --- document id path yes page query no page size query no Responses: 200 , 401 , 404 , 422 , 429"
+  },
+  {
+    "kind": "page",
+    "topic": "api",
+    "depth": "large",
+    "title": "API reference",
+    "heading": "`GET /api/v1/eval/runs`",
+    "anchor": "get-api-v1-eval-runs",
+    "text": "GET /api/v1/eval/runs List evaluation runs Evaluation runs recorded in the database, newest first. A run is a stored snapshot of a metrics script's output together with the config and index version it was measured under - without those a number cannot be compared with any other number. Responses: 200 , 401 , 429"
+  },
+  {
+    "kind": "page",
+    "topic": "api",
+    "depth": "large",
+    "title": "API reference",
+    "heading": "`GET /api/v1/eval/runs/{run_id}`",
+    "anchor": "get-api-v1-eval-runs-run-id",
+    "text": "GET /api/v1/eval/runs/{run id} One evaluation run, with its config snapshot Metrics carry their sample size and, where the source file provides one, a 95% confidence interval labelled with its KIND - Wilson for proportions, mean for averages of per-question fractions. Fields the contract does not model are returned under raw so the UI can show a value rather than a default. Parameter In Required Description --- --- --- --- run id path yes Responses: 200 , 401 , 404 , 422 , 429"
+  },
+  {
+    "kind": "page",
+    "topic": "api",
+    "depth": "large",
+    "title": "API reference",
+    "heading": "`POST /api/v1/feedback`",
+    "anchor": "post-api-v1-feedback",
+    "text": "POST /api/v1/feedback Rate an answer Attaches a rating to a previous answer by its request id . The comment is redacted before storage and is subject to the same retention window as the query log. Responses: 200 , 401 , 422 , 429 , 500"
+  },
+  {
+    "kind": "page",
+    "topic": "api",
+    "depth": "large",
+    "title": "API reference",
+    "heading": "`POST /api/v1/query`",
+    "anchor": "post-api-v1-query",
+    "text": "POST /api/v1/query Answer a question with the full pipeline Runs retrieval and, when a language model is available, generates a grounded answer. The answer text is returned VERBATIM - tier headings, citation markers, refusal sentence and enforced closing lines included. When no model is configured or the model fails, this returns 200 with mode: retrieval only and a populated generation unavailable , never an error: the retrieval half of the system is the half with measured results. Responses: 200 , 401 , 422 , 429 , 500 , 503"
+  },
+  {
+    "kind": "page",
+    "topic": "api",
+    "depth": "large",
+    "title": "API reference",
+    "heading": "`POST /api/v1/retrieve`",
+    "anchor": "post-api-v1-retrieve",
+    "text": "POST /api/v1/retrieve Retrieval only - no language model is called Runs one retrieval method, or all four side by side over the same question. With all , rank movement gives each chunk's rank under every method, which is the project's central demonstration. No language model is called on this path at all, so it is unaffected by quota and costs nothing but local CPU. Responses: 200 , 401 , 422 , 429 , 500 , 503"
+  },
+  {
+    "kind": "page",
+    "topic": "api",
+    "depth": "large",
+    "title": "API reference",
+    "heading": "`GET /healthz`",
+    "anchor": "get-healthz",
+    "text": "GET /healthz Liveness - cheap, no dependencies Answers as long as the process is running. It touches no dependency and does not go through the bounded executor, so a saturated service still answers it - a liveness probe that queues behind retrieval gets the container killed exactly when it is busiest. Responses: 200"
+  },
+  {
+    "kind": "page",
+    "topic": "api",
+    "depth": "large",
+    "title": "API reference",
+    "heading": "`GET /metrics`",
+    "anchor": "get-metrics",
+    "text": "GET /metrics Prometheus metrics Prometheus text exposition. Carries request counts and latency by endpoint, per-stage retrieval histograms, refusals by gate llm, invalid-citation and disclaimer-added counts, LLM errors and 429s, cache hit ratio and queue depth. Responses: 200"
+  },
+  {
+    "kind": "page",
+    "topic": "api",
+    "depth": "large",
+    "title": "API reference",
+    "heading": "`GET /readyz`",
+    "anchor": "get-readyz",
+    "text": "GET /readyz Readiness - index loaded and models warmed Ready means the index is loaded AND the bi-encoder and cross-encoder have run at least once. Reporting ready before the models are warm sends the first real request into a 30-second model load. Retrieval-only mode is ready: a missing language model is a mode, not an outage. Responses: 200 , 503"
+  },
+  {
+    "kind": "page",
+    "topic": "index-lifecycle",
+    "depth": "large",
+    "title": "Index lifecycle",
+    "heading": "Building",
+    "anchor": "building",
+    "text": "Building scripts/build index.py : ingest, chunk, embed, write FAISS, write BM25. Measured stages: Stage Seconds Peak RSS --- ---: ---: 1. ingest 1.7 168 MB 2. chunk 74.8 456 MB 3. embed 1,991.7 903 MB 4. faiss index 21.2 1,182 MB 5. bm25 index 46.6 2,130 MB total 2,140.0 2,136 MB Embedding dominates and is checkpointed, so an interrupted build resumes rather than restarts."
+  },
+  {
+    "kind": "page",
+    "topic": "index-lifecycle",
+    "depth": "large",
+    "title": "Index lifecycle",
+    "heading": "Versioning",
+    "anchor": "versioning",
+    "text": "Versioning 5ebca85c362e1f9a, derived rather than stored: a hash of the ingestion manifest's document entries plus the chunk count plus the embedding model name ( src/index identity.py ). Derived, so it cannot go stale relative to the index it names. It is deliberately not a function of which vector backend is serving - two backends over one corpus describe one corpus. It appears on every API response and in every answer-cache key alongside the config fingerprint, the prompt version and the model name. A rebuild therefore invalidates the cache by construction rather than by a flush."
+  },
+  {
+    "kind": "page",
+    "topic": "index-lifecycle",
+    "depth": "large",
+    "title": "Index lifecycle",
+    "heading": "Staging and swapping",
+    "anchor": "staging-and-swapping",
+    "text": "Staging and swapping The Postgres projection keys chunks on (index version, chunk id) so two versions coexist. scripts/load corpus to db.py writes the new version's rows, verifies them, and only then marks the version active. The previous version serves throughout. Verification is three checks: 1. chunk count against index.ntotal ; 2. sampled positions readable and unit-norm; 3. a sample of chunks re-embedded and compared with the stored vector. The third is the only one that can catch a metadata list that is intact but shifted - the failure that would make every citation point at its neighbour while nothing appears broken. The first version of this check self-searched instead, which failed on a healthy index because of duplicate vectors and could not have caught a shift. On any mismatch the loader refuses to activate and records why."
+  },
+  {
+    "kind": "page",
+    "topic": "index-lifecycle",
+    "depth": "large",
+    "title": "Index lifecycle",
+    "heading": "Swapping at runtime",
+    "anchor": "swapping-at-runtime",
+    "text": "Swapping at runtime POST /api/v1/admin/reload-index loads the new index, runs a known-answerable question against it, and promotes it in a single assignment only if that passes. swapped: false means nothing changed and the previous index served every request."
+  },
+  {
+    "kind": "page",
+    "topic": "index-lifecycle",
+    "depth": "large",
+    "title": "Index lifecycle",
+    "heading": "Rolling back",
+    "anchor": "rolling-back",
+    "text": "Rolling back Reload the previous index directory. The cache needs no action: entries for a version you roll back to are still valid, because they were produced by exactly that index, config and prompt. Educational and research tool. Not medical advice, not for diagnosis or treatment planning, and not clinically validated."
+  },
+  {
+    "kind": "page",
+    "topic": "changelog",
+    "depth": "large",
+    "title": "Changelog",
+    "heading": "Changelog",
+    "anchor": "changelog",
+    "text": "Phases, each with the measurement that justified it. Dates are the measurement dates; the current index is 5ebca85c362e1f9a, built 07 November 2026."
+  },
+  {
+    "kind": "page",
+    "topic": "changelog",
+    "depth": "large",
+    "title": "Changelog",
+    "heading": "Scale-up: 24 to 4,167 documents",
+    "anchor": "scale-up-24-to-4-167-documents",
+    "text": "Scale-up: 24 to 4,167 documents Five tiers, all real documents with per-document provenance. Build 36 minutes. Retrieval p95 1.789 s p95 against a 1.5 s target (MISSED, n=120 queries) - the target was missed, and the dominant stage is reranking, which does not scale with the corpus. Regressions: 2 of 32 (6.25%). Both are multi-factor questions where a general summary was displaced by the drug label for the exact drug the question's marker implies. Found: PDQ tier contamination - 115 of 197 patient-facing documents held health-professional text, caught by reading a generated answer's source list. Then manifest loss on the partial re-fetch, caught by the integrity test added after the first bug."
+  },
+  {
+    "kind": "page",
+    "topic": "changelog",
+    "depth": "large",
+    "title": "Changelog",
+    "heading": "Console: API and dashboard",
+    "anchor": "console-api-and-dashboard",
+    "text": "Console: API and dashboard FastAPI service plus React dashboard, with the pipeline read-only. Parity asserted over 20 fixed questions. Found: the API reported a required closing line on a gate refusal that correctly does not carry one. Also an admission-control defect - the executor caps queue depth, not latency, so at capacity 20 ten concurrent /query requests were all admitted and 38% hit the client's timeout with nothing shed. CONSOLE QUEUE MAX lowered from 16 to 4; served p50 dropped from 41 s to 10 s."
+  },
+  {
+    "kind": "page",
+    "topic": "changelog",
+    "depth": "large",
+    "title": "Changelog",
+    "heading": "Pluggable vector backend",
+    "anchor": "pluggable-vector-backend",
+    "text": "Pluggable vector backend A VectorStore seam with FAISS (default) and Qdrant. Under exact search the two agreed on every determined ranking decision across 300 queries; under Qdrant's default HNSW graph 63 of 300 returned a lower-scoring chunk. FAISS kept. Found: the FAISS wrapper rebuilt an 85,153-entry position map inside every search - more than the scan itself - detected because two measurements of the same search disagreed."
+  },
+  {
+    "kind": "page",
+    "topic": "changelog",
+    "depth": "large",
+    "title": "Changelog",
+    "heading": "Corpus projection",
+    "anchor": "corpus-projection",
+    "text": "Corpus projection Four tables loaded from the built index, idempotent on content hash, with the alignment check above. The in-memory reader is faster per query at this corpus size; the projection wins on memory and startup, and that is reported rather than inverted. Found: index version had two different definitions returning different strings for the same corpus."
+  },
+  {
+    "kind": "page",
+    "topic": "changelog",
+    "depth": "large",
+    "title": "Changelog",
+    "heading": "This reference section",
+    "anchor": "this-reference-section",
+    "text": "This reference section Content as versioned markdown with typed placeholders resolved at build time. The build refuses hand-typed facts, unlabelled evaluation numbers, and any figure that collapses the two refusal layers into one. Found: three of its own rules fired on its own first draft, and the secret guard matched CHUNK SIZE TOKENS as a credential because it substring-matched \"TOKEN\". Educational and research tool. Not medical advice, not for diagnosis or treatment planning, and not clinically validated."
+  },
+  {
+    "kind": "glossary",
+    "topic": "glossary",
+    "depth": "small",
+    "title": "chunk",
+    "heading": "chunk",
+    "anchor": "chunk",
+    "text": "A passage of one document, usually a few hundred words, cut at a section boundary. Search returns chunks, not whole documents."
+  },
+  {
+    "kind": "glossary",
+    "topic": "glossary",
+    "depth": "small",
+    "title": "indexed text",
+    "heading": "indexed text",
+    "anchor": "indexed-text",
+    "text": "The version of a chunk that gets searched: the document title and section heading added in front of the passage body."
+  },
+  {
+    "kind": "glossary",
+    "topic": "glossary",
+    "depth": "small",
+    "title": "tier",
+    "heading": "tier",
+    "anchor": "tier",
+    "text": "Which kind of source a document came from - patient information, a clinical reference, a drug label, a research article or a trial record. Answers are grouped by tier so you can see what kind of source each claim rests on."
+  },
+  {
+    "kind": "glossary",
+    "topic": "glossary",
+    "depth": "small",
+    "title": "tier heading",
+    "heading": "tier heading",
+    "anchor": "tier-heading",
+    "text": "The heading in an answer that says which kind of source the text under it came from, such as \"What the Clinical Reference States\"."
+  },
+  {
+    "kind": "glossary",
+    "topic": "glossary",
+    "depth": "small",
+    "title": "citation",
+    "heading": "citation",
+    "anchor": "citation",
+    "text": "A bracketed number like [3] in an answer. It points at one of the numbered passages that were given to the model, listed under the answer."
+  },
+  {
+    "kind": "glossary",
+    "topic": "glossary",
+    "depth": "small",
+    "title": "context block",
+    "heading": "context block",
+    "anchor": "context-block",
+    "text": "One numbered passage handed to the model when it writes an answer. The numbers in brackets in the answer refer to these."
+  },
+  {
+    "kind": "glossary",
+    "topic": "glossary",
+    "depth": "small",
+    "title": "uncited block",
+    "heading": "uncited block",
+    "anchor": "uncited-block",
+    "text": "A passage that was given to the model but not referred to in the answer. This is normal and not a fault."
+  },
+  {
+    "kind": "glossary",
+    "topic": "glossary",
+    "depth": "small",
+    "title": "dense retrieval",
+    "heading": "dense retrieval",
+    "anchor": "dense-retrieval",
+    "text": "Finding passages by meaning rather than by exact words, by comparing numeric representations of text."
+  },
+  {
+    "kind": "glossary",
+    "topic": "glossary",
+    "depth": "small",
+    "title": "BM25",
+    "heading": "BM25",
+    "anchor": "bm25",
+    "text": "Keyword search. It ranks passages by how often your exact words appear in them, adjusted for how common those words are overall."
+  },
+  {
+    "kind": "glossary",
+    "topic": "glossary",
+    "depth": "small",
+    "title": "hybrid retrieval",
+    "heading": "hybrid retrieval",
+    "anchor": "hybrid-retrieval",
+    "text": "Running keyword search and meaning-based search together and combining their rankings."
+  },
+  {
+    "kind": "glossary",
+    "topic": "glossary",
+    "depth": "small",
+    "title": "Reciprocal Rank Fusion",
+    "heading": "Reciprocal Rank Fusion",
+    "anchor": "rrf",
+    "text": "The method used to merge two ranked lists of results into one, using each result's position in each list rather than its score."
+  },
+  {
+    "kind": "glossary",
+    "topic": "glossary",
+    "depth": "small",
+    "title": "reranker (cross-encoder)",
+    "heading": "reranker (cross-encoder)",
+    "anchor": "reranker",
+    "text": "A second, slower model that re-scores the shortlist by reading each passage together with the question."
+  },
+  {
+    "kind": "glossary",
+    "topic": "glossary",
+    "depth": "small",
+    "title": "relevance gate",
+    "heading": "relevance gate",
+    "anchor": "relevance-gate",
+    "text": "A check in the code that refuses to answer when the best passage found is not relevant enough. It decides before the language model is asked anything."
+  },
+  {
+    "kind": "glossary",
+    "topic": "glossary",
+    "depth": "small",
+    "title": "POOL_FLOOR",
+    "heading": "POOL_FLOOR",
+    "anchor": "pool-floor",
+    "text": "The minimum score the best passage must reach before the system will attempt an answer. Currently -3."
+  },
+  {
+    "kind": "glossary",
+    "topic": "glossary",
+    "depth": "small",
+    "title": "gate-only refusal",
+    "heading": "gate-only refusal",
+    "anchor": "gate-only-refusal",
+    "text": "A refusal decided by the code's score check, before the language model was asked anything."
+  },
+  {
+    "kind": "glossary",
+    "topic": "glossary",
+    "depth": "small",
+    "title": "end-to-end refusal",
+    "heading": "end-to-end refusal",
+    "anchor": "end-to-end-refusal",
+    "text": "Any refusal the reader actually sees - whether the code's score check refused, or the model declined after reading the passages."
+  },
+  {
+    "kind": "glossary",
+    "topic": "glossary",
+    "depth": "small",
+    "title": "grounding",
+    "heading": "grounding",
+    "anchor": "grounding",
+    "text": "The rule that every factual statement in an answer must come from a supplied passage, with a citation pointing at it."
+  },
+  {
+    "kind": "glossary",
+    "topic": "glossary",
+    "depth": "small",
+    "title": "closing line (disclaimer)",
+    "heading": "closing line (disclaimer)",
+    "anchor": "closing-line",
+    "text": "The fixed sentence at the end of an answer that says what the answer is not - for example, that it describes documented approaches rather than a recommendation."
+  },
+  {
+    "kind": "glossary",
+    "topic": "glossary",
+    "depth": "small",
+    "title": "Recall@K",
+    "heading": "Recall@K",
+    "anchor": "recall-at-k",
+    "text": "Out of the questions asked, how often the right document appeared in the top K results."
+  },
+  {
+    "kind": "glossary",
+    "topic": "glossary",
+    "depth": "small",
+    "title": "Precision@K",
+    "heading": "Precision@K",
+    "anchor": "precision-at-k",
+    "text": "Out of the results returned, what fraction were relevant."
+  },
+  {
+    "kind": "glossary",
+    "topic": "glossary",
+    "depth": "small",
+    "title": "MRR",
+    "heading": "MRR",
+    "anchor": "mrr",
+    "text": "Mean Reciprocal Rank: a score that rewards putting the right result first rather than merely somewhere in the list."
+  },
+  {
+    "kind": "glossary",
+    "topic": "glossary",
+    "depth": "small",
+    "title": "confidence interval",
+    "heading": "confidence interval",
+    "anchor": "confidence-interval",
+    "text": "A range around a measured number showing how much it could move if the questions had been slightly different. Narrow means more certain."
+  },
+  {
+    "kind": "glossary",
+    "topic": "glossary",
+    "depth": "small",
+    "title": "synthetic questions",
+    "heading": "synthetic questions",
+    "anchor": "synthetic-questions",
+    "text": "Questions written by a language model from a passage, rather than by a person. Useful for scale, but easier than real questions."
+  },
+  {
+    "kind": "glossary",
+    "topic": "glossary",
+    "depth": "small",
+    "title": "index version",
+    "heading": "index version",
+    "anchor": "index-version",
+    "text": "A short code identifying exactly which built corpus answered your question. Currently 5ebca85c362e1f9a."
+  },
+  {
+    "kind": "glossary",
+    "topic": "glossary",
+    "depth": "small",
+    "title": "embedding",
+    "heading": "embedding",
+    "anchor": "embedding",
+    "text": "A list of numbers representing a piece of text's meaning, so that texts can be compared numerically."
+  },
+  {
+    "kind": "glossary",
+    "topic": "glossary",
+    "depth": "small",
+    "title": "cosine similarity",
+    "heading": "cosine similarity",
+    "anchor": "cosine-similarity",
+    "text": "A number from -1 to 1 saying how similar two pieces of text are by meaning. Higher is more similar."
+  },
+  {
+    "kind": "glossary",
+    "topic": "glossary",
+    "depth": "small",
+    "title": "FAISS",
+    "heading": "FAISS",
+    "anchor": "faiss",
+    "text": "The library that stores the numeric representations of passages and finds the closest ones to a question."
+  },
+  {
+    "kind": "glossary",
+    "topic": "glossary",
+    "depth": "small",
+    "title": "HNSW",
+    "heading": "HNSW",
+    "anchor": "hnsw",
+    "text": "A faster way to search numeric representations that can occasionally miss the true closest match."
+  },
+  {
+    "kind": "glossary",
+    "topic": "glossary",
+    "depth": "small",
+    "title": "decomposition",
+    "heading": "decomposition",
+    "anchor": "decomposition",
+    "text": "Splitting a question that asks several things into separate searches, one per part."
+  },
+  {
+    "kind": "glossary",
+    "topic": "glossary",
+    "depth": "small",
+    "title": "factor and value",
+    "heading": "factor and value",
+    "anchor": "factor-value-rule",
+    "text": "A factor is something like \"HER2 status\"; a value is \"HER2-positive\". Content about one value does not apply to another."
+  },
+  {
+    "kind": "glossary",
+    "topic": "glossary",
+    "depth": "small",
+    "title": "section role",
+    "heading": "section role",
+    "anchor": "section-role",
+    "text": "A normalised label for what a passage is about - dosing, warnings, eligibility criteria and so on - regardless of how its heading was worded."
+  },
+  {
+    "kind": "glossary",
+    "topic": "glossary",
+    "depth": "small",
+    "title": "top-k",
+    "heading": "top-k",
+    "anchor": "top-k",
+    "text": "How many results a search step keeps. Larger means more candidates considered and more work done."
+  },
+  {
+    "kind": "glossary",
+    "topic": "glossary",
+    "depth": "small",
+    "title": "retrieval-only mode",
+    "heading": "retrieval-only mode",
+    "anchor": "retrieval-only-mode",
+    "text": "When no language model is available, the system still shows you the passages it found, with a notice that no answer was written."
+  }
+]

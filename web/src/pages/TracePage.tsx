@@ -5,6 +5,7 @@ import { api, type QueryResponse } from "../api/client";
 import { Badge, Button, Card, Stat, Table, Td, Th } from "../components/Primitives";
 import { Empty, ErrorState, Loading, NotAvailable } from "../components/States";
 import { formatMs, formatScore, tierLabel } from "../lib/format";
+import { HelpButton } from "../reference/HelpPanel";
 
 /**
  * The evidence trace: for one question, every chunk the pipeline considered,
@@ -202,12 +203,24 @@ function TraceView({ response }: { response: QueryResponse }) {
               <Th numeric>#</Th>
               <Th>Document / section</Th>
               <Th>Tier</Th>
-              <Th numeric>Dense rank</Th>
-              <Th numeric>BM25 rank</Th>
+              <Th numeric>
+                Dense rank
+                <HelpButton term="dense-retrieval" label="dense rank" />
+              </Th>
+              <Th numeric>
+                BM25 rank
+                <HelpButton term="bm25" label="BM25 rank" />
+              </Th>
               <Th numeric>Vector score</Th>
               <Th numeric>BM25 score</Th>
-              <Th numeric>RRF</Th>
-              <Th numeric>Rerank</Th>
+              <Th numeric>
+                RRF
+                <HelpButton term="rrf" label="the RRF score" />
+              </Th>
+              <Th numeric>
+                Rerank
+                <HelpButton term="reranker" label="the rerank score" />
+              </Th>
               <Th>In prompt</Th>
             </tr>
           }

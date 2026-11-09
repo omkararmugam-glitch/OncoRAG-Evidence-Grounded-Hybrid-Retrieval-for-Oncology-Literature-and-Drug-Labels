@@ -18,6 +18,7 @@ import { Badge, Button, Card, Stat, Table, Td, Th } from "../components/Primitiv
 import { ErrorState, Loading, NotAvailable } from "../components/States";
 import { PrivacyFirstUseNotice } from "../components/SafetyNotice";
 import { formatMs, formatScore, tierLabel } from "../lib/format";
+import { HelpButton } from "../reference/HelpPanel";
 
 /**
  * Example questions.
@@ -219,6 +220,21 @@ function AnswerView({
                 {response.refusal.by === "gate"
                   ? "refused in code by the relevance gate"
                   : "the model reported insufficient documentation"}
+                {/* Which LAYER refused is the thing most worth explaining
+                    here: the two measure different things and are reported
+                    separately everywhere in this project. */}
+                <HelpButton
+                  term={
+                    response.refusal.by === "gate"
+                      ? "gate-only-refusal"
+                      : "end-to-end-refusal"
+                  }
+                  label={
+                    response.refusal.by === "gate"
+                      ? "a gate refusal"
+                      : "a refusal by the model"
+                  }
+                />
               </p>
               {response.refusal.reason ? (
                 <p className="mt-1 text-muted">{response.refusal.reason}</p>
@@ -301,7 +317,10 @@ function AnswerView({
                 <ul className="mt-2 space-y-1 text-sm">
                   {(response.sections_included ?? []).map((section) => (
                     <li key={section.tier} className="flex items-baseline justify-between gap-2">
-                      <span>{section.heading}</span>
+                      <span>
+                        {section.heading}
+                        <HelpButton term="tier-heading" label="a tier heading" />
+                      </span>
                       <span className="tabular-nums text-xs text-muted">
                         {formatScore(section.best_score)}
                       </span>

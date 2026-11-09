@@ -1,5 +1,6 @@
 import Markdown from "react-markdown";
 import type { ContextBlockRef } from "../api/client";
+import { HelpButton } from "../reference/HelpPanel";
 
 /**
  * Renders a generated answer.
@@ -105,6 +106,16 @@ function augmentCitations(
           >
             {block.source_tier.replace(/_/g, " ")}
           </button>,
+        );
+        // A "?" beside the first chip of each marker, explaining what a
+        // citation IS rather than what this one points at. Placed outside the
+        // chip so the chip's own click target stays a single action.
+        parts.push(
+          <HelpButton
+            key={`${nodeIndex}-${match.index}-${number}-help`}
+            term="citation"
+            label="a citation"
+          />,
         );
       }
       lastIndex = match.index + match[0].length;

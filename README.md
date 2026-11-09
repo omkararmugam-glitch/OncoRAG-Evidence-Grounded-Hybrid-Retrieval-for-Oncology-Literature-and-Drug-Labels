@@ -15,7 +15,7 @@ database, no Docker — by design.
 **Scale (default oncology corpus):** 4,167 documents across 5 tiers → 85,153 chunks, 9,484,703 indexed words ·
 16 cancer types, largest 11.2% of the corpus ·
 24-question regression sweep · 150+ chunk-grounded, 22 unanswerable and 10
-multi-factor evaluation questions · 969 unit tests. Every document is
+multi-factor evaluation questions · 980 unit tests. Every document is
 about cancer; nothing else is indexed. Every document is real published text
 with its source URL and licence recorded. Numbers: [`SCALE_REPORT.md`](evaluation/results/SCALE_REPORT.md).
 
@@ -232,7 +232,7 @@ python scripts/query.py                    # 2. interactive demo
 python scripts/coverage_sweep.py --no-llm  # 3. is every document reachable? (24 questions)
 python scripts/oncology_eval.py            # 4. multi-factor answers + out-of-corpus refusal
                                            #    (live LLM calls; full answer text saved)
-python -m pytest                           # 5. 969 unit tests (plus 164 integration)
+python -m pytest                           # 5. 980 unit tests (plus 174 integration)
 
 # Corpus builders - only needed to (re)fetch source documents
 python scripts/fetch_pdq.py                # NCI PDQ patient + professional summaries
@@ -1509,7 +1509,7 @@ near-misses to one that is:
 ## 8. Testing
 
 ```powershell
-python -m pytest              # 805 fast tests, ~14s (164 integration tests deselected)
+python -m pytest              # 980 fast tests, ~55s (174 integration tests deselected)
 python -m pytest -k rrf       # one module
 ```
 
@@ -1528,6 +1528,15 @@ python -m pytest -k rrf       # one module
 | `test_abstention.py` | Gate refusals counted as refusals (not errors), infrastructure failures excluded rather than scored, gate-only and end-to-end rates computed as separate quantities, and the checker and every answer prompt sharing one exact refusal sentence |
 | `test_pdq_cleaner.py` | Citation groups removed so no bracketed number survives, evidence levels kept unbracketed, reference lists / key points / figures / boilerplate dropped, rowspan fill, footnote markers not fused, nested lists inside wrapper divs, metadata, water-filled budget spent but never exceeded, no empty headings from starvation, **the NSCLC misattribution chain** (orphaned lead-in, fallback taking a whole unit) |
 | `test_clinical_factors.py` | Stage / biomarker / treatment-history forms, short receptor tokens need a status, near-miss cancers (SCLC, CLL) not anchored to NSCLC / AML, anchor-vs-section factors, single-factor queries, off-cancer filter, status- and history-aware combination evidence, the connection check, factor routing through the pipeline, and budget-before-reorder context truncation |
+| `test_corpus_fetch.py` | The shared fetch machinery that decides what enters the corpus: licence filtering, English detection, retraction detection, content-hash dedup, resume behaviour, the quota split — the failures here admit a non-redistributable article or 300 copies of one trial record without crashing anything |
+| `test_corpus_integrity.py` | Checks on the documents actually on disk, written after a fetcher bug put health-professional text into the patient tier for 115 of 197 documents and every other guard looked elsewhere |
+| `test_new_tiers.py` | The two scale-up tiers, and — the test that matters most — `test_existing_tiers_chunk_identically`, which re-derives the three original tiers' chunking and compares it byte for byte with the pre-scale-up baseline, because "additive" is a claim about the old documents |
+| `test_new_cleaners.py` | Europe PMC JATS, ClinicalTrials.gov JSON, DailyMed SPL and MedlinePlus, each fixture carrying the specific real-data quirk that makes the cleaner more than a tag-stripper (`<xref>` markers fusing into "survival improved 1213", markdown-escaped `50 mg/m\^2`) |
+| `test_new_tier_safety.py` | The two failure modes specific to the scale-up tiers: a single study's result written as established fact, and a trial record's eligibility list read as a personal assessment — the sharpest risk in the corpus |
+| `test_scale_infrastructure.py` | Resumable embedding, the measurement helpers, the cancer-type registry. The staleness checks are tested one at a time because reused vectors from a different corpus are perfectly valid unit vectors, so `vector_index.py`'s norm assertions cannot catch them |
+| `test_vector_store.py` | The pluggable backend seam, mostly asserting things stay the same: FAISS is still the default, the default path still goes through `VectorIndex`, payload shape / provenance join / filter semantics / version identity unchanged. The Qdrant tests needing a server are `integration` |
+| `test_readme_consistency.py` | This file's own numbers against the code and the saved results — written because the previous review's carry-over list was almost entirely one bug repeated: a number written into prose once, then changed in the code, with nothing to notice |
+| `test_reference.py` | The Reference section's build rules: every placeholder resolves, no evaluation figure without its sample size, the two refusal layers never collapsed into one, no advice phrasing, no undocumented setting, no secret rendered — and the drift test, which changes a config default and asserts the rendered reference follows |
 
 Three real bugs were found by tests during development, all of them silent:
 
@@ -1630,6 +1639,8 @@ clinicalrag/
 │   ├── citations.py         extract + verify [n] citations
 │   ├── pipeline.py          RAGPipeline: one .answer(); disclaimer enforcement
 │   ├── evaluation.py        metrics, abstention, score separation, LEAKAGE + BIAS
+│   ├── index_identity.py    the one definition of index_version, shared by all callers
+│   ├── reference_data.py    resolves every reference placeholder from its real source
 │   ├── wikipedia_cleaner.py wikitext -> markdown, nesting-safe scanners
 │   ├── legal_cleaner.py     opinion prose -> Facts/Issue/Holding/Analysis/Disposition
 │   ├── legal_reference_cleaner.py  LII HTML -> statutes; EDGAR text -> clauses
@@ -1638,12 +1649,16 @@ clinicalrag/
 │   ├── build_index.py  query.py  coverage_sweep.py  oncology_eval.py
 │   ├── evaluate.py  domain_leakage.py  decomposition_eval.py  (archived-corpus tools)
 │   ├── run_experiments.py  run_fusion_experiments.py  consistency_check.py
-│   └── fetch_pdq.py  fetch_wikipedia.py  fetch_courtlistener.py  fetch_legal_reference.py
+│   ├── fetch_pdq.py  fetch_wikipedia.py  fetch_courtlistener.py  fetch_legal_reference.py
+│   ├── build_reference.py  builds the Reference section; refuses a hand-typed fact
+│   └── capture_reference_examples.py  record_test_counts.py  (reference inputs)
 ├── tests/{test_chunking,test_rrf,test_ingestion,test_wikipedia_cleaner,
 │         test_context_and_gate,test_section_patterns,test_legal_cleaner,
 │         test_legal_reference_cleaner,test_domain_leakage,
 │         test_decomposition,test_abstention,test_pdq_cleaner,
-│         test_clinical_factors}.py                                805 tests
+│         test_clinical_factors}.py                     980 unit tests (section 8)
+├── docs/reference/<topic>.{small,medium,large}.md   the Reference section's source
+├── docs/reference/{glossary.yml,AUTHORING.md,_examples/}  one glossary, how to add a page
 ├── evaluation/eval_dataset.json       67 retrieval + 19 leakage questions (archived corpus)
 ├── evaluation/results/{SUMMARY.md,RESULTS.md,DOMAIN_LEAKAGE.md,DECOMPOSITION.md,
 │                       relevance_gate_history.md,ONCOLOGY_EVAL.md,*.json}

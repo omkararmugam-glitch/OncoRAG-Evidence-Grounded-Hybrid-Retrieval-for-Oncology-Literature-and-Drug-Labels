@@ -3,6 +3,7 @@ import { useEffect, useState } from "react";
 import {
   Activity,
   BookOpen,
+  LifeBuoy,
   Database,
   GitCompare,
   MessageSquare,
@@ -20,6 +21,8 @@ import TracePage from "./pages/TracePage";
 import CorpusPage from "./pages/CorpusPage";
 import EvaluationPage from "./pages/EvaluationPage";
 import OperationsPage from "./pages/OperationsPage";
+import ReferencePage from "./pages/ReferencePage";
+import { HelpProvider } from "./reference/HelpPanel";
 
 const NAV = [
   { to: "/ask", label: "Ask", icon: MessageSquare },
@@ -28,6 +31,7 @@ const NAV = [
   { to: "/corpus", label: "Corpus", icon: Database },
   { to: "/evaluation", label: "Evaluation", icon: BookOpen },
   { to: "/operations", label: "Operations", icon: Activity },
+  { to: "/reference", label: "Reference", icon: LifeBuoy },
 ];
 
 function useTheme() {
@@ -59,6 +63,7 @@ export default function App() {
   const { theme, setTheme } = useTheme();
 
   return (
+    <HelpProvider>
     <div className="min-h-screen flex flex-col bg-bg text-fg">
       {/* Keyboard users land here first and can jump past the nav. */}
       <a
@@ -136,6 +141,10 @@ export default function App() {
           <Route path="/evaluation" element={<EvaluationPage />} />
           <Route path="/evaluation/:runId" element={<EvaluationPage />} />
           <Route path="/operations" element={<OperationsPage />} />
+          {/* The depth is a query parameter, not a path segment, so a
+              topic link keeps working when the reader switches depth. */}
+          <Route path="/reference" element={<ReferencePage />} />
+          <Route path="/reference/:topic" element={<ReferencePage />} />
           <Route
             path="*"
             element={
@@ -152,5 +161,6 @@ export default function App() {
 
       <SafetyFooter />
     </div>
+    </HelpProvider>
   );
 }

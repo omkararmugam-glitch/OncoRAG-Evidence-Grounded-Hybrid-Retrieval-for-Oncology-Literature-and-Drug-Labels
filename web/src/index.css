@@ -98,3 +98,122 @@ body {
   padding: 0.1em 0.3em;
   border-radius: 3px;
 }
+
+/* ==========================================================================
+   Reference prose
+   ==========================================================================
+   The reference pages are markdown, so they need real typographic defaults -
+   Tailwind's preflight removes all of them. Scoped to .reference-prose rather
+   than applied globally so nothing here can change how a GENERATED ANSWER
+   renders: invariant 2 says the UI never restyles generated text into
+   something that reads differently, and answer markdown has its own class.
+   ========================================================================== */
+.reference-prose {
+  font-size: 0.925rem;
+  line-height: 1.65;
+}
+.reference-prose > :first-child { margin-top: 0; }
+.reference-prose h2 {
+  margin: 1.75rem 0 0.6rem;
+  font-size: 1.05rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+.reference-prose h3 {
+  margin: 1.25rem 0 0.4rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+.reference-prose p { margin: 0.7rem 0; }
+.reference-prose ul,
+.reference-prose ol { margin: 0.7rem 0; padding-left: 1.4rem; }
+.reference-prose ul { list-style: disc; }
+.reference-prose ol { list-style: decimal; }
+.reference-prose li { margin: 0.3rem 0; }
+.reference-prose li > p { margin: 0.25rem 0; }
+.reference-prose strong { font-weight: 600; }
+.reference-prose code {
+  border-radius: 0.25rem;
+  background: var(--surface-2);
+  padding: 0.1rem 0.3rem;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.85em;
+}
+.reference-prose pre {
+  overflow-x: auto;
+  margin: 0.9rem 0;
+  border: 1px solid var(--border);
+  border-radius: 0.4rem;
+  background: var(--surface-2);
+  padding: 0.75rem 0.9rem;
+  font-size: 0.8rem;
+  line-height: 1.5;
+}
+.reference-prose pre code { background: none; padding: 0; font-size: inherit; }
+/* A blockquote is how every page carries its educational-use notice, so it
+   has to be unmissable rather than decorative. */
+.reference-prose blockquote {
+  margin: 1rem 0;
+  border-left: 3px solid var(--warn);
+  background: color-mix(in srgb, var(--warn) 12%, transparent);
+  padding: 0.6rem 0.9rem;
+  border-radius: 0 0.3rem 0.3rem 0;
+}
+.reference-prose blockquote p { margin: 0.25rem 0; }
+.reference-prose table {
+  display: block;
+  overflow-x: auto;
+  width: 100%;
+  margin: 0.9rem 0;
+  border-collapse: collapse;
+  font-size: 0.82rem;
+}
+.reference-prose th,
+.reference-prose td {
+  border: 1px solid var(--border);
+  padding: 0.35rem 0.55rem;
+  text-align: left;
+  vertical-align: top;
+}
+.reference-prose th { background: var(--surface-2); font-weight: 600; }
+.reference-prose a { color: var(--accent); text-underline-offset: 2px; }
+.reference-prose a:hover { text-decoration: underline; }
+.reference-prose hr { margin: 1.5rem 0; border: 0; border-top: 1px solid var(--border); }
+
+/* ==========================================================================
+   Print
+   ==========================================================================
+   A printable reference page, because these are the pages someone is most
+   likely to want on paper. Chrome and glue are dropped; the SAFETY NOTICE IS
+   NOT - a printed page that has lost "not medical advice" is the one artefact
+   from this project that could travel furthest with the least context.
+   ========================================================================== */
+@media print {
+  :root { color-scheme: light; }
+  body { background: #fff; color: #000; }
+  header,
+  nav,
+  footer,
+  aside[role="dialog"],
+  .print\:hidden { display: none !important; }
+  main { max-width: none; padding: 0; }
+  /* The safety banner is kept and made plain, not coloured. */
+  div[role="note"] {
+    border: 1px solid #000 !important;
+    background: none !important;
+    color: #000 !important;
+  }
+  .reference-prose blockquote {
+    border-left: 2px solid #000;
+    background: none;
+  }
+  .reference-prose a::after {
+    content: " (" attr(href) ")";
+    font-size: 0.75em;
+    color: #444;
+  }
+  .reference-prose pre,
+  .reference-prose table { break-inside: avoid; }
+  .reference-prose h2,
+  .reference-prose h3 { break-after: avoid; }
+}

@@ -1,0 +1,775 @@
+# The glossary. ONE FILE, three audiences.
+#
+# The tooltip component, the Reference page's glossary and the generated
+# glossary document all read this file. There is deliberately no second copy:
+# a tooltip that disagrees with the reference page is worse than no tooltip,
+# because a reader who checks two places and finds two answers learns that
+# neither can be trusted.
+#
+# Each term has:
+#   short     - one or two sentences, plain language, for a tooltip and the
+#               Small depth. No jargon that is not itself in the glossary.
+#   medium    - a fuller paragraph for someone using the tool seriously.
+#   large     - the technical note: formulas, current values, file references.
+#               May be omitted when there is nothing technical to add.
+#   related   - other term ids. Rendered as links; a test fails on a dangling one.
+#   see_also  - reference topic ids. A test fails if the topic does not exist.
+#
+# NUMBERS GO IN AS PLACEHOLDERS, not as digits. `{{config.RRF_K}}` resolves at
+# build time from src/config.py. A hand-typed number here would drift exactly
+# as the README's chunk count did.
+
+terms:
+  - id: chunk
+    term: chunk
+    short: >
+      A passage of one document, usually a few hundred words, cut at a section
+      boundary. Search returns chunks, not whole documents.
+    medium: >
+      Documents are split into chunks before indexing because a 24,000-word
+      drug label cannot be handed to a language model whole, and because a
+      reader asking about one side effect should not be shown an entire label.
+      Chunks are cut at headings where possible, so a chunk usually
+      corresponds to a section a human would recognise. The target size is
+      {{config.CHUNK_SIZE_TOKENS}} tokens with {{config.CHUNK_OVERLAP_TOKENS}}
+      tokens of overlap, so a sentence near a boundary appears in both
+      neighbours and is not lost at the seam.
+    large: >
+      Chunking is section-aware (`src/chunking.py`): the section-pattern
+      families in `src/section_patterns.py` identify headings per tier, and a
+      chunk carries its heading path in `section` plus a normalised
+      `section_role`. The text that is actually embedded is `indexed_text`,
+      which prefixes the document title and section path to the body, so a
+      passage retains its context when compared with a query. Target
+      {{config.CHUNK_SIZE_TOKENS}} tokens, overlap
+      {{config.CHUNK_OVERLAP_TOKENS}}, minimum {{config.MIN_CHUNK_TOKENS}} -
+      though that minimum is not enforced for roughly a tenth of the corpus,
+      which is recorded in `evaluation/results/chunk_size_audit.json` rather
+      than hidden.
+    related: [indexed-text, section-role, tier, context-block]
+    see_also: [tiers, pipeline]
+
+  - id: indexed-text
+    term: indexed text
+    short: >
+      The version of a chunk that gets searched: the document title and
+      section heading added in front of the passage body.
+    medium: >
+      A passage that says "The recommended dose is 50 mg twice daily" does not
+      say which drug it is about. Searching that text alone would match it to
+      any dosing question. So the text that goes into the index has the
+      document title and the section path prefixed to it, which is what lets a
+      query naming a drug find that drug's dosing section. The passage shown
+      to a reader is the body; the text matched against is the prefixed
+      version.
+    large: >
+      `Chunk.indexed_text` is built in `src/chunking.py` as
+      `f"{title}. {section}. {text}"` and is what both the embedding model and
+      the BM25 tokenizer see. `Chunk.text` is the body alone and is what the
+      dashboard displays. The distinction matters when reading a trace: a
+      chunk can score well on a query whose terms appear only in its prefix.
+    related: [chunk, embedding, bm25]
+    see_also: [evidence-trace, pipeline]
+
+  - id: tier
+    term: tier
+    short: >
+      Which kind of source a document came from - patient information, a
+      clinical reference, a drug label, a research article or a trial record.
+      Answers are grouped by tier so you can see what kind of source each
+      claim rests on.
+    medium: >
+      The corpus has {{corpus.tiers}} tiers, and they are not
+      interchangeable. A plain-language patient summary and a registered
+      clinical trial record can both mention the same drug while making
+      completely different kinds of statement - one describes established
+      practice, the other describes what one study was registered to
+      investigate. Grouping an answer by tier means a reader can see which
+      kind of source each part came from instead of reading one blended
+      paragraph.
+    large: |
+      Tiers are directories under `data/documents/` and are assigned at fetch
+      time, not inferred. Current composition:
+
+      {{corpus.by_tier}}
+
+      Tier drives three things in the pipeline: the section-pattern family
+      used for chunking (`src/section_patterns.py`), the answer heading a tier
+      earns (`src/tier_selection.py`), and which closing disclaimer is
+      enforced (`TIER_DISCLAIMERS` in `src/pipeline.py`). The per-tier
+      relevance threshold is {{config.TIER_RELEVANCE_THRESHOLD}}: a tier whose
+      best passage scores below it earns no heading at all.
+    related: [tier-heading, closing-line, section-role]
+    see_also: [tiers, corpus-and-sources]
+
+  - id: tier-heading
+    term: tier heading
+    short: >
+      The heading in an answer that says which kind of source the text under
+      it came from, such as "What the Clinical Reference States".
+    medium: >
+      Each tier that contributes to an answer gets its own heading, and the
+      text under a heading is drawn only from that tier. A tier whose best
+      passage does not clear the per-tier threshold
+      ({{config.TIER_RELEVANCE_THRESHOLD}}) earns no heading, which is why an
+      answer can have one heading or four. The Evidence trace page shows which
+      tiers were dropped and the score that dropped them.
+    large: >
+      Headings come from `TIER_SECTIONS` in `src/tier_selection.py` and are
+      fixed strings, not model output. Tier selection runs after fusion and
+      reranking: `select_by_tier` partitions the reranked pool, applies
+      {{config.TIER_RELEVANCE_THRESHOLD}} per tier, and returns the surviving
+      tiers in a fixed order. The model is then given the context blocks for
+      exactly those tiers and instructed to write under exactly those
+      headings.
+    related: [tier, closing-line, relevance-gate]
+    see_also: [how-to-read-an-answer, tiers]
+
+  - id: citation
+    term: citation
+    short: >
+      A bracketed number like [3] in an answer. It points at one of the
+      numbered passages that were given to the model, listed under the answer.
+    medium: >
+      Every factual sentence in an answer is supposed to carry a citation, and
+      the number refers to a numbered context block - a specific passage from
+      a specific document section. After the answer is generated the citations
+      are checked against the blocks that were actually supplied: a number
+      with no matching block is reported as an invalid citation rather than
+      left for the reader to discover. Clicking a citation chip opens the
+      passage it refers to.
+    large: >
+      Citations are verified post hoc in `src/citations.py`, which returns a
+      `CitationReport` with `cited`, `invalid_numbers` and `uncited_blocks`.
+      The API reports all three (`citations.verified`,
+      `citations.invalid_numbers`, `citations.uncited_block_numbers`) and the
+      UI shows invalid ones as a panel rather than a footnote. An answer with
+      invalid citations is never cached. Across the 40-question safety review
+      the invalid-citation count was 0.
+    related: [context-block, uncited-block]
+    see_also: [citations, how-to-read-an-answer]
+
+  - id: context-block
+    term: context block
+    short: >
+      One numbered passage handed to the model when it writes an answer. The
+      numbers in brackets in the answer refer to these.
+    medium: >
+      After retrieval and reranking, the surviving passages are numbered and
+      assembled into the prompt. Those numbers are what the model cites. The
+      Evidence trace page marks which retrieved chunks became context blocks
+      and which did not - a chunk can be retrieved, score well, and still not
+      reach the prompt because its tier was dropped or the context budget ran
+      out.
+    large: >
+      Built by `build_context` in `src/context.py`. Block numbering is
+      assigned there and is the numbering the citation verifier checks
+      against; the API passes it through unchanged, and a parity test asserts
+      the API never renumbers blocks. `final_top_k` is
+      {{config.FINAL_TOP_K}}, so a single-pass answer sees at most that many
+      blocks; a decomposed question can see more, one pass per factor.
+    related: [citation, chunk, decomposition]
+    see_also: [evidence-trace, citations]
+
+  - id: uncited-block
+    term: uncited block
+    short: >
+      A passage that was given to the model but not referred to in the answer.
+      This is normal and not a fault.
+    medium: >
+      Retrieval supplies several passages and the model uses the ones that
+      answer the question. A block that goes uncited usually means it was
+      relevant enough to retrieve but did not add anything - which is the
+      system working, not failing. It is reported for transparency, so a
+      reader can see what was available and judge whether something was
+      ignored that should not have been.
+    related: [citation, context-block]
+    see_also: [citations]
+
+  - id: dense-retrieval
+    term: dense retrieval
+    short: >
+      Finding passages by meaning rather than by exact words, by comparing
+      numeric representations of text.
+    medium: >
+      Each passage is converted into a list of {{index.dimension}} numbers
+      that represents its meaning, and a question is converted the same way.
+      Passages whose numbers point in a similar direction to the question's
+      are returned. This finds a passage about "cardiac toxicity" for a
+      question about "heart damage", which exact-word search cannot - and it
+      can also miss a passage that uses an exact term the question uses, which
+      is why this system runs both.
+    large: >
+      Embeddings come from {{index.embedding_model}}
+      ({{index.dimension}} dimensions, L2-normalised) and are searched with a
+      FAISS `IndexFlatIP` - an exhaustive inner-product scan, which for unit
+      vectors is cosine similarity on a clean [-1, 1] scale. Exhaustive, so
+      exact: there is no recall traded away. Measured
+      {{eval.latency.stage.dense}} at {{corpus.chunks}} chunks. A pluggable
+      backend exists (`src/vector_store.py`) and Qdrant was measured against
+      it; FAISS remains the default because it meets its budget and is exact.
+    related: [embedding, cosine-similarity, bm25, hybrid-retrieval, faiss]
+    see_also: [compare-methods, pipeline]
+
+  - id: bm25
+    term: BM25
+    short: >
+      Keyword search. It ranks passages by how often your exact words appear
+      in them, adjusted for how common those words are overall.
+    medium: >
+      BM25 is the opposite strength to dense retrieval: it will reliably find
+      a passage containing "Gleason" when you ask about Gleason scoring, and
+      it will entirely miss a passage about the same concept worded
+      differently. Rare words count for more than common ones, so a specific
+      drug name carries more weight than "treatment". Running it alongside
+      dense search is why the combination beats either alone.
+    large: >
+      `rank_bm25`'s Okapi BM25 over the same `indexed_text` the dense index
+      embeds, tokenized by `src/bm25_index.py`. Vocabulary at the current
+      corpus is about 84,000 terms. Measured {{eval.latency.stage.bm25}},
+      which is the second-largest stage in the pipeline. `bm25s` was evaluated
+      as a faster drop-in and NOT adopted: behind the identical tokenizer it
+      reproduced the same top-1 for 22 of 25 queries but an identical ranking
+      for 0 of 25, because it defaults to the Lucene BM25 variant where
+      `rank_bm25` uses Okapi.
+    related: [dense-retrieval, hybrid-retrieval, indexed-text]
+    see_also: [compare-methods, pipeline]
+
+  - id: hybrid-retrieval
+    term: hybrid retrieval
+    short: >
+      Running keyword search and meaning-based search together and combining
+      their rankings.
+    medium: >
+      Keyword search and dense search fail in different ways, so a passage
+      missed by one is often found by the other. Hybrid retrieval runs both
+      and merges the two ranked lists. On this project's hand-written question
+      set, keyword search alone found the right document
+      {{eval.recall_at_5.bm25}} of the time and dense search alone
+      {{eval.recall_at_5.vector}}; combining them reached
+      {{eval.recall_at_5.hybrid}}, and adding a reranker on top reached
+      {{eval.recall_at_5.hybrid_rerank}}.
+    large: >
+      Fusion is Reciprocal Rank Fusion (`src/rrf.py`), not score averaging.
+      The two retrievers' scores are not comparable - cosine similarity in
+      [-1, 1] against unbounded BM25 - so only their RANKS are combined.
+      Candidate pools are {{config.VECTOR_TOP_K}} dense and
+      {{config.BM25_TOP_K}} sparse; the fused pool is truncated to
+      {{config.RERANK_CANDIDATES}} before reranking.
+    related: [rrf, dense-retrieval, bm25, reranker]
+    see_also: [compare-methods, fusion-rrf]
+
+  - id: rrf
+    term: Reciprocal Rank Fusion
+    short: >
+      The method used to merge two ranked lists of results into one, using
+      each result's position in each list rather than its score.
+    medium: >
+      The two search methods produce scores that cannot be compared - one is
+      a similarity between -1 and 1, the other an unbounded keyword score. So
+      instead of averaging scores, each result is given a value based on where
+      it ranked in each list, and those values are added. A passage ranked
+      highly by both methods beats one ranked highly by only one, and no
+      scaling or tuning between the two score ranges is required.
+    large: |
+      For a document `d` ranked at position `r` in each list, the fused score
+      is the sum over retrievers of `1 / (k + r)`, with `k` =
+      {{config.RRF_K}}. The constant damps the influence of top ranks: with
+      `k` = {{config.RRF_K}} the gap between rank 1 and rank 2 is small
+      relative to the gap between appearing and not appearing, which is the
+      property that makes agreement between retrievers matter more than either
+      one's confidence. Implemented in `src/rrf.py`; `alpha` weights the two
+      retrievers and is {{config.CONVEX_ALPHA}}.
+    related: [hybrid-retrieval, reranker]
+    see_also: [fusion-rrf, compare-methods]
+
+  - id: reranker
+    term: reranker (cross-encoder)
+    short: >
+      A second, slower model that re-scores the shortlist by reading each
+      passage together with the question.
+    medium: >
+      The first two search methods compare a question and a passage
+      separately. A cross-encoder reads them together, which is much more
+      accurate and far too slow to run over a whole corpus - so it runs over
+      the shortlist only. It is the stage that most improves which passage
+      ends up first, and it is also the slowest stage in the pipeline.
+    large: >
+      `cross-encoder/ms-marco-MiniLM-L-6-v2` over the top
+      {{config.RERANK_CANDIDATES}} fused candidates, returning
+      {{config.FINAL_TOP_K}}. Measured {{eval.latency.stage.rerank}} - the
+      dominant cost, and the reason the overall retrieval p95 is
+      {{eval.latency.p95}}. Its cost is set by the candidate count, not the
+      corpus size, so it does not grow as the corpus does. Its output logits
+      are the scores both relevance gates are calibrated against, which is why
+      disabling the reranker also stands the gates down.
+    related: [rrf, relevance-gate, hybrid-retrieval]
+    see_also: [pipeline, compare-methods]
+
+  - id: relevance-gate
+    term: relevance gate
+    short: >
+      A check in the code that refuses to answer when the best passage found
+      is not relevant enough. It decides before the language model is asked
+      anything.
+    medium: >
+      If a question's best retrieved passage scores too low, the system says
+      it does not have the information rather than asking the model to write
+      something from weak context. This is a plain numeric comparison in the
+      code, not a judgement by the model, which means it behaves the same way
+      every time. On the project's unanswerable question set the gate refused
+      {{eval.refusal.gate_only}}; the rest were refused by the model's own
+      instructions, for a total of {{eval.refusal.end_to_end}}.
+    large: |
+      Two gates, both on cross-encoder logits.
+
+      - **Gate 1, absolute**: the reranked pool's top score must clear
+        `POOL_FLOOR` = {{config.POOL_FLOOR}}.
+      - **Gate 2, relative**: `RELATIVE_MARGIN` = {{config.RELATIVE_MARGIN}}
+        with `ABSOLUTE_FLOOR` = {{config.ABSOLUTE_FLOOR}}.
+
+      Legacy `RELEVANCE_THRESHOLD` ({{config.RELEVANCE_THRESHOLD}}) and
+      `TIER_RELEVANCE_THRESHOLD` ({{config.TIER_RELEVANCE_THRESHOLD}}) are
+      read only when `USE_RELATIVE_GATE` is false. At the current floor the
+      measured false-block rate is {{eval.gate.false_block_rate}} and the
+      gate-only catch rate is {{eval.gate.gate_only_refusal_rate}}. The
+      calibration history, including a documented case where a 0.36-logit
+      formatting change flipped a question across the gate, is in
+      `evaluation/results/relevance_gate_history.md`.
+    related: [gate-only-refusal, end-to-end-refusal, reranker, pool-floor]
+    see_also: [refusals, gates]
+
+  - id: pool-floor
+    term: POOL_FLOOR
+    short: >
+      The minimum score the best passage must reach before the system will
+      attempt an answer. Currently {{config.POOL_FLOOR}}.
+    medium: >
+      This is the single number the first relevance gate compares against. It
+      is set from measurement, not intuition: at its current value it blocks
+      {{eval.gate.false_block_rate}} and catches
+      {{eval.gate.gate_only_refusal_rate}}. Raising it would refuse more
+      unanswerable questions and risk refusing answerable ones.
+    large: >
+      A cross-encoder logit, so it is only meaningful on the reranker's scale.
+      The calibration did not survive the corpus growing: the number is
+      unchanged at {{config.POOL_FLOOR}} while the worst answerable question's
+      top score moved to {{eval.gate.worst_answerable}}, so the same constant
+      now implements a materially more permissive policy than the one it was
+      chosen to implement. A strictly better floor was identified and
+      deliberately not adopted, because the end-to-end measurement showed the
+      grounding prompt already refuses everything the gate misses. Both
+      findings are recorded in
+      `evaluation/results/relevance_gate_history.md`.
+    related: [relevance-gate, reranker]
+    see_also: [gates, refusals]
+
+  - id: gate-only-refusal
+    term: gate-only refusal
+    short: >
+      A refusal decided by the code's score check, before the language model
+      was asked anything.
+    medium: >
+      This is one of two separate ways the system can decline. The gate
+      refuses on a number, deterministically, and no model call is made. It is
+      reported separately from the other kind because they measure different
+      layers and combining them into one "refusal rate" would hide which layer
+      did the work. Measured on the unanswerable set:
+      {{eval.refusal.gate_only}}.
+    large: >
+      Surfaced as `refusal.by == "gate"`, derived from
+      `RAGAnswer.error == "relevance_gate"`. The refusal text is written by
+      code (`_gate_refusal_text`) and includes the score and the threshold,
+      so a reader can see why. These refusals are never cached: a refusal is
+      a statement about the corpus, and caching one would let it outlive the
+      corpus change that fixed it.
+    related: [end-to-end-refusal, relevance-gate, pool-floor]
+    see_also: [refusals, gates]
+
+  - id: end-to-end-refusal
+    term: end-to-end refusal
+    short: >
+      Any refusal the reader actually sees - whether the code's score check
+      refused, or the model declined after reading the passages.
+    medium: >
+      The second layer is the model's own instruction to say it cannot answer
+      when the supplied passages do not support one. A question can pass the
+      score check and still be refused here. The two numbers are always shown
+      separately: on the unanswerable set the gate caught
+      {{eval.refusal.gate_only}} while the total refused was
+      {{eval.refusal.end_to_end}} - so most of that work was done by the
+      second layer, not the first.
+    large: >
+      Measured by testing the generated answer for the exact
+      `INSUFFICIENT_CONTEXT_MESSAGE` string, which covers both layers.
+      Surfaced as `refusal.refused`, with `refusal.by` distinguishing
+      `gate` from `llm`. The distinction is load-bearing: this project's
+      earlier write-ups reported 7/7, 4/7 and 3/7 for what were different
+      measurements of these two layers, and the correction is why both are now
+      always labelled.
+    related: [gate-only-refusal, relevance-gate, grounding]
+    see_also: [refusals, limitations]
+
+  - id: grounding
+    term: grounding
+    short: >
+      The rule that every factual statement in an answer must come from a
+      supplied passage, with a citation pointing at it.
+    medium: >
+      The model is not asked what it knows; it is given passages and asked
+      what they say. If they do not answer the question, it is instructed to
+      say so. This is what makes an answer checkable: every claim has a
+      bracketed number, and the passage behind that number is shown.
+    large: >
+      Enforced by the grounding system prompt in `src/llm_provider.py` and
+      verified after the fact by the citation checker, which reports
+      uncited sentences and citations with no corresponding block. Prompt
+      compliance is measured rather than assumed: closing lines the model
+      omits are appended by code and recorded in `disclaimers.added_by_code`,
+      so the evidence for needing the code guarantee is not destroyed by
+      adding it.
+    related: [citation, closing-line, end-to-end-refusal]
+    see_also: [how-to-read-an-answer, safety-boundaries]
+
+  - id: closing-line
+    term: closing line (disclaimer)
+    short: >
+      The fixed sentence at the end of an answer that says what the answer is
+      not - for example, that it describes documented approaches rather than a
+      recommendation.
+    medium: >
+      Which closing line an answer carries depends on which tiers it cites: a
+      research article and a trial record need different framing from a
+      clinical reference summary. The model is instructed to include the
+      required line, and if it does not, the code appends it. Whether the code
+      had to is reported, because that is the measurement of whether the
+      instruction alone works.
+    large: >
+      `TIER_DISCLAIMERS` in `src/pipeline.py` maps tier to required line;
+      `_ensure_disclaimers` appends any that are missing and returns the list,
+      which becomes `disclaimers.added_by_code`. Measured on an earlier
+      cross-domain set, 15 of the 17 answers that needed a line carried it and
+      the two misses were not the same two on a repeat run - a safety line
+      that appears 88% of the time is a tendency, not a property, which is why
+      it is enforced in code.
+    related: [grounding, tier, tier-heading]
+    see_also: [safety-boundaries, how-to-read-an-answer]
+
+  - id: recall-at-k
+    term: Recall@K
+    short: >
+      Out of the questions asked, how often the right document appeared in the
+      top K results.
+    medium: >
+      If a question has one known correct document and the system returns five
+      results, Recall@5 is the fraction of questions where that document was
+      among the five. It says nothing about ordering within the five, and
+      nothing about whether the answer written from them was good. On the
+      hand-written set the full pipeline scores
+      {{eval.recall_at_5.hybrid_rerank}}.
+    large: >
+      Computed at K = {{config.FINAL_TOP_K}} in `scripts/scale_metrics.py`
+      with document-level relevance. Reported with a 95% Wilson interval,
+      which is used rather than a normal approximation because it is defined
+      at 0 and 1 and this project has sets small enough to hit both. Averages
+      of per-question fractions (Precision@K, MRR) use a normal interval on
+      the mean instead and are labelled differently, because the two are not
+      the same estimator.
+    related: [precision-at-k, mrr, confidence-interval, synthetic-questions]
+    see_also: [evaluation, compare-methods]
+
+  - id: precision-at-k
+    term: Precision@K
+    short: >
+      Out of the results returned, what fraction were relevant.
+    medium: >
+      Where Recall@K asks "did we find it", Precision@K asks "how much of what
+      we returned was useful". It is lower than people expect here for a
+      structural reason: most questions in these sets have exactly one labelled
+      correct document, so returning five results caps precision at 0.2 even
+      when the answer is perfect.
+    large: >
+      Averaged per question, so reported with a normal interval on the mean
+      rather than a Wilson interval. On the synthetic set it is a FLOOR, not an
+      estimate: other chunks may genuinely answer the question but are scored
+      as wrong because only the source chunk is labelled relevant.
+    related: [recall-at-k, mrr, synthetic-questions]
+    see_also: [evaluation]
+
+  - id: mrr
+    term: MRR
+    short: >
+      Mean Reciprocal Rank: a score that rewards putting the right result
+      first rather than merely somewhere in the list.
+    medium: >
+      For each question, take one divided by the position of the first correct
+      result - 1.0 if it is first, 0.5 if second, and so on - then average
+      across questions. Unlike Recall@K it distinguishes a system that puts the
+      answer at rank 1 from one that puts it at rank 5.
+    large: >
+      Averaged per question, so a normal interval on the mean. The reranker is
+      the stage that moves MRR most, which is the expected shape: fusion
+      decides what is in the shortlist and the cross-encoder decides its order.
+    related: [recall-at-k, precision-at-k, reranker]
+    see_also: [evaluation, compare-methods]
+
+  - id: confidence-interval
+    term: confidence interval
+    short: >
+      A range around a measured number showing how much it could move if the
+      questions had been slightly different. Narrow means more certain.
+    medium: >
+      A score of 0.92 measured on 24 questions is not the same claim as 0.92
+      measured on 2,400. The interval makes that visible: on the small sets
+      here the intervals are wide enough that two methods can look different
+      while the measurement cannot actually tell them apart. When two
+      intervals overlap, the honest reading is "this sample cannot
+      distinguish them".
+    large: >
+      Proportions (Recall@K, Hit Rate, refusal and false-block rates) use the
+      95% Wilson score interval, chosen because it is defined at 0 and 1 where
+      the normal approximation degenerates - and these sets do reach 0 and 1.
+      Averages of per-question fractions (Precision@K, MRR) use a normal
+      interval on the mean and are labelled as such. Both are implemented in
+      `src/evaluation.py`. Every published number carries its n; the build of
+      this reference fails if an evaluation placeholder is rendered without
+      one.
+    related: [recall-at-k, synthetic-questions]
+    see_also: [evaluation, limitations]
+
+  - id: synthetic-questions
+    term: synthetic questions
+    short: >
+      Questions written by a language model from a passage, rather than by a
+      person. Useful for scale, but easier than real questions.
+    medium: >
+      One evaluation set here has {{corpus.tiers}}-tier coverage and 199
+      questions, each generated by a model from a single chunk, with that chunk
+      treated as the only correct answer. Because the question inherits the
+      chunk's vocabulary, keyword search does unusually well on it: BM25 scores
+      {{eval.recall_at_5.bm25.chunk_grounded}} there against
+      {{eval.recall_at_5.bm25}} on hand-written questions. The two sets are
+      never pooled and the synthetic one is always labelled.
+    large: >
+      Set (b) in `scripts/build_scale_evalset.py`. Two further limits are
+      documented rather than worked around: the generating model rated its own
+      confidence 5/5 for every question, making that signal useless for
+      sampling, so the human audit sample
+      (`evaluation/results/human_audit_sample.md`) is drawn from retrieval
+      failures plus random controls and scored separately; and no independent
+      expert has reviewed the set. The reference build fails if a synthetic
+      number is rendered without its label.
+    related: [recall-at-k, confidence-interval]
+    see_also: [evaluation, limitations]
+
+  - id: index-version
+    term: index version
+    short: >
+      A short code identifying exactly which built corpus answered your
+      question. Currently {{index.version}}.
+    medium: >
+      Every answer is relative to a specific build of the corpus. The version
+      appears on every response, so a result can be tied to the corpus that
+      produced it - and so a cached answer from an older build is never
+      reused after a rebuild. If the corpus changes, the version changes and
+      every published metric needs re-measuring.
+    large: >
+      Derived, not stored: `src/index_identity.py` hashes the ingestion
+      manifest's document entries together with the chunk count and the
+      embedding model name, so it cannot go stale relative to the index it
+      names. It is a component of every answer-cache key alongside the config
+      fingerprint, the prompt version and the model name. It is deliberately
+      NOT a function of which vector backend is serving - two backends over
+      one corpus describe one corpus.
+    related: [chunk, embedding]
+    see_also: [index-lifecycle, configuration]
+
+  - id: embedding
+    term: embedding
+    short: >
+      A list of numbers representing a piece of text's meaning, so that texts
+      can be compared numerically.
+    medium: >
+      Both passages and questions are converted into
+      {{index.dimension}}-number lists by the same model. Two texts with
+      similar meanings produce lists pointing in similar directions, which is
+      what makes meaning-based search possible. The model used matters: an
+      index built with one model cannot be searched with another, because the
+      numbers mean different things.
+    large: >
+      {{index.embedding_model}}, {{index.dimension}} dimensions, L2-normalised
+      so inner product equals cosine similarity. The index refuses to load if
+      the configured model name differs from the one recorded at build time,
+      and the build refuses vectors that are not unit-norm. Embedding is the
+      dominant cost of a rebuild: {{index.build_seconds}} total for
+      {{corpus.chunks}} chunks, almost all of it this stage.
+    related: [dense-retrieval, cosine-similarity, index-version]
+    see_also: [pipeline, index-lifecycle]
+
+  - id: cosine-similarity
+    term: cosine similarity
+    short: >
+      A number from -1 to 1 saying how similar two pieces of text are by
+      meaning. Higher is more similar.
+    medium: >
+      It measures the angle between two embeddings rather than their length,
+      so it compares meaning rather than text length. A score near 1 means
+      very similar, near 0 means unrelated. These are the scores shown in the
+      "Vector score" column of the Evidence trace.
+    large: >
+      For L2-normalised vectors the inner product IS the cosine, which is why
+      the index is `IndexFlatIP` rather than `IndexFlatL2`: the scores come out
+      directly interpretable on [-1, 1] with higher better. An L2 index would
+      return the same neighbour ordering with reversed conventions and
+      squared-distance scores, which is a quiet way to corrupt any
+      score-based logic downstream.
+    related: [embedding, dense-retrieval, faiss]
+    see_also: [pipeline, evidence-trace]
+
+  - id: faiss
+    term: FAISS
+    short: >
+      The library that stores the numeric representations of passages and
+      finds the closest ones to a question.
+    medium: >
+      This system uses FAISS in its simplest, exhaustive mode: every passage
+      is compared with the question. That is slower than the approximate
+      alternatives but it is exact, so no correct result is ever missed
+      because of a shortcut. At {{corpus.chunks}} chunks the search takes
+      {{eval.latency.stage.dense}}.
+    large: >
+      `IndexFlatIP`, {{index.faiss_size_mb}} on disk. A pluggable backend
+      interface (`src/vector_store.py`) allows Qdrant instead, and it was
+      measured: under exact search the two agreed on every determined ranking
+      decision over 300 queries, and under Qdrant's default HNSW graph 63 of
+      300 queries returned a genuinely lower-scoring chunk. Flat search
+      crosses a 100 ms p95 budget at roughly 970,000 vectors - about 11 times
+      this corpus - so FAISS stays the default.
+    related: [dense-retrieval, cosine-similarity, hnsw]
+    see_also: [pipeline, configuration]
+
+  - id: hnsw
+    term: HNSW
+    short: >
+      A faster way to search numeric representations that can occasionally
+      miss the true closest match.
+    medium: >
+      Approximate search methods like HNSW navigate a graph of passages
+      instead of comparing all of them, which is much faster on very large
+      collections and occasionally returns a slightly worse match. This system
+      does not use it, because at its current size exhaustive search is fast
+      enough and gives up nothing.
+    large: >
+      Measured rather than assumed: with Qdrant's default HNSW parameters, 63
+      of 300 queries returned a chunk scoring lower than one FAISS found,
+      mean recall@20 0.9692 against FAISS. The trade is reasonable at a scale
+      where exhaustive search is infeasible; this corpus is not at that scale.
+      Full numbers in `evaluation/results/vector_backend.md`.
+    related: [faiss, dense-retrieval]
+    see_also: [configuration]
+
+  - id: decomposition
+    term: decomposition
+    short: >
+      Splitting a question that asks several things into separate searches,
+      one per part.
+    medium: >
+      A question naming a cancer type, a stage, a biomarker and a prior
+      treatment is really four questions, and searching for all of it at once
+      finds passages that match the wording without matching any one factor
+      well. So the question is split by a fixed rule, each part is searched
+      separately, and the results are merged. The Evidence trace shows each
+      part's own search and its own gate outcome.
+    large: >
+      Clause-based and clinical-factor-based splitting in
+      `src/decomposition.py`, routed by regex - no model decides whether to
+      split, so a run can never be ambiguous about what happened. Each
+      sub-question runs the same `retrieve_hybrid` then `select_by_tier` path
+      as a single question; nothing about retrieval, fusion, ranking or gating
+      changes. `sub_retrievals` reports each pass's top score and whether it
+      was gated out.
+    related: [factor-value-rule, context-block]
+    see_also: [ask-better-questions, pipeline]
+
+  - id: factor-value-rule
+    term: factor and value
+    short: >
+      A factor is something like "HER2 status"; a value is "HER2-positive".
+      Content about one value does not apply to another.
+    medium: >
+      If you ask about HER2-positive disease, the corpus also contains
+      material about HER2-negative disease, and the two are not
+      interchangeable. The system separates them: material about the value you
+      did not ask about is identified as such rather than presented as if it
+      applied to you.
+    large: >
+      Enforced through the grounding prompt and measured in
+      `evaluation/results/factor_value_ab.json`. The user-facing explanation
+      is written in plain clinical language naming the values; the internal
+      instruction's name is never printed in an answer, and the 40-question
+      safety review found 0 leaked internal rule names. Residual misfiles are
+      reported rather than claimed absent: 5 citations across 4 of 10
+      multi-factor answers were filed under a heading their content did not
+      support.
+    related: [decomposition, grounding]
+    see_also: [ask-better-questions, limitations]
+
+  - id: section-role
+    term: section role
+    short: >
+      A normalised label for what a passage is about - dosing, warnings,
+      eligibility criteria and so on - regardless of how its heading was
+      worded.
+    medium: >
+      Different sources word the same kind of section differently: a drug
+      label's "Dosage and Administration" and a patient summary's "How is it
+      given?" serve the same purpose. A normalised role lets the system treat
+      them consistently without erasing the original heading, which is still
+      shown.
+    large: >
+      Assigned during chunking from the per-tier pattern families in
+      `src/section_patterns.py`. Roles are namespaced by family, for example
+      `medical:indications` or `trial_record:eligibility`. Adding a family is
+      additive: a test asserts the pre-existing tiers' chunking is
+      byte-identical after a family is added.
+    related: [chunk, tier, indexed-text]
+    see_also: [tiers, pipeline]
+
+  - id: top-k
+    term: top-k
+    short: >
+      How many results a search step keeps. Larger means more candidates
+      considered and more work done.
+    medium: >
+      Each stage has its own limit: the two searches each keep
+      {{config.VECTOR_TOP_K}} and {{config.BM25_TOP_K}} candidates, the
+      reranker reads {{config.RERANK_CANDIDATES}} of the merged list, and
+      {{config.FINAL_TOP_K}} passages reach the model. Doubling these was
+      measured and did not change pool recall by more than the measurement
+      could distinguish, so the cheaper setting stands.
+    large: >
+      Doubling every k moved pool recall from 0.961 to 0.966 with overlapping
+      95% intervals at n=233 - a difference this sample cannot resolve - while
+      doubling the reranker's work, which is the dominant cost. Recorded in
+      `evaluation/results/gate_recalibration.json` under `topk_comparison`.
+    related: [reranker, hybrid-retrieval, context-block]
+    see_also: [configuration, compare-methods]
+
+  - id: retrieval-only-mode
+    term: retrieval-only mode
+    short: >
+      When no language model is available, the system still shows you the
+      passages it found, with a notice that no answer was written.
+    medium: >
+      Generation needs an external language model, which can be absent,
+      rate-limited or failing. That is treated as a mode rather than an error:
+      the retrieval half of the system - the half with measured results - keeps
+      working, and the page says plainly that no answer was generated. You see
+      ranked passages instead of prose.
+    large: >
+      Surfaced as `mode: "retrieval_only"` with a `generation_unavailable`
+      reason enum. The reason is coarse by design: the client is told the
+      category, never the provider's raw message, which can carry quota
+      details and endpoint paths. Retrieval-only responses are never cached.
+    related: [end-to-end-refusal]
+    see_also: [what-this-is, compare-methods, api]

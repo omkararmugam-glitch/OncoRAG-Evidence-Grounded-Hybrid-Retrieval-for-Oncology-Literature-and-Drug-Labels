@@ -4,6 +4,7 @@ import { FlaskConical, Info, TriangleAlert } from "lucide-react";
 import { api, type EvalRunDetail } from "../api/client";
 import { Badge, Card, Stat, Table, Td, Th } from "../components/Primitives";
 import { Empty, ErrorState, Loading, NotAvailable } from "../components/States";
+import { HelpButton } from "../reference/HelpPanel";
 import {
   formatDateTime,
   formatFixed,
@@ -194,6 +195,10 @@ function RunDetail({ run }: { run: EvalRunDetail }) {
                     <Badge tone="warn">
                       <TriangleAlert className="h-3 w-3" aria-hidden="true" />
                       synthetic questions
+                      <HelpButton
+                        term="synthetic-questions"
+                        label="a synthetic question set"
+                      />
                     </Badge>
                   ) : (
                     <Badge tone="ok">hand-written</Badge>
@@ -219,7 +224,13 @@ function RunDetail({ run }: { run: EvalRunDetail }) {
                 <Th numeric>n</Th>
                 <Th>Metric</Th>
                 <Th numeric>Value</Th>
-                <Th>95% interval</Th>
+                <Th>
+                  95% interval
+                  <HelpButton
+                    term="confidence-interval"
+                    label="a 95% confidence interval"
+                  />
+                </Th>
                 <Th>Kind</Th>
               </tr>
             }
