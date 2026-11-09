@@ -15,7 +15,7 @@ AttributeError inside a handler.
 from __future__ import annotations
 
 from pathlib import Path
-from typing import Any
+from typing import Any, Protocol, runtime_checkable
 
 from .core.cache import AnswerCache
 from .core.config import Settings
@@ -28,7 +28,56 @@ logger = get_logger(__name__)
 
 _executor: BoundedExecutor | None = None
 _cache: AnswerCache | None = None
+
+
+@runtime_checkable
+class CorpusReader(Protocol):
+    """What the corpus endpoints need from a corpus reader.
+
+    Both implementations satisfy it: `CorpusRepository` (in-memory, reads the
+    chunk metadata) and `CorpusProjectionAdapter` (SQL, reads Postgres).
+    Written as a Protocol rather than a base class because the in-memory one
+    predates the projection by a whole phase of the project and should not
+    have to inherit from something to keep working - and because mypy then
+    checks that both still match, which a duck-typed `Any` would not.
+    """
+
+    def list_documents(
+        self,
+        *,
+        tier: str | None = ...,
+        cancer_type: str | None = ...,
+        source: str | None = ...,
+        license_filter: str | None = ...,
+        search: str | None = ...,
+        sort: str = ...,
+        order: str = ...,
+        page: int = ...,
+        page_size: int = ...,
+    ) -> tuple[list[Any], int]: ...
+
+    def get_document(self, document_id: str) -> Any | None: ...
+
+    def document_chunks(
+        self, document_id: str, *, page: int = ..., page_size: int = ...
+    ) -> tuple[list[Any], int]: ...
+
+    def get_chunk(self, chunk_id: str) -> Any | None: ...
+
+    def chunk_position(self, chunk_id: str) -> int | None: ...
+
+    def statistics(self) -> dict[str, Any]: ...
+
+    def index_info(self) -> dict[str, Any]: ...
+
+    def facets(self) -> dict[str, list[str]]: ...
+
+    @property
+    def document_count(self) -> int: ...
+
+
 _corpus: CorpusRepository | None = None
+_corpus_projection: CorpusReader | None = None
 _started_at: float = 0.0
 
 
@@ -99,10 +148,102 @@ def get_cache() -> AnswerCache:
     return _cache
 
 
-def get_corpus() -> CorpusRepository:
+def get_corpus() -> CorpusReader:
+    """The corpus reader: the Postgres projection when it is loaded and
+    active, otherwise the in-memory one.
+
+    BOTH IMPLEMENT THE SAME READ INTERFACE, so the endpoints are identical in
+    either case - which is also what makes the two comparable. The choice is
+    made once, at startup, and recorded in a log line.
+
+    WHY THE PROJECTION IS PREFERRED, and the measurement that makes it
+    arguable: the in-memory repository is actually FASTER per query at this
+    corpus size (0.8-4 ms against 7-9 ms), because 4,167 documents fit
+    comfortably in RAM and SQL adds a round trip. What it costs is 588 MB
+    resident in every worker and 3.6 s of startup, and both of those grow with
+    the corpus while the database's cost grows with the size of the page
+    returned. Numbers in evaluation/results/corpus_db_latency.json.
+
+    FALLING BACK IS NEVER AN ERROR. A dashboard that cannot list documents
+    because a projection has not been loaded would be worse than one that
+    reads a JSON file slowly.
+    """
+    if _corpus_projection is not None:
+        return _corpus_projection
     if _corpus is None:
         raise IndexUnavailableError("The service is still starting up.")
     return _corpus
+
+
+def attach_corpus_projection(index_version: str) -> bool:
+    """Use the Postgres projection for corpus reads, if it is usable.
+
+    Called from the lifespan handler after the index is loaded. Returns
+    whether it attached, so startup can log which reader is serving.
+
+    The projection must be ACTIVE and must match the index version the
+    pipeline loaded. A projection for a different version would describe a
+    different corpus than the one answering questions, and the Corpus page
+    would disagree with the Trace page about what a chunk says.
+    """
+    global _corpus_projection
+
+    from .repositories.corpus_db import CorpusDbRepository, CorpusProjectionAdapter
+
+    settings = get_settings_for_state()
+    dialect = "sqlite" if settings.is_sqlite else "postgresql"
+    repository = CorpusDbRepository(dialect=dialect)
+
+    try:
+        with_session = repository.available()
+    except Exception as exc:
+        logger.warning("corpus_projection_check_failed detail=%s", type(exc).__name__)
+        return False
+    if not with_session:
+        logger.info(
+            "corpus_projection_absent",
+            extra={"note": "serving the Corpus page from the in-memory index"},
+        )
+        return False
+
+    from .db.session import session_scope
+
+    try:
+        with session_scope() as session:
+            active = repository.active_version(session)
+            active_version = active.version if active else None
+            doc_count = active.doc_count if active else 0
+    except Exception as exc:
+        logger.warning("corpus_projection_read_failed detail=%s", type(exc).__name__)
+        return False
+
+    if active_version != index_version:
+        logger.warning(
+            "corpus_projection_version_mismatch",
+            extra={
+                "projection": active_version,
+                "index": index_version,
+                "note": (
+                    "the projection describes a different build; serving the "
+                    "Corpus page from the in-memory index. Run "
+                    "scripts/load_corpus_to_db.py"
+                ),
+            },
+        )
+        return False
+
+    _corpus_projection = CorpusProjectionAdapter(repository, index_version)
+    logger.info(
+        "corpus_projection_attached",
+        extra={"index_version": index_version, "documents": doc_count},
+    )
+    return True
+
+
+def get_settings_for_state() -> Any:
+    from .core.config import get_settings
+
+    return get_settings()
 
 
 def uptime_seconds() -> float:
@@ -112,6 +253,8 @@ def uptime_seconds() -> float:
 
 
 def shutdown_state() -> None:
+    global _corpus_projection
+    _corpus_projection = None
     global _executor, _cache, _corpus
     if _executor is not None:
         _executor.shutdown(wait=True)

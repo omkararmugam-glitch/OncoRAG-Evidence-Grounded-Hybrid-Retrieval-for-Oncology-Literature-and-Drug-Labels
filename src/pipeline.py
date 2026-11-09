@@ -221,30 +221,18 @@ class RAGPipeline:
         return version
 
     def _compute_index_version(self) -> str:
-        import hashlib
-        import json as _json
-        from pathlib import Path as _Path
+        """Delegates to `src/index_identity.py`.
 
-        try:
-            manifest = _json.loads(
-                _Path(self.config.manifest_path).read_text(encoding="utf-8")
-            )
-            documents = manifest.get("documents", {})
-            digest = hashlib.sha256()
-            for document_id in sorted(documents):
-                digest.update(document_id.encode("utf-8"))
-                digest.update(b"\x00")
-                digest.update(str(documents[document_id]).encode("utf-8"))
-                digest.update(b"\x00")
-            digest.update(str(len(self.retriever.vector_index)).encode("utf-8"))
-            digest.update(self.config.embedding_model.encode("utf-8"))
-            return digest.hexdigest()[:16]
-        except Exception:  # noqa: BLE001
-            # An unknown version is reported as such rather than guessed. The
-            # cache treats it as a distinct key space, so a missing manifest
-            # degrades to "no sharing between restarts", not to wrong answers.
-            logger.warning("Could not compute index_version; reporting 'unknown'.")
-            return "unknown"
+        This computation used to live here, and `VectorStore.version` had a
+        second, different one. Both were correct functions of the same corpus
+        and they returned different strings, so the Postgres projection ended
+        up keyed on one while every API response carried the other. One
+        identity, one spelling - see that module for the reasoning. The output
+        here is unchanged.
+        """
+        from .index_identity import compute_index_version
+
+        return compute_index_version(len(self.retriever.vector_index), self.config)
 
     # ------------------------------------------------------------------ warm
     def warm_up(self) -> None:

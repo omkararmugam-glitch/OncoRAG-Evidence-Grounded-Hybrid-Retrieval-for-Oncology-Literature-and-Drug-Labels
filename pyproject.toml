@@ -48,7 +48,9 @@ ignore = [
 "loadtest/**" = ["S603", "S607", "S404", "S311", "S310"]
 # `scripts/` is development tooling: prints, broad excepts and subprocess use
 # are appropriate there in a way they are not in the service.
-"scripts/**" = ["S603", "S607", "S404", "S310", "S314", "B904"]
+# S311: `random.Random(seed)` draws a DETERMINISTIC sample so a re-run
+#       compares the same questions - the opposite of a cryptographic need.
+"scripts/**" = ["S603", "S607", "S404", "S310", "S314", "B904", "S311"]
 
 [tool.ruff.lint.isort]
 known-first-party = ["src", "service"]

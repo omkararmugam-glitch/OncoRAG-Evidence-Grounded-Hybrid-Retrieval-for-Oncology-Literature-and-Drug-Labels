@@ -1,0 +1,144 @@
+{
+  "generated_at": "2026-11-09T19:29:24",
+  "faiss_version": "1.15.0",
+  "dimension": 384,
+  "real_corpus_vectors": 85153,
+  "queries": 200,
+  "top_k": 20,
+  "budget_ms": 100.0,
+  "synthetic_note": "Synthetic vectors are random unit vectors, and they are fair to the two backends in DIFFERENT DEGREES - which the measured numbers show.\n\nFor FAISS flat they are fair: an exhaustive scan's cost depends on vector count and dimension, not on content, so the 10x figure is a real 10x figure and the crossover fitted from it holds.\n\nFor Qdrant they are the WORST CASE, and not by a little. HNSW navigates a proximity graph, and in 384 dimensions random unit vectors are nearly orthogonal - there is no cluster structure for the graph to exploit, so traversal degenerates towards visiting everything. That is visible in the result: at 851,530 random vectors Qdrant's engine p95 (90.64 ms) came out SLOWER than FAISS's exhaustive scan (88.45 ms), while at the real corpus it was about ten times faster (1.31 ms vs 13.77 ms). The difference is the data, not the software.\n\nSo the Qdrant figure at synthetic scale is a floor on its performance, not an estimate of it. Measuring Qdrant honestly at 10x would need 851,530 real embeddings, which means a corpus ten times this one - the thing being hypothesised about.\n\nNeither backend's synthetic numbers say anything about retrieval QUALITY, because every score sits near zero and the ranking is meaningless. No recall is reported at synthetic scale.",
+  "runs": [
+    {
+      "backend": "faiss",
+      "vectors": 85153,
+      "dimension": 384,
+      "build_seconds": 0.04,
+      "latency": {
+        "n": 200,
+        "mean_ms": 6.65,
+        "p50_ms": 5.468,
+        "p95_ms": 13.773,
+        "p99_ms": 17.82,
+        "max_ms": 19.464
+      },
+      "memory_mb": {
+        "process_rss_before_build": 178.1,
+        "process_rss_after_build": 302.9,
+        "process_rss_peak_during_search": 305.6,
+        "index_delta_mb": 124.8,
+        "theoretical_vectors_mb": 124.7
+      },
+      "meets_budget": true,
+      "scale": "real"
+    },
+    {
+      "backend": "qdrant",
+      "vectors": 85153,
+      "dimension": 384,
+      "upsert_seconds": 222.82,
+      "index_wait_seconds": 10.0,
+      "latency_wall": {
+        "n": 200,
+        "mean_ms": 4.384,
+        "p50_ms": 4.372,
+        "p95_ms": 5.492,
+        "p99_ms": 5.801,
+        "max_ms": 6.41
+      },
+      "latency_engine": {
+        "n": 200,
+        "mean_ms": 0.819,
+        "p50_ms": 0.781,
+        "p95_ms": 1.312,
+        "p99_ms": 1.721,
+        "max_ms": 1.796
+      },
+      "transport_overhead_p95_ms": 4.18,
+      "memory_mb": {
+        "container_before": 68.18,
+        "container_after": 125.4,
+        "container_delta": 57.2,
+        "note": "Qdrant runs in its own container; measured with docker stats."
+      },
+      "meets_budget_wall": true,
+      "meets_budget_engine": true,
+      "scale": "real"
+    },
+    {
+      "backend": "faiss",
+      "vectors": 851530,
+      "dimension": 384,
+      "build_seconds": 0.72,
+      "latency": {
+        "n": 200,
+        "mean_ms": 78.401,
+        "p50_ms": 77.693,
+        "p95_ms": 88.453,
+        "p99_ms": 91.019,
+        "max_ms": 107.234
+      },
+      "memory_mb": {
+        "process_rss_before_build": 1444.0,
+        "process_rss_after_build": 2691.4,
+        "process_rss_peak_during_search": 2691.5,
+        "index_delta_mb": 1247.4,
+        "theoretical_vectors_mb": 1247.4
+      },
+      "meets_budget": true,
+      "scale": "10x_synthetic"
+    },
+    {
+      "backend": "qdrant",
+      "vectors": 851530,
+      "dimension": 384,
+      "upsert_seconds": 2610.36,
+      "index_wait_seconds": 110.0,
+      "latency_wall": {
+        "n": 200,
+        "mean_ms": 42.891,
+        "p50_ms": 14.297,
+        "p95_ms": 96.746,
+        "p99_ms": 372.78,
+        "max_ms": 2386.877
+      },
+      "latency_engine": {
+        "n": 200,
+        "mean_ms": 37.734,
+        "p50_ms": 9.302,
+        "p95_ms": 90.635,
+        "p99_ms": 358.652,
+        "max_ms": 2378.564
+      },
+      "transport_overhead_p95_ms": 6.111,
+      "memory_mb": {
+        "container_before": 74.36,
+        "container_after": 553.1,
+        "container_delta": 478.7,
+        "note": "Qdrant runs in its own container; measured with docker stats."
+      },
+      "meets_budget_wall": true,
+      "meets_budget_engine": true,
+      "scale": "10x_synthetic"
+    }
+  ],
+  "crossover": {
+    "status": "fitted",
+    "budget_ms": 100.0,
+    "slope_ms_per_million_vectors": 97.446,
+    "intercept_ms": 5.475,
+    "r_squared": 1.0,
+    "fit_quality_caveat": "Two measured points make the fit exact by construction; R^2 is not evidence of linearity. Add a third size to test it.",
+    "crossover_vectors": 970026,
+    "crossover_multiple_of_current": 11.4,
+    "measured_points": [
+      {
+        "vectors": 85153,
+        "p95_ms": 13.773
+      },
+      {
+        "vectors": 851530,
+        "p95_ms": 88.453
+      }
+    ]
+  }
+}

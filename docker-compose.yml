@@ -124,6 +124,13 @@ services:
       - postgres_data:/var/lib/postgresql/data
     expose:
       - "5432"
+    ports:
+      # Loopback only, and for one reason: the corpus loader
+      # (scripts/load_corpus_to_db.py) and the Alembic migrations run on the
+      # HOST, because that is where the index files are. Binding to 127.0.0.1
+      # rather than 0.0.0.0 keeps it off the network - the API reaches it by
+      # service name on the internal network and does not use this.
+      - "127.0.0.1:${POSTGRES_PORT:-5432}:5432"
     deploy:
       resources:
         limits: { memory: 1g, cpus: "1.0" }
@@ -194,7 +201,67 @@ services:
       driver: json-file
       options: { max-size: "10m", max-file: "2" }
 
+  # OPTIONAL, and not in the serving path by default.
+  #
+  # The default dense backend is FAISS IndexFlatIP, which is what every
+  # published measurement was taken on. Qdrant is available behind
+  # VECTOR_BACKEND=qdrant and is measured in
+  # evaluation/results/vector_backend.md. It is a READ-SIDE VECTOR STORE ONLY:
+  # Postgres still holds the telemetry, the markdown files under
+  # data/documents/ are still the source of truth for content, and
+  # chunk_metadata.json still resolves a search result to a chunk.
+  #
+  # Start it on its own when you want it:  docker compose up -d qdrant
+  qdrant:
+    image: qdrant/qdrant:v1.12.4
+    restart: unless-stopped
+    environment:
+      # The HTTP API is the only surface this project uses - see the note in
+      # src/vector_store.py on why not the gRPC client.
+      QDRANT__SERVICE__HTTP_PORT: 6333
+      QDRANT__LOG_LEVEL: WARN
+    volumes:
+      - qdrant_data:/qdrant/storage
+    expose:
+      - "6333"
+    ports:
+      # Published on loopback only, for the sync and benchmark scripts that
+      # run on the host. Nothing in the browser talks to Qdrant.
+      - "127.0.0.1:6333:6333"
+    deploy:
+      resources:
+        limits:
+          # Sized for the REAL corpus, with the measured numbers in
+          # evaluation/results/vector_backend.json. The 10x synthetic
+          # benchmark collection needs more than this, which is why the limit
+          # is a variable: run that benchmark with
+          # QDRANT_MEMORY_LIMIT=6g docker compose up -d qdrant
+          # rather than raising the default for a deployment that will never
+          # hold 850,000 vectors.
+          memory: ${QDRANT_MEMORY_LIMIT:-2g}
+          cpus: "2.0"
+    healthcheck:
+      # /readyz on Qdrant, not /healthz: the latter answers before the
+      # collections are loaded.
+      test: ["CMD-SHELL", "exec 3<>/dev/tcp/127.0.0.1/6333 && echo -e 'GET /readyz HTTP/1.1
+
+Host: localhost
+
+Connection: close
+
+
+
+' >&3 && head -1 <&3 | grep -q '200 OK'"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 20s
+    logging:
+      driver: json-file
+      options: { max-size: "10m", max-file: "2" }
+
 volumes:
   postgres_data:
   redis_data:
   hf_models:
+  qdrant_data:

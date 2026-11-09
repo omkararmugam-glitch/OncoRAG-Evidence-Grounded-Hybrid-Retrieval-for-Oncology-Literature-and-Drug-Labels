@@ -25,6 +25,7 @@ from .embeddings import EmbeddingModel, get_embedding_model
 from .logging_config import get_logger
 from .rrf import FusedResult, fuse
 from .vector_index import VectorIndex
+from .vector_store import open_vector_store
 
 logger = get_logger(__name__)
 
@@ -74,8 +75,21 @@ class HybridRetriever:
     # ------------------------------------------------------------------ load
     @classmethod
     def load(cls, config: Config = CONFIG) -> "HybridRetriever":
-        """Load both indexes from disk and sanity-check that they agree."""
-        vector_index = VectorIndex.load(config)
+        """Load both indexes and sanity-check that they agree.
+
+        THE ONLY LINE THE PLUGGABLE BACKEND CHANGED. `open_vector_store` reads
+        VECTOR_BACKEND and returns `FaissFlatStore` (the default, which simply
+        holds a `VectorIndex` and forwards to it) or `QdrantStore`. Everything
+        below this line is unchanged: `retrieve_vector` still calls
+        `search_pairs(vector, k)` and gets `[(chunk, score)]`, BM25 is
+        untouched, fusion is still `src/rrf.py`, and the reranker and both
+        gates never see a vector at all.
+
+        A store is accepted positionally by `__init__` as before, so a caller
+        that already holds a `VectorIndex` - the tests and the service's fake
+        pipeline do - keeps working without knowing this seam exists.
+        """
+        vector_index = open_vector_store(config)
         bm25_index = BM25Index.load(config)
 
         if len(vector_index) != len(bm25_index):
@@ -90,7 +104,15 @@ class HybridRetriever:
         """Dense retrieval only. Scores are cosine similarities in [-1, 1]."""
         top_k = top_k or self.config.vector_top_k
         query_vector = self.embedding_model.encode_query(query)
-        hits = self.vector_index.search(query_vector, top_k)
+        # `search_pairs` on a VectorStore, `search` on a bare VectorIndex.
+        # Both return [(chunk, score)]; the shim exists so this line did not
+        # have to change shape when the backend became selectable.
+        searcher = getattr(self.vector_index, "search_pairs", None)
+        hits = (
+            searcher(query_vector, top_k)
+            if searcher is not None
+            else self.vector_index.search(query_vector, top_k)
+        )
         return [
             RetrievedChunk(chunk=chunk, score=score, method="vector", vector_score=score)
             for chunk, score in hits

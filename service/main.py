@@ -41,7 +41,7 @@ from .core.metrics import request_duration, requests_total
 from .db.session import dispose, init_engine
 from .repositories import logs as log_repo
 from .services.pipeline import MANAGER
-from .state import init_state, shutdown_state
+from .state import attach_corpus_projection, init_state, shutdown_state
 
 logger = get_logger(__name__)
 
@@ -125,6 +125,12 @@ async def lifespan(app: FastAPI) -> AsyncIterator[None]:
     started = time.perf_counter()
     state = MANAGER.load(warm=True)
     init_state(settings, state.retriever.vector_index.chunks, Path(state.index_dir))
+
+    # Prefer the Postgres corpus projection for the Corpus page, if one is
+    # loaded and active for THIS index version. Falls back silently to the
+    # in-memory reader, which is what every deployment without a loaded
+    # projection gets - see service/state.py::attach_corpus_projection.
+    attach_corpus_projection(state.index_version)
     logger.info(
         "ready",
         extra={

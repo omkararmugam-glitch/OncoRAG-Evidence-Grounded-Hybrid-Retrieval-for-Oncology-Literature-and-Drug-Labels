@@ -336,6 +336,63 @@ not go through the bounded executor, so it cannot queue behind retrieval.
 
 ---
 
+## 9a. The dense backend is Qdrant and something is wrong with it
+
+**This only applies if `VECTOR_BACKEND=qdrant`.** The default is FAISS, which
+is in-process and has nothing to go wrong independently of the API.
+
+**Which backend is serving?** The store logs it at load, and the collection's
+point count is the other half of the answer:
+
+```bash
+docker compose logs api | grep -E 'Loaded FAISS index|Attached to Qdrant'
+curl -s http://127.0.0.1:6333/collections/clinicalrag_chunks \
+  | python -m json.tool | head -20
+```
+
+**Symptom: the API will not start, saying the collection is stale.**
+
+```
+Qdrant collection 'clinicalrag_chunks' holds 85153 points but the chunk
+metadata has 91204 chunks. The collection is stale.
+```
+
+This is the check working. The index was rebuilt and the collection was not,
+so the two disagree about what chunk a position refers to — which would make
+every citation point at the wrong document while returning 200. Re-sync:
+
+```bash
+python scripts/qdrant_sync.py --recreate     # ~65 s for 85,153 points
+```
+
+**Symptom: a query fails with "does not match the chunk metadata".** Same
+cause, caught one layer later: the point count matched but the payload's
+`chunk_id` did not. Same fix. Do not work around it by clearing the payload
+check — it is the only thing standing between a stale collection and silently
+wrong citations.
+
+**Symptom: Qdrant is unreachable.** The store says so and names the fix
+(`docker compose up -d qdrant`). There is no automatic fallback to FAISS, on
+purpose: a backend that silently changed under a running service would make
+two answers to the same question incomparable, with nothing in the response
+to say which store produced which. Set `VECTOR_BACKEND=faiss` and restart if
+you want FAISS.
+
+**Symptom: results differ from the FAISS-backed deployment.** Expected, and
+quantified: Qdrant's default HNSW graph returned a genuinely lower-scoring
+chunk on 63 of 300 queries (mean recall@20 = 0.969). Under exact search the
+two agree on every determined ranking decision. If parity matters more than
+latency for an investigation, force exact search rather than reasoning about
+it:
+
+```python
+store.exact = True      # bypasses the HNSW graph; see src/vector_store.py
+```
+
+Full numbers: `evaluation/results/vector_backend.md`.
+
+---
+
 ## 10. Rollback
 
 In order of blast radius, smallest first:
@@ -355,6 +412,10 @@ In order of blast radius, smallest first:
 5. **Bad migration** → `alembic downgrade -1`. No migration in this project
    drops a column; the tables are append-only telemetry, so a downgrade is
    recoverable.
+
+6. **Bad dense backend** → `VECTOR_BACKEND=faiss` and
+   `docker compose up -d api`. FAISS needs no external service and no sync, so
+   this is always available as the way back.
 
 Nothing here rolls back the pipeline, because no release changes it: the index
 and the prompts are data and configuration, not image contents.

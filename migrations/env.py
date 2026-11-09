@@ -39,6 +39,24 @@ config.set_main_option("sqlalchemy.url", settings.database_url)
 target_metadata = Base.metadata
 
 
+# Indexes this project creates by hand in a migration because Alembic's
+# autogenerate cannot model them. Without this, every autogenerate run reports
+# them as "removed" and proposes a DROP - which would both undo them and make
+# the CI model-drift check fail permanently.
+HAND_MANAGED_INDEXES = frozenset({
+    # Expression index: GIN over to_tsvector('english', title). Autogenerate
+    # compares columns, not expressions, so it cannot see this one.
+    "ix_document_title_gin",
+})
+
+
+def include_object(obj, name, type_, reflected, compare_to):  # noqa: ANN001, ANN201
+    """Exclude hand-managed objects from autogenerate."""
+    if type_ == "index" and name in HAND_MANAGED_INDEXES:
+        return False
+    return True
+
+
 def run_migrations_offline() -> None:
     context.configure(
         url=settings.database_url,
@@ -46,6 +64,7 @@ def run_migrations_offline() -> None:
         literal_binds=True,
         dialect_opts={"paramstyle": "named"},
         compare_type=True,
+        include_object=include_object,
     )
     with context.begin_transaction():
         context.run_migrations()
@@ -63,6 +82,7 @@ def run_migrations_online() -> None:
             target_metadata=target_metadata,
             compare_type=True,
             render_as_batch=settings.is_sqlite,
+            include_object=include_object,
         )
         with context.begin_transaction():
             context.run_migrations()

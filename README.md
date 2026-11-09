@@ -2043,7 +2043,9 @@ measurements supported leaving the retrieval core alone:
 - **FAISS stays exact** (`IndexFlatIP`). Exact search has no recall to trade
   away, and the measured per-query cost is a small fraction of the latency
   budget. HNSW would need a measured recall comparison before it could be
-  proposed, and nothing in the measurement asks for one.
+  proposed, and nothing in the measurement asks for one. This was later tested
+  properly against a real vector database rather than left as an assertion —
+  see §13.7.
 - **BM25 stays `rank-bm25`.** The brief names `bm25s` as a drop-in to evaluate
   *if* BM25 misses the latency target. The report states whether it did, and
   the comparison — same tokenizer, ranking agreement, not just speed — is run
@@ -2140,3 +2142,63 @@ line match the generated corpus report, that every refusal figure carries a
 gate-only / end-to-end label, and that section numbers do not go backwards.
 Documentation drift was previously found in review; it is now found by
 `pytest`.
+
+### 13.7 Pluggable vector backend — measured, and FAISS kept
+
+§13.3 claims exact search costs little and gives up nothing. That is a claim
+worth testing against the alternative rather than asserting, so the dense
+stage now sits behind a four-operation interface with two implementations:
+
+- **`FaissFlatStore`** — the default. It holds a `VectorIndex` and forwards to
+  it, adding no search logic, so the default path is still the code every
+  published number was measured on.
+- **`QdrantStore`** — Qdrant 1.12.4 in a container, cosine distance, over the
+  HTTP API. Selected with `VECTOR_BACKEND=qdrant`.
+
+BM25, Reciprocal Rank Fusion, cross-encoder reranking and both relevance gates
+sit above the seam and were not touched; fusion is still `src/rrf.py`.
+`tests/test_vector_store.py` asserts that `src/vector_store.py` imports none of
+them.
+
+**What the measurement found** (full numbers:
+[`evaluation/results/vector_backend.md`](evaluation/results/vector_backend.md),
+decision: [ADR 0007](docs/adr/0007-vector-backend.md)):
+
+| | FAISS flat | Qdrant |
+|---|---|---|
+| Search p95 at 85,153 vectors | 13.77 ms | 5.49 ms wall / **1.31 ms engine** |
+| Search p95 at 851,530 (10×, synthetic) | 88.45 ms | see the report |
+| Exactness | exact by construction | **approximate** (HNSW) by default |
+| Real disagreements vs FAISS, 300 queries | — | **0** exact / **63** HNSW |
+| Mean recall@20 vs FAISS | 1.000 | 0.9987 exact / **0.9692** HNSW |
+| Index memory at real scale | 125 MB in-process | 57 MB container (mmap; understated) |
+
+**FAISS flat crosses the 100 ms p95 budget at roughly 970,000 vectors — about
+11× the current corpus.** That is an interpolation between a measured pass
+(13.77 ms at 1×) and a measured near-miss (88.45 ms at 10×), not a projection
+into the dark.
+
+So Qdrant is genuinely faster — about 10× on engine time — and it is
+approximate. On 63 of 300 queries its default HNSW graph returned a chunk that
+scores *lower* than one FAISS found. Buying latency with recall, in a stage
+with 7× headroom, inside a pipeline whose bottleneck is the cross-encoder at
+~1,200 ms p95, is paying in the only currency that matters here — which
+documents reach the prompt — for something there is no shortage of. **The
+default did not change.**
+
+Two things worth recording from doing this:
+
+1. **Under exact search the two backends agree completely.** Zero real
+   disagreements in 300 queries; scores matched to 1.5e-07, which is float32
+   precision and also confirms that Qdrant's cosine and FAISS's inner product
+   over unit vectors are the same quantity. The 83 queries whose top-20
+   *differed* were all exact score ties — and the reason is in the corpus:
+   generic drug labels from different manufacturers carry byte-identical
+   section text, so three allopurinol labels produce one identical vector and
+   one identical score. Within a tie, both orderings are correct.
+2. **The wrapper, not the index, was the first thing that got slower.** The
+   initial `FaissFlatStore` rebuilt an 85,153-entry position map inside every
+   search — about 16 ms per query, more than the FAISS scan itself. It was
+   invisible until the benchmark reported 13.77 ms p95 for the same search the
+   parity run was reporting at 30 ms. Two measurements of one thing disagreeing
+   is what found it; `tests/test_vector_store.py` now pins it.

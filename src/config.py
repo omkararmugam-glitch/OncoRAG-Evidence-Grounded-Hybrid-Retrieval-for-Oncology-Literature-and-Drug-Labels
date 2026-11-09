@@ -102,6 +102,22 @@ class Config:
 
     # Index artefact filenames. FAISS vectors and the parallel metadata list are
     # written/read as a set — they must never drift apart (see vector_index.py).
+    # ---------------- Dense vector backend ----------------
+    # FAISS IndexFlatIP is the default and the only backend any published
+    # measurement in evaluation/results/ was taken on. Qdrant is available and
+    # measured (see evaluation/results/vector_backend.md), and is NOT the
+    # default: FAISS flat meets its search budget at this corpus size, and an
+    # exact index has no recall to trade away.
+    vector_backend: str = field(
+        default_factory=lambda: _env_str("VECTOR_BACKEND", "faiss").strip().lower()
+    )
+    qdrant_url: str = field(
+        default_factory=lambda: _env_str("QDRANT_URL", "http://localhost:6333")
+    )
+    qdrant_collection: str = field(
+        default_factory=lambda: _env_str("QDRANT_COLLECTION", "clinicalrag_chunks")
+    )
+
     faiss_index_file: str = "faiss.index"
     metadata_file: str = "chunk_metadata.json"
     bm25_file: str = "bm25.pkl"
