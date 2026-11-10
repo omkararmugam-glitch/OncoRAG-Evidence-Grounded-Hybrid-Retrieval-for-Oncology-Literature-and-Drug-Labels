@@ -287,3 +287,51 @@ def test_a_rule_name_is_still_caught(blocks):
         report = verify_answer(text, blocks, question=QUESTION)
         assert [f for f in report.findings if f.check == "leakage"], text
 
+
+# ------------------------------------------- false positives, from real answers
+def test_a_concentration_is_one_quantity_not_two():
+    """From a real FDA label: "TECVAYLI 30 mg/3 mL (10 mg/mL)".
+
+    The unit alternation listed `mg` before `mg/mL`, so the extractor cut
+    "10 mg/mL" down to "10 mg" - and the matcher then correctly refused
+    to find "10 mg" inside "10 mg/mL", by the guard that stops "8 mg"
+    matching "8 mg/kg". Six of the eleven findings on one answer were
+    this: a dose called unsupported when the answer and the source said
+    exactly the same thing."""
+    cited = [block(1, "TECVAYLI 30 mg/3 mL (10 mg/mL) single-dose vial.")]
+    answer = (
+        "The documentation lists a 30 mg/3 mL (10 mg/mL) vial [1]."
+    )
+    report = verify_answer(answer, cited)
+    assert not [f for f in report.findings if f.check == "numeric"]
+
+
+def test_the_truncated_unit_guard_still_holds(blocks):
+    """The fix must not reopen the hole it was built beside: "8 mg" is not
+    "8 mg/kg", and on a 70 kg patient that is a hundredfold error."""
+    report = verify_answer("The dose is 8 mg [1].", blocks,
+                           question=QUESTION)
+    assert [f for f in report.findings if f.check == "numeric"]
+
+
+def test_a_drug_named_in_the_block_title_is_cited_correctly():
+    """The model is shown "SOURCE: <title> / SECTION: <section> /
+    CONTENT: <text>", so a citation points at the BLOCK. Comparing
+    against the body alone reported `teclistamab` - named in the title,
+    visible to the model, cited correctly - as miscited."""
+    cited = [
+        ContextBlock(
+            number=1, chunk_id="c1", document_id="d",
+            title="Tecvayli (Teclistamab-Cqyv) Injection",
+            section="Dosage and Administration",
+            source_tier="clinical_reference",
+            doc_path="p",
+            text="Administer the second step-up dose on day 3.",
+            score=1.0,
+        )
+    ]
+    report = verify_answer(
+        "Teclistamab is given as step-up dosing [1].", cited
+    )
+    assert not [f for f in report.findings if f.check == "entity"]
+

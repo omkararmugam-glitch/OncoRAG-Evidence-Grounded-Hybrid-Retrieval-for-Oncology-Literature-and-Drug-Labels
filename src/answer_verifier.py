@@ -63,8 +63,16 @@ from .oncology_drugs import ALL_DRUGS
 # --------------------------------------------------------------------------
 # Numbers that carry meaning. A bare "2" in "Figure 2" is noise; a dose, a
 # percentage, a hazard ratio, a p-value and a year are what an answer turns on.
+# LONGEST FIRST. Every compound unit must appear before its own prefix, or
+# the alternation stops early: with `mg` ahead of `mg/mL` the extractor
+# turned "10 mg/mL" into "10 mg", and the matcher then refused to find it
+# inside "10 mg/mL" - by the same guard that correctly stops
+# "8 mg" matching "8 mg/kg". The extractor and the matcher have to
+# agree about where a unit ends, and this ordering is how.
 _UNIT = (
-    r"mg/m2|mg/m²|mg/kg|mcg/kg|mg|mcg|µg|ug|ng|g|kg|mL|ml|L|"
+    r"mg/m2|mg/m²|mg/kg|mg/mL|mg/ml|mg/dL|mg/dl|mcg/kg|mcg/mL|"
+    r"µg/mL|ug/mL|units?/mL|IU/mL|mmol/L|mEq/L|"
+    r"mg|mcg|µg|ug|ng|g|kg|mL|ml|L|"
     r"Gy|cGy|IU|mmol|mol|nM|µM|uM|mm|cm|"
     r"months?|weeks?|days?|years?|cycles?|fractions?|hours?"
 )
@@ -72,6 +80,9 @@ _QUANTITY_RE = re.compile(
     r"\d+(?:[.,]\d+)?\s*%"
     r"|[pP]\s*[<>=≤≥]{1,2}\s*0?\.\d+"
     r"|\d+(?:\.\d+)?\s*(?:[-‐-―−]|to)\s*\d+(?:\.\d+)?"
+    # A RATIO OF TWO QUANTITIES is one token: "30 mg/3 mL" is a strength,
+    # not a 30 mg dose. Captured whole so the matcher sees what the source wrote.
+    rf"|\d+(?:\.\d+)?\s*(?:{_UNIT})\s*/\s*\d+(?:\.\d+)?\s*(?:{_UNIT})\b"
     rf"|\d+(?:\.\d+)?\s*(?:{_UNIT})\b"
     r"|\b(?:19|20)\d{2}\b"
     r"|\d+\.\d+"
@@ -317,7 +328,9 @@ def verify_answer(
         checks_run=("numeric", "entity", "quote", "support", "scope", "leakage")
     )
     by_number = {block.number: block for block in blocks}
-    all_text = "\n".join(block.text for block in blocks)
+    all_text = "\n".join(
+        f"{block.title}\n{block.section}\n{block.text}" for block in blocks
+    )
 
     # (f) Leakage is a property of the whole answer, not of one sentence.
     for folder in TIER_FOLDER_NAMES:
@@ -348,9 +361,15 @@ def verify_answer(
             report.example_sentences += 1
         before = len(report.findings)
 
+        # TITLE AND SECTION INCLUDED. A citation points at a BLOCK, and
+        # the model is shown each one as "SOURCE: <title> /
+        # SECTION: <section> / CONTENT: <text>". Comparing against
+        # the body alone reported a drug named in the title - cited
+        # correctly, and visible to the model - as miscited.
         cited_text = "\n".join(
-            by_number[number].text for number in sentence.citations
-            if number in by_number
+            f"{by_number[number].title}\n{by_number[number].section}\n"
+            f"{by_number[number].text}"
+            for number in sentence.citations if number in by_number
         )
 
         # (a) numeric
