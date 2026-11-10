@@ -187,6 +187,23 @@ def classify_unknown(
         if len(squashed_token) >= 4 and squashed_token in squashed_tokens:
             return "hyphenation_variant", "same characters as a source token"
 
+        # A HYPHENATED COMPOUND whose every part the source has.
+        # "ACSL4-mediated" -> "acsl4" + "mediated". The source writes this
+        # compound and the document hyphenates it differently, which invariant
+        # 1 says to leave alone.
+        #
+        # Requiring a hyphen is what keeps this from excusing a fusion:
+        # "CStore" has nothing to split on, so it stays in the report, which
+        # is correct - it is "-20 degC" run into "Store thawed".
+        if "-" in lowered:
+            parts = [part for part in lowered.split("-") if part]
+            if len(parts) > 1 and all(
+                part in raw_vocabulary or part in squashed_tokens
+                for part in parts
+            ):
+                return ("hyphenation_variant",
+                        "a hyphenated compound of source words")
+
     # Two words run together: the join is invisible in lower case, so look for
     # any split point where BOTH halves are source words. "breastcancer",
     # "abnormalitiesgrading".
