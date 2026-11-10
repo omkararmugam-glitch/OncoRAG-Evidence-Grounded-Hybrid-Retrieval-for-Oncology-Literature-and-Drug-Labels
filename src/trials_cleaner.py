@@ -273,7 +273,15 @@ def to_markdown_document(record: TrialRecord, max_words: int = 1800) -> str:
     if record.study_type:
         status_lines.append(f"Study type: {record.study_type}.")
     if record.phases:
-        status_lines.append(f"Phase: {', '.join(record.phases)}.")
+        # The registry's enum is literally "PHASE1", so prefixing it with
+        # "Phase: " printed the word twice - "Phase: Phase1", 855 times across
+        # this tier. Cosmetic, but it is text a reader sees inside a cited
+        # passage, so it belongs in the cleaner rather than in a display rule.
+        phases = ", ".join(
+            re.sub(r"^phase\s*", "", phase, flags=re.IGNORECASE) or phase
+            for phase in record.phases
+        )
+        status_lines.append(f"Phase: {phases}.")
     if record.primary_purpose:
         status_lines.append(f"Primary purpose: {record.primary_purpose}.")
     if record.allocation:

@@ -112,6 +112,20 @@ _TOO_COMMON = frozenset({
 })
 
 
+def _normalise_stage(span: str) -> str:
+    """"stage iiia" -> "Stage IIIA", without mangling the roman numeral."""
+    parts = span.split()
+    if len(parts) != 2:
+        return span.strip()
+    return "Stage " + parts[1].upper()
+
+
+# Trial phases are letters-then-digits, so the symbol pattern catches them.
+# A phase is not a gene, and putting it in a biomarker glossary would be
+# simply wrong.
+_TRIAL_PHASE_RE = re.compile(r"^Phase\d$", re.IGNORECASE)
+
+
 def load_chunks() -> list[dict]:
     path = INDEX_DIR / "chunk_metadata.json"
     if not path.exists():
@@ -119,42 +133,20 @@ def load_chunks() -> list[dict]:
     return json.loads(path.read_text(encoding="utf-8"))["chunks"]
 
 
-def defining_chunk(
-    term: str, pattern: re.Pattern[str], chunks: list[dict], limit: int = 4
-) -> list[dict]:
-    """Chunks where the corpus appears to DEFINE the term, best tier first.
+def definition_in(term: str, text: str) -> str | None:
+    """A sentence from `text` where the corpus appears to DEFINE `term`.
 
-    "Appears to" is the honest verb: this is pattern matching, and a reviewer
-    reads the quoted sentence before any of it becomes a definition. The
-    output carries the sentence precisely so that review is possible.
+    "Appears to" is the honest verb: this is pattern matching, and the quoted
+    sentence is carried into the review file precisely so a human decides.
     """
     escaped = re.escape(term)
-    templates = [
-        re.compile(t.format(t=escaped), re.IGNORECASE) for t in _DEFINITION_TEMPLATES
-    ]
-    found: list[dict] = []
-    for chunk in chunks:
-        text = chunk["text"]
-        if not pattern.search(text):
+    for template in _DEFINITION_TEMPLATES:
+        match = re.search(template.format(t=escaped), text, re.IGNORECASE)
+        if not match:
             continue
-        for template in templates:
-            match = template.search(text)
-            if not match:
-                continue
-            start = max(0, match.start() - 60)
-            sentence = re.sub(r"\s+", " ", text[start:match.end() + 260]).strip()
-            found.append({
-                "chunk_id": chunk["chunk_id"],
-                "tier": chunk["source_tier"],
-                "document": chunk["document_id"],
-                "section": chunk.get("section", ""),
-                "quote": sentence,
-            })
-            break
-    # Plain-reader tiers first: a definition a patient summary gives is the
-    # one that belongs at Medium depth.
-    found.sort(key=lambda row: (row["tier"] not in PLAIN_TIERS, row["chunk_id"]))
-    return found[:limit]
+        begin = max(0, match.start() - 60)
+        return re.sub(r"\s+", " ", text[begin:match.end() + 260]).strip()
+    return None
 
 
 def main() -> int:
@@ -185,22 +177,54 @@ def main() -> int:
         kinds[drug] = f"drug ({DRUG_GROUP_OF.get(drug, 'unclassified')})"
 
     # --- one pass over the corpus for the fixed vocabulary ---------------
-    symbol_counts: Counter[str] = Counter()
     symbol_documents: dict[str, set[str]] = defaultdict(set)
     stage_documents: dict[str, set[str]] = defaultdict(set)
+    definitions: dict[str, list[dict]] = defaultdict(list)
+
+    # ONE PASS. Substring containment first, because a term absent from the
+    # text cannot match a pattern anchored on it and `in` is far cheaper than
+    # a regex; the word-boundary pattern and the six definitional templates
+    # then run only for the handful of terms actually present in the chunk.
+    lowered_terms = {term: term.lower() for term in patterns
+                     if " " in term or term.islower()}
 
     for index, chunk in enumerate(chunks, 1):
         text = chunk["text"]
+        lowered = text.lower()
         document = chunk["document_id"]
-        for term, pattern in patterns.items():
-            if pattern.search(text):
+        tier = chunk["source_tier"]
+
+        present: list[str] = []
+        for term, needle in lowered_terms.items():
+            if needle in lowered and patterns[term].search(text):
                 seen_in_document[term].add(document)
+                present.append(term)
+
         for symbol in set(_SYMBOL_RE.findall(text)):
-            symbol_counts[symbol] += 1
+            if _TRIAL_PHASE_RE.match(symbol):
+                continue
             symbol_documents[symbol].add(document)
-        for stage in {m.group(0).title() for m in _STAGE_RE.finditer(text)}:
+            if symbol.lower() not in _TOO_COMMON:
+                present.append(symbol)
+        # `.title()` turns "Stage III" into "Stage Iii". The roman numeral
+        # is the content, so only the leading word is normalised.
+        for stage in {_normalise_stage(m.group(0)) for m in _STAGE_RE.finditer(text)}:
             stage_documents[stage].add(document)
-        if index % 20000 == 0:
+            present.append(stage)
+
+        for term in present:
+            if len(definitions[term]) >= 4:
+                continue
+            quote = definition_in(term, text)
+            if quote:
+                definitions[term].append({
+                    "chunk_id": chunk["chunk_id"],
+                    "tier": tier,
+                    "document": document,
+                    "section": chunk.get("section", ""),
+                    "quote": quote,
+                })
+        if index % 10000 == 0:
             print(f"  {index:,}/{len(chunks):,}", flush=True)
 
     for term, documents in seen_in_document.items():
@@ -238,20 +262,21 @@ def main() -> int:
             symbols_taken += 1
         capped.append((term, count))
 
-    print(f"looking for a defining chunk for {len(capped)} terms ...", flush=True)
     rows: list[dict] = []
-    for position, (term, count) in enumerate(capped, 1):
-        definitions = defining_chunk(term, patterns[term], chunks)
+    for term, count in capped:
+        found = definitions.get(term, [])
+        # Plain-reader tiers first: the definition a patient summary gives is
+        # the one that belongs at Medium depth.
+        found = sorted(found, key=lambda row: (row["tier"] not in PLAIN_TIERS,
+                                               row["chunk_id"]))
         rows.append({
             "term": term,
             "kind": kinds[term],
             "documents": count,
-            "document_share": round(count / 4172, 4),
-            "definitions": definitions,
-            "has_definition": bool(definitions),
+            "document_share": round(count / len({c["document_id"] for c in chunks}), 4),
+            "definitions": found,
+            "has_definition": bool(found),
         })
-        if position % 25 == 0:
-            print(f"  {position}/{len(capped)}", flush=True)
 
     defined = [r for r in rows if r["has_definition"]]
     undefined = [r for r in rows if not r["has_definition"]]
