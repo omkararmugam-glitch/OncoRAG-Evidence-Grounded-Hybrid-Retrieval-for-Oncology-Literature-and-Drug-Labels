@@ -602,3 +602,46 @@ class TestBudgetIsAppliedBeforeReordering:
         retrieved = make_retrieved([1.0])
         context = build_context(retrieved, replace(CONFIG, max_context_chars=5))
         assert len(context.blocks) == 1
+
+
+# ------------------------------------------- no raw tier key in a block
+class TestNoRawTierKeyReachesThePrompt:
+    """A rendered block must not contain a corpus folder name anywhere.
+
+    MEASURED, TWICE. The raw key was on the TIER line, so 3 of 3 answers
+    printed it. It was removed, and 97.4% of 78 generated answers still
+    printed it - because every block also carried
+    `FILE: data/documents/clinical_reference/...` and the model read the
+    folder out of the path.
+
+    One leak with two sources. This test asserts the property rather than
+    the two lines, so a third source is caught by construction instead of
+    by another 97% measurement."""
+
+    def test_no_tier_key_appears_in_the_rendered_context(self):
+        from src.config import TIER_LABELS
+
+        retrieved = make_retrieved([5.0, 4.0])
+        for tier in TIER_LABELS:
+            for item in retrieved:
+                item.chunk.source_tier = tier
+                item.chunk.doc_path = f"data/documents/{tier}/doc.md"
+            context = build_context(retrieved)
+            for key in TIER_LABELS:
+                assert key not in context.text, (
+                    f"the raw tier key {key!r} reached the prompt"
+                )
+
+    def test_the_display_label_and_the_filename_are_still_there(self):
+        """Removing the key must not remove the provenance."""
+        from src.config import TIER_LABELS
+
+        retrieved = make_retrieved([5.0])
+        retrieved[0].chunk.source_tier = "clinical_reference"
+        retrieved[0].chunk.doc_path = (
+            "data/documents/clinical_reference/breast_cancer.md"
+        )
+        context = build_context(retrieved)
+        assert TIER_LABELS["clinical_reference"] in context.text
+        assert "breast_cancer.md" in context.text
+

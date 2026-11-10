@@ -23,6 +23,8 @@ from __future__ import annotations
 from dataclasses import dataclass, field
 
 from .bm25_index import tokenize
+from pathlib import Path
+
 from .config import CONFIG, TIER_LABELS, Config
 
 
@@ -146,7 +148,15 @@ def _block_text(index: int, item, chunk_sources: dict[str, list[str]] | None) ->
         # detail: the API and dashboard read `ContextBlock.source_tier` from
         # the object, never from this text.
         f"    TIER: {tier_label}\n"
-        f"    FILE: {chunk.doc_path}\n"
+        # THE FILENAME, NOT THE PATH. The full path carries the corpus
+        # folder - `data/documents/clinical_reference/...` - and the model read
+        # the folder out of it and grouped its Sources list by it in 97.4% of
+        # 78 generated answers, AFTER the raw key had been removed from the
+        # TIER line above. One leak, two sources; fixing one changed nothing.
+        #
+        # Which document a chunk came from is provenance the model may use.
+        # Which folder it sits in is an implementation detail.
+        f"    FILE: {Path(chunk.doc_path).name}\n"
         f"{url_line}"
         f"{answers_line}"
         f"    CONTENT:\n{chunk.text.strip()}\n"

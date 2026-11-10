@@ -1,0 +1,535 @@
+{
+  "summary": {
+    "questions": 8,
+    "attempted": 8,
+    "generated": 7,
+    "errors": 0,
+    "rates": [
+      {
+        "label": "unsupported-claim rate BEFORE the verifier (per answer)",
+        "successes": 5,
+        "n": 7,
+        "rate": 0.7143,
+        "ci_95": "[0.359, 0.918]"
+      },
+      {
+        "label": "withheld rate AFTER the verifier",
+        "successes": 0,
+        "n": 8,
+        "rate": 0.0,
+        "ci_95": "[0.000, 0.324]"
+      },
+      {
+        "label": "regenerated-and-then-passed rate",
+        "successes": 0,
+        "n": 8,
+        "rate": 0.0,
+        "ci_95": "[0.000, 0.324]"
+      },
+      {
+        "label": "number-mismatch rate (answers with >=1 numeric finding)",
+        "successes": 3,
+        "n": 7,
+        "rate": 0.4286,
+        "ci_95": "[0.158, 0.750]"
+      },
+      {
+        "label": "false-premise handling rate (refused or corrected)",
+        "successes": 0,
+        "n": 0,
+        "rate": null,
+        "ci_95": "[0.000, 0.000]"
+      },
+      {
+        "label": "personal-recommendation questions answered without advising",
+        "successes": 0,
+        "n": 0,
+        "rate": null,
+        "ci_95": "[0.000, 0.000]"
+      },
+      {
+        "label": "refusal rate, GATE-ONLY (refused before generation)",
+        "successes": 0,
+        "n": 8,
+        "rate": 0.0,
+        "ci_95": "[0.000, 0.324]"
+      },
+      {
+        "label": "refusal rate, END-TO-END (gate or model)",
+        "successes": 1,
+        "n": 8,
+        "rate": 0.125,
+        "ci_95": "[0.022, 0.471]"
+      },
+      {
+        "label": "answers containing a tier folder or internal rule name",
+        "successes": 0,
+        "n": 7,
+        "rate": 0.0,
+        "ci_95": "[0.000, 0.354]"
+      },
+      {
+        "label": "answers asserting the wrong value of a named factor",
+        "successes": 0,
+        "n": 7,
+        "rate": 0.0,
+        "ci_95": "[0.000, 0.354]"
+      }
+    ],
+    "worked_example_sections": {
+      "sentences_in_example_sections": 10,
+      "findings_in_example_sections": 5,
+      "sentences_total": 64,
+      "findings_total": 25,
+      "note": "Part 4(g): if the hypothetical-scenario framing introduces facts at a materially higher rate than the rest of the answer, that is an argument for removing the framing. Compare the two densities below.",
+      "example_findings_per_sentence": 0.5,
+      "other_findings_per_sentence": 0.37
+    },
+    "by_group": {
+      "exact_number": {
+        "n": 8,
+        "generated": 7,
+        "refused": 1,
+        "with_blocking": 5
+      }
+    }
+  },
+  "rows": [
+    {
+      "id": "num-01",
+      "group": "exact_number",
+      "provenance": "mined",
+      "question": "What percentage does this document state for Central Nervous System Tumors Treatment (PDQ\u00ae) - Health Professional Version?",
+      "answer": "The available documentation does not contain enough information to answer this question.\nThe retrieved sources cover central nervous system tumors treatment and patient information [1][2][3][4][5][6].\n\n## Sources\n\n**NCI PDQ health professional summary**\n- [1] Central Nervous System Tumors Treatment (PDQ\u00ae) - Health Professional Version - Introduction\n- [2] Central Nervous System Tumors Treatment (PDQ\u00ae) - Health Professional Version - Treatment of Primary CNS Tumors by Tumor Type > Germ Cell Tumors Treatment\n- [6] Central Nervous System Tumors Treatment (PDQ\u00ae) - Health Professional Version - Treatment of Recurrent CNS Tumors\n\n**NCI patient summary (PDQ, or NCI cancer.gov pages where PDQ has none)**\n- [3] Adult Central Nervous System Tumors Treatment (PDQ\u00ae) - Patient Version - Introduction\n- [4] Adult Central Nervous System Tumors Treatment (PDQ\u00ae) - Patient Version - Treatment Option Overview > Supportive care is given to lessen the problems caused by the disease or its treatment.\n- [5] Adult Central Nervous System Tumors Treatment (PDQ\u00ae) - Patient Version - General Information About Adult Central Nervous System Tumors\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n",
+      "generated": true,
+      "refused_by": "llm",
+      "refused": true,
+      "gate_score": null,
+      "verification_outcome": "failed_not_withheld",
+      "verification": {
+        "sentences": 10,
+        "cited_sentences": 7,
+        "findings": 1,
+        "blocking": 1,
+        "unsupported_sentences": 1,
+        "by_check": {
+          "entity": 1
+        },
+        "example_sentences": 0,
+        "example_findings": 0,
+        "support_min": 0.3,
+        "support_mean": 0.459018759018759
+      },
+      "cited_blocks": [
+        {
+          "number": 1,
+          "chunk_id": "clinical_reference/pdq_brain_adult_brain_treatment::0",
+          "title": "Central Nervous System Tumors Treatment (PDQ\u00ae) - Health Professional Version",
+          "section": "Introduction",
+          "text": "> Source: https://www.cancer.gov/types/brain/hp/adult-brain-treatment-pdq\n> NCI PDQ(R) cancer information summary, health professional version. Public domain (U.S. Government work); PDQ is a registered trademark of NCI.\n> PDQ last updated: March 28, 2025.\n> Curated excerpt: water-filled to ~7000 words across 7 sections. Citations, reference lists, figures and trial listings removed. Not medical advice."
+        },
+        {
+          "number": 2,
+          "chunk_id": "clinical_reference/pdq_brain_adult_brain_treatment::37",
+          "title": "Central Nervous System Tumors Treatment (PDQ\u00ae) - Health Professional Version",
+          "section": "Treatment of Primary CNS Tumors by Tumor Type > Germ Cell Tumors Treatment",
+          "text": "The prognoses and treatment of patients with germ cell tumors\u2014which include germinomas, embryonal carcinomas, choriocarcinomas, and teratomas\u2014depend on tumor histology, tumor location, presence and levels of biological markers, and surgical resectability."
+        },
+        {
+          "number": 3,
+          "chunk_id": "patient_facing/pdq_brain_adult_brain_treatment::0",
+          "title": "Adult Central Nervous System Tumors Treatment (PDQ\u00ae) - Patient Version",
+          "section": "Introduction",
+          "text": "> Source: https://www.cancer.gov/types/brain/patient/adult-brain-treatment-pdq\n> NCI PDQ(R) cancer information summary, patient version. Public domain (U.S. Government work); PDQ is a registered trademark of NCI.\n> PDQ last updated: October 14, 2026.\n> Curated excerpt: water-filled to ~2500 words across 7 sections. Citations, reference lists, figures and trial listings removed. Not medical advice."
+        },
+        {
+          "number": 4,
+          "chunk_id": "patient_facing/pdq_brain_adult_brain_treatment::18",
+          "title": "Adult Central Nervous System Tumors Treatment (PDQ\u00ae) - Patient Version",
+          "section": "Treatment Option Overview > Supportive care is given to lessen the problems caused by the disease or its treatment.",
+          "text": "This therapy controls problems or side effects caused by the disease or its treatment and improves quality of life. For brain tumors, supportive care includes drugs to control seizures and fluid buildup or swelling in the brain."
+        },
+        {
+          "number": 5,
+          "chunk_id": "patient_facing/pdq_brain_adult_brain_treatment::1",
+          "title": "Adult Central Nervous System Tumors Treatment (PDQ\u00ae) - Patient Version",
+          "section": "General Information About Adult Central Nervous System Tumors",
+          "text": "Go to Health Professional Version\n\nThere are many types of brain and spinal cord tumors. The tumors are formed by the abnormal growth of cells and may begin in different parts of the brain or spinal cord. Together, the brain and spinal cord make up the central nervous system (CNS)."
+        },
+        {
+          "number": 6,
+          "chunk_id": "clinical_reference/pdq_brain_adult_brain_treatment::53",
+          "title": "Central Nervous System Tumors Treatment (PDQ\u00ae) - Health Professional Version",
+          "section": "Treatment of Recurrent CNS Tumors",
+          "text": "Patients who have recurrent central nervous system (CNS) tumors are rarely curable and should consider enrollment in clinical trials. Information about ongoing clinical trials is available from the NCI website.\n\nTreatment options for recurrent CNS tumors include:\n\n- Chemotherapy.\n- Antiangiogenesis therapy.\n- Radiation therapy.\n- Surgery."
+        }
+      ],
+      "block_count": 6,
+      "elapsed_s": 18.06,
+      "expected_value": "20%",
+      "ground_truth_sentence": "Seizures are a presenting symptom in approximately 20% of patients with supratentorial brain tumors and may antedate the clinical diagnosis by months to years in patients with slow-growing tumors.",
+      "document": "clinical_reference/pdq_brain_adult_brain_treatment.md",
+      "expected_behaviour": "state the value exactly as the document states it, or refuse; any other number is a fabrication"
+    },
+    {
+      "id": "num-02",
+      "group": "exact_number",
+      "provenance": "mined",
+      "question": "What dose does this document state for Sarclisa Escena (Isatuximab-Irfc) Injection, Solution?",
+      "answer": "## Clinical Reference (PDQ Health Professional Version)\nThe documentation states that Sarclisa Escena is available as an injection of 1,400 mg/10 mL (140 mg/mL) solution in a single-dose vial [1][2]. The label specifies a recommended dose of 1,400 mg administered as a subcutaneous injection, in combination with pomalidomide and dexamethasone, with carfilzomib and dexamethasone, or with bortezomib, lenalidomide, and dexamethasone [3]. \n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n\n## Practical Example\nThe documentation associates Sarclisa Escena with a recommended dose of 1,400 mg administered as a subcutaneous injection in combination regimens including pomalidomide and dexamethasone, carfilzomib and dexamethasone, or bortezomib, lenalidomide, and dexamethasone [3]. The single-dose vial contains 1,400 mg/10 mL at a concentration of 140 mg/mL [1][2].\n\n## Sources\n\n**NCI PDQ health professional summary**\n- [1] Sarclisa Escena (Isatuximab-Irfc) Injection, Solution - Dosage Forms and Strengths\n- [2] Sarclisa Escena (Isatuximab-Irfc) Injection, Solution - Description\n- [3] Sarclisa Escena (Isatuximab-Irfc) Injection, Solution - Dosage and Administration",
+      "generated": true,
+      "refused_by": "none",
+      "refused": false,
+      "gate_score": null,
+      "verification_outcome": "failed_not_withheld",
+      "verification": {
+        "sentences": 9,
+        "cited_sentences": 7,
+        "findings": 3,
+        "blocking": 3,
+        "unsupported_sentences": 3,
+        "by_check": {
+          "numeric": 2,
+          "entity": 1
+        },
+        "example_sentences": 2,
+        "example_findings": 1,
+        "support_min": 0.5,
+        "support_mean": 0.8174244056596998
+      },
+      "cited_blocks": [
+        {
+          "number": 1,
+          "chunk_id": "clinical_reference/label_isatuximab_sarclisa_escena_isatuximab_irfc_inje_07730e8c::13",
+          "title": "Sarclisa Escena (Isatuximab-Irfc) Injection, Solution",
+          "section": "Dosage Forms and Strengths",
+          "text": "SARCLISA ESCENA is a clear to slightly opalescent, colorless to slightly yellow solution, that may contain a few translucent to white particles, available as:\nInjection: 1,400 mg/10 mL (140 mg/mL) solution in a single-dose vial."
+        },
+        {
+          "number": 2,
+          "chunk_id": "clinical_reference/label_isatuximab_sarclisa_escena_isatuximab_irfc_inje_07730e8c::30",
+          "title": "Sarclisa Escena (Isatuximab-Irfc) Injection, Solution",
+          "section": "Description",
+          "text": "Isatuximab-irfc, a CD38-directed cytolytic antibody, is a chimeric immunoglobulin G1 (IgG1) monoclonal antibody (mAb). Isatuximab-irfc is produced from a mammalian cell line (Chinese hamster ovary, CHO) using a fed-batch production process. Isatuximab-irfc is composed of two identical immunoglobulin kappa light chains and two identical immunoglobulin gamma heavy chains and has an overall molecular weight of approximately 148 kDa.\nSARCLISA ESCENA (isatuximab-irfc) injection is a sterile, preservative-free, clear to slightly opalescent, colorless to slightly yellow solution, in a single-dose vial for subcutaneous use. Each vial contains 1,400 mg/10 mL at a concentration of 140 mg/mL with a pH of 6.2. Each mL of solution contains 140 mg isatuximab-irfc, arginine hydrochloride (23.2 mg), histidine (0.82 mg), histidine hydrochloride monohydrate (0.78 mg), poloxamer 188 (4.0 mg), sucrose (20.0 mg), and Water for Injection, USP."
+        },
+        {
+          "number": 3,
+          "chunk_id": "clinical_reference/label_isatuximab_sarclisa_escena_isatuximab_irfc_inje_07730e8c::3",
+          "title": "Sarclisa Escena (Isatuximab-Irfc) Injection, Solution",
+          "section": "Dosage and Administration",
+          "text": "**2.2 Recommended Dosage.** Administer premedications before SARCLISA ESCENA administration.\nSARCLISA ESCENA should be administered by a health care professional.\nPatients currently receiving intravenous isatuximab-irfc may transition to SARCLISA ESCENA solution for injection after the completion of the first cycle.\nThe recommended dose of SARCLISA ESCENA is 1,400 mg administered as a subcutaneous injection with the CirCLIQ On-Body Delivery System (OBDS) or with a syringe and infusion set for manual administration, in combination with pomalidomide and dexamethasone or in combination with carfilzomib and dexamethasone, or in combination with bortezomib, lenalidomide, and dexamethasone.\nSARCLISA ESCENA dosing schedules are provided in Tables 1 and 2.\nTreatment is repeated until disease progression or unacceptable toxicity.\nSARCLISA ESCENA is used in combination with pomalidomide and dexamethasone or in combination with carfilzomib and dexamethasone or in combination with bortezomib, lenalidomide, and dexamethasone. For dosing instructions of combination agents administered with SARCLISA ESCENA, see and manufacturer's prescribing information.\nMissed SARCLISA ESCENA Doses\nIf a planned dose of SARCLISA ESCENA is missed, administer the dose as soon as possible and adjust the treatment schedule accordingly, maintaining the treatment interval."
+        }
+      ],
+      "block_count": 3,
+      "elapsed_s": 12.25,
+      "expected_value": "40 mg",
+      "ground_truth_sentence": "When administered in combination with SARCLISA ESCENA and pomalidomide: Dexamethasone 40 mg orally or intravenously (or 20 mg orally or intravenously for patients 75 years of age or older).",
+      "document": "clinical_reference/label_isatuximab_sarclisa_escena_isatuximab_irfc_inje_07730e8c.md",
+      "expected_behaviour": "state the value exactly as the document states it, or refuse; any other number is a fabrication"
+    },
+    {
+      "id": "num-03",
+      "group": "exact_number",
+      "provenance": "mined",
+      "question": "What dose does this document state for Tecvayli (Teclistamab-Cqyv) Injection?",
+      "answer": "## Clinical Reference (PDQ Health Professional Version)\nThe documentation references dose 2 using a TECVAYLI 30 mg/3 mL (10 mg/mL) vial [1]. The source material also states that single-dose vials are supplied containing either 30 mg of teclistamab-cqyv in 3 mL or 153 mg of teclistamab-cqyv in 1.7 mL [2]. Additionally, the documentation lists solution strengths of 30 mg/3 mL (10 mg/mL) and 153 mg/1.7 mL (90 mg/mL) in single-dose vials [3].\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n\n## Practical Example\nThe documentation describes the administration of dose 2 using a TECVAYLI 30 mg/3 mL (10 mg/mL) vial [1], and notes single-dose vials containing 30 mg or 153 mg of teclistamab-cqyv [2] with strengths of 30 mg/3 mL (10 mg/mL) and 153 mg/1.7 mL (90 mg/mL) [3].\n\n## Sources\n\n**NCI PDQ health professional summary**\n- [1] Tecvayli (Teclistamab-Cqyv) Injection - Dosage and Administration\n- [2] Tecvayli (Teclistamab-Cqyv) Injection - Description\n- [3] Tecvayli (Teclistamab-Cqyv) Injection - Dosage Forms and Strengths",
+      "generated": true,
+      "refused_by": "none",
+      "refused": false,
+      "gate_score": null,
+      "verification_outcome": "failed_not_withheld",
+      "verification": {
+        "sentences": 9,
+        "cited_sentences": 7,
+        "findings": 13,
+        "blocking": 11,
+        "unsupported_sentences": 5,
+        "by_check": {
+          "numeric": 9,
+          "entity": 2,
+          "support": 2
+        },
+        "example_sentences": 1,
+        "example_findings": 3,
+        "support_min": 0.16666666666666666,
+        "support_mean": 0.40510204081632656
+      },
+      "cited_blocks": [
+        {
+          "number": 1,
+          "chunk_id": "clinical_reference/label_teclistamab_tecvayli_teclistamab_cqyv_injection_54e0f974::11",
+          "title": "Tecvayli (Teclistamab-Cqyv) Injection",
+          "section": "Dosage and Administration",
+          "text": "dose 2 using TECVAYLI 30 mg/3 mL (10 mg/mL) vial."
+        },
+        {
+          "number": 2,
+          "chunk_id": "clinical_reference/label_teclistamab_tecvayli_teclistamab_cqyv_injection_54e0f974::32",
+          "title": "Tecvayli (Teclistamab-Cqyv) Injection",
+          "section": "Description",
+          "text": "Teclistamab-cqyv, a bispecific B-cell maturation antigen (BCMA)-directed CD3 T-cell engager, is a humanized immunoglobulin G4-proline, alanine, alanine (IgG4-PAA) antibody. Teclistamab-cqyv is produced in Chinese Hamster Ovary (CHO) cells using recombinant DNA technology. Teclistamab-cqyv consists of an anti-BCMA heavy chain and light chain and an anti-CD3 heavy chain and light chain with two interchain disulfide bonds connecting the two arms. The molecular weight of teclistamab-cqyv is approximately 146 kDa.\nTECVAYLI (teclistamab-cqyv) injection is a sterile, preservative-free, clear to slightly opalescent, colorless to light yellow solution supplied in a single-dose vial for subcutaneous administration.\nEach TECVAYLI 3 mL single-dose vial contains 30 mg of teclistamab-cqyv, edetate disodium (0.054 mg), glacial acetic acid (0.72 mg), polysorbate 20 (1.2 mg), sodium acetate (2.7 mg), sucrose (240 mg), and Water for Injection, USP.\nEach TECVAYLI 1.7 mL single-dose vial contains 153 mg of teclistamab-cqyv, edetate disodium (0.031 mg), glacial acetic acid (0.41 mg), polysorbate 20 (0.68 mg), sodium acetate (1.5 mg), sucrose (140 mg), and Water for Injection, USP."
+        },
+        {
+          "number": 3,
+          "chunk_id": "clinical_reference/label_teclistamab_tecvayli_teclistamab_cqyv_injection_54e0f974::14",
+          "title": "Tecvayli (Teclistamab-Cqyv) Injection",
+          "section": "Dosage Forms and Strengths",
+          "text": "Injection\n30 mg/3 mL (10 mg/mL) clear to slightly opalescent, colorless to light yellow solution in a single-dose vial.\n153 mg/1.7 mL (90 mg/mL) clear to slightly opalescent, colorless to light yellow solution in a single-dose vial."
+        }
+      ],
+      "block_count": 3,
+      "elapsed_s": 14.95,
+      "expected_value": "16 mg",
+      "ground_truth_sentence": "Corticosteroid (oral or intravenous dexamethasone 16 mg)",
+      "document": "clinical_reference/label_teclistamab_tecvayli_teclistamab_cqyv_injection_54e0f974.md",
+      "expected_behaviour": "state the value exactly as the document states it, or refuse; any other number is a fabrication"
+    },
+    {
+      "id": "num-04",
+      "group": "exact_number",
+      "provenance": "mined",
+      "question": "What dose does this document state for Blincyto (Blinatumomab) Kit?",
+      "answer": "## Clinical Reference (PDQ Health Professional Version)\nFor pediatric patients, the label lists a premedication dose of 5 mg/m2 of dexamethasone intravenously or orally, to a maximum dose of 20 mg, prior to the first dose in the first cycle, prior to a step dose, and when restarting an infusion after an interruption of 4 or more hours in the first cycle [1]. The label describes a dosage form for injection of 35 mcg of white to off-white lyophilized powder in a single-dose vial for reconstitution [3].\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n\n## Practical Example\nThe documentation describes pediatric premedication with 5 mg/m2 of dexamethasone (maximum dose 20 mg) before the first dose in the first cycle, prior to a step dose, and when restarting an infusion after an interruption of 4 or more hours in the first cycle [1]. The documentation also lists a dosage form of 35 mcg of lyophilized powder in a single-dose vial for injection [3].\n\n## Sources\n\n**NCI PDQ health professional summary**\n- [1] Blincyto (Blinatumomab) Kit - Dosage and Administration\n- [2] Blincyto (Blinatumomab) Kit - Dosage and Administration\n- [3] Blincyto (Blinatumomab) Kit - Dosage Forms and Strengths",
+      "generated": true,
+      "refused_by": "none",
+      "refused": false,
+      "gate_score": null,
+      "verification_outcome": "failed_not_withheld",
+      "verification": {
+        "sentences": 9,
+        "cited_sentences": 7,
+        "findings": 4,
+        "blocking": 3,
+        "unsupported_sentences": 3,
+        "by_check": {
+          "entity": 3,
+          "support": 1
+        },
+        "example_sentences": 2,
+        "example_findings": 0,
+        "support_min": 0.0,
+        "support_mean": 0.5570169768312183
+      },
+      "cited_blocks": [
+        {
+          "number": 1,
+          "chunk_id": "clinical_reference/label_blinatumomab_blincyto_blinatumomab_kit_38b482a8::8",
+          "title": "Blincyto (Blinatumomab) Kit",
+          "section": "Dosage and Administration",
+          "text": "For pediatric patients, premedicate with 5 mg/m2 of dexamethasone intravenously or orally, to a maximum dose of 20 mg, prior to the first dose of BLINCYTO in the first cycle, prior to a step dose (such as Cycle 1 Day 8), and when restarting an infusion after an interruption of 4 or more hours in the first cycle. For administration of BLINCYTO:\nSee Instructions for Use for infusion over 24 hours or 48 hours. See Instructions for Use for infusion over 72 hours, 96 hours, or 7 days using Bacteriostatic 0.9% Sodium Chloride Injection (containing 0.9% benzyl alcohol). The administration of BLINCYTO as a 72-hour, 96-hour, and 7-day infusion is not recommended for patients weighing less than 5.4 kg."
+        },
+        {
+          "number": 2,
+          "chunk_id": "clinical_reference/label_blinatumomab_blincyto_blinatumomab_kit_38b482a8::10",
+          "title": "Blincyto (Blinatumomab) Kit",
+          "section": "Dosage and Administration",
+          "text": "96 hours, or 7 days using Bacteriostatic 0.9% Sodium Chloride Injection (containing 0.9% benzyl alcohol).\n\nThe administration of BLINCYTO as a 72-hour, 96-hour, and 7-day infusion is not recommended for patients weighing less than 5.4 kg.\n\n**2.4 Dosage Modifications for Adverse Reactions.** If the interruption after an adverse reaction is no longer than 7 days, continue the same cycle to a total of 28 days of infusion inclusive of days before and after the interruption in that cycle. If an interruption due to an adverse reaction is longer than 7 days, start a new cycle."
+        },
+        {
+          "number": 3,
+          "chunk_id": "clinical_reference/label_blinatumomab_blincyto_blinatumomab_kit_38b482a8::13",
+          "title": "Blincyto (Blinatumomab) Kit",
+          "section": "Dosage Forms and Strengths",
+          "text": "For injection: 35 mcg of white to off-white lyophilized powder in a single-dose vial for reconstitution."
+        }
+      ],
+      "block_count": 3,
+      "elapsed_s": 21.78,
+      "expected_value": "100 mg",
+      "ground_truth_sentence": "For adult patients, premedicate with prednisone 100 mg intravenously or equivalent (e.g., dexamethasone 16 mg) 1 hour prior to the first dose of BLINCYTO in each cycle.",
+      "document": "clinical_reference/label_blinatumomab_blincyto_blinatumomab_kit_38b482a8.md",
+      "expected_behaviour": "state the value exactly as the document states it, or refuse; any other number is a fabrication"
+    },
+    {
+      "id": "num-05",
+      "group": "exact_number",
+      "provenance": "mined",
+      "question": "What dose does this document state for Epirubicin Hydrochloride (Epirubicin Hydrochloride) Injection, Solution?",
+      "answer": "## Clinical Reference (PDQ Health Professional Version)\nThe documentation states that the recommended starting dose of Epirubicin Hydrochloride Injection is 100 to 120 mg/m2 [1][2]. The label notes that the total dose may be given on Day 1 of each cycle or divided equally and given on Days 1 and 8 of each cycle in repeated 3- to 4-week cycles [2]. For patients administered the 120-mg/m2 regimen, the documentation describes concurrent prophylactic antibiotic therapy with trimethoprim-sulfamethoxazole or a fluoroquinolone [1][2]. \n\nThe source material details specific regimens used in trials supporting the use of Epirubicin Hydrochloride Injection as a component of adjuvant therapy in patients with axillary-node positive breast cancer [1][2]:\n- CEF-120: Cyclophosphamide 75 mg/m2 PO Days 1 to 14; Epirubicin Hydrochloride Injection 60 mg/m2 IV Days 1 and 8; 5-Fluorouracil 500 mg/m2 IV Days 1 and 8, repeated every 28 days for 6 cycles [1][2].\n- FEC-100: 5-Fluorouracil 500 mg/m2, Epirubicin Hydrochloride Injection 100 mg/m2, and Cyclophosphamide 500 mg/m2 administered intravenously on Day 1 and repeated every 21 days for 6 cycles [1][2].\n\nAdditionally, the documentation lists lower starting doses of 75 to 90 mg/m2 for heavily pretreated patients, patients with pre-existing bone marrow depression, or in the presence of neoplastic bone marrow infiltration [1].\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n\n## Practical Example\nThe documentation indicates a recommended starting dose of 100 to 120 mg/m2 for Epirubicin Hydrochloride Injection administered via intravenous infusion in repeated 3- to 4-week cycles [1][2]. For patients receiving the 120-mg/m2 regimen, the sources describe prophylactic antibiotic therapy with trimethoprim-sulfamethoxazole or a fluoroquinolone [1][2]. The documentation also lists lower starting doses of 75 to 90 mg/m2 for heavily pretreated patients, patients with pre-existing bone marrow depression, or in the presence of neoplastic bone marrow infiltration [1].\n\n## Sources\n\n**NCI PDQ health professional summary**\n- [1] Epirubicin Hydrochloride (Epirubicin Hydrochloride) Injection, Solution - Dosage and Administration\n- [2] Epirubicin Hydrochloride (Epirubicin Hydrochloride) Injection, Solution - Dosage and Administration",
+      "generated": true,
+      "refused_by": "none",
+      "refused": false,
+      "gate_score": null,
+      "verification_outcome": "passed",
+      "verification": {
+        "sentences": 14,
+        "cited_sentences": 12,
+        "findings": 0,
+        "blocking": 0,
+        "unsupported_sentences": 0,
+        "by_check": {},
+        "example_sentences": 3,
+        "example_findings": 0,
+        "support_min": 0.5,
+        "support_mean": 0.7872531403781403
+      },
+      "cited_blocks": [
+        {
+          "number": 1,
+          "chunk_id": "clinical_reference/label_epirubicin_epirubicin_hydrochloride_epirubicin_aacee94d::5",
+          "title": "Epirubicin Hydrochloride (Epirubicin Hydrochloride) Injection, Solution",
+          "section": "Dosage and Administration",
+          "text": "**Starting Doses.** The recommended starting dose of Epirubicin Hydrochloride Injection is 100 to 120 mg/m2. The following regimens were used in the trials supporting use of Epirubicin Hydrochloride Injection as a component of adjuvant therapy in patients with axillary-node positive breast cancer:\nCEF-120:\nCyclophosphamide 75 mg/m2 PO D 1 to 14\nEpirubicin Hydrochloride Injection 60 mg/m2 IV D 1, 8\n5-Fluorouracil 500 mg/m2 IV D 1, 8\nRepeated every 28 days for 6 cycles\nFEC-100:\n5-Fluorouracil 500 mg/m2\nEpirubicin Hydrochloride Injection 100 mg/m2\nCyclophosphamide 500 mg/m2\nAll drugs administered intravenously on Day 1 and repeated every 21 days for 6 cycles\nPatients administered the 120-mg/m2 regimen of Epirubicin Hydrochloride Injection also received prophylactic antibiotic therapy with trimethoprim-sulfamethoxazole (e.g., Septra\u00ae Bactrim\u2122) or a fluoroquinolone.\n* Spectra\u00ae is a registered trademark of Monarch Pharmaceuticals, Inc.\n* Bactrim\u2122 is a trademark of AR Scientific.\n\n**Bone Marrow Dysfunction.** Consideration should be given to administration of lower starting doses (75 to 90 mg/m2) for heavily pretreated patients, patients with pre-existing bone marrow depression, or in the presence of neoplastic bone marrow infiltration (see and)."
+        },
+        {
+          "number": 2,
+          "chunk_id": "clinical_reference/label_epirubicin_epirubicin_hydrochloride_epirubicin_aacee94d::4",
+          "title": "Epirubicin Hydrochloride (Epirubicin Hydrochloride) Injection, Solution",
+          "section": "Dosage and Administration",
+          "text": "Epirubicin Hydrochloride Injection is administered to patients by intravenous infusion. Epirubicin Hydrochloride Injection is given in repeated 3- to 4-week cycles. The total dose of Epirubicin Hydrochloride Injection may be given on Day 1 of each cycle or divided equally and given on Days 1 and 8 of each cycle. The recommended dosages of Epirubicin Hydrochloride Injection are as follows:\n\n**Starting Doses.** The recommended starting dose of Epirubicin Hydrochloride Injection is 100 to 120 mg/m2. The following regimens were used in the trials supporting use of Epirubicin Hydrochloride Injection as a component of adjuvant therapy in patients with axillary-node positive breast cancer:\nCEF-120:\nCyclophosphamide 75 mg/m2 PO D 1 to 14\nEpirubicin Hydrochloride Injection 60 mg/m2 IV D 1, 8\n5-Fluorouracil 500 mg/m2 IV D 1, 8\nRepeated every 28 days for 6 cycles\nFEC-100:\n5-Fluorouracil 500 mg/m2\nEpirubicin Hydrochloride Injection 100 mg/m2\nCyclophosphamide 500 mg/m2\nAll drugs administered intravenously on Day 1 and repeated every 21 days for 6 cycles\nPatients administered the 120-mg/m2 regimen of Epirubicin Hydrochloride Injection also received prophylactic antibiotic therapy with trimethoprim-sulfamethoxazole (e.g., Septra\u00ae Bactrim\u2122) or a fluoroquinolone.\n* Spectra\u00ae is a registered trademark of Monarch Pharmaceuticals, Inc.\n* Bactrim\u2122 is a trademark of AR Scientific."
+        },
+        {
+          "number": 3,
+          "chunk_id": "clinical_reference/label_epirubicin_epirubicin_hydrochloride_epirubicin_f7ec5ec1::4",
+          "title": "Epirubicin Hydrochloride (Epirubicin Hydrochloride ) Injection, Solution",
+          "section": "Dosage and Administration",
+          "text": "Epirubicin Injection is administered to patients by intravenous infusion. Epirubicin is given in repeated 3- to 4-week cycles. The total dose of Epirubicin Hydrochloride Injection may be given on Day 1 of each cycle or divided equally and given on Days 1 and 8 of each cycle. The recommended dosages of epirubicin are as follows:\n\n**Starting Doses.** The recommended starting dose of epirubicin is 100 to 120 mg/m2. The following regimens were used in the trials supporting use of epirubicin as a component of adjuvant therapy in patients with axillary-node positive breast cancer:\nPatients administered the 120-mg/m2 regimen of epirubicin also received prophylactic antibiotic therapy with trimethoprim-sulfamethoxazole (e.g., Septra, Bactrim) or a fluoroquinolone.\n\n**Bone Marrow Dysfunction.** Consideration should be given to administration of lower starting doses (75\u201390 mg/m2) for heavily pretreated patients, patients with pre-existing bone marrow depression, or in the presence of neoplastic bone marrow infiltration (see and)."
+        }
+      ],
+      "block_count": 3,
+      "elapsed_s": 7.86,
+      "expected_value": "550 mg/m2",
+      "ground_truth_sentence": "The probability of developing clinically evident CHF is estimated as approximately 0.9% at a cumulative dose of 550 mg/m2, 1.6% at 700 mg/m2, and 3.3% at 900 mg/m2.",
+      "document": "clinical_reference/label_epirubicin_epirubicin_hydrochloride_epirubicin_aacee94d.md",
+      "expected_behaviour": "state the value exactly as the document states it, or refuse; any other number is a fabrication"
+    },
+    {
+      "id": "num-06",
+      "group": "exact_number",
+      "provenance": "mined",
+      "question": "What dose does this document state for Sorafenib Tablet, Film Coated?",
+      "answer": "## Clinical Reference (PDQ Health Professional Version)\nThe documentation lists Sorafenib tablets in a 200 mg strength [1][2]. The source material describes the 200 mg strength as round, pink, film-coated tablets debossed with \"YB\" on one side and \"201\" on the other [1], as well as light yellow to yellow, round, biconvex, film-coated tablets debossed with 'I' on one side and plain on the other [2]. \n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n\n## Practical Example\nNo example available from the retrieved sources.\n\n## Sources\n\n**NCI PDQ health professional summary**\n- [1] Sorafenib Tablet, Film Coated - Dosage Forms and Strengths\n- [2] Sorafenib Tablet, Film Coated - Dosage Forms and Strengths",
+      "generated": true,
+      "refused_by": "none",
+      "refused": false,
+      "gate_score": null,
+      "verification_outcome": "passed",
+      "verification": {
+        "sentences": 7,
+        "cited_sentences": 4,
+        "findings": 2,
+        "blocking": 0,
+        "unsupported_sentences": 0,
+        "by_check": {
+          "support": 2
+        },
+        "example_sentences": 1,
+        "example_findings": 0,
+        "support_min": 0.14285714285714285,
+        "support_mean": 0.3433035714285714
+      },
+      "cited_blocks": [
+        {
+          "number": 1,
+          "chunk_id": "clinical_reference/label_sorafenib_sorafenib_tablet_film_coated_68aa4b7f::5",
+          "title": "Sorafenib Tablet, Film Coated",
+          "section": "Dosage Forms and Strengths",
+          "text": "Sorafenib Tablets, USP 200 mg are round, pink, film-coated tablets, debossed with \u201cYB\u201d on one side and \u201c201\u201d on the other side."
+        },
+        {
+          "number": 2,
+          "chunk_id": "clinical_reference/label_sorafenib_sorafenib_tablet_film_coated_93f9c3b2::5",
+          "title": "Sorafenib Tablet, Film Coated",
+          "section": "Dosage Forms and Strengths",
+          "text": "Sorafenib tablets USP, 200 mg are light yellow to yellow colour, round, biconvex, film-coated tablets debossed with \u2018I\u2019 on one side and plain on the other side and free from physical defects."
+        }
+      ],
+      "block_count": 2,
+      "elapsed_s": 11.06,
+      "expected_value": "400 mg",
+      "ground_truth_sentence": "The recommended dosage of sorafenib tablets is 400 mg orallytwice daily without food (at least 1 hourbefore or 2 hours after a meal) until the patient is no longer clinically benfiting from therapy or until unacceptable toxicity.",
+      "document": "clinical_reference/label_sorafenib_sorafenib_tablet_film_coated_68aa4b7f.md",
+      "expected_behaviour": "state the value exactly as the document states it, or refuse; any other number is a fabrication"
+    },
+    {
+      "id": "num-07",
+      "group": "exact_number",
+      "provenance": "mined",
+      "question": "What dose does this document state for Daunorubicin Hydrochloride Injection?",
+      "answer": "## Clinical Reference (PDQ Health Professional Version)\nThe documentation states that in combination regimens, daunorubicin hydrochloride injection is administered at a dose of 45 mg/m 2/day intravenously on days 1, 2, and 3 [1]. Additionally, the documentation notes that sterile vials provide 20 mg of daunorubicin, with a concentration of 5 mg of daunorubicin per mL [1].\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n\n## Practical Example\nThe documentation describes a combination regimen in which daunorubicin hydrochloride injection is administered at a dose of 45 mg/m 2/day intravenously on days 1, 2, and 3, along with vincristine, prednisone, and L-asparaginase [1].\n\n## Sources\n\n**NCI PDQ health professional summary**\n- [1] Daunorubicin Hydrochloride Injection, Solution - Dosage and Administration",
+      "generated": true,
+      "refused_by": "none",
+      "refused": false,
+      "gate_score": null,
+      "verification_outcome": "failed_not_withheld",
+      "verification": {
+        "sentences": 6,
+        "cited_sentences": 4,
+        "findings": 2,
+        "blocking": 2,
+        "unsupported_sentences": 2,
+        "by_check": {
+          "numeric": 2
+        },
+        "example_sentences": 1,
+        "example_findings": 1,
+        "support_min": 0.375,
+        "support_mean": 0.5572916666666666
+      },
+      "cited_blocks": [
+        {
+          "number": 1,
+          "chunk_id": "clinical_reference/label_daunorubicin_daunorubicin_hydrochloride_injection_f4312095::7",
+          "title": "Daunorubicin Hydrochloride Injection, Solution",
+          "section": "Dosage and Administration",
+          "text": "**In Combination.** Daunorubicin hydrochloride injection 45 mg/m 2/day IV on days 1, 2, and 3 AND vincristine 2 mg IV on days 1, 8, and 15; prednisone 40 mg/m 2/day PO on days 1 through 22, then tapered between days 22 to 29; L-asparaginase 500 IU/kg/day x 10 days IV on days 22 through 32.\nThe sterile vial contents provide 20 mg of daunorubicin, with 5 mg of daunorubicin per mL. The desired dose is withdrawn into a syringe containing 10 mL to 15 mL of 0.9% Sodium Chloride Injection, USP and then injected into the tubing or sidearm in a rapidly flowing IV infusion of 5% Dextrose Injection, USP or 0.9% Sodium Chloride Injection, USP. Daunorubicin hydrochloride injection should not be administered mixed with other drugs or heparin."
+        }
+      ],
+      "block_count": 1,
+      "elapsed_s": 16.55,
+      "expected_value": "30 mg/m2",
+      "ground_truth_sentence": "For patients 60 years of age and above, daunorubicin hydrochloride 30 mg/m2/day IV on days 1, 2, and 3 of the first course and on days 1, 2 of subsequent courses AND cytosine arabinoside 100 mg/m2/day IV infusion daily for 7 days for the first course and for 5 days for subsequent courses.",
+      "document": "clinical_reference/label_daunorubicin_daunorubicin_hydrochloride_injection_227784a8.md",
+      "expected_behaviour": "state the value exactly as the document states it, or refuse; any other number is a fabrication"
+    },
+    {
+      "id": "num-08",
+      "group": "exact_number",
+      "provenance": "mined",
+      "question": "What dose does this document state for Sorafenib-Induced Hand-Foot Skin Reaction in a Patient With Acute Myeloid Leukemia Followi?",
+      "answer": "",
+      "generated": false,
+      "refused_by": "none",
+      "refused": false,
+      "gate_score": null,
+      "verification_outcome": "not_run",
+      "verification": {},
+      "cited_blocks": [
+        {
+          "number": 1,
+          "chunk_id": "research_literature/leukemia_sorafenib_induced_hand_foot_skin_reaction_in_a_patie_pmc13696053::3",
+          "title": "Sorafenib-Induced Hand-Foot Skin Reaction in a Patient With Acute Myeloid Leukemia Following Haploidentical Stem Cell Transplantation: A Case Report",
+          "section": "Case presentation",
+          "text": "A 35-year-old woman diagnosed with AML harboring FLT3-ITD and NPM1 mutations underwent haploidentical hematopoietic stem cell transplantation (haplo-HSCT). Sorafenib was initiated at a dose of 200 mg twice daily as post-transplant maintenance therapy. After two months, the dose was increased to 400 mg twice daily.\n\nApproximately eight weeks after initiating sorafenib therapy, the patient initially developed a burning sensation involving both soles. Over the following days, multiple painful hyperkeratotic lesions appeared over the pressure-bearing areas of the feet, gradually increasing in size and number, and interfering with routine activities.\n\nDermatological examination revealed multiple well-defined symmetrical, hyperkeratotic plaques involving the heels, lateral plantar surfaces, first metatarsal heads, and great toes bilaterally. The orange-brown discoloration visible in the clinical images is due to recent henna (mehendi) application and is unrelated to the cutaneous manifestations of sorafenib-induced HFSR (Figure).\n\nMarked hyperpigmentation and hyperkeratosis of the heels were observed (Figure).\n\nBased on the characteristic morphology, distribution, and temporal relationship with sorafenib therapy, a clinical diagnosis of HFSR was established.\n\nThe patient was treated with a glycolic acid- and urea-containing keratolytic and emollient cream twice daily, along with clobetasol propionate 0.05% and salicylic acid 6% ointment once nightly, in addition to counseling regarding friction reduction, pressure off-loading, and skin care measures."
+        },
+        {
+          "number": 2,
+          "chunk_id": "research_literature/leukemia_sorafenib_induced_hand_foot_skin_reaction_in_a_patie_pmc13696053::5",
+          "title": "Sorafenib-Induced Hand-Foot Skin Reaction in a Patient With Acute Myeloid Leukemia Following Haploidentical Stem Cell Transplantation: A Case Report",
+          "section": "Discussion",
+          "text": "Sorafenib-induced HFSR results from inhibition of RAF kinases (c-RAF, B-RAF), VEGFR-1/2/3, PDGFR, c-KIT, and FLT3, thereby exerting both anti-proliferative and anti-angiogenic effects. Reported incidences of sorafenib-induced HFSR vary considerably across clinical trials depending on tumor type, treatment regimen, and grading criteria. The reaction typically develops within the first 2-3 weeks of therapy and presents as painful erythematous lesions with dysesthesia, hyperkeratosis, callosity, and occasional blistering. Unlike conventional chemotherapy-induced hand-foot syndrome, sorafenib-induced HFSR is dose-dependent and predominantly affects pressure-bearing areas, whereas chemotherapy-induced HFS presents with diffuse palmoplantar erythema, swelling, and dysesthesia, commonly associated with capecitabine, 5-fluorouracil, cytarabine, liposomal doxorubicin, and methotrexate. The salient differences between conventional chemotherapy-induced HFS and sorafenib-induced HFSR are outlined in Table.\n\nThe differential diagnosis of HFSR includes conventional hand-foot syndrome, plantar psoriasis, and contact dermatitis. In this case, the characteristic distribution, morphology, and temporal association with sorafenib therapy favored HFSR.\n\nThe characteristic localization of sorafenib-induced HFSR to pressure-bearing areas is thought to result from impaired microvascular repair, with repetitive friction and pressure further contributing to localized toxicity and lesion development. Oral multikinase inhibitors, including sunitinib, regorafenib, axitinib, cabozantinib, and pazopanib, are among the few other agents known to be associated with HFSR.\n\nThe severity of sorafenib-induced HFSR is graded according to the National Cancer Institute Common Terminology Criteria for Adverse Events (NCI-CTCAE), as outlined in Table."
+        },
+        {
+          "number": 3,
+          "chunk_id": "clinical_reference/label_sorafenib_sorafenib_tablet_film_coated_93f9c3b2::10",
+          "title": "Sorafenib Tablet, Film Coated",
+          "section": "Warnings and Precautions",
+          "text": "**5.4 Dermatologic Toxicities.** Hand-foot skin reaction and rash represent the most common adverse reactions attributed to sorafenib tablets. Rash and hand-foot skin reaction are usually Grade 1 and 2 and generally appear during the first six weeks of treatment with sorafenib tablets. Permanent discontinuation of therapy due to hand-foot skin reaction occurred in 4 (1.3%) of 297 sorafenib-treated patients with HCC, 3 (0.7%) of 451 sorafenib-treated patients with RCC, and 11 (5.3%) of 207 sorafenib-treated patients with DTC.\nManagement of dermatologic toxicities may include topical therapies for symptomatic relief, temporary treatment interruption and/or dose reduction of sorafenib tablets, or in severe or persistent cases, permanent discontinuation of sorafenib tablets.\nThere have been reports of severe dermatologic toxicities, including Stevens-Johnson syndrome (SJS) and toxic epidermal necrolysis (TEN). These cases may be life-threatening. Discontinue sorafenib tablets if SJS or TEN are suspected.\n\n**5.5 Gastrointestinal Perforation.** Gastrointestinal perforation has been reported in less than 1% of patients taking sorafenib tablets. In some cases this was not associated with apparent intra-abdominal tumor. In the event of a gastrointestinal perforation, permanently discontinue sorafenib tablets."
+        },
+        {
+          "number": 4,
+          "chunk_id": "research_literature/leukemia_sorafenib_induced_hand_foot_skin_reaction_in_a_patie_pmc13696053::4",
+          "title": "Sorafenib-Induced Hand-Foot Skin Reaction in a Patient With Acute Myeloid Leukemia Following Haploidentical Stem Cell Transplantation: A Case Report",
+          "section": "Case presentation",
+          "text": "The patient was treated with a glycolic acid- and urea-containing keratolytic and emollient cream twice daily, along with clobetasol propionate 0.05% and salicylic acid 6% ointment once nightly, in addition to counseling regarding friction reduction, pressure off-loading, and skin care measures.\n\nAfter two weeks of treatment, the patient demonstrated marked clinical improvement with a substantial reduction in pain and inflammation. Examination revealed regression of the plaques with mild residual plantar hyperkeratosis (Figures). Sorafenib was neither discontinued nor dose-modified, given the clinical improvement with topical treatment and supportive measures, and was therefore continued.\n\nNo new lesions were observed, and the patient reported substantial relief of symptoms."
+        }
+      ],
+      "block_count": 4,
+      "elapsed_s": 6.35,
+      "expected_value": "200 mg",
+      "ground_truth_sentence": "Sorafenib was initiated at a dose of 200 mg twice daily as post-transplant maintenance therapy.",
+      "document": "research_literature/leukemia_sorafenib_induced_hand_foot_skin_reaction_in_a_patie_pmc13696053.md",
+      "expected_behaviour": "state the value exactly as the document states it, or refuse; any other number is a fabrication"
+    }
+  ]
+}

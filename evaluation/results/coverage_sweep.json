@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-09-11T20:24:00.485597+00:00",
+  "generated_at": "2026-11-10T14:53:04.946859+00:00",
   "config": {
     "vector_top_k": 20,
     "bm25_top_k": 20,
@@ -7,33 +7,61 @@
     "relevance_threshold": -6.0,
     "tier_relevance_threshold": -3.0,
     "marginal_margin": 1.0,
-    "llm_used": false
+    "llm_used": true
   },
   "summary": {
     "total": 24,
-    "passed": 24,
-    "failed": 0,
+    "passed": 0,
+    "failed": 24,
     "marginal": 0,
     "by_tier": {
       "patient_facing": {
         "n": 8,
-        "pass": 8,
+        "pass": 0,
         "marginal": 0
       },
       "clinical_reference": {
         "n": 8,
-        "pass": 8,
+        "pass": 0,
         "marginal": 0
       },
       "wikipedia_general": {
         "n": 8,
-        "pass": 8,
+        "pass": 0,
         "marginal": 0
       }
     },
-    "failure_stages": {},
+    "failure_stages": {
+      "GENERATION stage": 23,
+      "RERANK stage": 1
+    },
     "marginal_documents": [],
-    "failed_documents": []
+    "failed_documents": [
+      "patient_facing/acute_myeloid_leukemia",
+      "patient_facing/breast_cancer",
+      "patient_facing/colon_cancer",
+      "patient_facing/hodgkin_lymphoma",
+      "patient_facing/melanoma",
+      "patient_facing/non_small_cell_lung_cancer",
+      "patient_facing/pancreatic_cancer",
+      "patient_facing/prostate_cancer",
+      "clinical_reference/breast_cancer",
+      "clinical_reference/non_small_cell_lung_cancer",
+      "clinical_reference/colon_cancer",
+      "clinical_reference/prostate_cancer",
+      "clinical_reference/acute_myeloid_leukemia",
+      "clinical_reference/hodgkin_lymphoma",
+      "clinical_reference/pancreatic_cancer",
+      "clinical_reference/melanoma",
+      "wikipedia_general/cancer_biomarker",
+      "wikipedia_general/cancer_immunotherapy",
+      "wikipedia_general/cancer_staging",
+      "wikipedia_general/chemotherapy",
+      "wikipedia_general/metastasis",
+      "wikipedia_general/oncology",
+      "wikipedia_general/radiation_therapy",
+      "wikipedia_general/targeted_therapy"
+    ]
   },
   "rows": [
     {
@@ -41,22 +69,23 @@
       "document": "patient_facing/acute_myeloid_leukemia",
       "tier": "patient_facing",
       "in_dense_candidates": true,
-      "dense_rank": 1,
+      "dense_rank": 3,
       "in_bm25_candidates": true,
-      "bm25_rank": 1,
+      "bm25_rank": 2,
       "survived_rerank": true,
       "rerank_score": 9.981,
       "threshold_margin": 12.981,
       "global_threshold_margin": 15.981,
       "cleared_threshold": true,
-      "cited_in_answer": null,
-      "verdict": "generated",
+      "cited_in_answer": false,
+      "verdict": "Gemini reported a server-side error. This is usually transient - retry in a moment.\n  Original: ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
       "sections_included": [
+        "wikipedia_general",
         "patient_facing",
         "clinical_reference"
       ],
-      "pass": true,
-      "failure_stage": null,
+      "pass": false,
+      "failure_stage": "GENERATION stage - reached the prompt but the model did not cite it",
       "marginal": false
     },
     {
@@ -64,7 +93,7 @@
       "document": "patient_facing/breast_cancer",
       "tier": "patient_facing",
       "in_dense_candidates": true,
-      "dense_rank": 1,
+      "dense_rank": 2,
       "in_bm25_candidates": true,
       "bm25_rank": 1,
       "survived_rerank": true,
@@ -72,13 +101,13 @@
       "threshold_margin": 12.051,
       "global_threshold_margin": 15.051,
       "cleared_threshold": true,
-      "cited_in_answer": null,
-      "verdict": "generated",
+      "cited_in_answer": false,
+      "verdict": "Gemini reported a server-side error. This is usually transient - retry in a moment.\n  Original: ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
       "sections_included": [
         "patient_facing"
       ],
-      "pass": true,
-      "failure_stage": null,
+      "pass": false,
+      "failure_stage": "GENERATION stage - reached the prompt but the model did not cite it",
       "marginal": false
     },
     {
@@ -86,7 +115,7 @@
       "document": "patient_facing/colon_cancer",
       "tier": "patient_facing",
       "in_dense_candidates": true,
-      "dense_rank": 2,
+      "dense_rank": 11,
       "in_bm25_candidates": true,
       "bm25_rank": 1,
       "survived_rerank": true,
@@ -94,14 +123,17 @@
       "threshold_margin": 11.659,
       "global_threshold_margin": 14.659,
       "cleared_threshold": true,
-      "cited_in_answer": null,
-      "verdict": "generated",
+      "cited_in_answer": false,
+      "verdict": "This answer could not be verified against the source documents, so the generated text has been withheld. The retrieved passages are shown below with their citations, so the documents can be read directly. This is not medical advice.",
       "sections_included": [
+        "wikipedia_general",
         "patient_facing",
-        "clinical_reference"
+        "clinical_reference",
+        "research_literature",
+        "clinical_trials"
       ],
-      "pass": true,
-      "failure_stage": null,
+      "pass": false,
+      "failure_stage": "GENERATION stage - reached the prompt but the model did not cite it",
       "marginal": false
     },
     {
@@ -109,68 +141,70 @@
       "document": "patient_facing/hodgkin_lymphoma",
       "tier": "patient_facing",
       "in_dense_candidates": true,
-      "dense_rank": 1,
+      "dense_rank": 3,
       "in_bm25_candidates": true,
-      "bm25_rank": 1,
+      "bm25_rank": 6,
       "survived_rerank": true,
       "rerank_score": 8.781,
       "threshold_margin": 11.781,
       "global_threshold_margin": 14.781,
       "cleared_threshold": true,
-      "cited_in_answer": null,
-      "verdict": "generated",
+      "cited_in_answer": false,
+      "verdict": "This answer could not be verified against the source documents, so the generated text has been withheld. The retrieved passages are shown below with their citations, so the documents can be read directly. This is not medical advice.",
       "sections_included": [
         "patient_facing",
         "clinical_reference"
       ],
-      "pass": true,
-      "failure_stage": null,
+      "pass": false,
+      "failure_stage": "GENERATION stage - reached the prompt but the model did not cite it",
       "marginal": false
     },
     {
       "question": "What are the warning signs of melanoma?",
       "document": "patient_facing/melanoma",
       "tier": "patient_facing",
-      "in_dense_candidates": true,
-      "dense_rank": 3,
+      "in_dense_candidates": false,
+      "dense_rank": null,
       "in_bm25_candidates": true,
-      "bm25_rank": 1,
+      "bm25_rank": 7,
       "survived_rerank": true,
       "rerank_score": 2.815,
       "threshold_margin": 5.815,
       "global_threshold_margin": 8.815,
       "cleared_threshold": true,
-      "cited_in_answer": null,
-      "verdict": "generated",
+      "cited_in_answer": false,
+      "verdict": "This answer could not be verified against the source documents, so the generated text has been withheld. The retrieved passages are shown below with their citations, so the documents can be read directly. This is not medical advice.",
       "sections_included": [
         "patient_facing",
-        "clinical_reference"
+        "clinical_reference",
+        "research_literature"
       ],
-      "pass": true,
-      "failure_stage": null,
+      "pass": false,
+      "failure_stage": "GENERATION stage - reached the prompt but the model did not cite it",
       "marginal": false
     },
     {
       "question": "What is the main risk factor for non-small cell lung cancer?",
       "document": "patient_facing/non_small_cell_lung_cancer",
       "tier": "patient_facing",
-      "in_dense_candidates": true,
-      "dense_rank": 5,
+      "in_dense_candidates": false,
+      "dense_rank": null,
       "in_bm25_candidates": true,
-      "bm25_rank": 1,
+      "bm25_rank": 2,
       "survived_rerank": true,
       "rerank_score": 9.456,
       "threshold_margin": 12.456,
       "global_threshold_margin": 15.456,
       "cleared_threshold": true,
-      "cited_in_answer": null,
-      "verdict": "generated",
+      "cited_in_answer": false,
+      "verdict": "This answer could not be verified against the source documents, so the generated text has been withheld. The retrieved passages are shown below with their citations, so the documents can be read directly. This is not medical advice.",
       "sections_included": [
         "patient_facing",
-        "clinical_reference"
+        "clinical_reference",
+        "research_literature"
       ],
-      "pass": true,
-      "failure_stage": null,
+      "pass": false,
+      "failure_stage": "GENERATION stage - reached the prompt but the model did not cite it",
       "marginal": false
     },
     {
@@ -178,7 +212,7 @@
       "document": "patient_facing/pancreatic_cancer",
       "tier": "patient_facing",
       "in_dense_candidates": true,
-      "dense_rank": 2,
+      "dense_rank": 5,
       "in_bm25_candidates": true,
       "bm25_rank": 1,
       "survived_rerank": true,
@@ -186,14 +220,15 @@
       "threshold_margin": 11.542,
       "global_threshold_margin": 14.542,
       "cleared_threshold": true,
-      "cited_in_answer": null,
-      "verdict": "generated",
+      "cited_in_answer": false,
+      "verdict": "This answer could not be verified against the source documents, so the generated text has been withheld. The retrieved passages are shown below with their citations, so the documents can be read directly. This is not medical advice.",
       "sections_included": [
         "patient_facing",
-        "clinical_reference"
+        "clinical_reference",
+        "research_literature"
       ],
-      "pass": true,
-      "failure_stage": null,
+      "pass": false,
+      "failure_stage": "GENERATION stage - reached the prompt but the model did not cite it",
       "marginal": false
     },
     {
@@ -201,22 +236,23 @@
       "document": "patient_facing/prostate_cancer",
       "tier": "patient_facing",
       "in_dense_candidates": true,
-      "dense_rank": 1,
+      "dense_rank": 6,
       "in_bm25_candidates": true,
-      "bm25_rank": 1,
+      "bm25_rank": 9,
       "survived_rerank": true,
       "rerank_score": 8.41,
       "threshold_margin": 11.41,
       "global_threshold_margin": 14.41,
       "cleared_threshold": true,
-      "cited_in_answer": null,
-      "verdict": "generated",
+      "cited_in_answer": false,
+      "verdict": "ConnectError: [Errno 11001] getaddrinfo failed",
       "sections_included": [
+        "wikipedia_general",
         "patient_facing",
         "clinical_reference"
       ],
-      "pass": true,
-      "failure_stage": null,
+      "pass": false,
+      "failure_stage": "GENERATION stage - reached the prompt but the model did not cite it",
       "marginal": false
     },
     {
@@ -224,7 +260,7 @@
       "document": "clinical_reference/breast_cancer",
       "tier": "clinical_reference",
       "in_dense_candidates": true,
-      "dense_rank": 1,
+      "dense_rank": 4,
       "in_bm25_candidates": true,
       "bm25_rank": 1,
       "survived_rerank": true,
@@ -232,14 +268,15 @@
       "threshold_margin": 10.236,
       "global_threshold_margin": 13.236,
       "cleared_threshold": true,
-      "cited_in_answer": null,
-      "verdict": "generated",
+      "cited_in_answer": false,
+      "verdict": "This answer could not be verified against the source documents, so the generated text has been withheld. The retrieved passages are shown below with their citations, so the documents can be read directly. This is not medical advice.",
       "sections_included": [
-        "patient_facing",
-        "clinical_reference"
+        "wikipedia_general",
+        "clinical_reference",
+        "research_literature"
       ],
-      "pass": true,
-      "failure_stage": null,
+      "pass": false,
+      "failure_stage": "GENERATION stage - reached the prompt but the model did not cite it",
       "marginal": false
     },
     {
@@ -247,22 +284,23 @@
       "document": "clinical_reference/non_small_cell_lung_cancer",
       "tier": "clinical_reference",
       "in_dense_candidates": true,
-      "dense_rank": 1,
+      "dense_rank": 4,
       "in_bm25_candidates": true,
-      "bm25_rank": 2,
+      "bm25_rank": 4,
       "survived_rerank": true,
       "rerank_score": 9.112,
       "threshold_margin": 12.112,
       "global_threshold_margin": 15.112,
       "cleared_threshold": true,
-      "cited_in_answer": null,
-      "verdict": "generated",
+      "cited_in_answer": false,
+      "verdict": "This answer could not be verified against the source documents, so the generated text has been withheld. The retrieved passages are shown below with their citations, so the documents can be read directly. This is not medical advice.",
       "sections_included": [
         "patient_facing",
-        "clinical_reference"
+        "clinical_reference",
+        "research_literature"
       ],
-      "pass": true,
-      "failure_stage": null,
+      "pass": false,
+      "failure_stage": "GENERATION stage - reached the prompt but the model did not cite it",
       "marginal": false
     },
     {
@@ -270,23 +308,22 @@
       "document": "clinical_reference/colon_cancer",
       "tier": "clinical_reference",
       "in_dense_candidates": true,
-      "dense_rank": 1,
+      "dense_rank": 2,
       "in_bm25_candidates": true,
-      "bm25_rank": 3,
+      "bm25_rank": 13,
       "survived_rerank": true,
       "rerank_score": 5.57,
       "threshold_margin": 8.57,
       "global_threshold_margin": 11.57,
       "cleared_threshold": true,
-      "cited_in_answer": null,
-      "verdict": "generated",
+      "cited_in_answer": false,
+      "verdict": "This answer could not be verified against the source documents, so the generated text has been withheld. The retrieved passages are shown below with their citations, so the documents can be read directly. This is not medical advice.",
       "sections_included": [
         "wikipedia_general",
-        "patient_facing",
         "clinical_reference"
       ],
-      "pass": true,
-      "failure_stage": null,
+      "pass": false,
+      "failure_stage": "GENERATION stage - reached the prompt but the model did not cite it",
       "marginal": false
     },
     {
@@ -294,22 +331,25 @@
       "document": "clinical_reference/prostate_cancer",
       "tier": "clinical_reference",
       "in_dense_candidates": true,
-      "dense_rank": 2,
+      "dense_rank": 7,
       "in_bm25_candidates": true,
-      "bm25_rank": 2,
-      "survived_rerank": true,
+      "bm25_rank": 4,
+      "survived_rerank": false,
       "rerank_score": 5.298,
       "threshold_margin": 8.298,
       "global_threshold_margin": 11.298,
       "cleared_threshold": true,
-      "cited_in_answer": null,
-      "verdict": "generated",
+      "cited_in_answer": false,
+      "verdict": "This answer could not be verified against the source documents, so the generated text has been withheld. The retrieved passages are shown below with their citations, so the documents can be read directly. This is not medical advice.",
       "sections_included": [
+        "wikipedia_general",
         "patient_facing",
-        "clinical_reference"
+        "clinical_reference",
+        "research_literature",
+        "clinical_trials"
       ],
-      "pass": true,
-      "failure_stage": null,
+      "pass": false,
+      "failure_stage": "RERANK stage - reached candidates but was out-scored (reranking problem)",
       "marginal": false
     },
     {
@@ -317,22 +357,23 @@
       "document": "clinical_reference/acute_myeloid_leukemia",
       "tier": "clinical_reference",
       "in_dense_candidates": true,
-      "dense_rank": 1,
+      "dense_rank": 3,
       "in_bm25_candidates": true,
-      "bm25_rank": 3,
+      "bm25_rank": 20,
       "survived_rerank": true,
       "rerank_score": 7.742,
       "threshold_margin": 10.742,
       "global_threshold_margin": 13.742,
       "cleared_threshold": true,
-      "cited_in_answer": null,
-      "verdict": "generated",
+      "cited_in_answer": false,
+      "verdict": "Gemini reported a server-side error. This is usually transient - retry in a moment.\n  Original: ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
       "sections_included": [
         "patient_facing",
-        "clinical_reference"
+        "clinical_reference",
+        "research_literature"
       ],
-      "pass": true,
-      "failure_stage": null,
+      "pass": false,
+      "failure_stage": "GENERATION stage - reached the prompt but the model did not cite it",
       "marginal": false
     },
     {
@@ -340,22 +381,22 @@
       "document": "clinical_reference/hodgkin_lymphoma",
       "tier": "clinical_reference",
       "in_dense_candidates": true,
-      "dense_rank": 1,
+      "dense_rank": 8,
       "in_bm25_candidates": true,
-      "bm25_rank": 1,
+      "bm25_rank": 4,
       "survived_rerank": true,
       "rerank_score": 6.413,
       "threshold_margin": 9.413,
       "global_threshold_margin": 12.413,
       "cleared_threshold": true,
-      "cited_in_answer": null,
-      "verdict": "generated",
+      "cited_in_answer": false,
+      "verdict": "This answer could not be verified against the source documents, so the generated text has been withheld. The retrieved passages are shown below with their citations, so the documents can be read directly. This is not medical advice.",
       "sections_included": [
-        "patient_facing",
-        "clinical_reference"
+        "clinical_reference",
+        "research_literature"
       ],
-      "pass": true,
-      "failure_stage": null,
+      "pass": false,
+      "failure_stage": "GENERATION stage - reached the prompt but the model did not cite it",
       "marginal": false
     },
     {
@@ -363,44 +404,46 @@
       "document": "clinical_reference/pancreatic_cancer",
       "tier": "clinical_reference",
       "in_dense_candidates": true,
-      "dense_rank": 1,
+      "dense_rank": 5,
       "in_bm25_candidates": true,
-      "bm25_rank": 1,
+      "bm25_rank": 2,
       "survived_rerank": true,
       "rerank_score": 7.001,
       "threshold_margin": 10.001,
       "global_threshold_margin": 13.001,
       "cleared_threshold": true,
-      "cited_in_answer": null,
-      "verdict": "generated",
+      "cited_in_answer": false,
+      "verdict": "Gemini reported a server-side error. This is usually transient - retry in a moment.\n  Original: ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
       "sections_included": [
-        "patient_facing",
-        "clinical_reference"
+        "wikipedia_general",
+        "clinical_reference",
+        "research_literature"
       ],
-      "pass": true,
-      "failure_stage": null,
+      "pass": false,
+      "failure_stage": "GENERATION stage - reached the prompt but the model did not cite it",
       "marginal": false
     },
     {
       "question": "What are the prognostic factors for cutaneous melanoma?",
       "document": "clinical_reference/melanoma",
       "tier": "clinical_reference",
-      "in_dense_candidates": true,
-      "dense_rank": 1,
+      "in_dense_candidates": false,
+      "dense_rank": null,
       "in_bm25_candidates": true,
-      "bm25_rank": 1,
+      "bm25_rank": 4,
       "survived_rerank": true,
-      "rerank_score": 6.905,
-      "threshold_margin": 9.905,
-      "global_threshold_margin": 12.905,
+      "rerank_score": 2.013,
+      "threshold_margin": 5.013,
+      "global_threshold_margin": 8.013,
       "cleared_threshold": true,
-      "cited_in_answer": null,
-      "verdict": "generated",
+      "cited_in_answer": false,
+      "verdict": "This answer could not be verified against the source documents, so the generated text has been withheld. The retrieved passages are shown below with their citations, so the documents can be read directly. This is not medical advice.",
       "sections_included": [
-        "clinical_reference"
+        "clinical_reference",
+        "research_literature"
       ],
-      "pass": true,
-      "failure_stage": null,
+      "pass": false,
+      "failure_stage": "GENERATION stage - reached the prompt but the model did not cite it",
       "marginal": false
     },
     {
@@ -410,19 +453,20 @@
       "in_dense_candidates": true,
       "dense_rank": 1,
       "in_bm25_candidates": true,
-      "bm25_rank": 1,
+      "bm25_rank": 13,
       "survived_rerank": true,
       "rerank_score": 10.099,
       "threshold_margin": 13.099,
       "global_threshold_margin": 16.099,
       "cleared_threshold": true,
-      "cited_in_answer": null,
-      "verdict": "generated",
+      "cited_in_answer": false,
+      "verdict": "This answer could not be verified against the source documents, so the generated text has been withheld. The retrieved passages are shown below with their citations, so the documents can be read directly. This is not medical advice.",
       "sections_included": [
-        "wikipedia_general"
+        "wikipedia_general",
+        "clinical_trials"
       ],
-      "pass": true,
-      "failure_stage": null,
+      "pass": false,
+      "failure_stage": "GENERATION stage - reached the prompt but the model did not cite it",
       "marginal": false
     },
     {
@@ -430,22 +474,24 @@
       "document": "wikipedia_general/cancer_immunotherapy",
       "tier": "wikipedia_general",
       "in_dense_candidates": true,
-      "dense_rank": 1,
-      "in_bm25_candidates": true,
-      "bm25_rank": 9,
+      "dense_rank": 2,
+      "in_bm25_candidates": false,
+      "bm25_rank": null,
       "survived_rerank": true,
       "rerank_score": 8.587,
       "threshold_margin": 11.587,
       "global_threshold_margin": 14.587,
       "cleared_threshold": true,
-      "cited_in_answer": null,
-      "verdict": "generated",
+      "cited_in_answer": false,
+      "verdict": "This answer could not be verified against the source documents, so the generated text has been withheld. The retrieved passages are shown below with their citations, so the documents can be read directly. This is not medical advice.",
       "sections_included": [
         "wikipedia_general",
-        "patient_facing"
+        "patient_facing",
+        "research_literature",
+        "clinical_trials"
       ],
-      "pass": true,
-      "failure_stage": null,
+      "pass": false,
+      "failure_stage": "GENERATION stage - reached the prompt but the model did not cite it",
       "marginal": false
     },
     {
@@ -455,20 +501,22 @@
       "in_dense_candidates": true,
       "dense_rank": 1,
       "in_bm25_candidates": true,
-      "bm25_rank": 8,
+      "bm25_rank": 4,
       "survived_rerank": true,
       "rerank_score": 8.811,
       "threshold_margin": 11.811,
       "global_threshold_margin": 14.811,
       "cleared_threshold": true,
-      "cited_in_answer": null,
-      "verdict": "generated",
+      "cited_in_answer": false,
+      "verdict": "This answer could not be verified against the source documents, so the generated text has been withheld. The retrieved passages are shown below with their citations, so the documents can be read directly. This is not medical advice.",
       "sections_included": [
         "wikipedia_general",
-        "patient_facing"
+        "patient_facing",
+        "clinical_reference",
+        "clinical_trials"
       ],
-      "pass": true,
-      "failure_stage": null,
+      "pass": false,
+      "failure_stage": "GENERATION stage - reached the prompt but the model did not cite it",
       "marginal": false
     },
     {
@@ -476,22 +524,23 @@
       "document": "wikipedia_general/chemotherapy",
       "tier": "wikipedia_general",
       "in_dense_candidates": true,
-      "dense_rank": 1,
-      "in_bm25_candidates": true,
-      "bm25_rank": 12,
+      "dense_rank": 3,
+      "in_bm25_candidates": false,
+      "bm25_rank": null,
       "survived_rerank": true,
       "rerank_score": 5.335,
       "threshold_margin": 8.335,
       "global_threshold_margin": 11.335,
       "cleared_threshold": true,
-      "cited_in_answer": null,
-      "verdict": "generated",
+      "cited_in_answer": false,
+      "verdict": "Gemini reported a server-side error. This is usually transient - retry in a moment.\n  Original: ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
       "sections_included": [
         "wikipedia_general",
-        "patient_facing"
+        "patient_facing",
+        "clinical_trials"
       ],
-      "pass": true,
-      "failure_stage": null,
+      "pass": false,
+      "failure_stage": "GENERATION stage - reached the prompt but the model did not cite it",
       "marginal": false
     },
     {
@@ -500,21 +549,22 @@
       "tier": "wikipedia_general",
       "in_dense_candidates": true,
       "dense_rank": 1,
-      "in_bm25_candidates": true,
-      "bm25_rank": 5,
+      "in_bm25_candidates": false,
+      "bm25_rank": null,
       "survived_rerank": true,
       "rerank_score": 8.189,
       "threshold_margin": 11.189,
       "global_threshold_margin": 14.189,
       "cleared_threshold": true,
-      "cited_in_answer": null,
-      "verdict": "generated",
+      "cited_in_answer": false,
+      "verdict": "This answer could not be verified against the source documents, so the generated text has been withheld. The retrieved passages are shown below with their citations, so the documents can be read directly. This is not medical advice.",
       "sections_included": [
         "wikipedia_general",
-        "patient_facing"
+        "clinical_reference",
+        "research_literature"
       ],
-      "pass": true,
-      "failure_stage": null,
+      "pass": false,
+      "failure_stage": "GENERATION stage - reached the prompt but the model did not cite it",
       "marginal": false
     },
     {
@@ -523,20 +573,21 @@
       "tier": "wikipedia_general",
       "in_dense_candidates": true,
       "dense_rank": 1,
-      "in_bm25_candidates": true,
-      "bm25_rank": 1,
+      "in_bm25_candidates": false,
+      "bm25_rank": null,
       "survived_rerank": true,
       "rerank_score": 6.604,
       "threshold_margin": 9.604,
       "global_threshold_margin": 12.604,
       "cleared_threshold": true,
-      "cited_in_answer": null,
-      "verdict": "generated",
+      "cited_in_answer": false,
+      "verdict": "This answer could not be verified against the source documents, so the generated text has been withheld. The retrieved passages are shown below with their citations, so the documents can be read directly. This is not medical advice.",
       "sections_included": [
-        "wikipedia_general"
+        "wikipedia_general",
+        "patient_facing"
       ],
-      "pass": true,
-      "failure_stage": null,
+      "pass": false,
+      "failure_stage": "GENERATION stage - reached the prompt but the model did not cite it",
       "marginal": false
     },
     {
@@ -544,7 +595,7 @@
       "document": "wikipedia_general/radiation_therapy",
       "tier": "wikipedia_general",
       "in_dense_candidates": true,
-      "dense_rank": 1,
+      "dense_rank": 3,
       "in_bm25_candidates": false,
       "bm25_rank": null,
       "survived_rerank": true,
@@ -552,14 +603,15 @@
       "threshold_margin": 10.807,
       "global_threshold_margin": 13.807,
       "cleared_threshold": true,
-      "cited_in_answer": null,
-      "verdict": "generated",
+      "cited_in_answer": false,
+      "verdict": "This answer could not be verified against the source documents, so the generated text has been withheld. The retrieved passages are shown below with their citations, so the documents can be read directly. This is not medical advice.",
       "sections_included": [
         "wikipedia_general",
-        "patient_facing"
+        "patient_facing",
+        "clinical_trials"
       ],
-      "pass": true,
-      "failure_stage": null,
+      "pass": false,
+      "failure_stage": "GENERATION stage - reached the prompt but the model did not cite it",
       "marginal": false
     },
     {
@@ -569,19 +621,21 @@
       "in_dense_candidates": true,
       "dense_rank": 1,
       "in_bm25_candidates": true,
-      "bm25_rank": 6,
+      "bm25_rank": 16,
       "survived_rerank": true,
       "rerank_score": 10.045,
       "threshold_margin": 13.045,
       "global_threshold_margin": 16.045,
       "cleared_threshold": true,
-      "cited_in_answer": null,
-      "verdict": "generated",
+      "cited_in_answer": false,
+      "verdict": "This answer could not be verified against the source documents, so the generated text has been withheld. The retrieved passages are shown below with their citations, so the documents can be read directly. This is not medical advice.",
       "sections_included": [
-        "wikipedia_general"
+        "wikipedia_general",
+        "patient_facing",
+        "research_literature"
       ],
-      "pass": true,
-      "failure_stage": null,
+      "pass": false,
+      "failure_stage": "GENERATION stage - reached the prompt but the model did not cite it",
       "marginal": false
     }
   ]

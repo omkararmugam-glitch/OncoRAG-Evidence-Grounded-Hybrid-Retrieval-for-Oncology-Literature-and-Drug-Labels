@@ -151,11 +151,22 @@ def resolve_documents(retriever: HybridRetriever) -> dict[tuple[str, str], str]:
     all_ids = sorted({c.document_id for c in retriever.vector_index.chunks})
     resolved: dict[tuple[str, str], str] = {}
     for _q, stem, tier in TEST_SET:
-        matches = [d for d in all_ids
-                   if d.startswith(f"{tier}/") and stem in d.split("/", 1)[1]]
+        in_tier = [d for d in all_ids if d.startswith(f"{tier}/")]
+        # EXACT first. A substring match made the stem
+        # "acute_myeloid_leukemia" resolve to both
+        # `patient_facing/acute_myeloid_leukemia` and
+        # `patient_facing/mplus_acute_myeloid_leukemia`, so the sweep refused
+        # to run - correctly, but the ambiguity was the resolver's: the two
+        # documents have different names, and one contains the other only
+        # because MedlinePlus documents carry an `mplus_` prefix.
+        exact = [d for d in in_tier if d.split("/", 1)[1] == stem]
+        matches = exact or [d for d in in_tier if stem in d.split("/", 1)[1]]
         if len(matches) != 1:
             raise ValueError(
-                f"Test stem {tier}/{stem!r} resolved to {matches} - expected exactly one."
+                f"Test stem {tier}/{stem!r} resolved to {matches} - expected "
+                "exactly one. Name the document exactly in the test set; a "
+                "resolver that guessed between two would measure recall "
+                "against the wrong one."
             )
         resolved[(tier, stem)] = matches[0]
     return resolved

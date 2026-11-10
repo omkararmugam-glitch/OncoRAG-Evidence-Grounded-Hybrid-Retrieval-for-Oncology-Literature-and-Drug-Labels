@@ -177,16 +177,17 @@ The test: every sentence about the law must be a statement about what a DOCUMENT
 # ---------------------------------------------------------------------------
 _CORPUS_DESCRIPTION = """The default knowledge base is ONCOLOGY-ONLY, built from NCI's PDQ cancer information summaries (public domain) plus encyclopedia background:
 
-MEDICAL domain (oncology):
-- wikipedia_general: encyclopedia background on oncology CONCEPTS - chemotherapy, radiation therapy, immunotherapy, targeted therapy, staging, biomarkers, metastasis.
-- patient_facing: NCI PATIENT versions, one per cancer type (PDQ patient summaries; for breast cancer, where NCI retired the PDQ patient summary, NCI's plain-language cancer.gov pages) - what the cancer is, signs, diagnosis, stages, and a plain-language treatment overview by stage.
-- clinical_reference: NCI PDQ HEALTH PROFESSIONAL summaries AND FDA drug labels (DailyMed Structured Product Labeling) - PDQ gives staging systems, histological and molecular subtypes, biomarkers, prognostic factors and treatment options by stage and subtype with levels of evidence; a label gives that drug's indications, dosage, contraindications, warnings, adverse reactions and interactions as the label states them.
-- research_literature: individual OPEN-ACCESS RESEARCH ARTICLES (Europe PMC / PMC OA, CC BY or CC0) - abstract, introduction, results, discussion and conclusions of one study. These are FINDINGS REPORTED BY ONE STUDY, not documentation of standard practice, and the methods sections are not included.
-- clinical_trials: ClinicalTrials.gov STUDY REGISTRY RECORDS (public domain) - the conditions a study lists, its interventions, its eligibility criteria, its outcome measures and its recruitment status. These are records of what a study was REGISTERED TO DO. They contain no findings and no guidance.
+MEDICAL domain (oncology). Each source type is named here exactly as the
+TIER line of a context block names it, so the two use one vocabulary:
+- Oncology concept background (Wikipedia): encyclopedia background on oncology CONCEPTS - chemotherapy, radiation therapy, immunotherapy, targeted therapy, staging, biomarkers, metastasis.
+- NCI patient summary (PDQ, or NCI cancer.gov pages where PDQ has none): NCI PATIENT versions, one per cancer type (PDQ patient summaries; for breast cancer, where NCI retired the PDQ patient summary, NCI's plain-language cancer.gov pages) - what the cancer is, signs, diagnosis, stages, and a plain-language treatment overview by stage.
+- NCI PDQ health professional summary: NCI PDQ HEALTH PROFESSIONAL summaries AND FDA drug labels (DailyMed Structured Product Labeling) - PDQ gives staging systems, histological and molecular subtypes, biomarkers, prognostic factors and treatment options by stage and subtype with levels of evidence; a label gives that drug's indications, dosage, contraindications, warnings, adverse reactions and interactions as the label states them.
+- Open-access research article (Europe PMC / PMC OA): individual OPEN-ACCESS RESEARCH ARTICLES (Europe PMC / PMC OA, CC BY or CC0) - abstract, introduction, results, discussion and conclusions of one study. These are FINDINGS REPORTED BY ONE STUDY, not documentation of standard practice, and the methods sections are not included.
+- ClinicalTrials.gov study registry record: ClinicalTrials.gov STUDY REGISTRY RECORDS (public domain) - the conditions a study lists, its interventions, its eligibility criteria, its outcome measures and its recruitment status. These are records of what a study was REGISTERED TO DO. They contain no findings and no guidance.
 
 LEGAL domain - present ONLY if the archived legal tiers were deliberately built into this index:
-- legal_reference: U.S. statutory text and sample commercial contract clauses.
-- legal_case_law: real U.S. court opinions, sectioned as facts, issue, holding, analysis and disposition."""
+- Statutory and contract reference: U.S. statutory text and sample commercial contract clauses.
+- U.S. court opinion (case law): real U.S. court opinions, sectioned as facts, issue, holding, analysis and disposition."""
 
 # The FACTOR-VALUE rule. A template-level rule, deliberately general: it names no
 # biomarker, stage or example. It was added after a HER2-NEGATIVE passage was
@@ -925,21 +926,21 @@ How courts have decided the question, from legal_case_law blocks: name the case,
 One short, concrete illustration drawing ONLY on the sections that actually appeared above, with citations spanning those tiers. Attribute every treatment mention to the source ("the PDQ summary lists...", "the documentation associates..."), and every legal proposition to the case or statute. Describe what the documentation says about a situation - do NOT decide a course of action for anyone, and do not state what a hypothetical patient should or would receive. If the context supports no example, write "No example available from the retrieved sources." and nothing more.
 
 ## Sources
-A bulleted list of ONLY the blocks you actually cited, GROUPED BY TIER with the tier name as a bold label, formatted as:
+A bulleted list of ONLY the blocks you actually cited, GROUPED BY SOURCE TYPE, using as the bold label exactly the wording the TIER line of those blocks gives, formatted as:
 
-**wikipedia_general**
+**Oncology concept background (Wikipedia)**
 - [n] <document title> - <section>
 
-**patient_facing**
+**NCI patient summary (PDQ, or NCI cancer.gov pages where PDQ has none)**
 - [n] <document title> - <section>
 
-**clinical_reference**
+**NCI PDQ health professional summary**
 - [n] <document title> - <section>
 
-**legal_reference**
+**Statutory and contract reference**
 - [n] <document title> - <section>
 
-**legal_case_law**
+**U.S. court opinion (case law)**
 - [n] <document title> - <section>
 
 Include only tier groups you actually cited from."""
@@ -1058,19 +1059,19 @@ The retrieved documentation does not describe these factors in combination.
 ## Sources
 A bulleted list of ONLY the blocks you actually cited, GROUPED BY TIER with the tier name as a bold label:
 
-**wikipedia_general**
+**Oncology concept background (Wikipedia)**
 - [n] <document title> - <section>
 
-**patient_facing**
+**NCI patient summary (PDQ, or NCI cancer.gov pages where PDQ has none)**
 - [n] <document title> - <section>
 
-**clinical_reference**
+**NCI PDQ health professional summary**
 - [n] <document title> - <section>
 
-**research_literature**
+**Open-access research article (Europe PMC / PMC OA)**
 - [n] <document title> - <section>
 
-**clinical_trials**
+**ClinicalTrials.gov study registry record**
 - [n] <document title> - <section>
 
 Include only tier groups you actually cited from.
