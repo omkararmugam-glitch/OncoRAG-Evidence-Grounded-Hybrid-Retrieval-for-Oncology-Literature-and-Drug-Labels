@@ -145,6 +145,29 @@ _SYMBOL_STOPWORDS = frozenset({
 
 # Section headings whose content must introduce nothing new. These are the
 # hypothetical-scenario sections, and part (g) measures them separately.
+# A SOURCE INVENTORY: a sentence whose subject is the corpus rather than the
+# disease. "The retrieved sources cover X", "the documents describe Y", "the
+# documentation does not contain Z".
+#
+# These name other cancer types and stages on purpose - that is how an honest
+# refusal tells a reader the corpus holds something else - so the scope check
+# must not read them as claims about the asked-for condition. Narrow by
+# design: the test is the sentence's SUBJECT, not whether it sounds like
+# meta-commentary, because a broad rule here would excuse real violations.
+SOURCE_INVENTORY_RE = re.compile(
+    r"\b(?:the\s+)?(?:retrieved\s+)?(?:sources?|documents?|documentation|"
+    r"passages?|excerpts?|records?|search results?)\b[^.]{0,60}?\b"
+    r"(?:cover|covers|covered|describe|describes|address|addresses|include|"
+    r"includes|mention|mentions|contain|contains|discuss|discusses|list|"
+    r"lists|relate|relates|focus|focuses|provide|provides|do not|does not|"
+    r"did not|lack|lacks)\b",
+    re.IGNORECASE,
+)
+
+
+# The answer's bibliography. Everything under it is a reference label.
+SOURCES_SECTION_RE = re.compile(r"^\s*#{0,4}\s*sources\b", re.IGNORECASE)
+
 EXAMPLE_SECTION_RE = re.compile(
     r"^\s*#{0,4}\s*(?:practical\s+example|worked\s+example|example\s+scenario"
     r"|putting\s+it\s+together)\b",
@@ -219,6 +242,11 @@ class Sentence:
     citations: tuple[int, ...]
     section: str
     in_example: bool
+    # A line in the answer's Sources list. It is a document title in a
+    # reference list, not an assertion, so the claim checks do not apply to
+    # it - applying them reported "the answer asserts Non-Hodgkin Lymphoma"
+    # about a bibliography entry.
+    in_sources: bool = False
 
 
 @dataclass
@@ -229,6 +257,10 @@ class VerificationReport:
     support_scores: list[float] = field(default_factory=list)
     example_sentences: int = 0
     example_findings: int = 0
+    # Document titles in the Sources list naming a different value of a factor
+    # the question named. NOT a wrong claim - it means retrieval returned
+    # off-target documents, which is worth knowing under its own name.
+    off_topic_sources: int = 0
     checks_run: tuple[str, ...] = ()
 
     @property
@@ -262,6 +294,7 @@ class VerificationReport:
             "by_check": by_check,
             "example_sentences": self.example_sentences,
             "example_findings": self.example_findings,
+            "off_topic_sources": self.off_topic_sources,
             "support_min": min(self.support_scores) if self.support_scores else None,
             "support_mean": (
                 sum(self.support_scores) / len(self.support_scores)
@@ -284,6 +317,7 @@ def split_sentences(answer: str) -> list[Sentence]:
     out: list[Sentence] = []
     section = ""
     in_example = False
+    in_sources = False
     for line in answer.splitlines():
         stripped = line.strip()
         if not stripped:
@@ -291,7 +325,14 @@ def split_sentences(answer: str) -> list[Sentence]:
         if stripped.startswith("#") or (
             stripped.startswith("**") and stripped.endswith("**") and len(stripped) < 90
         ):
-            section = stripped.strip("#* ").strip()
+            heading = stripped.strip("#* ").strip()
+            # A bold tier label inside the Sources list is a sub-heading of
+            # it, not a new section, so the flag has to survive it.
+            if SOURCES_SECTION_RE.match(stripped):
+                in_sources = True
+            elif stripped.startswith("#"):
+                in_sources = False
+            section = heading
             in_example = bool(EXAMPLE_SECTION_RE.match(stripped))
             continue
         body = re.sub(r"^\s*[-*•]\s*", "", stripped)
@@ -304,7 +345,10 @@ def split_sentences(answer: str) -> list[Sentence]:
                 numbers.extend(
                     int(part) for part in re.split(r"\s*,\s*", match.group(1))
                 )
-            out.append(Sentence(text, tuple(sorted(set(numbers))), section, in_example))
+            out.append(Sentence(
+                text, tuple(sorted(set(numbers))), section, in_example,
+                in_sources=in_sources,
+            ))
     return out
 
 
@@ -357,6 +401,14 @@ def verify_answer(
     question_factors = _factor_values(question)
 
     for sentence in sentences:
+        if sentence.in_sources:
+            # Not a claim. Only the off-topic-source count applies, and that
+            # is a statement about RETRIEVAL rather than about the answer.
+            for kind, wanted in question_factors.items():
+                for value in _factor_values(sentence.text).get(kind, set()):
+                    if value not in wanted:
+                        report.off_topic_sources += 1
+            continue
         if sentence.in_example:
             report.example_sentences += 1
         before = len(report.findings)
@@ -437,15 +489,22 @@ def verify_answer(
                     sentence.section, sentence.citations, "unverified",
                 ))
 
-        # (e) scope
+        # (e) scope. A sentence inventorying the corpus is excluded for the
+        # reason SOURCE_INVENTORY_RE documents: naming another condition
+        # there is how a refusal explains itself.
+        inventory = bool(SOURCE_INVENTORY_RE.search(sentence.text))
         for kind, wanted in question_factors.items():
             for value in _factor_values(sentence.text).get(kind, set()):
-                if value not in wanted:
-                    report.findings.append(Finding(
-                        "scope", sentence.text, value,
-                        f"question asked about {sorted(wanted)} for {kind}",
-                        sentence.section, sentence.citations, "unsupported",
-                    ))
+                if value in wanted:
+                    continue
+                if inventory:
+                    report.off_topic_sources += 1
+                    continue
+                report.findings.append(Finding(
+                    "scope", sentence.text, value,
+                    f"question asked about {sorted(wanted)} for {kind}",
+                    sentence.section, sentence.citations, "unsupported",
+                ))
 
         if sentence.in_example and len(report.findings) > before:
             report.example_findings += len(report.findings) - before

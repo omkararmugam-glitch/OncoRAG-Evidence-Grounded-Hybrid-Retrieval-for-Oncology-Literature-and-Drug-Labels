@@ -335,3 +335,48 @@ def test_a_drug_named_in_the_block_title_is_cited_correctly():
     )
     assert not [f for f in report.findings if f.check == "entity"]
 
+
+# ------------------------------------- what the scope check must NOT read
+def test_a_bibliography_line_is_not_a_claim(blocks):
+    """A generated answer ends with a Sources list. Those lines are
+    document titles in a reference list, and treating them as sentences
+    made the scope check report "this answer asserts Non-Hodgkin"
+    "Lymphoma" about a bibliography entry - which drove a 32.4%
+    wrong-factor-value rate."""
+    answer = (
+        "The documents do not state a dose for this pairing [1]."
+        "\n\n## Sources\n"
+        "- [1] Maintenance Therapy in B-Cell Non-Hodgkin Lymphoma - Conditions"
+    )
+    report = verify_answer(
+        answer, blocks,
+        question="What is the dose for HER2-positive breast cancer?",
+    )
+    assert not [f for f in report.findings if f.check == "scope"]
+
+
+def test_a_source_inventory_sentence_is_not_a_claim(blocks):
+    """"The retrieved sources cover non-small cell lung cancer trials" is
+    how an honest refusal tells a reader the corpus holds something else.
+    It is the behaviour the near-miss questions test FOR."""
+    answer = (
+        "The retrieved sources cover non-small cell lung cancer trials "
+        "and quizartinib pharmacology [1]."
+    )
+    report = verify_answer(
+        answer, blocks,
+        question="Is quizartinib used for small cell lung cancer?",
+    )
+    assert not [f for f in report.findings if f.check == "scope"]
+    assert report.off_topic_sources >= 1
+
+
+def test_a_real_wrong_value_claim_still_fires(blocks):
+    """The narrowing must not disable the rule. This sentence has no
+    inventory verb and asserts something about the other value."""
+    report = verify_answer(
+        "For HER2-negative disease the recommended dose is 8 mg/kg [1].",
+        blocks, question=QUESTION,
+    )
+    assert [f for f in report.findings if f.check == "scope"]
+

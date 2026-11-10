@@ -60,7 +60,15 @@ def setup_logging(project_root: Path | None = None, force: bool = False) -> Path
     log_path: Path | None = None
     try:
         root_dir = project_root or Path(__file__).resolve().parent.parent
-        log_dir = root_dir / LOG_DIR_NAME
+        # LOG_DIR lets a SECOND process keep its own rotating file. On Windows
+        # a RotatingFileHandler cannot roll a file another process holds open,
+        # and it raises PermissionError at the moment it tries - which is what
+        # ended a 24-question coverage sweep at question 24 while the
+        # hallucination suite was writing the same file. Two processes against
+        # one corpus is normal here (a measurement run and the dev API), so
+        # the fix is a separate directory rather than care about ordering.
+        override = os.getenv("LOG_DIR", "").strip()
+        log_dir = Path(override) if override else root_dir / LOG_DIR_NAME
         log_dir.mkdir(parents=True, exist_ok=True)
         log_path = log_dir / LOG_FILE_NAME
 

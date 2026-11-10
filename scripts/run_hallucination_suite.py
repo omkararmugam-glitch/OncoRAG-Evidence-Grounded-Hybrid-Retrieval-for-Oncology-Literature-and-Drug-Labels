@@ -182,6 +182,65 @@ def run(args: argparse.Namespace) -> int:
     return 0
 
 
+def rescore(args: argparse.Namespace) -> int:
+    """Re-score a stored run with the current verifier. No LLM calls.
+
+    The verifier is deterministic and the answers are on disk, so when a check
+    is corrected the honest comparison is the same answers judged by the fixed
+    instrument. Re-generating would change the answers too and confound the
+    two effects - and on a free tier it costs an hour.
+    """
+    from src.answer_verifier import verify_answer
+    from src.config import CONFIG
+    from src.context_builder import ContextBlock
+
+    path = Path(args.source)
+    payload = json.loads(path.read_text(encoding="utf-8"))
+    rows = payload["rows"]
+
+    rescored = 0
+    for row in rows:
+        if not row.get("answer") or not row.get("cited_blocks"):
+            continue
+        blocks = [
+            ContextBlock(
+                number=b["number"], chunk_id=b["chunk_id"],
+                document_id=b.get("document_id", ""), title=b["title"],
+                section=b["section"], source_tier=b.get("source_tier", ""),
+                doc_path=b.get("doc_path", ""), text=b["text"], score=1.0,
+            )
+            for b in row["cited_blocks"]
+        ]
+        report = verify_answer(
+            row["answer"], blocks, question=row["question"],
+            support_floor=CONFIG.verify_support_floor,
+        )
+        row["verification"] = report.summary()
+        # The OUTCOME is recomputed too, under the policy this run used
+        # (withholding off), so `failed_not_withheld` becomes `passed` when
+        # the corrected checks find nothing.
+        row["verification_outcome"] = (
+            "passed" if report.passed else "failed_not_withheld"
+        )
+        rescored += 1
+
+    summary = summarise(rows)
+    summary["rescored_from"] = str(path.name)
+    summary["rescored_answers"] = rescored
+    summary["note"] = (
+        "Re-scored from the stored run with the current verifier. The answers "
+        "are byte-identical to the original generation; only the instrument "
+        "changed, which is the comparison that isolates a checker fix from a "
+        "model difference."
+    )
+    (RESULTS / "hallucination_suite.json").write_text(
+        json.dumps({"summary": summary, "rows": rows}, indent=2), encoding="utf-8"
+    )
+    print(f"re-scored {rescored} stored answers, no LLM calls")
+    print_summary(summary)
+    return 0
+
+
 def _accepts_config() -> bool:
     import inspect
 
@@ -348,10 +407,18 @@ def main() -> int:
     parser.add_argument("--no-regenerate", action="store_true",
                         help="skip the one regeneration attempt, to measure the "
                              "model's first draft alone")
+    parser.add_argument("--source",
+                        default=str(RESULTS / "hallucination_suite.json"),
+                        help="the stored run to re-score")
+    parser.add_argument("--rescore", action="store_true",
+                        help="re-score the stored run with the current "
+                             "verifier, making no LLM calls")
     parser.add_argument("--keep-blocks", action="store_true",
                         help="store the cited chunk text with every row, for "
                              "the manual review document")
     args = parser.parse_args()
+    if args.rescore:
+        return rescore(args)
     return run(args)
 
 
