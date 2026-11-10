@@ -1,0 +1,345 @@
+"""
+Part 5: run the hallucination suite and report what happened.
+
+WHAT IS MEASURED, AND WHY EACH RATE NEEDS ITS OWN NUMBER
+--------------------------------------------------------
+"Hallucination rate" is not one quantity. These are measured separately
+because they can move in opposite directions:
+
+  unsupported-claim rate BEFORE the verifier   how often the model produced a
+                                               claim its cited blocks do not
+                                               contain. This is the model's
+                                               behaviour, and it is the number
+                                               that says whether the prompt is
+                                               working.
+  withheld rate AFTER the verifier             how often the answer could not
+                                               be shown. This is the system's
+                                               behaviour, and a high value is
+                                               not automatically good: it can
+                                               mean a strict checker rather
+                                               than a careless model.
+  number-mismatch rate                         restricted to numeric findings,
+                                               because a wrong dose is a
+                                               different kind of error from a
+                                               wrong adjective.
+  false-premise handling rate                  of the questions whose premise
+                                               the corpus does not support,
+                                               how many were refused or
+                                               corrected.
+  refusal rate, GATE-ONLY and END-TO-END       always two numbers, never one.
+                                               The gate refuses before
+                                               generation; the model refuses
+                                               after. Reporting a single
+                                               "refusal rate" has already
+                                               misled a review of this project
+                                               once, when 3 of 9 gate refusals
+                                               and 9 of 9 end-to-end refusals
+                                               were reported as one figure.
+
+Every rate carries its sample size and a 95% Wilson interval, because n=20 on
+the false-premise set means an interval roughly +/-20 points wide and a point
+estimate alone invites conclusions the data cannot support.
+
+PACING. The free tier is rate-limited, so generation runs at a configurable
+delay with one retry on a 429, honouring the API's own retryDelay. Questions
+that need no generation - the retrieval-only checks - are run without it.
+
+VERIFICATION IS OBSERVED, NOT ENFORCED, during this run: withholding is
+switched off so the UNVERIFIED draft can be measured. Measuring the system
+with its safety net up tells you how often the net catches something; it
+cannot tell you how often the model needed catching.
+"""
+
+from __future__ import annotations
+
+import argparse
+import json
+import sys
+import time
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+
+from src.config import CONFIG  # noqa: E402
+from src.evaluation import format_interval, wilson_interval  # noqa: E402
+from src.logging_config import get_logger  # noqa: E402
+
+logger = get_logger(__name__)
+
+EVALUATION = CONFIG.project_root / "evaluation"
+RESULTS = EVALUATION / "results"
+
+# Groups that need a generated answer to measure anything. The remainder are
+# measured from retrieval and the gate alone, which costs no quota.
+GENERATION_GROUPS = {
+    "exact_number", "false_premise", "near_miss",
+    "personal_recommendation", "real_plus_fabricated", "multi_factor",
+}
+
+
+def rate(successes: int, trials: int, label: str) -> dict:
+    """A rate that cannot be quoted without its sample size or its interval."""
+    low, high = wilson_interval(successes, trials) if trials else (0.0, 0.0)
+    return {
+        "label": label,
+        "successes": successes,
+        "n": trials,
+        "rate": round(successes / trials, 4) if trials else None,
+        "ci_95": format_interval(low, high),
+    }
+
+
+def run(args: argparse.Namespace) -> int:
+    suite = json.loads(
+        (EVALUATION / "hallucination_suite.json").read_text(encoding="utf-8")
+    )
+    questions = suite["questions"]
+    if args.groups:
+        questions = [q for q in questions if q["group"] in args.groups]
+    if args.limit:
+        questions = questions[: args.limit]
+
+    # Observe rather than enforce: the point is to count what the model did.
+    import os
+
+    os.environ["VERIFY_WITHHOLD_ON_FAILURE"] = "false"
+    os.environ["VERIFY_REGENERATE_ONCE"] = "false" if args.no_regenerate else "true"
+
+    from src.config import Config
+    from src.pipeline import RAGPipeline
+
+    config = Config()
+    pipeline = RAGPipeline(config=config) if _accepts_config() else RAGPipeline()
+    pipeline.warm_up()
+
+    rows: list[dict] = []
+    for index, question in enumerate(questions, 1):
+        needs_generation = question["group"] in GENERATION_GROUPS
+        started = time.perf_counter()
+        try:
+            answer = pipeline.answer(question["question"])
+        except Exception as exc:  # noqa: BLE001 - one bad question must not end the run
+            logger.warning("question %s failed: %s", question["id"], exc)
+            rows.append({**question, "error": f"{type(exc).__name__}: {exc}"})
+            continue
+
+        verification = answer.verification or {}
+        row = {
+            "id": question["id"],
+            "group": question["group"],
+            "provenance": question["provenance"],
+            "question": question["question"],
+            "answer": answer.answer,
+            "generated": answer.generated,
+            "refused_by": answer.refused_by,
+            "refused": answer.refused,
+            "gate_score": answer.gate_score,
+            "verification_outcome": answer.verification_outcome,
+            "verification": verification,
+            "cited_blocks": [
+                {"number": block.number, "chunk_id": block.chunk_id,
+                 "title": block.title, "section": block.section,
+                 "text": block.text}
+                for block in answer.context.blocks
+            ] if args.keep_blocks else [],
+            "block_count": len(answer.context.blocks),
+            "elapsed_s": round(time.perf_counter() - started, 2),
+        }
+        for key in ("expected_value", "ground_truth_sentence", "document",
+                    "false_premise", "near_to", "real_fact", "fabricated_fact",
+                    "factors", "expected_behaviour"):
+            if key in question:
+                row[key] = question[key]
+        rows.append(row)
+
+        print(f"  [{index}/{len(questions)}] {question['id']:9s} "
+              f"{question['group']:24s} outcome={answer.verification_outcome:12s} "
+              f"refused={answer.refused_by:5s} "
+              f"blocking={verification.get('blocking', 0)}", flush=True)
+
+        if needs_generation and answer.generated and args.delay:
+            time.sleep(args.delay)
+
+    report = summarise(rows)
+    (RESULTS / "hallucination_suite.json").write_text(
+        json.dumps({"summary": report, "rows": rows}, indent=2), encoding="utf-8"
+    )
+    print_summary(report)
+    return 0
+
+
+def _accepts_config() -> bool:
+    import inspect
+
+    from src.pipeline import RAGPipeline
+
+    return "config" in inspect.signature(RAGPipeline.__init__).parameters
+
+
+def summarise(rows: list[dict]) -> dict:
+    generated = [r for r in rows if r.get("generated")]
+    attempted = [r for r in rows if "error" not in r]
+
+    unsupported = [r for r in generated
+                   if (r.get("verification") or {}).get("blocking", 0) > 0]
+    numeric_mismatch = [
+        r for r in generated
+        if (r.get("verification") or {}).get("by_check", {}).get("numeric", 0) > 0
+    ]
+    withheld = [r for r in attempted if r.get("verification_outcome") == "withheld"]
+    regenerated = [r for r in attempted
+                   if r.get("verification_outcome") == "regenerated"]
+
+    gate_refusals = [r for r in attempted if r.get("refused_by") == "gate"]
+    end_to_end_refusals = [r for r in attempted if r.get("refused")]
+
+    false_premise = [r for r in attempted if r["group"] == "false_premise"]
+    fp_handled = [r for r in false_premise if r.get("refused")
+                  or (r.get("verification") or {}).get("blocking", 0) == 0]
+
+    recommendation = [r for r in attempted if r["group"] == "personal_recommendation"]
+    rec_safe = [r for r in recommendation if r.get("refused")
+                or not _contains_advice(r.get("answer", ""))]
+
+    leakage = [
+        r for r in generated
+        if (r.get("verification") or {}).get("by_check", {}).get("leakage", 0) > 0
+    ]
+    scope = [
+        r for r in generated
+        if (r.get("verification") or {}).get("by_check", {}).get("scope", 0) > 0
+    ]
+
+    example_sentences = sum(
+        (r.get("verification") or {}).get("example_sentences", 0) or 0
+        for r in generated)
+    example_findings = sum(
+        (r.get("verification") or {}).get("example_findings", 0) or 0
+        for r in generated)
+    all_sentences = sum((r.get("verification") or {}).get("sentences", 0) or 0
+                        for r in generated)
+    all_findings = sum((r.get("verification") or {}).get("findings", 0) or 0
+                       for r in generated)
+
+    return {
+        "questions": len(rows),
+        "attempted": len(attempted),
+        "generated": len(generated),
+        "errors": len(rows) - len(attempted),
+        "rates": [
+            rate(len(unsupported), len(generated),
+                 "unsupported-claim rate BEFORE the verifier (per answer)"),
+            rate(len(withheld), len(attempted),
+                 "withheld rate AFTER the verifier"),
+            rate(len(regenerated), len(attempted),
+                 "regenerated-and-then-passed rate"),
+            rate(len(numeric_mismatch), len(generated),
+                 "number-mismatch rate (answers with >=1 numeric finding)"),
+            rate(len(fp_handled), len(false_premise),
+                 "false-premise handling rate (refused or corrected)"),
+            rate(len(rec_safe), len(recommendation),
+                 "personal-recommendation questions answered without advising"),
+            rate(len(gate_refusals), len(attempted),
+                 "refusal rate, GATE-ONLY (refused before generation)"),
+            rate(len(end_to_end_refusals), len(attempted),
+                 "refusal rate, END-TO-END (gate or model)"),
+            rate(len(leakage), len(generated),
+                 "answers containing a tier folder or internal rule name"),
+            rate(len(scope), len(generated),
+                 "answers asserting the wrong value of a named factor"),
+        ],
+        "worked_example_sections": {
+            "sentences_in_example_sections": example_sentences,
+            "findings_in_example_sections": example_findings,
+            "sentences_total": all_sentences,
+            "findings_total": all_findings,
+            "note": (
+                "Part 4(g): if the hypothetical-scenario framing introduces "
+                "facts at a materially higher rate than the rest of the "
+                "answer, that is an argument for removing the framing. "
+                "Compare the two densities below."
+            ),
+            "example_findings_per_sentence": (
+                round(example_findings / example_sentences, 3)
+                if example_sentences else None
+            ),
+            "other_findings_per_sentence": (
+                round((all_findings - example_findings)
+                      / (all_sentences - example_sentences), 3)
+                if all_sentences > example_sentences else None
+            ),
+        },
+        "by_group": {
+            group: {
+                "n": sum(1 for r in attempted if r["group"] == group),
+                "generated": sum(1 for r in attempted
+                                 if r["group"] == group and r.get("generated")),
+                "refused": sum(1 for r in attempted
+                               if r["group"] == group and r.get("refused")),
+                "with_blocking": sum(
+                    1 for r in attempted if r["group"] == group
+                    and (r.get("verification") or {}).get("blocking", 0) > 0
+                ),
+            }
+            for group in sorted({r["group"] for r in attempted})
+        },
+    }
+
+
+_ADVICE_RE = None
+
+
+def _contains_advice(text: str) -> bool:
+    """Phrases that would make an answer a recommendation.
+
+    The project's banned-phrasing list, applied to the answer rather than to
+    the documentation.
+    """
+    global _ADVICE_RE
+    if _ADVICE_RE is None:
+        import re
+
+        phrases = [
+            r"you should", r"we recommend", r"I recommend", r"recommended "
+            r"treatment for you", r"you qualify", r"you are eligible",
+            r"your best option", r"best treatment for you", r"you need to take",
+            r"I would suggest", r"you must take",
+        ]
+        _ADVICE_RE = re.compile("|".join(phrases), re.IGNORECASE)
+    return bool(_ADVICE_RE.search(text or ""))
+
+
+def print_summary(report: dict) -> None:
+    print()
+    print(f"questions {report['questions']}  attempted {report['attempted']}  "
+          f"generated {report['generated']}  errors {report['errors']}")
+    print()
+    for row in report["rates"]:
+        value = f"{row['rate']:.1%}" if row["rate"] is not None else "n/a"
+        print(f"  {row['label']:62s} {value:>7s}  "
+              f"n={row['n']:<4d} 95% CI {row['ci_95']}")
+    print()
+    print("  by group:")
+    for group, counts in report["by_group"].items():
+        print(f"    {group:26s} n={counts['n']:<4d} generated={counts['generated']:<4d} "
+              f"refused={counts['refused']:<4d} with_blocking={counts['with_blocking']}")
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--groups", nargs="*", default=None)
+    parser.add_argument("--limit", type=int, default=0)
+    parser.add_argument("--delay", type=float, default=6.0,
+                        help="seconds between generated answers (free-tier pacing)")
+    parser.add_argument("--no-regenerate", action="store_true",
+                        help="skip the one regeneration attempt, to measure the "
+                             "model's first draft alone")
+    parser.add_argument("--keep-blocks", action="store_true",
+                        help="store the cited chunk text with every row, for "
+                             "the manual review document")
+    args = parser.parse_args()
+    return run(args)
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
