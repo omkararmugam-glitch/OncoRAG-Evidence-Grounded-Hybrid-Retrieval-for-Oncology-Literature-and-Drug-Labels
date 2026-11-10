@@ -546,3 +546,59 @@ class TestRelativeGate:
             tiered([("patient_facing", -20.0), ("clinical_reference", -30.0)]),
             self._cfg(use_relevance_gate=False))
         assert not sel.is_empty
+
+
+# ------------------------------------------------- the step-25 ordering fix
+class TestBudgetIsAppliedBeforeReordering:
+    """The context budget must cut the WEAKEST material, not the rank-2 chunk.
+
+    THE BUG THIS PROTECTS AGAINST. Position reordering puts the best chunk
+    first and the SECOND-best LAST. If the budget is applied after reordering,
+    truncation cuts from the end - so the second-best chunk is the first thing
+    dropped whenever the context overflows. On a factor-sectioned answer the
+    merge interleaves factors, so rank 2 is the second factor's best chunk:
+    measured on "relapsed or refractory AML with a FLT3 mutation", all three
+    "Treatment of Refractory or Recurrent AML" chunks were cut while the
+    weakest chunk in the pool survived, and the relapsed factor vanished.
+
+    The fix is one line of ordering, and nothing tested it. These do.
+    """
+
+    def _tight_budget(self, blocks_that_fit: int) -> int:
+        """A budget that admits roughly `blocks_that_fit` of make_chunk()."""
+        retrieved = make_retrieved([1.0])
+        one = build_context(retrieved, replace(CONFIG, max_context_chars=10 ** 6))
+        return len(one.text) * blocks_that_fit + 10
+
+    def test_truncation_drops_the_weakest_not_the_second_best(self):
+        retrieved = make_retrieved([5.0, 4.0, 3.0, 2.0, 1.0])
+        config = replace(CONFIG, max_context_chars=self._tight_budget(3))
+        context = build_context(retrieved, config)
+
+        kept = {block.chunk_id for block in context.blocks}
+        best = retrieved[0].chunk.chunk_id
+        second = retrieved[1].chunk.chunk_id
+        weakest = retrieved[-1].chunk.chunk_id
+
+        assert best in kept, "the top chunk must always survive"
+        assert second in kept, (
+            "the rank-2 chunk was dropped - the budget is being applied after "
+            "position reordering again"
+        )
+        assert weakest not in kept, "truncation should cut the weakest material"
+
+    def test_the_survivors_are_a_prefix_of_the_best_first_order(self):
+        """Whatever fits must be the top-k by score, in any arrangement."""
+        retrieved = make_retrieved([9.0, 8.0, 7.0, 6.0, 5.0, 4.0])
+        config = replace(CONFIG, max_context_chars=self._tight_budget(4))
+        context = build_context(retrieved, config)
+
+        kept = {block.chunk_id for block in context.blocks}
+        expected = {item.chunk.chunk_id for item in retrieved[: len(kept)]}
+        assert kept == expected
+
+    def test_a_single_oversized_block_is_still_admitted(self):
+        """An empty context is worse than a slightly over-budget one."""
+        retrieved = make_retrieved([1.0])
+        context = build_context(retrieved, replace(CONFIG, max_context_chars=5))
+        assert len(context.blocks) == 1
