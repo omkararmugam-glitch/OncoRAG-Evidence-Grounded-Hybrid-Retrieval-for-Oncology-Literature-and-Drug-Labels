@@ -60,6 +60,17 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
+# SET BEFORE ANY src IMPORT. `src.config.CONFIG` is a module-level singleton
+# built at import time, so setting these in main() had no effect at all: the
+# first run measured how often the verifier WITHHELD an answer, which is the
+# system's behaviour, when the question asked is how often the MODEL produced
+# an unsupported claim. Withholding is what makes the product safe and what
+# makes this measurement blind.
+import os  # noqa: E402
+
+os.environ.setdefault("VERIFY_ANSWERS", "true")
+os.environ["VERIFY_WITHHOLD_ON_FAILURE"] = "false"
+
 from src.config import CONFIG  # noqa: E402
 from src.evaluation import format_interval, wilson_interval  # noqa: E402
 from src.logging_config import get_logger  # noqa: E402
@@ -99,16 +110,19 @@ def run(args: argparse.Namespace) -> int:
     if args.limit:
         questions = questions[: args.limit]
 
-    # Observe rather than enforce: the point is to count what the model did.
-    import os
-
-    os.environ["VERIFY_WITHHOLD_ON_FAILURE"] = "false"
+    # Withholding is already off (set before the config singleton was built).
+    # Regeneration is a per-run choice, and the config object the pipeline
+    # uses is constructed here so the flag takes effect.
     os.environ["VERIFY_REGENERATE_ONCE"] = "false" if args.no_regenerate else "true"
 
     from src.config import Config
     from src.pipeline import RAGPipeline
 
     config = Config()
+    assert not config.verify_withhold_on_failure, (
+        "withholding must be off for this measurement; it is set before the "
+        "config singleton is built"
+    )
     pipeline = RAGPipeline(config=config) if _accepts_config() else RAGPipeline()
     pipeline.warm_up()
 

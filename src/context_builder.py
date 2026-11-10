@@ -139,7 +139,13 @@ def _block_text(index: int, item, chunk_sources: dict[str, list[str]] | None) ->
     return (
         f"[{index}] SOURCE: {chunk.title}\n"
         f"    SECTION: {chunk.section}\n"
-        f"    TIER: {tier_label} ({chunk.source_tier})\n"
+        # THE DISPLAY LABEL ONLY. The raw folder key used to be appended
+        # here, and every prompt's Sources section asks the model to print the
+        # source tier - so 3 of 3 measured answers printed
+        # "(clinical_reference)" to the reader. The key is an implementation
+        # detail: the API and dashboard read `ContextBlock.source_tier` from
+        # the object, never from this text.
+        f"    TIER: {tier_label}\n"
         f"    FILE: {chunk.doc_path}\n"
         f"{url_line}"
         f"{answers_line}"

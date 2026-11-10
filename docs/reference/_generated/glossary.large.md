@@ -27,12 +27,12 @@ time, not inferred. Current composition:
 
 | Tier | Documents | Chunks |
 |---|---:|---:|
+| `research_literature` | 1,401 | 31,906 |
 | `clinical_trials` | 1,400 | 16,338 |
-| `research_literature` | 1,400 | 31,880 |
-| `clinical_reference` | 916 | 31,430 |
+| `clinical_reference` | 920 | 31,579 |
 | `wikipedia_general` | 254 | 2,341 |
 | `patient_facing` | 197 | 3,164 |
-| **total** | **4,167** | **85,153** |
+| **total** | **4,172** | **85,328** |
 
 Tier drives three things in the pipeline: the section-pattern family
 used for chunking (`src/section_patterns.py`), the answer heading a tier
@@ -69,7 +69,7 @@ Related: **citation**, **context-block**
 
 ### dense retrieval
 
-Embeddings come from sentence-transformers/all-MiniLM-L6-v2 (384 dimensions, L2-normalised) and are searched with a FAISS `IndexFlatIP` - an exhaustive inner-product scan, which for unit vectors is cosine similarity on a clean [-1, 1] scale. Exhaustive, so exact: there is no recall traded away. Measured 73 ms p95 (n=120) at 85,153 chunks. A pluggable backend exists (`src/vector_store.py`) and Qdrant was measured against it; FAISS remains the default because it meets its budget and is exact.
+Embeddings come from sentence-transformers/all-MiniLM-L6-v2 (384 dimensions, L2-normalised) and are searched with a FAISS `IndexFlatIP` - an exhaustive inner-product scan, which for unit vectors is cosine similarity on a clean [-1, 1] scale. Exhaustive, so exact: there is no recall traded away. Measured 73 ms p95 (n=120) at 85,328 chunks. A pluggable backend exists (`src/vector_store.py`) and Qdrant was measured against it; FAISS remains the default because it meets its budget and is exact.
 
 Related: **embedding**, **cosine-similarity**, **bm25**, **hybrid-retrieval**, **faiss**
 
@@ -192,7 +192,7 @@ Related: **chunk**, **embedding**
 
 ### embedding
 
-sentence-transformers/all-MiniLM-L6-v2, 384 dimensions, L2-normalised so inner product equals cosine similarity. The index refuses to load if the configured model name differs from the one recorded at build time, and the build refuses vectors that are not unit-norm. Embedding is the dominant cost of a rebuild: 36 minutes total for 85,153 chunks, almost all of it this stage.
+sentence-transformers/all-MiniLM-L6-v2, 384 dimensions, L2-normalised so inner product equals cosine similarity. The index refuses to load if the configured model name differs from the one recorded at build time, and the build refuses vectors that are not unit-norm. Embedding is the dominant cost of a rebuild: 43 minutes total for 85,328 chunks, almost all of it this stage.
 
 Related: **dense-retrieval**, **cosine-similarity**, **index-version**
 

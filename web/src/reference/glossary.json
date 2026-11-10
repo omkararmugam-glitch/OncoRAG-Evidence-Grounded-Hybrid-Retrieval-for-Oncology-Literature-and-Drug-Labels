@@ -37,7 +37,7 @@
     "term": "tier",
     "short": "Which kind of source a document came from - patient information, a clinical reference, a drug label, a research article or a trial record. Answers are grouped by tier so you can see what kind of source each claim rests on.",
     "medium": "The corpus has 5 tiers, and they are not interchangeable. A plain-language patient summary and a registered clinical trial record can both mention the same drug while making completely different kinds of statement - one describes established practice, the other describes what one study was registered to investigate. Grouping an answer by tier means a reader can see which kind of source each part came from instead of reading one blended paragraph.",
-    "large": "Tiers are directories under `data/documents/` and are assigned at fetch\ntime, not inferred. Current composition:\n\n| Tier | Documents | Chunks |\n|---|---:|---:|\n| `clinical_trials` | 1,400 | 16,338 |\n| `research_literature` | 1,400 | 31,880 |\n| `clinical_reference` | 916 | 31,430 |\n| `wikipedia_general` | 254 | 2,341 |\n| `patient_facing` | 197 | 3,164 |\n| **total** | **4,167** | **85,153** |\n\nTier drives three things in the pipeline: the section-pattern family\nused for chunking (`src/section_patterns.py`), the answer heading a tier\nearns (`src/tier_selection.py`), and which closing disclaimer is\nenforced (`TIER_DISCLAIMERS` in `src/pipeline.py`). The per-tier\nrelevance threshold is -3: a tier whose\nbest passage scores below it earns no heading at all.",
+    "large": "Tiers are directories under `data/documents/` and are assigned at fetch\ntime, not inferred. Current composition:\n\n| Tier | Documents | Chunks |\n|---|---:|---:|\n| `research_literature` | 1,401 | 31,906 |\n| `clinical_trials` | 1,400 | 16,338 |\n| `clinical_reference` | 920 | 31,579 |\n| `wikipedia_general` | 254 | 2,341 |\n| `patient_facing` | 197 | 3,164 |\n| **total** | **4,172** | **85,328** |\n\nTier drives three things in the pipeline: the section-pattern family\nused for chunking (`src/section_patterns.py`), the answer heading a tier\nearns (`src/tier_selection.py`), and which closing disclaimer is\nenforced (`TIER_DISCLAIMERS` in `src/pipeline.py`). The per-tier\nrelevance threshold is -3: a tier whose\nbest passage scores below it earns no heading at all.",
     "related": [
       "tier-heading",
       "closing-line",
@@ -113,7 +113,7 @@
     "term": "dense retrieval",
     "short": "Finding passages by meaning rather than by exact words, by comparing numeric representations of text.",
     "medium": "Each passage is converted into a list of 384 numbers that represents its meaning, and a question is converted the same way. Passages whose numbers point in a similar direction to the question's are returned. This finds a passage about \"cardiac toxicity\" for a question about \"heart damage\", which exact-word search cannot - and it can also miss a passage that uses an exact term the question uses, which is why this system runs both.",
-    "large": "Embeddings come from sentence-transformers/all-MiniLM-L6-v2 (384 dimensions, L2-normalised) and are searched with a FAISS `IndexFlatIP` - an exhaustive inner-product scan, which for unit vectors is cosine similarity on a clean [-1, 1] scale. Exhaustive, so exact: there is no recall traded away. Measured 73 ms p95 (n=120) at 85,153 chunks. A pluggable backend exists (`src/vector_store.py`) and Qdrant was measured against it; FAISS remains the default because it meets its budget and is exact.",
+    "large": "Embeddings come from sentence-transformers/all-MiniLM-L6-v2 (384 dimensions, L2-normalised) and are searched with a FAISS `IndexFlatIP` - an exhaustive inner-product scan, which for unit vectors is cosine similarity on a clean [-1, 1] scale. Exhaustive, so exact: there is no recall traded away. Measured 73 ms p95 (n=120) at 85,328 chunks. A pluggable backend exists (`src/vector_store.py`) and Qdrant was measured against it; FAISS remains the default because it meets its budget and is exact.",
     "related": [
       "embedding",
       "cosine-similarity",
@@ -367,7 +367,7 @@
   {
     "id": "index-version",
     "term": "index version",
-    "short": "A short code identifying exactly which built corpus answered your question. Currently 5ebca85c362e1f9a.",
+    "short": "A short code identifying exactly which built corpus answered your question. Currently 1692cd2b6096c95d.",
     "medium": "Every answer is relative to a specific build of the corpus. The version appears on every response, so a result can be tied to the corpus that produced it - and so a cached answer from an older build is never reused after a rebuild. If the corpus changes, the version changes and every published metric needs re-measuring.",
     "large": "Derived, not stored: `src/index_identity.py` hashes the ingestion manifest's document entries together with the chunk count and the embedding model name, so it cannot go stale relative to the index it names. It is a component of every answer-cache key alongside the config fingerprint, the prompt version and the model name. It is deliberately NOT a function of which vector backend is serving - two backends over one corpus describe one corpus.",
     "related": [
@@ -384,7 +384,7 @@
     "term": "embedding",
     "short": "A list of numbers representing a piece of text's meaning, so that texts can be compared numerically.",
     "medium": "Both passages and questions are converted into 384-number lists by the same model. Two texts with similar meanings produce lists pointing in similar directions, which is what makes meaning-based search possible. The model used matters: an index built with one model cannot be searched with another, because the numbers mean different things.",
-    "large": "sentence-transformers/all-MiniLM-L6-v2, 384 dimensions, L2-normalised so inner product equals cosine similarity. The index refuses to load if the configured model name differs from the one recorded at build time, and the build refuses vectors that are not unit-norm. Embedding is the dominant cost of a rebuild: 36 minutes total for 85,153 chunks, almost all of it this stage.",
+    "large": "sentence-transformers/all-MiniLM-L6-v2, 384 dimensions, L2-normalised so inner product equals cosine similarity. The index refuses to load if the configured model name differs from the one recorded at build time, and the build refuses vectors that are not unit-norm. Embedding is the dominant cost of a rebuild: 43 minutes total for 85,328 chunks, almost all of it this stage.",
     "related": [
       "dense-retrieval",
       "cosine-similarity",
@@ -415,7 +415,7 @@
     "id": "faiss",
     "term": "FAISS",
     "short": "The library that stores the numeric representations of passages and finds the closest ones to a question.",
-    "medium": "This system uses FAISS in its simplest, exhaustive mode: every passage is compared with the question. That is slower than the approximate alternatives but it is exact, so no correct result is ever missed because of a shortcut. At 85,153 chunks the search takes 73 ms p95 (n=120).",
+    "medium": "This system uses FAISS in its simplest, exhaustive mode: every passage is compared with the question. That is slower than the approximate alternatives but it is exact, so no correct result is ever missed because of a shortcut. At 85,328 chunks the search takes 73 ms p95 (n=120).",
     "large": "`IndexFlatIP`, 125 MB on disk. A pluggable backend interface (`src/vector_store.py`) allows Qdrant instead, and it was measured: under exact search the two agreed on every determined ranking decision over 300 queries, and under Qdrant's default HNSW graph 63 of 300 queries returned a genuinely lower-scoring chunk. Flat search crosses a 100 ms p95 budget at roughly 970,000 vectors - about 11 times this corpus - so FAISS stays the default.",
     "related": [
       "dense-retrieval",

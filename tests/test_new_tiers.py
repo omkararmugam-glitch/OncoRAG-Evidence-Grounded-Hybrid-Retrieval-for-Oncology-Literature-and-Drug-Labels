@@ -32,9 +32,28 @@ from src.section_patterns import (
     classify_section,
 )
 
-BASELINE = (
+# TWO BASELINES, and the comparison point is the SECOND one.
+#
+# v1 was captured before the 4,000-document scale-up and is what the
+# pre-scale retrieval numbers are quoted against; rewriting it would falsify
+# that record, so it is kept untouched.
+#
+# The data-fidelity audit then changed the original tiers' documents on
+# purpose - seven cleaner defects fixed, and `hard_split` no longer flattens
+# an oversized table onto one line - so 451 chunk fields differ from v1, 159
+# of them in tables or lists. Those differences were investigated and
+# accepted; comparing against v1 forever would fail every run for reasons
+# already settled.
+#
+# So the additivity guarantee - that a future section family leaves the
+# original tiers' chunking byte-identical - continues from v2.
+PRE_AUDIT_BASELINE = (
     Path(__file__).resolve().parent.parent
     / "evaluation" / "baseline_small" / "chunk_metadata_v1_small.json"
+)
+BASELINE = (
+    Path(__file__).resolve().parent.parent
+    / "evaluation" / "baseline_small" / "chunk_metadata_v2_post_audit.json"
 )
 ORIGINAL_TIERS = ("clinical_reference", "patient_facing", "wikipedia_general")
 
@@ -129,7 +148,13 @@ def _baseline_chunks() -> list[dict]:
 
 @pytest.mark.skipif(not BASELINE.exists(), reason="pre-scale baseline not present")
 def test_existing_tiers_chunk_identically():
-    """Re-chunk the 24 original documents and compare to the saved baseline.
+    """Re-chunk the 24 original documents and compare to the v2 baseline.
+
+    The baseline is `chunk_metadata_v2_post_audit.json`, captured after the
+    data-fidelity audit; see the note on BASELINE above for why it is not v1.
+    Re-capture it with `python scripts/capture_chunk_baseline.py` ONLY when a
+    change to the original tiers' chunking has been investigated and accepted,
+    and say in the commit what changed and why.
 
     Compared per chunk: id, document, tier, title, section heading path, body
     text, token count and the contextually-prefixed indexed text. If any of

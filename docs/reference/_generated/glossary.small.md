@@ -105,7 +105,7 @@ Questions written by a language model from a passage, rather than by a person. U
 
 ### index version
 
-A short code identifying exactly which built corpus answered your question. Currently 5ebca85c362e1f9a.
+A short code identifying exactly which built corpus answered your question. Currently 1692cd2b6096c95d.
 
 ### embedding
 

@@ -12,7 +12,7 @@ recommended**.
 Everything runs as Python scripts in a terminal. No backend, no frontend, no
 database, no Docker — by design.
 
-**Scale (default oncology corpus):** 4,167 documents across 5 tiers → 85,153 chunks, 9,484,703 indexed words ·
+**Scale (default oncology corpus):** 4,172 documents across 5 tiers → 85,328 chunks, 9,503,386 indexed words ·
 16 cancer types, largest 11.2% of the corpus ·
 24-question regression sweep · 150+ chunk-grounded, 22 unanswerable and 10
 multi-factor evaluation questions · 980 unit tests. Every document is
@@ -327,11 +327,11 @@ data/documents/
 | Tier | n | Words | Chunks | Origin |
 | --- | ---: | ---: | ---: | --- |
 | `patient_facing` | 197 | 324,126 | 3,164 | **real** — NCI PDQ patient summaries, NCI cancer.gov pages, MedlinePlus topics |
-| `clinical_reference` | 916 | 3,568,686 | 31,430 | **real** — NCI PDQ health-professional summaries + FDA labels from DailyMed |
+| `clinical_reference` | 920 | 3,584,225 | 31,579 | **real** — NCI PDQ health-professional summaries + FDA labels from DailyMed |
 | `wikipedia_general` | 254 | 273,933 | 2,341 | **real** — MediaWiki API, off-topic sentences removed |
-| `research_literature` | 1,400 | 3,851,987 | 31,880 | **real** — Europe PMC / PMC OA, CC BY and CC0 only |
+| `research_literature` | 1,401 | 3,855,131 | 31,906 | **real** — Europe PMC / PMC OA, CC BY and CC0 only |
 | `clinical_trials` | 1,400 | 1,465,971 | 16,338 | **real** — ClinicalTrials.gov API v2 |
-| **total** | **4,167** | **9,484,703** | **85,153** | |
+| **total** | **4,172** | **9,503,386** | **85,328** | |
 
 Chunks per document varies by an order of magnitude across tiers — 34
 for an FDA label, 12 for a trial record, 9 for a
@@ -682,7 +682,7 @@ that order because the margin has genuinely narrowed:
   and an exact top-20 search measured **~34 µs** per query. Approximate search
   would have added tuning parameters and recall loss for no gain. The note at
   the time said *"that trade flips around ~100k vectors"*.
-- **~85,600 chunks** (the current corpus, §13) — which is within sight of that
+- **~85,300 chunks** (the current corpus, §13) — which is within sight of that
   threshold, so it was re-measured rather than assumed. The per-stage figures
   are in
   [`evaluation/results/scale_latency.json`](evaluation/results/scale_latency.json)
@@ -2181,7 +2181,7 @@ decision: [ADR 0007](docs/adr/0007-vector-backend.md)):
 
 | | FAISS flat | Qdrant |
 |---|---|---|
-| Search p95 at 85,153 vectors | 13.77 ms | 5.49 ms wall / **1.31 ms engine** |
+| Search p95 at 85,153 vectors (the corpus size when this was measured) | 13.77 ms | 5.49 ms wall / **1.31 ms engine** |
 | Search p95 at 851,530 (10×, synthetic) | 88.45 ms | see the report |
 | Exactness | exact by construction | **approximate** (HNSW) by default |
 | Real disagreements vs FAISS, 300 queries | — | **0** exact / **63** HNSW |

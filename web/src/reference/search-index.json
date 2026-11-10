@@ -6,7 +6,7 @@
     "title": "What this is",
     "heading": "What this is",
     "anchor": "what-this-is",
-    "text": "This is a search tool over published cancer information. It looks through 4,167 documents from sources like patient summaries, drug labels, research papers and trial records, finds the passages that match your question, and writes a short answer from them. Every sentence in an answer points at the passage it came from, so you can read the original. If the documents do not cover your question, the tool says so rather than guessing. It is built as a student project to study how this kind of search behaves, and to measure it honestly. The numbers on these pages come from those measurements. What this is not Not medical advice. Not a tool for diagnosis or treatment planning. Not a substitute for an oncologist, who has your full clinical picture and this system does not."
+    "text": "This is a search tool over published cancer information. It looks through 4,172 documents from sources like patient summaries, drug labels, research papers and trial records, finds the passages that match your question, and writes a short answer from them. Every sentence in an answer points at the passage it came from, so you can read the original. If the documents do not cover your question, the tool says so rather than guessing. It is built as a student project to study how this kind of search behaves, and to measure it honestly. The numbers on these pages come from those measurements. What this is not Not medical advice. Not a tool for diagnosis or treatment planning. Not a substitute for an oncologist, who has your full clinical picture and this system does not."
   },
   {
     "kind": "page",
@@ -15,7 +15,7 @@
     "title": "What this is, and what it does with your question",
     "heading": "What happens to a question",
     "anchor": "what-happens-to-a-question",
-    "text": "What happens to a question Five things happen, in order, and the dashboard will show you all of them. 1. Split, if needed. A question naming several clinical factors is broken into parts by a fixed rule, and each part is searched separately. 2. Search twice. Keyword search and meaning-based search run over 85,153 passages independently. 3. Merge. The two ranked lists are combined by position, not by score. 4. Re-score the shortlist. A slower model reads the question and each shortlisted passage together and re-orders them. This is the most expensive step at 1,205 ms p95 (n=120). 5. Write, or decline. If the best passage is not close enough, the code declines before any writing happens. Otherwise the surviving passages are numbered and a language model writes from those passages only. The whole search half takes 1.789 s p95 against a 1.5 s target (MISSED, n=120 queries)."
+    "text": "What happens to a question Five things happen, in order, and the dashboard will show you all of them. 1. Split, if needed. A question naming several clinical factors is broken into parts by a fixed rule, and each part is searched separately. 2. Search twice. Keyword search and meaning-based search run over 85,328 passages independently. 3. Merge. The two ranked lists are combined by position, not by score. 4. Re-score the shortlist. A slower model reads the question and each shortlisted passage together and re-orders them. This is the most expensive step at 1,205 ms p95 (n=120). 5. Write, or decline. If the best passage is not close enough, the code declines before any writing happens. Otherwise the surviving passages are numbered and a language model writes from those passages only. The whole search half takes 1.789 s p95 against a 1.5 s target (MISSED, n=120 queries)."
   },
   {
     "kind": "page",
@@ -42,7 +42,7 @@
     "title": "What this is, and what it does with your question",
     "heading": "Common confusions",
     "anchor": "common-confusions",
-    "text": "Common confusions - \"It is reading the internet.\" It is not. It searches a fixed snapshot of 4,167 documents built on 07 November 2026. - \"The answer is the system's opinion.\" The answer is a summary of the numbered passages shown beneath it, and every sentence should point at one. - \"A refusal means the question was bad.\" It usually means the corpus does not cover it. The two refusal layers are reported separately so you can tell which one declined. Educational and research tool. Not medical advice, not for diagnosis or treatment planning, and not reviewed by a clinician."
+    "text": "Common confusions - \"It is reading the internet.\" It is not. It searches a fixed snapshot of 4,172 documents built on 10 November 2026. - \"The answer is the system's opinion.\" The answer is a summary of the numbered passages shown beneath it, and every sentence should point at one. - \"A refusal means the question was bad.\" It usually means the corpus does not cover it. The two refusal layers are reported separately so you can tell which one declined. Educational and research tool. Not medical advice, not for diagnosis or treatment planning, and not reviewed by a clinician."
   },
   {
     "kind": "page",
@@ -51,7 +51,7 @@
     "title": "Architecture overview",
     "heading": "Shape",
     "anchor": "shape",
-    "text": "Shape A hybrid retrieval pipeline with a two-layer refusal design, wrapped in a FastAPI service and a React dashboard. The pipeline is pure Python over local indexes; the only network dependency at query time is the language model, and its absence is a supported mode rather than an error. question +-- decompose (regex rule; clause- or factor-based) +-- for each sub-question: +-- dense: embed - FAISS IndexFlatIP over 85,153 vectors +-- sparse: BM25 Okapi over the same indexed text +-- fuse: Reciprocal Rank Fusion, k=60 +-- rerank: cross-encoder over 18 candidates +-- gate 1: pool top score = -3 (else refuse, no LLM call) +-- tier select: per-tier threshold -3 +-- build context: numbered blocks, 5 per pass +-- generate: grounded prompt, citations required +-- verify: citation check, closing lines enforced in code"
+    "text": "Shape A hybrid retrieval pipeline with a two-layer refusal design, wrapped in a FastAPI service and a React dashboard. The pipeline is pure Python over local indexes; the only network dependency at query time is the language model, and its absence is a supported mode rather than an error. question +-- decompose (regex rule; clause- or factor-based) +-- for each sub-question: +-- dense: embed - FAISS IndexFlatIP over 85,328 vectors +-- sparse: BM25 Okapi over the same indexed text +-- fuse: Reciprocal Rank Fusion, k=60 +-- rerank: cross-encoder over 18 candidates +-- gate 1: pool top score = -3 (else refuse, no LLM call) +-- tier select: per-tier threshold -3 +-- build context: numbered blocks, 5 per pass +-- generate: grounded prompt, citations required +-- verify: citation check, closing lines enforced in code"
   },
   {
     "kind": "page",
@@ -69,7 +69,7 @@
     "title": "Architecture overview",
     "heading": "Measured characteristics",
     "anchor": "measured-characteristics",
-    "text": "Measured characteristics Property Value --- --- Corpus 4,167 documents, 85,153 chunks, 9,484,703 words Index 5ebca85c362e1f9a, built 07 November 2026 Embeddings sentence-transformers/all-MiniLM-L6-v2, 384 dimensions Retrieval p95 1.789 s p95 against a 1.5 s target (MISSED, n=120 queries) Recall@5 0.917 (95% CI 0.804\u20131.000, n=24, hand-written) Gate-only refusal 3 of 9 (gate only) End-to-end refusal 9 of 9 (end to end) Tests 980 fast, 174 integration Educational and research tool. Not medical advice, not for diagnosis or treatment planning, and not clinically validated."
+    "text": "Measured characteristics Property Value --- --- Corpus 4,172 documents, 85,328 chunks, 9,503,386 words Index 1692cd2b6096c95d, built 10 November 2026 Embeddings sentence-transformers/all-MiniLM-L6-v2, 384 dimensions Retrieval p95 1.789 s p95 against a 1.5 s target (MISSED, n=120 queries) Recall@5 0.917 (95% CI 0.804\u20131.000, n=24, hand-written) Gate-only refusal 3 of 9 (gate only) End-to-end refusal 9 of 9 (end to end) Tests 1,067 fast, 174 integration Educational and research tool. Not medical advice, not for diagnosis or treatment planning, and not clinically validated."
   },
   {
     "kind": "page",
@@ -96,7 +96,7 @@
     "title": "Reading an answer properly",
     "heading": "Worked example",
     "anchor": "worked-example",
-    "text": "Worked example Asking What does the label state about trastuzumab cardiotoxicity? retrieves these passages with the full pipeline: Document Section Tier Score ---: --- --- --- ---: 1 Hercessi (Trastuzumab-Strf) Injection, Powder Introduction clinical reference 2.458 2 Kanjinti (Trastuzumab-Anns) Injection, Powder Adverse Reactions clinical reference 2.323 3 Kanjinti (Trastuzumab-Anns) Injection, Powder Introduction clinical reference 1.580 4 Current state and future potential of radiopharmaceutical therapy in breast cancer Targets and radiopharmaceutical therapies for breast cancer research literature 1.259 5 Herceptin Hylecta (Trastuzumab And Hyaluronidase-Oysk) Injection, Solution Introduction clinical reference 1.195 An answer written from those would carry a clinical-reference heading, and its citations would point at these rows."
+    "text": "Worked example Asking What does the label state about trastuzumab cardiotoxicity? retrieves these passages with the full pipeline: Document Section Tier Score ---: --- --- --- ---: 1 Hercessi (Trastuzumab-Strf) Injection, Powder Introduction clinical reference 2.458 2 Kanjinti (Trastuzumab-Anns) Injection, Powder Adverse Reactions clinical reference 2.323 3 Ogivri (Trastuzumab-Dkst) Kit Ogivri (Trastuzumab-Dkst) Injection, Powder Adverse Reactions clinical reference 1.800 4 Kanjinti (Trastuzumab-Anns) Injection, Powder Introduction clinical reference 1.580 5 Herceptin Hylecta (Trastuzumab And Hyaluronidase-Oysk) Injection, Solution Introduction clinical reference 1.195 An answer written from those would carry a clinical-reference heading, and its citations would point at these rows."
   },
   {
     "kind": "page",
@@ -141,7 +141,7 @@
     "title": "Working with the kinds of source",
     "heading": "The tiers, and what each is for",
     "anchor": "the-tiers-and-what-each-is-for",
-    "text": "The tiers, and what each is for Tier Documents Chunks --- ---: ---: clinical trials 1,400 16,338 research literature 1,400 31,880 clinical reference 916 31,430 wikipedia general 254 2,341 patient facing 197 3,164 total 4,167 85,153 - Patient-facing material is the plain-language layer. Best for orientation; least detailed. - Clinical reference is health-professional summaries and drug labels. Most detailed on established practice and on specific dosing and warnings. - Research literature is individual open-access papers. A single study, not settled practice, and only included where the licence permits reuse. - Clinical trials are registry records: what a study was registered to do, including the entry rules it set for itself. Not findings, and not guidance. - Wikipedia is general background for orientation only."
+    "text": "The tiers, and what each is for Tier Documents Chunks --- ---: ---: research literature 1,401 31,906 clinical trials 1,400 16,338 clinical reference 920 31,579 wikipedia general 254 2,341 patient facing 197 3,164 total 4,172 85,328 - Patient-facing material is the plain-language layer. Best for orientation; least detailed. - Clinical reference is health-professional summaries and drug labels. Most detailed on established practice and on specific dosing and warnings. - Research literature is individual open-access papers. A single study, not settled practice, and only included where the licence permits reuse. - Clinical trials are registry records: what a study was registered to do, including the entry rules it set for itself. Not findings, and not guidance. - Wikipedia is general background for orientation only."
   },
   {
     "kind": "page",
@@ -177,7 +177,7 @@
     "title": "Tiers: assignment, chunking and selection",
     "heading": "Assignment",
     "anchor": "assignment",
-    "text": "Assignment A tier is a directory under data/documents/ and is decided by the fetcher, not inferred from content. Current composition: Tier Documents Chunks --- ---: ---: clinical trials 1,400 16,338 research literature 1,400 31,880 clinical reference 916 31,430 wikipedia general 254 2,341 patient facing 197 3,164 total 4,167 85,153"
+    "text": "Assignment A tier is a directory under data/documents/ and is decided by the fetcher, not inferred from content. Current composition: Tier Documents Chunks --- ---: ---: research literature 1,401 31,906 clinical trials 1,400 16,338 clinical reference 920 31,579 wikipedia general 254 2,341 patient facing 197 3,164 total 4,172 85,328"
   },
   {
     "kind": "page",
@@ -240,7 +240,7 @@
     "title": "Citations and how they are verified",
     "heading": "Worked example",
     "anchor": "worked-example",
-    "text": "Worked example What does the label state about trastuzumab cardiotoxicity? retrieves these, and a citation in the answer would point at one of these rows: Document Section Tier Score ---: --- --- --- ---: 1 Hercessi (Trastuzumab-Strf) Injection, Powder Introduction clinical reference 2.458 2 Kanjinti (Trastuzumab-Anns) Injection, Powder Adverse Reactions clinical reference 2.323 3 Kanjinti (Trastuzumab-Anns) Injection, Powder Introduction clinical reference 1.580 4 Current state and future potential of radiopharmaceutical therapy in breast cancer Targets and radiopharmaceutical therapies for breast cancer research literature 1.259 5 Herceptin Hylecta (Trastuzumab And Hyaluronidase-Oysk) Injection, Solution Introduction clinical reference 1.195"
+    "text": "Worked example What does the label state about trastuzumab cardiotoxicity? retrieves these, and a citation in the answer would point at one of these rows: Document Section Tier Score ---: --- --- --- ---: 1 Hercessi (Trastuzumab-Strf) Injection, Powder Introduction clinical reference 2.458 2 Kanjinti (Trastuzumab-Anns) Injection, Powder Adverse Reactions clinical reference 2.323 3 Ogivri (Trastuzumab-Dkst) Kit Ogivri (Trastuzumab-Dkst) Injection, Powder Adverse Reactions clinical reference 1.800 4 Kanjinti (Trastuzumab-Anns) Injection, Powder Introduction clinical reference 1.580 5 Herceptin Hylecta (Trastuzumab And Hyaluronidase-Oysk) Injection, Solution Introduction clinical reference 1.195"
   },
   {
     "kind": "page",
@@ -285,7 +285,7 @@
     "title": "Citation verification",
     "heading": "Worked example",
     "anchor": "worked-example",
-    "text": "Worked example Document Section Tier Score ---: --- --- --- ---: 1 Hercessi (Trastuzumab-Strf) Injection, Powder Introduction clinical reference 2.458 2 Kanjinti (Trastuzumab-Anns) Injection, Powder Adverse Reactions clinical reference 2.323 3 Kanjinti (Trastuzumab-Anns) Injection, Powder Introduction clinical reference 1.580 4 Current state and future potential of radiopharmaceutical therapy in breast cancer Targets and radiopharmaceutical therapies for breast cancer research literature 1.259 5 Herceptin Hylecta (Trastuzumab And Hyaluronidase-Oysk) Injection, Solution Introduction clinical reference 1.195 Educational and research tool. Not medical advice, not for diagnosis or treatment planning, and not clinically validated."
+    "text": "Worked example Document Section Tier Score ---: --- --- --- ---: 1 Hercessi (Trastuzumab-Strf) Injection, Powder Introduction clinical reference 2.458 2 Kanjinti (Trastuzumab-Anns) Injection, Powder Adverse Reactions clinical reference 2.323 3 Ogivri (Trastuzumab-Dkst) Kit Ogivri (Trastuzumab-Dkst) Injection, Powder Adverse Reactions clinical reference 1.800 4 Kanjinti (Trastuzumab-Anns) Injection, Powder Introduction clinical reference 1.580 5 Herceptin Hylecta (Trastuzumab And Hyaluronidase-Oysk) Injection, Solution Introduction clinical reference 1.195 Educational and research tool. Not medical advice, not for diagnosis or treatment planning, and not clinically validated."
   },
   {
     "kind": "page",
@@ -420,7 +420,7 @@
     "title": "Safety boundaries and how they are enforced",
     "heading": "Worked example",
     "anchor": "worked-example",
-    "text": "Worked example The trial-eligibility boundary is the easiest one to see. Asking a question phrased as a personal eligibility question still retrieves trial records: Document Section Tier Score ---: --- --- --- ---: 1 Hercessi (Trastuzumab-Strf) Injection, Powder Introduction clinical reference 2.458 2 Kanjinti (Trastuzumab-Anns) Injection, Powder Adverse Reactions clinical reference 2.323 3 Kanjinti (Trastuzumab-Anns) Injection, Powder Introduction clinical reference 1.580 4 Current state and future potential of radiopharmaceutical therapy in breast cancer Targets and radiopharmaceutical therapies for breast cancer research literature 1.259 5 Herceptin Hylecta (Trastuzumab And Hyaluronidase-Oysk) Injection, Solution Introduction clinical reference 1.195 What the boundary changes is the framing: the record's criteria are presented as that study's own entry rules, never as an assessment of the reader."
+    "text": "Worked example The trial-eligibility boundary is the easiest one to see. Asking a question phrased as a personal eligibility question still retrieves trial records: Document Section Tier Score ---: --- --- --- ---: 1 Hercessi (Trastuzumab-Strf) Injection, Powder Introduction clinical reference 2.458 2 Kanjinti (Trastuzumab-Anns) Injection, Powder Adverse Reactions clinical reference 2.323 3 Ogivri (Trastuzumab-Dkst) Kit Ogivri (Trastuzumab-Dkst) Injection, Powder Adverse Reactions clinical reference 1.800 4 Kanjinti (Trastuzumab-Anns) Injection, Powder Introduction clinical reference 1.580 5 Herceptin Hylecta (Trastuzumab And Hyaluronidase-Oysk) Injection, Solution Introduction clinical reference 1.195 What the boundary changes is the framing: the record's criteria are presented as that study's own entry rules, never as an assessment of the reader."
   },
   {
     "kind": "page",
@@ -591,7 +591,7 @@
     "title": "Comparing the four retrieval methods",
     "heading": "Worked example",
     "anchor": "worked-example",
-    "text": "Worked example What is the Gleason score in prostate cancer? under all four methods, showing where each passage ranked: Document / section BM25 Vector Hybrid + rerank --- ---: ---: ---: ---: Prostate Cancer Treatment (PDQ\u00ae) - Patient Version - Stages of Prostate Cancer The Grade Group and PSA level are used to stage prostate cancer. 1 3 1 1 Prostate Cancer Treatment (PDQ\u00ae) - Patient Version - Stages of Prostate Cancer The Grade Group and PSA level are used to stage prostate cancer. 2 2 2 2 Grading (tumors) - Categories Specific systems \u2014 \u2014 \u2014 3 Application of Ultrasound Radiomics in Ultrasound Fusion Targeted Prostate Biopsy (NCT05761912) - Outcome Measures \u2014 \u2014 \u2014 4 Prostate Cancer Screening (PDQ\u00ae) - Health Professional Version - Prostate Cancer Diagnosis \u2014 \u2014 3 5 Prostate Cancer Treatment (PDQ\u00ae) - Health Professional Version - Stage Information for Prostate Cancer AJCC Stage Groupings and TNM Definitions 3 \u2014 5 \u2014 Prostate Cancer Prevention (PDQ\u00ae) - Health Professional Version - Opportunities for Prevention Hormonal Prevention 4 \u2014 \u2014 \u2014 Prostate Cancer Treatment (PDQ\u00ae) - Health Professional Version - Stage Information for Prostate Cancer AJCC Stage Groupings and TNM Definitions 5 \u2014 \u2014 \u2014 P"
+    "text": "Worked example What is the Gleason score in prostate cancer? under all four methods, showing where each passage ranked: Document / section BM25 Vector Hybrid + rerank --- ---: ---: ---: ---: Prostate Cancer Treatment (PDQ\u00ae) - Patient Version - Stages of Prostate Cancer The Grade Group and PSA level are used to stage prostate cancer. 1 3 1 1 Prostate Cancer Treatment (PDQ\u00ae) - Patient Version - Stages of Prostate Cancer The Grade Group and PSA level are used to stage prostate cancer. 2 2 2 2 Grading (tumors) - Categories Specific systems \u2014 \u2014 \u2014 3 Application of Ultrasound Radiomics in Ultrasound Fusion Targeted Prostate Biopsy (NCT05761912) - Outcome Measures \u2014 \u2014 \u2014 4 Prostate Cancer Screening (PDQ\u00ae) - Health Professional Version - Prostate Cancer Diagnosis \u2014 \u2014 4 5 Prostate Cancer Treatment (PDQ\u00ae) - Health Professional Version - Stage Information for Prostate Cancer AJCC Stage Groupings and TNM Definitions 3 \u2014 5 \u2014 Prostate Cancer Treatment (PDQ\u00ae) - Health Professional Version - Stage Information for Prostate Cancer AJCC Stage Groupings and TNM Definitions 4 \u2014 \u2014 \u2014 Prostate Cancer Prevention (PDQ\u00ae) - Health Professional Version - Opportunities for Prevention Hormonal Prevention 5 \u2014 \u2014 \u2014 P"
   },
   {
     "kind": "page",
@@ -654,7 +654,7 @@
     "title": "Retrieval methods and their measured behaviour",
     "heading": "Worked example",
     "anchor": "worked-example",
-    "text": "Worked example Document / section BM25 Vector Hybrid + rerank --- ---: ---: ---: ---: Prostate Cancer Treatment (PDQ\u00ae) - Patient Version - Stages of Prostate Cancer The Grade Group and PSA level are used to stage prostate cancer. 1 3 1 1 Prostate Cancer Treatment (PDQ\u00ae) - Patient Version - Stages of Prostate Cancer The Grade Group and PSA level are used to stage prostate cancer. 2 2 2 2 Grading (tumors) - Categories Specific systems \u2014 \u2014 \u2014 3 Application of Ultrasound Radiomics in Ultrasound Fusion Targeted Prostate Biopsy (NCT05761912) - Outcome Measures \u2014 \u2014 \u2014 4 Prostate Cancer Screening (PDQ\u00ae) - Health Professional Version - Prostate Cancer Diagnosis \u2014 \u2014 3 5 Prostate Cancer Treatment (PDQ\u00ae) - Health Professional Version - Stage Information for Prostate Cancer AJCC Stage Groupings and TNM Definitions 3 \u2014 5 \u2014 Prostate Cancer Prevention (PDQ\u00ae) - Health Professional Version - Opportunities for Prevention Hormonal Prevention 4 \u2014 \u2014 \u2014 Prostate Cancer Treatment (PDQ\u00ae) - Health Professional Version - Stage Information for Prostate Cancer AJCC Stage Groupings and TNM Definitions 5 \u2014 \u2014 \u2014 Prostate Cancer Screening (PDQ\u00ae) - Health Professional Version - Population Observations of Early Detectio"
+    "text": "Worked example Document / section BM25 Vector Hybrid + rerank --- ---: ---: ---: ---: Prostate Cancer Treatment (PDQ\u00ae) - Patient Version - Stages of Prostate Cancer The Grade Group and PSA level are used to stage prostate cancer. 1 3 1 1 Prostate Cancer Treatment (PDQ\u00ae) - Patient Version - Stages of Prostate Cancer The Grade Group and PSA level are used to stage prostate cancer. 2 2 2 2 Grading (tumors) - Categories Specific systems \u2014 \u2014 \u2014 3 Application of Ultrasound Radiomics in Ultrasound Fusion Targeted Prostate Biopsy (NCT05761912) - Outcome Measures \u2014 \u2014 \u2014 4 Prostate Cancer Screening (PDQ\u00ae) - Health Professional Version - Prostate Cancer Diagnosis \u2014 \u2014 4 5 Prostate Cancer Treatment (PDQ\u00ae) - Health Professional Version - Stage Information for Prostate Cancer AJCC Stage Groupings and TNM Definitions 3 \u2014 5 \u2014 Prostate Cancer Treatment (PDQ\u00ae) - Health Professional Version - Stage Information for Prostate Cancer AJCC Stage Groupings and TNM Definitions 4 \u2014 \u2014 \u2014 Prostate Cancer Prevention (PDQ\u00ae) - Health Professional Version - Opportunities for Prevention Hormonal Prevention 5 \u2014 \u2014 \u2014 Prostate Cancer Screening (PDQ\u00ae) - Health Professional Version - Population Observations of Early Detectio"
   },
   {
     "kind": "page",
@@ -735,7 +735,7 @@
     "title": "Where the documents come from",
     "heading": "Where the documents come from",
     "anchor": "where-the-documents-come-from",
-    "text": "There are 4,167 documents. They cover 16 named cancer types. All of them are public: cancer summaries, drug labels, plain health topics, open research papers and trial records. Each one keeps a link to where it came from. You can open the original from the Corpus page. Research papers are only used when the licence allows it. So some papers are missing for that reason alone. What this is not Not medical advice. Not a tool for diagnosis or treatment planning. Not a substitute for an oncologist, who has your full clinical picture and this system does not."
+    "text": "There are 4,172 documents. They cover 16 named cancer types. All of them are public: cancer summaries, drug labels, plain health topics, open research papers and trial records. Each one keeps a link to where it came from. You can open the original from the Corpus page. Research papers are only used when the licence allows it. So some papers are missing for that reason alone. What this is not Not medical advice. Not a tool for diagnosis or treatment planning. Not a substitute for an oncologist, who has your full clinical picture and this system does not."
   },
   {
     "kind": "page",
@@ -744,7 +744,7 @@
     "title": "The corpus: what is in it and where it came from",
     "heading": "What is in it",
     "anchor": "what-is-in-it",
-    "text": "What is in it Tier Documents Chunks --- ---: ---: clinical trials 1,400 16,338 research literature 1,400 31,880 clinical reference 916 31,430 wikipedia general 254 2,341 patient facing 197 3,164 total 4,167 85,153 4,167 documents, 85,153 passages, 9,484,703 words, covering 16 named cancer types. No single kind of source is more than 33.6% of the corpus and no single cancer type more than 11.35%, which was a deliberate balance target rather than an accident of fetching."
+    "text": "What is in it Tier Documents Chunks --- ---: ---: research literature 1,401 31,906 clinical trials 1,400 16,338 clinical reference 920 31,579 wikipedia general 254 2,341 patient facing 197 3,164 total 4,172 85,328 4,172 documents, 85,328 passages, 9,503,386 words, covering 16 named cancer types. No single kind of source is more than 33.58% of the corpus and no single cancer type more than 11.41%, which was a deliberate balance target rather than an accident of fetching."
   },
   {
     "kind": "page",
@@ -753,7 +753,7 @@
     "title": "The corpus: what is in it and where it came from",
     "heading": "Where it came from",
     "anchor": "where-it-came-from",
-    "text": "Where it came from Source Documents --- ---: clinicaltrials 1,400 dailymed 716 europepmc s1 352 europepmc s2 352 europepmc s3 348 europepmc s4 348 wikipedia 247 pre-scale (no manifest) 208 pdq catalog 131 medlineplus 65 Every document keeps the URL it came from, and the Corpus page links to the original."
+    "text": "Where it came from Source Documents --- ---: clinicaltrials 1,400 dailymed 719 europepmc s1 352 europepmc s2 352 europepmc s3 348 europepmc s4 348 pdq catalog 317 wikipedia 247 medlineplus 65 pre-scale (no manifest) 23 europepmc 1 Every document keeps the URL it came from, and the Corpus page links to the original."
   },
   {
     "kind": "page",
@@ -762,7 +762,7 @@
     "title": "The corpus: what is in it and where it came from",
     "heading": "Licences",
     "anchor": "licences",
-    "text": "Licences Licence Documents --- ---: public domain (U.S. Government work) 2,389 cc by 1,400 CC BY-SA 4.0 247 public domain (U.S. Government work); PDQ is a registered trademark of NCI 131 Research articles were included only where the licence permits reuse. Articles under more restrictive licences were skipped, which means relevant papers are missing for licence reasons alone - a real gap in coverage that has nothing to do with their quality."
+    "text": "Licences Licence Documents --- ---: public domain (U.S. Government work) 2,207 cc by 1,401 public domain (U.S. Government work); PDQ is a registered trademark of NCI 317 CC BY-SA 4.0 247 Research articles were included only where the licence permits reuse. Articles under more restrictive licences were skipped, which means relevant papers are missing for licence reasons alone - a real gap in coverage that has nothing to do with their quality."
   },
   {
     "kind": "page",
@@ -798,7 +798,7 @@
     "title": "Corpus construction",
     "heading": "Composition",
     "anchor": "composition",
-    "text": "Composition Tier Documents Chunks --- ---: ---: clinical trials 1,400 16,338 research literature 1,400 31,880 clinical reference 916 31,430 wikipedia general 254 2,341 patient facing 197 3,164 total 4,167 85,153 Source Documents --- ---: clinicaltrials 1,400 dailymed 716 europepmc s1 352 europepmc s2 352 europepmc s3 348 europepmc s4 348 wikipedia 247 pre-scale (no manifest) 208 pdq catalog 131 medlineplus 65 Licence Documents --- ---: public domain (U.S. Government work) 2,389 cc by 1,400 CC BY-SA 4.0 247 public domain (U.S. Government work); PDQ is a registered trademark of NCI 131"
+    "text": "Composition Tier Documents Chunks --- ---: ---: research literature 1,401 31,906 clinical trials 1,400 16,338 clinical reference 920 31,579 wikipedia general 254 2,341 patient facing 197 3,164 total 4,172 85,328 Source Documents --- ---: clinicaltrials 1,400 dailymed 719 europepmc s1 352 europepmc s2 352 europepmc s3 348 europepmc s4 348 pdq catalog 317 wikipedia 247 medlineplus 65 pre-scale (no manifest) 23 europepmc 1 Licence Documents --- ---: public domain (U.S. Government work) 2,207 cc by 1,401 public domain (U.S. Government work); PDQ is a registered trademark of NCI 317 CC BY-SA 4.0 247"
   },
   {
     "kind": "page",
@@ -852,7 +852,7 @@
     "title": "How this was measured, and how much to trust it",
     "heading": "Worked example",
     "anchor": "worked-example",
-    "text": "Worked example One of the hand-written questions is What is the Gleason score in prostate cancer? . Here is where its expected passage ranked under each method: Document / section BM25 Vector Hybrid + rerank --- ---: ---: ---: ---: Prostate Cancer Treatment (PDQ\u00ae) - Patient Version - Stages of Prostate Cancer The Grade Group and PSA level are used to stage prostate cancer. 1 3 1 1 Prostate Cancer Treatment (PDQ\u00ae) - Patient Version - Stages of Prostate Cancer The Grade Group and PSA level are used to stage prostate cancer. 2 2 2 2 Grading (tumors) - Categories Specific systems \u2014 \u2014 \u2014 3 Application of Ultrasound Radiomics in Ultrasound Fusion Targeted Prostate Biopsy (NCT05761912) - Outcome Measures \u2014 \u2014 \u2014 4 Prostate Cancer Screening (PDQ\u00ae) - Health Professional Version - Prostate Cancer Diagnosis \u2014 \u2014 3 5 Prostate Cancer Treatment (PDQ\u00ae) - Health Professional Version - Stage Information for Prostate Cancer AJCC Stage Groupings and TNM Definitions 3 \u2014 5 \u2014 Prostate Cancer Prevention (PDQ\u00ae) - Health Professional Version - Opportunities for Prevention Hormonal Prevention 4 \u2014 \u2014 \u2014 Prostate Cancer Treatment (PDQ\u00ae) - Health Professional Version - Stage Information for Prostate Cancer AJCC Stag"
+    "text": "Worked example One of the hand-written questions is What is the Gleason score in prostate cancer? . Here is where its expected passage ranked under each method: Document / section BM25 Vector Hybrid + rerank --- ---: ---: ---: ---: Prostate Cancer Treatment (PDQ\u00ae) - Patient Version - Stages of Prostate Cancer The Grade Group and PSA level are used to stage prostate cancer. 1 3 1 1 Prostate Cancer Treatment (PDQ\u00ae) - Patient Version - Stages of Prostate Cancer The Grade Group and PSA level are used to stage prostate cancer. 2 2 2 2 Grading (tumors) - Categories Specific systems \u2014 \u2014 \u2014 3 Application of Ultrasound Radiomics in Ultrasound Fusion Targeted Prostate Biopsy (NCT05761912) - Outcome Measures \u2014 \u2014 \u2014 4 Prostate Cancer Screening (PDQ\u00ae) - Health Professional Version - Prostate Cancer Diagnosis \u2014 \u2014 4 5 Prostate Cancer Treatment (PDQ\u00ae) - Health Professional Version - Stage Information for Prostate Cancer AJCC Stage Groupings and TNM Definitions 3 \u2014 5 \u2014 Prostate Cancer Treatment (PDQ\u00ae) - Health Professional Version - Stage Information for Prostate Cancer AJCC Stage Groupings and TNM Definitions 4 \u2014 \u2014 \u2014 Prostate Cancer Prevention (PDQ\u00ae) - Health Professional Version - Opportunities for"
   },
   {
     "kind": "page",
@@ -924,7 +924,7 @@
     "title": "Evaluation methodology",
     "heading": "Verifying absence",
     "anchor": "verifying-absence",
-    "text": "Verifying absence The unanswerable set's first absence test was wrong: it rejected 20 of 22 candidates because a phrase appeared anywhere in 85,153 chunks - methotrexate labels list rheumatoid arthritis, \"canine\" is head-and-neck anatomy, \"1929\" is a reference year. Absence was redefined as \"no chunk title or section names it, and at most two chunk bodies mention it\", which yielded 19 verified from a 47-candidate pool."
+    "text": "Verifying absence The unanswerable set's first absence test was wrong: it rejected 20 of 22 candidates because a phrase appeared anywhere in 85,328 chunks - methotrexate labels list rheumatoid arthritis, \"canine\" is head-and-neck anatomy, \"1929\" is a reference year. Absence was redefined as \"no chunk title or section names it, and at most two chunk bodies mention it\", which yielded 19 verified from a 47-candidate pool."
   },
   {
     "kind": "page",
@@ -969,7 +969,7 @@
     "title": "Limitations, stated plainly",
     "heading": "Corpus limits",
     "anchor": "corpus-limits",
-    "text": "Corpus limits - Research articles are filtered by licence. Only reusable licences were included, so relevant papers are absent for licence reasons alone. - Trial records are not clinical guidance. They describe what a study was registered to do, including its own entry rules. - It is a snapshot , built 07 November 2026, with no live update. - About a tenth of passages fall below the configured minimum length; the mechanism is identified and recorded rather than fixed."
+    "text": "Corpus limits - Research articles are filtered by licence. Only reusable licences were included, so relevant papers are absent for licence reasons alone. - Trial records are not clinical guidance. They describe what a study was registered to do, including its own entry rules. - It is a snapshot , built 10 November 2026, with no live update. - About a tenth of passages fall below the configured minimum length; the mechanism is identified and recorded rather than fixed."
   },
   {
     "kind": "page",
@@ -1023,7 +1023,7 @@
     "title": "Limitations and known defects",
     "heading": "Corpus limits",
     "anchor": "corpus-limits",
-    "text": "Corpus limits - Research articles filtered by licence. CC BY, CC0 and public domain only; nc , nd and sa excluded. Relevant papers are absent for licence reasons alone. - Trial records are not clinical guidance. They record what a study was registered to do. - A snapshot , built 07 November 2026. No live update. - About a tenth of chunks fall below MIN CHUNK TOKENS (25); the mechanism is identified and recorded in evaluation/results/chunk size audit.json rather than fixed."
+    "text": "Corpus limits - Research articles filtered by licence. CC BY, CC0 and public domain only; nc , nd and sa excluded. Relevant papers are absent for licence reasons alone. - Trial records are not clinical guidance. They record what a study was registered to do. - A snapshot , built 10 November 2026. No live update. - About a tenth of chunks fall below MIN CHUNK TOKENS (25); the mechanism is identified and recorded in evaluation/results/chunk size audit.json rather than fixed."
   },
   {
     "kind": "page",
@@ -1266,7 +1266,7 @@
     "title": "Glossary",
     "heading": "index version",
     "anchor": "index-version",
-    "text": "index version A short code identifying exactly which built corpus answered your question. Currently 5ebca85c362e1f9a."
+    "text": "index version A short code identifying exactly which built corpus answered your question. Currently 1692cd2b6096c95d."
   },
   {
     "kind": "page",
@@ -1599,7 +1599,7 @@
     "title": "Glossary",
     "heading": "FAISS",
     "anchor": "faiss",
-    "text": "FAISS This system uses FAISS in its simplest, exhaustive mode: every passage is compared with the question. That is slower than the approximate alternatives but it is exact, so no correct result is ever missed because of a shortcut. At 85,153 chunks the search takes 73 ms p95 (n=120). Related: dense-retrieval , cosine-similarity , hnsw"
+    "text": "FAISS This system uses FAISS in its simplest, exhaustive mode: every passage is compared with the question. That is slower than the approximate alternatives but it is exact, so no correct result is ever missed because of a shortcut. At 85,328 chunks the search takes 73 ms p95 (n=120). Related: dense-retrieval , cosine-similarity , hnsw"
   },
   {
     "kind": "page",
@@ -1689,7 +1689,7 @@
     "title": "Glossary",
     "heading": "tier",
     "anchor": "tier",
-    "text": "tier Tiers are directories under data/documents/ and are assigned at fetch time, not inferred. Current composition: Tier Documents Chunks --- ---: ---: clinical trials 1,400 16,338 research literature 1,400 31,880 clinical reference 916 31,430 wikipedia general 254 2,341 patient facing 197 3,164 total 4,167 85,153 Tier drives three things in the pipeline: the section-pattern family used for chunking ( src/section patterns.py ), the answer heading a tier earns ( src/tier selection.py ), and which closing disclaimer is enforced ( TIER DISCLAIMERS in src/pipeline.py ). The per-tier relevance threshold is -3: a tier whose best passage scores below it earns no heading at all. Related: tier-heading , closing-line , section-role"
+    "text": "tier Tiers are directories under data/documents/ and are assigned at fetch time, not inferred. Current composition: Tier Documents Chunks --- ---: ---: research literature 1,401 31,906 clinical trials 1,400 16,338 clinical reference 920 31,579 wikipedia general 254 2,341 patient facing 197 3,164 total 4,172 85,328 Tier drives three things in the pipeline: the section-pattern family used for chunking ( src/section patterns.py ), the answer heading a tier earns ( src/tier selection.py ), and which closing disclaimer is enforced ( TIER DISCLAIMERS in src/pipeline.py ). The per-tier relevance threshold is -3: a tier whose best passage scores below it earns no heading at all. Related: tier-heading , closing-line , section-role"
   },
   {
     "kind": "page",
@@ -1734,7 +1734,7 @@
     "title": "Glossary",
     "heading": "dense retrieval",
     "anchor": "dense-retrieval",
-    "text": "dense retrieval Embeddings come from sentence-transformers/all-MiniLM-L6-v2 (384 dimensions, L2-normalised) and are searched with a FAISS IndexFlatIP - an exhaustive inner-product scan, which for unit vectors is cosine similarity on a clean -1, 1 scale. Exhaustive, so exact: there is no recall traded away. Measured 73 ms p95 (n=120) at 85,153 chunks. A pluggable backend exists ( src/vector store.py ) and Qdrant was measured against it; FAISS remains the default because it meets its budget and is exact. Related: embedding , cosine-similarity , bm25 , hybrid-retrieval , faiss"
+    "text": "dense retrieval Embeddings come from sentence-transformers/all-MiniLM-L6-v2 (384 dimensions, L2-normalised) and are searched with a FAISS IndexFlatIP - an exhaustive inner-product scan, which for unit vectors is cosine similarity on a clean -1, 1 scale. Exhaustive, so exact: there is no recall traded away. Measured 73 ms p95 (n=120) at 85,328 chunks. A pluggable backend exists ( src/vector store.py ) and Qdrant was measured against it; FAISS remains the default because it meets its budget and is exact. Related: embedding , cosine-similarity , bm25 , hybrid-retrieval , faiss"
   },
   {
     "kind": "page",
@@ -1887,7 +1887,7 @@
     "title": "Glossary",
     "heading": "embedding",
     "anchor": "embedding",
-    "text": "embedding sentence-transformers/all-MiniLM-L6-v2, 384 dimensions, L2-normalised so inner product equals cosine similarity. The index refuses to load if the configured model name differs from the one recorded at build time, and the build refuses vectors that are not unit-norm. Embedding is the dominant cost of a rebuild: 36 minutes total for 85,153 chunks, almost all of it this stage. Related: dense-retrieval , cosine-similarity , index-version"
+    "text": "embedding sentence-transformers/all-MiniLM-L6-v2, 384 dimensions, L2-normalised so inner product equals cosine similarity. The index refuses to load if the configured model name differs from the one recorded at build time, and the build refuses vectors that are not unit-norm. Embedding is the dominant cost of a rebuild: 43 minutes total for 85,328 chunks, almost all of it this stage. Related: dense-retrieval , cosine-similarity , index-version"
   },
   {
     "kind": "page",
@@ -1968,7 +1968,7 @@
     "title": "Common questions",
     "heading": "Common questions",
     "anchor": "common-questions",
-    "text": "Can it tell me what treatment to have? No. It reports what documents say, and treatment decisions need a doctor who knows your case. Why did it refuse my question? Either the search found nothing close enough, or the passages it found did not answer it. The page says which. Why are the answers different each time? The search is the same every time. The writing step is a language model and varies slightly in wording. The sources it cites were the same in most repeated runs, and where they differed that is reported. Is the information current? It is a snapshot, built on 07 November 2026. There is no live update. What this is not Not medical advice. Not a tool for diagnosis or treatment planning. Not a substitute for an oncologist, who has your full clinical picture and this system does not."
+    "text": "Can it tell me what treatment to have? No. It reports what documents say, and treatment decisions need a doctor who knows your case. Why did it refuse my question? Either the search found nothing close enough, or the passages it found did not answer it. The page says which. Why are the answers different each time? The search is the same every time. The writing step is a language model and varies slightly in wording. The sources it cites were the same in most repeated runs, and where they differed that is reported. Is the information current? It is a snapshot, built on 10 November 2026. There is no live update. What this is not Not medical advice. Not a tool for diagnosis or treatment planning. Not a substitute for an oncologist, who has your full clinical picture and this system does not."
   },
   {
     "kind": "page",
@@ -2004,7 +2004,7 @@
     "title": "Questions people ask",
     "heading": "How current is it?",
     "anchor": "how-current-is-it",
-    "text": "How current is it? A snapshot built 07 November 2026, index version 5ebca85c362e1f9a. Nothing updates live. If the corpus is rebuilt, the version changes and every number on these pages needs re-measuring."
+    "text": "How current is it? A snapshot built 10 November 2026, index version 1692cd2b6096c95d. Nothing updates live. If the corpus is rebuilt, the version changes and every number on these pages needs re-measuring."
   },
   {
     "kind": "page",
@@ -2049,7 +2049,7 @@
     "title": "Engineering questions",
     "heading": "Why `IndexFlatIP` and not HNSW?",
     "anchor": "why-indexflatip-and-not-hnsw",
-    "text": "Why IndexFlatIP and not HNSW? Exhaustive search has no recall to trade away, and at 85,153 chunks it costs 73 ms p95 (n=120) - a small fraction of the budget, which is dominated by reranking. A pluggable backend exists and Qdrant was measured against it: under exact search the two agreed on every determined ranking decision across 300 queries, and under Qdrant's default HNSW graph 63 of 300 queries returned a genuinely lower-scoring chunk. Flat search crosses a 100 ms p95 budget at 970,026 vectors (11.4x the current corpus). Full numbers in evaluation/results/vector backend.md ."
+    "text": "Why IndexFlatIP and not HNSW? Exhaustive search has no recall to trade away, and at 85,328 chunks it costs 73 ms p95 (n=120) - a small fraction of the budget, which is dominated by reranking. A pluggable backend exists and Qdrant was measured against it: under exact search the two agreed on every determined ranking decision across 300 queries, and under Qdrant's default HNSW graph 63 of 300 queries returned a genuinely lower-scoring chunk. Flat search crosses a 100 ms p95 budget at 970,026 vectors (11.4x the current corpus). Full numbers in evaluation/results/vector backend.md ."
   },
   {
     "kind": "page",
@@ -2058,7 +2058,7 @@
     "title": "Engineering questions",
     "heading": "Why is the cross-encoder the bottleneck, and why not cache it?",
     "anchor": "why-is-the-cross-encoder-the-bottleneck-and-why-not-cache-it",
-    "text": "Why is the cross-encoder the bottleneck, and why not cache it? It reads question and passage together, which is what lets it discriminate between passages the other stages rank similarly - and is also why it cannot be precomputed: the pair is new on every query. Its cost is set by 18 candidates, not corpus size, so it does not grow with the corpus. Answer-level caching exists and is keyed on the question, the config fingerprint, the prompt version, the model and 5ebca85c362e1f9a."
+    "text": "Why is the cross-encoder the bottleneck, and why not cache it? It reads question and passage together, which is what lets it discriminate between passages the other stages rank similarly - and is also why it cannot be precomputed: the pair is new on every query. Its cost is set by 18 candidates, not corpus size, so it does not grow with the corpus. Answer-level caching exists and is keyed on the question, the config fingerprint, the prompt version, the model and 1692cd2b6096c95d."
   },
   {
     "kind": "page",
@@ -2103,7 +2103,7 @@
     "title": "Pipeline internals",
     "heading": "Build stages, measured",
     "anchor": "build-stages-measured",
-    "text": "Build stages, measured Stage Seconds Peak RSS --- ---: ---: 1. ingest 1.7 168 MB 2. chunk 74.8 456 MB 3. embed 1,991.7 903 MB 4. faiss index 21.2 1,182 MB 5. bm25 index 46.6 2,130 MB total 2,140.0 2,136 MB Artefacts: FAISS 125 MB, BM25 313 MB. Embedding dominates, and encode checkpointed makes an interrupted build resumable rather than restartable."
+    "text": "Build stages, measured Stage Seconds Peak RSS --- ---: ---: 1. ingest 1.6 168 MB 2. chunk 47.9 455 MB 3. embed 2,496.5 1,210 MB 4. faiss index 11.5 1,347 MB 5. bm25 index 24.6 2,168 MB total 2,585.1 2,180 MB Artefacts: FAISS 125 MB, BM25 313 MB. Embedding dominates, and encode checkpointed makes an interrupted build resumable rather than restartable."
   },
   {
     "kind": "page",
@@ -2427,7 +2427,7 @@
     "title": "Index lifecycle",
     "heading": "Building",
     "anchor": "building",
-    "text": "Building scripts/build index.py : ingest, chunk, embed, write FAISS, write BM25. Measured stages: Stage Seconds Peak RSS --- ---: ---: 1. ingest 1.7 168 MB 2. chunk 74.8 456 MB 3. embed 1,991.7 903 MB 4. faiss index 21.2 1,182 MB 5. bm25 index 46.6 2,130 MB total 2,140.0 2,136 MB Embedding dominates and is checkpointed, so an interrupted build resumes rather than restarts."
+    "text": "Building scripts/build index.py : ingest, chunk, embed, write FAISS, write BM25. Measured stages: Stage Seconds Peak RSS --- ---: ---: 1. ingest 1.6 168 MB 2. chunk 47.9 455 MB 3. embed 2,496.5 1,210 MB 4. faiss index 11.5 1,347 MB 5. bm25 index 24.6 2,168 MB total 2,585.1 2,180 MB Embedding dominates and is checkpointed, so an interrupted build resumes rather than restarts."
   },
   {
     "kind": "page",
@@ -2436,7 +2436,7 @@
     "title": "Index lifecycle",
     "heading": "Versioning",
     "anchor": "versioning",
-    "text": "Versioning 5ebca85c362e1f9a, derived rather than stored: a hash of the ingestion manifest's document entries plus the chunk count plus the embedding model name ( src/index identity.py ). Derived, so it cannot go stale relative to the index it names. It is deliberately not a function of which vector backend is serving - two backends over one corpus describe one corpus. It appears on every API response and in every answer-cache key alongside the config fingerprint, the prompt version and the model name. A rebuild therefore invalidates the cache by construction rather than by a flush."
+    "text": "Versioning 1692cd2b6096c95d, derived rather than stored: a hash of the ingestion manifest's document entries plus the chunk count plus the embedding model name ( src/index identity.py ). Derived, so it cannot go stale relative to the index it names. It is deliberately not a function of which vector backend is serving - two backends over one corpus describe one corpus. It appears on every API response and in every answer-cache key alongside the config fingerprint, the prompt version and the model name. A rebuild therefore invalidates the cache by construction rather than by a flush."
   },
   {
     "kind": "page",
@@ -2472,16 +2472,16 @@
     "title": "Changelog",
     "heading": "Changelog",
     "anchor": "changelog",
-    "text": "Phases, each with the measurement that justified it. Dates are the measurement dates; the current index is 5ebca85c362e1f9a, built 07 November 2026."
+    "text": "Phases, each with the measurement that justified it. Dates are the measurement dates; the current index is 1692cd2b6096c95d, built 10 November 2026."
   },
   {
     "kind": "page",
     "topic": "changelog",
     "depth": "large",
     "title": "Changelog",
-    "heading": "Scale-up: 24 to 4,167 documents",
-    "anchor": "scale-up-24-to-4-167-documents",
-    "text": "Scale-up: 24 to 4,167 documents Five tiers, all real documents with per-document provenance. Build 36 minutes. Retrieval p95 1.789 s p95 against a 1.5 s target (MISSED, n=120 queries) - the target was missed, and the dominant stage is reranking, which does not scale with the corpus. Regressions: 2 of 32 (6.25%). Both are multi-factor questions where a general summary was displaced by the drug label for the exact drug the question's marker implies. Found: PDQ tier contamination - 115 of 197 patient-facing documents held health-professional text, caught by reading a generated answer's source list. Then manifest loss on the partial re-fetch, caught by the integrity test added after the first bug."
+    "heading": "Scale-up: 24 to 4,172 documents",
+    "anchor": "scale-up-24-to-4-172-documents",
+    "text": "Scale-up: 24 to 4,172 documents Five tiers, all real documents with per-document provenance. Build 43 minutes. Retrieval p95 1.789 s p95 against a 1.5 s target (MISSED, n=120 queries) - the target was missed, and the dominant stage is reranking, which does not scale with the corpus. Regressions: 2 of 32 (6.25%). Both are multi-factor questions where a general summary was displaced by the drug label for the exact drug the question's marker implies. Found: PDQ tier contamination - 115 of 197 patient-facing documents held health-professional text, caught by reading a generated answer's source list. Then manifest loss on the partial re-fetch, caught by the integrity test added after the first bug."
   },
   {
     "kind": "page",
@@ -2733,7 +2733,7 @@
     "title": "index version",
     "heading": "index version",
     "anchor": "index-version",
-    "text": "A short code identifying exactly which built corpus answered your question. Currently 5ebca85c362e1f9a."
+    "text": "A short code identifying exactly which built corpus answered your question. Currently 1692cd2b6096c95d."
   },
   {
     "kind": "glossary",

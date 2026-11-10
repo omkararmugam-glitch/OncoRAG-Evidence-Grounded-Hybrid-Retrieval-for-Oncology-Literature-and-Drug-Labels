@@ -279,7 +279,7 @@ One short, concrete illustration of how the documentation applies - a specific i
 
 ## Sources
 A bulleted list of ONLY the source blocks you actually cited, formatted as:
-- [n] <document title> - <section> (<source_tier>)
+- [n] <document title> - <section> (<source type, as the TIER line gives it>)
 Do not list sources you did not use, and do not add sources that are not in the context."""
 
 

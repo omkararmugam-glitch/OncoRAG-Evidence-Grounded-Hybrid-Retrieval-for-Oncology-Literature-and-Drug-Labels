@@ -111,3 +111,7 @@ Generated from `src/config.py::Config`. These are the constants every published 
 | `USE_SECTION_BOOST` | `False` |  |
 | `VECTOR_BACKEND` | `faiss` | dense retrieval |
 | `VECTOR_TOP_K` | `20` | dense retrieval |
+| `VERIFY_ANSWERS` | `True` |  |
+| `VERIFY_REGENERATE_ONCE` | `True` |  |
+| `VERIFY_SUPPORT_FLOOR` | `0.28` |  |
+| `VERIFY_WITHHOLD_ON_FAILURE` | `True` |  |
