@@ -410,3 +410,76 @@ def test_the_repair_prompt_shows_no_raw_tier_key():
     for key in TIER_LABELS:
         assert key not in rendered
     assert TIER_LABELS["clinical_reference"] in rendered
+
+
+# --------------------------------------------------------------------------
+# Part 3: the corrective retrieval guard, before generation
+# --------------------------------------------------------------------------
+def test_a_factor_with_no_supporting_chunk_is_reported():
+    """A question naming a factor the context cannot support is the setup
+    for the model filling the gap from memory - and the correction loop
+    cannot see that failure, because a confident sentence with no block to
+    check it against has nothing to fail."""
+    question = (
+        "What does the documentation say about HER2-positive stage III "
+        "breast cancer?"
+    )
+    covered_only = [block(1, "HER2-positive breast cancer is treated with trastuzumab.")]
+    coverage, blocks_out = sc.check_factor_coverage(question, covered_only)
+    assert "Stage III" in coverage.missing
+    assert "HER2-Positive Disease" in coverage.covered
+    assert coverage.fired
+    assert blocks_out == covered_only, "nothing retrieved, nothing added"
+
+
+def test_a_fully_covered_question_does_not_fire_the_guard():
+    question = "What does the documentation say about breast cancer?"
+    covered = [block(1, "Breast cancer treatment is described here.")]
+    coverage, _ = sc.check_factor_coverage(question, covered)
+    assert coverage.missing == []
+    assert not coverage.fired
+    assert coverage.note == ""
+
+
+def test_the_note_is_attributed_to_the_system_not_the_documents():
+    """A reader has to be able to tell "the documents are silent" from
+    "the documents say no". The note says which."""
+    note = sc._uncovered_note(["Stage III"])
+    assert "contains nothing about Stage III" in note
+    assert "does not address it" in note
+    two = sc._uncovered_note(["Stage III", "EGFR Mutation"])
+    assert "or EGFR Mutation" in two
+
+
+def test_a_recovered_factor_leaves_no_note():
+    """If the targeted retrieval finds the factor, there is nothing to warn
+    about - and a note would be wrong."""
+    question = "What about stage III breast cancer?"
+    found = block(9, "Stage III breast cancer is treated with chemotherapy and surgery.")
+
+    coverage, blocks_out = sc.check_factor_coverage(
+        question,
+        [block(1, "Breast cancer overview.")],
+        retrieve=lambda query: [found],
+    )
+    assert "Stage III" in coverage.recovered
+    assert coverage.still_missing == []
+    assert coverage.note == ""
+    assert found.number == 2, "numbered after the existing block"
+
+
+def test_the_guard_makes_at_most_one_retrieval():
+    calls: list[str] = []
+
+    def retrieve(query: str):
+        calls.append(query)
+        return []
+
+    question = (
+        "What about HER2-positive stage III previously untreated breast "
+        "cancer?"
+    )
+    sc.check_factor_coverage(question, [block(1, "Unrelated text.")],
+                             retrieve=retrieve)
+    assert len(calls) <= sc.MAX_RETRIEVALS
+

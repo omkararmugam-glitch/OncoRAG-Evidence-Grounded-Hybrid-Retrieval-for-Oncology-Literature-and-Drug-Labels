@@ -187,6 +187,25 @@ class Config:
     verify_support_floor: float = field(
         default_factory=lambda: _env_float("VERIFY_SUPPORT_FLOOR", 0.28))
 
+    # ---------- Self-correction loop ----------------------------------------
+    # OFF BY DEFAULT, and that is a decision rather than caution. The loop
+    # ships only if it measurably lowers the unsupported-claim rate without a
+    # false-correction rate above 5%; defaulting it on before that is measured
+    # would be shipping on hope. It also makes the A/B free: off is the
+    # verifier-plus-withhold arm, on is the correction arm, same questions
+    # through the same code.
+    self_correction: bool = field(
+        default_factory=lambda: _env_bool("SELF_CORRECTION", False))
+    # Two budgets, because they fail differently: one answer looping is a bug,
+    # a session draining the daily free tier is a capacity problem.
+    self_correction_calls_per_answer: int = field(
+        default_factory=lambda: _env_int("SELF_CORRECTION_CALLS_PER_ANSWER", 3))
+    self_correction_calls_per_session: int = field(
+        default_factory=lambda: _env_int("SELF_CORRECTION_CALLS_PER_SESSION", 60))
+    # Seconds between correction calls, for the free tier.
+    self_correction_delay: float = field(
+        default_factory=lambda: _env_float("SELF_CORRECTION_DELAY", 0.0))
+
     # ---------- Section boost for treatment-seeking questions ----------
     # DIAGNOSED FIX, not a hunch. On the multi-part question
     #   "What is hypertension, why does it increase the risk of heart problems,

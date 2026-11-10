@@ -150,8 +150,17 @@ class RAGAnswer:
     # rather than acted on silently, for the same reason `disclaimers_added`
     # is: a guarantee added in code destroys the evidence for needing it
     # unless the evidence is kept.
+    # The verifier's summary PLUS the correction loop's record, in one dict,
+    # as the self-correction contract specifies: outcome, rounds_used,
+    # retrieval_used and the list of corrections each with before/after text.
+    # Every correction is recorded whether or not it worked - a rejected
+    # repair is the most interesting row in the table.
     verification: dict | None = None
     verification_outcome: str = "not_run"
+    # Part 3's guard: which factors the question named, which the context
+    # could support, and the note added when the corpus had nothing. Recorded
+    # so "how often this fires" is a measurement rather than an impression.
+    factor_coverage: dict | None = None
     # The draft that failed verification, kept and not shown. Deleting it
     # would destroy the only record of what the model actually produced.
     withheld_answer: str = ""
@@ -226,6 +235,10 @@ class RAGPipeline:
     # That makes it change exactly when the index content changes, which is
     # the property the cache needs, and it needs no new file and no new build
     # step.
+    # Per-session correction calls, so one session cannot drain the daily
+    # free-tier quota. Reset by constructing a new pipeline.
+    _correction_calls_used: int = 0
+
     @property
     def index_version(self) -> str:
         """A short, deterministic id for the loaded index, or "unknown"."""
@@ -447,6 +460,15 @@ class RAGPipeline:
                 timings=timings,
             )
 
+        # ---- 2b. Part 3: the factor guard, BEFORE the prompt is built ----
+        # A question naming a factor the context cannot support is the setup
+        # for the model filling the gap from memory - and the correction loop
+        # cannot see that failure, because a confident sentence with no block
+        # to check it against has nothing to fail. So it is caught here.
+        coverage, retrieved, context = self._factor_guard(
+            question, retrieved, context
+        )
+
         # ---- 3. Generate -------------------------------------------------
         started = time.perf_counter()
         if sections_included:
@@ -520,6 +542,15 @@ class RAGPipeline:
         # Part 4's failure policy: regenerate once with the unsupported
         # claims fed back, and withhold the prose rather than show something
         # that could not be verified. Sentences are never edited or removed.
+        # The guard's note is APPENDED, never substituted: it is the system
+        # telling the reader the documentation is silent on a named factor,
+        # which a reader has to be able to tell apart from the documents
+        # saying no.
+        if coverage.note and coverage.note not in answer_text:
+            answer_text = (
+                answer_text.rstrip() + "\n\n" + coverage.note + "\n"
+            )
+
         answer_text, verification, outcome, withheld = self._verify_answer(
             question, answer_text, context, system_prompt, user_prompt, timings,
         )
@@ -529,6 +560,7 @@ class RAGPipeline:
         return RAGAnswer(
             question=question,
             answer=answer_text,
+            factor_coverage=coverage.summary(),
             retrieved=retrieved,
             context=context,
             citations=citations,
@@ -858,6 +890,12 @@ class RAGPipeline:
         if not CONFIG.verify_answers:
             return answer_text, VerificationReport(), "not_run", ""
 
+        if CONFIG.self_correction:
+            return self._correct_answer(
+                question, answer_text, context, system_prompt, user_prompt,
+                timings,
+            )
+
         started = time.perf_counter()
         report = verify_answer(
             answer_text, context.blocks, question=question,
@@ -912,6 +950,157 @@ class RAGPipeline:
             question[:70], len(report.blocking),
         )
         return "", report, "withheld", answer_text
+
+    def _correct_answer(
+        self,
+        question: str,
+        answer_text: str,
+        context,
+        system_prompt: str,
+        user_prompt: str,
+        timings: dict[str, float],
+    ) -> tuple[str, VerificationReport, str, str]:
+        """Run the bounded correction loop. See src/self_correction.py.
+
+        The loop is handed a `retrieve` callable rather than the pipeline, so
+        it never reaches into retrieval itself: the callable runs the EXISTING
+        retrieval unmodified and returns blocks that already cleared the
+        existing gate.
+        """
+        from .self_correction import correct_answer
+
+        started = time.perf_counter()
+        remaining = max(
+            0,
+            CONFIG.self_correction_calls_per_session - self._correction_calls_used,
+        )
+        budget = min(CONFIG.self_correction_calls_per_answer, remaining)
+
+        result = correct_answer(
+            question=question,
+            answer_text=answer_text,
+            blocks=context.blocks,
+            provider=self.provider,
+            support_floor=CONFIG.verify_support_floor,
+            retrieve=lambda claim: self._retrieve_for_claim(claim, context),
+            call_budget=budget,
+        )
+        self._correction_calls_used += result.llm_calls
+        timings["correction_ms"] = (time.perf_counter() - started) * 1000.0
+
+        report = result.final_report or VerificationReport()
+        # The loop's record is merged into the verifier summary, which is the
+        # shape the contract specifies.
+        summary = report.summary()
+        summary.update(result.summary())
+        report.loop_summary = summary  # type: ignore[attr-defined]
+
+        if result.outcome in ("withheld",):
+            return "", report, "withheld", result.text
+        return result.text, report, result.outcome, ""
+
+    def _factor_guard(self, question: str, retrieved: list, context):
+        """Part 3. Returns (coverage, retrieved, context), possibly extended.
+
+        Detection runs against the blocks the model would actually see.
+        Recovery re-runs the EXISTING retrieval for the missing factor and
+        rebuilds the context through `build_context`, so the dedupe, the
+        budget and the position reordering all still apply - a block list
+        appended by hand would bypass them and produce a context no other
+        path can.
+        """
+        from .context_builder import build_context
+        from .self_correction import check_factor_coverage
+
+        coverage, _ = check_factor_coverage(question, context.blocks, retrieve=None)
+        if not coverage.missing:
+            return coverage, retrieved, context
+
+        known = {item.chunk.chunk_id for item in retrieved}
+        gained = False
+        for label in list(coverage.missing):
+            if coverage.retrievals >= 1:
+                break
+            coverage.retrievals += 1
+            extra = self._retrieve_items_for(label)
+            added = [item for item in extra if item.chunk.chunk_id not in known]
+            if not added:
+                continue
+            retrieved = list(retrieved) + added
+            known.update(item.chunk.chunk_id for item in added)
+            gained = True
+
+        if gained:
+            context = build_context(retrieved)
+
+        # Re-check against the context that will actually be used.
+        coverage, _ = check_factor_coverage(question, context.blocks, retrieve=None)
+        from .self_correction import _uncovered_note
+
+        coverage.still_missing = list(coverage.missing)
+        coverage.note = _uncovered_note(coverage.still_missing)
+        if coverage.fired:
+            logger.info(
+                "FACTOR_GUARD: named=%s covered=%s still_missing=%s",
+                coverage.named, coverage.covered, coverage.still_missing,
+            )
+        return coverage, retrieved, context
+
+    def _retrieve_items_for(self, query: str) -> list:
+        """Retrieved chunks for a factor, through the existing pipeline.
+
+        Only returned when the EXISTING gate would admit them: a guard may not
+        lower the bar the normal path applies.
+        """
+        try:
+            method = "hybrid_rerank" if CONFIG.use_reranker else "hybrid"
+            retrieved = self.retriever.retrieve(
+                query, method=method, top_k=CONFIG.final_top_k
+            )
+        except Exception as exc:  # noqa: BLE001 - reported, never fatal
+            logger.warning("factor retrieval failed for %r: %s", query[:60], exc)
+            return []
+        if not retrieved:
+            return []
+        gate = self._top_relevance_score(retrieved)
+        if gate is not None and gate < CONFIG.pool_floor:
+            logger.info("factor retrieval for %r did not clear the gate "
+                        "(%.2f < %.2f)", query[:50], gate, CONFIG.pool_floor)
+            return []
+        return retrieved
+
+    def _retrieve_for_claim(self, claim: str, context) -> list:
+        """ONE targeted re-retrieval, through the existing pipeline unmodified.
+
+        Returns only blocks that cleared the EXISTING gate, numbered by the
+        caller. Nothing here changes retrieval, fusion, reranking or the gate -
+        the claim text is simply used as a query.
+        """
+        from .context_builder import build_context
+
+        try:
+            # The SAME call the normal path makes, with the claim as the
+            # query. Nothing about retrieval, fusion, reranking or the gate
+            # changes - that is the whole of invariant "do not change
+            # retrieval" for this feature.
+            method = "hybrid_rerank" if CONFIG.use_reranker else "hybrid"
+            retrieved = self.retriever.retrieve(
+                claim, method=method, top_k=CONFIG.final_top_k
+            )
+        except Exception as exc:  # noqa: BLE001 - reported, never fatal
+            logger.warning("targeted re-retrieval failed for %r: %s",
+                           claim[:60], exc)
+            return []
+        if not retrieved:
+            return []
+        gate = self._top_relevance_score(retrieved)
+        if gate is not None and gate < CONFIG.pool_floor:
+            # The existing gate refused it. A correction may not lower the bar
+            # that the normal path applies.
+            logger.info("re-retrieval for %r did not clear the gate (%.2f < %.2f)",
+                        claim[:50], gate, CONFIG.pool_floor)
+            return []
+        return build_context(retrieved).blocks
 
     @staticmethod
     def _ensure_disclaimers(text: str, tiers: list[str]) -> tuple[str, list[str]]:

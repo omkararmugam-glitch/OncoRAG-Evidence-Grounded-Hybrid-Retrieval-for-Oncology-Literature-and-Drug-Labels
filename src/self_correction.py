@@ -733,3 +733,131 @@ def correct_answer(
         result.outcome = "corrected"
     result.latency_ms = (time.perf_counter() - started) * 1000.0
     return result
+
+
+# --------------------------------------------------------------------------
+# Part 3: the corrective retrieval guard, before generation
+# --------------------------------------------------------------------------
+@dataclass
+class FactorCoverage:
+    """Which factors the question named, and which the context can support."""
+
+    named: list[str] = field(default_factory=list)
+    covered: list[str] = field(default_factory=list)
+    missing: list[str] = field(default_factory=list)
+    recovered: list[str] = field(default_factory=list)
+    still_missing: list[str] = field(default_factory=list)
+    retrievals: int = 0
+    note: str = ""
+
+    @property
+    def fired(self) -> bool:
+        """True when the guard did something: a gap existed."""
+        return bool(self.missing)
+
+    def summary(self) -> dict:
+        return {
+            "named": list(self.named),
+            "covered": list(self.covered),
+            "missing": list(self.missing),
+            "recovered": list(self.recovered),
+            "still_missing": list(self.still_missing),
+            "retrievals": self.retrievals,
+            "fired": self.fired,
+            "note": self.note,
+        }
+
+
+def _uncovered_note(labels: list[str]) -> str:
+    """The sentence added when the corpus has nothing on a named factor.
+
+    Plainly worded, and attributed to the SYSTEM rather than to the
+    documentation: a reader has to be able to tell "the documents are silent"
+    from "the documents say no".
+    """
+    if not labels:
+        return ""
+    if len(labels) == 1:
+        subject = labels[0]
+        return (
+            f"The retrieved documentation contains nothing about {subject}, so "
+            "this answer does not address it."
+        )
+    joined = ", ".join(labels[:-1]) + f" or {labels[-1]}"
+    return (
+        f"The retrieved documentation contains nothing about {joined}, so this "
+        "answer does not address them."
+    )
+
+
+def check_factor_coverage(
+    question: str,
+    blocks: list[ContextBlock],
+    retrieve: Callable[[str], list[ContextBlock]] | None = None,
+    max_retrievals: int = MAX_RETRIEVALS,
+) -> tuple[FactorCoverage, list[ContextBlock]]:
+    """Factors named in the question against the context that will answer it.
+
+    Returns the coverage record and the blocks to generate from - extended
+    when a targeted retrieval found something, unchanged otherwise. The
+    retrieval goes through the caller's callable, which runs the existing
+    pipeline and returns only blocks that already cleared the existing gate.
+    """
+    from .clinical_factors import extract_factors
+
+    factors = extract_factors(question)
+    coverage = FactorCoverage(named=[f.label for f in factors])
+    if not factors:
+        return coverage, list(blocks)
+
+    working = list(blocks)
+
+    def supported(factor) -> bool:
+        return any(
+            factor.mentioned_in(f"{b.title} {b.section} {b.text}")
+            for b in working
+        )
+
+    for factor in factors:
+        if supported(factor):
+            coverage.covered.append(factor.label)
+        else:
+            coverage.missing.append(factor.label)
+
+    if not coverage.missing:
+        return coverage, working
+
+    logger.info(
+        "FACTOR_GUARD: %d of %d named factor(s) have no supporting chunk: %s",
+        len(coverage.missing), len(factors), coverage.missing,
+    )
+
+    for factor in factors:
+        if factor.label not in coverage.missing:
+            continue
+        if retrieve is None or coverage.retrievals >= max_retrievals:
+            continue
+        coverage.retrievals += 1
+        try:
+            extra = retrieve(factor.query_phrase or factor.label)
+        except Exception as exc:  # noqa: BLE001 - reported, never fatal
+            logger.warning("factor retrieval failed for %r: %s", factor.label, exc)
+            extra = []
+        known = {b.chunk_id for b in working}
+        added = [b for b in extra if b.chunk_id not in known]
+        if not added:
+            continue
+        next_number = max((b.number for b in working), default=0) + 1
+        for offset, block in enumerate(added):
+            block.number = next_number + offset
+        working.extend(added)
+        if supported(factor):
+            coverage.recovered.append(factor.label)
+
+    coverage.still_missing = [
+        label for label in coverage.missing if label not in coverage.recovered
+    ]
+    coverage.note = _uncovered_note(coverage.still_missing)
+    if coverage.still_missing:
+        logger.info("FACTOR_GUARD: still nothing for %s", coverage.still_missing)
+    return coverage, working
