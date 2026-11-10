@@ -36,7 +36,7 @@ Oral Use
 The recommended dosage for oral cyclophosphamide is 1 mg per kg per day to 5 mg per kg per day for both initial and maintenance dosing.
 Adjust the dosage of Cyclophosphamide for Injection based on the specific regimen administered, response to treatment, myelosuppression or other adverse reactions, and patient risk factors.
 
-**2.3 Recommended Dosage for Minimal Change Nephrotic Syndrome in Pediatric Patients.** The recommended dosage is 2 mg per kg orally once daily for 8 to 12 weeks (maximum cumulative dose 168 mg per kg) is recommended. Treatment beyond 90 days increases the probability of sterility in males [ see Use in Specific Populations ()
+**2.3 Recommended Dosage for Minimal Change Nephrotic Syndrome in Pediatric Patients.** The recommended dosage is 2 mg per kg orally once daily for 8 to 12 weeks (maximum cumulative dose 168 mg per kg) is recommended. Treatment beyond 90 days increases the probability of sterility in males [ see Use in Specific Populations
 
 **2.4 Preparation, Handling, and Administration.** Cyclophosphamide for Injection is a hazardous drug. Follow applicable special handling and disposal procedures1. Caution should be exercised when handling and preparing Cyclophosphamide for Injection. To minimize the risk of dermal exposure, always wear gloves when handling vials containingCyclophosphamide for Injection.
 Cyclophosphamide for Injection

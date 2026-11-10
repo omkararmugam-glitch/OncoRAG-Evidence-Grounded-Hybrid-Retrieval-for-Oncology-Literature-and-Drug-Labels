@@ -163,6 +163,6 @@ Risk Summary Based on its direct interaction with DNA, oxaliplatin can cause fet
 
 ## Use in Specific Populations > Lactation
 
-Pregnancy Testing Verify pregnancy status in females of reproductive potential prior to initiating oxaliplatin. Contraception Oxaliplatin can cause embryo-fetal harm when administered to a pregnant woman. FemalesAdvise female patients of reproductive potential to use effective contraception while receiving oxaliplatin and for 9 months after the final dose. MalesBased on its mechanism action as a genotoxic drug, advise males with female partners of reproductive potential to use effective contraception while receiving oxaliplatin and for 6 months after the final dose. Infertility Based on animal studies, oxaliplatin may impair fertility in males and females.
+Pregnancy Testing Verify pregnancy status in females of reproductive potential prior to initiating oxaliplatin. Contraception Oxaliplatin can cause embryo-fetal harm when administered to a pregnant woman. Females Advise female patients of reproductive potential to use effective contraception while receiving oxaliplatin and for 9 months after the final dose. Males Based on its mechanism action as a genotoxic drug, advise males with female partners of reproductive potential to use effective contraception while receiving oxaliplatin and for 6 months after the final dose. Infertility Based on animal studies, oxaliplatin may impair fertility in males and females.
 
 ## Use in Specific Populations > Pediatric Use

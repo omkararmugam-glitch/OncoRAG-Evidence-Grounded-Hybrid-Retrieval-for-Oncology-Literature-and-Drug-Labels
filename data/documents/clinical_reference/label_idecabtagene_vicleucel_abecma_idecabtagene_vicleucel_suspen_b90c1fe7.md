@@ -11,7 +11,7 @@
 
 ## Boxed Warning
 
-Cytokine Release Syndrome (CRS), including fatal or life-threatening reactions, occurred in patients following treatment with ABECMA. Do not administer ABECMA to patients with active infection or inflammatory disorders. Treat severe or life-threatening CRS with tocilizumab or tocilizumab and corticosteroids [see,,].
+Cytokine Release Syndrome (CRS), including fatal or life-threatening reactions, occurred in patients following treatment with ABECMA. Do not administer ABECMA to patients with active infection or inflammatory disorders. Treat severe or life-threatening CRS with tocilizumab or tocilizumab and corticosteroids [see,].
 Neurologic toxicities, which may be severe or life-threatening, occurred following treatment with ABECMA, including concurrently with CRS, after CRS resolution, or in the absence of CRS. Monitor for neurologic events after treatment with ABECMA. Provide supportive care and/or corticosteroids as needed [see, and].
 Hemophagocytic Lymphohistiocytosis/Macrophage Activation Syndrome (HLH/MAS) including fatal and life-threatening reactions, occurred in patients following treatment with ABECMA. HLH/MAS can occur with CRS or neurologic toxicities [see].
 Prolonged Cytopenia with bleeding and infection, including fatal outcomes following stem cell transplantation for hematopoietic recovery, occurred following treatment with ABECMA [see].
@@ -160,7 +160,7 @@ The safety of immunization with live viral vaccines during or following ABECMA t
 
 **5.9 Secondary Malignancies.** Patients treated with ABECMA may develop secondary malignancies. In Study 1, myeloid neoplasms (four cases of myelodysplastic syndrome and one case of acute myeloid leukemia) occurred in 2.2% (5/222) of patients following treatment with ABECMA compared to none in the standard regimens arm at the time of the safety update. The median time to onset of myeloid neoplasm from ABECMA infusion was 338 days (Range: 277 to 794 days). Three of these five patients have died following the development of myeloid neoplasm. One out of the five cases of myeloid neoplasm occurred after initiation of subsequent antimyeloma therapy.
 T cell malignancies have occurred following treatment of hematologic malignancies with BCMA- and CD19‑directed genetically modified autologous T cell immunotherapies, including ABECMA. Mature T cell malignancies, including CAR-positive tumors, may present as soon as weeks following infusion, and may include fatal outcomes.
-Monitor life-long for secondary malignancies. In the event that a secondary malignancy occurs, contactBristol-Myers Squibb at 1‑888‑805‑4555 for reporting and to obtain instructions on collection of patient samples for testing of secondary malignancy.
+Monitor life-long for secondary malignancies. In the event that a secondary malignancy occurs, contact Bristol-Myers Squibb at 1‑888‑805‑4555 for reporting and to obtain instructions on collection of patient samples for testing of secondary malignancy.
 
 ## Adverse Reactions
 

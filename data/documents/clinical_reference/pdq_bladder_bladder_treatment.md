@@ -223,7 +223,7 @@ Treatment options for stage 0 bladder cancer include:
 
 **Transurethral resection (TUR) with fulguration followed by an immediate postoperative instillation of intravesical chemotherapy.**
 
-TUR and fulguration are the most common and conservative forms of management. Careful surveillance of subsequent bladder tumor progression is important. Because most bladder cancers recur after TUR, one immediate intravesical instillation of chemotherapy is often given after TUR. Numerous randomized controlled trials have evaluated this practice, and a meta-analysis of seven trials reported that a single intravesical treatment with chemotherapy reduced the odds of recurrence by 39% (odds ratio [OR], 0.61; P <.0001). However, although a single instillation of chemotherapy lowers the relapse rate in patients with multiple tumors, most still relapse. Such treatment is insufficient by itself for these patients.
+TUR and fulguration are the most common and conservative forms of management. Careful surveillance of subsequent bladder tumor progression is important. Because most bladder cancers recur after TUR, one immediate intravesical instillation of chemotherapy is often given after TUR. Numerous randomized controlled trials have evaluated this practice, and a meta-analysis of seven trials reported that a single intravesical treatment with chemotherapy reduced the odds of recurrence by 39% (odds ratio [OR], 0.61; P < .0001). However, although a single instillation of chemotherapy lowers the relapse rate in patients with multiple tumors, most still relapse. Such treatment is insufficient by itself for these patients.
 
 One retrospective series addressed the value of performing a second TUR within 2 to 6 weeks of the first TUR.(Level of evidence C3) A second TUR performed on 38 patients with Tis or Ta disease revealed that nine patients (24%) had lamina propria invasion (T1) and three patients (8%) had muscle invasion (T2).
 
@@ -272,7 +272,7 @@ One series of 125 patients with TaG3 cancers followed for 15 to 20 years reporte
 
 **TUR with fulguration followed by an immediate postoperative instillation of intravesical chemotherapy.**
 
-TUR and fulguration are the most common and conservative forms of management. Careful surveillance of subsequent bladder tumor progression is important. Because most bladder cancers recur after TUR, one immediate intravesical instillation of chemotherapy after TUR is widely used. Numerous randomized controlled trials have evaluated this practice, and a meta-analysis of seven trials reported that a single intravesical treatment with chemotherapy reduced the odds of recurrence by 39% (odds ratio [OR], 0.61; P <.0001).
+TUR and fulguration are the most common and conservative forms of management. Careful surveillance of subsequent bladder tumor progression is important. Because most bladder cancers recur after TUR, one immediate intravesical instillation of chemotherapy after TUR is widely used. Numerous randomized controlled trials have evaluated this practice, and a meta-analysis of seven trials reported that a single intravesical treatment with chemotherapy reduced the odds of recurrence by 39% (odds ratio [OR], 0.61; P < .0001).
 
 **TUR with fulguration.**
 

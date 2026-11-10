@@ -73,7 +73,7 @@ The risk of developing a second primary tumor in patients with tumors of the upp
 
 The process of field cancerization may be partly responsible for the multiple, synchronous, primary SCCs that occur in oropharyngeal cancer and that are associated with a smoking history. Originally described in 1953, the concept of field cancerization holds that tumors develop in a multifocal fashion within a field of tissue chronically exposed to carcinogens. Molecular studies that detect genetic alterations in histologically normal tissue from high-risk individuals have provided strong support for this concept.
 
-A comparison of patients (N = 2,230) with index SCC of the oropharynx site and index SCC of non-oropharyngeal sites (i.e., oral cavity, larynx, and hypopharynx) was performed to determine the likelihood of developing ...
+A comparison of patients (N = 2,230) with index SCC of the oropharynx site and index SCC of non-oropharyngeal sites (i.e., oral cavity, larynx, and hypopharynx) was performed to determine the likelihood ...
 
 **Betel quid.**
 
@@ -317,7 +317,6 @@ Table notes: T = primary tumor; N = regional lymph node; M = distant metastasis;
 | IVB | T4b, Any N, M0 | Any N = See Stage IVC below in this table. |
 | IVB | T4b, Any N, M0 | M0 = No distant metastasis. |
 | IVC | Any T, Any N, M1 | TX = Primary tumor cannot be assessed. |
-| IVC | Any T, Any N, M1 | Tis = Carcinoma in situ. |
 (table truncated)
 
 ## Treatment Option Overview for Oropharyngeal Cancer
@@ -350,12 +349,12 @@ Surgery and radiation therapy have been the standard treatment for oropharyngeal
 Evidence (surgery and/or radiation therapy):
 
 - In a prospective randomized trial, 564 patients with head and neck cancer and N2 or N3 disease were assigned to either planned neck dissection or surveillance with positron emission tomography–computed tomography (PET-CT) scan.
-  - With a median follow up of 36 months, PET-CT surveillance resulted in fewer neck dissections compared with the surgical group (54 vs. 221), with a 2-year survival rate of 84.9% for the neck dissection group and 81.5% for the surgical group. The hazard ratio (HR) for death (HRdeath) slightly favored PET-CT−guided surveillance and indicated noninferiority (upper boundary 95% confidence interval [CI] for HR <1.50; P =.004).
+  - With a median follow up of 36 months, PET-CT surveillance resulted in fewer neck dissections compared with the surgical group (54 vs. 221), with a 2-year survival rate of 84.9% for the neck dissection group and 81.5% for the surgical group. The hazard ratio (HR) for death (HRdeath) slightly favored PET-CT−guided surveillance and indicated noninferiority (upper boundary 95% confidence interval [CI] for HR <1.50; P = .004).
 - A pooled analysis of 6,400 patients with base-of-the-tongue oropharyngeal carcinoma from 51 reported series between 1970 and 2000 demonstrated the following:Historically, the posttreatment performance and functional status of patients with base-of-the-tongue primary tumors was better after radiation therapy than after surgery. Local control and survival are similar in both treatment options.
-  - Local control rates of 79% (surgery with or without radiation therapy) and 76% (radiation therapy alone), (P =.087); locoregional control was 60% for surgery with or without radiation therapy versus 69% for radiation therapy alone (P =.009).
-  - The 5-year survival rate was 49% for surgery with or without radiation therapy versus 52% (P =.2) for radiation therapy with or without neck dissection.
-  - The rate of severe complications was 32% for the surgery group versus 3.8% for the radiation therapy group (P <.001).
-  - The rate of fatal complications was 3.5% for the surgery group versus 0.4% for the radiation therapy group (P <.001).
+  - Local control rates of 79% (surgery with or without radiation therapy) and 76% (radiation therapy alone), (P = .087); locoregional control was 60% for surgery with or without radiation therapy versus 69% for radiation therapy alone (P = .009).
+  - The 5-year survival rate was 49% for surgery with or without radiation therapy versus 52% (P = .2) for radiation therapy with or without neck dissection.
+  - The rate of severe complications was 32% for the surgery group versus 3.8% for the radiation therapy group (P < .001).
+  - The rate of fatal complications was 3.5% for the surgery group versus 0.4% for the radiation therapy group (P < .001).
 - In the same study, the results for patients with squamous cell carcinoma (SCC) in the tonsillar region who underwent surgery with or without radiation therapy versus radiation therapy with or without neck dissection were as follows:
 - ...
 
@@ -409,7 +408,7 @@ An additional late effect from radiation therapy is hypothyroidism, which occurs
 Prospective data of two randomized controlled trials reported the incidence of hypothyroidism.
 
 - At a median follow-up of 41 months, 55.1% of the patients developed hypothyroidism (39.3% subclinical, 15.7% biochemical).
-- Patients who underwent IMRT had higher subclinical hypothyroidism (51.1% vs. 27.3%; P =.021), peaking around 1 year after radiation therapy.
+- Patients who underwent IMRT had higher subclinical hypothyroidism (51.1% vs. 27.3%; P = .021), peaking around 1 year after radiation therapy.
 - ...
 
 ### Concurrent Chemoradiation Therapy
@@ -431,7 +430,7 @@ For more information about oral toxicities, see Oral Complications of Cancer The
 
 ### Neoadjuvant Chemotherapy Followed by Concurrent Chemoradiation Therapy
 
-In a meta-analysis of five randomized trials, a total of 1,022 patients with locally advanced head and neck SCC were assigned to receive either neoadjuvant chemotherapy with TPF (docetaxel, cisplatin, and fluorouracil) followed by concurrent chemoradiation therapy or concurrent chemoradiation therapy alone. The analysis failed to show an OS (HR, 1.01; 95% confidence limits [CLs], 0.84, 1.21; P =.92) or PFS (HR, 0.91; 95% CLs, 0.75, 1.1; P =.32) advantage for neoadjuvant chemotherapy using the TPF regimen over concurrent chemoradiation therapy alone.(Level of evidence A1)
+In a meta-analysis of five randomized trials, a total of 1,022 patients with locally advanced head and neck SCC were assigned to receive either neoadjuvant chemotherapy with TPF (docetaxel, cisplatin, and fluorouracil) followed by concurrent chemoradiation therapy or concurrent chemoradiation therapy alone. The analysis failed to show an OS (HR, 1.01; 95% confidence limits [CLs], 0.84, 1.21; P = .92) or PFS (HR, 0.91; 95% CLs, 0.75, 1.1; P = .32) advantage for neoadjuvant chemotherapy using the TPF regimen over concurrent chemoradiation therapy alone.(Level of evidence A1)
 
 Evidence (neoadjuvant chemotherapy followed by concurrent chemoradiation therapy):
 
@@ -495,10 +494,10 @@ Platinum-based chemotherapy is often used as first-line treatment for patients w
 
 Evidence (chemotherapy):
 
-- In a phase III randomized trial of 442 patients with untreated metastatic or recurrent SCC of the head and neck, adding cetuximab to platinum plus fluorouracil (5-FU) improved overall survival (OS), compared with platinum plus 5-FU alone. The median survival was 10.1 months versus 7.4 months (hazard ratio [HR]death, 0.80; 95% confidence interval [CI], 0.64–0.99; P =.04).Tumor EGFR gene copy number was not a predictive biomarker for the efficacy of cetuximab plus platinum and 5-FU as first-line therapy for patients with metastatic or recurrent SCC of the head and neck.(Level of evidence A1)
+- In a phase III randomized trial of 442 patients with untreated metastatic or recurrent SCC of the head and neck, adding cetuximab to platinum plus fluorouracil (5-FU) improved overall survival (OS), compared with platinum plus 5-FU alone. The median survival was 10.1 months versus 7.4 months (hazard ratio [HR]death, 0.80; 95% confidence interval [CI], 0.64–0.99; P = .04).Tumor EGFR gene copy number was not a predictive biomarker for the efficacy of cetuximab plus platinum and 5-FU as first-line therapy for patients with metastatic or recurrent SCC of the head and neck.(Level of evidence A1)
   - Quality of life (QOL) was not adversely affected by adding cetuximab to this platinum-based regimen.
 - An open-label, phase III, randomized trial demonstrated improved progression-free survival (PFS) for patients who received afatinib compared with patients who received methotrexate.
-  - After a median follow-up of 6.7 months, the median PFS was 2.6 months (95% CI, 2.0–2.7) for the afatinib group and 1.7 months (95% CI, 1.5–2.4) for the methotrexate group (HR, 0.80; 95% CI, 0.65–0.98; P =.030).
+  - After a median follow-up of 6.7 months, the median PFS was 2.6 months (95% CI, 2.0–2.7) for the afatinib group and 1.7 months (95% CI, 1.5–2.4) for the methotrexate group (HR, 0.80; 95% CI, 0.65–0.98; P = .030).
   - The most frequent grade 3 or grade 4 drug-related adverse events for patients treated with afatinib or methotrexate included:
     - Rash or acne (10% for afatinib vs. 0% for methotrexate).
     - Diarrhea (9% for afatinib vs. 2% for methotrexate).

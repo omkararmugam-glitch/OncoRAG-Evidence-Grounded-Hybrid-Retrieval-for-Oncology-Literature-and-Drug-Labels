@@ -84,7 +84,7 @@ Variants in TP53 are the most common germline alterations associated with osteos
 
 **RECQL4 variants.**
 
-Investigators analyzed whole-exome sequencing from the germline of 4,435 pediatric cancer patients at the St. Jude Children’s Research Hospital and 1,127 patients from the National Cancer Institute's Therapeutically Applicable Research to Generate Effective Treatment (TARGET) database. They identified 24 patients (0.43%) who harbored loss-of-function RECQL4 variants, including 5 of 249 patients (2.0%) with osteosarcoma. These RECQL4 variants were significantly overrepresented in children with osteosarcoma, the cancer most frequently observed in patients with Rothmund-Thomson syndrome, compared with 134,187 noncancer controls in the Genome Aggregation Database (gnomAD v2.1; P =.00087; odds ratio, 7.1; 95% confidence interval, 2.9–17). Nine of the 24 individuals (38%) possessed the same c.1573delT (p.Cys525Alafs) variant located in the highly conserved DNA helicase domain, suggesting that disruption of this domain is central to oncogenesis.
+Investigators analyzed whole-exome sequencing from the germline of 4,435 pediatric cancer patients at the St. Jude Children’s Research Hospital and 1,127 patients from the National Cancer Institute's Therapeutically Applicable Research to Generate Effective Treatment (TARGET) database. They identified 24 patients (0.43%) who harbored loss-of-function RECQL4 variants, including 5 of 249 patients (2.0%) with osteosarcoma. These RECQL4 variants were significantly overrepresented in children with osteosarcoma, the cancer most frequently observed in patients with Rothmund-Thomson syndrome, compared with 134,187 noncancer controls in the Genome Aggregation Database (gnomAD v2.1; P = .00087; odds ratio, 7.1; 95% confidence interval, 2.9–17). Nine of the 24 individuals (38%) possessed the same c.1573delT (p.Cys525Alafs) variant located in the highly conserved DNA helicase domain, suggesting that disruption of this domain is central to oncogenesis.
 
 **Table 2. Genetic Diseases That Predispose to Osteosarcoma**
 | Syndrome | Description | Location | Gene | Function |
@@ -379,7 +379,7 @@ The postrelapse outcome of patients who have a local recurrence is quite poor. S
 
 Two retrospective, single-institution series reported a survival rate of 10% to 40% after local recurrence without associated systemic metastasis.
 
-A retrospective review from the Italian Sarcoma Group identified 62 patients (median age, 21 years) with local recurrences. With a median follow-up of 43 months (range, 5–235 months), the 5-year post–local relapse survival rate was 37%, significantly better for patients with a longer local recurrence–free interval (≤24 months, 31% vs. >24 months, 61.5%; P =.03), absence of distant metastases (no distant metastases, 56% vs.
+A retrospective review from the Italian Sarcoma Group identified 62 patients (median age, 21 years) with local recurrences. With a median follow-up of 43 months (range, 5–235 months), the 5-year post–local relapse survival rate was 37%, significantly better for patients with a longer local recurrence–free interval (≤24 months, 31% vs. >24 months, 61.5%; P = .03), absence of distant metastases (no distant metastases, 56% vs.
 
 ### Treatment Options for Lung-Only Recurrence
 

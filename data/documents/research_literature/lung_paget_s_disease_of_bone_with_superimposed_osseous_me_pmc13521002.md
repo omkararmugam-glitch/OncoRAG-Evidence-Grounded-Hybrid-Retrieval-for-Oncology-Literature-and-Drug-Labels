@@ -20,7 +20,7 @@ Paget’s disease demonstrates a male predominance and increased prevalence with
 
 ## Case presentation
 
-**Initial presentation and diagnosis.** A 63-year-old woman with a history of tobacco use, chronic obstructive pulmonary disease, and known Paget’s disease of the right tibia  presented with progressive shortness of breath. Chest radiograph and contrast-enhanced CT of the chest demonstrated bilateral lower lobe lung masses, greater on the right, raising concern for malignancy. Transbronchial biopsy subsequently confirmed non–small cell lung carcinoma.
+**Initial presentation and diagnosis.** A 63-year-old woman with a history of tobacco use, chronic obstructive pulmonary disease, and known Paget’s disease of the right tibia presented with progressive shortness of breath. Chest radiograph and contrast-enhanced CT of the chest demonstrated bilateral lower lobe lung masses, greater on the right, raising concern for malignancy. Transbronchial biopsy subsequently confirmed non–small cell lung carcinoma.
 
 **Development of osseous lesions.** Approximately 4 months after the initial cancer diagnosis, the patient developed worsening pain in the right lower extremity. Radiographs of the right tibia demonstrated extensive Paget’s disease with a new lytic lesion in the proximal tibial diaphysis, associated with cortical thinning and focal cortical disruption. CT was performed to further characterize this lesion, revealing a destructive lytic lesion with an associated anterior soft tissue component. This lesion was suspicious for metastatic disease within Pagetic bone rather than a progression of Paget’s disease and represented the patient’s first site of osseous metastasis.
 

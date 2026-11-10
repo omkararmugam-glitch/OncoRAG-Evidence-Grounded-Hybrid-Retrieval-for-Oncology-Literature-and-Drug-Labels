@@ -71,7 +71,7 @@ Avoid sorafenib tablets in patients with congenital long QT syndrome. Monitor el
 **5.10 Drug-Induced Liver Injury.** Sorafenib-induced hepatitis is characterized by a hepatocellular pattern of liver damage with significant increases of transaminases which may result in hepatic failure and death. Increases in bilirubin and INR may also occur. The incidence of severe drug-induced liver injury, defined as elevated transaminase levels above 20 times the upper limit of normal or transaminase elevations with significant clinical sequelae (for example, elevated INR, ascites, fatal, or transplantation), was two of 3,357 patients (0.06%) in a global monotherapy database.
 Monitor liver function tests regularly. In case of significantly increased transaminases without alternative explanation, such as viral hepatitis or progressing underlying malignancy, discontinue sorafenib tablets.
 
-**5.11 Embryo-Fetal Toxicity.** Based on its mechanism of action and findings in animals, sorafenib may cause fetal harm when administered to a pregnant woman. Sorafenib caused embryo-fetal toxicities in animals at maternal exposures that were significantly lower than the human exposures at the recommended dose of 400 mg twice daily. Advise pregnant women and females of reproductive potential of the potential risk to a fetus. Advise females of reproductive potential to use effective contraception during treatment and for 6 months following the last dose of sorafenib tablets. Advise male patients with female partners of reproductive potential and pregnant partners to use effective contraception during treatment and for 3 months following the last dose of sorafenib tablets [see Use in Specific Populations (,)].
+**5.11 Embryo-Fetal Toxicity.** Based on its mechanism of action and findings in animals, sorafenib may cause fetal harm when administered to a pregnant woman. Sorafenib caused embryo-fetal toxicities in animals at maternal exposures that were significantly lower than the human exposures at the recommended dose of 400 mg twice daily. Advise pregnant women and females of reproductive potential of the potential risk to a fetus. Advise females of reproductive potential to use effective contraception during treatment and for 6 months following the last dose of sorafenib tablets. Advise male patients with female partners of reproductive potential and pregnant partners to use effective contraception during treatment and for 3 months following the last dose of sorafenib tablets [see Use in Specific Populations].
 
 **5.12 Impairment of Thyroid Stimulating Hormone Suppression in Differentiated Thyroid Carcinoma.** Sorafenib impairs exogenous thyroid suppression. In the DECISION (DTC) study, 99% of patients had a baseline thyroid stimulating hormone (TSH) level less than 0.5 mU/L. Elevation of TSH level above 0.5 mU/L was observed in 41% of sorafenib-treated patients as compared with 16% of those receiving placebo patients. For patients with impaired TSH suppression while receiving sorafenib tablets, the median maximal TSH was 1.6 mU/L and 25% had TSH levels greater than 4.4 mU/L.
 Monitor TSH levels monthly and adjust thyroid replacement medication as needed in patients with DTC.
@@ -84,7 +84,7 @@ The following clinically significant adverse reactions are discussed elsewhere i
 • Hypertension
 • Dermatologic toxicities
 • Gastrointestinal perforation
-• QT interval prolongation [see Warnings and Precautions () and Clinical Pharmacology ()]
+• QT interval prolongation [see Warnings and Precautions and Clinical Pharmacology]
 • Drug-induced liver injury
 • Impairment of TSH suppression in DTC
 
@@ -178,7 +178,7 @@ Contraception
 Females
 Advise females of reproductive potential to use effective contraception during treatment and for 6 months following the last dose of sorafenib tablets.
 Males
-Based on genotoxicity and findings in animal reproduction studies, advise males with female partners of reproductive potential and pregnant partners to use effective contraception during treatment with sorafenib tablets and for 3 months following the last dose of sorafenib tablets [see Use in Specific Populations (, Nonclinical Toxicology ()].
+Based on genotoxicity and findings in animal reproduction studies, advise males with female partners of reproductive potential and pregnant partners to use effective contraception during treatment with sorafenib tablets and for 3 months following the last dose of sorafenib tablets [see Use in Specific Populations (, Nonclinical Toxicology].
 Infertility
 Males
 Based on findings in animal studies, sorafenib may impair fertility in males of reproductive potential.

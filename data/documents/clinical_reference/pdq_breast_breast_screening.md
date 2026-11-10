@@ -202,7 +202,7 @@ The following Breast Imaging Reporting and Data System (BI-RADS) categories are 
 
 DM is more expensive than screen-film mammography (SFM) but is more amenable to data storage and sharing. Performance of both SFM and DM for cancer detection rate, sensitivity, specificity, and positive predictive value (PPV) has been compared directly in several trials, with similar results in most patient groups.
 
-The Digital Mammographic Imaging Screening Trial (DMIST) compared the findings of digital and film mammograms in 42,760 women at 33 U.S. centers. Although DM detected more cancers in women younger than 50 years (area under the curve [AUC] of 0.84 +/- 0.03 for digital; AUC of 0.69 +/- 0.05 for film; P =.002), there was no difference in breast cancer detection overall. A second DMIST report found a trend toward higher AUC for film mammography than for DM in women aged 65 years and older.
+The Digital Mammographic Imaging Screening Trial (DMIST) compared the findings of digital and film mammograms in 42,760 women at 33 U.S. centers. Although DM detected more cancers in women younger than 50 years (area under the curve [AUC] of 0.84 +/- 0.03 for digital; AUC of 0.69 +/- 0.05 for film; P = .002), there was no difference in breast cancer detection overall. A second DMIST report found a trend toward higher AUC for film mammography than for DM in women aged 65 years and older.
 
 Another large U.S. cohort study also found slightly better sensitivity for film mammography for women younger than 50 years with similar specificity.
 
@@ -248,7 +248,7 @@ The accuracy of mammography has been noted to vary with patient characteristics,
 
 The Million Women Study in the United Kingdom found decreased sensitivity and specificity in women aged 50 to 64 years if they used postmenopausal hormone therapy, had prior breast surgery, or had a body mass index below 25. Increased time since the last mammogram increases sensitivity, recall rate, and cancer detection rate and decreases specificity.
 
-The United Kingdom Age Trial assessed the efficacy of mammography screening for women younger than 50 years. After a median follow-up of 22.8 years, there was no difference in breast cancer mortality between women randomly assigned to initiate screening at age 39 to 41 years until entry into the National Health Service (NHS) breast screening program at age 50 to 52 years, versus the group that did not initiate mammography screening until entry into the NHS breast screening program (RR, 0.98; 95% CI, 0.79–1.22; P =.86).
+The United Kingdom Age Trial assessed the efficacy of mammography screening for women younger than 50 years. After a median follow-up of 22.8 years, there was no difference in breast cancer mortality between women randomly assigned to initiate screening at age 39 to 41 years until entry into the National Health Service (NHS) breast screening program at age 50 to 52 years, versus the group that did not initiate mammography screening until entry into the NHS breast screening program (RR, 0.98; 95% CI, 0.79–1.22; P = .86).
 
 Sensitivity may be improved by scheduling the exam after the initiation of menses or during an interruption from hormone therapy. Obese women have more than a 20% increased risk of having false-positive mammography, although sensitivity is unchanged.
 
@@ -311,7 +311,7 @@ Various methods to analyze breast tissue for malignancy have been proposed to sc
 Health Insurance Plan, United States 1963
 
 - Age at entry: 40 to 64 years.
-- Randomization: Individual, but with significant imbalances in the distribution of women between assigned arms, as evidenced by menopausal status (P <.0001) and education (P =.05).
+- Randomization: Individual, but with significant imbalances in the distribution of women between assigned arms, as evidenced by menopausal status (P < .0001) and education (P = .05).
 - Sample size: 30,000 to 31,092 in study group and 30,565 to 30,765 in control group.
 - Consistency of reports: Variation in sample size reports.
 - Intervention: Annual two-view mammography (MMG) and clinical breast examination (CBE) for 3 years.
@@ -346,7 +346,7 @@ Malmo, Sweden 1976
 Östergötland (County E of Two-County Trial), Sweden 1977
 
 - Age at entry: 40 to 74 years.
-- Randomization: Geographic cluster, with stratification for residence (urban or rural), socioeconomic factors, and size. Baseline breast cancer incidence and mortality were comparable between the randomly assigned geographic clusters. The study women were older than the control women, P <.0001, which would not have had a major effect on the outcome of the trial.
+- Randomization: Geographic cluster, with stratification for residence (urban or rural), socioeconomic factors, and size. Baseline breast cancer incidence and mortality were comparable between the randomly assigned geographic clusters. The study women were older than the control women, P < .0001, which would not have had a major effect on the outcome of the trial.
 - Exclusions: Women with preexisting breast cancer were excluded from both groups, but the numbers were reported differently in different publications. The Swedish meta-analysis excluded all women with a prior breast cancer diagnosis, regardless of group assignment.
 - Sample size: Variably reported, ranging from 38,405 to 39,034 in the study and from 37,145 to 37,936 in the control.
 - Consistency of reports: Variable.
@@ -364,7 +364,7 @@ Malmo, Sweden 1976
 Kopparberg (County W of Two-County Trial), Sweden 1977
 
 - Age at entry: 40 to 74 years.
-- Randomization: Geographic cluster, with stratification for residence (urban or rural), socioeconomic factors, and size. The process for randomization has not been described. The study women were older than the control women, P <.0001, but this would not have had a major effect on the outcome of the trial.
+- Randomization: Geographic cluster, with stratification for residence (urban or rural), socioeconomic factors, and size. The process for randomization has not been described. The study women were older than the control women, P < .0001, but this would not have had a major effect on the outcome of the trial.
 - Exclusions: Women with preexisting breast cancer were excluded from both groups, but the numbers were reported differently in different publications.
 - Sample size: Variably reported, ranging from 38,562 to 39,051 in intervention and from 18,478 to 18,846 in control.
 - Consistency of reports: Variable.

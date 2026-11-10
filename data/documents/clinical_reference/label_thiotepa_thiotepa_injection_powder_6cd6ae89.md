@@ -44,7 +44,7 @@ If not used immediately after reconstitution, the product is stable for 8 hours 
 Dilution in the infusion bag
 Prior to administration, dilute the reconstituted solution further with an appropriate volume of sodium chloride 0.9% solution for injection to obtain a final thiotepa for injection concentration between 0.5 and 1 mg/mL. Dilute thiotepa for injection as recommended in Table 2.
 Table 2: Dilution of Thiotepa for Injection in the infusion bag
-After dilution the product is stable for 24 hours when stored at 2°C to 8°C (36° to 46°F) and for 4 hours when stored at 25°C (77°F). From a microbiological point of view, the product should be used immediately.Inspect the diluted solution visually for particulate matter and discoloration prior to administration. Use thiotepa for injection diluted solutions only if free of visible particulate matter. Filter using a 0.2 micron filter prior to administration. Filtering does not alter solution potency
+After dilution the product is stable for 24 hours when stored at 2°C to 8°C (36° to 46°F) and for 4 hours when stored at 25°C (77°F). From a microbiological point of view, the product should be used immediately. Inspect the diluted solution visually for particulate matter and discoloration prior to administration. Use thiotepa for injection diluted solutions only if free of visible particulate matter. Filter using a 0.2 micron filter prior to administration. Filtering does not alter solution potency
 
 ## Dosage Forms and Strengths
 
@@ -53,7 +53,7 @@ After dilution the product is stable for 24 hours when stored at 2°C to 8°C (3
 
 ## Contraindications
 
-Thiotepa for injection is contraindicated in:• Patients with severe hypersensitivity to thiotepa • Concomitant use with live or attenuated vaccines
+Thiotepa for injection is contraindicated in: • Patients with severe hypersensitivity to thiotepa • Concomitant use with live or attenuated vaccines
 
 ## Warnings and Precautions
 

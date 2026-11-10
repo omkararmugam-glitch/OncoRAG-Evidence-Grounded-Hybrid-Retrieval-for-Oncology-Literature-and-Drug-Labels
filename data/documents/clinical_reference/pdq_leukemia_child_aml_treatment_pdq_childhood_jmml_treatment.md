@@ -163,7 +163,7 @@ Evidence (HSCT):
   - The multivariate analysis showed no effect on survival of previous acute myeloid leukemia–like chemotherapy versus low-dose chemotherapy or no chemotherapy.
   - No effect on survival was observed for splenectomy pretransplant or difference in spleen size.
   - No difference in outcomes was found based on related versus unrelated donors.
-  - Only age older than 4 years and female sex were shown to be poor prognostic factors for outcome and increased risk of relapse (relative risk [RR], 2.24 [1.07–4.69]; P =.032 for older age; RR, 2.22 [1.09–4.50]; P =.028 for females).
+  - Only age older than 4 years and female sex were shown to be poor prognostic factors for outcome and increased risk of relapse (relative risk [RR], 2.24 [1.07–4.69]; P = .032 for older age; RR, 2.22 [1.09–4.50]; P = .028 for females).
 - In one study, cord blood transplant produced the following results:(Level of evidence C2)
   - The 5-year disease-free survival rate was 44%.
   - Outcomes were improved in children younger than 1.4 years at diagnosis, those with nonmonosomy 7 karyotype, and those receiving 5/6 to 6/6 HLA-matched cord units.

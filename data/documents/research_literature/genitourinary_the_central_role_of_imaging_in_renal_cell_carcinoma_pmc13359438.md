@@ -41,11 +41,11 @@ Histologic subtype remains an important determinant of prognosis and treatment s
 
 Sarcomatoid differentiation may occur in any RCC subtype and is characterized by spindle-cell morphology resembling high-grade sarcoma. Rhabdoid differentiation is defined by large epithelioid cells with eccentric nuclei and abundant eosinophilic cytoplasm. Both features are associated with aggressive clinical behavior, early metastatic spread, and poor oncologic outcomes.
 
-Tumor necrosis  is another well-established adverse prognostic factor, particularly in ccRCC. The presence and extent of necrosis reflect rapid tumor growth and hypoxia-driven ischemic changes and provide prognostic information beyond conventional staging and grading parameters.
+Tumor necrosis is another well-established adverse prognostic factor, particularly in ccRCC. The presence and extent of necrosis reflect rapid tumor growth and hypoxia-driven ischemic changes and provide prognostic information beyond conventional staging and grading parameters.
 
 **3.3. ISUP Grading System and Prognostic Significance.** The International Society of Urological Pathology (ISUP) grading system, adopted by the World Health Organization, provides a standardized framework for grading RCC, specifically for clear cell and papillary subtypes. This system is based on nucleolar prominence for grades 1–3 and extreme nuclear atypia or dedifferentiation for grade 4.
 
-ISUP grade 1  tumors exhibit inconspicuous nucleoli visible at ×400 magnification, whereas grade 2  tumors demonstrate visible and eosinophilic nucleoli at the same magnification. Grade 3  tumors have prominent nucleoli identifiable at ×100 magnification. Grade 4  encompasses tumors with marked nuclear pleomorphism, sarcomatoid differentiation, or rhabdoid features, which supersede nucleolar grading and associate with poor outcomes. The presence of sarcomatoid or rhabdoid differentiation mandates classification as ISUP grade 4, regardless of histologic subtype.
+ISUP grade 1 tumors exhibit inconspicuous nucleoli visible at ×400 magnification, whereas grade 2 tumors demonstrate visible and eosinophilic nucleoli at the same magnification. Grade 3 tumors have prominent nucleoli identifiable at ×100 magnification. Grade 4 encompasses tumors with marked nuclear pleomorphism, sarcomatoid differentiation, or rhabdoid features, which supersede nucleolar grading and associate with poor outcomes. The presence of sarcomatoid or rhabdoid differentiation mandates classification as ISUP grade 4, regardless of histologic subtype.
 
 ISUP grading system is not applied to chromophobe RCC, as it does not reliably demonstrate prognostic value in this subtype. The ISUP grade remains a robust and reproducible prognostic marker for clear cell and papillary RCC and is recommended for routine pathological assessments.
 
@@ -71,7 +71,7 @@ The absence of necrosis, vascular invasion, infiltrative margins, and regional l
 
 **4.3. Morphological CT Features Associated with Aggressive Renal Tumors.** Although no individual CT feature is pathognomonic of aggressive RCC, several findings correlate with adverse pathological characteristics. These include large tumor size, infiltrative margins, marked heterogeneity, tumor necrosis, irregular enhancement, intralesional calcifications, collecting system involvement, regional lymphadenopathy, and signs of renal capsule invasion such as deep lobulation or the “saw-tooth” sign.
 
-Peritumoral neovascularity  has emerged as a particularly relevant imaging biomarker. Enlarged vessels surrounding the tumor reflect increased angiogenic activity, and correlate with higher ISUP grade, advanced pathological stage, and worse oncologic outcomes, even at early stages.
+Peritumoral neovascularity has emerged as a particularly relevant imaging biomarker. Enlarged vessels surrounding the tumor reflect increased angiogenic activity, and correlate with higher ISUP grade, advanced pathological stage, and worse oncologic outcomes, even at early stages.
 
 CT is also highly effective for detecting venous invasion and extension into the renal vein or inferior vena cava, findings that significantly influence staging, prognosis, and surgical management. The combination of venous invasion and perinephric fat infiltration is associated with particularly unfavorable outcomes.
 
@@ -81,7 +81,7 @@ Mean attenuation reflects tumor density on unenhanced CT. Aggressive RCCs, parti
 
 Attenuation difference (ΔHU) serves as a surrogate for tumor vascularity and enhancement. Higher values are associated with less aggressive biology and improved disease-free survival, whereas lower enhancement correlates with higher grade and increased recurrence risk.
 
-TCR  and DAR  normalize tumor enhancement to the adjacent renal parenchyma. Lower ratios and differences characterize aggressive RCC, while benign and indolent tumors exhibit higher ratios, reflecting more avid enhancement and preserved vascularity.
+TCR and DAR normalize tumor enhancement to the adjacent renal parenchyma. Lower ratios and differences characterize aggressive RCC, while benign and indolent tumors exhibit higher ratios, reflecting more avid enhancement and preserved vascularity.
 
 Volumetric histogram analysis refines this assessment. Increased entropy and standard deviation within tumor volume indicate greater heterogeneity, a hallmark of aggressive ccRCC, whereas benign lesions display more homogeneous enhancement profiles.
 

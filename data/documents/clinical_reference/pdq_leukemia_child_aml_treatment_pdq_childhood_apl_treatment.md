@@ -147,11 +147,11 @@ Evidence (arsenic trioxide and tretinoin, with or without chemotherapy):
   - All patients who received quantitative polymerase chain reaction (PCR) testing after completing their second round of consolidation therapy were in molecular remission.
   - No patients experienced a relapse while on therapy. One standard-risk patient (1%) and two high-risk patients (4%) experienced relapses after therapy completion. These patients were successfully salvaged.
   - Standard-risk patients had equivalent 2-year EFS rates (98% vs. 97%) and OS rates (99% vs. 98.5%).
-  - High-risk patients who enrolled in the AAML1331 trial had a significantly improved 2-year EFS rate (96.4% vs. 82.9%; P =.05) and OS rate (100% vs. 85.7%; P =.02).
+  - High-risk patients who enrolled in the AAML1331 trial had a significantly improved 2-year EFS rate (96.4% vs. 82.9%; P = .05) and OS rate (100% vs. 85.7%; P = .02).
   - In the AAML1331 trial, only a few patients with CNS symptoms or hemorrhage were examined and treated using triple intrathecal chemotherapy, whereas in the AAML0631 study, all standard-risk patients received three prophylactic doses of intrathecal chemotherapy, and all high-risk patients received four prophylactic doses of intrathecal chemotherapy.
   - The length of therapy was significantly shorter in the AAML1331 trial (9 months) than in the AAML0631 trial (>2 years).
-  - Hospitalizations during consolidation therapy were significantly reduced in the AAML1331 trial, when compared with the AAML0631 trial (0 days vs. 13 days, respectively; P <.001).
-  - In the AAML1331 trial, early death was significantly lower in high-risk patients (0 vs. 4 in AAML0631; P =.02), and not significantly different for standard-risk patients (1 vs. 0 in AAML0631; P =.16).
+  - Hospitalizations during consolidation therapy were significantly reduced in the AAML1331 trial, when compared with the AAML0631 trial (0 days vs. 13 days, respectively; P < .001).
+  - In the AAML1331 trial, early death was significantly lower in high-risk patients (0 vs. 4 in AAML0631; P = .02), and not significantly different for standard-risk patients (1 vs. 0 in AAML0631; P = .16).
 
 In summary, survival rates for children with APL exceeding 90% are achievable using treatment programs that prescribe the rapid initiation of tretinoin with appropriate supportive care measures and combine arsenic trioxide with tretinoin for induction and consolidation therapy. Cytotoxic chemotherapy is required only for high-risk patients, and its use is restricted to induction therapy. For patients in CR for more than 5 years, relapse is extremely rare.(Level of evidence B1)
 

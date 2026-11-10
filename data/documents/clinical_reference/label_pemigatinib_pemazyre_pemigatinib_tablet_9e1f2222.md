@@ -22,7 +22,7 @@ This indication is approved under accelerated approval based on overall response
 Information on FDA-approved test(s) for the detection of an FGFR2 fusion or rearrangement in cholangiocarcinoma is available at.
 Select patients for the treatment of relapsed or refractory myeloid/lymphoid neoplasms with FGFR1 rearrangement with PEMAZYRE based on the presence of an FGFR1 rearrangement. An FDA-approved test for detection of FGFR1 rearrangement in patients with relapsed or refractory myeloid/lymphoid neoplasm for selecting patients for treatment with PEMAZYRE is not available.
 
-**2.2 Recommended Dosage.** Take PEMAZYRE with or without food at approximately the same time every day [see Clinical Pharmacology ()].
+**2.2 Recommended Dosage.** Take PEMAZYRE with or without food at approximately the same time every day [see Clinical Pharmacology].
 Swallow tablets whole. Do not crush, chew, split, or dissolve tablets.
 If the patient misses a dose of PEMAZYRE by 4 or more hours or if vomiting occurs, resume dosing with the next scheduled dose.
 Cholangiocarcinoma The recommended dosage of PEMAZYRE is 13.5 mg orally once daily for 14 consecutive days followed by 7 days off therapy, in 21-day cycles. Continue treatment until disease progression or unacceptable toxicity occurs.
@@ -34,7 +34,7 @@ The recommended dosage modifications for adverse reactions are provided in Table
 **2.4 Dosage Modification for Concomitant Use with Strong or Moderate CYP3A Inhibitors.** Avoid concomitant use of strong and moderate CYP3A inhibitors with PEMAZYRE. If concomitant use with a strong or moderate CYP3A inhibitor cannot be avoided:
 Reduce PEMAZYRE dosage from 13.5 mg to 9 mg.
 Reduce PEMAZYRE dosage from 9 mg to 4.5 mg.
-If concomitant use of a strong or moderate CYP3A inhibitor is discontinued, increase the PEMAZYRE dosage (after 3 plasma half-lives of the CYP3A inhibitor) to the dosage that was used before starting the strong or moderate inhibitor [see Clinical Pharmacology ()].
+If concomitant use of a strong or moderate CYP3A inhibitor is discontinued, increase the PEMAZYRE dosage (after 3 plasma half-lives of the CYP3A inhibitor) to the dosage that was used before starting the strong or moderate inhibitor [see Clinical Pharmacology].
 
 **2.5 Recommended Dosage for Severe Renal Impairment.** The recommended dosage of PEMAZYRE for patients with severe renal impairment (eGFR estimated by Modification of Diet in Renal Disease [MDRD] 15 mL/min/1.73 m2 to 29 mL/min/1.73 m2) is 9 mg with the schedule (intermittent or continuous) designated for the indication.
 
@@ -57,27 +57,27 @@ None.
 PEMAZYRE can cause RPED, which may cause symptoms such as blurred vision, visual floaters, or photopsia. Clinical trials of PEMAZYRE did not conduct routine monitoring including optical coherence tomography (OCT) to detect asymptomatic RPED; therefore, the incidence of asymptomatic RPED with PEMAZYRE is unknown.
 Among 635 patients who received a starting dose of PEMAZYRE 13.5 mg across clinical trials, RPED occurred in 11% of patients, including Grade 3-4 RPED in 1.3%. The median time to first onset of RPED was 56 days. RPED led to dose interruption of PEMAZYRE in 3.1% of patients, and dose reduction and permanent discontinuation in 1.3% and in 0.2% of patients, respectively. RPED resolved or improved to Grade 1 levels in 76% of patients who required dosage modification of PEMAZYRE for RPED.
 Perform a comprehensive ophthalmological examination including OCT prior to initiation of PEMAZYRE and every 2 months for the first 6 months and every 3 months thereafter during treatment. For onset of visual symptoms, refer patients for ophthalmologic evaluation urgently, with follow-up every 3 weeks until resolution or discontinuation of PEMAZYRE.
-Modify the dose or permanently discontinue PEMAZYRE as recommended [see Dosage and Administration ()].
+Modify the dose or permanently discontinue PEMAZYRE as recommended [see Dosage and Administration].
 Dry Eye
 Among 635 patients who received a starting dose of PEMAZYRE 13.5 mg across clinical trials, dry eye occurred in 31% of patients, including Grade 3-4 in 1.6% of patients. Treat patients with ocular demulcents as needed.
 
 **5.2 Hyperphosphatemia and Soft Tissue Mineralization.** PEMAZYRE can cause hyperphosphatemia leading to soft tissue mineralization, cutaneous calcification, calcinosis, and non-uremic calciphylaxis. Increases in phosphate levels are a pharmacodynamic effect of PEMAZYRE. Among 635 patients who received a starting dose of PEMAZYRE 13.5 mg across clinical trials, hyperphosphatemia was reported in 93% of patients based on laboratory values above the upper limit of normal. The median time to onset of hyperphosphatemia was 8 days (range 1-169). Phosphate lowering therapy was required in 33% of patients receiving PEMAZYRE.
-Monitor for hyperphosphatemia and initiate a low phosphate diet when serum phosphate level is > 5.5 mg/dL. For serum phosphate levels > 7 mg/dL, initiate phosphate lowering therapy and withhold, reduce the dose, or permanently discontinue PEMAZYRE based on duration and severity of hyperphosphatemia [see Dosage and Administration ()].
+Monitor for hyperphosphatemia and initiate a low phosphate diet when serum phosphate level is > 5.5 mg/dL. For serum phosphate levels > 7 mg/dL, initiate phosphate lowering therapy and withhold, reduce the dose, or permanently discontinue PEMAZYRE based on duration and severity of hyperphosphatemia [see Dosage and Administration].
 
 **5.3 Embryo-Fetal Toxicity.** Based on findings in an animal study and its mechanism of action, PEMAZYRE can cause fetal harm when administered to a pregnant woman. Oral administration of pemigatinib to pregnant rats during the period of organogenesis caused fetal malformations, fetal growth retardation, and embryo-fetal death at maternal exposures lower than the human exposure based on area under the curve (AUC) at the clinical dose of 13.5 mg.
-Advise pregnant women of the potential risk to the fetus. Advise female patients of reproductive potential to use effective contraception during treatment with PEMAZYRE and for 1 week after the last dose. Advise males with female partners of reproductive potential to use effective contraception during treatment with PEMAZYRE and for 1 week after the last dose [see Use in Specific Populations (,)].
+Advise pregnant women of the potential risk to the fetus. Advise female patients of reproductive potential to use effective contraception during treatment with PEMAZYRE and for 1 week after the last dose. Advise males with female partners of reproductive potential to use effective contraception during treatment with PEMAZYRE and for 1 week after the last dose [see Use in Specific Populations].
 
 ## Adverse Reactions
 
 The following adverse reactions are discussed elsewhere in the labeling:
-Ocular Toxicity [see Warnings and Precautions ()]
-Hyperphosphatemia and Soft Tissue Mineralization [see Warnings and Precautions ()]
+Ocular Toxicity [see Warnings and Precautions]
+Hyperphosphatemia and Soft Tissue Mineralization [see Warnings and Precautions]
 
 **6.1 Clinical Trials Experience.** Because clinical trials are conducted under widely varying conditions, adverse reaction rates observed in the clinical trials of a drug cannot be directly compared to rates in the clinical trials of another drug and may not reflect the rates observed in practice.
 The pooled safety population described in the WARNINGS AND PRECAUTIONS section reflects exposure to PEMAZYRE at a starting dose of 13.5 mg orally once daily (intermittent or continuous administration) in 635 patients with advanced malignancies. Among the 635 patients, 31% were exposed for 6 months or longer and 11% were exposed greater than one year, including patients with previously treated, advanced, or metastatic cholangiocarcinoma in FIGHT-202 and patients with MLNs with FGFR1 rearrangement in FIGHT-203.
 Cholangiocarcinoma
 FIGHT-202
-The safety of PEMAZYRE was evaluated in FIGHT-202, which included 146 patients with previously treated, locally advanced or metastatic cholangiocarcinoma [see Clinical Studies ()]. Patients were treated orally with PEMAZYRE 13.5 mg once daily for 14 days on followed by 7 days off therapy until disease progression or unacceptable toxicity. The median duration of treatment was 181 days (range: 7 to 730 days).
+The safety of PEMAZYRE was evaluated in FIGHT-202, which included 146 patients with previously treated, locally advanced or metastatic cholangiocarcinoma [see Clinical Studies]. Patients were treated orally with PEMAZYRE 13.5 mg once daily for 14 days on followed by 7 days off therapy until disease progression or unacceptable toxicity. The median duration of treatment was 181 days (range: 7 to 730 days).
 The median age of PEMAZYRE-treated patients was 59 years (range 26-78), 58% were females, and 71% were White.
 Serious adverse reactions occurred in 45% of patients receiving PEMAZYRE. Serious adverse reactions in ≥ 2% of patients who received PEMAZYRE included abdominal pain, pyrexia, cholangitis, pleural effusion, acute kidney injury, cholangitis infective, failure to thrive, hypercalcemia, hyponatremia, small intestinal obstruction, and urinary tract infection. Fatal adverse reactions occurred in 4.1% of patients, including failure to thrive, bile duct obstruction, cholangitis, sepsis, and pleural effusion.
 Permanent discontinuation due to an adverse reaction occurred in 9% of patients who received PEMAZYRE. Adverse reactions requiring permanent discontinuation in ≥ 1% of patients included intestinal obstruction and acute kidney injury.
@@ -86,7 +86,7 @@ Dose reductions due to an adverse reaction occurred in 14% of patients who recei
 Table 3 summarizes the adverse reactions in FIGHT-202. Table 4 summarizes laboratory abnormalities in FIGHT-202.
 Clinically relevant adverse reactions occurring in ≤ 10% of patients included fractures (2.1%). In all patients treated with pemigatinib, 0.5% experienced pathologic fractures (which included patients with and without cholangiocarcinoma [N=635]). Soft tissue mineralization, including cutaneous calcification, calcinosis, and non-uremic calciphylaxis associated with hyperphosphatemia were observed with PEMAZYRE treatment.
 Increased Creatinine
-Within the first 21-day cycle of PEMAZYRE dosing, serum creatinine increased (mean increase of 0.2 mg/dL) and reached steady state by Day 8, and then decreased during the 7 days off therapy. Consider alternative markers of renal function if persistent elevations in serum creatinine are observed [see Clinical Pharmacology ()].
+Within the first 21-day cycle of PEMAZYRE dosing, serum creatinine increased (mean increase of 0.2 mg/dL) and reached steady state by Day 8, and then decreased during the 7 days off therapy. Consider alternative markers of renal function if persistent elevations in serum creatinine are observed [see Clinical Pharmacology].
 Myeloid/Lymphoid Neoplasms with FGFR1 Rearrangement
 FIGHT-203
 The safety of PEMAZYRE was evaluated in FIGHT-203, which included 34 patients who were treated for MLN with FGFR1 rearrangement. Patients were treated with PEMAZYRE 13.5 mg once daily on a continuous schedule (the approved recommended starting dosage) or for 14 days on followed by 7 days off therapy (an unapproved dosage regimen in MLN with FGFR1 rearrangement) until disease progression, unacceptable toxicity, or they were able to receive allogeneic stem cell transplant. The median duration of treatment was 205 days (range: 30-1347 days).
@@ -103,14 +103,14 @@ Other clinically significant laboratory abnormalities: Prothrombin time/internat
 ## Drug Interactions
 
 **7.1 Effect of Other Drugs on PEMAZYRE.** Strong and Moderate CYP3A Inducers
-Concomitant use of PEMAZYRE with a strong or moderate CYP3A inducer decreases pemigatinib plasma concentrations [ see Clinical Pharmacology ()], which may reduce the efficacy of PEMAZYRE. Avoid concomitant use of strong and moderate CYP3A inducers with PEMAZYRE.
+Concomitant use of PEMAZYRE with a strong or moderate CYP3A inducer decreases pemigatinib plasma concentrations [ see Clinical Pharmacology], which may reduce the efficacy of PEMAZYRE. Avoid concomitant use of strong and moderate CYP3A inducers with PEMAZYRE.
 Strong and Moderate CYP3A Inhibitors
-Concomitant use of a strong or moderate CYP3A inhibitor with PEMAZYRE increases pemigatinib plasma concentrations [see Clinical Pharmacology ()], which may increase the incidence and severity of adverse reactions. Avoid concomitant use of strong and moderate CYP3A inhibitors with PEMAZYRE. Reduce PEMAZYRE dosage if concomitant use of strong and moderate CYP3A inhibitors cannot be avoided.
+Concomitant use of a strong or moderate CYP3A inhibitor with PEMAZYRE increases pemigatinib plasma concentrations [see Clinical Pharmacology], which may increase the incidence and severity of adverse reactions. Avoid concomitant use of strong and moderate CYP3A inhibitors with PEMAZYRE. Reduce PEMAZYRE dosage if concomitant use of strong and moderate CYP3A inhibitors cannot be avoided.
 
 ## Use in Specific Populations > Pregnancy
 
 Risk Summary
-Based on findings in an animal study and its mechanism of action, PEMAZYRE can cause fetal harm or loss of pregnancy when administered to a pregnant woman [see Clinical Pharmacology ()]. There are no available data on the use of PEMAZYRE in pregnant women. Oral administration of pemigatinib to pregnant rats during the period of organogenesis at maternal plasma exposures below the human exposure at the clinical dose of 13.5 mg resulted in fetal malformations, fetal growth retardation, and embryo-fetal death (see Data). Advise pregnant women of the potential risk to a fetus.
+Based on findings in an animal study and its mechanism of action, PEMAZYRE can cause fetal harm or loss of pregnancy when administered to a pregnant woman [see Clinical Pharmacology]. There are no available data on the use of PEMAZYRE in pregnant women. Oral administration of pemigatinib to pregnant rats during the period of organogenesis at maternal plasma exposures below the human exposure at the clinical dose of 13.5 mg resulted in fetal malformations, fetal growth retardation, and embryo-fetal death (see Data). Advise pregnant women of the potential risk to a fetus.
 In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2% to 4% and 15% to 20%, respectively.
 Data
 Animal Data
@@ -166,12 +166,12 @@ Patients with Hepatic Impairment
 No clinically significant differences in the systemic exposure of pemigatinib were observed in mild (total bilirubin > upper limit of normal [ULN] to 1.5 × ULN or AST > ULN) to moderate (total bilirubin >1.5–3 × ULN with any AST) hepatic impairment. Compared to subjects with normal hepatic function, the geometric mean pemigatinib AUC0–inf increased by 136% in subjects with severe hepatic impairment (total bilirubin > 3 × ULN with any AST).
 Drug Interaction Studies
 Clinical Studies and Model-Based Approaches
-CYP3A Inhibitors: Itraconazole (strong CYP3A inhibitor) increased Cmax by 17% and increased AUC by 88% following a single oral PEMAZYRE dose of 4.5 mg [see Drug Interactions ()]. Concomitant use of moderate CYP3A inhibitors is predicted to increase pemigatinib exposure by approximately 50-80% [see Drug Interactions ()].
-CYP3A Inducers: Rifampin (strong CYP3A inducer) decreased pemigatinib Cmax by 62% and AUC by 85% following a single oral PEMAZYRE dose of 13.5 mg [see Drug Interactions ()]. Concomitant use of a moderate CYP3A inducer is predicted to decrease pemigatinib exposure by more than 50% [see Drug Interactions ()].
+CYP3A Inhibitors: Itraconazole (strong CYP3A inhibitor) increased Cmax by 17% and increased AUC by 88% following a single oral PEMAZYRE dose of 4.5 mg [see Drug Interactions]. Concomitant use of moderate CYP3A inhibitors is predicted to increase pemigatinib exposure by approximately 50-80% [see Drug Interactions].
+CYP3A Inducers: Rifampin (strong CYP3A inducer) decreased pemigatinib Cmax by 62% and AUC by 85% following a single oral PEMAZYRE dose of 13.5 mg [see Drug Interactions]. Concomitant use of a moderate CYP3A inducer is predicted to decrease pemigatinib exposure by more than 50% [see Drug Interactions].
 Other Drugs: No clinically significant differences in pemigatinib exposure when co-administered with esomeprazole (proton pump inhibitor) or ranitidine (histamine-2 antagonist). No clinically significant differences in glucose levels were observed when metformin (OCT2/MATE1 substrate) was co-administered with pemigatinib.
 In Vitro Studies
 CYP Enzymes: Pemigatinib is not an inhibitor of CYP1A2, CYP2B6, CYP2C8, CYP2C9, CYP2C19, CYP2D6, or CYP3A4 or an inducer of CYP1A2, CYP2B6, or CYP3A4.
-Transporter Systems: Pemigatinib is a substrate of both P-gp and BCRP. P-gp or BCRP inhibitors are not expected to affect pemigatinib exposure at clinically relevant concentrations. Pemigatinib is an inhibitor of P-gp, OCT2, and MATE1. Pemigatinib may increase serum creatinine by decreasing renal tubular secretion of creatinine; this may occur due to inhibition of renal transporters OCT2 and MATE1 and may not affect glomerular function [see Adverse Reactions ()].
+Transporter Systems: Pemigatinib is a substrate of both P-gp and BCRP. P-gp or BCRP inhibitors are not expected to affect pemigatinib exposure at clinically relevant concentrations. Pemigatinib is an inhibitor of P-gp, OCT2, and MATE1. Pemigatinib may increase serum creatinine by decreasing renal tubular secretion of creatinine; this may occur due to inhibition of renal transporters OCT2 and MATE1 and may not affect glomerular function [see Adverse Reactions].
 
 ## Clinical Studies
 

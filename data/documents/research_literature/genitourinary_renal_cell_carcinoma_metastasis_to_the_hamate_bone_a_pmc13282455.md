@@ -44,7 +44,7 @@ Bone metastases from RCC are common and contribute to a worsened quality of life
 
 To the best of our knowledge, this is the first reported case of RCC metastasis to the hamate bone, although isolated metastases to other carpal bones, including the trapezium, have been previously described. A comprehensive literature search was conducted using the PubMed, Scopus, and Web of Science databases using the keywords “renal cell carcinoma,” “hamate,” “carpal metastasis,” and “acrometastasis.” Articles published between January 2000 and May 2026 were screened. Case reports and case series reporting metastatic involvement of the hamate or carpal bones from RCC were included. Review articles and animal studies were excluded, and no previously reported cases of RCC metastasis to the hamate bone were identified.
 
-Nakagawa et al.  published a case of trapezium metastasis managed with excision and repair using a nonvascularized iliac bone graft, with no signs of recurrence observed at 2.5 years of follow-up. Leaving the defect unreconstructed following the resection of a carpal metastasis may increase the risk of carpal instability, especially in patients with prolonged survival; accordingly, addressing the defect seems to be a more logical strategy to preserve carpal stability. To our knowledge, there are no reported studies describing the surgical therapy using cementation for carpal metastases arising from RCC. Cementation was favored not only to restore carpal stability but also to offer rapid mechanical support, promote early mobilization, mitigate graft-related morbidity, and potentially improve local tumor management.
+Nakagawa et al. published a case of trapezium metastasis managed with excision and repair using a nonvascularized iliac bone graft, with no signs of recurrence observed at 2.5 years of follow-up. Leaving the defect unreconstructed following the resection of a carpal metastasis may increase the risk of carpal instability, especially in patients with prolonged survival; accordingly, addressing the defect seems to be a more logical strategy to preserve carpal stability. To our knowledge, there are no reported studies describing the surgical therapy using cementation for carpal metastases arising from RCC. Cementation was favored not only to restore carpal stability but also to offer rapid mechanical support, promote early mobilization, mitigate graft-related morbidity, and potentially improve local tumor management.
 
 In the present case, the surgical approach was primarily palliative due to the presence of multiple metastatic sites, including the lung, ulna, and humerus. Therefore, wide excision or amputation was not considered appropriate. Compared with biological reconstruction methods such as bone grafting, cement augmentation offers immediate mechanical stability, avoids donor-site morbidity, and allows early mobilization.
 
@@ -54,21 +54,4 @@ Surgical resection followed by cementation and fixation resulted in early pain r
 
 ## Body
 
-Serin, Abdullah, 
-
-Oral, Melih, 
-
-Sili, Mazlum Veysel, 
-
-Uzumcugil, Akin, 
-
-Kafa, Baris, 
-
-Tugtekin, Nursah, 
-
-Kosemehmetoglu, Kemal, 
-
-Ayvaz, Mehmet, 
-Renal Cell Carcinoma Metastasis to the Hamate Bone: A Case Report, 
-Case Reports in Orthopedics, 2026, 6146000, 5 pages, 2026. 
-10.1155/cro/6146000
+Serin, Abdullah, Oral, Melih, Sili, Mazlum Veysel, Uzumcugil, Akin, Kafa, Baris, Tugtekin, Nursah, Kosemehmetoglu, Kemal, Ayvaz, Mehmet, Renal Cell Carcinoma Metastasis to the Hamate Bone: A Case Report, Case Reports in Orthopedics, 2026, 6146000, 5 pages, 2026. 10.1155/cro/6146000

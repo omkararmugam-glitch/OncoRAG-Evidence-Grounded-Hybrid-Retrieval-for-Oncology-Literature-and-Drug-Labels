@@ -16,7 +16,7 @@ Keywords: colorectal cancer, intracorporeal anastomosis, rectal cancer, robotic 
 
 Minimally invasive surgery has become established in colorectal cancer surgery, shifting the central question from technical feasibility to whether a specific approach improves oncological outcomes, preserves function, reduces morbidity, or makes difficult procedures more reproducible. Because laparoscopic and robot-assisted surgery require advanced and costly technology, their value should be judged against mature alternatives rather than technical novelty alone.
 
-This structured narrative review examines studies published from 2024 through July 2026 on robot-assisted rectal and colon surgery, technically demanding procedures (lateral lymph node dissection, pelvic exenteration), transanal total mesorectal excision (TaTME), indocyanine green (ICG) fluorescence angiography, low rectal reconstruction, and intracorporeal anastomosis (ICA). Earlier landmark studies are included when needed to interpret safety or implementation. We focus on evidence likely to influence operative decision-making, patient selection, and responsible adoption. Key studies are summarized by topic in Tables,,.
+This structured narrative review examines studies published from 2024 through July 2026 on robot-assisted rectal and colon surgery, technically demanding procedures (lateral lymph node dissection, pelvic exenteration), transanal total mesorectal excision (TaTME), indocyanine green (ICG) fluorescence angiography, low rectal reconstruction, and intracorporeal anastomosis (ICA). Earlier landmark studies are included when needed to interpret safety or implementation. We focus on evidence likely to influence operative decision-making, patient selection, and responsible adoption. Key studies are summarized by topic in Tables,
 
 ## Advances in Rectal Cancer Surgery
 
@@ -90,4 +90,4 @@ Recent evidence has moved evaluation of colorectal surgical innovation beyond fe
 
 ## Conflicts of Interest
 
-Y.K. is an editorial board member of the Annals of Gastroenterological Surgery. Y.K. received speaker honoraria from Intuitive Surgical Inc., Johnson & Johnson K.K., and Medtronic Japan. H.K. received speaker honoraria from Intuitive Surgical Inc. and Johnson & Johnson K.K.
+Y.K. is an editorial board member of the Annals of Gastroenterological Surgery. Y.K. received speaker honoraria from Intuitive Surgical Inc. Johnson & Johnson K.K. and Medtronic Japan. H.K. received speaker honoraria from Intuitive Surgical Inc. and Johnson & Johnson K.K.

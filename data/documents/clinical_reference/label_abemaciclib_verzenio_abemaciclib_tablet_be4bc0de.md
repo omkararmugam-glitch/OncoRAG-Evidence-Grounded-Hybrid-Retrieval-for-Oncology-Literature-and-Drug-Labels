@@ -174,7 +174,7 @@ Effect of Food
 A high-fat, high-calorie meal (approximately 800 to 1000 calories with 150 calories from protein, 250 calories from carbohydrate, and 500 to 600 calories from fat) administered to healthy subjects increased the AUC of abemaciclib plus its active metabolites by 9% and increased Cmax by 26%.
 
 Distribution
-In vitro, abemaciclib was bound to human plasma proteins, serum albumin, and alpha-1-acid glycoprotein in a concentration independent manner from 152 ng/mL to 5066 ng/mL. In a clinical study, the mean (standard deviation, SD) bound fraction was 96.3% () for abemaciclib, 93.4% for M2, 96.8% for M18, and 97.8% for M20. The geometric mean systemic volume of distribution is approximately 690.3 L (49% CV).
+In vitro, abemaciclib was bound to human plasma proteins, serum albumin, and alpha-1-acid glycoprotein in a concentration independent manner from 152 ng/mL to 5066 ng/mL. In a clinical study, the mean (standard deviation, SD) bound fraction was 96.3% for abemaciclib, 93.4% for M2, 96.8% for M18, and 97.8% for M20. The geometric mean systemic volume of distribution is approximately 690.3 L (49% CV).
 In patients with advanced cancer, including breast cancer, concentrations of abemaciclib and its active metabolites M2 and M20 in cerebrospinal fluid are comparable to unbound plasma concentrations.
 
 Elimination

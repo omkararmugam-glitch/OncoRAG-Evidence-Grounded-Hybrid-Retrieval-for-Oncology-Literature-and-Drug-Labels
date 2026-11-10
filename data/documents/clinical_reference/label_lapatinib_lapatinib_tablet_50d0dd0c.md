@@ -15,7 +15,7 @@ Hepatotoxicity has been observed in clinical trials and postmarketing experience
 
 ## Indications and Usage
 
-Lapatinib tablets are kinase inhibitor indicated in combination with: ()
+Lapatinib tablets are kinase inhibitor indicated in combination with:
 capecitabine for the treatment of patients with advanced or metastatic breast cancer whose tumors overexpress human epidermal growth factor receptor 2 (HER2) and who have received prior therapy, including an anthracycline, a taxane, and trastuzumab.
 Limitations of Use: Patients should have disease progression on trastuzumab prior to initiation of treatment with lapatinib tablets in combination with capecetabine.
 letrozole for the treatment of postmenopausal women with hormone receptor-positive metastatic breast cancer that overexpresses the HER2 receptor for whom hormonal therapy is indicated.

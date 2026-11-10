@@ -26,7 +26,7 @@ A 63-year-old man presented with right loin pain. He was mildly obese (74 kg, bo
 
 Contrast-enhanced computed tomography of the abdomen confirmed the calculus (Figure) and additionally revealed a 5.0 x 4.7 x 4.0 cm renal mass situated on the postero-inferior aspect of the right kidney (Figure). The lesion was well defined and heterogeneously enhancing, without calcification. It was predominantly exophytic, with a minimum distance of 7 mm from the pelvicalyceal system, features favorable for a nephron-sparing approach.
 
-The patient was counseled for surgical exploration with partial nephrectomy and concurrent pyelolithotomy. The planned excision was carried out; both the calculus and the tumor were removed during the same procedure (Figures,). Recovery was uneventful, with no intraoperative or immediate postoperative complications. Histopathological examination confirmed clear-cell RCC with free surgical margins.
+The patient was counseled for surgical exploration with partial nephrectomy and concurrent pyelolithotomy. The planned excision was carried out; both the calculus and the tumor were removed during the same procedure (Figures). Recovery was uneventful, with no intraoperative or immediate postoperative complications. Histopathological examination confirmed clear-cell RCC with free surgical margins.
 
 ## Discussion
 

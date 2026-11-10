@@ -44,14 +44,14 @@ DROXIA is contraindicated in patients who have demonstrated a previous hypersens
 Some patients, treated at the recommended initial dose of 15 mg/kg/day, have experienced severe or life-threatening myelosuppression.
 Evaluate hematologic status prior to and during treatment with DROXIA. Provide supportive care and modify dose or discontinue DROXIA as needed. Recovery from myelosuppression is usually rapid when therapy is interrupted.
 
-**5.2 Hemolytic Anemia.** Cases of hemolytic anemia in patients treated with hydroxyurea for myeloproliferative diseases have been reported []. Patients who develop acute jaundice or hematuria in the presence of persistent or worsening of anemia should have laboratory tests evaluated for hemolysis (e.g., measurement of serum lactate dehydrogenase, haptoglobin, reticulocyte, unconjugated bilirubin levels, urinalysis, and direct and indirect antiglobulin [Coombs] tests). In the setting of confirmed diagnosis of hemolytic anemia and in the absence of other causes, discontinue DROXIA.
+**5.2 Hemolytic Anemia.** Cases of hemolytic anemia in patients treated with hydroxyurea for myeloproliferative diseases have been reported. Patients who develop acute jaundice or hematuria in the presence of persistent or worsening of anemia should have laboratory tests evaluated for hemolysis (e.g., measurement of serum lactate dehydrogenase, haptoglobin, reticulocyte, unconjugated bilirubin levels, urinalysis, and direct and indirect antiglobulin [Coombs] tests). In the setting of confirmed diagnosis of hemolytic anemia and in the absence of other causes, discontinue DROXIA.
 
 **5.3 Malignancies.** Hydroxyurea is a human carcinogen. In patients receiving long-term hydroxyurea for myeloproliferative disorders, secondary leukemia has been reported.
 Secondary leukemia has also been reported in patients treated with long-term hydroxyurea for sickle cell disease. Leukemia has also been reported in patients with sickle cell disease and no prior history of treatment with hydroxyurea.
 All patients using DROXIA should be followed up on a long-term basis with regular blood counts to detect development of leukemia.
 Skin cancer has also been reported in patients receiving long-term hydroxyurea. Advise protection from sun exposure and monitor for the development of secondary malignancies.
 
-**5.4 Embryo-Fetal Toxicity.** Based on the mechanism of action and findings in animals, DROXIA can cause fetal harm when administered to a pregnant woman. Hydroxyurea was embryotoxic and teratogenic in rats and rabbits at doses 0.8 times and 0.3 times, respectively, the maximum recommended human daily dose on a mg/m2 basis. Advise pregnant women of the potential risk to a fetus.Advise females of reproductive potential to use effective contraception during and after treatment with DROXIA for at least 6 months after therapy. Advise males of reproductive potential to use effective contraception during and after treatment with DROXIA for at least 1 year after therapy.
+**5.4 Embryo-Fetal Toxicity.** Based on the mechanism of action and findings in animals, DROXIA can cause fetal harm when administered to a pregnant woman. Hydroxyurea was embryotoxic and teratogenic in rats and rabbits at doses 0.8 times and 0.3 times, respectively, the maximum recommended human daily dose on a mg/m2 basis. Advise pregnant women of the potential risk to a fetus. Advise females of reproductive potential to use effective contraception during and after treatment with DROXIA for at least 6 months after therapy. Advise males of reproductive potential to use effective contraception during and after treatment with DROXIA for at least 1 year after therapy.
 
 **5.5 Vasculitic Toxicities.** Cutaneous vasculitic toxicities, including vasculitic ulcerations and gangrene, have occurred in patients with myeloproliferative disorders during therapy with hydroxyurea. These vasculitic toxicities were reported most often in patients with a history of, or currently receiving, interferon therapy. If cutaneous vasculitic ulcers occur, institute treatment and discontinue DROXIA.
 
@@ -73,8 +73,8 @@ Myelosuppression
 Hemolytic anemia
 Malignancies
 Vasculitic toxicities
-Risks with concomitant use of antiretroviral drugs []
-Macrocytosis []
+Risks with concomitant use of antiretroviral drugs
+Macrocytosis
 Pulmonary Toxicity
 Because clinical trials are conducted under widely varying conditions, adverse reaction rates observed in the clinical trials of a drug cannot be directly compared to rates in the clinical trials of another drug and may not reflect the rates observed in practice.
 
@@ -105,7 +105,7 @@ Blood and lymphatic system disorders: hemolytic anemia
 
 **Interference with Uric Acid, Urea, or Lactic Acid Assays.** Studies have shown that there is an analytical interference of hydroxyurea with the enzymes (urease, uricase, and lactate dehydrogenase) used in the determination of urea, uric acid, and lactic acid, rendering falsely elevated results of these in patients treated with hydroxyurea.
 
-**Interference with Continuous Glucose Monitoring Systems.** Hydroxyurea may falsely elevate sensor glucose results from certain continuous glucose monitoring (CGM) systems and may lead to hypoglycemia if sensor glucose results are relied upon to dose insulin.If a patient using a CGM is to be prescribed hydroxyurea, consult with the CGM prescriber about alternative glucose monitoring methods.
+**Interference with Continuous Glucose Monitoring Systems.** Hydroxyurea may falsely elevate sensor glucose results from certain continuous glucose monitoring (CGM) systems and may lead to hypoglycemia if sensor glucose results are relied upon to dose insulin. If a patient using a CGM is to be prescribed hydroxyurea, consult with the CGM prescriber about alternative glucose monitoring methods.
 
 ## Use in Specific Populations
 

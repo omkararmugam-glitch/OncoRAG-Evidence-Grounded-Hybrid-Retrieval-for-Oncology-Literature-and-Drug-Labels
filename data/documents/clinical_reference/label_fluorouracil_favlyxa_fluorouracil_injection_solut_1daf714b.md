@@ -206,6 +206,6 @@ Drug interactions
 Advise patients to notify their healthcare provider of all drugs they are taking, including warfarin or other coumarin-derivative anticoagulants. Advise patients of the importance of keeping appointments for blood tests.
 Rx Only
 Manufactured for:
-Avyxa Pharma, LLCNew Jersey 07054, USA
+Avyxa Pharma, LLC New Jersey 07054, USA
 Made in China
 Revised: 09/2026

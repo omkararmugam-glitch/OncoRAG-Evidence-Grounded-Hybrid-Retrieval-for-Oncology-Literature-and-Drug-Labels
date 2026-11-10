@@ -65,7 +65,7 @@ The following clinically significant adverse reactions are described elsewhere i
 
 ## Drug Interactions
 
-Effect of P-glycoprotein (P-gp) Inhibitors and Inducers Concomitant taking of P-gp inhibitors (including but not limited to ritonavir, cyclosporine A, ketoconazole, itraconazole, erythromycin, verapamil, quinidine, tacrolimus, nelfinavir, saquinavir, and amiodarone) with afatinib can increase exposure to afatinib. Reduce afatinib daily dose as recommended. Concomitant taking of P-gp inducers (including but not limited to rifampicin, carbamazepine, phenytoin, phenobarbital, and St. John’s wort) with afatinib can decrease exposure to afatinib. Increase afatinib daily dose as recommended [s ee Dosage and Administration ()].
+Effect of P-glycoprotein (P-gp) Inhibitors and Inducers Concomitant taking of P-gp inhibitors (including but not limited to ritonavir, cyclosporine A, ketoconazole, itraconazole, erythromycin, verapamil, quinidine, tacrolimus, nelfinavir, saquinavir, and amiodarone) with afatinib can increase exposure to afatinib. Reduce afatinib daily dose as recommended. Concomitant taking of P-gp inducers (including but not limited to rifampicin, carbamazepine, phenytoin, phenobarbital, and St. John’s wort) with afatinib can decrease exposure to afatinib. Increase afatinib daily dose as recommended [s ee Dosage and Administration].
 
 ## Use in Specific Populations
 

@@ -70,5 +70,5 @@ This systematic meta-analysis enhanced understanding of lung cancer metastasis b
 
 ## Body
 
-Wang S., Tang W., Jin F., Luo H., Yang H., and Wang Y., “Comprehensive Analysis of Lung Cancer Metastasis: Sites, Rates, Survival, and Risk Factors—A Systematic Review and Meta-Analysis,” The Clinical Respiratory Journal
+Wang S. Tang W. Jin F. Luo H. Yang H. and Wang Y. “Comprehensive Analysis of Lung Cancer Metastasis: Sites, Rates, Survival, and Risk Factors—A Systematic Review and Meta-Analysis,” The Clinical Respiratory Journal
 19, no. 7 (2025): e70107, 10.1111/crj.70107.

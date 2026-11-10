@@ -165,5 +165,5 @@ If your diarrhea continues or it becomes severe, contact your doctor right away.
 Are there any other lab tests my doctor will be performing?
 Your doctor may perform other regular tests (such as the PSA blood test) to ensure that your body is responding to treatment. Ask your doctor if you have any questions about how your Eulexin™ therapy is being monitored.
 Please ask your doctor about any questions concerning prostate cancer or Eulexin™ therapy, or you can also ask for a more detailed leaflet that is written for healthcare professionals.
-Manufactured for: Waylis Therapeutics LLC Wixom, MI 48393844-200-7910
+Manufactured for: Waylis Therapeutics LLC Wixom, MI 48393 844-200-7910
 Revised: 06/2021

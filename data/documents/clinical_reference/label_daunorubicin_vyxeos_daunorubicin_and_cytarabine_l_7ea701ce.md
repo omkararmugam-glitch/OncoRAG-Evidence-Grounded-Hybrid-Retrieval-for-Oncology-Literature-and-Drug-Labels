@@ -48,7 +48,7 @@ After reconstitution, let rest for 15 minutes.
 The reconstituted product should be an opaque, purple, homogeneous dispersion, essentially free from visible particulates. After reconstitution (but before final dilution), each mL will contain 2.2 mg of daunorubicin and 5 mg of cytarabine.
 Use the reconstituted solution immediately. If needed, store the reconstituted solution in the vial refrigerated at 2ºC to 8ºC (36°F to 46°F) for up to 4 hours. Note that the reconstituted product in the vial and the reconstituted product which has been diluted into an infusion solution are stable for a total of 4 hours (not 4 hours each) when stored at 2°C to 8°C.
 Dilution:
-Calculate the volume of reconstituted VYXEOS required using the following formula:[volume required (mL) = dose of daunorubicin (mg/m2) X patient's BSA (m2) ÷ 2.2 (mg/mL)]
+Calculate the volume of reconstituted VYXEOS required using the following formula: [volume required (mL) = dose of daunorubicin (mg/m2) X patient's BSA (m2) ÷ 2.2 (mg/mL)]
 Gently invert each vial 5 times prior to withdrawing the reconstituted product for further dilution.
 Aseptically withdraw the calculated volume of the reconstituted product from the vial(s) with a sterile syringe and transfer it to an infusion bag containing 500 mL of 0.9% Sodium Chloride Injection, USP or 5% Dextrose Injection, USP. There may be residual product remaining in the vial. Discard unused portion.
 Gently invert the bag to mix the solution. The dilution of the reconstituted product results in a deep purple, translucent, homogeneous dispersion, free from visible particulates.
@@ -68,7 +68,7 @@ For injection: 44 mg daunorubicin and 100 mg cytarabine encapsulated in liposome
 ## Contraindications
 
 The use of VYXEOS is contraindicated in patients with the following:
-History of serious hypersensitivity reaction to cytarabine, daunorubicin, or any component of the formulation [see Warnings and Precautions ()].
+History of serious hypersensitivity reaction to cytarabine, daunorubicin, or any component of the formulation [see Warnings and Precautions].
 
 ## Warnings and Precautions
 

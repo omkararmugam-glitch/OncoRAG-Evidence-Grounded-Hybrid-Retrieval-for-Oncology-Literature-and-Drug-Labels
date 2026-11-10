@@ -381,10 +381,10 @@ The prognosis for a patient with progressive or recurrent retinoblastoma depends
 
 The introduction of intravenous chemotherapy for the treatment of retinoblastoma in the early 1990s revolutionized retinoblastoma management. In a retrospective review of 869 eyes in 551 patients with retinoblastoma who were treated with chemoreduction, 64% of the eyes experienced a recurrence and 94% of the recurrences or new tumors were detected within the first 3 years of treatment. Risk factors for recurrence included the following:(Level of evidence C1)
 
-- Younger patient age at diagnosis (odds ratio [OR], 1.02 per 1 month decrease; P =.02).
-- More advanced International Classification of Retinoblastoma group (OR, 1.24 per 1 more advanced group; P =.01).
-- Closer tumor distance to the optic disc (OR, 1.11 per 1 mm decrease; P =.03).
-- Presentation with subretinal seeds (OR, 1.66; P =.02).
+- Younger patient age at diagnosis (odds ratio [OR], 1.02 per 1 month decrease; P = .02).
+- More advanced International Classification of Retinoblastoma group (OR, 1.24 per 1 more advanced group; P = .01).
+- Closer tumor distance to the optic disc (OR, 1.11 per 1 mm decrease; P = .03).
+- Presentation with subretinal seeds (OR, 1.66; P = .02).
 - Presence of germline pathogenic variants, which contributed to the risk of new tumor formation.
 
 Intraocular and extraocular recurrences have very different prognoses and are treated in different ways.
@@ -426,7 +426,7 @@ Information about National Cancer Institute (NCI)–supported clinical trials ca
 
 ## Late Effects of Retinoblastoma Therapy
 
-In a report from the Retinoblastoma Survivor Study (N = 470), 87% of survivors of retinoblastoma (mean age, 43 years; median follow-up, 42 years) had at least one medical condition and 71% had a severe or life-threatening condition. Compared with patients without retinoblastoma, the adjusted relative risk of a chronic condition in survivors was 1.4 (P <.01). The relative risk of a grade 3 or 4 condition was 7.6 (P <.01). After excluding ocular conditions and subsequent neoplasms (SNs), this excess risk was found to persist only for patients with bilateral disease.
+In a report from the Retinoblastoma Survivor Study (N = 470), 87% of survivors of retinoblastoma (mean age, 43 years; median follow-up, 42 years) had at least one medical condition and 71% had a severe or life-threatening condition. Compared with patients without retinoblastoma, the adjusted relative risk of a chronic condition in survivors was 1.4 (P < .01). The relative risk of a grade 3 or 4 condition was 7.6 (P < .01). After excluding ocular conditions and subsequent neoplasms (SNs), this excess risk was found to persist only for patients with bilateral disease.
 
 ### Subsequent Neoplasms (SNs)
 
@@ -443,7 +443,7 @@ Other late effects that may occur after treatment for retinoblastoma include the
 
 - Diminished orbital growth. Orbital growth is somewhat diminished after enucleation. However, the impact of enucleation on orbital volume may be minimized after placement of an orbital implant. Asymmetry of orbital size that develops after enucleation is greater in younger children and infants, but enucleation after age 3 years does not result in orbital asymmetry.
 - Visual-field deficits. Patients with retinoblastoma demonstrate a variety of long-term visual-field defects after treatment for their intraocular disease. These defects are related to tumor size, location, and treatment method. One study of visual acuity after treatment with systemic chemotherapy and local ophthalmic therapy was conducted in 54 eyes of 40 children. After a mean follow-up of 68 months, 27 eyes (50%) had a final visual acuity of 20/40 or better, and 36 eyes (67%) had a final visual acuity of 20/200 or better. The clinical factors that predicted visual acuity of 20/40 or better were a tumor margin of at least 3 mm from the foveola and optic disc and an absence of subretinal fluid.
-- Strabismus. In a study of 42 survivors of retinoblastoma (64 eyes) who underwent successful conservative treatment, 69% of patients were noted to have strabismus at final follow-up (mean, 93.7 months). Exotropia was the most common type of strabismus reported. Conservative treatments included intravenous chemotherapy (62 eyes), intra-arterial chemotherapy (10 eyes), brachytherapy (11 eyes), transpupillary thermotherapy (22 eyes), cryotherapy (47 eyes), and external-beam radiation therapy (4 eyes). On multivariate analysis, only foveal involvement was found to be a significant risk factor for developing strabismus (P <.001).
+- Strabismus. In a study of 42 survivors of retinoblastoma (64 eyes) who underwent successful conservative treatment, 69% of patients were noted to have strabismus at final follow-up (mean, 93.7 months). Exotropia was the most common type of strabismus reported. Conservative treatments included intravenous chemotherapy (62 eyes), intra-arterial chemotherapy (10 eyes), brachytherapy (11 eyes), transpupillary thermotherapy (22 eyes), cryotherapy (47 eyes), and external-beam radiation therapy (4 eyes). On multivariate analysis, only foveal involvement was found to be a significant risk factor for developing strabismus (P < .001).
 - Hearing loss. Because systemic carboplatin is now commonly used in the treatment of retinoblastoma, concern has been raised about hearing loss related to therapy. For more information about treatment, see the sections on Treatment of Intraocular Retinoblastoma and Treatment of Extraocular Retinoblastoma. While two large studies that included children treated with six cycles of carboplatin-containing therapy (18.6 mg/kg per cycle) showed an incidence of treatment-related hearing loss of lower than 1%, a separate series documented some degree of hearing loss in 17% of patients. In the latter study, younger age (younger than 6 months at the time of treatment) and higher carboplatin systemic exposures correlated with an increased risk of ototoxicity.
 - ...
 

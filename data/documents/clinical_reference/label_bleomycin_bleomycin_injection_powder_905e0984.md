@@ -80,7 +80,7 @@ It is not known whether the drug is excreted in human milk. Because many drugs a
 Pediatric Use
 Safety and effectiveness of Bleomycin for Injection in pediatric patients have not been established.
 Geriatric Use
-In clinical trials, pulmonary toxicity was more common in patients older than 70 years than in younger patients (see,, and: Pulmonary). Other reported clinical experience has not identified other differences in responses between elderly and younger patients, but greater sensitivity of some older individuals cannot be ruled out.
+In clinical trials, pulmonary toxicity was more common in patients older than 70 years than in younger patients (see, and: Pulmonary). Other reported clinical experience has not identified other differences in responses between elderly and younger patients, but greater sensitivity of some older individuals cannot be ruled out.
 Bleomycin is known to be substantially excreted by the kidney, and the risk of toxic reactions to this drug may be greater in patients with impaired renal function. Because elderly patients are more likely to have decreased renal function, care should be taken in dose selection, and it may be useful to monitor renal function.
 
 ## Adverse Reactions

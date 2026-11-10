@@ -1,0 +1,343 @@
+{
+  "generated_at": "2026-11-09T19:44:17",
+  "dialect": "postgresql",
+  "index_version": "5ebca85c362e1f9a",
+  "documents": 4167,
+  "chunks": 85153,
+  "repeats_per_query": 25,
+  "method": "Each shape is run repeats+1 times. The FIRST run is reported as `cold_ms` and excluded from the percentiles: it pays for query planning and disk reads that the rest answer from the buffer cache. COUNT is timed separately from the page, because an exact count over a filtered set cannot use the index-only path the page query can, and a combined number would hide which half is slow.",
+  "queries": [
+    {
+      "query": "list page 1 (no filter)",
+      "cold_ms": 5.593,
+      "warm": {
+        "n": 25,
+        "mean_ms": 3.054,
+        "p50_ms": 2.981,
+        "p95_ms": 3.747,
+        "max_ms": 4.166
+      },
+      "count_only": {
+        "n": 25,
+        "mean_ms": 1.917,
+        "p50_ms": 1.893,
+        "p95_ms": 2.135,
+        "max_ms": 2.558
+      },
+      "rows_returned": 25,
+      "total_matching": 4167
+    },
+    {
+      "query": "list page 10",
+      "cold_ms": 2.924,
+      "warm": {
+        "n": 25,
+        "mean_ms": 3.007,
+        "p50_ms": 2.986,
+        "p95_ms": 3.314,
+        "max_ms": 3.462
+      },
+      "count_only": {
+        "n": 25,
+        "mean_ms": 1.902,
+        "p50_ms": 1.885,
+        "p95_ms": 2.148,
+        "max_ms": 2.261
+      },
+      "rows_returned": 25,
+      "total_matching": 4167
+    },
+    {
+      "query": "list last page (deep offset)",
+      "cold_ms": 10.433,
+      "warm": {
+        "n": 25,
+        "mean_ms": 8.097,
+        "p50_ms": 9.401,
+        "p95_ms": 10.06,
+        "max_ms": 10.115
+      },
+      "count_only": {
+        "n": 25,
+        "mean_ms": 1.978,
+        "p50_ms": 1.918,
+        "p95_ms": 2.289,
+        "max_ms": 2.31
+      },
+      "rows_returned": 25,
+      "total_matching": 4167
+    },
+    {
+      "query": "list page 1, page_size=100",
+      "cold_ms": 3.351,
+      "warm": {
+        "n": 25,
+        "mean_ms": 3.642,
+        "p50_ms": 3.495,
+        "p95_ms": 4.578,
+        "max_ms": 4.768
+      },
+      "count_only": {
+        "n": 25,
+        "mean_ms": 1.941,
+        "p50_ms": 1.909,
+        "p95_ms": 2.392,
+        "max_ms": 2.521
+      },
+      "rows_returned": 100,
+      "total_matching": 4167
+    },
+    {
+      "query": "filter tier=clinical_trials",
+      "cold_ms": 4.064,
+      "warm": {
+        "n": 25,
+        "mean_ms": 3.344,
+        "p50_ms": 3.097,
+        "p95_ms": 4.428,
+        "max_ms": 4.516
+      },
+      "count_only": {
+        "n": 25,
+        "mean_ms": 2.011,
+        "p50_ms": 1.861,
+        "p95_ms": 2.64,
+        "max_ms": 2.889
+      },
+      "rows_returned": 25,
+      "total_matching": 1400
+    },
+    {
+      "query": "filter cancer_type=general",
+      "cold_ms": 4.114,
+      "warm": {
+        "n": 25,
+        "mean_ms": 3.018,
+        "p50_ms": 2.975,
+        "p95_ms": 3.283,
+        "max_ms": 4.04
+      },
+      "count_only": {
+        "n": 25,
+        "mean_ms": 1.853,
+        "p50_ms": 1.8,
+        "p95_ms": 2.221,
+        "max_ms": 2.479
+      },
+      "rows_returned": 25,
+      "total_matching": 473
+    },
+    {
+      "query": "filter license",
+      "cold_ms": 4.307,
+      "warm": {
+        "n": 25,
+        "mean_ms": 3.025,
+        "p50_ms": 2.985,
+        "p95_ms": 3.424,
+        "max_ms": 4.01
+      },
+      "count_only": {
+        "n": 25,
+        "mean_ms": 1.904,
+        "p50_ms": 1.881,
+        "p95_ms": 2.355,
+        "max_ms": 2.442
+      },
+      "rows_returned": 25,
+      "total_matching": 2181
+    },
+    {
+      "query": "filter tier+cancer_type (combined)",
+      "cold_ms": 4.911,
+      "warm": {
+        "n": 25,
+        "mean_ms": 3.42,
+        "p50_ms": 3.477,
+        "p95_ms": 3.921,
+        "max_ms": 4.009
+      },
+      "count_only": {
+        "n": 25,
+        "mean_ms": 2.049,
+        "p50_ms": 2.072,
+        "p95_ms": 2.259,
+        "max_ms": 2.325
+      },
+      "rows_returned": 25,
+      "total_matching": 124
+    },
+    {
+      "query": "title search 'breast cancer'",
+      "cold_ms": 5.293,
+      "warm": {
+        "n": 25,
+        "mean_ms": 3.246,
+        "p50_ms": 3.201,
+        "p95_ms": 4.304,
+        "max_ms": 4.417
+      },
+      "count_only": {
+        "n": 25,
+        "mean_ms": 1.959,
+        "p50_ms": 1.933,
+        "p95_ms": 2.581,
+        "max_ms": 2.867
+      },
+      "rows_returned": 25,
+      "total_matching": 139
+    },
+    {
+      "query": "title search 'treatment'  (broad)",
+      "cold_ms": 3.51,
+      "warm": {
+        "n": 25,
+        "mean_ms": 3.186,
+        "p50_ms": 3.129,
+        "p95_ms": 3.728,
+        "max_ms": 4.169
+      },
+      "count_only": {
+        "n": 25,
+        "mean_ms": 1.92,
+        "p50_ms": 1.885,
+        "p95_ms": 2.16,
+        "max_ms": 2.301
+      },
+      "rows_returned": 25,
+      "total_matching": 453
+    },
+    {
+      "query": "title search + tier filter",
+      "cold_ms": 5.178,
+      "warm": {
+        "n": 25,
+        "mean_ms": 3.734,
+        "p50_ms": 3.582,
+        "p95_ms": 4.764,
+        "max_ms": 5.388
+      },
+      "count_only": {
+        "n": 25,
+        "mean_ms": 2.087,
+        "p50_ms": 2.025,
+        "p95_ms": 2.479,
+        "max_ms": 2.517
+      },
+      "rows_returned": 25,
+      "total_matching": 503
+    },
+    {
+      "query": "document detail (with sections)",
+      "cold_ms": 6.201,
+      "warm": {
+        "n": 25,
+        "mean_ms": 3.692,
+        "p50_ms": 3.563,
+        "p95_ms": 4.993,
+        "max_ms": 5.098
+      },
+      "count_only": {},
+      "rows_returned": 1,
+      "total_matching": 73
+    },
+    {
+      "query": "chunk page for the fattest document",
+      "cold_ms": 4.499,
+      "warm": {
+        "n": 25,
+        "mean_ms": 3.096,
+        "p50_ms": 3.061,
+        "p95_ms": 3.612,
+        "max_ms": 3.667
+      },
+      "count_only": {
+        "n": 25,
+        "mean_ms": 1.88,
+        "p50_ms": 1.843,
+        "p95_ms": 2.091,
+        "max_ms": 2.146
+      },
+      "rows_returned": 25,
+      "total_matching": 73
+    },
+    {
+      "query": "facets (4 grouped queries)",
+      "cold_ms": 6.628,
+      "warm": {
+        "n": 25,
+        "mean_ms": 5.712,
+        "p50_ms": 5.581,
+        "p95_ms": 6.627,
+        "max_ms": 8.065
+      },
+      "count_only": {},
+      "rows_returned": 1,
+      "total_matching": null
+    },
+    {
+      "query": "corpus stats: SQL aggregate",
+      "cold_ms": 28.533,
+      "warm": {
+        "n": 25,
+        "mean_ms": 26.481,
+        "p50_ms": 25.761,
+        "p95_ms": 32.508,
+        "max_ms": 34.608
+      },
+      "count_only": {},
+      "rows_returned": 1,
+      "total_matching": 4167
+    },
+    {
+      "query": "corpus stats: precomputed row",
+      "cold_ms": 4.221,
+      "warm": {
+        "n": 25,
+        "mean_ms": 2.601,
+        "p50_ms": 2.548,
+        "p95_ms": 3.124,
+        "max_ms": 3.178
+      },
+      "count_only": {},
+      "rows_returned": 1,
+      "total_matching": 4167
+    }
+  ],
+  "in_memory_comparison": [
+    {
+      "query": "list page 1 (no filter)",
+      "warm": {
+        "n": 25,
+        "mean_ms": 1.643,
+        "p50_ms": 1.634,
+        "p95_ms": 1.732,
+        "max_ms": 1.742
+      }
+    },
+    {
+      "query": "filter tier=clinical_trials",
+      "warm": {
+        "n": 25,
+        "mean_ms": 0.649,
+        "p50_ms": 0.626,
+        "p95_ms": 0.766,
+        "max_ms": 0.935
+      }
+    },
+    {
+      "query": "list last page (deep offset)",
+      "warm": {
+        "n": 25,
+        "mean_ms": 1.645,
+        "p50_ms": 1.632,
+        "p95_ms": 1.715,
+        "max_ms": 1.721
+      }
+    },
+    {
+      "construction_seconds": 1.46,
+      "process_rss_mb": 589.1
+    }
+  ]
+}

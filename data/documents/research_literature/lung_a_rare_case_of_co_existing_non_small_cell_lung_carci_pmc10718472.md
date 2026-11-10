@@ -18,7 +18,7 @@ We report an unusual case of an elderly male with acute presentation and bronchi
 
 ## Case presentation
 
-A 62-year-old male farmer presented with a low-grade fever of short duration, i.e., five days, a non-productive cough for five days, a loss of appetite for four days, and right-sided dull aching chest pain for one week. He denied contact with any known case of tuberculosis (TB), prior history of antitubercular drug intake, or any other chronic disease. There was no significant family history of respiratory disease or malignancy. The patient is a chronic bidi smoker, with a history of smoking up to five bidis per day for about 40 years.
+A 62-year-old male farmer presented with a low-grade fever of short duration, i.e. five days, a non-productive cough for five days, a loss of appetite for four days, and right-sided dull aching chest pain for one week. He denied contact with any known case of tuberculosis (TB), prior history of antitubercular drug intake, or any other chronic disease. There was no significant family history of respiratory disease or malignancy. The patient is a chronic bidi smoker, with a history of smoking up to five bidis per day for about 40 years.
 
 On physical examination, his pulse rate, respiratory rate, blood pressure, and oxygen saturation were within normal limits, and the respiratory system examination was unremarkable. The routine serum and urinary investigations, including the haemogram and electrocardiogram, were all within normal limits. The patient’s chest radiograph (posteroanterior view) film revealed a right mid-zone, rounded, well-defined, radio-opaque lesion without calcification (Figure).
 

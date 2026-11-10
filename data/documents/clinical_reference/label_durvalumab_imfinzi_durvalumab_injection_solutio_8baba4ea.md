@@ -36,7 +36,7 @@ Select patients for treatment based on the presence of dMMR in tumor specimens.
 Information on FDA-authorized tests for the detection of dMMR status in endometrial cancer is available at.
 
 **2.2 Recommended Dosage.** The recommended dosages for IMFINZI as a single agent and IMFINZI in combination with other therapeutic agents are presented in Table 1. The recommended dosage schedule and regimens for IMFINZI for the treatment of metastatic NSCLC are provided in Tables 2 and 3.
-Administer IMFINZI as a 60 minute intravenous infusion after dilution [].
+Administer IMFINZI as a 60 minute intravenous infusion after dilution.
 IMFINZI in Combination with Tremelimumab-actl and Platinum-Based Chemotherapy
 The recommended dosage schedule and regimens for IMFINZI for the treatment of metastatic NSCLC are provided in Tables 2 and 3.
 Weigh patients prior to each infusion.

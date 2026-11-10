@@ -11,7 +11,7 @@
 
 ## Boxed Warning
 
-OMCAZIO is not substitutable on a mg-to-mg basis with other cabozantinib products. Inappropriate substitution or incorrect conversion of OMCAZIO capsules for another cabozantinib product can increase the risk of serious adverse reactions. Confirm that the intended cabozantinib product at the intended dosage and strength is being prescribed and dispensed. (,,)
+OMCAZIO is not substitutable on a mg-to-mg basis with other cabozantinib products. Inappropriate substitution or incorrect conversion of OMCAZIO capsules for another cabozantinib product can increase the risk of serious adverse reactions. Confirm that the intended cabozantinib product at the intended dosage and strength is being prescribed and dispensed. (,)
 
 ## Indications and Usage
 

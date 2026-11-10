@@ -41,7 +41,7 @@ Thromboembolic events were observed in trials with OPZELURA. Thrombosis, includi
 **2.1 Recommended Dosage and Administration for Atopic Dermatitis.** OPZELURA is for topical use only. OPZELURA is not for ophthalmic, oral, or intravaginal use.
 Instruct patients to apply a thin layer of OPZELURA twice daily to affected areas of up to 20% body surface area.
 Do not use OPZELURA with occlusive dressings.
-Stop using when signs and symptoms (e.g., itch, rash, and redness) of atopic dermatitis resolve. If signs and symptoms do not improve within 8 weeks, patients should be re-examined by their healthcare provider [see Clinical Studies ()].
+Stop using when signs and symptoms (e.g., itch, rash, and redness) of atopic dermatitis resolve. If signs and symptoms do not improve within 8 weeks, patients should be re-examined by their healthcare provider [see Clinical Studies].
 Adult and Pediatric Patients 12 Years of Age and Older
 Do not use more than one 60 gram tube of OPZELURA per week or one 100 gram tube per 2 weeks.
 Pediatric Patients 2 to 11 Years of Age
@@ -50,7 +50,7 @@ Do not use more than one 60 gram tube of OPZELURA per 2 weeks.
 **2.2 Recommended Dosage and Administration for Nonsegmental Vitiligo.** OPZELURA is for topical use only. OPZELURA is not for ophthalmic, oral, or intravaginal use.
 Instruct patients to apply a thin layer of OPZELURA twice daily to affected areas of up to 10% body surface area.
 Do not use more than one 60 gram tube of OPZELURA per week or one 100 gram tube per 2 weeks.
-Satisfactory patient response may require treatment with OPZELURA for more than 24 weeks. If the patient does not find the repigmentation meaningful by 24 weeks, the patient should be re‑evaluated by the healthcare provider [see Clinical Studies ()].
+Satisfactory patient response may require treatment with OPZELURA for more than 24 weeks. If the patient does not find the repigmentation meaningful by 24 weeks, the patient should be re‑evaluated by the healthcare provider [see Clinical Studies].
 
 ## Dosage Forms and Strengths
 
@@ -125,10 +125,10 @@ In a pre-and post-natal development study in rats, pregnant animals were dosed w
 ## Use in Specific Populations > Pediatric Use
 
 Atopic Dermatitis
-The safety and effectiveness of OPZELURA for the topical short-term and non-continuous chronic treatment of mild to moderate atopic dermatitis have been established in non-immunocompromised pediatric patients ages 2 years and older whose disease is not adequately controlled with topical prescription therapies or when those therapies are not advisable. Use of OPZELURA in this age group is supported by evidence from adequate and well-controlled trials in adults and pediatric subjects ages 2 years and older with mild to moderate atopic dermatitis [see Clinical Studies ()]. Trials included 92 subjects 12 to 17 years of age and 130 subjects 2 to 11 years of age treated with OPZELURA.
-Application site reactions, pyrexia, and decreased white blood cell were reported more frequently in pediatric subjects ages 2 to 11 years compared to adults and pediatric subjects ages 12 years and older [see Adverse Reactions ()]. The safety and effectiveness of OPZELURA have not been established in pediatric patients younger than 2 years of age with atopic dermatitis.
+The safety and effectiveness of OPZELURA for the topical short-term and non-continuous chronic treatment of mild to moderate atopic dermatitis have been established in non-immunocompromised pediatric patients ages 2 years and older whose disease is not adequately controlled with topical prescription therapies or when those therapies are not advisable. Use of OPZELURA in this age group is supported by evidence from adequate and well-controlled trials in adults and pediatric subjects ages 2 years and older with mild to moderate atopic dermatitis [see Clinical Studies]. Trials included 92 subjects 12 to 17 years of age and 130 subjects 2 to 11 years of age treated with OPZELURA.
+Application site reactions, pyrexia, and decreased white blood cell were reported more frequently in pediatric subjects ages 2 to 11 years compared to adults and pediatric subjects ages 12 years and older [see Adverse Reactions]. The safety and effectiveness of OPZELURA have not been established in pediatric patients younger than 2 years of age with atopic dermatitis.
 Nonsegmental Vitiligo
-The safety and effectiveness of OPZELURA for the topical treatment of nonsegmental vitiligo have been established in pediatric patients ages 12 years and older. Use of OPZELURA in this age group is supported by evidence from TRuE-V1 and TRuE-V2, which included 55 subjects ages 12 to 17 years with nonsegmental vitiligo [see Clinical Studies ()].
+The safety and effectiveness of OPZELURA for the topical treatment of nonsegmental vitiligo have been established in pediatric patients ages 12 years and older. Use of OPZELURA in this age group is supported by evidence from TRuE-V1 and TRuE-V2, which included 55 subjects ages 12 to 17 years with nonsegmental vitiligo [see Clinical Studies].
 The safety and effectiveness of OPZELURA have not been established in pediatric patients younger than 12 years of age with nonsegmental vitiligo.
 Juvenile Animal Toxicity Data
 Oral administration of ruxolitinib to juvenile rats resulted in effects on growth and bone measures. When administered starting at postnatal day 7 (the equivalent of a human newborn) at doses of 1.5 to 75 mg/kg/day, evidence of fractures occurred at doses ≥ 30 mg/kg/day, and effects on body weight and other bone measures [e.g., bone mineral content, peripheral quantitative computed tomography, and x-ray analysis] occurred at doses ≥ 5 mg/kg/day. When administered starting at postnatal day 21 (the equivalent of a human 2-3 years of age) at doses of 5 to 60 mg/kg/day, effects on body weight and bone occurred at doses ≥ 15 mg/kg/day, which were considered adverse at 60 mg/kg/day. Males were more severely affected than females in all age groups, and effects were generally more severe when administration was initiated earlier in the postnatal period. These findings were observed at systemic exposures that are at least 45% the MRHD in pediatric subjects 2 to 11 years of age (the clinical systemic exposure from ruxolitinib cream, 1.5% applied twice daily to 35-50% atopic dermatitis-affected body surface area in pediatric subjects 2 to 11 years of age is used for the calculation of multiples of human exposure in this subsection).
@@ -136,7 +136,7 @@ Oral administration of ruxolitinib to juvenile rats resulted in effects on growt
 ## Use in Specific Populations > Geriatric Use
 
 Of the 1249 total subjects with atopic dermatitis in clinical trials with OPZELURA, 115 (9%) were 65 years of age and older. No clinically meaningful differences in safety or effectiveness were observed between subjects less than 65 years and subjects 65 years and older.
-Of the 831 total subjects enrolled with nonsegmental vitiligo in clinical trials with OPZELURA, 65 (8%) were 65 years of age and older [see Clinical Studies ()]. Clinical trials of OPZELURA in subjects with nonsegmental vitiligo did not include sufficient numbers of subjects 65 years of age and older to determine whether they respond differently from younger adult subjects.
+Of the 831 total subjects enrolled with nonsegmental vitiligo in clinical trials with OPZELURA, 65 (8%) were 65 years of age and older [see Clinical Studies]. Clinical trials of OPZELURA in subjects with nonsegmental vitiligo did not include sufficient numbers of subjects 65 years of age and older to determine whether they respond differently from younger adult subjects.
 
 ## Description
 

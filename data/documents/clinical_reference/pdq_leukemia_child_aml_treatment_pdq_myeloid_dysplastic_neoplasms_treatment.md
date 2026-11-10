@@ -191,14 +191,14 @@ Evidence (HSCT):
   - Patients with refractory anemia or RAEB had a lower remission rate (45%). Patients with RAEB-T (69%) or AML with a history of MDS (81%) had similar remission rates compared with those with de novo AML (77%).
   - The 6-year survival rates were lower for those with refractory anemia or RAEB (28%) and RAEB-T (30%).
   - Patients with AML and antecedent MDS had a similar outcome to those with de novo AML (survival rates, 50% vs. 45%, respectively).
-  - Allogeneic HSCT appeared to improve survival (P =.08).
+  - Allogeneic HSCT appeared to improve survival (P = .08).
 - Based on the results of the EWOG-MDS 98 study, HSCT was verified as an important therapeutic approach necessary to achieve prolonged survival. For many patients, HSCT is the sole therapy received. Children with RAEB (n = 53), RAEB-T (n = 29), and myelodysplasia-related AML (n = 15) were treated with an HSCT from various sources (related and unrelated) using the preparative regimen of busulfan, cyclophosphamide, and melphalan. Among this group, 73 were treated without the use of intensive therapy before the HSCT preparative regimen.
   - Children with a diagnosis of RAEB and RAEB-T had equivalent event-free survival (EFS) rates of 63% (95% confidence interval [CI], 49%–77%) and 64% (95% CI, 46%–82%), respectively.
   - For those with a morphological marrow blast percentage before HSCT of less than 5%, 5% to 20%, or 20% or higher, the EFS rates were 62% (95% CI, 41%–83%), 65% (95% CI, 50%–80%) and 45% (95% CI, 23%–67%), respectively.
   - In the entire cohort (n = 97), patients who received low-dose therapy or no therapy before the preparative regimen (n = 73) had similar EFS rates compared with those who received prior intensive chemotherapy (58% [95% CI, 46%–70%] vs. 62% [95% CI, 42%–82%]).
   - The outcomes of patients who received unrelated donor cells were like the outcomes of patients who received matched-family donor cells.
 - A single-institution retrospective analysis reported on 37 consecutive children with various types of MDS who underwent HSCT using various donor types. Some patients were treated with pre-HSCT chemotherapy (n = 7).
-  - In multivariate analysis, improved DFS was associated with avoiding pre-HSCT chemotherapy (relative risk [RR], 0.30; P =.03) and a shorter interval (<140 days) between diagnosis and HSCT (RR, 0.27; P =.02).
+  - In multivariate analysis, improved DFS was associated with avoiding pre-HSCT chemotherapy (relative risk [RR], 0.30; P = .03) and a shorter interval (<140 days) between diagnosis and HSCT (RR, 0.27; P = .02).
   - In the 16 children who did not receive pre-HSCT chemotherapy and underwent transplant fewer than 140 days from diagnosis, the 3-year overall survival (OS) and DFS rates were both 80% (95% CI, 51%–93%).
 
 When analyzing these results, it is important to consider that the subtype RAEB-T is likely to represent patients with overt AML, while refractory anemia and RAEB represents MDS. The World Health Organization classification has omitted the category of RAEB-T, concluding that it is essentially AML.

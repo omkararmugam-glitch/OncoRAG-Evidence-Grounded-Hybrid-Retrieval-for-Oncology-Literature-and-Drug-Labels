@@ -26,7 +26,7 @@ In this work, we comprehensively analyzed a retrospective cohort to determine wh
 
 A total of 31 patients were included in the analysis, spanning 195 person-years of follow-up; patients were followed for a mean of 6.3 years. Patient characteristics and treatment details are summarized in.
 
-**Iodine avidity.** Tumor-to-normal ratios varied widely, ranging from 1 to 3,000 (median: 20; geometric mean: 207). In 42% of patients (13/31), no distinct iodine uptake was observed (defined in this work as ratios below 4, five-fold lower than the median value), indicating low or no iodine avidity. The tumor-to-normal ratio data are included in,, and.
+**Iodine avidity.** Tumor-to-normal ratios varied widely, ranging from 1 to 3,000 (median: 20; geometric mean: 207). In 42% of patients (13/31), no distinct iodine uptake was observed (defined in this work as ratios below 4, five-fold lower than the median value), indicating low or no iodine avidity. The tumor-to-normal ratio data are included in, and.
 
 Comparison of scintigraphy signal tumor-to-normal ratios with detailed dosimetric analysis using SPECT/CT in the six patients for whom it was available showed excellent agreement (see Fig. S1 of the). This supported the relevance of tumor-to-normal ratios as a proxy for absorbed dose, and tumor-to-normal ratios were used in all subsequent analyses.
 

@@ -218,7 +218,7 @@ Evidence (referral to a specialized sarcoma treatment center):
   - The local recurrence rate was 45% (35 of 78 patients) in patients who were not referred.
   - The local recurrence rate was 24% (24 of 102 patients) in patients who were referred after initial surgery or incisional biopsy.
   - The local recurrence rate was 18% (36 of 195 patients) in patients who were referred before any surgical procedure.
-  - Local recurrence rates in patients with resected tumors were higher in those who were not referred (for the primary tumor) to the specialized center (P =.0001 for the difference between those not referred vs. those referred before any surgical procedure).
+  - Local recurrence rates in patients with resected tumors were higher in those who were not referred (for the primary tumor) to the specialized center (P = .0001 for the difference between those not referred vs. those referred before any surgical procedure).
   - There were no statistically significant differences in death from sarcoma among the groups.
 - A British study of 260 patients with soft tissue sarcoma diagnosed within a 3-year period reported the following results:
   - Thirty-seven percent of the patients had most of their treatment at a specialized center.
@@ -443,9 +443,9 @@ There is some evidence that the addition of ifosfamide (with mesna) to doxorubic
 Evidence (doxorubicin and ifosfamide vs. doxorubicin alone):
 
 - A randomized study (NCT00061984) assessed whether dose intensification of doxorubicin and ifosfamide improved the survival of patients with advanced soft tissue sarcoma compared with doxorubicin alone.(Level of evidence A1) In this study, patients were randomly assigned to receive doxorubicin (n = 228) or doxorubicin and ifosfamide (n = 227). The median follow-up was 56 months (interquartile range [IQR], 31–77 months) in the doxorubicin-only group and 59 months (IQR, 36–72 months) in the combination group.
-  - There was no significant difference in OS between groups: the median OS was 12.8 months (95.5% confidence interval [CI], 10.5–14.3) in the doxorubicin-alone group versus 14.3 months (range, 12.5–16.5) in the doxorubicin and ifosfamide group (hazard ratio [HR], 0.83; 95.5% CI, 0.67–1.03; stratified log-rank test P =.076).
-  - Median PFS was significantly higher for the doxorubicin and ifosfamide group (7.4 months; 95% CI, 6.6–8.3) than for the doxorubicin-alone group (4.6 months; range, 2.9–5.6) (HR, 0.74; 95% CI, 0.60–0.90; stratified log-rank test P =.003).
-  - More patients in the doxorubicin and ifosfamide group had an overall response (60 of 227 patients [26%]) than did patients in the doxorubicin-alone group (31 of 228 patients [14%]) (P <.0006).
+  - There was no significant difference in OS between groups: the median OS was 12.8 months (95.5% confidence interval [CI], 10.5–14.3) in the doxorubicin-alone group versus 14.3 months (range, 12.5–16.5) in the doxorubicin and ifosfamide group (hazard ratio [HR], 0.83; 95.5% CI, 0.67–1.03; stratified log-rank test P = .076).
+  - Median PFS was significantly higher for the doxorubicin and ifosfamide group (7.4 months; 95% CI, 6.6–8.3) than for the doxorubicin-alone group (4.6 months; range, 2.9–5.6) (HR, 0.74; 95% CI, 0.60–0.90; stratified log-rank test P = .003).
+  - More patients in the doxorubicin and ifosfamide group had an overall response (60 of 227 patients [26%]) than did patients in the doxorubicin-alone group (31 of 228 patients [14%]) (P < .0006).
   - The most common grade 3 and 4 toxic effects were all more common with doxorubicin and ifosfamide (n = 224) than with doxorubicin alone (n = 223), and included leukopenia (43% vs. 18%), neutropenia (42% vs. 37%), febrile neutropenia (46% vs. 13%), anemia (35% vs. 5%), and thrombocytopenia (33% vs. <1%).
 
 Evidence (doxorubicin and trabectedin vs. doxorubicin alone in leiomyosarcoma):
@@ -457,7 +457,7 @@ Evidence (doxorubicin and trabectedin vs. doxorubicin alone in leiomyosarcoma):
     - Only patients in the doxorubicin-plus-trabectedin group without progression after six cycles were eligible to receive maintenance trabectedin. The median number of maintenance cycles of trabectedin received was 10.5. However, a total of 17 patients (23%) in the combination group did not receive maintenance therapy.
     - In the doxorubicin-alone group, 22% of patients had disease progression during the first six cycles. In the same group, 37% of patients received trabectedin as their second-line treatment, and 23% of patients received trabectedin as third-line therapy or beyond.
     - Surgery was performed in 20% of patients in the combination group and 8% of patients in the doxorubicin-alone group. This treatment could bias PFS and OS results.
-  - Grade 3 and 4 adverse events, including neutropenia, anemia, thrombocytopenia, and febrile neutropenia, were more common in the doxorubicin-plus-trabectedin group (97%) than in the doxorubicin-alone group (56%) (P <.001). In addition, grade 3 and 4 liver toxicity was more common in the combination group (46%), compared with the doxorubicin-alone group (3%).
+  - Grade 3 and 4 adverse events, including neutropenia, anemia, thrombocytopenia, and febrile neutropenia, were more common in the doxorubicin-plus-trabectedin group (97%) than in the doxorubicin-alone group (56%) (P < .001). In addition, grade 3 and 4 liver toxicity was more common in the combination group (46%), compared with the doxorubicin-alone group (3%).
 
 **Histology-specific targeted or immunotherapy treatment.**
 
@@ -483,9 +483,9 @@ Table notes: ALK = anaplastic lymphoma kinase; mTOR = mammalian target of rapamy
 Evidence (nirogacestat vs. placebo):
 
 - A phase III placebo-controlled trial (NCT03785964) included adults with progressing desmoid tumors who had either not received prior therapy or whose disease was refractory to prior therapy. Patients were stratified according to tumor location (intra-abdominal vs. extra-abdominal). Patients were randomly assigned to receive either oral nirogacestat (150 mg twice daily) or placebo (twice daily). A total of 142 patients were assigned (70 to the nirogacestat group and 72 to the placebo group) across 37 sites in the United States, Canada, and Europe. Thirty-seven patients in each group were women of childbearing potential. A total of 110 patients (77%) had previously undergone systemic therapy, radiation therapy, or surgery. The median follow-up was 15.9 months.
-  - The median PFS could not be estimated in the nirogacestat group (due to a low number of events) and was 15.1 months in the placebo group. The risk of disease progression or death was 71% lower in the nirogacestat group (HR, 0.29; 95% CI, 0.15–0.55; P <.001).(Level of evidence B1)
-  - The objective response rate was 41% in the nirogacestat group and 8% in the placebo group (P <.001). Complete responses occurred in 7% of patients in the nirogacestat group and 0% of patients in the placebo group.
-  - Several patient-reported outcome measures were collected and assessed, including: Compared with patients in the placebo group, patients in the nirogacestat group had significantly improved scores across all assessments (P <.001).
+  - The median PFS could not be estimated in the nirogacestat group (due to a low number of events) and was 15.1 months in the placebo group. The risk of disease progression or death was 71% lower in the nirogacestat group (HR, 0.29; 95% CI, 0.15–0.55; P < .001).(Level of evidence B1)
+  - The objective response rate was 41% in the nirogacestat group and 8% in the placebo group (P < .001). Complete responses occurred in 7% of patients in the nirogacestat group and 0% of patients in the placebo group.
+  - Several patient-reported outcome measures were collected and assessed, including: Compared with patients in the placebo group, patients in the nirogacestat group had significantly improved scores across all assessments (P < .001).
     - Brief Pain Inventory-Short Form.
     - GOunder/Desmoid Tumor Research Foundation DEsmoid Symptom/Impact Scale (GODDESS) (comprising the Desmoid Tumor Impact Scale physical functioning domain score and the Desmoid Tumor Symptom Scale).
     - European Organisation for Research and Treatment of Cancer Quality of Life Questionnaire (EORTC QLQ-C30) scales for global health status-quality of life, physical functioning, and role functioning.

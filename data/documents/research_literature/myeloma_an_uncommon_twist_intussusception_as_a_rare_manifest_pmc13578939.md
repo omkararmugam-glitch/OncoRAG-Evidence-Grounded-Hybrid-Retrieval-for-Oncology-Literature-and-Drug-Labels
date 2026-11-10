@@ -44,7 +44,7 @@ The management of adult intussusception typically involves surgical intervention
 
 The role of corticosteroids in this case warrants a specific discussion. High-dose dexamethasone was administered preoperatively under haematology guidance, with the rationale of reducing the tumour burden and peritumoral oedema to alleviate mechanical obstruction—a strategy supported in systemic MM. However, the evidence for corticosteroids reducing the size of a discrete extramedullary plasmacytoma causing mechanical obstruction is limited, and in this case, the obstruction did not resolve despite 3 days of steroid therapy. This aligns with the emerging literature suggesting that extramedullary disease may behave more aggressively and respond less predictably to systemic agents than intramedullary disease. Beyond their oncological role, corticosteroids present additional surgical considerations: they can blunt systemic inflammatory responses, potentially masking classic signs of abdominal pathology such as peritonism or fever, and immunosuppression increases the risk of post-operative infection and may impair anastomotic healing. These factors reinforce the importance of early operative decision-making rather than prolonged conservative trials in this patient population.
 
-As the demographic of emergency general surgery continues to shift—with an increasing number of oncology patients presenting with complex comorbidities—clinicians must maintain a high index of suspicion and a lower threshold for imaging and intervention. A review of the literature, conducted through searches of PubMed, Embase and Web of Science, reveals that only a limited number of cases have documented small bowel intussusception secondary to extramedullary plasmacytoma. The earliest report was published in 1986 by Hill and Yudelman,, describing the first documented case of intussusception in a patient with MM. Subsequent reports have echoed this observation in both relapsed and active myeloma patients [–]. Across these cases, the consistent identification of a plasmacytoma as the pathological lead point reinforces the importance of considering this rare but significant aetiology in myeloma patients presenting with vague or non-specific abdominal symptoms. With the advent of more effective chemotherapeutic agents, overall survival in MM has significantly improved; consequently, the incidence of delayed or atypical presentations—such as small bowel obstruction from secondary extramedullary plasmacytoma—is expected to rise. Recognition of these rare manifestations is becoming increasingly relevant to the general surgeon, who may be the first clinician to encounter such cases in the acute setting.
+As the demographic of emergency general surgery continues to shift—with an increasing number of oncology patients presenting with complex comorbidities—clinicians must maintain a high index of suspicion and a lower threshold for imaging and intervention. A review of the literature, conducted through searches of PubMed, Embase and Web of Science, reveals that only a limited number of cases have documented small bowel intussusception secondary to extramedullary plasmacytoma. The earliest report was published in 1986 by Hill and Yudelman, describing the first documented case of intussusception in a patient with MM. Subsequent reports have echoed this observation in both relapsed and active myeloma patients. Across these cases, the consistent identification of a plasmacytoma as the pathological lead point reinforces the importance of considering this rare but significant aetiology in myeloma patients presenting with vague or non-specific abdominal symptoms. With the advent of more effective chemotherapeutic agents, overall survival in MM has significantly improved; consequently, the incidence of delayed or atypical presentations—such as small bowel obstruction from secondary extramedullary plasmacytoma—is expected to rise. Recognition of these rare manifestations is becoming increasingly relevant to the general surgeon, who may be the first clinician to encounter such cases in the acute setting.
 
 ## Conclusions
 
@@ -52,15 +52,4 @@ This case illustrates a rare but important cause of small bowel obstruction in p
 
 ## Body
 
-E., Quinn, 
-
-A., Edwards Murphy, 
-
-W., Duggan, 
-
-P., DelaHarpe Golden, 
-
-D., Kavanagh, 
-An Uncommon Twist: Intussusception as a Rare Manifestation of Extramedullary Myeloma, 
-Case Reports in Surgery, 2026, 1872149, 5 pages, 2026. 
-10.1155/cris/1872149
+E. Quinn, A. Edwards Murphy, W. Duggan, P. DelaHarpe Golden, D. Kavanagh, An Uncommon Twist: Intussusception as a Rare Manifestation of Extramedullary Myeloma, Case Reports in Surgery, 2026, 1872149, 5 pages, 2026. 10.1155/cris/1872149

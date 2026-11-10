@@ -48,7 +48,7 @@ MESNEX tablets: 400 mg film-coated tablets with functional score
 
 ## Contraindications
 
-MESNEX is contraindicated in patients known to be hypersensitive to MESNEX or to any of the excipients [].
+MESNEX is contraindicated in patients known to be hypersensitive to MESNEX or to any of the excipients.
 
 ## Warnings and Precautions
 
@@ -56,7 +56,7 @@ MESNEX is contraindicated in patients known to be hypersensitive to MESNEX or to
 
 **5.2 Dermatologic Toxicity.** Drug rash with eosinophilia and systemic symptoms and bullous and ulcerative skin and mucosal reactions, consistent with Stevens-Johnson syndrome or toxic epidermal necrolysis have occurred. MESNEX may cause skin and mucosal reactions characterized by urticaria, rash, erythema, pruritus, burning sensation, angioedema, periorbital edema, flushing and stomatitis. These reactions may occur with the first exposure or after several months of exposure. Discontinue MESNEX and provide supportive care.
 
-**5.3 Benzyl Alcohol Toxicity.** Benzyl alcohol, a preservative in MESNEX, has been associated with serious adverse reactions and death (including gasping syndrome) in neonates, premature, and low-birth weight infants. The minimum amount of benzyl alcohol at which toxicity may occur is not known. Consider the combined daily metabolic load of benzyl alcohol from all sources when prescribing MESNEX (10.4 mg benzyl alcohol per mL). Neonates, premature, and low-birth weight infants, as well as patients receiving high dosages, may be more likely to develop toxicity. Monitor patients for signs or symptoms of toxicity. Avoid use in neonates, premature, and low-birth weight infants [].
+**5.3 Benzyl Alcohol Toxicity.** Benzyl alcohol, a preservative in MESNEX, has been associated with serious adverse reactions and death (including gasping syndrome) in neonates, premature, and low-birth weight infants. The minimum amount of benzyl alcohol at which toxicity may occur is not known. Consider the combined daily metabolic load of benzyl alcohol from all sources when prescribing MESNEX (10.4 mg benzyl alcohol per mL). Neonates, premature, and low-birth weight infants, as well as patients receiving high dosages, may be more likely to develop toxicity. Monitor patients for signs or symptoms of toxicity. Avoid use in neonates, premature, and low-birth weight infants.
 
 **5.4 Laboratory Test Interferences.** False-Positive Urine Tests for Ketone Bodies
 A false positive test for urinary ketones may arise in patients treated with MESNEX when using nitroprusside sodium-based urine tests (including dipstick tests). The addition of glacial acetic acid can be used to differentiate between a false positive result (cherry-red color that fades) and a true positive result (red-violet color that intensifies).
@@ -70,11 +70,11 @@ MESNEX may cause false-positive reactions in Tillman’s reagent-based urine scr
 ## Adverse Reactions
 
 The following are discussed in more detail in other sections of the labeling.
-Hypersensitivity Reactions []
-Dermatological Toxicity []
-Benzyl AlcoholToxicity []
-Laboratory Test Interferences []
-Use in Patients with a History of Adverse Reactions to Thiol Compounds []
+Hypersensitivity Reactions
+Dermatological Toxicity
+Benzyl AlcoholToxicity
+Laboratory Test Interferences
+Use in Patients with a History of Adverse Reactions to Thiol Compounds
 
 **6.1 Clinical Trials Experience.** Because clinical trials are conducted under widely varying conditions, adverse reaction rates observed in the clinical trials of a drug cannot be directly compared to rates in the clinical trials of another drug and may not reflect the rates observed in practice.
 MESNEX adverse reaction data are available from four Phase 1 studies in which single intravenous doses of 600-1200 mg MESNEX Injection without concurrent chemotherapy were administered to a total of 53 healthy volunteers and single oral doses of 600-2400 mg of MESNEX Tablets were administered to a total of 82 healthy volunteers. The most frequently reported side effects (observed in two or more healthy volunteers) for healthy volunteers receiving single doses of MESNEX Injection alone were headache, injection site reactions, flushing, dizziness, nausea, vomiting, somnolence, diarrhea, anorexia, fever, pharyngitis, hyperesthesia, influenza-like symptoms, and coughing. In two Phase 1 multiple-dose studies where healthy volunteers received MESNEX Tablets alone or intravenous MESNEX followed by repeated doses of MESNEX Tablets, flatulence and rhinitis were reported. In addition, constipation was reported by healthy volunteers who had received repeated doses of intravenous MESNEX.
@@ -110,7 +110,7 @@ It is not known whether mesna or dimesna is excreted in human milk. Benzyl alcoh
 
 ## Use in Specific Populations > Pediatric Use
 
-Safety and effectiveness of MESNEX in pediatric patients have not been established. MESNEX contains benzyl alcohol (10.4 mg benzyl alcohol per mL) which has been associated with serious adverse reactions and death in pediatric patients. The "gasping syndrome," (characterized by central nervous system depression, metabolic acidosis and gasping respirations) has been associated with benzyl alcohol dosages >99 mg/kg/day in neonates, premature, and low-birth weight infants. Additional symptoms may include gradual neurological deterioration, seizures, intracranial hemorrhage, hematologic abnormalities, skin breakdown, hepatic and renal failure, hypotension, bradycardia, and cardiovascular collapse. The minimum amount of benzyl alcohol at which toxicity may occur is not known. Neonates, premature, and low-birth weight infants, as well as patients receiving high dosages, may be more likely to develop toxicity. Practitioners administering this and other medications containing benzyl alcohol should consider the combined daily metabolic load of benzyl alcohol from all sources [].
+Safety and effectiveness of MESNEX in pediatric patients have not been established. MESNEX contains benzyl alcohol (10.4 mg benzyl alcohol per mL) which has been associated with serious adverse reactions and death in pediatric patients. The "gasping syndrome," (characterized by central nervous system depression, metabolic acidosis and gasping respirations) has been associated with benzyl alcohol dosages >99 mg/kg/day in neonates, premature, and low-birth weight infants. Additional symptoms may include gradual neurological deterioration, seizures, intracranial hemorrhage, hematologic abnormalities, skin breakdown, hepatic and renal failure, hypotension, bradycardia, and cardiovascular collapse. The minimum amount of benzyl alcohol at which toxicity may occur is not known. Neonates, premature, and low-birth weight infants, as well as patients receiving high dosages, may be more likely to develop toxicity. Practitioners administering this and other medications containing benzyl alcohol should consider the combined daily metabolic load of benzyl alcohol from all sources.
 
 ## Use in Specific Populations > Geriatric Use
 
@@ -159,11 +159,11 @@ No studies on male or female fertility were conducted. No signs of male or femal
 
 ## Patient Counseling Information
 
-Advise the patient to discontinue MESNEX and seek immediate medical attention if any signs or symptoms of a hypersensitivity reaction, including systemic anaphylactic reactions occur [].
-Advise the patient to take MESNEX at the exact time and in the exact amount as prescribed. Advise the patient to contact their healthcare provider if they vomit within 2 hours of taking oral MESNEX, or if they miss a dose of oral MESNEX [].
-MESNEX does not prevent hemorrhagic cystitis in all patients nor does it prevent or alleviate any of the other adverse reactions or toxicities associated with ifosfamide. Advise the patient to report to their healthcare provider if his/her urine has turned a pink or red color [].
-Advise the patient to drink 1 to 2 liters of fluid each day during MESNEX therapy [].
-Advise the patient that Stevens-Johnson syndrome, toxic epidermal necrolysis, and drug rash with eosinophilia and systemic symptoms and bullous and ulcerative skin and mucosal reactions have occurred with MESNEX. Advise the patient to report to their healthcare provider if signs and symptoms of these syndromes occur [].
+Advise the patient to discontinue MESNEX and seek immediate medical attention if any signs or symptoms of a hypersensitivity reaction, including systemic anaphylactic reactions occur.
+Advise the patient to take MESNEX at the exact time and in the exact amount as prescribed. Advise the patient to contact their healthcare provider if they vomit within 2 hours of taking oral MESNEX, or if they miss a dose of oral MESNEX.
+MESNEX does not prevent hemorrhagic cystitis in all patients nor does it prevent or alleviate any of the other adverse reactions or toxicities associated with ifosfamide. Advise the patient to report to their healthcare provider if his/her urine has turned a pink or red color.
+Advise the patient to drink 1 to 2 liters of fluid each day during MESNEX therapy.
+Advise the patient that Stevens-Johnson syndrome, toxic epidermal necrolysis, and drug rash with eosinophilia and systemic symptoms and bullous and ulcerative skin and mucosal reactions have occurred with MESNEX. Advise the patient to report to their healthcare provider if signs and symptoms of these syndromes occur.
 MESNEX (mesna) injection manufactured by:
 MESNEX (mesna) tablets manufactured for:
 Baxter Healthcare Corporation

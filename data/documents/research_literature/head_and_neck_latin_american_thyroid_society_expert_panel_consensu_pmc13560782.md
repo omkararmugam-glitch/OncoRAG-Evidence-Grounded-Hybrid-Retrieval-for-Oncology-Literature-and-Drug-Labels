@@ -30,8 +30,7 @@ challenges in the management of rare diseases. For ATC, effective treatment also
 requires a swift diagnosis and timely access to appropriate diagnostic and
 therapeutic interventions. These challenges are further intensified in
 resource-constrained countries, where patients often face multiple overlapping
-barriers, including socio-cultural factors and fragile healthcare systems
-(–).
+barriers, including socio-cultural factors and fragile healthcare systems.
 
 **Key challenges in the management of ATC in Latin America.** Addressing such inequities underscores the importance of developing
 context-sensitive recommendations that target both clinical and systemic gaps.
@@ -87,8 +86,7 @@ develops from DTC remain poorly understood, and the distinct treatment
 modalities for DTC and ATC further add to this complexity.
 
 Management of concomitant ATC and DTC remains poorly defined, given the scarcity
-of evidence and the limited guidance provided in major published guidelines
-(,–). Because differentiated features
+of evidence and the limited guidance provided in major published guidelines. Because differentiated features
 characteristic of follicular cells and DTC, including expression of the
 thyroid-stimulating hormone receptor and the sodium-iodide symporter, are absent
 in ATC, TSH suppression is not indicated, and radioactive iodine is ineffective
@@ -107,9 +105,9 @@ themselves do not carry prognostic or therapeutic significance. The differential
 diagnosis includes other primary thyroid malignancies, high-grade lymphomas,
 melanomas, sarcomas, and, less commonly, metastases.
 
-A broad IHC panel is crucial to distinguish ATC from its mimickers (,–). In many cases, the most compelling evidence for ATC comes
+A broad IHC panel is crucial to distinguish ATC from its mimickers. In many cases, the most compelling evidence for ATC comes
 from the lack of expression of markers that would otherwise support other
-diagnostic possibilities. Cytokeratins (e.g., AE1/AE3, CK7, and CK8/18) are
+diagnostic possibilities. Cytokeratins (e.g. AE1/AE3, CK7, and CK8/18) are
 positive in approximately 75% of cases. However, the absence of cytokeratin
 expression does not exclude ATC. The thyroid lineage marker PAX8 is positive, at least
 focally, in 40–60% of cases. Its expression can support a diagnosis of follicular
@@ -154,7 +152,7 @@ remainder can be allocated to cell block preparation. To optimize the quality of
 the cell block for IHC, some dedicated passes should be performed specifically
 for this purpose. Whenever feasible, a CNB should be performed concurrently with
 the FNA. This approach provides complementary tissue for histological diagnosis
-and ancillary studies, including comprehensive genomic testing (e.g., DNA- or
+and ancillary studies, including comprehensive genomic testing (e.g. DNA- or
 RNA-based next-generation sequencing [NGS] panels).
 
 As with FNA, CNB samples may be nondiagnostic if only fibrotic or necrotic tissue
@@ -188,7 +186,7 @@ can be grouped into early mutations, driver events activating the
 mitogen-activated protein kinase (MAPK) and PI3K/AKT pathways, which are also
 commonly found in DTC, and late mutations, such as TERT
 promoter and TP53 mutations, which play a critical role in
-anaplastic transformation (,–).
+anaplastic transformation.
 
 Although the BRAF V600E mutation is one of the most frequent
 early alterations identified in ATC,
@@ -198,7 +196,7 @@ RAS mutations are associated with poorer survival outcomes. While
 the BRAF V600E mutation represents the most prevalent and
 clinically actionable MAPK driver, other MAPK-related fusions, including
 RET, ALK, and NTRK, are also clinically
-actionable when detected (,,,–).
+actionable when detected.
 
 Alterations in tumor suppressor genes and components of the PI3K/AKT/mTOR
 signaling pathway are more frequently observed in ATC than in PTC, contributing
@@ -259,7 +257,7 @@ information, along with support to weigh the risks and benefits of available
 options. Realistic expectations
 should be established, and patient preferences regarding the extent of
 aggressive interventions must be discussed and respected. In the context of
-advanced disease, certain therapies (e.g., chemotherapy) may reduce quality of
+advanced disease, certain therapies (e.g. chemotherapy) may reduce quality of
 life and increase healthcare costs without improving survival.
 
 Early discussions are therefore essential, covering topics such as airway
@@ -278,11 +276,11 @@ scores.** Given the aggressive nature of ATC, comprehensive imaging is essential
 accurately defining disease extent and guiding management. Several imaging
 modalities may be used depending on availability. Local invasion is almost
 universal and must be carefully characterized for treatment planning. Distant metastases are present in up to 50%
-of patients, most commonly involving the lungs, bones, and brain (–).
+of patients, most commonly involving the lungs, bones, and brain.
 
 Cross-sectional imaging of the neck, using CT or MRI, assesses the local extent
 of the tumor and its invasion into adjacent structures, which is essential for
-surgical planning and evaluating resectability (,,–).
+surgical planning and evaluating resectability.
 An 18F-FDG PET/CT scan provides a detailed assessment of both local
 and distant disease involvement. It is particularly effective in detecting
 metastases that might be missed by other imaging techniques, significantly
@@ -294,7 +292,7 @@ frequently delayed due to health system–related barriers. In settings where an
 18F-FDG PET/CT is inaccessible, a contrast-enhanced CT or MRI of
 the neck, chest, abdomen, and pelvis represents a practical alternative, given
 its broader availability.
-Additionally, if bone metastases are detected, further evaluation (e.g., a spine
+Additionally, if bone metastases are detected, further evaluation (e.g. a spine
 MRI in the case of vertebral metastases) is advised to characterize the lesions
 more thoroughly.
 
@@ -302,7 +300,7 @@ With brain metastases present in up to 5% of cases, the utility of universal
 brain imaging remains debated. Nevertheless, given its potential to influence
 management, brain imaging is advised at diagnosis for all patients and is
 mandatory in the presence of symptoms suggestive of neurological involvement
-(e.g., headaches or neurological deficits). MRI is preferred over CT due to its
+(e.g. headaches or neurological deficits). MRI is preferred over CT due to its
 greater sensitivity for detecting brain metastases.
 
 In ATC, the risk of laryngeal nerve involvement and subsequent vocal cord
@@ -343,7 +341,7 @@ metastatic disease and are fit for major surgery. Surgery should be performed
 only when complete macroscopic tumor removal is feasible and an R0 or, at most,
 R1 resection is realistically achievable. Debulking (R2) resections provide no
 survival benefit, significantly increase morbidity, and may delay the initiation
-of systemic therapy (,–).
+of systemic therapy.
 
 Tumors invading the prevertebral fascia, brachial plexus, neck or mediastinal
 vessels, or requiring non-reconstructable tracheal or esophageal resection are

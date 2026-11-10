@@ -199,7 +199,7 @@ Neoplastic Diseases
 Products containing folic acid or its derivatives may decrease the clinical effectiveness of methotrexate. Avoid use of products containing folic acid or folinic acid unless clinically indicated.
 
 Non-neoplastic Diseases
-Folate deficiency may increase methotrexate adverse reactions. Administer folic acid or folinic acid to patients with rheumatoid arthritis, pJIA, and psoriasis [see,,
+Folate deficiency may increase methotrexate adverse reactions. Administer folic acid or folinic acid to patients with rheumatoid arthritis, pJIA, and psoriasis [see,
 
 **5.13 Secondary Malignancies.** Secondary malignancies can occur at all dose levels of methotrexate. In some cases, lymphoproliferative disease that occurred during therapy with low-dose methotrexate regressed completely following withdrawal of methotrexate. If lymphoproliferative disease occurs, discontinue Methotrexate Injection and institute appropriate treatment if lymphoma does not regress.
 

@@ -230,4 +230,4 @@ Fertility and early embryonic development studies have not been conducted with t
 
 ## Patient Counseling Information
 
-Advise the patient to read the FDA-approved patient labeling ().
+Advise the patient to read the FDA-approved patient labeling.

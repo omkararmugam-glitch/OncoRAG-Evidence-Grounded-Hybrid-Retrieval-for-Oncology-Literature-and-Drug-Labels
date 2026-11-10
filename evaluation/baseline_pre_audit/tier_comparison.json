@@ -1,0 +1,173 @@
+{
+  "k": 5,
+  "per_tier": {
+    "patient_facing|bm25": {
+      "recall": 1.0,
+      "precision": 0.6444444444444445,
+      "mrr": 0.898148148148148
+    },
+    "patient_facing|vector": {
+      "recall": 1.0,
+      "precision": 0.8,
+      "mrr": 1.0
+    },
+    "patient_facing|hybrid": {
+      "recall": 1.0,
+      "precision": 0.7666666666666667,
+      "mrr": 0.9722222222222222
+    },
+    "patient_facing|hybrid_rerank": {
+      "recall": 1.0,
+      "precision": 0.7000000000000001,
+      "mrr": 0.9444444444444444
+    },
+    "clinical_reference|bm25": {
+      "recall": 1.0,
+      "precision": 0.5263157894736843,
+      "mrr": 0.9078947368421053
+    },
+    "clinical_reference|vector": {
+      "recall": 1.0,
+      "precision": 0.9157894736842106,
+      "mrr": 1.0
+    },
+    "clinical_reference|hybrid": {
+      "recall": 1.0,
+      "precision": 0.7999999999999999,
+      "mrr": 1.0
+    },
+    "clinical_reference|hybrid_rerank": {
+      "recall": 1.0,
+      "precision": 0.863157894736842,
+      "mrr": 1.0
+    },
+    "wikipedia_general|bm25": {
+      "recall": 1.0,
+      "precision": 0.7833333333333333,
+      "mrr": 0.9375
+    },
+    "wikipedia_general|vector": {
+      "recall": 1.0,
+      "precision": 0.8833333333333333,
+      "mrr": 1.0
+    },
+    "wikipedia_general|hybrid": {
+      "recall": 1.0,
+      "precision": 0.8666666666666667,
+      "mrr": 0.9583333333333334
+    },
+    "wikipedia_general|hybrid_rerank": {
+      "recall": 1.0,
+      "precision": 0.85,
+      "mrr": 0.9583333333333334
+    },
+    "cross_tier|bm25": {
+      "recall": 0.85,
+      "precision": 0.72,
+      "mrr": 0.95
+    },
+    "cross_tier|vector": {
+      "recall": 0.85,
+      "precision": 0.9399999999999998,
+      "mrr": 1.0
+    },
+    "cross_tier|hybrid": {
+      "recall": 0.85,
+      "precision": 0.9399999999999998,
+      "mrr": 1.0
+    },
+    "cross_tier|hybrid_rerank": {
+      "recall": 0.9,
+      "precision": 0.8800000000000001,
+      "mrr": 0.95
+    }
+  },
+  "attribution": {
+    "patient_facing": {
+      "n": 18,
+      "bm25_hit_rate": 1.0,
+      "vector_hit_rate": 1.0,
+      "bm25_only": 0,
+      "vector_only": 0,
+      "both": 18,
+      "bm25_mean_rank": 1.2777777777777777,
+      "vector_mean_rank": 1.0
+    },
+    "clinical_reference": {
+      "n": 19,
+      "bm25_hit_rate": 1.0,
+      "vector_hit_rate": 1.0,
+      "bm25_only": 0,
+      "vector_only": 0,
+      "both": 19,
+      "bm25_mean_rank": 1.263157894736842,
+      "vector_mean_rank": 1.0
+    },
+    "wikipedia_general": {
+      "n": 12,
+      "bm25_hit_rate": 1.0,
+      "vector_hit_rate": 1.0,
+      "bm25_only": 0,
+      "vector_only": 0,
+      "both": 12,
+      "bm25_mean_rank": 1.25,
+      "vector_mean_rank": 1.0
+    },
+    "cross_tier": {
+      "n": 10,
+      "bm25_hit_rate": 1.0,
+      "vector_hit_rate": 1.0,
+      "bm25_only": 0,
+      "vector_only": 0,
+      "both": 10,
+      "bm25_mean_rank": 1.1,
+      "vector_mean_rank": 1.0
+    }
+  },
+  "relevant_chunk_ranking": {
+    "patient_facing": {
+      "relevant_chunks": 123,
+      "bm25_ranked_higher": 28,
+      "vector_ranked_higher": 74,
+      "tie": 21,
+      "missed_by_bm25": 19,
+      "missed_by_vector": 3,
+      "bm25_mean_rank": 6.05,
+      "vector_mean_rank": 5.35,
+      "bm25_share": 0.228
+    },
+    "clinical_reference": {
+      "relevant_chunks": 192,
+      "bm25_ranked_higher": 46,
+      "vector_ranked_higher": 135,
+      "tie": 11,
+      "missed_by_bm25": 50,
+      "missed_by_vector": 3,
+      "bm25_mean_rank": 8.73,
+      "vector_mean_rank": 6.64,
+      "bm25_share": 0.24
+    },
+    "wikipedia_general": {
+      "relevant_chunks": 101,
+      "bm25_ranked_higher": 27,
+      "vector_ranked_higher": 55,
+      "tie": 19,
+      "missed_by_bm25": 13,
+      "missed_by_vector": 2,
+      "bm25_mean_rank": 6.74,
+      "vector_mean_rank": 6.1,
+      "bm25_share": 0.267
+    },
+    "cross_tier": {
+      "relevant_chunks": 131,
+      "bm25_ranked_higher": 33,
+      "vector_ranked_higher": 88,
+      "tie": 10,
+      "missed_by_bm25": 48,
+      "missed_by_vector": 4,
+      "bm25_mean_rank": 7.29,
+      "vector_mean_rank": 8.3,
+      "bm25_share": 0.252
+    }
+  }
+}

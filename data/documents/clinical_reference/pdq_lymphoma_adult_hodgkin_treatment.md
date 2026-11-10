@@ -274,7 +274,7 @@ Evidence (chemotherapy and/or radiation therapy):
 For patients with early favorable classic HL, the following four trials established ABVD alone for four cycles or ABVD for two cycles plus 20 Gy of IFRT.
 
 - A randomized, prospective trial from the National Cancer Institute of Canada involving 123 patients with early favorable classic HL compared ABVD for four to six cycles with subtotal nodal radiation.(Level of evidence A1)
-  - With a median follow-up of 11.3 years, no difference was observed in event-free survival rates (89% vs. 86%; P =.64) or in overall survival rates (OS) (98% vs. 98%; P =.95).
+  - With a median follow-up of 11.3 years, no difference was observed in event-free survival rates (89% vs. 86%; P = .64) or in overall survival rates (OS) (98% vs. 98%; P = .95).
 - A randomized study from the Milan Cancer Institute of patients with clinical early-stage HL compared 4 months of ABVD followed by IFRT with 4 months of ABVD followed by extended-field radiation therapy (EFRT).(Level of evidence B1)
   - The results showed similar OS and freedom from progression of disease with a 10-year median follow-up, but the study had inadequate statistical power to determine noninferiority of IFRT versus EFRT.
 - In the HD10 trial, the German Hodgkin Study Group (GHSG) randomly assigned 1,190 patients with early favorable HL to receive one of the following:(Level of evidence A1)The following results were observed for the trial:
@@ -290,7 +290,7 @@ For patients with early favorable classic HL, the following four trials establis
 Other trials have investigated the role of positron emission tomography (PET) scans for early favorable HL.
 
 - Three prospective randomized trials (EORTC/LYSA/FIL H10 [NCT00433433]; RAPID [NCT00943423]; and GHSG HD16 [NCT00736320]) of 2,889 patients with early-stage disease investigated the use of PET‒computed tomography (CT) scans to modify therapy.
-  - Among patients with early favorable HL who had negative PET-CT scan results (Deauville score of 1 or 2) after two or three cycles of ABVD, radiation therapy could be omitted with no significant loss of OS in all three trials.(Level of evidence B1)However, two of the trials showed an increased risk of relapse when radiation therapy was omitted. In the GHSG HD16 trial, for the 628 patients with PET2-negative disease (PET after two cycles of ABVD), the 5-year PFS rate was 93.4% (95% CI, 90.4%–96.5%) with combined modality therapy and 86.1% (95% CI, 81.4%–90.0%) with ABVD alone (HR, 1.78; 95% CI, 1.02–3.12). A subsequent analysis of the GHSG HD16 trial showed that most of the recurrences occurred in the proposed radiation field. In the EORTC/LYSA/FIL H10 trial, the 10-year PFS rate was 98.8% with three cycles of ABVD plus radiation therapy and 85.4% with four cycles of ABVD without radiation therapy (HR, 13.2; 95% CI, 3.1–55.8; P <.001).In summary, this 7% to 13% difference in PFS without a difference in OS can be seen either as a mandate to combine radiation therapy with ABVD to avoid recurrences or as a rationale to give four or more cycles of ABVD when omitting radiation therapy.
+  - Among patients with early favorable HL who had negative PET-CT scan results (Deauville score of 1 or 2) after two or three cycles of ABVD, radiation therapy could be omitted with no significant loss of OS in all three trials.(Level of evidence B1)However, two of the trials showed an increased risk of relapse when radiation therapy was omitted. In the GHSG HD16 trial, for the 628 patients with PET2-negative disease (PET after two cycles of ABVD), the 5-year PFS rate was 93.4% (95% CI, 90.4%–96.5%) with combined modality therapy and 86.1% (95% CI, 81.4%–90.0%) with ABVD alone (HR, 1.78; 95% CI, 1.02–3.12). A subsequent analysis of the GHSG HD16 trial showed that most of the recurrences occurred in the proposed radiation field. In the EORTC/LYSA/FIL H10 trial, the 10-year PFS rate was 98.8% with three cycles of ABVD plus radiation therapy and 85.4% with four cycles of ABVD without radiation therapy (HR, 13.2; 95% CI, 3.1–55.8; P < .001).In summary, this 7% to 13% difference in PFS without a difference in OS can be seen either as a mandate to combine radiation therapy with ABVD to avoid recurrences or as a rationale to give four or more cycles of ABVD when omitting radiation therapy.
   - ABVD was given for three cycles (six doses) in the RAPID study, for four cycles (eight doses) in the EORTC/LYSA/FIL H10 study, and for two cycles (four doses) in the GHSG HD16 study when applied without radiation therapy.
 - ...
 
@@ -304,7 +304,7 @@ Patients are designated as having early unfavorable classic Hodgkin lymphoma (HL
 - Three or more sites of nodal involvement.
 - Sedimentation rate of 50 mm/h or higher.
 
-A retrospective review found that infradiaphragmatic early-stage disease appears to have an inferior outcome compared with the more frequent (>90%) supradiaphragmatic disease, with a decrement in overall survival (OS) rates of 6% (91.5% vs. 97.6%; P <.001).(Level of evidence C2)
+A retrospective review found that infradiaphragmatic early-stage disease appears to have an inferior outcome compared with the more frequent (>90%) supradiaphragmatic disease, with a decrement in overall survival (OS) rates of 6% (91.5% vs. 97.6%; P < .001).(Level of evidence C2)
 
 ### Treatment Options for Early Unfavorable Classic HL
 
@@ -324,7 +324,7 @@ See Table 4 for a description of the chemotherapy regimens used to treat HL.
 Evidence (chemotherapy and radiation therapy):
 
 - A randomized, prospective trial from the National Cancer Institute of Canada (NCIC) involving 276 patients with early unfavorable HL compared ABVD for four to six cycles with ABVD for two cycles plus extended-field radiation therapy (EFRT).(Level of evidence A1)
-  - With a median follow-up of 11.3 years, the freedom from progression score favored combined-modality therapy (86% vs. 94%; P =.006), but the OS rate was better for ABVD alone (92% vs. 81%; P =.04).
+  - With a median follow-up of 11.3 years, the freedom from progression score favored combined-modality therapy (86% vs. 94%; P = .006), but the OS rate was better for ABVD alone (92% vs. 81%; P = .04).
   - The trend toward a worse survival for the combined-modality arm was attributed to excess secondary malignancies and cardiovascular deaths. In this trial, the EFRT used higher doses and significantly larger exposure to body sites than are employed in current practice.
   - This trial established that six cycles of ABVD can be used alone and that long-term complications from radiation therapy can negate differences for progression-free survival (PFS).
 - In the HD11 trial, the German Hodgkin Study Group (GHSG) randomly assigned 1,395 patients with early unfavorable HL to receive one of the following:The following results were observed:
@@ -333,7 +333,7 @@ Evidence (chemotherapy and radiation therapy):
   - Four cycles of BEACOPP (bleomycin, etoposide, doxorubicin, cyclophosphamide, vincristine, procarbazine, and prednisone) plus 30 Gy of IFRT.
   - Four cycles of BEACOPP plus 20 Gy of IFRT.
   - With an 8.8-year median follow-up, no differences were observed in OS rates (93%–96%) for all four groups.(Level of evidence A1)
-  - In the study arms using 30 Gy of IFRT, there was no difference in freedom from treatment failure between BEACOPP and ABVD (P =.65), but a significant difference against ABVD was seen for PFS when 20 Gy of IFRT was used (10-year PFS rate, 84% vs. 76%; hazard ratio (HR), 1.5; 95% confidence interval [CI], 1.0–2.1).(Level of evidence B1)
+  - In the study arms using 30 Gy of IFRT, there was no difference in freedom from treatment failure between BEACOPP and ABVD (P = .65), but a significant difference against ABVD was seen for PFS when 20 Gy of IFRT was used (10-year PFS rate, 84% vs. 76%; hazard ratio (HR), 1.5; 95% confidence interval [CI], 1.0–2.1).(Level of evidence B1)
   - In this trial, four cycles of ABVD plus 30 Gy of IFRT established this regimen as the preferred approach (or BEACOPP with 20 Gy of IFRT).
 - In the HD14 trial, the GHSG randomly assigned 1,528 patients with early unfavorable HL to receive either four cycles of ABVD plus 30 Gy of IFRT or two cycles of escalated BEACOPP followed by two cycles of ABVD plus 30 Gy of IFRT.(Level of evidence A1)
   - With a median follow-up of 43 months, no difference was observed in OS.
@@ -342,16 +342,13 @@ Evidence (chemotherapy and radiation therapy):
   - Six cycles of ABVD plus 36 Gy of IFRT.
   - Four cycles of ABVD plus 36 Gy of IFRT.
   - Four cycles of BEACOPP plus 36 Gy of IFRT.
-  - With a median follow-up of 64 months, no differences were observed (event-free survival rates, 89%–92%; P =.38; or OS rates, 91%–96%; P =.89).
+  - With a median follow-up of 64 months, no differences were observed (event-free survival rates, 89%–92%; P = .38; or OS rates, 91%–96%; P = .89).
   - Based on toxicities, four cycles of ABVD plus IFRT was established as the preferred regimen.
 - A multicenter nonrandomized study in 117 patients (most of whom had bulky disease) showed that four cycles of BV-AVD (brentuximab vedotin + doxorubicin, vinblastine, and dacarbazine) with or without involved-site radiation therapy is well-tolerated and effective.
   - With a median follow-up of 3.8 years, the overall 2-year PFS was 94% (95% CI, 89.7%–98.3%). The 2-year OS was 99.1% (97.3%– 100.0%).(Level of evidence C2)
   - This pilot study requires confirmation, but the results may be reassuring when using the regimen for patients who cannot take bleomycin or need to limit anthracycline exposure.
 
 Could the radiation therapy be omitted to minimize late morbidity and mortality from secondary solid tumors and from cardiovascular disease?
-
-- The NCIC study addressed this question in patients with early unfavorable HL. Although four to six cycles of ABVD alone had improved OS compared with a combined-modality approach, the use of EFRT in the combined-modality arm is excessive by current standards, and late effects will be magnified with these larger fields. In addition, chemotherapy alone was 8% worse in freedom from disease progression compared with the combined-modality approach. An indirect comparison for using ABVD alone is that the 94% OS rate reported for patients with early unfavorable HL in the NCIC study at 11 years is equivalent to the survival reported at 11 years in the GHSG's HD6 (NCT00002561), HD10 (NCT01399931), and HD11 (NCT0264953) trials using combined-modality therapy. In addition, for the HD6 and HD10 trials, between the reports at 55 months and subsequently at 133 months, cardiovascular events doubled and solid tumor events tripled.
-- ...
 
 ## Treatment of Advanced Classic HL
 
@@ -396,13 +393,13 @@ See Table 4 for a description of the chemotherapy regimens used to treat HL.
 Evidence (chemotherapy with or without nivolumab or brentuximab vedotin):
 
 - A randomized prospective trial (NCT03907488) enrolled 994 patients with previously untreated advanced-stage HL. The study compared BV-AVD with N-AVD.
-  - With a median follow-up of 2.1 years, the 2-year progression-free survival (PFS) rate favored N-AVD over BV-AVD at 92% (95% confidence interval [CI], 89%–94%) versus 83% (95% CI, 79%–86%) (hazard ratio [HR], 0.45; 95% CI, 0.30–0.65; P =.001).(Level of evidence B1)
+  - With a median follow-up of 2.1 years, the 2-year progression-free survival (PFS) rate favored N-AVD over BV-AVD at 92% (95% confidence interval [CI], 89%–94%) versus 83% (95% CI, 79%–86%) (hazard ratio [HR], 0.45; 95% CI, 0.30–0.65; P = .001).(Level of evidence B1)
   - Treatment discontinuation due to side effects was twice as likely for patients who received BV-AVD (22% vs. 11%), mainly because of peripheral sensory neuropathy. Grade 2 or higher sensory peripheral neuropathy occurred in 32% of patients who received BV-AVD and 3% of patients who received N-AVD.
-  - A preplanned analysis, published in abstract form, included 97 patients aged 60 years or older. With a median follow-up of 12.1 months, the 1-year PFS favored N-AVD over BV-AVD at 93% versus 64% (HR, 0.35; 95% CI, 0.12–1.02; P =.022). The BV-AVD regimen had substantially worse side effects including septicemia, peripheral sensory neuropathy, nausea, diarrhea, anorexia, and weight loss, compared with rash and hypothyroidism for N-AVD.
+  - A preplanned analysis, published in abstract form, included 97 patients aged 60 years or older. With a median follow-up of 12.1 months, the 1-year PFS favored N-AVD over BV-AVD at 93% versus 64% (HR, 0.35; 95% CI, 0.12–1.02; P = .022). The BV-AVD regimen had substantially worse side effects including septicemia, peripheral sensory neuropathy, nausea, diarrhea, anorexia, and weight loss, compared with rash and hypothyroidism for N-AVD.
   - Based on the substantial PFS advantage across age, stage, and IPS score subgroups, as well as the reduced toxicity from avoiding bleomycin or brentuximab vedotin, N-AVD has become the treatment of choice for patients with stages III and IV HL.
 - A randomized prospective trial (NCT01712490) included 1,334 patients with previously untreated advanced-stage HL. The study compared ABVD with BV-AVD.
-  - With a median follow-up of 73 months, the 6-year OS rate was 93.9% (95% CI, 91.6%–95.5%) for patients who received BV-AVD and 89.4% (95% CI, 86.6%–91.7%) for patients who received ABVD (HR, 0.59; 95% CI, 0.40–0.88; P =.009).(Level of evidence A1)
-  - With a median follow-up of 73 months, the 6-year PFS rate was 82.3% (95% CI, 79.1%–85.0%) for patients who received BV-AVD and 74.5% (95% CI, 70.8%–77.7%) for patients who received ABVD (HR, 0.68; 95% CI, 0.53–0.86; P =.002).
+  - With a median follow-up of 73 months, the 6-year OS rate was 93.9% (95% CI, 91.6%–95.5%) for patients who received BV-AVD and 89.4% (95% CI, 86.6%–91.7%) for patients who received ABVD (HR, 0.59; 95% CI, 0.40–0.88; P = .009).(Level of evidence A1)
+  - With a median follow-up of 73 months, the 6-year PFS rate was 82.3% (95% CI, 79.1%–85.0%) for patients who received BV-AVD and 74.5% (95% CI, 70.8%–77.7%) for patients who received ABVD (HR, 0.68; 95% CI, 0.53–0.86; P = .002).
   - Among patients who received BV-AVD, there was significantly more grade 3 or 4 peripheral neuropathy (67% vs. 43%); however, there was more than 80% partial or complete recovery, with a median time to resolution of 16 weeks for BV-AVD and 10 weeks for ABVD. Pulmonary toxicity led to 11 deaths in the ABVD arm.
   - Although fertility was not directly assessed, pregnancies and live births subsequently occurred in both arms of the trial for female patients and female partners of the male patients.
   - BV-AVD can cost 50 times more than ABVD (in 2018).

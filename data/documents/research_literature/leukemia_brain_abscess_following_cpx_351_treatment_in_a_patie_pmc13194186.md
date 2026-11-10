@@ -16,7 +16,7 @@ Keywords: acute myeloid leukemia, Bacillus cereus, brain abscess, CPX-351, immun
 
 CPX-351, a liposomal formulation of daunorubicin and cytarabine, has emerged as an important induction regimen for acute myeloid leukemia (AML) with myelodysplasia-related changes (AML–MRC), particularly among older adults and patients with therapy-related AML. Compared with conventional intensive chemotherapy, CPX-351 is associated with lower gastrointestinal toxicity, potentially reducing the risk of Gram-negative bacteremia secondary to mucosal barrier injury. However, it induces prolonged and profound myelosuppression, increasing susceptibility to severe infections, particularly those caused by Gram-positive organisms, such as catheter-related bloodstream infections (CRBSIs).
 
-Central nervous system (CNS) infections during AML treatment are uncommon, and brain abscesses are particularly rare and challenging to diagnose or manage. Reported pathogens include Bacillus cereus [–], fungal species such as Aspergillus and Mucorales, and, more rarely, Acanthamoeba. These infections often lead to considerable neurological deficits and can be fatal. Although advances in antimicrobial therapy and surgical techniques have improved survival in some cases, early diagnosis and prompt intervention remain crucial.
+Central nervous system (CNS) infections during AML treatment are uncommon, and brain abscesses are particularly rare and challenging to diagnose or manage. Reported pathogens include Bacillus cereus, fungal species such as Aspergillus and Mucorales, and, more rarely, Acanthamoeba. These infections often lead to considerable neurological deficits and can be fatal. Although advances in antimicrobial therapy and surgical techniques have improved survival in some cases, early diagnosis and prompt intervention remain crucial.
 
 Here, we report a rare case of a brain abscess caused by Bacillus species in a patient receiving CPX-351 induction therapy for AML–MRC. This case underscores the importance of early recognition and individualized management of CNS infections due to atypical pathogens during profound immunosuppression.
 
@@ -34,7 +34,7 @@ The patient achieved complete remission of AML following CPX-351 induction. WT1 
 
 ## Discussion
 
-Brain abscess is a rare but potentially fatal complication in patients with AML, particularly during periods of profound immunosuppression caused by intensive chemotherapy. Since the 2000s, only a few cases have been reported (Table). Among the identified pathogens, Bacillus cereus is relatively common, typically emerging during the neutropenic phase and often leading to rapid clinical deterioration [–]. Although many cases have been fatal, some patients have survived with aggressive multimodal treatment, including surgical drainage and the administration of CNS-penetrating antibiotics such as linezolid.
+Brain abscess is a rare but potentially fatal complication in patients with AML, particularly during periods of profound immunosuppression caused by intensive chemotherapy. Since the 2000s, only a few cases have been reported (Table). Among the identified pathogens, Bacillus cereus is relatively common, typically emerging during the neutropenic phase and often leading to rapid clinical deterioration. Although many cases have been fatal, some patients have survived with aggressive multimodal treatment, including surgical drainage and the administration of CNS-penetrating antibiotics such as linezolid.
 
 Fungal brain abscesses, particularly those caused by Aspergillus species, also present major therapeutic challenges in AML patients, and voriconazole has demonstrated efficacy in selected cases. Infections due to Mucorales or Acanthamoeba are rare but are typically associated with poor outcomes.
 
@@ -50,15 +50,4 @@ This case highlights a brain abscess as a rare but serious complication during C
 
 ## Body
 
-Yamaga, Yusuke, 
-
-Okazaki, Shoichiro, 
-
-Sakuma, Yuri, 
-
-Siraisi, Daimon, 
-
-Nishiyama, Takahiro, 
-Brain Abscess Following CPX-351 Treatment in a Patient With Acute Myeloid Leukemia, 
-Case Reports in Hematology, 2026, 3668400, 5 pages, 2026. 
-10.1155/crh/3668400
+Yamaga, Yusuke, Okazaki, Shoichiro, Sakuma, Yuri, Siraisi, Daimon, Nishiyama, Takahiro, Brain Abscess Following CPX-351 Treatment in a Patient With Acute Myeloid Leukemia, Case Reports in Hematology, 2026, 3668400, 5 pages, 2026. 10.1155/crh/3668400

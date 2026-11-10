@@ -355,13 +355,13 @@ For bone metastases, radiation is often delivered as 8 Gy in a single fraction, 
 - Lower cost.
 - Less breakthrough pain associated with transportation to the radiation facility and with getting on and off the radiation table.
 
-A study published in 2019 evaluated a higher-dosage (Gy) single-fraction stereotactic body radiation therapy (SBRT) versus multifraction radiation therapy (MFRT), in which patients with primarily nonspine bone metastases received either single-fraction SBRT (12 Gy for ≥4-cm lesions or 16 Gy for <4-cm lesions) or MFRT to 30 Gy in ten fractions. This randomized phase II trial demonstrated improved pain at 2 weeks, 3 months, and 9 months, without differences in treatment-related toxicity and with no increase with re-treatment rates that had been seen in previous single-fraction studies, done largely with 8 Gy.
+A study published in 2019 evaluated a higher-dosage (Gy) single-fraction stereotactic body radiation therapy (SBRT) versus multifraction radiation therapy (MFRT), in which patients with primarily nonspine bone metastases received either single-fraction SBRT (12 Gy for ≥4-cm lesions or 16 Gy for <4-cm lesions) or MFRT to 30 Gy in ten fractions.
 
 ### Radionuclides
 
 Patients with multiple sites of symptomatic osteoblastic bone metastases may consider radionuclides such as strontium chloride Sr 89 or samarium Sm 153 (153Sm), which are beta-emitters. Two double-blind randomized trials support the superiority of 153Sm over placebo in providing pain control and reducing analgesic use. The overall response varies between 30% and 80%, with onset of pain relief within the first week; some patients report a long-lasting benefit (up to 18 months). The most common toxicities are pain flare and cytopenias. Pain flare typically occurs in approximately 10% of patients within the first 24 to 48 hours of administration and may be treated with corticosteroids or opioids. Leukopenia and thrombocytopenia are sometimes seen, with a nadir of 4 weeks posttreatment and recovery by 8 weeks. Contraindications to radionuclide therapy include a poor performance status (Karnofsky Performance Status score <50%) and a short life expectancy (<3 months).
 
-Radium Ra 223-dichloride (223Ra-dichloride) (an alpha-emitter) is approved for use in patients with castration-resistant prostate cancer. A phase III randomized trial compared 223Ra-dichloride with placebo in a 2:1 ratio. Among the 921 symptomatic patients enrolled, those who received 223Ra-dichloride had a prolonged time to first symptomatic skeletal event (15.6 months vs. 9.8 months, P <.0001), in addition to prolonged overall survival (14.9 months vs. 11.3 months, P <.001).
+Radium Ra 223-dichloride (223Ra-dichloride) (an alpha-emitter) is approved for use in patients with castration-resistant prostate cancer. A phase III randomized trial compared 223Ra-dichloride with placebo in a 2:1 ratio. Among the 921 symptomatic patients enrolled, those who received 223Ra-dichloride had a prolonged time to first symptomatic skeletal event (15.6 months vs. 9.8 months, P < .0001), in addition to prolonged overall survival (14.9 months vs. 11.3 months, P < .001).
 
 ### Physical Medicine and Rehabilitation
 
@@ -466,4 +466,5 @@ Geriatric patients are defined as people aged 65 years or older, with a signific
 | Increased body fat/decreased body water | Delayed elimination of lipophilic drugs such as methadone |
 | Cachexia | Decreased fentanyl absorption from transdermal fentanyl patches |
 | Decreased hepatic function | Results in increased oral bioavailability and half-life of opioids |
+| Decreased hepatic function | – Decrease dose: hydromorphone, oxycodone |
 (table truncated)

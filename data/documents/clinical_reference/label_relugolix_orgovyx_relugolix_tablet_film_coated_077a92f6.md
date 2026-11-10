@@ -106,7 +106,7 @@ Relugolix is a nonpeptide GnRH receptor antagonist that competitively binds to p
 ## Clinical Pharmacology > Pharmacodynamics
 
 Pituitary and Gonadal Hormones
-Relugolix reduced LH, FSH (), and testosterone concentrations after oral administration of the recommended loading dose of 360 mg and a 120 mg dose once daily.
+Relugolix reduced LH, FSH, and testosterone concentrations after oral administration of the recommended loading dose of 360 mg and a 120 mg dose once daily.
 Out of 622 patients, 56% had testosterone concentrations at castrate levels (< 50 ng/dL) by the first sampling timepoint at Day 4, and 97% maintained castrate levels of testosterone through 48 weeks. In a substudy of 137 patients who did not receive subsequent androgen deprivation therapy for at least 90 days after discontinuation of relugolix, the cumulative incidence rate of achieving testosterone concentrations above the lower limit of the normal range (> 280 ng/dL) or baseline at 90 days was 55%.
 Figure 1: Mean (± 95% CI) Follicle-Stimulating Hormone and Luteinizing Hormone Concentrations over Time in HERO
 

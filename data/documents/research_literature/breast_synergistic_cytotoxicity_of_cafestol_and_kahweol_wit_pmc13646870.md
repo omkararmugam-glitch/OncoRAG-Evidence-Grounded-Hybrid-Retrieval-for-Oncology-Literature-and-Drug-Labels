@@ -60,7 +60,7 @@ In this context, molecular docking studies were conducted to assess the interact
 
 The TNF/NF-κB pathway is associated with inflammation and pro-tumoral effects. The C&K anti-inflammatory effects were observed in human umbilical vein endothelial cells (HUVEC) by decreasing PTGS2 and MCP-1 genes, as well as in prostate cancer cells by inhibition of CCR2, CCR5, and STAT3. Several studies indicated that coffee consumption has systemic anti-inflammatory effects. It was demonstrated that a coffee extract reduces TNFA and IL-6 mRNA along with NF-κB inhibition in mice. Also, kahweol diminishes liver inflammation in primary Kupffer cells and primary hepatocyte cultures. Our findings suggest an effect of C&K in pro-tumor and inflammatory-related pathways, and its cytotoxicity may involve turning off such pathways.
 
-Concerning the downregulated pathways after cotreatment with C&K and doxorubicin, the NRF2-ARE antioxidant response pathway  and retinoblastoma gene in cancer are possible pathways underlying the observed antitumor effects of this treatment. Since doxorubicin acts by generating free radicals, the downregulation of the NRF2 signaling pathway, the main defense mechanism against oxidative stress, may be making the tumor cell more sensitive to doxorubicin.
+Concerning the downregulated pathways after cotreatment with C&K and doxorubicin, the NRF2-ARE antioxidant response pathway and retinoblastoma gene in cancer are possible pathways underlying the observed antitumor effects of this treatment. Since doxorubicin acts by generating free radicals, the downregulation of the NRF2 signaling pathway, the main defense mechanism against oxidative stress, may be making the tumor cell more sensitive to doxorubicin.
 
 Additional analysis using the TCGA database of basal-like breast cancer samples, demonstrated a moderate negative correlation between the expression of the C&K signature, composed of the top 12 altered genes, and the TNF/NF-κB signature, indicating an inverse association between these signatures and corroborating the in vitro analysis. Furthermore, BLOC1S1, a C&K-regulated gene, stood out as a protective factor in basal-like breast cancer, and further studies are needed in other cohorts to validate this finding.
 
@@ -70,5 +70,5 @@ C&K increases the cytotoxic effects of doxorubicin and downregulate TNF-α/NF-κ
 
 ## Body
 
-Souza L. D., Novaes F. J. M., Passos C. L. A., et al., “Synergistic Cytotoxicity of Cafestol and Kahweol With Doxorubicin in Breast Cancer Cells Involves TNF‑α Targeting and NF‑κB Downregulation,” Archiv der Pharmazie
+Souza L. D. Novaes F. J. M. Passos C. L. A. et al. “Synergistic Cytotoxicity of Cafestol and Kahweol With Doxorubicin in Breast Cancer Cells Involves TNF‑α Targeting and NF‑κB Downregulation,” Archiv der Pharmazie
 359 (2026): e70359. 10.1002/ardp.70359.

@@ -183,7 +183,6 @@ Table notes: T = primary tumor; N = regional lymph node; M = metastasis; cN = cl
 | III | T1, T2, T3, N1, M0 | T1 = Tumor limited to one subsite of supraglottis with normal vocal cord mobility. |
 | III | T1, T2, T3, N1, M0 | T2 = Tumor invades mucosa of more than one adjacent subsite of supraglottis or glottis or region outside the supraglottis (e.g., mucosa of the base of the tongue, vallecula, medial wall of pyriform sinus) without fixation of the larynx. |
 | III | T1, T2, T3, N1, M0 | T3 = Tumor limited to larynx with vocal cord fixation and/or invades any of the following: postcricoid area, pre-epiglottic space, paraglottic space, and/or inner cortex of thyroid cartilage. |
-| III | T1, T2, T3, N1, M0 | Glottis |
 (table truncated)
 
 ## Treatment Option Overview for Laryngeal Cancer
@@ -210,25 +209,25 @@ Evidence (concurrent chemoradiation therapy):
   - The subset of patients receiving chemotherapy and radiation therapy had a 4.5% absolute survival advantage.
   - Patients who received concurrent chemotherapy had a greater survival benefit than those who received neoadjuvant chemotherapy.
 - In a randomized trial of patients with locally advanced head and neck cancer, curative-intent radiation therapy alone (213 patients) was compared with radiation therapy plus weekly cetuximab (211 patients). The initial dose of cetuximab was 400 mg/m^2 of body-surface area 1 week before radiation therapy was started, followed by a weekly dose of 250 mg/m^2 of body-surface area for the duration of the radiation therapy. This study allowed altered-fractionation regimens to be used in both arms.(Level of evidence A1)
-  - At a median follow-up of 54 months, patients treated with cetuximab and radiation therapy demonstrated significantly higher progression-free survival (PFS) (hazard ratio [HR] for disease progression or death, 0.70; P =.006).
+  - At a median follow-up of 54 months, patients treated with cetuximab and radiation therapy demonstrated significantly higher progression-free survival (PFS) (hazard ratio [HR] for disease progression or death, 0.70; P = .006).
   - Patients in the cetuximab arm experienced higher rates of acneiform rash and infusion reactions, although the incidence of other grade 3 or higher toxicities, including mucositis, did not differ significantly between the two groups.
 
 For more information about oral toxicities, see Oral Complications of Cancer Therapies.
 
 ### Neoadjuvant Chemotherapy Followed by Concurrent Chemoradiation Therapy
 
-In a meta-analysis of five randomized trials, a total of 1,022 patients with locally advanced head and neck squamous cell cancer were randomly assigned to receive either neoadjuvant chemotherapy with TPF (docetaxel, cisplatin, and fluorouracil [5-FU]) followed by concurrent chemoradiation therapy or concurrent chemoradiation therapy alone. The analysis failed to show an OS (HR, 1.01; 95% confidence limits [CLs], 0.84–1.21; P =.92) or PFS (HR, 0.91; 95% CLs, 0.75–1.1; P =.32) advantage for neoadjuvant chemotherapy using the TPF regimen over concurrent chemoradiation therapy alone.(Level of evidence A1)
+In a meta-analysis of five randomized trials, a total of 1,022 patients with locally advanced head and neck squamous cell cancer were randomly assigned to receive either neoadjuvant chemotherapy with TPF (docetaxel, cisplatin, and fluorouracil [5-FU]) followed by concurrent chemoradiation therapy or concurrent chemoradiation therapy alone. The analysis failed to show an OS (HR, 1.01; 95% confidence limits [CLs], 0.84–1.21; P = .92) or PFS (HR, 0.91; 95% CLs, 0.75–1.1; P = .32) advantage for neoadjuvant chemotherapy using the TPF regimen over concurrent chemoradiation therapy alone.(Level of evidence A1)
 
 Evidence (neoadjuvant chemotherapy followed by concurrent chemoradiation therapy):
 
 - The Department of Veterans Affairs (VA) Laryngeal Cancer Study Group directly compared chemotherapy followed by radiation therapy versus up-front surgery with postoperative radiation therapy. A total of 332 patients were randomly assigned to either three cycles of chemotherapy (cisplatin and 5-FU) and radiation therapy or surgery and radiation therapy.
   - After two cycles of chemotherapy, the clinical tumor response was complete in 31% of the patients, and there was a partial response in 54% of the patients. Survival was similar in both arms; however, larynx preservation was possible in 64% of the patients in the chemotherapy-followed-by-radiation therapy arm.
 - The VA study was followed by a randomized study, RTOG 9111 (NCT00002496), in which the laryngeal preservation arm of the VA study was compared with the concurrent chemoradiation therapy and radiation therapy-alone arms. The primary end point was laryngectomy-free survival. RTOG 9111 evaluated 547 patients with locally advanced laryngeal cancer who were enrolled between August 1992 and May 2000, with a median follow-up for surviving patients of 10.8 years (range, 0.07–17 years). Three regimens were compared, including neoadjuvant chemotherapy plus radiation therapy, concurrent chemoradiation therapy, and radiation therapy alone.
-  - Both chemotherapy regimens improved laryngectomy-free survival compared with radiation therapy alone (neoadjuvant chemotherapy vs. radiation therapy alone, HR, 0.75; 95% confidence interval [CI], 0.59–0.95; P =.02; concurrent chemotherapy vs. radiation therapy alone, HR, 0.78; 95% CI, 0.78–0.98; P =.03).
+  - Both chemotherapy regimens improved laryngectomy-free survival compared with radiation therapy alone (neoadjuvant chemotherapy vs. radiation therapy alone, HR, 0.75; 95% confidence interval [CI], 0.59–0.95; P = .02; concurrent chemotherapy vs. radiation therapy alone, HR, 0.78; 95% CI, 0.78–0.98; P = .03).
   - Concurrent radiation therapy plus cisplatin resulted in a statistically significantly higher percentage of patients with an intact larynx at 10 years (67.5% for patients who had neoadjuvant chemotherapy; 81.7% for patients who had concurrent chemotherapy; and 63.8% for patients who received radiation therapy alone); 80% of laryngectomies were performed during the first 2 years (84 laryngectomies during year 1 and 35 laryngectomies during year 2).
-  - Concurrent cisplatin with radiation therapy resulted in a 41% reduction in risk of locoregional failure compared with radiation therapy alone (HR, 0.59; 95% CI, 0.43–0.82; P =.0015) and a 34% reduction in risk compared with neoadjuvant chemotherapy (HR, 0.66; 95% CI, 0.48–0.92; P =.004). Both chemotherapy regimens had a lower incidence of distant metastases, although this did not reach statistical significance compared with radiation therapy alone.
+  - Concurrent cisplatin with radiation therapy resulted in a 41% reduction in risk of locoregional failure compared with radiation therapy alone (HR, 0.59; 95% CI, 0.43–0.82; P = .0015) and a 34% reduction in risk compared with neoadjuvant chemotherapy (HR, 0.66; 95% CI, 0.48–0.92; P = .004). Both chemotherapy regimens had a lower incidence of distant metastases, although this did not reach statistical significance compared with radiation therapy alone.
   - The 10-year cumulative rates of late toxicity (grades 3–5) were 30.6% for neoadjuvant chemotherapy, 33.3% for concurrent chemotherapy, and 38% for radiation therapy alone, and were not significantly different between the arms.
-  - OS was not significantly different between the groups, although there was possibly a worse outcome in the concurrent groups compared with the neoadjuvant chemotherapy group (HR, 1.25; 95% CI, 0.98–1.61; P =.08). The OS rates were 58% (5 year) and 39% (10 year) for neoadjuvant chemotherapy, 55% (5 year) and 28% (10 year) for concurrent chemoradiation therapy, and 54% (5 year) and 32% (10 year) for radiation therapy alone.
+  - OS was not significantly different between the groups, although there was possibly a worse outcome in the concurrent groups compared with the neoadjuvant chemotherapy group (HR, 1.25; 95% CI, 0.98–1.61; P = .08). The OS rates were 58% (5 year) and 39% (10 year) for neoadjuvant chemotherapy, 55% (5 year) and 28% (10 year) for concurrent chemoradiation therapy, and 54% (5 year) and 32% (10 year) for radiation therapy alone.
   - The number of deaths not attributed to larynx cancer or treatment were higher with concurrent chemotherapy (30.8% vs. 20.8% with neoadjuvant chemotherapy and 16.9% with radiation alone), because after approximately 4.5 years, the survival curves began to separate and favor neoadjuvant chemotherapy, although the difference was not statistically significant.
 
 ### Altered Fractionation Versus Standard Fractionation Radiation Therapy
@@ -242,19 +241,19 @@ Evidence (altered fractionation vs. standard fractionation radiation therapy):
   - Hyperfractionation (HFX) to 81.6 Gy in 68 twice-daily fractions for 7 weeks.
   - Accelerated fractionation split course (AFX-S) to 67.2 Gy in 42 fractions for 6 weeks with a 2-week rest after 38.4 Gy.
   - Accelerated concurrent boost fractionation (AFX-C) to 72 Gy in 42 fractions for 6 weeks.
-  - Only the HFX arm showed superior locoregional control and survival at 5 years compared with the SFX arm (HR, 0.79; 95% CI, 0.62–1.00; P =.05).
+  - Only the HFX arm showed superior locoregional control and survival at 5 years compared with the SFX arm (HR, 0.79; 95% CI, 0.62–1.00; P = .05).
   - AFX-C was associated with increased late toxicity compared with SFX.
 - The following results were shown in a meta-analysis of 15 randomized trials with a total of 6,515 patients and a median follow-up of 6 years involving the assessment of HFX or AFX-S for patients with stage III and stage IV oropharyngeal cancer:(Level of evidence A1)
-  - There was a significant survival benefit with altered-fractionated radiation therapy and a 3.4% absolute benefit at 5 years (HR, 0.92; 95% CI, 0.86–0.97; P =.003).
+  - There was a significant survival benefit with altered-fractionated radiation therapy and a 3.4% absolute benefit at 5 years (HR, 0.92; 95% CI, 0.86–0.97; P = .003).
   - Altered-fractionation radiation therapy improves locoregional control, with greater benefit shown in younger patients.
-  - HFX demonstrated a greater survival benefit (8% at 5 years) than did AFX-S (2% with accelerated fractionation without total dose-reduction and 1.7% with total dose-reduction at 5 years; P =.02).
+  - HFX demonstrated a greater survival benefit (8% at 5 years) than did AFX-S (2% with accelerated fractionation without total dose-reduction and 1.7% with total dose-reduction at 5 years; P = .02).
 
 An additional late effect from radiation therapy is hypothyroidism, which occurs in 30% to 40% of patients who have received external-beam radiation therapy to the entire thyroid gland. Thyroid function testing of patients is a consideration before therapy and as part of posttreatment follow-up.
 
 Prospective data from two randomized controlled trials reported the incidence of hypothyroidism.
 
 - At a median follow-up of 41 months, 55.1% of the patients developed hypothyroidism (39.3% subclinical, 15.7% biochemical).
-- Patients who underwent intensity-modulated radiation therapy (IMRT) had higher subclinical hypothyroidism (51.1% vs. 27.3%; P =.021), peaking around 1 year after radiation therapy.
+- Patients who underwent intensity-modulated radiation therapy (IMRT) had higher subclinical hypothyroidism (51.1% vs. 27.3%; P = .021), peaking around 1 year after radiation therapy.
 - Younger age, hypopharynx/larynx primary, node positivity, higher dose/fraction (IMRT arm), and D100 were statistically significant factors for developing hypothyroidism.(Level of evidence A3)
 
 For patients with well-lateralized oropharyngeal cancer, such as a T1 or T2 tonsil primary tumor with limited extension into the palate or tongue base and limited ipsilateral lymph node involvement without extracapsular extension, elective treatment to the ipsilateral lymph nodes results in only minimal risk of spread to the contralateral neck. For T3 and T4 tumors that are midline or approach the midline, bilateral nodal treatment is a consideration. In addition to the cervical lymph node chain, retropharyngeal lymph nodes can also be encompassed in the elective nodal treatment.
@@ -434,10 +433,10 @@ Platinum-based chemotherapy is often used as first-line treatment for patients w
 
 Evidence (chemotherapy):
 
-- In a phase III randomized trial of 442 patients with untreated metastatic or recurrent SCC of the head and neck, adding cetuximab to platinum plus fluorouracil (5-FU) compared with platinum plus 5-FU alone improved overall survival (OS), with a median survival of 10.1 months versus 7.4 months (hazard ratio [HR]death, 0.80; 95% confidence interval [CI], 0.64–0.99; P =.04).Tumor EGFR gene copy number was not found to be a predictive biomarker for the efficacy of cetuximab plus platinum and 5-FU as first-line therapy for patients with recurrent or metastatic SCC of the head and neck.(Level of evidence A1)
+- In a phase III randomized trial of 442 patients with untreated metastatic or recurrent SCC of the head and neck, adding cetuximab to platinum plus fluorouracil (5-FU) compared with platinum plus 5-FU alone improved overall survival (OS), with a median survival of 10.1 months versus 7.4 months (hazard ratio [HR]death, 0.80; 95% confidence interval [CI], 0.64–0.99; P = .04).Tumor EGFR gene copy number was not found to be a predictive biomarker for the efficacy of cetuximab plus platinum and 5-FU as first-line therapy for patients with recurrent or metastatic SCC of the head and neck.(Level of evidence A1)
   - Quality of life was not adversely affected by adding cetuximab to this platinum-based regimen.
 - A phase III, open-label, randomized trial demonstrated improvements in progression-free survival (PFS) for patients who received afatinib compared with patients who received methotrexate.
-  - After a median follow-up of 6.7 months, the median PFS was 2.6 months (95% CI, 2.0–2.7) for the afatinib group and 1.7 months (95% CI, 1.5–2.4) for the methotrexate group (HR, 0.80; 95% CI, 0.65–0.98; P =.030).
+  - After a median follow-up of 6.7 months, the median PFS was 2.6 months (95% CI, 2.0–2.7) for the afatinib group and 1.7 months (95% CI, 1.5–2.4) for the methotrexate group (HR, 0.80; 95% CI, 0.65–0.98; P = .030).
   - The most frequent grade 3 or grade 4 drug-related adverse events for patients treated with afatinib or methotrexate included:
     - Rash or acne (10% for afatinib vs. 0% for methotrexate).
     - Diarrhea (9% for afatinib vs. 2% for methotrexate).

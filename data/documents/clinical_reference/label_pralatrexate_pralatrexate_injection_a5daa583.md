@@ -36,7 +36,7 @@ Do not administer Pralatrexate injection until:
 Mucositis Grade 1 or less.
 Platelet of 100,000/mcL or greater for first dose and 50,000/mcL or greater for all subsequent doses.
 Absolute neutrophil count (ANC) of 1,000/mcL or greater.
-Dosage modifications for adverse reactions are provided in,, and.
+Dosage modifications for adverse reactions are provided in, and.
 
 **2.5 Preparation and Administration.** Parenteral drug products should be inspected visually for particulate matter and discoloration prior to administration, whenever solution and container permit. Do not use any vials exhibiting particulate matter or discoloration.
 Pralatrexate injection is a hazardous drug. Follow applicable special handling and disposal procedures.1 If Pralatrexate injection comes in contact with the skin, immediately and thoroughly wash with soap and water. If Pralatrexate injection comes in contact with mucous membranes, flush thoroughly with water.

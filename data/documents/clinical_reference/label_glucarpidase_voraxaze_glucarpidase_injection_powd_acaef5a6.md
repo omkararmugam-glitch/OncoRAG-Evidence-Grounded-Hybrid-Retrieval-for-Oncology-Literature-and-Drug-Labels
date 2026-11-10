@@ -49,7 +49,7 @@ When measuring methotrexate concentration following a VORAXAZE dose, a chromatog
 ## Adverse Reactions
 
 The following clinically significant adverse reactions are described elsewhere in the labeling:
-Serious Hypersensitivity Reactions [Warnings and Precautions ()].
+Serious Hypersensitivity Reactions [Warnings and Precautions].
 
 **6.1 Clinical Trials Experience.** Because clinical trials are conducted under controlled but widely varying conditions, adverse reaction rates observed in clinical trials of VORAXAZE cannot be directly compared to rates in the clinical trials of other drugs and may not reflect the rates observed in practice.
 The evaluation of adverse reactions in patients who received VORAXAZE was confounded, because patients had toxic plasma methotrexate concentration due to prolonged methotrexate clearance, which is associated with myelosuppression, mucositis, acute hepatitis, and renal dysfunction and failure.

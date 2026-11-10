@@ -270,7 +270,7 @@ This process is made difficult by the following factors:
 
 While much has been written about breaking bad news, there is limited level I evidence to support the use of a specific method for disclosing difficult news to cancer patients. What is clear is that not discussing the diagnosis may engender in patients feelings of isolation, anxiety, lack of autonomy or control, psychological abandonment, mistrust, suspicion, and a sense of betrayal. On the other hand, open discussion of the diagnosis decreases uncertainty, improves participation in decisions about care, allows access to psychological support, encourages self-care, and allows planning for the future.
 
-In an innovative qualitative study focused on communicating bad news related to cancer recurrence, patients with diagnoses of gastrointestinal cancers during the previous 2 years listened to audio recordings of oncologists using the SPIKES (Setting, Perception, Invitation, Knowledge, Empathy, Summary) approach ...
+In an innovative qualitative study focused on communicating bad news related to cancer recurrence, patients with diagnoses of gastrointestinal cancers during the previous 2 years listened to audio recordings of oncologists using the SPIKES (Setting, Perception, Invitation, Knowledge, Empathy, Summary) ...
 
 ### Discussing Prognosis
 
@@ -286,7 +286,7 @@ One group of investigators analyzed the prognostic estimates of 917 adults with 
 
 **Oncologist self-reported practices in prognostic communication.**
 
-There is evidence that physicians’ attitudes toward prognostic communication influence patients’ prognostic awareness. In an analysis of physician surveys from the Cancer Care Outcomes Research and Surveillance (CanCORS) Consortium, investigators reported that patients with metastatic lung or colorectal cancer were more likely to have an accurate prognostic awareness if their most important doctor reported discussing prognosis earlier rather than waiting for deterioration (18.5% vs. 7.6%; odds ratio, 3.23; 95% confidence interval, 1.39–7.52; P =.006). Thus, understanding the factors that influence oncologists’ attitudes is relevant to improving prognostic communication. Two additional surveys of American oncologists and communication about prognosis have been published. One study analyzed the survey responses of 729 oncologists (64% response rate).
+There is evidence that physicians’ attitudes toward prognostic communication influence patients’ prognostic awareness. In an analysis of physician surveys from the Cancer Care Outcomes Research and Surveillance (CanCORS) Consortium, investigators reported that patients with metastatic lung or colorectal cancer were more likely to have an accurate prognostic awareness if their most important doctor reported discussing prognosis earlier rather than waiting for deterioration (18.5% vs. 7.6%; odds ratio, 3.23; 95% confidence interval, 1.39–7.52; P = .006). Thus, understanding the factors that influence oncologists’ attitudes is relevant to improving prognostic communication. Two additional surveys of American oncologists and communication about prognosis have been published. One study analyzed the survey responses of 729 oncologists (64% response rate).
 
 For more information, see Planning the Transition to End-of-Life Care in Advanced Cancer.
 

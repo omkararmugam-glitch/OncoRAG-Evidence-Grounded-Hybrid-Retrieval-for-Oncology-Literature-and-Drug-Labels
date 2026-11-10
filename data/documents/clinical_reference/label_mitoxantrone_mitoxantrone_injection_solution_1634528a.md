@@ -19,13 +19,13 @@ Cardiotoxicity
 Congestive heart failure (CHF), potentially fatal, may occur either during therapy with mitoxantrone injection (concentrate) or months to years after termination of therapy. Cardiotoxicity risk increases with cumulative mitoxantrone injection (concentrate) dose and may occur whether or not cardiac risk factors are present. Presence or history of cardiovascular disease, radiotherapy to the mediastinal/pericardial area, previous therapy with other anthracyclines or anthracenediones, or use of other cardiotoxic drugs may increase this risk. In cancer patients, the risk of symptomatic CHF was estimated to be 2.6% for patients receiving up to a cumulative dose of 140 mg/m2. To mitigate the cardiotoxicity risk with mitoxantrone injection (concentrate), prescribers should consider the following:
 All Patients
 - All patients should be assessed for cardiac signs and symptoms by history, physical examination, and ECG prior to start of mitoxantrone injection (concentrate) therapy.
-- All patients should have baseline quantitative evaluation of left ventricular ejection fraction (LVEF) using appropriate methodology (ex. Echocardiogram, multi-gatedradionuclide angiography (MUGA), MRI, etc.).
+- All patients should have baseline quantitative evaluation of left ventricular ejection fraction (LVEF) using appropriate methodology (ex. Echocardiogram, multi-gated radionuclide angiography (MUGA), MRI, etc.).
 Multiple Sclerosis Patients
 - MS patients with a baseline LVEF below the lower limit of normal should not be treated with mitoxantrone injection (concentrate).
 - MS patients should be assessed for cardiac signs and symptoms by history, physical examination and ECG prior to each dose.
 - MS patients should undergo quantitative reevaluation of LVEF prior to each dose using the same methodology that was used to assess baseline LVEF. Additional doses of mitoxantrone injection (concentrate) should not be administered to multiple sclerosis patients who have experienced either a drop in LVEF to below the lower limit of normal or a clinically significant reduction in LVEF during mitoxantrone injection (concentrate) therapy.
 - MS patients should not receive a cumulative mitoxantrone injection (concentrate) dose greater than 140 mg/m2.
-- MS patients should undergo yearly quantitative LVEF evaluation after stoppingmitoxantrone injection (concentrate) to monitor for late occurring cardiotoxicity.
+- MS patients should undergo yearly quantitative LVEF evaluation after stopping mitoxantrone injection (concentrate) to monitor for late occurring cardiotoxicity.
 Secondary Leukemia
 Mitoxantrone injection (concentrate) therapy in patients with MS and in patients with cancer increases the risk of developing secondary acute myeloid leukemia.
 For additional information, see and.

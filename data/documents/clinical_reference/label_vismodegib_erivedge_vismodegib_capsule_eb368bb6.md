@@ -69,7 +69,7 @@ Premature Fusion of the Epiphyses
 
 **6.1 Clinical Trials Experience.** Because clinical trials are conducted under widely varying conditions, adverse reaction rates observed in the clinical trials of a drug cannot be directly compared to rates in the clinical trials of another drug and may not reflect the rates observed in clinical practice.
 The safety data described below reflect exposure to ERIVEDGE in 138 patients with advanced basal cell carcinoma (BCC) who received ERIVEDGE at doses ≥ 150 mg orally daily in four open-label, uncontrolled, dose-ranging or fixed single dose clinical trials [Study SHH3925g, SHH4437g, SHH4476g and SHH4610g]. The median age of these patients was 61 years (range 21 to 101 years), 100% were White (including Hispanics), and 64% were male. The median duration of treatment was approximately 10 months (range 21 days to 36 months); 111 patients received ERIVEDGE for 6 months or longer.
-The most common adverse reactions (≥ 10%) were muscle spasms, alopecia, dysgeusia, weight loss, fatigue, nausea, diarrhea, decreased appetite, constipation, arthralgias, vomiting, and ageusia ().
+The most common adverse reactions (≥ 10%) were muscle spasms, alopecia, dysgeusia, weight loss, fatigue, nausea, diarrhea, decreased appetite, constipation, arthralgias, vomiting, and ageusia.
 
 Amenorrhea
 Among patients from the clinical trials included in the pooled safety data analysis, 30% of 10 pre-menopausal women developed amenorrhea while receiving ERIVEDGE.
@@ -173,9 +173,9 @@ In a female fertility study, treatment of rats with vismodegib at 100 mg/kg/day 
 
 ## Patient Counseling Information
 
-Advise the patient to read the FDA-approved patient labeling ().
+Advise the patient to read the FDA-approved patient labeling.
 
-Embryo-Fetal Toxicity [see,,]
+Embryo-Fetal Toxicity [see,]
 
 Females of Reproductive Potential
 Advise women of the potential risk to a fetus. Advise female patients and female partners of male patients to contact their healthcare provider with a known or suspected pregnancy.

@@ -12,7 +12,7 @@
 ## Boxed Warning
 
 Increased risk of deep vein thrombosis and pulmonary embolism have been reported with raloxifene hydrochloride. Women with active or past history of venous thromboembolism should not take raloxifene hydrochloride.
-Increased risk of death due to stroke occurred in a trial in postmenopausal women with documented coronary heart disease or at increased risk for major coronary events. Consider risk-benefit balance in women at risk for stroke [see Warnings and Precautions () and Clinical Studies ()].
+Increased risk of death due to stroke occurred in a trial in postmenopausal women with documented coronary heart disease or at increased risk for major coronary events. Consider risk-benefit balance in women at risk for stroke [see Warnings and Precautions and Clinical Studies].
 
 ## Indications and Usage
 

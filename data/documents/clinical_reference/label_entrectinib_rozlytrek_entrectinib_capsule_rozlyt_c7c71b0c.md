@@ -21,8 +21,8 @@ This indication is approved under accelerated approval based on tumor response r
 
 ## Dosage and Administration
 
-**2.1 Patient Selection.** Select patients for the treatment of metastatic NSCLC with ROZLYTREK based on the presence of ROS1 rearrangement(s) in tumor or plasma specimens. Testing using plasma specimens is only appropriate for patients for whom tumor tissue is not available for testing.Information on FDA-approved tests for the detection of ROS1 rearrangement(s) in NSCLC is available at http://www.fda.gov/CompanionDiagnostics.
-Select patients for treatment of locally advanced or metastatic solid tumors with ROZLYTREK based on the presence of a NTRK gene fusion in tumor or plasma specimens. Testing using plasma specimens is only appropriate for patients for whom tumor tissue is not available for testing.Information on FDA-approved tests for the detection of NTRK gene fusion(s) in solid tumors is available at http://www.fda.gov/CompanionDiagnostics.
+**2.1 Patient Selection.** Select patients for the treatment of metastatic NSCLC with ROZLYTREK based on the presence of ROS1 rearrangement(s) in tumor or plasma specimens. Testing using plasma specimens is only appropriate for patients for whom tumor tissue is not available for testing. Information on FDA-approved tests for the detection of ROS1 rearrangement(s) in NSCLC is available at http://www.fda.gov/CompanionDiagnostics.
+Select patients for treatment of locally advanced or metastatic solid tumors with ROZLYTREK based on the presence of a NTRK gene fusion in tumor or plasma specimens. Testing using plasma specimens is only appropriate for patients for whom tumor tissue is not available for testing. Information on FDA-approved tests for the detection of NTRK gene fusion(s) in solid tumors is available at http://www.fda.gov/CompanionDiagnostics.
 
 **2.2 Recommended Evaluation and Testing Before Initiating ROZLYTREK.** Before initiating ROZLYTREK, evaluate:
 Left ventricular ejection fraction (LVEF)

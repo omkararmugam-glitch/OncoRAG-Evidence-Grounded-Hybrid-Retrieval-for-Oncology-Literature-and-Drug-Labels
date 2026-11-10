@@ -279,7 +279,7 @@ Evidence (CNS prophylaxis):
 - The COG AAML03P1 (NCT00070174) and AAML0531 (NCT00372593) trials used single-agent cytarabine for prophylaxis. The results of these trials are similar to the findings from the AAML1031 trial.
   - CNS1 disease: A low relapse rate was associated with CNS1 disease (3.9%) seen in 71% of enrolled patients.
   - CNS2 disease: Sixteen percent of patients had CNS2 disease with minimal evidence of CNS leukemia at diagnosis (CNS2 or blasts present when cerebrospinal fluid [CSF] white blood cell count was <5 cells/HPF). These patients were given twice-weekly intrathecal cytarabine until the CSF cleared. Of the 16% of patients who had CNS2 disease, 95.8% had CSF cleared of leukemic blasts. Of those, 11.7% later experienced CNS relapse.
-  - CNS3 disease: CNS3 involvement at diagnosis (13% of patients) conferred even worse outcomes. Despite clearing of leukemic blasts in 90.7% of children, 17.7% later experienced a CNS relapse. In a multivariate analysis, the presence of CNS3 involvement significantly worsened isolated CNS relapse risk (HR, 7.82; P =.003).
+  - CNS3 disease: CNS3 involvement at diagnosis (13% of patients) conferred even worse outcomes. Despite clearing of leukemic blasts in 90.7% of children, 17.7% later experienced a CNS relapse. In a multivariate analysis, the presence of CNS3 involvement significantly worsened isolated CNS relapse risk (HR, 7.82; P = .003).
 - Another methodology uses additional intrathecal agents, including triples, a combination of intrathecal cytarabine, hydrocortisone, and methotrexate.
 - ...
 
@@ -339,7 +339,7 @@ Isolated CNS relapse occurs in 3% to 6% of pediatric patients with AML. Factors 
 - 11q23 abnormalities.
 - CNS2 or CNS3 involvement at initial diagnosis.
 
-The risk of CNS relapse increases with more CNS leukemic involvement at initial AML diagnosis (CNS1: 0.6%, CNS2: 2.6%, CNS3: 5.8% incidence of isolated CNS relapse, P <.001; multivariate HR for CNS3: 7.82, P =.0003). The outcome of isolated CNS relapse when treated as a systemic relapse is similar to that of bone marrow relapse.
+The risk of CNS relapse increases with more CNS leukemic involvement at initial AML diagnosis (CNS1: 0.6%, CNS2: 2.6%, CNS3: 5.8% incidence of isolated CNS relapse, P < .001; multivariate HR for CNS3: 7.82, P = .0003). The outcome of isolated CNS relapse when treated as a systemic relapse is similar to that of bone marrow relapse.
 
 ### Refractory Childhood AML (Induction Failure)
 
@@ -354,7 +354,7 @@ Treatment options for children with refractory AML may include the following:
 
 **Chemotherapy with HSCT.**
 
-Like patients with relapsed AML, patients with induction failure are typically directed toward HSCT once they attain a remission. Studies suggest a better EFS rate in patients treated with HSCT than in patients treated with chemotherapy only (31.2% vs. 5%; P <.0001). Attainment of morphological CR for these patients is a significant prognostic factor for disease-free survival (DFS) after HSCT (46% vs. 0%; P =.02). Failure primarily resulted from relapse (relapse risk, 53.9% vs. 88.9%; P =.02).
+Like patients with relapsed AML, patients with induction failure are typically directed toward HSCT once they attain a remission. Studies suggest a better EFS rate in patients treated with HSCT than in patients treated with chemotherapy only (31.2% vs. 5%; P < .0001). Attainment of morphological CR for these patients is a significant prognostic factor for disease-free survival (DFS) after HSCT (46% vs. 0%; P = .02). Failure primarily resulted from relapse (relapse risk, 53.9% vs. 88.9%; P = .02).
 
 For more information about chemotherapy to induce remission, see the Chemotherapy section in the Treatment of Recurrent AML section.
 
@@ -365,10 +365,10 @@ Evidence (treatment of refractory childhood AML with gemtuzumab ozogamicin):
 - In the SJCRH AML02 (NCT00136084) trial, gemtuzumab ozogamicin was given alone (n = 17), typically where MRD was low but still detectable (0.1%–5.6%), or in combination with chemotherapy (n = 29) to patients with high MRD (1%–97%) after the first induction cycle.
   - When given alone, 13 of 17 patients became MRD negative.
   - When given in combination with chemotherapy, 13 of 29 patients became MRD negative and 28 of 29 patients had reductions in MRD.
-  - Compared with a nonrandomized cohort of patients with 1% to 25% MRD after induction 1, addition of gemtuzumab ozogamicin to chemotherapy versus chemotherapy alone resulted in significant differences in MRD (P =.03); MRD was eliminated or reduced in all patients who received gemtuzumab ozogamicin versus in only 82% of patients who did not receive gemtuzumab ozogamicin. This result was seen despite higher postinduction 1 MRD levels in the cohort of patients who received gemtuzumab ozogamicin (median, 9.5% vs. 2.9% in the no gemtuzumab ozogamicin group; P <.01). There was a nonstatistically significant improvement in 5-year OS rates (55% ± 13.9% vs. 36.4% ± 9.7%; P =.28) and EFS rates (50% ± 9.3% vs. 31.8% ± 13.4%; P =.28).
+  - Compared with a nonrandomized cohort of patients with 1% to 25% MRD after induction 1, addition of gemtuzumab ozogamicin to chemotherapy versus chemotherapy alone resulted in significant differences in MRD (P = .03); MRD was eliminated or reduced in all patients who received gemtuzumab ozogamicin versus in only 82% of patients who did not receive gemtuzumab ozogamicin. This result was seen despite higher postinduction 1 MRD levels in the cohort of patients who received gemtuzumab ozogamicin (median, 9.5% vs. 2.9% in the no gemtuzumab ozogamicin group; P < .01). There was a nonstatistically significant improvement in 5-year OS rates (55% ± 13.9% vs. 36.4% ± 9.7%; P = .28) and EFS rates (50% ± 9.3% vs. 31.8% ± 13.4%; P = .28).
   - No impact on HSCT treatment-related mortality was seen.
 - A phase II trial of gemtuzumab ozogamicin alone for children with relapsed/refractory AML that did not respond to previous reinduction attempts demonstrated the following results:
-  - Of 30 patients, 11 achieved a CR or partial CR. The 3-year OS rate was 27% for responders versus 0% for nonresponders (P =.001).
+- ...
 
 ### Treatment Options Under Clinical Evaluation
 
@@ -413,10 +413,10 @@ Evidence (HSCT for t-AML or t-MDS):
 - Another study reported a second retrospective single-center experience of 14 patients with t-AML or t-MDS who underwent transplant between 1975 and 2007.
   - The survival rate was 29%, but in this review, only 63% of patients diagnosed with t-AML or t-MDS underwent HSCT.
 - A multicenter study (CCG-2891) examined outcomes of 24 children with t-AML or t-MDS compared with other children enrolled on the study with de novo AML (n = 898) or MDS (n = 62). Children with t-AML or t-MDS were older and rarely had low-risk cytogenetic features.
-  - The rates of achieving CR and OS at 3 years were worse in the t-AML/t-MDS group (CR rate, 50% vs. 72%; P =.016; OS rate, 26% vs. 47%; P =.007). However, if patients achieved a CR, the survival was similar (OS rate, 45% vs. 53%; P =.87).
+  - The rates of achieving CR and OS at 3 years were worse in the t-AML/t-MDS group (CR rate, 50% vs. 72%; P = .016; OS rate, 26% vs. 47%; P = .007). However, if patients achieved a CR, the survival was similar (OS rate, 45% vs. 53%; P = .87).
 - The importance of obtaining remission to improve survival in these patients was further illustrated by another single-center report of 21 children who underwent HSCT for t-AML or t-MDS between 1994 and 2009. Of the 21 children, 12 had t-AML (11 in CR at the time of transplant), seven had refractory anemia (for whom induction was not done), and two had refractory anemia with excess blasts.
   - The survival rate of the entire cohort was 61%. Patients in remission or with refractory anemia had a disease-free survival rate of 66%.
-  - For the three patients with more than 5% blasts at the time of HSCT, the survival rate was 0% (P =.015).
+  - For the three patients with more than 5% blasts at the time of HSCT, the survival rate was 0% (P = .015).
 
 Because t-AML is rare in children, it is not known whether the significant decrease in transplant-related mortality after unrelated-donor HSCT noted over the past several years will translate to improved survival in this population. Patients should be carefully assessed for pre-HSCT morbidities caused by earlier therapies, and treatment approaches should be adapted to give adequate intensity while minimizing transplant-related mortality.
 
@@ -441,7 +441,7 @@ Selected studies of the late effects of acute myeloid leukemia (AML) therapy in 
     - Based on self-reported uses of health care services, survivors demonstrated similar health care usage and marital status as their siblings.
   - A population-based study of survivors of childhood AML who had not undergone an HSCT reported the following:
     - Equivalent rates of educational achievement, employment, and marital status compared with siblings.
-    - AML survivors were significantly more likely to take prescription drugs, especially for asthma, than were siblings (23% vs. 9%; P =.03).
+    - AML survivors were significantly more likely to take prescription drugs, especially for asthma, than were siblings (23% vs. 9%; P = .03).
     - Chronic fatigue has also been demonstrated to be a significantly more likely adverse late effect in survivors of childhood AML than in survivors of other malignancies.
   - A CCSS report evaluated survivors of childhood AML treated between 1970 and 1999 (median age at the time of assessment, 30 to 32 years) and compared their outcomes to data from siblings.
     - Survivors who received either intensive chemotherapy consolidation (n = 299) or underwent HSCT (n = 183) had statistically significant worse outcomes than did their siblings in somatic symptom measures (prevalence, 8.4%–12%), neurocognitive functioning (prevalence, 17.7%–25.7%), health-related quality-of-life measurements (prevalence, 8.2%–24.6%), and social attainment measures.
@@ -460,12 +460,12 @@ Selected studies of the late effects of AML therapy in adult survivors who were 
   - Compared with population controls, survivors had average intelligence but had frequent attention-deficit problems and fine-movement abnormalities.
 - In contrast, the Bone Marrow Transplant Survivor Study compared childhood AML or ALL survivors with siblings using a self-reporting questionnaire. The median follow-up was 8.4 years, and 86% of patients received total-body irradiation (TBI) as part of their preparative transplant regimen.
   - Survivors of leukemia who received an HSCT had significantly higher frequencies of several adverse effects than did siblings. These effects included diabetes, hypothyroidism, osteoporosis, cataracts, osteonecrosis, exercise-induced shortness of breath, neurosensory impairments, and problems with balance, tremor, and weakness.
-  - The overall assessment of health was significantly decreased in survivors compared with siblings (odds ratio, 2.2; P =.03).
+  - The overall assessment of health was significantly decreased in survivors compared with siblings (odds ratio, 2.2; P = .03).
   - Significant differences were not observed between regimens using TBI compared with chemotherapy only, which mostly included busulfan.
   - The outcomes were similar for patients with AML and ALL, suggesting that the primary cause underlying the adverse late effects was undergoing an HSCT.
 - A Children's Oncology Group (COG) study compared health-related quality-of-life outcomes in survivors of childhood AML.
   - Of 5-year survivors, 21% had a severe or life-threatening chronic health condition. When compared by type of treatment, this percentage was 16% for the chemotherapy-only group, 21% for the autologous HSCT group, and 33% for those who received an allogeneic HSCT.
 - A CCSS cohort analysis examined the long-term mortality and health statuses of 856 children (5-year survivors) previously treated for AML, with or without HSCT, between 1970 and 1999.
-  - Cumulative rates of grades 3 to 5 chronic health conditions significantly declined among HSCT recipients between the 1970s and 1990s (from 76.1% to 43.5%; P =.04) but remained stable for chemotherapy-only recipients (from 12.2% to 27.6%; P =.06).
-  - There was a significant decrease in cumulative all-cause late mortality over the same time frame for HSCT recipients (from 38.9% to 8.5%; P <.0001). This decrease was primarily a result of a reduction in relapse, whereas no significant decrease in late mortality was seen in the chemotherapy-only survivors (from 38.9% to 8.5%; P <.0001).
+  - Cumulative rates of grades 3 to 5 chronic health conditions significantly declined among HSCT recipients between the 1970s and 1990s (from 76.1% to 43.5%; P = .04) but remained stable for chemotherapy-only recipients (from 12.2% to 27.6%; P = .06).
+  - There was a significant decrease in cumulative all-cause late mortality over the same time frame for HSCT recipients (from 38.9% to 8.5%; P < .0001). This decrease was primarily a result of a reduction in relapse, whereas no significant decrease in late mortality was seen in the chemotherapy-only survivors (from 38.9% to 8.5%; P < .0001).
 - ...

@@ -174,7 +174,7 @@ Drug Interactions
 Advise patients to inform their healthcare providers of all concomitant medications, including prescription medicines, over-the-counter drugs, vitamins, and herbal products.
 Lactation
 Advise women not to breastfeed during treatment with TABRECTA and for 1 week after the last dose.
-Distributed by:Novartis Pharmaceuticals CorporationEast Hanover, New Jersey 07936
+Distributed by: Novartis Pharmaceuticals Corporation East Hanover, New Jersey 07936
 © Novartis
 T2024-19
 

@@ -67,7 +67,7 @@ Splenic rupture
 Acute respiratory distress syndrome
 Serious allergic reactions
 Sickle cell crisis in patients with sickle cell disorders
-Glomerulonephritis [see Warnings and Precautions ()]
+Glomerulonephritis [see Warnings and Precautions]
 Leukocytosis
 Thrombocytopenia
 Capillary leak syndrome
@@ -143,7 +143,7 @@ No studies evaluating the drug interaction potential of eflapegrastim-xnst have 
 ## Clinical Studies
 
 Patients with Cancer Receiving Myelosuppressive Chemotherapy
-The efficacy of Rolvedon to decrease the incidence of infection, as manifested by febrile neutropenia, in patients with nonmyeloid malignancies receiving myelosuppressive anti-cancer drugs was evaluated in two 1:1 randomized, open-label, active-controlled non-inferiority studies of similar design (Study 1 [] and Study 2 []) that enrolled a total of 643 patients with early-stage breast cancer. Docetaxel 75 mg/m] and Study 2 [NCT02953340]) that enrolled a total of 643 patients with early-stage breast cancer. Docetaxel 75 mg/m2 and cyclophosphamide 600 mg/m2 (TC) were administered intravenously every 21 days (on Day 1 of each cycle) for up to 4 cycles. A fixed dose of Rolvedon 13.2 mg/0.6 mL or pegfilgrastim (6 mg/0.6 mL) was administered subcutaneously on Day 2 of each cycle after TC chemotherapy.
+The efficacy of Rolvedon to decrease the incidence of infection, as manifested by febrile neutropenia, in patients with nonmyeloid malignancies receiving myelosuppressive anti-cancer drugs was evaluated in two 1:1 randomized, open-label, active-controlled non-inferiority studies of similar design (Study 1 and Study 2) that enrolled a total of 643 patients with early-stage breast cancer. Docetaxel 75 mg/m] and Study 2 [NCT02953340]) that enrolled a total of 643 patients with early-stage breast cancer. Docetaxel 75 mg/m2 and cyclophosphamide 600 mg/m2 (TC) were administered intravenously every 21 days (on Day 1 of each cycle) for up to 4 cycles. A fixed dose of Rolvedon 13.2 mg/0.6 mL or pegfilgrastim (6 mg/0.6 mL) was administered subcutaneously on Day 2 of each cycle after TC chemotherapy.
 The median age of patients enrolled in the two randomized studies was 60 years (Range: 24 to 88), the majority of patients were female (>99%), 77% were White and 12% were Black or African American.
 Study 1 enrolled 406 patients; 196 patients to the Rolvedon arm and 210 patients to the pegfilgrastim arm. Study 2 enrolled 237 patients; 118 patients to the Rolvedon arm and 119 patients to the pegfilgrastim arm. Efficacy for both trials was based on the duration of severe neutropenia (DSN) in Cycle 1.
 Efficacy results are shown in. In both studies, Rolvedon was non-inferior to pegfilgrastim. The distributions of the severe neutropenia events in percentage from Cycle 1 for Study 1 and Study 2 are presented in Figure 1.
@@ -174,5 +174,5 @@ Instruct patients who self-administer Rolvedon using the single-dose prefilled s
 •Importance of following the Instructions for Use
 •Dangers of reusing syringes
 •Importance of following local requirements for proper disposal of used syringes.
-Manufactured by:Assertio Specialty Pharmaceuticals, LLCLake Forest, IL 60045
+Manufactured by: Assertio Specialty Pharmaceuticals, LLC Lake Forest, IL 60045
 U.S. License No. 2428

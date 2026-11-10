@@ -196,7 +196,7 @@ In a fertility and early embryonic development study in rats, post-implantation 
 
 ## Patient Counseling Information
 
-Advise the patient to read the FDA-approved patient labeling ().
+Advise the patient to read the FDA-approved patient labeling.
 
 Hypertension
 Advise patients to undergo regular blood pressure monitoring and to contact their health care provider if blood pressure is elevated or if symptoms from hypertension occur including severe headache, lightheadedness, or new neurologic symptoms.

@@ -67,7 +67,7 @@ Splenic rupture
 Acute respiratory distress syndrome
 Serious allergic reactions
 Sickle cell crisis in patients with sickle cell disorders
-Glomerulonephritis [see Warnings and Precautions ()]
+Glomerulonephritis [see Warnings and Precautions]
 Leukocytosis
 Thrombocytopenia
 Capillary leak syndrome
@@ -174,4 +174,4 @@ Instruct patients who self-administer Rolvedon using the single-dose prefilled s
 •Importance of following the Instructions for Use
 •Dangers of reusing syringes
 •Importance of following local requirements for proper disposal of used syringes.
-Manufactured by:Spectrum Pharmaceuticals, Inc.Lake Forest, IL 60045 U.S. License No. 2312
+Manufactured by: Spectrum Pharmaceuticals, Inc. Lake Forest, IL 60045 U.S. License No. 2312

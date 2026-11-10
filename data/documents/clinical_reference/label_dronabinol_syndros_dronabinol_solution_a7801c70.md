@@ -120,7 +120,7 @@ Vascular disorders:syncope.
 
 ## Drug Interactions
 
-**7.1 Disulfiram and Metronidazole.** SYNDROS contains 50% (w/w) dehydrated alcohol and 5.5% (w/w) propylene glycol, which can produce disulfiram-like reactions when co-administered with disulfiram or other drugs that produce this reaction (e.g., metronidazole). Discontinue products containing disulfiram or metronidazole at least 14 days before starting treatment with SYNDROS and do not administer these products within 7 days of completing treatment with SYNDROS [see Contraindications (), Warnings and Precautions ()].
+**7.1 Disulfiram and Metronidazole.** SYNDROS contains 50% (w/w) dehydrated alcohol and 5.5% (w/w) propylene glycol, which can produce disulfiram-like reactions when co-administered with disulfiram or other drugs that produce this reaction (e.g., metronidazole). Discontinue products containing disulfiram or metronidazole at least 14 days before starting treatment with SYNDROS and do not administer these products within 7 days of completing treatment with SYNDROS [see Contraindications, Warnings and Precautions].
 When administered concomitantly with propylene glycol, ethanol competitively inhibits the metabolism of propylene glycol, which may lead to elevated concentrations of propylene glycol. However, the contribution of propylene glycol, if any, to the interaction between disulfiram and SYNDROS is unknown.
 
 **7.2 Effect of Other Drugs on Dronabinol.** Dronabinol is primarily metabolized by CYP2C9 and CYP3A4 enzymes. Inhibitors of these enzymes may increase, while inducers may decrease, the systemic exposure of dronabinol and/or its active metabolite resulting in an increase in dronabinol-related adverse reactions or loss of efficacy of SYNDROS.
@@ -165,3 +165,14 @@ Elderly patients with dementia are at increased risk for falls as a result of th
 In general, dose selection for an elderly patient should be cautious, usually starting at the low end of the dosing range, reflecting the greater frequency of falls, decreased hepatic, renal, or cardiac function, increased sensitivity to psychoactive effects, and of concomitant disease or other drug therapy.
 
 ## Overdosage
+
+SYNDROS contains 50% (w/w) dehydrated alcohol and 5.5% (w/w) propylene glycol. Ingestion of the product over the recommended dose could result in significant toxicity.
+Dronabinol
+Signs and symptoms of dronabinol overdose include drowsiness, euphoria, heightened sensory awareness, altered time perception, reddened conjunctiva, dry mouth, tachycardia, memory impairment, depersonalization, mood alteration, urinary retention, reduced bowel motility, decreased motor coordination, lethargy, slurred speech, and postural hypotension. Patients may also experience panic reactions if they have a prior history of nervousness or anxiety and seizures may occur in patients with existing seizure disorders.
+It is not known if dronabinol can be removed by dialysis in cases of overdose.
+Alcohol
+Signs and symptoms of alcohol overdose include changes in mood or behavior, impaired judgment or social functioning, and one or more physical signs such as slurred speech, unsteadiness, lack of coordination, increased or irregular heart rate, respiratory depression, impaired attention, or loss of consciousness.
+Propylene Glycol
+Signs and symptoms of acute poisoning occur only in rare circumstances where patients ingest large amounts of propylene glycol over several days. These include hypoglycemia, severe metabolic acidosis (caused by the metabolism into lactic acid), and CNS depression including coma and seizures.
+Management of Overdosage
+If over-exposure of SYNDROS occurs, call your Poison Control Center at 1-800-222-1222 for current information on the management of poisoning or overdosage.

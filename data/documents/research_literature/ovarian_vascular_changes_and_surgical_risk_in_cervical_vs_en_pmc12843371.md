@@ -82,7 +82,7 @@ Chronic remodeling ultimately leads to perivascular fibrosis, loss of normal ana
 
 Over time, these mechanisms can lead to progressive stenosis, occlusion, or aneurysm formation in irradiated vessels. Such events typically occur years to decades after treatment and are strongly influenced by radiation dose, field, and latency.
 
-Systemic factors further modulate these vascular changes. Cisplatin-based chemoradiotherapy has been associated with leukocytoclastic vasculitis, reflecting an exacerbation of vascular inflammation. Classical cardiovascular risk factors (e.g., hypertension, dyslipidemia, smoking) and genetic susceptibility may also increase vulnerability to radiation vasculopathy.
+Systemic factors further modulate these vascular changes. Cisplatin-based chemoradiotherapy has been associated with leukocytoclastic vasculitis, reflecting an exacerbation of vascular inflammation. Classical cardiovascular risk factors (e.g. hypertension, dyslipidemia, smoking) and genetic susceptibility may also increase vulnerability to radiation vasculopathy.
 
 Perioperative morbidity is increased in irradiated patients because fibrosis makes vessels fragile and adherent, microthrombotic changes impair hemostasis and wound healing, and major vascular complications typically occur in a delayed rather than immediate perioperative phase.
 
@@ -98,13 +98,13 @@ Multiple studies show that irradiated patients have higher rates of perioperativ
 
 These findings underscore the critical role of meticulous surgical technique, early recognition of vulnerable vessels, and access to experienced vascular support during pelvic oncologic surgery.
 
-Macrovascular events (e.g., stenosis, occlusion, pseudoaneurysm) typically occur years after radiation, highlighting the importance of long-term vascular surveillance even in asymptomatic patients, maintaining a high index of suspicion during follow-up, and integrating vascular imaging into survivorship care when appropriate.
+Macrovascular events (e.g. stenosis, occlusion, pseudoaneurysm) typically occur years after radiation, highlighting the importance of long-term vascular surveillance even in asymptomatic patients, maintaining a high index of suspicion during follow-up, and integrating vascular imaging into survivorship care when appropriate.
 
 When vascular complications do occur, the literature supports a preference for endovascular management over open repair in irradiated fields, due to the fragility of the tissues and the higher risk of surgical complications. This principle can be extrapolated to the pelvis: conservative or endovascular interventions should be considered first-line whenever feasible.
 
 Given the interplay between oncologic treatment, vascular changes, and surgical complexity, optimal patient care necessitates preoperative evaluation with vascular and anesthesia teams, individualized surgical planning based on prior radiation exposure, proactive perioperative hemostatic strategies, and immediate access to interventional radiology for rapid response.
 
-Furthermore, adjuvant systemic therapies such as cisplatin may amplify vascular fragility  cisplatin, supporting the need for integrated oncologic–vascular risk stratification. Individual variability—including baseline cardiovascular comorbidities and possible genetic susceptibility—can modulate the severity of radiation vasculopathy. Incorporating these factors into clinical decision-making enables the identification of high-risk patients before surgery, the implementation of tailored intraoperative precautions, and the establishment of structured vascular follow-up for early detection of delayed complications.
+Furthermore, adjuvant systemic therapies such as cisplatin may amplify vascular fragility cisplatin, supporting the need for integrated oncologic–vascular risk stratification. Individual variability—including baseline cardiovascular comorbidities and possible genetic susceptibility—can modulate the severity of radiation vasculopathy. Incorporating these factors into clinical decision-making enables the identification of high-risk patients before surgery, the implementation of tailored intraoperative precautions, and the establishment of structured vascular follow-up for early detection of delayed complications.
 
 Irradiated pelvic fields necessitate anticipation of surgical challenges, even in the absence of macrovascular stenosis, as complications often stem from compromised tissue quality rather than overt vascular occlusion. When intervention is required, endovascular strategies should be prioritized, and long-term vascular monitoring is recommended due to the risk of delayed events. Multidisciplinary perioperative planning enhances patient safety, while individualized risk profiling can help optimize surgical and long-term outcomes.
 

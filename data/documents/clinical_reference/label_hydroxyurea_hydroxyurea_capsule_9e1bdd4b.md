@@ -78,7 +78,7 @@ Vasculitic toxicities
 Risks with concomitant use of antiretroviral drugs
 Radiation recall
 Macrocytosis
-Pulmonary Toxicity [see Warnings and Precautions ()]
+Pulmonary Toxicity [see Warnings and Precautions]
 
 **6.1 Postmarketing Experience.** The following adverse reactions have been identified during post-approval use of hydroxyurea capsules. Because these reactions are reported voluntarily from a population of uncertain size, it is not always possible to reliably estimate their frequency.
 Reproductive System and Breast disorders: azoospermia, and oligospermia

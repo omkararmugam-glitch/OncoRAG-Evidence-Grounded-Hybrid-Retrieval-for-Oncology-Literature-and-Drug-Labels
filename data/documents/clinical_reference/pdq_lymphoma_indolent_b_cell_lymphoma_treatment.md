@@ -303,7 +303,7 @@ Treatment options for indolent stage I and indolent, contiguous stage II B-cell 
 - Watchful waiting.
 - Other therapies, as designated for patients with advanced-stage disease.
 
-In a prospective randomized trial, 150 patients with stage I or stage II follicular lymphoma were randomly assigned to 30 Gy of involved-field radiation therapy alone or radiation therapy plus six cycles of R-CVP (rituximab, cyclophosphamide, vincristine, prednisolone). With a median follow-up of 9.6 years, the 10-year progression-free survival (PFS) rate favored combined-modality therapy, at 59% (95% confidence interval [CI], 46%–74%) versus 41% for radiation therapy alone (95% CI, 30%–57%) (P =.033). There was no difference in overall survival (OS) (87% and 95%; P =.40).(Level of evidence B1)
+In a prospective randomized trial, 150 patients with stage I or stage II follicular lymphoma were randomly assigned to 30 Gy of involved-field radiation therapy alone or radiation therapy plus six cycles of R-CVP (rituximab, cyclophosphamide, vincristine, prednisolone). With a median follow-up of 9.6 years, the 10-year progression-free survival (PFS) rate favored combined-modality therapy, at 59% (95% confidence interval [CI], 46%–74%) versus 41% for radiation therapy alone (95% CI, 30%–57%) (P = .033). There was no difference in overall survival (OS) (87% and 95%; P = .40).(Level of evidence B1)
 
 The National Lymphocare Study identified 471 patients with stage I follicular lymphoma. Of those patients, 206 were rigorously staged with a bone marrow aspirate and biopsy, and computed tomography (CT) scans or positron emission tomography (PET)-CT scans. Nonrandomized treatments included radiation therapy (27%), rituximab-chemotherapy (R-chemotherapy) (28%), watchful waiting (17%), R-chemotherapy plus radiation therapy (13%), and rituximab alone (12%), although more than one-third of the patients started with watchful waiting. With a median follow-up of 57 months, PFS favored R-chemotherapy or R-chemotherapy plus radiation therapy, but OS was nearly identical, all over 90%.(Level of evidence C2) Clinical trials are required to answer the following questions:
 
@@ -319,7 +319,7 @@ A retrospective review of 512 patients from an international consortium evaluate
 
 Very low-dose radiation therapy with 4 Gy (2 Gy × 2 fractions) can result in 50% remission rates for patients who cannot tolerate higher doses. In a multicenter, randomized, prospective trial, 548 patients with follicular or marginal zone lymphoma received radiation therapy, either 4 Gy in 2 fractions or 24 Gy in 12 fractions.
 
-- At a median follow-up of 73.8 months, the 5-year local complete response rate was 89.9% (85.5%–93.1%) after 24 Gy and 70.4% (64.7%–75.4%) after 4 Gy (hazard ratio, 3.46; 95% CI, 2.25–5.33; P <.0001).
+- At a median follow-up of 73.8 months, the 5-year local complete response rate was 89.9% (85.5%–93.1%) after 24 Gy and 70.4% (64.7%–75.4%) after 4 Gy (hazard ratio, 3.46; 95% CI, 2.25–5.33; P < .0001).
 - Although durable local control was superior for patients who received 24 Gy, the 4 Gy regimen was nearly comparable with reductions in radiation exposure, time undergoing therapy, and cost.
 
 **Rituximab with or without chemotherapy.**
@@ -383,7 +383,7 @@ The combination of the immunomodulating agent lenalidomide with rituximab (the s
 Evidence (lenalidomide and rituximab):
 
 - In a randomized prospective trial (RELEVANCE [NCT01650701]) of 1,030 patients with previously untreated follicular lymphoma, rituximab plus lenalidomide for 18 months was compared with rituximab plus chemotherapy (usually R-CHOP). All patients received rituximab maintenance for up to 2 years.
-  - With a median follow-up of 72 months, the 6-year PFS rates (60% and 59%) and 3-year OS rates (89%) were identical (HR for PFS, 1.03; 95% CI, 0.84–1.27; P =.78) (HR for OS was not reported).(Level of evidence A1)
+  - With a median follow-up of 72 months, the 6-year PFS rates (60% and 59%) and 3-year OS rates (89%) were identical (HR for PFS, 1.03; 95% CI, 0.84–1.27; P = .78) (HR for OS was not reported).(Level of evidence A1)
   - This trial established that the R^2 regimen is as effective as rituximab plus cytotoxic chemotherapy options. The transformation rate to aggressive lymphoma per year was 0.68% in the R^2 group and 0.45% in the R-chemotherapy group. With a median follow-up of 72 months, there were no new safety signals.
 - ...
 
@@ -394,7 +394,7 @@ After induction therapy with rituximab only or with rituximab plus chemotherapy,
 Evidence (maintenance rituximab for previously untreated patients):
 
 - In the PRIMA study (NCT00140582), 1,018 patients with high-risk, previously untreated, symptomatic disease achieved complete response or partial response after induction therapy with immunochemotherapy (usually R-CHOP). Patients were then randomly assigned to 2 years of maintenance rituximab versus no maintenance.(Level of evidence B1)
-  - With a median follow-up of 9.0 years, median PFS favored rituximab maintenance (10.5 years) compared with observation (4.1 years) (HR, 0.61; 95% CI, 0.52−0.73; P <.001), but with no difference in OS.
+  - With a median follow-up of 9.0 years, median PFS favored rituximab maintenance (10.5 years) compared with observation (4.1 years) (HR, 0.61; 95% CI, 0.52−0.73; P < .001), but with no difference in OS.
 - In the United Kingdom/International Study (NCT00112931), 379 previously untreated patients with asymptomatic, low-burden disease were randomly assigned to watchful waiting versus rituximab induction only versus rituximab induction followed by 2 years of rituximab maintenance.(Level of evidence A3)
 - ...
 
@@ -500,7 +500,7 @@ Evidence (SCT):
 
 **Palliative radiation therapy.**
 
-Palliation may be achieved with very low-dose (4 Gy) involved-field radiation therapy in two fractions for patients with indolent and aggressive relapsed disease. In a prospective randomized trial, treatment with 4 Gy was inferior to treatment with 24 Gy in 12 fractions in PFS (77% vs. 92%, P <.0001).(Level of evidence B1)
+Palliation may be achieved with very low-dose (4 Gy) involved-field radiation therapy in two fractions for patients with indolent and aggressive relapsed disease. In a prospective randomized trial, treatment with 4 Gy was inferior to treatment with 24 Gy in 12 fractions in PFS (77% vs. 92%, P < .0001).(Level of evidence B1)
 
 ## Other Lymphoproliferative and Related Disorders
 

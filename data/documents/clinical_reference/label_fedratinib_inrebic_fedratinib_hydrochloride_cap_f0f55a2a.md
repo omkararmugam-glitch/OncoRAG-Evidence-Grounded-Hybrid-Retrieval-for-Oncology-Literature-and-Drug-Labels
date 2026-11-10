@@ -129,7 +129,7 @@ Changes in selected postbaseline laboratory values that were observed are shown 
 In FEDR-MF-002, a randomized controlled post-marketing study of INREBIC (n=134) vs. best available therapy (BAT, n=67), the incidence of thiamine levels below the lower limit of normal (< 70 nmol/L) was 21% for INREBIC vs 5% for BAT. Thiamine levels < 30 nmol/L were not observed in the study. The median time to the first low thiamine level after initiation of INREBIC was 30 days. The frequency of low thiamine levels in participants receiving INREBIC was 2% in those receiving thiamine supplementation 100 mg orally per day vs. 39% in those not receiving thiamine supplementation.
 
 **6.2 Postmarketing Experience.** The following adverse reactions have been identified during post approval use of INREBIC. Because these reactions are reported voluntarily from a population of uncertain size, it is not always possible to reliably estimate their frequency or establish a causal relationship to drug exposure.
-Eye Disorders: UveitisMetabolism and nutrition disorders: Hypoglycemia (class effect)
+Eye Disorders: Uveitis Metabolism and nutrition disorders: Hypoglycemia (class effect)
 
 ## Drug Interactions
 

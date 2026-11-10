@@ -171,7 +171,7 @@ Sonidegib resulted in a lack of fertility when administered to female rats at â‰
 
 ## Patient Counseling Information
 
-Advise the patient to read the FDA-approved patient labeling ().
+Advise the patient to read the FDA-approved patient labeling.
 Embryo-Fetal Toxicity [see and].
 Females of Reproductive Potential
 Advise female patients of the potential risk to a fetus. Advise female patients and female partners of male patients to contact their healthcare provider with a known or suspected pregnancy.
@@ -189,9 +189,9 @@ Lactation
 Advise women not to breastfeed during treatment with ODOMZO and for up to 20 months after the last dose.
 Manufactured for Sun Pharmaceutical Industries Limited.
 By:
-Patheon Inc.Mississauga, Ontario L5N 7K9, Canada
+Patheon Inc. Mississauga, Ontario L5N 7K9, Canada
 Distributed by:
-Sun Pharmaceutical Industries, Inc.Cranbury, NJ 08512
+Sun Pharmaceutical Industries, Inc. Cranbury, NJ 08512
 ODOMZO is a registered trademark of Sun Pharmaceutical Industries Limited.
 Â© 2022 Sun Pharmaceutical Industries, Inc.
 All rights reserved.

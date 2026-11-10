@@ -25,11 +25,12 @@ In the United States between 2016 and 2020, the National Childhood Cancer Regist
 | --- | --- | --- |
 | <1 | 0.5 | 0.2–1.1 |
 | 1–4 | 1 | 0.7–1.3 |
+| 5–9 | 2.3 | 1.9–2.6 |
 (table truncated)
 
 ### Genetic Predisposition to Ewing Sarcoma
 
-Conventional understanding of translocation-driven sarcoma such as Ewing sarcoma suggests that these patients do not have a genetic predisposition. A retrospective European-focused and panancestry case-controlled analysis was performed. The purpose of this study was to screen for enrichment of pathogenic germline variants in 141 known cancer predisposition genes in 1,147 pediatric patients diagnosed with sarcomas (226 Ewing sarcomas, 438 osteosarcomas, 180 rhabdomyosarcomas, and 303 other sarcomas), and compared the results to identically processed cancer-free control individuals. A distinct pattern of pathogenic germline variants was seen in Ewing sarcoma compared with other sarcoma types. FANCC was the only gene with an enrichment signal for heterozygous pathogenic variants in the European Ewing sarcoma discovery cohort (three individuals; odds ratio [OR], 12.6; 95% confidence interval [CI], 3.0–43.2; P =.003; false discovery rate, 0.40).
+Conventional understanding of translocation-driven sarcoma such as Ewing sarcoma suggests that these patients do not have a genetic predisposition. A retrospective European-focused and panancestry case-controlled analysis was performed. The purpose of this study was to screen for enrichment of pathogenic germline variants in 141 known cancer predisposition genes in 1,147 pediatric patients diagnosed with sarcomas (226 Ewing sarcomas, 438 osteosarcomas, 180 rhabdomyosarcomas, and 303 other sarcomas), and compared the results to identically processed cancer-free control individuals. A distinct pattern of pathogenic germline variants was seen in Ewing sarcoma compared with other sarcoma types. FANCC was the only gene with an enrichment signal for heterozygous pathogenic variants in the European Ewing sarcoma discovery cohort (three individuals; odds ratio [OR], 12.6; 95% confidence interval [CI], 3.0–43.2; P = .003; false discovery rate, 0.40).
 
 ### Clinical Presentation
 
@@ -226,7 +227,7 @@ Evidence (chemotherapy):
 - The use of high-dose VDC has shown promising results in small numbers of patients. A single-institution study of 44 patients treated with high-dose VDC and IE showed a 4-year EFS rate of 82%.
 - However, in an intergroup trial of the Pediatric Oncology Group and the Children's Cancer Group, which compared an alkylator dose-intensified VDC/IE regimen with standard alkylator doses of the same VDC/IE regimen, no differences in outcome were observed. Unlike the single-institution trial, this trial did not maintain the dose intensity of cyclophosphamide for the duration of treatment.
 - In a Children's Oncology Group (COG) trial (COG-AEWS0031 [NCT00006734]), 568 patients with newly diagnosed localized extradural Ewing sarcoma were randomly assigned to receive chemotherapy (VDC/IE) given either every 2 weeks (interval compression) or every 3 weeks (standard).
-  - Patients randomly assigned to the every-2-week interval of treatment had an improved 5-year EFS rate (73% vs. 65%, P =.048).
+  - Patients randomly assigned to the every-2-week interval of treatment had an improved 5-year EFS rate (73% vs. 65%, P = .048).
   - There was no increase in toxicity observed with the every-2-week schedule.
 - ...
 
@@ -305,8 +306,8 @@ Systematic use of surgery and radiation therapy for metastatic sites may improve
 
 Evidence (surgery and radiation therapy):
 
-- In a retrospective data analysis of 120 patients with multifocal metastatic Ewing sarcoma, patients who received local treatment to both the primary tumor and metastases had better outcomes than patients who received local treatment to the primary tumor only or with no local treatment (3-year EFS rate, 39% vs. 17% and 14%, respectively; P <.001).
-- A similar trend for better outcomes with irradiation of all sites of metastatic disease was seen in three retrospective analyses of smaller groups of patients who received radiation therapy to all tumor sites. These results must be interpreted with caution. The patients who received local-control therapy to all known sites of metastatic disease were selected by the treating investigator, not randomly assigned. Patients with so many metastases that radiation to all sites would result in bone marrow failure were not selected to receive radiation to all sites of metastatic disease. Patients who did not achieve control of the primary tumor did not go on to have local control of all sites of metastatic disease. There was a selection bias. While all patients in these reports had multiple sites of metastatic disease, the patients who had surgery and/or radiation therapy to all sites of clinically detectable metastatic disease had better responses to systemic therapy and fewer sites of metastasis than patients who did not undergo similar therapy of metastatic sites.
+- In a retrospective data analysis of 120 patients with multifocal metastatic Ewing sarcoma, patients who received local treatment to both the primary tumor and metastases had better outcomes than patients who received local treatment to the primary tumor only or with no local treatment (3-year EFS rate, 39% vs. 17% and 14%, respectively; P < .001).
+- ...
 
 ### Other Therapies
 
@@ -378,7 +379,7 @@ BCOR internal tandem duplications (ITD) involving exon 15 are observed in infant
 
 **Treatment of undifferentiated round cell sarcomas with BCOR genetic alterations.**
 
-When treated with Ewing sarcoma–like therapies, 75% of patients show significant treatment-associated pathological responses.
+When treated with Ewing sarcoma–like therapies, 75% of patients show significant treatment-associated pathological responses. In one series of 36 cases, the 3-year and 5-year survival rates were 93% and 72%, respectively.(Level of evidence C1) In another series of 26 patients, the 5-year overall survival (OS) rate was 76.5%, and survival was better for patients who received induction therapy using an Ewing sarcoma–type regimen.(Level of evidence C1) Most of the tumors in these series arose in the bone.
 
 ### Undifferentiated Small Round Cell Sarcomas With CIC Genetic Alterations
 
@@ -408,7 +409,7 @@ In one report, three children had tumors with ATXN1::NUTM2A or ATXN1L::NUTM2A fu
 
 **Sarcomas with EWSR1::NFATC2 and FUS::NFATC2 fusions.**
 
-Sarcomas with EWSR1::NFATC2 and FUS::NFATC2 fusions typically arise in long bones, show a strong male predominance, and are more common in adults than in children. These entities have transcriptional and DNA methylation profiles that distinguish them from Ewing sarcoma and other small round cell sarcomas. Additionally, the transcriptional profiles for EWSR1::NFATC2 and FUS::NFATC2 differ from each other, although the significance of this observation is unclear. The two entities also differ in that amplification of the EWSR1::NFATC2 gene fusion is commonly observed, but the FUS::NFATC2 gene fusion is generally not amplified.
+Sarcomas with EWSR1::NFATC2 and FUS::NFATC2 fusions typically arise in long bones, show a strong male predominance, and are more common in adults than in children. These entities have transcriptional and DNA methylation profiles that distinguish them from Ewing sarcoma and other small round cell sarcomas. Additionally, the transcriptional profiles for EWSR1::NFATC2 and FUS::NFATC2 differ from each other, although the significance of this observation is unclear. The two entities also differ in that amplification of the EWSR1::NFATC2 gene fusion is commonly observed, but the FUS::NFATC2 gene fusion is generally not amplified. Sarcomas with EWSR1::NFATC2 and FUS::NFATC2 fusions have metastatic potential and appear to respond poorly to chemotherapy regimens that are commonly used to treat other sarcomas.
 
 **Sarcomas with EWSR1::PATZ1 fusions.**
 

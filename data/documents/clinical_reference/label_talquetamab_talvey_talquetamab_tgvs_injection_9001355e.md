@@ -40,7 +40,7 @@ Administration of pretreatment medications may be required for subsequent doses 
 **2.4 Dosage Delays.** If a dose of TALVEY is delayed, restart therapy based on the recommendations in Table 3 and Table 4 and resume weekly or biweekly (every 2 weeks) dosing schedule accordingly; if a dose is delayed by more than 28 days for an adverse reaction, evaluate the benefit-risk of restarting TALVEY. Administer pretreatment medications prior to restarting TALVEY and monitor patients following administration of TALVEY.
 
 **2.5 Dosage Modifications for Adverse Reactions.** Dose delays may be required to manage toxicities related to TALVEY.
-See,, and for recommended actions for the management of CRS, ICANS, and neurologic toxicity. See for recommended dose modifications for other adverse reactions.
+See, and for recommended actions for the management of CRS, ICANS, and neurologic toxicity. See for recommended dose modifications for other adverse reactions.
 
 Cytokine Release Syndrome (CRS)
 Identify CRS based on clinical presentation. Evaluate and treat other causes of fever, hypoxia, and hypotension. If CRS is suspected, withhold TALVEY until CRS resolves or permanently discontinue based on severity, manage according to the recommendations in Table 5, consider further management per current practice guidelines. Administer supportive therapy for CRS, which may include intensive care for severe or life-threatening CRS. Consider laboratory testing to monitor for disseminated intravascular coagulation (DIC), hematology parameters, as well as pulmonary, cardiac, renal, and hepatic function.

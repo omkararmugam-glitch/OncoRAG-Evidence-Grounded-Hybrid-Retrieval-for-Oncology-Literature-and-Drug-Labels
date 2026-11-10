@@ -12,8 +12,8 @@
 ## Boxed Warning
 
 Methotrexate can cause embryo-fetal toxicity, including fetal death. For non-neoplastic diseases, Jylamvo is contraindicated in pregnancy. For neoplastic diseases, advise females and males of reproductive potential to use effective contraception during and after treatment with Jylamvo.
-Jylamvo is contraindicated in patients with a history of severe hypersensitivity reactions to methotrexate, including anaphylaxis [,].
-Serious adverse reactions, including death, have been reported with methotrexate. Closely monitor for infections and adverse reactions of the bone marrow, gastrointestinal tract, liver, lungs, skin, and kidneys. Withhold or discontinue Jylamvo as appropriate [,,,,,,,].
+Jylamvo is contraindicated in patients with a history of severe hypersensitivity reactions to methotrexate, including anaphylaxis.
+Serious adverse reactions, including death, have been reported with methotrexate. Closely monitor for infections and adverse reactions of the bone marrow, gastrointestinal tract, liver, lungs, skin, and kidneys. Withhold or discontinue Jylamvo as appropriate [,].
 
 ## Indications and Usage
 
@@ -212,7 +212,7 @@ A prospective multicenter study evaluated pregnancy outcomes in women taking met
 
 ## Use in Specific Populations > Pediatric Use
 
-The safety and effectiveness of JYLAMVO in pediatric patients have been established for the treatment of ALL as part of the combination chemotherapy maintenance regimen and the treatment of pJIA [see,, and].
+The safety and effectiveness of JYLAMVO in pediatric patients have been established for the treatment of ALL as part of the combination chemotherapy maintenance regimen and the treatment of pJIA [see, and].
 The safety and effectiveness of JYLAMVO have not been established in pediatric patients for the other indications.
 
 ## Use in Specific Populations > Geriatric Use

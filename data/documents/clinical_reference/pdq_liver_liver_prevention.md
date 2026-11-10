@@ -169,7 +169,7 @@ Magnitude of Effect: Patients treated with DAAs who attained SVR had an approxim
 
 Based on fair evidence, statin use may be associated with a reduced risk of developing HCC in patients with HBV or HCV infection. Statin use may be associated with a reduced risk of developing HCC in all adults.
 
-Magnitude of Effect: Relative reductions in HCC risk in adults with HBV or HCV infection of approximately 50% was found in a systematic review of observational studies (kappa statistic, 13). A statistically significant effect was observed with lipophilic statin use (HR, 0.52; P <.001; kappa statistic, 2) but not with hydrophilic statin use (RR, 0.89; P =.21; kappa statistic, 2) (P for subgroup difference <.001). However, there was moderate heterogeneity in the two studies that reported on hydrophilic statin use, with one study showing a 49% statistically significant relative reduction and the other study showing a nonsignificant 5% relative reduction.
+Magnitude of Effect: Relative reductions in HCC risk in adults with HBV or HCV infection of approximately 50% was found in a systematic review of observational studies (kappa statistic, 13). A statistically significant effect was observed with lipophilic statin use (HR, 0.52; P < .001; kappa statistic, 2) but not with hydrophilic statin use (RR, 0.89; P = .21; kappa statistic, 2) (P for subgroup difference < .001). However, there was moderate heterogeneity in the two studies that reported on hydrophilic statin use, with one study showing a 49% statistically significant relative reduction and the other study showing a nonsignificant 5% relative reduction.
 
 - Study Design: Systematic review and meta-analysis of observational study.
 - Internal Validity: Good.

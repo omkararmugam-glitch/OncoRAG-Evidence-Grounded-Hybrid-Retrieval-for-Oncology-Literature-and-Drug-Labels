@@ -46,9 +46,4 @@ In conclusion, this case contributes to the limited literature on IBC patients a
 
 ## Body
 
-Qin, Qinwen, 
-
-Jia, Wenjun, 
-A Case of Neoadjuvant Chemotherapy for Locally Advanced Inflammatory Breast Cancer With Low-Level ER Expression, 
-Case Reports in Medicine, 2026, 6681740, 7 pages, 2026. 
-10.1155/carm/6681740
+Qin, Qinwen, Jia, Wenjun, A Case of Neoadjuvant Chemotherapy for Locally Advanced Inflammatory Breast Cancer With Low-Level ER Expression, Case Reports in Medicine, 2026, 6681740, 7 pages, 2026. 10.1155/carm/6681740

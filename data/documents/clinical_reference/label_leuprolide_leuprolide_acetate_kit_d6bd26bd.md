@@ -167,7 +167,7 @@ Store below 77°F (25°C). Do not store near a radiator or other very warm place
 Do not leave your drug or hypodermic syringes where anyone can pick them up.
 Keep this and all other medications out of reach of children.
 meitheal®
-Mfd. for Meitheal PharmaceuticalsChicago, IL 60631 (USA)©2026 Meitheal Pharmaceuticals Inc.
-Mfd. by Nanjing King-Friend Biochemical Pharmaceutical Co., Ltd.Nanjing, China 210061
+Mfd. for Meitheal Pharmaceuticals Chicago, IL 60631 (USA) ©2026 Meitheal Pharmaceuticals Inc.
+Mfd. by Nanjing King-Friend Biochemical Pharmaceutical Co., Ltd. Nanjing, China 210061
 April 2026
 8S6AAMK-03

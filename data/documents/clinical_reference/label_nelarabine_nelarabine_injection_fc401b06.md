@@ -39,7 +39,7 @@ Discard unused portion.
 
 ## Dosage Forms and Strengths
 
-Nelarabine Injection is supplied as a clear, colorless, sterile solution in Type 1, clear glass single-dose vials with a grey chlorobutyl rubber stopper (not made with natural rubber latex) and an aluminum seal with a white snap-off cap. Available as:• 250 mg/50 mL (5 mg/mL) single-dose vial• 375 mg/75 mL (5 mg/mL) single-dose vial
+Nelarabine Injection is supplied as a clear, colorless, sterile solution in Type 1, clear glass single-dose vials with a grey chlorobutyl rubber stopper (not made with natural rubber latex) and an aluminum seal with a white snap-off cap. Available as: • 250 mg/50 mL (5 mg/mL) single-dose vial • 375 mg/75 mL (5 mg/mL) single-dose vial
 
 ## Contraindications
 
@@ -160,7 +160,7 @@ The 84 patients ranged in age from 2.5 to 21.7 years (overall mean: 11.9 years),
 Complete response (CR) in this trial was defined as bone marrow blast counts ≤ 5%, no other evidence of disease, and full recovery of peripheral blood counts. Complete response without full hematologic recovery (CR*) was also assessed as a meaningful outcome in this trial. Duration of response is reported from date of response to date of relapse, and may include subsequent stem cell transplant.
 Efficacy results are presented in Table 7.
 Abbreviations: CR, complete response; CI, confidence interval; CR*, complete response without hematologic recovery.
-aDoes not include 5 patients who were transplanted or had subsequent systemic chemotherapy (duration of response in these5 patients was 4.7 to 42.1 weeks).
+aDoes not include 5 patients who were transplanted or had subsequent systemic chemotherapy (duration of response in these 5 patients was 4.7 to 42.1 weeks).
 The mean number of days on therapy was 46 days (range: 7-129 days). Median time to CR plus CR* was 3.4 weeks (95% CI: 3.0, 3.7).
 
 ## Nonclinical Toxicology

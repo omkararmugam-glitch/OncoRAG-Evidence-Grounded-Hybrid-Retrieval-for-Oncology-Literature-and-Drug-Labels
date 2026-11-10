@@ -180,4 +180,4 @@ Advise patients who experience itching, rash, or reaction at the site of injecti
 Advise patients that Mozobil may cause gastrointestinal disorders, including diarrhea, nausea, vomiting, flatulence, and abdominal pain. Patients should be told how to manage specific gastrointestinal disorders and to inform their healthcare professional if severe events occur following Mozobil injection.
 Advise females of reproductive potential of the potential risk to a fetus. Advise females to contact their healthcare provider if they become pregnant, or if pregnancy is suspected, during treatment with Mozobil.
 Advise females and males of reproductive potential to use effective contraceptive methods during Mozobil use and for 1 week following cessation of treatment.
-Advise women not to breastfeed during treatment with Mozobil and for 1 week following the last dose [].
+Advise women not to breastfeed during treatment with Mozobil and for 1 week following the last dose.

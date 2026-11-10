@@ -74,7 +74,7 @@ To report SUSPECTED ADVERSE REACTIONS, contact Meitheal Pharmaceuticals, Inc. at
 
 ## Use in Specific Populations > Lactation
 
-It is not known whether this drug is excreted in human milk. Because many drugs are excreted in human milk and because of the potential for serious adverse reactions in nursing infants from idarubicin, mothers should discontinue nursing prior to taking this drug and do not breastfeed during treatment and for 14 days afterlast dose.
+It is not known whether this drug is excreted in human milk. Because many drugs are excreted in human milk and because of the potential for serious adverse reactions in nursing infants from idarubicin, mothers should discontinue nursing prior to taking this drug and do not breastfeed during treatment and for 14 days after last dose.
 
 ## Use in Specific Populations > Pediatric Use
 

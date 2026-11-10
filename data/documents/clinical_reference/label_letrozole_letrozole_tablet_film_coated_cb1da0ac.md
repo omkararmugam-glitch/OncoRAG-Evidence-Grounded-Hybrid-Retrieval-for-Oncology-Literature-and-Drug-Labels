@@ -76,7 +76,7 @@ There is no clinical experience to date on the use of letrozole in combination w
 ## Use in Specific Populations > Pregnancy
 
 Risk Summary
-Based on postmarketing reports, findings from animal studies and the mechanism of action, letrozole can cause fetal harm and is contraindicated for use in pregnant women. In post-marketing reports, use of letrozole during pregnancy resulted in cases of spontaneous abortions and congenital birth defects; however, the data are insufficient to inform a drug-associated risk [see,,, and].
+Based on postmarketing reports, findings from animal studies and the mechanism of action, letrozole can cause fetal harm and is contraindicated for use in pregnant women. In post-marketing reports, use of letrozole during pregnancy resulted in cases of spontaneous abortions and congenital birth defects; however, the data are insufficient to inform a drug-associated risk [see, and].
 In animal reproduction studies, administration of letrozole to pregnant animals during organogenesis resulted in increased post-implantation pregnancy loss and resorption, fewer live fetuses, and fetal malformation affecting the renal and skeletal systems in rats and rabbits at doses approximately 0.1 times the daily maximum recommended human dose (MRHD) on a mg/m2 basis (see Data).
 The background risk of major birth defects and miscarriage for the indicated population is unknown. However, the background risk in the U.S. general population of major birth defects is 2% to 4% and of miscarriage is 15% to 20% of clinically recognized pregnancies.
 Data
@@ -104,7 +104,7 @@ Lethality was observed in mice and rats following single oral doses that were eq
 ## Description
 
 Letrozole tablets, USP for oral administration contains 2.5 mg of letrozole, USP a nonsteroidal aromatase inhibitor (inhibitor of estrogen synthesis). It is chemically described as 4,4'-(1H-1,2,4-Triazol-1-ylmethylene) dibenzonitrile, and its structural formula is
-Letrozole, USP is a white to yellowish crystalline powder, practically odorless, freely soluble in dichloromethane, slightly soluble in alcohol and practically insoluble in water. It has a molecular weight of 285.30 g/mol, empirical formula C17H11N5, and a melting range of 181°C to 183°C.Letrozole, USP is available as 2.5 mg tablets for oral administration.
+Letrozole, USP is a white to yellowish crystalline powder, practically odorless, freely soluble in dichloromethane, slightly soluble in alcohol and practically insoluble in water. It has a molecular weight of 285.30 g/mol, empirical formula C17H11N5, and a melting range of 181°C to 183°C. Letrozole, USP is available as 2.5 mg tablets for oral administration.
 Inactive Ingredients: Colloidal silicon dioxide, croscarmellose sodium, hypromellose, lactose monohydrate, magnesium stearate, polyethylene glycol, povidone, talc, titanium dioxide, and yellow ferric oxide.
 
 ## Clinical Pharmacology > Mechanism of Action

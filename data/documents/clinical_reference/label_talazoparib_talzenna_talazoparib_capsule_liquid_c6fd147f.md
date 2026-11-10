@@ -146,7 +146,7 @@ Coadministration with other P-gp inhibitors (including azithromycin, atorvastati
 Effect of P-gp Inducers: Coadministration of a P-gp inducer (rifampin) with a single 1 mg dose of TALZENNA increased talazoparib Cmax by 37% with no effect on talazoparib AUC.
 Effect of Acid-Reducing Agents: Coadministration of acid-reducing agents including proton pump inhibitors (PPI), histamine receptor 2 antagonists (H2RA), or other acid-reducing agents has no effect on the absorption of talazoparib.
 Enzalutamide: Coadministration of enzalutamide with TALZENNA increased talazoparib exposure approximately 2-fold.
-In Vitro StudiesTransporters: Talazoparib is a substrate of P-gp and BCRP transporters, but not a substrate of OATP1B1, OATP1B3, OCT1, OCT2, OAT1, OAT3, BSEP, MATE1, or MATE2-K.
+In Vitro Studies Transporters: Talazoparib is a substrate of P-gp and BCRP transporters, but not a substrate of OATP1B1, OATP1B3, OCT1, OCT2, OAT1, OAT3, BSEP, MATE1, or MATE2-K.
 Talazoparib is not an inhibitor of P-gp, BCRP, OATP1B1, OATP1B3, OCT1, OCT2, OAT1, OAT3, BSEP, MATE1, or MATE2-K.
 CYP Enzymes: Talazoparib is not an inhibitor of CYP1A2, CYP2B6, CYP2C8, CYP2C9, CYP2C19, CYP2D6, or CYP3A4/5.
 Talazoparib is not an inducer of CYP1A2, CYP2B6, or CYP3A4.

@@ -94,7 +94,7 @@ Embryo-Fetal Toxicity
 ## Drug Interactions
 
 Strong or Moderate CYP3A and/or P-gp Inhibitors
-Concomitant use with a strong or moderate CYP3A inhibitor and/or a P-gp inhibitor increases pralsetinib exposure [], which may increase the risk of adverse reactions related to GAVRETO. Avoid coadministration of GAVRETO with a strong or moderate CYP3A and/or P-gp inhibitor. If coadministration with any of the above inhibitors cannot be avoided, reduce the GAVRETO dose.
+Concomitant use with a strong or moderate CYP3A inhibitor and/or a P-gp inhibitor increases pralsetinib exposure, which may increase the risk of adverse reactions related to GAVRETO. Avoid coadministration of GAVRETO with a strong or moderate CYP3A and/or P-gp inhibitor. If coadministration with any of the above inhibitors cannot be avoided, reduce the GAVRETO dose.
 
 Strong or Moderate CYP3A Inducers
 Concomitant use with a strong CYP3A inducer decreases pralsetinib exposure, which may decrease efficacy of GAVRETO. Avoid concomitant use of GAVRETO with strong or moderate CYP3A inducers. If coadministration of GAVRETO with strong or moderate CYP3A inducers cannot be avoided, increase the GAVRETO dose

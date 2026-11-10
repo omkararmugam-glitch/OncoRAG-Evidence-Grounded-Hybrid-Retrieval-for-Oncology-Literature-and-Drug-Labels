@@ -18,7 +18,7 @@ OvuGel® should be administered intravaginally at approximately 96 hours after w
 
 ## Dosage Forms and Strengths
 
-100 mcg triptorelin per mL (as triptorelin acetate)Gel for intravaginal use
+100 mcg triptorelin per mL (as triptorelin acetate) Gel for intravaginal use
 
 ## Warnings
 

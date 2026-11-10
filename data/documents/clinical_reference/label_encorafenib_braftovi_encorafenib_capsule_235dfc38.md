@@ -26,7 +26,7 @@ BRAF V600E or V600K Mutation-Positive Unresectable or Metastatic Melanoma
 Confirm the presence of a BRAF V600E or V600K mutation in tumor specimens prior to initiating BRAFTOVI. Information on FDA-authorized tests for the detection of BRAF V600E and V600K mutations in melanoma is available at:.
 
 BRAF V600E Mutation-Positive Metastatic Colorectal Cancer (CRC)
-Confirm the presence of a BRAF V600E mutation in plasma or tumor tissue prior to initiating BRAFTOVI [see,,]. If no mutation is detected in a plasma specimen, test tumor tissue. Information on FDA-authorized tests for the detection of BRAF V600E mutations in CRC is available at:.
+Confirm the presence of a BRAF V600E mutation in plasma or tumor tissue prior to initiating BRAFTOVI [see,]. If no mutation is detected in a plasma specimen, test tumor tissue. Information on FDA-authorized tests for the detection of BRAF V600E mutations in CRC is available at:.
 BRAF V600E Mutation-Positive Metastatic Non‑Small Cell Lung Cancer (NSCLC)
 Confirm the presence of a BRAF V600E mutation in tumor or plasma specimens prior to initiating BRAFTOVI [see,]. If no mutation is detected in a plasma specimen, test tumor tissue. Information on FDA-authorized tests for the detection of BRAF V600E mutations in NSCLC is available at:.
 
@@ -136,7 +136,7 @@ Strong CYP3A4 Inducers
 Coadministration of BRAFTOVI with a strong CYP3A4 inducer may decrease encorafenib plasma concentrations and may decrease encorafenib efficacy. Avoid coadministration of BRAFTOVI with strong CYP3A4 inducers.
 
 Sensitive CYP3A4 Substrates
-BRAFTOVI is a strong CYP3A4 inducer at steady-state. Concomitant use of BRAFTOVI may decrease the plasma concentrations of CYP3A4 substrates (including hormonal contraceptives),, which may reduce the efficacy of these substrates. Avoid the coadministration of BRAFTOVI with CYP3A4 substrates for which a decrease in plasma concentration may lead to reduced efficacy of the substrate. If the coadministration cannot be avoided, see the CYP3A4 substrate product labeling for recommendations.
+BRAFTOVI is a strong CYP3A4 inducer at steady-state. Concomitant use of BRAFTOVI may decrease the plasma concentrations of CYP3A4 substrates (including hormonal contraceptives), which may reduce the efficacy of these substrates. Avoid the coadministration of BRAFTOVI with CYP3A4 substrates for which a decrease in plasma concentration may lead to reduced efficacy of the substrate. If the coadministration cannot be avoided, see the CYP3A4 substrate product labeling for recommendations.
 
 OATP1B1, OATP1B3, or BCRP Substrates
 Coadministration of BRAFTOVI with OATP1B1, OATP1B3, or BCRP substrates can result in increased concentrations of the substrates, and may increase toxicity of these agents. When used in combination, monitor patients closely for signs and symptoms of increased exposure and consider adjusting the dose of these substrates.

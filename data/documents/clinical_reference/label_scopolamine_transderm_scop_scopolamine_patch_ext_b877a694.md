@@ -21,11 +21,11 @@ post-operative nausea and vomiting (PONV) associated with recovery from anesthes
 Only wear one transdermal system at any time.
 Do not cut the transdermal system.
 Apply the transdermal system to the skin in the postauricular area (hairless area behind one ear).
-After the transdermal system is applied on the dry skin behind the ear, wash hands thoroughly with soap and water and dry hands [see Warnings and Precautions ()].
+After the transdermal system is applied on the dry skin behind the ear, wash hands thoroughly with soap and water and dry hands [see Warnings and Precautions].
 If the transdermal system becomes displaced, discard the transdermal system, and apply a new transdermal system on the hairless area behind the other ear.
 Once the transdermal system has been affixed, avoid touching or applying pressure to the transdermal system while it is being worn, since pressure exerted on it may cause scopolamine to ooze out at the edge.
 Upon removal, fold the used transdermal system in half with the sticky side together, and discard in household trash in a manner that prevents accidental contact or ingestion by children, pets or others.
-Wash the hands and application site with soap and water after transdermal system removal [see Warnings and Precautions ()].
+Wash the hands and application site with soap and water after transdermal system removal [see Warnings and Precautions].
 
 **2.2 Recommended Adult Dosage.** Motion Sickness
 Apply one TRANSDERM SCŌP transdermal system to the hairless area behind one ear at least 4 hours before the antiemetic effect is required – for use up to 3 days. If therapy is required for longer than 3 days, remove the first transdermal system and apply a new TRANSDERM SCŌP transdermal system behind the other ear.
@@ -77,8 +77,8 @@ Eclamptic Seizures in Pregnant Women
 Gastrointestinal and Urinary Disorders
 Hyperthermia
 Drug Withdrawal/Post-Removal Symptoms
-Blurred Vision [see Warnings and Precautions ()]
-MRI Skin Burns [see Warnings and Precautions ()]
+Blurred Vision [see Warnings and Precautions]
+MRI Skin Burns [see Warnings and Precautions]
 
 **6.1 Clinical Trials Experience.** Because clinical trials are conducted under widely varying conditions, adverse reaction rates observed in the clinical trials of a drug cannot be directly compared to rates in the clinical trials of another drug and may not reflect the rates observed in practice.
 Motion Sickness
@@ -195,8 +195,8 @@ Inform patients that TRANSDERM SCŌP can increase body temperature and reduce sw
 Drug Withdrawal/Post-Removal Symptoms
 Inform patients that if they remove the TRANSDERM SCŌP transdermal system after several days of use, withdrawal symptoms may occur and to seek immediate medical care if they develop severe symptoms after removing TRANSDERM SCŌP.
 Blurred Vision
-Inform patients that temporary dilation of the pupils and blurred vision may occur if TRANSDERM SCŌP comes in contact with the eyes. Instruct patients to wash their hands thoroughly with soap and water immediately after handling the transdermal system, do not touch the system while wearing it, and wash hands and the application site with soap and water after transdermal system removal [see Dosage and Administration (), see Warnings and Precautions ()].
+Inform patients that temporary dilation of the pupils and blurred vision may occur if TRANSDERM SCŌP comes in contact with the eyes. Instruct patients to wash their hands thoroughly with soap and water immediately after handling the transdermal system, do not touch the system while wearing it, and wash hands and the application site with soap and water after transdermal system removal [see Dosage and Administration, see Warnings and Precautions].
 MRI Skin Burns
 Instruct patients to remove the TRANSDERM SCŌP transdermal system before undergoing an MRI.
-Marketed by: Baxter Healthcare Corporation Deerfield, IL 60015 USAFor Product Inquiry 1 800 ANA DRUG (1-800-262-3784)
-Trademarks are owned by or licensed to Baxter International Inc. or its subsidiaries.07-19-00-9783
+Marketed by: Baxter Healthcare Corporation Deerfield, IL 60015 USA For Product Inquiry 1 800 ANA DRUG (1-800-262-3784)
+Trademarks are owned by or licensed to Baxter International Inc. or its subsidiaries. 07-19-00-9783

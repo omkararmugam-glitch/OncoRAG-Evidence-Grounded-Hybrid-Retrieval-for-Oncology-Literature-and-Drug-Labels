@@ -34,7 +34,7 @@ Based on the characteristic morphology, distribution, and temporal relationship 
 
 The patient was treated with a glycolic acid- and urea-containing keratolytic and emollient cream twice daily, along with clobetasol propionate 0.05% and salicylic acid 6% ointment once nightly, in addition to counseling regarding friction reduction, pressure off-loading, and skin care measures.
 
-After two weeks of treatment, the patient demonstrated marked clinical improvement with a substantial reduction in pain and inflammation. Examination revealed regression of the plaques with mild residual plantar hyperkeratosis (Figures,). Sorafenib was neither discontinued nor dose-modified, given the clinical improvement with topical treatment and supportive measures, and was therefore continued.
+After two weeks of treatment, the patient demonstrated marked clinical improvement with a substantial reduction in pain and inflammation. Examination revealed regression of the plaques with mild residual plantar hyperkeratosis (Figures). Sorafenib was neither discontinued nor dose-modified, given the clinical improvement with topical treatment and supportive measures, and was therefore continued.
 
 No new lesions were observed, and the patient reported substantial relief of symptoms.
 

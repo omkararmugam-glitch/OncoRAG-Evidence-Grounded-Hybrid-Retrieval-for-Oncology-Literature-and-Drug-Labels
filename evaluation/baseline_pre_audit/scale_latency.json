@@ -1,0 +1,258 @@
+{
+  "generated_at": "2026-11-07T23:31:39",
+  "chunks_in_index": 85153,
+  "queries": 120,
+  "distinct_queries": 120,
+  "config": {
+    "vector_top_k": 20,
+    "bm25_top_k": 20,
+    "rerank_candidates": 18,
+    "final_top_k": 5,
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "cross_encoder_model": "cross-encoder/ms-marco-MiniLM-L-6-v2"
+  },
+  "memory_mb": {
+    "before_index_load": 35.4,
+    "after_index_load": 1658.8,
+    "after_model_warmup": 2271.2,
+    "peak_during_queries": 2443.8
+  },
+  "stages": {
+    "embed_query": {
+      "n": 120,
+      "mean_ms": 36.9,
+      "p50_ms": 28.7,
+      "p95_ms": 64.6,
+      "p99_ms": 67.3,
+      "max_ms": 96.0
+    },
+    "faiss_search": {
+      "n": 120,
+      "mean_ms": 7.8,
+      "p50_ms": 7.7,
+      "p95_ms": 8.6,
+      "p99_ms": 10.3,
+      "max_ms": 10.8
+    },
+    "dense": {
+      "n": 120,
+      "mean_ms": 44.7,
+      "p50_ms": 36.3,
+      "p95_ms": 73.2,
+      "p99_ms": 75.3,
+      "max_ms": 104.8
+    },
+    "bm25": {
+      "n": 120,
+      "mean_ms": 446.5,
+      "p50_ms": 462.6,
+      "p95_ms": 656.4,
+      "p99_ms": 775.0,
+      "max_ms": 848.8
+    },
+    "rrf": {
+      "n": 120,
+      "mean_ms": 0.2,
+      "p50_ms": 0.2,
+      "p95_ms": 0.5,
+      "p99_ms": 0.6,
+      "max_ms": 0.6
+    },
+    "rerank": {
+      "n": 120,
+      "mean_ms": 879.2,
+      "p50_ms": 887.2,
+      "p95_ms": 1204.6,
+      "p99_ms": 1278.9,
+      "max_ms": 1333.9
+    },
+    "total_retrieval": {
+      "n": 120,
+      "mean_ms": 1370.6,
+      "p50_ms": 1406.2,
+      "p95_ms": 1789.3,
+      "p99_ms": 1984.4,
+      "max_ms": 2019.0
+    }
+  },
+  "target_p95_seconds": 1.5,
+  "measured_p95_seconds": 1.789,
+  "target_met": false,
+  "slowest_stage": "rerank",
+  "faiss": {
+    "index_type": "IndexFlatIP (exact, brute force)",
+    "p95_ms": 8.6,
+    "within_target": true,
+    "recommendation": "No change. Exact search is O(chunks) but vectorised; at this corpus size it is a small fraction of the budget, and exact search has no recall loss to trade away. HNSW would only become worth proposing if this stage approached the budget, and the brief requires a measured recall comparison before any switch."
+  },
+  "bm25s_comparison": {
+    "available": true,
+    "tokenizer": "src.bm25_index.tokenize (identical for both)",
+    "index_build_seconds": 7.01,
+    "sample_size": 25,
+    "rank_bm25_latency": {
+      "n": 25,
+      "mean_ms": 202.7,
+      "p50_ms": 201.5,
+      "p95_ms": 346.4,
+      "p99_ms": 382.0,
+      "max_ms": 390.5
+    },
+    "bm25s_latency": {
+      "n": 25,
+      "mean_ms": 1.3,
+      "p50_ms": 1.0,
+      "p95_ms": 3.3,
+      "p99_ms": 4.6,
+      "max_ms": 5.0
+    },
+    "identical_ranking_count": 0,
+    "same_top1_count": 22,
+    "mean_overlap_at_k": 18.64,
+    "agreements": [
+      {
+        "query": "What are the signs and symptoms of acute myeloid leukemia?",
+        "identical_order": false,
+        "top1_same": true,
+        "overlap_at_k": 20,
+        "k": 20
+      },
+      {
+        "query": "What are the symptoms of breast cancer?",
+        "identical_order": false,
+        "top1_same": true,
+        "overlap_at_k": 20,
+        "k": 20
+      },
+      {
+        "query": "What tests are used to diagnose colon cancer?",
+        "identical_order": false,
+        "top1_same": false,
+        "overlap_at_k": 19,
+        "k": 20
+      },
+      {
+        "query": "What are the signs of Hodgkin lymphoma?",
+        "identical_order": false,
+        "top1_same": true,
+        "overlap_at_k": 20,
+        "k": 20
+      },
+      {
+        "query": "What are the warning signs of melanoma?",
+        "identical_order": false,
+        "top1_same": true,
+        "overlap_at_k": 20,
+        "k": 20
+      },
+      {
+        "query": "What is the main risk factor for non-small cell lung cancer?",
+        "identical_order": false,
+        "top1_same": true,
+        "overlap_at_k": 19,
+        "k": 20
+      },
+      {
+        "query": "What are the signs of pancreatic cancer?",
+        "identical_order": false,
+        "top1_same": true,
+        "overlap_at_k": 19,
+        "k": 20
+      },
+      {
+        "query": "What tests are used to check for prostate cancer?",
+        "identical_order": false,
+        "top1_same": true,
+        "overlap_at_k": 16,
+        "k": 20
+      },
+      {
+        "query": "What is the histopathological classification of breast cancer?",
+        "identical_order": false,
+        "top1_same": false,
+        "overlap_at_k": 17,
+        "k": 20
+      },
+      {
+        "query": "What are the prognostic factors in non-small cell lung cancer?",
+        "identical_order": false,
+        "top1_same": true,
+        "overlap_at_k": 19,
+        "k": 20
+      },
+      {
+        "query": "How is colon cancer staged under the AJCC TNM system?",
+        "identical_order": false,
+        "top1_same": true,
+        "overlap_at_k": 19,
+        "k": 20
+      },
+      {
+        "query": "What is the Gleason score in prostate cancer?",
+        "identical_order": false,
+        "top1_same": true,
+        "overlap_at_k": 19,
+        "k": 20
+      },
+      {
+        "query": "How is acute myeloid leukemia classified?",
+        "identical_order": false,
+        "top1_same": true,
+        "overlap_at_k": 20,
+        "k": 20
+      },
+      {
+        "query": "What is the International Prognostic Score in Hodgkin lymphoma?",
+        "identical_order": false,
+        "top1_same": true,
+        "overlap_at_k": 20,
+        "k": 20
+      },
+      {
+        "query": "What is the role of surgical resection in pancreatic cancer?",
+        "identical_order": false,
+        "top1_same": true,
+        "overlap_at_k": 16,
+        "k": 20
+      },
+      {
+        "query": "What are the prognostic factors for cutaneous melanoma?",
+        "identical_order": false,
+        "top1_same": true,
+        "overlap_at_k": 19,
+        "k": 20
+      },
+      {
+        "query": "What is a cancer biomarker?",
+        "identical_order": false,
+        "top1_same": true,
+        "overlap_at_k": 17,
+        "k": 20
+      },
+      {
+        "query": "How does cancer immunotherapy work?",
+        "identical_order": false,
+        "top1_same": true,
+        "overlap_at_k": 17,
+        "k": 20
+      },
+      {
+        "query": "What is cancer staging?",
+        "identical_order": false,
+        "top1_same": true,
+        "overlap_at_k": 14,
+        "k": 20
+      },
+      {
+        "query": "How does chemotherapy work?",
+        "identical_order": false,
+        "top1_same": false,
+        "overlap_at_k": 18,
+        "k": 20
+      }
+    ],
+    "switch_justified": false,
+    "note": "bm25s defaults to the Lucene BM25 variant and rank-bm25 to Okapi, so scores differ by design; only ranking agreement can justify a swap."
+  },
+  "generation": {}
+}

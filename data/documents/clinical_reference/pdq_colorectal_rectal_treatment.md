@@ -343,7 +343,7 @@ Table 7 describes the chemotherapy regimens used to treat rectal cancer.
 
 Data support giving all radiation therapy and chemotherapy neoadjuvantly.
 
-The RAPIDO trial (NCT01558921) randomly assigned 920 patients to receive either short-course radiation therapy followed by six cycles of CAPOX (capecitabine and oxaliplatin) or nine cycles of FOLFOX (LV, 5-FU, and oxaliplatin) followed by surgery, or long-course chemoradiation therapy followed by surgery with the option to ...
+The RAPIDO trial (NCT01558921) randomly assigned 920 patients to receive either short-course radiation therapy followed by six cycles of CAPOX (capecitabine and oxaliplatin) or nine cycles of FOLFOX (LV, 5-FU, and oxaliplatin) followed by surgery, or long-course chemoradiation therapy followed by surgery with the option to add ...
 
 **Treatment toxicity.**
 
@@ -426,9 +426,7 @@ Evidence (preoperative chemoradiation therapy):
 Evidence (neoadjuvant chemotherapy with FOLFOX without preoperative chemoradiation therapy [for select patients with lower-risk disease]):
 
 - The PROSPECT trial (NCT01515787) included 1,194 patients with clinical T2, node-positive; T3, N0; or T3, node-positive rectal cancer who were candidates for sphincter-sparing surgery. A total of 1,128 patients were randomly assigned to receive either neoadjuvant FOLFOX (six cycles) or chemoradiation therapy.(Level of evidence B1)
-  - Patients in the neoadjuvant FOLFOX group who had less than 20% clinical response upon restaging, or who were unable to tolerate at least five cycles of FOLFOX were selected to receive chemoradiation therapy. Neoadjuvant FOLFOX with only selective use of pelvic chemoradiation therapy was noninferior to up-front neoadjuvant pelvic chemoradiation therapy for DFS (hazard ratio [HR]disease recurrence or death, 0.92; 90.2% confidence interval [CI], 0.74–1.14; P =.005 for noninferiority).
-
-These results show that using six cycles of FOLFOX instead of neoadjuvant chemoradiation therapy is an acceptable option for this patient population, which is considered to represent potentially over one-half ...
+  - Patients in the neoadjuvant FOLFOX group who had less than 20% clinical response upon restaging, or who were unable to tolerate at least five cycles of FOLFOX were selected to receive chemoradiation therapy. Neoadjuvant FOLFOX with only selective use of pelvic chemoradiation therapy was noninferior to up-front neoadjuvant pelvic chemoradiation therapy for DFS (hazard ratio [HR]disease recurrence or death, 0.92; 90.2% confidence interval [CI], 0.74–1.14; P = .005 for noninferiority).
 
 **Short-course preoperative radiation therapy followed by surgery and chemotherapy.**
 
@@ -437,8 +435,8 @@ The use of short-course radiation therapy before surgery has been a standard app
 Evidence (short-course preoperative radiation therapy):
 
 - The use of short-course radiation therapy was evaluated in a randomized study in the Swedish Rectal Cancer Trial (NCT00337545).(Level of evidence A1) In the trial, 1,168 patients younger than 80 years with stage I to stage III resectable rectal adenocarcinoma were randomly assigned to receive preoperative radiation therapy (25 Gy in five fractions) or to undergo immediate surgery. Patients did not receive adjuvant chemotherapy. Subsequently, the Polish Rectal Trial and the Trans-Tasman Radiation Oncology Group (TROG) compared short-course preoperative radiation therapy with the standard long-course preoperative chemoradiation therapy administered with 5-FU.
-  - The 5-year OS rate was 58% in the radiation therapy group and 48% in the surgery group (P =.005).
-  - The rate of local control was 11% in the radiation therapy group and 27% in the surgery group (P <.001).
+  - The 5-year OS rate was 58% in the radiation therapy group and 48% in the surgery group (P = .005).
+  - The rate of local control was 11% in the radiation therapy group and 27% in the surgery group (P < .001).
 - ...
 
 **Postoperative chemoradiation therapy.**
@@ -461,7 +459,7 @@ Retrospective studies have demonstrated that some patients with pathological T3,
 
 Since the advent of preoperative chemoradiation therapy in rectal cancer, the standard approach has been to recommend definitive surgical resection by either abdominoperineal resection or laparoscopic-assisted resection. In most series, after long-course chemoradiation therapy, 10% to 20% of patients will have a complete clinical response in which there is no sign of persistent cancer by imaging, rectal exam, or direct visualization during sigmoidoscopy. It was a long-held belief that most patients who did not undergo surgery for personal or medical reasons would experience a local and/or systemic recurrence. However, it became clear that patients with a pathological complete response to preoperative chemoradiation therapy followed by definitive surgery had a better DFS than did patients who did not have a pathological clinical response.
 
-Several single-institution studies have challenged this standard of care by demonstrating that most patients with complete clinical response will be cured of rectal cancer without surgery and that many patients who experience a local recurrence can be treated with surgical resection ...
+Several single-institution studies have challenged this standard of care by demonstrating that most patients with complete clinical response will be cured of rectal cancer without surgery and that many patients who experience a local recurrence can be treated with surgical resection (abdominoperineal ...
 
 **Immunotherapy.**
 
@@ -505,7 +503,7 @@ For patients with locally recurrent, liver-only, or lung-only metastatic disease
 
 Locally recurrent rectal cancer may be resectable, particularly if an inadequate prior operation was performed. For patients with local recurrence alone after an initial, attempted curative resection, aggressive local therapy with repeat low anterior resection and coloanal anastomosis, abdominoperineal resection, or posterior or total pelvic exenteration can lead to long-term disease-free survival.
 
-The use of induction chemoradiation therapy for previously nonirradiated patients with locally advanced pelvic recurrence (pelvic side-wall, sacral, and/or adjacent organ involvement) may increase resectability and allow for sphincter preservation.
+The use of induction chemoradiation therapy for previously nonirradiated patients with locally advanced pelvic recurrence (pelvic side-wall, sacral, and/or adjacent organ involvement) may increase resectability and allow for sphincter preservation. Intraoperative radiation therapy in patients who underwent previous external-beam radiation therapy may improve local control in patients with locally recurrent disease, with acceptable morbidity.
 
 **Systemic therapy.**
 
@@ -532,7 +530,7 @@ The following drugs are used alone and in combination with other drugs for patie
 
 Second-line chemotherapy with irinotecan in patients treated with 5-FU/LV as first-line therapy demonstrated improved OS when compared with either infusional 5-FU or supportive care.
 
-Similarly, a phase III trial randomly assigned patients who progressed on irinotecan and 5-FU/LV to bolus and infusional 5-FU/LV, single-agent oxaliplatin, or FOLFOX4. The median TTP for FOLFOX4 versus 5-FU/LV was 4.6 months versus 2.7 months (stratified log-rank test, 2-sided P <.001).(Level of evidence B1)
+Similarly, a phase III trial randomly assigned patients who progressed on irinotecan and 5-FU/LV to bolus and infusional 5-FU/LV, single-agent oxaliplatin, or FOLFOX4. The median TTP for FOLFOX4 versus 5-FU/LV was 4.6 months versus 2.7 months (stratified log-rank test, 2-sided P < .001).(Level of evidence B1)
 
 **Immunotherapy.**
 
@@ -582,8 +580,8 @@ The role of adjuvant chemotherapy after potentially curative resection of liver 
 
 Evidence (adjuvant chemotherapy):
 
-- A trial of hepatic arterial floxuridine and dexamethasone plus systemic 5-FU/LV compared with systemic 5-FU/LV alone showed improved 2-year PFS (57% vs. 42%; P =.07) and OS (86% vs. 72%; P =.03) for patients in the combined therapy arm but did not show a significant statistical difference in median survival when compared with systemic 5-FU therapy alone.(Level of evidence A1)
-  - Median survival in the combined therapy arm was 72.2 months versus 59.3 months in the monotherapy arm (P =.21).
+- A trial of hepatic arterial floxuridine and dexamethasone plus systemic 5-FU/LV compared with systemic 5-FU/LV alone showed improved 2-year PFS (57% vs. 42%; P =.07) and OS (86% vs. 72%; P = .03) for patients in the combined therapy arm but did not show a significant statistical difference in median survival when compared with systemic 5-FU therapy alone.(Level of evidence A1)
+  - Median survival in the combined therapy arm was 72.2 months versus 59.3 months in the monotherapy arm (P = .21).
 - A second trial preoperatively randomly assigned patients with one to three potentially resectable colorectal hepatic metastases to either no further therapy or postoperative hepatic arterial floxuridine plus systemic 5-FU. Among those randomly assigned patients, 27% were deemed ineligible at the time of surgery, leaving only 75 patients evaluable for recurrence and survival.
   - While liver recurrence was decreased, median or 4-year survival was not significantly different between the patient groups.
 

@@ -15,7 +15,7 @@ De novo small-cell neuroendocrine prostate cancer (SCNE PC) is a rare and highly
 
 ## Introduction
 
-Neuroendocrine prostate cancer (NEPC) is an uncommon variant of prostate cancer (PC) that typically presents with normal or slightly elevated prostate-specific antigen (PSA) levels and visceral metastases at diagnosis. It occurs either as primary NEPC in approximately 2% of patients with de novo metastatic castration-sensitive PC (mCSPC)  or as treatment-emergent NEPC (t-NEPC) in approximately 25% of patients with metastatic castration-resistant prostate cancer (mCRPC).
+Neuroendocrine prostate cancer (NEPC) is an uncommon variant of prostate cancer (PC) that typically presents with normal or slightly elevated prostate-specific antigen (PSA) levels and visceral metastases at diagnosis. It occurs either as primary NEPC in approximately 2% of patients with de novo metastatic castration-sensitive PC (mCSPC) or as treatment-emergent NEPC (t-NEPC) in approximately 25% of patients with metastatic castration-resistant prostate cancer (mCRPC).
 
 NEPC has an unfavorable prognosis, with a median overall survival (OS) rarely exceeding one year. NEPC responds poorly to androgen deprivation therapy (ADT) and therefore progresses rapidly.
 
@@ -27,7 +27,7 @@ The detection of BRCA2 alterations in NEPC is important because it may have ther
 
 PARPis, either as monotherapy or in combination with androgen receptor pathway inhibitors (ARPIs), have been extensively investigated in patients with prostatic adenocarcinoma and BRCA1/2 alterations, demonstrating a survival benefit in both mCSPC and mCRPC. However, clinical trial evidence supporting their use in patients with NEPC is lacking. Various platinum-based regimens have been investigated in patients with NEPC and BRCA2.
 
-The brain is an uncommon site of metastasis in PC, with a reported incidence of approximately 2% in prostatic adenocarcinoma  and up to 25% in NEPC. Nevertheless, the incidence of brain metastases (BrMs) in patients with PC has increased in recent decades, which may be partly attributable to improved survival.
+The brain is an uncommon site of metastasis in PC, with a reported incidence of approximately 2% in prostatic adenocarcinoma and up to 25% in NEPC. Nevertheless, the incidence of brain metastases (BrMs) in patients with PC has increased in recent decades, which may be partly attributable to improved survival.
 
 Here, we describe the management of two patients at our center who were diagnosed with de novo metastatic NEPC harboring BRCA2 alterations.
 

@@ -37,7 +37,7 @@ The EORTC index was also developed retrospectively using the characteristics of 
 - Nonepithelioid histology.
 - Male sex.
 
-Patients were allocated a numerical prognostic score based on each of these variables (+0.55 if WBC >8.3 × 10^9/L, +0.60 if ECOG PS ≥1, +0.52 if unconfirmed histology, and +0.60 if male sex). Subsequently, patients were classified into two prognostic groups that included low-risk patients with a prognostic score of 1.27 or lower (0–2 risk factors) and high-risk patients with a prognostic score higher than 1.27 (3–5 risk factors). High-risk patients had a relative risk of death of 2.9 compared with low-risk patients (P <.001). The 1-year survival rate was 40% for the low-risk group compared with 12% for the high-risk group.
+Patients were allocated a numerical prognostic score based on each of these variables (+0.55 if WBC >8.3 × 10^9/L, +0.60 if ECOG PS ≥1, +0.52 if unconfirmed histology, and +0.60 if male sex). Subsequently, patients were classified into two prognostic groups that included low-risk patients with a prognostic score of 1.27 or lower (0–2 risk factors) and high-risk patients with a prognostic score higher than 1.27 (3–5 risk factors). High-risk patients had a relative risk of death of 2.9 compared with low-risk patients (P < .001). The 1-year survival rate was 40% for the low-risk group compared with 12% for the high-risk group.
 
 ### Follow-Up and Survivorship
 

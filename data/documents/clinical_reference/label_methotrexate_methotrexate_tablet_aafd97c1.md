@@ -12,9 +12,9 @@
 ## Boxed Warning
 
 Methotrexate tablets can cause embryo-fetal toxicity, including fetal death. For non- neoplasticdiseases, methotrexate tablets are contraindicated in pregnancy. For neoplastic diseases, advise females and males of reproductive potential to use effective contraception.
-Methotrexate tablets are contraindicated in patients with a history of severe hypersensitivity reactions to methotrexate, including anaphylaxis [,].
+Methotrexate tablets are contraindicated in patients with a history of severe hypersensitivity reactions to methotrexate, including anaphylaxis.
 Methotrexate tablets when inadvertently administered once daily have resulted in death.
-Serious adverse reactions, including death, have been reported with methotrexate. Closely monitor for adverse reactions of the bone marrow, gastrointestinal tract, liver, lungs, skin, and kidneys. Withhold or discontinue methotrexate tablets as appropriate [,,,,,].
+Serious adverse reactions, including death, have been reported with methotrexate. Closely monitor for adverse reactions of the bone marrow, gastrointestinal tract, liver, lungs, skin, and kidneys. Withhold or discontinue methotrexate tablets as appropriate [,].
 
 ## Indications and Usage
 
@@ -194,7 +194,7 @@ Folic Acid Coadministration of methotrexate with folic acid or its derivatives d
 
 **8.2 Lactation.** Risk Summary Limited published literature report the presence of methotrexate in human milk in low amounts, with the highest breast milk to plasma concentration ratio reported to be 0.08:1. There are no data on the effects of methotrexate or its metabolites on the breastfed child or their effects on milk production. Because of the potential for serious adverse reactions in a breastfed child, instruct women not to breastfeed during treatment with methotrexate tablets and for 1 week after the final dose.
 
-**8.3 Females and Males of Reproductive Potential.** Methotrexate can cause malformations and fetal death at doses less than or equal to the recommended clinical doses [].
+**8.3 Females and Males of Reproductive Potential.** Methotrexate can cause malformations and fetal death at doses less than or equal to the recommended clinical doses.
 Pregnancy Testing Verify the pregnancy status of females of reproductive potential prior to initiating methotrexate tablets.
 Contraception Females Advise females of reproductive potential to use effective contraception during treatment with methotrexate tablets and for 6 months after the final dose.
 Males Methotrexate can cause chromosomal damage to sperm cells. Advise males with female partners of reproductive potential to use effective contraception during treatment with methotrexate tablets and for 3 months after the final dose.

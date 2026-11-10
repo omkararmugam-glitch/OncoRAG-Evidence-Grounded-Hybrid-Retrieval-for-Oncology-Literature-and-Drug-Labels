@@ -60,7 +60,7 @@ Tumor lysis syndrome has occurred in Beleodaq-treated patients in the clinical t
 
 Nausea, vomiting and diarrhea occur with Beleodaq and may require the use of antiemetic and antidiarrheal medications.
 
-Based on its mechanism of action and findings of genotoxicity, Beleodaq can cause fetal harm when administered to a pregnant woman. Advise pregnant women of the risk to a fetus. Advise females of reproductive potential to use an effective method of contraception during treatment with Beleodaq and for 6 months after the last dose [see Use in Specific Populations (,). Advise males with female partners of reproductive potential to use effective contraception during treatment with Beleodaq and for 3 months after the last dose.
+Based on its mechanism of action and findings of genotoxicity, Beleodaq can cause fetal harm when administered to a pregnant woman. Advise pregnant women of the risk to a fetus. Advise females of reproductive potential to use an effective method of contraception during treatment with Beleodaq and for 6 months after the last dose [see Use in Specific Populations. Advise males with female partners of reproductive potential to use effective contraception during treatment with Beleodaq and for 3 months after the last dose.
 
 ## Adverse Reactions
 
@@ -156,7 +156,7 @@ Relapsed or Refractory Peripheral T-cell Lymphoma (PTCL)
 In an open-label, single-arm, non-randomized international trial conducted at 62 centers, 129 patients with relapsed or refractory PTCL were treated with Beleodaq 1,000 mg/m2 administered over 30 minutes via IV infusion once daily on Days 1 through 5 of a 21-day cycle. There were 120 patients who had histologically confirmed PTCL by central review evaluable for efficacy. Patients were treated with repeat cycles every three weeks until disease progression or unacceptable toxicity.
 Efficacy was evaluated using response rate (complete response and partial response) as assessed by an independent review committee (IRC) using the International Workshop Criteria (IWC) (Cheson 2007). Response assessments were evaluated every 6 weeks for the first 12 months and then every 12 weeks until 2 years from the start of study treatment. Duration of response was measured from the first day of documented response to disease progression or death. Response and progression of disease were evaluated by the IRC using the IWC.
 summarizes the baseline demographic and disease characteristics of the study population, who were evaluable for efficacy.
-In all evaluable patients (N = 120) treated with Beleodaq, the overall response rate per central review using IWC was 25.8% (N = 31) () with rates of 23.4% for PTCL, NOS and 45.5% for AITL, the two largest subtypes enrolled.
+In all evaluable patients (N = 120) treated with Beleodaq, the overall response rate per central review using IWC was 25.8% (N = 31) with rates of 23.4% for PTCL, NOS and 45.5% for AITL, the two largest subtypes enrolled.
 CI=confidence interval, CR=complete response, PR=partial response
 The median duration of response based on the first date of response to disease progression or death was 8.4 months (95% CI: 4.5 - 29.4). Of the responders, the median time to response was 5.6 weeks (range 4.3 - 50.4 weeks). Nine patients (7.5%) were able to proceed to a stem cell transplant after treatment with Beleodaq.
 

@@ -19,7 +19,7 @@ Clofarabine injection is indicated for the treatment of pediatric patients 1 to 
 • Repeat treatment cycles following recovery or return to baseline organ function, approximately every 2 to 6 weeks. Base dosage on the patient’s body surface area (BSA), calculatedusing the actual height and weight before the start of each cycle. To prevent drug incompatibilities, do not administer other medications through the same intravenous line. Administer subsequent cycles no sooner than 14 days from the starting day of the previous cycle and provided the patient’s ANC is ≥0.75 × 109/L.
 • Provide supportive care, such as intravenous fluids, antihyperuricemic treatment, and alkalinize urine throughout the 5 days of clofarabine injection administration to reduce the effects of tumor lysis and other adverse reactions.
 • Discontinue clofarabine injection if hypotension develops during the 5 days of administration.
-• Monitor renal and hepatic function during the 5 days of clofarabine injection administration [see Warnings and Precautions (,)].
+• Monitor renal and hepatic function during the 5 days of clofarabine injection administration [see Warnings and Precautions].
 • Monitor patients taking medications known to affect blood pressure. Monitor cardiac function during administration of clofarabine injection.
 
 **2.2 Recommended Dosage Reduction for Renal Impairment.** • Reduce the dose by 50% in patients with creatinine clearance (CrCL) between 30 and 60 mL/min. There is insufficient information to make a dosage recommendation in patients with CrCL less than 30 mL/min.

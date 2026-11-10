@@ -129,7 +129,7 @@ Basaloid carcinoma is also recognized as a variant of squamous cell carcinoma, a
 
 LCNEC is recognized as a histologically high-grade non-small cell carcinoma. It has a very poor prognosis similar to that of small cell lung cancer (SCLC). Atypical carcinoid is recognized as an intermediate-grade neuroendocrine tumor with a prognosis that falls between typical carcinoid and high-grade SCLC and LCNEC.
 
-Neuroendocrine differentiation can be demonstrated by immunohistochemistry or electron microscopy in 10% to 20% of common NSCLCs that do not have any neuroendocrine morphology. These tumors are not formally recognized within the WHO/IASLC classification scheme because the clinical and therapeutic significance of neuroendocrine differentiation in NSCLC is not firmly established.
+Neuroendocrine differentiation can be demonstrated by immunohistochemistry or electron microscopy in 10% to 20% of common NSCLCs that do not have any neuroendocrine morphology. These tumors are not formally recognized within the WHO/IASLC classification scheme because the clinical and therapeutic significance of neuroendocrine differentiation in NSCLC is not firmly established. These tumors are referred to collectively as NSCLC with neuroendocrine differentiation.
 
 **Carcinomas with pleomorphic, sarcomatoid, or sarcomatous elements.**
 
@@ -149,7 +149,7 @@ The identification of genetic variants in lung cancer has led to the development
 - KRAS.
 - HER2.
 
-EGFR and ALK variants predominate in adenocarcinomas that develop in nonsmokers, and KRAS and BRAF variants are more common in smokers or former smokers. EGFR variants strongly predict the improved response rate and progression-free survival of patients who take EGFR inhibitors. In a set of 2,142 lung adenocarcinoma specimens from patients treated at Memorial Sloan Kettering Cancer Center, EGFR exon 19 deletions and L858R were found in 15% of tumors from former smokers (181 of 1,218; 95% confidence interval [CI], 13%–17%), 6% from current smokers (20 of 344; 95% CI, 4%–9%), and 52% from never-smokers (302 of 580; 95% CI, 48%–56%; P <.001 for ever- vs. never-smokers).
+EGFR and ALK variants predominate in adenocarcinomas that develop in nonsmokers, and KRAS and BRAF variants are more common in smokers or former smokers. EGFR variants strongly predict the improved response rate and progression-free survival of patients who take EGFR inhibitors. In a set of 2,142 lung adenocarcinoma specimens from patients treated at Memorial Sloan Kettering Cancer Center, EGFR exon 19 deletions and L858R were found in 15% of tumors from former smokers (181 of 1,218; 95% confidence interval [CI], 13%–17%), 6% from current smokers (20 of 344; 95% CI, 4%–9%), and 52% from never-smokers (302 of 580; 95% CI, 48%–56%; P < .001 for ever- vs. never-smokers).
 
 ALK::EML4 fusion genes form translocation products that occur in 3% to 7% of unselected NSCLC cases and are responsive to pharmacological inhibition of ALK by agents like crizotinib. Sensitizing fusions of ALK with other genes have also been reported.
 

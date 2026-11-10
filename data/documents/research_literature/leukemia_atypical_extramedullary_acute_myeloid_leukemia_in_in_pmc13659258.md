@@ -76,21 +76,4 @@ This case of infant AML with bilateral testicular and scalp chloromas demonstrat
 
 ## Body
 
-Alhazaimeh, Ruba, 
-
-Jazazi, Mais, 
-
-Alhwayan, Ayman, 
-
-Jaafreh, Sulieman, 
-
-Haddad, Hazem, 
-
-Bwaneh, Adnan, 
-
-Malahmeh, Tasneem, 
-
-Khader, Maher, 
-Atypical Extramedullary Acute Myeloid Leukemia in Infancy: Bilateral Testicular Swelling and Scalp Lesions at Diagnosis, 
-Case Reports in Hematology, 2026, 2024335, 5 pages, 2026. 
-10.1155/crh/2024335
+Alhazaimeh, Ruba, Jazazi, Mais, Alhwayan, Ayman, Jaafreh, Sulieman, Haddad, Hazem, Bwaneh, Adnan, Malahmeh, Tasneem, Khader, Maher, Atypical Extramedullary Acute Myeloid Leukemia in Infancy: Bilateral Testicular Swelling and Scalp Lesions at Diagnosis, Case Reports in Hematology, 2026, 2024335, 5 pages, 2026. 10.1155/crh/2024335

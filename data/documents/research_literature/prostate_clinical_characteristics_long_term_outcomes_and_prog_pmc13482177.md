@@ -44,7 +44,7 @@ Four patients developed distant metastases, including one in the high-risk group
 
 **3.4. OS and PCSS in Very High-Risk Patients.** Kaplan-Meier curves for OS and PCSS in patients with very high-risk disease are presented in Figures A and B, respectively. In the univariable analysis, OS did not differ significantly between the RP and ADT groups (HR: 2.308; 95% CI: 0.827–6.441; p = 0.110). Similar to the high-risk cohort, no PCa-specific deaths occurred in the RT + ADT group. However, PCSS was significantly lower in the ADT group than in the RP group (HR: 2.899; 95% CI: 1.454–5.782; p = 0.003).
 
-**3.5. Risk Factors for PCa-Specific Mortality in Very High-Risk Patients.** Table summarizes the Cox proportional hazards analyses for PCSS in the very high-risk cohort. In univariable analysis, older age, clinical N1 disease, and a lower alkaline phosphatase fluctuation after 1 year  were significantly associated with worse PCSS. Multivariable analysis identified ECOG performance status and BCR as independent predictors of PCa-specific mortality. ECOG performance status ≥ 2 was associated with significantly poorer PCSS (HR: 40.756; 95% CI: 1.846-899.767; p = 0.019). Likewise, the occurrence of BCR independently predicted worse PCSS (HR: 21.566; 95% CI: 1.079 – 430.937; p = 0.044).
+**3.5. Risk Factors for PCa-Specific Mortality in Very High-Risk Patients.** Table summarizes the Cox proportional hazards analyses for PCSS in the very high-risk cohort. In univariable analysis, older age, clinical N1 disease, and a lower alkaline phosphatase fluctuation after 1 year were significantly associated with worse PCSS. Multivariable analysis identified ECOG performance status and BCR as independent predictors of PCa-specific mortality. ECOG performance status ≥ 2 was associated with significantly poorer PCSS (HR: 40.756; 95% CI: 1.846-899.767; p = 0.019). Likewise, the occurrence of BCR independently predicted worse PCSS (HR: 21.566; 95% CI: 1.079 – 430.937; p = 0.044).
 
 Treatment methods were not estimable, representing no cancer-specific deaths in the RT + ADT subgroup and monotone likelihood ratio in this cohort.
 
@@ -72,25 +72,4 @@ This long-term retrospective study provides valuable insights into the clinical 
 
 ## Body
 
-Shimabukuro, Tomoyuki, 
-
-Tanaka, Hidekazu, 
-
-Tanabe, Masahiro, 
-
-Tokunaga, Takanori, 
-
-Shimizu, Kosuke, 
-
-Fujii, Nakanori, 
-
-Kobayashi, Keita, 
-
-Hiroyoshi, Toshiya, 
-
-Hirata, Hiroshi, 
-
-Shiraishi, Koji, 
-Clinical Characteristics, Long-Term Outcomes, and Prognostic Factors in High-and Very High-Risk Prostate Cancer: A 25-Year Institutional Cohort Study, 
-Advances in Urology, 2026, 9913238, 8 pages, 2026. 
-10.1155/aiu/9913238
+Shimabukuro, Tomoyuki, Tanaka, Hidekazu, Tanabe, Masahiro, Tokunaga, Takanori, Shimizu, Kosuke, Fujii, Nakanori, Kobayashi, Keita, Hiroyoshi, Toshiya, Hirata, Hiroshi, Shiraishi, Koji, Clinical Characteristics, Long-Term Outcomes, and Prognostic Factors in High-and Very High-Risk Prostate Cancer: A 25-Year Institutional Cohort Study, Advances in Urology, 2026, 9913238, 8 pages, 2026. 10.1155/aiu/9913238

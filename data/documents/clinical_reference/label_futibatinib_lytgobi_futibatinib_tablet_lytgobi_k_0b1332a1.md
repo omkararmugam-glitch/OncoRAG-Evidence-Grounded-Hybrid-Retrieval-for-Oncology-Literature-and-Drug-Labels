@@ -148,7 +148,7 @@ Dedicated fertility studies with futibatinib have not been conducted.
 
 ## Patient Counseling Information
 
-Advise the patient to read the FDA-approved patient labeling ().
+Advise the patient to read the FDA-approved patient labeling.
 Ocular Toxicity
 Advise patients that LYTGOBI may cause ocular toxicity including RPED and to immediately inform their healthcare provider if they experience any visual changes. Advise patients to use artificial tears, or hydrating or lubricating eye gels to prevent or treat dry eyes.
 Hyperphosphatemia and Soft Tissue Mineralization

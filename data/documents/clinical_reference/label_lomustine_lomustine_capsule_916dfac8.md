@@ -11,9 +11,9 @@
 ## Boxed Warning
 
 DELAYED MYELOSUPPRESSION
-Lomustine Capsules cause myelosuppression including fatal myelosuppression. Myelosuppression is delayed, dose-related, and cumulative; occurring 4 to 6 weeks after drug administration and persisting for 1 to 2 weeks. Thrombocytopenia is generally more severe than leukopenia. Cumulative myelosuppression from Lomustine Capsules is manifested by greater severity and longer duration of cytopenias. Monitor blood counts for at least 6 weeks after each dose. Do not give Lomustine Capsules more frequently than every 6 weeks [see,,].
+Lomustine Capsules cause myelosuppression including fatal myelosuppression. Myelosuppression is delayed, dose-related, and cumulative; occurring 4 to 6 weeks after drug administration and persisting for 1 to 2 weeks. Thrombocytopenia is generally more severe than leukopenia. Cumulative myelosuppression from Lomustine Capsules is manifested by greater severity and longer duration of cytopenias. Monitor blood counts for at least 6 weeks after each dose. Do not give Lomustine Capsules more frequently than every 6 weeks [see,].
 RISK OF OVERDOSAGE
-PRESCRIBE, DISPENSE, AND ADMINISTER ONLY ENOUGH CAPSULES FOR ONE DOSE. Fatal toxicity occurs with overdosage of Lomustine Capsules. Both physician and pharmacist should emphasize to the patient that only one dose of Lomustine Capsules is taken every 6 weeks [see,,].
+PRESCRIBE, DISPENSE, AND ADMINISTER ONLY ENOUGH CAPSULES FOR ONE DOSE. Fatal toxicity occurs with overdosage of Lomustine Capsules. Both physician and pharmacist should emphasize to the patient that only one dose of Lomustine Capsules is taken every 6 weeks [see,].
 
 ## Indications and Usage
 

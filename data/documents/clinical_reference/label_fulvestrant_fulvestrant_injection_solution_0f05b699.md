@@ -63,7 +63,7 @@ Remove needle sheath.
 Expel excess gas from the syringe (a small gas bubble may remain).
 Administer intramuscularly slowly (1 to 2 minutes per injection) into the buttock (gluteal area). For user convenience, the needle ‘bevel up' position is orientated to the lever arm, as shown in.
 Figure 4
-After injection, immediately activate the lever arm to deploy the needle shielding by applying a single-finger stroke to the activation assisted lever arm to push the lever arm completely forward. Listen for a click. Confirm that the needle shielding has completely covered the needle (see).NOTE: Activate away from self and others.
+After injection, immediately activate the lever arm to deploy the needle shielding by applying a single-finger stroke to the activation assisted lever arm to push the lever arm completely forward. Listen for a click. Confirm that the needle shielding has completely covered the needle (see). NOTE: Activate away from self and others.
 Figure 5
 Discard the empty syringe into an approved sharps collector in accordance with applicable regulations and institutional policy.
 Repeat steps 1 through 13 for second syringe.
@@ -161,7 +161,7 @@ Human experience of overdose with fulvestrant injection is limited. There are is
 
 ## Description
 
-Fulvestrant injection for intramuscular administration is an estrogen receptor antagonist. The chemical name is 7-alpha-[9-(4,4,5,5,5-penta fluoropentylsulphinyl) nonyl]estra-1,3,5-()-triene-3,17-beta-diol. The molecular formula is C32H47F5O3S and its structural formula is:
+Fulvestrant injection for intramuscular administration is an estrogen receptor antagonist. The chemical name is 7-alpha-[9-(4,4,5,5,5-penta fluoropentylsulphinyl) nonyl]estra-1,3,5--triene-3,17-beta-diol. The molecular formula is C32H47F5O3S and its structural formula is:
 Fulvestrant is a white powder with a molecular weight of 606.77. The solution for injection is a clear, colorless to yellow, viscous liquid.
 Fulvestrant injection is supplied as two 5 mL clear glass barrels, each containing 250 mg per 5 mL of fulvestrant injection solution for intramuscular injection. Each injection contains as inactive ingredients: 10% w/v Alcohol, USP (equivalent to 12% v/v Alcohol, USP), 10% w/v Benzyl Alcohol, NF, and 15% w/v Benzyl Benzoate, USP, as co-solvents, and made up to 100% w/v with Castor Oil, USP as a co-solvent and release rate modifier.
 

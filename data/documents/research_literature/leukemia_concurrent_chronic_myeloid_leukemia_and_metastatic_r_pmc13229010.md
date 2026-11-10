@@ -52,7 +52,7 @@ Low-dose nivolumab was chosen in this case because of financial constraints, but
 
 Concurrent occurrence of CML and RCC is uncommon. A review of the literature has revealed six such cases.
 
-Choosing the correct therapeutic modality in this scenario of dual malignancies (RCC and CML) can be immensely challenging. Dasatinib, a drug for CML, also has action against RCC, and while in combination with axitinib (a potent drug against RCC), it can also be used to tackle T315l mutations in CML, which are resistant to dasatinib (–). Nivolumab in combination with TKIs such as axitinib is one of the regimens used in the treatment of metastatic RCC. Low-dose nivolumab can also be effective in RCC (–). This rationale was used to devise a treatment regimen for the patient. The synergistic effect of axitinib and dasatinib, in combination with immune modulation by nivolumab, resulted in excellent clinical outcomes in this case.
+Choosing the correct therapeutic modality in this scenario of dual malignancies (RCC and CML) can be immensely challenging. Dasatinib, a drug for CML, also has action against RCC, and while in combination with axitinib (a potent drug against RCC), it can also be used to tackle T315l mutations in CML, which are resistant to dasatinib. Nivolumab in combination with TKIs such as axitinib is one of the regimens used in the treatment of metastatic RCC. Low-dose nivolumab can also be effective in RCC. This rationale was used to devise a treatment regimen for the patient. The synergistic effect of axitinib and dasatinib, in combination with immune modulation by nivolumab, resulted in excellent clinical outcomes in this case.
 
 ## Conclusions
 

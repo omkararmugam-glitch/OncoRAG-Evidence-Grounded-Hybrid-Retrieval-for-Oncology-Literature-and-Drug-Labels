@@ -28,7 +28,7 @@ We report the case of a 50-year-old male with a 6-month history of poor appetite
 
 Clinical examination showed an epigastric tenderness with no enlargement of the liver or spleen or ascites. There was no peripheral lymphadenopathy.
 
-An upper gastrointestinal endoscopy  revealed a submucosal nodule of the stomach and duodenal ulceration. Histological examination of gastric and duodenal biopsies revealed an antropyloric mucosa occupied by large Reed-Sternberg cells mixed with lympho-plasmocytic polymorphic elements. These cells were CD30+, CD15–, CD20–, Fascine+, and Pax 5+, consistent with classical Hodgkin lymphoma. Duodenal ulceration histology did not show signs of malignancy. Diagnosis of gastric Hodgkin lymphoma was retained.
+An upper gastrointestinal endoscopy revealed a submucosal nodule of the stomach and duodenal ulceration. Histological examination of gastric and duodenal biopsies revealed an antropyloric mucosa occupied by large Reed-Sternberg cells mixed with lympho-plasmocytic polymorphic elements. These cells were CD30+, CD15–, CD20–, Fascine+, and Pax 5+, consistent with classical Hodgkin lymphoma. Duodenal ulceration histology did not show signs of malignancy. Diagnosis of gastric Hodgkin lymphoma was retained.
 
 Chest radiography showed no mediastinal enlargement. Cervical, thoracic, abdominal, and pelvic scans showed multiple celiac, mesenteric, peri-duodenal, lumbo-aortic, and right primitive iliac adenopathy, gastric thickening, and moderate splenomegaly measuring 15 cm long axis.
 

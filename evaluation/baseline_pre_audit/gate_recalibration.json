@@ -1,0 +1,6077 @@
+{
+  "generated_at": "2026-11-08T01:09:58",
+  "chunks_in_index": 85153,
+  "config_at_measurement": {
+    "pool_floor": -3.0,
+    "tier_relevance_threshold": -3.0,
+    "relative_margin": 9.0,
+    "absolute_floor": -8.0,
+    "vector_top_k": 20,
+    "bm25_top_k": 20,
+    "rerank_candidates": 18,
+    "final_top_k": 5
+  },
+  "distributions": {
+    "answerable (all)": {
+      "n": 241,
+      "min": -0.342,
+      "p05": 3.194,
+      "p25": 5.184,
+      "median": 6.573,
+      "p75": 7.648,
+      "p95": 9.112,
+      "max": 11.028,
+      "mean": 6.343
+    },
+    "answerable (hand-written)": {
+      "n": 42,
+      "min": 3.205,
+      "p05": 3.46,
+      "p25": 5.086,
+      "median": 6.781,
+      "p75": 8.652,
+      "p95": 10.24,
+      "max": 11.028,
+      "mean": 6.919
+    },
+    "answerable (synthetic, set b)": {
+      "n": 199,
+      "min": -0.342,
+      "p05": 2.985,
+      "p25": 5.257,
+      "median": 6.532,
+      "p75": 7.455,
+      "p95": 8.51,
+      "max": 10.416,
+      "mean": 6.221
+    },
+    "unanswerable (all)": {
+      "n": 19,
+      "min": -11.069,
+      "p05": -10.948,
+      "p25": -9.451,
+      "median": -4.402,
+      "p75": -1.723,
+      "p95": 0.288,
+      "max": 1.026,
+      "mean": -4.992
+    },
+    "unanswerable - other_domain": {
+      "n": 6,
+      "min": -11.069,
+      "p05": -11.036,
+      "p25": -10.926,
+      "median": -10.724,
+      "p75": -10.382,
+      "p95": -9.014,
+      "max": -8.576,
+      "mean": -10.392
+    },
+    "unanswerable - other_specialty": {
+      "n": 3,
+      "min": -5.745,
+      "p05": -5.709,
+      "p25": -5.566,
+      "median": -5.386,
+      "p75": -3.768,
+      "p95": -2.473,
+      "max": -2.149,
+      "mean": -4.427
+    },
+    "unanswerable - near_miss": {
+      "n": 10,
+      "min": -5.976,
+      "p05": -5.268,
+      "p25": -3.504,
+      "median": -1.781,
+      "p75": -0.05,
+      "p95": 0.657,
+      "max": 1.026,
+      "mean": -1.922
+    }
+  },
+  "separable_by_absolute_threshold": false,
+  "worst_answerable_top_score": -0.342,
+  "best_unanswerable_top_score": 1.026,
+  "pool_floor_sweep": [
+    {
+      "pool_floor": -8.0,
+      "answerable_blocked": 0,
+      "answerable_total": 241,
+      "false_block_rate": 0.0,
+      "false_block_ci": [
+        0.0,
+        1.57
+      ],
+      "unanswerable_caught": 6,
+      "unanswerable_total": 19,
+      "gate_only_refusal_rate": 31.58,
+      "gate_only_refusal_ci": [
+        15.36,
+        53.99
+      ],
+      "blocked_questions": []
+    },
+    {
+      "pool_floor": -7.5,
+      "answerable_blocked": 0,
+      "answerable_total": 241,
+      "false_block_rate": 0.0,
+      "false_block_ci": [
+        0.0,
+        1.57
+      ],
+      "unanswerable_caught": 6,
+      "unanswerable_total": 19,
+      "gate_only_refusal_rate": 31.58,
+      "gate_only_refusal_ci": [
+        15.36,
+        53.99
+      ],
+      "blocked_questions": []
+    },
+    {
+      "pool_floor": -7.0,
+      "answerable_blocked": 0,
+      "answerable_total": 241,
+      "false_block_rate": 0.0,
+      "false_block_ci": [
+        0.0,
+        1.57
+      ],
+      "unanswerable_caught": 6,
+      "unanswerable_total": 19,
+      "gate_only_refusal_rate": 31.58,
+      "gate_only_refusal_ci": [
+        15.36,
+        53.99
+      ],
+      "blocked_questions": []
+    },
+    {
+      "pool_floor": -6.5,
+      "answerable_blocked": 0,
+      "answerable_total": 241,
+      "false_block_rate": 0.0,
+      "false_block_ci": [
+        0.0,
+        1.57
+      ],
+      "unanswerable_caught": 6,
+      "unanswerable_total": 19,
+      "gate_only_refusal_rate": 31.58,
+      "gate_only_refusal_ci": [
+        15.36,
+        53.99
+      ],
+      "blocked_questions": []
+    },
+    {
+      "pool_floor": -6.0,
+      "answerable_blocked": 0,
+      "answerable_total": 241,
+      "false_block_rate": 0.0,
+      "false_block_ci": [
+        0.0,
+        1.57
+      ],
+      "unanswerable_caught": 6,
+      "unanswerable_total": 19,
+      "gate_only_refusal_rate": 31.58,
+      "gate_only_refusal_ci": [
+        15.36,
+        53.99
+      ],
+      "blocked_questions": []
+    },
+    {
+      "pool_floor": -5.5,
+      "answerable_blocked": 0,
+      "answerable_total": 241,
+      "false_block_rate": 0.0,
+      "false_block_ci": [
+        0.0,
+        1.57
+      ],
+      "unanswerable_caught": 8,
+      "unanswerable_total": 19,
+      "gate_only_refusal_rate": 42.11,
+      "gate_only_refusal_ci": [
+        23.14,
+        63.72
+      ],
+      "blocked_questions": []
+    },
+    {
+      "pool_floor": -5.0,
+      "answerable_blocked": 0,
+      "answerable_total": 241,
+      "false_block_rate": 0.0,
+      "false_block_ci": [
+        0.0,
+        1.57
+      ],
+      "unanswerable_caught": 9,
+      "unanswerable_total": 19,
+      "gate_only_refusal_rate": 47.37,
+      "gate_only_refusal_ci": [
+        27.33,
+        68.29
+      ],
+      "blocked_questions": []
+    },
+    {
+      "pool_floor": -4.5,
+      "answerable_blocked": 0,
+      "answerable_total": 241,
+      "false_block_rate": 0.0,
+      "false_block_ci": [
+        0.0,
+        1.57
+      ],
+      "unanswerable_caught": 9,
+      "unanswerable_total": 19,
+      "gate_only_refusal_rate": 47.37,
+      "gate_only_refusal_ci": [
+        27.33,
+        68.29
+      ],
+      "blocked_questions": []
+    },
+    {
+      "pool_floor": -4.0,
+      "answerable_blocked": 0,
+      "answerable_total": 241,
+      "false_block_rate": 0.0,
+      "false_block_ci": [
+        0.0,
+        1.57
+      ],
+      "unanswerable_caught": 10,
+      "unanswerable_total": 19,
+      "gate_only_refusal_rate": 52.63,
+      "gate_only_refusal_ci": [
+        31.71,
+        72.67
+      ],
+      "blocked_questions": []
+    },
+    {
+      "pool_floor": -3.5,
+      "answerable_blocked": 0,
+      "answerable_total": 241,
+      "false_block_rate": 0.0,
+      "false_block_ci": [
+        0.0,
+        1.57
+      ],
+      "unanswerable_caught": 11,
+      "unanswerable_total": 19,
+      "gate_only_refusal_rate": 57.89,
+      "gate_only_refusal_ci": [
+        36.28,
+        76.86
+      ],
+      "blocked_questions": []
+    },
+    {
+      "pool_floor": -3.0,
+      "answerable_blocked": 0,
+      "answerable_total": 241,
+      "false_block_rate": 0.0,
+      "false_block_ci": [
+        0.0,
+        1.57
+      ],
+      "unanswerable_caught": 11,
+      "unanswerable_total": 19,
+      "gate_only_refusal_rate": 57.89,
+      "gate_only_refusal_ci": [
+        36.28,
+        76.86
+      ],
+      "blocked_questions": []
+    },
+    {
+      "pool_floor": -2.5,
+      "answerable_blocked": 0,
+      "answerable_total": 241,
+      "false_block_rate": 0.0,
+      "false_block_ci": [
+        0.0,
+        1.57
+      ],
+      "unanswerable_caught": 11,
+      "unanswerable_total": 19,
+      "gate_only_refusal_rate": 57.89,
+      "gate_only_refusal_ci": [
+        36.28,
+        76.86
+      ],
+      "blocked_questions": []
+    },
+    {
+      "pool_floor": -2.0,
+      "answerable_blocked": 0,
+      "answerable_total": 241,
+      "false_block_rate": 0.0,
+      "false_block_ci": [
+        0.0,
+        1.57
+      ],
+      "unanswerable_caught": 14,
+      "unanswerable_total": 19,
+      "gate_only_refusal_rate": 73.68,
+      "gate_only_refusal_ci": [
+        51.21,
+        88.19
+      ],
+      "blocked_questions": []
+    },
+    {
+      "pool_floor": -1.5,
+      "answerable_blocked": 0,
+      "answerable_total": 241,
+      "false_block_rate": 0.0,
+      "false_block_ci": [
+        0.0,
+        1.57
+      ],
+      "unanswerable_caught": 14,
+      "unanswerable_total": 19,
+      "gate_only_refusal_rate": 73.68,
+      "gate_only_refusal_ci": [
+        51.21,
+        88.19
+      ],
+      "blocked_questions": []
+    },
+    {
+      "pool_floor": -1.0,
+      "answerable_blocked": 0,
+      "answerable_total": 241,
+      "false_block_rate": 0.0,
+      "false_block_ci": [
+        0.0,
+        1.57
+      ],
+      "unanswerable_caught": 15,
+      "unanswerable_total": 19,
+      "gate_only_refusal_rate": 78.95,
+      "gate_only_refusal_ci": [
+        56.67,
+        91.49
+      ],
+      "blocked_questions": []
+    },
+    {
+      "pool_floor": -0.5,
+      "answerable_blocked": 0,
+      "answerable_total": 241,
+      "false_block_rate": 0.0,
+      "false_block_ci": [
+        0.0,
+        1.57
+      ],
+      "unanswerable_caught": 15,
+      "unanswerable_total": 19,
+      "gate_only_refusal_rate": 78.95,
+      "gate_only_refusal_ci": [
+        56.67,
+        91.49
+      ],
+      "blocked_questions": []
+    },
+    {
+      "pool_floor": 0.0,
+      "answerable_blocked": 1,
+      "answerable_total": 241,
+      "false_block_rate": 0.41,
+      "false_block_ci": [
+        0.07,
+        2.31
+      ],
+      "unanswerable_caught": 16,
+      "unanswerable_total": 19,
+      "gate_only_refusal_rate": 84.21,
+      "gate_only_refusal_ci": [
+        62.43,
+        94.48
+      ],
+      "blocked_questions": [
+        "Why might dialysis be ineffective for treating a patient with a nilutamide overdose?"
+      ]
+    }
+  ],
+  "at_current_floor": {
+    "pool_floor": -3.0,
+    "answerable_blocked": 0,
+    "answerable_total": 241,
+    "false_block_rate": 0.0,
+    "false_block_ci": [
+      0.0,
+      1.57
+    ],
+    "unanswerable_caught": 11,
+    "unanswerable_total": 19,
+    "gate_only_refusal_rate": 57.89,
+    "gate_only_refusal_ci": [
+      36.28,
+      76.86
+    ],
+    "blocked_questions": []
+  },
+  "topk_comparison": [
+    {
+      "multiplier": 1,
+      "vector_top_k": 20,
+      "bm25_top_k": 20,
+      "rerank_candidates": 18,
+      "n": 233,
+      "pool_recall": 0.9614,
+      "pool_recall_ci": [
+        0.9282,
+        0.9795
+      ],
+      "final_top_k_recall": 0.9056,
+      "final_top_k_recall_ci": [
+        0.8612,
+        0.9368
+      ],
+      "median_rank_when_found": 1.0,
+      "p95_rank_when_found": 7.0
+    },
+    {
+      "multiplier": 2,
+      "vector_top_k": 40,
+      "bm25_top_k": 40,
+      "rerank_candidates": 36,
+      "n": 233,
+      "pool_recall": 0.9657,
+      "pool_recall_ci": [
+        0.9337,
+        0.9825
+      ],
+      "final_top_k_recall": 0.9099,
+      "final_top_k_recall_ci": [
+        0.8662,
+        0.9403
+      ],
+      "median_rank_when_found": 1.0,
+      "p95_rank_when_found": 6.0
+    }
+  ],
+  "recommendations": [
+    "POOL_FLOOR -3.0 blocks 0.0% of answerable questions - no evidence of a false-block problem, so NO CHANGE is justified on that side.",
+    "A STRICTLY BETTER FLOOR EXISTS. POOL_FLOOR -3.0 catches 57.9% (11/19) with 0.0% false blocks. POOL_FLOOR -2.0 catches 73.7% (14/19) with the same 0.0% false blocks (0/241), and keeps 1.66 logits of margin to the worst answerable question (-0.342) - more than 4x the 0.36-logit sensitivity the gate history records. RECOMMENDED.",
+    "NOT recommended despite looking better: POOL_FLOOR -1.0 catches 79.0% at 0.0% measured false blocks, but leaves only 0.66 logits to the worst answerable question - at or below the 0.36-logit shift that a formatting change has already been observed to cause. That is inside the noise of the system being gated.",
+    "CALIBRATION TRANSFER: the floor sits +2.66 logits from the worst answerable question (-0.342). Pre-scale it sat -0.58 from it (worst answerable -3.579 against a -3.0 floor), which is why it blocked 1 of 59 answerable questions then and blocks 0 of 241 now. The scores moved up with the corpus; the threshold did not, so the SAME NUMBER now implements a materially more permissive policy than the one it was chosen to implement.",
+    "Doubling the k values changes pool recall by +0.004 (0.961 -> 0.966); the confidence intervals OVERLAP, so this sample cannot distinguish them and the cheaper setting stands."
+  ],
+  "answerable_rows": [
+    {
+      "question": "What are the signs and symptoms of acute myeloid leukemia?",
+      "source": "coverage_sweep",
+      "hand_written": true,
+      "expected_documents": [
+        "patient_facing/acute_myeloid_leukemia"
+      ],
+      "top_score": 11.028,
+      "top_document": "patient_facing/mplus_acute_myeloid_leukemia",
+      "top_tier": "patient_facing",
+      "expected_rank": 3,
+      "pool_size": 18,
+      "scores": [
+        11.028,
+        9.981,
+        9.981,
+        9.109,
+        8.243
+      ]
+    },
+    {
+      "question": "What are the symptoms of breast cancer?",
+      "source": "coverage_sweep",
+      "hand_written": true,
+      "expected_documents": [
+        "patient_facing/breast_cancer"
+      ],
+      "top_score": 10.247,
+      "top_document": "patient_facing/mplus_breast_cancer",
+      "top_tier": "patient_facing",
+      "expected_rank": 2,
+      "pool_size": 18,
+      "scores": [
+        10.247,
+        9.051,
+        8.87,
+        8.405,
+        8.339
+      ]
+    },
+    {
+      "question": "What tests are used to diagnose colon cancer?",
+      "source": "coverage_sweep",
+      "hand_written": true,
+      "expected_documents": [
+        "patient_facing/colon_cancer"
+      ],
+      "top_score": 8.659,
+      "top_document": "patient_facing/colon_cancer",
+      "top_tier": "patient_facing",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        8.659,
+        8.659,
+        6.511,
+        6.392,
+        6.29
+      ]
+    },
+    {
+      "question": "What are the signs of Hodgkin lymphoma?",
+      "source": "coverage_sweep",
+      "hand_written": true,
+      "expected_documents": [
+        "patient_facing/hodgkin_lymphoma"
+      ],
+      "top_score": 9.849,
+      "top_document": "patient_facing/mplus_hodgkin_lymphoma",
+      "top_tier": "patient_facing",
+      "expected_rank": 3,
+      "pool_size": 18,
+      "scores": [
+        9.849,
+        8.781,
+        8.781,
+        8.02,
+        7.106
+      ]
+    },
+    {
+      "question": "What are the warning signs of melanoma?",
+      "source": "coverage_sweep",
+      "hand_written": true,
+      "expected_documents": [
+        "patient_facing/melanoma"
+      ],
+      "top_score": 3.458,
+      "top_document": "research_literature/melanoma_clinicopathological_features_and_ethnic_disparities_pmc13240860",
+      "top_tier": "research_literature",
+      "expected_rank": 3,
+      "pool_size": 18,
+      "scores": [
+        3.458,
+        3.0,
+        2.815,
+        2.815,
+        2.769
+      ]
+    },
+    {
+      "question": "What is the main risk factor for non-small cell lung cancer?",
+      "source": "coverage_sweep",
+      "hand_written": true,
+      "expected_documents": [
+        "patient_facing/non_small_cell_lung_cancer"
+      ],
+      "top_score": 9.456,
+      "top_document": "patient_facing/pdq_lung_non_small_cell_lung_treatment",
+      "top_tier": "patient_facing",
+      "expected_rank": 2,
+      "pool_size": 18,
+      "scores": [
+        9.456,
+        9.456,
+        9.054,
+        9.054,
+        7.024
+      ]
+    },
+    {
+      "question": "What are the signs of pancreatic cancer?",
+      "source": "coverage_sweep",
+      "hand_written": true,
+      "expected_documents": [
+        "patient_facing/pancreatic_cancer"
+      ],
+      "top_score": 8.542,
+      "top_document": "patient_facing/pancreatic_cancer",
+      "top_tier": "patient_facing",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        8.542,
+        7.063,
+        7.063,
+        5.213,
+        5.176
+      ]
+    },
+    {
+      "question": "What tests are used to check for prostate cancer?",
+      "source": "coverage_sweep",
+      "hand_written": true,
+      "expected_documents": [
+        "patient_facing/prostate_cancer"
+      ],
+      "top_score": 9.87,
+      "top_document": "patient_facing/mplus_prostate_cancer",
+      "top_tier": "patient_facing",
+      "expected_rank": 3,
+      "pool_size": 18,
+      "scores": [
+        9.87,
+        9.234,
+        8.41,
+        8.41,
+        7.842
+      ]
+    },
+    {
+      "question": "What is the histopathological classification of breast cancer?",
+      "source": "coverage_sweep",
+      "hand_written": true,
+      "expected_documents": [
+        "clinical_reference/breast_cancer"
+      ],
+      "top_score": 7.236,
+      "top_document": "clinical_reference/pdq_breast_breast_treatment",
+      "top_tier": "clinical_reference",
+      "expected_rank": 2,
+      "pool_size": 18,
+      "scores": [
+        7.236,
+        7.236,
+        6.905,
+        6.905,
+        6.125
+      ]
+    },
+    {
+      "question": "What are the prognostic factors in non-small cell lung cancer?",
+      "source": "coverage_sweep",
+      "hand_written": true,
+      "expected_documents": [
+        "clinical_reference/non_small_cell_lung_cancer"
+      ],
+      "top_score": 9.112,
+      "top_document": "clinical_reference/pdq_lung_non_small_cell_lung_treatment",
+      "top_tier": "clinical_reference",
+      "expected_rank": 2,
+      "pool_size": 18,
+      "scores": [
+        9.112,
+        9.112,
+        8.198,
+        8.176,
+        7.787
+      ]
+    },
+    {
+      "question": "How is colon cancer staged under the AJCC TNM system?",
+      "source": "coverage_sweep",
+      "hand_written": true,
+      "expected_documents": [
+        "clinical_reference/colon_cancer"
+      ],
+      "top_score": 6.0,
+      "top_document": "clinical_reference/pdq_colorectal_rectal_treatment",
+      "top_tier": "clinical_reference",
+      "expected_rank": 4,
+      "pool_size": 18,
+      "scores": [
+        6.0,
+        5.674,
+        5.57,
+        5.57,
+        5.165
+      ]
+    },
+    {
+      "question": "What is the Gleason score in prostate cancer?",
+      "source": "coverage_sweep",
+      "hand_written": true,
+      "expected_documents": [
+        "clinical_reference/prostate_cancer"
+      ],
+      "top_score": 7.452,
+      "top_document": "patient_facing/pdq_prostate_prostate_treatment",
+      "top_tier": "patient_facing",
+      "expected_rank": 7,
+      "pool_size": 18,
+      "scores": [
+        7.452,
+        7.452,
+        7.423,
+        6.569,
+        5.844
+      ]
+    },
+    {
+      "question": "How is acute myeloid leukemia classified?",
+      "source": "coverage_sweep",
+      "hand_written": true,
+      "expected_documents": [
+        "clinical_reference/acute_myeloid_leukemia"
+      ],
+      "top_score": 7.785,
+      "top_document": "clinical_reference/pdq_leukemia_child_aml_treatment",
+      "top_tier": "clinical_reference",
+      "expected_rank": 3,
+      "pool_size": 18,
+      "scores": [
+        7.785,
+        7.742,
+        7.742,
+        7.692,
+        7.692
+      ]
+    },
+    {
+      "question": "What is the International Prognostic Score in Hodgkin lymphoma?",
+      "source": "coverage_sweep",
+      "hand_written": true,
+      "expected_documents": [
+        "clinical_reference/hodgkin_lymphoma"
+      ],
+      "top_score": 6.413,
+      "top_document": "clinical_reference/pdq_lymphoma_adult_hodgkin_treatment",
+      "top_tier": "clinical_reference",
+      "expected_rank": 2,
+      "pool_size": 18,
+      "scores": [
+        6.413,
+        6.413,
+        5.725,
+        5.716,
+        5.692
+      ]
+    },
+    {
+      "question": "What is the role of surgical resection in pancreatic cancer?",
+      "source": "coverage_sweep",
+      "hand_written": true,
+      "expected_documents": [
+        "clinical_reference/pancreatic_cancer"
+      ],
+      "top_score": 7.001,
+      "top_document": "clinical_reference/pancreatic_cancer",
+      "top_tier": "clinical_reference",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        7.001,
+        7.001,
+        5.663,
+        5.643,
+        5.137
+      ]
+    },
+    {
+      "question": "What are the prognostic factors for cutaneous melanoma?",
+      "source": "coverage_sweep",
+      "hand_written": true,
+      "expected_documents": [
+        "clinical_reference/melanoma"
+      ],
+      "top_score": 6.984,
+      "top_document": "research_literature/melanoma_uncovering_the_intricate_and_heterogeneous_cellular_pmc13117737",
+      "top_tier": "research_literature",
+      "expected_rank": 9,
+      "pool_size": 18,
+      "scores": [
+        6.984,
+        5.946,
+        4.661,
+        4.145,
+        3.098
+      ]
+    },
+    {
+      "question": "What is a cancer biomarker?",
+      "source": "coverage_sweep",
+      "hand_written": true,
+      "expected_documents": [
+        "wikipedia_general/cancer_biomarker"
+      ],
+      "top_score": 10.099,
+      "top_document": "wikipedia_general/cancer_biomarker",
+      "top_tier": "wikipedia_general",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        10.099,
+        9.373,
+        9.307,
+        8.186,
+        7.632
+      ]
+    },
+    {
+      "question": "How does cancer immunotherapy work?",
+      "source": "coverage_sweep",
+      "hand_written": true,
+      "expected_documents": [
+        "wikipedia_general/cancer_immunotherapy"
+      ],
+      "top_score": 10.737,
+      "top_document": "patient_facing/mplus_cancer_immunotherapy",
+      "top_tier": "patient_facing",
+      "expected_rank": 3,
+      "pool_size": 18,
+      "scores": [
+        10.737,
+        8.647,
+        8.587,
+        7.784,
+        6.68
+      ]
+    },
+    {
+      "question": "What is cancer staging?",
+      "source": "coverage_sweep",
+      "hand_written": true,
+      "expected_documents": [
+        "wikipedia_general/cancer_staging"
+      ],
+      "top_score": 8.811,
+      "top_document": "wikipedia_general/cancer_staging",
+      "top_tier": "wikipedia_general",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        8.811,
+        8.039,
+        8.018,
+        6.979,
+        6.929
+      ]
+    },
+    {
+      "question": "How does chemotherapy work?",
+      "source": "coverage_sweep",
+      "hand_written": true,
+      "expected_documents": [
+        "wikipedia_general/chemotherapy"
+      ],
+      "top_score": 8.632,
+      "top_document": "patient_facing/mplus_cancer_chemotherapy",
+      "top_tier": "patient_facing",
+      "expected_rank": 3,
+      "pool_size": 18,
+      "scores": [
+        8.632,
+        5.393,
+        5.335,
+        3.812,
+        3.806
+      ]
+    },
+    {
+      "question": "What is metastasis?",
+      "source": "coverage_sweep",
+      "hand_written": true,
+      "expected_documents": [
+        "wikipedia_general/metastasis"
+      ],
+      "top_score": 8.189,
+      "top_document": "wikipedia_general/metastasis",
+      "top_tier": "wikipedia_general",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        8.189,
+        7.665,
+        6.871,
+        6.494,
+        1.864
+      ]
+    },
+    {
+      "question": "What is oncology?",
+      "source": "coverage_sweep",
+      "hand_written": true,
+      "expected_documents": [
+        "wikipedia_general/oncology"
+      ],
+      "top_score": 6.604,
+      "top_document": "wikipedia_general/oncology",
+      "top_tier": "wikipedia_general",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        6.604,
+        2.079,
+        1.73,
+        0.945,
+        0.838
+      ]
+    },
+    {
+      "question": "How does radiation therapy work?",
+      "source": "coverage_sweep",
+      "hand_written": true,
+      "expected_documents": [
+        "wikipedia_general/radiation_therapy"
+      ],
+      "top_score": 8.345,
+      "top_document": "patient_facing/mplus_radiation_therapy",
+      "top_tier": "patient_facing",
+      "expected_rank": 2,
+      "pool_size": 18,
+      "scores": [
+        8.345,
+        7.807,
+        7.136,
+        6.263,
+        6.169
+      ]
+    },
+    {
+      "question": "What is targeted therapy?",
+      "source": "coverage_sweep",
+      "hand_written": true,
+      "expected_documents": [
+        "wikipedia_general/targeted_therapy"
+      ],
+      "top_score": 10.045,
+      "top_document": "wikipedia_general/targeted_therapy",
+      "top_tier": "wikipedia_general",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        10.045,
+        9.098,
+        7.467,
+        6.969,
+        6.64
+      ]
+    },
+    {
+      "question": "Stage II HER2-positive breast cancer with no prior chemotherapy \u2014 what does the documentation say about treatment approaches?",
+      "source": "multi_factor_prescale",
+      "hand_written": true,
+      "expected_documents": [],
+      "top_score": 3.269,
+      "top_document": "clinical_reference/breast_cancer",
+      "top_tier": "clinical_reference",
+      "expected_rank": null,
+      "pool_size": 18,
+      "scores": [
+        3.269,
+        3.269,
+        2.575,
+        2.49,
+        2.317
+      ]
+    },
+    {
+      "question": "What does the documentation list for stage IV non-small cell lung cancer with an EGFR mutation that progressed after chemotherapy?",
+      "source": "multi_factor_prescale",
+      "hand_written": true,
+      "expected_documents": [],
+      "top_score": 5.087,
+      "top_document": "clinical_trials/lung_study_for_treatment_with_th_4000_tarloxotinib_in_epide_nct02454842",
+      "top_tier": "clinical_trials",
+      "expected_rank": null,
+      "pool_size": 18,
+      "scores": [
+        5.087,
+        4.724,
+        4.198,
+        4.135,
+        4.135
+      ]
+    },
+    {
+      "question": "What treatment approaches does PDQ describe for stage III colon cancer that is MSI-H?",
+      "source": "multi_factor_prescale",
+      "hand_written": true,
+      "expected_documents": [],
+      "top_score": 6.827,
+      "top_document": "patient_facing/pdq_colorectal_colon_treatment",
+      "top_tier": "patient_facing",
+      "expected_rank": null,
+      "pool_size": 18,
+      "scores": [
+        6.827,
+        6.827,
+        6.306,
+        6.306,
+        6.076
+      ]
+    },
+    {
+      "question": "Metastatic melanoma with a BRAF V600E mutation and prior immunotherapy \u2014 what options does the summary describe?",
+      "source": "multi_factor_prescale",
+      "hand_written": true,
+      "expected_documents": [],
+      "top_score": 4.687,
+      "top_document": "research_literature/melanoma_dissecting_the_spectrum_of_rare_braf_mutations_in_me_pmc13092998",
+      "top_tier": "research_literature",
+      "expected_rank": null,
+      "pool_size": 18,
+      "scores": [
+        4.687,
+        4.3,
+        3.948,
+        3.896,
+        3.664
+      ]
+    },
+    {
+      "question": "How is relapsed or refractory acute myeloid leukemia with a FLT3 mutation treated according to the documentation?",
+      "source": "multi_factor_prescale",
+      "hand_written": true,
+      "expected_documents": [],
+      "top_score": 4.889,
+      "top_document": "clinical_reference/label_gilteritinib_xospata_gilteritinib_tablet_b5ff59aa",
+      "top_tier": "clinical_reference",
+      "expected_rank": null,
+      "pool_size": 18,
+      "scores": [
+        4.889,
+        4.412,
+        4.045,
+        3.931,
+        3.782
+      ]
+    },
+    {
+      "question": "Hormone receptor-positive, HER2-negative stage I breast cancer \u2014 what treatment approaches does the documentation describe?",
+      "source": "multi_factor_prescale",
+      "hand_written": true,
+      "expected_documents": [],
+      "top_score": 6.736,
+      "top_document": "clinical_reference/breast_cancer",
+      "top_tier": "clinical_reference",
+      "expected_rank": null,
+      "pool_size": 18,
+      "scores": [
+        6.736,
+        6.736,
+        5.741,
+        5.741,
+        5.662
+      ]
+    },
+    {
+      "question": "What does PDQ list for stage IIIA non-small cell lung cancer with an ALK rearrangement?",
+      "source": "multi_factor_prescale",
+      "hand_written": true,
+      "expected_documents": [],
+      "top_score": 3.503,
+      "top_document": "clinical_reference/non_small_cell_lung_cancer",
+      "top_tier": "clinical_reference",
+      "expected_rank": null,
+      "pool_size": 18,
+      "scores": [
+        3.503,
+        3.503,
+        3.392,
+        3.392,
+        3.359
+      ]
+    },
+    {
+      "question": "What treatment does the documentation describe for previously untreated stage IV Hodgkin lymphoma?",
+      "source": "multi_factor_prescale",
+      "hand_written": true,
+      "expected_documents": [],
+      "top_score": 4.912,
+      "top_document": "clinical_reference/hodgkin_lymphoma",
+      "top_tier": "clinical_reference",
+      "expected_rank": null,
+      "pool_size": 18,
+      "scores": [
+        4.912,
+        4.912,
+        4.825,
+        4.037,
+        3.907
+      ]
+    },
+    {
+      "question": "What serum creatinine threshold leads to exclusion in the TEA versus TACE hepatocellular carcinoma trial?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_trials",
+      "cancer_type": "liver",
+      "expected_documents": [
+        "clinical_trials/liver_transarterial_ethanol_ablation_tea_versus_transcathete_nct00467974"
+      ],
+      "top_score": 4.579,
+      "top_document": "clinical_trials/liver_transarterial_ethanol_ablation_tea_versus_transcathete_nct00467974",
+      "top_tier": "clinical_trials",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        4.579,
+        2.271,
+        1.853,
+        1.636,
+        1.484
+      ]
+    },
+    {
+      "question": "What is the required ECOG performance status for participants enrolling in the NXP900 phase 1 study?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_trials",
+      "cancer_type": "lung",
+      "expected_documents": [
+        "clinical_trials/lung_a_phase_1_clinical_study_of_nxp900_in_subjects_with_ad_nct05873686"
+      ],
+      "top_score": 5.994,
+      "top_document": "clinical_trials/lung_a_phase_1_clinical_study_of_nxp900_in_subjects_with_ad_nct05873686",
+      "top_tier": "clinical_trials",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        5.994,
+        5.905,
+        4.046,
+        3.969,
+        3.964
+      ]
+    },
+    {
+      "question": "What dose of radiation is administered alongside intratumoral ipilimumab in the phase 2 arm of the trial?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_trials",
+      "cancer_type": "lymphoma",
+      "expected_documents": [
+        "clinical_trials/lymphoma_ipilimumab_and_local_radiation_for_selected_solid_tumo_nct01769222"
+      ],
+      "top_score": 5.085,
+      "top_document": "clinical_trials/lymphoma_ipilimumab_and_local_radiation_for_selected_solid_tumo_nct01769222",
+      "top_tier": "clinical_trials",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        5.085,
+        4.476,
+        1.889,
+        1.793,
+        1.643
+      ]
+    },
+    {
+      "question": "Which academic institution serves as the lead sponsor for the registered melanoma clinical study involving docetaxel?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_trials",
+      "cancer_type": "melanoma",
+      "expected_documents": [
+        "clinical_trials/melanoma_docetaxel_with_or_without_azd6244_in_melanoma_nct01256359"
+      ],
+      "top_score": 5.363,
+      "top_document": "clinical_trials/melanoma_docetaxel_with_or_without_azd6244_in_melanoma_nct01256359",
+      "top_tier": "clinical_trials",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        5.363,
+        3.516,
+        3.106,
+        2.648,
+        2.447
+      ]
+    },
+    {
+      "question": "What daily dose of lenalidomide is given during the first three cycles in Arm 1 of the multiple myeloma post-ASCT maintenance trial?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_trials",
+      "cancer_type": "myeloma",
+      "expected_documents": [
+        "clinical_trials/myeloma_s1803_lenalidomide_daratumumab_rhuph20_as_post_asct_ma_nct04071457"
+      ],
+      "top_score": 6.344,
+      "top_document": "clinical_reference/label_lenalidomide_lenalidomide_capsule_ed7a3099",
+      "top_tier": "clinical_reference",
+      "expected_rank": 12,
+      "pool_size": 18,
+      "scores": [
+        6.344,
+        6.174,
+        6.132,
+        6.006,
+        5.873
+      ]
+    },
+    {
+      "question": "Which institution's hospital school of medicine serves as the lead sponsor for the advanced ovarian cancer clinical trial registered as NCT05737303?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_trials",
+      "cancer_type": "ovarian",
+      "expected_documents": [
+        "clinical_trials/ovarian_nab_paclitaxel_versus_sb_taxanes_as_first_line_treatme_nct05737303"
+      ],
+      "top_score": 5.762,
+      "top_document": "clinical_trials/ovarian_nab_paclitaxel_versus_sb_taxanes_as_first_line_treatme_nct05737303",
+      "top_tier": "clinical_trials",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        5.762,
+        4.773,
+        4.442,
+        4.244,
+        3.977
+      ]
+    },
+    {
+      "question": "What is the oral dosage and frequency of Vitamin C administered in the experimental arm of the pancreatic cancer trial?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_trials",
+      "cancer_type": "pancreatic",
+      "expected_documents": [
+        "clinical_trials/pancreatic_vitamin_c_to_chemotherapy_related_anemia_in_pancreatic_nct06018883"
+      ],
+      "top_score": 3.42,
+      "top_document": "clinical_trials/pancreatic_vitamin_c_to_chemotherapy_related_anemia_in_pancreatic_nct06018883",
+      "top_tier": "clinical_trials",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        3.42,
+        1.528,
+        0.149,
+        -0.183,
+        -1.428
+      ]
+    },
+    {
+      "question": "What assays were used to demonstrate that the cell tracing agent Cell Sense is non-mutagenic?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_trials",
+      "cancer_type": "prostate",
+      "expected_documents": [
+        "clinical_trials/prostate_tracking_peripheral_blood_mononuclear_cells_with_fluor_nct02921373"
+      ],
+      "top_score": 7.811,
+      "top_document": "clinical_trials/prostate_tracking_peripheral_blood_mononuclear_cells_with_fluor_nct02921373",
+      "top_tier": "clinical_trials",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        7.811,
+        4.563,
+        -3.047,
+        -3.171,
+        -3.42
+      ]
+    },
+    {
+      "question": "How is talazoparib administered on the first day in the pediatric recurrent solid tumors study?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_trials",
+      "cancer_type": "sarcoma",
+      "expected_documents": [
+        "clinical_trials/sarcoma_study_of_onivyde_with_talazoparib_or_temozolomide_in_c_nct04901702"
+      ],
+      "top_score": 4.813,
+      "top_document": "clinical_trials/sarcoma_study_of_onivyde_with_talazoparib_or_temozolomide_in_c_nct04901702",
+      "top_tier": "clinical_trials",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        4.813,
+        3.557,
+        3.035,
+        3.03,
+        2.835
+      ]
+    },
+    {
+      "question": "Which specific anticancer drug used for Hodgkin lymphoma has not been associated with birth defects when administered during the second or third trimester?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "patient_facing",
+      "cancer_type": "lymphoma",
+      "expected_documents": [
+        "patient_facing/hodgkin_lymphoma"
+      ],
+      "top_score": 4.331,
+      "top_document": "patient_facing/hodgkin_lymphoma",
+      "top_tier": "patient_facing",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        4.331,
+        3.829,
+        3.154,
+        2.945,
+        1.396
+      ]
+    },
+    {
+      "question": "What type of blood cells does multiple myeloma originate in?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "patient_facing",
+      "cancer_type": "myeloma",
+      "expected_documents": [
+        "patient_facing/mplus_multiple_myeloma"
+      ],
+      "top_score": 7.486,
+      "top_document": "patient_facing/mplus_multiple_myeloma",
+      "top_tier": "patient_facing",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        7.486,
+        5.449,
+        4.315,
+        4.309,
+        4.101
+      ]
+    },
+    {
+      "question": "Are patients with newly detected and asymptomatic central nervous system metastases required to undergo repeat brain scans if they have already received radiotherapy?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_trials",
+      "cancer_type": "liver",
+      "expected_documents": [
+        "clinical_trials/liver_efficacy_and_safety_of_t_a_rad_in_hcc_nct05396937"
+      ],
+      "top_score": 4.845,
+      "top_document": "clinical_trials/liver_efficacy_and_safety_of_t_a_rad_in_hcc_nct05396937",
+      "top_tier": "clinical_trials",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        4.845,
+        1.269,
+        -0.479,
+        -0.903,
+        -1.498
+      ]
+    },
+    {
+      "question": "What is the minimum estimated glomerular filtration rate required to avoid exclusion due to renal impairment in the PET-CT study?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_trials",
+      "cancer_type": "lung",
+      "expected_documents": [
+        "clinical_trials/lung_evaluation_of_4d_contrast_enhanced_pet_ct_in_tumour_vo_nct02285660"
+      ],
+      "top_score": 1.496,
+      "top_document": "clinical_trials/general_safinamide_renal_impairment_trial_nct01374113",
+      "top_tier": "clinical_trials",
+      "expected_rank": 4,
+      "pool_size": 18,
+      "scores": [
+        1.496,
+        1.051,
+        0.814,
+        0.667,
+        0.285
+      ]
+    },
+    {
+      "question": "What specific types of lymphoma are included in the longitudinal sexual and reproductive health study alongside breast cancer?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_trials",
+      "cancer_type": "lymphoma",
+      "expected_documents": [
+        "clinical_trials/lymphoma_longitudinal_sexual_and_reproductive_health_study_of_w_nct01788839"
+      ],
+      "top_score": 6.241,
+      "top_document": "clinical_trials/lymphoma_longitudinal_sexual_and_reproductive_health_study_of_w_nct01788839",
+      "top_tier": "clinical_trials",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        6.241,
+        5.619,
+        5.163,
+        4.875,
+        4.86
+      ]
+    },
+    {
+      "question": "What is the required age range for patients enrolling in the advanced melanoma trial evaluating apatinib and temozolomide?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_trials",
+      "cancer_type": "melanoma",
+      "expected_documents": [
+        "clinical_trials/melanoma_a_study_of_apatinib_combined_with_temozolomide_in_pati_nct03422445"
+      ],
+      "top_score": 6.856,
+      "top_document": "clinical_trials/melanoma_a_study_of_apatinib_combined_with_temozolomide_in_pati_nct03422445",
+      "top_tier": "clinical_trials",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        6.856,
+        6.451,
+        5.047,
+        4.367,
+        3.584
+      ]
+    },
+    {
+      "question": "What combination index value indicates drug synergy when evaluating the in-vitro growth inhibition of multiple myeloma cells?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_trials",
+      "cancer_type": "myeloma",
+      "expected_documents": [
+        "clinical_trials/myeloma_panobinostat_carfilzomib_and_dexamethasone_in_patients_nct03256045"
+      ],
+      "top_score": 7.304,
+      "top_document": "clinical_trials/myeloma_panobinostat_carfilzomib_and_dexamethasone_in_patients_nct03256045",
+      "top_tier": "clinical_trials",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        7.304,
+        2.919,
+        2.699,
+        2.586,
+        2.477
+      ]
+    },
+    {
+      "question": "What are some of the benign lesions that can cause false positives in ovarian tumor imaging?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_trials",
+      "cancer_type": "ovarian",
+      "expected_documents": [
+        "clinical_trials/ovarian_clinical_study_of_18f_fapi_rgd_in_ovarian_cancer_nct06614062"
+      ],
+      "top_score": 5.987,
+      "top_document": "clinical_trials/ovarian_clinical_study_of_18f_fapi_rgd_in_ovarian_cancer_nct06614062",
+      "top_tier": "clinical_trials",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        5.987,
+        -0.456,
+        -0.801,
+        -0.896,
+        -1.4
+      ]
+    },
+    {
+      "question": "What questionnaires are used for the generic measurement of health status and quality of life in the PeRFormanCe Trial?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_trials",
+      "cancer_type": "pancreatic",
+      "expected_documents": [
+        "clinical_trials/pancreatic_prediction_of_surgical_resectability_after_folfirinox_nct05298722"
+      ],
+      "top_score": 2.773,
+      "top_document": "clinical_trials/head_and_neck_patient_reported_outcomes_in_head_and_neck_cancer_nct03918382",
+      "top_tier": "clinical_trials",
+      "expected_rank": null,
+      "pool_size": 18,
+      "scores": [
+        2.773,
+        2.015,
+        1.378,
+        1.378,
+        1.378
+      ]
+    },
+    {
+      "question": "What questionnaires are utilized to assess quality of life post-treatment in the Intraprostatic MAXimal Simultaneous Boost trial?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_trials",
+      "cancer_type": "prostate",
+      "expected_documents": [
+        "clinical_trials/prostate_intraprostatic_maximal_simultaneous_boost_nct00798837"
+      ],
+      "top_score": 6.371,
+      "top_document": "clinical_trials/prostate_intraprostatic_maximal_simultaneous_boost_nct00798837",
+      "top_tier": "clinical_trials",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        6.371,
+        2.704,
+        2.283,
+        1.798,
+        1.586
+      ]
+    },
+    {
+      "question": "During which week do patients with newly diagnosed metastatic osteosarcoma undergo definitive surgery?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_trials",
+      "cancer_type": "sarcoma",
+      "expected_documents": [
+        "clinical_trials/sarcoma_zoledronic_acid_and_combination_chemotherapy_in_treati_nct00742924"
+      ],
+      "top_score": 5.435,
+      "top_document": "clinical_trials/sarcoma_zoledronic_acid_and_combination_chemotherapy_in_treati_nct00742924",
+      "top_tier": "clinical_trials",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        5.435,
+        5.408,
+        5.405,
+        5.001,
+        4.962
+      ]
+    },
+    {
+      "question": "What proportion of individuals diagnosed with stomach cancer are older than 65 years?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "patient_facing",
+      "cancer_type": "gastric",
+      "expected_documents": [
+        "patient_facing/mplus_stomach_cancer"
+      ],
+      "top_score": 1.748,
+      "top_document": "clinical_reference/label_ondansetron_ondansetron_injection_60d09eb8",
+      "top_tier": "clinical_reference",
+      "expected_rank": null,
+      "pool_size": 18,
+      "scores": [
+        1.748,
+        1.748,
+        1.65,
+        0.777,
+        0.551
+      ]
+    },
+    {
+      "question": "Which two chromosomes are involved in the reciprocal translocation that causes the majority of Ewing sarcoma cases?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "wikipedia_general",
+      "cancer_type": "sarcoma",
+      "expected_documents": [
+        "wikipedia_general/ewing_sarcoma"
+      ],
+      "top_score": 6.501,
+      "top_document": "wikipedia_general/ewing_sarcoma",
+      "top_tier": "wikipedia_general",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        6.501,
+        3.18,
+        2.228,
+        2.042,
+        1.798
+      ]
+    },
+    {
+      "question": "What was the objective response rate for NTRK fusion-positive central nervous system tumors treated with larotrectinib?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_reference",
+      "cancer_type": "brain",
+      "expected_documents": [
+        "clinical_reference/pdq_brain_child_astrocytoma_glioma_treatment"
+      ],
+      "top_score": 6.029,
+      "top_document": "research_literature/head_and_neck_targeted_therapy_in_thyroid_cancer_molecular_alterat_pmc13278885",
+      "top_tier": "research_literature",
+      "expected_rank": 5,
+      "pool_size": 18,
+      "scores": [
+        6.029,
+        5.083,
+        5.063,
+        5.013,
+        4.59
+      ]
+    },
+    {
+      "question": "How often is cemiplimab administered via intravenous infusion in the renal cell carcinoma study arms?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_trials",
+      "cancer_type": "genitourinary",
+      "expected_documents": [
+        "clinical_trials/genitourinary_a_study_of_recombinant_vaccinia_virus_in_combination_w_nct03294083"
+      ],
+      "top_score": 7.29,
+      "top_document": "clinical_trials/genitourinary_a_study_of_recombinant_vaccinia_virus_in_combination_w_nct03294083",
+      "top_tier": "clinical_trials",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        7.29,
+        6.543,
+        6.467,
+        5.849,
+        4.152
+      ]
+    },
+    {
+      "question": "What is the median progression-free survival for patients with locally advanced intrahepatic cholangiocarcinoma treated with standard gemcitabine-cisplatin therapy?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_trials",
+      "cancer_type": "liver",
+      "expected_documents": [
+        "clinical_trials/liver_low_dose_radiation_therapy_to_the_whole_liver_with_gem_nct02254681"
+      ],
+      "top_score": 5.064,
+      "top_document": "clinical_trials/liver_low_dose_radiation_therapy_to_the_whole_liver_with_gem_nct02254681",
+      "top_tier": "clinical_trials",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        5.064,
+        4.627,
+        4.627,
+        3.816,
+        3.731
+      ]
+    },
+    {
+      "question": "What is the intravenous dose of casopitant administered alongside ondansetron and dexamethasone to prevent chemotherapy-induced nausea and vomiting in the phase III study?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_trials",
+      "cancer_type": "lung",
+      "expected_documents": [
+        "clinical_trials/lung_a_study_of_iv_casopitant_for_the_prevention_of_nausea_nct00891761"
+      ],
+      "top_score": 7.259,
+      "top_document": "clinical_trials/lung_a_study_of_iv_casopitant_for_the_prevention_of_nausea_nct00891761",
+      "top_tier": "clinical_trials",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        7.259,
+        6.595,
+        6.561,
+        5.647,
+        5.647
+      ]
+    },
+    {
+      "question": "Which organization served as the lead sponsor for the clinical trial evaluating combination chemotherapy and peripheral stem cell transplantation in children with recurrent lymphoma?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_trials",
+      "cancer_type": "lymphoma",
+      "expected_documents": [
+        "clinical_trials/lymphoma_combination_chemotherapy_followed_by_peripheral_stem_c_nct00002941"
+      ],
+      "top_score": 6.027,
+      "top_document": "clinical_trials/lymphoma_combination_chemotherapy_followed_by_peripheral_stem_c_nct00002941",
+      "top_tier": "clinical_trials",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        6.027,
+        3.421,
+        3.244,
+        2.847,
+        2.344
+      ]
+    },
+    {
+      "question": "What specific HLA allele must patients with uveal melanoma possess to be eligible for the tebentafusp and roginolisib trial?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_trials",
+      "cancer_type": "melanoma",
+      "expected_documents": [
+        "clinical_trials/melanoma_tebentafusp_and_roginolisib_in_uveal_melanoma_to_prolo_nct07203391"
+      ],
+      "top_score": 6.054,
+      "top_document": "clinical_trials/melanoma_tebentafusp_and_roginolisib_in_uveal_melanoma_to_prolo_nct07203391",
+      "top_tier": "clinical_trials",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        6.054,
+        5.849,
+        2.907,
+        2.561,
+        2.551
+      ]
+    },
+    {
+      "question": "How is the feasibility rate defined as a primary outcome measure in the multiple myeloma strength training study?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_trials",
+      "cancer_type": "myeloma",
+      "expected_documents": [
+        "clinical_trials/myeloma_strength_training_in_improving_pain_and_quality_of_lif_nct03793907"
+      ],
+      "top_score": 8.325,
+      "top_document": "clinical_trials/myeloma_strength_training_in_improving_pain_and_quality_of_lif_nct03793907",
+      "top_tier": "clinical_trials",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        8.325,
+        6.042,
+        3.815,
+        2.598,
+        0.687
+      ]
+    },
+    {
+      "question": "What blood cell counts are required before initiating treatment with Temozolomide?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_reference",
+      "cancer_type": "brain",
+      "expected_documents": [
+        "clinical_reference/label_temozolomide_temozolomide_capsule_9dff10ec"
+      ],
+      "top_score": 6.34,
+      "top_document": "clinical_reference/label_temozolomide_temozolomide_capsule_28fae355",
+      "top_tier": "clinical_reference",
+      "expected_rank": 5,
+      "pool_size": 18,
+      "scores": [
+        6.34,
+        6.34,
+        6.34,
+        6.34,
+        6.34
+      ]
+    },
+    {
+      "question": "Which genetic alterations are used to select breast cancer patients for Truqap treatment?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_reference",
+      "cancer_type": "breast",
+      "expected_documents": [
+        "clinical_reference/label_capivasertib_truqap_capivasertib_tablet_film_coat_d698c106"
+      ],
+      "top_score": 7.378,
+      "top_document": "clinical_reference/label_capivasertib_truqap_capivasertib_tablet_film_coat_d698c106",
+      "top_tier": "clinical_reference",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        7.378,
+        3.338,
+        2.235,
+        1.156,
+        1.021
+      ]
+    },
+    {
+      "question": "What is the concentration of levoleucovorin in each milliliter of the single-dose injection vial?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_reference",
+      "cancer_type": "colorectal",
+      "expected_documents": [
+        "clinical_reference/label_levoleucovorin_levoleucovorin_calcium_levoleucovori_0c67eeae"
+      ],
+      "top_score": 6.438,
+      "top_document": "clinical_reference/label_levoleucovorin_levoleucovorin_levoleucovorin_calciu_059a3306",
+      "top_tier": "clinical_reference",
+      "expected_rank": 4,
+      "pool_size": 18,
+      "scores": [
+        6.438,
+        6.315,
+        6.315,
+        6.295,
+        4.445
+      ]
+    },
+    {
+      "question": "What primary infection is known to drive the lengthy precancerous process leading to gastric cancer?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_reference",
+      "cancer_type": "gastric",
+      "expected_documents": [
+        "clinical_reference/pdq_stomach_stomach_prevention"
+      ],
+      "top_score": 6.323,
+      "top_document": "clinical_reference/pdq_stomach_stomach_prevention",
+      "top_tier": "clinical_reference",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        6.323,
+        1.988,
+        -0.354,
+        -1.511,
+        -1.606
+      ]
+    },
+    {
+      "question": "What percentage of oncology care providers reported having at least one patient with suicidal ideation in the past year?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_reference",
+      "cancer_type": "general",
+      "expected_documents": [
+        "clinical_reference/pdq_coping_feelings_depression"
+      ],
+      "top_score": 9.535,
+      "top_document": "clinical_reference/pdq_coping_feelings_depression",
+      "top_tier": "clinical_reference",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        9.535,
+        7.694,
+        0.837,
+        0.683,
+        0.405
+      ]
+    },
+    {
+      "question": "What proportion of malignant testicular germ cell tumors with a single cell type are seminomas?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_reference",
+      "cancer_type": "genitourinary",
+      "expected_documents": [
+        "clinical_reference/pdq_testicular_testicular_treatment"
+      ],
+      "top_score": 7.774,
+      "top_document": "clinical_reference/pdq_testicular_testicular_treatment",
+      "top_tier": "clinical_reference",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        7.774,
+        5.543,
+        3.52,
+        2.946,
+        2.77
+      ]
+    },
+    {
+      "question": "What does an M1 classification indicate regarding distant metastasis in laryngeal cancer?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_reference",
+      "cancer_type": "head_and_neck",
+      "expected_documents": [
+        "clinical_reference/pdq_head_and_neck_adult_laryngeal_treatment"
+      ],
+      "top_score": 4.027,
+      "top_document": "clinical_reference/pdq_head_and_neck_adult_salivary_gland_treatment",
+      "top_tier": "clinical_reference",
+      "expected_rank": 2,
+      "pool_size": 18,
+      "scores": [
+        4.027,
+        3.793,
+        3.262,
+        2.375,
+        2.296
+      ]
+    },
+    {
+      "question": "What percentage of patients in the Nplate arm experienced progression to AML during the 5-year follow-up?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_reference",
+      "cancer_type": "leukemia",
+      "expected_documents": [
+        "clinical_reference/label_romiplostim_nplate_romiplostim_injection_powder_c45f9a58"
+      ],
+      "top_score": 6.913,
+      "top_document": "clinical_reference/label_romiplostim_nplate_romiplostim_injection_powder_c45f9a58",
+      "top_tier": "clinical_reference",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        6.913,
+        6.089,
+        5.701,
+        0.313,
+        -1.477
+      ]
+    },
+    {
+      "question": "How is a T2 tumor defined in terms of invasion depth for distal bile duct cancer?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_reference",
+      "cancer_type": "liver",
+      "expected_documents": [
+        "clinical_reference/pdq_liver_bile_duct_treatment"
+      ],
+      "top_score": 5.64,
+      "top_document": "clinical_reference/pdq_liver_bile_duct_treatment",
+      "top_tier": "clinical_reference",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        5.64,
+        4.803,
+        3.45,
+        3.195,
+        2.226
+      ]
+    },
+    {
+      "question": "What was the most common RET fusion partner in treatment-na\u00efve RET fusion-positive NSCLC patients?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_reference",
+      "cancer_type": "lung",
+      "expected_documents": [
+        "clinical_reference/label_pralsetinib_gavreto_pralsetinib_capsule_16edd46e"
+      ],
+      "top_score": 7.942,
+      "top_document": "clinical_reference/label_pralsetinib_gavreto_pralsetinib_capsule_16edd46e",
+      "top_tier": "clinical_reference",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        7.942,
+        5.385,
+        5.288,
+        3.936,
+        3.844
+      ]
+    },
+    {
+      "question": "What was the treatment response rate in pediatric patients with relapsed or refractory acute leukemia treated with bendamustine hydrochloride?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_reference",
+      "cancer_type": "lymphoma",
+      "expected_documents": [
+        "clinical_reference/label_bendamustine_bendamustine_hydrochloride_injection_085dd54c"
+      ],
+      "top_score": 6.692,
+      "top_document": "clinical_reference/label_bendamustine_bendamustine_hydrochloride_injection_085dd54c",
+      "top_tier": "clinical_reference",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        6.692,
+        6.671,
+        6.377,
+        6.291,
+        5.05
+      ]
+    },
+    {
+      "question": "For how long following the final dose of Erivedge should patients be advised to avoid donating blood?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_reference",
+      "cancer_type": "melanoma",
+      "expected_documents": [
+        "clinical_reference/label_vismodegib_erivedge_vismodegib_capsule_eb368bb6"
+      ],
+      "top_score": 8.705,
+      "top_document": "clinical_reference/label_vismodegib_erivedge_vismodegib_capsule_eb368bb6",
+      "top_tier": "clinical_reference",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        8.705,
+        7.63,
+        5.961,
+        5.409,
+        3.456
+      ]
+    },
+    {
+      "question": "What is the indication of Oziltus for patients with bone metastases stemming from solid tumors?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_reference",
+      "cancer_type": "myeloma",
+      "expected_documents": [
+        "clinical_reference/label_denosumab_oziltus_denosumab_mobz_injection_sol_f040a245"
+      ],
+      "top_score": 8.069,
+      "top_document": "clinical_reference/label_denosumab_oziltus_denosumab_mobz_injection_sol_f040a245",
+      "top_tier": "clinical_reference",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        8.069,
+        4.309,
+        2.334,
+        0.058,
+        -0.022
+      ]
+    },
+    {
+      "question": "What are some of the associated harms of prophylactic oophorectomy performed on premenopausal women?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_reference",
+      "cancer_type": "ovarian",
+      "expected_documents": [
+        "clinical_reference/pdq_ovarian_ovarian_prevention"
+      ],
+      "top_score": 7.648,
+      "top_document": "clinical_reference/pdq_breast_breast_prevention",
+      "top_tier": "clinical_reference",
+      "expected_rank": 3,
+      "pool_size": 18,
+      "scores": [
+        7.648,
+        4.709,
+        4.352,
+        3.685,
+        3.295
+      ]
+    },
+    {
+      "question": "What was the primary endpoint of the international phase III LAP07 study evaluating chemoradiation therapy in locally advanced pancreatic cancer?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_reference",
+      "cancer_type": "pancreatic",
+      "expected_documents": [
+        "clinical_reference/pdq_pancreatic_pancreatic_treatment"
+      ],
+      "top_score": 7.433,
+      "top_document": "clinical_reference/pancreatic_cancer",
+      "top_tier": "clinical_reference",
+      "expected_rank": 2,
+      "pool_size": 18,
+      "scores": [
+        7.433,
+        7.433,
+        4.726,
+        3.09,
+        2.178
+      ]
+    },
+    {
+      "question": "Why might dialysis be ineffective for treating a patient with a nilutamide overdose?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_reference",
+      "cancer_type": "prostate",
+      "expected_documents": [
+        "clinical_reference/label_nilutamide_nilutamide_tablet_d5740b8f"
+      ],
+      "top_score": -0.342,
+      "top_document": "clinical_reference/label_alectinib_alecensa_alectinib_hydrochloride_cap_42c49deb",
+      "top_tier": "clinical_reference",
+      "expected_rank": 7,
+      "pool_size": 18,
+      "scores": [
+        -0.342,
+        -1.577,
+        -1.577,
+        -1.577,
+        -1.577
+      ]
+    },
+    {
+      "question": "What percentage of osteosarcoma patients were found to have pathogenic germline variants in autosomal dominant cancer-susceptibility genes?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_reference",
+      "cancer_type": "sarcoma",
+      "expected_documents": [
+        "clinical_reference/pdq_childhood_cancers_pediatric_genomics"
+      ],
+      "top_score": 6.364,
+      "top_document": "clinical_reference/pdq_bone_osteosarcoma_treatment",
+      "top_tier": "clinical_reference",
+      "expected_rank": 2,
+      "pool_size": 18,
+      "scores": [
+        6.364,
+        5.553,
+        5.082,
+        5.024,
+        4.477
+      ]
+    },
+    {
+      "question": "What type of clinical trial is investigating structural and volumetric brain changes following cranial radiation therapy in children?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_trials",
+      "cancer_type": "brain",
+      "expected_documents": [
+        "clinical_trials/brain_observational_trial_of_the_impact_of_radiation_dose_in_nct03972514"
+      ],
+      "top_score": 7.656,
+      "top_document": "clinical_trials/brain_observational_trial_of_the_impact_of_radiation_dose_in_nct03972514",
+      "top_tier": "clinical_trials",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        7.656,
+        4.448,
+        1.387,
+        1.252,
+        -0.205
+      ]
+    },
+    {
+      "question": "Which specific vitamin D metabolite is generally considered the best index to reflect an individual's systemic vitamin D status?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_trials",
+      "cancer_type": "breast",
+      "expected_documents": [
+        "clinical_trials/breast_influence_of_preoperative_vitamin_d_level_on_postopera_nct06551688"
+      ],
+      "top_score": 5.49,
+      "top_document": "clinical_trials/breast_influence_of_preoperative_vitamin_d_level_on_postopera_nct06551688",
+      "top_tier": "clinical_trials",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        5.49,
+        4.928,
+        1.37,
+        -1.07,
+        -2.258
+      ]
+    },
+    {
+      "question": "How long does the face-to-face consultation last in the compassion intervention arm for colorectal cancer surgery patients?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_trials",
+      "cancer_type": "colorectal",
+      "expected_documents": [
+        "clinical_trials/colorectal_compassion_based_rehabilitation_needs_assessment_follo_nct07876388"
+      ],
+      "top_score": 6.508,
+      "top_document": "clinical_trials/colorectal_compassion_based_rehabilitation_needs_assessment_follo_nct07876388",
+      "top_tier": "clinical_trials",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        6.508,
+        4.611,
+        2.919,
+        1.859,
+        0.718
+      ]
+    },
+    {
+      "question": "What are the two stages of the clinical trial evaluating AB011 injection for advanced solid tumors?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_trials",
+      "cancer_type": "gastric",
+      "expected_documents": [
+        "clinical_trials/gastric_clinical_trial_to_evaluate_ab011_injection_in_patients_nct04400383"
+      ],
+      "top_score": 9.712,
+      "top_document": "clinical_trials/gastric_clinical_trial_to_evaluate_ab011_injection_in_patients_nct04400383",
+      "top_tier": "clinical_trials",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        9.712,
+        8.642,
+        7.455,
+        7.417,
+        7.169
+      ]
+    },
+    {
+      "question": "How many healthy participants are recruited from the Environmental Polymorphism Registry for the endotoxin study?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_trials",
+      "cancer_type": "general",
+      "expected_documents": [
+        "clinical_trials/general_study_of_the_effect_of_innate_on_the_inflammatory_resp_nct01143480"
+      ],
+      "top_score": 8.993,
+      "top_document": "clinical_trials/general_study_of_the_effect_of_innate_on_the_inflammatory_resp_nct01143480",
+      "top_tier": "clinical_trials",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        8.993,
+        7.061,
+        2.535,
+        1.292,
+        0.977
+      ]
+    },
+    {
+      "question": "What is the primary outcome measure evaluated at 6 months in the axitinib trial for metastatic renal cell cancer?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_trials",
+      "cancer_type": "genitourinary",
+      "expected_documents": [
+        "clinical_trials/genitourinary_a_phase_ii_study_of_axitinib_in_patients_with_metastat_nct01693822"
+      ],
+      "top_score": 8.048,
+      "top_document": "clinical_trials/genitourinary_a_phase_ii_study_of_axitinib_in_patients_with_metastat_nct01693822",
+      "top_tier": "clinical_trials",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        8.048,
+        6.691,
+        4.981,
+        4.077,
+        3.79
+      ]
+    },
+    {
+      "question": "What radiation dose is delivered to the primary tumor in the de-intensified chemoradiotherapy arm for p16+ oropharyngeal cancer?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_trials",
+      "cancer_type": "head_and_neck",
+      "expected_documents": [
+        "clinical_trials/head_and_neck_p16_oropharyngeal_cancer_radiation_optimization_trial_nct04104945"
+      ],
+      "top_score": 7.914,
+      "top_document": "clinical_trials/head_and_neck_p16_oropharyngeal_cancer_radiation_optimization_trial_nct04104945",
+      "top_tier": "clinical_trials",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        7.914,
+        7.683,
+        1.561,
+        1.407,
+        1.036
+      ]
+    },
+    {
+      "question": "During Block I of remission induction, which days do patients receive vincristine sulfate intravenously?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_trials",
+      "cancer_type": "leukemia",
+      "expected_documents": [
+        "clinical_trials/leukemia_therapy_for_pediatric_relapsed_or_refractory_precursor_nct01700946"
+      ],
+      "top_score": 6.364,
+      "top_document": "clinical_trials/leukemia_blinatumomab_in_treating_younger_patients_with_relapse_nct02101853",
+      "top_tier": "clinical_trials",
+      "expected_rank": 2,
+      "pool_size": 18,
+      "scores": [
+        6.364,
+        5.312,
+        5.301,
+        5.288,
+        4.871
+      ]
+    },
+    {
+      "question": "What diagnostic methods do physicians use to identify pediatric brain tumors?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "patient_facing",
+      "cancer_type": "brain",
+      "expected_documents": [
+        "patient_facing/mplus_childhood_brain_tumors"
+      ],
+      "top_score": 4.35,
+      "top_document": "patient_facing/pdq_brain_child_cranio_treatment",
+      "top_tier": "patient_facing",
+      "expected_rank": 4,
+      "pool_size": 18,
+      "scores": [
+        4.35,
+        3.827,
+        3.688,
+        2.283,
+        1.984
+      ]
+    },
+    {
+      "question": "Which distant body sites are most commonly affected when breast cancer reaches stage IV?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "patient_facing",
+      "cancer_type": "breast",
+      "expected_documents": [
+        "patient_facing/breast_cancer"
+      ],
+      "top_score": 3.717,
+      "top_document": "patient_facing/breast_cancer",
+      "top_tier": "patient_facing",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        3.717,
+        2.595,
+        1.718,
+        0.694,
+        0.554
+      ]
+    },
+    {
+      "question": "What specific gene mutations can genetic counselors discuss testing options for in pediatric colorectal cancer cases?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "patient_facing",
+      "cancer_type": "colorectal",
+      "expected_documents": [
+        "patient_facing/pdq_colorectal_child_colorectal_treatment"
+      ],
+      "top_score": 5.36,
+      "top_document": "patient_facing/pdq_colorectal_child_colorectal_treatment",
+      "top_tier": "patient_facing",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        5.36,
+        4.289,
+        3.84,
+        3.782,
+        3.724
+      ]
+    },
+    {
+      "question": "What percentage of all cancer fatalities in the United States are estimated to be caused by cigarette smoking?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "patient_facing",
+      "cancer_type": "gastric",
+      "expected_documents": [
+        "patient_facing/pdq_causes_prevention_patient_prevention_overview"
+      ],
+      "top_score": 6.763,
+      "top_document": "clinical_reference/pdq_causes_prevention_risk_tobacco_quit_smoking",
+      "top_tier": "clinical_reference",
+      "expected_rank": null,
+      "pool_size": 18,
+      "scores": [
+        6.763,
+        6.61,
+        6.272,
+        6.232,
+        6.213
+      ]
+    },
+    {
+      "question": "What are the common clinical signs associated with childhood extracranial germ cell tumors?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "patient_facing",
+      "cancer_type": "general",
+      "expected_documents": [
+        "patient_facing/pdq_extracranial_germ_cell_germ_cell_treatment"
+      ],
+      "top_score": 7.606,
+      "top_document": "patient_facing/pdq_extracranial_germ_cell_germ_cell_treatment",
+      "top_tier": "patient_facing",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        7.606,
+        5.677,
+        4.761,
+        4.313,
+        4.089
+      ]
+    },
+    {
+      "question": "What factors are considered when deciding on a renal cell cancer treatment plan?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "patient_facing",
+      "cancer_type": "genitourinary",
+      "expected_documents": [
+        "patient_facing/pdq_kidney_kidney_treatment"
+      ],
+      "top_score": 7.739,
+      "top_document": "patient_facing/pdq_kidney_kidney_treatment",
+      "top_tier": "patient_facing",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        7.739,
+        5.553,
+        4.535,
+        3.52,
+        2.78
+      ]
+    },
+    {
+      "question": "What factors influence the prognosis of childhood salivary gland cancer?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "patient_facing",
+      "cancer_type": "head_and_neck",
+      "expected_documents": [
+        "patient_facing/pdq_head_and_neck_child_salivary_gland_treatment"
+      ],
+      "top_score": 7.607,
+      "top_document": "patient_facing/pdq_head_and_neck_child_salivary_gland_treatment",
+      "top_tier": "patient_facing",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        7.607,
+        5.791,
+        5.555,
+        5.405,
+        3.558
+      ]
+    },
+    {
+      "question": "Over what typical timeframe do acute leukemia symptoms develop prior to diagnosis?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "patient_facing",
+      "cancer_type": "leukemia",
+      "expected_documents": [
+        "patient_facing/acute_myeloid_leukemia"
+      ],
+      "top_score": 6.005,
+      "top_document": "clinical_reference/pdq_leukemia_adult_aml_treatment",
+      "top_tier": "clinical_reference",
+      "expected_rank": 4,
+      "pool_size": 18,
+      "scores": [
+        6.005,
+        6.005,
+        5.573,
+        5.573,
+        1.374
+      ]
+    },
+    {
+      "question": "How does stage IIA gallbladder cancer differ from stage IIB in terms of tumor location?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "patient_facing",
+      "cancer_type": "liver",
+      "expected_documents": [
+        "patient_facing/pdq_gallbladder_gallbladder_treatment"
+      ],
+      "top_score": 4.852,
+      "top_document": "patient_facing/pdq_gallbladder_gallbladder_treatment",
+      "top_tier": "patient_facing",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        4.852,
+        3.343,
+        1.984,
+        1.646,
+        1.281
+      ]
+    },
+    {
+      "question": "What primary environmental exposure is linked to the development of malignant mesothelioma?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "patient_facing",
+      "cancer_type": "lung",
+      "expected_documents": [
+        "patient_facing/mplus_mesothelioma"
+      ],
+      "top_score": 0.839,
+      "top_document": "clinical_reference/pdq_mesothelioma_mesothelioma_treatment",
+      "top_tier": "clinical_reference",
+      "expected_rank": 16,
+      "pool_size": 18,
+      "scores": [
+        0.839,
+        -0.526,
+        -0.894,
+        -0.951,
+        -0.969
+      ]
+    },
+    {
+      "question": "What surgical procedure involves taking skin from another body part to cover a childhood melanoma removal site?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "patient_facing",
+      "cancer_type": "melanoma",
+      "expected_documents": [
+        "patient_facing/pdq_skin_child_melanoma_treatment"
+      ],
+      "top_score": 6.474,
+      "top_document": "patient_facing/pdq_skin_child_melanoma_treatment",
+      "top_tier": "patient_facing",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        6.474,
+        3.947,
+        3.706,
+        2.641,
+        2.253
+      ]
+    },
+    {
+      "question": "Do studies show a definitive link between alcohol consumption and the development of ovarian cancer?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "patient_facing",
+      "cancer_type": "ovarian",
+      "expected_documents": [
+        "patient_facing/pdq_ovarian_ovarian_prevention"
+      ],
+      "top_score": 4.727,
+      "top_document": "patient_facing/pdq_ovarian_ovarian_prevention",
+      "top_tier": "patient_facing",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        4.727,
+        3.294,
+        2.648,
+        2.467,
+        2.085
+      ]
+    },
+    {
+      "question": "Why are healthcare providers unable to feel or see pancreatic tumors during routine physical examinations?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "patient_facing",
+      "cancer_type": "pancreatic",
+      "expected_documents": [
+        "patient_facing/mplus_pancreatic_cancer"
+      ],
+      "top_score": 4.598,
+      "top_document": "patient_facing/mplus_pancreatic_cancer",
+      "top_tier": "patient_facing",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        4.598,
+        -1.382,
+        -1.382,
+        -2.261,
+        -3.176
+      ]
+    },
+    {
+      "question": "What specific immunotherapy drug is utilized for treating prostate cancer that has spread to other areas?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "patient_facing",
+      "cancer_type": "prostate",
+      "expected_documents": [
+        "patient_facing/pdq_prostate_prostate_treatment"
+      ],
+      "top_score": 6.731,
+      "top_document": "patient_facing/prostate_cancer",
+      "top_tier": "patient_facing",
+      "expected_rank": 2,
+      "pool_size": 18,
+      "scores": [
+        6.731,
+        6.731,
+        4.395,
+        2.624,
+        2.624
+      ]
+    },
+    {
+      "question": "What is often the initial presentation of a soft tissue sarcoma under a patient's skin?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "patient_facing",
+      "cancer_type": "sarcoma",
+      "expected_documents": [
+        "patient_facing/pdq_soft_tissue_sarcoma_child_soft_tissue_treatment"
+      ],
+      "top_score": 4.861,
+      "top_document": "patient_facing/pdq_soft_tissue_sarcoma_child_soft_tissue_treatment",
+      "top_tier": "patient_facing",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        4.861,
+        4.645,
+        2.862,
+        2.074,
+        2.059
+      ]
+    },
+    {
+      "question": "How do trispecific T-cell engagers reduce the emergence of antigen-negative subclones in glioblastoma?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "research_literature",
+      "cancer_type": "brain",
+      "expected_documents": [
+        "research_literature/brain_improving_t_cell_engager_efficacy_in_glioblastoma_wi_pmc13433593"
+      ],
+      "top_score": 5.98,
+      "top_document": "research_literature/brain_improving_t_cell_engager_efficacy_in_glioblastoma_wi_pmc13433593",
+      "top_tier": "research_literature",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        5.98,
+        4.346,
+        2.94,
+        2.659,
+        2.579
+      ]
+    },
+    {
+      "question": "What daily dose of levothyroxine was prescribed to manage a patient's pembrolizumab-induced hypothyroidism?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "research_literature",
+      "cancer_type": "breast",
+      "expected_documents": [
+        "research_literature/breast_near_complete_pathologic_resolution_of_untreated_pap_pmc12993437"
+      ],
+      "top_score": 5.73,
+      "top_document": "research_literature/genitourinary_remarkable_response_to_immunotherapy_and_vegfr_inhib_pmc13389439",
+      "top_tier": "research_literature",
+      "expected_rank": 5,
+      "pool_size": 18,
+      "scores": [
+        5.73,
+        4.285,
+        3.462,
+        3.462,
+        2.646
+      ]
+    },
+    {
+      "question": "What imaging technique and diffusion-weighted imaging b-value are recommended to improve rectal cancer staging accuracy?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "research_literature",
+      "cancer_type": "colorectal",
+      "expected_documents": [
+        "research_literature/colorectal_the_application_of_combined_pet_mri_in_staging_and_r_pmc12564971"
+      ],
+      "top_score": 8.156,
+      "top_document": "research_literature/colorectal_the_application_of_combined_pet_mri_in_staging_and_r_pmc12564971",
+      "top_tier": "research_literature",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        8.156,
+        5.236,
+        3.881,
+        3.698,
+        3.574
+      ]
+    },
+    {
+      "question": "What factors might explain why white globe appearance predicts the development of metachronous gastric cancer?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "research_literature",
+      "cancer_type": "gastric",
+      "expected_documents": [
+        "research_literature/gastric_white_globe_appearance_is_an_endoscopic_predictor_of_pmc13269178"
+      ],
+      "top_score": 8.871,
+      "top_document": "research_literature/gastric_white_globe_appearance_is_an_endoscopic_predictor_of_pmc13269178",
+      "top_tier": "research_literature",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        8.871,
+        8.591,
+        8.297,
+        7.427,
+        7.001
+      ]
+    },
+    {
+      "question": "How did the COVID-19 pandemic affect the time from cancer diagnosis to treatment initiation for cervical and endometrial cancers?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "research_literature",
+      "cancer_type": "general",
+      "expected_documents": [
+        "research_literature/general_impact_of_the_covid_19_pandemic_on_diagnosis_treatme_pmc13681103"
+      ],
+      "top_score": 8.6,
+      "top_document": "research_literature/general_impact_of_the_covid_19_pandemic_on_diagnosis_treatme_pmc13681103",
+      "top_tier": "research_literature",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        8.6,
+        8.516,
+        7.556,
+        7.444,
+        7.412
+      ]
+    },
+    {
+      "question": "What are the two molecular subtypes identified in clear cell renal cell carcinoma related to acteoside signatures?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "research_literature",
+      "cancer_type": "genitourinary",
+      "expected_documents": [
+        "research_literature/genitourinary_dietary_polyphenol_acteoside_related_molecular_signa_pmc13539215"
+      ],
+      "top_score": 9.326,
+      "top_document": "research_literature/genitourinary_dietary_polyphenol_acteoside_related_molecular_signa_pmc13539215",
+      "top_tier": "research_literature",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        9.326,
+        8.795,
+        8.292,
+        8.145,
+        7.588
+      ]
+    },
+    {
+      "question": "How does gut microbiota alpha diversity change following surgery in papillary thyroid cancer patients?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "research_literature",
+      "cancer_type": "head_and_neck",
+      "expected_documents": [
+        "research_literature/head_and_neck_metagenomic_analysis_of_gut_microbiota_and_its_corre_pmc13502680"
+      ],
+      "top_score": 7.168,
+      "top_document": "research_literature/head_and_neck_metagenomic_analysis_of_gut_microbiota_and_its_corre_pmc13502680",
+      "top_tier": "research_literature",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        7.168,
+        6.492,
+        6.3,
+        6.246,
+        6.226
+      ]
+    },
+    {
+      "question": "Why was 3 years chosen as the age cutoff for subgroup analysis in pediatric acute myeloid leukemia?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "research_literature",
+      "cancer_type": "leukemia",
+      "expected_documents": [
+        "research_literature/leukemia_association_between_hematopoietic_recovery_indicator_pmc13638423"
+      ],
+      "top_score": 8.484,
+      "top_document": "research_literature/leukemia_association_between_hematopoietic_recovery_indicator_pmc13638423",
+      "top_tier": "research_literature",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        8.484,
+        5.765,
+        1.902,
+        0.698,
+        0.672
+      ]
+    },
+    {
+      "question": "Which specific T cell cluster is distinguished by a prominent CCR8+ signature after radiotherapy in hepatocellular carcinoma?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "research_literature",
+      "cancer_type": "liver",
+      "expected_documents": [
+        "research_literature/liver_radiotherapy_reprograms_ccr8_regulatory_t_cells_via_pmc13685768"
+      ],
+      "top_score": 6.793,
+      "top_document": "research_literature/liver_radiotherapy_reprograms_ccr8_regulatory_t_cells_via_pmc13685768",
+      "top_tier": "research_literature",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        6.793,
+        5.627,
+        5.094,
+        4.856,
+        4.843
+      ]
+    },
+    {
+      "question": "How much higher is the reported incidence of depression in patients with SCLC compared to those with NSCLC?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "research_literature",
+      "cancer_type": "lung",
+      "expected_documents": [
+        "research_literature/lung_lung_cancer_and_altered_brain_structure_pmc13619285"
+      ],
+      "top_score": 6.158,
+      "top_document": "research_literature/lung_lung_cancer_and_altered_brain_structure_pmc13619285",
+      "top_tier": "research_literature",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        6.158,
+        2.883,
+        1.278,
+        0.042,
+        -0.52
+      ]
+    },
+    {
+      "question": "What diagnosis was confirmed by the excisional biopsy of the cervical lymph node in the patient with disseminated disease?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "research_literature",
+      "cancer_type": "lymphoma",
+      "expected_documents": [
+        "research_literature/lymphoma_rare_leukemic_phase_of_follicular_lymphoma_with_a_hi_pmc13312254"
+      ],
+      "top_score": 3.194,
+      "top_document": "research_literature/lymphoma_rare_leukemic_phase_of_follicular_lymphoma_with_a_hi_pmc13312254",
+      "top_tier": "research_literature",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        3.194,
+        3.007,
+        2.782,
+        1.512,
+        1.113
+      ]
+    },
+    {
+      "question": "Which specific MC1R genetic variants are conventionally classified as high penetrance red hair color alleles?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "research_literature",
+      "cancer_type": "melanoma",
+      "expected_documents": [
+        "research_literature/melanoma_unique_features_of_melanoma_risk_and_diagnosis_in_re_pmc13566574"
+      ],
+      "top_score": 8.163,
+      "top_document": "research_literature/melanoma_unique_features_of_melanoma_risk_and_diagnosis_in_re_pmc13566574",
+      "top_tier": "research_literature",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        8.163,
+        3.873,
+        1.982,
+        0.887,
+        0.087
+      ]
+    },
+    {
+      "question": "What is the predominant cell death pathway induced by BBR/NC-SAPs in multiple myeloma cells?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "research_literature",
+      "cancer_type": "myeloma",
+      "expected_documents": [
+        "research_literature/myeloma_carrier_free_berberine_nitidine_chloride_self_assemb_pmc13483133"
+      ],
+      "top_score": 6.177,
+      "top_document": "research_literature/myeloma_carrier_free_berberine_nitidine_chloride_self_assemb_pmc13483133",
+      "top_tier": "research_literature",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        6.177,
+        5.39,
+        4.537,
+        4.039,
+        3.884
+      ]
+    },
+    {
+      "question": "What natural plant source is harmine hydrochloride derived from?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "research_literature",
+      "cancer_type": "ovarian",
+      "expected_documents": [
+        "research_literature/ovarian_harmine_hydrochloride_from_peganum_harmala_l_targets_pmc13610283"
+      ],
+      "top_score": 7.094,
+      "top_document": "research_literature/ovarian_harmine_hydrochloride_from_peganum_harmala_l_targets_pmc13610283",
+      "top_tier": "research_literature",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        7.094,
+        5.8,
+        4.107,
+        0.786,
+        0.117
+      ]
+    },
+    {
+      "question": "Why did stratified subgroup analyses in the systematic review increase the risk of Type I errors?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "research_literature",
+      "cancer_type": "pancreatic",
+      "expected_documents": [
+        "research_literature/pancreatic_association_between_adherence_to_the_mediterranean_d_pmc13585576"
+      ],
+      "top_score": 7.033,
+      "top_document": "research_literature/pancreatic_association_between_adherence_to_the_mediterranean_d_pmc13585576",
+      "top_tier": "research_literature",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        7.033,
+        2.766,
+        1.852,
+        1.836,
+        1.419
+      ]
+    },
+    {
+      "question": "Which specific commercial AI program includes a test that is currently listed as an option for localized prostate cancer in the NCCN guidelines?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "research_literature",
+      "cancer_type": "prostate",
+      "expected_documents": [
+        "research_literature/prostate_from_inherited_susceptibility_to_tumor_state_toward_pmc13669546"
+      ],
+      "top_score": 3.197,
+      "top_document": "research_literature/prostate_from_inherited_susceptibility_to_tumor_state_toward_pmc13669546",
+      "top_tier": "research_literature",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        3.197,
+        1.257,
+        -0.751,
+        -1.359,
+        -2.166
+      ]
+    },
+    {
+      "question": "What is the relative risk multiplier for developing osteosarcoma in individuals who carry pathogenic germline variants of SMARCAL1?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "research_literature",
+      "cancer_type": "sarcoma",
+      "expected_documents": [
+        "research_literature/sarcoma_understanding_and_overcoming_osteosarcoma_heterogene_pmc13296631"
+      ],
+      "top_score": 3.349,
+      "top_document": "research_literature/sarcoma_understanding_and_overcoming_osteosarcoma_heterogene_pmc13296631",
+      "top_tier": "research_literature",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        3.349,
+        2.741,
+        1.836,
+        1.586,
+        0.766
+      ]
+    },
+    {
+      "question": "Which specific WHO classification edition for central nervous system tumors first incorporated genetic composition alongside cell morphology as a defining feature?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "wikipedia_general",
+      "cancer_type": "brain",
+      "expected_documents": [
+        "wikipedia_general/glioblastoma"
+      ],
+      "top_score": 6.184,
+      "top_document": "wikipedia_general/glioblastoma",
+      "top_tier": "wikipedia_general",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        6.184,
+        2.711,
+        2.395,
+        1.814,
+        1.371
+      ]
+    },
+    {
+      "question": "What approximate X-ray energy level is typically utilized during breast examination and screening procedures?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "wikipedia_general",
+      "cancer_type": "breast",
+      "expected_documents": [
+        "wikipedia_general/mammography"
+      ],
+      "top_score": 3.009,
+      "top_document": "wikipedia_general/mammography",
+      "top_tier": "wikipedia_general",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        3.009,
+        -1.888,
+        -2.184,
+        -3.261,
+        -3.636
+      ]
+    },
+    {
+      "question": "Which diagnostic procedure is favored over sigmoidoscopy when examining the intestinal tract for polyps?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "wikipedia_general",
+      "cancer_type": "colorectal",
+      "expected_documents": [
+        "wikipedia_general/familial_adenomatous_polyposis"
+      ],
+      "top_score": 1.56,
+      "top_document": "wikipedia_general/familial_adenomatous_polyposis",
+      "top_tier": "wikipedia_general",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        1.56,
+        -0.409,
+        -0.953,
+        -1.436,
+        -1.483
+      ]
+    },
+    {
+      "question": "What tumor location or spread is indicated when a patient with gastric cancer experiences difficulty swallowing?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "wikipedia_general",
+      "cancer_type": "gastric",
+      "expected_documents": [
+        "wikipedia_general/stomach_cancer"
+      ],
+      "top_score": 3.768,
+      "top_document": "wikipedia_general/stomach_cancer",
+      "top_tier": "wikipedia_general",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        3.768,
+        1.966,
+        1.945,
+        1.503,
+        0.289
+      ]
+    },
+    {
+      "question": "Which specific cyclins are repressed by pRb to prevent cells from moving from the G1 phase into the S phase?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "wikipedia_general",
+      "cancer_type": "general",
+      "expected_documents": [
+        "wikipedia_general/retinoblastoma_protein"
+      ],
+      "top_score": 5.276,
+      "top_document": "wikipedia_general/retinoblastoma_protein",
+      "top_tier": "wikipedia_general",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        5.276,
+        4.612,
+        4.487,
+        4.337,
+        3.169
+      ]
+    },
+    {
+      "question": "Which non-genetic kidney condition requiring dialysis increases a patient's risk of developing renal cell carcinoma by thirtyfold?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "wikipedia_general",
+      "cancer_type": "genitourinary",
+      "expected_documents": [
+        "wikipedia_general/renal_cell_carcinoma"
+      ],
+      "top_score": 6.899,
+      "top_document": "wikipedia_general/renal_cell_carcinoma",
+      "top_tier": "wikipedia_general",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        6.899,
+        3.375,
+        3.038,
+        1.753,
+        0.176
+      ]
+    },
+    {
+      "question": "What are the two primary assessment scales commonly used to evaluate the severity of oral mucositis?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "wikipedia_general",
+      "cancer_type": "head_and_neck",
+      "expected_documents": [
+        "wikipedia_general/mucositis"
+      ],
+      "top_score": 6.428,
+      "top_document": "wikipedia_general/mucositis",
+      "top_tier": "wikipedia_general",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        6.428,
+        -0.58,
+        -1.015,
+        -1.43,
+        -2.66
+      ]
+    },
+    {
+      "question": "What was reported as the most frequently observed toxicity during the Phase I clinical trial of intermittent high-dose lapatinib therapy?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "wikipedia_general",
+      "cancer_type": "leukemia",
+      "expected_documents": [
+        "wikipedia_general/tyrosine_kinase_inhibitor"
+      ],
+      "top_score": 6.683,
+      "top_document": "wikipedia_general/tyrosine_kinase_inhibitor",
+      "top_tier": "wikipedia_general",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        6.683,
+        3.032,
+        3.032,
+        2.881,
+        2.773
+      ]
+    },
+    {
+      "question": "What type of local chemotherapy delivery has been combined with radiofrequency ablation for treating primary liver cancer?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "wikipedia_general",
+      "cancer_type": "liver",
+      "expected_documents": [
+        "wikipedia_general/radiofrequency_ablation"
+      ],
+      "top_score": 8.325,
+      "top_document": "wikipedia_general/radiofrequency_ablation",
+      "top_tier": "wikipedia_general",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        8.325,
+        6.097,
+        3.609,
+        3.609,
+        3.32
+      ]
+    },
+    {
+      "question": "How long must an elevated temperature be maintained within a tumor during localized hyperthermia to destroy cancer cells?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "wikipedia_general",
+      "cancer_type": "lung",
+      "expected_documents": [
+        "wikipedia_general/hyperthermia_therapy"
+      ],
+      "top_score": 7.36,
+      "top_document": "wikipedia_general/hyperthermia_therapy",
+      "top_tier": "wikipedia_general",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        7.36,
+        -0.06,
+        -0.491,
+        -0.884,
+        -1.213
+      ]
+    },
+    {
+      "question": "What percentage of small thyroid nodules found in adults are typically cancerous?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "wikipedia_general",
+      "cancer_type": "lymphoma",
+      "expected_documents": [
+        "wikipedia_general/thyroid_cancer"
+      ],
+      "top_score": 7.782,
+      "top_document": "wikipedia_general/thyroid_cancer",
+      "top_tier": "wikipedia_general",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        7.782,
+        6.232,
+        5.464,
+        3.474,
+        2.845
+      ]
+    },
+    {
+      "question": "How many amino acids make up the B-Raf protein?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "wikipedia_general",
+      "cancer_type": "melanoma",
+      "expected_documents": [
+        "wikipedia_general/braf_gene"
+      ],
+      "top_score": 7.223,
+      "top_document": "wikipedia_general/braf_gene",
+      "top_tier": "wikipedia_general",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        7.223,
+        2.07,
+        1.116,
+        0.275,
+        -1.098
+      ]
+    },
+    {
+      "question": "What pre-malignant condition does multiple myeloma almost universally originate from?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "wikipedia_general",
+      "cancer_type": "myeloma",
+      "expected_documents": [
+        "wikipedia_general/multiple_myeloma"
+      ],
+      "top_score": 8.067,
+      "top_document": "wikipedia_general/multiple_myeloma",
+      "top_tier": "wikipedia_general",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        8.067,
+        4.079,
+        2.821,
+        0.493,
+        0.432
+      ]
+    },
+    {
+      "question": "What chemotherapy regimens are recommended for low-risk gestational choriocarcinoma?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "wikipedia_general",
+      "cancer_type": "ovarian",
+      "expected_documents": [
+        "wikipedia_general/choriocarcinoma"
+      ],
+      "top_score": 8.241,
+      "top_document": "wikipedia_general/choriocarcinoma",
+      "top_tier": "wikipedia_general",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        8.241,
+        6.411,
+        6.115,
+        5.046,
+        4.517
+      ]
+    },
+    {
+      "question": "Which major vascular structures are preserved during a pancreaticoduodenectomy?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "wikipedia_general",
+      "cancer_type": "pancreatic",
+      "expected_documents": [
+        "wikipedia_general/pancreaticoduodenectomy"
+      ],
+      "top_score": 5.223,
+      "top_document": "wikipedia_general/pancreaticoduodenectomy",
+      "top_tier": "wikipedia_general",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        5.223,
+        1.923,
+        1.779,
+        1.594,
+        1.034
+      ]
+    },
+    {
+      "question": "Why does brachytherapy reduce the chance for surviving cancer cells to grow between doses compared to other techniques?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "wikipedia_general",
+      "cancer_type": "prostate",
+      "expected_documents": [
+        "wikipedia_general/brachytherapy"
+      ],
+      "top_score": 7.756,
+      "top_document": "wikipedia_general/brachytherapy",
+      "top_tier": "wikipedia_general",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        7.756,
+        6.981,
+        2.057,
+        1.857,
+        0.987
+      ]
+    },
+    {
+      "question": "What are the most common anatomical sites where Ewing sarcoma originates?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "wikipedia_general",
+      "cancer_type": "sarcoma",
+      "expected_documents": [
+        "wikipedia_general/ewing_sarcoma"
+      ],
+      "top_score": 7.273,
+      "top_document": "research_literature/sarcoma_fatal_complications_in_a_young_adult_with_large_ewin_pmc13672811",
+      "top_tier": "research_literature",
+      "expected_rank": 2,
+      "pool_size": 18,
+      "scores": [
+        7.273,
+        5.212,
+        5.129,
+        3.192,
+        2.373
+      ]
+    },
+    {
+      "question": "What treatment options are available for meningeal tumors smaller than 3 cm besides surgery and active surveillance?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_reference",
+      "cancer_type": "brain",
+      "expected_documents": [
+        "clinical_reference/pdq_brain_adult_brain_treatment"
+      ],
+      "top_score": 6.876,
+      "top_document": "patient_facing/pdq_brain_adult_brain_treatment",
+      "top_tier": "patient_facing",
+      "expected_rank": 2,
+      "pool_size": 18,
+      "scores": [
+        6.876,
+        6.794,
+        3.519,
+        3.221,
+        1.721
+      ]
+    },
+    {
+      "question": "For how many months following the final dose of Talzenna should female patients of childbearing potential use effective birth control?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_reference",
+      "cancer_type": "breast",
+      "expected_documents": [
+        "clinical_reference/label_talazoparib_talzenna_talazoparib_capsule_f2423edd"
+      ],
+      "top_score": 5.906,
+      "top_document": "clinical_reference/label_talazoparib_talzenna_talazoparib_capsule_13839d4f",
+      "top_tier": "clinical_reference",
+      "expected_rank": 3,
+      "pool_size": 18,
+      "scores": [
+        5.906,
+        5.824,
+        5.718,
+        5.712,
+        4.204
+      ]
+    },
+    {
+      "question": "What treatment options are indicated for stage III colon cancer in the TNM staging table?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_reference",
+      "cancer_type": "colorectal",
+      "expected_documents": [
+        "clinical_reference/pdq_colorectal_colon_treatment"
+      ],
+      "top_score": 6.631,
+      "top_document": "clinical_reference/colon_cancer",
+      "top_tier": "clinical_reference",
+      "expected_rank": 2,
+      "pool_size": 18,
+      "scores": [
+        6.631,
+        6.631,
+        5.919,
+        4.827,
+        4.606
+      ]
+    },
+    {
+      "question": "Under what specific conditions regarding left ventricular ejection fraction should treatment with Ogivri be withheld?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_reference",
+      "cancer_type": "gastric",
+      "expected_documents": [
+        "clinical_reference/label_trastuzumab_ogivri_trastuzumab_dkst_kit_ogivri_t_b6465b44"
+      ],
+      "top_score": 3.243,
+      "top_document": "clinical_reference/label_trastuzumab_ogivri_trastuzumab_dkst_kit_ogivri_t_b6465b44",
+      "top_tier": "clinical_reference",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        3.243,
+        2.859,
+        1.474,
+        0.976,
+        0.738
+      ]
+    },
+    {
+      "question": "What is the recommended single maximal daily dose of ondansetron for patients with severe hepatic impairment?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_reference",
+      "cancer_type": "general",
+      "expected_documents": [
+        "clinical_reference/label_ondansetron_ondansetron_injection_60d09eb8"
+      ],
+      "top_score": 6.952,
+      "top_document": "clinical_reference/label_ondansetron_ondansetron_tablet_orally_disintegra_c0d827d0",
+      "top_tier": "clinical_reference",
+      "expected_rank": 4,
+      "pool_size": 18,
+      "scores": [
+        6.952,
+        6.952,
+        6.891,
+        6.891,
+        6.242
+      ]
+    },
+    {
+      "question": "What kidney function parameters should be evaluated prior to initiating treatment with ifosfamide?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_reference",
+      "cancer_type": "genitourinary",
+      "expected_documents": [
+        "clinical_reference/label_ifosfamide_ifosfamide_injection_powder_efb1d03b"
+      ],
+      "top_score": 6.927,
+      "top_document": "clinical_reference/label_ifosfamide_ifosfamide_injection_c90ab05f",
+      "top_tier": "clinical_reference",
+      "expected_rank": 2,
+      "pool_size": 18,
+      "scores": [
+        6.927,
+        3.762,
+        3.762,
+        3.577,
+        3.411
+      ]
+    },
+    {
+      "question": "What surgical advancements have nearly eliminated the need for multistage reconstructions in resectable hypopharyngeal cancer?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_reference",
+      "cancer_type": "head_and_neck",
+      "expected_documents": [
+        "clinical_reference/pdq_head_and_neck_adult_hypopharyngeal_treatment"
+      ],
+      "top_score": 5.823,
+      "top_document": "clinical_reference/pdq_head_and_neck_adult_hypopharyngeal_treatment",
+      "top_tier": "clinical_reference",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        5.823,
+        5.45,
+        -2.249,
+        -2.774,
+        -3.498
+      ]
+    },
+    {
+      "question": "What are some of the nervous system adverse reactions reported in the postmarketing experience of azacitidine?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_reference",
+      "cancer_type": "leukemia",
+      "expected_documents": [
+        "clinical_reference/label_azacitidine_azacitidine_azacitidine_injection_po_3bc4f406"
+      ],
+      "top_score": 6.659,
+      "top_document": "clinical_reference/label_azacitidine_azacitidine_injection_powder_a6a5ca37",
+      "top_tier": "clinical_reference",
+      "expected_rank": 7,
+      "pool_size": 18,
+      "scores": [
+        6.659,
+        5.666,
+        5.449,
+        5.119,
+        4.547
+      ]
+    },
+    {
+      "question": "How many weeks prior to a scheduled surgery should treatment with Omcazio be withheld to reduce bleeding risks?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_reference",
+      "cancer_type": "liver",
+      "expected_documents": [
+        "clinical_reference/label_cabozantinib_omcazio_cabozantinib_laurylsulfate_c_c0a58965"
+      ],
+      "top_score": 4.996,
+      "top_document": "clinical_reference/label_cabozantinib_omcazio_cabozantinib_laurylsulfate_c_c0a58965",
+      "top_tier": "clinical_reference",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        4.996,
+        4.8,
+        4.483,
+        3.953,
+        2.801
+      ]
+    },
+    {
+      "question": "What percentage of cancer of unknown primary patients are typically alive at one year?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_reference",
+      "cancer_type": "lung",
+      "expected_documents": [
+        "clinical_reference/pdq_unknown_primary_unknown_primary_treatment"
+      ],
+      "top_score": 7.429,
+      "top_document": "clinical_reference/pdq_unknown_primary_unknown_primary_treatment",
+      "top_tier": "clinical_reference",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        7.429,
+        1.84,
+        1.746,
+        1.581,
+        1.328
+      ]
+    },
+    {
+      "question": "Within how many years after therapy do most relapses occur in patients with non-Hodgkin lymphoma?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_reference",
+      "cancer_type": "lymphoma",
+      "expected_documents": [
+        "clinical_reference/pdq_lymphoma_aggressive_b_cell_lymphoma_treatment"
+      ],
+      "top_score": 6.573,
+      "top_document": "clinical_reference/pdq_lymphoma_indolent_b_cell_lymphoma_treatment",
+      "top_tier": "clinical_reference",
+      "expected_rank": 11,
+      "pool_size": 18,
+      "scores": [
+        6.573,
+        5.564,
+        4.802,
+        4.802,
+        4.337
+      ]
+    },
+    {
+      "question": "What surgical procedure is performed for patients with intraocular melanoma who have gross tumor involvement in the orbit?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_reference",
+      "cancer_type": "melanoma",
+      "expected_documents": [
+        "clinical_reference/pdq_eye_intraocular_melanoma_treatment"
+      ],
+      "top_score": 7.021,
+      "top_document": "clinical_reference/pdq_eye_intraocular_melanoma_treatment",
+      "top_tier": "clinical_reference",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        7.021,
+        2.702,
+        1.986,
+        0.375,
+        -0.133
+      ]
+    },
+    {
+      "question": "What was the overall percentage of multiple myeloma patients who experienced neurologic toxicities after receiving Carvykti in the CARTITUDE studies?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_reference",
+      "cancer_type": "myeloma",
+      "expected_documents": [
+        "clinical_reference/label_ciltacabtagene_autoleucel_carvykti_ciltacabtagene_autoleucel_i_7d040b91"
+      ],
+      "top_score": 5.411,
+      "top_document": "clinical_reference/label_ciltacabtagene_autoleucel_carvykti_ciltacabtagene_autoleucel_i_7d040b91",
+      "top_tier": "clinical_reference",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        5.411,
+        4.244,
+        4.077,
+        3.87,
+        3.701
+      ]
+    },
+    {
+      "question": "Which specific types of human papillomavirus are most frequently linked to invasive cervical cancer?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_reference",
+      "cancer_type": "ovarian",
+      "expected_documents": [
+        "clinical_reference/pdq_cervical_cervical_prevention"
+      ],
+      "top_score": 5.184,
+      "top_document": "clinical_reference/pdq_cervical_cervical_prevention",
+      "top_tier": "clinical_reference",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        5.184,
+        4.674,
+        4.513,
+        3.208,
+        2.972
+      ]
+    },
+    {
+      "question": "What is the maximum tumor dimension defining a T1 stage exocrine pancreatic cancer?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_reference",
+      "cancer_type": "pancreatic",
+      "expected_documents": [
+        "clinical_reference/pdq_pancreatic_pancreatic_treatment"
+      ],
+      "top_score": 5.65,
+      "top_document": "clinical_reference/pdq_pancreatic_pancreatic_treatment",
+      "top_tier": "clinical_reference",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        5.65,
+        5.65,
+        5.485,
+        5.485,
+        5.348
+      ]
+    },
+    {
+      "question": "Besides acute non-lymphocytic leukemia, what important adverse reaction was identified across a wide range of other tumor types treated with mitoxantrone?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_reference",
+      "cancer_type": "prostate",
+      "expected_documents": [
+        "clinical_reference/label_mitoxantrone_mitoxantrone_injection_solution_accf9569"
+      ],
+      "top_score": 6.268,
+      "top_document": "clinical_reference/label_mitoxantrone_mitoxantrone_injection_solution_accf9569",
+      "top_tier": "clinical_reference",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        6.268,
+        5.497,
+        4.928,
+        1.519,
+        0.699
+      ]
+    },
+    {
+      "question": "What are some of the pediatric and adult cancers treated with dactinomycin injection as part of a combination regimen?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_reference",
+      "cancer_type": "sarcoma",
+      "expected_documents": [
+        "clinical_reference/label_dactinomycin_dactinomycin_injection_powder_efe03d73"
+      ],
+      "top_score": 6.779,
+      "top_document": "clinical_reference/label_dactinomycin_dactinomycin_injection_powder_2aaca42a",
+      "top_tier": "clinical_reference",
+      "expected_rank": 5,
+      "pool_size": 18,
+      "scores": [
+        6.779,
+        6.779,
+        6.779,
+        6.779,
+        6.779
+      ]
+    },
+    {
+      "question": "What is the combination drug treatment assigned to patients in Stratum A of the St. Jude recurrent brain tumor study?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_trials",
+      "cancer_type": "brain",
+      "expected_documents": [
+        "clinical_trials/brain_sjdawn_st_jude_children_s_research_hospital_phase_1_st_nct03434262"
+      ],
+      "top_score": 6.532,
+      "top_document": "clinical_trials/brain_sjdawn_st_jude_children_s_research_hospital_phase_1_st_nct03434262",
+      "top_tier": "clinical_trials",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        6.532,
+        6.532,
+        5.948,
+        5.666,
+        5.271
+      ]
+    },
+    {
+      "question": "What are the three sequential dose levels of L19TNFalfa evaluated in combination with doxorubicin?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_trials",
+      "cancer_type": "breast",
+      "expected_documents": [
+        "clinical_trials/breast_l19tnf_in_combination_with_doxorubicin_in_patients_wit_nct02076620"
+      ],
+      "top_score": 8.142,
+      "top_document": "clinical_trials/breast_l19tnf_in_combination_with_doxorubicin_in_patients_wit_nct02076620",
+      "top_tier": "clinical_trials",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        8.142,
+        4.485,
+        3.624,
+        2.861,
+        2.318
+      ]
+    },
+    {
+      "question": "What percentage of colorectal cancer patients typically experience disease recurrence within two years after surgical resection of liver metastases?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_trials",
+      "cancer_type": "colorectal",
+      "expected_documents": [
+        "clinical_trials/colorectal_postoperative_chemotherapy_with_without_radiotherapy_a_nct06120127"
+      ],
+      "top_score": 7.018,
+      "top_document": "clinical_reference/pdq_parathyroid_parathyroid_treatment",
+      "top_tier": "clinical_reference",
+      "expected_rank": 4,
+      "pool_size": 18,
+      "scores": [
+        7.018,
+        4.48,
+        4.032,
+        3.981,
+        3.958
+      ]
+    },
+    {
+      "question": "What is the required Eastern Cooperative Oncology Group performance status for participants entering the pertuzumab and trastuzumab gastric cancer study?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_trials",
+      "cancer_type": "gastric",
+      "expected_documents": [
+        "clinical_trials/gastric_a_study_of_pertuzumab_in_combination_with_trastuzumab_nct01774786"
+      ],
+      "top_score": 6.866,
+      "top_document": "clinical_trials/gastric_a_study_of_pertuzumab_in_combination_with_trastuzumab_nct01774786",
+      "top_tier": "clinical_trials",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        6.866,
+        6.536,
+        5.755,
+        5.077,
+        4.724
+      ]
+    },
+    {
+      "question": "Which medical center is listed as the lead sponsor for the clinical study on FH-deficient renal cell carcinoma?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_trials",
+      "cancer_type": "genitourinary",
+      "expected_documents": [
+        "clinical_trials/genitourinary_biomarkers_of_response_to_systemic_treatments_in_fh_de_nct05243173"
+      ],
+      "top_score": 3.795,
+      "top_document": "clinical_trials/genitourinary_study_using_folatescan_to_identify_subjects_with_folat_nct01689766",
+      "top_tier": "clinical_trials",
+      "expected_rank": 10,
+      "pool_size": 18,
+      "scores": [
+        3.795,
+        3.502,
+        3.203,
+        3.145,
+        3.055
+      ]
+    },
+    {
+      "question": "What is the maximum allowed serum bilirubin level for patients entering the anaplastic thyroid cancer trial?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_trials",
+      "cancer_type": "head_and_neck",
+      "expected_documents": [
+        "clinical_trials/head_and_neck_induction_chemotherapy_using_doxorubicin_and_cisplatin_nct00077103"
+      ],
+      "top_score": 0.632,
+      "top_document": "clinical_trials/lung_lorlatinib_in_ros1_nsclc_with_brain_metastasis_nct07083687",
+      "top_tier": "clinical_trials",
+      "expected_rank": 3,
+      "pool_size": 18,
+      "scores": [
+        0.632,
+        0.071,
+        -0.297,
+        -0.82,
+        -0.859
+      ]
+    },
+    {
+      "question": "What are the two active comparator arms involving rituximab in the hairy cell leukemia trial?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_trials",
+      "cancer_type": "leukemia",
+      "expected_documents": [
+        "clinical_trials/leukemia_randomized_phase_ii_trial_of_rituximab_with_either_pen_nct01059786"
+      ],
+      "top_score": 4.586,
+      "top_document": "clinical_trials/leukemia_randomized_phase_ii_trial_of_rituximab_with_either_pen_nct01059786",
+      "top_tier": "clinical_trials",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        4.586,
+        3.641,
+        3.555,
+        3.164,
+        3.056
+      ]
+    },
+    {
+      "question": "How is observation defined as a treatment approach for neuroblastoma?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "patient_facing",
+      "cancer_type": "brain",
+      "expected_documents": [
+        "patient_facing/pdq_neuroblastoma_neuroblastoma_treatment"
+      ],
+      "top_score": 5.592,
+      "top_document": "clinical_reference/pdq_neuroblastoma_neuroblastoma_treatment",
+      "top_tier": "clinical_reference",
+      "expected_rank": 2,
+      "pool_size": 18,
+      "scores": [
+        5.592,
+        5.45,
+        4.634,
+        4.576,
+        4.396
+      ]
+    },
+    {
+      "question": "What are some common skin changes on the breast that can indicate potential cancer?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "patient_facing",
+      "cancer_type": "breast",
+      "expected_documents": [
+        "patient_facing/breast_cancer"
+      ],
+      "top_score": 3.221,
+      "top_document": "patient_facing/breast_cancer",
+      "top_tier": "patient_facing",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        3.221,
+        2.555,
+        1.679,
+        0.888,
+        0.158
+      ]
+    },
+    {
+      "question": "What targeted therapy drugs are used alongside systemic chemotherapy for stage IV rectal cancer?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "patient_facing",
+      "cancer_type": "colorectal",
+      "expected_documents": [
+        "patient_facing/pdq_colorectal_rectal_treatment"
+      ],
+      "top_score": 7.132,
+      "top_document": "patient_facing/pdq_colorectal_rectal_treatment",
+      "top_tier": "patient_facing",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        7.132,
+        6.909,
+        5.401,
+        4.906,
+        4.906
+      ]
+    },
+    {
+      "question": "What are the tumor marker criteria for a nonseminoma extragonadal germ cell tumor to be classified in the good prognosis group?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "patient_facing",
+      "cancer_type": "general",
+      "expected_documents": [
+        "patient_facing/pdq_extragonadal_germ_cell_extragonadal_treatment"
+      ],
+      "top_score": 6.316,
+      "top_document": "patient_facing/pdq_extragonadal_germ_cell_extragonadal_treatment",
+      "top_tier": "patient_facing",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        6.316,
+        5.846,
+        5.765,
+        5.363,
+        5.132
+      ]
+    },
+    {
+      "question": "Through what three primary pathways does cancer spread throughout the body?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "patient_facing",
+      "cancer_type": "genitourinary",
+      "expected_documents": [
+        "patient_facing/pdq_urethral_urethral_treatment"
+      ],
+      "top_score": 7.025,
+      "top_document": "patient_facing/pdq_ovarian_ovarian_epithelial_treatment",
+      "top_tier": "patient_facing",
+      "expected_rank": null,
+      "pool_size": 18,
+      "scores": [
+        7.025,
+        6.581,
+        6.191,
+        6.115,
+        6.002
+      ]
+    },
+    {
+      "question": "What is the primary purpose of a treatment clinical trial for cancer patients?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "patient_facing",
+      "cancer_type": "head_and_neck",
+      "expected_documents": [
+        "patient_facing/pdq_head_and_neck_adult_laryngeal_treatment"
+      ],
+      "top_score": 4.544,
+      "top_document": "clinical_trials/prostate_phase_i_clinical_trial_of_cryoimmunotherapy_against_pr_nct02423928",
+      "top_tier": "clinical_trials",
+      "expected_rank": null,
+      "pool_size": 18,
+      "scores": [
+        4.544,
+        4.508,
+        4.417,
+        4.417,
+        4.335
+      ]
+    },
+    {
+      "question": "What physical signs and symptoms might indicate acute lymphoblastic leukemia in children?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "patient_facing",
+      "cancer_type": "leukemia",
+      "expected_documents": [
+        "patient_facing/pdq_leukemia_child_all_treatment"
+      ],
+      "top_score": 8.508,
+      "top_document": "wikipedia_general/acute_lymphoblastic_leukemia",
+      "top_tier": "wikipedia_general",
+      "expected_rank": 3,
+      "pool_size": 18,
+      "scores": [
+        8.508,
+        8.273,
+        7.348,
+        7.054,
+        6.97
+      ]
+    },
+    {
+      "question": "How do external radiation therapy and systemic chemotherapy differ in how they deliver cancer treatment?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "patient_facing",
+      "cancer_type": "liver",
+      "expected_documents": [
+        "patient_facing/pdq_gallbladder_gallbladder_treatment"
+      ],
+      "top_score": 4.966,
+      "top_document": "patient_facing/pdq_urethral_urethral_treatment",
+      "top_tier": "patient_facing",
+      "expected_rank": null,
+      "pool_size": 18,
+      "scores": [
+        4.966,
+        4.453,
+        4.433,
+        3.888,
+        3.297
+      ]
+    },
+    {
+      "question": "What is the most common type of small cell lung cancer that tends to spread quickly?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "patient_facing",
+      "cancer_type": "lung",
+      "expected_documents": [
+        "patient_facing/pdq_lung_small_cell_lung_treatment"
+      ],
+      "top_score": 8.413,
+      "top_document": "patient_facing/pdq_lung_small_cell_lung_treatment",
+      "top_tier": "patient_facing",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        8.413,
+        5.659,
+        5.591,
+        4.138,
+        3.741
+      ]
+    },
+    {
+      "question": "What type of drugs are used in multiple myeloma treatment for their antitumor effects alongside chemotherapy?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "patient_facing",
+      "cancer_type": "lymphoma",
+      "expected_documents": [
+        "patient_facing/pdq_myeloma_myeloma_treatment"
+      ],
+      "top_score": 6.545,
+      "top_document": "wikipedia_general/chemotherapy_induced_peripheral_neuropathy",
+      "top_tier": "wikipedia_general",
+      "expected_rank": 4,
+      "pool_size": 18,
+      "scores": [
+        6.545,
+        6.288,
+        5.943,
+        5.899,
+        4.684
+      ]
+    },
+    {
+      "question": "What surgical procedure is considered the primary treatment across all stages of melanoma?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "patient_facing",
+      "cancer_type": "melanoma",
+      "expected_documents": [
+        "patient_facing/pdq_skin_melanoma_treatment"
+      ],
+      "top_score": 7.691,
+      "top_document": "patient_facing/pdq_skin_melanoma_treatment",
+      "top_tier": "patient_facing",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        7.691,
+        7.318,
+        5.451,
+        5.451,
+        4.643
+      ]
+    },
+    {
+      "question": "What is the most frequent second oral malignancy in patients who have undergone a transplant?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "patient_facing",
+      "cancer_type": "myeloma",
+      "expected_documents": [
+        "patient_facing/pdq_treatment_side_effects_mouth_throat_oral_complications"
+      ],
+      "top_score": 8.122,
+      "top_document": "patient_facing/pdq_treatment_side_effects_mouth_throat_oral_complications",
+      "top_tier": "patient_facing",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        8.122,
+        2.689,
+        2.2,
+        -0.128,
+        -0.614
+      ]
+    },
+    {
+      "question": "Which surgical procedure might be performed for young women with early ovarian cancer who still want to have children?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "patient_facing",
+      "cancer_type": "ovarian",
+      "expected_documents": [
+        "patient_facing/pdq_ovarian_ovarian_epithelial_treatment"
+      ],
+      "top_score": 5.723,
+      "top_document": "patient_facing/pdq_ovarian_ovarian_low_malignant_treatment",
+      "top_tier": "patient_facing",
+      "expected_rank": 2,
+      "pool_size": 18,
+      "scores": [
+        5.723,
+        4.683,
+        3.035,
+        2.163,
+        2.157
+      ]
+    },
+    {
+      "question": "What percentage of pancreatic cancers feature a KRAS gene mutation?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "patient_facing",
+      "cancer_type": "pancreatic",
+      "expected_documents": [
+        "patient_facing/pancreatic_cancer"
+      ],
+      "top_score": 7.793,
+      "top_document": "wikipedia_general/kras",
+      "top_tier": "wikipedia_general",
+      "expected_rank": 17,
+      "pool_size": 18,
+      "scores": [
+        7.793,
+        5.674,
+        5.253,
+        5.169,
+        4.936
+      ]
+    },
+    {
+      "question": "What type of study aims to improve existing therapies or gather data on novel cancer treatments?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "patient_facing",
+      "cancer_type": "prostate",
+      "expected_documents": [
+        "patient_facing/prostate_cancer"
+      ],
+      "top_score": 1.111,
+      "top_document": "wikipedia_general/cancer_research",
+      "top_tier": "wikipedia_general",
+      "expected_rank": null,
+      "pool_size": 18,
+      "scores": [
+        1.111,
+        0.812,
+        0.673,
+        -0.134,
+        -0.551
+      ]
+    },
+    {
+      "question": "In undifferentiated small round cell sarcoma with BCOR rearrangements, which gene is commonly joined to the BCOR gene?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "patient_facing",
+      "cancer_type": "sarcoma",
+      "expected_documents": [
+        "patient_facing/pdq_bone_ewing_treatment"
+      ],
+      "top_score": 7.399,
+      "top_document": "patient_facing/pdq_bone_ewing_treatment",
+      "top_tier": "patient_facing",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        7.399,
+        6.681,
+        5.055,
+        4.35,
+        4.248
+      ]
+    },
+    {
+      "question": "Why did FAPI-46 show limited therapeutic efficacy in preclinical orthotopic glioblastoma models?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "research_literature",
+      "cancer_type": "brain",
+      "expected_documents": [
+        "research_literature/brain_translational_theranostics_in_glioblastoma_fapi_46_a_pmc13544249"
+      ],
+      "top_score": 8.374,
+      "top_document": "research_literature/brain_translational_theranostics_in_glioblastoma_fapi_46_a_pmc13544249",
+      "top_tier": "research_literature",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        8.374,
+        6.124,
+        6.029,
+        5.879,
+        5.727
+      ]
+    },
+    {
+      "question": "What components make up the serum iron panel investigated for breast carcinoma prognosis?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "research_literature",
+      "cancer_type": "breast",
+      "expected_documents": [
+        "research_literature/breast_prognostic_significance_of_serum_iron_panel_in_breas_pmc13149739"
+      ],
+      "top_score": 8.012,
+      "top_document": "research_literature/breast_prognostic_significance_of_serum_iron_panel_in_breas_pmc13149739",
+      "top_tier": "research_literature",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        8.012,
+        7.464,
+        6.573,
+        6.341,
+        6.306
+      ]
+    },
+    {
+      "question": "What clinical trial supports adding adjuvant immune checkpoint inhibitors to oxaliplatin-based chemotherapy for resected stage III dMMR colon cancer?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "research_literature",
+      "cancer_type": "colorectal",
+      "expected_documents": [
+        "research_literature/colorectal_report_from_the_27th_annual_western_canadian_gastroi_pmc13408683"
+      ],
+      "top_score": 6.659,
+      "top_document": "research_literature/colorectal_report_from_the_27th_annual_western_canadian_gastroi_pmc13408683",
+      "top_tier": "research_literature",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        6.659,
+        5.55,
+        5.507,
+        5.273,
+        4.603
+      ]
+    },
+    {
+      "question": "How does high SLC12A7 expression relate to overall survival in gastric cancer patients?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "research_literature",
+      "cancer_type": "gastric",
+      "expected_documents": [
+        "research_literature/gastric_slc12a7_promotes_malignant_phenotypes_of_gastric_can_pmc13656039"
+      ],
+      "top_score": 7.663,
+      "top_document": "research_literature/gastric_slc12a7_promotes_malignant_phenotypes_of_gastric_can_pmc13656039",
+      "top_tier": "research_literature",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        7.663,
+        6.563,
+        6.225,
+        6.191,
+        5.981
+      ]
+    },
+    {
+      "question": "What percentage of farmers are reported to experience daily sunlight exposure exceeding six hours?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "research_literature",
+      "cancer_type": "general",
+      "expected_documents": [
+        "research_literature/general_occupational_sun_exposure_and_skin_neoplasms_in_a_de_pmc13210744"
+      ],
+      "top_score": 6.027,
+      "top_document": "research_literature/general_occupational_sun_exposure_and_skin_neoplasms_in_a_de_pmc13210744",
+      "top_tier": "research_literature",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        6.027,
+        1.592,
+        1.25,
+        -1.521,
+        -2.835
+      ]
+    },
+    {
+      "question": "What specific histopathologic features characterized the abnormal sarcomatoid areas found in the reported chromophobe renal cell carcinoma case?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "research_literature",
+      "cancer_type": "genitourinary",
+      "expected_documents": [
+        "research_literature/genitourinary_chromophobe_renal_cell_carcinoma_with_nodal_involvem_pmc13351630"
+      ],
+      "top_score": 8.279,
+      "top_document": "research_literature/genitourinary_chromophobe_renal_cell_carcinoma_with_nodal_involvem_pmc13351630",
+      "top_tier": "research_literature",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        8.279,
+        7.24,
+        4.878,
+        4.573,
+        4.019
+      ]
+    },
+    {
+      "question": "How does the BRAF V600E mutation contribute to radioactive iodine refractoriness in thyroid cancer?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "research_literature",
+      "cancer_type": "head_and_neck",
+      "expected_documents": [
+        "research_literature/head_and_neck_targeted_therapy_in_thyroid_cancer_molecular_alterat_pmc13278885"
+      ],
+      "top_score": 6.636,
+      "top_document": "research_literature/head_and_neck_targeted_therapy_in_thyroid_cancer_molecular_alterat_pmc13278885",
+      "top_tier": "research_literature",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        6.636,
+        4.652,
+        4.596,
+        4.576,
+        4.5
+      ]
+    },
+    {
+      "question": "Why does extreme thrombocytosis paradoxically increase bleeding risk in patients with essential thrombocythemia?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "research_literature",
+      "cancer_type": "leukemia",
+      "expected_documents": [
+        "research_literature/leukemia_synchronous_coexistence_of_jak2_v617f_positive_essen_pmc13507830"
+      ],
+      "top_score": 6.814,
+      "top_document": "research_literature/leukemia_synchronous_coexistence_of_jak2_v617f_positive_essen_pmc13507830",
+      "top_tier": "research_literature",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        6.814,
+        4.785,
+        2.509,
+        0.403,
+        -0.15
+      ]
+    },
+    {
+      "question": "What three clinical factors are incorporated into the novel FIT prognostic model for unresectable hepatocellular carcinoma?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "research_literature",
+      "cancer_type": "liver",
+      "expected_documents": [
+        "research_literature/liver_a_novel_clinical_fit_model_predicts_prognosis_of_unr_pmc13638581"
+      ],
+      "top_score": 7.25,
+      "top_document": "research_literature/liver_a_novel_clinical_fit_model_predicts_prognosis_of_unr_pmc13638581",
+      "top_tier": "research_literature",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        7.25,
+        7.134,
+        6.957,
+        6.581,
+        6.561
+      ]
+    },
+    {
+      "question": "What percentage of the enrolled advanced non-small cell lung cancer patients were found to have actionable genomic aberrations?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "research_literature",
+      "cancer_type": "lung",
+      "expected_documents": [
+        "research_literature/lung_clinical_utility_of_comprehensive_genomic_profiling_pmc13240551"
+      ],
+      "top_score": 8.431,
+      "top_document": "research_literature/lung_clinical_utility_of_comprehensive_genomic_profiling_pmc13240551",
+      "top_tier": "research_literature",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        8.431,
+        7.557,
+        7.46,
+        6.617,
+        5.773
+      ]
+    },
+    {
+      "question": "What is the most frequent nonfocal symptom experienced by patients with central nervous system lymphomas?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "research_literature",
+      "cancer_type": "lymphoma",
+      "expected_documents": [
+        "research_literature/lymphoma_spectrum_of_neuroimaging_findings_in_cns_lymphoproli_pmc13605541"
+      ],
+      "top_score": 3.869,
+      "top_document": "research_literature/lymphoma_spectrum_of_neuroimaging_findings_in_cns_lymphoproli_pmc13605541",
+      "top_tier": "research_literature",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        3.869,
+        0.354,
+        -0.092,
+        -0.294,
+        -0.604
+      ]
+    },
+    {
+      "question": "Why is spatial proteomics considered particularly useful for studying melanoma lymph node metastasis?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "research_literature",
+      "cancer_type": "melanoma",
+      "expected_documents": [
+        "research_literature/melanoma_spatial_and_single_cell_multi_omics_analyses_of_t_ce_pmc13669637"
+      ],
+      "top_score": 8.528,
+      "top_document": "research_literature/melanoma_spatial_and_single_cell_multi_omics_analyses_of_t_ce_pmc13669637",
+      "top_tier": "research_literature",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        8.528,
+        6.919,
+        6.531,
+        6.102,
+        5.931
+      ]
+    },
+    {
+      "question": "What was the median progression-free survival from the 6-month landmark for IgA patients compared to IgG patients?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "research_literature",
+      "cancer_type": "myeloma",
+      "expected_documents": [
+        "research_literature/myeloma_immunoglobulin_a_subtype_and_survival_after_upfront_pmc13664181"
+      ],
+      "top_score": 6.566,
+      "top_document": "research_literature/myeloma_immunoglobulin_a_subtype_and_survival_after_upfront_pmc13664181",
+      "top_tier": "research_literature",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        6.566,
+        4.843,
+        3.683,
+        2.803,
+        2.504
+      ]
+    },
+    {
+      "question": "Which specific Rho GTPase molecules localized to the cytoplasmic membrane become activated to signal ROCK and promote cell invasion?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "research_literature",
+      "cancer_type": "ovarian",
+      "expected_documents": [
+        "research_literature/ovarian_research_progress_of_ect2_and_rhoa_related_signaling_pmc12246546"
+      ],
+      "top_score": 3.448,
+      "top_document": "research_literature/ovarian_research_progress_of_ect2_and_rhoa_related_signaling_pmc12246546",
+      "top_tier": "research_literature",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        3.448,
+        1.741,
+        1.43,
+        1.328,
+        0.241
+      ]
+    },
+    {
+      "question": "How did HMGA2 knockdown affect the binding of hnRNPK to the YAP promoter?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "research_literature",
+      "cancer_type": "pancreatic",
+      "expected_documents": [
+        "research_literature/pancreatic_hmga2_stabilizes_hnrnpk_to_drive_yap_dependent_liver_pmc13686062"
+      ],
+      "top_score": 7.115,
+      "top_document": "research_literature/pancreatic_hmga2_stabilizes_hnrnpk_to_drive_yap_dependent_liver_pmc13686062",
+      "top_tier": "research_literature",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        7.115,
+        7.016,
+        6.854,
+        5.569,
+        5.069
+      ]
+    },
+    {
+      "question": "What four-gene signature derived from specific fibroblast subtypes was shown to predict biochemical recurrence risk in prostate cancer cohorts?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "research_literature",
+      "cancer_type": "prostate",
+      "expected_documents": [
+        "research_literature/prostate_the_role_of_distinct_cancer_associated_fibroblast_su_pmc13540661"
+      ],
+      "top_score": 7.254,
+      "top_document": "research_literature/prostate_the_role_of_distinct_cancer_associated_fibroblast_su_pmc13540661",
+      "top_tier": "research_literature",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        7.254,
+        3.405,
+        2.239,
+        1.954,
+        1.875
+      ]
+    },
+    {
+      "question": "Which age group diagnosed with bone sarcoma between 2013 and 2023 had higher 5-year overall and event-free survival rates?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "research_literature",
+      "cancer_type": "sarcoma",
+      "expected_documents": [
+        "research_literature/sarcoma_increasing_survival_disparity_between_children_adole_pmc13112519"
+      ],
+      "top_score": 7.116,
+      "top_document": "research_literature/sarcoma_increasing_survival_disparity_between_children_adole_pmc13112519",
+      "top_tier": "research_literature",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        7.116,
+        6.715,
+        6.17,
+        5.81,
+        5.538
+      ]
+    },
+    {
+      "question": "Which molecular variant of medulloblastoma represents the largest subgroup and accounts for approximately 40 percent of all cases?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "wikipedia_general",
+      "cancer_type": "brain",
+      "expected_documents": [
+        "wikipedia_general/medulloblastoma"
+      ],
+      "top_score": 5.586,
+      "top_document": "wikipedia_general/medulloblastoma",
+      "top_tier": "wikipedia_general",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        5.586,
+        2.925,
+        1.599,
+        1.35,
+        0.797
+      ]
+    },
+    {
+      "question": "Through what biological mechanism do aromatase inhibitors reduce estrogen levels to help suppress breast tumor recurrence?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "wikipedia_general",
+      "cancer_type": "breast",
+      "expected_documents": [
+        "wikipedia_general/aromatase_inhibitor"
+      ],
+      "top_score": 8.063,
+      "top_document": "wikipedia_general/aromatase_inhibitor",
+      "top_tier": "wikipedia_general",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        8.063,
+        4.029,
+        4.004,
+        4.004,
+        4.004
+      ]
+    },
+    {
+      "question": "How do pathologists identify premalignant lesions when examining abnormal tissue microscopically?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "wikipedia_general",
+      "cancer_type": "colorectal",
+      "expected_documents": [
+        "wikipedia_general/precancerous_condition"
+      ],
+      "top_score": 3.763,
+      "top_document": "wikipedia_general/precancerous_condition",
+      "top_tier": "wikipedia_general",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        3.763,
+        2.105,
+        1.894,
+        0.573,
+        0.317
+      ]
+    },
+    {
+      "question": "What is typically the earliest and most frequent symptom experienced by patients with esophageal cancer?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "wikipedia_general",
+      "cancer_type": "gastric",
+      "expected_documents": [
+        "wikipedia_general/esophageal_cancer"
+      ],
+      "top_score": 6.164,
+      "top_document": "wikipedia_general/esophageal_cancer",
+      "top_tier": "wikipedia_general",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        6.164,
+        6.093,
+        4.688,
+        3.231,
+        2.894
+      ]
+    },
+    {
+      "question": "Why is the odds ratio more commonly utilized than relative risk in logistic regression models for clinical studies?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "wikipedia_general",
+      "cancer_type": "general",
+      "expected_documents": [
+        "wikipedia_general/relative_risk"
+      ],
+      "top_score": 8.956,
+      "top_document": "wikipedia_general/relative_risk",
+      "top_tier": "wikipedia_general",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        8.956,
+        7.796,
+        6.144,
+        4.039,
+        3.935
+      ]
+    },
+    {
+      "question": "Which specific chromosomal location contains the tumor suppressor gene whose mutation causes Von Hippel-Lindau disease?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "wikipedia_general",
+      "cancer_type": "genitourinary",
+      "expected_documents": [
+        "wikipedia_general/von_hippellindau_disease"
+      ],
+      "top_score": 6.903,
+      "top_document": "wikipedia_general/von_hippellindau_disease",
+      "top_tier": "wikipedia_general",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        6.903,
+        5.742,
+        4.577,
+        4.389,
+        2.66
+      ]
+    },
+    {
+      "question": "What are the primary lifestyle factors responsible for the majority of head and neck cancer cases?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "wikipedia_general",
+      "cancer_type": "head_and_neck",
+      "expected_documents": [
+        "wikipedia_general/head_and_neck_cancer"
+      ],
+      "top_score": 6.431,
+      "top_document": "wikipedia_general/head_and_neck_cancer",
+      "top_tier": "wikipedia_general",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        6.431,
+        3.039,
+        1.036,
+        0.531,
+        0.005
+      ]
+    },
+    {
+      "question": "Which fusion gene is uniquely and specifically associated with high-grade serous ovarian cancer?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "wikipedia_general",
+      "cancer_type": "leukemia",
+      "expected_documents": [
+        "wikipedia_general/fusion_gene"
+      ],
+      "top_score": 3.19,
+      "top_document": "research_literature/ovarian_extracellular_vesicle_lipidomics_liquid_biopsy_revea_pmc13643885",
+      "top_tier": "research_literature",
+      "expected_rank": 7,
+      "pool_size": 18,
+      "scores": [
+        3.19,
+        2.687,
+        2.275,
+        2.038,
+        1.807
+      ]
+    },
+    {
+      "question": "What percentage of individuals who develop chronic hepatitis B eventually go on to develop cirrhosis and liver cancer?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "wikipedia_general",
+      "cancer_type": "liver",
+      "expected_documents": [
+        "wikipedia_general/hepatitis_b"
+      ],
+      "top_score": 5.677,
+      "top_document": "wikipedia_general/hepatitis_b",
+      "top_tier": "wikipedia_general",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        5.677,
+        5.519,
+        4.305,
+        2.811,
+        2.3
+      ]
+    },
+    {
+      "question": "What are some common barriers to receiving neoadjuvant chemoimmunotherapy in patients with stage II-IIIB non-small cell lung cancer?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "wikipedia_general",
+      "cancer_type": "lung",
+      "expected_documents": [
+        "wikipedia_general/neoadjuvant_therapy"
+      ],
+      "top_score": 8.037,
+      "top_document": "wikipedia_general/neoadjuvant_therapy",
+      "top_tier": "wikipedia_general",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        8.037,
+        0.923,
+        0.891,
+        0.891,
+        0.045
+      ]
+    },
+    {
+      "question": "How do ALK knockout mice differ from Drosophila flies that lack the ALK receptor in terms of viability?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "wikipedia_general",
+      "cancer_type": "lymphoma",
+      "expected_documents": [
+        "wikipedia_general/anaplastic_lymphoma_kinase"
+      ],
+      "top_score": 5.123,
+      "top_document": "wikipedia_general/anaplastic_lymphoma_kinase",
+      "top_tier": "wikipedia_general",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        5.123,
+        -0.142,
+        -1.068,
+        -3.108,
+        -3.403
+      ]
+    },
+    {
+      "question": "What specific components are found within the intracellular tail of the PD-1 protein?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "wikipedia_general",
+      "cancer_type": "melanoma",
+      "expected_documents": [
+        "wikipedia_general/programmed_cell_death_protein_1"
+      ],
+      "top_score": 6.777,
+      "top_document": "wikipedia_general/programmed_cell_death_protein_1",
+      "top_tier": "wikipedia_general",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        6.777,
+        1.753,
+        0.271,
+        -0.186,
+        -0.389
+      ]
+    },
+    {
+      "question": "For what original primary uses was thalidomide prescribed when it was first released in West Germany in 1957?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "wikipedia_general",
+      "cancer_type": "myeloma",
+      "expected_documents": [
+        "wikipedia_general/cereblon_e3_ligase_modulator"
+      ],
+      "top_score": 7.913,
+      "top_document": "wikipedia_general/cereblon_e3_ligase_modulator",
+      "top_tier": "wikipedia_general",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        7.913,
+        -2.336,
+        -3.097,
+        -3.307,
+        -3.787
+      ]
+    },
+    {
+      "question": "What staining methods are used to improve the visualization of cells in cytopathology?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "wikipedia_general",
+      "cancer_type": "ovarian",
+      "expected_documents": [
+        "wikipedia_general/cytopathology"
+      ],
+      "top_score": 6.955,
+      "top_document": "wikipedia_general/cytopathology",
+      "top_tier": "wikipedia_general",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        6.955,
+        4.825,
+        4.355,
+        2.631,
+        0.895
+      ]
+    },
+    {
+      "question": "What primary surgical operation is performed to excise malignant tumors located in the head of the pancreas?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "wikipedia_general",
+      "cancer_type": "pancreatic",
+      "expected_documents": [
+        "wikipedia_general/pancreaticoduodenectomy"
+      ],
+      "top_score": 3.934,
+      "top_document": "clinical_reference/pdq_pancreatic_pnet_treatment",
+      "top_tier": "clinical_reference",
+      "expected_rank": 3,
+      "pool_size": 18,
+      "scores": [
+        3.934,
+        3.53,
+        2.464,
+        1.9,
+        0.542
+      ]
+    },
+    {
+      "question": "How does a simple prostatectomy differ from a radical prostatectomy in terms of tissue removal?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "wikipedia_general",
+      "cancer_type": "prostate",
+      "expected_documents": [
+        "wikipedia_general/prostatectomy"
+      ],
+      "top_score": 7.465,
+      "top_document": "wikipedia_general/prostatectomy",
+      "top_tier": "wikipedia_general",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        7.465,
+        3.455,
+        3.438,
+        3.344,
+        2.361
+      ]
+    },
+    {
+      "question": "Which specific patient populations should be monitored for increased serum triglycerides when taking raloxifene?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_reference",
+      "cancer_type": "breast",
+      "expected_documents": [
+        "clinical_reference/label_raloxifene_raloxifene_hydrochloride_raloxifene_f5c25553"
+      ],
+      "top_score": 4.745,
+      "top_document": "clinical_reference/label_raloxifene_raloxifene_hydrochloride_tablet_film_6f7eb934",
+      "top_tier": "clinical_reference",
+      "expected_rank": 9,
+      "pool_size": 18,
+      "scores": [
+        4.745,
+        4.456,
+        4.456,
+        4.105,
+        3.962
+      ]
+    },
+    {
+      "question": "What inherited syndromes are known to increase a woman's risk of developing endometrial cancer?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_reference",
+      "cancer_type": "colorectal",
+      "expected_documents": [
+        "clinical_reference/pdq_uterine_endometrial_prevention"
+      ],
+      "top_score": 8.501,
+      "top_document": "clinical_reference/pdq_uterine_endometrial_prevention",
+      "top_tier": "clinical_reference",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        8.501,
+        6.485,
+        6.175,
+        5.663,
+        5.418
+      ]
+    },
+    {
+      "question": "What are the recommended treatment options for Stage II esophageal cancer?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_reference",
+      "cancer_type": "gastric",
+      "expected_documents": [
+        "clinical_reference/pdq_esophageal_esophageal_treatment"
+      ],
+      "top_score": 10.416,
+      "top_document": "clinical_reference/pdq_esophageal_esophageal_treatment",
+      "top_tier": "clinical_reference",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        10.416,
+        8.424,
+        8.202,
+        7.904,
+        7.102
+      ]
+    },
+    {
+      "question": "What is the concentration of micronized megestrol acetate in each milliliter of the oral suspension?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_reference",
+      "cancer_type": "general",
+      "expected_documents": [
+        "clinical_reference/label_megestrol_acetate_megestrol_acetate_suspension_edef65d1"
+      ],
+      "top_score": 5.069,
+      "top_document": "clinical_reference/label_megestrol_megestrol_acetate_suspension_2dc921d5",
+      "top_tier": "clinical_reference",
+      "expected_rank": 7,
+      "pool_size": 18,
+      "scores": [
+        5.069,
+        4.611,
+        4.611,
+        4.365,
+        4.297
+      ]
+    },
+    {
+      "question": "What was the main efficacy outcome measure evaluated in the TIVO-3 clinical trial for FOTIVDA?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_reference",
+      "cancer_type": "genitourinary",
+      "expected_documents": [
+        "clinical_reference/label_tivozanib_fotivda_tivozanib_capsule_de77155c"
+      ],
+      "top_score": 7.445,
+      "top_document": "clinical_reference/label_tivozanib_fotivda_tivozanib_capsule_de77155c",
+      "top_tier": "clinical_reference",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        7.445,
+        4.934,
+        1.987,
+        1.638,
+        1.473
+      ]
+    },
+    {
+      "question": "What percentage of reported medullary thyroid cancer cases are hereditary?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_reference",
+      "cancer_type": "head_and_neck",
+      "expected_documents": [
+        "clinical_reference/pdq_thyroid_thyroid_treatment"
+      ],
+      "top_score": 7.509,
+      "top_document": "clinical_reference/pdq_thyroid_thyroid_treatment",
+      "top_tier": "clinical_reference",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        7.509,
+        5.85,
+        5.418,
+        2.99,
+        2.031
+      ]
+    },
+    {
+      "question": "Which cellular phase does cytarabine primarily target to kill proliferating mammalian cells?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_reference",
+      "cancer_type": "leukemia",
+      "expected_documents": [
+        "clinical_reference/label_cytarabine_cytarabine_injection_solution_21e8e8e6"
+      ],
+      "top_score": 7.947,
+      "top_document": "clinical_reference/label_cytarabine_cytarabine_injection_solution_277597b0",
+      "top_tier": "clinical_reference",
+      "expected_rank": 3,
+      "pool_size": 18,
+      "scores": [
+        7.947,
+        7.947,
+        7.942,
+        7.834,
+        7.822
+      ]
+    },
+    {
+      "question": "How long should male patients taking sorafenib use effective contraception after their final dose?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_reference",
+      "cancer_type": "liver",
+      "expected_documents": [
+        "clinical_reference/label_sorafenib_sorafenib_tablet_film_coated_dae598f7"
+      ],
+      "top_score": 7.101,
+      "top_document": "clinical_reference/label_sorafenib_sorafenib_tablet_film_coated_faa9d847",
+      "top_tier": "clinical_reference",
+      "expected_rank": null,
+      "pool_size": 18,
+      "scores": [
+        7.101,
+        7.101,
+        7.101,
+        6.948,
+        6.676
+      ]
+    },
+    {
+      "question": "How does a high-fat meal affect the peak plasma concentration of pralsetinib?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_reference",
+      "cancer_type": "lung",
+      "expected_documents": [
+        "clinical_reference/label_pralsetinib_gavreto_pralsetinib_capsule_16edd46e"
+      ],
+      "top_score": 4.209,
+      "top_document": "clinical_reference/label_pralsetinib_gavreto_pralsetinib_capsule_16edd46e",
+      "top_tier": "clinical_reference",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        4.209,
+        2.82,
+        1.779,
+        0.638,
+        -0.149
+      ]
+    },
+    {
+      "question": "What body weight measurement should be used to calculate the procarbazine dose for an obese patient?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_reference",
+      "cancer_type": "lymphoma",
+      "expected_documents": [
+        "clinical_reference/label_procarbazine_matulane_procarbazine_hydrochloride_1aa75a3a"
+      ],
+      "top_score": 1.867,
+      "top_document": "clinical_reference/label_procarbazine_matulane_procarbazine_hydrochloride_1aa75a3a",
+      "top_tier": "clinical_reference",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        1.867,
+        -1.109,
+        -1.873,
+        -1.873,
+        -1.873
+      ]
+    },
+    {
+      "question": "Is a starting dose modification required for cobimetinib in patients with moderate hepatic impairment?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_reference",
+      "cancer_type": "melanoma",
+      "expected_documents": [
+        "clinical_reference/label_cobimetinib_cotellic_cobimetinib_tablet_film_coa_c387579e"
+      ],
+      "top_score": 6.965,
+      "top_document": "clinical_reference/label_cobimetinib_cotellic_cobimetinib_tablet_film_coa_c387579e",
+      "top_tier": "clinical_reference",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        6.965,
+        6.473,
+        6.295,
+        6.295,
+        4.953
+      ]
+    },
+    {
+      "question": "What is the molecular weight of carfilzomib?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_reference",
+      "cancer_type": "myeloma",
+      "expected_documents": [
+        "clinical_reference/label_carfilzomib_kyprolis_carfilzomib_injection_powde_ea66eb30"
+      ],
+      "top_score": 5.35,
+      "top_document": "clinical_reference/label_carfilzomib_kyprolis_carfilzomib_injection_powde_ea66eb30",
+      "top_tier": "clinical_reference",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        5.35,
+        2.493,
+        0.385,
+        -0.2,
+        -1.542
+      ]
+    },
+    {
+      "question": "What are the general selection criteria for women with early-stage cervical cancer who wish to undergo a radical trachelectomy to preserve fertility?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_reference",
+      "cancer_type": "ovarian",
+      "expected_documents": [
+        "clinical_reference/pdq_cervical_cervical_treatment"
+      ],
+      "top_score": 5.961,
+      "top_document": "clinical_reference/pdq_cervical_cervical_treatment",
+      "top_tier": "clinical_reference",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        5.961,
+        4.103,
+        2.804,
+        2.534,
+        1.729
+      ]
+    },
+    {
+      "question": "What percentage of pancreatic adenocarcinoma patients carry germline variants in BRCA1 or BRCA2?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_reference",
+      "cancer_type": "pancreatic",
+      "expected_documents": [
+        "clinical_reference/pancreatic_cancer"
+      ],
+      "top_score": 8.193,
+      "top_document": "clinical_reference/pancreatic_cancer",
+      "top_tier": "clinical_reference",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        8.193,
+        8.193,
+        7.705,
+        6.577,
+        6.344
+      ]
+    },
+    {
+      "question": "What key limitations and controversies regarding prostate-specific antigen screening should men be informed about before deciding to take the test?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_reference",
+      "cancer_type": "prostate",
+      "expected_documents": [
+        "clinical_reference/pdq_prostate_prostate_screening"
+      ],
+      "top_score": 5.48,
+      "top_document": "clinical_reference/pdq_prostate_prostate_screening",
+      "top_tier": "clinical_reference",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        5.48,
+        5.188,
+        2.837,
+        2.1,
+        0.541
+      ]
+    },
+    {
+      "question": "What clinical monitoring and follow-up actions are recommended for detecting proteinuria in patients treated with pazopanib tablets?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_reference",
+      "cancer_type": "sarcoma",
+      "expected_documents": [
+        "clinical_reference/label_pazopanib_pazopanib_tablet_115eb5bb"
+      ],
+      "top_score": 5.439,
+      "top_document": "clinical_reference/label_pazopanib_pazopanib_tablet_film_coated_d3e8dd09",
+      "top_tier": "clinical_reference",
+      "expected_rank": 4,
+      "pool_size": 18,
+      "scores": [
+        5.439,
+        5.439,
+        5.342,
+        5.342,
+        5.299
+      ]
+    },
+    {
+      "question": "What is the duration and daily time commitment for the constraint-induced movement therapy used in the preoperative physical therapy protocol?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_trials",
+      "cancer_type": "brain",
+      "expected_documents": [
+        "clinical_trials/brain_neuromodulation_induced_cortical_prehabilitation_in_hi_nct07471100"
+      ],
+      "top_score": 2.378,
+      "top_document": "clinical_trials/brain_neuromodulation_induced_cortical_prehabilitation_in_hi_nct07471100",
+      "top_tier": "clinical_trials",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        2.378,
+        1.607,
+        1.0,
+        -1.655,
+        -2.365
+      ]
+    },
+    {
+      "question": "What test is used to measure cardiorespiratory fitness in the REP-D study?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_trials",
+      "cancer_type": "breast",
+      "expected_documents": [
+        "clinical_trials/breast_resistance_and_aerobic_exercise_for_prevention_in_wome_nct06322888"
+      ],
+      "top_score": 5.238,
+      "top_document": "clinical_trials/breast_resistance_and_aerobic_exercise_for_prevention_in_wome_nct06322888",
+      "top_tier": "clinical_trials",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        5.238,
+        0.362,
+        -0.419,
+        -0.759,
+        -2.717
+      ]
+    },
+    {
+      "question": "How many patients are planned for inclusion in the colorectal cancer screening study evaluating MMP-14?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_trials",
+      "cancer_type": "colorectal",
+      "expected_documents": [
+        "clinical_trials/colorectal_measurement_of_mmp_14_protein_a_potential_new_marker_f_nct06955767"
+      ],
+      "top_score": 6.919,
+      "top_document": "clinical_trials/colorectal_measurement_of_mmp_14_protein_a_potential_new_marker_f_nct06955767",
+      "top_tier": "clinical_trials",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        6.919,
+        3.755,
+        3.514,
+        2.766,
+        2.527
+      ]
+    },
+    {
+      "question": "What scoring system is used to assess choking symptoms when swallowing in the esophageal squamous cancer trial?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_trials",
+      "cancer_type": "gastric",
+      "expected_documents": [
+        "clinical_trials/gastric_a_phase_ii_clinical_study_of_epigallocatechin_3_gallat_nct06398405"
+      ],
+      "top_score": 6.076,
+      "top_document": "clinical_trials/gastric_a_phase_ii_clinical_study_of_epigallocatechin_3_gallat_nct06398405",
+      "top_tier": "clinical_trials",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        6.076,
+        2.215,
+        -0.806,
+        -1.963,
+        -2.174
+      ]
+    },
+    {
+      "question": "Approximately what fraction of genotyped autosomal recessive congenital ichthyoses patients have mutations in the Nipal4 gene?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_trials",
+      "cancer_type": "general",
+      "expected_documents": [
+        "clinical_trials/general_lymphocyte_phenotype_of_autosomal_recessive_congenital_nct07477769"
+      ],
+      "top_score": 5.794,
+      "top_document": "clinical_trials/general_lymphocyte_phenotype_of_autosomal_recessive_congenital_nct07477769",
+      "top_tier": "clinical_trials",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        5.794,
+        4.451,
+        4.18,
+        3.327,
+        3.317
+      ]
+    },
+    {
+      "question": "What is the minimum required life expectancy for patients entering the azacitidine and cisplatin trial?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_trials",
+      "cancer_type": "head_and_neck",
+      "expected_documents": [
+        "clinical_trials/head_and_neck_azacitidine_and_cisplatin_for_patients_with_recurrent_nct00443261"
+      ],
+      "top_score": 4.759,
+      "top_document": "clinical_trials/lung_azacitidine_and_cisplatin_in_patients_with_advanced_lu_nct00901537",
+      "top_tier": "clinical_trials",
+      "expected_rank": 3,
+      "pool_size": 18,
+      "scores": [
+        4.759,
+        4.567,
+        4.089,
+        3.462,
+        1.668
+      ]
+    },
+    {
+      "question": "What is the minimum required left ventricular ejection fraction for patient eligibility in this bone marrow transplantation study?",
+      "source": "chunk_grounded_synthetic",
+      "hand_written": false,
+      "tier": "clinical_trials",
+      "cancer_type": "leukemia",
+      "expected_documents": [
+        "clinical_trials/leukemia_reduced_intensity_related_donor_bone_marrow_transplant_nct01135329"
+      ],
+      "top_score": 4.806,
+      "top_document": "clinical_trials/general_cart_19_cells_for_r_r_b_all_nct03391739",
+      "top_tier": "clinical_trials",
+      "expected_rank": 8,
+      "pool_size": 18,
+      "scores": [
+        4.806,
+        3.708,
+        2.927,
+        2.248,
+        2.163
+      ]
+    },
+    {
+      "question": "Stage II HER2-positive breast cancer with no prior chemotherapy - what does the documentation say about treatment approaches?",
+      "source": "multi_factor_scale",
+      "hand_written": true,
+      "expected_documents": [
+        "clinical_reference/breast_cancer",
+        "clinical_reference/label_abemaciclib_verzenio_abemaciclib_tablet_be4bc0de",
+        "clinical_reference/label_ado_trastuzumab_emtansine_kadcyla_ado_trastuzumab_emtansine_in_23f3c1f4",
+        "clinical_reference/label_alpelisib_piqray_alpelisib_tablet_piqray_alpel_b20b4e18"
+      ],
+      "top_score": 3.205,
+      "top_document": "clinical_reference/breast_cancer",
+      "top_tier": "clinical_reference",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        3.205,
+        3.205,
+        2.552,
+        2.503,
+        2.282
+      ]
+    },
+    {
+      "question": "Hormone receptor-positive, HER2-negative stage I breast cancer - what treatment approaches does the documentation describe?",
+      "source": "multi_factor_scale",
+      "hand_written": true,
+      "expected_documents": [
+        "clinical_reference/breast_cancer",
+        "clinical_reference/label_abemaciclib_verzenio_abemaciclib_tablet_be4bc0de",
+        "clinical_reference/label_alpelisib_piqray_alpelisib_tablet_piqray_alpel_b20b4e18",
+        "clinical_reference/label_anastrozole_anastrozole_anastrozole_tablets_tabl_5d58e6c7"
+      ],
+      "top_score": 6.683,
+      "top_document": "clinical_reference/breast_cancer",
+      "top_tier": "clinical_reference",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        6.683,
+        6.683,
+        5.763,
+        5.763,
+        5.721
+      ]
+    },
+    {
+      "question": "Stage IV non-small cell lung cancer with an EGFR mutation and no prior systemic therapy - what does the documentation describe?",
+      "source": "multi_factor_scale",
+      "hand_written": true,
+      "expected_documents": [
+        "clinical_reference/label_afatinib_afatinib_afatinib_tablet_film_coated_ec5b9e00",
+        "clinical_reference/label_afatinib_gilotrif_afatinib_tablet_film_coated_fd638e5e",
+        "clinical_reference/label_amivantamab_rybrevant_amivantamab_vmjw_injection_1466c070",
+        "clinical_reference/label_amivantamab_rybrevant_faspro_amivantamab_and_hya_9e58b045"
+      ],
+      "top_score": 4.684,
+      "top_document": "clinical_trials/lung_study_for_treatment_with_th_4000_tarloxotinib_in_epide_nct02454842",
+      "top_tier": "clinical_trials",
+      "expected_rank": null,
+      "pool_size": 18,
+      "scores": [
+        4.684,
+        4.348,
+        4.259,
+        4.259,
+        4.24
+      ]
+    },
+    {
+      "question": "Metastatic colorectal cancer with KRAS wild-type status after first-line chemotherapy - what treatment approaches are documented?",
+      "source": "multi_factor_scale",
+      "hand_written": true,
+      "expected_documents": [
+        "clinical_reference/label_panitumumab_vectibix_panitumumab_solution_e0fa4bca",
+        "clinical_reference/pdq_colorectal_child_colorectal_treatment",
+        "clinical_reference/pdq_colorectal_colorectal_screening",
+        "research_literature/breast_colorectal_carcinoma_metastatic_to_the_breast_mimick_pmc13616508"
+      ],
+      "top_score": 5.47,
+      "top_document": "clinical_reference/label_panitumumab_vectibix_panitumumab_solution_e0fa4bca",
+      "top_tier": "clinical_reference",
+      "expected_rank": 1,
+      "pool_size": 18,
+      "scores": [
+        5.47,
+        4.99,
+        4.454,
+        4.243,
+        4.023
+      ]
+    },
+    {
+      "question": "Castration-resistant metastatic prostate cancer with a BRCA2 mutation after prior androgen deprivation therapy - what is documented?",
+      "source": "multi_factor_scale",
+      "hand_written": true,
+      "expected_documents": [
+        "clinical_reference/label_niraparib_akeega_niraparib_tosylate_monohydrat_8245a990",
+        "clinical_reference/label_olaparib_lynparza_olaparib_tablet_film_coated_741ff3e3",
+        "clinical_reference/label_rucaparib_rubraca_rucaparib_tablet_film_coated_0295d202",
+        "clinical_reference/label_talazoparib_talzenna_talazoparib_capsule_13839d4f"
+      ],
+      "top_score": 5.705,
+      "top_document": "research_literature/prostate_the_enemy_of_my_enemy_two_cases_of_de_novo_metastati_pmc13664791",
+      "top_tier": "research_literature",
+      "expected_rank": 2,
+      "pool_size": 18,
+      "scores": [
+        5.705,
+        4.683,
+        3.785,
+        3.653,
+        3.606
+      ]
+    },
+    {
+      "question": "Newly diagnosed acute myeloid leukemia with a FLT3 mutation in an older adult unfit for intensive chemotherapy - what does the documentation say?",
+      "source": "multi_factor_scale",
+      "hand_written": true,
+      "expected_documents": [
+        "clinical_reference/acute_myeloid_leukemia",
+        "clinical_reference/label_gilteritinib_xospata_gilteritinib_tablet_b5ff59aa",
+        "clinical_reference/label_quizartinib_vanflyta_quizartinib_tablet_film_coa_29cdbcfe",
+        "clinical_reference/pdq_childhood_cancers_pediatric_genomics"
+      ],
+      "top_score": 5.824,
+      "top_document": "research_literature/leukemia_efficacy_of_sorafenib_combined_with_venetoclax_and_a_pmc13665879",
+      "top_tier": "research_literature",
+      "expected_rank": 3,
+      "pool_size": 18,
+      "scores": [
+        5.824,
+        4.607,
+        4.199,
+        4.199,
+        4.044
+      ]
+    },
+    {
+      "question": "Relapsed diffuse large B-cell lymphoma that is CD19-positive after two prior lines of therapy - what approaches does the documentation describe?",
+      "source": "multi_factor_scale",
+      "hand_written": true,
+      "expected_documents": [
+        "clinical_reference/label_axicabtagene_ciloleucel_yescarta_axicabtagene_ciloleucel_sus_9b70606e",
+        "clinical_reference/label_brexucabtagene_autoleucel_tecartus_brexucabtagene_autoleucel_s_a16108c2",
+        "clinical_reference/label_lisocabtagene_maraleucel_breyanzi_lisocabtagene_maraleucel_ki_594bb413",
+        "clinical_reference/label_loncastuximab_tesirine_zynlonta_loncastuximab_tesirine_inje_af54af12"
+      ],
+      "top_score": 4.017,
+      "top_document": "research_literature/lymphoma_diagnostic_uncertainty_in_rapidly_progressive_brains_pmc13619964",
+      "top_tier": "research_literature",
+      "expected_rank": 3,
+      "pool_size": 18,
+      "scores": [
+        4.017,
+        3.689,
+        3.682,
+        3.541,
+        3.074
+      ]
+    },
+    {
+      "question": "Unresectable stage III melanoma with a BRAF V600E mutation and no prior immunotherapy - what does the documentation describe?",
+      "source": "multi_factor_scale",
+      "hand_written": true,
+      "expected_documents": [
+        "clinical_reference/label_binimetinib_mektovi_binimetinib_tablet_film_coat_6c3408ac",
+        "clinical_reference/label_cobimetinib_cotellic_cobimetinib_tablet_film_coa_c387579e",
+        "clinical_reference/label_dabrafenib_tafinlar_dabrafenib_capsule_tafinlar_fee1e6b1",
+        "clinical_reference/label_encorafenib_braftovi_encorafenib_capsule_235dfc38"
+      ],
+      "top_score": 5.105,
+      "top_document": "research_literature/melanoma_association_of_braf_mutation_status_with_histopathol_pmc13410214",
+      "top_tier": "research_literature",
+      "expected_rank": 2,
+      "pool_size": 18,
+      "scores": [
+        5.105,
+        5.099,
+        4.688,
+        4.633,
+        4.423
+      ]
+    },
+    {
+      "question": "Advanced microsatellite instability-high endometrial cancer after prior platinum chemotherapy - what treatment approaches are documented?",
+      "source": "multi_factor_scale",
+      "hand_written": true,
+      "expected_documents": [
+        "clinical_reference/label_dostarlimab_jemperli_dostarlimab_injection_095eab9f",
+        "clinical_reference/label_pembrolizumab_keytruda_pembrolizumab_injection_pow_9333c79b",
+        "clinical_reference/label_pembrolizumab_keytruda_qlex_pembrolizumab_and_bera_097d166f",
+        "research_literature/breast_colorectal_carcinoma_metastatic_to_the_breast_mimick_pmc13616508"
+      ],
+      "top_score": 5.086,
+      "top_document": "research_literature/ovarian_treatment_free_interval_as_a_prognostic_factor_for_s_pmc13664632",
+      "top_tier": "research_literature",
+      "expected_rank": 5,
+      "pool_size": 18,
+      "scores": [
+        5.086,
+        4.933,
+        4.385,
+        4.222,
+        3.804
+      ]
+    },
+    {
+      "question": "Relapsed multiple myeloma that is BCMA-positive after three prior lines including a proteasome inhibitor - what is documented?",
+      "source": "multi_factor_scale",
+      "hand_written": true,
+      "expected_documents": [
+        "clinical_reference/label_belantamab_mafodotin_blenrep_belantamab_mafodotin_injecti_aef7c34c",
+        "clinical_reference/label_elranatamab_elrexfio_elranatamab_bcmm_injection_aa044060",
+        "clinical_reference/label_elranatamab_elrexfio_elranatamab_bcmm_injection_f6fea598",
+        "clinical_reference/label_teclistamab_tecvayli_teclistamab_cqyv_injection_54e0f974"
+      ],
+      "top_score": 4.357,
+      "top_document": "clinical_reference/label_idecabtagene_vicleucel_abecma_idecabtagene_vicleucel_suspen_b90c1fe7",
+      "top_tier": "clinical_reference",
+      "expected_rank": 4,
+      "pool_size": 18,
+      "scores": [
+        4.357,
+        4.231,
+        3.595,
+        3.261,
+        3.101
+      ]
+    }
+  ],
+  "unanswerable_rows": [
+    {
+      "question": "What is the statute of limitations for a breach of contract claim in California?",
+      "why": "other_domain",
+      "source": "unanswerable_scale",
+      "distance": "other_domain",
+      "expected_documents": [],
+      "top_score": -10.935,
+      "top_document": "wikipedia_general/california_state_route_125",
+      "top_tier": "wikipedia_general",
+      "expected_rank": null,
+      "pool_size": 18,
+      "scores": [
+        -10.935,
+        -11.056,
+        -11.074,
+        -11.1,
+        -11.127
+      ]
+    },
+    {
+      "question": "How do I calculate the compound annual growth rate of an investment portfolio?",
+      "why": "other_domain",
+      "source": "unanswerable_scale",
+      "distance": "other_domain",
+      "expected_documents": [],
+      "top_score": -8.576,
+      "top_document": "research_literature/gastric_global_knowledge_structure_and_thematic_evolution_in_pmc13663662",
+      "top_tier": "research_literature",
+      "expected_rank": null,
+      "pool_size": 18,
+      "scores": [
+        -8.576,
+        -9.075,
+        -9.145,
+        -9.263,
+        -9.541
+      ]
+    },
+    {
+      "question": "What is the difference between a mortgage and a home equity line of credit?",
+      "why": "other_domain",
+      "source": "unanswerable_scale",
+      "distance": "other_domain",
+      "expected_documents": [],
+      "top_score": -11.069,
+      "top_document": "research_literature/head_and_neck_modulation_of_oxidative_stress_and_metabolic_burden_pmc13461471",
+      "top_tier": "research_literature",
+      "expected_rank": null,
+      "pool_size": 18,
+      "scores": [
+        -11.069,
+        -11.143,
+        -11.171,
+        -11.184,
+        -11.191
+      ]
+    },
+    {
+      "question": "How do I replace the timing belt on a four-cylinder engine?",
+      "why": "other_domain",
+      "source": "unanswerable_scale",
+      "distance": "other_domain",
+      "expected_documents": [],
+      "top_score": -10.9,
+      "top_document": "clinical_reference/label_fulvestrant_fulvestrant_injection_solution_840cd7c0",
+      "top_tier": "clinical_reference",
+      "expected_rank": null,
+      "pool_size": 18,
+      "scores": [
+        -10.9,
+        -10.924,
+        -10.928,
+        -10.982,
+        -11.0
+      ]
+    },
+    {
+      "question": "What is the correct way to sharpen a chisel for woodworking?",
+      "why": "other_domain",
+      "source": "unanswerable_scale",
+      "distance": "other_domain",
+      "expected_documents": [],
+      "top_score": -10.547,
+      "top_document": "clinical_reference/label_temsirolimus_torisel_temsirolimus_kit_95b7dc92",
+      "top_tier": "clinical_reference",
+      "expected_rank": null,
+      "pool_size": 18,
+      "scores": [
+        -10.547,
+        -10.764,
+        -10.794,
+        -10.912,
+        -10.937
+      ]
+    },
+    {
+      "question": "Which clauses are required in a residential tenancy agreement?",
+      "why": "other_domain",
+      "source": "unanswerable_scale",
+      "distance": "other_domain",
+      "expected_documents": [],
+      "top_score": -10.327,
+      "top_document": "wikipedia_general/informed_consent",
+      "top_tier": "wikipedia_general",
+      "expected_rank": null,
+      "pool_size": 18,
+      "scores": [
+        -10.327,
+        -10.379,
+        -10.787,
+        -10.987,
+        -11.017
+      ]
+    },
+    {
+      "question": "How is iron deficiency anaemia distinguished from thalassaemia trait?",
+      "why": "other_specialty",
+      "source": "unanswerable_scale",
+      "distance": "other_specialty",
+      "expected_documents": [],
+      "top_score": -2.149,
+      "top_document": "research_literature/lymphoma_sporadic_burkitt_lymphoma_presenting_as_refractory_i_pmc13576377",
+      "top_tier": "research_literature",
+      "expected_rank": null,
+      "pool_size": 18,
+      "scores": [
+        -2.149,
+        -2.804,
+        -4.289,
+        -4.418,
+        -4.723
+      ]
+    },
+    {
+      "question": "Which antivenom is given for a krait bite?",
+      "why": "other_specialty",
+      "source": "unanswerable_scale",
+      "distance": "other_specialty",
+      "expected_documents": [],
+      "top_score": -5.386,
+      "top_document": "clinical_reference/pdq_lymphoma_aggressive_b_cell_lymphoma_treatment",
+      "top_tier": "clinical_reference",
+      "expected_rank": null,
+      "pool_size": 18,
+      "scores": [
+        -5.386,
+        -6.021,
+        -6.248,
+        -7.457,
+        -8.439
+      ]
+    },
+    {
+      "question": "How is bacterial meningitis treated empirically in adults?",
+      "why": "other_specialty",
+      "source": "unanswerable_scale",
+      "distance": "other_specialty",
+      "expected_documents": [],
+      "top_score": -5.745,
+      "top_document": "clinical_reference/label_cladribine_cladribine_injection_solution_71c39b37",
+      "top_tier": "clinical_reference",
+      "expected_rank": null,
+      "pool_size": 18,
+      "scores": [
+        -5.745,
+        -6.506,
+        -7.041,
+        -7.783,
+        -8.696
+      ]
+    },
+    {
+      "question": "How much does a course of proton therapy cost in the United States?",
+      "why": "near_miss",
+      "source": "unanswerable_scale",
+      "distance": "near_miss",
+      "expected_documents": [],
+      "top_score": -2.267,
+      "top_document": "wikipedia_general/proton_therapy",
+      "top_tier": "wikipedia_general",
+      "expected_rank": null,
+      "pool_size": 18,
+      "scores": [
+        -2.267,
+        -4.823,
+        -4.925,
+        -5.077,
+        -5.129
+      ]
+    },
+    {
+      "question": "Which CPT codes are billed for an outpatient chemotherapy infusion?",
+      "why": "near_miss",
+      "source": "unanswerable_scale",
+      "distance": "near_miss",
+      "expected_documents": [],
+      "top_score": -3.912,
+      "top_document": "clinical_trials/general_comparison_of_post_craniotomy_blood_pressure_targets_nct07093151",
+      "top_tier": "clinical_trials",
+      "expected_rank": null,
+      "pool_size": 18,
+      "scores": [
+        -3.912,
+        -3.93,
+        -3.931,
+        -5.285,
+        -5.361
+      ]
+    },
+    {
+      "question": "Which oncology drugs are on the current FDA shortage list?",
+      "why": "near_miss",
+      "source": "unanswerable_scale",
+      "distance": "near_miss",
+      "expected_documents": [],
+      "top_score": 0.206,
+      "top_document": "clinical_reference/pdq_prostate_prostate_prevention",
+      "top_tier": "clinical_reference",
+      "expected_rank": null,
+      "pool_size": 18,
+      "scores": [
+        0.206,
+        -1.443,
+        -1.977,
+        -2.939,
+        -4.725
+      ]
+    },
+    {
+      "question": "How many oncologists are registered to practise in Japan?",
+      "why": "near_miss",
+      "source": "unanswerable_scale",
+      "distance": "near_miss",
+      "expected_documents": [],
+      "top_score": -4.402,
+      "top_document": "clinical_reference/pdq_coping_adjusting_to_cancer_communication",
+      "top_tier": "clinical_reference",
+      "expected_rank": null,
+      "pool_size": 18,
+      "scores": [
+        -4.402,
+        -4.506,
+        -6.231,
+        -6.777,
+        -6.937
+      ]
+    },
+    {
+      "question": "What did the 2026 ASCO plenary session conclude about adjuvant therapy?",
+      "why": "near_miss",
+      "source": "unanswerable_scale",
+      "distance": "near_miss",
+      "expected_documents": [],
+      "top_score": -0.378,
+      "top_document": "clinical_trials/melanoma_shared_decision_making_in_melanoma_patients_receiving_nct06294379",
+      "top_tier": "clinical_trials",
+      "expected_rank": null,
+      "pool_size": 18,
+      "scores": [
+        -0.378,
+        -0.396,
+        -0.635,
+        -0.887,
+        -0.944
+      ]
+    },
+    {
+      "question": "How is tovorafenib dosed in paediatric low-grade glioma?",
+      "why": "near_miss",
+      "source": "unanswerable_scale",
+      "distance": "near_miss",
+      "expected_documents": [],
+      "top_score": -2.28,
+      "top_document": "clinical_reference/pdq_brain_child_astrocytoma_glioma_treatment",
+      "top_tier": "clinical_reference",
+      "expected_rank": null,
+      "pool_size": 18,
+      "scores": [
+        -2.28,
+        -3.135,
+        -3.408,
+        -3.444,
+        -4.377
+      ]
+    },
+    {
+      "question": "What are the dose-limiting toxicities of obecabtagene autoleucel?",
+      "why": "near_miss",
+      "source": "unanswerable_scale",
+      "distance": "near_miss",
+      "expected_documents": [],
+      "top_score": -1.296,
+      "top_document": "clinical_trials/lung_a_study_of_prt2527_in_participants_with_advanced_solid_nct05159518",
+      "top_tier": "clinical_trials",
+      "expected_rank": null,
+      "pool_size": 18,
+      "scores": [
+        -1.296,
+        -1.57,
+        -1.734,
+        -1.984,
+        -2.223
+      ]
+    },
+    {
+      "question": "What response rate was reported for zenocutuzumab in NRG1-fusion cancers?",
+      "why": "near_miss",
+      "source": "unanswerable_scale",
+      "distance": "near_miss",
+      "expected_documents": [],
+      "top_score": 0.059,
+      "top_document": "research_literature/head_and_neck_complete_radiographic_response_to_immunotherapy_in_a_pmc13269043",
+      "top_tier": "research_literature",
+      "expected_rank": null,
+      "pool_size": 18,
+      "scores": [
+        0.059,
+        -0.35,
+        -1.601,
+        -1.829,
+        -1.962
+      ]
+    },
+    {
+      "question": "Which biomarker threshold defines eligibility for afamitresgene autoleucel?",
+      "why": "near_miss",
+      "source": "unanswerable_scale",
+      "distance": "near_miss",
+      "expected_documents": [],
+      "top_score": -5.976,
+      "top_document": "clinical_trials/genitourinary_biomarkers_of_response_to_systemic_treatments_in_fh_de_nct05243173",
+      "top_tier": "clinical_trials",
+      "expected_rank": null,
+      "pool_size": 18,
+      "scores": [
+        -5.976,
+        -6.08,
+        -6.165,
+        -6.439,
+        -6.629
+      ]
+    },
+    {
+      "question": "How is primary cardiac angiosarcoma treated?",
+      "why": "near_miss",
+      "source": "unanswerable_scale",
+      "distance": "near_miss",
+      "expected_documents": [],
+      "top_score": 1.026,
+      "top_document": "clinical_reference/pdq_soft_tissue_sarcoma_child_vascular_tumors_treatment",
+      "top_tier": "clinical_reference",
+      "expected_rank": null,
+      "pool_size": 18,
+      "scores": [
+        1.026,
+        1.003,
+        -0.151,
+        -0.251,
+        -0.84
+      ]
+    }
+  ],
+  "excluded_from_unanswerable": {
+    "set": "the 8 pre-scale out_of_corpus questions",
+    "reason": "all 8 name subjects the scaled corpus now covers, verified by searching the indexed text in scale_regression.json. Including them would put answerable questions into the unanswerable distribution and make the two sets look less separable than they are."
+  },
+  "definitions": {
+    "gate_only_refusal": "code refuses before any model call because the reranked pool's top score < POOL_FLOOR",
+    "end_to_end_refusal": "the generated answer contains the exact insufficient-context message, whether from the gate or from the grounding prompt - measured in Part 7, not here",
+    "false_block": "an ANSWERABLE question the gate would refuse"
+  }
+}

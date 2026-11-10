@@ -231,7 +231,6 @@ Table notes: T = primary tumor; N = regional lymph nodes; M = distant metastasis
 | IIB | T1, N1, M0 | Any | –T1b = Tumor invades the submucosa. |   |
 | IIB | T1, N1, M0 | Any | N1 = Metastasis in one or two regional lymph nodes. |   |
 | IIB | T1, N1, M0 | Any | M0 = No distant metastasis. |   |
-| IIB | T1, N1, M0 | Any | Any G = See Table 1. |   |
 (table truncated)
 
 ## Treatment Option Overview for Esophageal Cancer
@@ -288,7 +287,7 @@ The optimal surgical approach for radical resection of esophageal cancer is not 
 Evidence (fluorouracil [5-FU], leucovorin, oxaliplatin, and docetaxel [FLOT] chemotherapy plus trastuzumab and pertuzumab):
 
 - A multicenter phase II/III trial (NCT02581462) included patients with human epidermal growth factor receptor 2 (HER2)-positive resectable gastric or gastroesophageal junction adenocarcinoma (clinical T2 or larger or clinically node-positive). A total of 81 patients (61 with gastroesophageal cancer, 20 with gastric cancer) were enrolled during the phase II part of the study. Patients were randomly assigned to receive four preoperative and postoperative cycles of either FLOT alone (arm A, n = 41) or FLOT combined with trastuzumab and pertuzumab followed by nine cycles of trastuzumab and pertuzumab (arm B, n = 40). In the phase II part of the study, the primary end point was the rate of pathological complete response. The trial did not transition to phase III. It closed prematurely, after results of the JACOB trial were reported, which demonstrated that adding pertuzumab to trastuzumab and chemotherapy did not significantly improve overall survival (OS) in patients with HER2-positive metastatic gastric or gastroesophageal junction cancer compared with placebo.
-  - The pathological complete response rate was significantly improved for patients in arm B at 35%, compared with 12% for patients in arm A (P =.02).(Level of evidence B3)
+  - The pathological complete response rate was significantly improved for patients in arm B at 35%, compared with 12% for patients in arm A (P = .02).(Level of evidence B3)
   - The rate of pathological lymph node negativity was higher for patients who received trastuzumab and pertuzumab (39% for arm A vs. 68% for arm B).
   - The R0 resection rate was 90% for patients in arm A and 93% for patients in arm B. Surgical morbidity was also comparable, at 43% for patients in arm A and 44% for patients in arm B.
   - The median disease-free survival (DFS) was 26 months for patients in arm A and not yet reached for patients in arm B (hazard ratio [HR], 0.58; P =.14).
@@ -305,7 +304,7 @@ For early-stage tumors, the role of preoperative chemoradiation remains controve
 Evidence (preoperative chemoradiation therapy):
 
 - The CROSS study randomly assigned 366 patients with resectable esophageal or junctional cancers to receive either surgery alone or weekly administration of carboplatin (dose titrated to achieve an AUC [area under the curve] of 2 mg/mL/minute) and paclitaxel (50 mg/m^2 of BSA [body surface area]) and concurrent radiation therapy (41.4 Gy in 23 fractions) administered over 5 weeks. Most patients enrolled in the CROSS trial (75%) had adenocarcinoma.(Level of evidence A1)
-  - With a median follow-up of 84 months, preoperative chemoradiation was found to improve median OS from 24 months in the surgery-alone group to 48.6 months (HR, 0.68; 95% CI, 0.53–0.88; P =.003). Median OS for patients with squamous cell carcinomas was 81.6 months in the preoperative chemoradiation group, compared with 21.1 months in the surgery-alone group (HR, 0.48; 95% CI, 0.28–0.83; log-rank P =.008); for patients with adenocarcinomas, median OS was 43.2 months in the preoperative chemoradiation group, compared with 27.1 months in the surgery-alone group (HR, 0.73; 95% CI, 0.55–0.98; log-rank P =.038).
+  - With a median follow-up of 84 months, preoperative chemoradiation was found to improve median OS from 24 months in the surgery-alone group to 48.6 months (HR, 0.68; 95% CI, 0.53–0.88; P = .003). Median OS for patients with squamous cell carcinomas was 81.6 months in the preoperative chemoradiation group, compared with 21.1 months in the surgery-alone group (HR, 0.48; 95% CI, 0.28–0.83; log-rank P = .008); for patients with adenocarcinomas, median OS was 43.2 months in the preoperative chemoradiation group, compared with 27.1 months in the surgery-alone group (HR, 0.73; 95% CI, 0.55–0.98; log-rank P = .038).
 - ...
 
 ### Preoperative Chemotherapy
@@ -325,8 +324,8 @@ Evidence (preoperative chemotherapy):
 
 - A trial that included patients with resectable adenocarcinoma of the stomach, esophagogastric junction, or lower esophagus randomly assigned 250 patients to receive perioperative chemotherapy and surgery and 253 patients to receive surgery alone. Chemotherapy consisted of three preoperative and three postoperative cycles of IV epirubicin (50 mg/m^2) and cisplatin (60 mg/m^2) on day 1, and a continuous IV infusion of 5-FU (200 mg/m^2 per day) for 21 days. The primary end point was OS.
   - After a median follow-up of 4 years, 149 patients in the perioperative chemotherapy group and 170 patients in the surgery-alone group had died.
-  - Compared with the surgery-alone group, the perioperative chemotherapy group had a higher likelihood of OS (HRdeath, 0.75; 95% CI, 0.60–0.93; P =.009). The 5-year survival rate was 36.3% in the perioperative chemotherapy group (95% CI, 29.5%–43.0%) and 23% (95% CI, 16.6%–29.4%) in the surgery-alone group.(Level of evidence A1)
-  - The PFS rate was also improved in the perioperative chemotherapy group (HRprogression, 0.66; 95% CI, 0.53–0.81; P <.001) compared with the surgery-alone group.
+  - Compared with the surgery-alone group, the perioperative chemotherapy group had a higher likelihood of OS (HRdeath, 0.75; 95% CI, 0.60–0.93; P = .009). The 5-year survival rate was 36.3% in the perioperative chemotherapy group (95% CI, 29.5%–43.0%) and 23% (95% CI, 16.6%–29.4%) in the surgery-alone group.(Level of evidence A1)
+  - The PFS rate was also improved in the perioperative chemotherapy group (HRprogression, 0.66; 95% CI, 0.53–0.81; P < .001) compared with the surgery-alone group.
   - The rate of postoperative complications was similar in the two groups; 46% in the perioperative chemotherapy group and 45% in the surgery-alone group. The number of deaths within 30 days after surgery was also similar between the two groups.
 - ...
 
@@ -351,7 +350,7 @@ Evidence (definitive chemoradiation):
 Evidence (adjuvant therapy):
 
 - A global, randomized, double-blind, placebo-controlled, phase III trial evaluated a checkpoint inhibitor as adjuvant therapy in 794 patients with esophageal or gastroesophageal junction cancer. Adults with a performance status of 0 or 1 and R0 stage II or III disease who had received neoadjuvant chemoradiation therapy and had residual pathological disease were included. Patients were randomly assigned in a 2:1 ratio to receive either nivolumab (240 mg every 2 weeks for 16 weeks) followed by nivolumab (480 mg every 4 weeks) (532 patients) or matching placebo (262 patients). Patients were enrolled regardless of programmed death-ligand 1 (PD-L1) expression. The maximum duration of the trial intervention period was 1 year. The primary end point was DFS. The median follow-up was 24.4 months.(Level of evidence B1)
-  - The median DFS was 22.4 months (95% CI, 16.6–34.0) among patients who received nivolumab, compared with 11.0 months (95% CI, 8.3–14.3) among patients who received placebo. The HRdisease recurrence or death was 0.69 (96.4% CI, 0.56–0.86; P <.001).
+  - The median DFS was 22.4 months (95% CI, 16.6–34.0) among patients who received nivolumab, compared with 11.0 months (95% CI, 8.3–14.3) among patients who received placebo. The HRdisease recurrence or death was 0.69 (96.4% CI, 0.56–0.86; P < .001).
   - Median DFS was evaluated across a prespecified subgroup according to histological type. Among patients with adenocarcinoma, the median DFS was 19.4 months in the 376 patients who received nivolumab (95% CI, 15.9–29.4), compared with 11.1 months in the 187 patients who received the placebo (95% CI, 8.3–16.8); the HRdisease recurrence or death was 0.75 (95% CI, 0.59–0.96). Among patients with squamous cell carcinoma, the median DFS was 29.7 months (95% CI, 14.4 to not estimable) in the 155 patients who received nivolumab, compared with 11 months (95% CI, 7.6–17.8) in the 75 patients who received the placebo; the HRdisease recurrence or death was 0.61 (95% CI, 0.42–0.88).
   - HRs for disease recurrence or death were remarkably close between the 570 patients whose tumors expressed less than 1% of PD-L1 (HR, 0.73; 95% CI, 0.57–0.92) and the 129 patients whose tumors expressed 1% or more of PD-L1 (HR, 0.75; 95% CI, 0.45–1.24).
 - ...

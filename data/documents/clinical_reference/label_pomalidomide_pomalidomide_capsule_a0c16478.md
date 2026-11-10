@@ -64,24 +64,24 @@ Capsules: 1 mg, hard gelatin size 4 capsules, white opaque cap with 'Cipla' impr
 
 ## Contraindications
 
-**4.2 Hypersensitivity.** Pomalidomide capsule is contraindicated in patients who have demonstrated severe hypersensitivity (e.g., angioedema, anaphylaxis) to pomalidomide or any of the excipients [see Warnings and Precautions (), Description ()].
+**4.2 Hypersensitivity.** Pomalidomide capsule is contraindicated in patients who have demonstrated severe hypersensitivity (e.g., angioedema, anaphylaxis) to pomalidomide or any of the excipients [see Warnings and Precautions, Description].
 
 ## Warnings and Precautions
 
-**5.1 Embryo-Fetal Toxicity.** Pomalidomide is a thalidomide analogue and is contraindicated for use during pregnancy. Thalidomide is a known human teratogen that causes severe birth defects or embryo-fetal death [see Use in Specific Populations ()]. Pomalidomide capsule is only available through PS- Pomalidomide REMS [see Warnings and Precautions ()].
+**5.1 Embryo-Fetal Toxicity.** Pomalidomide is a thalidomide analogue and is contraindicated for use during pregnancy. Thalidomide is a known human teratogen that causes severe birth defects or embryo-fetal death [see Use in Specific Populations]. Pomalidomide capsule is only available through PS- Pomalidomide REMS [see Warnings and Precautions].
 Females of Reproductive Potential
 Females of reproductive potential must avoid pregnancy for at least 4 weeks before beginning pomalidomide capsule therapy, during therapy, during dose interruptions and for at least 4 weeks after completing therapy.
 Females must commit either to abstain continuously from heterosexual sexual intercourse or to use 2 methods of reliable birth control, beginning 4 weeks prior to initiating treatment with pomalidomide capsules, during therapy, during dose interruptions, and continuing for 4 weeks following discontinuation of pomalidomide capsule therapy.
-Two negative pregnancy tests must be obtained prior to initiating therapy. The first test should be performed within 10-14 days and the second test within 24 hours prior to prescribing pomalidomide capsule therapy and then weekly during the first month, then monthly thereafter in females with regular menstrual cycles, or every 2 weeks in females with irregular menstrual cycles [see Use in Specific Populations ()].
+Two negative pregnancy tests must be obtained prior to initiating therapy. The first test should be performed within 10-14 days and the second test within 24 hours prior to prescribing pomalidomide capsule therapy and then weekly during the first month, then monthly thereafter in females with regular menstrual cycles, or every 2 weeks in females with irregular menstrual cycles [see Use in Specific Populations].
 Males
-Pomalidomide is present in the semen of patients receiving the drug. Therefore, males must always use a latex or synthetic condom during any sexual contact with females of reproductive potential while taking pomalidomide capsules and for up to 4 weeks after discontinuing pomalidomide capsules, even if they have undergone a successful vasectomy. Male patients taking pomalidomide capsules must not donate sperm [see Use in Specific Populations ()].
+Pomalidomide is present in the semen of patients receiving the drug. Therefore, males must always use a latex or synthetic condom during any sexual contact with females of reproductive potential while taking pomalidomide capsules and for up to 4 weeks after discontinuing pomalidomide capsules, even if they have undergone a successful vasectomy. Male patients taking pomalidomide capsules must not donate sperm [see Use in Specific Populations].
 Blood Donation
 Patients must not donate blood during treatment with pomalidomide capsules and for 4 weeks following discontinuation of the drug because the blood might be given to a pregnant female patient whose fetus must not be exposed to pomalidomide.
 
-**5.2 PS-Pomalidomide REMS.** Because of the embryo-fetal risk [see Warnings and Precautions ()], pomalidomide capsule is available only through a restricted program under a Risk Evaluation and Mitigation Strategy (REMS), “PS-P omalidomide REMS”.
+**5.2 PS-Pomalidomide REMS.** Because of the embryo-fetal risk [see Warnings and Precautions], pomalidomide capsule is available only through a restricted program under a Risk Evaluation and Mitigation Strategy (REMS), “PS-P omalidomide REMS”.
 Required components of PS- Pomalidomide REMS include the following:
 Prescribers must be certified with PS- Pomalidomide REMS by enrolling and complying with the REMS requirements.
-Patients must sign a Patient-Physician Agreement Form and comply with the REMS requirements. In particular, female patients of reproductive potential who are not pregnant must comply with the pregnancy testing and contraception requirements [see Use in Specific Populations ()] and males must comply with contraception requirements [see Use in Specific Populations ()].
+Patients must sign a Patient-Physician Agreement Form and comply with the REMS requirements. In particular, female patients of reproductive potential who are not pregnant must comply with the pregnancy testing and contraception requirements [see Use in Specific Populations] and males must comply with contraception requirements [see Use in Specific Populations].
 Pharmacies must be certified with PS-P omalidomide REMS, must only dispense to patients who are authorized to receive pomalidomide capsules and comply with REMS requirements.
 Further information about PS- Pomalidomide REMS is available at www.PS-PomalidomideREMS.com or by telephone at 1-888-423-5436.
 
@@ -92,14 +92,14 @@ Patients with known risk factors, including prior thrombosis, may be at greater 
 
 **5.5 Hematologic Toxicity.** Multiple Myeloma
 In trials 1 and 2 in patients who received pomalidomide + Low-dose Dex, neutropenia was the most frequently reported Grade 3 or 4 adverse reaction, followed by anemia and thrombocytopenia. Neutropenia of any grade was reported in 51% of patients in both trials. The rate of Grade 3 or 4 neutropenia was 46%. The rate of febrile neutropenia was 8%.
-Monitor patients for hematologic toxicities, especially neutropenia. Monitor complete blood counts weekly for the first 8 weeks and monthly thereafter. Patients may require dose interruption and/or modification [see Dosage and Administration ()].
+Monitor patients for hematologic toxicities, especially neutropenia. Monitor complete blood counts weekly for the first 8 weeks and monthly thereafter. Patients may require dose interruption and/or modification [see Dosage and Administration].
 Kaposi Sarcoma
 In Trial 12-C-0047, hematologic toxicities were the most common (all grades and Grade 3 or 4) adverse reactions. Fifty percent of patients had Grade 3 or 4 neutropenia. Monitor patients for hematologic toxicities, especially decreased neutrophils. Monitor complete blood counts
 every 2 weeks for the first 12 weeks and monthly thereafter. Withhold, reduce the dose, or permanently discontinue pomalidomide capsules based on the severity of the reaction.
 
 **5.6 Hepatotoxicity.** Hepatic failure, including fatal cases, has occurred in patients treated with pomalidomide. Elevated levels of alanine aminotransferase and bilirubin have also been observed in patients treated with pomalidomide. Monitor liver function tests monthly. Stop pomalidomide capsules upon elevation of liver enzymes and evaluate. After return to baseline values, treatment at a lower dose may be considered.
 
-**5.7 Severe Cutaneous Reactions.** Severe cutaneous reactions including Stevens-Johnson syndrome (SJS), toxic epidermal necrolysis (TEN), and drug reaction with eosinophilia and systemic symptoms (DRESS) have been reported. DRESS may present with a cutaneous reaction (such as rash or exfoliative dermatitis), eosinophilia, fever, and/or lymphadenopathy with systemic complications such as hepatitis, nephritis, pneumonitis, myocarditis, and/or pericarditis. These reactions can be fatal. Consider pomalidomide capsules interruption or discontinuation for Grade 2 or 3 skin rash. Permanently discontinue pomalidomide capsules for Grade 4 rash, exfoliative or bullous rash, or for other severe cutaneous reactions such as SJS, TEN or DRESS [see Dosage and Administration ()].
+**5.7 Severe Cutaneous Reactions.** Severe cutaneous reactions including Stevens-Johnson syndrome (SJS), toxic epidermal necrolysis (TEN), and drug reaction with eosinophilia and systemic symptoms (DRESS) have been reported. DRESS may present with a cutaneous reaction (such as rash or exfoliative dermatitis), eosinophilia, fever, and/or lymphadenopathy with systemic complications such as hepatitis, nephritis, pneumonitis, myocarditis, and/or pericarditis. These reactions can be fatal. Consider pomalidomide capsules interruption or discontinuation for Grade 2 or 3 skin rash. Permanently discontinue pomalidomide capsules for Grade 4 rash, exfoliative or bullous rash, or for other severe cutaneous reactions such as SJS, TEN or DRESS [see Dosage and Administration].
 
 **5.8 Dizziness and Confusional State.** In trials 1 and 2 in patients who received pomalidomide + Low-dose Dex, 14% of patients experienced dizziness and 7% of patients experienced a confusional state; 1% of patients experienced Grade 3 or 4 dizziness, and 3% of patients experienced Grade 3 or 4 confusional state. Instruct patients to avoid situations where dizziness or confusional state may be a problem and not to take other medications that may cause dizziness or confusional state without adequate medical advice.
 
@@ -109,12 +109,12 @@ every 2 weeks for the first 12 weeks and monthly thereafter. Withhold, reduce th
 
 **5.11 Tumor Lysis Syndrome.** Tumor lysis syndrome (TLS) may occur in patients treated with pomalidomide. Patients at risk for TLS are those with high tumor burden prior to treatment. These patients should be monitored closely and appropriate precautions taken.
 
-**5.12 Hypersensitivity.** Hypersensitivity, including angioedema, anaphylaxis, and anaphylactic reactions to pomalidomide have been reported. Permanently discontinue pomalidomide capsules for angioedema or anaphylaxis [see Dosage and Administration ()].
+**5.12 Hypersensitivity.** Hypersensitivity, including angioedema, anaphylaxis, and anaphylactic reactions to pomalidomide have been reported. Permanently discontinue pomalidomide capsules for angioedema or anaphylaxis [see Dosage and Administration].
 
 ## Adverse Reactions
 
 The following clinically significant adverse reactions are described in detail in other labeling sections:
-• Embryo-Fetal Toxicity [see Warnings and Precautions (,)]
+• Embryo-Fetal Toxicity [see Warnings and Precautions]
 • Venous and Arterial Thromboembolism
 • Increased Mortality in Patients with Multiple Myeloma When Pembrolizumab Is Added to a Thalidomide Analogue and Dexamethasone
 • Hematologic Toxicity
@@ -129,20 +129,20 @@ The following clinically significant adverse reactions are described in detail i
 ## Drug Interactions
 
 **7.1 Drugs That Affect Pomalidomide Plasma Concentrations.** CYP1A2 inhibitors:
-In healthy subjects, co-administration of fluvoxamine, a strong CYP1A2 inhibitor, increased Cmax and AUC of pomalidomide by 24% and 125% respectively [see Clinical Pharmacology ()]. Increased pomalidomide exposure may increase the risk of exposure related toxicities. Avoid co-administration of strong CYP1A2 inhibitors (e.g. ciprofloxacin and fluvoxamine). If co-administration is unavoidable, reduce the pomalidomide capsule dose [see Dosage and Administration ()].
+In healthy subjects, co-administration of fluvoxamine, a strong CYP1A2 inhibitor, increased Cmax and AUC of pomalidomide by 24% and 125% respectively [see Clinical Pharmacology]. Increased pomalidomide exposure may increase the risk of exposure related toxicities. Avoid co-administration of strong CYP1A2 inhibitors (e.g. ciprofloxacin and fluvoxamine). If co-administration is unavoidable, reduce the pomalidomide capsule dose [see Dosage and Administration].
 
 ## Use in Specific Populations
 
-**8.8 Smoking Tobacco.** Cigarette smoking reduces pomalidomide AUC due to CYP1A2 induction. Advise patients that smoking may reduce the efficacy of pomalidomide [see Clinical Pharmacology ()].
+**8.8 Smoking Tobacco.** Cigarette smoking reduces pomalidomide AUC due to CYP1A2 induction. Advise patients that smoking may reduce the efficacy of pomalidomide [see Clinical Pharmacology].
 
 ## Use in Specific Populations > Pregnancy
 
-Pomalidomide capsule is contraindicated in females who are pregnant. Pomalidomide capsules can cause fetal harm when administered to a pregnant female [see Warnings and Precautions () and Use in Specific Populations ()]. Pomalidomide is a thalidomide analogue and is teratogenic in both rats and rabbits when administered during the period of organogenesis. If the patient becomes pregnant while taking this drug, the patient should be apprised of the potential risk to a fetus.
+Pomalidomide capsule is contraindicated in females who are pregnant. Pomalidomide capsules can cause fetal harm when administered to a pregnant female [see Warnings and Precautions and Use in Specific Populations]. Pomalidomide is a thalidomide analogue and is teratogenic in both rats and rabbits when administered during the period of organogenesis. If the patient becomes pregnant while taking this drug, the patient should be apprised of the potential risk to a fetus.
 
 Pregnancy Exposure Registry
 There is a pregnancy exposure registry that monitors pregnancy outcomes in females exposed to pomalidomide during pregnancy as well as female partners of male patients who are exposed to pomalidomide capsules. This registry is also used to understand the root cause for the pregnancy. Report any suspected fetal exposure to pomalidomide to the FDA via the MedWatch program at 1-800-FDA-1088 and also to the REMS Call Center at 1-888-423-5436.
 Risk Summary
-Based on the mechanism of action [see Clinical Pharmacology ()] and findings from animal studies, pomalidomide can cause embryo-fetal harm when administered to a pregnant female and is contraindicated during pregnancy [see Contraindications, and Warnings and Precautions ()].
+Based on the mechanism of action [see Clinical Pharmacology] and findings from animal studies, pomalidomide can cause embryo-fetal harm when administered to a pregnant female and is contraindicated during pregnancy [see Contraindications, and Warnings and Precautions].
 Pomalidomide is a thalidomide analogue. Thalidomide is a human teratogen, inducing a high frequency of severe and life-threatening birth defects such as amelia (absence of limbs), phocomelia (short limbs), hypoplasticity of the bones, absence of bones, external ear abnormalities (including anotia, micropinna, small or absent external auditory canals), facial palsy, eye abnormalities (anophthalmos, microphthalmos), and congenital heart defects. Alimentary tract, urinary tract, and genital malformations have also been documented, and mortality at or shortly after birth has been reported in about 40% of infants.
 Pomalidomide was teratogenic in both rats and rabbits when administered during the period of organogenesis. Pomalidomide crossed the placenta after administration to pregnant rabbits (see Data). If this drug is used during pregnancy or if the patient becomes pregnant while taking this drug, the patient should be apprised of the potential risk to a fetus.
 If pregnancy does occur during treatment, immediately discontinue the drug. Under these conditions, refer patient to an obstetrician/gynecologist experienced in reproductive toxicity for further evaluation and counseling. Report any suspected fetal exposure to pomalidomide to the FDA via the MedWatch program at 1-800-FDA-1088 and also to the REMS Call Center at 1-888-423-5436.
@@ -157,7 +157,7 @@ Following daily oral administration of pomalidomide from Gestation Day 7 through
 ## Use in Specific Populations > Pediatric Use
 
 The safety and effectiveness of pomalidomide have not been established in pediatric patients. The safety and effectiveness were assessed but not established in two open-label studies: a dose escalation study in 25 pediatric patients aged 5 to <17 with recurrent, progressive or refractory CNS tumors [NCT02415153] and a parallel-group study conducted in 47 pediatric patients aged 4 to <17 years with recurrent or progressive high-grade glioma, medulloblastoma, ependymoma, or diffuse intrinsic pontine glioma (DIPG) [NCT03257631]. No new safety signals were observed in pediatric patients across these studies.
-At the same dose by body surface area, pomalidomide exposure in 55 pediatric patients aged 4 to < 17 years old was within the range observed in adult patients with MM but higher than the exposure observed in adult patients with KS[see Clinical Pharmacology ()].
+At the same dose by body surface area, pomalidomide exposure in 55 pediatric patients aged 4 to < 17 years old was within the range observed in adult patients with MM but higher than the exposure observed in adult patients with KS[see Clinical Pharmacology].
 
 ## Use in Specific Populations > Geriatric Use
 
@@ -174,7 +174,7 @@ Hemodialysis can remove pomalidomide from circulation.
 
 Pomalidomide is a thalidomide analog. The chemical name is (RS)-4-Amino-2-(2,6-dioxo-piperidin-3-yl)-isoindoline-1,3-dione and it has the following chemical structure:
 The empirical formula for pomalidomide is C13H11N3O4 and the gram molecular weight is 273.24.
-Pomalidomide is a yellow to dark yellow powder. It has limited to low solubility into organic solvents and is practically insoluble in all pH solutions (about 0.01 mg/mL). Pomalidomide has a chiral carbon atom which exists as a racemic mixture of the R(+) and S(-) enantiomers.
+Pomalidomide is a yellow to dark yellow powder. It has limited to low solubility into organic solvents and is practically insoluble in all pH solutions (about 0.01 mg/mL). Pomalidomide has a chiral carbon atom which exists as a racemic mixture of the R(+) and S enantiomers.
 Pomalidomide capsule is available in 1-mg, 2-mg, 3-mg, and 4-mg capsules for oral administration. Each capsule contains pomalidomide as the active ingredient and the following inactive ingredients: croscarmellose sodium, maltodextrin, pregelatinized starch, and sodium stearyl fumarate. The 1-mg capsule shell contains gelatin, titanium dioxide, iron oxide yellow, and black ink. The 2-mg capsule shell contains gelatin, titanium dioxide, iron oxide yellow, iron oxide red, and black ink. The 3-mg capsule shell contains gelatin, titanium dioxide, FD&C blue 2, iron oxide yellow, black ink, and white ink. The 4-mg capsule shell contains gelatin, titanium dioxide, FD&C blue 2, black ink, and white ink. Black ink contains black iron oxide, potassium hydroxide, propylene glycol, and shellac. White ink contains potassium hydroxide, propylene glycol, shellac, and titanium dioxide.
 
 ## Clinical Pharmacology > Mechanism of Action

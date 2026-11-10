@@ -54,7 +54,7 @@ Lenalidomide-associated diarrhea was considered in the differential diagnosis; h
 
 MM is a malignant plasma cell neoplasm characterized by the clonal proliferation of plasma cells, typically producing monoclonal immunoglobulin or free light chains. This uncontrolled expansion often leads to skeletal destruction, anemia, hypercalcemia, and renal dysfunction. In our case, the diagnosis was confirmed by 50% marrow plasma cells, osteolytic lesions, and elevated free light chains.
 
-The standard therapeutic approach for transplant-eligible patients includes induction therapy with a triplet regimen comprising a proteasome inhibitor, immunomodulatory agent, and corticosteroid (e.g., VRD), followed by ASCT and maintenance therapy, most commonly with lenalidomide. Our patient achieved complete remission after VRD induction and ASCT, with undetectable MRD during follow-up. Daratumumab was not added to induction because it was not available in the treating center owing to limitations related to the ongoing situation in Syria. Although a daratumumab-containing regimen would have been preferred if accessible, VRD represented the most feasible induction strategy in this setting.
+The standard therapeutic approach for transplant-eligible patients includes induction therapy with a triplet regimen comprising a proteasome inhibitor, immunomodulatory agent, and corticosteroid (e.g. VRD), followed by ASCT and maintenance therapy, most commonly with lenalidomide. Our patient achieved complete remission after VRD induction and ASCT, with undetectable MRD during follow-up. Daratumumab was not added to induction because it was not available in the treating center owing to limitations related to the ongoing situation in Syria. Although a daratumumab-containing regimen would have been preferred if accessible, VRD represented the most feasible induction strategy in this setting.
 
 However, the unexpected development of persistent diarrhea and significant weight loss in the early posttransplant period prompted a thorough gastrointestinal workup. In transplant recipients, gastrointestinal symptoms are commonly attributed to infection, medication toxicity, or disease relapse. However, extensive infectious workup and reassessment of disease status excluded these possibilities. Endoscopic evaluation revealed villous atrophy consistent with Marsh 3A, along with increased intraepithelial lymphocytes—findings diagnostic of celiac disease.
 
@@ -64,7 +64,7 @@ The temporal association between ASCT and the onset of gastrointestinal symptoms
 
 Lenalidomide-associated diarrhea or enteropathy was also considered. This possibility could not be excluded definitively because lenalidomide was not withdrawn and subsequently reintroduced, and no formal drug rechallenge was performed. Nevertheless, the presence of characteristic duodenal villous atrophy, positive celiac serology, and prompt resolution of symptoms after initiation of a strict gluten-free diet favored celiac disease as the principal explanation. The absence of plasma cell infiltration and light-chain restriction in the duodenal biopsy, together with negative imaging and bone marrow findings, also argued against gastrointestinal myeloma relapse or extramedullary disease.
 
-Only a limited number of reports have described celiac disease after hematopoietic cell transplantation. One report described celiac disease diagnosed 2.5 years after ASCT in a patient with acute myeloid leukemia, while other publications have documented either coexistence of MM and celiac disease or changes in celiac disease activity after transplantation [–]. To our knowledge, the present case is among the earliest reported presentations of biopsy-confirmed celiac disease after ASCT in a patient with MM, with symptoms beginning 4 months after transplantation. This observation should, however, be interpreted cautiously because the absence of baseline serology prevents confirmation of new-onset disease.
+Only a limited number of reports have described celiac disease after hematopoietic cell transplantation. One report described celiac disease diagnosed 2.5 years after ASCT in a patient with acute myeloid leukemia, while other publications have documented either coexistence of MM and celiac disease or changes in celiac disease activity after transplantation. To our knowledge, the present case is among the earliest reported presentations of biopsy-confirmed celiac disease after ASCT in a patient with MM, with symptoms beginning 4 months after transplantation. This observation should, however, be interpreted cautiously because the absence of baseline serology prevents confirmation of new-onset disease.
 
 Published reports suggest that hematopoietic cell transplantation may have variable effects on celiac disease. In some cases, allogeneic transplantation has been followed by remission of preexisting celiac disease, possibly because of immune reconstitution. Conversely, de novo celiac disease has been described after allogeneic transplantation, particularly when stem cells were obtained from HLA-matched sibling donors with celiac disease. These contrasting observations indicate that transplantation may influence immune tolerance in different ways depending on host susceptibility, donor characteristics, conditioning, and posttransplant immune recovery. However, the mechanisms remain incompletely understood, particularly after autologous transplantation, where adoptive transfer of donor immune memory does not occur.
 
@@ -80,11 +80,4 @@ This case illustrates a rare but clinically relevant presentation of celiac dise
 
 ## Body
 
-Musleh, Mais, 
-
-Alswij, Mahmoud Alhamadeh, 
-
-Alhusein, Qossay, 
-Celiac Disease Emerging After ASCT in Multiple Myeloma: A Rare Diagnostic Intersection and Literature Review, 
-Case Reports in Hematology, 2026, 8921605, 5 pages, 2026. 
-10.1155/crh/8921605
+Musleh, Mais, Alswij, Mahmoud Alhamadeh, Alhusein, Qossay, Celiac Disease Emerging After ASCT in Multiple Myeloma: A Rare Diagnostic Intersection and Literature Review, Case Reports in Hematology, 2026, 8921605, 5 pages, 2026. 10.1155/crh/8921605

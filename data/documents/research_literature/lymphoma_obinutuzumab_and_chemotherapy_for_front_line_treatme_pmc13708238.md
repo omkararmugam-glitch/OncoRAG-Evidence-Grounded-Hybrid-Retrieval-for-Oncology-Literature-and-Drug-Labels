@@ -38,6 +38,6 @@ The main limitation of this study is the small sample size, which reduces statis
 
 ## Conclusions
 
-It is impossible to draw firm conclusions on the value of G and anti-CD20 maintenance therapy in FL gr.3B & FL/B-LCL from this small study. Still, our results suggest that patients with low-risk disease (i.e., IPI 0–2 or FLIPI 0–2) receiving G-chemotherapy combinations followed by G maintenance have excellent outcomes. Additional studies are needed to define optimal therapeutic approaches for those with high-risk disease.
+It is impossible to draw firm conclusions on the value of G and anti-CD20 maintenance therapy in FL gr.3B & FL/B-LCL from this small study. Still, our results suggest that patients with low-risk disease (i.e. IPI 0–2 or FLIPI 0–2) receiving G-chemotherapy combinations followed by G maintenance have excellent outcomes. Additional studies are needed to define optimal therapeutic approaches for those with high-risk disease.
 
 Our data suggest that FL gr.3B & FL/B-LCL is clinically more similar to DLBCL than to indolent FL. However, due to discrepant results of different studies, in order to elucidate the clinical importance of the distinction between FL gr.3A and 3B and define optimal therapeutic approaches for the latter group, larger, international efforts are needed. Due to the scarcity of the entity, prospective clinical studies are probably unrealistic. Establishing an international registry seems to be the best approach, but it would have to be coupled with a comprehensive pathological review of biopsy samples.

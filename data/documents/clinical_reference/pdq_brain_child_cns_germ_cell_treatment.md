@@ -120,7 +120,7 @@ NGGCTs can consist of one malignant NGGCT type or contain multiple elements of G
 
 Recurrent variants in KIT, genes in the MAPK pathway, and genes in the PI3K/mTOR signaling pathway have been identified in CNS GCTs.
 
-In a retrospective analysis of 82 children and adults with CNS GCTs, chromosome 12p gain was the most frequent copy number alteration. 12p gain was more frequent in NGGCTs (20 of 40, 50%) than germinomas (5 of 42, 12%). 12p gain was associated with worse survival in patients with NGGCTs (10-year overall survival rate, 47% for patients with 12p gain vs. 90% without; P =.02).
+In a retrospective analysis of 82 children and adults with CNS GCTs, chromosome 12p gain was the most frequent copy number alteration. 12p gain was more frequent in NGGCTs (20 of 40, 50%) than germinomas (5 of 42, 12%). 12p gain was associated with worse survival in patients with NGGCTs (10-year overall survival rate, 47% for patients with 12p gain vs. 90% without; P = .02).
 
 Global hypomethylation that mirrors primordial germ cells in early development has also been observed in CNS GCTs.
 

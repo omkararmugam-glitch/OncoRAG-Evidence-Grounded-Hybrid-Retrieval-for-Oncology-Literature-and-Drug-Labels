@@ -46,7 +46,7 @@ Graves disease is the most common cause of hyperthyroidism, and approximately 50
 
 While RAI is an established therapy for Graves disease and moderate- to high-risk thyroid carcinoma, it has been implicated in the development of de novo Graves ophthalmopathy. The postulated mechanism is the autoimmune production of TRAb against thyroid antigen released following thyroid tissue destruction after RAI exposure. TRAb titers are strongly positively correlated with increased CAS and severity of Graves ophthalmopathy. In our patient, despite the lack of RAI uptake on her postablation whole body scan, we speculate that there was a small volume of overflow of thyroid antigens from her PTC metastases following RAI treatment, leading to the development of TRAb almost 2 decades following total thyroidectomy.
 
-The role of TRAb in stimulating the growth of metastatic thyroid cancer remains uncertain. Current guidelines recommend TSH suppression in patients with high-risk thyroid cancer  as TSH causes thyroid hyperplasia via increasing the production of intracellular cAMP. In Graves disease, TRAb causes thyroid hyperplasia via a similar mechanism. In vitro studies of thyroid carcinoma have shown that IgG from the serum of a patient with TRAb increased the concentration of cancer tissue cAMP, suggesting TRAb may also be implicated in the growth of thyroid carcinoma. Toda et al  have suggested testing for TRAb in patients with progressive metastatic thyroid carcinoma despite suppressive TSH therapy. However, there are currently no targeted TRAb-lowering therapies available.
+The role of TRAb in stimulating the growth of metastatic thyroid cancer remains uncertain. Current guidelines recommend TSH suppression in patients with high-risk thyroid cancer as TSH causes thyroid hyperplasia via increasing the production of intracellular cAMP. In Graves disease, TRAb causes thyroid hyperplasia via a similar mechanism. In vitro studies of thyroid carcinoma have shown that IgG from the serum of a patient with TRAb increased the concentration of cancer tissue cAMP, suggesting TRAb may also be implicated in the growth of thyroid carcinoma. Toda et al have suggested testing for TRAb in patients with progressive metastatic thyroid carcinoma despite suppressive TSH therapy. However, there are currently no targeted TRAb-lowering therapies available.
 
 To identify further comparable cases, a literature review was conducted using OVID-Medline from the date of inception until August 2024, using the search terms “thyroid carcinoma,” “Graves disease,” and “thyroidectomy.” An updated bridging review was performed in March 2025. This yielded 16 case reports of patients who developed TRAb positivity following total thyroidectomy for thyroid cancer. Of these, 8 cases were PTC and 8 follicular. The median age at thyroid cancer diagnosis was 54.5 years (interquartile range 49-57.5). TRAb positivity emerged a median of 6 years after thyroidectomy (range: 3 months to 10 years) and a median of 4 years after the last RAI treatment (range: 2 weeks to 10 years). Metastatic lesions varied with regard to iodine avidity, with thyroid eye disease also variably present across cases. Importantly, clinical thyrotoxicosis was observed exclusively in patients with iodine-avid metastatic disease, likely due to TRAb interacting with the functioning TSH receptor on metastatic thyroid tissue. Management of thyrotoxicosis typically involved further RAI treatment, supplemented by antithyroid medications in some cases. In contrast, our patient had no iodine-avid metastases and did not exhibit clinical features of thyrotoxicosis. We hypothesize this to be due to a defect in the activation of the TSH receptor no longer engaging the sodium-iodine symporter. provides a comprehensive summary of the individual cases.
 
@@ -54,26 +54,18 @@ Our case, alongside existing literature, demonstrates that Graves disease can de
 
 ## Contributors
 
-All authors made individual contributions to authorship. M.H., N.L., and L.S.C. were involved in the writing of the manuscript, literature review, and figure and table generation. J.D.Z., M.G., and L.H.L. were involved in the diagnosis and management of this patient and writing and providing expertise and guidance to the manuscript.
+All authors made individual contributions to authorship. M.H. N.L. and L.S.C. were involved in the writing of the manuscript, literature review, and figure and table generation. J.D.Z. M.G. and L.H.L. were involved in the diagnosis and management of this patient and writing and providing expertise and guidance to the manuscript.
 
 ## Contributor Information
 
-Maria Hormiz, 
-Department of Endocrinology, Austin Health, Melbourne, VIC 3084, Australia.
+Maria Hormiz, Department of Endocrinology, Austin Health, Melbourne, VIC 3084, Australia.
 
-Lochlan Sydenham-Clarke, 
-Department of Endocrinology, Austin Health, Melbourne, VIC 3084, Australia.
+Lochlan Sydenham-Clarke, Department of Endocrinology, Austin Health, Melbourne, VIC 3084, Australia.
 
-Noor Lammoza, 
-Department of General Medicine, Alfred Health, Melbourne, VIC 3004, Australia.
+Noor Lammoza, Department of General Medicine, Alfred Health, Melbourne, VIC 3004, Australia.
 
-Jeffrey D Zajac, 
-Department of Endocrinology, Austin Health, Melbourne, VIC 3084, Australia; 
-Department of Medicine, Melbourne Medical School, University of Melbourne, Melbourne, VIC 3010, Australia.
+Jeffrey D Zajac, Department of Endocrinology, Austin Health, Melbourne, VIC 3084, Australia; Department of Medicine, Melbourne Medical School, University of Melbourne, Melbourne, VIC 3010, Australia.
 
-Mathis Grossmann, 
-Department of Endocrinology, Austin Health, Melbourne, VIC 3084, Australia; 
-Department of Medicine, Melbourne Medical School, University of Melbourne, Melbourne, VIC 3010, Australia.
+Mathis Grossmann, Department of Endocrinology, Austin Health, Melbourne, VIC 3084, Australia; Department of Medicine, Melbourne Medical School, University of Melbourne, Melbourne, VIC 3010, Australia.
 
-Lik Hui Lau, 
-Department of Endocrinology, Northern Health, Melbourne, VIC 3076, Australia.
+Lik Hui Lau, Department of Endocrinology, Northern Health, Melbourne, VIC 3076, Australia.

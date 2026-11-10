@@ -39,14 +39,14 @@ Limitations of Use: ICLUSIG is not indicated and is not recommended for the trea
 ## Dosage and Administration
 
 Newly Diagnosed Ph+ ALL
-The recommended starting dosage of ICLUSIG in combination with chemotherapy is 30 mg orally once daily with a reduction to 15 mg orally once daily upon achievement of MRD-negative (≤0.01% BCR::ABL1/ABL1) CR at the end of induction. Continue ICLUSIG in combination with chemotherapy for up to 20 cycles until loss of response or unacceptable toxicity.
+The recommended starting dosage of ICLUSIG in combination with chemotherapy is 30 mg orally once daily with a reduction to 15 mg orally once daily upon achievement of MRD-negative (≤0.01% BCR: ABL1/ABL1) CR at the end of induction. Continue ICLUSIG in combination with chemotherapy for up to 20 cycles until loss of response or unacceptable toxicity.
 For a description of dosing of agents administered in combination with ICLUSIG,.
 Monotherapy for Ph+ ALL for Whom No Other Kinase Inhibitors Are Indicated or T315I-positive Ph+ ALL
 The optimal dose of ICLUSIG has not been identified.
 The recommended starting dosage of ICLUSIG is 45 mg orally once daily. Continue ICLUSIG until loss of response or unacceptable toxicity.
 Consider discontinuing ICLUSIG if response has not occurred by 3 months.
 CP-CML
-The recommended starting dosage of ICLUSIG is 45 mg orally once daily with a reduction to 15 mg orally once daily upon achievement of ≤1% BCR::ABL1IS. Patients with loss of response can re-escalate the dose of ICLUSIG to a previously tolerated dosage of 30 mg or 45 mg orally once daily. Continue ICLUSIG until loss of response at the re-escalated dose or unacceptable toxicity.
+The recommended starting dosage of ICLUSIG is 45 mg orally once daily with a reduction to 15 mg orally once daily upon achievement of ≤1% BCR: ABL1IS. Patients with loss of response can re-escalate the dose of ICLUSIG to a previously tolerated dosage of 30 mg or 45 mg orally once daily. Continue ICLUSIG until loss of response at the re-escalated dose or unacceptable toxicity.
 Consider discontinuing ICLUSIG if hematologic response has not occurred by 3 months.
 
 AP-CML and BP-CML

@@ -14,7 +14,7 @@
 Embryo-Fetal Toxicity
 Pomalidomide is contraindicated in pregnancy. Pomalidomide is a thalidomide analogue. Thalidomide is a known human teratogen that causes severe birth defects or embryo-fetal death. In females of reproductive potential, obtain 2 negative pregnancy tests before starting pomalidomide treatment.
 Females of reproductive potential must use 2 forms of contraception or continuously abstain from heterosexual sex during and for 4 weeks after stopping pomalidomide treatment.
-Pomalidomide is only available through a restricted distribution program called PS-Pomalidomide REMS []. Information about PS-Pomalidomide REMS is available at www.PS-PomalidomideREMS.com or by calling the REMS Call Center at 1-888-423-5436. Venous and Arterial Thromboembolism
+Pomalidomide is only available through a restricted distribution program called PS-Pomalidomide REMS. Information about PS-Pomalidomide REMS is available at www.PS-PomalidomideREMS.com or by calling the REMS Call Center at 1-888-423-5436. Venous and Arterial Thromboembolism
 Deep venous thrombosis (DVT), pulmonary embolism (PE), myocardial infarction, and stroke occur in patients with multiple myeloma treated with pomalidomide. Prophylactic antithrombotic measures were employed in clinical trials. Thromboprophylaxis is recommended, and the choice of regimen should be based on assessment of the patient's underlying risk factors.
 
 ## Indications and Usage

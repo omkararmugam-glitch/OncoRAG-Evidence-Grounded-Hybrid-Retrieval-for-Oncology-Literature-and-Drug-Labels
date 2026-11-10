@@ -56,7 +56,7 @@ Management consists primarily of systemic therapy directed at the underlying mul
 
 Pleural effusion occurs in approximately 6% of multiple myeloma cases, typically secondary to renal failure, congestive heart failure (often from amyloidosis), or pulmonary embolism. Myelomatous pleural effusions, caused by direct invasion of the pleura by plasma cells, are extremely rare, representing less than 1% of cases.
 
-Pleural involvement may result from direct extension of adjacent plasmacytomas (bone, subcutaneous, or cutaneous), or from implantation of neoplastic plasma cells within the pleura. Diagnosis is confirmed by identifying monoclonal plasma cells in pleural fluid  or tissue biopsy.
+Pleural involvement may result from direct extension of adjacent plasmacytomas (bone, subcutaneous, or cutaneous), or from implantation of neoplastic plasma cells within the pleura. Diagnosis is confirmed by identifying monoclonal plasma cells in pleural fluid or tissue biopsy.
 
 Reported cases of pleural involvement by multiple myeloma most commonly occur in patients with advanced or relapsed disease and typically present with dyspnea, chest pain, cough, and pleural effusion. However, the presence of a large pleural mass associated with rib destruction and histological confirmation on pleural biopsy further illustrates the diverse patterns of pleural involvement that may be encountered in extramedullary disease.
 Treatment remains non-standardized but may include thoracentesis, pleurodesis, systemic and intrapleural chemotherapy, or chest drainage.

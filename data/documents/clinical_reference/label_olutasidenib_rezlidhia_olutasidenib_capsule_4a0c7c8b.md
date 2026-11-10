@@ -162,7 +162,7 @@ Carcinogenicity studies have not been conducted with olutasidenib. Olutasidenib 
 
 ## Patient Counseling Information
 
-Advise the patient to read the FDA-approved patient labeling ().
+Advise the patient to read the FDA-approved patient labeling.
 Differentiation Syndrome
 Advise patients of the risks of developing differentiation syndrome as early as 1 day after start of therapy and up to 18 months on treatment. Ask patients to immediately report any symptoms suggestive of differentiation syndrome, such as fever, cough or difficulty breathing, decreased urinary output, low blood pressure, weight gain, or swelling of their arms or legs, to their healthcare provider for further evaluation.
 Hepatotoxicity

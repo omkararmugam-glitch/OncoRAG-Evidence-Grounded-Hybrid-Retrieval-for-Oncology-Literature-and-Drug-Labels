@@ -30,7 +30,7 @@ If a planned dose of SARCLISA is missed, administer the dose as soon as possible
 
 Recommended Premedications
 Administer the following premedications prior to SARCLISA infusion to reduce the risk and severity of infusion-related reactions:
-When administered in combination with SARCLISA and pomalidomide: Dexamethasone 40 mg orally or intravenously (or 20 mg orally or intravenously for patients ≥75 years of age). When administered in combination with SARCLISA and carfilzomib: Dexamethasone 20 mg (intravenously on the days of SARCLISA and/or carfilzomib infusions, orally on day 22 in cycle 2 and beyond, and orally on day 23 in all cycles).When administered in combination with SARCLISA, bortezomib, and lenalidomide: Dexamethasone 20 mg (intravenously on the days of SARCLISA infusions, orally on the other days).
+When administered in combination with SARCLISA and pomalidomide: Dexamethasone 40 mg orally or intravenously (or 20 mg orally or intravenously for patients ≥75 years of age). When administered in combination with SARCLISA and carfilzomib: Dexamethasone 20 mg (intravenously on the days of SARCLISA and/or carfilzomib infusions, orally on day 22 in cycle 2 and beyond, and orally on day 23 in all cycles). When administered in combination with SARCLISA, bortezomib, and lenalidomide: Dexamethasone 20 mg (intravenously on the days of SARCLISA infusions, orally on the other days).
 Acetaminophen 650 mg to 1,000 mg orally (or equivalent).
 H2 antagonist
 Diphenhydramine 25 mg to 50 mg orally or intravenously (or equivalent). The intravenous route is preferred for at least the first 4 infusions.

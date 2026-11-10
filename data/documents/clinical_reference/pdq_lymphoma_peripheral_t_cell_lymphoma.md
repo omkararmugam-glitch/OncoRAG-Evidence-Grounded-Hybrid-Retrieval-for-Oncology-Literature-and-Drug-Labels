@@ -181,7 +181,7 @@ Anaplastic large cell lymphoma (ALCL) is a peripheral T-cell lymphoma associated
 - A retrospective review of 84 patients with ALK-negative ALCL suggested a survival benefit with autologous SCT. This hypothesis requires confirmation in a randomized prospective trial.(Level of evidence C3)
 - A retrospective study included 182 patients with relapsed or refractory ALCL (23% ALK-positive, 21% ALK-negative, and 56% ALK-unknown) who underwent allogeneic SCT.
   - The 5-year PFS rate was 41% (95% CI, 34%–49%), and the 5-year OS rate was 41% (95% CI, 49%–64%).(Level of evidence C3)
-  - On multivariate analysis, African American race (HR, 2.7; 95% CI, 1.6–4.8; P <.001) and refractory disease at time of allogeneic SCT (HR, 3.2; 95% CI, 1.6–6.2; P <.001) were predictive factors for inferior OS.
+  - On multivariate analysis, African American race (HR, 2.7; 95% CI, 1.6–4.8; P < .001) and refractory disease at time of allogeneic SCT (HR, 3.2; 95% CI, 1.6–6.2; P < .001) were predictive factors for inferior OS.
   - Despite ALK positivity being a favorable prognostic factor, outcomes after allogeneic SCT in this study did not vary significantly according to ALK status.
 
 ALCL in children is usually characterized by systemic and cutaneous disease and has high response rates and good OS with doxorubicin-based combination chemotherapy. The ALK inhibitor crizotinib has been combined with chemotherapy for previously untreated pediatric patients, and crizotinib has been used to control disease in multiply relapsed pediatric patients. Crizotinib is associated with a high risk (around 25%) of thromboembolism, especially pulmonary embolism, and prophylaxis is recommended. There are no reports supporting the use of crizotinib in adults.
@@ -311,8 +311,8 @@ HSTCL is treated with induction chemotherapy and stem cell transplant (SCT) cons
 Evidence (induction chemotherapy and SCT consolidation):
 
 - A meta-analysis of 118 patients with HSTCL compared CHOP (cyclophosphamide, doxorubicin, vincristine, and prednisone) and CHOP-like induction regimens.
-  - Non–CHOP-based regimens (containing cytarabine, etoposide, and/or platinum-based treatment) were associated with improved outcomes, including an overall response rate of 82% versus 52% (P =.006) and a median overall survival (OS) of 36.5 months versus 18 months (P =.00014).
-  - Consolidation with allogeneic SCT was associated with an improved median OS of 33 months, versus 27 months (P =.016) for autologous SCT.(Level of evidence C3)
+  - Non–CHOP-based regimens (containing cytarabine, etoposide, and/or platinum-based treatment) were associated with improved outcomes, including an overall response rate of 82% versus 52% (P = .006) and a median overall survival (OS) of 36.5 months versus 18 months (P = .00014).
+  - Consolidation with allogeneic SCT was associated with an improved median OS of 33 months, versus 27 months (P = .016) for autologous SCT.(Level of evidence C3)
 
 The use of ICE (ifosfamide, carboplatin, and etoposide) or IVAC (ifosfamide, etoposide, and high-dose cytarabine) has resulted in improved responses when compared with CHOP in other smaller studies as well.(Level of evidence D) Given the inadequate responses to CHOP or CHOP-like regimens, many clinicians are using ICE chemotherapy as front-line induction therapy, followed by consolidative allogeneic SCT for patients achieving a first remission. However, the efficacy of this approach is undetermined.
 

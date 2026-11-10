@@ -136,14 +136,14 @@ Fatal adverse reactions in patients who received oxaliplatin in the combination 
 Thromboembolic events occurred in 6% (grade 3 to 4, 1.2%) of patients in the oxaliplatin arm.
 Grade 3 or 4 adverse reactions occurred in 70% of patients in the oxaliplatin arm. Grade 3 to 4 gastrointestinal bleeding occurred in 0.2% of patients. Febrile neutropenia occurred in 0.7% and documented infection with concomitant grade 3 to 4 neutropenia occurred in 1.1%.
 Discontinuation due to an adverse reaction occurred in 15% of the patients in the oxaliplatin arm.
-,, and summarize the adverse reactions reported in patients with colon cancer receiving adjuvant treatment.
+, and summarize the adverse reactions reported in patients with colon cancer receiving adjuvant treatment.
 In females, the following grade 3 to 4 adverse reactions were more frequent: diarrhea, fatigue, neutropenia, nausea, and vomiting.
 In patients greater than or equal to 65 years old, the incidence of grade 3 to 4 diarrhea and neutropenia was higher than in younger adults.
 Clinically relevant adverse reactions were reported in greater than or equal to 2% and less than 5% of the patients in the oxaliplatin arm (listed in decreasing order of frequency) were pain, leukopenia, weight loss, and cough.
 
 Previously Untreated Advanced Colorectal Cancer
 The safety of oxaliplatin in combination with fluorouracil (FU)/leucovorin (LV) was evaluated in a randomized trial of patients with previously untreated advanced colorectal cancer. The adverse reaction profile in this trial was similar to that seen in other trials.
-,, and summarize the adverse reactions reported in the previously untreated advanced colorectal cancer trial.
+, and summarize the adverse reactions reported in the previously untreated advanced colorectal cancer trial.
 Clinically relevant adverse reactions that occurred in greater than or equal to 2% and less than 5% of the patients in the oxaliplatin and fluorouracil/leucovorin combination arm (listed in decreasing order of frequency) were: metabolic, pneumonitis, catheter infection, vertigo, prothrombin time, pulmonary, rectal bleeding, dysuria, nail changes, chest pain, rectal pain, syncope, hypertension, hypoxia, unknown infection, bone pain, pigmentation changes, and urticaria.
 
 Previously Treated Advanced Colorectal Cancer
@@ -151,7 +151,7 @@ The safety of oxaliplatin in combination with fluorouracil (FU)/leucovorin (LV) 
 Three patients who received oxaliplatin in the combination arm experienced fatal adverse reactions: gastrointestinal bleeding and dehydration.
 Grade 3 and 4 neutropenia were reported in 27% and 17% of patients, respectively, in the oxaliplatin with fluorouracil/leucovorin combination arm. Grade 3 to 4 increased serum creatinine occurred in 1% of patients in the oxaliplatin with combination fluorouracil/leucovorin arm.
 Thirteen percent of patients in the oxaliplatin with fluorouracil/leucovorin combination arm discontinued treatment; the most frequent reasons were gastrointestinal adverse reactions, hematologic adverse reactions and neuropathies.
-,, and summarize the adverse reactions reported in the previously treated advanced colorectal cancer trial.
+, and summarize the adverse reactions reported in the previously treated advanced colorectal cancer trial.
 Clinically relevant adverse reactions in greater than or equal to 2% and less than 5% of the patients in the oxaliplatin and fluorouracil/leucovorin combination arm (listed in decreasing order of frequency) were: anxiety, myalgia, erythematous rash, increased sweating, conjunctivitis, weight decrease, dry mouth, rectal hemorrhage, depression, ataxia, ascites, hemorrhoids, muscle weakness, nervousness, tachycardia, abnormal micturition frequency, dry skin, pruritus, hemoptysis, purpura, vaginal hemorrhage, melena, somnolence, pneumonia, proctitis, involuntary muscle contractions, intestinal obstruction, gingivitis, tenesmus, hot flashes, enlarged abdomen, and urinary incontinence.
 
 Additional Adverse Reactions

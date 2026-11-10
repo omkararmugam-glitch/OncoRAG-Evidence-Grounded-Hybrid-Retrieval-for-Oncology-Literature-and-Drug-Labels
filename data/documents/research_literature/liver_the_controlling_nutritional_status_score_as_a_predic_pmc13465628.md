@@ -14,7 +14,7 @@ Keywords: hepatectomy, hepatocellular carcinoma, lung metastasis, Controlling Nu
 
 ## Introduction
 
-Hepatocellular carcinoma (HCC) is a common form of liver cancer in many countries with an increasing incidence  and is the third leading cause of cancer-related mortality worldwide. Current treatment for HCC is recommended using multimodal and high-intensity strategies such as local therapy, including surgical resection, ablation, and intra-arterial therapy, together with immunotherapy-based systemic therapy. Although hepatectomy is a potentially curative treatment for HCC, it is associated with a high rate of postoperative recurrence and metastasis.
+Hepatocellular carcinoma (HCC) is a common form of liver cancer in many countries with an increasing incidence and is the third leading cause of cancer-related mortality worldwide. Current treatment for HCC is recommended using multimodal and high-intensity strategies such as local therapy, including surgical resection, ablation, and intra-arterial therapy, together with immunotherapy-based systemic therapy. Although hepatectomy is a potentially curative treatment for HCC, it is associated with a high rate of postoperative recurrence and metastasis.
 
 Lung metastasis (LM) is the most common type of extrahepatic metastasis, possibly because the circulatory pressure in the lungs is lower than that in other body areas, which may lead to the accumulation of liver cancer cells and occurrence of lung metastasis. The treatment of LM remains controversial, with a 5-year overall survival (OS) rate of only 2.5% for synchronous HCC with LM. Therefore, LM is a poor prognostic factor in patients with HCC.
 

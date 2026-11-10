@@ -194,8 +194,8 @@ Dosing and Storage Instructions
 Advise patients not to chew, split, or crush the tablets but swallow whole with a cup of water.
 Instruct patients that if they miss a dose or vomit after a dose of IDHIFA, to take it as soon as possible on the same day and return to normal schedule the following day. Advise patients not to take 2 doses to make up for the missed dose.
 Keep IDHIFA in the original container. Keep the container tightly closed with desiccant canister inside to protect the tablets from moisture.
-Marketed by: Bristol-Myers Squibb CompanyPrinceton, NJ 08543 USA
-Licensed from:Servier Pharmaceuticals LLCBoston, MA 02210
+Marketed by: Bristol-Myers Squibb Company Princeton, NJ 08543 USA
+Licensed from: Servier Pharmaceuticals LLC Boston, MA 02210
 Trademarks are the property of their respective owners.
 IDHIFA is a trademark of Celgene Corporation, a Bristol Myers Squibb company.
 Pat.

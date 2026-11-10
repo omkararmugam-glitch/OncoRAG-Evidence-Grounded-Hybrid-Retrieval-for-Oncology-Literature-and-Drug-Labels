@@ -84,7 +84,7 @@ LYTENAVA is supplied in a single-dose vial designed to deliver 0.05 mL of 25 mg/
 
 ## Clinical Pharmacology > Mechanism of Action
 
-Bevacizumab is a human vascular endothelial growth factor (VEGF) inhibitor. Bevacizumab binds VEGF and prevents the interaction of VEGF to its receptors (Flt-1 and KDR) on the surface of endothelial cells.LYTENAVA binds to all isoforms of VEGF-A, thereby preventing interaction with receptors VEGFR-1 and VEGFR-2. By inhibiting VEGF-A, LYTENAVA suppresses endothelial cell proliferation, neovascularization, and vascular permeability. Inhibition of such activity targets a pathophysiologic process that contributes to vision loss.
+Bevacizumab is a human vascular endothelial growth factor (VEGF) inhibitor. Bevacizumab binds VEGF and prevents the interaction of VEGF to its receptors (Flt-1 and KDR) on the surface of endothelial cells. LYTENAVA binds to all isoforms of VEGF-A, thereby preventing interaction with receptors VEGFR-1 and VEGFR-2. By inhibiting VEGF-A, LYTENAVA suppresses endothelial cell proliferation, neovascularization, and vascular permeability. Inhibition of such activity targets a pathophysiologic process that contributes to vision loss.
 
 ## Clinical Pharmacology > Pharmacodynamics
 

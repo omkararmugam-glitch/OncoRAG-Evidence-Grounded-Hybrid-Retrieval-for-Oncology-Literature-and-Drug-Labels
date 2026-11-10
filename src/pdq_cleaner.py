@@ -194,7 +194,10 @@ def clean_inline(raw: str) -> str:
     text = text.replace(_CITE, "")
     text = re.sub(r"\x00LOE:(.*?)\x00", r"(\1)", text)
     text = _WS_RE.sub(" ", text.replace("\n", " "))
-    text = re.sub(r"\s+([,.;:)])", r"\1", text)
+    # A period is stray punctuation only when no digit follows it. Without
+    # the lookahead this turns the statistic "P = .03" into "P =.03" - a
+    # form no journal prints, and one token where there were two.
+    text = re.sub(r"\s+([,;:)]|\.(?!\d))", r"\1", text)
     text = re.sub(r"\(\s+", "(", text)
     return text.strip()
 

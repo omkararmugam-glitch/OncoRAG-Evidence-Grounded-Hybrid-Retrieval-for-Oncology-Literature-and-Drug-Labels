@@ -29,8 +29,8 @@ Younger children with chordomas appear to have a worse outlook than older patien
   - Most of the chordomas were located at the skull base (72.5%).
   - The OS rates were 66.6% at 5 years and 58.6% at 10 years.
   - The PFS rates were 55.7% at 5 years and 52% at 10 years.
-  - Total resection correlated with a better outcome (log-rank P =.04 for OS and PFS).
-  - Loss of BAF47 immunoexpression appeared to be a significant independent adverse prognostic factor (P =.033 for PFS).
+  - Total resection correlated with a better outcome (log-rank P = .04 for OS and PFS).
+  - Loss of BAF47 immunoexpression appeared to be a significant independent adverse prognostic factor (P = .033 for PFS).
 - A retrospective analysis identified seven children with poorly differentiated chordomas.(Level of evidence C1)Inactivation of the SMARCB1 gene is common in poorly differentiated chordomas of childhood, and it is associated with a poor prognosis.
   - The median survival of these patients was 9 months.
   - All poorly differentiated chordomas showed loss of SMARCB1 expression by immunohistochemistry. Copy number profiles were derived from intensity measures of the methylation probes and indicated 22q losses affecting the SMARCB1 region in all poorly differentiated chordomas.
@@ -38,7 +38,7 @@ Younger children with chordomas appear to have a worse outlook than older patien
   - Pathogenic variants in cancer predisposition genes were identified in 9 of the 24 patients (38%).
   - Germline pathogenic variants in CHEK2 were found in three patients. Six patients had germline pathogenic variants in other genes, one each in BRCA2, RET, FANCA, RAD51C, FH, and BAP1.
 - A retrospective study analyzed whole-exome and mitochondrial DNA genome sequencing of 29 chordomas from 23 pediatric patients. The findings were compared with the results of whole-genome sequencing of chordomas from 80 adult patients.
-  - In the pediatric chordoma cohort, 81% of the somatic mitochondrial DNA variants were observed in NADH complex genes, which are significantly enriched compared with the rest of the mitochondrial DNA genes (P =.001).
+  - In the pediatric chordoma cohort, 81% of the somatic mitochondrial DNA variants were observed in NADH complex genes, which are significantly enriched compared with the rest of the mitochondrial DNA genes (P = .001).
 
 ## Special Considerations for the Treatment of Children With Cancer
 
@@ -90,7 +90,7 @@ Evidence (surgery and/or radiation therapy):
 - In a retrospective study of 20 children with skull-based chordomas, the median age at diagnosis was 12 years. The most common presenting symptoms were diplopia, headache, and swallowing difficulties. Five patients had locally recurrent tumors. Twelve patients underwent surgery with an endoscopic endonasal approach alone, and eight patients underwent other procedures. All but two patients received radiation therapy. Fourteen patients had gross-total resections, ten of whom developed surgical complications.
   - No differences in recurrence rates were seen between patients who presented with a new diagnosis and patients who had recurrent disease or between patients who underwent a gross-total resection and patients who underwent a near-total resection.
   - Of patients who received postoperative radiation therapy, none had a recurrence.
-  - Comparatively, of the 11 patients who either did not receive radiation therapy or were treated preoperatively, 4 had a recurrence (P =.09).
+  - Comparatively, of the 11 patients who either did not receive radiation therapy or were treated preoperatively, 4 had a recurrence (P = .09).
   - Three patients developed distant metastases, and three patients died of disease.
   - A high Ki-67 index was more prevalent among patients with dedifferentiated chordomas. Two of the three patients who died had an elevated Ki-67 index.
 - Pediatric patients with base-of-skull chordomas were treated with proton-beam therapy or a combined proton/photon approach (proton-based; most received 80% proton/20% photon) at the Massachusetts General Hospital from 1981 to 2021. Of 204 patients, the median age at diagnosis was 11.1 years (range, 1–21 years).

@@ -129,7 +129,7 @@ In female rats, daily intraperitoneal treatment with lomustine for 2 weeks prior
 
 ## Patient Counseling Information
 
-Myelosuppression Advise patients that periodic assessment of their blood counts are required. Advise patients to contact their healthcare provider for new onset of bleeding or fever or symptoms of infection. Overdosage Advise patients that toxicity including fatal toxicity occurs with lomustine overdosage.Advise patients to take lomustine as directed:
+Myelosuppression Advise patients that periodic assessment of their blood counts are required. Advise patients to contact their healthcare provider for new onset of bleeding or fever or symptoms of infection. Overdosage Advise patients that toxicity including fatal toxicity occurs with lomustine overdosage. Advise patients to take lomustine as directed:
 Lomustine is taken as a single oral dose that will not be repeated for at least 6 weeks.
 Use of the recommended dose at less than 6 week intervals leads to toxicities including fatal toxicities.
 Each dose may consist of 2 or more different strengths and colors of capsules.

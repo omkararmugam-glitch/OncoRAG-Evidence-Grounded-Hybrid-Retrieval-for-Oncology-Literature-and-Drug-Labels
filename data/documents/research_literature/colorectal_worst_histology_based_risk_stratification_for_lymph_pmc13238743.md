@@ -36,7 +36,7 @@ Therefore, we aimed to develop a T1b-specific framework for LNM risk stratificat
 
 **Histological Evaluation of Metastatic LNs.** Histological subtypes were evaluable in 74 of 77 LNM-positive cases. Concordance between primary tumors and metastatic LNs was observed in 86.5% (64/74), whereas discordance was observed in 13.5% (10/74). In discordant cases, minor poorly differentiated components were identified in the primary tumors but did not meet predefined criteria for positivity. Detailed results are provided in Table and Figure.
 
-**T1b CRC Specific RFs.** **Univariate Analysis.** Multiple clinicopathological factors, including histological type, lymphovascular invasion, and tumor-related features, were significantly associated with LNM across colorectal, colon, and rectal cancers (Tables,,).
+**T1b CRC Specific RFs.** **Univariate Analysis.** Multiple clinicopathological factors, including histological type, lymphovascular invasion, and tumor-related features, were significantly associated with LNM across colorectal, colon, and rectal cancers (Tables).
 
 **Multivariate Analysis.** Histological type remained an independent predictor of LNM in multiple models. Lymphatic invasion was consistently identified as an independent RF, while additional factors varied by tumor location (Table).
 
@@ -48,7 +48,7 @@ In colon cancer, the WH-por-based model showed the best performance (sensitivity
 
 In rectal cancer, the WH-based model showed the most balanced performance (NPV 92.0%) (Table), with a low-risk subgroup LNM rate of 8.0% compared with 8.6% using JSCCR criteria (Figure).
 
-**Clinical Acceptability Assessment of Low-risk Subgroup LNM Rates.** The observed LNM rates in the colon low-risk subgroup (1.7–1.8%) were lower than those with conventional JSCCR criteria, below the 2.6% threshold proposed by Zwager et al., and comparable to the rate of severe surgical complications in our cohort (Clavien–Dindo grade ≥ IIIb, 1.3%).
+**Clinical Acceptability Assessment of Low-risk Subgroup LNM Rates.** The observed LNM rates in the colon low-risk subgroup (1.7–1.8%) were lower than those with conventional JSCCR criteria, below the 2.6% threshold proposed by Zwager et al. and comparable to the rate of severe surgical complications in our cohort (Clavien–Dindo grade ≥ IIIb, 1.3%).
 
 **Proposed Pathology-based Framework for Identifying a Low-risk Subgroup of pT1b Colon Cancer After Endoscopic Resection.** In pT1b colon cancer, patients with WH-por negativity, submucosal invasion depth <2000 µm, and absence of lymphatic invasion were classified as low risk (Figure).
 

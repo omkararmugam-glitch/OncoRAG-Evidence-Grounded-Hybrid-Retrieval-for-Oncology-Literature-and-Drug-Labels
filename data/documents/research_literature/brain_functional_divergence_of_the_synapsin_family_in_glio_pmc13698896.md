@@ -74,7 +74,7 @@ GBM also exploits neuronal programs for invasion. Tumor microtubes coordinate in
 
 Within infiltrated brain tissue, GBM cells increase Notch and synaptic-gene expression. Promoter-enhancer rewiring further links tumor regulatory states to neurogliomal communication. Synapsin activity should therefore be studied within these broader gene-regulatory and microenvironmental contexts.
 
-The reported Synapsin III mechanism links a synaptic protein to the JAG1-NOTCH1 stemness pathway. Its developmental roles  motivate this connection, but do not establish that developmental programs are reinstated completely in malignant cells.
+The reported Synapsin III mechanism links a synaptic protein to the JAG1-NOTCH1 stemness pathway. Its developmental roles motivate this connection, but do not establish that developmental programs are reinstated completely in malignant cells.
 
 ## Therapeutic implications and design constraints
 
@@ -104,7 +104,7 @@ The third question is patient stratification. GBM cases differ in circuit depend
 
 The fourth question is therapeutic delivery and durability. AAV9-mediated SYN3 delivery has provided a preclinical proof of concept, but infiltrative GBM requires coverage of invasive margins as well as the tumor core. Local sustained-release approaches also warrant investigation. Longitudinal studies must test persistence of the phenotype, recurrent tumor initiation, off-target neural effects and response after treatment withdrawal.
 
-Field-level reviews emphasize malignant circuit integration while recognizing variation across tumor types and anatomical contexts (–). Individual proteins illustrate this diversity: Synaptosomal-associated protein 25 (SNAP25) has a reported suppressive role linked to glutaminolysis, whereas oncogenic regulation of NLGN3 can support GBM progression. Mechanism and tumor state remain more informative than neuronal annotation alone.
+Field-level reviews emphasize malignant circuit integration while recognizing variation across tumor types and anatomical contexts. Individual proteins illustrate this diversity: Synaptosomal-associated protein 25 (SNAP25) has a reported suppressive role linked to glutaminolysis, whereas oncogenic regulation of NLGN3 can support GBM progression. Mechanism and tumor state remain more informative than neuronal annotation alone.
 
 ## Conclusions
 

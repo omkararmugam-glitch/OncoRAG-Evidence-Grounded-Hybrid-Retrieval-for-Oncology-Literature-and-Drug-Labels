@@ -210,7 +210,7 @@ This section summarizes the evidence that identifies deficits in the communicati
 
 **Oncologist self-reported practices in prognostic communication.**
 
-There is evidence that physicians’ attitudes toward prognostic communication influence patients’ prognostic awareness. In an analysis of physician surveys from the Cancer Care Outcomes Research and Surveillance (CanCORS) Consortium, investigators reported that patients with metastatic lung or colorectal cancer were more likely to have an accurate prognostic awareness if their most important doctor reported discussing prognosis earlier rather than waiting for deterioration (18.5% vs. 7.6%; odds ratio, 3.23; 95% confidence interval, 1.39–7.52; P =.006). Thus, understanding the factors that influence oncologists’ attitudes is relevant to improving prognostic communication. Two additional surveys of American oncologists and communication about prognosis have been published.
+There is evidence that physicians’ attitudes toward prognostic communication influence patients’ prognostic awareness. In an analysis of physician surveys from the Cancer Care Outcomes Research and Surveillance (CanCORS) Consortium, investigators reported that patients with metastatic lung or colorectal cancer were more likely to have an accurate prognostic awareness if their most important doctor reported discussing prognosis earlier rather than waiting for deterioration (18.5% vs. 7.6%; odds ratio, 3.23; 95% confidence interval, 1.39–7.52; P = .006). Thus, understanding the factors that influence oncologists’ attitudes is relevant to improving prognostic communication.
 
 ### Oncologists' Misconceptions About the Harm of EOL Discussions
 
@@ -260,7 +260,7 @@ For term definitions and a discussion of clearly communicating the purpose of ea
 
 ### Importance of a Name
 
-Surveys have identified the term palliative care as a potential impediment to referral to a palliative care clinic. A 2013 report from a single institution that changed the name of its palliative care service to supportive care demonstrated that outpatients were referred sooner after first hospital registration (median, 9.2 months vs. 13.2 months; P <.001) and sooner after the first diagnosis of advanced cancer (median, 5.2 months vs. 6.9 months; P <.001). Although it is unclear how patients interpret these various terms, investigators in a 2018 study who offered breast cancer patients written information about supportive care, palliative care, and/or hospice care found that patients reported more interest in, and were more likely to accept articles about, supportive care versus hospice or palliative care.(Level of evidence: II)
+Surveys have identified the term palliative care as a potential impediment to referral to a palliative care clinic. A 2013 report from a single institution that changed the name of its palliative care service to supportive care demonstrated that outpatients were referred sooner after first hospital registration (median, 9.2 months vs. 13.2 months; P < .001) and sooner after the first diagnosis of advanced cancer (median, 5.2 months vs. 6.9 months; P < .001). Although it is unclear how patients interpret these various terms, investigators in a 2018 study who offered breast cancer patients written information about supportive care, palliative care, and/or hospice care found that patients reported more interest in, and were more likely to accept articles about, supportive care versus hospice or palliative care.(Level of evidence: II)
 
 **Oncologists’ attitudes toward palliative care.**
 

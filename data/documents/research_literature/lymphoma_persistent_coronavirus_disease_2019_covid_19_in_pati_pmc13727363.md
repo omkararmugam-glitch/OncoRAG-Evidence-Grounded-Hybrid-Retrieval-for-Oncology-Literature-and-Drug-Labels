@@ -44,5 +44,5 @@ These findings suggest that ensitrelvir may represent a potential therapeutic op
 
 ## Body
 
-Horie M., Okimoto T., Okada Y., et al., “Persistent Coronavirus Disease 2019 (COVID-19) in Patients With Malignant Lymphoma Treated With Anti-CD20 Antibodies Who Responded to Ensitrelvir: A Report of Three Cases,” Respirology Case Reports
+Horie M. Okimoto T. Okada Y. et al. “Persistent Coronavirus Disease 2019 (COVID-19) in Patients With Malignant Lymphoma Treated With Anti-CD20 Antibodies Who Responded to Ensitrelvir: A Report of Three Cases,” Respirology Case Reports
 14, no. 11 (2026): e70804, 10.1002/rcr2.70804.

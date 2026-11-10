@@ -20,7 +20,7 @@ In Combination with Bortezomib and Dexamethasone (XVd)
 The recommended dosage of XPOVIO is 100 mg taken orally once weekly on Day 1 of each week until disease progression or unacceptable toxicity in combination with:
 Bortezomib 1.3 mg/m2 administered subcutaneously once weekly on Day 1 of each week for 4 weeks followed by 1 week off.
 Dexamethasone 20 mg taken orally twice weekly on Days 1 and 2 of each week.
-Refer to Clinical Studies () and the prescribing information of bortezomib and dexamethasone for additional dosing information.
+Refer to Clinical Studies and the prescribing information of bortezomib and dexamethasone for additional dosing information.
 
 In Combination with Dexamethasone (Xd)
 The recommended dosage of XPOVIO is 80 mg taken orally on Days 1 and 3 of each week until disease progression or unacceptable toxicity in combination with dexamethasone 20 mg taken orally with each dose of XPOVIO on Days 1 and 3 of each week.

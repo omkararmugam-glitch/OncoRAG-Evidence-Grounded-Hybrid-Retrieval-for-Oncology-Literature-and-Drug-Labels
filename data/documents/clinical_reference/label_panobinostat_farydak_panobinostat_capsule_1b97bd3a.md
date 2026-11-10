@@ -11,8 +11,8 @@
 
 ## Boxed Warning
 
-Severe diarrhea occurred in 25% of FARYDAK treated patients. Monitor for symptoms, institute anti-diarrheal treatment, interrupt FARYDAK and then reduce dose or discontinue FARYDAK. ()
-Severe and fatal cardiac ischemic events, severe arrhythmias, and ECG changes have occurred in patients receiving FARYDAK. Arrhythmias may be exacerbated by electrolyte abnormalities. Obtain ECG and electrolytes at baseline and periodically during treatment as clinically indicated. ()
+Severe diarrhea occurred in 25% of FARYDAK treated patients. Monitor for symptoms, institute anti-diarrheal treatment, interrupt FARYDAK and then reduce dose or discontinue FARYDAK.
+Severe and fatal cardiac ischemic events, severe arrhythmias, and ECG changes have occurred in patients receiving FARYDAK. Arrhythmias may be exacerbated by electrolyte abnormalities. Obtain ECG and electrolytes at baseline and periodically during treatment as clinically indicated.
 
 ## Indications and Usage
 

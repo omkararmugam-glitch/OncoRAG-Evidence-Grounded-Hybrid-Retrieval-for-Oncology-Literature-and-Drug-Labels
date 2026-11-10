@@ -284,8 +284,8 @@ Radiation therapy can be delivered with curative or palliative intent for patien
 Evidence (curative radiation therapy):
 
 - The phase III NRG/RTOG 1112 study (NCT01730937) evaluated sorafenib alone or SBRT followed by sorafenib in patients with HCC. Patients were included if they had Child-Pugh class A, Barcelona Clinic Liver Cancer stage B or C, new or recurrent HCC. Patients also had five or fewer lesions, a tumor sum measuring 20 cm or less, and distant metastases measuring 3 cm or less. A total of 177 patients were randomly assigned (92 to sorafenib alone, 85 to SBRT followed by sorafenib). The primary end point was OS.(Level of evidence B1)
-  - The median OS was 12.3 months for the sorafenib-alone group and 15.8 months for the SBRT-plus-sorafenib group (hazard ratio [HR], 0.77; one-sided P =.0554). This was not statistically significant.
-  - Grade 3 or higher adverse events were not significantly different between the two groups: 42% for the sorafenib-alone group and 47% for the SBRT-plus-sorafenib group (P =.52).
+  - The median OS was 12.3 months for the sorafenib-alone group and 15.8 months for the SBRT-plus-sorafenib group (hazard ratio [HR], 0.77; one-sided P = .0554). This was not statistically significant.
+  - Grade 3 or higher adverse events were not significantly different between the two groups: 42% for the sorafenib-alone group and 47% for the SBRT-plus-sorafenib group (P = .52).
   - There were three grade 5 adverse events: one hepatic failure and one death not otherwise specified in the sorafenib-alone group and one grade 5 lung infection in the SBRT-plus-sorafenib group.
 
 Based on these results, SBRT is a standard of care treatment with curative intent for HCC. It can also be used to provide local control before liver transplant.
@@ -294,7 +294,7 @@ Evidence (radiation therapy for palliation):
 
 - The Canadian Cancer Trials Group HE.1 trial (NCT02511522), a phase III study published in abstract form, included 66 patients with HCC. Patients were randomly assigned to receive either best supportive care alone or palliative radiation therapy to the liver (8 Gy in one fraction). Patients had end-stage disease unsuitable for local, regional, or systemic therapies. Patients also had to be more than 4 weeks from receiving chemotherapy or transcatheter arterial chemoembolization, more than 2 weeks from receiving targeted therapy or immunotherapy, and not planning any systemic therapy. The primary outcome of the study was the proportion of patients who reported an improvement of at least two points from baseline on the Brief Pain Inventory when asked to rate their liver cancer pain "intensity at worst." A secondary end point included 3-month OS.(Level of evidence B3)
   - A significant improvement in the “worst” pain score from baseline to 1 month was seen in 67% of patients who received radiation therapy and 22% of patients who received best supportive care.
-  - Although radiation therapy has not been historically used in this patient population, this study showed no decrease in OS for patients who received radiation. The 3-month OS rate was 51% for patients who received radiation therapy and 33% for patients who received best supportive care alone (P =.07), despite the study including patients with Child-Pugh class A, B, and C cirrhosis.
+  - Although radiation therapy has not been historically used in this patient population, this study showed no decrease in OS for patients who received radiation. The 3-month OS rate was 51% for patients who received radiation therapy and 33% for patients who received best supportive care alone (P = .07), despite the study including patients with Child-Pugh class A, B, and C cirrhosis.
 
 ## Treatment of Locally Advanced or Metastatic Primary Liver Cancer
 
@@ -338,7 +338,7 @@ The use of drug-eluting beads (DEB) for TACE may reduce the systemic side effect
 
 **First-line systemic therapy.**
 
-Historically, sorafenib (a multikinase inhibitor) has been the standard of care for patients with advanced HCC and intact liver function (Child-Pugh class A) who were not candidates for locoregional therapy. This standard was based on the results of the SHARP trial, which showed improved OS for patients who received sorafenib compared with placebo (10.7 vs. 7.9 months; hazard ratio [HR], 0.69; P <.001). However, treatment-related adverse events may make adherence to sorafenib regimens difficult, especially in a population with concurrent liver disease. Since 2018, additional drugs and drug combinations, including atezolizumab-bevacizumab and durvalumab-tremelimumab, have resulted in improved OS when compared with sorafenib, resulting in U.S. Food and Drug Administration (FDA) approval. Other regimens have demonstrated noninferiority when compared with sorafenib, including lenvatinib (a multikinase inhibitor) and immunotherapy monotherapy. In choosing first-line therapy, survival data, response rates, bleeding risk (i.e., active varices), and the likelihood of tolerating individual therapies should be considered.
+Historically, sorafenib (a multikinase inhibitor) has been the standard of care for patients with advanced HCC and intact liver function (Child-Pugh class A) who were not candidates for locoregional therapy. This standard was based on the results of the SHARP trial, which showed improved OS for patients who received sorafenib compared with placebo (10.7 vs. 7.9 months; hazard ratio [HR], 0.69; P < .001). However, treatment-related adverse events may make adherence to sorafenib regimens difficult, especially in a population with concurrent liver disease. Since 2018, additional drugs and drug combinations, including atezolizumab-bevacizumab and durvalumab-tremelimumab, have resulted in improved OS when compared with sorafenib, resulting in U.S. Food and Drug Administration (FDA) approval. Other regimens have demonstrated noninferiority when compared with sorafenib, including lenvatinib (a multikinase inhibitor) and immunotherapy monotherapy. In choosing first-line therapy, survival data, response rates, bleeding risk (i.e., active varices), and the likelihood of tolerating individual therapies should be considered.
 
 **Combination immunotherapy and targeted therapy.**
 
@@ -388,8 +388,8 @@ Treatment options for patients with recurrent primary liver cancer with liver-li
 Evidence (curative radiation therapy):
 
 - A randomized controlled trial (NCT04047173) included 166 patients with recurrent HCC (after prior resection or ablation). Patients had a Karnofsky performance status score of at least 90, Child-Pugh class A cirrhosis, and a single HCC (measuring ≤5 cm). Patients were randomly assigned to receive either stereotactic body radiation therapy (SBRT) or radiofrequency ablation (RFA). The primary end point was local progression-free survival (PFS).
-  - The local PFS rate was better with SBRT than RFA (hazard ratio [HR], 0.45, 95% confidence interval [CI], 0.24–0.87; P =.04). The 2-year local PFS rates were 92.7% (95% CI, 87.3%–98.5%) with SBRT and 75.8% (95% CI, 67.2%–85.7%) with RFA.(Level of evidence B1)
-  - There was no statistically significant difference in the 2-year OS rate between the two groups, at 97.6% (95% CI, 94.3%–100.0%) for SBRT and 93.9% (95% CI, 88.9%–99.2%) for RFA (HR, 0.91; 95% CI, 0.37–2.22; P =.830).
+  - The local PFS rate was better with SBRT than RFA (hazard ratio [HR], 0.45, 95% confidence interval [CI], 0.24–0.87; P = .04). The 2-year local PFS rates were 92.7% (95% CI, 87.3%–98.5%) with SBRT and 75.8% (95% CI, 67.2%–85.7%) with RFA.(Level of evidence B1)
+  - There was no statistically significant difference in the 2-year OS rate between the two groups, at 97.6% (95% CI, 94.3%–100.0%) for SBRT and 93.9% (95% CI, 88.9%–99.2%) for RFA (HR, 0.91; 95% CI, 0.37–2.22; P = .830).
   - The rate of adverse events was not different between the two groups.
 
 Treatment options for patients with recurrent primary liver cancer with extrahepatic disease or vascular involvement include:
@@ -401,8 +401,8 @@ Regarding primary HCC, the treatment strategy for recurrent intrahepatic HCC is 
 Evidence (salvage liver transplant, resection, and ablation):
 
 - In a retrospective study of 183 patients with intrahepatic recurrence, only 87 of the patients could be treated with curative intent (transplant, resection, and ablation).(Level of evidence A2)
-  - The 5-year tumor-free survival rate was 57.9% for liver transplant, 49.3% for resection, and 10.6% for radiofrequency ablation. Subgroup analysis showed that transplant and resection led to comparable survival and that both treatments led to significantly better outcomes than did ablation (P <.001). However, selection bias was a major pitfall of this retrospective study.
-  - Other than the use of ablation for secondary treatment, risk factors for shorter disease-free survival were identified as alpha-fetoprotein blood levels above 400 ng/mL and recurrence within 1 year of treatment (47.5% vs. 6.7% at 5 years, P <.001).
+  - The 5-year tumor-free survival rate was 57.9% for liver transplant, 49.3% for resection, and 10.6% for radiofrequency ablation. Subgroup analysis showed that transplant and resection led to comparable survival and that both treatments led to significantly better outcomes than did ablation (P < .001). However, selection bias was a major pitfall of this retrospective study.
+  - Other than the use of ablation for secondary treatment, risk factors for shorter disease-free survival were identified as alpha-fetoprotein blood levels above 400 ng/mL and recurrence within 1 year of treatment (47.5% vs. 6.7% at 5 years, P < .001).
 
 Other studies have also suggested that most of the recurrences that appear early during follow-up are caused by tumor dissemination and have a more aggressive biological pattern than primary tumors.
 

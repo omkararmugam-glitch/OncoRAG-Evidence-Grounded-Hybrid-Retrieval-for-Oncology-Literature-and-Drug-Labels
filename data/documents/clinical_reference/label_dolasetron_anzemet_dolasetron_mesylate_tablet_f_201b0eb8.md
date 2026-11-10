@@ -148,7 +148,7 @@ ANZEMET should be avoided in these patients, since they may be more at risk for 
 Advise patients of the possibility of serotonin syndrome with concomitant use of Anzemet and another serotonergic agent such as medications to treat depression and migraines. Advise patients to seek immediate medical attention if the following symptoms occur: changes in mental status, autonomic instability, neuromuscular symptoms with or without gastrointestinal symptoms.
 Prescribing Information as of June 2021
 Manufactured for and Distributed by:
-Validus Pharmaceuticals LLCParsippany, NJ 07054info@validuspharma.comwww.validuspharma.com1-866-982-5438
+Validus Pharmaceuticals LLC Parsippany, NJ 07054 info@validuspharma.com www.validuspharma.com 1-866-982-5438
 Product of India
 © 2021 Validus Pharmaceuticals LLC
 60035-08 June 2021

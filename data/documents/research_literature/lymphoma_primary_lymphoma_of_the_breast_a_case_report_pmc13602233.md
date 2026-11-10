@@ -14,7 +14,7 @@ Keywords: Primary breast lymphoma, Follicular lymphoma, Case report, Immunohisto
 
 ## Introduction
 
-Primary breast lymphoma (PBL) is a rare extranodal presentation of non-Hodgkin lymphoma, accounting for less than 0.5% of all breast malignancies and approximately 1–2% of extranodal lymphomas. Unlike secondary breast involvement by disseminated lymphoma, PBL originates within the breast parenchyma in the absence of prior or concurrent widespread systemic disease at the time of diagnosis. The diagnostic criteria initially described by Wiseman and Liao  remain widely accepted and include the presence of adequate pathological material, close association between mammary tissue and lymphomatous infiltrate, and no evidence of previous extramammary lymphoma.
+Primary breast lymphoma (PBL) is a rare extranodal presentation of non-Hodgkin lymphoma, accounting for less than 0.5% of all breast malignancies and approximately 1–2% of extranodal lymphomas. Unlike secondary breast involvement by disseminated lymphoma, PBL originates within the breast parenchyma in the absence of prior or concurrent widespread systemic disease at the time of diagnosis. The diagnostic criteria initially described by Wiseman and Liao remain widely accepted and include the presence of adequate pathological material, close association between mammary tissue and lymphomatous infiltrate, and no evidence of previous extramammary lymphoma.
 
 The most common histological subtype of PBL is diffuse large B-cell lymphoma (DLBCL). However, other B-cell subtypes, including follicular lymphoma (FL), marginal zone lymphoma of mucosa-associated lymphoid tissue (MALT), and Burkitt lymphoma, have also been described, although much less frequently. Primary follicular lymphoma of the breast is particularly uncommon and represents a minority of PBL cases. It is generally characterized by an indolent clinical course and favorable prognosis, especially in localized low-grade forms such as grade 1–2 disease. Primary follicular lymphoma of the breast is particularly uncommon, with only isolated case reports and small series published in the literature.
 
@@ -26,7 +26,7 @@ A 70-year-old woman with no medical history, referred for evaluation of a left b
 
 Breast ultrasound performed demonstrated multiple markedly hypoechoic areas involving both breasts, more pronounced on the left side, initially suggestive of granulomatous mastitis. The lesion was categorized as ACR BI-RADS 4, and histological correlation was recommended.
 
-Contrast-enhanced computed tomography of the chest, abdomen and pelvis revealed bilateral breast masses, confluent and oblong in shape, with well-defined regular contours  with no lymphadenopathy and no other lesions, confirming the absence of disseminated disease.
+Contrast-enhanced computed tomography of the chest, abdomen and pelvis revealed bilateral breast masses, confluent and oblong in shape, with well-defined regular contours with no lymphadenopathy and no other lesions, confirming the absence of disseminated disease.
 
 An ultrasound-guided core needle biopsy of the left breast mass was obtained and revealed breast parenchyma infiltrated by a diffuse lymphomatous proliferation composed of small lymphoid cells, Immunohistochemical analysis showed a morphological and immunophenotypic profile consistent with a small B-cell follicular lymphoma, grade 1–2 according to the WHO 2016 classification.
 

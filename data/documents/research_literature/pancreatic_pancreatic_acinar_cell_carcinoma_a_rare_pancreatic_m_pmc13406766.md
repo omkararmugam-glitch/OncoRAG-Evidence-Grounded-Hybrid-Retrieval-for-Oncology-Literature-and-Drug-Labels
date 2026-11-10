@@ -29,7 +29,7 @@ This narrative review was conducted through a systematic search of PubMed/MEDLIN
 
 ## Clinical Presentation
 
-PACC is a rare malignancy most commonly presenting in older adults, with a median age at diagnosis of approximately 60–65 years across contemporary series. Recent population-based data report a median age of 64.7 years with a male predominance of 70.5%. Studies consistently demonstrate a younger presentation compared with PDAC (e.g., 50.8 ± 10.9 vs. 59.4 ± 10.9 years, p < 0.001). A male predominance is reported in most cases.
+PACC is a rare malignancy most commonly presenting in older adults, with a median age at diagnosis of approximately 60–65 years across contemporary series. Recent population-based data report a median age of 64.7 years with a male predominance of 70.5%. Studies consistently demonstrate a younger presentation compared with PDAC (e.g. 50.8 ± 10.9 vs. 59.4 ± 10.9 years, p < 0.001). A male predominance is reported in most cases.
 
 **2.1. Symptoms and Clinical Features.** Clinical manifestations are often nonspecific and generally less severe than those observed in PDAC. Abdominal pain is the most common presenting symptom, reported in approximately 40–60% of patients, followed by weight loss (15–45%) and back pain (up to 50%). Jaundice is relatively uncommon (7–20%) compared to PDAC, even in tumors located in the pancreatic head, likely reflecting the expansile growth pattern of PACC, which tends to displace rather than infiltrate the bile duct.
 
@@ -37,7 +37,7 @@ A substantial subset of patients presents with advanced disease at diagnosis. Ac
 
 Rarely, PACC may manifest with lipase hypersecretion syndrome, characterized by subcutaneous fat necrosis (panniculitis), polyarthralgia, and elevated serum lipase levels. This syndrome occurs in a small minority of cases, whereas asymptomatic lipase elevations appear to be more common.
 
-**2.2. Laboratory Findings.** Serum tumor markers are often unhelpful in PACC. CA19-9 is elevated in only 10–30% of patients, with median values substantially lower than in PDAC (e.g., 16.9 U/mL vs. 280.1 U/mL, p < 0.001). Similarly, carcinoembryonic antigen (CEA) levels are typically normal or only mildly elevated. Alpha-fetoprotein (AFP) elevation has been reported in a minority of patients. Lower total bilirubin levels and lower neutrophil-to-lymphocyte ratios have also been described compared with PDAC.
+**2.2. Laboratory Findings.** Serum tumor markers are often unhelpful in PACC. CA19-9 is elevated in only 10–30% of patients, with median values substantially lower than in PDAC (e.g. 16.9 U/mL vs. 280.1 U/mL, p < 0.001). Similarly, carcinoembryonic antigen (CEA) levels are typically normal or only mildly elevated. Alpha-fetoprotein (AFP) elevation has been reported in a minority of patients. Lower total bilirubin levels and lower neutrophil-to-lymphocyte ratios have also been described compared with PDAC.
 
 **2.3. Tumor Location and Size.** PACC may arise throughout the pancreas, with distribution roughly even between the head and body/tail. Compared with PDAC, PACC demonstrates a higher relative frequency in the body and tail (up to 61.5% vs. 36.6% in PDAC, p = 0.009).
 
@@ -87,7 +87,7 @@ Preclinical and clinical observations suggest that BRAF fusion-positive tumors m
 
 In contrast to PDAC, global hypermethylation is not a defining feature of PACC. Promoter hypermethylation is largely restricted to a limited number of genes, most notably APC and RASSF1.
 
-The four principal oncogenic mechanisms described in,, and are illustrated in.
+The four principal oncogenic mechanisms described in, and are illustrated in.
 
 ## Treatment and Prognosis
 
@@ -95,7 +95,7 @@ The four principal oncogenic mechanisms described in,, and are illustrated in.
 
 The role of adjuvant therapy in PACC remains undefined. Evidence is mixed. Some studies report overall improved outcomes, while others demonstrate a survival benefit limited to node-positive patients. All available data on adjuvant therapy in PACC derive from retrospective series with significant heterogeneity in patient selection, regimens, and follow-up duration. No randomized trial data exist, and current practice is guided by extrapolation from PDAC adjuvant trials. Selected studies evaluating adjuvant and systemic therapy in PACC are summarized in.
 
-**5.2. Metastatic Disease.** For advanced disease, there is no PACC-specific standard of care. Fluoropyrimidine- and platinum-containing regimens (e.g., fluorouracil, leucovorin, oxaliplatin, and irinotecan [FOLFIRINOX] are often favored, although not all studies have demonstrated a clear advantage over gemcitabine-based therapy, likely reflecting small cohort sizes and treatment heterogeneity. In select patients with oligometastatic disease, metastasectomy or combined modality treatment may be associated with favorable outcomes based on small case series.
+**5.2. Metastatic Disease.** For advanced disease, there is no PACC-specific standard of care. Fluoropyrimidine- and platinum-containing regimens (e.g. fluorouracil, leucovorin, oxaliplatin, and irinotecan [FOLFIRINOX] are often favored, although not all studies have demonstrated a clear advantage over gemcitabine-based therapy, likely reflecting small cohort sizes and treatment heterogeneity. In select patients with oligometastatic disease, metastasectomy or combined modality treatment may be associated with favorable outcomes based on small case series.
 
 **5.3. Targeted and Immunotherapy Approaches.** Note: Therapeutic strategies in this section are based on varying levels of evidence. PARP inhibitor use is supported by a Phase 3 trial in BRCA-mutated pancreatic cancer (POLO trial), though not specifically in PACC. All other approaches are extrapolated from other tumor types or derived from isolated PACC case reports.
 

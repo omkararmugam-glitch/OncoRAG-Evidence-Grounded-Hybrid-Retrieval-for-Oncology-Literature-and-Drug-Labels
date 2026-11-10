@@ -1,0 +1,65 @@
+{
+  "generated_at": "2026-11-09T00:34:25",
+  "duration_seconds_per_run": 120,
+  "llm": "MOCKED (canned answer, 0 ms sleep)",
+  "warmup_seconds": 37.3,
+  "executor": {
+    "max_concurrency": 4,
+    "queue_max": 4,
+    "queue_timeout_seconds": 10.0,
+    "capacity": 8
+  },
+  "profiles": [
+    "query"
+  ],
+  "runs": [
+    {
+      "endpoint": "/api/v1/query",
+      "measured_window_seconds": 118.2,
+      "window_short": false,
+      "users": 5,
+      "requests": 33,
+      "failures": 5,
+      "shed_503": 0,
+      "real_errors": 5,
+      "error_rate_percent": 15.15,
+      "shed_rate_percent": 0.0,
+      "rps": 0.28,
+      "p50_ms": 9000.0,
+      "p95_ms": 60000.0,
+      "p99_ms": 60000.0,
+      "mean_ms": 17175.2,
+      "max_ms": 60009.4,
+      "memory": {
+        "samples": 434,
+        "mean_rss_mb": 2517.4,
+        "peak_rss_mb": 2770.3
+      },
+      "profile": "query"
+    },
+    {
+      "endpoint": "/api/v1/query",
+      "measured_window_seconds": 115.5,
+      "window_short": false,
+      "users": 10,
+      "requests": 61,
+      "failures": 51,
+      "shed_503": 43,
+      "real_errors": 8,
+      "error_rate_percent": 13.11,
+      "shed_rate_percent": 70.49,
+      "rps": 0.53,
+      "p50_ms": 10000.0,
+      "p95_ms": 60000.0,
+      "p99_ms": 60000.0,
+      "mean_ms": 17509.6,
+      "max_ms": 60012.4,
+      "memory": {
+        "samples": 438,
+        "mean_rss_mb": 2476.7,
+        "peak_rss_mb": 2782.3
+      },
+      "profile": "query"
+    }
+  ]
+}

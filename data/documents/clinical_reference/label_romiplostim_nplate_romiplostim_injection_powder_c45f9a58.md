@@ -17,15 +17,15 @@ Pediatric patients 1 year of age and older with ITP for at least 6 months who ha
 
 **1.2 Patients with Hematopoietic Syndrome of Acute Radiation Syndrome.** Nplate is indicated to increase survival in adults and in pediatric patients (including term neonates) acutely exposed to myelosuppressive doses of radiation.
 Limitations of Use:
-Nplate is not indicated for the treatment of thrombocytopenia due to myelodysplastic syndrome (MDS) or any cause of thrombocytopenia other than ITP [see Warnings and Precautions ()].
+Nplate is not indicated for the treatment of thrombocytopenia due to myelodysplastic syndrome (MDS) or any cause of thrombocytopenia other than ITP [see Warnings and Precautions].
 Nplate should be used only in patients with ITP whose degree of thrombocytopenia and clinical condition increases the risk for bleeding.
-Nplate should not be used in an attempt to normalize platelet counts [see Warnings and Precautions ()].
+Nplate should not be used in an attempt to normalize platelet counts [see Warnings and Precautions].
 
 ## Dosage and Administration
 
 **2.1 Patients with Immune Thrombocytopenia (ITP).** Use the lowest dose of Nplate to achieve and maintain a platelet count ≥ 50 × 109/L as necessary to reduce the risk for bleeding. Administer Nplate as a weekly subcutaneous injection with dose adjustments based upon the platelet count response.
 The prescribed Nplate dose may consist of a very small volume (e.g., 0.15 mL). Administer Nplate only with a syringe that contains 0.01 mL graduations.
-Discontinue Nplate if the platelet count does not increase to a level sufficient to avoid clinically important bleeding after 4 weeks of Nplate therapy at the maximum weekly dose of 10 mcg/kg [see Warnings and Precautions ()].
+Discontinue Nplate if the platelet count does not increase to a level sufficient to avoid clinically important bleeding after 4 weeks of Nplate therapy at the maximum weekly dose of 10 mcg/kg [see Warnings and Precautions].
 Obtain complete blood counts (CBCs), including platelet counts, weekly during the dose adjustment phase of Nplate therapy and then monthly following establishment of a stable Nplate dose. Obtain CBCs, including platelet counts, weekly for at least 2 weeks following discontinuation of Nplate.
 
 For Adult Patients with ITP
@@ -48,7 +48,7 @@ For Adult and Pediatric Patients (including term neonates)
 The recommended dose of Nplate is 10 mcg/kg administered once as a subcutaneous injection. Administer the dose as soon as possible after suspected or confirmed exposure to radiation levels greater than 2 gray (Gy).
 Administer Nplate regardless of whether a complete blood count (CBC) can be obtained. Estimate a patient's absorbed whole body radiation dose (i.e., level of radiation exposure) based on information from public health authorities, biodosimetry if available, or clinical findings such as time to onset of vomiting or lymphocyte depletion kinetics.
 
-**2.3 Preparation and Administration.** To mitigate against medication errors (both overdose and underdose), ensure that these preparation and administration instructions are followed. Use aseptic technique. Only administer subcutaneously [see Overdosage ()].
+**2.3 Preparation and Administration.** To mitigate against medication errors (both overdose and underdose), ensure that these preparation and administration instructions are followed. Use aseptic technique. Only administer subcutaneously [see Overdosage].
 Nplate is supplied in single-dose vials as a sterile, preservative-free, white lyophilized powder that must be reconstituted as outlined in Table 1 and administered using a syringe with 0.01 mL graduations.
 Calculation of Patient Dose
 Multiply the patient’s weight (kg) by the prescribed dose to obtain the Calculated Patient Dose.
@@ -80,17 +80,17 @@ In a single-arm trial of Nplate given to 72 patients with thrombocytopenia-relat
 Nplate is not indicated for the treatment of thrombocytopenia due to MDS or any cause of thrombocytopenia other than ITP.
 
 **5.2 Thrombotic/Thromboembolic Complications.** Thrombotic/thromboembolic complications have resulted from increases in platelet counts with Nplate use secondary to drug-induced thrombocytosis, regardless of the underlying disease. Thrombotic/ thromboembolic events including deep vein thrombosis (1.4%), pulmonary embolism (1.2%) and myocardial infarction (0.8%) have been observed with the use of Nplate in the ITP population. Other thrombotic events including transient ischemic attack have been reported. These events have occurred regardless of platelet counts. Portal vein thrombosis has been reported in patients with and without chronic liver disease receiving Nplate.
-In patients with ITP, to minimize the risk for thrombotic/thromboembolic complications, do not use Nplate in an attempt to normalize platelet counts. Follow the dose adjustment guidelines [see Dosage and Administration ()].
+In patients with ITP, to minimize the risk for thrombotic/thromboembolic complications, do not use Nplate in an attempt to normalize platelet counts. Follow the dose adjustment guidelines [see Dosage and Administration].
 In the absence of myelosuppression induced by acute exposure to radiation, Nplate administration might cause excessive increases in platelet counts and may cause thrombotic and thromboembolic complications.
 
-**5.3 Loss of Response to Nplate.** Hyporesponsiveness or failure to maintain a platelet response with Nplate may occur due to neutralizing antibodies or other causes [see Adverse Reactions ()]. Discontinue Nplate if the platelet count does not increase to a level sufficient to avoid clinically important bleeding after 4 weeks at the highest weekly dose of 10 mcg/kg.
+**5.3 Loss of Response to Nplate.** Hyporesponsiveness or failure to maintain a platelet response with Nplate may occur due to neutralizing antibodies or other causes [see Adverse Reactions]. Discontinue Nplate if the platelet count does not increase to a level sufficient to avoid clinically important bleeding after 4 weeks at the highest weekly dose of 10 mcg/kg.
 
 ## Adverse Reactions
 
 The following clinically significant adverse reactions are discussed in greater detail in other sections:
-Progression of Myelodysplastic Syndromes [see Warnings and Precautions ()]
-Thrombotic/Thromboembolic Complications [see Warnings and Precautions ()]
-Loss of Response to Nplate [see Warnings and Precautions ()]
+Progression of Myelodysplastic Syndromes [see Warnings and Precautions]
+Thrombotic/Thromboembolic Complications [see Warnings and Precautions]
+Loss of Response to Nplate [see Warnings and Precautions]
 
 ## Drug Interactions
 
@@ -108,8 +108,8 @@ In a prenatal and postnatal development study in rats, at doses 11 times the MHD
 
 ## Use in Specific Populations > Pediatric Use
 
-Safety and effectiveness of Nplate have been established in pediatric patients age 1 year and older with ITP for at least 6 months evaluated in two randomized, placebo-controlled studies. Long-term safety in the same population using Nplate for a median duration of 3 years was also evaluated in a single arm, open-label study [ see Adverse Reactions (), Clinical Studies ()].
-The pharmacokinetics of romiplostim have been evaluated in pediatric patients 1 year and older with ITP [ see Clinical Pharmacology ()]. See Dosage and Administration () for dosing recommendations for pediatric patients 1 year and older.
+Safety and effectiveness of Nplate have been established in pediatric patients age 1 year and older with ITP for at least 6 months evaluated in two randomized, placebo-controlled studies. Long-term safety in the same population using Nplate for a median duration of 3 years was also evaluated in a single arm, open-label study [ see Adverse Reactions, Clinical Studies].
+The pharmacokinetics of romiplostim have been evaluated in pediatric patients 1 year and older with ITP [ see Clinical Pharmacology]. See Dosage and Administration for dosing recommendations for pediatric patients 1 year and older.
 The safety and efficacy of Nplate in pediatric patients younger than 1 year with ITP have not been established. Serum concentrations of romiplostim in pediatric patients with ITP were within the range observed in adult patients with ITP receiving the same dose range of romiplostim.
 The use of Nplate to increase survival in pediatric patients (including term neonates) acutely exposed to myelosuppressive doses of radiation is based on efficacy studies conducted in adult animals. Efficacy studies of Nplate could not be conducted in humans with acute radiation syndrome for ethical and feasibility reasons. A similar response to Nplate is expected in the pediatric and adult patients based on the mechanism of action of the drug and pharmacokinetics of Nplate in pediatric patients 1 year and older with ITP.
 
@@ -119,7 +119,7 @@ Of the 271 patients who received Nplate in ITP clinical studies, 55 (20%) were a
 
 ## Overdosage
 
-Overdoses due to medication errors have been reported in patients receiving Nplate. In the event of overdose, platelet counts may increase excessively and result in thrombotic/thromboembolic complications. In this case, discontinue Nplate and monitor platelet counts. Reinitiate treatment with Nplate in accordance with dosing and administration recommendations [see Dosage and Administration (,)].
+Overdoses due to medication errors have been reported in patients receiving Nplate. In the event of overdose, platelet counts may increase excessively and result in thrombotic/thromboembolic complications. In this case, discontinue Nplate and monitor platelet counts. Reinitiate treatment with Nplate in accordance with dosing and administration recommendations [see Dosage and Administration].
 
 ## Description
 

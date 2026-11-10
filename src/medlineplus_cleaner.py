@@ -48,7 +48,10 @@ _WS_RE = re.compile(r"\s+")
 # Stripping tags leaves a space where the tag was, so "cancer<span>?</span>"
 # becomes "cancer ?". Cosmetic in isolation, but these strings are the section
 # HEADINGS, and a heading is what a citation shows the reader.
-_SPACE_BEFORE_PUNCT_RE = re.compile(r"\s+([,.;:?!%\)\]])")
+# A period is stray punctuation only when no digit follows it. Without
+# the lookahead this turns the statistic "P = .03" into "P =.03" - a
+# form no journal prints, and one token where there were two.
+_SPACE_BEFORE_PUNCT_RE = re.compile(r"\s+([,;:?!%\)\]]|\.(?!\d))")
 _SPACE_AFTER_OPEN_RE = re.compile(r"([\(\[])\s+")
 # A trailing "Learn More"/"Start Here" block and the NIH boilerplate are
 # navigation, not content.

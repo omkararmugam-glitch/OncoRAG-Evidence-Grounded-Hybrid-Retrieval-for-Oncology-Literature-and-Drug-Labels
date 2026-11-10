@@ -128,6 +128,6 @@ Advise male patients with female partners of reproductive potential to use effec
 Lactation
 Advise females not to breastfeed during treatment with valrubicin intravesical solution and for 2 weeks after the last dose.
 Healthcare professionals can email Hikma at us.hikma@primevigilance.com or call 1-877-845-0689 for information on this product.
-Manufactured by:The University of Iowa PharmaceuticalsIowa City, Iowa 52242
-Manufactured for:HikmaBerkeley Heights, NJ 07922
+Manufactured by: The University of Iowa Pharmaceuticals Iowa City, Iowa 52242
+Manufactured for: Hikma Berkeley Heights, NJ 07922
 Rev. June 2022

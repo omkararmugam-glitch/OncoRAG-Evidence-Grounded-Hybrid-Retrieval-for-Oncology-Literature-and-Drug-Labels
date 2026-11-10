@@ -166,7 +166,7 @@ Plasma concentrations of cytokines (IL-2, IL-6, IL-10, TNF-α, and IFN-γ) were 
 
 Mosunetuzumab-axgb PK exposure increased proportionally over a dose range from 0.2 mg to 60 mg (0.007 to 2 times the recommended treatment dosage). PK exposures for the recommended dosage of LUNSUMIO are summarized in and.
 Figure 1. Model-Predicted Mosunetuzumab-axgb Intravenous Infusion Concentration Time Profile
-Pharmacokinetic parameters () were evaluated at the recommended dosage and are presented as geometric mean (CV%) unless otherwise specified.
+Pharmacokinetic parameters were evaluated at the recommended dosage and are presented as geometric mean (CV%) unless otherwise specified.
 
 Specific Populations
 There were no clinically significant differences in the pharmacokinetics of mosunetuzumab-axgb based on age (19 to 96 years), sex, race (Asian and Non-Asian), ethnicity (Hispanic/Latino and not Hispanic/Latino), mild or moderate renal impairment (estimated creatinine clearance [CrCL] by Cockcroft-Gault formula: 30 to 89 mL/min), or mild hepatic impairment (total bilirubin less than or equal to upper limit of normal [ULN] with AST greater than ULN or total bilirubin greater than 1 to 1.5 times ULN with any AST). The effects of severe renal impairment (CrCL 15 to 29 mL/min) or moderate to severe hepatic impairment (total bilirubin greater than 1.5 times ULN with any AST) on the pharmacokinetics of mosunetuzumab-axgb are unknown.

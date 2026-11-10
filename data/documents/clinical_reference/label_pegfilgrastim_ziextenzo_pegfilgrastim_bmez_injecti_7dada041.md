@@ -77,11 +77,11 @@ Use in Patients with Sickle Cell Disorders
 Glomerulonephritis
 Leukocytosis
 Thrombocytopenia
-Capillary Leak Syndrome [see Warnings and Precautions ()]
-Potential for Tumor Growth Stimulatory Effects on Malignant Cells [see Warnings and Precautions ()]
+Capillary Leak Syndrome [see Warnings and Precautions]
+Potential for Tumor Growth Stimulatory Effects on Malignant Cells [see Warnings and Precautions]
 Myelodysplastic syndrome
 Acute myeloid leukemia
-Aortitis [see Warnings and Precautions ()]
+Aortitis [see Warnings and Precautions]
 
 **6.1 Clinical Trials Experience.** Because clinical trials are conducted under widely varying conditions, adverse reaction rates observed in the clinical trials of a drug cannot be directly compared with rates in the clinical trials of another drug and may not reflect the rates observed in clinical practice.
 Pegfilgrastim clinical trials safety data are based upon 932 patients receiving pegfilgrastim in seven randomized clinical trials. The population was 21 to 88 years of age and 92% female. The ethnicity was 75% Caucasian, 18% Hispanic, 5% Black, and 1% Asian. Patients with breast (n = 823), lung and thoracic tumors (n = 53) and lymphoma (n = 56) received pegfilgrastim after nonmyeloablative cytotoxic chemotherapy. Most patients received a single 100 mcg/kg (n = 259) or a single 6 mg (n = 546) dose per chemotherapy cycle over 4 cycles.
@@ -98,11 +98,11 @@ Sickle cell crisis
 Glomerulonephritis
 Leukocytosis
 Thrombocytopenia
-Capillary Leak Syndrome [see Warnings and Precautions ()]
+Capillary Leak Syndrome [see Warnings and Precautions]
 Injection site reactions
 Sweet’s syndrome (acute febrile neutrophilic dermatosis), cutaneous vasculitis
 Myelodysplastic syndrome (MDS) and acute myeloid leukemia (AML) in patients with breast and lung cancer receiving chemotherapy and/or radiotherapy
-Aortitis [see Warnings and Precautions ()]
+Aortitis [see Warnings and Precautions]
 Alveolar hemorrhage
 
 ## Use in Specific Populations

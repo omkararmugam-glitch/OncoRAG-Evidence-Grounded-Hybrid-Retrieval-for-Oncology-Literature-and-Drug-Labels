@@ -26,7 +26,7 @@ The reference for Reference 22 was erroneously written as “Neben K, Hielscher 
 
 It should be “Neben K, Jauch A, Bertsch U, Heiss C, Hielscher T, Seckinger A, et al. Combining information regarding chromosomal aberrations t(4;14) and del(17p13) with the International Staging System classification allows stratification of myeloma patients undergoing autologous stem cell transplantation. Haematologica. 2010 Jul;95(7):1150-7. doi: 10.3324/haematol.2009.016436”.
 
-The reference for Reference 23 was erroneously written as “Weinhold N, Salwender H, Heiß C, Neben K, Goldschmidt H, Bertsch U, et al., 1q21 abnormalities and prognosis in multiple myeloma. Leukemia. (2016) 30:2023–2031. doi: 10.1038/leu.2016.116”.
+The reference for Reference 23 was erroneously written as “Weinhold N, Salwender H, Heiß C, Neben K, Goldschmidt H, Bertsch U, et al. 1q21 abnormalities and prognosis in multiple myeloma. Leukemia. (2016) 30:2023–2031. doi: 10.1038/leu.2016.116”.
 
 It should be “Weinhold N, Kirn D, Seckinger A, Hielscher T, Granzow M, Bertsch U, et al. Concomitant gain of 1q21 and MYC translocation define a poor prognostic subgroup of hyperdiploid multiple myeloma. Haematologica. (2016) 101(3):e116–e119. doi: 10.3324/haematol.2015.136929”.
 

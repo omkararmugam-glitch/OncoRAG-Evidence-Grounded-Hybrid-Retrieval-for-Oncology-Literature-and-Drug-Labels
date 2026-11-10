@@ -17,7 +17,7 @@ The biological behavior of GB is determined not only by the intrinsic properties
 
 The innate immune system provides the first line of defense against viral infections through the recognition of pathogen-associated molecular patterns.
 
-Toll-like receptors (TLRs), whose family comprises 10 functional members in humans (TLR1–TLR10), are key pattern-recognition receptors (PRRs); they detect conserved microbial structures, i.e., pathogen-associated molecular patterns (PAMPs) and damage-associated molecular patterns (DAMPs), and initiate the innate immune response by triggering intracellular signaling pathways by which the organism produces inflammatory mediators and antiviral molecules.
+Toll-like receptors (TLRs), whose family comprises 10 functional members in humans (TLR1–TLR10), are key pattern-recognition receptors (PRRs); they detect conserved microbial structures, i.e. pathogen-associated molecular patterns (PAMPs) and damage-associated molecular patterns (DAMPs), and initiate the innate immune response by triggering intracellular signaling pathways by which the organism produces inflammatory mediators and antiviral molecules.
 
 Human TLRs can be divided into surface receptors, which primarily recognize microbial components such as lipoproteins, lipids, and proteins (TLR1, TLR2, TLR4, TLR5, TLR6, and TLR10), and endosomal receptors, located primarily in endosomal compartments, which recognize microbial nucleic acids such as viral RNA and DNA (TLR3, TLR7, TLR8, and TLR9).
 
@@ -57,9 +57,9 @@ The analysis showed that the presence of EBV did not affect TLR2 levels, which w
 
 On the other hand, TLR9 concentrations differed significantly between the subgroups. The lowest TLR9 concentration was recorded in the serum of patients whose tumor tissue tested positive for EBER, regardless of the presence or absence of EBV DNA. Conversely, lower TLR2 concentrations were observed in EBER-negative samples where EBV DNA was present. Detailed data are presented in.
 
-In turn, EBER was not detected in any of the samples from patients with astrocytoma. Therefore, only two subgroups were analyzed, i.e., EBER-DNA+ and EBER-DNA-. The serum concentrations of neither TLR2 nor TLR9 differed significantly between the two analyzed groups. Detailed data are presented in.
+In turn, EBER was not detected in any of the samples from patients with astrocytoma. Therefore, only two subgroups were analyzed, i.e. EBER-DNA+ and EBER-DNA-. The serum concentrations of neither TLR2 nor TLR9 differed significantly between the two analyzed groups. Detailed data are presented in.
 
-**2.4. Evaluation of EBV Load in the Studied Subgroups of Glioblastoma Patients (EBER+ and EBER-).** The EBV load in tumor tissue was also evaluated in two subgroups of glioblastoma patients, i.e., EBER+ and EBER- (a). Significantly higher EBV loads were detected in EBER-positive samples.
+**2.4. Evaluation of EBV Load in the Studied Subgroups of Glioblastoma Patients (EBER+ and EBER-).** The EBV load in tumor tissue was also evaluated in two subgroups of glioblastoma patients, i.e. EBER+ and EBER- (a). Significantly higher EBV loads were detected in EBER-positive samples.
 
 All astrocytoma cases were EBER-negative. Therefore, we compared the EBV load in glioblastoma and astrocytoma tissues (EBER-negative/EBV DNA-positive) (b). This comparison showed a higher EBV load in glioblastoma than in astrocytoma, despite the absence of EBER in the tumor tissue. Detailed data are presented in.
 
@@ -93,7 +93,7 @@ Numerous scientific studies have investigated the expression of TLR2 and TLR9 on
 
 In glioblastoma, the expression of both TLRs has been linked with tumor cell proliferation, invasion, angiogenesis, and the immunosuppressive remodeling of the tumor microenvironment.
 
-In the central nervous system, TLR9 is expressed in neurons, glial cells, and immune cells, playing a significant role in tumor cell function and the regulation of the immune response in glioma, which makes it a potential therapeutic target in cancer. On the one hand, it can inhibit tumor growth, while on the other, it may promote tumor progression, a dual role that has been described in detail by Fehri et al.  and is illustrated in.
+In the central nervous system, TLR9 is expressed in neurons, glial cells, and immune cells, playing a significant role in tumor cell function and the regulation of the immune response in glioma, which makes it a potential therapeutic target in cancer. On the one hand, it can inhibit tumor growth, while on the other, it may promote tumor progression, a dual role that has been described in detail by Fehri et al. and is illustrated in.
 
 The current study is a continuation of our earlier research but considered a slightly different group of patients. We evaluated our results in the context of possible EBV infection.
 
@@ -115,7 +115,7 @@ It should be emphasized that in the present study, serum TLR9 was evaluated as a
 
 The evasion of host immune defense mechanisms and chronic infection are hallmarks of EBV-associated diseases. Many authors have demonstrated that the host immune response to viral infection plays a significant role in the process of tumorigenesis and, consequently, in tumor progression.
 
-TLR9 is a key factor involved in the interaction between EBV and the host immune system and may influence neoplastic transformation. Latent EBV infection can significantly inhibit TLR9 expression, a process mediated by the major EBV oncoprotein, LMP 1. Conversely, studies conducted by Liu et al.  demonstrated that TLR9 expression was reduced in B lymphocytes but elevated in monocytes in children with infectious mononucleosis (IM). These findings suggest that the impact of EBV on TLR expression may depend on cell-specific characteristics and individual host factors. Zhang et al.  described a novel mechanism by which EBV escapes immune system control: EBV can reduce TLR9 expression by disrupting RNA m6A modification. Moreover, EBNA1 affects METTL3, leading to altered TLR9 stability/expression, another mechanism which the authors demonstrated to be linked with immune evasion. Whether such mechanisms can explain the lower TLR9 concentration in our samples from patients with EBV requires further study.
+TLR9 is a key factor involved in the interaction between EBV and the host immune system and may influence neoplastic transformation. Latent EBV infection can significantly inhibit TLR9 expression, a process mediated by the major EBV oncoprotein, LMP 1. Conversely, studies conducted by Liu et al. demonstrated that TLR9 expression was reduced in B lymphocytes but elevated in monocytes in children with infectious mononucleosis (IM). These findings suggest that the impact of EBV on TLR expression may depend on cell-specific characteristics and individual host factors. Zhang et al. described a novel mechanism by which EBV escapes immune system control: EBV can reduce TLR9 expression by disrupting RNA m6A modification. Moreover, EBNA1 affects METTL3, leading to altered TLR9 stability/expression, another mechanism which the authors demonstrated to be linked with immune evasion. Whether such mechanisms can explain the lower TLR9 concentration in our samples from patients with EBV requires further study.
 
 The interaction between EBV and the human immune system is complex, as the virus possesses numerous mechanisms that allow it to evade control by both the innate and adaptive immune responses. This enables it to establish persistent latent infection in host cells; this can, however, transition into a lytic infection phase. A key strategy the virus uses to evade the host’s immune response, known as “host shutoff”, can occur in two ways:
 

@@ -70,11 +70,11 @@ Drug/Laboratory Test Interactions: Therapy with VABRINTY results in suppression 
 
 The following clinically significant adverse reactions are described elsewhere in the labeling:
 Tumor Flare
-Hyperglycemia and Diabetes [see Warnings and Precautions ()]
-Cardiovascular Disease [see Warnings and Precautions ()]
-Effect on QT/QTc Interval [see Warnings and Precautions ()]
-Convulsions [see Warnings and Precautions ()]
-Severe Cutaneous Adverse Reactions [see Warnings and Precautions ()]
+Hyperglycemia and Diabetes [see Warnings and Precautions]
+Cardiovascular Disease [see Warnings and Precautions]
+Effect on QT/QTc Interval [see Warnings and Precautions]
+Convulsions [see Warnings and Precautions]
+Severe Cutaneous Adverse Reactions [see Warnings and Precautions]
 
 **6.1 Clinical Trial Experience.** Because clinical trials are conducted under widely varying conditions, adverse reaction rates observed in the clinical trials of a drug cannot be directly compared to rates in the clinical trials of another drug and may not reflect the rates observed in practice.
 The safety of all VABRINTY formulations was evaluated in clinical trials involving patients with advanced prostate cancer. In addition, the safety of VABRINTY 7.5 mg was evaluated in 8 surgically castrated males (Table 4). VABRINTY, like other GnRH analogs, caused a transient increase in serum testosterone concentrations during the first one to two weeks of treatment.

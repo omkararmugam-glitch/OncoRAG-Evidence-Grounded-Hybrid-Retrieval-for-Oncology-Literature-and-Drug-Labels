@@ -137,7 +137,7 @@ In 142 cancer patients, 24-hour Holter monitoring and 12-lead ECGs were evaluate
 ## Clinical Pharmacology > Pharmacokinetics
 
 Absorption
-SUSTOL is an extended-release injection formulation of granisetron using a polymer-based drug delivery system. Following a single-dose administration in healthy subjects, granisetron is released from the polymer over an extended period of time and remains detectable in plasma for 7 days post-dose (). A mean concentration of 3.5 ng/mL (range 0 to 14 ng/mL) was observed at 5 days post-dose.
+SUSTOL is an extended-release injection formulation of granisetron using a polymer-based drug delivery system. Following a single-dose administration in healthy subjects, granisetron is released from the polymer over an extended period of time and remains detectable in plasma for 7 days post-dose. A mean concentration of 3.5 ng/mL (range 0 to 14 ng/mL) was observed at 5 days post-dose.
 The granisetron pharmacokinetic parameters following injection of SUSTOL were similar between the abdomen and upper arm injection sites as shown in.
 In patients, peak plasma granisetron concentrations were delayed compared to healthy subjects with a median Tmax of approximately 24 hours.
 Distribution

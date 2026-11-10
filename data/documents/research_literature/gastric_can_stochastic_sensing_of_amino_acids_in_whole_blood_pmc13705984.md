@@ -16,7 +16,7 @@ Among the most important biomolecules for metabolism are amino acids, which are 
 
 Cancer cells require adequate levels of proteinogenic amino acids to proliferate and survive. Temporarily replacing a normal diet with an artificial one that selectively modifies amino acid levels or manipulating amino acid levels in the tumor microenvironment could potentially hinder cancer cell growth and survival.
 
-Initially, only L-amino acids were considered important in metabolism until 1939, when Kögl et al. highlighted the presence of D-Glu  in tumor cells, which opened the door to evaluating their presence in other eukaryotic cells.
+Initially, only L-amino acids were considered important in metabolism until 1939, when Kögl et al. highlighted the presence of D-Glu in tumor cells, which opened the door to evaluating their presence in other eukaryotic cells.
 
 Given the important role of amino acids in the development of the neoplastic process, monitoring the molecular amino acid profile has the potential to provide highly useful information in this regard. To this end, we decided to investigate aspects related to the growth, extent, and invasiveness of gastric carcinomas in relation to the amino acid profile determined using stochastic sensors.
 

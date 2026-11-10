@@ -254,7 +254,7 @@ With the exception of an en bloc gross-total resection where the utility of adju
 - However, these patients had an excellent 10-year overall survival (OS) rate of 100%.
 - Fifty percent of the patients had metastatic disease at diagnosis and 50% had subtotal resections, but only three patients received radiation therapy (two received focal and one received craniospinal).
 - The extent of resection did not affect the EFS rate.
-- Metastatic disease was associated with a worse EFS (10-year EFS rate, 13%), compared with localized disease (57%; P =.07).
+- Metastatic disease was associated with a worse EFS (10-year EFS rate, 13%), compared with localized disease (57%; P = .07).
 - This study concluded that despite the high risk of recurrence, patients with myxopapillary ependymoma have an excellent long-term survival. Therefore, radiation therapy should be reserved for patients with symptomatic recurrences to avoid long-term complications from radiation exposure.
 
 However, two reports provided some support for the use of radiation therapy for patients with multifocal spinal myxopapillary ependymoma. The first study included 12 children (aged <21 years) who were treated with limited-volume brain-sparing proton radiation therapy. The median age of patients was 13.5 years. Radiation therapy was given as adjuvant therapy after primary surgery in five patients and for recurrence in seven patients. No patient had previously received radiation therapy. Of the 12 patients, 11 (92%) had evidence of gross disease at the time of radiation therapy, and all but one patient received 54 Gy relative biological effectiveness (RBE) of radiation therapy.
@@ -268,8 +268,8 @@ A second multi-institutional retrospective study of 60 pediatric and adolescent 
 - Forty-eight patients (80.0%) received involved-field radiation therapy (IFRT), seven (11.7%) received cranial-spinal radiation therapy, and five (8.3%) received whole-spine radiation therapy.
 - With a median follow-up of 6.2 years (range, 0.6–21.0 years), the 5-year OS rate was 100%, the PFS rate was 60.8%, and the cumulative incidence of local in-field progression rate was 4.1%.
 - The two local recurrences were in sites of gross residual disease. Of the 18 out-of-field recurrences after radiation therapy, all were superior to the initial treatment field. Nine of these patients experienced intracranial relapse (five of whom had isolated intracranial relapses).
-- For patients with metastatic myxopapillary ependymoma, there was no significant difference in PFS between patients treated with IFRT (to all sites) and those treated with whole-brain or craniospinal irradiation (P =.283).
-- On univariate analysis, distant-only recurrence before radiation therapy was significantly associated with shorter time to progression (HR, 4.00; 95% CI, 1.54–10.43; P =.005).
+- For patients with metastatic myxopapillary ependymoma, there was no significant difference in PFS between patients treated with IFRT (to all sites) and those treated with whole-brain or craniospinal irradiation (P = .283).
+- On univariate analysis, distant-only recurrence before radiation therapy was significantly associated with shorter time to progression (HR, 4.00; 95% CI, 1.54–10.43; P = .005).
 - Conclusions from this report include: 1) the risk of recurrence within the radiation field is low, and 2) pediatric and AYA patients with high-risk myxopapillary ependymoma remain at risk for recurrences in the spine above the radiation fields and intracranially after radiation therapy.
 
 ## Treatment of Childhood Nonmyxopapillary Spinal Ependymoma

@@ -46,7 +46,7 @@ TToD was not associated with OS (HR 1.00, 95% CI 0.99–1.01, p = 0.980). Conver
 
 For each of the two clinical entities, we analysed the impact of time intervals on survival in separate stratified multivariable analyses.
 
-In the localized osteosarcoma cohort (N = 319), no intervals demonstrated a significant association with OS. Conversely, in the Ewing’s sarcoma cohort (N = 187), while total journey time and time to diagnosis remained non-significant, TToT was significantly associated with a modest reduction in mortality risk (HR 0.96, 95% CI 0.93–0.99; p = 0.016,).
+In the localized osteosarcoma cohort (N = 319), no intervals demonstrated a significant association with OS. Conversely, in the Ewing’s sarcoma cohort (N = 187), while total journey time and time to diagnosis remained non-significant, TToT was significantly associated with a modest reduction in mortality risk (HR 0.96, 95% CI 0.93–0.99; p = 0.016).
 
 **3.4. Temporal Trends in Clinical Time Intervals.** For temporal trend analyses, we divided the cohort into three diagnostic periods: 2002–2007 (n = 200, 39.4%), 2008–2014 (n = 178, 35.0%), and 2015–2021 (n = 130, 25.6%).
 

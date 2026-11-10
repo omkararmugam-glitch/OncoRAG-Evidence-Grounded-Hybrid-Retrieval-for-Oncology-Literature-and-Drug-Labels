@@ -47,8 +47,8 @@ Reconstitution and Dilution Instructions:
 Rapidly (in 5 seconds or less) inject 10 mL of the supplied sterile diluent into the HEPZATO 50 mg vial using a sterile needle (20-gauge or larger) and syringe. The resulting solution will contain melphalan 5 mg/mL
 Immediately shake the vial vigorously until a clear solution is obtained. No more than five seconds should elapse between the discharge of the syringe and the commencement of shaking.
 Immediately further dilute the required dose with the provided 0.9% sodium chloride injection, United States Pharmacopeia (USP), to a concentration not greater than 0.45 mg/mL, as follows
-HEPZATO doses up to 110 mg:Dilute in 250 mL of 0.9% sodium chloride injection
-HEPZATO doses 111 mg to 220 mg:Divide the total dose equally into 2 and dilute each in 250 mL of 0.9% sodium chloride injection (for example, if the total dose is 200 mg, dilute 100 mg in each 250 mL 0.9% sodium chloride injection)
+HEPZATO doses up to 110 mg: Dilute in 250 mL of 0.9% sodium chloride injection
+HEPZATO doses 111 mg to 220 mg: Divide the total dose equally into 2 and dilute each in 250 mL of 0.9% sodium chloride injection (for example, if the total dose is 200 mg, dilute 100 mg in each 250 mL 0.9% sodium chloride injection)
 Visually inspect parenteral drug products for particulate matter and discoloration prior to administration, whenever solution and container permit. If particulates and discolorations are noted, the product should not be used.
 Administer diluted HEPZATO intra-arterially as described in the IFU. Complete the infusion within 30 minutes, followed by a 30-minute washout period. Refer to the IFU for additional administration procedures.
 

@@ -11,9 +11,9 @@
 
 ## Boxed Warning
 
-Hepatotoxicity: Serious hepatotoxicity has been reported, including liver failure and death in patients treated with KADCYLA. Monitor serum transaminases and bilirubin prior to initiation of KADCYLA treatment and prior to each KADCYLA dose. Reduce dose or discontinue KADCYLA as appropriate in cases of increased serum transaminases or total bilirubin. (,)
-Cardiac Toxicity: KADCYLA administration may lead to reductions in left ventricular ejection fraction (LVEF). Evaluate left ventricular function in all patients prior to and during treatment with KADCYLA. Withhold treatment for clinically significant decrease in left ventricular function. (,)
-Embryo-Fetal Toxicity: Exposure to KADCYLA during pregnancy can result in embryo-fetal harm. Advise patients of these risks and the need for effective contraception. (,,)
+Hepatotoxicity: Serious hepatotoxicity has been reported, including liver failure and death in patients treated with KADCYLA. Monitor serum transaminases and bilirubin prior to initiation of KADCYLA treatment and prior to each KADCYLA dose. Reduce dose or discontinue KADCYLA as appropriate in cases of increased serum transaminases or total bilirubin.
+Cardiac Toxicity: KADCYLA administration may lead to reductions in left ventricular ejection fraction (LVEF). Evaluate left ventricular function in all patients prior to and during treatment with KADCYLA. Withhold treatment for clinically significant decrease in left ventricular function.
+Embryo-Fetal Toxicity: Exposure to KADCYLA during pregnancy can result in embryo-fetal harm. Advise patients of these risks and the need for effective contraception. (,)
 
 ## Indications and Usage
 

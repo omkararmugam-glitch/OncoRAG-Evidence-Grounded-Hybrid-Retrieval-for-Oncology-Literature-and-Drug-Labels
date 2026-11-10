@@ -189,13 +189,13 @@ Based on nonclinical findings, male and female fertility may be compromised by t
 
 ## Patient Counseling Information
 
-Advise the patient to read the FDA-approved patient labeling ().
+Advise the patient to read the FDA-approved patient labeling.
 Low Blood Counts Advise patients that treatment with romidepsin can cause low blood counts and that frequent monitoring of hematologic parameters is required. Patients should be instructed to report fever or other signs of infection, significant fatigue, shortness of breath, or bleeding.
 Infections Advise patients that infections may occur during treatment with romidepsin. Advise patients to report fever, cough, shortness of breath with or without chest pain, burning on urination, flu-like symptoms, muscle aches, or worsening skin problems. Advise patients to report any previous history of hepatitis B before starting romidepsin.
 Tumor Lysis Syndrome Advise patients of the risk of tumor lysis syndrome (especially those with advanced stage disease and/or high tumor burden) to maintain high fluid intake for at least 72 hours after each dose.
 Nausea and Vomiting Advise patients that nausea and vomiting are common following treatment with romidepsin. Prophylactic antiemetics are recommended for all patients. Advise patients to report these symptoms so that appropriate treatment can be instituted.
 Embryo-Fetal Toxicity Advise patients that romidepsin can cause fetal harm when administered during pregnancy.
-Contraception Advise females of reproductive potential to use effective contraception during treatment with romidepsin and for 1 month after the last dose. Advise males with female partners of reproductive potential to use effective contraception during treatment with romidepsin and for 1 month after the last dose [Use in Specific Populations ()].
+Contraception Advise females of reproductive potential to use effective contraception during treatment with romidepsin and for 1 month after the last dose. Advise males with female partners of reproductive potential to use effective contraception during treatment with romidepsin and for 1 month after the last dose [Use in Specific Populations].
 Lactation Advise lactating women not to breastfeed during treatment with romidepsin and for 1 week after the last dose.
 Infertility Advise females and males of reproductive potential that romidepsin may cause infertility.
 Lake Zurich, IL 60047

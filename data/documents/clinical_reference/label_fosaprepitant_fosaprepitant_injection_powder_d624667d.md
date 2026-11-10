@@ -58,9 +58,9 @@ taking pimozide. Inhibition of CYP3A4 by aprepitant, the active moiety,could res
 ## Warnings and Precautions
 
 **5.1 Clinically Significant CYP3A4 Drug Interactions.** Fosaprepitant, a prodrug of aprepitant, is a weak inhibitor of CYP3A4, and aprepitant is a substrate, inhibitor, and inducer of CYP3A4.
-Use of fosaprepitant with other drugs that are CYP3A4 substrates, may result in increased plasma concentration of the concomitant drug.o Use of pimozidewith fosaprepitant is contraindicated due to the risk of significantly increased plasma concentrations of pimozide, potentially resulting in prolongation of the QT interval, a known adverse reactionof pimozide.
+Use of fosaprepitant with other drugs that are CYP3A4 substrates, may result in increased plasma concentration of the concomitant drug. o Use of pimozidewith fosaprepitant is contraindicated due to the risk of significantly increased plasma concentrations of pimozide, potentially resulting in prolongation of the QT interval, a known adverse reactionof pimozide.
 Use of Fosaprepitant with strong or moderate CYP3A4 inhibitors (e.g., ketoconazole, diltiazem) may increase plasma concentrations of aprepitant and result in an increased risk of adversereactions related to fosaprepitant.
-Use of fosaprepitant with strong CYP3A4 inducers(e.g., rifampin) may result in a reductionin aprepitant plasma concentrations and decreased efficacy of fosaprepitant.See Table 7 and Table 8 for a listing of potentially significant drug interactions.
+Use of fosaprepitant with strong CYP3A4 inducers(e.g., rifampin) may result in a reductionin aprepitant plasma concentrations and decreased efficacy of fosaprepitant. See Table 7 and Table 8 for a listing of potentially significant drug interactions.
 
 **5.2 Hypersensitivity Reactions.** Serious hypersensitivity reactions, including anaphylaxis and anaphylactic shock, during or soon after infusionof fosaprepitant have occurred. Symptoms including flushing, erythema,dyspnea, hypotension and syncope have been reported.
 Monitor patients during and after infusion. If hypersensitivity reactions occur, discontinue the infusion and administer appropriate medicaltherapy. Do not reinitiate fosaprepitant in patients who experience thesesymptoms with previous use.

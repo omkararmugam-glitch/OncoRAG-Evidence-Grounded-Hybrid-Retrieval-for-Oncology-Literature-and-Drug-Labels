@@ -78,25 +78,25 @@ Monitor patients for tumor flare symptoms during the first few weeks of treatmen
 
 **5.5 Convulsions.** Postmarketing reports of convulsions have been observed in patients on leuprolide acetate therapy. These included patients with a history of seizures, epilepsy, cerebrovascular disorders, central nervous system anomalies or tumors, and in patients on concomitant medications that have been associated with convulsions such as bupropion and SSRIs. Convulsions have also been reported in patients in the absence of any of the conditions mentioned above. Patients receiving a GnRH agonist who experience convulsion should be managed according to institutional guidelines.
 
-**5.6 Severe Cutaneous Adverse Reactions.** Severe cutaneous adverse reactions (SCARs), including Stevens-Johnson syndrome/toxic epidermal necrolysis (SJS/TEN), drug reaction with eosinophilia and systemic symptoms (DRESS), and acute generalized exanthematous pustulosis (AGEP), occurred in patients receiving LUPRON DEPOT; including cases with visceral involvement and/or requiring skin grafts [see Adverse Reactions ()].
+**5.6 Severe Cutaneous Adverse Reactions.** Severe cutaneous adverse reactions (SCARs), including Stevens-Johnson syndrome/toxic epidermal necrolysis (SJS/TEN), drug reaction with eosinophilia and systemic symptoms (DRESS), and acute generalized exanthematous pustulosis (AGEP), occurred in patients receiving LUPRON DEPOT; including cases with visceral involvement and/or requiring skin grafts [see Adverse Reactions].
 Monitor patients for the development of SCARs. Advise patients of the signs and symptoms of SCARs (e.g., a prodrome of fever, flu-like symptoms, mucosal lesions, progressive skin rash, or lymphadenopathy).
 If a SCAR is suspected, interrupt LUPRON DEPOT until the etiology of the reaction has been determined. Consultation with a dermatologist is recommended. If a SCAR is confirmed, or for other grade 4 skin reactions, permanently discontinue LUPRON DEPOT.
 
-**5. 8 Embryo-Fetal Toxicity.** Based on findings in animal studies, LUPRON DEPOT may cause fetal harm when administered to a pregnant woman. In animal developmental and reproductive toxicology studies, administration of the monthly formulation of leuprolide acetate on day 6 of pregnancy (sustained exposure was expected throughout the period of organogenesis) caused adverse embryo-fetal toxicity in animals at doses less than the human dose, based on body surface area, using an estimated daily dose. Advise pregnant patients and females of reproductive potential of the potential risk to the fetus [see Use in Specific Populations ()].
+**5. 8 Embryo-Fetal Toxicity.** Based on findings in animal studies, LUPRON DEPOT may cause fetal harm when administered to a pregnant woman. In animal developmental and reproductive toxicology studies, administration of the monthly formulation of leuprolide acetate on day 6 of pregnancy (sustained exposure was expected throughout the period of organogenesis) caused adverse embryo-fetal toxicity in animals at doses less than the human dose, based on body surface area, using an estimated daily dose. Advise pregnant patients and females of reproductive potential of the potential risk to the fetus [see Use in Specific Populations].
 
 ## Adverse Reactions
 
 The following is discussed in more detail in other sections of the labeling:
-Tumor Flare [see Warnings and Precautions ()]
-Metabolic Syndrome [see Warnings and Precautions ()]
-Cardiovascular Disease [see Warnings and Precautions ()]
-Effect on QT/QTc Interval [see Warnings and Precautions ()]
-Convulsions [see Warnings and Precautions ()]
-Severe Cutaneous Adverse Reactions [see Warnings and Precautions ()]
+Tumor Flare [see Warnings and Precautions]
+Metabolic Syndrome [see Warnings and Precautions]
+Cardiovascular Disease [see Warnings and Precautions]
+Effect on QT/QTc Interval [see Warnings and Precautions]
+Convulsions [see Warnings and Precautions]
+Severe Cutaneous Adverse Reactions [see Warnings and Precautions]
 Because clinical trials are conducted under widely varying conditions, adverse reaction rates observed in the clinical trials of a drug cannot be directly compared to rates in the clinical trials of another drug and may not reflect the rates observed in practice.
 
 **6.1 LUPRON DEPOT 7.5 mg for 1-Month Administration.** In the majority of patients testosterone levels increased above baseline during the first week, declining thereafter to baseline levels or below by the end of the second week of treatment.
-Potential exacerbations of signs and symptoms during the first few weeks of treatment is a concern in patients with vertebral metastases and/or urinary obstruction or hematuria which, if aggravated, may lead to neurological problems such as temporary weakness and/or paresthesia of the lower limbs or worsening of urinary symptoms [see Warnings and Precautions ()].
+Potential exacerbations of signs and symptoms during the first few weeks of treatment is a concern in patients with vertebral metastases and/or urinary obstruction or hematuria which, if aggravated, may lead to neurological problems such as temporary weakness and/or paresthesia of the lower limbs or worsening of urinary symptoms [see Warnings and Precautions].
 In a clinical trial of LUPRON DEPOT 7.5 mg for 1-month administration, the following adverse reactions were reported in 5% or more of the patients during the initial 24-week treatment period.
 In this same study, the following adverse reactions were reported in less than 5% of the patients on LUPRON DEPOT 7.5 mg for 1-month administration.
 Body As A Whole - asthenia, cellulitis, fever, headache, injection site reaction, neoplasm
@@ -154,7 +154,7 @@ At baseline, 13.9% of patients had a CTCAE v4.0 grade 1 or 2 decreased hemoglobi
 ## Use in Specific Populations > Pregnancy
 
 Risk Summary
-Based on findings in animal studies and mechanism of action, LUPRON DEPOT may cause fetal harm when administered to a pregnant woman [see Clinical Pharmacology ()]. There are no available data in pregnant women to inform the drug-associated risk. In animal developmental and reproductive toxicology studies, administration of a monthly formulation of leuprolide acetate on day 6 of pregnancy (sustained exposure was expected throughout the period of organogenesis) caused adverse embryo-fetal toxicity in animals at doses less than the human dose based on body surface area using an estimated daily dose (see data). Advise pregnant patients and females of reproductive potential of the potential risk to the fetus.
+Based on findings in animal studies and mechanism of action, LUPRON DEPOT may cause fetal harm when administered to a pregnant woman [see Clinical Pharmacology]. There are no available data in pregnant women to inform the drug-associated risk. In animal developmental and reproductive toxicology studies, administration of a monthly formulation of leuprolide acetate on day 6 of pregnancy (sustained exposure was expected throughout the period of organogenesis) caused adverse embryo-fetal toxicity in animals at doses less than the human dose based on body surface area using an estimated daily dose (see data). Advise pregnant patients and females of reproductive potential of the potential risk to the fetus.
 Data
 Animal Data
 Major fetal malformations were observed in developmental and reproductive toxicology studies in rabbits after a single administration of the monthly formulation of leuprolide acetate on day 6 of pregnancy at doses of 0.00024, 0.0024, and 0.024 mg/kg (approximately 1/1600 to 1/16 the human dose based on body surface area using an estimated daily dose in animals and humans). Since a depot formulation was utilized in the study, a sustained exposure to leuprolide was expected throughout the period of organogenesis and to the end of gestation. Similar studies in rats did not demonstrate an increase in fetal malformations, however, there was increased fetal mortality and decreased fetal weights with the two higher doses of the monthly formulation of leuprolide acetate in rabbits and with the highest dose (0.024 mg/kg) in rats.

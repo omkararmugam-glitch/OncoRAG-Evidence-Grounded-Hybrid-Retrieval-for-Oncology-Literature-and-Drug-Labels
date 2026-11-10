@@ -25,7 +25,7 @@ The recommended starting dosage of PHYRAGO for chronic phase CML in adults is 10
 
 The recommended starting dosage for pediatrics is based on body weight as shown in Table 1. The recommended dose should be administered orally once daily with or without food. Recalculate the dose every 3 months based on changes in body weight, or more often if necessary.
 Do not crush, cut, or chew tablets. Swallow tablets whole. There are additional administration considerations for pediatric patients who have difficulty swallowing tablets whole.
-*For pediatric patients with Ph+ ALL, begin PHYRAGO therapy on or before day 15 of induction chemotherapy, when diagnosis is confirmed and continue for 2 years.†Tablet dosing is not recommended for patients weighing less than 10 kg.See Dosage and Administration below for recommendations on dose escalation in adults with CML and Ph+ ALL, and pediatric patients with CML.
+*For pediatric patients with Ph+ ALL, begin PHYRAGO therapy on or before day 15 of induction chemotherapy, when diagnosis is confirmed and continue for 2 years. †Tablet dosing is not recommended for patients weighing less than 10 kg. See Dosage and Administration below for recommendations on dose escalation in adults with CML and Ph+ ALL, and pediatric patients with CML.
 
 Strong CYP3A4 Inducers
 Avoid the use of concomitant strong CYP3A4 inducers. If patients must be coadministered a strong CYP3A4 inducer, consider a PHYRAGO dose increase. If the dose of PHYRAGO is increased, monitor the patient carefully for toxicity.

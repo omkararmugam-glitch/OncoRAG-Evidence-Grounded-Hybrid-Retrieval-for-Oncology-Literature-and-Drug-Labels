@@ -123,7 +123,7 @@ In a comprehensive analysis of 350 patients reported by the International Pleuro
 
 The presence of a germline DICER1 pathogenic variant is not a prognostic factor.
 
-A retrospective study analyzed TP53 expression by immunohistochemistry (IHC) in patients with pleuropulmonary blastoma. A total of 143 cases were included in the study, with the following distribution of pleuropulmonary blastoma types: Type I, 23%; Type Ir, 14%; Type II, 32%; and Type III, 31%. TP53 expression was determined by IHC and grouped as follows: 0%, 1% to 25%, 26% to 75%, and 76% to 100%. All Type I pleuropulmonary blastomas showed TP53 expressions of 0% to 25%, compared with Type III pleuropulmonary blastomas, which had higher TP53 expressions (>25%) (P <.0001). High TP53 expression (staining observed in >25% of the tumor cells) was significantly associated with age older than 1 year (P =.0033), neoadjuvant therapy (P =.0009), positive resection margin (P =.0008), and anaplasia (P <.0001). TP53 expression was significantly associated with recurrence-free survival (P <.0001) and overall survival (P =.0350). Higher TP53 expression was associated with a worse prognosis. Comparisons of concordance statistics showed no significant difference in prognostication when using morphological types compared with TP53 expression groups (P =.647).
+A retrospective study analyzed TP53 expression by immunohistochemistry (IHC) in patients with pleuropulmonary blastoma. A total of 143 cases were included in the study, with the following distribution of pleuropulmonary blastoma types: Type I, 23%; Type Ir, 14%; Type II, 32%; and Type III, 31%. TP53 expression was determined by IHC and grouped as follows: 0%, 1% to 25%, 26% to 75%, and 76% to 100%. All Type I pleuropulmonary blastomas showed TP53 expressions of 0% to 25%, compared with Type III pleuropulmonary blastomas, which had higher TP53 expressions (>25%) (P < .0001). High TP53 expression (staining observed in >25% of the tumor cells) was significantly associated with age older than 1 year (P = .0033), neoadjuvant therapy (P = .0009), positive resection margin (P = .0008), and anaplasia (P < .0001). TP53 expression was significantly associated with recurrence-free survival (P < .0001) and overall survival (P = .0350). Higher TP53 expression was associated with a worse prognosis. Comparisons of concordance statistics showed no significant difference in prognostication when using morphological types compared with TP53 expression groups (P = .647).
 
 ## Treatment of Childhood Pleuropulmonary Blastoma
 
@@ -170,7 +170,7 @@ A retrospective review included 35 children with Type II or Type III pleuropulmo
 - Patients were diagnosed with recurrent disease at a median age of 4.3 years (range, 1.7–15.1 years) and had a median delay to relapse of 1.03 years (range, 0.03–2.95 years).
 - Recurrent disease occurred locally (n = 12), in combined sites (locally and metastatic) (n = 1), and in metastatic sites (n = 13), including the central nervous system (n = 11) and unspecified sites (n = 2).
 - The 5-year event-free survival rate and overall survival (OS) rates for patients with recurrent disease were both 37% (± 19%; 95% confidence interval).
-- Local therapy (surgery and radiation therapy) had a favorable impact on OS (P =.03 and.02, respectively).
+- Local therapy (surgery and radiation therapy) had a favorable impact on OS (P = .03 and .02, respectively).
 
 ## Treatment Options Under Clinical Evaluation for Childhood Pleuropulmonary Blastoma
 

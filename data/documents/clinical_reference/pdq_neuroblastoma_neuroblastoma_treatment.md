@@ -393,7 +393,7 @@ Postconsolidation therapy is designed to treat potential MRD after HSCT. For hig
 Evidence (all treatments):
 
 - A randomized study compared high-dose therapy and purged autologous BMT with three cycles of intensive consolidation chemotherapy. In addition, after the completion of either chemotherapy or autologous BMT, patients were randomly assigned to stop therapy or to receive 6 months of isotretinoin. The EFS and OS results described below reflect outcome from the time of each randomization.;(Level of evidence A1)
-  - The 5-year EFS rate was significantly better in the autologous BMT arm (30%), than in the consolidation chemotherapy arm (19%; P =.04). There was no significant difference in 5-year OS rates between the two arms (39% vs. 30%; P =.08).
+  - The 5-year EFS rate was significantly better in the autologous BMT arm (30%), than in the consolidation chemotherapy arm (19%; P = .04). There was no significant difference in 5-year OS rates between the two arms (39% vs. 30%; P = .08).
 - ...
 
 ### Treatment Options Under Clinical Evaluation
@@ -467,8 +467,8 @@ A comprehensive analysis of the patterns of relapse was conducted using the Inte
 
 - For 1,833 children, the pattern of first relapse included isolated local (19%), distant only (65%), and combined sites (16%).
 - Patients with isolated local failure had more favorable prognostic features.
-- Patients with stage 3 disease were more likely to have isolated local failure than patients with all other stages (49% vs. 16%, P <.001).
-- The 5-year overall survival (OS) rates significantly differed by relapse pattern, with a rate of 64% for isolated local, 23% for distant only, and 26% for combined sites (P <.001).
+- Patients with stage 3 disease were more likely to have isolated local failure than patients with all other stages (49% vs. 16%, P < .001).
+- The 5-year overall survival (OS) rates significantly differed by relapse pattern, with a rate of 64% for isolated local, 23% for distant only, and 26% for combined sites (P < .001).
 - ...
 
 ### Recurrent Neuroblastoma in Patients Initially Classified as Low Risk

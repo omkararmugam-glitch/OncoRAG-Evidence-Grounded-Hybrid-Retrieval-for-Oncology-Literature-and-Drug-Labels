@@ -94,7 +94,7 @@ Inform the patient of the importance of reporting exposure to medroxyprogesteron
 
 ## Adverse Reactions
 
-See,, and.
+See, and.
 Because clinical trials are conducted under widely varying conditions, adverse reaction rates observed in the clinical trials of a drug cannot be directly compared to rates in the clinical trials of another drug and may not reflect the rates observed in practice.
 The following adverse reactions have been reported in women taking medroxyprogesterone acetate tablets, without concomitant estrogens treatment:
 1. Genitourinary system

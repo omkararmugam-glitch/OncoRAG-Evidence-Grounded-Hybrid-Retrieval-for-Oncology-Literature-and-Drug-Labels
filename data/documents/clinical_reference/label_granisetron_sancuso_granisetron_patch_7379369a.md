@@ -58,7 +58,7 @@ Progressive ileus and gastric distention
 Serotonin syndrome
 Skin reactions
 Increased drug exposure with use of external heat sources
-Phototoxicity with ultraviolet light exposure [se Warnings and Precautions ()]
+Phototoxicity with ultraviolet light exposure [se Warnings and Precautions]
 
 **6.2 Postmarketing Experience.** The following adverse reactions have been identified during post approval use of SANCUSO. Because these reactions are reported voluntarily from a population of uncertain size, it is not always possible to reliably estimate their frequency or establish a causal relationship to drug exposure.
 General Disorders and Administration Site Conditions: Application site reactions (pain, pruritus, erythema, rash, irritation, vesicles, burn, discoloration, urticaria); transdermal system non-adhesion.
@@ -178,7 +178,7 @@ Granisetron at subcutaneous doses up to 6 mg/kg/day (36 mg/m2/day, about 16 time
 
 ## Patient Counseling Information
 
-Advise the patient to read the FDA-approved patient labeling ().
+Advise the patient to read the FDA-approved patient labeling.
 
 Progressive Ileus and Gastric Distention
 Advise the patient to report new or worsening constipation to their healthcare provider and seek immediate medical care if symptoms of an ileus (pain or swelling in their abdomen) occur.
@@ -204,6 +204,6 @@ After the transdermal system is applied, wash hands thoroughly.
 Remove the transdermal system by peeling off gently from the skin.
 Upon removal, fold the used transdermal system in half with the sticky side together, and discard in household trash in a manner that prevents accidental contact or ingestion by children, pets or others.
 SANCUSO contains granisetron. Do not use other granisetron-containing products with SANCUSO.
-Manufactured by: Kindeva Drug Delivery L.P.Northridge, CA 91324
-Manufactured for: Cumberland Pharmaceuticals Inc.Nashville, TN 37203
-US Patent Number 7608282SANCUSO is a registered trademark of Cumberland Pharmaceuticals Inc.
+Manufactured by: Kindeva Drug Delivery L.P. Northridge, CA 91324
+Manufactured for: Cumberland Pharmaceuticals Inc. Nashville, TN 37203
+US Patent Number 7608282 SANCUSO is a registered trademark of Cumberland Pharmaceuticals Inc.

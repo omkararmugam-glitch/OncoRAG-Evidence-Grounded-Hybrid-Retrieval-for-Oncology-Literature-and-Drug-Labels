@@ -91,10 +91,10 @@ Psychiatric Disorders: Abnormal dreams and nightmares
 There are no data on the presence of plerixafor in human milk, the effect on the breastfed child, or the effect on milk production. Because of the potential serious adverse reactions in the breastfed child, advise females that breastfeeding is not recommended during treatment with plerixafor injection and for one week after the final dose.
 
 **8.3 Females and Males of Reproductive Potential.** Pregnancy Testing
-Verify pregnancy status in females of reproductive potential prior to initiating plerixafor injection [].
+Verify pregnancy status in females of reproductive potential prior to initiating plerixafor injection.
 Contraception
 Females
-Plerixafor Injection can cause embryo-fetal harm when administered to pregnant women []. Advise females of reproductive potential to use effective contraception during treatment with plerixafor injection and for one week after the final dose.
+Plerixafor Injection can cause embryo-fetal harm when administered to pregnant women. Advise females of reproductive potential to use effective contraception during treatment with plerixafor injection and for one week after the final dose.
 Males
 Males treated with plerixafor injection should use effective contraception during treatment and for one week after cessation of treatment.
 
@@ -105,7 +105,7 @@ Males treated with plerixafor injection should use effective contraception durin
 Risk Summary
 Limited available data with plerixafor injection use in pregnant women are insufficient to inform a drug-associated risk of adverse developmental outcomes. In animal reproduction studies, subcutaneous administration of plerixafor to pregnant rats during organogenesis at doses 10- times the maximum recommended human doses resulted in embryo-fetal mortality, structural abnormalities, and alterations to growth.
 Advise pregnant women of the potential risk to the fetus.
-Advise women of reproductive potential to avoid becoming pregnant while receiving treatment with plerixafor injection [].
+Advise women of reproductive potential to avoid becoming pregnant while receiving treatment with plerixafor injection.
 In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2% to 4% and 15% to 20%, respectively. All pregnancies have a background risk of birth defect, loss, or other adverse outcomes. The background risk of major birth defects and miscarriages for the indicated population is unknown.
 Data
 Animal data

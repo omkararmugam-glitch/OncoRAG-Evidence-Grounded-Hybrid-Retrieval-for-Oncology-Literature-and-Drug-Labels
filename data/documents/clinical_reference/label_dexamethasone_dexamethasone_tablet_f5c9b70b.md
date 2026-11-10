@@ -161,7 +161,7 @@ The following adverse reactions have been reported with dexamethasone or other c
 
 Aminoglutethimide: Aminoglutethimide may diminish adrenal suppression by corticosteroids.
 Amphotericin B injection and potassium-depleting agents: When corticosteroids are administered concomitantly with potassium-depleting agents (e.g., amphotericin B, diuretics), patients should be observed closely for development of hypokalemia. In addition, there have been cases reported in which concomitant use of amphotericin B and hydrocortisone was followed by cardiac enlargement and congestive heart failure.
-Antibiotics: Macrolide antibiotics have been reported to cause a significant decrease in corticosteroid clearance (see,, and).
+Antibiotics: Macrolide antibiotics have been reported to cause a significant decrease in corticosteroid clearance (see, and).
 Anticholinesterases: Concomitant use of anticholinesterase agents and corticosteroids may produce severe weakness in patients with myasthenia gravis. If possible, anticholinesterase agents should be withdrawn at least 24 hours before initiating corticosteroid therapy.
 Anticoagulants, oral: Co-administration of corticosteroids and warfarin usually results in inhibition of response to warfarin, although there have been some conflicting reports. Therefore, coagulation indices should be monitored frequently to maintain the desired anticoagulant effect.
 Antidiabetics: Because corticosteroids may increase blood glucose concentrations, dosage adjustments of antidiabetic agents may be required.

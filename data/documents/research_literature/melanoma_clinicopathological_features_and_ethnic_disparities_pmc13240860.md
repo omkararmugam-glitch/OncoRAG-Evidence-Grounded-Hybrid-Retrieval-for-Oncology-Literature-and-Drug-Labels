@@ -52,7 +52,7 @@ Breslow thickness distribution in this subgroup of patients showed that 40% had 
 
 ## Discussion
 
-This eight-year, multi-ethnic study provides a comprehensive analysis of cutaneous melanoma in the UAE, revealing a significant burden of disease, particularly among the nation’s large expatriate population. Our findings, which show a predominance of cases among individuals of European descent and distinct anatomical distribution patterns between sexes, reflect established global trends in the literature [–]. However, the primary significance of these data lies in spreading awareness among patients as well as physicians to screen for skin cancer, particularly melanoma.
+This eight-year, multi-ethnic study provides a comprehensive analysis of cutaneous melanoma in the UAE, revealing a significant burden of disease, particularly among the nation’s large expatriate population. Our findings, which show a predominance of cases among individuals of European descent and distinct anatomical distribution patterns between sexes, reflect established global trends in the literature. However, the primary significance of these data lies in spreading awareness among patients as well as physicians to screen for skin cancer, particularly melanoma.
 
 **The burden of melanoma and global context.** Melanoma has historically been considered rare in most African and Asian countries, including the Middle East, with incidence rates often below 1 per 100,000 person-years. Our study’s findings that 73.4% of melanoma cases occurred in individuals of European descent reflect the nation’s unique demographic composition and the heightened vulnerability of fair-skinned expatriates to melanoma in the high-UV environment of the Arabian Peninsula.
 

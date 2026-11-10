@@ -49,7 +49,7 @@ EnBrace HR® contains a small amount of iron and may be taken concurrently with 
 **​INGREDIENTS.** Folic acid, DHF+ (B9-Provitamin)............................... (1.7 mg DFE) 1 mg
 Folinic acid (B9-vitamer)................................... (4.25 mg DFE) 2.5 mg
 Levomefolic acid (B9 & B12- cofactor).......................... (9 mg DFE) 5.23 mg
-Vitamin B12 [cobamamide]...........................................50 mcg1
+Vitamin B12 [cobamamide].......................................... .50 mcg1
 FeGC (1.5 mg elemental iron from ferrous glycine cysteinate)............ 13.6 mg2,3
 
 ## Clinical Pharmacology > Mechanism of Action

@@ -63,7 +63,7 @@ Remove needle sheath.
 Expel excess gas from the syringe (a small gas bubble may remain).
 Administer intramuscularly slowly (1 to 2 minutes per injection) into the buttock (gluteal area). For user convenience, the needle ‘bevel up’ position is orientated to the lever arm, as shown in.
 Figure 4
-After injection, immediately activate the lever arm to deploy the needle shielding by applying a single-finger stroke to the activation assisted lever arm to push the lever arm completely forward. Listen for a click. Confirm that the needle shielding has completely covered the needle (see).NOTE: Activate away from self and others.
+After injection, immediately activate the lever arm to deploy the needle shielding by applying a single-finger stroke to the activation assisted lever arm to push the lever arm completely forward. Listen for a click. Confirm that the needle shielding has completely covered the needle (see). NOTE: Activate away from self and others.
 Figure 5
 Discard the empty syringe into an approved sharps collector in accordance with applicable regulations and institutional policy.
 Repeat steps 1 through 13 for second syringe.

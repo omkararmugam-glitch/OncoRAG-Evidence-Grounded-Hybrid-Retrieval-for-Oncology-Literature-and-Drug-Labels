@@ -73,7 +73,7 @@ Acute Angle Closure Glaucoma
 Neuropsychiatric Adverse Reactions
 Eclamptic Seizures in Pregnant Women
 Gastrointestinal and Urinary Disorders
-Hyperthermia [see Warnings and Precautions ()]
+Hyperthermia [see Warnings and Precautions]
 Drug Withdrawal/Post-Removal Symptoms
 Blurred Vision
 
@@ -123,7 +123,7 @@ In animal reproduction studies, when pregnant rats and rabbits received scopolam
 
 ## Use in Specific Populations > Pediatric Use
 
-The safety and effectiveness of scopolamine transdermal system have not been established in pediatric patients. Pediatric patients are particularly susceptible to the anticholinergic adverse reactions of scopolamine, including neurologic and psychiatric adverse reactions and drug withdrawal syndrome. Serious adverse reactions of acute psychosis (e.g., disorientation, hallucinations),, amblyopia hyperthermia (including a fatal case), and mydriasis have also been reported in pediatric patients.
+The safety and effectiveness of scopolamine transdermal system have not been established in pediatric patients. Pediatric patients are particularly susceptible to the anticholinergic adverse reactions of scopolamine, including neurologic and psychiatric adverse reactions and drug withdrawal syndrome. Serious adverse reactions of acute psychosis (e.g., disorientation, hallucinations), amblyopia hyperthermia (including a fatal case), and mydriasis have also been reported in pediatric patients.
 
 ## Use in Specific Populations > Geriatric Use
 

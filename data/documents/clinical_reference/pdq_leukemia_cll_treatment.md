@@ -157,13 +157,13 @@ The following general principles may provide a sequencing for available therapeu
 
 Infectious complications in advanced disease are in part a consequence of the hypogammaglobulinemia and the inability to mount a humoral defense against bacterial or viral agents. Herpes zoster represents a frequent viral infection in these patients, but infections with Pneumocystis carinii and Candida albicans may also occur. The early recognition of infections and the institution of appropriate therapy are critical to the long-term survival of these patients. A randomized study of intravenous immunoglobulin (400 mg/kg every 3 weeks for 1 year) in patients with CLL and hypogammaglobulinemia produced significantly fewer bacterial infections and a significant delay in onset of first infection during the study period. There was, however, no effect on survival. Routine chronic administration of intravenous immunoglobulin is expensive, and the long-term benefit (>1 year) is unproven.
 
-Patients with CLL who required hospitalization for COVID-19 prior to the induction of vaccines fared poorly regardless of stage in two retrospective reports. One of the studies noted a protective effect from Bruton tyrosine kinase (BTK) inhibitors (usually ibrutinib), but this was not seen in the other report. With enhanced testing and the advent of multiple therapeutic strategies to prevent and treat COVID-19, the case fatality rate for patients with CLL dropped from 35% in early 2020 to 11% in late 2020 and early 2021 (P <.001). For patients requiring hospitalization, the case fatality rate dropped from 40% to 20% (P =.003).
+Patients with CLL who required hospitalization for COVID-19 prior to the induction of vaccines fared poorly regardless of stage in two retrospective reports. One of the studies noted a protective effect from Bruton tyrosine kinase (BTK) inhibitors (usually ibrutinib), but this was not seen in the other report. With enhanced testing and the advent of multiple therapeutic strategies to prevent and treat COVID-19, the case fatality rate for patients with CLL dropped from 35% in early 2020 to 11% in late 2020 and early 2021 (P < .001). For patients requiring hospitalization, the case fatality rate dropped from 40% to 20% (P = .003).
 
 Autoimmune hemolytic anemia and/or thrombocytopenia can occur in patients with any stage of CLL. Initial therapy involves corticosteroids with or without alkylating agents (fludarabine can worsen the hemolytic anemia). It is often necessary to control the autoimmune destruction with corticosteroids, if possible, before administering marrow-suppressive chemotherapy because it may be difficult for a patient to successfully receive a red blood cell or platelet transfusion. Alternate therapies include high-dose immune globulin, rituximab, cyclosporine, azathioprine, splenectomy, and low-dose radiation therapy to the spleen. Tumor lysis syndrome is an uncommon complication (presenting in 1 of 300 patients) of chemotherapy for patients with bulky disease.
 
 Second malignancies and treatment-induced acute leukemias may also occur in a small percentage of patients. Transformation of CLL to diffuse large B-cell lymphoma (DLBCL, known as Richter syndrome) occurs in 2% to 10% of patients. Risk factors for transformation include unmutated IGH, TP53 or NOTCH1 pathogenic variants, CDKN2A/B loss, and a complex karyotype. Up to 60% to 70% of patients develop a DLBCL clonally related to the CLL, and these patients have a significantly worse prognosis than patients with de novo DLBCL. Patients with a clonally unrelated DLBCL have a much better prognosis, which is similar to de novo DLBCL. However, there is limited availability for real-life sequencing of the immunoglobulin heavy chains in the original CLL sample to compare with the transformed sample. Characteristic molecular signatures may serve as an alternate way to assess prognosis. Up to 20% to 40% of patients with clonally related Richter syndrome are disease free for more than 5 years after aggressive combination chemotherapy, typically R-CHOP (rituximab, cyclophosphamide, doxorubicin, vincristine, and prednisone) or Pola-R-CHP (polatuzumab, rituximab, cyclophosphamide, doxorubicin, and prednisone), often followed by autologous or allogeneic stem cell transplant. For more information, see Aggressive B-Cell Non-Hodgkin Lymphoma Treatment. In two retrospective reports, CLL with transformation to Hodgkin lymphoma had the same prognosis as de novo presentations of Hodgkin lymphoma at an equivalent age.(Level of evidence C3)
 
-The BTK inhibitors increased the risk of bleeding requiring hospitalization (3-year risk for patients who received ibrutinib, 8.8% [95% confidence interval (CI), 6.5%–11.7%]) and atrial fibrillation (3-year incidence for patients who received ibrutinib, 22.7% [95% CI, 19.0%–26.6%]). A randomized trial with a median follow-up of 41 months showed less atrial fibrillation for patients with CLL who received acalabrutinib compared with ibrutinib (9.4% vs. 16%; P =.02).
+The BTK inhibitors increased the risk of bleeding requiring hospitalization (3-year risk for patients who received ibrutinib, 8.8% [95% confidence interval (CI), 6.5%–11.7%]) and atrial fibrillation (3-year incidence for patients who received ibrutinib, 22.7% [95% CI, 19.0%–26.6%]). A randomized trial with a median follow-up of 41 months showed less atrial fibrillation for patients with CLL who received acalabrutinib compared with ibrutinib (9.4% vs. 16%; P = .02).
 
 ## Treatment of Asymptomatic Chronic Lymphocytic Leukemia
 
@@ -215,7 +215,6 @@ Evidence (ibrutinib vs. zanubrutinib):
 Evidence (ibrutinib vs. acalabrutinib):
 
 - A prospective randomized trial of 533 previously untreated patients compared the BTK inhibitors acalabrutinib and ibrutinib.
-  - With a median follow-up of 41 months, acalabrutinib was noninferior to ibrutinib, with a median PFS of 38.4 months for patients in both arms of the trial (HR, 1.00; 95% CI, 0.79–1.27).(Level of evidence B1)
 - ...
 
 **Ibrutinib versus ibrutinib plus rituximab versus BR.**
@@ -254,16 +253,16 @@ Acalabrutinib is a highly selective covalent irreversible BTK inhibitor, designe
 Evidence (venetoclax plus obinutuzumab vs. chlorambucil plus obinutuzumab):
 
 - The prospective CLL14 trial (NCT02242942) included 432 previously untreated patients with significant medical comorbidities (6 or higher on the Cumulative Illness Rating Scale; median age, 72 years). Patients were randomly assigned to receive either venetoclax (a highly selective inhibitor of BCL2) plus obinutuzumab (the human anti-CD20 monoclonal antibody) or chlorambucil plus obinutuzumab.
-  - With a median follow-up of 76.4 months, the median PFS rate was 76.2 months for venetoclax plus obinutuzumab, compared with 36.4 months for chlorambucil plus obinutuzumab (HR, 0.40; 95% CI, 0.31–0.52; P <.0001).(Level of evidence B1)
-  - The 6-year OS rate was 78.7% for venetoclax plus obinutuzumab and 69.2% for chlorambucil plus obinutuzumab (HR, 0.69; 95% CI, 0.48–1.01; P =.052).
+  - With a median follow-up of 76.4 months, the median PFS rate was 76.2 months for venetoclax plus obinutuzumab, compared with 36.4 months for chlorambucil plus obinutuzumab (HR, 0.40; 95% CI, 0.31–0.52; P < .0001).(Level of evidence B1)
+  - The 6-year OS rate was 78.7% for venetoclax plus obinutuzumab and 69.2% for chlorambucil plus obinutuzumab (HR, 0.69; 95% CI, 0.48–1.01; P = .052).
 
 **Venetoclax plus rituximab (VenR) versus BR.**
 
 Evidence (VenR vs. BR):
 
 - The prospective MURANO trial (NCT02005471) included 389 patients with relapsed or refractory CLL. Patients were randomly assigned to receive either VenR (venetoclax for 2 years plus rituximab for the first 6 months) or 6 months of BR.
-  - With a median follow-up of 24 months, the 2-year PFS rate was 84.9% for VenR and 36.3% for BR (HR, 0.17; 95% CI, 0.11–0.25; P <.001). An update with a 48-month median follow-up, reported in abstract form, showed a 4-year OS rate of 85.3% for VenR and 66.8% for BR (HR, 0.41; 95% CI, 0.26−0.65; P <.0001).(Level of evidence A1)
-  - With a median follow-up of 59.2 months, the 5-year OS rate was 82.1% (95% CI, 76.4%–87.8%) for patients who received VenR and 62.2% (95% CI, 54.8%–69.6%) for patients who received BR (P <.0001).(Level of evidence A1) The median time to next treatment was 57.8 months (95% CI, 55.1–not estimable) for VenR.
+  - With a median follow-up of 24 months, the 2-year PFS rate was 84.9% for VenR and 36.3% for BR (HR, 0.17; 95% CI, 0.11–0.25; P < .001). An update with a 48-month median follow-up, reported in abstract form, showed a 4-year OS rate of 85.3% for VenR and 66.8% for BR (HR, 0.41; 95% CI, 0.26−0.65; P < .0001).(Level of evidence A1)
+  - With a median follow-up of 59.2 months, the 5-year OS rate was 82.1% (95% CI, 76.4%–87.8%) for patients who received VenR and 62.2% (95% CI, 54.8%–69.6%) for patients who received BR (P < .0001).(Level of evidence A1) The median time to next treatment was 57.8 months (95% CI, 55.1–not estimable) for VenR.
   - For the 43% of patients assigned to VenR who achieved undetectable MRD at the end of treatment, the median time to MRD conversion was 19.4 months. The median time from MRD conversion to overt clinical progressive disease was another 25.2 months.
 
 **Bendamustine and rituximab.**
@@ -273,7 +272,7 @@ Evidence (VenR vs. BR):
 Evidence (BR vs. FCR):
 
 - The German CLL Study Group compared BR versus FCR as first-line therapy in patients with CLL who required therapy.
-  - With a median follow-up of 37.1 months, the median PFS was better for patients who received FCR (55.2 months vs. 41.7 months) (HR, 1.64; 90% CI, 1.31–2.06; P =.001), but there was no difference in the OS rate at 3 years (91% vs. 92%, not significant).(Level of evidence B1)
+  - With a median follow-up of 37.1 months, the median PFS was better for patients who received FCR (55.2 months vs. 41.7 months) (HR, 1.64; 90% CI, 1.31–2.06; P = .001), but there was no difference in the OS rate at 3 years (91% vs. 92%, not significant).(Level of evidence B1)
   - In patients older than 65 years, there was no difference in PFS between the two arms, but more infections occurred with FCR than with BR (grade 3 to 5 infection, 47% vs. 27%).
 
 **Fludarabine, cyclophosphamide, and rituximab (FCR).**
@@ -296,10 +295,10 @@ Evidence (BTK inhibitor [ibrutinib or acalabrutinib] plus venetoclax):
 - A prospective randomized trial included 523 patients with previously untreated CLL. Patients received either ibrutinib plus venetoclax for up to 6 years or FCR for six cycles. This comparison was embedded in a larger three-arm randomization that also included ibrutinib alone for up to 6 years; the statistics were thought too preliminary to analyze the ibrutinib-alone group versus the other arms.
   - With a median follow-up of 43.7 months, the 3-year OS rate was 98.0% (95% CI, 95.2%–99.2%) in the ibrutinib-plus-venetoclax group and 93.0% (95% CI, 88.9%–95.6%) in the FCR group (HR, 0.31; 95% CI, 0.15–0.67).(Level of evidence A1)
   - The 3-year OS benefit favored ibrutinib plus venetoclax (HR, 0.23; 95% CI, 0.06–0.81) for patients without IGH pathogenic variants, but not for those with IGH pathogenic variants (HR, 0.61; 95% CI, 0.20–1.82).
-  - The 3-year PFS rate was 97.2% (95% CI, 94.1%–98.6%) in the ibrutinib-plus-venetoclax group and 76.8% (95% CI, 70.8%–81.7%) in the FCR group (HR, 0.13; 95% CI, 0.07–0.24; P <.001).
+  - The 3-year PFS rate was 97.2% (95% CI, 94.1%–98.6%) in the ibrutinib-plus-venetoclax group and 76.8% (95% CI, 70.8%–81.7%) in the FCR group (HR, 0.13; 95% CI, 0.07–0.24; P < .001).
   - MRD negativity was a requirement for stopping therapy with venetoclax and ibrutinib after 2 years. This trial did not randomly assign patients to either continued therapy or cessation of therapy based on MRD status. The utility and value of MRD could not be determined from this trial due to its design.
 - A prospective randomized trial (GLOW [NCT03462719]) included 211 patients with previously untreated CLL. Patients were aged 65 and older or aged 18 to 64 with comorbidities and an Eastern Cooperative Oncology Group performance status of 0 to 2. Patients were randomly assigned to receive either fixed-duration ibrutinib and venetoclax (15 months total) or chlorambucil and obinutuzumab (6 months total).
-  - With a median follow-up of 46 months, the 42-month PFS rate was 74.6% in the ibrutinib-plus-venetoclax group and 24.8% in the chlorambucil-plus-obinutuzumab group (HR, 0.214; 95% CI, 0.138–0.334; P <.0001).(Level of evidence B1)
+  - With a median follow-up of 46 months, the 42-month PFS rate was 74.6% in the ibrutinib-plus-venetoclax group and 24.8% in the chlorambucil-plus-obinutuzumab group (HR, 0.214; 95% CI, 0.138–0.334; P < .0001).(Level of evidence B1)
   - Ibrutinib was given for 3 months prior to the combination of venetoclax with ibrutinib to avoid tumor lysis syndrome.
   - At 3 months after the end of therapy, 40.6% of patients who received ibrutinib and venetoclax achieved undetectable MRD (<10^-5 by next-generation sequencing) in the bone marrow, and 43.4% of patients achieved undetectable MRD in the peripheral blood. However, the PFS rate exceeded 90% at 12 months after the end of therapy regardless of if the MRD was detectable or not.
 - ...
@@ -340,7 +339,7 @@ Autologous T cells can be modified by viral vectors to incorporate antigen recep
 Idelalisib is an oral inhibitor of the delta isoform of PI3K, which is in the B-cell receptor-signaling cascade. This drug has been withdrawn from its U.S. Food and Drug Administration (FDA) indication due to toxicity and is no longer available. Duvelisib is an oral dual inhibitor of the delta and gamma isoforms of PI3K.
 
 - In a prospective trial, 319 patients with relapsed and refractory CLL/small lymphocytic lymphoma were randomly assigned to receive duvelisib versus ofatumumab.
-  - With a median follow-up of 22.4 months, the median PFS was significantly higher for patients who received duvelisib, at 13.3 months, than for patients who received ofatumumab, at 9.9 months (hazard ratio [HR], 0.52; P <.0001).(Level of evidence B1)
+  - With a median follow-up of 22.4 months, the median PFS was significantly higher for patients who received duvelisib, at 13.3 months, than for patients who received ofatumumab, at 9.9 months (hazard ratio [HR], 0.52; P < .0001).(Level of evidence B1)
   - Serious side effects include infections, pneumonitis, diarrhea or colitis, dermatitis, neutropenia, rash, fatigue, pyrexia, nausea, anemia, and transaminitis.
   - The FDA has approved duvelisib for third-line (or greater) use. However, follow-up data submitted to the FDA showed, with a median follow-up of 63 months, a median OS of 52.3 months (95% CI, 41.8–68.0) in the duvelisib group and 63.3 months (95% CI, 41.2–not estimable) in the ofatumumab group.
 
@@ -361,9 +360,9 @@ Ofatumumab is a humanized anti-CD20 monoclonal antibody.
 Evidence (ofatumumab alone and in combination with chlorambucil):
 
 - A prospective trial included 474 previously treated patients who attained partial or complete remission to second- or third-line chemotherapy. Patients were randomly assigned to 2 years of maintenance therapy with ofatumumab versus observation.
-  - With a median follow-up of 19 months, median PFS favored the ofatumumab maintenance arm, at 29.4 months versus 15.2 months (HR, 0.50; 95% CI, 0.38–0.66; P <.0001). There was no difference in OS.(Level of evidence B1)
+  - With a median follow-up of 19 months, median PFS favored the ofatumumab maintenance arm, at 29.4 months versus 15.2 months (HR, 0.50; 95% CI, 0.38–0.66; P < .0001). There was no difference in OS.(Level of evidence B1)
 - A prospective randomized trial of 447 patients who were previously untreated compared ofatumumab plus chlorambucil with chlorambucil alone.
-  - With a median follow-up of 2 years, median PFS favored the ofatumumab plus chlorambucil arm, at 22.4 months versus 13.1 months (HR, 0.57; 95% CI, 0.45–0.72; P =.0001). There was no difference in OS.(Level of evidence B1)
+  - With a median follow-up of 2 years, median PFS favored the ofatumumab plus chlorambucil arm, at 22.4 months versus 13.1 months (HR, 0.57; 95% CI, 0.45–0.72; P = .0001). There was no difference in OS.(Level of evidence B1)
 
 **Involved-field radiation therapy.**
 

@@ -191,8 +191,8 @@ Clinical trials evaluating smoldering myeloma need to exclude patients at high r
   - Involved:uninvolved serum FLC ratio of 8 to 99.
   - IgA monoclonal protein.
   - Marrow plasmacytosis of 50% to 59%.
-  - With a median follow-up of 65.2 months, the 5-year progression-free survival rate was 63.1% for patients in the daratumumab arm and 40.8% for patients in the watchful waiting arm (hazard ratio [HR], 0.49; 95% confidence interval [CI], 0.36–0.67; P <.0001).(Level of evidence B1)
-  - The median time to progression was 44.1 months for patients in the daratumumab arm and 17.8 months for patients in the watchful waiting arm (HR, 0.51; 95% CI, 0.40–0.66; P <.0001).
+  - With a median follow-up of 65.2 months, the 5-year progression-free survival rate was 63.1% for patients in the daratumumab arm and 40.8% for patients in the watchful waiting arm (hazard ratio [HR], 0.49; 95% confidence interval [CI], 0.36–0.67; P < .0001).(Level of evidence B1)
+  - The median time to progression was 44.1 months for patients in the daratumumab arm and 17.8 months for patients in the watchful waiting arm (HR, 0.51; 95% CI, 0.40–0.66; P < .0001).
   - The 5-year overall survival (OS) rate was 93% for patients in the daratumumab arm and 86% for patients in the watchful waiting arm (HR, 0.52; 95% CI, 0.27–0.98).
   - Three quality-of-life assessments showed no difference between the arms.
 
@@ -240,13 +240,13 @@ As is true for all plasma cell dyscrasias, responses have been reported for pati
 Evidence (chemotherapy):
 
 - A prospective trial (NCT03201965) included 388 previously untreated patients with immunoglobulin light-chain amyloidosis (excluding symptomatic myeloma). Patients were randomly assigned to receive bortezomib, cyclophosphamide, and dexamethasone with or without subcutaneous daratumumab.Daratumumab combined with bortezomib, cyclophosphamide, and dexamethasone is considered a standard regimen for previously untreated patients who are eligible to receive this regimen. When using daratumumab induction therapy, the fluorescence in situ hybridization–detected cytogenetic abnormality of t(11;14) no longer confers an adverse prognostic impact. However, the presence of 1q gain continues to be associated with a lower response rate and hematologic event-free survival during treatment of amyloid light chain amyloidosis.
-  - With a median follow-up of 11.4 months, the hematologic complete response rate was 53% for patients in the daratumumab group and 18.1% for patients in the control group (relative risk, 2.9; 95% confidence interval [CI], 2.1–4.1; P <.001). A landmark analysis at 6 months was also performed.(Level of evidence B3)
-  - Survival free from organ deterioration, hematologic progression, or death favored the daratumumab arm (hazard ratio, 0.58; 95% CI, 0.36–0.93; P =.02).
+  - With a median follow-up of 11.4 months, the hematologic complete response rate was 53% for patients in the daratumumab group and 18.1% for patients in the control group (relative risk, 2.9; 95% confidence interval [CI], 2.1–4.1; P < .001). A landmark analysis at 6 months was also performed.(Level of evidence B3)
+  - Survival free from organ deterioration, hematologic progression, or death favored the daratumumab arm (hazard ratio, 0.58; 95% CI, 0.36–0.93; P = .02).
   - The cardiac and renal responses were doubled for patients in the daratumumab group, but no statistical analysis was provided.
 
 **Stem cell rescue.**
 
-A prospective randomized study of 100 patients with immunoglobulin light-chain amyloidosis compared melphalan plus high-dose dexamethasone with high-dose melphalan plus autologous stem cell rescue. After a median follow-up of 3 years, median overall survival (OS) favored the nontransplant arm (56.9 months vs. 22.2 months; P =.04).(Level of evidence A1) The 24% transplant-related mortality in this series and others reflects the difficulties involved with high-dose chemotherapy in older patients with organ dysfunction. Between 2007 and 2012, the International Blood and Marrow Transplant Research Program identified 800 patients with amyloidosis who underwent autologous stem cell transplant (SCT); the 5-year OS rate was 77% and the transplant-related mortality rate was 5%, suggesting better selection of patients for transplant.(Level of evidence C1) Similarly, in a retrospective review of 672 consecutive patients with amyloidosis who underwent autologous SCT over 20 years, the treatment-related mortality rate declined to 2.4% between 2010 and 2016, compared with rates of 8.6% between 2003 and 2009 and 14.5% between 1996 and 2002.(Level of evidence C2) A randomized trial confirming the benefit of autologous SCT is not anticipated.
+A prospective randomized study of 100 patients with immunoglobulin light-chain amyloidosis compared melphalan plus high-dose dexamethasone with high-dose melphalan plus autologous stem cell rescue. After a median follow-up of 3 years, median overall survival (OS) favored the nontransplant arm (56.9 months vs. 22.2 months; P = .04).(Level of evidence A1) The 24% transplant-related mortality in this series and others reflects the difficulties involved with high-dose chemotherapy in older patients with organ dysfunction. Between 2007 and 2012, the International Blood and Marrow Transplant Research Program identified 800 patients with amyloidosis who underwent autologous stem cell transplant (SCT); the 5-year OS rate was 77% and the transplant-related mortality rate was 5%, suggesting better selection of patients for transplant.(Level of evidence C1) Similarly, in a retrospective review of 672 consecutive patients with amyloidosis who underwent autologous SCT over 20 years, the treatment-related mortality rate declined to 2.4% between 2010 and 2016, compared with rates of 8.6% between 2003 and 2009 and 14.5% between 1996 and 2002.(Level of evidence C2) A randomized trial confirming the benefit of autologous SCT is not anticipated.
 
 An anecdotal series described full-intensity and reduced-intensity allogeneic SCT.
 
@@ -427,10 +427,6 @@ A subgroup of patients who do not achieve a response to induction chemotherapy h
 
 Daratumumab is a monoclonal antibody targeting CD38 that can be given on its own but is usually given in combination with other drugs.
 
-**Elotuzumab.**
-
-Elotuzumab is a monoclonal antibody directed at SLAMF7 (signaling lymphocytic activation molecule F7).
-
 **Proteasome inhibitors.**
 
 **Bortezomib.**
@@ -478,7 +474,7 @@ Selinexor is a selective inhibitor of nuclear export compounds that blocks expor
 Selinexor (evidence):
 
 - A prospective randomized trial included 402 patients with relapsed or refractory disease. Patients received either selinexor plus bortezomib and dexamethasone (SVd) or Vd.
-  - With a median follow-up of 13.2 months (SVd) or 16.5 months (Vd), the median PFS was 13.9 months (95% CI, 11.7–not evaluable) for patients who received SVd and 9.5 months (95% CI, 8.1–10.8) for patients who received Vd (HR, 0.70; 95% CI, 0.53–0.93; P =.0075).(Level of evidence B1)
+  - With a median follow-up of 13.2 months (SVd) or 16.5 months (Vd), the median PFS was 13.9 months (95% CI, 11.7–not evaluable) for patients who received SVd and 9.5 months (95% CI, 8.1–10.8) for patients who received Vd (HR, 0.70; 95% CI, 0.53–0.93; P = .0075).(Level of evidence B1)
 - ...
 
 **Venetoclax.**
@@ -500,7 +496,7 @@ Although activating BRAF variants are rarely found in patients with newly diagno
 Dexamethasone dosage has been evaluated in two prospective randomized trials.
 
 - A prospective randomized study (ECOG-E4A03) of 445 previously untreated patients with myeloma compared lenalidomide and high-dose dexamethasone (40 mg on days 1–4, 9–12, and 17–20, every 28 days) with lenalidomide and low-dose dexamethasone (40 mg on days 1, 8, 15, and 22, every 28 days).
-  - With a median follow-up of 36 months, the 2-year OS rate favored the low-dose dexamethasone arm (87% vs. 75%; P =.006), despite no difference in PFS.(Level of evidence A1)
+  - With a median follow-up of 36 months, the 2-year OS rate favored the low-dose dexamethasone arm (87% vs. 75%; P = .006), despite no difference in PFS.(Level of evidence A1)
   - The increased deaths on the high-dose dexamethasone arm were attributed to cardiopulmonary toxicity.
 - ...
 

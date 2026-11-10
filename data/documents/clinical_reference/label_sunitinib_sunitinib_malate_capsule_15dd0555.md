@@ -11,7 +11,7 @@
 
 ## Boxed Warning
 
-Hepatotoxicity may be severe, and in some cases, fatal. Monitor hepatic function and interrupt, dose reduce, or discontinue sunitinib malate as recommended [].
+Hepatotoxicity may be severe, and in some cases, fatal. Monitor hepatic function and interrupt, dose reduce, or discontinue sunitinib malate as recommended.
 
 ## Indications and Usage
 
@@ -36,14 +36,14 @@ Table 1. Recommended Dosage Reductions of Sunitinib Malate Capsules for Adverse 
 Table 2. Recommended Dosage Modifications for Sunitinib Malate Capsules for Adverse Reactions
 
 **2.5 Dosage Modification for Drug Interactions.** Strong CYP3A4 Inhibitors
-Select an alternate concomitant medication with no or minimal enzyme inhibition potential, If coadministration of sunitinib malate capsules with a strong CYP3A4 inhibitor cannot be avoided, consider a dose reduction for sunitinib malate capsules to a minimum dosage as follows []:
+Select an alternate concomitant medication with no or minimal enzyme inhibition potential, If coadministration of sunitinib malate capsules with a strong CYP3A4 inhibitor cannot be avoided, consider a dose reduction for sunitinib malate capsules to a minimum dosage as follows:
 GIST and RCC: 37.5 mg orally once daily, on a schedule of 4 weeks on treatment followed by 2 weeks off (Schedule 4/2)
 pNET: 25 mg orally once daily
 Strong CYP3A4 Inducers
 Select an alternate concomitant medication with no or minimal enzyme induction potential. If coadministration of sunitinib malate capsules with a strong CYP3A4 inducer cannot be avoided, consider a dose increase for sunitinib malate capsules to a maximum dosage as follows:
 GIST and RCC: 87.5 mg orally once daily, on a schedule of 4 weeks on treatment followed by 2 weeks off (Schedule 4/2)
 pNET: 62.5 mg orally once daily
-If the dose of sunitinib malate capsules is increased, monitor patients carefully for adverse reactions [].
+If the dose of sunitinib malate capsules is increased, monitor patients carefully for adverse reactions.
 
 **2.6 Dosage Modification for End-Stage Renal Disease Patients on Hemodialysis.** No starting dose adjustment is required in patients with end-stage renal disease (ESRD) on hemodialysis. However, given the decreased exposure compared to patients with normal renal function, subsequent doses may be increased gradually up to 2-fold based on safety and tolerability
 
@@ -108,27 +108,27 @@ Withhold sunitinib malate for at least 3 weeks prior to elective surgery. Do not
 ## Adverse Reactions
 
 The following clinically significant adverse reactions are described elsewhere in the labeling.
-Hepatotoxicity []
-Cardiovascular Events []
-QT Interval Prolongation and Torsade de Pointes []
-Hypertension []
-Hemorrhagic Events []
-Tumor Lysis Syndrome []
-Thrombotic Microangiopathy []
-Proteinuria []
-Dermatologic Toxicities []
-Reversible Posterior Leukoencephalopathy Syndrome []
-Thyroid Dysfunction []
-Hypoglycemia []
-Osteonecrosis of the Jaw []
-Impaired Wound Healing []
+Hepatotoxicity
+Cardiovascular Events
+QT Interval Prolongation and Torsade de Pointes
+Hypertension
+Hemorrhagic Events
+Tumor Lysis Syndrome
+Thrombotic Microangiopathy
+Proteinuria
+Dermatologic Toxicities
+Reversible Posterior Leukoencephalopathy Syndrome
+Thyroid Dysfunction
+Hypoglycemia
+Osteonecrosis of the Jaw
+Impaired Wound Healing
 
 **6.1 Clinical Trials Experience.** Because clinical trials are conducted under widely varying conditions, adverse reaction rates observed in the clinical trials of a drug cannot be directly compared to rates in the clinical trials of another drug and may not reflect the rates observed in practice. The pooled safety population described in the Warnings and Precautions reflect exposure to sunitinib malate in 7527 patients with GIST, RCC (advanced and adjuvant), or pNET. In this pooled safety population, the most common adverse reactions (≥25%) were fatigue/asthenia, diarrhea, mucositis/stomatitis, nausea, decreased appetite/anorexia, vomiting, abdominal pain, hand-foot syndrome, hypertension, bleeding events, dysgeusia/altered taste, dyspepsia, and thrombocytopenia. Gastrointestinal Stromal Tumor The safety of sunitinib malate was evaluated in Study 1, a randomized, double-blind, placebo-controlled trial in which previously treated patients with GIST received sunitinib malate 50 mg daily on Schedule 4/2 (n=202) or placebo (n=102). Median duration of blinded study treatment was 2 cycles for patients on sunitinib malate (mean: 3.0; range: 1-9) and 1 cycle (mean; 1.8; range: 1-6) for patients on placebo at the time of the interim analysis.
 Permanent discontinuation due to an adverse reaction occurred in 7% of patients in the sunitinib malate arm. Dose reductions occurred in 11% and dose interruptions occurred in 29% of patients who received sunitinib malate. Table 3 summarizes the adverse reactions for Study 1. Table 3. Adverse Reactions Reported in ≥10% of GIST Patients Who Received Sunitinib Malate in the Double-Blind Treatment Phase and More Commonly Than in Patients Given Placebo* in Study 1
 * Common Terminology Criteria for Adverse Events (CTCAE), version 3.0. Abbreviations: GIST=gastrointestinal stromal tumor; N=number of patients. a Includes decreased appetite. Other clinically relevant adverse reactions included oral pain other than mucositis/stomatitis in 6%; hair color changes in 7%; alopecia in 5% of patients who received sunitinib malate. Table 4 summarizes the laboratory abnormalities in Study 1.
 Table 4. Laboratory Abnormalities Reported in ≥10% of GIST Patients Who Received Sunitinib Malate or Placebo in the Double-Blind Treatment Phase* in Study 1
 * Common Terminology Criteria for Adverse Events (CTCAE), version 3.0. Abbreviations: ALT=alanine aminotransferase; AST=aspartate aminotransferase; GIST=gastrointestinal stromal tumor; LVEF=left ventricular ejection fraction; N=number of patients. a Grade 4 laboratory abnormalities in patients on sunitinib malate included alkaline phosphatase (1%), lipase (2%), creatinine (1%), potassium decreased (1%), neutrophils (2%), hemoglobin (2%), and platelets (1%). b Grade 4 laboratory abnormalities in patients on placebo included amylase (1%), lipase (1%), and hemoglobin (2%).
-After an interim analysis, the study was unblinded and patients on the placebo arm were given the opportunity to receive open-label sunitinib malate []. For 241 patients randomized to the sunitinib malate arm, including 139 who received sunitinib malate in both the double-blind and open-label phases, the median duration of sunitinib malate treatment was 6 cycles (mean: 8.5; range: 1–44). For the 255 patients who ultimately received open-label sunitinib malate treatment, median duration of treatment was 6 cycles (mean: 7.8; range: 1–37) from the time of the unblinding.
+After an interim analysis, the study was unblinded and patients on the placebo arm were given the opportunity to receive open-label sunitinib malate. For 241 patients randomized to the sunitinib malate arm, including 139 who received sunitinib malate in both the double-blind and open-label phases, the median duration of sunitinib malate treatment was 6 cycles (mean: 8.5; range: 1–44). For the 255 patients who ultimately received open-label sunitinib malate treatment, median duration of treatment was 6 cycles (mean: 7.8; range: 1–37) from the time of the unblinding.
 Permanent discontinuation due to an adverse reaction occurred in 20% of patients who received sunitinib malate. Dosage interruption occurred in 46% and dose reduction occurred in 28% of patients who received sunitinib malate.
 The most common Grade 3 or 4 adverse reactions in patients who received sunitinib malate in the open-label phase were fatigue (10%), hypertension (8%), asthenia (5%), diarrhea (5%), hand-foot syndrome (5%), nausea (4%), abdominal pain (3%), anorexia (3%), mucositis (2%), vomiting (2%), and hypothyroidism (2%). Advanced Renal Cell Carcinoma The safety of sunitinib malate was evaluated in Study 3, a double-blind, active-controlled trial in which previously untreated patients with locally advanced or metastatic RCC received sunitinib malate 50 mg daily on Schedule 4/2 (n=375) or interferon alfa 9 million International Units (MIU) (n=360). The median duration of treatment was 11.1 months (range: 0.4 to 46.1) for sunitinib malate treatment and 4.1 months (range: 0.1 to 45.6) for interferon alfa treatment.
 Permanent discontinuation due to an adverse reaction occurred in 20% of patients in the sunitinib malate arm. Dose interruptions occurred in 54% and dose reductions occurred in 52% of patients who received sunitinib malate. Table 5 summarizes the adverse reactions for Study 3.

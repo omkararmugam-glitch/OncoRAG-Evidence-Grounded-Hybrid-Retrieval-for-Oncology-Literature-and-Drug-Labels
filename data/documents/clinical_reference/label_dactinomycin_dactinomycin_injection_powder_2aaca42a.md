@@ -216,5 +216,5 @@ Advise females of reproductive potential to use effective contraception during t
 Advise male patients with female partners of reproductive potential to use effective contraception during treatment with dactinomycin and for 3 months after final dose.
 Lactation
 Advise females not to breastfeed during treatment with dactinomycin and for 14 days after the final dose.
-meitheal® Mfd. for Meitheal PharmaceuticalsChicago, IL 60631 (USA)©2020 Meitheal Pharmaceuticals Inc.
+meitheal® Mfd. for Meitheal Pharmaceuticals Chicago, IL 60631 (USA) ©2020 Meitheal Pharmaceuticals Inc.
 August 2020

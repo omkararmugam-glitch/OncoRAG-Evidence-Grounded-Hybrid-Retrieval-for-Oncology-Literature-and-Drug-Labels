@@ -145,7 +145,7 @@ Males
 Based on genotoxicity findings, advise males with female partners of reproductive potential to use effective contraception during treatment with GOBARDEN and for 3 months after the last dose.
 Infertility
 Based on findings from clinical studies, GOBARDEN may impair male fertility. Impaired spermatogenesis, azoospermia, and total germinal aplasia have been reported in male patients treated with alkylating agents, especially in combination with other drugs. In some instances, spermatogenesis may return in patients in remission, but this may occur only several years after intensive chemotherapy has been discontinued. Advise patients of the potential risk to their reproductive capacities.
-Based on findings from animal studies, GOBARDEN may impair male fertility due to an increase in morphologically abnormal spermatozoa. The long-term effects of GOBARDEN on male fertility, including the reversibility of adverse effects, have not been studied [].
+Based on findings from animal studies, GOBARDEN may impair male fertility due to an increase in morphologically abnormal spermatozoa. The long-term effects of GOBARDEN on male fertility, including the reversibility of adverse effects, have not been studied.
 
 **8.6 Renal Impairment.** Do not use GOBARDEN in patients with creatinine clearance (CLcr) < 30 mL/min.
 
@@ -178,3 +178,6 @@ Across all clinical experience, the reported maximum single dose received was 28
 No specific antidote for bendamustine hydrochloride overdose is known. Management of overdosage should include general supportive measures, including monitoring of hematologic parameters and ECGs.
 
 ## Description
+
+GOBARDEN (bendamustine hydrochloride) is an alkylating drug. The chemical name of bendamustine hydrochloride is 1H benzimidazole-2-butanoic acid, 5-[bis(2-chloroethyl)amino]-1- methyl-, monohydrochloride. Its molecular formula is C16H21Cl2N3O2 ∙HCl and the molecular weight is 394.7. Bendamustine hydrochloride contains a mechlorethamine group and a benzimidazole heterocyclic ring with a butyric acid substituent, and has the following structural formula:
+GOBARDEN (bendamustine hydrochloride injection) for intravenous use is supplied as a sterile, clear, pale yellow to yellow ready-to dilute solution in a multiple-dose clear glass vial. Each milliliter contains 25 mg of bendamustine hydrochloride (equivalent to 22.7 mg bendamustine), 0.02 mg of butylated hydroxytoluene, 396 mg of polyethylene glycol 400, in polyethylene glycol 300. The pH of the diluted solution is between 2.5 and 4.0.

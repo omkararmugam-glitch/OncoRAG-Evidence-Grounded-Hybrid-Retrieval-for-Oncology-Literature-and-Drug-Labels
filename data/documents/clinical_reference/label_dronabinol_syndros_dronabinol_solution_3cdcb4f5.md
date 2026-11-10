@@ -120,7 +120,7 @@ Vascular disorders:syncope.
 
 ## Drug Interactions
 
-**7.1 Disulfiram and Metronidazole.** SYNDROS contains 50% (w/w) dehydrated alcohol and 5.5% (w/w) propylene glycol, which can produce disulfiram-like reactions when co-administered with disulfiram or other drugs that produce this reaction (e.g., metronidazole). Discontinue products containing disulfiram or metronidazole at least 14 days before starting treatment with SYNDROS and do not administer these products within 7 days of completing treatment with SYNDROS [see Contraindications (), Warnings and Precautions ()].
+**7.1 Disulfiram and Metronidazole.** SYNDROS contains 50% (w/w) dehydrated alcohol and 5.5% (w/w) propylene glycol, which can produce disulfiram-like reactions when co-administered with disulfiram or other drugs that produce this reaction (e.g., metronidazole). Discontinue products containing disulfiram or metronidazole at least 14 days before starting treatment with SYNDROS and do not administer these products within 7 days of completing treatment with SYNDROS [see Contraindications, Warnings and Precautions].
 When administered concomitantly with propylene glycol, ethanol competitively inhibits the metabolism of propylene glycol, which may lead to elevated concentrations of propylene glycol. However, the contribution of propylene glycol, if any, to the interaction between disulfiram and SYNDROS is unknown.
 
 **7.2 Effect of Other Drugs on Dronabinol.** Dronabinol is primarily metabolized by CYP2C9 and CYP3A4 enzymes. Inhibitors of these enzymes may increase, while inducers may decrease, the systemic exposure of dronabinol and/or its active metabolite resulting in an increase in dronabinol-related adverse reactions or loss of efficacy of SYNDROS.

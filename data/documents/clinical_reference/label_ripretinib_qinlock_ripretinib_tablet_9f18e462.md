@@ -182,7 +182,7 @@ Dedicated fertility studies in male animals were not conducted with ripretinib. 
 
 ## Patient Counseling Information
 
-Advise the patient to read the FDA-approved patient labeling ().
+Advise the patient to read the FDA-approved patient labeling.
 
 Palmar-Plantar Erythrodysesthesia Syndrome
 Advise patients to contact their healthcare provider immediately if they experience severe skin changes.
@@ -210,7 +210,7 @@ Lactation
 Advise females not to breastfeed during treatment with QINLOCK and for 1 week after the last dose.
 
 Infertility
-Advise males of reproductive potential that QINLOCK may impair fertility [see Use in Specific Populations (), Nonclinical Toxicology ()].
+Advise males of reproductive potential that QINLOCK may impair fertility [see Use in Specific Populations, Nonclinical Toxicology].
 
 Drug Interactions
 Advise patients to inform their healthcare provider of all concomitant medications, including prescription medicines, over-the-counter drugs, vitamins, and herbal products.

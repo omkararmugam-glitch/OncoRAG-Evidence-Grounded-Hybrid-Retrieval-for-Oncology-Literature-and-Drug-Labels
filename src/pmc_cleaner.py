@@ -50,8 +50,26 @@ _DROP_TAGS: frozenset[str] = frozenset({
     "ref-list", "ref", "ack", "fn", "fn-group", "author-notes",
     "contrib-group", "aff", "app-group", "app", "glossary", "notes",
     "funding-source", "award-group", "permissions", "history",
-    "object-id", "ext-link",
+    "object-id",
 })
+
+# `ext-link` IS NOT ON THAT LIST, and must not go back on it.
+#
+# It was, and the consequence was silent deletion of content: JATS wraps
+# dataset accessions, gene-database identifiers and trial registrations in
+# `ext-link`, so "we analyzed the <ext-link>GSE113512</ext-link> dataset"
+# arrived as "we analyzed the dataset". The sentence still reads, which is why
+# nothing caught it - one article lost four GEO accessions this way.
+#
+# The element is RENDERED: its text is what a reader of the paper sees. So the
+# text is kept and only the link itself is dropped, in the one case where the
+# text carries no prose - a bare address printed as its own label.
+_URL_LIKE_RE = re.compile(
+    r"^(?:(?:https?|ftp)://|www\.|doi:\s*|10\.\d{4,}/)"
+    r"|^[\w.-]+\.(?:com|org|net|edu|gov|io|ac\.[a-z]{2})(?:/|$)",
+    re.IGNORECASE,
+)
+_INLINE_LINK_TAGS = frozenset({"ext-link", "uri"})
 
 # Body sections dropped by TITLE. Matched on a normalized prefix, so
 # "2. Materials and Methods" and "Methods and materials" both match.
@@ -81,8 +99,20 @@ _SECTION_CANONICAL: tuple[tuple[tuple[str, ...], str], ...] = (
 _WS_RE = re.compile(r"[ \t ]+")
 _MULTI_NEWLINE_RE = re.compile(r"\n{3,}")
 # "survival improved ( 12 , 13 )" - brackets emptied by xref removal.
-_EMPTY_BRACKETS_RE = re.compile(r"[\(\[]\s*[,;\s\-]*\s*[\)\]]")
-_SPACE_BEFORE_PUNCT_RE = re.compile(r"\s+([,.;:%\)\]])")
+#
+# Applied TO FIXED POINT by `_strip_empty_brackets`, not once. Removing the
+# xref from "(GSE7696; [12])" leaves "(GSE7696; [])"; one pass takes the inner
+# "[]" and exposes "( ; )", which a single pass cannot then reach. The indexed
+# text carried "Murat (;)" because of exactly that.
+_EMPTY_BRACKETS_RE = re.compile(r"[\(\[]\s*[,;:\s\-\u2013\u2014]*\s*[\)\]]")
+# A period is stray punctuation only when no digit follows it. Without
+# the lookahead this turns the statistic "P = .03" into "P =.03" - a
+# form no journal prints, and one token where there were two.
+# A run of separators left adjacent by marker removal: "rewiring.,," and
+# "heterogeneity,,,". The first one is kept; the rest were only ever holding
+# citations apart.
+_DOUBLED_SEPARATOR_RE = re.compile(r"([.,;:])(?:[ \t]*[.,;:])+")
+_SPACE_BEFORE_PUNCT_RE = re.compile(r"\s+([,;:%\)\]]|\.(?!\d))")
 
 
 @dataclass
@@ -125,6 +155,21 @@ def _text_of(element: ET.Element) -> str:
                 if child.tail:
                     parts.append(child.tail)
                 continue
+            if name in _INLINE_LINK_TAGS:
+                shown = "".join(child.itertext()).strip()
+                if _URL_LIKE_RE.match(shown):
+                    # A bare address printed as its own label. Nothing is said
+                    # by "http://ssbio.cau.ac.kr/software/logbb_pred/" that the
+                    # surrounding sentence does not already say.
+                    if child.tail:
+                        parts.append(child.tail)
+                    continue
+                if child.text:
+                    parts.append(child.text)
+                walk(child)
+                if child.tail:
+                    parts.append(child.tail)
+                continue
             if child.text:
                 parts.append(child.text)
             walk(child)
@@ -137,13 +182,59 @@ def _text_of(element: ET.Element) -> str:
     return "".join(parts)
 
 
+def _collapse_separators(match: re.Match[str]) -> str:
+    """Keep the first separator in a run and drop the rest.
+
+    The first is what the author's sentence ended with; the others were
+    holding citation markers apart. Nothing is invented and nothing is
+    upgraded - a comma does not become a period because the run had one.
+
+    AN ELLIPSIS IS NOT A RUN. A match made only of periods is the
+    source's own punctuation and is returned unchanged; collapsing it
+    would rewrite text the source wrote.
+    """
+    run = match.group(0)
+    # A spaced ellipsis (". . .") marks a truncated quotation and is also
+    # the source's own, so whitespace is removed before the test.
+    if set(re.sub(r"\s+", "", run)) == {"."}:
+        return run
+    return match.group(1)
+
+
+def _strip_empty_brackets(text: str) -> str:
+    """Remove bracket pairs left holding nothing, repeatedly.
+
+    Each pass can expose another: "(GSE7696; [12])" with the citation gone is
+    "(GSE7696; [])", and only after "[]" goes is "( ; )" visible. Bounded
+    rather than `while True` - the pattern shortens the string every time it
+    matches, so this terminates, and the bound says so without the reader
+    having to prove it.
+    """
+    for _ in range(5):
+        stripped = _EMPTY_BRACKETS_RE.sub("", text)
+        if stripped == text:
+            return text
+        text = stripped
+    return text
+
+
 def _clean_prose(text: str) -> str:
     text = text.replace("‐", "-").replace("­", "")
     text = _WS_RE.sub(" ", text)
-    text = _EMPTY_BRACKETS_RE.sub("", text)
+    text = _strip_empty_brackets(text)
+    # Two separators left adjacent because the citation between them is gone:
+    # "rewiring.,, Restoration of miR-126" and "heterogeneity,,, which".
+    text = _DOUBLED_SEPARATOR_RE.sub(_collapse_separators, text)
     text = _SPACE_BEFORE_PUNCT_RE.sub(r"\1", text)
     text = re.sub(r"\(\s+", "(", text)
     text = re.sub(r"\s+\)", ")", text)
+    # "(GSE16011;)" - the separator that joined an accession to the citation
+    # that followed it. The citation is gone; the semicolon is not prose.
+    text = re.sub(r"[\s,;:]+([\)\]])", r"\1", text)
+    # A bracket emptied mid-sentence leaves a doubled space, and the pair
+    # "word ," leaves a space before the comma; both are cosmetic, both are
+    # visible to a reader of a citation.
+    text = re.sub(r"\s{2,}", " ", text)
     return text.strip()
 
 

@@ -159,8 +159,6 @@ Patients with rhabdoid tumors of the kidney have a poor prognosis. In a review o
 - Stage of disease. Patients with stage I and stage II disease had an OS rate of 42%. Patients with a higher stage of disease had an OS rate of 16%.
 - Presence of a CNS lesion. All but one patient with a CNS lesion (n = 32) died.
 
-One study that used the National Cancer Database identified 202 patients (aged younger than 18 years) with non-CNS malignant rhabdoid tumors.(Level of evidence C1)
-
 ### Treatment of Rhabdoid Tumor of the Kidney
 
 Because of the relative rarity of this tumor, all patients with rhabdoid tumor of the kidney should consider joining a clinical trial. Treatment planning by a multidisciplinary team of pediatric cancer specialists (surgeon or urologist, radiation oncologist, and oncologist) with experience treating renal tumors is required to determine and implement optimal treatment.
@@ -279,7 +277,7 @@ Information about NCI-supported clinical trials can be found on the NCI website.
 
 ### General Information About Ewing Sarcoma of the Kidney
 
-Ewing sarcoma (previously known as neuroepithelial tumor) of the kidney is extremely rare (<5% of renal tumors) and demonstrates a unique proclivity for young adults. It is a highly aggressive neoplasm, more often presenting with large tumors, penetration of the renal capsule, and extension into the renal vein. In a literature review of 362 patients, the metastatic rate was 53.2%. Lymph node involvement was noted in 24% of the cases (13.9% in patients aged <18 years vs. 28.4% in adult patients; P =.07). All age groups showed a male predilection for nodal involvement, with significant sex differences seen in adolescent and young adult groups and adult groups (P =.007 and P =.002, respectively). The mortality rate was 21.5% at 1 year after diagnosis and 59.7% at 3 years after diagnosis.(Level of evidence C1)
+Ewing sarcoma (previously known as neuroepithelial tumor) of the kidney is extremely rare (<5% of renal tumors) and demonstrates a unique proclivity for young adults. It is a highly aggressive neoplasm, more often presenting with large tumors, penetration of the renal capsule, and extension into the renal vein. In a literature review of 362 patients, the metastatic rate was 53.2%. Lymph node involvement was noted in 24% of the cases (13.9% in patients aged <18 years vs. 28.4% in adult patients; P = .07). All age groups showed a male predilection for nodal involvement, with significant sex differences seen in adolescent and young adult groups and adult groups (P = .007 and P = .002, respectively). The mortality rate was 21.5% at 1 year after diagnosis and 59.7% at 3 years after diagnosis.(Level of evidence C1)
 
 Ewing sarcoma of the kidney is characterized by CD99 (MIC-2) positivity and the detection of EWS::FLI1 fusion transcripts. Focal, atypical histological features have been seen, including clear cell sarcoma, rhabdoid tumor, malignant peripheral nerve sheath tumors, and paraganglioma.
 
@@ -289,7 +287,7 @@ There is no consensus for the optimal treatment of Ewing sarcoma of the kidney b
 
 - Twenty percent of the patients had tumors confined to the kidney, 23% had tumors extending locally beyond the kidney, and 57% had metastasis at diagnosis (lungs, liver, and bone). The 4-year EFS and OS rates were 54% and 85%, respectively, for patients without metastasis at diagnosis, compared with 35% and 47%, respectively, for patients with metastasis.
 - Patients with tumors confined to the kidney and treated with nephrectomy and adjuvant chemotherapy have favorable outcomes compared with patients who did not complete adjuvant therapy. Twelve of 13 patients with nonmetastatic disease who underwent upfront nephrectomy had a favorable outcome when adjuvant chemotherapy was used.
-- Presence of tumor thrombus in the renal vein and/or inferior vena cave was associated with worse EFS (P =.053).
+- Presence of tumor thrombus in the renal vein and/or inferior vena cave was associated with worse EFS (P = .053).
 - Unfavorable prognostic factors were local tumor extension beyond the kidney, tumor thrombus, and distant metastasis.
 - The most commonly used chemotherapy was vincristine, cyclophosphamide, doxorubicin, ifosfamide, etoposide, cisplatin, irinotecan, and temozolomide. The most common initial chemotherapy used was vincristine, doxorubicin, and cyclophosphamide, either alone (23%) or in combination with ifosfamide and etoposide (23%). The second most common combination used was vincristine, doxorubicin, and ifosfamide.
 
@@ -362,12 +360,12 @@ There is no standard treatment option for anaplastic sarcoma of the kidney.
 
 In a series of 40 patients with anaplastic sarcoma of the kidney who had staging data available, 13 had stage I disease, 12 had stage II disease, 10 had stage III disease, and 5 had stage IV disease.
 
-- Most patients (38 of 46) received up-front chemotherapy, and 14 patients received up-front radiation therapy. The 2-year event-free survival (EFS) rate was 81.8% for patients with stage I and stage II disease, compared with 46.6% for patients with stage III and stage IV disease (P =.07). The 2-year overall survival (OS) rate was 88.9% for patients with stage I and stage II disease, compared with 70.0% for patients with stage III and stage IV disease (P =.20).
+- Most patients (38 of 46) received up-front chemotherapy, and 14 patients received up-front radiation therapy. The 2-year event-free survival (EFS) rate was 81.8% for patients with stage I and stage II disease, compared with 46.6% for patients with stage III and stage IV disease (P = .07). The 2-year overall survival (OS) rate was 88.9% for patients with stage I and stage II disease, compared with 70.0% for patients with stage III and stage IV disease (P = .20).
 - Chemotherapy was associated with improved EFS and OS (hazard ratios [HRs], 0.09 and 0.08, respectively).
 - Patients (including those with stage I and stage II disease) treated with chemotherapy and surgery had lower risks of recurrence than those who had surgery alone.
 - The most common treatment protocols are based on Ewing sarcoma– and anaplastic Wilms tumor–directed therapies. These protocols use combinations of vincristine, doxorubicin, cyclophosphamide, and etoposide with or without ifosfamide, dactinomycin, and carboplatin.
 - Up-front radiation therapy was used in 14 patients. Only two recurrences were reported.
-- Older age at diagnosis was associated with worse outcomes (EFS HR, 1.08; OS HR, 1.07). Age groups of 0 to 3 years and 4 to 9 years had similar 2-year EFS rates (80% and 84.6%, respectively) and OS rates (100% and 92.3%, respectively). Patients older than 9 years had lower 2-year EFS rates (54.2%) and OS rates (68.4%) (EFS, P <.01; OS, P =.07).
+- Older age at diagnosis was associated with worse outcomes (EFS HR, 1.08; OS HR, 1.07). Age groups of 0 to 3 years and 4 to 9 years had similar 2-year EFS rates (80% and 84.6%, respectively) and OS rates (100% and 92.3%, respectively). Patients older than 9 years had lower 2-year EFS rates (54.2%) and OS rates (68.4%) (EFS, P < .01; OS, P = .07).
 
 In the posttherapy setting, surveillance for PPB, thyroid tumors, and/or ovarian tumors should be considered. Surveillance strategies will depend on which germline DICER1 pathogenic variant is detected and whether mosaicism is present.
 

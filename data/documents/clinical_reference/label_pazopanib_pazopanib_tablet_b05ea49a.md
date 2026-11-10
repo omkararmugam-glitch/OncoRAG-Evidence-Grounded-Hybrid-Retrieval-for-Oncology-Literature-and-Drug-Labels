@@ -38,7 +38,7 @@ aNational Cancer Institute Common Terminology Criteria for Adverse Events, versi
 **2.3 Dosage Modifications for Hepatic Impairment.** Moderate and Severe Hepatic Impairment
 In patients with moderate hepatic impairment [total bilirubin > 1.5 to 3 x upper limit of normal (ULN) and any alanine aminotransferase (ALT) value], consider alternatives to pazopanib tablets.
 If pazopanib tablets are used in patients with moderate hepatic impairment, reduce the pazopanib tablets dose to 200 mg orally once daily.
-Pazopanib tablets are not recommended in patients with severe hepatic impairment (total bilirubin > 3 x ULN and any ALT value) [see Use in Specific Populations ()).
+Pazopanib tablets are not recommended in patients with severe hepatic impairment (total bilirubin > 3 x ULN and any ALT value) [see Use in Specific Populations).
 
 **2.4 Dosage Modifications for Drug Interactions.** Strong CYP3A4 Inhibitors
 Avoid concomitant use of strong CYP3A4 inhibitors by use of an alternate concomitant medication with no or minimal potential to inhibit CYP3A4. If coadministration of a strong CYP3A4 inhibitor is warranted, reduce the dose of pazopanib tablets to 400 mg.
@@ -149,7 +149,7 @@ Infection
 The data described in the WARNINGS AND PRECAUTIONS section reflect exposure of 977 patients who received pazopanib tablets as a single agent, including 586 pazopanib-treated patients with RCC. With a median duration of treatment of 7.4 months (range, 0.1 to 27.6) in these 977 patients, the most common adverse reactions (≥ 20%) in these 586 patients were diarrhea, hypertension, hair color change, nausea, fatigue, anorexia, and vomiting.
 The data described in the WARNINGS AND PRECAUTIONS also reflects exposure of 382 patients with advanced soft tissue sarcoma who received pazopanib tablets as a single agent, with a median duration of treatment of 3.6 months (range, 0 to 53). The most common adverse reactions (≥ 20%) in these 382 patients were fatigue, diarrhea, nausea, decreased weight, hypertension, decreased appetite, vomiting, tumor pain, hair color changes, musculoskeletal pain, headache, dysgeusia, dyspnea, and skin hypopigmentation.
 Renal Cell Carcinoma
-The safety of pazopanib tablets was evaluated in 290 patients with RCC who participated in VEG105192, a randomized, double-blind, placebo-controlled trial [see Clinical Studies (). The median duration of treatment was 7.4 months (range, 0 to 23) for patients who received pazopanib tablets.
+The safety of pazopanib tablets was evaluated in 290 patients with RCC who participated in VEG105192, a randomized, double-blind, placebo-controlled trial [see Clinical Studies. The median duration of treatment was 7.4 months (range, 0 to 23) for patients who received pazopanib tablets.
 Forty-two percent of patients on pazopanib tablets required a dose interruption and 36% required a dose reduction.
 Table 3 presents adverse reactions in VEG105192.
 Table 3. Adverse Reactions (≥ 10%) in Patients with RCC Who Received Pazopanib Tablets in VEG105192

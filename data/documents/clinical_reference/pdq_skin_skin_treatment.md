@@ -324,7 +324,7 @@ BCCs frequently exhibit constitutive activation of the Hedgehog/PTCH1 signaling 
 Evidence (vismodegib):
 
 - FDA approval was supported by an international, multicenter, open-label, two-cohort trial enrolling 104 patients: 33 with metastatic BCC and 71 with locally advanced BCC with inoperable disease or for whom surgery was inappropriate. Patients received vismodegib 150 mg daily.(Level of evidence C3) Objective response rate (RR) assessed by an independent review committee was the primary end point. The study was sized to test whether the RR was higher than 10% in patients with metastatic BCC and higher than 20% in patients with locally advanced BCC by exact binomial 1-sided tests. Of the 104 patients, 96 were evaluable for RR, with 8 patients who had locally advanced BCC excluded from analysis after the independent pathologist did not identify BCC in the biopsy specimens. In both cohorts, the median duration of treatment was 10.2 months (range, 0.7–18.7 months).
-  - In 33 patients with metastatic BCC, the RR was 30% (95% CI, 16%–48%; P =.001). In 63 patients with locally advanced BCC, the RR was 43% (95% CI, 31%–56%; P <.001), with complete responses in 13 patients (21%). In both cohorts, the median duration of response was 7.6 months.(Level of evidence C3)
+  - In 33 patients with metastatic BCC, the RR was 30% (95% CI, 16%–48%; P = .001). In 63 patients with locally advanced BCC, the RR was 43% (95% CI, 31%–56%; P < .001), with complete responses in 13 patients (21%). In both cohorts, the median duration of response was 7.6 months.(Level of evidence C3)
   - The most common adverse events were muscle spasms, alopecia, dysgeusia, weight loss, and fatigue. Adverse events led to the discontinuation of vismodegib in 12% of patients.
   - There were fatal adverse events in seven patients: three deaths from unknown causes; and one death each from hypovolemic shock, myocardial infarction, meningeal disease, and ischemic stroke. The relationship between the study drug and the deaths is unknown.
 
@@ -358,8 +358,8 @@ Evidence (surgical excision vs. Mohs micrographic surgery):
 
 - In a separate group within a randomized trial that compared excision with Mohs micrographic surgery for primary BCCs, 204 patients with recurrent BCCs were randomly assigned to undergo either excision or Mohs micrographic surgery.(Level of evidence B1)
   - The recurrence rates were 8 of 102 patients assigned to excision and 2 of 102 patients assigned to Mohs micrographic surgery, after a mean follow-up of 2.08 years (P = NS).(Level of evidence B1)
-  - There were more postoperative complications—including wound infections, graft necrosis, or bleeding—in the excision group than in the Mohs surgery group (19% vs. 8%, P =.021).
-  - As with primary tumors, the operative costs associated with Mohs surgery were higher than those associated with excision (489.06 Euros vs. 323.49 Euros; P =.001).
+  - There were more postoperative complications—including wound infections, graft necrosis, or bleeding—in the excision group than in the Mohs surgery group (19% vs. 8%, P = .021).
+  - As with primary tumors, the operative costs associated with Mohs surgery were higher than those associated with excision (489.06 Euros vs. 323.49 Euros; P = .001).
 
 ## Treatment of Squamous Cell Carcinoma of the Skin
 

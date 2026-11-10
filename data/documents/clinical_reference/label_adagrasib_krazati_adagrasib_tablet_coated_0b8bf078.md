@@ -70,7 +70,7 @@ Adagrasib is a CYP3A4 substrate. Concomitant use of KRAZATI with a strong CYP3A 
 
 Strong CYP3A4 Inhibitors
 Avoid concomitant use of KRAZATI with strong CYP3A inhibitors until adagrasib concentrations have reached steady state (after approximately 8 days).
-Adagrasib is a CYP3A4 substrate. If adagrasib concentrations have not reached steady state, concomitant use of a strong CYP3A inhibitor will increase adagrasib concentrations,, which may increase the risk of KRAZATI adverse reactions.
+Adagrasib is a CYP3A4 substrate. If adagrasib concentrations have not reached steady state, concomitant use of a strong CYP3A inhibitor will increase adagrasib concentrations, which may increase the risk of KRAZATI adverse reactions.
 
 Sensitive CYP3A Substrates
 Avoid concomitant use of KRAZATI with sensitive CYP3A substrates unless otherwise recommended in the Prescribing Information for these substrates.

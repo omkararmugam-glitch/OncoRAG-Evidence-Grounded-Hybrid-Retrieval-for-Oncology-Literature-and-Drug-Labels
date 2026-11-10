@@ -14,7 +14,7 @@
 **1.1 First-Line Maintenance Treatment of HRD-Positive Advanced Ovarian Cancer.** ZEJULA is indicated for the maintenance treatment of adult patients with advanced epithelial ovarian, fallopian tube, or primary peritoneal cancer who are in a complete or partial response to first-line platinum-based chemotherapy and whose cancer is associated with homologous recombination deficiency (HRD)-positive status defined by either:
 a deleterious or suspected deleterious BRCA mutation, and/or
 genomic instability.
-Select patients for therapy based on an FDA‑authorized companion diagnostic for ZEJULA [see Dosage and Administration ()].
+Select patients for therapy based on an FDA‑authorized companion diagnostic for ZEJULA [see Dosage and Administration].
 
 **1.2 Maintenance Treatment of Recurrent Germline BRCA-Mutated Ovarian Cancer.** ZEJULA is indicated for the maintenance treatment of adult patients with deleterious or suspected deleterious germline BRCA-mutated (gBRCAmut) recurrent epithelial ovarian, fallopian tube, or primary peritoneal cancer who are in a complete or partial response to platinum-based chemotherapy.
 Select patients for therapy based on an FDA‑authorized companion diagnostic for ZEJULA.
@@ -22,7 +22,7 @@ Select patients for therapy based on an FDA‑authorized companion diagnostic fo
 ## Dosage and Administration
 
 **2.1 Patient Selection.** First-Line Maintenance Treatment of HRD-Positive Advanced Ovarian Cancer
-Select patients for first-line maintenance treatment of advanced ovarian cancer with ZEJULA based on the presence of HRD defined by either a deleterious or suspected deleterious BRCA mutation, and/or genomic instability [see ()].
+Select patients for first-line maintenance treatment of advanced ovarian cancer with ZEJULA based on the presence of HRD defined by either a deleterious or suspected deleterious BRCA mutation, and/or genomic instability [see].
 Information on FDA‑authorized tests for the detection of HRD‑positive status for this indication is available at
 Maintenance Treatment of Recurrent Germline BRCA-Mutated Ovarian Cancer
 Select patients for the maintenance treatment of recurrent ovarian cancer with ZEJULA based on the presence of deleterious or suspected deleterious germline BRCA mutations.
@@ -39,7 +39,7 @@ Maintenance Treatment of Recurrent Germline BRCA-Mutated Ovarian Cancer
 The recommended dosage of ZEJULA is 300 mg taken orally once daily.
 For the maintenance treatment of recurrent ovarian cancer, start ZEJULA no later than 8 weeks after their most recent platinum-containing regimen.
 
-**2.3 Dosage Modifications for Adverse Reactions.** To manage adverse reactions, consider interruption of treatment, dose reduction, or dose discontinuation. The recommended dosage modifications for adverse reactions are listed in Tables,, and.
+**2.3 Dosage Modifications for Adverse Reactions.** To manage adverse reactions, consider interruption of treatment, dose reduction, or dose discontinuation. The recommended dosage modifications for adverse reactions are listed in Tables, and.
 
 **2.4 Dosage Modifications for Hepatic Impairment.** For patients with moderate hepatic impairment (total bilirubin ≥1.5 to 3 x ULN and any AST level), the recommended dosage of ZEJULA is 200 mg once daily, regardless of body weight or platelet count. Monitor patients for hematologic toxicity and reduce the dose, if needed.
 
@@ -189,3 +189,13 @@ Niraparib is a substrate of P-gp and BCRP, but not of BSEP, MRP2, MATE1, MATE2K,
 M1 is a substrate of MATE1 and MATE2K, but not of P-gp, BCRP, BSEP, MRP2, OATP1B1, OATP1B3, OCT1, OAT1, OAT3, or OCT2.
 
 ## Clinical Studies
+
+**14.1 First-Line Maintenance Treatment of HRD-Positive Advanced Ovarian Cancer.** PRIMA (NCT02655016) was a double-blind, placebo-controlled trial in which patients (N = 733) in complete or partial response to first-line platinum-based chemotherapy were randomized 2:1 to ZEJULA or matched placebo. Initially, the patients received a starting dosage of 300 mg once daily regardless of body weight or platelet count. The study was amended to include a starting dose of 200 mg for patients weighing <77 kg (<170 lbs) OR with a platelet count of <150,000/mcL or 300 mg for patients weighing ≥77 kg (≥170 lbs) AND who had a platelet count ≥150,000/mcL.
+Patients were randomized post‑completion of first‑line platinum‑based chemotherapy plus surgery. Randomization was stratified by best response during the front‑line platinum regimen (complete response vs. partial response), neoadjuvant chemotherapy (NACT) (yes vs. no), and HRD status (positive vs. negative or not determined). HRD status was determined using Myriad MyChoice CDx assay. HRD‑positive status included either tumor BRCA mutant (tBRCAm) or a genomic instability score (GIS) ≥42.
+The major efficacy outcome measure, progression-free survival (PFS), was determined by blinded independent central review (BICR) per Response Evaluation Criteria in Solid Tumors (RECIST) version 1.1. In some cases, criteria other than RECIST, such as clinical signs and symptoms and increasing CA-125, were also applied. Overall survival (OS) was an additional efficacy outcome measure.
+Efficacy was evaluated in 373 patients in the HRD-positive population. The median age was 58 years (range 32 to 83 years). Eighty-seven percent of patients were White, 4.8% were Asian, 1.6% were Black or African American, 0.3% were Native Hawaiian or Other Pacific Islander, and 0.3% were American Indian or Alaska Native. Six percent of patients were Hispanic or Latino. Seventy-five percent of patients had an Eastern Cooperative Oncology Group Performance Status (ECOG PS) of 0 at trial baseline. Approximately 47% of patients were enrolled in the U.S. or Canada. Sixty-four percent of patients had Stage III disease and 36% had Stage IV disease. Sixty-three percent of the patients received NACT. Seventy-five percent of the patients had a complete response to the first-line platinum-based chemotherapy. Approximately 35% (n = 130) of patients received a starting dose of 200 or 300 mg depending on baseline body weight and platelet count.
+PRIMA demonstrated a statistically significant improvement in PFS for patients randomized to ZEJULA as compared with placebo in the HRD-positive population ( and).
+In an exploratory subgroup analysis of patients in the HRD-positive population who were administered a starting dose of ZEJULA or matched placebo based on baseline weight or platelet count (n = 130), the hazard ratio (HR) for PFS was 0.39 (95% CI: 0.22, 0.72).
+Figure 1. PRIMA Progression-Free Survival – HRD-Positive Population
+HRD = Homologous Recombination Deficient.
+A final OS analysis was conducted in the HRD-positive population after 185 events were observed; the HR was 0.95 (95% CI: 0.71, 1.29) with a median OS of 71.9 months (95% CI: 55.5, NE) for patients treated with ZEJULA and 69.8 months (95% CI: 51.6, NE) for patients on placebo.

@@ -21,7 +21,7 @@ Limitations of Use: MONJUVI is not indicated and is not recommended for the trea
 **2.1 Important Dosing Information.** MONJUVI should be administered by a healthcare professional with immediate access to emergency equipment and appropriate medical support to manage infusion-related reactions.
 
 **2.2 Recommended Dosage for Relapsed or Refractory Diffuse Large B‑cell Lymphoma.** The recommended dose of MONJUVI is 12 mg/kg based on actual body weight administered as an intravenous infusion in combination with lenalidomide, according to the dosing schedule in Table 1.
-Administer MONJUVI in combination with lenalidomide 25 mg for a maximum of 12 cycles, then continue MONJUVI as monotherapy until disease progression or unacceptable toxicity [see Clinical Studies ()]. Refer to the lenalidomide prescribing information for lenalidomide dosage recommendations, including for patients with renal insufficiency.
+Administer MONJUVI in combination with lenalidomide 25 mg for a maximum of 12 cycles, then continue MONJUVI as monotherapy until disease progression or unacceptable toxicity [see Clinical Studies]. Refer to the lenalidomide prescribing information for lenalidomide dosage recommendations, including for patients with renal insufficiency.
 
 **2.3 Recommended Dosage for Relapsed or Refractory Follicular Lymphoma.** The recommended dose of MONJUVI is 12 mg/kg based on actual body weight administered as an intravenous infusion in combination with lenalidomide and rituximab, according to the dosing schedule in Table 2.
 Administer MONJUVI in combination with lenalidomide 20 mg (Days 1-21 in Cycles 1 to 12) and rituximab 375 mg/m2 (Cycles 1 to 5). Refer to the rituximab prescribing information and the lenalidomide prescribing information for the respective dosage recommendations, including lenalidomide dosage recommendations for patients with renal insufficiency.
@@ -81,7 +81,7 @@ In L-MIND, 73% of the 81 patients with DLBCL who received MONJUVI developed an i
 Among 274 patients with FL who received MONJUVI in combination with lenalidomide and rituximab in inMIND, Grade 3 or higher infections occurred in 24%, including fatal infections in 1.1% of patients. The most frequent Grade ≥ 3 infections were respiratory tract infections (19%), including Grade 3 or higher pneumonia (14%) and COVID-19 infection (11%). Opportunistic infections of any grade occurred in 6% of patients, including herpes simplex or zoster infection (5%), fungal pneumonia (1.1%, including Pneumocytis jirovecii pneumonia in 0.4%), and cytomegalovirus (CMV) reactivation (0.4%).
 Monitor patients for signs and symptoms of infection and manage infections as appropriate. Consider infection prophylaxis per institutional guidelines. Consider treatment with subcutaneous or intravenous immunoglobulin (IVIG) as appropriate.
 
-**5.4 Embryo-Fetal Toxicity.** Based on its mechanism of action, MONJUVI may cause fetal B-cell depletion when administered to a pregnant woman. Advise pregnant women of the potential risk to a fetus. Advise females of reproductive potential to use effective contraception during treatment with MONJUVI and for 3 months after the last dose [see Use in Specific Populations (,)].
+**5.4 Embryo-Fetal Toxicity.** Based on its mechanism of action, MONJUVI may cause fetal B-cell depletion when administered to a pregnant woman. Advise pregnant women of the potential risk to a fetus. Advise females of reproductive potential to use effective contraception during treatment with MONJUVI and for 3 months after the last dose [see Use in Specific Populations].
 The combination of MONJUVI with lenalidomide and of MONJUVI with lenalidomide and rituximab is contraindicated in pregnant women because lenalidomide can cause birth defects and death of the unborn child. Refer to the lenalidomide prescribing information on use during pregnancy.
 
 ## Adverse Reactions
@@ -177,14 +177,14 @@ In the 13-week repeat-dose general toxicity study in cynomolgus monkeys, no adve
 
 Advise the patient to read the FDA-approved patient labeling (Patient Information).
 Infusion-Related Reactions
-Advise patients to contact their healthcare provider if they experience signs and symptoms of infusion‑related reactions [see Warnings and Precautions ()].
+Advise patients to contact their healthcare provider if they experience signs and symptoms of infusion‑related reactions [see Warnings and Precautions].
 Myelosuppression
 Inform patients about the risk of myelosuppression. Advise patients to immediately contact their healthcare provider for a fever of 100.4°F (38°C) or greater or signs or symptoms of bruising or bleeding. Advise patients of the need for periodic monitoring of blood counts.
 Infections
 Inform patients about the risk of infections. Advise patients to immediately contact their healthcare provider for a fever of 100.4°F (38°C) or greater or signs or symptoms of infection.
 Embryo-Fetal Toxicity
 Advise pregnant women of the potential risk to a fetus. Advise females of reproductive potential to inform their healthcare provider of a known or suspected pregnancy.
-Advise females of reproductive potential to use effective contraception during treatment with MONJUVI and for 3 months after the last dose [see Use in Specific Populations ()].
+Advise females of reproductive potential to use effective contraception during treatment with MONJUVI and for 3 months after the last dose [see Use in Specific Populations].
 Advise patients that lenalidomide has the potential to cause fetal harm and has specific requirements regarding contraception, pregnancy testing, blood and sperm donation, and transmission in sperm. Lenalidomide is only available through a REMS program.
 Lactation
 Advise women not to breastfeed during treatment with MONJUVI and for 3 months after the last dose.

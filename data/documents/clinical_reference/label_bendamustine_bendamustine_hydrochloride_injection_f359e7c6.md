@@ -144,7 +144,7 @@ Males
 Based on genotoxicity findings, advise males with female partners of reproductive potential to use effective contraception during treatment with Bendamustine Hydrochloride Injection and for 3 months after the last dose.
 Infertility
 Based on findings from clinical studies, Bendamustine Hydrochloride Injection may impair male fertility. Impaired spermatogenesis, azoospermia, and total germinal aplasia have been reported in male patients treated with alkylating agents, especially in combination with other drugs. In some instances, spermatogenesis may return in patients in remission, but this may occur only several years after intensive chemotherapy has been discontinued. Advise patients of the potential risk to their reproductive capacities.
-Based on findings from animal studies, Bendamustine Hydrochloride Injection may impair male fertility due to an increase in morphologically abnormal spermatozoa. The long-term effects of Bendamustine Hydrochloride Injection on male fertility, including the reversibility of adverse effects, have not been studied [].
+Based on findings from animal studies, Bendamustine Hydrochloride Injection may impair male fertility due to an increase in morphologically abnormal spermatozoa. The long-term effects of Bendamustine Hydrochloride Injection on male fertility, including the reversibility of adverse effects, have not been studied.
 
 **8.6 Renal Impairment.** Do not use Bendamustine Hydrochloride Injection in patients with creatinine clearance (CLcr) < 30 mL/min.
 

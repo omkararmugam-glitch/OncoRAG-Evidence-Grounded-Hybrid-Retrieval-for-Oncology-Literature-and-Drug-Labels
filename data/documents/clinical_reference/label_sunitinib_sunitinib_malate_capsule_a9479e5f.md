@@ -175,7 +175,7 @@ Renal and urinary disorders: renal impairment and/or failure*.
 Respiratory disorders: pulmonary embolism*, pleural effusion*.
 Skin and subcutaneous tissue disorders: pyoderma gangrenosum, including positive de-challenges.
 Vascular disorders: arterial (including aortic) aneurysms, dissections*, and rupture*; arterial thromboembolic events*. The most frequent events included cerebrovascular accident, transient ischemic attack, and cerebral infarction.
-General disorders and administration site conditions: impaired wound healing.*including some fatalities
+General disorders and administration site conditions: impaired wound healing. *including some fatalities
 
 ## Drug Interactions
 

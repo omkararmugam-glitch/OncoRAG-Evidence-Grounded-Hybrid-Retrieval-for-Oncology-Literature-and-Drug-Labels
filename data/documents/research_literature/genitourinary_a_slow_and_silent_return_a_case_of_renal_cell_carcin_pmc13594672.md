@@ -38,14 +38,11 @@ Small bowel metastases from RCC are rare and can manifest with various GI sympto
 
 ## Contributor Information
 
-Lan Nguyen, 
-Department of Internal Medicine, University at Buffalo, 462 Grider St, Buffalo, NY 14215, United States.
+Lan Nguyen, Department of Internal Medicine, University at Buffalo, 462 Grider St, Buffalo, NY 14215, United States.
 
-Eric Weiss, 
-Department of Pathology and Anatomical Sciences, University at Buffalo, 100 High Street Buffalo, NY 14203, United States.
+Eric Weiss, Department of Pathology and Anatomical Sciences, University at Buffalo, 100 High Street Buffalo, NY 14203, United States.
 
-Matthew Hudson, 
-Department of Medicine, Division of Gastroenterology, Hepatology, and Nutrition, University at Buffalo, 100 High Street Buffalo, NY 14203, United States.
+Matthew Hudson, Department of Medicine, Division of Gastroenterology, Hepatology, and Nutrition, University at Buffalo, 100 High Street Buffalo, NY 14203, United States.
 
 ## Guarantor of the article
 

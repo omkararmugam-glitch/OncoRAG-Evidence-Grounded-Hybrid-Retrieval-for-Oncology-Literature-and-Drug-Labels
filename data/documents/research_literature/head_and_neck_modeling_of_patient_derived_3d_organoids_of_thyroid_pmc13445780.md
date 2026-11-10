@@ -22,9 +22,9 @@ Keywords: anaplastic thyroid carcinoma, organoids, patient-derived organoid, rad
 
 ## Introduction
 
-Thyroid cancer is one of the most common endocrine malignancies, and although most cases are well differentiated and have favorable outcomes, a subset of tumors shows aggressive clinical behavior and remains difficult to treat [–]. In particular, anaplastic thyroid carcinoma (ATC) is rare but highly lethal because of its rapid progression and resistance to conventional therapies, and some papillary thyroid carcinomas (PTCs) become refractory to standard treatment, including radioactive iodine, and thus pose an important clinical challenge [–].
+Thyroid cancer is one of the most common endocrine malignancies, and although most cases are well differentiated and have favorable outcomes, a subset of tumors shows aggressive clinical behavior and remains difficult to treat. In particular, anaplastic thyroid carcinoma (ATC) is rare but highly lethal because of its rapid progression and resistance to conventional therapies, and some papillary thyroid carcinomas (PTCs) become refractory to standard treatment, including radioactive iodine, and thus pose an important clinical challenge.
 
-Cancer research has historically relied on two-dimensional (2D) cell cultures and in vivo models such as mice. Although those systems have provided important insights, they fail to replicate the three-dimensional (3D) architecture and tumor heterogeneity observed in human cancers. Patient-derived organoids have therefore emerged as promising preclinical models because they preserve key structural and phenotypic features of primary tumors and provide a relevant platform for studying tumor biology and therapeutic responses [–].
+Cancer research has historically relied on two-dimensional (2D) cell cultures and in vivo models such as mice. Although those systems have provided important insights, they fail to replicate the three-dimensional (3D) architecture and tumor heterogeneity observed in human cancers. Patient-derived organoids have therefore emerged as promising preclinical models because they preserve key structural and phenotypic features of primary tumors and provide a relevant platform for studying tumor biology and therapeutic responses.
 
 Progress in thyroid organoid culture systems has fallen behind that for other solid tumors, in part because thyroid follicular cells have a slow turnover rate. Nevertheless, recent innovations have enabled the generation of thyroid organoids that can perform key functions, including thyroglobulin (TG) synthesis, iodide uptake, and thyroid hormone production. These organoid models offer new opportunities to explore thyroid physiology, cancer progression, genetic alterations, and disease modeling. Building on that progress, recent studies have also demonstrated the feasibility of generating functional thyroid organoids and patient-derived PTC organoids, supporting the potential of this platform for disease modeling and translational research.
 
@@ -88,23 +88,4 @@ In conclusion, although the establishment of patient-derived 3D thyroid cancer o
 
 ## Body
 
-Kim, Nam Kyung, 
-
-Lee, So Jeong, 
-
-Kim, Junu, 
-
-Lee, Jun Sung, 
-
-Yun, Hyeok Jun, 
-
-Kim, Seok-Mo, 
-
-Shin, Su-Jin, 
-
-Lee, Yong Sang, 
-
-Chang, Hang-Seok, 
-Modeling of Patient-Derived 3D Organoids of Thyroid Cancer: From Cells to Care, 
-International Journal of Endocrinology, 2026, 1021058, 10 pages, 2026. 
-10.1155/ije/1021058
+Kim, Nam Kyung, Lee, So Jeong, Kim, Junu, Lee, Jun Sung, Yun, Hyeok Jun, Kim, Seok-Mo, Shin, Su-Jin, Lee, Yong Sang, Chang, Hang-Seok, Modeling of Patient-Derived 3D Organoids of Thyroid Cancer: From Cells to Care, International Journal of Endocrinology, 2026, 1021058, 10 pages, 2026. 10.1155/ije/1021058

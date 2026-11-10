@@ -43,3 +43,10 @@ web/test-results/
 .ruff_cache/
 .mypy_cache/
 web/tsconfig.tsbuildinfo
+
+# The pre-audit corpus snapshot: 59 MB of duplicated documents, kept locally
+# so the audit can measure before/after on the same files. The measurements
+# derived from it ARE committed (evaluation/baseline_pre_audit/*.json and
+# FIDELITY_before.md); the copies of the documents are not, because the
+# corpus is reproducible from data/cache/ and the git tag `pre-audit`.
+evaluation/baseline_pre_audit/documents/

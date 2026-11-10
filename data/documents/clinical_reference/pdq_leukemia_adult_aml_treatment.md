@@ -66,7 +66,7 @@ Most patients with AML who undergo intensive therapy are treated with an anthrac
 
 Patients who undergo allogeneic hematopoietic stem cell transplant can experience a large number of long-term or late side effects of treatment as a result of high-dose chemotherapy and/or radiation, and as an effect of chronic graft-versus-host disease and immunosuppression. These side effects may include chronic fatigue, thyroid and gonadal dysfunction, infertility, chronic infection, accelerated coronary heart disease, osteopenia, cataracts, iron overload, adverse psychological outcomes, and second cancers.
 
-In the Bone Marrow Transplant Survivor Study, hematopoietic cell transplant survivors had accelerated aging and were 8.4 times more likely to be frail than their siblings (95% confidence interval [CI], 2.0−34.5; P =.003). In a multivariable analysis, frailty was associated with a 2.76-fold increase in the risk of death, compared with a nonfrail state (95% CI, 1.7−4.4; P <.001).
+In the Bone Marrow Transplant Survivor Study, hematopoietic cell transplant survivors had accelerated aging and were 8.4 times more likely to be frail than their siblings (95% confidence interval [CI], 2.0−34.5; P = .003). In a multivariable analysis, frailty was associated with a 2.76-fold increase in the risk of death, compared with a nonfrail state (95% CI, 1.7−4.4; P < .001).
 
 ## Classification of AML
 
@@ -86,6 +86,7 @@ The classification of acute myeloid leukemia (AML) has been revised by a group o
   - AML (megakaryoblastic) with t(1;22)(p13.3;q13.3), RBM15::MKL1.
   - AML with BCR::ABL1 (provisional entity).
   - AML with NPM1 pathogenic variants.
+  - AML with biallelic CEBPA pathogenic variants.
 - ...
 
 ### AML With Recurrent Genetic Abnormalities
@@ -180,7 +181,7 @@ Because myelosuppression is an anticipated consequence of both the leukemia and 
 
 Supportive care during remission induction treatment should routinely include red blood cell and platelet transfusions, when appropriate. Rapid marrow ablation with consequent earlier marrow regeneration decreases morbidity and mortality. Randomized trials have shown similar outcomes for patients who received prophylactic platelet transfusions at a level of 10,000/mm^3 rather than 20,000/mm^3. The incidence of platelet alloimmunization was similar among groups randomly assigned to receive pooled platelet concentrates from random donors; filtered, pooled platelet concentrates from random donors; ultraviolet B-irradiated, pooled platelet concentrates from random donors; or filtered platelets obtained by apheresis from single random donors.
 
-No good evidence exists to support granulocyte transfusions in the treatment of AML. A multicenter randomized trial (RING [NCT00627393]) was conducted to address the utility of granulocyte transfusions in the setting of infections. There was no difference between the granulocyte and control arms for the composite primary end point of survival plus microbial response at 42 days after randomization.
+No good evidence exists to support granulocyte transfusions in the treatment of AML. A multicenter randomized trial (RING [NCT00627393]) was conducted to address the utility of granulocyte transfusions in the setting of infections. There was no difference between the granulocyte and control arms for the composite primary end point of survival plus microbial response at 42 days after randomization. However, the power to detect a true beneficial effect was low because enrollment was half that of the planned study size.
 
 **Growth factors.**
 
@@ -232,7 +233,7 @@ At present, there is no conclusive evidence to recommend one anthracycline over 
 Evidence (anthracyclines):
 
 - In a systematic review and meta-analysis, 18 randomized controlled trials that included 6,755 patients assessed the use of idarubicin versus daunorubicin as part of induction chemotherapy.
-  - The use of idarubicin led to improved outcomes, including overall survival (OS), when compared with daunorubicin (12 studies, 5,976 patients; hazard ratio [HR], 0.90; 95% confidence interval [CI], 0.84−0.96; P =.0008). However, there was an increased risk of death during induction (14 studies, 6,349 patients; relative risk [RR], 1.18; 95% CI, 1.01−1.36; P =.03) and mucositis (five studies, 2,000 patients; RR, 1.22; 95% CI, 1.04−1.44; P =.02) with idarubicin as compared with daunorubicin. Moreover, the survival benefit for idarubicin was no longer present if a daunorubicin dose of at least 180 mg/m^2 was used (four studies, 2,867 patients; HR, 0.91; 95% CI, 0.82−1.00; P =.06).
+  - The use of idarubicin led to improved outcomes, including overall survival (OS), when compared with daunorubicin (12 studies, 5,976 patients; hazard ratio [HR], 0.90; 95% confidence interval [CI], 0.84−0.96; P = .0008). However, there was an increased risk of death during induction (14 studies, 6,349 patients; relative risk [RR], 1.18; 95% CI, 1.01−1.36; P = .03) and mucositis (five studies, 2,000 patients; RR, 1.22; 95% CI, 1.04−1.44; P = .02) with idarubicin as compared with daunorubicin. Moreover, the survival benefit for idarubicin was no longer present if a daunorubicin dose of at least 180 mg/m^2 was used (four studies, 2,867 patients; HR, 0.91; 95% CI, 0.82−1.00; P = .06).
 - ...
 
 **Addition of an FLT3 inhibitor.**
@@ -245,9 +246,9 @@ The addition of an FLT3 inhibitor to induction chemotherapy is the standard of c
 
 Evidence (gemtuzumab ozogamicin):
 
-- In a meta-analysis of more than 3,000 patients, the addition of the CD33-directed immunotoxin gemtuzumab ozogamicin to cytarabine plus anthracycline or clofarabine plus anthracycline led to a small increase in the OS rate at 5 years (30.7% vs. 34.6%; HR, 0.90; 95% CI, 0.82−0.98; P =.01). The FDA label for gemtuzumab ozogamicin includes a boxed warning about the risk of hepatotoxicity, including severe or fatal hepatic sinusoidal obstruction syndrome.
-  - The improvement in the 5-year OS rate was seen across all ages, but this effect was greatest in patients with favorable-risk cytogenetics (55.2% vs. 76.3%; HR, 0.47; 95% CI, 0.31−0.73; P =.0005), and to a lesser extent with intermediate-risk cytogenetics (34.1% vs. 39.4%; HR, 0.84; 95% CI, 0.75−0.95; P =.007). It was not seen in patients with an adverse-risk karyotype.(Level of evidence A1)
-  - In contrast, gemtuzumab ozogamicin did not improve the 1-year survival rate of older patients who received low-dose cytarabine, although the CR rate increased from 17% to 30% (odds ratio [OR], 0.48; 95% CI, 0.32–0.73; P =.006).
+- In a meta-analysis of more than 3,000 patients, the addition of the CD33-directed immunotoxin gemtuzumab ozogamicin to cytarabine plus anthracycline or clofarabine plus anthracycline led to a small increase in the OS rate at 5 years (30.7% vs. 34.6%; HR, 0.90; 95% CI, 0.82−0.98; P = .01). The FDA label for gemtuzumab ozogamicin includes a boxed warning about the risk of hepatotoxicity, including severe or fatal hepatic sinusoidal obstruction syndrome.
+  - The improvement in the 5-year OS rate was seen across all ages, but this effect was greatest in patients with favorable-risk cytogenetics (55.2% vs. 76.3%; HR, 0.47; 95% CI, 0.31−0.73; P = .0005), and to a lesser extent with intermediate-risk cytogenetics (34.1% vs. 39.4%; HR, 0.84; 95% CI, 0.75−0.95; P = .007). It was not seen in patients with an adverse-risk karyotype.(Level of evidence A1)
+  - In contrast, gemtuzumab ozogamicin did not improve the 1-year survival rate of older patients who received low-dose cytarabine, although the CR rate increased from 17% to 30% (odds ratio [OR], 0.48; 95% CI, 0.32–0.73; P = .006).
 
 **Liposomal daunorubicin-cytarabine (CPX-351).**
 
@@ -256,7 +257,7 @@ CPX-351 is a two-drug liposomal encapsulation that delivers cytarabine and dauno
 Evidence (CPX-351):
 
 - A multicenter trial investigated CPX-351 in patients aged 60 to 75 years with therapy-related AML, AML with a history of myelodysplastic syndrome (MDS), or AML with myelodysplasia-related changes.
-  - Compared with 7 + 3 induction chemotherapy, CPX-351 resulted in a better overall remission rate (47.7% vs. 33.3%; P =.016), and improved median OS (9.56 vs. 5.95 months; HR, 0.69; 95% CI, 0.52−0.90; P =.003).(Level of evidence A1)
+  - Compared with 7 + 3 induction chemotherapy, CPX-351 resulted in a better overall remission rate (47.7% vs. 33.3%; P = .016), and improved median OS (9.56 vs. 5.95 months; HR, 0.69; 95% CI, 0.52−0.90; P = .003).(Level of evidence A1)
   - The rates of early mortality and toxicities were similar between the two arms. However, the median time to recovery of neutrophils and platelets was longer for CPX-351 (35.0 and 36.5 days, respectively) as compared with 7 + 3 induction chemotherapy (29 and 29 days, respectively).
 
 **Older adults or adults with significant comorbid conditions.**
@@ -316,7 +317,7 @@ Evidence (midostaurin):
 Variants in the tyrosine kinase domain and internal tandem duplications of the FLT3 gene are frequent in AML and are often associated with an inferior outcome.
 
 - In the multicenter, randomized, phase III RATIFY trial (NCT00651261), the FLT3/multikinase inhibitor midostaurin plus cytarabine and daunorubicin induction chemotherapy was compared with placebo in patients with FLT3-altered AML.(Level of evidence A1)While maintenance was well tolerated in the RATIFY study, only a small subset of patients tolerated midostaurin as maintenance therapy after chemotherapy or transplant in a separate phase II study.
-  - The addition of the FLT3/multikinase inhibitor midostaurin to cytarabine and daunorubicin induction chemotherapy led to improved survival (median, 75 vs. 26 months; hazard ratio [HR] for death, 0.78; one-sided P =.009).
+  - The addition of the FLT3/multikinase inhibitor midostaurin to cytarabine and daunorubicin induction chemotherapy led to improved survival (median, 75 vs. 26 months; hazard ratio [HR] for death, 0.78; one-sided P = .009).
 - ...
 
 **Oral azacitidine.**
@@ -324,7 +325,7 @@ Variants in the tyrosine kinase domain and internal tandem duplications of the F
 Evidence (oral azacitidine):
 
 - The randomized, double-blind, placebo-controlled phase III QUAZAR AML-001 trial (NCT01757535) provided the basis for regulatory approval of oral azacitidine as maintenance therapy for AML. The study included 472 patients with AML who were aged 55 years or older, were within 4 months of first CR or CR with incomplete hematologic recovery after induction chemotherapy with or without consolidation treatment, and were not candidates for allogeneic HCT. Oral azacitidine or placebo was administered at 300 mg daily for 14 days every 28 days. Treatment was continued until disease progression or unacceptable toxicity.
-  - For patients who received azacitidine, the median OS from randomization was 24.7 months (95% CI, 18.7−30.5) compared with 14.8 months (95% CI, 11.7−17.6) for patients receiving placebo (HR, 0.69; 95% CI, 0.55−0.86; P =.0009).(Level of evidence A1)
+  - For patients who received azacitidine, the median OS from randomization was 24.7 months (95% CI, 18.7−30.5) compared with 14.8 months (95% CI, 11.7−17.6) for patients receiving placebo (HR, 0.69; 95% CI, 0.55−0.86; P = .0009).(Level of evidence A1)
 
 ### Hematopoietic Cell (Bone Marrow or Stem Cell) Transplant
 
@@ -496,10 +497,9 @@ Studies performed in the 1990s demonstrated that overall survival (OS) rates imp
 Evidence (ATRA plus ATO for low- to intermediate-risk disease):
 
 - In a phase III, randomized controlled, multicenter trial in patients with APL classified as low-to-intermediate risk (WBC count, ≤10 × 10^9/L) ATRA plus chemotherapy was compared with ATRA plus ATO.
-  - CR rates were equally high for both groups. CR occurred in all 77 patients (100%) who could be evaluated in the ATRA plus ATO group and in 75 of 79 patients (95%) in the ATRA plus chemotherapy group (P =.12).
-  - With a median follow-up of 34.4 months, the 2-year OS rate was 99% (95% confidence interval [CI], 96%−100%) in the ATRA plus ATO group, and 91% (95% CI, 85%−97%) in the ATRA plus chemotherapy group (P =.02).
-  - The 2-year cumulative incidence of relapse was similarly low in both groups, 1% (95% CI, 0%−4%) in the ATRA plus ATO group and 6% (95% CI, 0%−11%) in the ATRA plus chemotherapy group (P =.24).
-  - The primary end point was event-free survival (EFS) (defined as no achievement of hematologic CR after induction therapy, no achievement of molecular CR after three consolidation courses, molecular relapse, hematologic relapse, or death). The 2-year EFS rate was 97% for the ATRA plus ATO group and 85% in the ATRA plus chemotherapy group (P <.001 for noninferiority).
+  - CR rates were equally high for both groups. CR occurred in all 77 patients (100%) who could be evaluated in the ATRA plus ATO group and in 75 of 79 patients (95%) in the ATRA plus chemotherapy group (P = .12).
+  - With a median follow-up of 34.4 months, the 2-year OS rate was 99% (95% confidence interval [CI], 96%−100%) in the ATRA plus ATO group, and 91% (95% CI, 85%−97%) in the ATRA plus chemotherapy group (P = .02).
+  - The 2-year cumulative incidence of relapse was similarly low in both groups, 1% (95% CI, 0%−4%) in the ATRA plus ATO group and 6% (95% CI, 0%−11%) in the ATRA plus chemotherapy group (P = .24).
 - ...
 
 **ATRA plus chemotherapy, followed by ATO-based consolidation therapy for high-risk disease.**
@@ -535,4 +535,4 @@ For patients receiving ATO as salvage therapy, a small randomized trial suggeste
 
 **HCT.**
 
-Some patients in second remission with ATO have experienced long-term DFS after autologous stem cell transplant, and it can be considered in patients who are in molecular remission (negative quantitative polymerase chain reaction [PCR] on a marrow sample). Patients who do not go into remission or have evidence of measurable residual disease by quantitative PCR on a marrow sample after salvage therapy are considered for an allogeneic HCT. A registry study reported a 3-year OS rate after transplant in second CR of 80% compared with 59% in patients without transplant (P =.03).
+Some patients in second remission with ATO have experienced long-term DFS after autologous stem cell transplant, and it can be considered in patients who are in molecular remission (negative quantitative polymerase chain reaction [PCR] on a marrow sample). Patients who do not go into remission or have evidence of measurable residual disease by quantitative PCR on a marrow sample after salvage therapy are considered for an allogeneic HCT. A registry study reported a 3-year OS rate after transplant in second CR of 80% compared with 59% in patients without transplant (P = .03).

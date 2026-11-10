@@ -229,7 +229,7 @@ Fertility studies have not been conducted with glofitamab-gxbm.
 
 ## Patient Counseling Information
 
-Advise the patient to read the FDA-approved patient labeling ().
+Advise the patient to read the FDA-approved patient labeling.
 
 Cytokine Release Syndrome
 Inform patients of the risk of CRS. Advise patients to seek immediate medical attention if they experience signs and symptoms of CRS (fever, hypoxia, hypotension, chills and tachycardia).

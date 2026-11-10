@@ -28,7 +28,7 @@ Patient-reported outcome measures (PROMs) capture patients’ perceptions of the
 
 The EORTC QLQ-THY34 is a TC–specific module developed by the European Organisation for Research and Treatment of Cancer. Although internationally evaluated, its measurement properties should be examined in the cultural context in which it will be used.
 
-This study therefore evaluated the measurement properties of the Colombian Spanish EORTC QLQ-THY34, using CTT  and Rasch model analyses.
+This study therefore evaluated the measurement properties of the Colombian Spanish EORTC QLQ-THY34, using CTT and Rasch model analyses.
 
 ## Results
 
@@ -60,7 +60,7 @@ Yen’s Q3 residual correlations identified three locally dependent item pairs w
 
 **DIF analysis.** DIF was assessed by sex, educational level, employment status, age, and administration mode. Items 39 and 40 showed sex-related DIF (contrasts − 0.79 and − 0.82; p < 0.01), indicating greater endorsement of hair-related problems among women. Participants with lower educational attainment were more likely to endorse item 64 (contrast 0.70; p < 0.05), reflecting greater perceived lack of support from family or friends. No DIF meeting both the contrast and significance criteria was detected for employment status, age, or telephone versus face-to-face administration. Socioeconomic-status DIF could not be evaluated because comparison groups were too imbalanced (Supplementary Material 9).
 
-**Rating scale functioning.** “Not at all” was the most frequently endorsed category (48%), whereas “Very much” was the least frequent (10%). Average category measures and Andrich thresholds increased monotonically. Category INFIT and OUTFIT values were close to 1, and probability curves showed a distinct peak for each response option, providing no indication that categories should be collapsed  (Supplementary Material 10).
+**Rating scale functioning.** “Not at all” was the most frequently endorsed category (48%), whereas “Very much” was the least frequent (10%). Average category measures and Andrich thresholds increased monotonically. Category INFIT and OUTFIT values were close to 1, and probability curves showed a distinct peak for each response option, providing no indication that categories should be collapsed (Supplementary Material 10).
 
 **Person–item map.** The Wright map placed item 55 as the most difficult and item 58 as the easiest to endorse (Fig.). The mean item location was slightly above the mean person location, indicating that items were somewhat more difficult than the impairment levels represented in this sample. Because the difference between means was < 1 logit, overall targeting was considered acceptable. However, sparse item coverage at the lower end of the continuum suggests reduced measurement precision for respondents with minimal HRQoL impairment. This represents an item-targeting gap rather than a floor effect in observed domain scores. Several items overlapped in difficulty and content, particularly t41-t42 (swallowing), t36-t38 (voice), and t31-t33 (fatigue).
 

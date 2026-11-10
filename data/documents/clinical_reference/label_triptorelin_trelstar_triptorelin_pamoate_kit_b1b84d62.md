@@ -59,7 +59,7 @@ If a SCAR is suspected, interrupt TRELSTAR until the etiology of the reaction ha
 
 **5.9 Laboratory Test Interactions.** Chronic or continuous administration of TRELSTAR in therapeutic doses results in suppression of pituitary-gonadal axis. Diagnostic tests of the pituitary-gonadal function conducted during treatment and after cessation of therapy may therefore be misleading.
 
-**5.10 Embryo-Fetal Toxicity.** Based on findings from animal studies and mechanism of action, TRELSTAR can cause fetal harm when administered to a pregnant woman []. In animal developmental and reproductive toxicology studies, daily administration of triptorelin to pregnant rats during the period of organogenesis caused maternal toxicity and embryo-fetal toxicities, including loss of pregnancy, at doses as low as 0.2, 0.8, and 8 times the estimated human daily dose based on body surface area. Advise pregnant patients and females of reproductive potential of the potential risk to the fetus.
+**5.10 Embryo-Fetal Toxicity.** Based on findings from animal studies and mechanism of action, TRELSTAR can cause fetal harm when administered to a pregnant woman. In animal developmental and reproductive toxicology studies, daily administration of triptorelin to pregnant rats during the period of organogenesis caused maternal toxicity and embryo-fetal toxicities, including loss of pregnancy, at doses as low as 0.2, 0.8, and 8 times the estimated human daily dose based on body surface area. Advise pregnant patients and females of reproductive potential of the potential risk to the fetus.
 
 ## Adverse Reactions
 
@@ -126,11 +126,11 @@ Excretion
 Triptorelin is eliminated by both the liver and the kidneys. Following intravenous administration of 0.5 mg triptorelin peptide to six healthy male volunteers with a creatinine clearance of 149.9 mL/min, 41.7% of the dose was excreted in urine as intact peptide with a total triptorelin clearance of 211.9 mL/min. This percentage increased to 62.3% in patients with liver disease who have a lower creatinine clearance (89.9 mL/min). It has also been observed that the nonrenal clearance of triptorelin (patient anuric, CIcreat = 0) was 76.2 mL/min, thus indicating that the nonrenal elimination of triptorelin is mainly dependent on the liver.
 Specific Populations
 Age and Race
-The effects of age and race on triptorelin pharmacokinetics have not been systematically studied. However, pharmacokinetic data obtained in young healthy male volunteers aged 20 to 22 years with an elevated creatinine clearance (approximately 150 mL/min) indicate that triptorelin was eliminated twice as fast in this young population as compared with patients with moderate renal insufficiency. This is related to the fact that triptorelin clearance is partly correlated to total creatinine clearance, which is well known to decrease with age [see Use in Specific Populations () and ()].
+The effects of age and race on triptorelin pharmacokinetics have not been systematically studied. However, pharmacokinetic data obtained in young healthy male volunteers aged 20 to 22 years with an elevated creatinine clearance (approximately 150 mL/min) indicate that triptorelin was eliminated twice as fast in this young population as compared with patients with moderate renal insufficiency. This is related to the fact that triptorelin clearance is partly correlated to total creatinine clearance, which is well known to decrease with age [see Use in Specific Populations and].
 Pediatric
 TRELSTAR has not been evaluated in patients less than 18 years of age.
 Hepatic and Renal Impairment
-After an intravenous bolus injection of 0.5 mg triptorelin, the two distribution half-lives were unaffected by renal and hepatic impairment. However, renal insufficiency led to a decrease in total triptorelin clearance proportional to the decrease in creatinine clearance as well as increases in volume of distribution and consequently, an increase in elimination half-life (see Table 6). In subjects with hepatic insufficiency, a decrease in triptorelin clearance was more pronounced than that observed with renal insufficiency. Due to minimal increases in the volume of distribution, the elimination half-life in subjects with hepatic insufficiency was similar to subjects with renal insufficiency. Subjects with renal or hepatic impairment had 2‑ to 4-fold higher exposure (AUC values) than young healthy males [see Use in Specific Populations () and ()].
+After an intravenous bolus injection of 0.5 mg triptorelin, the two distribution half-lives were unaffected by renal and hepatic impairment. However, renal insufficiency led to a decrease in total triptorelin clearance proportional to the decrease in creatinine clearance as well as increases in volume of distribution and consequently, an increase in elimination half-life (see Table 6). In subjects with hepatic insufficiency, a decrease in triptorelin clearance was more pronounced than that observed with renal insufficiency. Due to minimal increases in the volume of distribution, the elimination half-life in subjects with hepatic insufficiency was similar to subjects with renal insufficiency. Subjects with renal or hepatic impairment had 2‑ to 4-fold higher exposure (AUC values) than young healthy males [see Use in Specific Populations and].
 
 ## Clinical Studies
 
@@ -176,7 +176,7 @@ Continuation of TRELSTAR Treatment
 Inform patients that TRELSTAR is usually continued, often with additional medication, after the development of metastatic castration-resistant prostate cancer.
 For all medical inquiries contact: Verity Pharma, Medical Affairs 1-844-VERITY-1 (1-844-837-4891)
 Distributed by: Verity Pharmaceuticals, Inc. Ewing, NJ 08628
-Manufactured by:Debiopharm Research & Manufacturing SACH-1920 Martigny, Switzerland
+Manufactured by: Debiopharm Research & Manufacturing SA CH-1920 Martigny, Switzerland
 TRELSTAR® and its design are registered trademarks of Verity Pharmaceuticals, Inc.
 Verity Pharmaceuticals, Verity Pharma, and their designs are trademarks of Verity Pharmaceuticals, Inc.
 © 2026 Verity Pharmaceuticals Inc. All rights reserved.

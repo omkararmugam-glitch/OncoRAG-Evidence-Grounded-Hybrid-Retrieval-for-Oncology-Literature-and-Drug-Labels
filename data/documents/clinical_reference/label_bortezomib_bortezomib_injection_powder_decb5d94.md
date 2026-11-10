@@ -59,7 +59,7 @@ Bortezomib for Injection is a hazardous drug. Follow applicable special handling
 
 **2.10 Reconstitution/Preparation for Intravenous and Subcutaneous Administration.** Use proper aseptic technique. Reconstitute only with 0.9% sodium chloride. The reconstituted product should be a clear and colorless solution.
 Different volumes of 0.9% sodium chloride are used to reconstitute the product for the different routes of administration. The reconstituted concentration of bortezomib for subcutaneous administration (2.5 mg/mL) is greater than the reconstituted concentration of bortezomib for intravenous administration (1 mg/mL). Because each route of administration has a different reconstituted concentration, use caution when calculating the volume to be administered.
-For each 3.5 mg single-dose vial of bortezomib, reconstitute with the following volume of 0.9% sodium chloride based on route of administration ():
+For each 3.5 mg single-dose vial of bortezomib, reconstitute with the following volume of 0.9% sodium chloride based on route of administration:
 Dose must be individualized to prevent overdosage. After determining patient body surface area (BSA) in square meters, use the following equations to calculate the total volume (mL) of reconstituted Bortezomib for Injection to be administered:
 Intravenous Administration [1 mg per mL concentration]
 • Subcutaneous Administration [2.5 mg per mL concentration]

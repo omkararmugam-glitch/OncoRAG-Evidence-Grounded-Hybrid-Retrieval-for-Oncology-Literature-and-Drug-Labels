@@ -160,7 +160,7 @@ No studies have been conducted to evaluate the effects of tebentafusp-tebn on fe
 
 ## Patient Counseling Information
 
-Advise the patient to read the FDA-approved patient labeling ().
+Advise the patient to read the FDA-approved patient labeling.
 Cytokine Release Syndrome (CRS)
 Inform patients of the risk of CRS, and to immediately contact their healthcare provider for signs and symptoms associated with CRS (e.g., pyrexia, hypotension, hypoxia, chills, nausea, vomiting, fatigue, or headache).
 Skin Reactions

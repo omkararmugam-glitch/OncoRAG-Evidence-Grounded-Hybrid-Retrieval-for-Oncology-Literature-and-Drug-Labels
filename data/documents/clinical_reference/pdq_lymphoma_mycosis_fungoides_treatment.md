@@ -30,7 +30,7 @@ The prognosis of patients with cutaneous T-cell lymphomas is based on the extent
 
 The median survival following diagnosis varies according to stage. Patients with stage IA disease have a median survival of 20 years or more. Most deaths for this group are not caused by, nor are they related to, mycosis fungoides. In contrast, more than 50% of patients with stage III through stage IV disease die of mycosis fungoides, with a median survival of approximately 5 years. The Cutaneous Lymphoma International Prognostic index used male sex, age older than 60 years, plaques, lymph nodes, blood involvement, and visceral involvement as poor prognostic factors to define predicted overall survival (OS) and progression-free survival in both early-stage and advanced-stage groups.
 
-A report on 1,798 patients from the National Cancer Institute's Surveillance, Epidemiology, and End Results (SEER) Program database found an increase in second malignancies in patients with mycosis fungoides (standardized incidence ratio, 1.32; 95% confidence interval [CI], 1.15–1.52), especially for Hodgkin lymphoma, non-Hodgkin lymphoma, and myeloma. Another report on 4,459 patients from the SEER database found that the 19.2% of African American patients with mycosis fungoides had shorter OS, potentially attributable to disease characteristics, socioeconomic status, and type of therapy (hazard ratio, 1.47; 95% CI, 1.25–1.74; P <.001).
+A report on 1,798 patients from the National Cancer Institute's Surveillance, Epidemiology, and End Results (SEER) Program database found an increase in second malignancies in patients with mycosis fungoides (standardized incidence ratio, 1.32; 95% confidence interval [CI], 1.15–1.52), especially for Hodgkin lymphoma, non-Hodgkin lymphoma, and myeloma. Another report on 4,459 patients from the SEER database found that the 19.2% of African American patients with mycosis fungoides had shorter OS, potentially attributable to disease characteristics, socioeconomic status, and type of therapy (hazard ratio, 1.47; 95% CI, 1.25–1.74; P < .001).
 
 Cutaneous disease can manifest as an eczematous patch or plaque stage covering less than 10% of the body surface (T1), a plaque stage covering 10% or more of the body surface (T2), or as tumors (T3) that frequently undergo necrotic ulceration. Several retrospective studies showed that 20% of patients have disease that progresses from stage I or II to stage III or IV. Sézary syndrome presents with generalized erythroderma (T4) and peripheral blood involvement. However, there is some disagreement about whether mycosis fungoides and Sézary syndrome are actually variants of the same disease. The same retrospective study with a median follow-up of 14.5 years found that only 3% of 1,422 patients progressed from mycosis fungoides to Sézary syndrome.
 
@@ -106,7 +106,6 @@ Table notes: T = primary tumor; N = regional lymph node; M = distant metastasis;
 | III | T4, N0–2, M0 | See N0–2 descriptions above in Table 3, Stages IIA, IIB. | B0,1 | See B0, B1 descriptions above in Table 2, Stage IA. |
 | III | T4, N0–2, M0 | M0 = No visceral organ involvement. | B0,1 | See B0, B1 descriptions above in Table 2, Stage IA. |
 | IIIA | T4, N0–2, M0 | T4 = Confluence of erythema covering ≥80% of body surface area. | B0 | See B0 description above in Table 2, Stage IA. |
-| IIIA | T4, N0–2, M0 | See N0–2 descriptions above in Table 3, Stages IIA, IIB. | B0 | See B0 description above in Table 2, Stage IA. |
 (table truncated)
 
 ## Treatment Option Overview for Mycosis Fungoides and Other Cutaneous T-Cell Lymphomas
@@ -175,7 +174,7 @@ Treatment options for stages I and II mycosis fungoides include the following:
   - Therapeutic trials with PUVA have shown an 80% to 90% complete remission rate in patients, with those in early cutaneous stages achieving the best responses. PUVA may be used in conjunction with systemic treatment. Continued maintenance therapy with PUVA at more protracted intervals is generally required to prolong remission duration. PUVA combined with interferon alfa-2a is associated with a high response rate.
 - Narrowband ultraviolet B radiation.
   - Single-arm and retrospective comparisons confirm the efficacy of narrowband ultraviolet B with 80% to 90% complete remission rates, especially for patients with early cutaneous stages.
-  - A Cochrane systematic review and meta-analysis compared PUVA with narrowband ultraviolet B radiation in 778 patients with early-stage mycosis fungoides (stage IA, IB, and IIA). Significantly higher complete responses were seen in patients treated with PUVA (73.8% vs. 62.2%; hazard ratio, 1.68; 95% confidence interval [CI], 1.02–2.76; P =.04). There were no significant differences in adverse effects.(Level of evidence B3)
+  - A Cochrane systematic review and meta-analysis compared PUVA with narrowband ultraviolet B radiation in 778 patients with early-stage mycosis fungoides (stage IA, IB, and IIA). Significantly higher complete responses were seen in patients treated with PUVA (73.8% vs. 62.2%; hazard ratio, 1.68; 95% confidence interval [CI], 1.02–2.76; P = .04). There were no significant differences in adverse effects.(Level of evidence B3)
 
 **Radiation therapy.**
 
@@ -187,7 +186,7 @@ Treatment options for stages I and II mycosis fungoides include the following:
 **Biological therapy.**
 
 - Interferon alfa or interferon gamma alone or in combination with topical therapy.(Level of evidence C3)
-  - A retrospective review of 198 patients with mycosis fungoides and Sézary syndrome compared the time-to-next-treatment (TTNT) between patients who received interferon alfa and conventional chemotherapy. Interferon alfa provided a longer TTNT of 8.7 months (95% CI, 6.0–18.0) than did chemotherapy, with a TTNT of 3.9 months (95% CI, 3.2–5.1) (P <.00001).(Level of evidence C3)
+  - A retrospective review of 198 patients with mycosis fungoides and Sézary syndrome compared the time-to-next-treatment (TTNT) between patients who received interferon alfa and conventional chemotherapy. Interferon alfa provided a longer TTNT of 8.7 months (95% CI, 6.0–18.0) than did chemotherapy, with a TTNT of 3.9 months (95% CI, 3.2–5.1) (P < .00001).(Level of evidence C3)
 
 **Chemotherapy.**
 
@@ -207,7 +206,7 @@ Chemotherapeutic agents generally demonstrate short durations of response. In a 
 - Bexarotene, an oral or topical retinoid (NCT00255801).
 - Lenalidomide.
 - Vorinostat or romidepsin or other histone deacetylase inhibitors (HDACi).(Level of evidence C3)
-  - A retrospective review of 198 patients with mycosis fungoides and Sézary syndrome compared TTNT between HDACi and conventional chemotherapy. HDACi provided a longer TTNT of 4.5 months (95% CI, 4.0–6.1) than did chemotherapy, with a TTNT of 3.9 months (95% CI, 3.2–5.1; P =.01).(Level of evidence C3)
+  - A retrospective review of 198 patients with mycosis fungoides and Sézary syndrome compared TTNT between HDACi and conventional chemotherapy. HDACi provided a longer TTNT of 4.5 months (95% CI, 4.0–6.1) than did chemotherapy, with a TTNT of 3.9 months (95% CI, 3.2–5.1; P = .01).(Level of evidence C3)
 
 **Targeted therapy.**
 
@@ -252,9 +251,9 @@ Treatment options for stages III and IV mycosis fungoides and Sézary syndrome i
   - Therapeutic trials with PUVA have shown an 80% to 90% complete remission rate in patients, with those in early cutaneous stages achieving the best responses. PUVA may be used in conjunction with systemic treatment. Continued maintenance therapy with PUVA at more protracted intervals is generally required to prolong remission duration. PUVA combined with interferon alfa-2a is associated with a high response rate.
 - Narrowband ultraviolet B radiation.
   - Single-arm and retrospective comparisons confirm the efficacy of narrowband ultraviolet B with 80% to 90% complete remission rates, especially for patients with early cutaneous stages.
-  - A Cochrane systematic review and meta-analysis compared PUVA with narrowband ultraviolet B radiation in 778 patients with early-stage mycosis fungoides (stage IA, IB, and IIA). Significantly higher complete responses were seen in patients treated with PUVA (73.8% vs. 62.2%; hazard ratio, 1.68; 95% confidence interval [CI], 1.02–2.76; P =.04). There were no significant differences in adverse effects.(Level of evidence B3)
+  - A Cochrane systematic review and meta-analysis compared PUVA with narrowband ultraviolet B radiation in 778 patients with early-stage mycosis fungoides (stage IA, IB, and IIA). Significantly higher complete responses were seen in patients treated with PUVA (73.8% vs. 62.2%; hazard ratio, 1.68; 95% confidence interval [CI], 1.02–2.76; P = .04). There were no significant differences in adverse effects.(Level of evidence B3)
 - Extracorporeal photophoresis (ECP) alone or in combination with TSEB. ECP is particularly applicable for Sézary syndrome and erythrodermic mycosis fungoides.
-  - In a retrospective analysis of 65 patients, with a median follow-up of 48 months, use of ECP in the first to third line of treatment yielded a longer median time-to-next treatment (TTNT) than other systemic options (P <.03).(Level of evidence C3)
+  - In a retrospective analysis of 65 patients, with a median follow-up of 48 months, use of ECP in the first to third line of treatment yielded a longer median time-to-next treatment (TTNT) than other systemic options (P < .03).(Level of evidence C3)
 
 **Radiation therapy.**
 
@@ -266,7 +265,7 @@ Treatment options for stages III and IV mycosis fungoides and Sézary syndrome i
 **Biological therapy.**
 
 - Interferon alfa alone or in combination with other agents, such as topical therapy.
-  - A retrospective review of 198 patients with mycosis fungoides and Sézary syndrome compared the TTNT between patients who received interferon alfa and conventional chemotherapy. Interferon alfa provided a longer TTNT of 8.7 months (95% CI, 6.0–18.0) than did chemotherapy, with a TTNT of 3.9 months (95% CI, 3.2–5.1) (P <.00001).(Level of evidence C3)
+  - A retrospective review of 198 patients with mycosis fungoides and Sézary syndrome compared the TTNT between patients who received interferon alfa and conventional chemotherapy. Interferon alfa provided a longer TTNT of 8.7 months (95% CI, 6.0–18.0) than did chemotherapy, with a TTNT of 3.9 months (95% CI, 3.2–5.1) (P < .00001).(Level of evidence C3)
 
 **Chemotherapy.**
 
@@ -286,7 +285,7 @@ Chemotherapeutic agents generally demonstrate short durations of response. In a 
 - Lenalidomide.
 - Bexarotene, an oral or topical retinoid.
 - Vorinostat or romidepsin or other histone deacetylase inhibitors (HDACi).
-  - A retrospective review of 198 patients with mycosis fungoides and Sézary syndrome compared TTNT between HDACi and conventional chemotherapy. HDACi provided a longer TTNT of 4.5 months (95% CI, 4.0–6.1) than did chemotherapy, with a TTNT of 3.9 months (95% CI, 3.2–5.1; P =.01).(Level of evidence C3)
+  - A retrospective review of 198 patients with mycosis fungoides and Sézary syndrome compared TTNT between HDACi and conventional chemotherapy. HDACi provided a longer TTNT of 4.5 months (95% CI, 4.0–6.1) than did chemotherapy, with a TTNT of 3.9 months (95% CI, 3.2–5.1; P = .01).(Level of evidence C3)
 
 **Targeted therapy.**
 
@@ -330,9 +329,9 @@ Treatment options under clinical evaluation for recurrent mycosis fungoides and 
   - Therapeutic trials with PUVA have shown an 80% to 90% complete remission rate in patients, with those in early cutaneous stages achieving the best responses. PUVA may be used in conjunction with systemic treatment. Continued maintenance therapy with PUVA at more protracted intervals is generally required to prolong remission duration. PUVA combined with interferon alfa-2a is associated with a high response rate.
 - Narrowband ultraviolet B radiation.
   - Single-arm and retrospective comparisons confirm the efficacy of narrowband ultraviolet B with 80% to 90% complete remission rates, especially for patients with early cutaneous stages.
-  - A Cochrane systematic review and meta-analysis compared PUVA with narrowband ultraviolet B radiation in 778 patients with early-stage mycosis fungoides (stage IA, IB, and IIA). Significantly higher complete response rates were seen in patients treated with PUVA (73.8% vs. 62.2%; hazard ratio [HR], 1.68; 95% confidence interval [CI], 1.02–2.76; P =.04). There were no significant differences in adverse effects.(Level of evidence B3)
+  - A Cochrane systematic review and meta-analysis compared PUVA with narrowband ultraviolet B radiation in 778 patients with early-stage mycosis fungoides (stage IA, IB, and IIA). Significantly higher complete response rates were seen in patients treated with PUVA (73.8% vs. 62.2%; hazard ratio [HR], 1.68; 95% confidence interval [CI], 1.02–2.76; P = .04). There were no significant differences in adverse effects.(Level of evidence B3)
 - Extracorporeal photophoresis (ECP) has produced tumor regression in patients who are resistant to other therapies.
-  - In a retrospective analysis of 65 patients, with a median follow-up of 48 months, use of ECP in the first to third line of treatment yielded a longer median time-to-next treatment (TTNT) than other systemic options (P <.03).(Level of evidence C3)
+  - In a retrospective analysis of 65 patients, with a median follow-up of 48 months, use of ECP in the first to third line of treatment yielded a longer median time-to-next treatment (TTNT) than other systemic options (P < .03).(Level of evidence C3)
 
 **Chemotherapy.**
 
@@ -349,12 +348,12 @@ Treatment options under clinical evaluation for recurrent mycosis fungoides and 
 - Bexarotene, an oral or topical retinoid.
 - Lenalidomide.
 - Vorinostat or romidepsin or other histone deacetylase inhibitors (HDACi).
-  - A retrospective review of 198 patients with mycosis fungoides and Sézary syndrome compared the TTNT between HDACi and conventional chemotherapy. HDACi provided a longer TTNT of 4.5 months (95% CI, 4.0–6.1) than did chemotherapy, with a TTNT of 3.9 months (95% CI, 3.2–5.1; P =.01).(Level of evidence C3)
+  - A retrospective review of 198 patients with mycosis fungoides and Sézary syndrome compared the TTNT between HDACi and conventional chemotherapy. HDACi provided a longer TTNT of 4.5 months (95% CI, 4.0–6.1) than did chemotherapy, with a TTNT of 3.9 months (95% CI, 3.2–5.1; P = .01).(Level of evidence C3)
 
 **Biological therapy.**
 
 - Interferon alfa alone or in combination with other agents, such as topical therapy.
-  - A retrospective review of 198 patients with mycosis fungoides and Sézary syndrome compared the TTNT between patients who received interferon alfa and conventional chemotherapy. Interferon alfa provided a longer TTNT of 8.7 months (95% CI, 6.0–18.0) than did chemotherapy, with a TTNT of 3.9 months (95% CI, 3.2–5.1) (P <.00001).(Level of evidence C3)
+  - A retrospective review of 198 patients with mycosis fungoides and Sézary syndrome compared the TTNT between patients who received interferon alfa and conventional chemotherapy. Interferon alfa provided a longer TTNT of 8.7 months (95% CI, 6.0–18.0) than did chemotherapy, with a TTNT of 3.9 months (95% CI, 3.2–5.1) (P < .00001).(Level of evidence C3)
 
 **Allogeneic stem cell transplant.**
 
@@ -367,7 +366,7 @@ Treatment options under clinical evaluation for recurrent mycosis fungoides and 
   - Two phase II trials of 58 patients with variable CD30 expression showed a 50% to 70% response rate with 50% of patients still in remission after 1 year.(Level of evidence C3)
 - Mogamulizumab.Mogamulizumab is often avoided in patients scheduled to undergo allogeneic SCT, based on data from a Japanese study that showed an increased risk of severe graft-versus-host disease (GVHD) in patients treated with mogamulizumab beforehand. The relevance of these findings in other countries and the impact of different GVHD prophylaxis regimens in these patients remains to be determined.
   - In a prospective randomized trial, 372 previously treated patients received either mogamulizumab, a monoclonal antibody directed against C-C chemokine receptor 4, or the HDACi vorinostat.
-    - With a median follow-up of 17 months, the median progression-free survival was 7.7 months for patients who received mogamulizumab and 3.1 months for patients who received vorinostat (HR, 0.53; 95% CI, 0.41−0.69; P <.0001).(Level of evidence B1)
+    - With a median follow-up of 17 months, the median progression-free survival was 7.7 months for patients who received mogamulizumab and 3.1 months for patients who received vorinostat (HR, 0.53; 95% CI, 0.41−0.69; P < .0001).(Level of evidence B1)
     - Mogamulizumab appeared to be especially effective in patients with blood involvement, such as those with Sézary syndrome.
     - This preliminary study was not designed to detect differences in OS.
 

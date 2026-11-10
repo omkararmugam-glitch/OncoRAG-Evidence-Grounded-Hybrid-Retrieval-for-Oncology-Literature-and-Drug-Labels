@@ -179,11 +179,11 @@ Table notes: T = primary tumor; N = regional lymph node; M = distant metastasis;
 
 The standard form of curative therapy for gastric cancer is radical surgery. However, the incidences of local failure in the tumor bed and regional lymph nodes, and distant failures via hematogenous or peritoneal routes, remain high. As such, comprehensive staging and evaluation with a multidisciplinary team to determine roles of neoadjuvant, perioperative, and adjuvant combination chemotherapy, surgery, and external-beam radiation therapies should be considered.
 
-Investigators in Europe evaluated the role of perioperative chemotherapy without radiation therapy. Initially, in a randomized phase III trial (MRC-ST02 [NCT00002615]), patients with stage II or higher adenocarcinoma of the stomach or of the lower third of the esophagus were assigned to receive three cycles of epirubicin, cisplatin, and continuous infusion fluorouracil (5-FU) (ECF) before and after surgery or to receive surgery alone. Compared with the surgery group, the perioperative chemotherapy group had a significantly higher overall survival (OS) (hazard ratio [HR]death, 0.75; 95% confidence interval [CI], 0.60–0.93; P =.009).(Level of evidence A1)
+Investigators in Europe evaluated the role of perioperative chemotherapy without radiation therapy. Initially, in a randomized phase III trial (MRC-ST02 [NCT00002615]), patients with stage II or higher adenocarcinoma of the stomach or of the lower third of the esophagus were assigned to receive three cycles of epirubicin, cisplatin, and continuous infusion fluorouracil (5-FU) (ECF) before and after surgery or to receive surgery alone. Compared with the surgery group, the perioperative chemotherapy group had a significantly higher overall survival (OS) (hazard ratio [HR]death, 0.75; 95% confidence interval [CI], 0.60–0.93; P = .009).(Level of evidence A1)
 
-In addition, in the randomized phase III AIO-FLOT4 trial (NCT01216644), patients with resectable disease that was stage T2 or higher and/or node positive received either perioperative epirubicin, cisplatin, and 5-FU or capecitabine (ECF/ECX) (three cycles before and after surgery) or perioperative docetaxel, oxaliplatin, and 5-FU/leucovorin (FLOT) (four 2-week cycles before and after surgery). OS was significantly prolonged from 35 months with ECF/ECX to 50 months with FLOT (HR, 0.77; 95% CI, 0.63–0.94; P =.012).
+In addition, in the randomized phase III AIO-FLOT4 trial (NCT01216644), patients with resectable disease that was stage T2 or higher and/or node positive received either perioperative epirubicin, cisplatin, and 5-FU or capecitabine (ECF/ECX) (three cycles before and after surgery) or perioperative docetaxel, oxaliplatin, and 5-FU/leucovorin (FLOT) (four 2-week cycles before and after surgery). OS was significantly prolonged from 35 months with ECF/ECX to 50 months with FLOT (HR, 0.77; 95% CI, 0.63–0.94; P = .012).
 
-In a phase III Intergroup trial (SWOG-9008 [NCT01197118]), 559 patients with completely resected stage IB to stage IV (M0) adenocarcinoma of the stomach and gastroesophageal junction were randomly assigned to receive either surgery alone or surgery plus postoperative chemotherapy (5-FU and leucovorin) and concurrent radiation therapy (45 Gy). With a median follow-up of more than 10 years, a significant survival benefit was reported for patients who received adjuvant combined modality therapy.(Level of evidence A1) Median OS was 35 months for the adjuvant chemoradiation therapy group and 27 months for the surgery-alone arm (P =.0046). Median relapse-free survival was 27 months in the chemoradiation arm compared with 19 months in the surgery-alone arm (P <.001).
+In a phase III Intergroup trial (SWOG-9008 [NCT01197118]), 559 patients with completely resected stage IB to stage IV (M0) adenocarcinoma of the stomach and gastroesophageal junction were randomly assigned to receive either surgery alone or surgery plus postoperative chemotherapy (5-FU and leucovorin) and concurrent radiation therapy (45 Gy). With a median follow-up of more than 10 years, a significant survival benefit was reported for patients who received adjuvant combined modality therapy.(Level of evidence A1) Median OS was 35 months for the adjuvant chemoradiation therapy group and 27 months for the surgery-alone arm (P = .0046). Median relapse-free survival was 27 months in the chemoradiation arm compared with 19 months in the surgery-alone arm (P < .001).
 
 Gastroesophageal junction cancers may be treated like esophageal cancers and are best managed under the care of a multidisciplinary team. For more information, see Esophageal Cancer Treatment.
 
@@ -245,8 +245,8 @@ Patients with node-positive (T1 N1) and muscle-invasive (T2 N0) disease may cons
 Evidence (postoperative chemoradiation therapy):
 
 - A prospective, multi-institution, phase III trial (SWOG-9008 [NCT01197118]) evaluated postoperative combined chemoradiation therapy versus surgery alone in 559 patients with completely resected stage IB to stage IV (M0) adenocarcinoma of the stomach and gastroesophageal junction. There was a significant survival benefit with adjuvant combined modality therapy.(Level of evidence A1) Because the prognosis is relatively favorable for patients with completely resected stage IB disease, the effectiveness of adjuvant chemoradiation therapy for this group is less clear.
-  - With more than 10 years of follow-up, median survival was 35 months for the adjuvant chemoradiation therapy group and 27 months for the surgery-alone arm (P =.0046).
-  - Median relapse-free survival was 27 months in the chemoradiation arm compared with 19 months in the surgery-alone arm (P <.001). Improvement was primarily seen for locoregional recurrence risk (improvement from 47% for surgery vs. 29% for chemoradiation). However, only 36 patients in the trial had stage IB tumors (18 patients in each arm).
+  - With more than 10 years of follow-up, median survival was 35 months for the adjuvant chemoradiation therapy group and 27 months for the surgery-alone arm (P = .0046).
+  - Median relapse-free survival was 27 months in the chemoradiation arm compared with 19 months in the surgery-alone arm (P < .001). Improvement was primarily seen for locoregional recurrence risk (improvement from 47% for surgery vs. 29% for chemoradiation). However, only 36 patients in the trial had stage IB tumors (18 patients in each arm).
 
 **Perioperative chemotherapy.**
 
@@ -255,8 +255,8 @@ Investigators in Europe evaluated the role of perioperative chemotherapy without
 Evidence (perioperative chemotherapy):
 
 - In the randomized phase III AIO-FLOT4 trial (NCT01216644), 716 patients with stage IB to stage III resectable gastric or gastroesophageal adenocarcinoma were randomly assigned to receive either perioperative chemotherapy with docetaxel, oxaliplatin, and fluorouracil (5-FU)/leucovorin (FLOT); or epirubicin, cisplatin, and 5-FU or capecitabine (ECF/ECX).(Level of evidence A1)
-  - Median overall survival was 50 months with FLOT and 35 months with ECF/ECX (hazard ratio, 0.77; 95% confidence interval, 0.63–0.94; P =.012).
-  - Margin-free resection in the FLOT group was 85% versus 78% in the ECF/ECX group (P =.0162).
+  - Median overall survival was 50 months with FLOT and 35 months with ECF/ECX (hazard ratio, 0.77; 95% confidence interval, 0.63–0.94; P = .012).
+  - Margin-free resection in the FLOT group was 85% versus 78% in the ECF/ECX group (P = .0162).
   - Toxicity rates were similar between groups (26% required hospitalizations in the ECF/ECX group and 25% in the FLOT group). However, types of side effects differed, with increased nausea, thromboembolic events, and anemia in the ECF/ECX group versus higher rates of grade 3/4 infections, neutropenia, diarrhea, and neuropathy in the FLOT group.
 
 ## Treatment of Stages II and III Gastric Cancer
@@ -292,11 +292,11 @@ Investigators in Europe evaluated the role of perioperative chemotherapy without
 Evidence (perioperative chemotherapy):
 
 - In the randomized phase III AIO-FLOT4 trial (NCT01216644), 716 patients with stage IB to stage III resectable gastric or gastroesophageal adenocarcinoma were randomly assigned to receive either perioperative chemotherapy with docetaxel, oxaliplatin, and fluorouracil (5-FU)/leucovorin (FLOT) or epirubicin, cisplatin, and 5-FU or capecitabine (ECF/ECX).(Level of evidence A1)
-  - Median overall survival (OS) was 50 months with FLOT and 35 months with ECF/ECX (hazard ratio [HR], 0.77; 95% confidence interval [CI], 0.63–0.94; P =.012).
-  - Margin-free resection in the FLOT group was 85% versus 78% in the ECF/ECX group (P =.0162).
+  - Median overall survival (OS) was 50 months with FLOT and 35 months with ECF/ECX (hazard ratio [HR], 0.77; 95% confidence interval [CI], 0.63–0.94; P = .012).
+  - Margin-free resection in the FLOT group was 85% versus 78% in the ECF/ECX group (P = .0162).
   - Toxicity rates were similar between groups (26% required hospitalizations in the ECF/ECX group and 25% in the FLOT group). However, types of side effects differed, with increased nausea, thromboembolic events, and anemia in the ECF/ECX group versus higher rates of grade 3/4 infections, neutropenia, diarrhea, and neuropathy in the FLOT group.
 - In the randomized phase III MAGIC trial (NCT00002615), patients with stage II or higher adenocarcinoma of the stomach or of the lower third of the esophagus were assigned to receive three cycles of epirubicin, cisplatin, and continuous infusion 5-FU (ECF) before and after surgery or to receive surgery alone.
-  - Compared with the surgery group, the perioperative chemotherapy group had a significantly higher likelihood of progression-free survival (HRprogression, 0.66; 95% CI, 0.53–0.81; P <.001) and of OS (HRdeath, 0.75; 95% CI, 0.60–0.93; P =.009).
+  - Compared with the surgery group, the perioperative chemotherapy group had a significantly higher likelihood of progression-free survival (HRprogression, 0.66; 95% CI, 0.53–0.81; P < .001) and of OS (HRdeath, 0.75; 95% CI, 0.60–0.93; P = .009).
   - The 5-year OS rate was 36.3% (95% CI, 29.5%‒43.0%) for the perioperative chemotherapy group and 23% (95% CI, 16.6%‒29.4%) for the surgery group.(Level of evidence A1)
 
 **Postoperative (adjuvant) chemoradiation therapy.**
@@ -306,12 +306,12 @@ Patients with stages II and III gastric cancer who have not received neoadjuvant
 Evidence (postoperative [adjuvant] chemoradiation therapy):
 
 - A prospective, multi-institution, phase III trial (SWOG-9008 [NCT01197118]) evaluated postoperative combined chemoradiation therapy compared with surgery alone in 559 patients with completely resected stage IB to stage IV (M0) adenocarcinoma of the stomach and gastroesophageal junction. Investigators reported a significant survival benefit for patients who received adjuvant combined-modality therapy.(Level of evidence A1)
-  - With more than 10 years of follow-up, median survival was 35 months for the adjuvant chemoradiation therapy arm and 27 months for the surgery-alone arm (P =.0046).
-  - Median relapse-free survival was 27 months in the chemoradiation arm compared with 19 months in the surgery-alone arm (P <.001). Improvement was primarily seen for locoregional recurrence risk (improvement from 47% for surgery vs. 29% for chemoradiation). However, only 36 patients in the trial had stage IB tumors (18 patients in each arm).
+  - With more than 10 years of follow-up, median survival was 35 months for the adjuvant chemoradiation therapy arm and 27 months for the surgery-alone arm (P = .0046).
+  - Median relapse-free survival was 27 months in the chemoradiation arm compared with 19 months in the surgery-alone arm (P < .001). Improvement was primarily seen for locoregional recurrence risk (improvement from 47% for surgery vs. 29% for chemoradiation). However, only 36 patients in the trial had stage IB tumors (18 patients in each arm).
 - Attempts to evaluate the role of more intensive chemotherapy regimens in combination with radiation in the Cancer and Leukemia Group B study (CALGB-80101 [NCT00052910]) demonstrated no survival benefit. The 546 patients who had undergone curative resection of stage IB to stage IV (M0) gastric or gastroesophageal junction adenocarcinoma received postoperative 5-FU with leucovorin before and after radiation or postoperative ECF before and after combined radiation therapy.
   - The 5-year OS rate was 44% in both arms.
 - In a phase III Dutch trial (CRITICS [NCT00407186]), 788 patients with stage IB to stage IVA gastric/gastroesophageal junction adenocarcinoma received preoperative chemotherapy and surgery, and then were randomly assigned to receive postoperative chemotherapy or chemoradiotherapy. Adjuvant chemoradiation did not improve survival in those who received neoadjuvant chemotherapy.
-  - Median OS was 43 months in the chemotherapy arm and 37 months in the chemoradiotherapy group (95% CI, 0.84–1.22; P =.90).
+  - Median OS was 43 months in the chemotherapy arm and 37 months in the chemoradiotherapy group (95% CI, 0.84–1.22; P = .90).
 
 **Postoperative (adjuvant) chemotherapy.**
 
@@ -320,10 +320,10 @@ Investigators in Europe evaluated the role of postoperative chemotherapy without
 Evidence (postoperative [adjuvant] chemotherapy):
 
 - Japanese investigators randomly assigned 1,059 patients with stage II or III gastric cancer who had undergone a D2 gastrectomy to receive either 1 year of S-1, an oral fluoropyrimidine not available in the United States, or follow-up after surgery alone. Patients were randomly assigned in a 1:1 fashion.
-  - The 3-year OS rate was 80.1% in the S-1 group and 70.1% in the surgery-only group. The HRdeath in the S-1 group, as compared with the surgery-only group, was 0.68 (95% CI, 0.52–0.87; P =.003).(Level of evidence A1)
+  - The 3-year OS rate was 80.1% in the S-1 group and 70.1% in the surgery-only group. The HRdeath in the S-1 group, as compared with the surgery-only group, was 0.68 (95% CI, 0.52–0.87; P = .003).(Level of evidence A1)
 - Investigators in Asia evaluated the role of capecitabine/oxaliplatin as adjuvant therapy after gastric cancer resection. In the CLASSIC trial (NCT00411229), 37 centers in South Korea, China, and Taiwan randomly assigned 1,035 patients with stages IIA, IIB, IIIA, or IIIB gastric cancer who had undergone a curative D2 gastrectomy to receive either adjuvant chemotherapy (eight 3-week cycles of capecitabine plus oxaliplatin) or follow-up alone after surgery.
-  - The 3-year disease-free survival rate was 74% in the chemotherapy group and 59% in the surgery-alone group (HR, 0.56; 95% CI, 0.44–0.72; P <.0001).
-  - The 3-year OS rate was 83% in the chemotherapy group and 78% in the surgery-alone group (HR, 0.72; 95% CI, 0.52–1.00; P =.0493).(Level of evidence A1)
+  - The 3-year disease-free survival rate was 74% in the chemotherapy group and 59% in the surgery-alone group (HR, 0.56; 95% CI, 0.44–0.72; P < .0001).
+  - The 3-year OS rate was 83% in the chemotherapy group and 78% in the surgery-alone group (HR, 0.72; 95% CI, 0.52–1.00; P = .0493).(Level of evidence A1)
   - Further follow-up is anticipated.
 
 ## Treatment of Stage IV, Inoperable, and Recurrent Gastric Cancer
@@ -376,13 +376,13 @@ Standard chemotherapy versus best supportive care for patients with metastatic g
 Evidence (palliative chemotherapy):
 
 - Of all the combination regimens, epirubicin, cisplatin, and 5-FU (ECF) is often considered the reference standard in the United States and Europe. In one European trial, 274 patients with metastatic esophagogastric cancer were randomly assigned to receive either ECF or 5-FU, doxorubicin, and methotrexate (FAMTX).
-  - The group who received ECF had a significantly longer median survival (8.9 vs. 5.7 months, P =.0009) than the FAMTX group.(Level of evidence A1)
-- In a second trial that compared ECF with mitomycin, cisplatin, and 5-FU (MCF), there was no statistically significant difference in median survival (9.4 vs. 8.7 months, P =.315).(Level of evidence A1)
+  - The group who received ECF had a significantly longer median survival (8.9 vs. 5.7 months, P = .0009) than the FAMTX group.(Level of evidence A1)
+- In a second trial that compared ECF with mitomycin, cisplatin, and 5-FU (MCF), there was no statistically significant difference in median survival (9.4 vs. 8.7 months, P = .315).(Level of evidence A1)
 - Oxaliplatin or capecitabine are often substituted for cisplatin and 5-FU within the ECF regimen on the basis of results from the REAL-2 trial (ISRCTN51678883). This randomized trial of 1,002 patients with advanced esophageal, gastroesophageal junction, or gastric cancer utilized a 2 × 2 design.
   - The trial demonstrated noninferior median OS in patients treated with capecitabine rather than 5-FU (HRdeath, 0.86; 95% CI, 0.82–0.99) and in patients treated with oxaliplatin in place of cisplatin (HRdeath, 0.92; 95% CI, 0.80–1.10)
 - An international collaboration of investigators randomly assigned 445 patients with metastatic gastric cancer to receive docetaxel, cisplatin, and 5-FU (DCF) or cisplatin and 5-FU. Time-to-treatment progression (TTP) was the primary end point.
-  - Patients who received DCF experienced a significantly longer TTP (5.6 months; 95% CI, 4.9–5.9; vs. 3.7 months; 95% CI, 3.4–4.5; HR, 1.47; 95% CI, 1.19–1.82; log-rank P <.001; risk reduction, 32%).
-  - The median OS was significantly longer for patients who received DCF compared with patients who received cisplatin and 5-FU (9.2 months; 95% CI, 8.4–10.6; vs. 8.6 months; 95% CI, 7.2–9.5; HR, 1.29; 95% CI, 1.0–1.6; log-rank P =.02; risk reduction, 23%).(Level of evidence A1)
+  - Patients who received DCF experienced a significantly longer TTP (5.6 months; 95% CI, 4.9–5.9; vs. 3.7 months; 95% CI, 3.4–4.5; HR, 1.47; 95% CI, 1.19–1.82; log-rank P < .001; risk reduction, 32%).
+  - The median OS was significantly longer for patients who received DCF compared with patients who received cisplatin and 5-FU (9.2 months; 95% CI, 8.4–10.6; vs. 8.6 months; 95% CI, 7.2–9.5; HR, 1.29; 95% CI, 1.0–1.6; log-rank P = .02; risk reduction, 23%).(Level of evidence A1)
   - The toxicity rates were high in both arms.
   - Febrile neutropenia was more common in patients who received DCF (29% vs. 12%). The death rate was 10.4% in patients who received DCF and 9.4% in patients who received cisplatin and 5-FU.
 - It is unclear if cisplatin and 5-FU should be considered as an index regimen for the treatment of patients with metastatic gastric cancer. The results of a study that randomly assigned 245 patients with metastatic gastric cancer to receive cisplatin and 5-FU, FAMTX, or etoposide, leucovorin, and 5-FU (ELF) demonstrated no significant difference in response rate, progression-free survival (PFS), or OS between the arms.
@@ -399,8 +399,8 @@ There is no standard treatment option for patients who develop disease progressi
 Evidence (palliative chemotherapy):
 
 - Investigators in Korea randomly assigned patients with advanced gastric cancer who had previously received one or two chemotherapy regimens that involved both a fluoropyrimidine and a platinum agent to receive either salvage chemotherapy or best supportive care in a 2:1 fashion. Salvage chemotherapy consisted of either docetaxel (60 mg/m^2 every 3 weeks) or irinotecan (150 mg/m^2 every 2 weeks) and was left to the discretion of the treating physicians. Of the 202 patients enrolled, 133 received salvage chemotherapy and 69 received best supportive care.
-  - The median OS was 5.3 months in the group that received salvage chemotherapy and 3.8 months in the group that received best supportive care (HR, 0.657; P =.007).
-  - There was no difference in median OS between docetaxel and irinotecan (5.2 months vs. 6.5 months, P =.116).(Level of evidence A1)
+  - The median OS was 5.3 months in the group that received salvage chemotherapy and 3.8 months in the group that received best supportive care (HR, 0.657; P = .007).
+  - There was no difference in median OS between docetaxel and irinotecan (5.2 months vs. 6.5 months, P = .116).(Level of evidence A1)
 
 **Ramucirumab with or without chemotherapy.**
 
@@ -409,10 +409,9 @@ Ramucirumab is a fully humanized monoclonal antibody directed against the vascul
 Evidence (ramucirumab):
 
 - The international, phase III, placebo-controlled, REGARD trial (NCT00917384) included 355 patients with stage IV gastric or gastroesophageal junction cancer who had progressed on a first-line 5-FU‒ or platinum-containing regimen. Patients were randomly assigned in a 2:1 fashion to receive either ramucirumab or placebo.Ramucirumab is an acceptable treatment in patients with cisplatin- or 5-FU‒refractory, stage IV, gastric cancer.
-  - Patients who were assigned to ramucirumab had a significantly improved median OS of 5.2 months compared with a median OS of 3.8 months in patients who were assigned to the placebo (HR, 0.776; P =.047).
+  - Patients who were assigned to ramucirumab had a significantly improved median OS of 5.2 months compared with a median OS of 3.8 months in patients who were assigned to the placebo (HR, 0.776; P = .047).
   - Rates of hypertension were higher in the ramucirumab group than in the placebo group.(Level of evidence A1)
 - In the international, double-blinded, phase III RAINBOW trial (NCT01170663), 665 patients were randomly assigned to receive paclitaxel (80 mg/m^2) on days 1, 8, and 15 every 28 days with either ramucirumab (8 mg/kg) added on days 1 and 15 or a placebo added on days 1 and 15.The combination of paclitaxel and ramucirumab is an acceptable second-line chemotherapy regimen in patients with stage IV gastric or gastroesophageal junction cancer.
-  - Patients who were assigned to ramucirumab had a significant improvement in median OS of 9.6 months compared with a median OS of 7.4 months in patients who were assigned to a placebo (HR, 0.807; P =.017).
 - ...
 
 **Pembrolizumab for patients with dMMR or MSI-H tumors.**
@@ -428,9 +427,9 @@ Trastuzumab deruxtecan is an antibody-drug conjugate combining an anti-HER2 anti
 Evidence (trastuzumab deruxtecan for patients with HER2-positive tumors):
 
 - The international, open-label, randomized, phase II DESTINY-Gastric01 trial (NCT03329690) included 187 patients from Japan and South Korea with HER2-positive advanced gastric cancer that had progressed after at least two previous therapies (including trastuzumab). Patients were randomly assigned in a 2:1 ratio to receive either trastuzumab deruxtecan (6.4 mg/kg every 3 weeks) or the physician’s choice of chemotherapy. The primary study end point was objective response.
-  - The objective response rate was 51% for patients who received trastuzumab deruxtecan and 14% for patients who received chemotherapy (P <.001).
-  - The OS was 12.5 months for patients who received trastuzumab deruxtecan and 8.4 months for patients who received chemotherapy (HR, 0.59; 95% CI, 0.39–0.88, P =.02).(Level of evidence A1)
-  - Common side effects of trastuzumab deruxtecan included neutropenia (grade 3–4 in 51% of patients, with six patients developing neutropenic fever) and anemia (grade 3–4 in 38% of patients). Twelve patients (10%) developed drug-related interstitial lung disease.
+  - The objective response rate was 51% for patients who received trastuzumab deruxtecan and 14% for patients who received chemotherapy (P < .001).
+  - The OS was 12.5 months for patients who received trastuzumab deruxtecan and 8.4 months for patients who received chemotherapy (HR, 0.59; 95% CI, 0.39–0.88, P = .02).(Level of evidence A1)
+- ...
 
 **Third-line palliative systemic therapy.**
 
@@ -441,6 +440,6 @@ Trifluridine and tipiracil is an oral cytotoxic therapy approved by the FDA for 
 Evidence (trifluridine and tipiracil):
 
 - A randomized, double-blinded, placebo-controlled, international, phase III trial (TAGS [NCT02500043]) included 507 patients with metastatic gastric or gastroesophageal junction adenocarcinoma who had progressive disease after receiving two previous regimens, including a fluoropyrimidine, a platinum agent, and a taxane and/or irinotecan. Patients were randomly assigned in a 2:1 ratio to receive either trifluridine and tipiracil (35 mg/m^2 twice a day on days 1−5 and 8−12 every 28 days) or placebo.
-  - The median OS was 5.7 months (95% CI, 4.8−6.2) in patients who received trifluridine and tipiracil, compared with 3.6 months (95% CI, 3.1−4.1) in patients who received placebo (HR, 0.69; 95% CI, 0.57−0.85; P =.00058).
+  - The median OS was 5.7 months (95% CI, 4.8−6.2) in patients who received trifluridine and tipiracil, compared with 3.6 months (95% CI, 3.1−4.1) in patients who received placebo (HR, 0.69; 95% CI, 0.57−0.85; P = .00058).
   - The objective response rate was 4% (disease control rate, 44%) in the trifluridine and tipiracil arm, compared with 2% (disease control rate, 14%) in the placebo arm.
   - Grade 3 or higher adverse events occurred in 80% of patients treated with trifluridine and tipiracil, compared with 58% of patients who received placebo.

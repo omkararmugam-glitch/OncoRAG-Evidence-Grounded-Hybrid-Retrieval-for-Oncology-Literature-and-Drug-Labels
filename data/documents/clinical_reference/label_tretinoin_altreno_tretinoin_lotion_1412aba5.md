@@ -103,14 +103,14 @@ In dermal fertility studies of another tretinoin formulation in rats, slight (no
 Advise the patient to read the FDA-approved patient labeling (Patient Information).
 Warn patients of the potential for skin irritation during treatment.
 Advise patients to minimize exposure to sunlight and sunlamps; recommend the use of sunscreen products and protective apparel (e.g., hat) when sun exposure cannot be avoided.
-Distributed by: Bausch Health US, LLCBridgewater, NJ 08807 USA
-Manufactured by: Bausch Health Companies Inc.Laval, Quebec H7L 4A8, Canada
+Distributed by: Bausch Health US, LLC Bridgewater, NJ 08807 USA
+Manufactured by: Bausch Health Companies Inc. Laval, Quebec H7L 4A8, Canada
 Patented. See https://patents.ortho-dermatologics.com for US patent information.
 ALTRENO is a registered trademark of Bausch Health Companies Inc. or its affiliates.
 © 2026 Bausch Health Companies Inc. or its affiliates
 9650304
 
-PATIENT INFORMATIONALTRENO (al-TREN-oh)(tretinoin) Lotion, 0.05%for topical use
+PATIENT INFORMATION ALTRENO (al-TREN-oh) (tretinoin) Lotion, 0.05% for topical use
 Important information: ALTRENO is for use on skin only. Do not use ALTRENO in your eyes, mouth, the corners of your nose, or vagina.
 What is ALTRENO?
 ALTRENO is a prescription medicine used on the skin (topical) to treat people with acne. Acne is a condition in which the skin has blackheads, whiteheads, and other pimples.

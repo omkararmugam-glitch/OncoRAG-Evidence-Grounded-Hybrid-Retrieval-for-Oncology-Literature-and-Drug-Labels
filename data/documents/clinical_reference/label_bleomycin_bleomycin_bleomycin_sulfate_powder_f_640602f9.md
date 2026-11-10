@@ -96,7 +96,7 @@ Safety and effectiveness of bleomycin in pediatric patients have not been establ
 
 ## Use in Specific Populations > Geriatric Use
 
-In clinical trials, pulmonary toxicity was more common in patients older than 70 years than in younger patients (see,, and). Other reported clinical experience has not identified other differences in responses between elderly and younger patients, but greater sensitivity of some older individuals cannot be ruled out.
+In clinical trials, pulmonary toxicity was more common in patients older than 70 years than in younger patients (see, and). Other reported clinical experience has not identified other differences in responses between elderly and younger patients, but greater sensitivity of some older individuals cannot be ruled out.
 Bleomycin is known to be substantially excreted by the kidney, and the risk of toxic reactions to this drug may be greater in patients with impaired renal function. Because elderly patients are more likely to have decreased renal function, care should be taken in dose selection, and it may be useful to monitor renal function.
 
 ## Description

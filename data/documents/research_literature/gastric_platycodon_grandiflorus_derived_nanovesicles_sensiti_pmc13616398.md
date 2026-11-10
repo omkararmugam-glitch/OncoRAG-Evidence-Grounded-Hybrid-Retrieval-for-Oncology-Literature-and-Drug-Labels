@@ -11,8 +11,7 @@
 
 ## Abstract
 
-Keywords: ferroptosis, gastric cancer, 
-Platycodon grandiflorus-derived nanoparticles, T cell
+Keywords: ferroptosis, gastric cancer, Platycodon grandiflorus-derived nanoparticles, T cell
 
 ## Introduction
 

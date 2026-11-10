@@ -56,7 +56,7 @@ Mesna is contraindicated in patients known to be hypersensitive to mesna or to a
 
 **5.2 Dermatologic Toxicity.** Drug rash with eosinophilia and systemic symptoms and bullous and ulcerative skin and mucosal reactions, consistent with Stevens-Johnson syndrome or toxic epidermal necrolysis have occurred. mesna may cause skin and mucosal reactions characterized by urticaria, rash, erythema, pruritus, burning sensation, angioedema, periorbital edema, flushing and stomatitis. These reactions may occur with the first exposure or after several months of exposure. Discontinue mesna and provide supportive care.
 
-**5.3 Benzyl Alcohol Toxicity.** Serious adverse reactions including fatal reactions and the “gasping syndrome” occurred in premature neonates and low-birth weight infants who received benzyl alcohol dosages of 99 to 234 mg/kg/day (blood levels of benzyl alcohol were 0.61 to 1.378 mmol/L). Symptoms associated with “gasping syndrome” and other potential adverse reactions include gradual neurological deterioration, seizures, intracranial hemorrhage, hematological abnormalities, skin breakdown, hepatic and renal failure, hypotension, bradycardia, and cardiovascular collapse. Premature neonates and low-birth weight may be more likely to develop these reactions because they may be less able to metabolize benzyl alcohol. The minimum amount of benzyl alcohol at which toxicity may occur is not known. Mesna injection contains 10.4 mg/mL of the preservative benzyl alcohol. Avoid use of mesna in premature neonates and low-birth weight infants. MESNEX tablets do not contain benzyl alcohol [].
+**5.3 Benzyl Alcohol Toxicity.** Serious adverse reactions including fatal reactions and the “gasping syndrome” occurred in premature neonates and low-birth weight infants who received benzyl alcohol dosages of 99 to 234 mg/kg/day (blood levels of benzyl alcohol were 0.61 to 1.378 mmol/L). Symptoms associated with “gasping syndrome” and other potential adverse reactions include gradual neurological deterioration, seizures, intracranial hemorrhage, hematological abnormalities, skin breakdown, hepatic and renal failure, hypotension, bradycardia, and cardiovascular collapse. Premature neonates and low-birth weight may be more likely to develop these reactions because they may be less able to metabolize benzyl alcohol. The minimum amount of benzyl alcohol at which toxicity may occur is not known. Mesna injection contains 10.4 mg/mL of the preservative benzyl alcohol. Avoid use of mesna in premature neonates and low-birth weight infants. MESNEX tablets do not contain benzyl alcohol.
 
 **5.4 Laboratory Test Interferences.** False-Positive Urine Tests for Ketone Bodies A false positive test for urinary ketones may arise in patients treated with mesna when using nitroprusside sodium-based urine tests (including dipstick tests). The addition of glacial acetic acid can be used to differentiate between a false positive result (cherry-red color that fades) and a true positive result (red-violet color that intensifies).
 False-Negative Tests for Enzymatic CPK Activity Mesna may interfere with enzymatic creatinine phosphokinase (CPK) activity tests that use a thiol compound (e.g., N-acetylcysteine) for CPK reactivation. This may result in a falsely low CPK level.
@@ -67,11 +67,11 @@ False-Positive Tests for Ascorbic Acid Mesna may cause false-positive reactions 
 ## Adverse Reactions
 
 The following are discussed in more detail in other sections of the labeling.
-Hypersensitivity Reactions []
-Dermatological Toxicity []
-Benzyl Alcohol Toxicity []
-Laboratory Test Interferences []
-Use in Patients with a History of Adverse Reactions to Thiol Compounds []
+Hypersensitivity Reactions
+Dermatological Toxicity
+Benzyl Alcohol Toxicity
+Laboratory Test Interferences
+Use in Patients with a History of Adverse Reactions to Thiol Compounds
 
 **6.1 Clinical Trials Experience.** Because clinical trials are conducted under widely varying conditions, adverse reaction rates observed in the clinical trials of a drug cannot be directly compared to rates in the clinical trials of another drug and may not reflect the rates observed in practice.
 Mesna adverse reaction data are available from four Phase 1 studies in which single intravenous doses of 600-1200 mg mesna injection without concurrent chemotherapy were administered to a total of 53 healthy volunteers and single oral doses of 600-2400 mg of MESNEX tablets were administered to a total of 82 healthy volunteers. The most frequently reported side effects (observed in two or more healthy volunteers) for healthy volunteers receiving single doses of mesna injection alone were headache, injection site reactions, flushing, dizziness, nausea, vomiting, somnolence, diarrhea, anorexia, fever, pharyngitis, hyperesthesia, influenza-like symptoms, and coughing. In two Phase 1 multiple-dose studies where healthy volunteers received MESNEX tablets alone or intravenous mesna followed by repeated doses of MESNEX tablets, flatulence and rhinitis were reported. In addition, constipation was reported by healthy volunteers who had received repeated doses of intravenous mesna.
@@ -80,7 +80,7 @@ Because mesna is used in combination with ifosfamide or ifosfamide-containing ch
 Adverse reactions reasonably associated with mesna administered intravenously and orally in four controlled studies in which patients received ifosfamide or ifosfamide-containing regimens are presented in.
 
 **6.2 Postmarketing Experience.** The following adverse reactions have been reported in the postmarketing experience of patients receiving mesna in combination with ifosfamide or similar drugs, making it difficult to distinguish the adverse reactions which may be due to mesna from those caused by the concomitantly administered cytotoxic agents. Because these reactions are reported from a population of unknown size, precise estimates of frequency cannot be made.
-Cardiovascular: HypertensionGastrointestinal: DysgeusiaHepatobiliary: HepatitisNervous System: ConvulsionRespiratory: Hemoptysis
+Cardiovascular: Hypertension Gastrointestinal: Dysgeusia Hepatobiliary: Hepatitis Nervous System: Convulsion Respiratory: Hemoptysis
 
 ## Drug Interactions
 
@@ -112,7 +112,7 @@ Males Advise males with female partners of reproductive potential to use effecti
 
 ## Use in Specific Populations > Pediatric Use
 
-Mesna injection contains the preservative benzyl alcohol which has been associated with serious adverse reactions and death when administered intravenously to premature neonates and low birth weight infants. Avoid use of mesna injection in premature neonates and low-birth weight infants [].
+Mesna injection contains the preservative benzyl alcohol which has been associated with serious adverse reactions and death when administered intravenously to premature neonates and low birth weight infants. Avoid use of mesna injection in premature neonates and low-birth weight infants.
 
 ## Use in Specific Populations > Geriatric Use
 
@@ -149,7 +149,7 @@ Following intravenous administration of a single 800 mg dose, approximately 32% 
 
 ## Clinical Studies
 
-**14.1 Intravenous mesna.** Hemorrhagic cystitis produced by ifosfamide is dose dependent (). At a dose of 1.2 g/m2 ifosfamide administered daily for 5 days, 16 to 26% of the patients who received conventional uroprophylaxis (high fluid intake, alkalinization of the urine, and the administration of diuretics) developed hematuria (>50 RBC per hpf or macrohematuria) (Studies 1, 2, and 3). In contrast, none of the patients who received mesna injection together with this dose of ifosfamide developed hematuria (Studies 3 and 4). In two randomized studies, (Studies 5 and 6), higher doses of ifosfamide, from 2 g/m2 to 4 g/m2 administered for 3 to 5 days, produced hematuria in 31 to 100% of the patients. When mesna was administered together with these doses of ifosfamide, the incidence of hematuria was less than 7%.
+**14.1 Intravenous mesna.** Hemorrhagic cystitis produced by ifosfamide is dose dependent. At a dose of 1.2 g/m2 ifosfamide administered daily for 5 days, 16 to 26% of the patients who received conventional uroprophylaxis (high fluid intake, alkalinization of the urine, and the administration of diuretics) developed hematuria (>50 RBC per hpf or macrohematuria) (Studies 1, 2, and 3). In contrast, none of the patients who received mesna injection together with this dose of ifosfamide developed hematuria (Studies 3 and 4). In two randomized studies, (Studies 5 and 6), higher doses of ifosfamide, from 2 g/m2 to 4 g/m2 administered for 3 to 5 days, produced hematuria in 31 to 100% of the patients. When mesna was administered together with these doses of ifosfamide, the incidence of hematuria was less than 7%.
 
 **14.2 Oral MESNEX.** Clinical studies comparing recommended intravenous and oral MESNEX dosing regimens demonstrated incidences of grade 3 to 4 hematuria of <5%. Study 7 was an open label, randomized, two-way crossover study comparing three intravenous doses with an initial intravenous dose followed by two oral doses of MESNEX in patients with cancer treated with ifosfamide at a dose of 1.2 g/m2 to 2.0 g/m2 for 3 to 5 days. Study 8 was a randomized, multicenter study in cancer patients receiving ifosfamide at 2.0 g/m2 for 5 days. In both studies, development of grade 3 or 4 hematuria was the primary efficacy endpoint. The percent of patients developing hematuria in each of these studies is presented in.
 

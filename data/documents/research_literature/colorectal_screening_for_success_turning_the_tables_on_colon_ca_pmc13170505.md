@@ -28,7 +28,7 @@ Of the 2,061 patients initially identified, 191 (9.2%) were excluded due to deat
 
 As shown in Figure, the most significant proportion of patients who were unable to be contacted was in the 75+ age group, while the 45-55 age group was the most able to be reached. However, despite the 45-55 age group being more receptive to being contacted, they were less likely to initiate screening than their counterparts.
 
-Regarding gender, Figure  shows that there was little difference in outcomes between males and females (p = 0.6322). It is essential to note that 1,163 patients (62.2%) were female, and 707 (37.8%) were male. The associations between demographic variables and outreach outcome options are summarized in Table.
+Regarding gender, Figure shows that there was little difference in outcomes between males and females (p = 0.6322). It is essential to note that 1,163 patients (62.2%) were female, and 707 (37.8%) were male. The associations between demographic variables and outreach outcome options are summarized in Table.
 
 To further examine the reasons underlying persistent screening gaps, documented care gap explanations were analyzed by demographic group. The distribution of care gap explanations stratified by age group and sex is shown in Figures -.
 

@@ -120,4 +120,4 @@ IF YOU HAVE QUESTIONS
 All questions of a medical nature should be taken up with your doctor. For more information about tretinoin, call our toll-free number: 1-866-634-9120.
 Manufactured by Padagis Yeruham, Israel
 www.padagis.com
-Rev 12-2308T00 RC PH7
+Rev 12-23 08T00 RC PH7

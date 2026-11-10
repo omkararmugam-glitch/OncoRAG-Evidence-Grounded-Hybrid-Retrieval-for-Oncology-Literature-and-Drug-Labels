@@ -26,7 +26,7 @@ The rarity is particularly pronounced for the spindle-cell subtype: recent popul
 
 Spindle cell metaplastic breast carcinoma (SpCC) is one of the most difficult MpBC patterns to diagnose, especially on core needle biopsy. The differential diagnosis includes malignant phyllodes tumor with stromal overgrowth, primary breast sarcoma, fibromatosis-like metaplastic carcinoma, nodular fasciitis, melanoma, and metastatic sarcomatoid tumors. Because a purely spindle-cell sample may obscure the epithelial nature of the tumor, broad cytokeratin staining, breast-lineage markers, and carefully selected exclusion markers are essential.
 
-There is no disease-specific prospective treatment standard for SpCC. Most patients are treated within high-risk breast cancer or triple-negative breast cancer (TNBC) frameworks, although MpBC often responds less well to conventional chemotherapy than ordinary TNBC (–). We report a case of high-grade SpCC that showed a marked radiologic and pathological response to albumin-bound paclitaxel plus carboplatin, followed by mastectomy, radiotherapy, and capecitabine.
+There is no disease-specific prospective treatment standard for SpCC. Most patients are treated within high-risk breast cancer or triple-negative breast cancer (TNBC) frameworks, although MpBC often responds less well to conventional chemotherapy than ordinary TNBC. We report a case of high-grade SpCC that showed a marked radiologic and pathological response to albumin-bound paclitaxel plus carboplatin, followed by mastectomy, radiotherapy, and capecitabine.
 
 ## Case presentation
 

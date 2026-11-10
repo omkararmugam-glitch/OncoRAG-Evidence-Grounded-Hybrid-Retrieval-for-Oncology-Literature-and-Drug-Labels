@@ -113,10 +113,10 @@ Dose Modification Guidelines for Patients With Chronic Graft-Versus-Host Disease
 Monitor CBC, including platelet count and ANC, and bilirubin prior to initiating therapy, every 2 to 4 weeks until doses are stabilized, and then as indicated clinically.
 Modify the dose of JAKAFI/JAKAFI XR for adverse reactions as described in Table 11. See Table 9 for the recommended dose when a dose reduction is needed. Patients who are unable to tolerate JAKAFI at a dose of 5 mg once daily should have treatment interrupted until their clinical and/or laboratory parameters recover.
 
-**2.6 Dose Modifications for Concomitant Use With Strong CYP3A4 Inhibitors or Fluconazole.** Modify the JAKAFI/JAKAFI XR dosage when coadministered with strong CYP3A4 inhibitors or doses of less than or equal to 200 mg of fluconazole [see Drug Interactions ()], according to Table 12. Avoid concomitant use of JAKAFI/JAKAFI XR with fluconazole doses of greater than 200 mg daily.
+**2.6 Dose Modifications for Concomitant Use With Strong CYP3A4 Inhibitors or Fluconazole.** Modify the JAKAFI/JAKAFI XR dosage when coadministered with strong CYP3A4 inhibitors or doses of less than or equal to 200 mg of fluconazole [see Drug Interactions], according to Table 12. Avoid concomitant use of JAKAFI/JAKAFI XR with fluconazole doses of greater than 200 mg daily.
 
 **2.7 Dose Modifications for Renal or Hepatic Impairment.** Moderate to Severe Renal Impairment or End Stage Renal Disease on Dialysis
-Modify the JAKAFI/JAKAFI XR dosage for patients with moderate (CLcr 30 to 59 mL/min) to severe (CLcr 15 to 29 mL/min) renal impairment or end stage renal disease (ESRD) on dialysis according to Table 13. Avoid use of JAKAFI/JAKAFI XR in patients with ESRD (CLcr less than 15 mL/min) not requiring dialysis [see Use in Specific Populations ()].
+Modify the JAKAFI/JAKAFI XR dosage for patients with moderate (CLcr 30 to 59 mL/min) to severe (CLcr 15 to 29 mL/min) renal impairment or end stage renal disease (ESRD) on dialysis according to Table 13. Avoid use of JAKAFI/JAKAFI XR in patients with ESRD (CLcr less than 15 mL/min) not requiring dialysis [see Use in Specific Populations].
 Hepatic Impairment
 Modify the JAKAFI/JAKAFI XR dosage for patients with hepatic impairment according to Table 14.
 
@@ -155,13 +155,13 @@ None.
 
 ## Warnings and Precautions
 
-**5.1 Thrombocytopenia, Anemia, and Neutropenia.** Treatment with JAKAFI/JAKAFI XR can cause thrombocytopenia, anemia, and neutropenia [ see Adverse Reactions ()].
-Manage thrombocytopenia by reducing the dose or temporarily interrupting JAKAFI/JAKAFI XR. Platelet transfusions may be necessary [ see Dosage and Administration ()].
+**5.1 Thrombocytopenia, Anemia, and Neutropenia.** Treatment with JAKAFI/JAKAFI XR can cause thrombocytopenia, anemia, and neutropenia [ see Adverse Reactions].
+Manage thrombocytopenia by reducing the dose or temporarily interrupting JAKAFI/JAKAFI XR. Platelet transfusions may be necessary [ see Dosage and Administration].
 Patients developing anemia may require blood transfusions and/or dose modifications of JAKAFI/JAKAFI XR.
 Severe neutropenia (ANC less than 0.5 × 109/L) was generally reversible by withholding JAKAFI/JAKAFI XR until recovery.
-Perform a pre-treatment CBC and monitor CBCs every 2 to 4 weeks until doses are stabilized, and then as clinically indicated [ see Dosage and Administration ()].
+Perform a pre-treatment CBC and monitor CBCs every 2 to 4 weeks until doses are stabilized, and then as clinically indicated [ see Dosage and Administration].
 
-**5.2 Risk of Infection.** Serious bacterial, mycobacterial, fungal, and viral infections have occurred [ see Adverse Reactions ()]. Delay starting therapy with JAKAFI/JAKAFI XR until active serious infections have resolved. Observe patients receiving JAKAFI/JAKAFI XR for signs and symptoms of infection and manage promptly. Use active surveillance and prophylactic antibiotics according to clinical guidelines.
+**5.2 Risk of Infection.** Serious bacterial, mycobacterial, fungal, and viral infections have occurred [ see Adverse Reactions]. Delay starting therapy with JAKAFI/JAKAFI XR until active serious infections have resolved. Observe patients receiving JAKAFI/JAKAFI XR for signs and symptoms of infection and manage promptly. Use active surveillance and prophylactic antibiotics according to clinical guidelines.
 Tuberculosis
 Tuberculosis infection has been reported in patients receiving JAKAFI. Observe patients receiving JAKAFI/JAKAFI XR for signs and symptoms of active tuberculosis and manage promptly.
 Prior to initiating JAKAFI/JAKAFI XR, patients should be evaluated for tuberculosis risk factors, and those at higher risk should be tested for latent infection. Risk factors include, but are not limited to, prior residence in or travel to countries with a high prevalence of tuberculosis, close contact with a person with active tuberculosis, and a history of active or latent tuberculosis where an adequate course of treatment cannot be confirmed.
@@ -179,7 +179,7 @@ If one or more of these signs and symptoms occur after discontinuation of JAKAFI
 
 **5.4 Non-Melanoma Skin Cancer (NMSC).** Non-melanoma skin cancers including basal cell, squamous cell, and Merkel cell carcinoma have occurred in patients treated with JAKAFI/JAKAFI XR. Perform periodic skin examinations.
 
-**5.5 Lipid Elevations.** Treatment with JAKAFI has been associated with increases in lipid parameters including total cholesterol, low-density lipoprotein (LDL) cholesterol, and triglycerides [see Adverse Reactions ()]. The effect of these lipid parameter elevations on cardiovascular morbidity and mortality has not been determined in patients treated with JAKAFI/JAKAFI XR. Assess lipid parameters approximately 8 to 12 weeks following initiation of JAKAFI/JAKAFI XR therapy. Monitor and treat according to clinical guidelines for the management of hyperlipidemia.
+**5.5 Lipid Elevations.** Treatment with JAKAFI has been associated with increases in lipid parameters including total cholesterol, low-density lipoprotein (LDL) cholesterol, and triglycerides [see Adverse Reactions]. The effect of these lipid parameter elevations on cardiovascular morbidity and mortality has not been determined in patients treated with JAKAFI/JAKAFI XR. Assess lipid parameters approximately 8 to 12 weeks following initiation of JAKAFI/JAKAFI XR therapy. Monitor and treat according to clinical guidelines for the management of hyperlipidemia.
 
 **5.6 Major Adverse Cardiovascular Events (MACE).** Another JAK inhibitor has increased the risk of MACE, including cardiovascular death, myocardial infarction, and stroke (compared to those treated with TNF blockers) in patients with rheumatoid arthritis, a condition for which JAKAFI/JAKAFI XR is not indicated.
 Consider the benefits and risks for the individual patient prior to initiating or continuing therapy with JAKAFI/JAKAFI XR particularly in patients who are current or past smokers and patients with other cardiovascular risk factors. Patients should be informed about the symptoms of serious cardiovascular events and the steps to take if they occur.
@@ -197,7 +197,7 @@ Thrombocytopenia, Anemia and Neutropenia
 Risk of Infection
 Symptom Exacerbation Following Interruption or Discontinuation of Treatment
 Non-Melanoma Skin Cancer
-Lipid Elevations [ see Warnings and Precautions ()]
-Major Adverse Cardiovascular Events (MACE) [ see Warnings and Precautions ()]
-Thrombosis [ see Warnings and Precautions ()]
-Secondary Malignancies [ see Warnings and Precautions ()]
+Lipid Elevations [ see Warnings and Precautions]
+Major Adverse Cardiovascular Events (MACE) [ see Warnings and Precautions]
+Thrombosis [ see Warnings and Precautions]
+Secondary Malignancies [ see Warnings and Precautions]

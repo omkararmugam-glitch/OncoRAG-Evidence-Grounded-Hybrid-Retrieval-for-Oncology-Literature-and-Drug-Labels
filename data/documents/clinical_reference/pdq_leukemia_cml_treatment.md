@@ -188,7 +188,7 @@ Mandating a change of therapy based on this 10% transcript level at 3 to 6 month
 Evidence (targeted therapy with an allosteric inhibitor of BCR::ABL1 at the ABL1 myristoyl pocket):
 
 - A prospective study (NCT04971226) included 405 patients with newly diagnosed CML. Patients were randomly assigned to receive asciminib (n = 201) (an allosteric inhibitor of BCR::ABL1 at the ABL1 myristoyl pocket, a site unique from those used by other TKIs) or either imatinib mesylate (n = 102) or nilotinib, dasatinib, or bosutinib (n = 102).
-  - With a median follow-up of 16.3 months, the 48-week MMR rate was 67.7% for patients who received asciminib and 49% for patients who received imatinib, nilotinib, dasatinib, or bosutinib (P <.002).(Level of evidence B3)
+  - With a median follow-up of 16.3 months, the 48-week MMR rate was 67.7% for patients who received asciminib and 49% for patients who received imatinib, nilotinib, dasatinib, or bosutinib (P < .002).(Level of evidence B3)
   - Patients who received asciminib had fewer grade 3 or greater adverse events (38%) compared with imatinib (44%) and the other TKIs (55%). The rate of discontinuation due to adverse events was lower for patients who received asciminib (5%) compared with patients who received imatinib (11%) or the other TKIs (10%).
   - Asciminib showed improved efficacy in this early reporting of the trial, and it also showed better tolerability based on adverse events and discontinuations. On this basis, the U.S. Food and Drug Administration approved the use of asciminib as first-line therapy. Use of asciminib will pose significant financial toxicity ($260,000 per year in 2024) versus imatinib ($500 per year in 2024). The price of the other TKIs may decrease because dasatinib is available as a generic, and nilotinib, bosutinib, and ponatinib are expected to be released as generics in 2027.
   - A prespecified subgroup analysis compared asciminib with the second-generation TKIs (not including imatinib). At week 48, 66.0% of patients who received asciminib had an MMR, and 57.8% of patients who received second-generation TKIs had an MMR. The 8.2% difference was not statistically significant (95% confidence interval [CI], -5.1 to 21.5). In the first year, it appears that the efficacy of asciminib is equivalent to those of second-generation TKIs. Longer follow-up is required to fully assess efficacy and toxicity outcomes.
@@ -198,16 +198,16 @@ Evidence (targeted therapy with an allosteric inhibitor of BCR::ABL1 at the ABL1
 Evidence (targeted therapy with other BCR::ABL1 TKIs):
 
 - A randomized prospective study of 846 patients compared nilotinib with imatinib.(Level of evidence B3)
-  - The rate of MMR at 24 months was 71% and 67% for patients who received two-dose schedules of nilotinib and 44% for patients who received imatinib (P <.0001 for both comparisons).
-  - Progression to accelerated-phase CML or blast crisis occurred in 17 patients who received imatinib (14%), but this progression only occurred in two patients who received nilotinib 300 mg twice daily (<1%, P =.0003) and in five patients who received nilotinib 400 mg twice daily (1.8%, P =.0089).
+  - The rate of MMR at 24 months was 71% and 67% for patients who received two-dose schedules of nilotinib and 44% for patients who received imatinib (P < .0001 for both comparisons).
+  - Progression to accelerated-phase CML or blast crisis occurred in 17 patients who received imatinib (14%), but this progression only occurred in two patients who received nilotinib 300 mg twice daily (<1%, P = .0003) and in five patients who received nilotinib 400 mg twice daily (1.8%, P = .0089).
 - A randomized prospective study of 519 patients compared dasatinib with imatinib, with the following results:(Level of evidence B3)
-  - The rate of MMR at 12 months was 46% for patients who received dasatinib and 28% for patients who received imatinib (P <.0001).
-  - The rate of MMR at 24 months was 64% for patients who received dasatinib and 46% for patients who received imatinib (P <.0001).
+  - The rate of MMR at 12 months was 46% for patients who received dasatinib and 28% for patients who received imatinib (P < .0001).
+  - The rate of MMR at 24 months was 64% for patients who received dasatinib and 46% for patients who received imatinib (P < .0001).
   - At 5 years, there was no difference in PFS or OS.
   - Progression to accelerated-phase CML or blast crisis occurred in 13 patients (5%) who received imatinib and in six patients (2.3%) who received dasatinib (not statistically significant).
   - In retrospective comparative analyses, a dasatinib dose of 50 mg a day showed equal efficacy to 100 mg, but resulted in fewer pleural effusions (5% vs. 21%).(Level of evidence C3)
 - A randomized prospective study of 536 patients compared bosutinib with imatinib.(Level of evidence B3)
-  - The MMR rate at 5 years was 73.9% for patients in the bosutinib arm versus 64.6% for patients in the imatinib arm (hazard ratio [HR], 1.57; 95% CI, 1.08–2.28; P =.0075). At 5 years, a DMR (4.5 logs) was attained by 47.4% of patients in the bosutinib arm and 36.6% of patients in the imatinib arm (HR, 1.57; 95% CI, 1.11–2.22).
+  - The MMR rate at 5 years was 73.9% for patients in the bosutinib arm versus 64.6% for patients in the imatinib arm (hazard ratio [HR], 1.57; 95% CI, 1.08–2.28; P = .0075). At 5 years, a DMR (4.5 logs) was attained by 47.4% of patients in the bosutinib arm and 36.6% of patients in the imatinib arm (HR, 1.57; 95% CI, 1.11–2.22).
   - Progression to accelerated-phase CML or blast crisis occurred in four patients (1.6%) who received bosutinib and in six patients (2.5%) who received imatinib.
 
 In randomized prospective trials, nilotinib, dasatinib, and bosutinib showed higher rates of earlier MMR compared with imatinib. It is unclear whether this will translate to improved long-term outcomes.(Level of evidence B3) A dose-ranging phase II study of dasatinib in patients older than 70 years showed optimal response and reduction of toxicity starting at 20 mg once daily (with dose escalation if needed), versus the standard dose of 100 mg daily.(Level of evidence C3)
@@ -235,7 +235,7 @@ Evidence (allogeneic SCT):
   - The 15-year OS rates were 88% (95% CI, 86%–90%) for sibling-matched transplant recipients and 87% (95% CI, 83%–90%) for unrelated-donor transplant recipients.
   - The cumulative incidences of relapse were 8% (95% CI, 7%–10%) for sibling-matched transplant recipients and 2% (95% CI, 1%– 4%) for unrelated-donor transplant recipients.
 - In a prospective trial of 354 patients younger than 60 years, 123 of 135 patients with a matched, related donor underwent early allogeneic SCT while the others received interferon-based therapy and imatinib at relapse. Some patients also underwent a matched unrelated-donor SCT in remission.(Level of evidence B4)
-  - With a 9-year median follow-up, survival still favored the drug treatment arm (P =.049), but most of the benefit was early from transplant-related mortality, with the survival curves converging by 8 years.
+  - With a 9-year median follow-up, survival still favored the drug treatment arm (P = .049), but most of the benefit was early from transplant-related mortality, with the survival curves converging by 8 years.
 
 Although most relapses occur within 5 years of transplant, relapses have occurred as late as 15 years after a BMT. In a molecular analysis of 243 patients who underwent allogeneic BMT over a 20-year interval, only 15% had no detectable BCR::ABL1 transcript by PCR analysis. The risk of relapse appears to be less in patients who underwent transplant early in disease and in patients who developed chronic GVHD. In a retrospective review, patients with relapsed disease after allogeneic transplant who received TKI therapy had a 3-year OS rate of 60%.(Level of evidence C1)
 
@@ -264,7 +264,7 @@ Induction of remission using a TKI and consideration of an allogeneic SCT for pa
 Evidence (imatinib vs. allogeneic SCT):
 
 - A cohort study of 132 patients with accelerated-phase CML compared imatinib with allogeneic SCT as first-line therapy, with a median follow-up of 32 months.(Level of evidence C1)
-  - The overall survival rate was improved using allogeneic SCT for the Sokal high-risk patients (100% vs. 17.7%; P =.008).
+  - The overall survival rate was improved using allogeneic SCT for the Sokal high-risk patients (100% vs. 17.7%; P = .008).
   - For Sokal low- and intermediate-risk patients, there were no survival differences between the two first-line approaches.
 
 ## Treatment of Blastic-Phase CML
@@ -327,8 +327,8 @@ Evidence (ponatinib):
 - Ponatinib has been studied in multiple phase II studies involving 799 patients.(Level of evidence C3)
   - Of the 799 patients with the T315I variant or resistance to two or more prior TKIs, 46% to 68% had an optimal response (≤1% BCR::ABL1) to ponatinib.
 - In a retrospective review of 184 patients with recurrent chronic CML and the T315I variant, the following was reported:(Level of evidence C3)
-  - Patients treated with ponatinib had a higher 4-year overall survival (OS) rate than did patients treated with allogeneic SCT (73% vs. 56%; hazard ratio [HR], 0.37; 95% confidence interval [CI], 0.16−0.84; P =.017).
-  - For patients with accelerated-phase CML, survival was equivalent; however, for patients with blast crisis-phase CML, OS was worse for those who received ponatinib (HR, 2.29; 95% CI, 1.08−4.82; P =.030).
+  - Patients treated with ponatinib had a higher 4-year overall survival (OS) rate than did patients treated with allogeneic SCT (73% vs. 56%; hazard ratio [HR], 0.37; 95% confidence interval [CI], 0.16−0.84; P = .017).
+  - For patients with accelerated-phase CML, survival was equivalent; however, for patients with blast crisis-phase CML, OS was worse for those who received ponatinib (HR, 2.29; 95% CI, 1.08−4.82; P = .030).
 - In a retrospective review, patients with a T315I variant and CML that did not respond to ponatinib had a poor prognosis, with a median survival of 16 months. The outcomes for these patients were best after allogeneic SCT, but this could have resulted from selection bias.(Level of evidence C3)
 - A phase II trial of 282 patients was conducted to determine the lowest efficacious dose of ponatinib, because higher doses are correlated with arterial occlusive events.
   - The optimal dose was found to be an initial 45 mg dose given once daily, then lowered to 15 mg upon achievement of a response (≤1% BCR::ABL1).
@@ -340,7 +340,7 @@ Asciminib is an allosteric inhibitor of BCR::ABL1 at the ABL1 myristoyl pocket, 
 Evidence (asciminib):
 
 - An open-label randomized clinical trial compared asciminib with bosutinib. With a median follow-up of 14.9 months, 233 patients with refractory or resistant disease were randomly assigned in a 2:1 ratio to receive either asciminib or bosutinib.
-  - The major molecular response (MMR) rate at week 24 was 25.5% for patients who received asciminib versus 13.2% for patients who received bosutinib. The difference in response (adjusted for major cytogenetic response at baseline) was 12.2% (95% CI, 2.19%–22.30%; P =.029).(Level of evidence B3)
+  - The major molecular response (MMR) rate at week 24 was 25.5% for patients who received asciminib versus 13.2% for patients who received bosutinib. The difference in response (adjusted for major cytogenetic response at baseline) was 12.2% (95% CI, 2.19%–22.30%; P = .029).(Level of evidence B3)
   - Grade 3 or 4 adverse events were experienced by 50.6% of patients who received asciminib and 60.5% of patients who received bosutinib.
 - A phase I trial of asciminib included heavily pretreated patients who experienced resistance or unacceptable side effects after standard TKIs. Patients with a T315I variant and those in whom ponatinib failed were included.(Level of evidence C3)
   - Of 141 patients, 48% achieved an MMR by 12 months.

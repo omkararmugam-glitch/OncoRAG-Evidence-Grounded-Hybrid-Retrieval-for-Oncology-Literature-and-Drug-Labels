@@ -16,7 +16,7 @@ Paraneoplastic syndromes (PNS), manifestations of systemic effects of a tumor, a
 
 Paraneoplastic syndromes (PNS) are symptoms that are a manifestation of systemic effects of a tumor, rather than by the local presence of tumor cells. They arise either from bioactive substances produced by the tumor, such as hormones and cytokines, or as part of an immune-mediated response triggered by the tumor. These syndromes can affect multiple organ systems, often correlate with high tumor burden, and may precede the diagnosis of the underlying malignancy.
 
-While PNS is relatively common in certain tumor types, such as small cell lung cancer and renal cell cancer, PNS are rarely seen in patients with melanoma (<1%) [–]. PNS in patients with melanoma are mostly seen in the nervous system, skin, and as ophthalmologic manifestations.
+While PNS is relatively common in certain tumor types, such as small cell lung cancer and renal cell cancer, PNS are rarely seen in patients with melanoma (<1%). PNS in patients with melanoma are mostly seen in the nervous system, skin, and as ophthalmologic manifestations.
 
 This report describes two patients with metastatic melanoma who presented with distinct rare PNS, fever, and cutaneous melanosis, which were reversed by the treatment of the tumor.
 

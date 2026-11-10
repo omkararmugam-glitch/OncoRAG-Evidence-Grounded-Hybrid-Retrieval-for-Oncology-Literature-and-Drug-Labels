@@ -51,7 +51,7 @@ Transferrin saturation represents the proportion of transferrin molecules bound 
 
 ## Correlation of serum iron panel with histopathological grading
 
-Histopathological grading of breast carcinoma is a critical determinant of tumor aggressiveness and prognosis, based on factors such as tumor differentiation, mitotic index, and nuclear pleomorphism. Emerging evidence suggests that iron metabolism plays a crucial role in tumor progression, with variations in serum iron panel components correlating with different histopathological grades  is depicted in Table.
+Histopathological grading of breast carcinoma is a critical determinant of tumor aggressiveness and prognosis, based on factors such as tumor differentiation, mitotic index, and nuclear pleomorphism. Emerging evidence suggests that iron metabolism plays a crucial role in tumor progression, with variations in serum iron panel components correlating with different histopathological grades is depicted in Table.
 
 **Grade I (well-differentiated).** Tumors exhibit minimal iron dysregulation, maintaining relatively stable iron metabolism. In these tumors, serum iron, ferritin, transferrin saturation, and to TIBC levels typically remain within normal ranges. The limited alterations in iron homeostasis suggest a reduced dependency on iron for tumor proliferation, leading to a better prognosis and lower metastatic potential. These well-differentiated tumors tend to have a slower growth rate and respond favorably to conventional treatment modalities.
 
@@ -73,13 +73,13 @@ Breast carcinoma is classified into molecular subtypes based on receptor express
 
 ## Mechanisms linking iron panel to breast cancer prognosis
 
-Iron metabolism plays a critical role in breast cancer progression and prognosis, primarily through mechanisms involving oxidative stress, inflammation, and dysregulation of iron-regulatory proteins  see in Fig..
+Iron metabolism plays a critical role in breast cancer progression and prognosis, primarily through mechanisms involving oxidative stress, inflammation, and dysregulation of iron-regulatory proteins see in Fig..
 
 **Iron overload and oxidative stress.** Iron overload is a key contributor to breast cancer progression due to its role in generating ROS. These radicals induce oxidative stress, causing DNA damage, lipid peroxidation, and protein modifications, ultimately leading to genomic instability. Additionally, oxidative stress creates a tumor-supportive microenvironment by modulating signaling pathways involved in cell survival and immune evasion. Cancer cells exhibit an increased demand for iron to sustain their rapid proliferation, further exacerbating iron overload and its deleterious effects. This self-perpetuating cycle contributes to the aggressive nature of certain breast cancer subtypes, particularly triple-negative breast cancer TNBC and HER2-enriched tumors, where iron dysregulation is most pronounced.
 
 **Ferritin as an inflammatory marker.** Ferritin, a key iron storage protein, serves as an important inflammatory marker in breast carcinoma. Elevated serum ferritin levels are frequently observed in cancer patients and are associated with increased tumor burden, systemic inflammation, and immune suppression. Additionally, ferritin exerts immunosuppressive effects by modulating macrophage polarization, favoring tumor-associated macrophages (TAMs) that support tumor progression. Chronic inflammation, a hallmark of cancer, further drives iron accumulation by upregulating hepcidin, a key regulator of iron homeostasis. This leads to iron retention within tumor cells and a reduction in iron availability for normal physiological functions, thereby reinforcing tumor growth and metastatic potential.
 
-**Iron-regulatory proteins and tumor growth.** Iron homeostasis is maintained by a tightly regulated network of iron transport proteins is depicted in Fig., including transferrin, TfR, ferroportin, and hepcidin. Dysregulation of these proteins has significant implications for breast cancer prognosis.
+**Iron-regulatory proteins and tumor growth.** Iron homeostasis is maintained by a tightly regulated network of iron transport proteins is depicted in Fig. including transferrin, TfR, ferroportin, and hepcidin. Dysregulation of these proteins has significant implications for breast cancer prognosis.
 
 **TfR.** Increased expression of transferrin receptor in tumor cells enhances iron uptake, fueling their metabolic demands and promoting aggressive behavior. Overexpression of TfR is associated with poor prognosis and resistance to therapy, making it a potential target for therapeutic intervention.
 

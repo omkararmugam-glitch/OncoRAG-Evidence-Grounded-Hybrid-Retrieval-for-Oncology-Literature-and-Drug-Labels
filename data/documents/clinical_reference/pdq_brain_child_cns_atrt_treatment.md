@@ -168,7 +168,7 @@ Evidence (multimodality therapy):
   - Six of the eight children without progressive disease at the time of the report had received conformal radiation therapy, and two children had received craniospinal radiation therapy. Seven children had a gross-total resection, and only one child had metastatic disease (this child had persistent, stable disease 1.5 years from diagnosis).
 - The COG performed a prospective single-arm study of 65 children. Fifty-four of the children were younger than 36 months and received two courses of methotrexate, cyclophosphamide, cisplatin, and etoposide followed by three courses of high-dose carboplatin and thiotepa supported by peripheral stem cell rescue. For patients with nondisseminated disease, focal involved-field radiation therapy was mandated after either induction or consolidation, depending on age. For patients with disseminated disease, craniospinal radiation at the end of therapy was recommended but not mandated.
   - For all patients, the 4-year EFS rate was 37%, and the 4-year OS rate was 43%.
-  - For children younger than 36 months at diagnosis, the 4-year EFS rate was 35%, compared with 6.4% in a historical cohort of patients who received chemotherapy alone (P <.0005).
+  - For children younger than 36 months at diagnosis, the 4-year EFS rate was 35%, compared with 6.4% in a historical cohort of patients who received chemotherapy alone (P < .0005).
   - For the 11 children aged 36 months or older at diagnosis, the 4-year EFS rate was 48%, and the 4-year OS rate was 57%.
   - Toxicity from this regimen was significant. Four treatment-related deaths (6% of the patients) resulting from sepsis, respiratory failure, or CNS necrosis were reported.
 

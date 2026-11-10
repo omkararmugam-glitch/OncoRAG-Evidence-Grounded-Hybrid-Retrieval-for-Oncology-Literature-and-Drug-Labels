@@ -160,7 +160,7 @@ Pegfilgrastim did not affect reproductive performance or fertility in male or fe
 
 ## Patient Counseling Information
 
-Advise the patient to read the FDA-approved patient labeling ().
+Advise the patient to read the FDA-approved patient labeling.
 Advise patients of the following risks and potential risks with Fulphila:
 Splenic rupture and splenomegaly
 Acute Respiratory Distress Syndrome
@@ -174,17 +174,17 @@ Instruct patients who self-administer Fulphila using the single-dose prefilled s
 Importance of following the Instructions for Use.
 Dangers of reusing syringes.
 Importance of following local requirements for proper disposal of used syringes.
-Manufactured by: Biocon Biologics Inc.685 Route 202/206, Suite 204,Bridgewater, NJ 08807, U.S.A.U.S. License No. 2324
+Manufactured by: Biocon Biologics Inc. 685 Route 202/206, Suite 204, Bridgewater, NJ 08807, U.S.A. U.S. License No. 2324
 
 This Patient Information has been approved by the U.S. Food and Drug Administration. Revised: 01/2026
 FULPHILA™ is a trademark of Biocon Biologics UK PLC.; a Biocon Biologics Company.
 Copyright © 2023 Biocon Biologics Inc. All rights reserved
-Manufactured by: Biocon Biologics Inc.685 Route 202/206, Suite 204,Bridgewater, NJ 08807, U.S.A.U.S. License No. 2324
+Manufactured by: Biocon Biologics Inc. 685 Route 202/206, Suite 204, Bridgewater, NJ 08807, U.S.A. U.S. License No. 2324
 Product of India
 KR/DRUGS/KTK/28D/07/2006
 Revised: 01/2026
 This Instructions for Use has been approved by the U.S. Food and Drug Administration.
-Manufactured by: Biocon Biologics Inc.685 Route 202/206, Suite 204, Bridgewater, NJ 08807, U.S.A. U.S. License No. 2324
+Manufactured by: Biocon Biologics Inc. 685 Route 202/206, Suite 204, Bridgewater, NJ 08807, U.S.A. U.S. License No. 2324
 KR/DRUGS/KTK/28D/07/2006
 Copyright © 2023 Biocon Biologics Inc. All rights reserved.
 Revised: 01/2026

@@ -118,7 +118,7 @@ Other prognostic factors that confer poor prognosis include:
 
 An exploratory analysis of 318 patients with low-grade glioma treated with either radiation therapy alone or temozolomide chemotherapy alone reported the following results for patients with a combination of these prognostic factors:
 
-- Progression-free survival (PFS) was prolonged in patients with IDH variants without codeletion of 1p/19q when treated with radiation therapy (hazard ratio, 1.86; 95% confidence interval, 1.21–2.87; log-rank P =.0043).
+- Progression-free survival (PFS) was prolonged in patients with IDH variants without codeletion of 1p/19q when treated with radiation therapy (hazard ratio, 1.86; 95% confidence interval, 1.21–2.87; log-rank P = .0043).
 - There were no significant treatment-dependent differences in PFS for patients with IDH variants with codeletion of 1p/19q and IDH wild-type tumors.
 - Patients with wild-type IDH tumors had the worst prognosis independent of treatment type.
 - Patients with IDH variants with codeletion of 1p/19q had the best prognosis.
@@ -553,7 +553,7 @@ Evidence (treatment for one to four metastases):
 - Three randomized trials examined resection of solitary brain metastases followed by WBRT versus WBRT alone, totaling 195 randomly assigned patients. The process that necessarily goes into selecting appropriate patients for surgical resection may account for the small numbers in each trial. In the first trial,(Level of evidence B1) performed at a single center, all patients were selected and operated upon by one surgeon.
   - The first two trials showed an improvement in survival in the surgery group, but the third trial showed a trend in favor of the WBRT-only group.
   - The three trials were combined in a trial-level meta-analysis.
-    - The combined analysis did not show a statistically significant difference in OS (hazard ratio [HR], 0.72; 95% confidence interval [CI], 0.34–1.53; P =.4); or in death from neurological causes (relative riskdeath, 0.68; 95% CI, 0.43–1.09; P =.11).
+    - The combined analysis did not show a statistically significant difference in OS (hazard ratio [HR], 0.72; 95% confidence interval [CI], 0.34–1.53; P = .4); or in death from neurological causes (relative riskdeath, 0.68; 95% CI, 0.43–1.09; P = .11).
     - One of the trials reported that combined therapy increased the duration of functionally independent survival.(Level of evidence B1)
     - None of the trials assessed or reported quality of life.
 - The need for WBRT after resection of solitary brain metastases has been studied. Patients were randomly assigned to either undergo postoperative WBRT or receive no further treatment after resection.
@@ -611,7 +611,7 @@ Evidence (localized chemotherapy):
 
 - In a multicenter, randomized, placebo-controlled trial, 222 patients with recurrent malignant primary brain tumors requiring reoperation were randomly assigned to receive implanted carmustine wafers or placebo biodegradable wafers.(Level of evidence A1) Approximately one-half of the patients had received previous systemic chemotherapy. The two treatment groups were well balanced at baseline.
   - Median survival was 31 weeks in the group receiving carmustine wafers versus 23 weeks in the group receiving placebo wafers. The statistical significance between the two overall survival curves depended on the method of analysis.
-  - The hazard ratio (HR) for risk of dying in the direct intention-to-treat comparison between the two groups was 0.83 (95% confidence interval [CI], 0.63–1.10; P =.19). The baseline characteristics were similar in the two groups, but the investigators performed an additional analysis, adjusting for prognostic factors, because they felt that even small differences in baseline characteristics could have a powerful influence on outcomes. In the adjusted proportional hazards model, the HR for risk of death was 0.67 (95% CI, 0.51–0.90; P =.006). The investigators emphasized this latter analysis and reported this as a positive trial.(Level of evidence A1)
+  - The hazard ratio (HR) for risk of dying in the direct intention-to-treat comparison between the two groups was 0.83 (95% confidence interval [CI], 0.63–1.10; P = .19). The baseline characteristics were similar in the two groups, but the investigators performed an additional analysis, adjusting for prognostic factors, because they felt that even small differences in baseline characteristics could have a powerful influence on outcomes. In the adjusted proportional hazards model, the HR for risk of death was 0.67 (95% CI, 0.51–0.90; P = .006). The investigators emphasized this latter analysis and reported this as a positive trial.(Level of evidence A1)
 - A Cochrane Collaboration systematic review of chemotherapeutic wafers for high-grade glioma focused on the unadjusted analysis and reported the same trial as negative.
 
 **Systemic chemotherapy.**

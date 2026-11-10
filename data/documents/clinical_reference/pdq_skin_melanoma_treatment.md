@@ -316,7 +316,7 @@ Evidence (excision):
 - The Intergroup Melanoma Surgical Trial compared radial excision margins of 2 cm versus 4 cm in patients with melanomas of 1 mm to 4 mm in thickness.(Level of evidence A1)
   - With a median follow-up of 10 years, there was no significant difference in OS, disease-specific survival, or local recurrence between the two treatment groups.
 - A single-center retrospective study included 2,131 patients with melanomas between 1 mm and 2 mm (pT2) in thickness. The study compared excision with histological margins of 8 mm versus 16 mm (corresponding to 1-cm versus 2-cm clinical margins).(Level of evidence C1)
-  - There was no significant difference in 5-year melanoma-specific survival (P =.210) or 5-year DFS (P =.202) between the two groups.
+  - There was no significant difference in 5-year melanoma-specific survival (P = .210) or 5-year DFS (P = .202) between the two groups.
   - On multivariate analysis, peripheral excision margins did not influence local or in-transit recurrence.
 - ...
 
@@ -335,10 +335,10 @@ Evidence (SLNB versus observation):
 Evidence (completion lymphadenectomy vs. observation with serial ultrasound of draining nodal basin):
 
 - The Multicenter Selective Lymphadenectomy Trial II (MSLT-II [NCT00297895]) included 1,934 patients with primary melanomas and a positive sentinel node(s). Patients were randomly assigned to undergo either completion lymphadenectomy (n = 967) or nodal observation with ultrasound (n = 967). The primary end point was melanoma-specific survival.(Level of evidence A1)
-  - At a follow-up of 3 years, there was no melanoma-specific survival advantage for patients randomly assigned to undergo either completion lymphadenectomy versus nodal observation with ultrasound and delayed lymphadenectomy for subsequent nodal recurrence (86% [±1.3%] vs. 86% [±1.2%]; hazard ratio [HR], 1.08; 95% confidence interval [CI], 0.88–1.34; P =.42).
-  - At 3 years, the rate of nodal recurrence was 69% lower in the dissection group than in the observation group, with regional nodal disease control rates of 92% (±1.0%) versus 77% (±1.5%), respectively (HR, 0.31; 95% CI, 0.24–0.41; P <.001).
-  - With a median follow-up of 43 months, there was no significant difference in distant metastasis–free survival (DMFS) between the two groups (HR, 1.10; 95% CI, 0.92–1.31; P =.31).
-  - Adverse events were more common among the surgical cohort. Specifically, lymphedema occurred in 24.1% of patients in the dissection group versus 6.3% of patients in the observation group (P <.0001).
+  - At a follow-up of 3 years, there was no melanoma-specific survival advantage for patients randomly assigned to undergo either completion lymphadenectomy versus nodal observation with ultrasound and delayed lymphadenectomy for subsequent nodal recurrence (86% [±1.3%] vs. 86% [±1.2%]; hazard ratio [HR], 1.08; 95% confidence interval [CI], 0.88–1.34; P = .42).
+  - At 3 years, the rate of nodal recurrence was 69% lower in the dissection group than in the observation group, with regional nodal disease control rates of 92% (±1.0%) versus 77% (±1.5%), respectively (HR, 0.31; 95% CI, 0.24–0.41; P < .001).
+  - With a median follow-up of 43 months, there was no significant difference in distant metastasis–free survival (DMFS) between the two groups (HR, 1.10; 95% CI, 0.92–1.31; P = .31).
+  - Adverse events were more common among the surgical cohort. Specifically, lymphedema occurred in 24.1% of patients in the dissection group versus 6.3% of patients in the observation group (P < .0001).
   - A subgroup analysis did not identify any group (i.e., patients with >1 positive sentinel lymph node or a sentinel lymph node tumor >1 mm in diameter) that would benefit from a complete lymph node dissection.
 - The DeCOG-SLT trial (NCT02434107) included 483 patients with primary melanoma and microscopically detected nodal metastases. Patients were randomly assigned to undergo either completion lymphadenectomy (n = 240) or observation (n = 233). The primary end point was DMFS.(Level of evidence B1)
 - ...
@@ -363,13 +363,13 @@ Evidence (excision):
 
 - The Intergroup Melanoma Surgical Trial Task 2b compared 2-cm versus 4-cm margins for 740 patients with melanomas that were 1 mm to 4 mm thick.
   - With a median follow-up of more than 10 years, no significant difference in local recurrence or survival was observed between the two groups.
-  - The reduction in margins from 4 cm to 2 cm was associated with a statistically significant reduction in the need for skin grafting (from 46% to 11%; P <.001).
+  - The reduction in margins from 4 cm to 2 cm was associated with a statistically significant reduction in the need for skin grafting (from 46% to 11%; P < .001).
 - A study conducted in the United Kingdom randomly assigned patients with melanomas thicker than 2 mm to undergo excision with either 1-cm or 3-cm margins.(Level of evidence A1)
-  - At a median follow-up of 5 years, patients who underwent excision with 1-cm margins had higher rates of locoregional recurrence (hazard ratio [HR], 1.34; 95% confidence interval [CI], 1.06–1.71; P =.02).
-  - No difference in overall survival (OS) was seen (HR, 0.81; 95% CI, 0.58–1.13; P =.386) between the two groups. However, at 8.8 years, there was a melanoma-specific survival advantage for patients who underwent excision with 3-cm margins compared with 1-cm margins (HR, 1.24; 95% CI, 1.01–1.52; P =.036).
+  - At a median follow-up of 5 years, patients who underwent excision with 1-cm margins had higher rates of locoregional recurrence (hazard ratio [HR], 1.34; 95% confidence interval [CI], 1.06–1.71; P = .02).
+  - No difference in overall survival (OS) was seen (HR, 0.81; 95% CI, 0.58–1.13; P = .386) between the two groups. However, at 8.8 years, there was a melanoma-specific survival advantage for patients who underwent excision with 3-cm margins compared with 1-cm margins (HR, 1.24; 95% CI, 1.01–1.52; P = .036).
   - This study suggests that 1-cm margins may not be adequate for patients with melanomas thicker than 2 mm.
 - In a multicenter international trial (NCT03638492), the Swedish and Danish melanoma groups randomly assigned patients with localized cutaneous melanoma thicker than 2mm to undergo excision with clinical margins of either 2 cm (n = 471) or 4 cm (n = 465).(Level of evidence A1)
-  - With a median follow-up of 19.6 years, no significant difference in OS or melanoma-specific survival was observed between the two groups (HR, 0.98; 95% CI, 0.83–1.14; P =.75).
+  - With a median follow-up of 19.6 years, no significant difference in OS or melanoma-specific survival was observed between the two groups (HR, 0.98; 95% CI, 0.83–1.14; P = .75).
 
 **Adjuvant therapy.**
 

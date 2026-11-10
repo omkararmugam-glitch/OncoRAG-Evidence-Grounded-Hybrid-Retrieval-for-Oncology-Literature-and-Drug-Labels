@@ -144,6 +144,14 @@ _PARA = "\x00P\x00"
 # "(1.1)" / "[see Warnings and Precautions (5.2)]" cross-references: the text is
 # a pointer to another part of the same label and reads as noise in a chunk.
 _XREF_RE = re.compile(r"\[\s*see[^\]]{0,120}\]", re.IGNORECASE)
+# Brackets left holding nothing once a cross-reference or a dropped
+# `<linkHtml>` subtree is gone: "FSH ()", "concentrations ( )". The
+# section-reference pattern below cannot see these, because it requires digits
+# inside the bracket and these have nothing inside at all.
+_EMPTY_BRACKETS_RE = re.compile(r"[(\[]\s*[,;:\-\u2013\u2014]*\s*[)\]]")
+# Two separators that ended up adjacent because what sat between them was
+# removed: "concentrations,, which".
+_DOUBLED_SEPARATOR_RE = re.compile(r"([,;:])\s*(?:\1\s*)+")
 _SECTION_REF_RE = re.compile(r"\(\s*\d+(?:\.\d+)*\s*\)")
 
 
@@ -199,6 +207,16 @@ def _flatten(element: ET.Element) -> str:
                 if child.tail:
                     parts.append(child.tail)
                 continue
+            # A line break is whitespace. Contributing nothing fused the text
+            # either side of it into one token - "laboratory abnormalities" +
+            # "Grading is based on" became "abnormalitiesGrading", a word that
+            # matches nothing and takes "abnormalities" out of the chunk's
+            # posting list with it.
+            if name == "br":
+                parts.append(" ")
+                if child.tail:
+                    parts.append(child.tail)
+                continue
             if name in ("paragraph", "item", "list", "caption"):
                 parts.append(_PARA)
             if child.text:
@@ -215,15 +233,36 @@ def _flatten(element: ET.Element) -> str:
     return "".join(parts)
 
 
+def _strip_empty_brackets(text: str) -> str:
+    """Remove bracket pairs holding nothing, repeatedly.
+
+    Bounded rather than `while True`: every match shortens the string, so this
+    terminates, and the bound says so without the reader having to prove it.
+    One pass is not enough because removing an inner pair can expose an outer
+    one.
+    """
+    for _ in range(5):
+        stripped = _EMPTY_BRACKETS_RE.sub("", text)
+        if stripped == text:
+            return text
+        text = stripped
+    return text
+
+
 def _clean(text: str) -> str:
     text = _XREF_RE.sub("", text)
     text = _SECTION_REF_RE.sub("", text)
+    text = _strip_empty_brackets(text)
+    text = _DOUBLED_SEPARATOR_RE.sub(r"\1 ", text)
     # Every real whitespace run - including newlines from the source markup -
     # becomes one space; only the sentinel survives as a break.
     text = _WS_RE.sub(" ", text)
     lines = [line.strip() for line in text.split(_PARA)]
     text = "\n".join(line for line in lines if line)
-    text = re.sub(r"[ \t]+([,.;:%\)\]])", r"\1", text)
+    # A period is stray punctuation only when no digit follows it. Without
+    # the lookahead this turns the statistic "P = .03" into "P =.03" - a
+    # form no journal prints, and one token where there were two.
+    text = re.sub(r"[ \t]+([,;:%\)\]]|\.(?!\d))", r"\1", text)
     return text.strip()
 
 

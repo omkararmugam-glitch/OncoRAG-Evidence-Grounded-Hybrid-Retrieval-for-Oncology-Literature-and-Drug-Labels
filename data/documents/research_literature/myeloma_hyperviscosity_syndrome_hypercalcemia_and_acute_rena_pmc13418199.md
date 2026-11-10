@@ -56,11 +56,4 @@ This case demonstrates that MM can present acutely with life-threatening HVS, hy
 
 ## Body
 
-Yu, Wen-Chun, 
-
-Chiu, Hui-Yun, 
-
-Tsai, Hung-Bin, 
-Hyperviscosity Syndrome, Hypercalcemia, and Acute Renal Failure as Initial Manifestations of Multiple Myeloma in an Octogenarian, 
-Case Reports in Hematology, 2026, 1910259, 4 pages, 2026. 
-10.1155/crh/1910259
+Yu, Wen-Chun, Chiu, Hui-Yun, Tsai, Hung-Bin, Hyperviscosity Syndrome, Hypercalcemia, and Acute Renal Failure as Initial Manifestations of Multiple Myeloma in an Octogenarian, Case Reports in Hematology, 2026, 1910259, 4 pages, 2026. 10.1155/crh/1910259

@@ -172,7 +172,7 @@ Ifosfamide for Injection may cause abnormal secondary sexual characteristic deve
 ## Use in Specific Populations > Geriatric Use
 
 Clinical studies of Ifosfamide for Injection did not include sufficient numbers of patients aged 65 and over to determine whether they respond differently from younger subjects.
-A study of patients 40 to 71 years of age indicated that elimination half‑life appears to increase with advancing age []. This apparent increase in half‑life appeared to be related to increases in volume of distribution of ifosfamide with age. No significant changes in total plasma clearance or renal or non‑renal clearance with age were reported.
+A study of patients 40 to 71 years of age indicated that elimination half‑life appears to increase with advancing age. This apparent increase in half‑life appeared to be related to increases in volume of distribution of ifosfamide with age. No significant changes in total plasma clearance or renal or non‑renal clearance with age were reported.
 Ifosfamide and its metabolites are known to be substantially excreted by the kidney, and the risk of toxic reactions to this drug may be greater in patients with impaired renal function. Because elderly patients are more likely to have decreased renal function, closely monitor for adverse reactions and monitor renal function as clinically indicated.
 
 ## Overdosage

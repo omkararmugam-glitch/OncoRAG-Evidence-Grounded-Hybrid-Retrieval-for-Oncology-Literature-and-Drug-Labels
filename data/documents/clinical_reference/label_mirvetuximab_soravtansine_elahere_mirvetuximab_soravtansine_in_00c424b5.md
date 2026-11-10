@@ -11,11 +11,11 @@
 
 ## Boxed Warning
 
-ELAHERE can cause severe ocular toxicities, including visual impairment, keratopathy, dry eye, photophobia, eye pain, and uveitis [see Warnings and Precautions () and Adverse Reactions ()].
-Conduct an ophthalmic exam including visual acuity and slit lamp exam prior to initiation of ELAHERE, every other cycle for the first 8 cycles, and as clinically indicated [see Dosage and Administration ()].
-Administer prophylactic artificial tears and ophthalmic topical steroids [see Dosage and Administration () and Warnings and Precautions ()].
-Withhold ELAHERE for ocular toxicities until improvement and resume at the same or reduced dose [see Dosage and Administration () and Warnings and Precautions ()].
-Discontinue ELAHERE for Grade 4 ocular toxicities [see Dosage and Administration () and Warnings and Precautions ()].
+ELAHERE can cause severe ocular toxicities, including visual impairment, keratopathy, dry eye, photophobia, eye pain, and uveitis [see Warnings and Precautions and Adverse Reactions].
+Conduct an ophthalmic exam including visual acuity and slit lamp exam prior to initiation of ELAHERE, every other cycle for the first 8 cycles, and as clinically indicated [see Dosage and Administration].
+Administer prophylactic artificial tears and ophthalmic topical steroids [see Dosage and Administration and Warnings and Precautions].
+Withhold ELAHERE for ocular toxicities until improvement and resume at the same or reduced dose [see Dosage and Administration and Warnings and Precautions].
+Discontinue ELAHERE for Grade 4 ocular toxicities [see Dosage and Administration and Warnings and Precautions].
 
 ## Indications and Usage
 
@@ -23,10 +23,10 @@ ELAHERE is indicated for the treatment of adult patients with folate receptor-al
 
 ## Dosage and Administration
 
-**2.1 Patient Selection.** Select patients for the treatment of platinum-resistant epithelial ovarian, fallopian tube, or primary peritoneal cancer with ELAHERE based on the presence of FRα tumor expression [see Indications & Usage () and Clinical Studies ()] using an FDA-approved test.
+**2.1 Patient Selection.** Select patients for the treatment of platinum-resistant epithelial ovarian, fallopian tube, or primary peritoneal cancer with ELAHERE based on the presence of FRα tumor expression [see Indications & Usage and Clinical Studies] using an FDA-approved test.
 Information on FDA-approved tests for the measurement of FRα tumor expression is available at.
 
-**2.2 Recommended Dosage.** The recommended dosage of ELAHERE is 6 mg/kg adjusted ideal body weight (AIBW) administered once every 3 weeks (21-day cycle) as an intravenous infusion until disease progression or unacceptable toxicity [see Dosage and Administration ()]. Dosing based on AIBW reduces exposure variability for patients who are either under or overweight.
+**2.2 Recommended Dosage.** The recommended dosage of ELAHERE is 6 mg/kg adjusted ideal body weight (AIBW) administered once every 3 weeks (21-day cycle) as an intravenous infusion until disease progression or unacceptable toxicity [see Dosage and Administration]. Dosing based on AIBW reduces exposure variability for patients who are either under or overweight.
 The total dose of ELAHERE is calculated based on each patient’s AIBW using the following formula:
 AIBW = Ideal Body Weight (IBW [kg]) + 0.4*(Actual weight [kg] – IBW)
 Female IBW [kg] = 0.9*height[cm] – 92
@@ -36,8 +36,8 @@ Administer the premedications in Table 1 prior to each infusion of ELAHERE to re
 Consider additional premedications including corticosteroids the day prior to ELAHERE administration for patients who experienced IRRs.
 Ophthalmic Exams and Premedication
 Ophthalmic E xam: Conduct an ophthalmic exam including visual acuity and slit lamp exam prior to initiation of ELAHERE, every other cycle for the first 8 cycles, and as clinically indicated.
-Ophthalmic Topical Steroids: The use of ophthalmic topical steroids is recommended. The initial prescription and renewals of any corticosteroid medication should be made only after examination with a slit lamp. Administer one drop of ophthalmic topical steroids in each eye 6 times daily starting the day prior to each infusion until day 4; then administer one drop in each eye 4 times daily for days 5-8 of each cycle of ELAHERE [see Warnings and Precautions ()].
-Lubricating Eye Drops: The use of lubricating eye drops at least four times daily and as needed is recommended during treatment with ELAHERE. Instruct patients to use lubricating eye drops and advise to wait at least 10 minutes after ophthalmic topical steroid administration before instilling lubricating eye drops [see Warnings and Precautions ()].
+Ophthalmic Topical Steroids: The use of ophthalmic topical steroids is recommended. The initial prescription and renewals of any corticosteroid medication should be made only after examination with a slit lamp. Administer one drop of ophthalmic topical steroids in each eye 6 times daily starting the day prior to each infusion until day 4; then administer one drop in each eye 4 times daily for days 5-8 of each cycle of ELAHERE [see Warnings and Precautions].
+Lubricating Eye Drops: The use of lubricating eye drops at least four times daily and as needed is recommended during treatment with ELAHERE. Instruct patients to use lubricating eye drops and advise to wait at least 10 minutes after ophthalmic topical steroid administration before instilling lubricating eye drops [see Warnings and Precautions].
 
 **2.4 Dosage Modifications.** Table 2 provides dose reduction levels and Table 3 provides dosage modifications for ELAHERE due to adverse reactions.
 * Permanently discontinue in patients who cannot tolerate 4 mg/kg AIBW.
@@ -45,7 +45,7 @@ Lubricating Eye Drops: The use of lubricating eye drops at least four times dail
 
 **2.5 Instructions for Preparation and Administration.** Preparation
 ELAHERE is a hazardous drug. Follow applicable special handling and disposal procedures1.
-Calculate the dose (mg) (based on the patient’s AIBW), total volume (mL) of solution required, and the number of vials of ELAHERE needed [see Recommended Dosage () and Dose Modifications ()]. More than one vial will be needed for a full dose.
+Calculate the dose (mg) (based on the patient’s AIBW), total volume (mL) of solution required, and the number of vials of ELAHERE needed [see Recommended Dosage and Dose Modifications]. More than one vial will be needed for a full dose.
 Remove the vials of ELAHERE from the refrigerator and allow to warm to room temperature.
 Parenteral drug products should be inspected visually for particulate matter and discoloration prior to administration, whenever solution and container permit. ELAHERE is a clear to slightly opalescent, colorless solution.
 Gently swirl and inspect each vial prior to withdrawing the calculated dose volume of ELAHERE. Do not shake the vial.
@@ -60,7 +60,7 @@ Gently mix the diluted drug solution by slowly inverting the bag several times t
 Do not freeze prepared infusion solution.
 Administration
 Inspect the ELAHERE intravenous infusion bag visually for particulate matter and discoloration prior to administration.
-Administer pre-medications prior to ELAHERE administration [see Premedication and Prophylactic Regimen ()].
+Administer pre-medications prior to ELAHERE administration [see Premedication and Prophylactic Regimen].
 Administer ELAHERE as an intravenous infusion only, using a 0.2 or 0.22 µm polyethersulfone (PES) in-line filter. Do not substitute other membrane materials.
 Administer the initial dose as an intravenous infusion at the rate of 1 mg/min. If well tolerated after 30 minutes at 1 mg/min, the infusion rate can be increased to 3 mg/min. If well tolerated after 30 minutes at 3 mg/min, the infusion rate can be increased to 5 mg/min.
 If no infusion-related reactions occur with the previous dose, subsequent infusions should be started at the maximally tolerated rate and may be increased up to a maximum infusion rate of 5 mg/min, as tolerated.
@@ -77,40 +77,40 @@ None.
 ## Warnings and Precautions
 
 **5.1 Ocular Disorders.** ELAHERE can cause severe ocular adverse reactions, including visual impairment, keratopathy (corneal disorders), dry eye, photophobia, eye pain, and uveitis.
-Ocular adverse reactions occurred in 59% of patients with ovarian cancer treated with ELAHERE. Eleven percent (11%) of patients experienced Grade 3 ocular adverse reactions, including blurred vision, keratopathy (corneal disorders), dry eye, cataract, photophobia, and eye pain; two patients (0.3%) experienced Grade 4 events (keratopathy and cataract). The most common (≥5%) ocular adverse reactions were blurred vision (48%), keratopathy (36%), dry eye (27%), cataract (16%), photophobia (14%), and eye pain (10%). [see Adverse Reactions ()].
+Ocular adverse reactions occurred in 59% of patients with ovarian cancer treated with ELAHERE. Eleven percent (11%) of patients experienced Grade 3 ocular adverse reactions, including blurred vision, keratopathy (corneal disorders), dry eye, cataract, photophobia, and eye pain; two patients (0.3%) experienced Grade 4 events (keratopathy and cataract). The most common (≥5%) ocular adverse reactions were blurred vision (48%), keratopathy (36%), dry eye (27%), cataract (16%), photophobia (14%), and eye pain (10%). [see Adverse Reactions].
 The median time to onset for first ocular adverse reaction was 5.1 weeks (range: 0.1 to 68.6). Of the patients who experienced ocular events, 53% had complete resolution; 38% had partial improvement (defined as a decrease in severity by one or more grades from the worst grade) at last follow up. Ocular adverse reactions led to permanent discontinuation of ELAHERE in 1% of patients.
-Premedication and use of lubricating and ophthalmic topical steroid eye drops during treatment with ELAHERE are recommended [see Dosage and Administration ()]. Advise patients to avoid use of contact lenses during treatment with ELAHERE unless directed by a healthcare provider.
+Premedication and use of lubricating and ophthalmic topical steroid eye drops during treatment with ELAHERE are recommended [see Dosage and Administration]. Advise patients to avoid use of contact lenses during treatment with ELAHERE unless directed by a healthcare provider.
 Refer patients to an eye care professional for an ophthalmic exam including visual acuity and slit lamp exam prior to treatment initiation, every other cycle for the first 8 cycles, and as clinically indicated. Promptly refer patients to an eye care professional for any new or worsening ocular signs and symptoms.
-Monitor for ocular toxicity and withhold, reduce, or permanently discontinue ELAHERE based on severity and persistence of ocular adverse reactions. [see Dosage and Administration ()].
+Monitor for ocular toxicity and withhold, reduce, or permanently discontinue ELAHERE based on severity and persistence of ocular adverse reactions. [see Dosage and Administration].
 
 **5.2 Pneumonitis.** Severe, life-threatening, or fatal interstitial lung disease (ILD), including pneumonitis, can occur in patients treated with ELAHERE.
 Pneumonitis occurred in 10% of patients treated with ELAHERE, including 1% with Grade 3 events and 1 patient (0.1%) with a Grade 4 event. One patient (0.1%) died due to respiratory failure in the setting of pneumonitis and lung metastases. One patient (0.1%) died due to respiratory failure of unknown etiology.
 Pneumonitis led to permanent discontinuation of ELAHERE in 3% of patients.
-Monitor patients for pulmonary signs and symptoms of pneumonitis, which may include hypoxia, cough, dyspnea, or interstitial infiltrates on radiologic exams. Infectious, neoplastic, and other causes for such symptoms should be excluded through appropriate investigations. Withhold ELAHERE for patients who develop persistent or recurrent Grade 2 pneumonitis until symptoms resolve to ≤ Grade 1 and consider dose reduction. Permanently discontinue ELAHERE in all patients with Grade 3 or 4 pneumonitis [see Dosage and Administration ()]. Patients who are asymptomatic may continue dosing of ELAHERE with close monitoring.
+Monitor patients for pulmonary signs and symptoms of pneumonitis, which may include hypoxia, cough, dyspnea, or interstitial infiltrates on radiologic exams. Infectious, neoplastic, and other causes for such symptoms should be excluded through appropriate investigations. Withhold ELAHERE for patients who develop persistent or recurrent Grade 2 pneumonitis until symptoms resolve to ≤ Grade 1 and consider dose reduction. Permanently discontinue ELAHERE in all patients with Grade 3 or 4 pneumonitis [see Dosage and Administration]. Patients who are asymptomatic may continue dosing of ELAHERE with close monitoring.
 
 **5.3 Peripheral Neuropathy.** Peripheral neuropathy occurred in 36% of patients with ovarian cancer treated with ELAHERE across clinical trials; 3% of patients experienced Grade 3 peripheral neuropathy. Peripheral neuropathy adverse reactions included peripheral neuropathy (20%), peripheral sensory neuropathy (9%), paraesthesia (6%), neurotoxicity (3%), hypoesthesia (1%), peripheral motor neuropathy (0.9%), polyneuropathy (0.3%), and peripheral sensorimotor neuropathy (0.1%).
 The median time to onset of peripheral neuropathy was 5.9 weeks (range 0.1 to 126.7). Of the patients who experienced peripheral neuropathy, 23% had complete resolution and 12% had partial improvement (defined as a decrease in severity by one or more grades from the worst grade) at last follow up. Peripheral neuropathy led to discontinuation of ELAHERE in 0.7% of patients.
-Monitor patients for signs and symptoms of neuropathy, such as paresthesia, tingling or a burning sensation, neuropathic pain, muscle weakness, or dysesthesia. For patients experiencing new or worsening peripheral neuropathy, withhold dosage, dose reduce, or permanently discontinue ELAHERE based on the severity of peripheral neuropathy [see Dosage and Administration ()].
+Monitor patients for signs and symptoms of neuropathy, such as paresthesia, tingling or a burning sensation, neuropathic pain, muscle weakness, or dysesthesia. For patients experiencing new or worsening peripheral neuropathy, withhold dosage, dose reduce, or permanently discontinue ELAHERE based on the severity of peripheral neuropathy [see Dosage and Administration].
 
 **5.4 Embryo-Fetal Toxicity.** Based on its mechanism of action, ELAHERE can cause embryo-fetal harm when administered to a pregnant woman because it contains a genotoxic compound (DM4) and affects actively dividing cells.
-Advise pregnant women of the potential risk to a fetus. Advise females of reproductive potential to use effective contraception during treatment with ELAHERE and for 7 months after the last dose [see Use in Specific Populations (,)].
+Advise pregnant women of the potential risk to a fetus. Advise females of reproductive potential to use effective contraception during treatment with ELAHERE and for 7 months after the last dose [see Use in Specific Populations].
 
 ## Adverse Reactions
 
 The following adverse reactions are discussed elsewhere in the labeling:
-Ocular Disorders [see Warnings and Precautions ()].
-Pneumonitis [see Warnings and Precautions ()].
-Peripheral Neuropathy [see Warnings and Precautions ()].
+Ocular Disorders [see Warnings and Precautions].
+Pneumonitis [see Warnings and Precautions].
+Peripheral Neuropathy [see Warnings and Precautions].
 
 ## Drug Interactions
 
 **7.1 Effects of Other Drugs on ELAHERE.** Strong CYP3A4 Inhibitors
-DM4 is a CYP3A4 substrate. Concomitant use of ELAHERE with strong CYP3A4 inhibitors may increase unconjugated DM4 exposure [see Clinical Pharmacology ()], which may increase the risk of ELAHERE adverse reactions [see Adverse Reactions ()]. Closely monitor patients for adverse reactions with ELAHERE when used concomitantly with strong CYP3A4 inhibitors [ see Warnings and Precautions ()].
+DM4 is a CYP3A4 substrate. Concomitant use of ELAHERE with strong CYP3A4 inhibitors may increase unconjugated DM4 exposure [see Clinical Pharmacology], which may increase the risk of ELAHERE adverse reactions [see Adverse Reactions]. Closely monitor patients for adverse reactions with ELAHERE when used concomitantly with strong CYP3A4 inhibitors [ see Warnings and Precautions].
 
 ## Use in Specific Populations > Pregnancy
 
 Risk Summary
-Based on its mechanism of action, ELAHERE can cause embryo-fetal harm when administered to a pregnant woman because it contains a genotoxic compound (DM4) and affects actively dividing cells [see Clinical Pharmacology (), Nonclinical Toxicology ()]. Human immunoglobulin G (IgG) is known to cross the placental barrier; therefore, ELAHERE has the potential to be transmitted from the mother to the developing fetus. There are no available human data on ELAHERE use in pregnant women to inform a drug-associated risk. No reproductive or developmental animal toxicity studies were conducted with mirvetuximab soravtansine-gynx. Advise patients of the potential risk to a fetus.
+Based on its mechanism of action, ELAHERE can cause embryo-fetal harm when administered to a pregnant woman because it contains a genotoxic compound (DM4) and affects actively dividing cells [see Clinical Pharmacology, Nonclinical Toxicology]. Human immunoglobulin G (IgG) is known to cross the placental barrier; therefore, ELAHERE has the potential to be transmitted from the mother to the developing fetus. There are no available human data on ELAHERE use in pregnant women to inform a drug-associated risk. No reproductive or developmental animal toxicity studies were conducted with mirvetuximab soravtansine-gynx. Advise patients of the potential risk to a fetus.
 The estimated background risk of major birth defects and miscarriage for the indicated population is unknown. In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2-4% and 15-20%, respectively.
 Data
 Animal Data: No reproductive or developmental animal toxicity studies have been conducted with mirvetuximab soravtansine-gynx. The cytotoxic component of ELAHERE, DM4, disrupts microtubule function, is genotoxic, and can be toxic to actively dividing cells, suggesting it has the potential to cause embryotoxicity and teratogenicity.
@@ -122,7 +122,7 @@ Safety and effectiveness of ELAHERE have not been established in pediatric patie
 ## Use in Specific Populations > Geriatric Use
 
 Of the 682 patients with epithelial ovarian cancer who were treated with ELAHERE across studies, 44% of patients were ≥65 years old. Grade ≥3 adverse reactions occurred in 51% of patients ≥65 years and in 45% <65 years. No clinically meaningful differences in efficacy or safety were observed between patients ≥65 years of age compared to younger patients.
-Age does not have a clinically meaningful effect on the pharmacokinetics of ELAHERE [see Clinical Pharmacology ()].
+Age does not have a clinically meaningful effect on the pharmacokinetics of ELAHERE [see Clinical Pharmacology].
 
 ## Description
 

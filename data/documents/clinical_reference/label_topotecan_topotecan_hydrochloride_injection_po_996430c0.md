@@ -128,7 +128,7 @@ Data
 Following intravenous administration of topotecan to lactating rats at a dose of 4.72 mg/m2 (about twice the 1.5 mg/m2 clinical dose based on BSA) to lactating rats, topotecan was excreted into milk at concentrations up to 48-fold higher than those in plasma.
 
 **8.3 Females and Males of Reproductive Potential.** Pregnancy Testing
-Verify pregnancy status of females of reproductive potential prior to initiating topotecan hydrochloride for injection [see Use in Specific Populations ()].
+Verify pregnancy status of females of reproductive potential prior to initiating topotecan hydrochloride for injection [see Use in Specific Populations].
 Contraception
 Topotecan hydrochloride can cause fetal harm when administered to a pregnant woman.
 Females

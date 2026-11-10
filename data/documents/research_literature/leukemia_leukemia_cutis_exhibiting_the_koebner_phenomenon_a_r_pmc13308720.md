@@ -14,7 +14,7 @@ Keywords: acute myeloid leukemia, Koebner phenomenon, leukemia cutis
 
 ## Introduction
 
-Leukemia cutis demonstrating tropism for areas of skin trauma (Koebner phenomenon) is a rare but recognized occurrence [–]. In leukemia cutis, the Koebner phenomenon is thought to result from trauma- or stress-induced upregulation of chemokine receptors and adhesion molecules at affected sites, which promotes the homing and accumulation of leukemic cells. In all previously reported cases, patients had an established diagnosis of leukemia prior to the development of leukemia cutis at sites of trauma. We present a unique case of an, otherwise, healthy male who developed leukemia cutis at a prior unrelated biopsy site, a presentation that led to a new diagnosis of acute myeloid leukemia (AML). To our knowledge, this represents the first reported case of leukemia cutis arising at a prior biopsy site as the initial manifestation of AML.
+Leukemia cutis demonstrating tropism for areas of skin trauma (Koebner phenomenon) is a rare but recognized occurrence. In leukemia cutis, the Koebner phenomenon is thought to result from trauma- or stress-induced upregulation of chemokine receptors and adhesion molecules at affected sites, which promotes the homing and accumulation of leukemic cells. In all previously reported cases, patients had an established diagnosis of leukemia prior to the development of leukemia cutis at sites of trauma. We present a unique case of an, otherwise, healthy male who developed leukemia cutis at a prior unrelated biopsy site, a presentation that led to a new diagnosis of acute myeloid leukemia (AML). To our knowledge, this represents the first reported case of leukemia cutis arising at a prior biopsy site as the initial manifestation of AML.
 
 ## Case Presentation
 
@@ -40,17 +40,4 @@ Leukemia cutis is associated with a poor prognosis, with several series reportin
 
 ## Body
 
-Hauptman, Megan, 
-
-Durgin, Joseph S., 
-
-Mattour, Ahmad, 
-
-Farhan, Shatha, 
-
-Nakamura, Mio, 
-
-Goldfarb, Michael, 
-Leukemia Cutis Exhibiting the Koebner Phenomenon: A Rare Clinical Presentation of Acute Myeloid Leukemia, 
-Case Reports in Dermatological Medicine, 2026, 6524620, 4 pages, 2026. 
-10.1155/crdm/6524620
+Hauptman, Megan, Durgin, Joseph S., Mattour, Ahmad, Farhan, Shatha, Nakamura, Mio, Goldfarb, Michael, Leukemia Cutis Exhibiting the Koebner Phenomenon: A Rare Clinical Presentation of Acute Myeloid Leukemia, Case Reports in Dermatological Medicine, 2026, 6524620, 4 pages, 2026. 10.1155/crdm/6524620

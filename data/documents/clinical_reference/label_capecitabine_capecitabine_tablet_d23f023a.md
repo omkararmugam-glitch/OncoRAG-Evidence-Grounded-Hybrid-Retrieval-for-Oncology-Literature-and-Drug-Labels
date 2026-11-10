@@ -14,7 +14,7 @@
 Increased risk of serious adverse reactions or death in patients with complete DPD deficiency
 Test patients for genetic variants of DPYD prior to initiating capecitabine tablets unless immediate treatment is necessary. Avoid use of capecitabine tablets in patients with certain homozygous or compound heterozygous DPYD variants that result in complete DPD deficiency.
 Increased risk of bleeding with concomitant use of Vitamin K antagonists
-Altered coagulation parameters and/or bleeding, including death, have been reported in patients taking capecitabine tablets concomitantly with oral vitamin K antagonists, such as warfarin [see Warnings and Precautions (), Drug Interactions ()].
+Altered coagulation parameters and/or bleeding, including death, have been reported in patients taking capecitabine tablets concomitantly with oral vitamin K antagonists, such as warfarin [see Warnings and Precautions, Drug Interactions].
 Clinically significant increases in prothrombin time (PT) and international normalized ratio (INR) have been reported in patients who were on stable doses of a vitamin K antagonist at the time capecitabine tablets was introduced. These events occurred in patients with and without liver metastases.
 Monitor INR more frequently and adjust the dose of the vitamin K antagonist as appropriate.
 

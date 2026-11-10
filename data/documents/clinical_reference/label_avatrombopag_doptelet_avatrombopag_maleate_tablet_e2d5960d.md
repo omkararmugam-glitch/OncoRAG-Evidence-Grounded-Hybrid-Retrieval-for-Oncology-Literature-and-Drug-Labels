@@ -97,7 +97,7 @@ DOPTELET should not be administered to patients with chronic liver disease or im
 ## Adverse Reactions
 
 The following clinically significant adverse reactions are discussed in detail in other sections of the labeling:
-Thrombotic/Thromboembolic Complications [ see Warnings and Precautions ()]
+Thrombotic/Thromboembolic Complications [ see Warnings and Precautions]
 
 ## Drug Interactions
 

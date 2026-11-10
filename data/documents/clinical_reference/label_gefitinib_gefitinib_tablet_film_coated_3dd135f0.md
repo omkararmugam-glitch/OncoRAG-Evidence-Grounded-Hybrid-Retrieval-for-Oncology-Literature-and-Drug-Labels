@@ -55,7 +55,7 @@ None.
 Withhold gefitinib tablets and promptly investigate for ILD in any patient who presents with worsening of respiratory symptoms such as dyspnea, cough and fever. Permanently discontinue gefitinib tablets if ILD is confirmed [see,].
 
 **5.2 Hepatotoxicity.** In patients who received gefitinib tablets across clinical trials, 11.4% of patients had increased alanine aminotransferase (ALT), 7.9% of patients had increased aspartate aminotransferase (AST), and 2.7% of patients had increased bilirubin. Grade 3 or higher liver test abnormalities occurred in 5.1% (ALT), 3.0% (AST), and 0.7% (bilirubin) of patients. The incidence of fatal hepatotoxicity was 0.04%.
-Obtain periodic liver function testing. Withhold gefitinib tablets in patients with worsening liver function and discontinue in patients with severe hepatic impairment [see,,].
+Obtain periodic liver function testing. Withhold gefitinib tablets in patients with worsening liver function and discontinue in patients with severe hepatic impairment [see,].
 
 **5.3 Gastrointestinal Perforation.** Gastrointestinal perforation occurred in three (0.1%) of the 2462 gefitinib tablets-treated patients across clinical trials. Permanently discontinue gefitinib tablets in patients who develop gastrointestinal perforation.
 

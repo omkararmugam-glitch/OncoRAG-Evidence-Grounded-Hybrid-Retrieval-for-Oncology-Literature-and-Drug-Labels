@@ -26,7 +26,7 @@ Patients who are on treatment with other kinase inhibitors before the initiation
 
 **2.4 Dose Interruption for Planned Surgical Procedures or Other Interventions.** Discontinue VONJO 7 days prior to elective surgery or invasive procedures because of the risk of hemorrhage and restart only after hemostasis is assured.
 
-**2.5 Dose Modification for Adverse Reactions.** Dose modifications for diarrhea, thrombocytopenia, hemorrhage, and prolonged QT interval are described in,,, and respectively. See Warning and Precautions (,,, and) for additional risk minimization recommendations.
+**2.5 Dose Modification for Adverse Reactions.** Dose modifications for diarrhea, thrombocytopenia, hemorrhage, and prolonged QT interval are described in, and respectively. See Warning and Precautions (, and) for additional risk minimization recommendations.
 Dose levels for VONJO are as follows: 200 mg twice daily (initial starting dose), 100 mg twice daily (first dose reduction), 100 mg once daily (second dose reduction). Discontinue VONJO in patients unable to tolerate a dose of 100 mg daily.
 Table 1 Dosage Modification for Diarrhea
 Table 2 Dose Modification for Thrombocytopenia

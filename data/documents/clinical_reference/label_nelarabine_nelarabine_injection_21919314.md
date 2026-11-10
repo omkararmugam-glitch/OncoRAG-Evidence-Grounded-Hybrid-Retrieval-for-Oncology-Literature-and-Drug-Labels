@@ -210,7 +210,7 @@ Carcinogenicity testing of nelarabine has not been done. However, nelarabine was
 
 ## Patient Counseling Information
 
-Advise the patient to read the FDA-approved patient labeling ().
+Advise the patient to read the FDA-approved patient labeling.
 
 Hematologic Adverse Reactions
 Advise patients that leukopenia, thrombocytopenia, anemia, and neutropenia, including febrile neutropenia, have been associated with nelarabine.

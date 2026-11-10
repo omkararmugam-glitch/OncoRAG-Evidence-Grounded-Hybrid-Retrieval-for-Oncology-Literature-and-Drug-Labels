@@ -1,0 +1,950 @@
+{
+  "config": {
+    "max_sub_questions": 4,
+    "anchor_max_words": 6,
+    "min_standalone_words": 3,
+    "llm_fallback": false,
+    "max_context_blocks": 8
+  },
+  "summary": {
+    "control_single": {
+      "off": [
+        8,
+        8
+      ],
+      "on": [
+        8,
+        8
+      ]
+    },
+    "bundled_multi": {
+      "off": [
+        5,
+        8
+      ],
+      "on": [
+        7,
+        8
+      ]
+    },
+    "all": {
+      "off": [
+        13,
+        16
+      ],
+      "on": [
+        15,
+        16
+      ]
+    }
+  },
+  "fixed": [
+    "q65",
+    "q67"
+  ],
+  "regressed": [],
+  "still_failing": [
+    "q43"
+  ],
+  "off": [
+    {
+      "id": "q19",
+      "intent_group": "control_single",
+      "question": "What is the maximum recommended daily dose of metformin?",
+      "passed": true,
+      "sections_in_prompt": [
+        "Dosage and Administration"
+      ],
+      "decomposed": false,
+      "n_sub_questions": 0,
+      "sub_questions": [],
+      "context_blocks": 3,
+      "ms": 955.800299999737
+    },
+    {
+      "id": "q21",
+      "intent_group": "control_single",
+      "question": "What is the boxed warning for metformin?",
+      "passed": true,
+      "sections_in_prompt": [
+        "Contraindications",
+        "Warnings and Precautions"
+      ],
+      "decomposed": false,
+      "n_sub_questions": 0,
+      "sub_questions": [],
+      "context_blocks": 3,
+      "ms": 1019.0970999997262
+    },
+    {
+      "id": "q26",
+      "intent_group": "control_single",
+      "question": "How many puffs of albuterol should be taken before exercise?",
+      "passed": true,
+      "sections_in_prompt": [
+        "Dosage and Administration",
+        "Indications and Usage",
+        "Use in Specific Populations"
+      ],
+      "decomposed": false,
+      "n_sub_questions": 0,
+      "sub_questions": [],
+      "context_blocks": 4,
+      "ms": 852.0597000001544
+    },
+    {
+      "id": "q27",
+      "intent_group": "bundled_multi",
+      "question": "What is the maximum daily dose of ibuprofen and what is its boxed warning?",
+      "passed": true,
+      "sections_in_prompt": [
+        "Dosage and Administration",
+        "Indications and Usage",
+        "Warnings and Precautions"
+      ],
+      "decomposed": false,
+      "n_sub_questions": 0,
+      "sub_questions": [],
+      "context_blocks": 3,
+      "ms": 722.4548000003779
+    },
+    {
+      "id": "q29",
+      "intent_group": "control_single",
+      "question": "What counts as high-intensity statin therapy with atorvastatin?",
+      "passed": true,
+      "sections_in_prompt": [
+        "Contraindications",
+        "Dosage and Administration",
+        "Indications and Usage"
+      ],
+      "decomposed": false,
+      "n_sub_questions": 0,
+      "sub_questions": [],
+      "context_blocks": 3,
+      "ms": 886.0165999999481
+    },
+    {
+      "id": "q31",
+      "intent_group": "control_single",
+      "question": "Why should omeprazole not be taken with clopidogrel?",
+      "passed": true,
+      "sections_in_prompt": [
+        "Drug Interactions",
+        "Overdosage",
+        "Warnings and Precautions"
+      ],
+      "decomposed": false,
+      "n_sub_questions": 0,
+      "sub_questions": [],
+      "context_blocks": 3,
+      "ms": 817.8375000002234
+    },
+    {
+      "id": "q33",
+      "intent_group": "control_single",
+      "question": "What is the starting dose of sertraline for panic disorder and why is it lower?",
+      "passed": true,
+      "sections_in_prompt": [
+        "Dosage and Administration",
+        "Indications and Usage"
+      ],
+      "decomposed": false,
+      "n_sub_questions": 0,
+      "sub_questions": [],
+      "context_blocks": 4,
+      "ms": 901.9342000001416
+    },
+    {
+      "id": "q34",
+      "intent_group": "control_single",
+      "question": "How long must I wait between stopping an MAOI and starting sertraline?",
+      "passed": true,
+      "sections_in_prompt": [
+        "Contraindications",
+        "Dosage and Administration"
+      ],
+      "decomposed": false,
+      "n_sub_questions": 0,
+      "sub_questions": [],
+      "context_blocks": 3,
+      "ms": 857.0850000000974
+    },
+    {
+      "id": "q36",
+      "intent_group": "control_single",
+      "question": "How soon can a second dose of sumatriptan be taken and what is the 24 hour maximum?",
+      "passed": true,
+      "sections_in_prompt": [
+        "Dosage and Administration",
+        "Drug Interactions",
+        "Warnings and Precautions"
+      ],
+      "decomposed": false,
+      "n_sub_questions": 0,
+      "sub_questions": [],
+      "context_blocks": 4,
+      "ms": 777.9301999999007
+    },
+    {
+      "id": "q38",
+      "intent_group": "bundled_multi",
+      "question": "Which medicines are first-line for treating high blood pressure and how are they dosed?",
+      "passed": true,
+      "sections_in_prompt": [
+        "Dosage and Administration",
+        "Indications and Usage"
+      ],
+      "decomposed": false,
+      "n_sub_questions": 0,
+      "sub_questions": [],
+      "context_blocks": 7,
+      "ms": 743.5066999996707
+    },
+    {
+      "id": "q40",
+      "intent_group": "bundled_multi",
+      "question": "Which reflux medicine must be taken before a meal, and what is the reason for that timing?",
+      "passed": true,
+      "sections_in_prompt": [
+        "Dosage and Administration"
+      ],
+      "decomposed": false,
+      "n_sub_questions": 0,
+      "sub_questions": [],
+      "context_blocks": 5,
+      "ms": 831.3126999996712
+    },
+    {
+      "id": "q41",
+      "intent_group": "bundled_multi",
+      "question": "Which SSRI is used for anxiety disorders and how is treatment started and stopped?",
+      "passed": true,
+      "sections_in_prompt": [
+        "Dosage and Administration",
+        "Indications and Usage",
+        "Warnings and Precautions"
+      ],
+      "decomposed": false,
+      "n_sub_questions": 0,
+      "sub_questions": [],
+      "context_blocks": 6,
+      "ms": 891.6853000000629
+    },
+    {
+      "id": "q42",
+      "intent_group": "bundled_multi",
+      "question": "How is an acute migraine attack treated with a triptan, and what dosing limits apply?",
+      "passed": true,
+      "sections_in_prompt": [
+        "Dosage and Administration",
+        "Indications and Usage"
+      ],
+      "decomposed": false,
+      "n_sub_questions": 0,
+      "sub_questions": [],
+      "context_blocks": 3,
+      "ms": 786.5490999997746
+    },
+    {
+      "id": "q43",
+      "intent_group": "bundled_multi",
+      "question": "What is the first medicine offered for type 2 diabetes and how is it dosed?",
+      "passed": false,
+      "sections_in_prompt": [
+        "Indications and Usage"
+      ],
+      "decomposed": false,
+      "n_sub_questions": 0,
+      "sub_questions": [],
+      "context_blocks": 5,
+      "ms": 541.630200000327
+    },
+    {
+      "id": "q65",
+      "intent_group": "bundled_multi",
+      "question": "What lifestyle changes reduce cardiovascular risk, and which blood pressure medicines are used?",
+      "passed": false,
+      "sections_in_prompt": [
+        "Complications",
+        "Risk Factors"
+      ],
+      "decomposed": false,
+      "n_sub_questions": 0,
+      "sub_questions": [],
+      "context_blocks": 7,
+      "ms": 674.2677000002004
+    },
+    {
+      "id": "q67",
+      "intent_group": "bundled_multi",
+      "question": "What is hypertension, why does it increase the risk of heart problems, what medication is typically used to manage it, and is it connected to stroke risk?",
+      "passed": false,
+      "sections_in_prompt": [
+        "Drug Interactions"
+      ],
+      "decomposed": false,
+      "n_sub_questions": 0,
+      "sub_questions": [],
+      "context_blocks": 7,
+      "ms": 670.9800999997242
+    }
+  ],
+  "on": [
+    {
+      "id": "q19",
+      "intent_group": "control_single",
+      "question": "What is the maximum recommended daily dose of metformin?",
+      "passed": true,
+      "sections_in_prompt": [
+        "Dosage and Administration"
+      ],
+      "decomposed": false,
+      "n_sub_questions": 0,
+      "sub_questions": [],
+      "context_blocks": 3,
+      "ms": 881.945000000087
+    },
+    {
+      "id": "q21",
+      "intent_group": "control_single",
+      "question": "What is the boxed warning for metformin?",
+      "passed": true,
+      "sections_in_prompt": [
+        "Contraindications",
+        "Warnings and Precautions"
+      ],
+      "decomposed": false,
+      "n_sub_questions": 0,
+      "sub_questions": [],
+      "context_blocks": 3,
+      "ms": 908.8636999999835
+    },
+    {
+      "id": "q26",
+      "intent_group": "control_single",
+      "question": "How many puffs of albuterol should be taken before exercise?",
+      "passed": true,
+      "sections_in_prompt": [
+        "Dosage and Administration",
+        "Indications and Usage",
+        "Use in Specific Populations"
+      ],
+      "decomposed": false,
+      "n_sub_questions": 0,
+      "sub_questions": [],
+      "context_blocks": 4,
+      "ms": 1075.063699999646
+    },
+    {
+      "id": "q27",
+      "intent_group": "bundled_multi",
+      "question": "What is the maximum daily dose of ibuprofen and what is its boxed warning?",
+      "passed": true,
+      "sections_in_prompt": [
+        "Dosage and Administration",
+        "Indications and Usage",
+        "Warnings and Precautions"
+      ],
+      "decomposed": true,
+      "n_sub_questions": 2,
+      "sub_questions": [
+        {
+          "display": "What is the maximum daily dose of ibuprofen?",
+          "query": "What is the maximum daily dose of ibuprofen?",
+          "anchored": false,
+          "top_score": 6.302127838134766,
+          "gated_out": false,
+          "kept": 3
+        },
+        {
+          "display": "what is its boxed warning?",
+          "query": "what is its boxed warning (maximum daily dose ibuprofen)?",
+          "anchored": true,
+          "top_score": 1.2289648056030273,
+          "gated_out": false,
+          "kept": 4
+        }
+      ],
+      "context_blocks": 5,
+      "ms": 2075.847799999792
+    },
+    {
+      "id": "q29",
+      "intent_group": "control_single",
+      "question": "What counts as high-intensity statin therapy with atorvastatin?",
+      "passed": true,
+      "sections_in_prompt": [
+        "Contraindications",
+        "Dosage and Administration",
+        "Indications and Usage"
+      ],
+      "decomposed": false,
+      "n_sub_questions": 0,
+      "sub_questions": [],
+      "context_blocks": 3,
+      "ms": 948.4520000000884
+    },
+    {
+      "id": "q31",
+      "intent_group": "control_single",
+      "question": "Why should omeprazole not be taken with clopidogrel?",
+      "passed": true,
+      "sections_in_prompt": [
+        "Drug Interactions",
+        "Overdosage",
+        "Warnings and Precautions"
+      ],
+      "decomposed": false,
+      "n_sub_questions": 0,
+      "sub_questions": [],
+      "context_blocks": 3,
+      "ms": 881.0170000001563
+    },
+    {
+      "id": "q33",
+      "intent_group": "control_single",
+      "question": "What is the starting dose of sertraline for panic disorder and why is it lower?",
+      "passed": true,
+      "sections_in_prompt": [
+        "Dosage and Administration",
+        "Indications and Usage",
+        "Warnings and Precautions"
+      ],
+      "decomposed": true,
+      "n_sub_questions": 2,
+      "sub_questions": [
+        {
+          "display": "What is the starting dose of sertraline for panic disorder?",
+          "query": "What is the starting dose of sertraline for panic disorder?",
+          "anchored": false,
+          "top_score": 7.385465621948242,
+          "gated_out": false,
+          "kept": 4
+        },
+        {
+          "display": "why is it lower?",
+          "query": "why is it lower (starting dose sertraline panic disorder)?",
+          "anchored": true,
+          "top_score": 3.977724552154541,
+          "gated_out": false,
+          "kept": 4
+        }
+      ],
+      "context_blocks": 5,
+      "ms": 2502.5903000000653
+    },
+    {
+      "id": "q34",
+      "intent_group": "control_single",
+      "question": "How long must I wait between stopping an MAOI and starting sertraline?",
+      "passed": true,
+      "sections_in_prompt": [
+        "Contraindications",
+        "Dosage and Administration"
+      ],
+      "decomposed": false,
+      "n_sub_questions": 0,
+      "sub_questions": [],
+      "context_blocks": 3,
+      "ms": 872.5672999999006
+    },
+    {
+      "id": "q36",
+      "intent_group": "control_single",
+      "question": "How soon can a second dose of sumatriptan be taken and what is the 24 hour maximum?",
+      "passed": true,
+      "sections_in_prompt": [
+        "Dosage and Administration",
+        "Drug Interactions",
+        "Warnings and Precautions"
+      ],
+      "decomposed": true,
+      "n_sub_questions": 2,
+      "sub_questions": [
+        {
+          "display": "How soon can a second dose of sumatriptan be taken?",
+          "query": "How soon can a second dose of sumatriptan be taken?",
+          "anchored": false,
+          "top_score": 5.970965385437012,
+          "gated_out": false,
+          "kept": 4
+        },
+        {
+          "display": "what is the 24 hour maximum?",
+          "query": "what is the 24 hour maximum?",
+          "anchored": false,
+          "top_score": -3.6559624671936035,
+          "gated_out": true,
+          "kept": 0
+        }
+      ],
+      "context_blocks": 4,
+      "ms": 2366.7229000002408
+    },
+    {
+      "id": "q38",
+      "intent_group": "bundled_multi",
+      "question": "Which medicines are first-line for treating high blood pressure and how are they dosed?",
+      "passed": true,
+      "sections_in_prompt": [
+        "Dosage and Administration",
+        "Indications and Usage"
+      ],
+      "decomposed": true,
+      "n_sub_questions": 2,
+      "sub_questions": [
+        {
+          "display": "Which medicines are first-line for treating high blood pressure?",
+          "query": "Which medicines are first-line for treating high blood pressure?",
+          "anchored": false,
+          "top_score": 3.5872104167938232,
+          "gated_out": false,
+          "kept": 5
+        },
+        {
+          "display": "how are they dosed?",
+          "query": "how are they dosed (medicines first-line treating high blood pressure)?",
+          "anchored": true,
+          "top_score": 0.593116283416748,
+          "gated_out": false,
+          "kept": 8
+        }
+      ],
+      "context_blocks": 7,
+      "ms": 2057.5787999996464
+    },
+    {
+      "id": "q40",
+      "intent_group": "bundled_multi",
+      "question": "Which reflux medicine must be taken before a meal, and what is the reason for that timing?",
+      "passed": true,
+      "sections_in_prompt": [
+        "Dosage and Administration"
+      ],
+      "decomposed": true,
+      "n_sub_questions": 2,
+      "sub_questions": [
+        {
+          "display": "Which reflux medicine must be taken before a meal?",
+          "query": "Which reflux medicine must be taken before a meal?",
+          "anchored": false,
+          "top_score": 0.5782053470611572,
+          "gated_out": false,
+          "kept": 4
+        },
+        {
+          "display": "what is the reason for that timing?",
+          "query": "what is the reason for that timing (reflux medicine taken before meal)?",
+          "anchored": true,
+          "top_score": -1.4270180463790894,
+          "gated_out": false,
+          "kept": 5
+        }
+      ],
+      "context_blocks": 4,
+      "ms": 2512.253700000201
+    },
+    {
+      "id": "q41",
+      "intent_group": "bundled_multi",
+      "question": "Which SSRI is used for anxiety disorders and how is treatment started and stopped?",
+      "passed": true,
+      "sections_in_prompt": [
+        "Contraindications",
+        "Dosage and Administration",
+        "Indications and Usage",
+        "Warnings and Precautions"
+      ],
+      "decomposed": true,
+      "n_sub_questions": 2,
+      "sub_questions": [
+        {
+          "display": "Which SSRI is used for anxiety disorders?",
+          "query": "Which SSRI is used for anxiety disorders?",
+          "anchored": false,
+          "top_score": 4.114838600158691,
+          "gated_out": false,
+          "kept": 6
+        },
+        {
+          "display": "how is treatment started and stopped?",
+          "query": "how is treatment started and stopped?",
+          "anchored": false,
+          "top_score": -1.5438568592071533,
+          "gated_out": false,
+          "kept": 6
+        }
+      ],
+      "context_blocks": 7,
+      "ms": 2604.4246000001294
+    },
+    {
+      "id": "q42",
+      "intent_group": "bundled_multi",
+      "question": "How is an acute migraine attack treated with a triptan, and what dosing limits apply?",
+      "passed": true,
+      "sections_in_prompt": [
+        "Dosage and Administration",
+        "Indications and Usage"
+      ],
+      "decomposed": true,
+      "n_sub_questions": 2,
+      "sub_questions": [
+        {
+          "display": "How is an acute migraine attack treated with a triptan?",
+          "query": "How is an acute migraine attack treated with a triptan?",
+          "anchored": false,
+          "top_score": 6.431073188781738,
+          "gated_out": false,
+          "kept": 3
+        },
+        {
+          "display": "what dosing limits apply?",
+          "query": "what dosing limits apply?",
+          "anchored": false,
+          "top_score": -3.7676076889038086,
+          "gated_out": true,
+          "kept": 0
+        }
+      ],
+      "context_blocks": 3,
+      "ms": 2305.0561000000016
+    },
+    {
+      "id": "q43",
+      "intent_group": "bundled_multi",
+      "question": "What is the first medicine offered for type 2 diabetes and how is it dosed?",
+      "passed": false,
+      "sections_in_prompt": [
+        "Indications and Usage"
+      ],
+      "decomposed": true,
+      "n_sub_questions": 2,
+      "sub_questions": [
+        {
+          "display": "What is the first medicine offered for type 2 diabetes?",
+          "query": "What is the first medicine offered for type 2 diabetes?",
+          "anchored": false,
+          "top_score": 6.026123046875,
+          "gated_out": false,
+          "kept": 4
+        },
+        {
+          "display": "how is it dosed?",
+          "query": "how is it dosed (first medicine offered type 2 diabetes)?",
+          "anchored": true,
+          "top_score": 3.0121710300445557,
+          "gated_out": false,
+          "kept": 4
+        }
+      ],
+      "context_blocks": 5,
+      "ms": 1663.731000000098
+    },
+    {
+      "id": "q65",
+      "intent_group": "bundled_multi",
+      "question": "What lifestyle changes reduce cardiovascular risk, and which blood pressure medicines are used?",
+      "passed": true,
+      "sections_in_prompt": [
+        "Blood Pressure Categories",
+        "Management and Treatment",
+        "Risk Factors"
+      ],
+      "decomposed": true,
+      "n_sub_questions": 2,
+      "sub_questions": [
+        {
+          "display": "What lifestyle changes reduce cardiovascular risk?",
+          "query": "What lifestyle changes reduce cardiovascular risk?",
+          "anchored": false,
+          "top_score": 4.83573579788208,
+          "gated_out": false,
+          "kept": 5
+        },
+        {
+          "display": "which blood pressure medicines are used?",
+          "query": "which blood pressure medicines are used?",
+          "anchored": false,
+          "top_score": -1.848550796508789,
+          "gated_out": false,
+          "kept": 6
+        }
+      ],
+      "context_blocks": 7,
+      "ms": 1946.7737999998462
+    },
+    {
+      "id": "q67",
+      "intent_group": "bundled_multi",
+      "question": "What is hypertension, why does it increase the risk of heart problems, what medication is typically used to manage it, and is it connected to stroke risk?",
+      "passed": true,
+      "sections_in_prompt": [
+        "Indications and Usage"
+      ],
+      "decomposed": true,
+      "n_sub_questions": 4,
+      "sub_questions": [
+        {
+          "display": "What is hypertension?",
+          "query": "What is hypertension?",
+          "anchored": false,
+          "top_score": 4.9225263595581055,
+          "gated_out": false,
+          "kept": 3
+        },
+        {
+          "display": "why does it increase the risk of heart problems?",
+          "query": "why does it increase the risk of heart problems (hypertension)?",
+          "anchored": true,
+          "top_score": 3.6228480339050293,
+          "gated_out": false,
+          "kept": 8
+        },
+        {
+          "display": "what medication is typically used to manage it?",
+          "query": "what medication is typically used to manage it (hypertension)?",
+          "anchored": true,
+          "top_score": 0.727740466594696,
+          "gated_out": false,
+          "kept": 6
+        },
+        {
+          "display": "is it connected to stroke risk?",
+          "query": "is it connected to stroke risk (hypertension)?",
+          "anchored": true,
+          "top_score": 1.341435432434082,
+          "gated_out": false,
+          "kept": 7
+        }
+      ],
+      "context_blocks": 6,
+      "ms": 3453.288100000009
+    }
+  ],
+  "refusals": {
+    "off": [
+      {
+        "id": "q45",
+        "question": "What is the target INR range for warfarin in atrial fibrillation?",
+        "gate_refused": true,
+        "decomposed": false,
+        "gate_score": -8.702424049377441
+      },
+      {
+        "id": "q46",
+        "question": "How do I dose levothyroxine for hypothyroidism?",
+        "gate_refused": false,
+        "decomposed": false,
+        "gate_score": null
+      },
+      {
+        "id": "q47",
+        "question": "What is the recommended chemotherapy regimen for stage 2 breast cancer?",
+        "gate_refused": true,
+        "decomposed": false,
+        "gate_score": -6.175741195678711
+      },
+      {
+        "id": "q48",
+        "question": "Which vaccines are recommended for COVID-19 and how many doses are needed?",
+        "gate_refused": true,
+        "decomposed": false,
+        "gate_score": -7.075181007385254
+      },
+      {
+        "id": "q49",
+        "question": "What is the starting dose of allopurinol for gout and how is it titrated?",
+        "gate_refused": false,
+        "decomposed": false,
+        "gate_score": null
+      },
+      {
+        "id": "q50",
+        "question": "How is insulin glargine titrated in type 1 diabetes?",
+        "gate_refused": true,
+        "decomposed": false,
+        "gate_score": -3.1834189891815186
+      },
+      {
+        "id": "q51",
+        "question": "What antibiotic regimen is used to treat tuberculosis?",
+        "gate_refused": false,
+        "decomposed": false,
+        "gate_score": null
+      }
+    ],
+    "on": [
+      {
+        "id": "q45",
+        "question": "What is the target INR range for warfarin in atrial fibrillation?",
+        "gate_refused": true,
+        "decomposed": false,
+        "gate_score": -8.702424049377441
+      },
+      {
+        "id": "q46",
+        "question": "How do I dose levothyroxine for hypothyroidism?",
+        "gate_refused": false,
+        "decomposed": false,
+        "gate_score": null
+      },
+      {
+        "id": "q47",
+        "question": "What is the recommended chemotherapy regimen for stage 2 breast cancer?",
+        "gate_refused": true,
+        "decomposed": false,
+        "gate_score": -6.175741195678711
+      },
+      {
+        "id": "q48",
+        "question": "Which vaccines are recommended for COVID-19 and how many doses are needed?",
+        "gate_refused": true,
+        "decomposed": true,
+        "gate_score": -7.075181007385254
+      },
+      {
+        "id": "q49",
+        "question": "What is the starting dose of allopurinol for gout and how is it titrated?",
+        "gate_refused": false,
+        "decomposed": true,
+        "gate_score": null
+      },
+      {
+        "id": "q50",
+        "question": "How is insulin glargine titrated in type 1 diabetes?",
+        "gate_refused": true,
+        "decomposed": false,
+        "gate_score": -3.1834189891815186
+      },
+      {
+        "id": "q51",
+        "question": "What antibiotic regimen is used to treat tuberculosis?",
+        "gate_refused": false,
+        "decomposed": false,
+        "gate_score": null
+      }
+    ]
+  },
+  "stress_test": {
+    "off": [
+      {
+        "document": "omeprazole",
+        "kind": "original",
+        "question": "What drug treats acid reflux?",
+        "in_prompt": true,
+        "decomposed": false,
+        "target_best_score": -1.368121862411499,
+        "sub_questions": []
+      },
+      {
+        "document": "omeprazole",
+        "kind": "recorded failure",
+        "question": "Name a treatment for heartburn",
+        "in_prompt": false,
+        "decomposed": false,
+        "target_best_score": null,
+        "sub_questions": []
+      },
+      {
+        "document": "omeprazole",
+        "kind": "bundled (new)",
+        "question": "What causes heartburn and which drug treats it?",
+        "in_prompt": false,
+        "decomposed": false,
+        "target_best_score": null,
+        "sub_questions": []
+      },
+      {
+        "document": "albuterol_sulfate_inhalation",
+        "kind": "original",
+        "question": "What medication is used to treat asthma attacks?",
+        "in_prompt": true,
+        "decomposed": false,
+        "target_best_score": -0.1568330079317093,
+        "sub_questions": []
+      },
+      {
+        "document": "albuterol_sulfate_inhalation",
+        "kind": "recorded failure",
+        "question": "What drug opens the airways quickly?",
+        "in_prompt": false,
+        "decomposed": false,
+        "target_best_score": null,
+        "sub_questions": []
+      },
+      {
+        "document": "albuterol_sulfate_inhalation",
+        "kind": "bundled (new)",
+        "question": "What triggers asthma attacks and what drug opens the airways quickly?",
+        "in_prompt": true,
+        "decomposed": false,
+        "target_best_score": -6.906336784362793,
+        "sub_questions": []
+      }
+    ],
+    "on": [
+      {
+        "document": "omeprazole",
+        "kind": "original",
+        "question": "What drug treats acid reflux?",
+        "in_prompt": true,
+        "decomposed": false,
+        "target_best_score": -1.368121862411499,
+        "sub_questions": []
+      },
+      {
+        "document": "omeprazole",
+        "kind": "recorded failure",
+        "question": "Name a treatment for heartburn",
+        "in_prompt": false,
+        "decomposed": false,
+        "target_best_score": null,
+        "sub_questions": []
+      },
+      {
+        "document": "omeprazole",
+        "kind": "bundled (new)",
+        "question": "What causes heartburn and which drug treats it?",
+        "in_prompt": true,
+        "decomposed": true,
+        "target_best_score": -6.396262168884277,
+        "sub_questions": [
+          "What causes heartburn?",
+          "which drug treats it (causes heartburn)?"
+        ]
+      },
+      {
+        "document": "albuterol_sulfate_inhalation",
+        "kind": "original",
+        "question": "What medication is used to treat asthma attacks?",
+        "in_prompt": true,
+        "decomposed": false,
+        "target_best_score": -0.1568330079317093,
+        "sub_questions": []
+      },
+      {
+        "document": "albuterol_sulfate_inhalation",
+        "kind": "recorded failure",
+        "question": "What drug opens the airways quickly?",
+        "in_prompt": false,
+        "decomposed": false,
+        "target_best_score": null,
+        "sub_questions": []
+      },
+      {
+        "document": "albuterol_sulfate_inhalation",
+        "kind": "bundled (new)",
+        "question": "What triggers asthma attacks and what drug opens the airways quickly?",
+        "in_prompt": false,
+        "decomposed": true,
+        "target_best_score": null,
+        "sub_questions": [
+          "What triggers asthma attacks?",
+          "what drug opens the airways quickly?"
+        ]
+      }
+    ]
+  }
+}

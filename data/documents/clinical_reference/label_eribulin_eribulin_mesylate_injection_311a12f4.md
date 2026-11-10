@@ -23,8 +23,8 @@ The recommended dose of eribulin mesylate injection in patients with moderate or
 
 **2.2 Dose Modification.** Assess for peripheral neuropathy and obtain complete blood cell counts prior to each dose.
 Recommended dose delays
-Do not administer eribulin mesylate injection on Day 1 or Day 8 for any of the following:- ANC < 1,000/mm3 - Platelets < 75,000/mm3 - Grade 3 or 4 non-hematological toxicities.
-The Day 8 dose may be delayed for a maximum of 1 week.- If toxicities do not resolve or improve to ≤ Grade 2 severity by Day 15, omit the dose. - If toxicities resolve or improve to ≤ Grade 2 severity by Day 15, administer eribulin mesylate injection at a reduced dose and initiate the next cycle no sooner than 2 weeks later.
+Do not administer eribulin mesylate injection on Day 1 or Day 8 for any of the following: - ANC < 1,000/mm3 - Platelets < 75,000/mm3 - Grade 3 or 4 non-hematological toxicities.
+The Day 8 dose may be delayed for a maximum of 1 week. - If toxicities do not resolve or improve to ≤ Grade 2 severity by Day 15, omit the dose. - If toxicities resolve or improve to ≤ Grade 2 severity by Day 15, administer eribulin mesylate injection at a reduced dose and initiate the next cycle no sooner than 2 weeks later.
 Recommended dose reductions
 If a dose has been delayed for toxicity and toxicities have recovered to Grade 2 severity or less, resume eribulin mesylate injection at a reduced dose as set out in Table 1.
 Do not re-escalate eribulin mesylate injection dose after it has been reduced.

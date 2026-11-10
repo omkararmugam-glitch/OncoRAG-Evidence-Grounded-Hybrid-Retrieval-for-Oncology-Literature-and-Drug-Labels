@@ -26,7 +26,7 @@ Metachronous mucoepidermoid carcinomas may occur in association with childhood l
 
 ### Prognosis
 
-The 5-year overall survival (OS) rate for pediatric patients with salivary gland tumors is approximately 95%. A review of the Surveillance, Epidemiology, and End Results (SEER) Program database identified 284 patients younger than 20 years with tumors of the parotid gland.(Level of evidence C1) The OS rate was 96% at 5 years, 95% at 10 years, and 83% at 20 years. Adolescents had higher mortality rates (7.1%) than children younger than 15 years (1.6%; P =.23).
+The 5-year overall survival (OS) rate for pediatric patients with salivary gland tumors is approximately 95%. A review of the Surveillance, Epidemiology, and End Results (SEER) Program database identified 284 patients younger than 20 years with tumors of the parotid gland.(Level of evidence C1) The OS rate was 96% at 5 years, 95% at 10 years, and 83% at 20 years. Adolescents had higher mortality rates (7.1%) than children younger than 15 years (1.6%; P = .23).
 
 In an international systematic review of primary pediatric salivary gland tumors, there were 2,215 patients with malignant tumors between the ages of 0.3 and 19 years (mean age, 13.3 years). The 5-year OS rate was 93.1%, and the local recurrence rate was 18.1% in patients with malignant neoplasms.
 
@@ -34,7 +34,7 @@ A retrospective multi-institutional survey identified 103 patients younger than 
 
 Mucoepidermoid carcinoma is the most common type of treatment-related salivary gland tumor. With standard therapy, the 5-year survival rate is about 95% for patients with this tumor.
 
-A retrospective review identified 57 pediatric patients (aged <18 years) (4.6%) and 1,192 adult patients (95.4%) with acinic cell carcinoma. Clinical LNMs were rare in children (n < 10) and adults (n = 88; 7.4%). Occult LNMs were uncommon in pediatric patients (n < 5) and adult patients (n = 41; 4.6%). The 3-year OS rate was 97.8% for pediatric patients. Adult patients with LNMs had worse 3-year OS rates than those without LNMs (66.0% vs. 96.3%; P <.001).
+A retrospective review identified 57 pediatric patients (aged <18 years) (4.6%) and 1,192 adult patients (95.4%) with acinic cell carcinoma. Clinical LNMs were rare in children (n < 10) and adults (n = 88; 7.4%). Occult LNMs were uncommon in pediatric patients (n < 5) and adult patients (n = 41; 4.6%). The 3-year OS rate was 97.8% for pediatric patients. Adult patients with LNMs had worse 3-year OS rates than those without LNMs (66.0% vs. 96.3%; P < .001).
 
 A retrospective study used the National Cancer Database to identify 72 patients between the ages of 0 and 21 years with adenoid cystic carcinoma of parotid and submandibular glands. The median age was 18 years, and 72.2% of patients were between the ages of 16 and 21 years. All patients had primary surgery. Most of the patients underwent lymph node dissection, and 70.8% of patients received radiation therapy. The 5-year OS rate was 93.2%, and the 10-year OS rate was 85.0%.
 

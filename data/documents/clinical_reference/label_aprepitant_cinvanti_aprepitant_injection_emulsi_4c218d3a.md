@@ -184,7 +184,7 @@ Vinorelbine: In a pharmacokinetic study, oral aprepitant administered as a 3-day
 
 CYP2C9 substrates (Warfarin, Tolbutamide):
 
-Warfarin: A single 125 mg dose of oral aprepitant was administered on Day 1 and 80 mg/day on Days 2 and 3 to subjects who were stabilized on chronic warfarin therapy. Although there was no effect of oral aprepitant on the plasma AUC of R(+) or S(-) warfarin determined on Day 3, there was a 34% decrease in S(-) warfarin trough concentration accompanied by a 14% decrease in the prothrombin time (reported as International Normalized Ratio or INR) 5 days after completion of dosing with oral aprepitant.
+Warfarin: A single 125 mg dose of oral aprepitant was administered on Day 1 and 80 mg/day on Days 2 and 3 to subjects who were stabilized on chronic warfarin therapy. Although there was no effect of oral aprepitant on the plasma AUC of R(+) or S warfarin determined on Day 3, there was a 34% decrease in S warfarin trough concentration accompanied by a 14% decrease in the prothrombin time (reported as International Normalized Ratio or INR) 5 days after completion of dosing with oral aprepitant.
 
 Tolbutamide: Oral aprepitant, when given as 125 mg on Day 1 and 80 mg/day on Days 2 and 3, decreased the AUC of tolbutamide by 23% on Day 4, 28% on Day 8, and 15% on Day 15, when a single dose of tolbutamide 500 mg was administered prior to the administration of the 3-day regimen of oral aprepitant and on Days 4, 8, and 15. This effect was not considered clinically important.
 

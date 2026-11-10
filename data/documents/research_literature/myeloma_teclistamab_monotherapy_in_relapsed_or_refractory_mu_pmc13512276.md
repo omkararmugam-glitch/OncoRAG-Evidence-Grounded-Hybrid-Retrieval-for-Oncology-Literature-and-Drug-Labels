@@ -30,7 +30,7 @@ The modified Newcastle–Ottawa Scale was applied to the ten retrospective real-
 
 **3.1. Evaluation of Efficacy.** The ORR of teclistamab monotherapy in the treatment of RRMM was assessed in all 12 studies. The pooled ORR was 60.9% (95% confidence interval [CI] 58.5–63.3%, I2 = 0.0%, p = 0.96). CR was assessed in 9 studies. The pooled CR rate was 25.2% (95% CI 18.8–32.9%, I2 = 71.2%, p = 0.0005).
 
-Note for,,,,,, and: Blue squares represent individual study estimates, with square size being proportional to study weight. Horizontal lines represent 95% confidence intervals. The red diamond represents the pooled random-effects estimates. The dashed vertical line represents the pooled effect estimate.
+Note for, and: Blue squares represent individual study estimates, with square size being proportional to study weight. Horizontal lines represent 95% confidence intervals. The red diamond represents the pooled random-effects estimates. The dashed vertical line represents the pooled effect estimate.
 
 **3.2. Evaluation of Mortality.** OMR was analyzed in 7 studies, with a pooled rate of 26.9% (95% CI 13.3–47.1%, I2 = 86.3%, p < 0.0001). Mortality due to MM progression was reported in 6 studies. The pooled rate was 23.9% (95% CI 19.4–29.1%, I2 = 0.0%, p = 0.6309). Adverse event-related mortality was assessed in 5 studies. The pooled rate was 8.1% (95% CI 2.5–23.3%, I2 = 54.5%, p = 0.0664). Mortality directly attributed to teclistamab was reported in 5 studies. The pooled mortality rate was 3.3% (95% CI 2.3–4.7%, I2 = 0.0%, p = 0.9658).
 

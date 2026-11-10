@@ -80,7 +80,7 @@ The guaiac test identifies peroxidase-like activity that is characteristic of hu
 
 **Stage distribution.**
 
-All trials have shown a more favorable stage distribution in the screened population than in controls (see Table 2). Data from the Danish trial indicated that while the cumulative incidence of CRC was similar in the screened and control groups, a higher percentage of CRCs and adenomas were Dukes A and Dukes B lesions in the screened group. A meta-analysis of all previously reported randomized trials using biennial FOBT showed no overall mortality reduction by gFOBT screening (RR, 1.002; 95% CI, 0.989–1.085). The RR of CRC death in the gFOBT arm was 0.87 (95% CI, 0.8–0.95), and the RR of non–CRC death in the gFOBT group was 1.02 (95% CI, 1.00–1.04; P =.015).
+All trials have shown a more favorable stage distribution in the screened population than in controls (see Table 2). Data from the Danish trial indicated that while the cumulative incidence of CRC was similar in the screened and control groups, a higher percentage of CRCs and adenomas were Dukes A and Dukes B lesions in the screened group. A meta-analysis of all previously reported randomized trials using biennial FOBT showed no overall mortality reduction by gFOBT screening (RR, 1.002; 95% CI, 0.989–1.085). The RR of CRC death in the gFOBT arm was 0.87 (95% CI, 0.8–0.95), and the RR of non–CRC death in the gFOBT group was 1.02 (95% CI, 1.00–1.04; P = .015).
 
 **Mathematical modeling.**
 
@@ -140,11 +140,9 @@ Data were reported for 84,585 participants in Poland, Norway, and Sweden: 28,220
 
 **Adenoma detection rate (ADR).**
 
-Detection rates in colonoscopy screening vary with the rate at which the endoscopist examines the colon while withdrawing the scope. In one study, there were differences among gastroenterologists in the rates of detection of adenomas (range of the mean number of lesions per patient screened, 0.10–1.05; range of the percentage of patients with adenomas, 9.4%–23.7%) and the times of withdrawal of the scope (3.1–16.8 minutes for procedures not including polyp removal). Examiners whose mean withdrawal time was 6 minutes or more had higher detection rates than those with mean withdrawal times of less than 6 minutes (28.3% vs. 11.8%; P <.001 for any neoplasia and 6.4% vs. 2.6%; P <.005 for advanced neoplasia).
+Detection rates in colonoscopy screening vary with the rate at which the endoscopist examines the colon while withdrawing the scope. In one study, there were differences among gastroenterologists in the rates of detection of adenomas (range of the mean number of lesions per patient screened, 0.10–1.05; range of the percentage of patients with adenomas, 9.4%–23.7%) and the times of withdrawal of the scope (3.1–16.8 minutes for procedures not including polyp removal). Examiners whose mean withdrawal time was 6 minutes or more had higher detection rates than those with mean withdrawal times of less than 6 minutes (28.3% vs. 11.8%; P < .001 for any neoplasia and 6.4% vs. 2.6%; P < .005 for advanced neoplasia).
 
 In the first 10 years of the German CRC screening program, detection of nonadvanced adenomas increased in men from 13.3% to 22.3% and in women from 8.4% to 14.9%. Most of the nonadvanced adenomas, however, were small (<0.5 cm) and had uncertain clinical significance. The detection of advanced adenomas and CRC increased by a much smaller amount.
-
-Overall detection rates of adenomas and cancer may be affected by how thoroughly endoscopists search for flat adenomas and flat cancer.
 
 **Nonrandomized controlled trial evidence about colorectal cancer incidence or mortality reduction.**
 

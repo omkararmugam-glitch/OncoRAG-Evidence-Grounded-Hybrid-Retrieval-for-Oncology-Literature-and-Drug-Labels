@@ -68,7 +68,7 @@ None.
 ## Adverse Reactions
 
 The following clinically significant adverse reactions are described elsewhere in the labeling:
-Myelosuppression [see Warnings and Precautions ()]
+Myelosuppression [see Warnings and Precautions]
 
 **6.2 Postmarketing Experience.** The following adverse reactions have been identified during postapproval use of Decitabine for Injection. Because these reactions are reported voluntarily from a population of uncertain size, it is not always possible to reliably estimate their frequency or establish a causal relationship to drug exposure.
 Sweet's syndrome (acute febrile neutrophilic dermatosis)
@@ -179,5 +179,5 @@ Advise males with female partners of reproductive potential to use effective con
 
 Lactation
 Advise women to avoid breastfeeding while receiving Decitabine for Injection and for at least 2 weeks after the last dose.
-sagent Mfd. for SAGENT PharmaceuticalsSchaumburg, IL 60173 (USA)Made in China©2026 Sagent Pharmaceuticals
+sagent Mfd. for SAGENT Pharmaceuticals Schaumburg, IL 60173 (USA) Made in China ©2026 Sagent Pharmaceuticals
 Revised: March 2026

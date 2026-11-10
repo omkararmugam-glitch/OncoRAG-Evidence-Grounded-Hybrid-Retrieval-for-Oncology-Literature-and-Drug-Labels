@@ -49,7 +49,7 @@ A retrospective, multicenter, cohort study identified 133 young children aged 1 
   - 12% of patients with choroid/ciliary body melanomas (mean follow-up, 74 months).
   - 9% of patients with iris melanomas (mean follow-up, 85 months).
   - 19% of patients with conjunctival melanomas (mean follow-up, 50 months).
-  - 13% of patients with eyelid melanomas (mean follow-up, 105 months) (P =.65).
+  - 13% of patients with eyelid melanomas (mean follow-up, 105 months) (P = .65).
 - Death was reported in the following:
   - 5% of patients with choroid/ciliary body melanomas.
   - 3% of patients with iris melanomas.
@@ -108,8 +108,8 @@ Laser surgery has been used to treat childhood intraocular melanoma.
 
 An open-label, randomized, phase III trial of adult patients with previously untreated HLA-A*02:01–positive metastatic uveal melanoma investigated treatment with tebentafusp. Tebentafusp is a bispecific restricted T-cell receptor for the glycoprotein 100 peptide; it is fused to a CD3 single-chain variable fragment. Patients were randomly assigned to receive either tebentafusp or treatment according to the investigator's choice.
 
-- Patients who received tebentafusp had an OS rate of 73%, compared with 50% for patients in the control group (hazard ratio [HR] for death, 0.51; P <.001).
-- The progression-free survival rate was also significantly higher for the tebentafusp group (31% vs. 16% at 6 months; HR for progression or death, 0.71; P =.01).
+- Patients who received tebentafusp had an OS rate of 73%, compared with 50% for patients in the control group (hazard ratio [HR] for death, 0.51; P < .001).
+- The progression-free survival rate was also significantly higher for the tebentafusp group (31% vs. 16% at 6 months; HR for progression or death, 0.71; P = .01).
 - The most common toxicities for patients who received tebentafusp were cytokine release syndrome, mostly grades 1 and 2, and rash.
 
 For information about the treatment of uveal melanoma in adults, see Intraocular (Uveal) Melanoma Treatment.

@@ -40,7 +40,7 @@ Laboratory findings showed that thyroid function tests were within normal limits
 
 Thyroid ultrasonography demonstrated a diffusely heterogeneous thyroid parenchyma with multiple small clustered hypoechoic nodules, raising suspicion for malignancy (Thyroid Imaging Reporting and Data System {TIRADS} category 4) (Figure).
 
-A fine-needle biopsy (FNB) of the thyroid lesion was subsequently performed. During the histological evaluation, a malignant neoplastic lesion was identified, demonstrating necrosis and diffuse infiltration by carcinoma cells with moderate nuclear atypia, eosinophilic cytoplasm, and mitotic activity (Figures,).
+A fine-needle biopsy (FNB) of the thyroid lesion was subsequently performed. During the histological evaluation, a malignant neoplastic lesion was identified, demonstrating necrosis and diffuse infiltration by carcinoma cells with moderate nuclear atypia, eosinophilic cytoplasm, and mitotic activity (Figures).
 
 In order to determine their origin, an extensive immunohistochemical assay was performed, which demonstrated positivity for carcinoembryonic antigen (CEA), estrogen receptors (ER), progesterone receptors (PR), mammaglobin, and GATA3 and negative expression for thyroglobulin (TG), PAX8, and TTF-1, supporting the diagnosis of metastatic breast carcinoma to the thyroid gland.
 
@@ -62,7 +62,7 @@ Her clinical condition continued to decline, and she subsequently developed seve
 
 ## Discussion
 
-The metastatic involvement of the thyroid gland has been well-documented in the pathology literature for several decades, including in seminal works such as those by Rosai et al., and continues to represent an uncommon clinical entity, accounting for approximately 1%-3% of all thyroid malignancies. Metastases of non-thyroid malignancies to the thyroid are more common in women than men (female-to-male ratio = 1.4:1) and usually occur in the advanced stages and are often (up to 80%) asynchronous, as in this case.
+The metastatic involvement of the thyroid gland has been well-documented in the pathology literature for several decades, including in seminal works such as those by Rosai et al. and continues to represent an uncommon clinical entity, accounting for approximately 1%-3% of all thyroid malignancies. Metastases of non-thyroid malignancies to the thyroid are more common in women than men (female-to-male ratio = 1.4:1) and usually occur in the advanced stages and are often (up to 80%) asynchronous, as in this case.
 
 Occult breast cancer (OBC) is a rare clinical entity, defined as metastatic carcinoma consistent with breast origin in the absence of an identifiable primary breast lesion on clinical examination and conventional imaging. It most commonly presents with axillary lymph node involvement, whereas distant metastases as the initial manifestation are exceptionally rare. In our case, no suspected axillary lymphadenopathy was detected, except for some benign-looking lymph nodes.
 

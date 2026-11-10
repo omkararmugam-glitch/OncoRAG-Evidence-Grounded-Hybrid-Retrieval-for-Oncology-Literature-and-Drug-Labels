@@ -11,8 +11,7 @@
 
 ## Abstract
 
-Keywords: acute myeloid leukemia (AML), CRISPR/Cas13, CRISPR-Scan, mismatch tolerance, 
-NPM1 insertion, same-locus indels
+Keywords: acute myeloid leukemia (AML), CRISPR/Cas13, CRISPR-Scan, mismatch tolerance, NPM1 insertion, same-locus indels
 
 ## Introduction
 

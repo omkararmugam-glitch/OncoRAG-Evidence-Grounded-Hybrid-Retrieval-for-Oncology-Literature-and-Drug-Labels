@@ -16,7 +16,7 @@ Plerixafor injection is indicated in combination with filgrastim to mobilize hem
 ## Dosage and Administration
 
 **2.1 Recommended Dosage and Administration.** Begin treatment with plerixafor injection after the patient has received filgrastim once daily for 4 days Administer plerixafor injection approximately 11 hours prior to initiation of each apheresis for up to 4 consecutive days. The recommended dose of plerixafor injection by subcutaneous injection is based on body weight:
-20 mg fixed dose or 0.24 mg/kg of body weight for patients weighing less than or equal to 83 kg. []
+20 mg fixed dose or 0.24 mg/kg of body weight for patients weighing less than or equal to 83 kg.
 0.24 mg/kg of body weight for patients weighing greater than 83 kg
 Use the patient’s actual body weight to calculate the volume of plerixafor injection to be administered. Each vial delivers 1.2 mL of 20 mg/mL solution, and the volume to be administered to patients should be calculated from the following equation: 0.012 × patient’s actual body weight (in kg) = volume to be administered (in mL)
 In clinical studies, plerixafor injection dose has been calculated based on actual body weight in patients up to 175% of ideal body weight. Plerixafor injection dose and treatment of patients weighing more than 175% of ideal body weight have not been investigated.
@@ -55,11 +55,11 @@ Plerixafor is contraindicated in patients with a history of hypersensitivity to 
 ## Adverse Reactions
 
 The following clinically significant adverse reactions are discussed elsewhere in the labeling:
-Anaphylactic shock and hypersensitivity reactions []
-Potential for tumor cell mobilization in leukemia patients []
-Increased circulating leukocytes and decreased platelet counts []
-Potential for tumor cell mobilization []
-Splenic enlargement []
+Anaphylactic shock and hypersensitivity reactions
+Potential for tumor cell mobilization in leukemia patients
+Increased circulating leukocytes and decreased platelet counts
+Potential for tumor cell mobilization
+Splenic enlargement
 
 **6.1 Clinical Trials Experience.** Because clinical trials are conducted under widely varying conditions, adverse reaction rates observed in the clinical trials of a drug cannot be directly compared to rates in the clinical trials of another drug and may not reflect the rates observed in practice. The most common adverse reactions (≥10%) reported in patients who received plerixafor in conjunction with filgrastim regardless of causality and more frequent with plerixafor than placebo during HSC mobilization and apheresis were diarrhea, nausea, fatigue, injection site reactions, headache, arthralgia, dizziness, and vomiting. Safety data for plerixafor in combination with filgrastim were obtained from two randomized placebo-controlled studies (301 patients) and 10 uncontrolled studies (242 patients). Patients were primarily treated with plerixafor at daily doses of 0.24 mg/kg SC. Median exposure to plerixafor in these studies was 2 days (range 1 to 7 days). In the two randomized studies in patients with NHL and MM, a total of 301 patients were treated in the plerixafor and filgrastim group and 292 patients were treated in the placebo and filgrastim group. Patients received daily morning doses of filgrastim 10 mcg/kg for 4 days prior to the first dose of plerixafor 0.24 mg/kg SC or placebo and on each morning prior to apheresis. The adverse reactions that occurred in ≥5% of the patients who received plerixafor regardless of causality and were more frequent with plerixafor than placebo during HSC mobilization and apheresis are shown in Table 2. Table 2: Adverse Reactions in ≥5% of Non-Hodgkin’s Lymphoma and Multiple Myeloma Patients Receiving Plerixafor and More Frequent than Placebo during HSC Mobilization and Apheresis
 a Grades based on criteria from the World Health Organization (WHO)
@@ -77,12 +77,12 @@ Hyperleukocytosis: In clinical trials, white blood cell counts of 100,000/mcL or
 
 ## Use in Specific Populations > Pregnancy
 
-Risk Summary Limited available data with plerixafor use in pregnant women are insufficient to inform a drug-associated risk of adverse developmental outcomes. In animal reproduction studies, subcutaneous administration of plerixafor to pregnant rats during organogenesis at doses 10-times the maximum recommended human doses resulted in embryo-fetal mortality, structural abnormalities, and alterations to growth. Advise pregnant women of the potential risk to the fetus. Advise women of reproductive potential to avoid becoming pregnant while receiving treatment with plerixafor [].
+Risk Summary Limited available data with plerixafor use in pregnant women are insufficient to inform a drug-associated risk of adverse developmental outcomes. In animal reproduction studies, subcutaneous administration of plerixafor to pregnant rats during organogenesis at doses 10-times the maximum recommended human doses resulted in embryo-fetal mortality, structural abnormalities, and alterations to growth. Advise pregnant women of the potential risk to the fetus. Advise women of reproductive potential to avoid becoming pregnant while receiving treatment with plerixafor.
 In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2% to 4% and 15% to 20%, respectively. All pregnancies have a background risk of birth defect, loss, or other adverse outcomes. The background risk of major birth defects and miscarriages for the indicated population is unknown. Data Animal data Plerixafor administered to pregnant rats induced embryo-fetal toxicity, including fetal death, increased resorptions and postimplantation loss, decreased fetal weights, anophthalmia, shortened digits, cardiac interventricular septal defect, ringed aorta, globular heart, hydrocephaly, dilatation of olfactory ventricles, and retarded skeletal development. Embryo-fetal toxicities occurred mainly at a dose of 90 mg/m2 (approximately 10 times the recommended human dose of 0.24 mg/kg when compared on a mg/m2 basis).
 
 ## Use in Specific Populations > Lactation
 
-Pregnancy Testing Verify pregnancy status in females of reproductive potential prior to initiating plerixafor []. Contraception Females Plerixafor can cause embryo-fetal harm when administered to pregnant women []. Advise females of reproductive potential to use effective contraception during treatment with plerixafor and for one week after the final dose.
+Pregnancy Testing Verify pregnancy status in females of reproductive potential prior to initiating plerixafor. Contraception Females Plerixafor can cause embryo-fetal harm when administered to pregnant women. Advise females of reproductive potential to use effective contraception during treatment with plerixafor and for one week after the final dose.
 Males Males treated with plerixafor should use effective contraception during treatment and for one week after cessation of treatment.
 
 ## Use in Specific Populations > Pediatric Use
@@ -93,7 +93,7 @@ Plerixafor exposure, shown as AUC, in pediatric patients aged 12 to 18 years was
 
 ## Use in Specific Populations > Geriatric Use
 
-Of the total number of subjects in controlled clinical studies of plerixafor, 24% were 65 and over, while 0.8% were 75 and over. No overall differences in safety or effectiveness were observed between these subjects and younger subjects, and other reported clinical experience has not identified differences in responses between the elderly and younger patients, but greater sensitivity of some older individuals cannot be ruled out.Since plerixafor is mainly excreted by the kidney, no dose modifications are necessary in elderly individuals with normal renal function. In general, care should be taken in dose selection for elderly patients due to the greater frequency of decreased renal function with advanced age. Dosage adjustment in elderly patients with CLCR less than or equal to 50 mL/min is recommended [ and].
+Of the total number of subjects in controlled clinical studies of plerixafor, 24% were 65 and over, while 0.8% were 75 and over. No overall differences in safety or effectiveness were observed between these subjects and younger subjects, and other reported clinical experience has not identified differences in responses between the elderly and younger patients, but greater sensitivity of some older individuals cannot be ruled out. Since plerixafor is mainly excreted by the kidney, no dose modifications are necessary in elderly individuals with normal renal function. In general, care should be taken in dose selection for elderly patients due to the greater frequency of decreased renal function with advanced age. Dosage adjustment in elderly patients with CLCR less than or equal to 50 mL/min is recommended [ and].
 
 ## Overdosage
 

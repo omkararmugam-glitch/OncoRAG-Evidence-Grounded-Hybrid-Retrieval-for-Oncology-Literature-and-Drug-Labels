@@ -25,8 +25,6 @@ Age-specific risk estimates are available to help design screening strategies fo
 
 Of all women with breast cancer, 5% to 10% may have a germline pathogenic variant in the BRCA1 and BRCA2 genes. Specific BRCA1 and BRCA2 variants are more common in women of Jewish ancestry. In women with BRCA1 and BRCA2 pathogenic variants, the estimated lifetime risk of developing breast cancer is 40% to 85%. BRCA1 and BRCA2 carriers with a history of breast cancer have increased risk of contralateral disease that may be as high as 5% per year. Men with BRCA1 and BRCA2 pathogenic variants also have increased breast cancer risk.
 
-BRCA1 and BRCA2 pathogenic variants also increase risk of ovarian cancer and other primary cancers.
-
 ### Protective Factors
 
 The following protective factors and interventions reduce the risk of female breast cancer:
@@ -126,8 +124,8 @@ This cellular distinction leads to variation in imaging modality utility, pathol
 - Less usual patterns of metastatic spread, including, but not limited to, pleural, gastrointestinal, genitourinary, and peritoneal metastatic involvement.
 - Higher likelihood of estrogen-receptor expression.
 - Lower sensitivity of positron emission tomography (PET) imaging for detection of disease. Compared with ductal carcinoma, lobular carcinoma has a lower level of fluorine F 18-fludeoxyglucose (18F-FDG) uptake on PET and is detected at a significantly lower sensitivity.
-  - One series demonstrated a mean maximum standard uptake value of 18F-FDG in invasive lobular carcinoma (1.99 ± 1.72) that was significantly lower compared with invasive ductal carcinoma (3.91 ± 3.99) (P =.032).
-  - In another series, the relative risk of PET-computed tomography revealing unsuspected distant metastases in patients with stage III invasive ductal carcinoma was 1.98 times (95% confidence interval, 0.98–3.98) that of patients with stage III invasive lobular carcinoma (P =.049).
+  - One series demonstrated a mean maximum standard uptake value of 18F-FDG in invasive lobular carcinoma (1.99 ± 1.72) that was significantly lower compared with invasive ductal carcinoma (3.91 ± 3.99) (P = .032).
+  - In another series, the relative risk of PET-computed tomography revealing unsuspected distant metastases in patients with stage III invasive ductal carcinoma was 1.98 times (95% confidence interval, 0.98–3.98) that of patients with stage III invasive lobular carcinoma (P = .049).
 - More frequent diagnoses at later stages and a greater likelihood of lymph node involvement.
 
 The following tumor subtypes occur in the breast but are not considered typical breast cancers:
@@ -235,7 +233,7 @@ Sentinel lymph node (SLN) biopsy is the initial standard axillary staging proced
 Evidence (SLN biopsy):
 
 - ALMANAC, a randomized trial of 1,031 women compared SLN biopsy followed by ALND when the SLN was positive with ALND in all patients.(Level of evidence A3)
-  - Quality of life at 1 year (as assessed by the frequency of patients experiencing a clinically significant deterioration in the Trial Outcome Index of the Functional Assessment of Cancer Therapy-Breast scale) was superior in the SLN biopsy group (23% deteriorating in the SLN biopsy group vs. 35% in the ALND group; P =.001). Arm function was also better in the SLN group.
+  - Quality of life at 1 year (as assessed by the frequency of patients experiencing a clinically significant deterioration in the Trial Outcome Index of the Functional Assessment of Cancer Therapy-Breast scale) was superior in the SLN biopsy group (23% deteriorating in the SLN biopsy group vs. 35% in the ALND group; P = .001). Arm function was also better in the SLN group.
 - ...
 
 ### Breast Reconstruction
@@ -284,8 +282,8 @@ Evidence (timing of postoperative radiation therapy):
 - In a randomized trial, patients received one of the following regimens:(Level of evidence A1)The following results were observed:
   - Chemotherapy first (n = 122), consisting of cyclophosphamide, methotrexate, fluorouracil (5-FU), and prednisone plus doxorubicin repeated every 21 days for four cycles, followed by breast radiation.
   - Breast radiation first (n = 122), followed by the same chemotherapy.
-  - With a median follow-up of 5 years, OS was 73% for the radiation-first group and 81% for the chemotherapy-first group (P =.11).
-  - The 5-year crude rate of first recurrence by site was 5% in the radiation-first group and 14% in the chemotherapy-first group for local recurrence and 32% in the radiation-first group and 20% in the chemotherapy-first group for distant or regional recurrence or both. This difference in the pattern of recurrence was of borderline statistical significance (P =.07).
+  - With a median follow-up of 5 years, OS was 73% for the radiation-first group and 81% for the chemotherapy-first group (P = .11).
+  - The 5-year crude rate of first recurrence by site was 5% in the radiation-first group and 14% in the chemotherapy-first group for local recurrence and 32% in the radiation-first group and 20% in the chemotherapy-first group for distant or regional recurrence or both. This difference in the pattern of recurrence was of borderline statistical significance (P = .07).
 - ...
 
 ### Acute and Late Toxicities of Radiation Therapy
@@ -371,10 +369,10 @@ Evidence (cardiac toxic effects with pertuzumab and lapatinib):
 Tamoxifen
 
 - Long-term follow-up of the ATLAS trial (NCT00003016) included toxicity data. Compared with 5 years, 10 years of tamoxifen therapy increased the risk of the following:
-  - Pulmonary embolus: relative risk (RR), 1.87 (95% CI, 1.13–3.07; P =.01).
+  - Pulmonary embolus: relative risk (RR), 1.87 (95% CI, 1.13–3.07; P = .01).
   - Stroke: RR, 1.06 (95% CI, 0.83–1.36).
-  - Ischemic heart disease: RR, 0.76 (95% CI, 0.6–0.95; P =.02).
-  - Endometrial cancer: RR, 1.74 (95% CI, 1.30–2.34; P =.0002). Notably, the cumulative risk of endometrial cancer during years 5 to 14 from breast cancer diagnosis was 3.1% for women who received 10 years of tamoxifen versus 1.6% for women who received 5 years of tamoxifen. The mortality rate for years 5 to 14 was 12.2% for women who received 10 years of tamoxifen versus 15% for women who received 5 years of tamoxifen, for an absolute mortality reduction of 2.8%.
+  - Ischemic heart disease: RR, 0.76 (95% CI, 0.6–0.95; P = .02).
+  - Endometrial cancer: RR, 1.74 (95% CI, 1.30–2.34; P = .0002). Notably, the cumulative risk of endometrial cancer during years 5 to 14 from breast cancer diagnosis was 3.1% for women who received 10 years of tamoxifen versus 1.6% for women who received 5 years of tamoxifen. The mortality rate for years 5 to 14 was 12.2% for women who received 10 years of tamoxifen versus 15% for women who received 5 years of tamoxifen, for an absolute mortality reduction of 2.8%.
 
 Aromatase Inhibitors
 
@@ -405,7 +403,7 @@ Treatment options also depend on the site of recurrence, as follows:
 
 - Chest wall: Local chest wall recurrence after mastectomy is often a sign of widespread disease, but, in a subset of patients, it may be the only site of recurrence. For patients in this subset, surgery and/or radiation therapy may be curative. Patients with chest wall recurrences of less than 3 cm, axillary and internal mammary node recurrence (not supraclavicular, which has a poorer survival), and a greater-than-2-year disease-free interval before recurrence have the best chance for prolonged survival. The 5-year disease-free survival (DFS) rate in one series of such patients was 25%, with a 10-year rate of 15%. The locoregional control rate was 57% at 10 years. Systemic therapy should be considered in patients with locoregional recurrence.
 - Breast: In the Chemotherapy as Adjuvant for Locally Recurrent Breast Cancer (CALOR [NCT00074152]) trial, patients with a history of breast-conserving surgery or mastectomy with clear margins and complete excision of an isolated local recurrence of their breast cancer were randomly assigned to receive either chemotherapy of the physician's choice or no chemotherapy. The study was closed early because of poor accrual. The original sample size for a hazard ratio (HR) of 0.74 was 977 patients (347 DFS events) and was revised subsequently to 265 patients (HR, 0.6; 124 DFS events), with only 162 enrolled at the time of study closure.(Level of evidence B1)
-  - In ER-negative patients, the HR for DFS for chemotherapy versus no chemotherapy was 0.29 (95% confidence interval [CI], 0.13–0.67; 10-year DFS, 70% vs. 34%), whereas in ER-positive patients, the HR was 1.07 (95% CI, 0.57–2.00; 10-year DFS, 50% vs. 59%). The interaction between chemotherapy and ER status with respect to DFS was significant (P =.013).
+  - In ER-negative patients, the HR for DFS for chemotherapy versus no chemotherapy was 0.29 (95% confidence interval [CI], 0.13–0.67; 10-year DFS, 70% vs. 34%), whereas in ER-positive patients, the HR was 1.07 (95% CI, 0.57–2.00; 10-year DFS, 50% vs. 59%). The interaction between chemotherapy and ER status with respect to DFS was significant (P = .013).
   - This trial supports consideration of adjuvant chemotherapy after complete resection of isolated locoregional recurrence of breast cancer in patients with ER-negative tumors.
 
 All patients with recurrent breast cancer are considered candidates for ongoing clinical trials. For more information, see the Treatment of Metastatic Breast Cancer section.
@@ -514,12 +512,12 @@ Because breast-conserving surgery combined with breast radiation therapy is succ
 Evidence (breast-conserving surgery plus radiation therapy to the breast):
 
 - Of the 818 women enrolled in the NSABP-B-17 trial, 80% were diagnosed by mammography, and 70% of the patients' lesions were 1 cm or smaller. Results were reported at the 12-year actuarial follow-up interval.;(Level of evidence B1)
-  - The overall rate of in-breast tumor recurrence was reduced from 31.7% to 15.7% when radiation therapy was delivered (P <.005).
-  - Radiation therapy reduced the occurrence of invasive cancer from 16.8% to 7.7% (P =.001) and recurrent DCIS from 14.6% to 8.0% (P =.001).
+  - The overall rate of in-breast tumor recurrence was reduced from 31.7% to 15.7% when radiation therapy was delivered (P < .005).
+  - Radiation therapy reduced the occurrence of invasive cancer from 16.8% to 7.7% (P = .001) and recurrent DCIS from 14.6% to 8.0% (P = .001).
   - Nine pathological features were evaluated for their ability to predict for in-breast recurrence, but only comedo necrosis was a significant predictor for recurrence.
 - Similarly, of the 1,010 patients enrolled in the EORTC-10853 trial, mammography detected lesions in 71% of the women. Results were reported at a median follow-up of 10.5 years.(Level of evidence B1)In both studies, the effect of radiation therapy was consistent across all assessed risk factors.
-  - The overall rate of in-breast tumor recurrence was reduced from 26% to 15% (P <.001), with a similarly effective reduction of invasive recurrence rates (13% to 8%, P =.065) and noninvasive recurrence rates (14% to 7%, P =.001).
+  - The overall rate of in-breast tumor recurrence was reduced from 26% to 15% (P < .001), with a similarly effective reduction of invasive recurrence rates (13% to 8%, P = .065) and noninvasive recurrence rates (14% to 7%, P = .001).
   - In this analysis, parameters associated with an increased risk of in-breast recurrence included age 40 years or younger, palpable disease, intermediate or poorly differentiated DCIS, cribriform or solid growth pattern, and indeterminate margins. Elsewhere, margins of less than 1 mm have been associated with an unacceptable local recurrence rate, even with radiation therapy.
-- The benefit of administering radiation therapy has been confirmed in a systematic review of four randomized trials (hazard ratio [HR], 0.49; 95% confidence interval [CI], 0.41–0.58; P <.00001). In this study, the number needed to treat with radiation therapy was nine women to prevent one ipsilateral breast recurrence.
+- The benefit of administering radiation therapy has been confirmed in a systematic review of four randomized trials (hazard ratio [HR], 0.49; 95% confidence interval [CI], 0.41–0.58; P < .00001). In this study, the number needed to treat with radiation therapy was nine women to prevent one ipsilateral breast recurrence.
 - A large national clinical trial by the Radiation Therapy Oncology Group (RTOG-9804 [NCT00003857]) comparing breast-conserving surgery and tamoxifen with or without radiation therapy was closed because of poor accrual (636 of planned 1,790 patients accrued). Patients with good-risk DCIS (defined as mammographically detected low- or intermediate-grade DCIS, measuring <2.5 cm with margins of ≥3 mm) were enrolled.
 - ...

@@ -99,13 +99,13 @@ It is not known whether this drug is excreted in human milk. Because many drugs 
 
 Although appropriate studies with daunorubicin hydrochloride have not been performed in the pediatric population, cardiotoxicity may be more frequent and occur at lower cumulative doses in children.
 
-See,, section and, section.
+See, section and, section.
 
 ## Use in Specific Populations > Geriatric Use
 
 Although appropriate studies with daunorubicin hydrochloride have not been performed in the geriatric population, cardiotoxicity may be more frequent in the elderly. Caution should also be used in patients who have inadequate bone marrow reserves due to old age. In addition, elderly patients are more likely to have age-related renal function impairment, which may require reduction of dosage in patients receiving daunorubicin hydrochloride.
 
-See,, section.
+See, section.
 
 ## Description
 

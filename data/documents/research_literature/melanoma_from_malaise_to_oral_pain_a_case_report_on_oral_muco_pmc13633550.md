@@ -20,7 +20,7 @@ Keywords: liver metastasis, oral cancer oral mucosal melanoma, oral melanoma
 
 ## Introduction
 
-Oral melanoma is a rare form of melanoma, accounting for 0.2%–0.8% of all melanomas  and 1%–2% of all oral malignancies. Unlike cutaneous melanoma, it often lacks early visible signs and can mimic benign pigmented lesions or other intraoral conditions, making timely diagnosis particularly challenging. The 5-year survival rate remains low, ranging from 15% to 38%, largely due to delayed detection and early metastasis.
+Oral melanoma is a rare form of melanoma, accounting for 0.2%–0.8% of all melanomas and 1%–2% of all oral malignancies. Unlike cutaneous melanoma, it often lacks early visible signs and can mimic benign pigmented lesions or other intraoral conditions, making timely diagnosis particularly challenging. The 5-year survival rate remains low, ranging from 15% to 38%, largely due to delayed detection and early metastasis.
 
 Oral mucosal melanoma (OMM) most commonly affects older men, with a mean age of approximately 60 years, although cases have been reported across a wide age range, including adolescents and the elderly. Oral melanoma is more common in non-Hispanic White individuals.
 
@@ -58,7 +58,7 @@ The chronology of the patient′s presentation, diagnostic workup, treatment, di
 
 Melanoma is a malignant neoplasm arising from melanocytes, most commonly affecting sun-exposed areas of the skin. However, melanocytes are also present in mucosal tissues, including the oral cavity.
 
-Non-Hispanic White individuals have the highest absolute incidence rates of oral melanoma, primarily due to their higher overall melanoma rates. However, Asian/Pacific Islander, Black, and Hispanic populations have a higher proportion of mucosal melanomas—including oral melanoma—relative to their total melanoma cases. A study by Altieri et al.  reported that mucosal melanomas constitute approximately 15% of all melanomas in Asian/Pacific Islanders, 9% in non-Hispanic Blacks, and 4% in Hispanics, compared to only about 1% in non-Hispanic Whites.
+Non-Hispanic White individuals have the highest absolute incidence rates of oral melanoma, primarily due to their higher overall melanoma rates. However, Asian/Pacific Islander, Black, and Hispanic populations have a higher proportion of mucosal melanomas—including oral melanoma—relative to their total melanoma cases. A study by Altieri et al. reported that mucosal melanomas constitute approximately 15% of all melanomas in Asian/Pacific Islanders, 9% in non-Hispanic Blacks, and 4% in Hispanics, compared to only about 1% in non-Hispanic Whites.
 
 Importantly, increased melanin levels—which offer protection against UV radiation—do not influence the risk of developing oral melanoma. This is because oral melanoma arises in mucosal tissues that are not exposed to UV light. Although benign intraoral melanocytic proliferations (nevi) do occur and may serve as precursors in rare cases, the progression from nevus to melanoma in the oral cavity remains poorly understood. Currently, most oral melanomas are believed to arise de novo, without an identifiable precursor lesion. In rare instances, malignant transformation involves the clonal expansion of melanocytes—either within an existing nevus or among isolated basal layer melanocytes—that acquire a selective growth advantage and begin uncontrolled proliferation. The etiology of oral melanoma remains largely unknown, and the mechanisms underlying malignant transformation in mucosal melanocytes continue to be an area of active research.
 
@@ -74,7 +74,7 @@ Immunohistochemical diagnosis of OMM can be challenging, as no single marker rel
 
 Due to the rarity and heterogeneity of OMM, there is no standardized treatment protocol. Surgical excision is the mainstay for localized disease. However, advanced and metastatic cases require systemic therapy. Immune checkpoint inhibitors have shown promise in prolonging survival in patients with metastatic melanoma. Despite receiving combination immunotherapy, our patient experienced disease progression, prompting a transition to investigational therapy on a clinical trial and then palliative-focused care.
 
-Prognosis for oral melanoma remains poor, with reported 5-year survival rates ranging from 15% to 38%. In their 35-case series, Lourenço et al.  similarly reported that most patients presented with advanced-stage disease, contributing to unfavorable clinical outcomes. This is primarily due to its aggressive nature and early hematogenous and lymphatic spread to the lungs, liver, and regional lymph nodes. In this case, the patient′s disease was already advanced at initial presentation, with widespread metastases to the liver, lungs, spleen, and retroperitoneum, and later spread to the brain.
+Prognosis for oral melanoma remains poor, with reported 5-year survival rates ranging from 15% to 38%. In their 35-case series, Lourenço et al. similarly reported that most patients presented with advanced-stage disease, contributing to unfavorable clinical outcomes. This is primarily due to its aggressive nature and early hematogenous and lymphatic spread to the lungs, liver, and regional lymph nodes. In this case, the patient′s disease was already advanced at initial presentation, with widespread metastases to the liver, lungs, spleen, and retroperitoneum, and later spread to the brain.
 
 ## Conclusions
 
@@ -84,15 +84,4 @@ This case illustrates the impact of irregular dental checkups and patient′s la
 
 ## Body
 
-Ramachandran, Maya, 
-
-Chang, Joy, 
-
-Shukla, Pratibha, 
-
-Weiss, Sarah A., 
-
-Fatahzadeh, Mahnaz, 
-From Malaise to Oral Pain: A Case Report on Oral Mucosal Melanoma, 
-Case Reports in Dentistry, 2026, 4381566, 7 pages, 2026. 
-10.1155/crid/4381566
+Ramachandran, Maya, Chang, Joy, Shukla, Pratibha, Weiss, Sarah A., Fatahzadeh, Mahnaz, From Malaise to Oral Pain: A Case Report on Oral Mucosal Melanoma, Case Reports in Dentistry, 2026, 4381566, 7 pages, 2026. 10.1155/crid/4381566

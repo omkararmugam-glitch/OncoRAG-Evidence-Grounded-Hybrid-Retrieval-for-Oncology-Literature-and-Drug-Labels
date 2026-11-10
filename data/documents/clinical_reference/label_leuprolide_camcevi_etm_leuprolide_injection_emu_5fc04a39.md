@@ -150,5 +150,5 @@ Urogenital Disorders
 Advise patients that CAMCEVI ETM may cause impotence.
 Infertility
 Inform patients that CAMCEVI ETM may cause infertility.
-Manufactured for:Foresee Pharmaceuticals Co., Ltd.Taipei City 115, Taiwan (R.O.C.)
-By:Fareva PauFareva Pau, Avenue du Bearn, IDRON, 64320, France
+Manufactured for: Foresee Pharmaceuticals Co., Ltd. Taipei City 115, Taiwan (R.O.C.)
+By: Fareva Pau Fareva Pau, Avenue du Bearn, IDRON, 64320, France

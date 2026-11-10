@@ -253,7 +253,7 @@ In a randomized controlled trial, the combination of ipilimumab and nivolumab pr
 Evidence (ipilimumab plus nivolumab):
 
 - A randomized controlled trial compared the combination of ipilimumab and nivolumab with sunitinib. Nivolumab (3 mg/kg) and ipilimumab (1 mg/kg) were given every 3 weeks for four doses, followed by maintenance nivolumab (3 mg/kg) every 2 weeks. Sunitinib was given at a dose of 50 mg once daily for the first 4 weeks of a repeating 6-week cycle (i.e., each cycle consisted of 4 weeks taking the drug, followed by a 2-week break). Treatment continued until disease progression unless adverse events or withdrawal of consent led to discontinuation. The coprimary end points were OS, progression-free survival (PFS), and objective response rate in patients with intermediate- or poor-risk disease. Of note, because there were three primary end points, the overall alpha level of 0.05 was divided among the three end points. This meant that the P-value cutoffs for significance were 0.001 for response rate, 0.009 for PFS, and 0.04 for OS. The trial enrolled 1,096 patients, 847 of whom had intermediate- or poor-risk disease.
-  - With a median follow-up of 25.2 months for intermediate- and poor-risk patients, the 18-month OS rate was 75% in the ipilimumab-plus-nivolumab arm, compared with 60% in the sunitinib arm. Among patients with intermediate- and poor-risk disease, the hazard ratio (HR)death was 0.63 (99.8% confidence interval [CI], 0.44–0.89; P <.001).
+  - With a median follow-up of 25.2 months for intermediate- and poor-risk patients, the 18-month OS rate was 75% in the ipilimumab-plus-nivolumab arm, compared with 60% in the sunitinib arm. Among patients with intermediate- and poor-risk disease, the hazard ratio (HR)death was 0.63 (99.8% confidence interval [CI], 0.44–0.89; P < .001).
   - There was no statistically significant difference in PFS. Median PFS among patients with intermediate- and poor-risk disease was 11.6 months with ipilimumab plus nivolumab, compared with 8.4 months with sunitinib (HR, 0.82; 99.1% CI, 0.64–1.05).
 - ...
 
@@ -266,7 +266,7 @@ Evidence (nivolumab):
 - A phase II trial showed promising results and no dose response with nivolumab, which was given every 3 weeks at a dose of 0.3 mg/kg, 2 mg/kg, or 10 mg/kg.
   - The median survival was 25.5 months with a dose of 2 mg/kg given every 3 weeks and 24.7 months with a dose of 10 mg/kg given every 3 weeks.
 - A randomized controlled trial compared nivolumab at a dose of 3 mg/kg every 2 weeks with everolimus at a dose of 10 mg daily. The trial randomly assigned 821 patients with metastatic renal cell cancer and a clear cell component who had previously received one or two antiangiogenic regimens. It is not clear whether the dose of 3 mg/kg every 2 weeks used in the phase III trial offers any advantage over the dose of 2 mg/kg every 3 weeks used in the phase II trial. However, the latter dose offers substantial cost savings.
-  - The objective response rate was 25% with nivolumab, compared with 5% with everolimus (P <.001).
+  - The objective response rate was 25% with nivolumab, compared with 5% with everolimus (P < .001).
   - The median duration of treatment was 5.5 months with nivolumab, compared with 3.7 months with everolimus, and there was no significant difference in PFS (median PFS, 4.6 months with nivolumab vs. 4.4 months with everolimus).
   - However, OS was significantly longer with nivolumab (median OS, 25.0 months vs. 19.6 months; HR, 0.73; 98.5% CI, 0.57–0.93).
 
@@ -287,9 +287,9 @@ After immune checkpoint inhibitors and antiangiogenic targeted therapies were fo
 Evidence (pembrolizumab plus axitinib):
 
 - An open-label, phase III, randomized controlled trial (NCT02853331) compared sunitinib with the combination of pembrolizumab and axitinib. The study enrolled 861 patients who had received no previous systemic therapy for metastatic disease.
-  - With median follow-up of 12.8 months, the 1-year OS rate was 90% in the pembrolizumab-plus-axitinib arm, compared with 78% in the sunitinib arm (HR, 0.53; 95% CI, 0.38–0.74; P <.0001).(Level of evidence A1)
+  - With median follow-up of 12.8 months, the 1-year OS rate was 90% in the pembrolizumab-plus-axitinib arm, compared with 78% in the sunitinib arm (HR, 0.53; 95% CI, 0.38–0.74; P < .0001).(Level of evidence A1)
   - Median PFS was also prolonged for patients who received the combination therapy (15.1 months vs. 11.1 months; HR, 0.69; 95% CI, 0.57–0.84).
-  - The objective response rate was 59.3% for patients who received combination therapy, compared with 35.7% for patients who received sunitinib (P <.001).
+  - The objective response rate was 59.3% for patients who received combination therapy, compared with 35.7% for patients who received sunitinib (P < .001).
   - Grade 3 or higher adverse event rates were similar: 75.8% of the patients in the pembrolizumab-plus-axitinib arm, compared with 70.6% of the patients in the sunitinib arm.
 
 **Pembrolizumab plus lenvatinib.**
@@ -297,9 +297,9 @@ Evidence (pembrolizumab plus axitinib):
 Evidence (pembrolizumab plus lenvatinib):
 
 - An open-label, phase III, randomized controlled trial (NCT02811861) compared sunitinib with either lenvatinib plus pembrolizumab or lenvatinib plus everolimus. The study enrolled 1,609 patients who had received no previous systemic therapy for metastatic disease.
-  - With a median follow-up of 26.6 months, the 2-year OS rate was 79.2% in the pembrolizumab-plus-lenvatinib arm, compared with 70.4% in the sunitinib arm (HR, 0.66; 95% CI, 0.49–0.88; P =.005).(Level of evidence A1) There was no difference in OS between the sunitinib and lenvatinib-plus-everolimus arms.
-  - The median PFS was also longer with pembrolizumab plus lenvatinib than with sunitinib (23.9 months vs. 9.2 months; HR, 0.39; 95% CI, 0.32–0.49; P <.001). The PFS was also longer in the lenvatinib-plus-everolimus arm (14.7 months), compared with the sunitinib arm (HR, 0.65; 95% CI, 0.53–0.80; P <.001).
-  - The objective response rate was 71.0% with pembrolizumab-plus-lenvatinib therapy, compared with 36.1% with sunitinib (P <.001). Complete responses were reported in 16.1% of patients in the pembrolizumab-plus-lenvatinib arm, 4.2% of patients in the sunitinib arm, and 9.8% of patients in the lenvatinib-plus-everolimus arm.
+  - With a median follow-up of 26.6 months, the 2-year OS rate was 79.2% in the pembrolizumab-plus-lenvatinib arm, compared with 70.4% in the sunitinib arm (HR, 0.66; 95% CI, 0.49–0.88; P = .005).(Level of evidence A1) There was no difference in OS between the sunitinib and lenvatinib-plus-everolimus arms.
+  - The median PFS was also longer with pembrolizumab plus lenvatinib than with sunitinib (23.9 months vs. 9.2 months; HR, 0.39; 95% CI, 0.32–0.49; P < .001). The PFS was also longer in the lenvatinib-plus-everolimus arm (14.7 months), compared with the sunitinib arm (HR, 0.65; 95% CI, 0.53–0.80; P < .001).
+  - The objective response rate was 71.0% with pembrolizumab-plus-lenvatinib therapy, compared with 36.1% with sunitinib (P < .001). Complete responses were reported in 16.1% of patients in the pembrolizumab-plus-lenvatinib arm, 4.2% of patients in the sunitinib arm, and 9.8% of patients in the lenvatinib-plus-everolimus arm.
   - Grade 3 or higher adverse event rates were more common in the lenvatinib arms: 82.4% of the patients in the pembrolizumab-plus-lenvatinib arm and 83.1% of patients in the lenvatinib-plus-everolimus arm, compared with 71.8% of patients in the sunitinib arm. Treatment was discontinued in 37.2% of patients in the pembrolizumab-plus-lenvatinib arm, compared with 14.4% of patients in the sunitinib arm. Hypertension (27.6%), diarrhea (9.7%), and weight loss (8.0%) were the most common high-grade toxicities in the pembrolizumab-plus-lenvatinib arm.
   - Health-related quality of life (HRQOL) was assessed using multiple measures. The results showed that patients who received pembrolizumab and lenvatinib had similar or less deterioration of their HRQOL and disease-related symptom scores over time when compared with patients who received sunitinib.(Level of evidence B2)
 
@@ -309,8 +309,8 @@ Evidence (nivolumab plus cabozantinib):
 
 - An open-label, phase III, randomized controlled trial (NCT03141177) compared sunitinib with nivolumab plus cabozantinib. The study enrolled 651 patients who had received no previous systemic therapy for metastatic disease.
   - With a median follow-up of 32.9 months, the OS was 37.7 months in the nivolumab-plus-cabozantinib arm, compared with 34.3 months in the sunitinib arm (HR, 0.70; 95% CI, 0.55–0.90).(Level of evidence A1)
-  - The median PFS was also longer in the nivolumab-plus-cabozantinib arm than in the sunitinib arm (16.6 months vs. 8.3 months; HR, 0.51; 95% CI, 0.41–0.64; P <.001).
-  - The objective response rate was 55.7% for patients who received combination therapy, compared with 27.1% for patients who received sunitinib (P <.001).
+  - The median PFS was also longer in the nivolumab-plus-cabozantinib arm than in the sunitinib arm (16.6 months vs. 8.3 months; HR, 0.51; 95% CI, 0.41–0.64; P < .001).
+  - The objective response rate was 55.7% for patients who received combination therapy, compared with 27.1% for patients who received sunitinib (P < .001).
   - Grade 3 or higher adverse event rates were reported in 65% of patients who received nivolumab plus cabozantinib, compared with 54% of those who received sunitinib. High-grade treatment-related serious adverse events were reported in 22% of patients in the combination therapy arm and 10% of patients in the sunitinib arm. At least one of the trial drugs was discontinued in 19.7% of those assigned to combination therapy, compared with 16.9% of those assigned to sunitinib. The most common high-grade toxicities with combination therapy were hypertension (12.5%), hyponatremia (9.4%), diarrhea (6.9%), elevated lipase (6.2%), and hypophosphatemia (5.9%).
 
 **Avelumab plus axitinib.**
@@ -332,7 +332,7 @@ In the era before targeted antiangiogenic therapies and immune checkpoint inhibi
 
 The CARMENA trial (NCT00930033) evaluated the effectiveness of cytoreductive nephrectomy before targeted therapy. The study reported no benefit for patients who underwent cytoreductive nephrectomy before receiving treatment with sunitinib, an oral antiangiogenic tyrosine kinase inhibitor. This study enrolled only patients with intermediate- (57%) and poor-risk (43%) disease, whereas a previous retrospective study found that cytoreductive nephrectomy only benefited good- and intermediate-risk patients in the sunitinib era. Similarly, the positive trials in the interferon era were restricted to patients who were asymptomatic or minimally symptomatic, with a performance status rating of 0 or 1, according to the ECOG rating scale; these patients were also considered candidates for postoperative immunotherapy.
 
-A multicenter analysis of 351 patients with metastatic renal cell carcinoma was conducted to assess the impact of cytoreductive nephrectomy. The study evaluated patients who received systemic therapy and compared outcomes of those who underwent cytoreductive nephrectomy with those who did not. The median OS was 38.1 months for patients who underwent nephrectomy compared with 16.4 months for those treated with systemic therapy alone (P =.03). However, the survival benefit was limited to patients with an ECOG performance status rating of 0 to 1 and good- or intermediate-risk disease. Interpretation of the study is limited by selection bias because patients were not randomly assigned to the nephrectomy group. Whether there is a benefit from cytoreductive nephrectomy for patients who are not subsequently treated with systemic therapy has not been tested.
+A multicenter analysis of 351 patients with metastatic renal cell carcinoma was conducted to assess the impact of cytoreductive nephrectomy. The study evaluated patients who received systemic therapy and compared outcomes of those who underwent cytoreductive nephrectomy with those who did not. The median OS was 38.1 months for patients who underwent nephrectomy compared with 16.4 months for those treated with systemic therapy alone (P = .03). However, the survival benefit was limited to patients with an ECOG performance status rating of 0 to 1 and good- or intermediate-risk disease. Interpretation of the study is limited by selection bias because patients were not randomly assigned to the nephrectomy group. Whether there is a benefit from cytoreductive nephrectomy for patients who are not subsequently treated with systemic therapy has not been tested.
 
 Randomized controlled trials of cytoreductive nephrectomy:
 
@@ -345,9 +345,9 @@ Randomized controlled trials of interferon with or without preceding cytoreducti
 Two randomized studies demonstrated an OS benefit in selected patients who underwent initial cytoreductive nephrectomy before the administration of interferon alfa.
 
 - In the larger study, 246 patients were randomly assigned to either undergo a nephrectomy followed by interferon alfa or receive interferon alfa alone.
-  - The median OS was 11.1 months when the primary tumor was removed first (95% CI, 9.2–16.5), compared with 8.1 months in the control arm (95% CI, 5.4–9.5; P =.05).
+  - The median OS was 11.1 months when the primary tumor was removed first (95% CI, 9.2–16.5), compared with 8.1 months in the control arm (95% CI, 5.4–9.5; P = .05).
 - In the smaller study, 85 patients with identical eligibility criteria were randomly assigned to treatment as in the larger study.
-  - Patients who underwent nephrectomy before receiving interferon alfa had a median OS of 17 months compared with an OS of 7 months in patients who received interferon alfa alone (HR, 0.54; 95% CI, 0.31–0.94; P =.03).(Level of evidence A1)
+  - Patients who underwent nephrectomy before receiving interferon alfa had a median OS of 17 months compared with an OS of 7 months in patients who received interferon alfa alone (HR, 0.54; 95% CI, 0.31–0.94; P = .03).(Level of evidence A1)
 
 **Resection of oligometastatic disease.**
 
@@ -395,7 +395,7 @@ Evidence (temsirolimus):
 
 - A phase III randomized controlled trial enrolled intermediate- and poor-risk patients with a variety of subtypes of renal cell carcinoma. The trial was not restricted to clear cell kidney cancer.
   - Temsirolimus was shown to result in prolonged OS compared with interferon alfa.
-  - The HRdeath was 0.73 (95% CI, 0.58–0.92; P =.008), making temsirolimus the only therapy for renal cell carcinoma to clearly show results in longer OS than did interferon alfa using conventional statistical analysis.
+  - The HRdeath was 0.73 (95% CI, 0.58–0.92; P = .008), making temsirolimus the only therapy for renal cell carcinoma to clearly show results in longer OS than did interferon alfa using conventional statistical analysis.
 
 **Everolimus.**
 
@@ -414,7 +414,7 @@ Evidence (everolimus):
 Belzutifan is an HIF-2alpha inhibitor used to treat advanced clear cell renal cell carcinoma in patients with disease progression after one to three prior lines of systemic therapy, including immune checkpoint inhibitors and VEGF-targeted treatments.
 
 - The open-label phase III LITESPARK-005 trial (NCT04195750) compared belzutifan with everolimus in patients with advanced clear cell renal cell carcinoma who experienced disease progression after one to three lines of prior systemic therapies, including immune checkpoint inhibitors and VEGF-targeted treatments. The co-primary end points of the study were PFS, as assessed by Response Evaluation Criteria in Solid Tumors (RECIST) version 1.1 via blinded independent central review, and OS.The FDA approved belzutifan for the treatment of advanced renal cell carcinoma in the second-line and beyond based on the PFS benefit observed in the trial. However, the trial did not meet the co-primary end point of OS. Also, the cost of belzutifan is $31,000 per month for uninsured patients, while everolimus, a generic drug, costs approximately $450 per month (in 2024 dollars).
-  - The trial demonstrated a significant improvement in PFS with belzutifan compared with everolimus (HR, 0.75; 95% CI, 0.63–0.90; P =.0016). Objective response rates were also 19.2% higher in the belzutifan arm (95% CI, 14.8%–24.0%). However, OS did not improve significantly (HR, 0.88; 95% CI, 0.73–1.07; P =.20), indicating no clinically meaningful survival difference. The lack of OS benefit raises concerns about the clinical meaningfulness of the PFS improvement.(Level of evidence B1)
+  - The trial demonstrated a significant improvement in PFS with belzutifan compared with everolimus (HR, 0.75; 95% CI, 0.63–0.90; P = .0016). Objective response rates were also 19.2% higher in the belzutifan arm (95% CI, 14.8%–24.0%). However, OS did not improve significantly (HR, 0.88; 95% CI, 0.73–1.07; P = .20), indicating no clinically meaningful survival difference. The lack of OS benefit raises concerns about the clinical meaningfulness of the PFS improvement.(Level of evidence B1)
   - Grade 3 or higher adverse events of any cause occurred in 61.8% of patients in the belzutifan group (grade 5 severity occurred in 3.5% of patients) and in 62.5% of patients in the everolimus group (grade 5 severity occurred in 5.3% of patients). Adverse events led to treatment discontinuation in 5.9% of patients in the belzutifan group and 14.7% of patients in the everolimus group.
 
 ### Combined Therapy With Multitargeted TKIs and mTOR Inhibitors
@@ -427,8 +427,8 @@ Evidence (lenvatinib plus everolimus):
 
 - The combination of lenvatinib plus everolimus was compared with each medication as a single agent in a randomized, controlled phase II study of 153 subjects with advanced-stage renal cell carcinoma who had received previous antiangiogenic therapy. The primary end point was PFS.
   - Median PFS was significantly longer in the combination arm (14.6 months) than in the everolimus arm (5.5 months) (HR, 0.40; 95% CI, 0.24–0.68).(Level of evidence B1)
-  - Median PFS was 7.4 months for lenvatinib, which was not significantly shorter than in the combination arm (HR, 0.66; 0.39–1.10), but was significantly longer than in the everolimus arm (HR, 0.61; 95% CI, 0.38–0.98; P =.048).
-  - There was no significant difference in OS at the time of data cutoff. A later, post hoc analysis of OS with longer follow-up did show longer survival in the combination arm compared with the everolimus-alone arm (25.5 months [95% CI, 16.4 to not evaluable] vs. 15.4 months [95% CI, 11.8–19.6]; HR, 0.51; 95% CI, 0.30–0.88; P =.024).
+  - Median PFS was 7.4 months for lenvatinib, which was not significantly shorter than in the combination arm (HR, 0.66; 0.39–1.10), but was significantly longer than in the everolimus arm (HR, 0.61; 95% CI, 0.38–0.98; P = .048).
+  - There was no significant difference in OS at the time of data cutoff. A later, post hoc analysis of OS with longer follow-up did show longer survival in the combination arm compared with the everolimus-alone arm (25.5 months [95% CI, 16.4 to not evaluable] vs. 15.4 months [95% CI, 11.8–19.6]; HR, 0.51; 95% CI, 0.30–0.88; P = .024).
   - Median OS in the lenvatinib-alone arm was 19.1 months and did not differ significantly from the other two arms.
   - All patients experienced adverse events and almost all of these were judged to be related to treatment. Seventy-one percent of patients had adverse events that were grade 3 or higher. The most common toxicities in the combination arm were diarrhea, hypertension, fatigue, loss of appetite, vomiting, and cough. One patient in the combination arm died of a cerebral hemorrhage that was thought to be related to treatment.
 

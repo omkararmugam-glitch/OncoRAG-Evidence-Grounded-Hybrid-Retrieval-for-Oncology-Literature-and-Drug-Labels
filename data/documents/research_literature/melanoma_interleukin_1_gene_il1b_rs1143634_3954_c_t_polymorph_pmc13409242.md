@@ -27,7 +27,7 @@ IL-1β activity is complex and finely modulated. Upon binding to the type 1 IL-1
 
 Increasing evidence indicates that genetic polymorphisms in IL-1 family genes influence susceptibility to inflammatory and infectious diseases and cancer. In this context, a previous Italian study has shown that a variable number of tandem repeats (VNTR) polymorphism in IL1RN is associated with cutaneous melanoma risk.
 
-The human IL1B gene is located on chromosome 2 (2q13-2q21). Several studies and meta-analyses  have investigated the role of the IL1B rs1143634 polymorphism (previously referred to as +3954, +3953 or TaqI polymorphism), located in exon 5, in relation to various diseases and multiple cancers, particularly gastric cancer, breast cancer, multiple myeloma, intrahepatic cholangiocarcinoma, and lung cancer. However, its role across different tumor types remains incompletely defined, and further studies in cancers of different tissue origins are warranted.
+The human IL1B gene is located on chromosome 2 (2q13-2q21). Several studies and meta-analyses have investigated the role of the IL1B rs1143634 polymorphism (previously referred to as +3954, +3953 or TaqI polymorphism), located in exon 5, in relation to various diseases and multiple cancers, particularly gastric cancer, breast cancer, multiple myeloma, intrahepatic cholangiocarcinoma, and lung cancer. However, its role across different tumor types remains incompletely defined, and further studies in cancers of different tissue origins are warranted.
 
 Currently, understanding the contribution of IL-1 family polymorphisms to cancer poses an important challenge, particularly in melanoma research.
 
