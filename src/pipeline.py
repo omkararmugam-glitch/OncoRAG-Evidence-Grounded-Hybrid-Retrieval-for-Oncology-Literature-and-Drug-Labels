@@ -18,6 +18,12 @@ from __future__ import annotations
 import time
 from dataclasses import dataclass, field
 
+from .answer_verifier import (
+    WITHHELD_NOTICE,
+    VerificationReport,
+    regeneration_note,
+    verify_answer,
+)
 from .citations import CitationReport, verify_citations
 from .config import CONFIG, Config
 from .context_builder import BuiltContext, build_context
@@ -139,6 +145,16 @@ class RAGAnswer:
     # rather than assumed, like disclaimers_added.
     factor_combination_blocks: dict[int, list[str]] = field(default_factory=dict)
     factor_check: dict | None = None
+    # What the post-generation verifier found, and what was done about it.
+    # `outcome` is one of not_run / passed / regenerated / withheld. Recorded
+    # rather than acted on silently, for the same reason `disclaimers_added`
+    # is: a guarantee added in code destroys the evidence for needing it
+    # unless the evidence is kept.
+    verification: dict | None = None
+    verification_outcome: str = "not_run"
+    # The draft that failed verification, kept and not shown. Deleting it
+    # would destroy the only record of what the model actually produced.
+    withheld_answer: str = ""
     timings: dict[str, float] = field(default_factory=dict)
 
     @property
@@ -499,6 +515,17 @@ class RAGPipeline:
                 citations.invalid_numbers, len(context.blocks),
             )
 
+
+        # ---- 6. Verify the answer against the blocks it cites ------------
+        # Part 4's failure policy: regenerate once with the unsupported
+        # claims fed back, and withhold the prose rather than show something
+        # that could not be verified. Sentences are never edited or removed.
+        answer_text, verification, outcome, withheld = self._verify_answer(
+            question, answer_text, context, system_prompt, user_prompt, timings,
+        )
+        if outcome == "withheld":
+            citations = None
+
         return RAGAnswer(
             question=question,
             answer=answer_text,
@@ -507,11 +534,15 @@ class RAGPipeline:
             citations=citations,
             provider=response.provider,
             model=response.model,
-            generated=True,
+            generated=outcome != "withheld",
+            error=(WITHHELD_NOTICE if outcome == "withheld" else None),
             sections_included=sections_included,
             tier_scores=dict(selection.tier_scores) if selection else {},
             rejected_tiers=dict(selection.rejected_tiers) if selection else {},
             disclaimers_added=added,
+            verification=verification.summary(),
+            verification_outcome=outcome,
+            withheld_answer=withheld,
             timings=timings,
         )
 
@@ -770,6 +801,17 @@ class RAGPipeline:
                     factor_check, sorted(several), question[:80],
                 )
 
+
+        # ---- 6. Verify the answer against the blocks it cites ------------
+        # Part 4's failure policy: regenerate once with the unsupported
+        # claims fed back, and withhold the prose rather than show something
+        # that could not be verified. Sentences are never edited or removed.
+        answer_text, verification, outcome, withheld = self._verify_answer(
+            question, answer_text, context, system_prompt, user_prompt, timings,
+        )
+        if outcome == "withheld":
+            citations = None
+
         return RAGAnswer(
             question=question,
             answer=answer_text,
@@ -780,7 +822,11 @@ class RAGPipeline:
             citations=citations,
             provider=response.provider,
             model=response.model,
-            generated=True,
+            generated=outcome != "withheld",
+            error=(WITHHELD_NOTICE if outcome == "withheld" else None),
+            verification=verification.summary(),
+            verification_outcome=outcome,
+            withheld_answer=withheld,
             sections_included=sections_included,
             tier_scores=dict(merged.tier_scores),
             rejected_tiers=dict(merged.rejected_tiers),
@@ -792,6 +838,81 @@ class RAGPipeline:
         )
 
     # --------------------------------------------------------- safety lines
+    def _verify_answer(
+        self,
+        question: str,
+        answer_text: str,
+        context,
+        system_prompt: str,
+        user_prompt: str,
+        timings: dict[str, float],
+    ) -> tuple[str, VerificationReport, str, str]:
+        """Part 4's failure policy. Returns (text, report, outcome, withheld).
+
+        The three outcomes are distinguishable on purpose. `passed` means the
+        first draft was verifiable; `regenerated` means it was not and the
+        second was; `withheld` means neither was, and the prose is not being
+        shown. A single "verified: true/false" would hide the middle case,
+        which is the one that says most about the prompt.
+        """
+        if not CONFIG.verify_answers:
+            return answer_text, VerificationReport(), "not_run", ""
+
+        started = time.perf_counter()
+        report = verify_answer(
+            answer_text, context.blocks, question=question,
+            support_floor=CONFIG.verify_support_floor,
+        )
+        if report.passed:
+            timings["verification_ms"] = (time.perf_counter() - started) * 1000.0
+            return answer_text, report, "passed", ""
+
+        logger.warning(
+            "VERIFIER: %d blocking finding(s) on first draft for %r: %s",
+            len(report.blocking), question[:70],
+            ", ".join(sorted({f.check for f in report.blocking})),
+        )
+
+        if CONFIG.verify_regenerate_once:
+            # ONCE. Feeding the specific tokens back, because "be more
+            # careful" is not actionable and makes a model drop content
+            # rather than ground it.
+            retry_prompt = user_prompt + "\n\n" + regeneration_note(report)
+            retry = self.provider.generate(system_prompt, retry_prompt)
+            if retry.ok and retry.text:
+                second_text, _ = self._ensure_disclaimers(
+                    retry.text, list(context_tiers(context))
+                )
+                second = verify_answer(
+                    second_text, context.blocks, question=question,
+                    support_floor=CONFIG.verify_support_floor,
+                )
+                timings["verification_ms"] = (
+                    time.perf_counter() - started) * 1000.0
+                if second.passed:
+                    logger.info("VERIFIER: second draft verified for %r",
+                                question[:70])
+                    return second_text, second, "regenerated", ""
+                report = second
+                answer_text = second_text
+            else:
+                logger.warning("VERIFIER: regeneration failed (%s); keeping "
+                               "the first draft for the withholding decision",
+                               retry.error)
+
+        timings["verification_ms"] = (time.perf_counter() - started) * 1000.0
+        if not CONFIG.verify_withhold_on_failure:
+            # Measurement mode: the caller wants the unverified draft AND the
+            # report, which is the only way to count how often the model
+            # hallucinates rather than how often it is caught.
+            return answer_text, report, "failed_not_withheld", ""
+
+        logger.warning(
+            "VERIFIER: withholding generated prose for %r (%d blocking)",
+            question[:70], len(report.blocking),
+        )
+        return "", report, "withheld", answer_text
+
     @staticmethod
     def _ensure_disclaimers(text: str, tiers: list[str]) -> tuple[str, list[str]]:
         """Append any required closing line the model left out.

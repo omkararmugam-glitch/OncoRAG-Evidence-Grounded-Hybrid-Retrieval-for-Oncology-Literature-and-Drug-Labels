@@ -160,7 +160,11 @@ def _finditer_contexts(pattern: re.Pattern[str], text: str, limit: int = 6):
 # --------------------------------------------------------------------------
 # Shape classification for a token the source does not contain
 # --------------------------------------------------------------------------
-def classify_unknown(token: str, raw_vocabulary: set[str]) -> tuple[str, str]:
+def classify_unknown(
+    token: str,
+    raw_vocabulary: set[str],
+    squashed_tokens: frozenset[str] | set[str] = frozenset(),
+) -> tuple[str, str]:
     """Explain a cleaned token that is absent from its raw source.
 
     Returns (kind, note). The point of the shapes is that each one names a
@@ -168,6 +172,20 @@ def classify_unknown(token: str, raw_vocabulary: set[str]) -> tuple[str, str]:
     list of strange words.
     """
     lowered = token.lower()
+
+    # A HYPHENATION VARIANT, not damage. The source writes "CYP1A2-," or
+    # "ACSL4-mediated" with its own hyphenation; the document's token is the
+    # same characters. 57 of 61 sampled `unclassified` findings were this, and
+    # invariant 1 says a source's own spelling is left alone.
+    #
+    # TOKEN-ALIGNED, not a substring search. Two adjacent source words are
+    # always contiguous in a squashed source - "-20 degC" + "Store thawed"
+    # contains "cstore" - so a substring test relabels every FUSION as a
+    # variant and silently empties the fused_words bucket.
+    if squashed_tokens:
+        squashed_token = re.sub(r"[^a-z0-9]", "", lowered)
+        if len(squashed_token) >= 4 and squashed_token in squashed_tokens:
+            return "hyphenation_variant", "same characters as a source token"
 
     # Two words run together: the join is invisible in lower case, so look for
     # any split point where BOTH halves are source words. "breastcancer",
@@ -351,6 +369,10 @@ def scan_document(path: Path, max_per_kind: int = 4) -> DocumentArtifacts:
     else:
         spaced_text = raw_text
     raw_vocabulary = set(words(raw_text)) | set(words(spaced_text))
+    # The source's own tokens, each squashed to its alphanumeric characters.
+    # A SET, deliberately: membership means "the source has this token with
+    # different punctuation", where a substring search would mean "these
+    # characters occur somewhere", which any two adjacent words satisfy.
     # The unknown-token check reads alphanumerics, so the SOURCE side has
     # to be tokenised the same way. Comparing "anti-PD-1" against a
     # letters-only vocabulary made every trial name and antibody target in
@@ -359,6 +381,8 @@ def scan_document(path: Path, max_per_kind: int = 4) -> DocumentArtifacts:
                  for token in _UNKNOWN_TOKEN_RE.findall(raw_text)}
     raw_alnum |= {token.lower()
                   for token in _UNKNOWN_TOKEN_RE.findall(spaced_text)}
+    squashed_tokens = {re.sub(r"[^a-z0-9]", "", token) for token in raw_alnum}
+    squashed_tokens.discard("")
 
     # Paragraphs the document carried through essentially whole. A character
     # can only be called LOST from text that is actually here; a section the
@@ -396,11 +420,18 @@ def scan_document(path: Path, max_per_kind: int = 4) -> DocumentArtifacts:
         from .fidelity import GENERATED_VOCABULARY
         if folded in GENERATED_VOCABULARY.get(source, frozenset()):
             continue
-        kind, note = classify_unknown(fold_hyphens(token), raw_vocabulary)
+        kind, note = classify_unknown(
+            fold_hyphens(token), raw_vocabulary, squashed_tokens
+        )
         at = text.find(token)
+        if kind == "hyphenation_variant":
+            verdict = "genuine source"
+        elif kind == "unclassified":
+            verdict = "review"
+        else:
+            verdict = "extraction damage"
         add(kind, token, _context(text, at if at >= 0 else 0),
-            verdict="extraction damage" if kind != "unclassified" else "review",
-            note=note)
+            verdict=verdict, note=note)
 
     # A repetition is the CLEANER's only when the source does not repeat it.
     # An FDA label states its indications twice - Highlights and body - and a

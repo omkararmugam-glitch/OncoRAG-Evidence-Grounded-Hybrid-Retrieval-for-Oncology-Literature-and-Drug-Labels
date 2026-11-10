@@ -166,6 +166,27 @@ class Config:
     )
     use_reranker: bool = field(default_factory=lambda: _env_bool("USE_RERANKER", True))
 
+    # ---------- Answer fidelity verification (the anti-hallucination layer) --
+    # Runs in code after generation, on every answer. See src/answer_verifier.py
+    # for what each check asks. These are configurable because the right
+    # setting differs between a demo and a measurement run: an evaluation that
+    # needs to count how often the model hallucinates must see the UNVERIFIED
+    # draft, so it sets verify_withhold_on_failure=False and reads the report.
+    verify_answers: bool = field(
+        default_factory=lambda: _env_bool("VERIFY_ANSWERS", True))
+    # ONCE, not until it passes. A loop that retries until the checker is
+    # satisfied optimises the answer for the checker, and the checker is a
+    # heuristic that a reworded wrong answer can satisfy.
+    verify_regenerate_once: bool = field(
+        default_factory=lambda: _env_bool("VERIFY_REGENERATE_ONCE", True))
+    verify_withhold_on_failure: bool = field(
+        default_factory=lambda: _env_bool("VERIFY_WITHHOLD_ON_FAILURE", True))
+    # Content-word overlap below which a sentence is recorded as unverified.
+    # Calibrated against hand-labelled sentences, not chosen; `unverified`
+    # never blocks an answer, so this threshold cannot withhold anything.
+    verify_support_floor: float = field(
+        default_factory=lambda: _env_float("VERIFY_SUPPORT_FLOOR", 0.28))
+
     # ---------- Section boost for treatment-seeking questions ----------
     # DIAGNOSED FIX, not a hunch. On the multi-part question
     #   "What is hypertension, why does it increase the risk of heart problems,

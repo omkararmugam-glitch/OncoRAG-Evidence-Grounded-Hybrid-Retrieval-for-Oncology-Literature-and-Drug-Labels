@@ -45,6 +45,10 @@ SEVERITY = [
     "mojibake", "replacement_char", "ligature", "stray_character",
     "duplicate_block", "leftover_markup", "html_entity", "reference_marker",
     "empty_bracket", "doubled_punctuation", "orphan_bullet", "url_fragment",
+    # Benign, and last: the same characters as the source with different
+    # hyphenation. Reported so the count is visible, ranked below everything
+    # that is actually a defect.
+    "hyphenation_variant",
     "unclassified",
 ]
 

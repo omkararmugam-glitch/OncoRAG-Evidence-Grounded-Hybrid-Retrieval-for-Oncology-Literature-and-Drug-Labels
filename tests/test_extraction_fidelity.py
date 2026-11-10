@@ -369,3 +369,41 @@ def test_an_ellipsis_is_not_collapsed(text):
 @pytest.mark.parametrize("text", ["a decimal 0.29 survives", "and 1,234 patients"])
 def test_numbers_are_not_touched_by_the_separator_rule(text):
     assert pmc_cleaner._clean_prose(text) == text
+
+
+def test_a_hyphenation_variant_is_a_genuine_source_form_not_damage():
+    """57 of 61 sampled "unclassified" findings were this: the source writes
+    "CYP1A2-," or "ACSL4-mediated" with its own hyphenation and the document's
+    token has the same characters in the same order. Invariant 1 says a
+    source's own spelling is left alone, so it must not be reported as a
+    defect - and leaving 1,349 of these in the same bucket as 94 real fusions
+    made both useless."""
+    source_tokens = {"cyp1a2", "cyp2c19", "cyp2c9", "mediated", "metabolism"}
+    kind, note = artifacts.classify_unknown("CYP2C19", set(), source_tokens)
+    assert kind == "hyphenation_variant"
+    assert note == "same characters as a source token"
+
+
+def test_a_real_fusion_is_not_mistaken_for_a_hyphenation_variant():
+    """"-20 degC" + "Store thawed aliquots" fused into "CStore". Its
+    characters are NOT contiguous in the source, which is what separates it
+    from a hyphenation difference."""
+    # The source has "C" and "Store" as two tokens; it does not have
+    # "CStore". A substring test over the squashed source would have found
+    # "cstore" inside "...20 degC Store thawed..." and excused the fusion -
+    # which is how `fused_words` silently fell from 11 to 0.
+    source_tokens = {"store", "thawed", "aliquots"}
+    kind, _ = artifacts.classify_unknown("CStore", {"store"}, source_tokens)
+    # Not a variant, which is the whole point. It lands in `unclassified`
+    # rather than `fused_words` because its left half is the one-character
+    # unit symbol from "-20 degC", below the fusion splitter's three-character
+    # minimum. Reported as unexplained is correct; relabelled as a genuine
+    # source form - which the substring test did - is not.
+    assert kind != "hyphenation_variant"
+    assert kind == "unclassified"
+
+    # A fusion with two full words is still identified as one.
+    kind, note = artifacts.classify_unknown(
+        "cellsCAR", {"cells", "car"}, {"cells", "car"}
+    )
+    assert kind == "fused_words"
