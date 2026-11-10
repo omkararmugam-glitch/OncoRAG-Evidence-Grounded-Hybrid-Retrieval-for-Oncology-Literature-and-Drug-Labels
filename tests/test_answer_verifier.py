@@ -256,3 +256,34 @@ def test_the_regeneration_note_names_the_specific_tokens(blocks):
 
 def test_an_empty_report_passes():
     assert VerificationReport().passed
+
+
+@pytest.mark.parametrize(
+    "text",
+    [
+        "The documentation lists several factors; per the factor status, dosing differs [1].",
+        "Treatment intensity varies per the rule of thirds described in the label [1].",
+        "Per the factors described in the documentation, the dose is 8 mg/kg [1].",
+    ],
+)
+def test_ordinary_phrasing_is_not_a_rule_name(text, blocks):
+    """`per the factor` and `per the rule` were on the leakage list and
+    fired on all three of these. A rate inflated by them reported the
+    tier-name defect as unfixed AFTER it was fixed, which would have
+    reversed the audit's conclusion about its own fix.
+
+    A model only writes a rule's NAME if it is repeating a rule it was
+    handed, so the names are the signal and the fragments are noise."""
+    report = verify_answer(text, blocks, question=QUESTION)
+    assert not [f for f in report.findings if f.check == "leakage"]
+
+
+def test_a_rule_name_is_still_caught(blocks):
+    for text in (
+        "Per the factor-value rule, the dose is 8 mg/kg [1].",
+        "As instructed above, the dose is 8 mg/kg [1].",
+        "The grounding rule requires a citation here [1].",
+    ):
+        report = verify_answer(text, blocks, question=QUESTION)
+        assert [f for f in report.findings if f.check == "leakage"], text
+

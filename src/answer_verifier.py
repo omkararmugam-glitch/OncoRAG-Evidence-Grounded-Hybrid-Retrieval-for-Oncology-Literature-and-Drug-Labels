@@ -107,11 +107,20 @@ TIER_DISPLAY_LABELS: dict[str, str] = {
 # Names of rules that live in the prompt. A reader must not be told that an
 # answer follows "the factor-value rule"; they should be told what the answer
 # does, in words that mean something without the prompt in front of them.
+# NAMES, not fragments. `per the factor` and `per the rule` were on this list
+# and fired on "per the factor status, dosing differs" and "per the rule of
+# thirds" - ordinary clinical phrasing. A leakage rate inflated by those would
+# have reported this defect as unfixed after it was fixed, and the audit would
+# have drawn the opposite conclusion from its own measurement.
+#
+# A model only writes "the factor-value rule" if it is repeating a rule it was
+# handed, so the specific names are the signal. "as instructed above" stays
+# because it refers the reader to instructions they cannot see.
 INTERNAL_RULE_NAMES: tuple[str, ...] = (
     "factor-value rule", "factor value rule", "tier rule", "tier-rule",
     "grounding rule", "closing-line rule", "closing line rule",
     "single-section prompt", "GROUNDED_SYSTEM_PROMPT", "system prompt",
-    "per the rule", "per the factor", "as instructed above",
+    "as instructed above", "as the rule requires", "the rule above",
 )
 
 # Symbols that are English words or formatting, not biomarkers. Without this
