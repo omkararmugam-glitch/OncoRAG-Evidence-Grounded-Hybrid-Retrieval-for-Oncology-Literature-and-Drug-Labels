@@ -8,6 +8,7 @@ import pytest
 
 from src.chunking import (
     Chunk,
+    _split_oversized,
     chunk_document,
     count_tokens,
     split_into_sections,
@@ -230,3 +231,78 @@ class TestSmallSectionMerge:
                 + "The usual adult dose is described here in detail. " * 10)
         chunks = chunk_document(self._doc(text), CONFIG)
         assert any("Short intro." in c.text and "usual adult dose" in c.text for c in chunks)
+
+
+# ------------------------------------------------- the table-flattening fix
+class TestOversizedBlocksKeepTheirLines:
+    """A table or list over the chunk budget must not become one line.
+
+    THE DEFECT THIS PROTECTS AGAINST. A markdown table is a single
+    paragraph - no blank lines inside it - so an oversized one reached
+    `hard_split`, which did `text.split()` and rejoined with spaces. Every
+    newline became a space, so
+
+        | Response Category | Definition |
+        | --- | --- |
+        | CRMRD- | If studied pretreatment, CR with negativity ... |
+
+    arrived as one line with no row boundaries. 353 chunks in the index
+    differed from their source document by exactly that.
+
+    It matters because a reader, or a model, given
+    "| 50 mg | daily | | 100 mg | weekly |" has to infer where one row
+    ends, and pairing the wrong dose with the wrong schedule is a dosing
+    error. The data-fidelity invariants name this transform specifically.
+    """
+
+    def _table(self, rows: int = 8, words: int = 18) -> str:
+        body = " ".join(["word"] * words)
+        header = ["| Response Category | Definition |", "| --- | --- |"]
+        cells = [f"| Row{i} | {body} |" for i in range(1, rows + 1)]
+        return "\n".join(header + cells)
+
+    def test_a_table_over_budget_keeps_its_rows_on_separate_lines(self):
+        pieces = _split_oversized(self._table(), chunk_size=60, overlap=10)
+        assert pieces
+        multi_row = [p for p in pieces if p.count("|") > 3]
+        assert multi_row, "the fixture should produce at least one multi-row piece"
+        for piece in multi_row:
+            rows = [line for line in piece.splitlines() if line.strip()]
+            assert len(rows) > 1, (
+                f"rows were flattened onto one line: {piece[:120]!r}"
+            )
+
+    def test_no_piece_joins_two_rows_with_a_space(self):
+        """"| a | b | | c | d |" - that "| |" was a newline."""
+        pieces = _split_oversized(self._table(), chunk_size=60, overlap=10)
+        for piece in pieces:
+            for line in piece.splitlines():
+                assert " | | " not in line, (
+                    f"two rows on one line: {line[:120]!r}"
+                )
+
+    def test_every_piece_respects_the_budget_or_is_a_single_line(self):
+        chunk_size = 60
+        for piece in _split_oversized(self._table(), chunk_size, overlap=10):
+            if count_tokens(piece) > chunk_size:
+                assert len(piece.splitlines()) == 1, (
+                    "only a single oversized line may exceed the budget"
+                )
+
+    def test_a_single_oversized_line_is_still_split_by_word(self):
+        """The case hard_split was written for must still work: a 300-word
+        block with no sentence punctuation and no line breaks."""
+        line = " ".join(["word"] * 300)
+        pieces = _split_oversized(line, chunk_size=50, overlap=5)
+        assert len(pieces) > 1
+        assert all(count_tokens(p) <= 50 for p in pieces)
+
+    def test_a_bullet_list_over_budget_keeps_its_items(self):
+        body = " ".join(["word"] * 14)
+        items = [f"- Item {i}: {body}" for i in range(1, 10)]
+        listing = "\n".join(items)
+        pieces = _split_oversized(listing, chunk_size=60, overlap=10)
+        for piece in pieces:
+            kept = [l for l in piece.splitlines() if l.startswith("- ")]
+            assert kept, f"list items lost their line breaks: {piece[:100]!r}"
+

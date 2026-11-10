@@ -61,6 +61,10 @@ _UNIT = (
     r"Gy|cGy|IU|mmol|mol|nM|µM|uM|mm|cm|"
     r"months?|weeks?|days?|years?|cycles?|fractions?|hours?"
 )
+_WHITESPACE_RE = re.compile(r"\s+")
+# A markdown heading line, which the chunker keeps as `section` metadata
+# instead of in the chunk body.
+_HEADING_LINE_RE = re.compile(r"^#{1,6} .*$", re.MULTILINE)
 _ENDS_WITH_NUMBER = re.compile(r"(?:^|\s)\d+(?:\.\d+)?\s*$")
 _STARTS_WITH_UNIT = re.compile(r"^\s*(?:" + _UNIT + r")\b", re.IGNORECASE)
 _ENDS_MID_TERM = re.compile(r"[A-Za-z0-9]-$|[A-Za-z]\d+-$")
@@ -95,6 +99,13 @@ def check_substring_and_metadata(chunks: list[dict], limit: int) -> dict:
     not_a_substring_total = 0
     metadata_mismatch_total = 0
     missing_document_total = 0
+    # The chunker's documented transforms, counted separately from a real
+    # violation so the headline number means something. See the module
+    # docstring for why a single "not a substring" count is useless here.
+    whitespace_only_total = 0
+    whitespace_in_table_total = 0
+    heading_removed_total = 0
+    table_examples: list[dict] = []
 
     for document_id, document_chunks in by_document.items():
         path = CONFIG.project_root / document_chunks[0]["doc_path"]
@@ -104,6 +115,10 @@ def check_substring_and_metadata(chunks: list[dict], limit: int) -> dict:
                 missing_document.append(document_id)
             continue
         text = path.read_text(encoding="utf-8")
+        flattened = _WHITESPACE_RE.sub(" ", text)
+        headingless = _WHITESPACE_RE.sub(
+            " ", _HEADING_LINE_RE.sub(" ", text)
+        )
         # The document's own provenance line, for the metadata comparison.
         url = ""
         for line in text.splitlines():
@@ -117,13 +132,30 @@ def check_substring_and_metadata(chunks: list[dict], limit: int) -> dict:
         for chunk in document_chunks:
             checked += 1
             if chunk["text"] not in text:
-                not_a_substring_total += 1
-                if len(not_a_substring) < limit:
-                    not_a_substring.append({
-                        "chunk_id": chunk["chunk_id"],
-                        "document": document_id,
-                        "head": chunk["text"][:90],
-                    })
+                collapsed = _WHITESPACE_RE.sub(" ", chunk["text"])
+                in_table = "|" in chunk["text"]
+                if collapsed in flattened:
+                    # Recoverable by whitespace normalisation alone.
+                    whitespace_only_total += 1
+                    if in_table:
+                        whitespace_in_table_total += 1
+                        if len(table_examples) < limit:
+                            table_examples.append({
+                                "chunk_id": chunk["chunk_id"],
+                                "head": chunk["text"][:140],
+                            })
+                elif collapsed in headingless:
+                    # Recoverable once the headings the chunker keeps as
+                    # metadata are removed from the document.
+                    heading_removed_total += 1
+                else:
+                    not_a_substring_total += 1
+                    if len(not_a_substring) < limit:
+                        not_a_substring.append({
+                            "chunk_id": chunk["chunk_id"],
+                            "document": document_id,
+                            "head": chunk["text"][:90],
+                        })
             problems = []
             if chunk.get("source_url") and chunk["source_url"] != url:
                 problems.append(f"source_url {chunk['source_url']!r} != {url!r}")
@@ -145,8 +177,12 @@ def check_substring_and_metadata(chunks: list[dict], limit: int) -> dict:
         "documents": len(by_document),
         "missing_documents_count": missing_document_total,
         "missing_documents": missing_document,
-        "not_a_substring_count": not_a_substring_total,
-        "not_a_substring": not_a_substring,
+        "not_recoverable_count": not_a_substring_total,
+        "not_recoverable": not_a_substring,
+        "whitespace_normalised_count": whitespace_only_total,
+        "whitespace_normalised_in_table_count": whitespace_in_table_total,
+        "whitespace_normalised_in_table_examples": table_examples,
+        "heading_removed_count": heading_removed_total,
         "metadata_mismatch_count": metadata_mismatch_total,
         "metadata_mismatch": metadata_mismatch,
     }
@@ -228,11 +264,16 @@ def check_alignment(metadata: dict, sample: int, seed: int) -> dict:
     rng = random.Random(seed)
     positions = sorted(rng.sample(range(len(chunks)), min(sample, len(chunks))))
 
-    from src.embeddings import embed_texts
+    from src.embeddings import get_embedding_model
 
+    # The BUILDER embeds `chunk.for_indexing()` - title + section + body - and
+    # the metadata stores that string as `indexed_text`. Re-embedding the bare
+    # body instead would report every vector as a mismatch, and the report
+    # would be of my own mistake rather than of the index.
     texts = [chunks[position].get("indexed_text") or chunks[position]["text"]
              for position in positions]
-    recomputed = np.asarray(embed_texts(texts), dtype="float32")
+    model = get_embedding_model()
+    recomputed = np.asarray(model.encode(texts), dtype="float32")
     stored = np.vstack([index.reconstruct(position) for position in positions])
 
     similarity = np.einsum("ij,ij->i", recomputed, stored)
@@ -250,33 +291,33 @@ def check_alignment(metadata: dict, sample: int, seed: int) -> dict:
 
     # BM25: document i must tokenise from chunk i.
     try:
-        from src.bm25_index import BM25Index
+        from src.bm25_index import BM25Index, tokenize
 
-        bm25 = BM25Index.load(INDEX_DIR / "bm25.pkl")
-        corpus = getattr(bm25, "_corpus_tokens", None) or getattr(
-            getattr(bm25, "index", None), "corpus", None
-        )
-        if corpus is None:
-            report["bm25"] = "corpus tokens not exposed; order not verifiable"
-        else:
-            report["bm25_size"] = len(corpus)
-            report["bm25_size_agrees"] = len(corpus) == len(chunks)
-            tokenise = getattr(bm25, "tokenize", None) or getattr(
-                bm25, "_tokenize", None
+        bm25 = BM25Index.load()
+        corpus = bm25.tokenized_corpus
+        report["bm25_size"] = len(corpus)
+        report["bm25_size_agrees"] = len(corpus) == len(chunks)
+
+        # Document i must tokenise from chunk i. A length check alone cannot
+        # see a rotation or an off-by-one: both sides would still be 85,328
+        # long while every row described a different chunk.
+        wrong_tokens: list[int] = []
+        wrong_ids: list[int] = []
+        for position in positions:
+            expected = tokenize(
+                chunks[position].get("indexed_text") or chunks[position]["text"]
             )
-            if tokenise is None:
-                report["bm25"] = "tokenizer not exposed"
-            else:
-                wrong = []
-                for position in positions:
-                    expected = tokenise(
-                        chunks[position].get("indexed_text")
-                        or chunks[position]["text"]
-                    )
-                    if list(corpus[position]) != list(expected):
-                        wrong.append(position)
-                report["bm25_mismatched"] = len(wrong)
-                report["bm25_mismatched_positions"] = wrong[:20]
+            if list(corpus[position]) != list(expected):
+                wrong_tokens.append(position)
+            # And BM25's own chunk list must name the same chunk as the
+            # metadata at that position.
+            if position < len(bm25.chunks):
+                if bm25.chunks[position].chunk_id != chunks[position]["chunk_id"]:
+                    wrong_ids.append(position)
+        report["bm25_mismatched"] = len(wrong_tokens)
+        report["bm25_mismatched_positions"] = wrong_tokens[:20]
+        report["bm25_chunk_id_mismatched"] = len(wrong_ids)
+        report["bm25_chunk_id_mismatched_positions"] = wrong_ids[:20]
     except Exception as exc:  # noqa: BLE001 - reported, not raised
         report["bm25"] = f"could not verify: {type(exc).__name__}: {exc}"
 
@@ -322,7 +363,14 @@ def main() -> int:
     print()
     print(f"  chunks checked        : {sm['chunks_checked']:,}")
     print(f"  documents             : {sm['documents']:,}")
-    print(f"  text not a substring  : {sm['not_a_substring_count']:,}")
+    print(f"  not recoverable       : {sm['not_recoverable_count']:,}"
+          "   <- the only category that is a violation")
+    print(f"  whitespace normalised : {sm['whitespace_normalised_count']:,}"
+          "   (documented: sentences rejoined with a space)")
+    print(f"    of those, in a table: {sm['whitespace_normalised_in_table_count']:,}"
+          "   <- ROW BOUNDARIES LOST")
+    print(f"  heading removed       : {sm['heading_removed_count']:,}"
+          "   (documented: headings live in metadata)")
     print(f"  metadata mismatches   : {sm['metadata_mismatch_count']:,}")
     print(f"  missing documents     : {sm['missing_documents_count']:,}")
     print(f"  boundary issues       : {report['boundaries']['counts']}")
@@ -333,7 +381,11 @@ def main() -> int:
         print(f"  cosine min / mean     : {alignment.get('cosine_min')} / "
               f"{alignment.get('cosine_mean')}")
         print(f"  vector mismatches     : {alignment.get('mismatched')}")
-        print(f"  bm25 mismatches       : {alignment.get('bm25_mismatched', alignment.get('bm25'))}")
+        print(f"  bm25 token mismatches : "
+              f"{alignment.get('bm25_mismatched', alignment.get('bm25'))}")
+        print(f"  bm25 chunk-id mismatch: "
+              f"{alignment.get('bm25_chunk_id_mismatched', 'n/a')}")
+        print(f"  bm25 size agrees      : {alignment.get('bm25_size_agrees')}")
     print()
     print(f"wrote {RESULTS / 'index_integrity.json'}")
     return 0

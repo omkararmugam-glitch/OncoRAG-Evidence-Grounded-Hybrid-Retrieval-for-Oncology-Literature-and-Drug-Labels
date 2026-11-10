@@ -157,6 +157,46 @@ def _split_oversized(body: str, chunk_size: int, overlap: int) -> list[str]:
         silently overflows the encoder's 256-token window, so the tail of the
         chunk is truncated at embedding time and never actually indexed.
         """
+        # LINES FIRST. A markdown table or a bullet list is one paragraph
+        # with no blank line in it, so an oversized one arrives here - and
+        # `text.split()` turned every newline into a space, flattening
+        #
+        #     | Response Category | Definition |
+        #     | --- | --- |
+        #     | CRMRD- | If studied pretreatment, CR with negativity ... |
+        #
+        # into a single line with no row boundaries. 353 chunks in the index
+        # differed from their document by exactly that. A reader given
+        # "| 50 mg | daily | | 100 mg | weekly |" has to infer where one row
+        # ends, and pairing the wrong dose with the wrong schedule is a dosing
+        # error - which is the transform the data-fidelity invariants forbid.
+        lines = [line for line in text.splitlines() if line.strip()]
+        if len(lines) > 1:
+            pieces: list[str] = []
+            current: list[str] = []
+            tokens = 0
+            for line in lines:
+                size = count_tokens(line)
+                if current and tokens + size > chunk_size:
+                    pieces.append("\n".join(current))
+                    current, tokens = [], 0
+                current.append(line)
+                tokens += size
+            if current:
+                pieces.append("\n".join(current))
+            # A single line that is itself over budget still needs splitting by
+            # word; recursing on it is the only case where newlines are lost,
+            # and there are none left to lose.
+            return [
+                piece
+                for item in pieces
+                for piece in (
+                    hard_split(item) if count_tokens(item) > chunk_size
+                    and len(item.splitlines()) == 1
+                    else [item]
+                )
+            ]
+
         words = text.split()
         return [
             " ".join(words[i : i + chunk_size])
