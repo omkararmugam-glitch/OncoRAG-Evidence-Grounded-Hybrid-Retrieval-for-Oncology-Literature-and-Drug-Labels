@@ -197,8 +197,18 @@ def classify_unknown(
         # is correct - it is "-20 degC" run into "Store thawed".
         if "-" in lowered:
             parts = [part for part in lowered.split("-") if part]
+            # A PURELY NUMERIC part is free. "COVID-19", "ICAM-1",
+            # "RPMI-1640" and "LN-18" are source identifiers whose number is
+            # not a word the source has to contain separately, and requiring
+            # it left 785 of them in `unclassified` - where a hand-labelled
+            # sample of 61 had found 57 such tokens benign.
+            #
+            # "CTumor-bearing" still fails, because "ctumor" is not a source
+            # word: it is the fusion of "37 degC" and "Tumor-bearing mice".
             if len(parts) > 1 and all(
-                part in raw_vocabulary or part in squashed_tokens
+                part.isdigit()
+                or part in raw_vocabulary
+                or part in squashed_tokens
                 for part in parts
             ):
                 return ("hyphenation_variant",
