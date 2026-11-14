@@ -271,14 +271,28 @@ def add_citation(section_body: str, sentence: str, numbers: list[int]) -> str:
     """
     if not numbers:
         return section_body
-    existing = {int(n) for n in re.findall(r"\[(\d+)\]", sentence)}
-    missing = [n for n in numbers if n not in existing]
+    own = {int(n) for n in re.findall(r"\[(\d+)\]", sentence)}
+    # Markers an EARLIER fix already attached after this sentence. Two
+    # findings can name the same sentence; the second call still holds the
+    # original sentence text, and without this it appended the same citations
+    # again: "[1][2][3][1][2][3]".
+    position = section_body.find(sentence)
+    trailing = ""
+    if position >= 0:
+        trailing = re.match(
+            r"(?:\[\d+\])*", section_body[position + len(sentence):]).group(0)
+    attached = {int(n) for n in re.findall(r"\[(\d+)\]", trailing)}
+    missing = [n for n in numbers if n not in own | attached]
     if not missing:
         return section_body
     addition = "".join(f"[{n}]" for n in sorted(missing))
+    if trailing:
+        # Extend the run an earlier fix started, where it stands.
+        cut = position + len(sentence) + len(trailing)
+        return section_body[:cut] + addition + section_body[cut:]
     # Place the new marker next to the sentence's existing markers when it has
     # any, and at the end of the sentence when it has none.
-    if existing:
+    if own:
         repaired = re.sub(r"(\[\d+\](?:\[\d+\])*)", r"\1" + addition, sentence,
                           count=1)
     else:

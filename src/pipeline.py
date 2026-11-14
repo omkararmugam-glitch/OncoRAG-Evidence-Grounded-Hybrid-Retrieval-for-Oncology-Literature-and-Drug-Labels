@@ -19,6 +19,7 @@ import time
 from dataclasses import dataclass, field
 
 from .answer_verifier import (
+    TIER_DISPLAY_LABELS,
     WITHHELD_NOTICE,
     VerificationReport,
     regeneration_note,
@@ -90,6 +91,11 @@ TIER_DISCLAIMERS: dict[str, str] = {
     "research_literature": RESEARCH_DISCLAIMER,
     "clinical_trials": TRIALS_DISCLAIMER,
 }
+
+
+# A stable code, not prose. The service maps `error` to a reason by
+# substring, and the notice's own wording ("generated") matched "rate".
+WITHHELD_ERROR = "verification_withheld"
 
 
 def context_tiers(context: BuiltContext) -> list[str]:
@@ -556,6 +562,10 @@ class RAGPipeline:
         )
         if outcome == "withheld":
             citations = None
+            # The notice IS the answer the reader gets, with every closing
+            # line the context requires. It used to travel in `error` beside
+            # an empty answer, and the service reported it as a rate limit.
+            answer_text = self.withheld_answer_text(list(context_tiers(context)))
 
         return RAGAnswer(
             question=question,
@@ -567,7 +577,7 @@ class RAGPipeline:
             provider=response.provider,
             model=response.model,
             generated=outcome != "withheld",
-            error=(WITHHELD_NOTICE if outcome == "withheld" else None),
+            error=(WITHHELD_ERROR if outcome == "withheld" else None),
             sections_included=sections_included,
             tier_scores=dict(selection.tier_scores) if selection else {},
             rejected_tiers=dict(selection.rejected_tiers) if selection else {},
@@ -843,6 +853,10 @@ class RAGPipeline:
         )
         if outcome == "withheld":
             citations = None
+            # The notice IS the answer the reader gets, with every closing
+            # line the context requires. It used to travel in `error` beside
+            # an empty answer, and the service reported it as a rate limit.
+            answer_text = self.withheld_answer_text(list(context_tiers(context)))
 
         return RAGAnswer(
             question=question,
@@ -855,7 +869,7 @@ class RAGPipeline:
             provider=response.provider,
             model=response.model,
             generated=outcome != "withheld",
-            error=(WITHHELD_NOTICE if outcome == "withheld" else None),
+            error=(WITHHELD_ERROR if outcome == "withheld" else None),
             verification=verification.summary(),
             verification_outcome=outcome,
             withheld_answer=withheld,
@@ -1104,6 +1118,18 @@ class RAGPipeline:
             return []
         return build_context(retrieved).blocks
 
+    @classmethod
+    def withheld_answer_text(cls, tiers: list[str]) -> str:
+        """What a reader is shown when the verifier withholds an answer.
+
+        The notice once, then the closing lines the tiers in the context
+        require. The disclaimers are not optional because the prose is gone:
+        the retrieved passages are still shown beneath, and they are what the
+        lines are about.
+        """
+        text, _ = cls._ensure_disclaimers(WITHHELD_NOTICE, tiers)
+        return text
+
     @staticmethod
     def _ensure_disclaimers(text: str, tiers: list[str]) -> tuple[str, list[str]]:
         """Append any required closing line the model left out.
@@ -1142,7 +1168,11 @@ class RAGPipeline:
         """Structured refusal written by code, not by the model."""
         topics = []
         for item in retrieved[:3]:
-            label = f"{item.chunk.title} ({item.chunk.source_tier})"
+            # The DISPLAY label. The raw key ("research_literature") is a
+            # folder name, and the verifier's leakage check flags it.
+            tier = TIER_DISPLAY_LABELS.get(
+                item.chunk.source_tier, "source document")
+            label = f"{item.chunk.title} ({tier})"
             if label not in topics:
                 topics.append(label)
         covered = "; ".join(topics) if topics else "nothing closely related"

@@ -122,6 +122,12 @@ def _generation_unavailable(answer: Any) -> GenerationUnavailable | None:
         # Not a generation failure: the gate refused in code and the refusal
         # text IS the answer. There is nothing unavailable.
         return None
+    if (answer.error == "verification_withheld"
+            or getattr(answer, "verification_outcome", "") == "withheld"):
+        # The model answered; the verifier withheld the prose. The withheld
+        # notice is the answer text. Reporting this as an unavailable model
+        # told the reader the service was rate limited.
+        return None
     if "no provider" in error or "not available" in error or error == "none":
         reason, detail = (
             "no_provider_configured",
