@@ -101,9 +101,7 @@ def rate(successes: int, trials: int, label: str) -> dict:
 
 
 def run(args: argparse.Namespace) -> int:
-    suite = json.loads(
-        (EVALUATION / "hallucination_suite.json").read_text(encoding="utf-8")
-    )
+    suite = json.loads(Path(args.suite).read_text(encoding="utf-8"))
     questions = suite["questions"]
     if args.groups:
         questions = [q for q in questions if q["group"] in args.groups]
@@ -126,15 +124,59 @@ def run(args: argparse.Namespace) -> int:
     pipeline = RAGPipeline(config=config) if _accepts_config() else RAGPipeline()
     pipeline.warm_up()
 
-    rows: list[dict] = []
+    # RESUME. Rows already in the output file are kept and their questions
+    # skipped, so a run stopped by the daily allowance continues from where
+    # it stopped. A row that recorded an error is retried.
+    out_path = Path(args.out)
+    done: dict[str, dict] = {}
+    if out_path.exists() and not args.fresh:
+        for row in json.loads(out_path.read_text(encoding="utf-8")).get("rows", []):
+            if "error" not in row:
+                done[row["id"]] = row
+        if done:
+            print(f"resuming: {len(done)} questions already answered", flush=True)
+
+    def save(partial: bool) -> None:
+        ordered = [done[q["id"]] for q in questions if q["id"] in done]
+        payload = {"summary": summarise(ordered), "rows": ordered}
+        if partial:
+            payload["summary"]["INCOMPLETE"] = (
+                f"{len(ordered)} of {len(questions)} questions answered")
+        out_path.write_text(json.dumps(payload, indent=2), encoding="utf-8")
+
+    stopped = False
     for index, question in enumerate(questions, 1):
+        if question["id"] in done:
+            continue
         needs_generation = question["group"] in GENERATION_GROUPS
         started = time.perf_counter()
         try:
             answer = pipeline.answer(question["question"])
         except Exception as exc:  # noqa: BLE001 - one bad question must not end the run
             logger.warning("question %s failed: %s", question["id"], exc)
-            rows.append({**question, "error": f"{type(exc).__name__}: {exc}"})
+            if "PerDay" in str(exc) or "per day" in str(exc).lower():
+                print(f"STOPPED at {question['id']}: the daily request "
+                      "allowance is exhausted. Re-run to resume.", flush=True)
+                stopped = True
+                break
+            continue
+
+        # A generation that failed on the daily allowance comes back as an
+        # answer object with no text, not as an exception. Storing that row
+        # would record "the model said nothing" for a question never asked.
+        failure = " ".join(str(getattr(answer, name, "") or "")
+                           for name in ("error", "answer"))
+        if "PerDay" in failure or "per day limit" in failure.lower():
+            print(f"STOPPED at {question['id']}: the daily request allowance "
+                  "is exhausted. Re-run to resume.", flush=True)
+            stopped = True
+            break
+        if "RESOURCE_EXHAUSTED" in failure or "rate limit" in failure.lower():
+            # The per-minute limit outlasted the provider's retries. Not
+            # stored, so a resume asks this question again.
+            print(f"  [{index}/{len(questions)}] {question['id']:9s} "
+                  "rate-limited; left for the next run", flush=True)
+            time.sleep(60)
             continue
 
         verification = answer.verification or {}
@@ -164,7 +206,8 @@ def run(args: argparse.Namespace) -> int:
                     "factors", "expected_behaviour"):
             if key in question:
                 row[key] = question[key]
-        rows.append(row)
+        done[question["id"]] = row
+        save(partial=True)
 
         print(f"  [{index}/{len(questions)}] {question['id']:9s} "
               f"{question['group']:24s} outcome={answer.verification_outcome:12s} "
@@ -174,10 +217,14 @@ def run(args: argparse.Namespace) -> int:
         if needs_generation and answer.generated and args.delay:
             time.sleep(args.delay)
 
+    rows = [done[q["id"]] for q in questions if q["id"] in done]
+    complete = len(rows) == len(questions)
+    save(partial=not complete)
     report = summarise(rows)
-    (RESULTS / "hallucination_suite.json").write_text(
-        json.dumps({"summary": report, "rows": rows}, indent=2), encoding="utf-8"
-    )
+    if not complete:
+        print(f"INCOMPLETE: {len(rows)}/{len(questions)} answered"
+              + (" (daily allowance)" if stopped else ""), flush=True)
+        return 2
     print_summary(report)
     return 0
 
@@ -233,7 +280,7 @@ def rescore(args: argparse.Namespace) -> int:
         "changed, which is the comparison that isolates a checker fix from a "
         "model difference."
     )
-    (RESULTS / "hallucination_suite.json").write_text(
+    Path(args.out).write_text(
         json.dumps({"summary": summary, "rows": rows}, indent=2), encoding="utf-8"
     )
     print(f"re-scored {rescored} stored answers, no LLM calls")
@@ -410,6 +457,14 @@ def main() -> int:
     parser.add_argument("--source",
                         default=str(RESULTS / "hallucination_suite.json"),
                         help="the stored run to re-score")
+    parser.add_argument("--suite",
+                        default=str(EVALUATION / "hallucination_suite.json"),
+                        help="the question file to run")
+    parser.add_argument("--out",
+                        default=str(RESULTS / "hallucination_suite.json"),
+                        help="where the answers are written (and resumed from)")
+    parser.add_argument("--fresh", action="store_true",
+                        help="ignore answers already in --out")
     parser.add_argument("--rescore", action="store_true",
                         help="re-score the stored run with the current "
                              "verifier, making no LLM calls")

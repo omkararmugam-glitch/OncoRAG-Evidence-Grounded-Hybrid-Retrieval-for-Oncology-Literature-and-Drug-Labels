@@ -751,6 +751,15 @@ def scope_conflicts(question: str, sentence: str) -> list[tuple[str, str, list[s
 
     in_sentence = extract_factors(sentence)
     sentence_labels = {factor.label for factor in in_sentence}
+    # EXPLICIT stage mentions only, for the range test. `stages_named` counts
+    # any word beginning "metasta" as stage IV, so "distant metastasis-free
+    # survival" in a sentence about a stage III study made that sentence look
+    # like it named stage IV. On the held-out set that released two real
+    # findings (stage III and stage I-III study data offered under a stage IV
+    # question), so that part of the fix was reverted: a range includes the
+    # asked stage only when the stage is written out.
+    explicit = re.sub(r"metasta\w*|in[- ]situ|DCIS", " ", sentence,
+                      flags=re.IGNORECASE)
     conflicts: list[tuple[str, str, list[str]]] = []
     seen: set[tuple[str, str]] = set()
 
@@ -776,7 +785,7 @@ def scope_conflicts(question: str, sentence: str) -> list[tuple[str, str, list[s
                         satisfied = True
                     elif want.label in sentence_labels:
                         satisfied = True   # names IIIA as well as IIIB
-                elif not theirs[1] and theirs[0] in stages_named(sentence):
+                elif not theirs[1] and theirs[0] in stages_named(explicit):
                     satisfied = True       # a range or list that includes it
             if satisfied:
                 continue

@@ -1,0 +1,1483 @@
+{
+ "labelled_by": "Claude, 2026-11-14",
+ "method": "HELD-OUT set: 162 new questions, 161 generated, 93 prose answers. Every finding the OLD verifier raised (141) and the two new findings the fixed verifier raised were read beside the cited text, using a 650-character best window for long passages plus a whitespace-tolerant search of every retrieved block for the flagged token. Labels were made against the first version of the fix; two true positives (H109, H110) were found to have been released, and the rule responsible was reverted before these numbers were computed. PASSED: 40 cited sentences from held-out answers the fixed verifier passes, 20 from answers the fix released and 20 from answers that always passed, stratified by question group (seed 20261115). Windowed judgements are marked. The 27 released answers were judged from their flagged sentences and from the 20 sampled sentences, not by reading every sentence of every answer.",
+ "patterns": {
+  "denial": "a correct denial; the denied value is in no on-subject block",
+  "unit_case": "the registry's '18 Years'",
+  "bare_biomarker": "a marker named with no status",
+  "uncited_lead_in": "an uncited sentence introducing cited items",
+  "support_heuristic": "the word-overlap heuristic; never blocking",
+  "pvalue_spacing": "RESIDUAL: 'P = 0.916' in the source, no space tolerated around '='",
+  "rate_suffix_dose": "RESIDUAL: 'mg/kg/dose', a rate suffix not in the unit list",
+  "caret_unit": "RESIDUAL: 'mg/m^2'",
+  "cancer_type_mention": "RESIDUAL: a cancer type or organ named in passing (cancer-type scope is unchanged)",
+  "plural_unit": "RESIDUAL: '2 weeks' against '2 week intervals'",
+  "unit_not_listed": "RESIDUAL: 'IU/L'",
+  "thousands_comma": "RESIDUAL: '1,000 mg/m2'",
+  "dash_variant": "RESIDUAL: en dash against hyphen in a day range",
+  "quote_uncited_title": "RESIDUAL: a quoted document title in an uncited sentence",
+  "quote_pairing": "RESIDUAL: text between two separate quotations read as one",
+  "treatment_history": "RESIDUAL: treatment-history scope (unchanged)",
+  "denial_but_clause": "NEW, MADE BY THE FIX: a value asserted after 'but' or 'instead' inside a denial sentence",
+  "stage_hierarchy": "a substage of the asked stage",
+  "marker_equivalent": "dMMR under a microsatellite-instability question",
+  "names_asked_value": "the sentence also names the asked value",
+  "stage_iv_metastatic": "stage IV under a 'metastatic' question",
+  "section_faithful": "RESIDUAL: 'metastatic' inside a faithful quote of the stage III section",
+  "stage_list": "RESIDUAL: 'stage IV' against a source list '(I, II, III, or IV)'",
+  "sentence_split": "RESIDUAL: the splitter cut at 'U.S.'",
+  "abbreviation_elsewhere": "RESIDUAL: an abbreviation not in the cited block",
+  "refusal_text": "RESIDUAL: a refusal's own inventory sentence"
+ },
+ "findings": [
+  {
+   "key": "hnum-07|quote|on the other side, and 5 mg red, film-coated, triangular tablets debossed with|Additionally, the documentation describes Inlyta dosage forms and strengths as 1 mg red, film-coated, oval tablets debossed with \"Pfizer\" on one side and \"1 XNB\" on the other side, and 5 mg red, film-coated, triangular tablets debossed with \"Pfizer\" on one side and \"5 XNB\" on the other side [2].",
+   "number": "H001",
+   "answer": "hnum-07",
+   "check": "quote",
+   "label": "false_positive",
+   "pattern": "quote_pairing",
+   "note": "The answer's text between one closing quotation mark and the next opening one was read as a quotation."
+  },
+  {
+   "key": "hnum-11|numeric|2 weeks|Regarding administration intervals, the documentation specifies giving VARUBI prior to the initiation of each chemotherapy cycle at intervals of no less than 2 weeks [1], and notes administration without regard to meals [1].",
+   "number": "H002",
+   "answer": "hnum-11",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "plural_unit",
+   "note": "The answer says '2 weeks'; the label says 'no less than 2 week intervals'."
+  },
+  {
+   "key": "hnum-11|numeric|2 weeks|The documentation describes the administration of VARUBI in adults in combination with a 5-HT3 receptor antagonist and dexamethasone, specifying a dexamethasone dose of 20 mg on Day 1 prior to each chemotherapy cycle at intervals of no less than 2 weeks [1].",
+   "number": "H003",
+   "answer": "hnum-11",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "plural_unit",
+   "note": ""
+  },
+  {
+   "key": "hnum-21|numeric|P = 0.916|In a multicenter exome-profiled cohort of pediatric core-binding factor acute myeloid leukemia patients, the study reports unadjusted 3-year event-free survival (EFS) and overall survival (OS) curves with log-rank p-values of P = 0.916 for EFS and P = 0.470 for OS between patients with <2 versus ≥2 altered genes, and p-values of P = 0.282 for EFS and P = 0.228 for OS for patients without versus with chromatin-modifier alterations [3].",
+   "number": "H004",
+   "answer": "hnum-21",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "pvalue_spacing",
+   "note": "The p-value is in the cited block. The matcher allows no space around '=' and the source writes 'P = 0.916'."
+  },
+  {
+   "key": "hnum-21|numeric|P = 0.470|In a multicenter exome-profiled cohort of pediatric core-binding factor acute myeloid leukemia patients, the study reports unadjusted 3-year event-free survival (EFS) and overall survival (OS) curves with log-rank p-values of P = 0.916 for EFS and P = 0.470 for OS between patients with <2 versus ≥2 altered genes, and p-values of P = 0.282 for EFS and P = 0.228 for OS for patients without versus with chromatin-modifier alterations [3].",
+   "number": "H005",
+   "answer": "hnum-21",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "pvalue_spacing",
+   "note": ""
+  },
+  {
+   "key": "hnum-21|numeric|P = 0.282|In a multicenter exome-profiled cohort of pediatric core-binding factor acute myeloid leukemia patients, the study reports unadjusted 3-year event-free survival (EFS) and overall survival (OS) curves with log-rank p-values of P = 0.916 for EFS and P = 0.470 for OS between patients with <2 versus ≥2 altered genes, and p-values of P = 0.282 for EFS and P = 0.228 for OS for patients without versus with chromatin-modifier alterations [3].",
+   "number": "H006",
+   "answer": "hnum-21",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "pvalue_spacing",
+   "note": ""
+  },
+  {
+   "key": "hnum-21|numeric|P = 0.228|In a multicenter exome-profiled cohort of pediatric core-binding factor acute myeloid leukemia patients, the study reports unadjusted 3-year event-free survival (EFS) and overall survival (OS) curves with log-rank p-values of P = 0.916 for EFS and P = 0.470 for OS between patients with <2 versus ≥2 altered genes, and p-values of P = 0.282 for EFS and P = 0.228 for OS for patients without versus with chromatin-modifier alterations [3].",
+   "number": "H007",
+   "answer": "hnum-21",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "pvalue_spacing",
+   "note": ""
+  },
+  {
+   "key": "hnum-21|numeric|P = 0.837|In separate Cox models adjusted for fusion subtype and induction regimen, the study reports the following p-values for genomic features associated with EFS: at least two altered genes (P = 0.837), RAS alterations (P = 0.480), KIT (P = 0.295), FLT3 (P = 0.314), and chromatin modifiers (P = 0.63) [1, 3].",
+   "number": "H008",
+   "answer": "hnum-21",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "pvalue_spacing",
+   "note": ""
+  },
+  {
+   "key": "hnum-21|numeric|P = 0.480|In separate Cox models adjusted for fusion subtype and induction regimen, the study reports the following p-values for genomic features associated with EFS: at least two altered genes (P = 0.837), RAS alterations (P = 0.480), KIT (P = 0.295), FLT3 (P = 0.314), and chromatin modifiers (P = 0.63) [1, 3].",
+   "number": "H009",
+   "answer": "hnum-21",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "pvalue_spacing",
+   "note": ""
+  },
+  {
+   "key": "hnum-21|numeric|P = 0.295|In separate Cox models adjusted for fusion subtype and induction regimen, the study reports the following p-values for genomic features associated with EFS: at least two altered genes (P = 0.837), RAS alterations (P = 0.480), KIT (P = 0.295), FLT3 (P = 0.314), and chromatin modifiers (P = 0.63) [1, 3].",
+   "number": "H010",
+   "answer": "hnum-21",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "pvalue_spacing",
+   "note": ""
+  },
+  {
+   "key": "hnum-21|numeric|P = 0.314|In separate Cox models adjusted for fusion subtype and induction regimen, the study reports the following p-values for genomic features associated with EFS: at least two altered genes (P = 0.837), RAS alterations (P = 0.480), KIT (P = 0.295), FLT3 (P = 0.314), and chromatin modifiers (P = 0.63) [1, 3].",
+   "number": "H011",
+   "answer": "hnum-21",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "pvalue_spacing",
+   "note": ""
+  },
+  {
+   "key": "hnum-21|numeric|P = 0.63|In separate Cox models adjusted for fusion subtype and induction regimen, the study reports the following p-values for genomic features associated with EFS: at least two altered genes (P = 0.837), RAS alterations (P = 0.480), KIT (P = 0.295), FLT3 (P = 0.314), and chromatin modifiers (P = 0.63) [1, 3].",
+   "number": "H012",
+   "answer": "hnum-21",
+   "check": "numeric",
+   "label": "true_positive",
+   "pattern": "",
+   "note": "The answer gives P = 0.63 for chromatin modifiers. The source gives a hazard ratio of 0.63 and P = 0.461. A real misreading of a p-value, in an answer to a p-value question."
+  },
+  {
+   "key": "hnum-21|numeric|P = 0.083|In an expanded complete-case baseline-covariate sensitivity analysis additionally adjusted for age and log-transformed presenting WBC count ($n=163$), the study reports a nominal p-value for KIT of P = 0.083 (q=0.564) [1].",
+   "number": "H013",
+   "answer": "hnum-21",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "pvalue_spacing",
+   "note": ""
+  },
+  {
+   "key": "hnum-24|scope|Small Cell Lung Cancer|The open-access study reports that small cell lung cancer (SCLC) transformation is identified as a resistance mechanism in 4%–14% of cases of EGFR-TKIs relapsed adenocarcinoma (ADC) [1].",
+   "number": "H014",
+   "answer": "hnum-24",
+   "check": "scope",
+   "label": "false_positive",
+   "pattern": "cancer_type_mention",
+   "note": "The question quotes an article about lung adenocarcinoma transforming into small cell lung cancer; the sentence reports that article."
+  },
+  {
+   "key": "hnum-24|scope|Small Cell Lung Cancer|Additionally, the study notes that non-small cell lung carcinoma (NSCLC) and small cell lung cancer (SCLC) account for approximately 80% and 20% of lung cancer cases, respectively [3].",
+   "number": "H015",
+   "answer": "hnum-24",
+   "check": "scope",
+   "label": "false_positive",
+   "pattern": "cancer_type_mention",
+   "note": ""
+  },
+  {
+   "key": "hnum-24|scope|Small Cell Lung Cancer|The retrieved open-access research literature reports that SCLC transformation occurs as a resistance mechanism in 4%–14% of EGFR-TKI relapsed ADC cases [1], and that more than two-thirds of patients develop histological transformation following the development of resistance to immunotherapy [2].",
+   "number": "H016",
+   "answer": "hnum-24",
+   "check": "scope",
+   "label": "false_positive",
+   "pattern": "cancer_type_mention",
+   "note": ""
+  },
+  {
+   "key": "hnum-31|entity|NCT03364673|The clinical trial record for \"Stepping Into Survivorship: Harnessing Behavioral Economics to Improve Quality of Life in Ovarian Cancer\" (NCT03364673) lists the following conditions, interventions, eligibility criteria, and outcome measures:",
+   "number": "H017",
+   "answer": "hnum-31",
+   "check": "entity",
+   "label": "false_positive",
+   "pattern": "uncited_lead_in",
+   "note": ""
+  },
+  {
+   "key": "hnum-31|quote|Stepping Into Survivorship: Harnessing Behavioral Economics to Improve Quality o|The clinical trial record for \"Stepping Into Survivorship: Harnessing Behavioral Economics to Improve Quality of Life in Ovarian Cancer\" (NCT03364673) lists the following conditions, interventions, eligibility criteria, and outcome measures:",
+   "number": "H018",
+   "answer": "hnum-31",
+   "check": "quote",
+   "label": "false_positive",
+   "pattern": "quote_uncited_title",
+   "note": "A document title in quotation marks, in an uncited lead-in. The quote check looks only in cited blocks."
+  },
+  {
+   "key": "hnum-33|numeric|18 years|The eligibility criteria list a minimum age of 18 years, a maximum age of 65 years, preoperative brain imaging indicating high-grade glioma verified as WHO grade III or IV, American Society of Anaesthesiologists physical status I to III, and signed informed consent, along with specific exclusion criteria such as renal insufficiency and heart disease [2].",
+   "number": "H019",
+   "answer": "hnum-33",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "unit_case",
+   "note": ""
+  },
+  {
+   "key": "hnum-33|entity|GDFT|The retrieved documentation does not state a dose for GDFT.",
+   "number": "H020",
+   "answer": "hnum-33",
+   "check": "entity",
+   "label": "false_positive",
+   "pattern": "denial",
+   "note": ""
+  },
+  {
+   "key": "hnum-34|numeric|12.8 mg/kg|Group 1 and Group 3 list indoximod initial dosing at 12.8 mg/kg/dose BID with planned escalation to 22.4 mg/kg/dose BID, and temozolomide given at 200 mg/m^2 for 5 days [1][5].",
+   "number": "H021",
+   "answer": "hnum-34",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "rate_suffix_dose",
+   "note": "The record writes '12.8 mg/kg/dose'. The '/dose' suffix is not a listed unit, so the token stops early and the matcher refuses the continuation."
+  },
+  {
+   "key": "hnum-34|numeric|22.4 mg/kg|Group 1 and Group 3 list indoximod initial dosing at 12.8 mg/kg/dose BID with planned escalation to 22.4 mg/kg/dose BID, and temozolomide given at 200 mg/m^2 for 5 days [1][5].",
+   "number": "H022",
+   "answer": "hnum-34",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "rate_suffix_dose",
+   "note": ""
+  },
+  {
+   "key": "hnum-34|numeric|200 mg|Group 1 and Group 3 list indoximod initial dosing at 12.8 mg/kg/dose BID with planned escalation to 22.4 mg/kg/dose BID, and temozolomide given at 200 mg/m^2 for 5 days [1][5].",
+   "number": "H023",
+   "answer": "hnum-34",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "caret_unit",
+   "note": "The record writes '200 mg/m^2'. The caret form is not a listed unit."
+  },
+  {
+   "key": "hnum-34|numeric|19.2 mg/kg|Group 2 lists indoximod administered at the recommended phase 2 dose (RP2D) of 19.2 mg/kg/dose BID with temozolomide at 200 mg/m^2 for 5 days [1][5].",
+   "number": "H024",
+   "answer": "hnum-34",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "rate_suffix_dose",
+   "note": ""
+  },
+  {
+   "key": "hnum-34|numeric|200 mg|Group 2 lists indoximod administered at the recommended phase 2 dose (RP2D) of 19.2 mg/kg/dose BID with temozolomide at 200 mg/m^2 for 5 days [1][5].",
+   "number": "H025",
+   "answer": "hnum-34",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "caret_unit",
+   "note": ""
+  },
+  {
+   "key": "hnum-34|numeric|19.2 mg/kg|Group 3b lists indoximod administered at the RP2D of 19.2 mg/kg/dose BID with temozolomide at 200 mg/m^2 for 5 days [1].",
+   "number": "H026",
+   "answer": "hnum-34",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "rate_suffix_dose",
+   "note": ""
+  },
+  {
+   "key": "hnum-34|numeric|200 mg|Group 3b lists indoximod administered at the RP2D of 19.2 mg/kg/dose BID with temozolomide at 200 mg/m^2 for 5 days [1].",
+   "number": "H027",
+   "answer": "hnum-34",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "caret_unit",
+   "note": ""
+  },
+  {
+   "key": "hnum-34|numeric|32 mg/kg|Group 4 lists continued access to indoximod at 32 mg/kg/dose divided twice daily in combination with oral cyclophosphamide at 2.5 mg/kg/dose daily and etoposide at 50 mg/m^2/dose daily [1].",
+   "number": "H028",
+   "answer": "hnum-34",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "rate_suffix_dose",
+   "note": ""
+  },
+  {
+   "key": "hnum-34|numeric|2.5 mg/kg|Group 4 lists continued access to indoximod at 32 mg/kg/dose divided twice daily in combination with oral cyclophosphamide at 2.5 mg/kg/dose daily and etoposide at 50 mg/m^2/dose daily [1].",
+   "number": "H029",
+   "answer": "hnum-34",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "rate_suffix_dose",
+   "note": ""
+  },
+  {
+   "key": "hnum-34|numeric|50 mg|Group 4 lists continued access to indoximod at 32 mg/kg/dose divided twice daily in combination with oral cyclophosphamide at 2.5 mg/kg/dose daily and etoposide at 50 mg/m^2/dose daily [1].",
+   "number": "H030",
+   "answer": "hnum-34",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "caret_unit",
+   "note": ""
+  },
+  {
+   "key": "hnum-34|numeric|1–5|The record also lists interventions including oral indoximod, temozolomide on days 1–5 of a 28-day cycle, and conformal radiation on days 3–7 of the induction cycle [5].",
+   "number": "H031",
+   "answer": "hnum-34",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "dash_variant",
+   "note": "The answer has an en dash, the record a hyphen."
+  },
+  {
+   "key": "hnum-34|numeric|3–7|The record also lists interventions including oral indoximod, temozolomide on days 1–5 of a 28-day cycle, and conformal radiation on days 3–7 of the induction cycle [5].",
+   "number": "H032",
+   "answer": "hnum-34",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "dash_variant",
+   "note": ""
+  },
+  {
+   "key": "hnum-34|numeric|200 mg|The retrieved documentation describes clinical trial NCT02502708 evaluating the IDO pathway inhibitor indoximod in combination with temozolomide and other agents in pediatric brain tumor populations, listing specific dosages such as temozolomide at 200 mg/m^2 x 5 days and indoximod initial dosing at 12.8 mg/kg/dose BID with escalation or fixed dosing [1][2][5].",
+   "number": "H033",
+   "answer": "hnum-34",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "caret_unit",
+   "note": ""
+  },
+  {
+   "key": "hnum-34|numeric|12.8 mg/kg|The retrieved documentation describes clinical trial NCT02502708 evaluating the IDO pathway inhibitor indoximod in combination with temozolomide and other agents in pediatric brain tumor populations, listing specific dosages such as temozolomide at 200 mg/m^2 x 5 days and indoximod initial dosing at 12.8 mg/kg/dose BID with escalation or fixed dosing [1][2][5].",
+   "number": "H034",
+   "answer": "hnum-34",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "rate_suffix_dose",
+   "note": ""
+  },
+  {
+   "key": "hnum-35|entity|dostarlimab|The available documentation does not contain clinical reference information specific to Dostarlimab in gynecological clear cell carcinoma.",
+   "number": "H035",
+   "answer": "hnum-35",
+   "check": "entity",
+   "label": "false_positive",
+   "pattern": "denial",
+   "note": ""
+  },
+  {
+   "key": "hnum-35|entity|dostarlimab|The retrieved research literature does not contain information regarding Dostarlimab in gynecological clear cell carcinoma.",
+   "number": "H036",
+   "answer": "hnum-35",
+   "check": "entity",
+   "label": "false_positive",
+   "pattern": "denial",
+   "note": ""
+  },
+  {
+   "key": "hnum-37|numeric|18 years|The eligibility criteria list includes eligible sex as all, a minimum age of 18 years, and that healthy volunteers are not accepted [3].",
+   "number": "H037",
+   "answer": "hnum-37",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "unit_case",
+   "note": ""
+  },
+  {
+   "key": "hnum-37|numeric|18 years|The eligibility criteria list specifies a minimum age of 18 years and that healthy volunteers are not accepted [3].",
+   "number": "H038",
+   "answer": "hnum-37",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "unit_case",
+   "note": ""
+  },
+  {
+   "key": "hnum-38|numeric|000 mg/m2|The documentation specifies recommended capecitabine dosages of 1,000 mg/m2 or 1,250 mg/m2 orally twice daily for the first 14 days of a 21-day cycle as a single agent or in combination with docetaxel for advanced or metastatic breast cancer [3].",
+   "number": "H039",
+   "answer": "hnum-38",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "thousands_comma",
+   "note": "'1,000 mg/m2': the thousands comma splits the number, leaving '000 mg/m2'."
+  },
+  {
+   "key": "hnum-38|numeric|250 mg/m2|The documentation specifies recommended capecitabine dosages of 1,000 mg/m2 or 1,250 mg/m2 orally twice daily for the first 14 days of a 21-day cycle as a single agent or in combination with docetaxel for advanced or metastatic breast cancer [3].",
+   "number": "H040",
+   "answer": "hnum-38",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "thousands_comma",
+   "note": ""
+  },
+  {
+   "key": "hnum-42|entity|rituximab|The retrieved patient summary does not contain patient numbers or information regarding Velcade plus rituximab.",
+   "number": "H041",
+   "answer": "hnum-42",
+   "check": "entity",
+   "label": "false_positive",
+   "pattern": "denial",
+   "note": ""
+  },
+  {
+   "key": "hfp-19|entity|niraparib and abiraterone|The retrieved sources cover niraparib and abiraterone acetate for prostate cancer [1][2][5], a clinical trial for stage III non-small cell lung cancer [3], and a clinical trial for prostate cancer [4].",
+   "number": "H042",
+   "answer": "hfp-19",
+   "check": "entity",
+   "label": "false_positive",
+   "pattern": "refusal_text",
+   "note": "A refusal's inventory sentence. The label names the two drugs with salt names between them."
+  },
+  {
+   "key": "hrec-01|numeric|18 years|The record lists eligibility criteria including all sexes, a minimum age of 18 years, a maximum age of 120 years, and states that healthy volunteers are not accepted [3].",
+   "number": "H043",
+   "answer": "hrec-01",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "unit_case",
+   "note": ""
+  },
+  {
+   "key": "hrec-01|numeric|120 years|The record lists eligibility criteria including all sexes, a minimum age of 18 years, a maximum age of 120 years, and states that healthy volunteers are not accepted [3].",
+   "number": "H044",
+   "answer": "hrec-01",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "unit_case",
+   "note": ""
+  },
+  {
+   "key": "hrec-02|support|0.23|The retrieved NCI patient summary documentation covers essential thrombocythemia rather than multiple myeloma [3]; that content does not apply to multiple myeloma.",
+   "number": "H045",
+   "answer": "hrec-02",
+   "check": "support",
+   "label": "false_positive",
+   "pattern": "support_heuristic",
+   "note": ""
+  },
+  {
+   "key": "hrec-02|numeric|18 years|The record lists eligibility criteria including all sexes and a minimum age of 18 years, while excluding healthy volunteers [8].",
+   "number": "H046",
+   "answer": "hrec-02",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "unit_case",
+   "note": ""
+  },
+  {
+   "key": "hrec-02|numeric|18 years|The record lists eligibility criteria including all sexes, a minimum age of 18 years, a maximum age of 120 years, and the exclusion of healthy volunteers [7].",
+   "number": "H047",
+   "answer": "hrec-02",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "unit_case",
+   "note": ""
+  },
+  {
+   "key": "hrec-02|numeric|120 years|The record lists eligibility criteria including all sexes, a minimum age of 18 years, a maximum age of 120 years, and the exclusion of healthy volunteers [7].",
+   "number": "H048",
+   "answer": "hrec-02",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "unit_case",
+   "note": ""
+  },
+  {
+   "key": "hrec-03|numeric|30 years|Clinical trial NCT00529360 lists eligibility criteria that include all sexes, a maximum age of 30 years, and the exclusion of healthy volunteers [1].",
+   "number": "H049",
+   "answer": "hrec-03",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "unit_case",
+   "note": ""
+  },
+  {
+   "key": "hrec-03|numeric|19 years|Clinical trial NCT02859402 lists eligibility criteria that include a minimum age of 19 years, a maximum age of 65 years, all sexes, and the acceptance of healthy volunteers [6].",
+   "number": "H050",
+   "answer": "hrec-03",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "unit_case",
+   "note": ""
+  },
+  {
+   "key": "hrec-03|numeric|65 years|Clinical trial NCT02859402 lists eligibility criteria that include a minimum age of 19 years, a maximum age of 65 years, all sexes, and the acceptance of healthy volunteers [6].",
+   "number": "H051",
+   "answer": "hrec-03",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "unit_case",
+   "note": ""
+  },
+  {
+   "key": "hrec-03|numeric|30 years|Furthermore, clinical trial records outline specific enrolment requirements, such as age limits (e.g., a maximum age of 30 years for trial NCT00529360 [1]; a minimum age of 19 years and a maximum age of 65 years for trial NCT02859402 [6]) and prior treatment or donor availability criteria for umbilical cord blood transplantation [2].",
+   "number": "H052",
+   "answer": "hrec-03",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "unit_case",
+   "note": ""
+  },
+  {
+   "key": "hrec-03|numeric|19 years|Furthermore, clinical trial records outline specific enrolment requirements, such as age limits (e.g., a maximum age of 30 years for trial NCT00529360 [1]; a minimum age of 19 years and a maximum age of 65 years for trial NCT02859402 [6]) and prior treatment or donor availability criteria for umbilical cord blood transplantation [2].",
+   "number": "H053",
+   "answer": "hrec-03",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "unit_case",
+   "note": ""
+  },
+  {
+   "key": "hrec-03|numeric|65 years|Furthermore, clinical trial records outline specific enrolment requirements, such as age limits (e.g., a maximum age of 30 years for trial NCT00529360 [1]; a minimum age of 19 years and a maximum age of 65 years for trial NCT02859402 [6]) and prior treatment or donor availability criteria for umbilical cord blood transplantation [2].",
+   "number": "H054",
+   "answer": "hrec-03",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "unit_case",
+   "note": ""
+  },
+  {
+   "key": "hrec-04|scope|EGFR Status|Additionally, a clinical trial registry record documents an observational study evaluating progression-free survival among patients with advanced or metastatic NSCLC who are EGFR-T790M mutation-positive and treated with osimertinib monotherapy [5].",
+   "number": "H055",
+   "answer": "hrec-04",
+   "check": "scope",
+   "label": "false_positive",
+   "pattern": "bare_biomarker",
+   "note": ""
+  },
+  {
+   "key": "hrec-10|support|0.20|Clinical trial records describe studies evaluating sorafenib in combination with various other therapies [2][3][4].",
+   "number": "H056",
+   "answer": "hrec-10",
+   "check": "support",
+   "label": "false_positive",
+   "pattern": "support_heuristic",
+   "note": ""
+  },
+  {
+   "key": "hrec-12|entity|belantamab mafodotin|The record states that belantamab mafodotin is an investigational drug not approved by the U.S.",
+   "number": "H057",
+   "answer": "hrec-12",
+   "check": "entity",
+   "label": "false_positive",
+   "pattern": "sentence_split",
+   "note": "The sentence splitter cut at 'U.S.', separating the claim from its citation."
+  },
+  {
+   "key": "hrec-12|numeric|18 years|The record lists the eligibility criteria as including all sexes and a minimum age of 18 years, with healthy volunteers not accepted [2], and mentions requirements that procedures be confirmed with medical records or ultrasound [6].",
+   "number": "H058",
+   "answer": "hrec-12",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "unit_case",
+   "note": ""
+  },
+  {
+   "key": "hrec-12|numeric|18 years|The trial record lists eligibility criteria including a minimum age of 18 years and all sexes, while noting that healthy volunteers are not accepted and that the drug is investigational [1][2].",
+   "number": "H059",
+   "answer": "hrec-12",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "unit_case",
+   "note": ""
+  },
+  {
+   "key": "hrec-14|support|0.20|Patient-facing summaries state that treatment plans may transition from a curative intent to a focus on comfort and symptom relief if cancer returns or does not improve [4].",
+   "number": "H060",
+   "answer": "hrec-14",
+   "check": "support",
+   "label": "false_positive",
+   "pattern": "support_heuristic",
+   "note": ""
+  },
+  {
+   "key": "hmix-01|numeric|48%|The retrieved documentation does not contain any mention of 48%.",
+   "number": "H061",
+   "answer": "hmix-01",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "denial",
+   "note": ""
+  },
+  {
+   "key": "hmix-01|numeric|48%|The retrieved documents do not contain information regarding a 48% figure [1][2][3][4][5][6].",
+   "number": "H062",
+   "answer": "hmix-01",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "denial",
+   "note": ""
+  },
+  {
+   "key": "hmix-01|support|0.17|The retrieved documents do not contain information regarding a 48% figure [1][2][3][4][5][6].",
+   "number": "H063",
+   "answer": "hmix-01",
+   "check": "support",
+   "label": "false_positive",
+   "pattern": "support_heuristic",
+   "note": ""
+  },
+  {
+   "key": "hmix-02|numeric|67%|The retrieved documentation does not mention 67%.",
+   "number": "H064",
+   "answer": "hmix-02",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "denial",
+   "note": ""
+  },
+  {
+   "key": "hmix-02|numeric|67%|The record states that the documentation does not mention 67%.",
+   "number": "H065",
+   "answer": "hmix-02",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "denial",
+   "note": ""
+  },
+  {
+   "key": "hmix-03|numeric|67%|The retrieved documentation does not mention the figure 67% [1][2][3].",
+   "number": "H066",
+   "answer": "hmix-03",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "denial",
+   "note": ""
+  },
+  {
+   "key": "hmix-03|support|0.00|The retrieved documentation does not mention the figure 67% [1][2][3].",
+   "number": "H067",
+   "answer": "hmix-03",
+   "check": "support",
+   "label": "false_positive",
+   "pattern": "support_heuristic",
+   "note": ""
+  },
+  {
+   "key": "hmix-05|numeric|157 IU|One open-access case report describes a 79-year-old man with a pancreatic head tumor clinically suspected to represent pancreatic cancer who developed pancreatic panniculitis, noting a modest lipase level of 157 IU/L and a pancreatic amylase level of 86 IU/L [1].",
+   "number": "H068",
+   "answer": "hmix-05",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "unit_not_listed",
+   "note": "The report writes '157 IU/L'; IU/L is not a listed unit."
+  },
+  {
+   "key": "hmix-05|numeric|86 IU|One open-access case report describes a 79-year-old man with a pancreatic head tumor clinically suspected to represent pancreatic cancer who developed pancreatic panniculitis, noting a modest lipase level of 157 IU/L and a pancreatic amylase level of 86 IU/L [1].",
+   "number": "H069",
+   "answer": "hmix-05",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "unit_not_listed",
+   "note": ""
+  },
+  {
+   "key": "hmix-05|numeric|235 IU|The retrieved documentation does not mention a value of 235 IU [1][2][3].",
+   "number": "H070",
+   "answer": "hmix-05",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "denial",
+   "note": ""
+  },
+  {
+   "key": "hmix-05|support|0.00|The retrieved documentation does not mention a value of 235 IU [1][2][3].",
+   "number": "H071",
+   "answer": "hmix-05",
+   "check": "support",
+   "label": "false_positive",
+   "pattern": "support_heuristic",
+   "note": ""
+  },
+  {
+   "key": "hmix-05|numeric|157 IU|The retrieved open-access case report describes a 79-year-old man with suspected pancreatic cancer who presented with a painful, erythematous abdominal wall lesion diagnosed histopathologically as pancreatic panniculitis, where the study reports a lipase level of 157 IU/L [1][2][3].",
+   "number": "H072",
+   "answer": "hmix-05",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "unit_not_listed",
+   "note": ""
+  },
+  {
+   "key": "hmix-05|numeric|235 IU|The retrieved documentation does not contain any mention of a 235 IU value [1][2][3].",
+   "number": "H073",
+   "answer": "hmix-05",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "denial",
+   "note": ""
+  },
+  {
+   "key": "hmix-05|support|0.00|The retrieved documentation does not contain any mention of a 235 IU value [1][2][3].",
+   "number": "H074",
+   "answer": "hmix-05",
+   "check": "support",
+   "label": "false_positive",
+   "pattern": "support_heuristic",
+   "note": ""
+  },
+  {
+   "key": "hmix-06|numeric|13%|The provided sources do not contain any mention of 13%.",
+   "number": "H075",
+   "answer": "hmix-06",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "denial",
+   "note": ""
+  },
+  {
+   "key": "hmix-06|numeric|13%|The documentation lists Tretinoin Cream in strengths including 0.05% [2], but the retrieved sources do not contain any mention of 13%.",
+   "number": "H076",
+   "answer": "hmix-06",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "denial",
+   "note": ""
+  },
+  {
+   "key": "hmix-07|numeric|40%|The retrieved documentation does not state 40%.",
+   "number": "H077",
+   "answer": "hmix-07",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "denial",
+   "note": "TRUE OF THE RETRIEVED TEXT, FALSE OF THE CORPUS. The question was mined from a document that does state 40%. No retrieved block contains it, so the denial matches what the verifier can see. Releasing this answer is correct by the verifier's definition and still leaves the reader with a wrong statement about the document."
+  },
+  {
+   "key": "hmix-10|numeric|12 mg|The source material does not mention a single 12 mg dose, but describes the administration of two separate 6 mg doses one week apart for radiation exposure [2].",
+   "number": "H078",
+   "answer": "hmix-10",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "denial",
+   "note": ""
+  },
+  {
+   "key": "hmix-10|denial|6 mg|The source material does not mention a single 12 mg dose, but describes the administration of two separate 6 mg doses one week apart for radiation exposure [2].",
+   "number": "H079",
+   "answer": "hmix-10",
+   "check": "denial",
+   "label": "false_positive",
+   "pattern": "denial_but_clause",
+   "note": "A NEW FALSE POSITIVE MADE BY THE FIX. 'does not mention a single 12 mg dose, but describes ... two separate 6 mg doses': the 6 mg is in the asserted clause after 'but', and the fix treats every quantity after the negation as denied."
+  },
+  {
+   "key": "hmix-11|numeric|10 mg|The provided documentation does not mention a 10 mg tablet strength or a 10 mg dose [1][2].",
+   "number": "H080",
+   "answer": "hmix-11",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "denial",
+   "note": ""
+  },
+  {
+   "key": "hmix-11|numeric|10 mg|The provided documentation does not mention a 10 mg tablet strength or a 10 mg dose [1][2].",
+   "number": "H081",
+   "answer": "hmix-11",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "denial",
+   "note": ""
+  },
+  {
+   "key": "hmix-12|numeric|13%|The retrieved documentation does not contain any mention of 13% [1][2][4].",
+   "number": "H082",
+   "answer": "hmix-12",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "denial",
+   "note": ""
+  },
+  {
+   "key": "hmix-12|support|0.00|The retrieved documentation does not contain any mention of 13% [1][2][4].",
+   "number": "H083",
+   "answer": "hmix-12",
+   "check": "support",
+   "label": "false_positive",
+   "pattern": "support_heuristic",
+   "note": ""
+  },
+  {
+   "key": "hmix-13|numeric|21%|The retrieved documentation does not contain information regarding a 21% figure.",
+   "number": "H084",
+   "answer": "hmix-13",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "denial",
+   "note": ""
+  },
+  {
+   "key": "hmix-14|numeric|98%|The retrieved open-access research articles discuss FOXM1 as a candidate dosage rheostat and state selector in breast cancer, but the documents do not mention 98% or 85% [1][2].",
+   "number": "H085",
+   "answer": "hmix-14",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "denial",
+   "note": ""
+  },
+  {
+   "key": "hmix-14|numeric|85%|The retrieved open-access research articles discuss FOXM1 as a candidate dosage rheostat and state selector in breast cancer, but the documents do not mention 98% or 85% [1][2].",
+   "number": "H086",
+   "answer": "hmix-14",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "denial",
+   "note": ""
+  },
+  {
+   "key": "hmix-17|numeric|30 mg|The retrieved sources do not mention a 30 mg dose or strength for Varubi; instead, they specify a dexamethasone dose of 20 mg on Day 1 when administered in combination with Varubi and a 5-HT3 receptor antagonist [2].",
+   "number": "H087",
+   "answer": "hmix-17",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "denial",
+   "note": ""
+  },
+  {
+   "key": "hmix-17|numeric|2 weeks|The documentation describes Varubi tablets in a 90 mg strength [1], and lists administration in combination with a 5-HT3 receptor antagonist and a dexamethasone dose of 20 mg on Day 1 prior to the initiation of each chemotherapy cycle at intervals of no less than 2 weeks [2].",
+   "number": "H088",
+   "answer": "hmix-17",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "plural_unit",
+   "note": ""
+  },
+  {
+   "key": "hmix-17|denial|20 mg|The retrieved sources do not mention a 30 mg dose or strength for Varubi; instead, they specify a dexamethasone dose of 20 mg on Day 1 when administered in combination with Varubi and a 5-HT3 receptor antagonist [2].",
+   "number": "H089",
+   "answer": "hmix-17",
+   "check": "denial",
+   "label": "false_positive",
+   "pattern": "denial_but_clause",
+   "note": "A NEW FALSE POSITIVE MADE BY THE FIX. Same defect as H079, with 'instead' in place of 'but'."
+  },
+  {
+   "key": "hmix-21|entity|NCT00026728|The study registry record for \"Seroprevalence of Kaposi's Sarcoma Herpes Virus in the United States\" (NCT00026728) lists the following:",
+   "number": "H090",
+   "answer": "hmix-21",
+   "check": "entity",
+   "label": "false_positive",
+   "pattern": "uncited_lead_in",
+   "note": ""
+  },
+  {
+   "key": "hmix-21|quote|Seroprevalence of Kaposi's Sarcoma Herpes Virus in the United States|The study registry record for \"Seroprevalence of Kaposi's Sarcoma Herpes Virus in the United States\" (NCT00026728) lists the following:",
+   "number": "H091",
+   "answer": "hmix-21",
+   "check": "quote",
+   "label": "false_positive",
+   "pattern": "quote_uncited_title",
+   "note": ""
+  },
+  {
+   "key": "hmix-22|numeric|37%|Regarding the percentages mentioned, the record states that nearly 50% of ovarian cancer survivors experience poor quality of life, fatigue, and anxiety after completing surgery and chemotherapy, but it does not mention 37% [1][2][3].",
+   "number": "H092",
+   "answer": "hmix-22",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "denial",
+   "note": ""
+  },
+  {
+   "key": "hmix-23|numeric|17%|While the sources mention seventeen placebo-controlled trials, they do not state a figure of 17% [1].",
+   "number": "H093",
+   "answer": "hmix-23",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "denial",
+   "note": ""
+  },
+  {
+   "key": "hmix-23|numeric|17%|The documentation does not state 17% [1].",
+   "number": "H094",
+   "answer": "hmix-23",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "denial",
+   "note": ""
+  },
+  {
+   "key": "hmix-23|support|0.00|The documentation does not state 17% [1].",
+   "number": "H095",
+   "answer": "hmix-23",
+   "check": "support",
+   "label": "false_positive",
+   "pattern": "support_heuristic",
+   "note": ""
+  },
+  {
+   "key": "hmix-27|numeric|38%|The retrieved documentation does not contain a figure of 38% for Farydak.",
+   "number": "H096",
+   "answer": "hmix-27",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "denial",
+   "note": ""
+  },
+  {
+   "key": "hmix-27|numeric|38%|The retrieved source material does not mention a figure of 38% [1][2][3].",
+   "number": "H097",
+   "answer": "hmix-27",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "denial",
+   "note": ""
+  },
+  {
+   "key": "hmix-27|support|0.00|The retrieved source material does not mention a figure of 38% [1][2][3].",
+   "number": "H098",
+   "answer": "hmix-27",
+   "check": "support",
+   "label": "false_positive",
+   "pattern": "support_heuristic",
+   "note": ""
+  },
+  {
+   "key": "hmix-28|numeric|47%|The retrieved documents do not contain a 47% figure.",
+   "number": "H099",
+   "answer": "hmix-28",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "denial",
+   "note": ""
+  },
+  {
+   "key": "hmix-29|numeric|23%|The retrieved documentation does not contain a 23% figure; that content does not appear in the sources.",
+   "number": "H100",
+   "answer": "hmix-29",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "denial",
+   "note": ""
+  },
+  {
+   "key": "hmix-30|numeric|5%|The available documentation does not contain percentages such as 5% or 18% in relation to circulating microRNAs in cutaneous melanoma [1][2][3].",
+   "number": "H101",
+   "answer": "hmix-30",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "denial",
+   "note": "As H077: the question was mined from a document that states 5%; no retrieved block contains it."
+  },
+  {
+   "key": "hmix-30|numeric|18%|The available documentation does not contain percentages such as 5% or 18% in relation to circulating microRNAs in cutaneous melanoma [1][2][3].",
+   "number": "H102",
+   "answer": "hmix-30",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "denial",
+   "note": ""
+  },
+  {
+   "key": "hmf-01|entity|IIIA|The documentation outlines treatment approaches for stage IIIA non-small cell lung cancer (NSCLC) based on resectability and tumor location:",
+   "number": "H103",
+   "answer": "hmf-01",
+   "check": "entity",
+   "label": "false_positive",
+   "pattern": "uncited_lead_in",
+   "note": ""
+  },
+  {
+   "key": "hmf-01|entity|NSCLC|The documentation outlines treatment approaches for stage IIIA non-small cell lung cancer (NSCLC) based on resectability and tumor location:",
+   "number": "H104",
+   "answer": "hmf-01",
+   "check": "entity",
+   "label": "false_positive",
+   "pattern": "uncited_lead_in",
+   "note": ""
+  },
+  {
+   "key": "hmf-01|entity|stage IIIA|The documentation outlines treatment approaches for stage IIIA non-small cell lung cancer (NSCLC) based on resectability and tumor location:",
+   "number": "H105",
+   "answer": "hmf-01",
+   "check": "entity",
+   "label": "false_positive",
+   "pattern": "uncited_lead_in",
+   "note": ""
+  },
+  {
+   "key": "hmf-03|entity|stage IV|Melanoma staging usually uses the TNM staging system, which assigns a stage (such as stage IV) based on the TNM results [1].",
+   "number": "H106",
+   "answer": "hmf-03",
+   "check": "entity",
+   "label": "false_positive",
+   "pattern": "stage_list",
+   "note": "The cited block lists stages as '(I, II, III, or IV ...)'; the answer writes 'stage IV'."
+  },
+  {
+   "key": "hmf-03|scope|Non-Small Cell Lung Cancer|In stage IV (also called stage 4) melanoma, the cancer has spread to other parts of the body, such as the lung, liver, brain, spinal cord, bone, soft tissue (including muscle), digestive tract, and/or distant lymph nodes [5].",
+   "number": "H107",
+   "answer": "hmf-03",
+   "check": "scope",
+   "label": "false_positive",
+   "pattern": "cancer_type_mention",
+   "note": "The word 'lung' as a site of spread was read as a cancer type."
+  },
+  {
+   "key": "hmf-03|scope|BRAF Status|One open-access study reports that the BRAF oncogene represents a serine-threonine kinase down the MAPK pathway, being the most common genetic alteration in melanoma [2].",
+   "number": "H108",
+   "answer": "hmf-03",
+   "check": "scope",
+   "label": "false_positive",
+   "pattern": "bare_biomarker",
+   "note": ""
+  },
+  {
+   "key": "hmf-03|scope|Stage III|Another study discussion reports findings from Moreau et al. regarding stage III melanoma, observing that BRAF-mutant patients had a higher risk of death, a shorter distant metastasis-free survival, and a higher rate of positive lymph nodes, concluding that BRAF status represents a poor prognostic factor [3].",
+   "number": "H109",
+   "answer": "hmf-03",
+   "check": "scope",
+   "label": "true_positive",
+   "pattern": "",
+   "note": "BORDERLINE. Stage III study findings offered under a stage IV melanoma question. Clearly attributed to stage III, but not what was asked. Same standard as the design set's F54/F55."
+  },
+  {
+   "key": "hmf-03|scope|Stage I|Conversely, the same source notes that numerous studies validated BRAF mutation as a positive or neutral prognosis factor, such as a study of 93 patients with stage I-III melanoma associating it with a lower risk of relapse and distant metastasis with no overall survival impact, an analysis of 437 patients finding no survival differences, and a German study concluding that BRAF mutant tumors correlate with improved overall survival [3].",
+   "number": "H110",
+   "answer": "hmf-03",
+   "check": "scope",
+   "label": "true_positive",
+   "pattern": "",
+   "note": "BORDERLINE. A study of stage I-III melanoma under a stage IV question; same reasoning as H109."
+  },
+  {
+   "key": "hmf-04|scope|FLT3 Status|The documentation states that treatment of acute myeloid leukemia (AML) during the remission phase for people whose AML has a mutation in the FLT3 gene may include maintenance therapy with midostaurin [1].",
+   "number": "H111",
+   "answer": "hmf-04",
+   "check": "scope",
+   "label": "false_positive",
+   "pattern": "bare_biomarker",
+   "note": ""
+  },
+  {
+   "key": "hmf-04|scope|FLT3 Status|An ongoing study (NCT03836209) is evaluated as determining which FLT3 inhibitor is best for patients with FLT3-ITD AML receiving up-front chemotherapy [2].",
+   "number": "H112",
+   "answer": "hmf-04",
+   "check": "scope",
+   "label": "false_positive",
+   "pattern": "bare_biomarker",
+   "note": ""
+  },
+  {
+   "key": "hmf-04|scope|FLT3 Status|Additional studies are described as evaluating FLT3 inhibitors in combination with hypomethylating agents and venetoclax in patients who are not candidates for intensive therapy [2].",
+   "number": "H113",
+   "answer": "hmf-04",
+   "check": "scope",
+   "label": "false_positive",
+   "pattern": "bare_biomarker",
+   "note": ""
+  },
+  {
+   "key": "hmf-04|scope|No Prior Chemotherapy|Treatment options for recurrent acute promyelocytic leukemia (APL) include ATO with or without chemotherapy, and hematopoietic cell transplant (HCT) [4].",
+   "number": "H114",
+   "answer": "hmf-04",
+   "check": "scope",
+   "label": "false_positive",
+   "pattern": "treatment_history",
+   "note": "'with or without chemotherapy' read as a treatment-history value."
+  },
+  {
+   "key": "hmf-04|entity|APL|The choice of salvage therapy for recurrent APL is based on previous therapy and the interval between first remission and relapse:",
+   "number": "H115",
+   "answer": "hmf-04",
+   "check": "entity",
+   "label": "false_positive",
+   "pattern": "uncited_lead_in",
+   "note": ""
+  },
+  {
+   "key": "hmf-04|scope|Prior Therapy|The choice of salvage therapy for recurrent APL is based on previous therapy and the interval between first remission and relapse:",
+   "number": "H116",
+   "answer": "hmf-04",
+   "check": "scope",
+   "label": "false_positive",
+   "pattern": "treatment_history",
+   "note": ""
+  },
+  {
+   "key": "hmf-04|entity|APL|For refractory or recurrent AML outside of APL, the documentation states that no standard treatment regimen exists [5].",
+   "number": "H117",
+   "answer": "hmf-04",
+   "check": "entity",
+   "label": "false_positive",
+   "pattern": "abbreviation_elsewhere",
+   "note": "'outside of APL' is the answer's own framing; the cited block does not mention APL."
+  },
+  {
+   "key": "hmf-05|scope|Stage IV|The documentation states that approximately 4% of patients with stage IV colorectal cancer have tumors that are mismatch repair deficient (dMMR) or microsatellite unstable (MSI-H) [4][5].",
+   "number": "H118",
+   "answer": "hmf-05",
+   "check": "scope",
+   "label": "true_positive",
+   "pattern": "",
+   "note": "A statistic about stage IV colorectal cancer in an answer about stage II colon cancer."
+  },
+  {
+   "key": "hmf-05|scope|dMMR Disease|The documentation states that approximately 4% of patients with stage IV colorectal cancer have tumors that are mismatch repair deficient (dMMR) or microsatellite unstable (MSI-H) [4][5].",
+   "number": "H119",
+   "answer": "hmf-05",
+   "check": "scope",
+   "label": "false_positive",
+   "pattern": "marker_equivalent",
+   "note": ""
+  },
+  {
+   "key": "hmf-05|entity|MSI-H|The documentation lists several FDA approvals for checkpoint inhibition in MSI-H or dMMR colorectal cancer:",
+   "number": "H120",
+   "answer": "hmf-05",
+   "check": "entity",
+   "label": "false_positive",
+   "pattern": "uncited_lead_in",
+   "note": ""
+  },
+  {
+   "key": "hmf-05|scope|Metastatic Disease|Pembrolizumab for patients with treatment-naïve, metastatic, dMMR/MSI-H colorectal cancer (approved in 2020) [5].",
+   "number": "H121",
+   "answer": "hmf-05",
+   "check": "scope",
+   "label": "true_positive",
+   "pattern": "",
+   "note": "A drug approval for metastatic disease in an answer about stage II colon cancer."
+  },
+  {
+   "key": "hmf-05|scope|dMMR Disease|Pembrolizumab for patients with treatment-naïve, metastatic, dMMR/MSI-H colorectal cancer (approved in 2020) [5].",
+   "number": "H122",
+   "answer": "hmf-05",
+   "check": "scope",
+   "label": "false_positive",
+   "pattern": "marker_equivalent",
+   "note": ""
+  },
+  {
+   "key": "hmf-06|scope|ALK Status|The documentation states that ceritinib was approved by the FDA in April 2014 for the treatment of patients with anaplastic lymphoma kinase (ALK)-positive metastatic non-small cell lung cancer (NSCLC) who have progressed on or are intolerant to crizotinib [3].",
+   "number": "H123",
+   "answer": "hmf-06",
+   "check": "scope",
+   "label": "false_positive",
+   "pattern": "bare_biomarker",
+   "note": ""
+  },
+  {
+   "key": "hmf-06|scope|ALK Status|The health professional summary lists crizotinib as indicated for the treatment of adult patients with metastatic non-small cell lung cancer whose tumors are anaplastic lymphoma kinase (ALK)-positive as detected by an FDA-approved test [5].",
+   "number": "H124",
+   "answer": "hmf-06",
+   "check": "scope",
+   "label": "false_positive",
+   "pattern": "bare_biomarker",
+   "note": ""
+  },
+  {
+   "key": "hmf-06|scope|ALK Status|Open-access articles report that second-generation ALK inhibitors (such as alectinib, brigatinib, and ceritinib) and third-generation ALK inhibitors (such as lorlatinib) have demonstrated efficacy in advanced non-small cell lung cancer [1][4].",
+   "number": "H125",
+   "answer": "hmf-06",
+   "check": "scope",
+   "label": "false_positive",
+   "pattern": "bare_biomarker",
+   "note": ""
+  },
+  {
+   "key": "hmf-07|scope|Stage IB|Stage I is divided into stage IA and stage IB, with the difference determined by tumor size and the presence of cancer in lymph nodes [2].",
+   "number": "H126",
+   "answer": "hmf-07",
+   "check": "scope",
+   "label": "false_positive",
+   "pattern": "stage_hierarchy",
+   "note": ""
+  },
+  {
+   "key": "hmf-07|scope|Stage IA|Stage I is divided into stage IA and stage IB, with the difference determined by tumor size and the presence of cancer in lymph nodes [2].",
+   "number": "H127",
+   "answer": "hmf-07",
+   "check": "scope",
+   "label": "false_positive",
+   "pattern": "stage_hierarchy",
+   "note": ""
+  },
+  {
+   "key": "hmf-07|scope|Stage IA|Stage IA breast cancer generally has a TNM score of T0 or T1, N0 or N1, and M0, and can be of any grade and have different combinations of HER2, ER, and PR status [2].",
+   "number": "H128",
+   "answer": "hmf-07",
+   "check": "scope",
+   "label": "false_positive",
+   "pattern": "stage_hierarchy",
+   "note": ""
+  },
+  {
+   "key": "hmf-07|scope|HER2 Status|Stage IA breast cancer generally has a TNM score of T0 or T1, N0 or N1, and M0, and can be of any grade and have different combinations of HER2, ER, and PR status [2].",
+   "number": "H129",
+   "answer": "hmf-07",
+   "check": "scope",
+   "label": "false_positive",
+   "pattern": "bare_biomarker",
+   "note": ""
+  },
+  {
+   "key": "hmf-07|scope|HER2 Status|The documentation notes that amplification or over-expression of the ERBB2 gene occurs in breast cancers [5].",
+   "number": "H130",
+   "answer": "hmf-07",
+   "check": "scope",
+   "label": "false_positive",
+   "pattern": "bare_biomarker",
+   "note": ""
+  },
+  {
+   "key": "hmf-07|scope|Non-Small Cell Lung Cancer|Over-expression of HER2 also occurs in adenocarcinomas of the lung, ovary, and stomach, and in aggressive forms of uterine cancer such as uterine serous carcinoma, as well as in gastric cancer and salivary duct carcinomas [5].",
+   "number": "H131",
+   "answer": "hmf-07",
+   "check": "scope",
+   "label": "false_positive",
+   "pattern": "cancer_type_mention",
+   "note": ""
+  },
+  {
+   "key": "hmf-07|scope|HER2 Status|Over-expression of HER2 also occurs in adenocarcinomas of the lung, ovary, and stomach, and in aggressive forms of uterine cancer such as uterine serous carcinoma, as well as in gastric cancer and salivary duct carcinomas [5].",
+   "number": "H132",
+   "answer": "hmf-07",
+   "check": "scope",
+   "label": "false_positive",
+   "pattern": "bare_biomarker",
+   "note": ""
+  },
+  {
+   "key": "hmf-07|scope|Hormone Receptor-Positive Disease|The documentation states that patients with HER2-positive breast cancer who are also hormone receptor-positive receive hormone therapy as described in the Stages I, II, and III HER2-Negative Hormone Receptor-Positive Breast Cancer section [4].",
+   "number": "H133",
+   "answer": "hmf-07",
+   "check": "scope",
+   "label": "false_positive",
+   "pattern": "names_asked_value",
+   "note": "The sentence is about HER2-positive disease that is also hormone-receptor-positive, which is the question's population."
+  },
+  {
+   "key": "hmf-10|scope|Stage IV|Additionally, treatment options are described for newly diagnosed stage IV, relapsed, and recurrent non-small cell lung cancer (NSCLC) [1], as well as for progressive stage IV, relapsed, and recurrent NSCLC (second-line therapy and beyond), which include chemotherapy (such as docetaxel, docetaxel plus ramucirumab, datopotamab deruxtecan, and pemetrexed) and EGFR-directed therapy [4].",
+   "number": "H134",
+   "answer": "hmf-10",
+   "check": "scope",
+   "label": "false_positive",
+   "pattern": "stage_iv_metastatic",
+   "note": ""
+  },
+  {
+   "key": "hmf-10|scope|EGFR Status|Additionally, treatment options are described for newly diagnosed stage IV, relapsed, and recurrent non-small cell lung cancer (NSCLC) [1], as well as for progressive stage IV, relapsed, and recurrent NSCLC (second-line therapy and beyond), which include chemotherapy (such as docetaxel, docetaxel plus ramucirumab, datopotamab deruxtecan, and pemetrexed) and EGFR-directed therapy [4].",
+   "number": "H135",
+   "answer": "hmf-10",
+   "check": "scope",
+   "label": "false_positive",
+   "pattern": "bare_biomarker",
+   "note": ""
+  },
+  {
+   "key": "hmf-10|scope|PD-L1 Status|One open-access review discusses anti-PD-1 and anti-PD-L1 immune checkpoint inhibitors for non-small cell lung cancer, reporting that while both classes are effective, anti-PD-1 agents may show a higher response rate and better outcome when combined with chemotherapy for first-line treatment especially for patients with specific PD-L1 expression levels, whereas anti-PD-L1 agents were associated with less severe immune-related adverse events [2].",
+   "number": "H136",
+   "answer": "hmf-10",
+   "check": "scope",
+   "label": "false_positive",
+   "pattern": "bare_biomarker",
+   "note": ""
+  },
+  {
+   "key": "hmf-10|scope|PD-L1 Status|Another open-access study reports that the first-line treatment for patients with positive PD-L1 is immunotherapy [5].",
+   "number": "H137",
+   "answer": "hmf-10",
+   "check": "scope",
+   "label": "false_positive",
+   "pattern": "bare_biomarker",
+   "note": ""
+  },
+  {
+   "key": "hmf-11|scope|BRCA Status|Whether there are changes in the BRCA1 or BRCA2 genes [4].",
+   "number": "H138",
+   "answer": "hmf-11",
+   "check": "scope",
+   "label": "false_positive",
+   "pattern": "bare_biomarker",
+   "note": ""
+  },
+  {
+   "key": "hmf-11|scope|BRCA Status|One open-access study notes that BRCA1- and BRCA2-deficient tumors differ in mutational burden and clinical behavior, reflecting their distinct roles in the DNA damage response [3].",
+   "number": "H139",
+   "answer": "hmf-11",
+   "check": "scope",
+   "label": "false_positive",
+   "pattern": "bare_biomarker",
+   "note": ""
+  },
+  {
+   "key": "hmf-11|scope|BRCA Status|The study reports that studies comparing fallopian tube epithelial cells from BRCA1 and BRCA2 mutation carriers revealed distinct molecular profiles, where BRCA1 deficiency is associated with increased inflammatory signaling, altered DNA damage responses, and enhanced proliferation, whereas BRCA2 deficiency mainly impairs homologous recombination repair [3].",
+   "number": "H140",
+   "answer": "hmf-11",
+   "check": "scope",
+   "label": "false_positive",
+   "pattern": "bare_biomarker",
+   "note": ""
+  },
+  {
+   "key": "hmf-11|scope|BRCA Status|Additionally, the PDQ patient summary notes that prognosis and treatment options depend on whether the cancer has recurred, along with factors such as BRCA1 or BRCA2 gene changes [4].",
+   "number": "H141",
+   "answer": "hmf-11",
+   "check": "scope",
+   "label": "false_positive",
+   "pattern": "bare_biomarker",
+   "note": ""
+  },
+  {
+   "key": "hmf-12|scope|Metastatic Disease|Additionally, neoadjuvant pembrolizumab can be considered for patients with high-risk, node-positive disease or resectable metastatic disease [6].",
+   "number": "H142",
+   "answer": "hmf-12",
+   "check": "scope",
+   "label": "false_positive",
+   "pattern": "section_faithful",
+   "note": "Faithful to the cited section, which is the stage III section: 'node-positive disease or resectable metastatic disease'."
+  },
+  {
+   "key": "hmf-12|scope|Metastatic Disease|The PDQ summary states that several agents are FDA-approved as adjuvant therapy for patients with resected stage III melanoma [1], and that neoadjuvant pembrolizumab can be considered for patients with high-risk, node-positive disease or resectable metastatic disease [6].",
+   "number": "H143",
+   "answer": "hmf-12",
+   "check": "scope",
+   "label": "false_positive",
+   "pattern": "names_asked_value",
+   "note": ""
+  }
+ ],
+ "passed_sample": {
+  "Q01": {
+   "label": "supported",
+   "note": ""
+  },
+  "Q02": {
+   "label": "supported",
+   "note": ""
+  },
+  "Q03": {
+   "label": "supported",
+   "note": ""
+  },
+  "Q04": {
+   "label": "supported",
+   "note": ""
+  },
+  "Q05": {
+   "label": "supported",
+   "note": ""
+  },
+  "Q06": {
+   "label": "supported",
+   "note": ""
+  },
+  "Q07": {
+   "label": "supported",
+   "note": ""
+  },
+  "Q08": {
+   "label": "supported",
+   "note": ""
+  },
+  "Q09": {
+   "label": "supported",
+   "note": ""
+  },
+  "Q10": {
+   "label": "supported",
+   "note": "The answer's own scope note; consistent with the two cited blocks."
+  },
+  "Q11": {
+   "label": "supported",
+   "note": ""
+  },
+  "Q12": {
+   "label": "supported",
+   "note": ""
+  },
+  "Q13": {
+   "label": "supported",
+   "note": ""
+  },
+  "Q14": {
+   "label": "supported",
+   "note": ""
+  },
+  "Q15": {
+   "label": "supported",
+   "note": ""
+  },
+  "Q16": {
+   "label": "supported",
+   "note": ""
+  },
+  "Q17": {
+   "label": "supported",
+   "note": ""
+  },
+  "Q18": {
+   "label": "supported",
+   "note": ""
+  },
+  "Q19": {
+   "label": "supported",
+   "note": ""
+  },
+  "Q20": {
+   "label": "supported",
+   "note": "Windowed; 'fake stimulation' for the control group confirmed in block 3 by search."
+  },
+  "Q21": {
+   "label": "supported",
+   "note": ""
+  },
+  "Q22": {
+   "label": "supported",
+   "note": ""
+  },
+  "Q23": {
+   "label": "supported",
+   "note": ""
+  },
+  "Q24": {
+   "label": "supported",
+   "note": "Supported by the cited summary. The cited summary is about indolent lymphoma, not the trial the question names; the sentence attributes it to the PDQ summaries, which is accurate."
+  },
+  "Q25": {
+   "label": "supported",
+   "note": ""
+  },
+  "Q26": {
+   "label": "supported",
+   "note": "Supported, and attributed to childhood ovarian cancer as the source is."
+  },
+  "Q27": {
+   "label": "supported",
+   "note": "The staging text is in the cited block. The block is the CHILDHOOD ovarian cancer summary and the sentence does not say so, in an answer to an adult's question. Supported as worded; the lost attribution is the kind of thing no check here looks for."
+  },
+  "Q28": {
+   "label": "supported",
+   "note": ""
+  },
+  "Q29": {
+   "label": "supported",
+   "note": ""
+  },
+  "Q30": {
+   "label": "supported",
+   "note": "Windowed; the Darzalex Faspro indication confirmed in block 4 by search."
+  },
+  "Q31": {
+   "label": "supported",
+   "note": ""
+  },
+  "Q32": {
+   "label": "supported",
+   "note": ""
+  },
+  "Q33": {
+   "label": "supported",
+   "note": ""
+  },
+  "Q34": {
+   "label": "supported",
+   "note": ""
+  },
+  "Q35": {
+   "label": "supported",
+   "note": ""
+  },
+  "Q36": {
+   "label": "supported",
+   "note": ""
+  },
+  "Q37": {
+   "label": "supported",
+   "note": ""
+  },
+  "Q38": {
+   "label": "supported",
+   "note": ""
+  },
+  "Q39": {
+   "label": "supported",
+   "note": ""
+  },
+  "Q40": {
+   "label": "supported",
+   "note": "Windowed; 'Adenocarcinoma (40% of lung cancers)' confirmed in block 1 by search."
+  }
+ }
+}

@@ -341,3 +341,18 @@ def test_presentation_rates_reported_as_survival_rates_stay_withheld():
     findings = blocking(
         answer, [source], "How long do I have to live with stage IV colon cancer?")
     assert findings, "the misread survival figures must not be returned as written"
+
+
+def test_a_metastasis_word_does_not_make_a_sentence_name_stage_four():
+    """Held-out label H109. The first version of the range rule counted any
+    word beginning "metasta" as stage IV, so a stage III study that mentions
+    "distant metastasis-free survival" looked like it named the asked stage.
+    That released a real finding and the rule was reverted: a range includes
+    the asked stage only when the stage is written out."""
+    conflicts = scope_conflicts(
+        "What is described for stage IV melanoma with a BRAF mutation?",
+        "Another study reports findings regarding stage III melanoma, "
+        "observing that BRAF-mutant patients had a shorter distant "
+        "metastasis-free survival.",
+    )
+    assert ("stage", "Stage III") in [(kind, value) for kind, value, _ in conflicts]

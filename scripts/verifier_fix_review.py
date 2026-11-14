@@ -1,0 +1,331 @@
+"""
+Part 3 of the verifier fix: the held-out measurement and
+evaluation/results/verifier_fix_review.md.
+
+Scores the SAME stored held-out answers with the verifier before the fix and
+after it, against hand labels in evaluation/verifier_labels_heldout.json. No
+model call: only the instrument differs between the two columns.
+
+Every rate carries its n and a Wilson interval. Two things are stated rather
+than left to be inferred:
+
+  * RECALL here is recall over the true positives that are KNOWN - the ones
+    some version of the verifier flagged and a reader confirmed. A false
+    claim that no version flagged is invisible to this table; the passed
+    sample is the only evidence about those.
+  * WRONGFUL WITHHOLDING is decided by the labels: an answer is wrongfully
+    withheld when none of its blocking findings is a true positive.
+
+The review half prints every answer whose outcome changed from withheld to
+passed, whole, beside the chunks it cites, so the change can be checked by
+reading rather than taken from a count.
+"""
+
+from __future__ import annotations
+
+import json
+import sys
+from collections import defaultdict
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+
+from src.config import CONFIG  # noqa: E402
+from src.evaluation import format_interval, wilson_interval  # noqa: E402
+
+EVALUATION = CONFIG.project_root / "evaluation"
+RESULTS = EVALUATION / "results"
+CHECKS = ("numeric", "entity", "scope", "quote", "support", "denial", "leakage")
+
+
+def key(answer_id: str, finding: dict) -> str:
+    return "|".join([answer_id, finding["check"], finding["token"],
+                     finding["sentence"]])
+
+
+def rate(hits: int, n: int) -> str:
+    if not n:
+        return "n/a (n=0)"
+    low, high = wilson_interval(hits, n)
+    return f"{hits / n * 100:.1f}% ({hits}/{n}) {format_interval(low, high)}"
+
+
+def main() -> int:
+    before = json.loads((RESULTS / "heldout_verifier_before.json").read_text(encoding="utf-8"))
+    after = json.loads((RESULTS / "heldout_verifier_after.json").read_text(encoding="utf-8"))
+    suite = {r["id"]: r for r in json.loads(
+        (RESULTS / "heldout_suite.json").read_text(encoding="utf-8"))["rows"]}
+    labels = json.loads(
+        (EVALUATION / "verifier_labels_heldout.json").read_text(encoding="utf-8"))
+    design = json.loads(
+        (EVALUATION / "verifier_labels.json").read_text(encoding="utf-8"))
+    by_key = {entry["key"]: entry for entry in labels["findings"]}
+    sample = json.loads(
+        (RESULTS / "heldout_passed_sample.json").read_text(encoding="utf-8"))
+    after_rows = {r["id"]: r for r in after["rows"]}
+
+    known_tp = {k for k, e in by_key.items() if e["label"] == "true_positive"}
+
+    def score(snapshot: dict) -> dict:
+        per_check = defaultdict(lambda: {"tp": 0, "fp": 0, "unlabelled": 0})
+        flagged_tp: set[str] = set()
+        for row in snapshot["rows"]:
+            for finding in row["findings"]:
+                entry = by_key.get(key(row["id"], finding))
+                bucket = per_check[finding["check"]]
+                if entry is None:
+                    bucket["unlabelled"] += 1
+                elif entry["label"] == "true_positive":
+                    bucket["tp"] += 1
+                    flagged_tp.add(key(row["id"], finding))
+                else:
+                    bucket["fp"] += 1
+        prose = [r for r in snapshot["rows"] if not r["refused"]]
+        withheld = [r for r in prose if r["would_withhold"]]
+        wrongful = []
+        for row in withheld:
+            blocking = [f for f in row["findings"] if f["severity"] != "unverified"]
+            if not any(by_key.get(key(row["id"], f), {}).get("label") == "true_positive"
+                       for f in blocking):
+                wrongful.append(row["id"])
+        return {"per_check": per_check, "flagged_tp": flagged_tp, "prose": prose,
+                "withheld": withheld, "wrongful": wrongful}
+
+    b, a = score(before), score(after)
+    n_prose = len(b["prose"])
+    released = [r["id"] for r in before["rows"]
+                if r["would_withhold"] and not after_rows[r["id"]]["would_withhold"]]
+    newly_withheld = [r["id"] for r in before["rows"]
+                      if not r["would_withhold"] and after_rows[r["id"]]["would_withhold"]]
+    lost_tp = sorted(by_key[k]["number"] for k in b["flagged_tp"] - a["flagged_tp"])
+    released_with_tp = sorted({
+        by_key[k]["answer"] for k in known_tp
+        if by_key[k]["answer"] in released})
+
+    passed = labels["passed_sample"]
+    unsupported = sum(1 for v in passed.values() if v["label"] == "unsupported")
+    design_passed = design["passed_sample"]
+    design_unsupported = sum(
+        1 for v in design_passed.values() if v["label"] == "unsupported")
+
+    lines: list[str] = [
+        "# Verifier fix: the held-out measurement, and every released answer",
+        "",
+        "Generated by `scripts/verifier_fix_review.py`. Labels are hand-made "
+        f"({labels['labelled_by']}) and live in "
+        "`evaluation/verifier_labels_heldout.json`; every number below is "
+        "counted from them and from the two verifier snapshots.",
+        "",
+        "## What was measured",
+        "",
+        labels["method"],
+        "",
+        f"Held-out answers: {before['answers']} stored, {n_prose} prose "
+        f"(the rest are refusals, which are never withheld). Both columns "
+        "score the SAME stored text; only the verifier differs.",
+        "",
+        "## Stop conditions",
+        "",
+        f"- **Held-out miss rate did not rise.** {rate(unsupported, len(passed))} "
+        f"of sampled passed sentences are unsupported, against "
+        f"{rate(design_unsupported, len(design_passed))} on the design-set "
+        "sample taken before the fix. The two samples are from different "
+        "answers, so this compares a fixed verifier on new answers with the "
+        "old verifier on old ones; the intervals overlap and neither shows a "
+        "rise.",
+        f"- **Known true positives no longer flagged: {len(lost_tp)}"
+        + (f" ({', '.join(lost_tp)})" if lost_tp else "") + ".**",
+        f"- **Released answers that contain a known true positive: "
+        f"{len(released_with_tp)}"
+        + (f" ({', '.join(released_with_tp)})" if released_with_tp else "")
+        + ".**",
+        f"- Answers newly withheld by the fix: {len(newly_withheld)}"
+        + (f" ({', '.join(newly_withheld)})" if newly_withheld else "") + ".",
+        "",
+        "**One part of the fix WAS reverted on this evidence.** The first "
+        "version treated a sentence as naming stage IV whenever it contained "
+        "a word beginning 'metasta'. On the held-out set that released two "
+        "true positives (H109, H110): stage III and stage I-III study "
+        "findings under a stage IV question, in sentences that mention "
+        "'distant metastasis'. The range rule now counts only stages that are "
+        "written out. The numbers in this file are from the verifier AFTER "
+        "that revert.",
+        "",
+        "## Outcomes",
+        "",
+        "| Measure | Before the fix | After the fix |",
+        "|---|---|---|",
+        f"| Whole answer withheld | {rate(len(b['withheld']), n_prose)} | "
+        f"{rate(len(a['withheld']), n_prose)} |",
+        f"| Wrongfully withheld, of all prose answers | "
+        f"{rate(len(b['wrongful']), n_prose)} | {rate(len(a['wrongful']), n_prose)} |",
+        f"| Wrongfully withheld, of withheld answers | "
+        f"{rate(len(b['wrongful']), len(b['withheld']))} | "
+        f"{rate(len(a['wrongful']), len(a['withheld']))} |",
+        "| Partially withheld | n/a | n/a |",
+        "",
+        "Partial withholding does not exist on this path: with the correction "
+        "loop off, the default system withholds an answer whole or not at "
+        "all. It is measured in the A/B, where the loop is on.",
+        "",
+        f"Still wrongfully withheld after the fix: "
+        + ", ".join(f"`{i}`" for i in a["wrongful"]) + ".",
+        "",
+        "## Each check, before and after",
+        "",
+        "Precision: of a check's findings, the share that were really "
+        "unsupported. Recall: of the KNOWN true positives for that check, the "
+        "share still flagged. With five known true positives in total, the "
+        "recall column can show a loss but cannot establish that recall is "
+        "high.",
+        "",
+        "| Check | Findings before | Precision before | Findings after | "
+        "Precision after | Known true positives still flagged |",
+        "|---|---:|---|---:|---|---|",
+    ]
+    for check in CHECKS:
+        bb, aa = b["per_check"].get(check), a["per_check"].get(check)
+        if not bb and not aa:
+            continue
+        bb = bb or {"tp": 0, "fp": 0, "unlabelled": 0}
+        aa = aa or {"tp": 0, "fp": 0, "unlabelled": 0}
+        known = sum(1 for k in known_tp if by_key[k]["check"] == check)
+        kept = sum(1 for k in a["flagged_tp"] if by_key[k]["check"] == check)
+        lines.append(
+            f"| {check} | {bb['tp'] + bb['fp']} | {rate(bb['tp'], bb['tp'] + bb['fp'])} | "
+            f"{aa['tp'] + aa['fp']} | {rate(aa['tp'], aa['tp'] + aa['fp'])} | "
+            f"{kept}/{known} |")
+    unlabelled = sum(v["unlabelled"] for v in a["per_check"].values())
+    if unlabelled:
+        lines += ["", f"**{unlabelled} finding(s) after the fix carry no label.**"]
+
+    # ---- what is still wrong
+    residual: dict[str, list[str]] = defaultdict(list)
+    for row in after["rows"]:
+        for finding in row["findings"]:
+            entry = by_key.get(key(row["id"], finding))
+            if entry and entry["label"] == "false_positive":
+                residual[entry["pattern"]].append(entry["number"])
+    lines += [
+        "",
+        "## False positives the fix did NOT remove",
+        "",
+        "Found on the held-out set, so none of these was fixed: a fix made "
+        "from held-out evidence would leave nothing to measure it on. They "
+        "are the agenda for the next round, with a fresh held-out set.",
+        "",
+        "| Pattern | Findings | Which |",
+        "|---|---:|---|",
+    ]
+    for pattern, members in sorted(residual.items(), key=lambda kv: -len(kv[1])):
+        lines.append(f"| `{pattern}` — {labels['patterns'].get(pattern, '')} | "
+                     f"{len(members)} | {', '.join(members)} |")
+
+    lines += [
+        "",
+        "## True positives",
+        "",
+    ]
+    for k in sorted(known_tp, key=lambda k: by_key[k]["number"]):
+        entry = by_key[k]
+        still = "still flagged" if k in a["flagged_tp"] else "**NO LONGER FLAGGED**"
+        sentence = k.split("|", 3)[3]
+        lines += [f"- **{entry['number']}** `{entry['answer']}` ({entry['check']}, "
+                  f"{still}). {entry['note']}  ",
+                  f"  > {sentence}", ""]
+
+    # ---- the passed sample
+    lines += [
+        "## Passed sample: 40 sentences the fixed verifier lets through",
+        "",
+        "| # | Answer | Released by the fix | Label | Note |",
+        "|---|---|---|---|---|",
+    ]
+    for index, item in enumerate(sample, 1):
+        entry = passed.get(f"Q{index:02d}", {})
+        lines.append(
+            f"| Q{index:02d} | `{item['id']}` | "
+            f"{'yes' if item['released'] else 'no'} | "
+            f"`{entry.get('label', 'not yet labelled')}` | {entry.get('note', '')} |")
+    lines.append("")
+    for index, item in enumerate(sample, 1):
+        lines.append(f"- **Q{index:02d}** {item['text']}")
+    lines.append("")
+
+    # ---- every released answer, whole
+    lines += [
+        "---",
+        "",
+        f"## Every answer released by the fix ({len(released)})",
+        "",
+        "Withheld by the old verifier, returned by the fixed one. Each is "
+        "printed whole with the findings that used to block it, their labels, "
+        "and every chunk the answer cites.",
+        "",
+    ]
+    before_rows = {r["id"]: r for r in before["rows"]}
+    for answer_id in released:
+        row, source = before_rows[answer_id], suite[answer_id]
+        lines += [f"### `{answer_id}` · {row['group']}", "",
+                  f"**Question.** {row['question']}", "",
+                  "**Findings that withheld it, before the fix:**", ""]
+        for finding in row["findings"]:
+            entry = by_key.get(key(answer_id, finding), {})
+            lines.append(
+                f"- {entry.get('number', '?')} {finding['check']}/"
+                f"{finding['severity']} `{finding['token']}` — "
+                f"`{entry.get('label', 'not labelled')}`"
+                + (f" ({entry.get('pattern')})" if entry.get("pattern") else "")
+                + (f": {entry['note']}" if entry.get("note") else ""))
+        lines += ["", "**Answer, unedited:**", ""]
+        for line in source["answer"].splitlines():
+            lines.append("> " + line if line.strip() else ">")
+        lines += ["", f"**Cited chunks ({len(source['cited_blocks'])}):**", ""]
+        for block in source["cited_blocks"]:
+            lines += [f"**[{block['number']}]** `{block['chunk_id']}` — "
+                      f"{block['title']} / {block['section']}", "", "```",
+                      block["text"][:2500], "```", ""]
+        lines += ["---", ""]
+
+    out = RESULTS / "verifier_fix_review.md"
+    out.write_text("\n".join(lines) + "\n", encoding="utf-8")
+
+    summary = {
+        "prose_answers": n_prose,
+        "withheld_before": len(b["withheld"]), "withheld_after": len(a["withheld"]),
+        "wrongful_before": len(b["wrongful"]), "wrongful_after": len(a["wrongful"]),
+        "wrongful_after_ids": a["wrongful"],
+        "released": released, "newly_withheld": newly_withheld,
+        "known_true_positives": len(known_tp),
+        "true_positives_no_longer_flagged": lost_tp,
+        "released_answers_with_a_true_positive": released_with_tp,
+        "passed_sample_unsupported": unsupported, "passed_sample_n": len(passed),
+        "design_passed_sample_unsupported": design_unsupported,
+        "design_passed_sample_n": len(design_passed),
+        "per_check": {
+            check: {"before": dict(b["per_check"].get(check, {})),
+                    "after": dict(a["per_check"].get(check, {}))}
+            for check in CHECKS
+            if b["per_check"].get(check) or a["per_check"].get(check)},
+        "residual_false_positive_patterns": {k: len(v) for k, v in residual.items()},
+    }
+    (RESULTS / "verifier_fix_heldout.json").write_text(
+        json.dumps(summary, indent=2), encoding="utf-8")
+
+    print(f"wrote {out}")
+    print(f"  prose {n_prose}: withheld {len(b['withheld'])} -> {len(a['withheld'])}, "
+          f"wrongful {len(b['wrongful'])} -> {len(a['wrongful'])}")
+    print(f"  released {len(released)}, newly withheld {len(newly_withheld)}, "
+          f"true positives lost {lost_tp}, released with a TP {released_with_tp}")
+    print(f"  passed sample {unsupported}/{len(passed)} unsupported; unlabelled after: {unlabelled}")
+    for check in CHECKS:
+        bb, aa = b["per_check"].get(check), a["per_check"].get(check)
+        if bb or aa:
+            bb = bb or {"tp": 0, "fp": 0}; aa = aa or {"tp": 0, "fp": 0}
+            print(f"  {check:8s} before TP {bb['tp']:2d} FP {bb['fp']:3d}   "
+                  f"after TP {aa['tp']:2d} FP {aa['fp']:3d}")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

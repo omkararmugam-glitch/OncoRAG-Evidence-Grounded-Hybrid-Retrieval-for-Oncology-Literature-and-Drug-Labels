@@ -66,7 +66,23 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--source", default=str(RESULTS / "hallucination_suite.json"))
     parser.add_argument("--out", required=True)
+    parser.add_argument("--verifier", default="",
+                        help="path to another copy of answer_verifier.py, to "
+                             "score the same answers with an earlier verifier")
     args = parser.parse_args()
+
+    if args.verifier:
+        # Loaded under the `src` package so its relative imports resolve to
+        # the CURRENT context_builder and drug list: only the verifier differs.
+        import importlib.util
+        spec = importlib.util.spec_from_file_location(
+            "src.answer_verifier_other", args.verifier)
+        other = importlib.util.module_from_spec(spec)
+        sys.modules[spec.name] = other
+        spec.loader.exec_module(other)
+        global verify_answer, split_sentences, answer_verifier
+        verify_answer, split_sentences = other.verify_answer, other.split_sentences
+        answer_verifier = other
 
     stored = json.loads(Path(args.source).read_text(encoding="utf-8"))
     rows = [r for r in stored["rows"] if r.get("answer") and r.get("cited_blocks")]
