@@ -455,6 +455,12 @@ def classify(
         return "regenerated"
     if finding.check == "scope":
         return "regenerated"
+    if finding.check == "denial":
+        # A denial the context contradicts. The value IS in a block, which is
+        # the whole problem, so the block must never be attached as support:
+        # the earlier A/B "fixed" a denial by citing the passages where the
+        # number appears, for other drugs. Only a rewrite can repair it.
+        return "regenerated"
     if finding.severity == "miscited" and supporting_blocks(finding, blocks):
         return "citation_fix"
     if supporting_blocks(finding, blocks):

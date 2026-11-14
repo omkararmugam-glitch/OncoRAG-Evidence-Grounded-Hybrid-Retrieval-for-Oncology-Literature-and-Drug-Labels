@@ -69,7 +69,14 @@ from .oncology_drugs import ALL_DRUGS
 # inside "10 mg/mL" - by the same guard that correctly stops
 # "8 mg" matching "8 mg/kg". The extractor and the matcher have to
 # agree about where a unit ends, and this ordering is how.
+#
+# PER-DAY RATES come first for the same reason. "45 mg/m2/day" was extracted
+# as "45 mg/m2", and the matcher then refused the source's "45 mg/m 2/day"
+# because the quantity continued past where the token stopped (labels F02,
+# F03). Only the per-area and per-weight daily rates are listed: those are
+# the forms in the labelled findings.
 _UNIT = (
+    r"mg/m2/day|mg/m²/day|mg/kg/day|mcg/kg/day|IU/kg/day|"
     r"mg/m2|mg/m²|mg/kg|mg/mL|mg/ml|mg/dL|mg/dl|mcg/kg|mcg/mL|"
     r"µg/mL|ug/mL|units?/mL|IU/mL|mmol/L|mEq/L|"
     r"mg|mcg|µg|ug|ng|g|kg|mL|ml|L|"
@@ -163,6 +170,38 @@ SOURCE_INVENTORY_RE = re.compile(
     r"did not|lack|lacks)\b",
     re.IGNORECASE,
 )
+
+
+# AN ABSENCE CLAIM: "the documentation does not state a 12 Gy dose". The
+# number in it is the thing being DENIED, so "the number must appear in a
+# cited block" is exactly backwards for it - a correct denial fails that
+# check by being correct. 19 of the 27 numeric false positives in the
+# labelled set were this.
+#
+# Narrow on purpose: a corpus noun as subject, then a negated reporting verb.
+# "Patients did not respond" is a claim about medicine and is NOT a denial.
+_CORPUS_NOUN = (
+    r"(?:documentation|documents?|sources?|records?|text|labels?|summar(?:y|ies)|"
+    r"passages?|materials?|literature|excerpts?)"
+)
+DENIAL_RE = re.compile(
+    # A period inside a number ("RECIST 1.1") is not a sentence boundary.
+    rf"\b{_CORPUS_NOUN}\b(?:[^.;]|\.(?=\d)){{0,200}}?"
+    r"\b(?:do|does|did)\s+not\s+(?:state|contain|mention|list|address|include|"
+    r"specify|report|provide|support)\b",
+    re.IGNORECASE,
+)
+
+# The answer's own templated scope note. It is the system speaking about what
+# it left out, not a claim a block could support (labels F53, F57, F58).
+SCOPE_NOTE_RE = re.compile(r"\bthat content does not apply to\b", re.IGNORECASE)
+
+# Units that are English words. "18 years" and the registry's "18 Years" are
+# the same age (label F16). Symbols stay case-sensitive: mg is not Mg.
+_WORD_UNIT_RE = re.compile(
+    r"(?:months?|weeks?|days?|years?|cycles?|fractions?|hours?)$", re.IGNORECASE)
+
+_RATE_SUFFIX_RE = re.compile(r"\s*/\s*day$", re.IGNORECASE)
 
 
 # The answer's bibliography. Everything under it is a reference label.
@@ -369,8 +408,10 @@ def verify_answer(
     the calibrated value.
     """
     report = VerificationReport(
-        checks_run=("numeric", "entity", "quote", "support", "scope", "leakage")
+        checks_run=("numeric", "entity", "quote", "support", "scope", "leakage",
+                    "denial")
     )
+    on_subject = subject_blocks(question, blocks)
     by_number = {block.number: block for block in blocks}
     all_text = "\n".join(
         f"{block.title}\n{block.section}\n{block.text}" for block in blocks
@@ -424,11 +465,51 @@ def verify_answer(
             for number in sentence.citations if number in by_number
         )
 
+        # (0) An absence claim is verified by ABSENCE. Each denied value is
+        # looked for in the blocks about the question's subject and in the
+        # blocks the sentence cites. Found there, the denial is contradicted
+        # and fails. Found nowhere there, it holds, and only then are those
+        # values excused from "must appear in a cited block".
+        is_denial = bool(DENIAL_RE.search(sentence.text))
+        is_scope_note = bool(SCOPE_NOTE_RE.search(sentence.text))
+        excused: set[str] = set()
+        if is_denial:
+            checked = {block.number: block for block in on_subject}
+            for number in sentence.citations:
+                if number in by_number:
+                    checked[number] = by_number[number]
+            for token in denied_quantities(sentence.text):
+                holder = next(
+                    (number for number, block in sorted(checked.items())
+                     if _quantity_supported(
+                         token, f"{block.title}\n{block.section}\n{block.text}")),
+                    None)
+                if holder is None:
+                    excused.add(token)
+                else:
+                    report.findings.append(Finding(
+                        "denial", sentence.text, token,
+                        f"the answer denies this value, but block [{holder}] "
+                        "contains it",
+                        sentence.section, sentence.citations, "unsupported",
+                    ))
+                    excused.add(token)   # reported once, as a denial
+
+        # An uncited sentence that introduces cited items ("...the following:")
+        # or denies something cites no block, so a name in it cannot be
+        # "cited to the wrong block" (labels F01, F04-F07, F15, F49, F52).
+        # A name found NOWHERE in the context is still reported.
+        uncited_frame = not sentence.citations and (
+            is_denial or sentence.text.rstrip().endswith(":"))
+        forgive_miscited = uncited_frame or is_scope_note
+
         # (a) numeric
         for token in quantities(sentence.text):
-            if _token_present(token, cited_text):
+            if token in excused:
                 continue
-            severity = "miscited" if _token_present(token, all_text) else "unsupported"
+            if _quantity_supported(token, cited_text):
+                continue
+            severity = "miscited" if _quantity_supported(token, all_text) else "unsupported"
             report.findings.append(Finding(
                 "numeric", sentence.text, token,
                 "not in the cited blocks" if severity == "miscited"
@@ -443,6 +524,8 @@ def verify_answer(
             severity = ("miscited"
                         if re.search(rf"\b{re.escape(token)}\b", all_text, re.IGNORECASE)
                         else "unsupported")
+            if severity == "miscited" and forgive_miscited:
+                continue
             report.findings.append(Finding(
                 "entity", sentence.text, token, "drug name",
                 sentence.section, sentence.citations, severity,
@@ -452,6 +535,8 @@ def verify_answer(
             if token in cited_text:
                 continue
             severity = "miscited" if token in all_text else "unsupported"
+            if severity == "miscited" and forgive_miscited:
+                continue
             report.findings.append(Finding(
                 "entity", sentence.text, token, "gene or biomarker symbol",
                 sentence.section, sentence.citations, severity,
@@ -462,6 +547,8 @@ def verify_answer(
             severity = ("miscited"
                         if re.search(re.escape(token), all_text, re.IGNORECASE)
                         else "unsupported")
+            if severity == "miscited" and forgive_miscited:
+                continue
             report.findings.append(Finding(
                 "entity", sentence.text, token, "stage",
                 sentence.section, sentence.citations, severity,
@@ -479,7 +566,7 @@ def verify_answer(
                 ))
 
         # (d) support
-        if sentence.citations and cited_text:
+        if sentence.citations and cited_text and not (is_denial or is_scope_note):
             score = support_score(sentence.text, cited_text)
             report.support_scores.append(score)
             if score < support_floor:
@@ -493,18 +580,15 @@ def verify_answer(
         # reason SOURCE_INVENTORY_RE documents: naming another condition
         # there is how a refusal explains itself.
         inventory = bool(SOURCE_INVENTORY_RE.search(sentence.text))
-        for kind, wanted in question_factors.items():
-            for value in _factor_values(sentence.text).get(kind, set()):
-                if value in wanted:
-                    continue
-                if inventory:
-                    report.off_topic_sources += 1
-                    continue
-                report.findings.append(Finding(
-                    "scope", sentence.text, value,
-                    f"question asked about {sorted(wanted)} for {kind}",
-                    sentence.section, sentence.citations, "unsupported",
-                ))
+        for kind, value, wanted in scope_conflicts(question, sentence.text):
+            if inventory:
+                report.off_topic_sources += 1
+                continue
+            report.findings.append(Finding(
+                "scope", sentence.text, value,
+                f"question asked about {wanted} for {kind}",
+                sentence.section, sentence.citations, "unsupported",
+            ))
 
         if sentence.in_example and len(report.findings) > before:
             report.example_findings += len(report.findings) - before
@@ -568,9 +652,147 @@ def _token_present(token: str, haystack: str) -> bool:
     if not haystack:
         return False
     pattern = _quantity_pattern(token)
+    flags = re.IGNORECASE if _WORD_UNIT_RE.search(token) else 0
     return re.search(
-        rf"(?<![\d.]){pattern}(?![\d]|[A-Za-z]|\s*/)", haystack
+        rf"(?<![\d.]){pattern}(?![\d]|[A-Za-z]|\s*/)", haystack, flags
     ) is not None
+
+
+def _quantity_supported(token: str, haystack: str) -> bool:
+    """`_token_present`, plus the one fallback that keeps the rate units safe.
+
+    Adding "mg/m2/day" to the unit list makes the answer's token longer. If
+    the source wrote "45 mg/m2 daily", the longer token would now miss where
+    the shorter one used to match - a new false positive made by a fix. So a
+    per-day token that is not found is retried without its "/day", under the
+    old rule. This can only remove a finding the old verifier did not raise.
+    """
+    if _token_present(token, haystack):
+        return True
+    shorter = _RATE_SUFFIX_RE.sub("", token)
+    return shorter != token and _token_present(shorter, haystack)
+
+
+def subject_blocks(question: str, blocks: list[ContextBlock]) -> list[ContextBlock]:
+    """The retrieved blocks that are ABOUT what the question names.
+
+    A denial is checked against these, not against everything retrieved: "the
+    sorafenib label does not state 600 mg" is true even when a block about a
+    different drug, pulled in by the number, does say 600 mg. A block is about
+    the question's subject when its title names a drug the question names, or
+    when most of its title's words are in the question (the suite's questions
+    quote document titles). If nothing qualifies, EVERY block is used: with no
+    way to tell which blocks are on-subject, the strict reading is the safe one.
+    """
+    drugs = drugs_in(question)
+    question_words = content_words(question)
+    chosen: list[ContextBlock] = []
+    for block in blocks:
+        title = block.title or ""
+        if drugs and any(re.search(rf"\b{re.escape(d)}\b", title, re.IGNORECASE)
+                         for d in drugs):
+            chosen.append(block)
+            continue
+        title_words = content_words(title)
+        if title_words and len(title_words & question_words) / len(title_words) >= 0.6:
+            chosen.append(block)
+    return chosen or list(blocks)
+
+
+def denied_quantities(sentence: str) -> list[str]:
+    """Quantities a denial sentence denies: the ones AFTER the negation.
+
+    "The record lists 5 mg but does not contain 10 mg" asserts 5 mg and denies
+    10 mg. Only the second is exempt from the ordinary numeric check.
+    """
+    match = DENIAL_RE.search(sentence)
+    if not match:
+        return []
+    return quantities(sentence[match.end():])
+
+
+def _stage_parts(label: str) -> tuple[str, str] | None:
+    """('III', 'A') for "Stage IIIA"; the base alone for the two named stages."""
+    if label == "Metastatic Disease":
+        return "IV", ""
+    if label == "Carcinoma In Situ":
+        return "0", ""
+    match = re.match(r"Stage (0|IV|I{1,3})([ABC]?)$", label)
+    return (match.group(1), match.group(2)) if match else None
+
+
+def scope_conflicts(question: str, sentence: str) -> list[tuple[str, str, list[str]]]:
+    """Factor values in `sentence` that conflict with what the question named.
+
+    Returns (kind, value, wanted). The old rule was set difference: any value
+    of a kind the question named, other than the exact label asked for, was a
+    violation. 20 of its 22 findings in the labelled set were wrong, for four
+    reasons this version handles and no others:
+
+      * STAGES ARE A HIERARCHY. IIIA, IIIB and IIIC are stage III, so they
+        satisfy a question about stage III. The reverse does not hold: a
+        question naming IIIA is not answered by IIIB.
+      * "Metastatic" and stage IV are one value.
+      * A sentence that ALSO names the asked value ("stage III or stage IV",
+        "HER2-negative, hormone receptor-positive") is not off-question.
+      * A marker named with no status ("the EGFR gene") states no value, so
+        it cannot be a different one. ER-positive is hormone-receptor-positive.
+
+    Other kinds (cancer type, treatment history) keep the old rule: no
+    labelled false positive involved them.
+    """
+    from .clinical_factors import extract_factors, stages_named
+
+    asked: dict[str, list] = {}
+    for factor in extract_factors(question):
+        asked.setdefault(factor.kind, []).append(factor)
+    if not asked:
+        return []
+
+    in_sentence = extract_factors(sentence)
+    sentence_labels = {factor.label for factor in in_sentence}
+    conflicts: list[tuple[str, str, list[str]]] = []
+    seen: set[tuple[str, str]] = set()
+
+    for factor in in_sentence:
+        wanted = asked.get(factor.kind)
+        if not wanted:
+            continue
+        wanted_labels = sorted({w.label for w in wanted})
+        if factor.label in wanted_labels or (factor.kind, factor.label) in seen:
+            continue
+
+        if factor.kind == "stage":
+            mine = _stage_parts(factor.label)
+            satisfied = False
+            for want in wanted:
+                theirs = _stage_parts(want.label)
+                if not mine or not theirs:
+                    continue
+                if mine[0] == theirs[0]:
+                    # Same base stage. A substage of the asked parent, the
+                    # bare parent of an asked substage, or the same substage.
+                    if not theirs[1] or not mine[1] or mine[1] == theirs[1]:
+                        satisfied = True
+                    elif want.label in sentence_labels:
+                        satisfied = True   # names IIIA as well as IIIB
+                elif not theirs[1] and theirs[0] in stages_named(sentence):
+                    satisfied = True       # a range or list that includes it
+            if satisfied:
+                continue
+
+        elif factor.kind == "biomarker":
+            if factor.label.endswith(" Status"):
+                continue                   # marker named, no value stated
+            if any(label in sentence_labels for label in wanted_labels):
+                continue                   # the asked value is here too
+            if (factor.label == "Estrogen Receptor-Positive Disease"
+                    and "Hormone Receptor-Positive Disease" in wanted_labels):
+                continue
+
+        seen.add((factor.kind, factor.label))
+        conflicts.append((factor.kind, factor.label, wanted_labels))
+    return conflicts
 
 
 def _factor_values(text: str) -> dict[str, set[str]]:
