@@ -72,10 +72,10 @@ def priority(row: dict) -> int:
     return _PRIORITY["other"]
 
 
-def load_verdicts() -> dict[str, dict]:
-    if not VERDICTS.exists():
+def load_verdicts(path: Path = VERDICTS) -> dict[str, dict]:
+    if not path.exists():
         return {}
-    payload = json.loads(VERDICTS.read_text(encoding="utf-8"))
+    payload = json.loads(path.read_text(encoding="utf-8"))
     return {entry["id"]: entry for entry in payload.get("verdicts", [])}
 
 
@@ -91,6 +91,8 @@ def diff_lines(before: str, after: str, limit: int = 60) -> list[str]:
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--source", default=str(RESULTS / "self_correction_ab.json"))
+    parser.add_argument("--verdicts", default=str(VERDICTS))
+    parser.add_argument("--out", default=str(RESULTS / "correction_review.md"))
     parser.add_argument("--count", type=int, default=30,
                         help="Part 5 asks for at least 30")
     args = parser.parse_args()
@@ -106,7 +108,7 @@ def main() -> int:
     ]
     changed.sort(key=lambda row: (priority(row), row["id"]))
     chosen = changed[: args.count]
-    verdicts = load_verdicts()
+    verdicts = load_verdicts(Path(args.verdicts))
     reviewed = sum(1 for row in chosen if row["id"] in verdicts)
 
     lines: list[str] = [
@@ -220,9 +222,9 @@ def main() -> int:
     tally.append("")
     lines = lines[:9] + tally + lines[9:]
 
-    (RESULTS / "correction_review.md").write_text(
+    Path(args.out).write_text(
         "\n".join(lines) + "\n", encoding="utf-8")
-    print(f"wrote {RESULTS / 'correction_review.md'}")
+    print(f"wrote {args.out}")
     print(f"  {len(chosen)} answers ({len(changed)} touched by the loop), "
           f"{reviewed} with a recorded verdict")
     for key, count in sorted(counts.items(), key=lambda kv: -kv[1]):

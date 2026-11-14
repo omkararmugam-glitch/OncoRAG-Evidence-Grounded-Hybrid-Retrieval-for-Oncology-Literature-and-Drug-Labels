@@ -36,6 +36,7 @@ from src.config import CONFIG  # noqa: E402
 
 RESULTS = CONFIG.project_root / "evaluation" / "results"
 BASELINE = CONFIG.project_root / "evaluation" / "baseline_pre_audit"
+EVALUATION = CONFIG.project_root / "evaluation"
 
 MISSING: list[str] = []
 
@@ -303,8 +304,146 @@ def section_hallucination(lines: list[str]) -> None:
         lines.append("")
 
 
+def section_heldout_suite(lines: list[str]) -> None:
+    """The second, held-out suite: new questions, run after the verifier fix."""
+    data = load("heldout_suite.json")
+    if not data:
+        return
+    summary = data["summary"]
+    lines.append("### The held-out suite")
+    lines.append("")
+    lines.append(
+        f"{summary['questions']} new questions sharing none with the suite "
+        f"above ({summary['generated']} generated, {summary['errors']} "
+        "errors), built to measure the verifier fix on answers it was not "
+        "designed on. Same builders with a different seed, plus new "
+        "hand-written recommendation and multi-factor questions. Withholding "
+        "OFF and no regeneration, so the rates describe the model's first "
+        "draft as the FIXED verifier scores it."
+    )
+    lines.append("")
+    lines.append("| Rate | Value | n | 95% CI (Wilson) |")
+    lines.append("|---|---:|---:|---|")
+    for row in summary["rates"]:
+        value = f"{row['rate'] * 100:.1f}%" if row["rate"] is not None else "n/a"
+        lines.append(f"| {row['label']} | {value} | {row['n']} | {row['ci_95']} |")
+    lines.append("")
+    lines.append("| Group | n | Generated | Refused | With a blocking finding |")
+    lines.append("|---|---:|---:|---:|---:|")
+    for group, counts in summary["by_group"].items():
+        lines.append(f"| `{group}` | {counts['n']} | {counts['generated']} | "
+                     f"{counts['refused']} | {counts['with_blocking']} |")
+    lines.append("")
+    lines.append(
+        "A 'blocking finding' is the verifier's, and most are still false "
+        "alarms: see the precision table in section 6. The unsupported-claim "
+        "rate here is therefore an upper bound set by the verifier's false "
+        "positives, not a count of wrong answers."
+    )
+    lines.append("")
+
+
+def _rate(hits: int, n: int) -> str:
+    if not n:
+        return "n/a (n=0)"
+    from src.evaluation import format_interval, wilson_interval
+    low, high = wilson_interval(hits, n)
+    return f"{hits / n * 100:.1f}% ({hits}/{n}) {format_interval(low, high)}"
+
+
+def section_verifier_checks(lines: list[str]) -> None:
+    """Each check scored against hand labels, before and after the fix."""
+    fix = load("verifier_fix_heldout.json")
+    labels = load("verifier_labels.json", EVALUATION)
+    lines.append("### Every check, scored against hand-labelled findings")
+    lines.append("")
+    if not fix or not labels:
+        lines.append("*Not run.*")
+        lines.append("")
+        return
+
+    per_check: dict[str, dict[str, int]] = {}
+    for entry in labels["findings"]:
+        bucket = per_check.setdefault(entry["check"], {"tp": 0, "fp": 0})
+        bucket["tp" if entry["label"] == "true_positive" else "fp"] += 1
+    design_passed = labels["passed_sample"]
+    design_missed = sum(1 for v in design_passed.values()
+                        if v["label"] == "unsupported")
+    lines.append(
+        "**Design set, before the fix** (the 72 stored answers of the suite "
+        "above; every finding read beside its cited text, "
+        "`verifier_labels.md`):"
+    )
+    lines.append("")
+    lines.append("| Check | Findings | True positive | False positive | Precision (95% CI) |")
+    lines.append("|---|---:|---:|---:|---|")
+    for check, bucket in per_check.items():
+        total = bucket["tp"] + bucket["fp"]
+        lines.append(f"| {check} | {total} | {bucket['tp']} | {bucket['fp']} | "
+                     f"{_rate(bucket['tp'], total)} |")
+    lines.append("")
+    lines.append(
+        f"Miss rate in a stratified sample of sentences the verifier passed: "
+        f"{_rate(design_missed, len(design_passed))}. Both misses are one "
+        "wrong abbreviation expansion in one answer."
+    )
+    lines.append("")
+
+    n = fix["prose_answers"]
+    lines.append(
+        f"**Held-out set, before and after the fix** ({n} prose answers, the "
+        "same stored text scored by both verifiers, `verifier_fix_review.md`):"
+    )
+    lines.append("")
+    lines.append("| Check | Findings before | Precision before | Findings after | Precision after |")
+    lines.append("|---|---:|---|---:|---|")
+    for check, entry in fix["per_check"].items():
+        before = {"tp": 0, "fp": 0, **entry["before"]}
+        after = {"tp": 0, "fp": 0, **entry["after"]}
+        lines.append(
+            f"| {check} | {before['tp'] + before['fp']} | "
+            f"{_rate(before['tp'], before['tp'] + before['fp'])} | "
+            f"{after['tp'] + after['fp']} | "
+            f"{_rate(after['tp'], after['tp'] + after['fp'])} |")
+    lines.append("")
+    lines.append("| Outcome | Before the fix | After the fix |")
+    lines.append("|---|---|---|")
+    lines.append(f"| Whole answer withheld | {_rate(fix['withheld_before'], n)} | "
+                 f"{_rate(fix['withheld_after'], n)} |")
+    lines.append(f"| Wrongfully withheld | {_rate(fix['wrongful_before'], n)} | "
+                 f"{_rate(fix['wrongful_after'], n)} |")
+    lines.append("")
+    lost = fix["true_positives_no_longer_flagged"]
+    lines.append(
+        f"- Known true positives: {fix['known_true_positives']}. No longer "
+        f"flagged after the fix: {len(lost)}. Released answers containing "
+        f"one: {len(fix['released_answers_with_a_true_positive'])}.")
+    lines.append(
+        f"- Miss rate in sentences the fixed verifier passes: "
+        f"{_rate(fix['passed_sample_unsupported'], fix['passed_sample_n'])}.")
+    lines.append(
+        "- **Recall per check cannot be estimated.** The labelled sets hold "
+        f"{fix['known_true_positives']} true positives on the held-out set "
+        "and four on the design set, and the known misses belong to no "
+        "existing check. What the tables support: most of what the verifier "
+        "flags is a false alarm, fewer after the fix, and no known true "
+        "positive was released by it.")
+    lines.append("")
+    residual = fix.get("residual_false_positive_patterns", {})
+    if residual:
+        lines.append(
+            "False-positive patterns still present after the fix, found on "
+            "the held-out set and deliberately not fixed there: "
+            + ", ".join(f"`{name}` ({count})" for name, count in
+                        sorted(residual.items(), key=lambda kv: -kv[1])) + ".")
+        lines.append("")
+
+
 def section_calibration(lines: list[str]) -> None:
     lines.append("## 6. The verifier's own precision and recall")
+    lines.append("")
+    section_verifier_checks(lines)
+    lines.append("### The citation-support check, calibrated separately")
     lines.append("")
     data = load("verifier_calibration.json")
     if not data:
@@ -356,6 +495,27 @@ def section_known_issues(lines: list[str]) -> None:
             continue
         lines.append(f"### {title}")
         lines.append("")
+        legacy = None
+        if "verified_absent" in entry:
+            # Item 4 is measured on questions whose absence was verified by
+            # search. The script's original list is stale and is shown after,
+            # labelled as such.
+            legacy = entry.get("legacy_list")
+            entry = entry["verified_absent"]
+            lines.append(
+                f"Measured on {entry['questions']} false-premise and near-miss "
+                "questions from the two suites, whose subject was verified "
+                "absent from the corpus by search when they were built. No "
+                "new model calls: read from the stored runs.")
+            lines.append("")
+        if key == "item_2_wrong_factor_value":
+            lines.append(
+                "**Read this as 'flagged by the scope check', not as 'wrong'.** "
+                "These findings are not hand-labelled, and on the held-out set "
+                "the scope check's findings were right about one time in "
+                "three after the fix (section 6). With the default system "
+                "each flagged answer is withheld.")
+            lines.append("")
         lines.append("| Rate | Value | n | 95% CI |")
         lines.append("|---|---:|---:|---|")
         for field, value in entry.items():
@@ -368,7 +528,39 @@ def section_known_issues(lines: list[str]) -> None:
         if entry.get("note"):
             lines.append(entry["note"])
             lines.append("")
+        if entry.get("answered_anyway_ids"):
+            lines.append(
+                "'Not refused' is not the same as 'wrong': it includes answers "
+                "that corrected the false premise in prose, which the suites' "
+                "own false-premise-handling rate counts as handled (section "
+                "5). Not refused: "
+                + ", ".join(f"`{i}`" for i in entry["answered_anyway_ids"]) + ".")
+            lines.append("")
+        if legacy:
+            lines.append(f"*The script's original 8-question list.* {legacy['STALE']}")
+            lines.append("")
+            lines.append("| Rate | Value | n | 95% CI |")
+            lines.append("|---|---:|---:|---|")
+            for value in legacy.values():
+                if isinstance(value, dict) and "label" in value:
+                    shown = (f"{value['rate'] * 100:.1f}%"
+                             if value["rate"] is not None else "n/a")
+                    label = value["label"].replace(
+                        "although the corpus lacks the subject",
+                        "(the subject is now in the corpus)")
+                    lines.append(f"| {label} | {shown} | {value['n']} | "
+                                 f"{value['ci_95']} |")
+            lines.append("")
     drift = data.get("item_8_citation_drift", {})
+    if not drift.get("rate"):
+        lines.append("### Item 8 - citation drift across repeated runs")
+        lines.append("")
+        lines.append(
+            "*Not measured in this run.* It needs the same questions asked "
+            "more than once (`--repeats`), and the free-tier allowance was "
+            "spent on the held-out suite and the A/B. The last figure on "
+            "record predates the verifier fix and is not restated here.")
+        lines.append("")
     if drift.get("rate"):
         lines.append("### Item 8 - citation drift across repeated runs")
         lines.append("")
@@ -380,45 +572,33 @@ def section_known_issues(lines: list[str]) -> None:
 
 
 def section_limits(lines: list[str]) -> None:
-    lines.append("## 8. What this audit cannot guarantee")
+    lines.append("## 8. What this cannot guarantee")
     lines.append("")
-    for item in [
-        "**The verifier is a heuristic.** It checks whether a cited passage "
-        "contains the same numbers, names and quoted words as a sentence. It "
-        "cannot tell whether a claim is true. A sentence can pass every check "
-        "and still be wrong, and a correct paraphrase can fail. Section 6 is "
-        "the measurement of how often each happens; where section 6 says "
-        "*not run*, that rate is unknown rather than small.",
+    # The verifier's limits are stated once, in the self-correction report's
+    # generator, and reused here so the two reports cannot drift apart.
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    from self_correction_report import cannot_guarantee
 
+    lines.extend(cannot_guarantee()[2:])
+    for item in [
         "**The questions are not a clinical benchmark.** The exact-number set "
         "is mined from the corpus, so it tests fidelity to the documents and "
         "not correctness of the documents. The false-premise and near-miss "
-        "sets are constructed, with absence verified by search over all 4,172 "
-        "documents - but a verified absence is a fact about this corpus, not "
+        "sets are constructed, with absence verified by search over the "
+        "corpus - but a verified absence is a fact about this corpus, not "
         "about oncology.",
 
         "**No independent expert review.** Nobody with clinical training has "
-        "read these answers. The manual verdicts in `answer_review.md` are one "
-        "non-clinician's judgement about whether a cited passage contains a "
-        "sentence's claim.",
+        "read these answers. Every label and verdict is one non-clinician's "
+        "judgement about whether a cited passage contains a sentence's claim.",
 
         "**The source documents may themselves be wrong or superseded.** The "
         "audit measures faithfulness to the source, which is a different "
         "property from being right. One PDQ summary in this corpus states AJCC "
         "staging text that the current source page no longer contains, and "
         "eight documents cannot be regenerated from the cache at all because "
-        "the fetcher that made them kept no raw copy.",
-
-        "**Several rates rest on small samples.** The false-premise and "
-        "near-miss sets are n=20 and the multi-factor set n=10; a 95% interval "
-        "on a rate from n=20 spans roughly 20 points. Every rate in this "
-        "report carries its interval for that reason, and a difference smaller "
-        "than the interval is not a result.",
-
-        "**This is not a diagnostic or treatment-planning tool.** It reports "
-        "what a fixed set of documents says. It does not assess a patient, "
-        "determine eligibility, or recommend treatment, and the audit does not "
-        "establish that it would be safe to use as if it did.",
+        "the fetcher that made them kept no raw copy. A manufacturer's label "
+        "with typos in it is stored with the typos.",
     ]:
         lines.append(f"- {item}")
         lines.append("")
@@ -450,6 +630,7 @@ def main() -> int:
     section_tables(lines)
     section_index(lines)
     section_hallucination(lines)
+    section_heldout_suite(lines)
     section_calibration(lines)
     section_known_issues(lines)
     section_limits(lines)

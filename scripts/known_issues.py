@@ -68,6 +68,82 @@ def cancer_of(text: str) -> str:
     return classify_cancer_type(text)
 
 
+def verified_absent_refusals() -> dict:
+    """Item 4 from questions whose subject is VERIFIED absent from the corpus.
+
+    Read from the stored suite runs, so it costs no model call: the
+    false-premise and near-miss groups pair a real entity with a context whose
+    absence was checked by search over the whole corpus when the suite was
+    built. Two numbers, as always: stopped by the gate, and stopped by the
+    model after the gate let the question through.
+    """
+    rows: list[dict] = []
+    sources: list[str] = []
+    for name in ("hallucination_suite.json", "heldout_suite.json"):
+        path = RESULTS / name
+        if not path.exists():
+            continue
+        sources.append(name)
+        rows += [r for r in json.loads(path.read_text(encoding="utf-8"))["rows"]
+                 if r.get("group") in ("false_premise", "near_miss")
+                 and "error" not in r]
+    n = len(rows)
+    gate = sum(1 for r in rows if r.get("refused_by") == "gate")
+    model = sum(1 for r in rows if r.get("refused_by") == "llm")
+    answered = [r["id"] for r in rows if not r.get("refused")]
+    return {
+        "source": sources,
+        "questions": n,
+        "gate_only": rate(gate, n, "refused BY THE GATE, before generation"),
+        "model_after_gate_passed": rate(
+            model, n, "passed the gate and were refused BY THE MODEL"),
+        "end_to_end": rate(gate + model, n, "refused END-TO-END (gate or model)"),
+        "answered_anyway": rate(
+            len(answered), n,
+            "NOT refused - answered although the subject is verified absent"),
+        "answered_anyway_ids": answered,
+        "note": (
+            "Two numbers, never one. The gate is a code guarantee; the "
+            "model's refusal is a tendency. On these questions the gate "
+            "stops almost nothing, because each names a real drug or cancer "
+            "that the corpus does cover and asks for a combination it does "
+            "not: retrieval finds strong passages about the entity. Whatever "
+            "refusing happens is the model's."
+        ),
+    }
+
+
+def refresh_item_4() -> int:
+    """Rewrite item 4 in the stored result without re-running anything."""
+    path = RESULTS / "known_issues.json"
+    payload = json.loads(path.read_text(encoding="utf-8"))
+    legacy = payload["item_4_gate_vs_model_refusal"]
+    if "verified_absent" not in legacy:
+        payload["item_4_gate_vs_model_refusal"] = {
+            "verified_absent": verified_absent_refusals(),
+            "legacy_list": {**legacy, "STALE": LEGACY_LIST_NOTE},
+        }
+    else:
+        legacy["verified_absent"] = verified_absent_refusals()
+    path.write_text(json.dumps(payload, indent=2), encoding="utf-8")
+    item = payload["item_4_gate_vs_model_refusal"]["verified_absent"]
+    print(f"item 4, verified-absent questions (n={item['questions']}):")
+    for key in ("gate_only", "model_after_gate_passed", "end_to_end",
+                "answered_anyway"):
+        value = item[key]
+        shown = f"{value['rate']:.1%}" if value["rate"] is not None else "n/a"
+        print(f"  {value['label']:62s} {shown:>7s}  n={value['n']} {value['ci_95']}")
+    return 0
+
+
+LEGACY_LIST_NOTE = (
+    "This list was written for the pre-scale corpus. Every subject on it now "
+    "has documents of its own in the indexed corpus, so an answer to one of "
+    "these questions is the correct behaviour and NOT a missed refusal. The "
+    "figures are kept only to show what the list measures today."
+)
+
+
 def run(args: argparse.Namespace) -> int:
     # Observe, do not enforce: item 4 asks how often the MODEL refuses after
     # the gate passes, which cannot be measured if the verifier withholds the
@@ -271,8 +347,15 @@ def main() -> int:
     parser.add_argument("--repeats", type=int, default=1,
                         help="runs for the citation-drift measurement (item 8)")
     parser.add_argument("--drift-questions", type=int, default=4)
+    parser.add_argument("--refresh-item-4", action="store_true",
+                        help="recompute item 4 from the stored suite runs and "
+                             "rewrite known_issues.json; no model calls")
     args = parser.parse_args()
-    return run(args)
+    if args.refresh_item_4:
+        return refresh_item_4()
+    code = run(args)
+    refresh_item_4()
+    return code
 
 
 if __name__ == "__main__":

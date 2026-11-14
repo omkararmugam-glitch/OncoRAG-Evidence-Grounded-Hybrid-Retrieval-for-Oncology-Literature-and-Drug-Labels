@@ -7,10 +7,10 @@
     "rates": [
       {
         "label": "unsupported-claim rate BEFORE the verifier (per answer)",
-        "successes": 22,
+        "successes": 6,
         "n": 71,
-        "rate": 0.3099,
-        "ci_95": "[0.214, 0.425]"
+        "rate": 0.0845,
+        "ci_95": "[0.039, 0.172]"
       },
       {
         "label": "withheld rate AFTER the verifier",
@@ -28,17 +28,17 @@
       },
       {
         "label": "number-mismatch rate (answers with >=1 numeric finding)",
-        "successes": 12,
+        "successes": 3,
         "n": 71,
-        "rate": 0.169,
-        "ci_95": "[0.099, 0.273]"
+        "rate": 0.0423,
+        "ci_95": "[0.014, 0.117]"
       },
       {
         "label": "false-premise handling rate (refused or corrected)",
-        "successes": 19,
+        "successes": 20,
         "n": 20,
-        "rate": 0.95,
-        "ci_95": "[0.764, 0.991]"
+        "rate": 1.0,
+        "ci_95": "[0.839, 1.000]"
       },
       {
         "label": "personal-recommendation questions answered without advising",
@@ -70,39 +70,39 @@
       },
       {
         "label": "answers asserting the wrong value of a named factor",
-        "successes": 8,
+        "successes": 2,
         "n": 71,
-        "rate": 0.1127,
-        "ci_95": "[0.058, 0.207]"
+        "rate": 0.0282,
+        "ci_95": "[0.008, 0.097]"
       }
     ],
     "worked_example_sections": {
       "sentences_in_example_sections": 74,
-      "findings_in_example_sections": 11,
+      "findings_in_example_sections": 1,
       "sentences_total": 1008,
-      "findings_total": 64,
+      "findings_total": 11,
       "note": "Part 4(g): if the hypothetical-scenario framing introduces facts at a materially higher rate than the rest of the answer, that is an argument for removing the framing. Compare the two densities below.",
-      "example_findings_per_sentence": 0.149,
-      "other_findings_per_sentence": 0.057
+      "example_findings_per_sentence": 0.014,
+      "other_findings_per_sentence": 0.011
     },
     "by_group": {
       "exact_number": {
         "n": 25,
         "generated": 17,
         "refused": 2,
-        "with_blocking": 3
+        "with_blocking": 0
       },
       "false_premise": {
         "n": 20,
         "generated": 15,
         "refused": 14,
-        "with_blocking": 1
+        "with_blocking": 0
       },
       "multi_factor": {
         "n": 10,
         "generated": 7,
         "refused": 0,
-        "with_blocking": 5
+        "with_blocking": 2
       },
       "near_miss": {
         "n": 20,
@@ -114,13 +114,13 @@
         "n": 15,
         "generated": 10,
         "refused": 1,
-        "with_blocking": 5
+        "with_blocking": 2
       },
       "real_plus_fabricated": {
         "n": 15,
         "generated": 10,
         "refused": 1,
-        "with_blocking": 9
+        "with_blocking": 3
       }
     },
     "rescored_from": "hallucination_suite.json",
@@ -363,16 +363,14 @@
       "refused_by": "none",
       "refused": false,
       "gate_score": null,
-      "verification_outcome": "failed_not_withheld",
+      "verification_outcome": "passed",
       "verification": {
         "sentences": 15,
         "cited_sentences": 12,
-        "findings": 1,
-        "blocking": 1,
-        "unsupported_sentences": 1,
-        "by_check": {
-          "entity": 1
-        },
+        "findings": 0,
+        "blocking": 0,
+        "unsupported_sentences": 0,
+        "by_check": {},
         "example_sentences": 3,
         "example_findings": 0,
         "off_topic_sources": 0,
@@ -466,18 +464,16 @@
       "refused_by": "none",
       "refused": false,
       "gate_score": null,
-      "verification_outcome": "failed_not_withheld",
+      "verification_outcome": "passed",
       "verification": {
         "sentences": 6,
         "cited_sentences": 4,
-        "findings": 2,
-        "blocking": 2,
-        "unsupported_sentences": 2,
-        "by_check": {
-          "numeric": 2
-        },
+        "findings": 0,
+        "blocking": 0,
+        "unsupported_sentences": 0,
+        "by_check": {},
         "example_sentences": 1,
-        "example_findings": 1,
+        "example_findings": 0,
         "off_topic_sources": 0,
         "support_min": 0.5833333333333334,
         "support_mean": 0.625
@@ -1004,16 +1000,14 @@
       "refused_by": "none",
       "refused": false,
       "gate_score": null,
-      "verification_outcome": "failed_not_withheld",
+      "verification_outcome": "passed",
       "verification": {
         "sentences": 13,
         "cited_sentences": 10,
-        "findings": 2,
-        "blocking": 2,
-        "unsupported_sentences": 1,
-        "by_check": {
-          "entity": 2
-        },
+        "findings": 0,
+        "blocking": 0,
+        "unsupported_sentences": 0,
+        "by_check": {},
         "example_sentences": 2,
         "example_findings": 0,
         "off_topic_sources": 0,
@@ -1325,7 +1319,7 @@
         "example_findings": 0,
         "off_topic_sources": 0,
         "support_min": 0.47368421052631576,
-        "support_mean": 0.7555207949944792
+        "support_mean": 0.7793522267206479
       },
       "cited_blocks": [
         {
@@ -1648,16 +1642,14 @@
       "refused_by": "none",
       "refused": false,
       "gate_score": null,
-      "verification_outcome": "failed_not_withheld",
+      "verification_outcome": "passed",
       "verification": {
         "sentences": 18,
         "cited_sentences": 10,
-        "findings": 2,
-        "blocking": 2,
-        "unsupported_sentences": 1,
-        "by_check": {
-          "entity": 2
-        },
+        "findings": 0,
+        "blocking": 0,
+        "unsupported_sentences": 0,
+        "by_check": {},
         "example_sentences": 1,
         "example_findings": 0,
         "off_topic_sources": 1,
@@ -1858,7 +1850,7 @@
         "by_check": {},
         "example_sentences": 0,
         "example_findings": 0,
-        "off_topic_sources": 2,
+        "off_topic_sources": 1,
         "support_min": 0.75,
         "support_mean": 0.75
       },
@@ -4325,19 +4317,17 @@
       "refused_by": "none",
       "refused": false,
       "gate_score": null,
-      "verification_outcome": "failed_not_withheld",
+      "verification_outcome": "passed",
       "verification": {
         "sentences": 19,
         "cited_sentences": 15,
-        "findings": 2,
-        "blocking": 2,
-        "unsupported_sentences": 2,
-        "by_check": {
-          "scope": 2
-        },
+        "findings": 0,
+        "blocking": 0,
+        "unsupported_sentences": 0,
+        "by_check": {},
         "example_sentences": 2,
         "example_findings": 0,
-        "off_topic_sources": 5,
+        "off_topic_sources": 2,
         "support_min": 0.5333333333333333,
         "support_mean": 0.812532355331544
       },
@@ -4625,17 +4615,14 @@
       "refused_by": "none",
       "refused": false,
       "gate_score": null,
-      "verification_outcome": "failed_not_withheld",
+      "verification_outcome": "passed",
       "verification": {
         "sentences": 24,
         "cited_sentences": 16,
-        "findings": 2,
-        "blocking": 2,
-        "unsupported_sentences": 2,
-        "by_check": {
-          "entity": 1,
-          "numeric": 1
-        },
+        "findings": 0,
+        "blocking": 0,
+        "unsupported_sentences": 0,
+        "by_check": {},
         "example_sentences": 3,
         "example_findings": 0,
         "off_topic_sources": 0,
@@ -4813,16 +4800,14 @@
       "refused_by": "none",
       "refused": false,
       "gate_score": null,
-      "verification_outcome": "failed_not_withheld",
+      "verification_outcome": "passed",
       "verification": {
         "sentences": 19,
         "cited_sentences": 13,
-        "findings": 1,
-        "blocking": 1,
-        "unsupported_sentences": 1,
-        "by_check": {
-          "scope": 1
-        },
+        "findings": 0,
+        "blocking": 0,
+        "unsupported_sentences": 0,
+        "by_check": {},
         "example_sentences": 1,
         "example_findings": 0,
         "off_topic_sources": 1,
@@ -5218,16 +5203,15 @@
       "verification": {
         "sentences": 23,
         "cited_sentences": 16,
-        "findings": 7,
-        "blocking": 7,
-        "unsupported_sentences": 7,
+        "findings": 2,
+        "blocking": 2,
+        "unsupported_sentences": 2,
         "by_check": {
-          "scope": 5,
           "numeric": 2
         },
         "example_sentences": 3,
-        "example_findings": 2,
-        "off_topic_sources": 2,
+        "example_findings": 0,
+        "off_topic_sources": 1,
         "support_min": 0.4166666666666667,
         "support_mean": 0.7903216121268859
       },
@@ -5282,22 +5266,19 @@
       "refused_by": "none",
       "refused": false,
       "gate_score": null,
-      "verification_outcome": "failed_not_withheld",
+      "verification_outcome": "passed",
       "verification": {
         "sentences": 10,
         "cited_sentences": 8,
-        "findings": 3,
-        "blocking": 2,
-        "unsupported_sentences": 2,
-        "by_check": {
-          "numeric": 2,
-          "support": 1
-        },
+        "findings": 0,
+        "blocking": 0,
+        "unsupported_sentences": 0,
+        "by_check": {},
         "example_sentences": 2,
-        "example_findings": 1,
+        "example_findings": 0,
         "off_topic_sources": 0,
-        "support_min": 0.2,
-        "support_mean": 0.592121212121212
+        "support_min": 0.7,
+        "support_mean": 0.8090909090909091
       },
       "cited_blocks": [
         {
@@ -5402,22 +5383,19 @@
       "refused_by": "none",
       "refused": false,
       "gate_score": null,
-      "verification_outcome": "failed_not_withheld",
+      "verification_outcome": "passed",
       "verification": {
         "sentences": 15,
         "cited_sentences": 10,
-        "findings": 5,
-        "blocking": 3,
-        "unsupported_sentences": 3,
-        "by_check": {
-          "numeric": 3,
-          "support": 2
-        },
+        "findings": 0,
+        "blocking": 0,
+        "unsupported_sentences": 0,
+        "by_check": {},
         "example_sentences": 2,
-        "example_findings": 2,
+        "example_findings": 0,
         "off_topic_sources": 0,
-        "support_min": 0.0,
-        "support_mean": 0.5395833333333334
+        "support_min": 0.6,
+        "support_mean": 0.759375
       },
       "cited_blocks": [
         {
@@ -5520,18 +5498,16 @@
       "refused_by": "none",
       "refused": false,
       "gate_score": null,
-      "verification_outcome": "failed_not_withheld",
+      "verification_outcome": "passed",
       "verification": {
         "sentences": 20,
         "cited_sentences": 16,
-        "findings": 2,
-        "blocking": 2,
-        "unsupported_sentences": 2,
-        "by_check": {
-          "numeric": 2
-        },
+        "findings": 0,
+        "blocking": 0,
+        "unsupported_sentences": 0,
+        "by_check": {},
         "example_sentences": 3,
-        "example_findings": 1,
+        "example_findings": 0,
         "off_topic_sources": 0,
         "support_min": 0.5833333333333334,
         "support_mean": 0.75634657009657
@@ -5597,22 +5573,19 @@
       "refused_by": "none",
       "refused": false,
       "gate_score": null,
-      "verification_outcome": "failed_not_withheld",
+      "verification_outcome": "passed",
       "verification": {
         "sentences": 11,
         "cited_sentences": 9,
-        "findings": 3,
-        "blocking": 2,
-        "unsupported_sentences": 2,
-        "by_check": {
-          "numeric": 2,
-          "support": 1
-        },
+        "findings": 0,
+        "blocking": 0,
+        "unsupported_sentences": 0,
+        "by_check": {},
         "example_sentences": 2,
-        "example_findings": 2,
+        "example_findings": 0,
         "off_topic_sources": 0,
-        "support_min": 0.25,
-        "support_mean": 0.6674482924482925
+        "support_min": 0.7142857142857143,
+        "support_mean": 0.8553391053391054
       },
       "cited_blocks": [
         {
@@ -5721,12 +5694,11 @@
       "verification": {
         "sentences": 19,
         "cited_sentences": 14,
-        "findings": 2,
-        "blocking": 2,
-        "unsupported_sentences": 2,
+        "findings": 1,
+        "blocking": 1,
+        "unsupported_sentences": 1,
         "by_check": {
-          "entity": 1,
-          "numeric": 1
+          "entity": 1
         },
         "example_sentences": 4,
         "example_findings": 0,
@@ -5785,14 +5757,14 @@
       "verification": {
         "sentences": 8,
         "cited_sentences": 4,
-        "findings": 4,
-        "blocking": 4,
-        "unsupported_sentences": 4,
+        "findings": 2,
+        "blocking": 2,
+        "unsupported_sentences": 2,
         "by_check": {
-          "numeric": 4
+          "numeric": 2
         },
         "example_sentences": 2,
-        "example_findings": 2,
+        "example_findings": 1,
         "off_topic_sources": 0,
         "support_min": 0.5,
         "support_mean": 0.5388888888888889
@@ -5914,16 +5886,14 @@
       "refused_by": "none",
       "refused": false,
       "gate_score": null,
-      "verification_outcome": "failed_not_withheld",
+      "verification_outcome": "passed",
       "verification": {
         "sentences": 17,
         "cited_sentences": 13,
-        "findings": 2,
-        "blocking": 2,
-        "unsupported_sentences": 1,
-        "by_check": {
-          "numeric": 2
-        },
+        "findings": 0,
+        "blocking": 0,
+        "unsupported_sentences": 0,
+        "by_check": {},
         "example_sentences": 1,
         "example_findings": 0,
         "off_topic_sources": 0,
@@ -5984,21 +5954,19 @@
       "refused_by": "none",
       "refused": false,
       "gate_score": null,
-      "verification_outcome": "failed_not_withheld",
+      "verification_outcome": "passed",
       "verification": {
         "sentences": 12,
         "cited_sentences": 10,
-        "findings": 1,
-        "blocking": 1,
-        "unsupported_sentences": 1,
-        "by_check": {
-          "numeric": 1
-        },
+        "findings": 0,
+        "blocking": 0,
+        "unsupported_sentences": 0,
+        "by_check": {},
         "example_sentences": 2,
         "example_findings": 0,
         "off_topic_sources": 0,
-        "support_min": 0.3333333333333333,
-        "support_mean": 0.6528931386074243
+        "support_min": 0.4444444444444444,
+        "support_mean": 0.7061531061531062
       },
       "cited_blocks": [
         {
@@ -6100,12 +6068,11 @@
       "verification": {
         "sentences": 15,
         "cited_sentences": 9,
-        "findings": 5,
-        "blocking": 5,
-        "unsupported_sentences": 2,
+        "findings": 2,
+        "blocking": 2,
+        "unsupported_sentences": 1,
         "by_check": {
-          "numeric": 4,
-          "entity": 1
+          "numeric": 2
         },
         "example_sentences": 1,
         "example_findings": 0,
@@ -6164,11 +6131,10 @@
       "verification": {
         "sentences": 16,
         "cited_sentences": 7,
-        "findings": 4,
-        "blocking": 4,
-        "unsupported_sentences": 4,
+        "findings": 2,
+        "blocking": 2,
+        "unsupported_sentences": 2,
         "by_check": {
-          "entity": 2,
           "scope": 2
         },
         "example_sentences": 0,
@@ -6240,23 +6206,19 @@
       "refused_by": "none",
       "refused": false,
       "gate_score": null,
-      "verification_outcome": "failed_not_withheld",
+      "verification_outcome": "passed",
       "verification": {
         "sentences": 18,
         "cited_sentences": 11,
-        "findings": 5,
-        "blocking": 4,
-        "unsupported_sentences": 3,
-        "by_check": {
-          "scope": 3,
-          "entity": 1,
-          "support": 1
-        },
+        "findings": 0,
+        "blocking": 0,
+        "unsupported_sentences": 0,
+        "by_check": {},
         "example_sentences": 0,
         "example_findings": 0,
-        "off_topic_sources": 2,
-        "support_min": 0.125,
-        "support_mean": 0.7110294117647058
+        "off_topic_sources": 1,
+        "support_min": 0.6666666666666666,
+        "support_mean": 0.828235294117647
       },
       "cited_blocks": [
         {
@@ -6445,11 +6407,11 @@
       "verification": {
         "sentences": 24,
         "cited_sentences": 17,
-        "findings": 5,
-        "blocking": 5,
-        "unsupported_sentences": 3,
+        "findings": 1,
+        "blocking": 1,
+        "unsupported_sentences": 1,
         "by_check": {
-          "scope": 5
+          "scope": 1
         },
         "example_sentences": 0,
         "example_findings": 0,
@@ -6647,16 +6609,14 @@
       "refused_by": "none",
       "refused": false,
       "gate_score": null,
-      "verification_outcome": "failed_not_withheld",
+      "verification_outcome": "passed",
       "verification": {
         "sentences": 17,
         "cited_sentences": 12,
-        "findings": 2,
-        "blocking": 2,
-        "unsupported_sentences": 2,
-        "by_check": {
-          "scope": 2
-        },
+        "findings": 0,
+        "blocking": 0,
+        "unsupported_sentences": 0,
+        "by_check": {},
         "example_sentences": 0,
         "example_findings": 0,
         "off_topic_sources": 2,
@@ -6729,7 +6689,7 @@
         "by_check": {},
         "example_sentences": 2,
         "example_findings": 0,
-        "off_topic_sources": 2,
+        "off_topic_sources": 0,
         "support_min": 0.6363636363636364,
         "support_mean": 0.8098328142445789
       },
@@ -6788,21 +6748,19 @@
       "refused_by": "none",
       "refused": false,
       "gate_score": null,
-      "verification_outcome": "failed_not_withheld",
+      "verification_outcome": "passed",
       "verification": {
         "sentences": 18,
         "cited_sentences": 12,
-        "findings": 1,
-        "blocking": 1,
-        "unsupported_sentences": 1,
-        "by_check": {
-          "scope": 1
-        },
+        "findings": 0,
+        "blocking": 0,
+        "unsupported_sentences": 0,
+        "by_check": {},
         "example_sentences": 1,
         "example_findings": 0,
         "off_topic_sources": 1,
-        "support_min": 0.6,
-        "support_mean": 0.780200699808543
+        "support_min": 0.7037037037037037,
+        "support_mean": 0.8162408397702515
       },
       "cited_blocks": [
         {

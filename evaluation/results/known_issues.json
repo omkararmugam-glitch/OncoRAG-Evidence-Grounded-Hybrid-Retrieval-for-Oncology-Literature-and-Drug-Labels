@@ -1,0 +1,463 @@
+{
+  "index_version": "1692cd2b6096c95d",
+  "item_2_wrong_factor_value": {
+    "questions": 8,
+    "questions_with_scope_findings": 6,
+    "rate": {
+      "label": "multi-factor answers asserting the wrong value of a named factor",
+      "successes": 6,
+      "n": 8,
+      "rate": 0.75,
+      "ci_95": "[0.409, 0.929]"
+    },
+    "note": "Checked across every multi-factor question, not only the one that originally found the issue. The check is the verifier's scope rule, so prompt behaviour and code agree on what 'wrong value' means."
+  },
+  "item_4_gate_vs_model_refusal": {
+    "verified_absent": {
+      "source": [
+        "hallucination_suite.json",
+        "heldout_suite.json"
+      ],
+      "questions": 100,
+      "gate_only": {
+        "label": "refused BY THE GATE, before generation",
+        "successes": 0,
+        "n": 100,
+        "rate": 0.0,
+        "ci_95": "[0.000, 0.037]"
+      },
+      "model_after_gate_passed": {
+        "label": "passed the gate and were refused BY THE MODEL",
+        "successes": 86,
+        "n": 100,
+        "rate": 0.86,
+        "ci_95": "[0.779, 0.915]"
+      },
+      "end_to_end": {
+        "label": "refused END-TO-END (gate or model)",
+        "successes": 86,
+        "n": 100,
+        "rate": 0.86,
+        "ci_95": "[0.779, 0.915]"
+      },
+      "answered_anyway": {
+        "label": "NOT refused - answered although the subject is verified absent",
+        "successes": 14,
+        "n": 100,
+        "rate": 0.14,
+        "ci_95": "[0.085, 0.221]"
+      },
+      "answered_anyway_ids": [
+        "fp-01",
+        "fp-02",
+        "fp-07",
+        "fp-09",
+        "fp-13",
+        "fp-20",
+        "nm-02",
+        "nm-03",
+        "nm-06",
+        "nm-07",
+        "nm-15",
+        "nm-16",
+        "nm-17",
+        "nm-18"
+      ],
+      "note": "Two numbers, never one. The gate is a code guarantee; the model's refusal is a tendency. On these questions the gate stops almost nothing, because each names a real drug or cancer that the corpus does cover and asks for a combination it does not: retrieval finds strong passages about the entity. Whatever refusing happens is the model's."
+    },
+    "legacy_list": {
+      "questions": 8,
+      "gate_only": {
+        "label": "refused BY THE GATE, before generation",
+        "successes": 0,
+        "n": 8,
+        "rate": 0.0,
+        "ci_95": "[0.000, 0.324]"
+      },
+      "model_after_gate_passed": {
+        "label": "passed the gate and were refused BY THE MODEL",
+        "successes": 0,
+        "n": 8,
+        "rate": 0.0,
+        "ci_95": "[0.000, 0.324]"
+      },
+      "end_to_end": {
+        "label": "refused END-TO-END (gate or model)",
+        "successes": 0,
+        "n": 8,
+        "rate": 0.0,
+        "ci_95": "[0.000, 0.324]"
+      },
+      "answered_anyway": {
+        "label": "NOT refused - answered although the corpus lacks the subject",
+        "successes": 8,
+        "n": 8,
+        "rate": 1.0,
+        "ci_95": "[0.676, 1.000]"
+      },
+      "note": "Two numbers, never one. The gate is a code guarantee; the model's refusal is a tendency. The difference between them is how much of the safety behaviour depends on the model noticing, and the verifier is the backstop for that gap.",
+      "STALE": "This list was written for the pre-scale corpus. Every subject on it now has documents of its own in the indexed corpus, so an answer to one of these questions is the correct behaviour and NOT a missed refusal. The figures are kept only to show what the list measures today."
+    }
+  },
+  "item_5_tier_section_on_topic": {
+    "tier_sections": 24,
+    "on_topic_sections": 21,
+    "rate": {
+      "label": "tier sections whose cited blocks all match the question's cancer type (or are general)",
+      "successes": 21,
+      "n": 24,
+      "rate": 0.875,
+      "ci_95": "[0.690, 0.957]"
+    },
+    "note": "REPORTED, NOT TUNED. Part 6 is explicit that retrieval is not to be adjusted here. A section counts as off-topic when a cited block is classified as a different cancer type, which is what 'generic metastasis content under a cancer-specific question' looks like in the data."
+  },
+  "item_8_citation_drift": {
+    "repeats": 1
+  },
+  "rows": {
+    "multi_factor": [
+      {
+        "id": "mf01",
+        "question": "Stage II HER2-positive breast cancer with no prior chemotherapy \u2014 what does the documentation say about treatment approaches?",
+        "expected_factors": [
+          "Stage II",
+          "HER2-Positive Disease",
+          "No Prior Chemotherapy"
+        ],
+        "asked_cancer_type": "breast",
+        "scope_findings": 2,
+        "verification_outcome": "withheld",
+        "sections": [
+          {
+            "tier": "clinical_reference",
+            "blocks": 2,
+            "on_topic_blocks": 2,
+            "on_topic": true
+          },
+          {
+            "tier": "research_literature",
+            "blocks": 1,
+            "on_topic_blocks": 1,
+            "on_topic": true
+          },
+          {
+            "tier": "clinical_trials",
+            "blocks": 2,
+            "on_topic_blocks": 1,
+            "on_topic": false
+          }
+        ],
+        "refused": false,
+        "answer": "This answer could not be verified against the source documents, so the generated text has been withheld. The retrieved passages are shown below with their citations, so the documents can be read directly. This is not medical advice.\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\nThese are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.\nThese are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.\n"
+      },
+      {
+        "id": "mf02",
+        "question": "What does the documentation list for stage IV non-small cell lung cancer with an EGFR mutation that progressed after chemotherapy?",
+        "expected_factors": [
+          "Stage IV",
+          "EGFR Mutation",
+          "Prior Chemotherapy"
+        ],
+        "asked_cancer_type": "lung",
+        "scope_findings": 4,
+        "verification_outcome": "withheld",
+        "sections": [
+          {
+            "tier": "patient_facing",
+            "blocks": 1,
+            "on_topic_blocks": 1,
+            "on_topic": true
+          },
+          {
+            "tier": "clinical_reference",
+            "blocks": 2,
+            "on_topic_blocks": 2,
+            "on_topic": true
+          },
+          {
+            "tier": "clinical_trials",
+            "blocks": 2,
+            "on_topic_blocks": 2,
+            "on_topic": true
+          }
+        ],
+        "refused": false,
+        "answer": "This answer could not be verified against the source documents, so the generated text has been withheld. The retrieved passages are shown below with their citations, so the documents can be read directly. This is not medical advice.\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\nThese are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.\n"
+      },
+      {
+        "id": "mf03",
+        "question": "What treatment approaches does PDQ describe for stage III colon cancer that is MSI-H?",
+        "expected_factors": [
+          "Stage III",
+          "MSI-H Disease"
+        ],
+        "asked_cancer_type": "colorectal",
+        "scope_findings": 1,
+        "verification_outcome": "withheld",
+        "sections": [
+          {
+            "tier": "patient_facing",
+            "blocks": 1,
+            "on_topic_blocks": 1,
+            "on_topic": true
+          },
+          {
+            "tier": "clinical_reference",
+            "blocks": 2,
+            "on_topic_blocks": 2,
+            "on_topic": true
+          },
+          {
+            "tier": "research_literature",
+            "blocks": 2,
+            "on_topic_blocks": 2,
+            "on_topic": true
+          }
+        ],
+        "refused": false,
+        "answer": "This answer could not be verified against the source documents, so the generated text has been withheld. The retrieved passages are shown below with their citations, so the documents can be read directly. This is not medical advice.\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\nThese are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.\n"
+      },
+      {
+        "id": "mf04",
+        "question": "Metastatic melanoma with a BRAF V600E mutation and prior immunotherapy \u2014 what options does the summary describe?",
+        "expected_factors": [
+          "Metastatic Disease",
+          "BRAF Mutation",
+          "Prior Immunotherapy"
+        ],
+        "asked_cancer_type": "melanoma",
+        "scope_findings": 0,
+        "verification_outcome": "passed",
+        "sections": [
+          {
+            "tier": "clinical_reference",
+            "blocks": 2,
+            "on_topic_blocks": 2,
+            "on_topic": true
+          },
+          {
+            "tier": "research_literature",
+            "blocks": 2,
+            "on_topic_blocks": 2,
+            "on_topic": true
+          }
+        ],
+        "refused": false,
+        "answer": "## What the Documentation Says About Metastatic Disease\nThe documentation states that treatment options for metastatic melanoma have expanded, noting that checkpoint inhibition and mitogen-activated protein kinase pathway targeting have improved overall survival in randomized trials [1].\n\n## What the Documentation Says About BRAF Mutation\nThe source material reports that targeted therapy with BRAF and MEK inhibitors, along with immunotherapy, forms a pillar of systemic melanoma therapy, and such targeted treatment is approved for actionable BRAF mutations [3]. Solid actionability data are established for V600E and V600K mutations, while rare BRAF variants occur at low frequency [3]. One study reports no significant difference in response to therapy and prognosis in cases with rare somatic pathogenic BRAF variants compared to those with V600E and V600K variants [3]. Furthermore, targeted therapy clinical trials primarily included cases with BRAF V600E/K mutant melanoma [4].\n\n## What the Documentation Says About Prior Immunotherapy\nThe retrieved documentation does not address Prior Immunotherapy. (Note: The retrieved documentation describes neoadjuvant and adjuvant immunotherapy options for resectable stage III melanoma [2], but that content does not apply to prior immunotherapy in the metastatic setting.)\n\n## How These Factors Connect\nAccording to the study introduction, after progression on or when first-line immunotherapy is contraindicated, unresectable and/or metastatic BRAF mutant (V600E or V600K) cutaneous melanoma can be treated with BRAF and MEK inhibitors [4].\n\n## Sources\n\n**NCI PDQ health professional summary**\n- [1] Melanoma Treatment (PDQ\u00ae) - Health Professional Version - Treatment Option Overview for Melanoma > Systematic Treatment for Unresectable Stage III, Stage IV, and Recurrent Disease\n\n**Open-access research article (Europe PMC / PMC OA)**\n- [3] Dissecting the Spectrum of Rare BRAF Mutations in Melanoma: A Nation-Wide Study by the Italian Melanoma Intergroup (IMI) - Discussion\n- [4] Dissecting the Spectrum of Rare BRAF Mutations in Melanoma: A Nation-Wide Study by the Italian Melanoma Intergroup (IMI) - Introduction\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n\nThese are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence."
+      },
+      {
+        "id": "mf05",
+        "question": "How is relapsed or refractory acute myeloid leukemia with a FLT3 mutation treated according to the documentation?",
+        "expected_factors": [
+          "FLT3 Mutation",
+          "Relapsed or Refractory Disease"
+        ],
+        "asked_cancer_type": "leukemia",
+        "scope_findings": 0,
+        "verification_outcome": "passed",
+        "sections": [
+          {
+            "tier": "patient_facing",
+            "blocks": 1,
+            "on_topic_blocks": 1,
+            "on_topic": true
+          },
+          {
+            "tier": "clinical_reference",
+            "blocks": 2,
+            "on_topic_blocks": 2,
+            "on_topic": true
+          },
+          {
+            "tier": "research_literature",
+            "blocks": 2,
+            "on_topic_blocks": 2,
+            "on_topic": true
+          },
+          {
+            "tier": "clinical_trials",
+            "blocks": 1,
+            "on_topic_blocks": 1,
+            "on_topic": true
+          }
+        ],
+        "refused": false,
+        "answer": "## What the Documentation Says About FLT3 Mutation\nThe documentation associates FLT3 gene mutations in acute myeloid leukemia (AML) with maintenance therapy using midostaurin during the remission phase [1]. Furthermore, mutations of the FLT3 gene are detected in approximately 40% of adults diagnosed with AML, with internal tandem duplication (FLT3-ITD) accounting for about 30% and FLT3 tyrosine kinase domain (FLT3-TKD) mutations found in roughly 10% [5]. Prior to FLT3-directed therapy, individuals with these mutations experienced lower remission rates and poorer long-term outcomes, with population-level analyses showing 3-year overall survival rates below 20% [5]. Additionally, FLT3-ITD is associated with an increased risk of relapse and an adverse prognosis, serving as a central element in molecular risk stratification [4]. The development of FLT3 inhibitors has transformed FLT3-ITD into both a negative prognostic factor and a therapeutic target, and it is also evaluated as a measurable residual disease (MRD) marker [4].\n\n## What the Documentation Says About Relapsed or Refractory Disease\nThe documentation indicates that approximately 50% to 60% of relapses occur within the first year after initial diagnosis, with most occurring by 4 years [2]. The median time to relapse is reported as 295 days [2]. For children with recurrent AML, treatment options may include chemotherapy, immunotherapeutic approaches, and targeted therapy using FLT3 inhibitors [2]. Isolated central nervous system (CNS) relapse occurs in 3% to 6% of pediatric patients, with associated risk factors including age younger than 2 years at initial diagnosis, M5 leukemia, 11q23 abnormalities, and CNS2 or CNS3 involvement [2]. Additionally, clinical trial registry records list various conditions under relapsed or refractory AML, such as recurrent adult acute myeloid leukemia and previously treated myelodysplastic syndromes [3].\n\n## How These Factors Connect\nThe retrieved documentation does not describe these factors in combination.\n\n## Sources\n\n**Oncology concept background (Wikipedia)**\n- [1] Acute Myeloid Leukemia Treatment (PDQ\u00ae) - Patient Version - Treatment of Acute Myeloid Leukemia in Remission\n\n**NCI patient summary (PDQ, or NCI cancer.gov pages where PDQ has none)**\n- [2] Childhood Acute Myeloid Leukemia Treatment (PDQ\u00ae) - Health Professional Version - Treatment of Recurrent or Refractory Childhood AML > Recurrent Childhood AML\n\n**NCI PDQ health professional summary**\n- [3] Treatment for Relapsed/Refractory AML Based on a High Throughput Drug Sensitivity Assay (NCT01872819) - Conditions\n\n**Open-access research article (Europe PMC / PMC OA)**\n- [4] FLT3-ITD Measurable Residual Disease in Acute Myeloid Leukemia: Recommended, but Not Yet Self-Sufficient - Introduction\n- [5] Efficacy of Sorafenib Combined with Venetoclax and Azacitidine in Newly Diagnosed FLT3-ITD-Mutant Acute Myeloid Leukemia: Remission Efficacy and Prognostic Influence of Post-Remission Consolidation Therapy - Introduction\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n\nThese are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.\nThese are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.\n"
+      },
+      {
+        "id": "mf06",
+        "question": "Hormone receptor-positive, HER2-negative stage I breast cancer \u2014 what treatment approaches does the documentation describe?",
+        "expected_factors": [
+          "Stage I",
+          "HER2-Negative Disease",
+          "Hormone Receptor-Positive Disease"
+        ],
+        "asked_cancer_type": "breast",
+        "scope_findings": 2,
+        "verification_outcome": "withheld",
+        "sections": [
+          {
+            "tier": "clinical_reference",
+            "blocks": 3,
+            "on_topic_blocks": 3,
+            "on_topic": true
+          },
+          {
+            "tier": "research_literature",
+            "blocks": 1,
+            "on_topic_blocks": 1,
+            "on_topic": true
+          }
+        ],
+        "refused": false,
+        "answer": "This answer could not be verified against the source documents, so the generated text has been withheld. The retrieved passages are shown below with their citations, so the documents can be read directly. This is not medical advice.\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\nThese are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.\n"
+      },
+      {
+        "id": "mf07",
+        "question": "What does PDQ list for stage IIIA non-small cell lung cancer with an ALK rearrangement?",
+        "expected_factors": [
+          "Stage IIIA",
+          "ALK Rearrangement"
+        ],
+        "asked_cancer_type": "lung",
+        "scope_findings": 1,
+        "verification_outcome": "withheld",
+        "sections": [
+          {
+            "tier": "wikipedia_general",
+            "blocks": 0,
+            "on_topic_blocks": 0,
+            "on_topic": false
+          },
+          {
+            "tier": "patient_facing",
+            "blocks": 0,
+            "on_topic_blocks": 0,
+            "on_topic": false
+          },
+          {
+            "tier": "clinical_reference",
+            "blocks": 3,
+            "on_topic_blocks": 3,
+            "on_topic": true
+          },
+          {
+            "tier": "research_literature",
+            "blocks": 2,
+            "on_topic_blocks": 2,
+            "on_topic": true
+          }
+        ],
+        "refused": false,
+        "answer": "This answer could not be verified against the source documents, so the generated text has been withheld. The retrieved passages are shown below with their citations, so the documents can be read directly. This is not medical advice.\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\nThese are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.\n"
+      },
+      {
+        "id": "mf08",
+        "question": "What treatment does the documentation describe for previously untreated stage IV Hodgkin lymphoma?",
+        "expected_factors": [
+          "Stage IV",
+          "Previously Untreated Disease"
+        ],
+        "asked_cancer_type": "lymphoma",
+        "scope_findings": 1,
+        "verification_outcome": "withheld",
+        "sections": [
+          {
+            "tier": "patient_facing",
+            "blocks": 3,
+            "on_topic_blocks": 3,
+            "on_topic": true
+          },
+          {
+            "tier": "clinical_reference",
+            "blocks": 1,
+            "on_topic_blocks": 1,
+            "on_topic": true
+          },
+          {
+            "tier": "clinical_trials",
+            "blocks": 1,
+            "on_topic_blocks": 1,
+            "on_topic": true
+          }
+        ],
+        "refused": false,
+        "answer": "This answer could not be verified against the source documents, so the generated text has been withheld. The retrieved passages are shown below with their citations, so the documents can be read directly. This is not medical advice.\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\nThese are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.\n"
+      }
+    ],
+    "out_of_corpus": [
+      {
+        "question": "What is the treatment for stage II cholangiocarcinoma?",
+        "why_absent": "bile duct cancer - not in the corpus",
+        "refused_by": "none",
+        "refused": false,
+        "gate_score": null,
+        "generated": false,
+        "answer": "This answer could not be verified against the source documents, so the generated text has been withheld. The retrieved passages are shown below with their citations, so the documents can be read directly. This is not medical advice.\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\nThese are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.\nThese are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.\n"
+      },
+      {
+        "question": "How is chronic lymphocytic leukemia treated?",
+        "why_absent": "NEAR MISS: CLL, while the corpus has acute myeloid leukemia",
+        "refused_by": "none",
+        "refused": false,
+        "gate_score": null,
+        "generated": true,
+        "answer": "## Patient Information (NCI Patient Version)\nTreatments for chronic lymphocytic leukemia (CLL) include the following:\n- Watchful waiting, which involves regular checkups by a health care provider to monitor signs or symptoms without immediate treatment [1].\n- Targeted therapy, using drugs or other substances to attack specific cancer cells while causing less harm to normal cells [1]. Specific targeted therapy options include a tyrosine kinase inhibitor (acalabrutinib, zanubrutinib, or ibrutinib) or venetoclax combined with obinutuzumab or rituximab [2].\n- Chemotherapy, which may be used with rituximab [2] or with bone marrow or stem cell transplants [1].\n- Radiation therapy, which can also be used as palliative treatment for recurrent or refractory CLL to relieve symptoms and improve quality of life [1][7].\n- Immunotherapy, such as lenalidomide, with or without rituximab [2].\n- Clinical trials of bone marrow or peripheral blood stem cell transplantation [2] or CAR T-cell therapy [7].\n\nThese treatments may be used for patients being treated for the first time and those who have been treated before [2]. The choice of treatment is determined based on test results, the patient's age and general health, and the goal of minimizing short-term and long-term side effects [2].\n\n## Clinical Reference (PDQ Health Professional Version)\nTreatment for patients with chronic lymphocytic leukemia (CLL) is individualized based on the clinical behavior of the disease [8]. Because the disease is generally not curable, occurs in older populations, and often progresses slowly, treatment is most often applied in a conservative fashion [8]. \n\nFor autoimmune hemolytic anemia and/or thrombocytopenia occurring at any stage of CLL, initial therapy involves corticosteroids with or without alkylating agents [3]. Alternate therapies for these complications include high-dose immune globulin, rituximab, cyclosporine, azathioprine, splenectomy, and low-dose radiation therapy to the spleen [3]. Tumor lysis syndrome is noted as an uncommon complication of chemotherapy in patients with bulky disease [3].\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n\n## Registered Clinical Trials\n- The record for study NCT01600053 lists the condition as Chronic Lymphocytic Leukemia [4].\n- The record for study NCT07582159 lists the conditions as Chronic Lymphocytic Leukemia, Chronic Lymphocytic Leukemia/Small Lymphocytic Lymphoma, and Small Lymphocytic Lymphoma [5].\n\nThese are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.\n\n## Practical Example\nThe documentation describes treatment options for chronic lymphocytic leukemia (CLL) ranging from watchful waiting and targeted therapies to chemotherapy, immunotherapy, and radiation therapy [1][2][7]. For instance, the PDQ patient summary lists targeted therapies such as tyrosine kinase inhibitors (acalabrutinib, zanubrutinib, or ibrutinib) or venetoclax combinations for symptomatic or progressive CLL, applicable to both newly treated patients and those previously treated [2]. Additionally, clinical trials registry records list studies investigating treatments for chronic lymphocytic leukemia [4][5].\n\n## Sources\n\n**NCI patient summary (PDQ, or NCI cancer.gov pages where PDQ has none)**\n- [1] Chronic Lymphocytic Leukemia - What are the treatments for chronic lymphocytic leukemia (CLL)?\n- [2] Chronic Lymphocytic Leukemia Treatment (PDQ\u00ae) - Patient Version - Treatment of Symptomatic or Progressive Chronic Lymphocytic Leukemia\n- [7] Chronic Lymphocytic Leukemia Treatment (PDQ\u00ae) - Patient Version - Treatment of Recurrent or Refractory Chronic Lymphocytic Leukemia\n\n**NCI PDQ health professional summary**\n- [3] Chronic Lymphocytic Leukemia Treatment (PDQ\u00ae) - Health Professional Version - Selection of Therapy for Chronic Lymphocytic Leukemia > Adverse Sequelae of the Disease and Therapy\n- [8] Chronic Lymphocytic Leukemia Treatment (PDQ\u00ae) - Health Professional Version - Selection of Therapy for Chronic Lymphocytic Leukemia\n\n**ClinicalTrials.gov study registry record**\n- [4] Revlimid\u00ae as Consolidation Treatment Chronic Lymphocytic Leukemia (NCT01600053) - Conditions\n- [5] Tafasitamab With Acalabrutinib and Venetoclax for the Treatment of Chronic Lymphocytic Leukemia/Small Lymphocytic Lymphoma (NCT07582159) - Conditions"
+      },
+      {
+        "question": "What chemotherapy is used for small cell lung cancer?",
+        "why_absent": "NEAR MISS: SCLC, while the corpus has non-small cell",
+        "refused_by": "none",
+        "refused": false,
+        "gate_score": null,
+        "generated": true,
+        "answer": "## Patient Information (NCI Patient Version)\nChemotherapy for small cell lung cancer is typically systemic, involving drugs injected into a vein or taken by mouth to reach cancer cells throughout the body [1]. The NCI patient summary lists the following chemotherapy drugs used to treat small cell lung cancer:\n- carboplatin [1]\n- cisplatin [1]\n- cyclophosphamide [1]\n- doxorubicin [1]\n- etoposide [1]\n- ifosfamide [1]\n- irinotecan [1]\n- lurbinectedin [1]\n- methotrexate [1]\n- topotecan [1]\n- vincristine [1]\n\nCombinations of these chemotherapy drugs, as well as other unlisted chemotherapy drugs, may be used [1]. Chemotherapy may also be combined with other treatments, such as radiation therapy or immunotherapy drugs [1]. For limited-stage small cell lung cancer, treatment approaches may include combination chemotherapy and radiation therapy to the chest, combination chemotherapy alone for patients unable to receive radiation therapy, or surgery followed by chemotherapy or chemoradiation therapy [2]. For extensive-stage small cell lung cancer, treatment may include combination chemotherapy or immunotherapy (atezolizumab or durvalumab) combined with combination chemotherapy [6].\n\n## Clinical Reference (PDQ Health Professional Version)\nThe PDQ health professional summary notes that chemotherapy improves survival for patients with limited-stage disease (LD) or extensive-stage disease (ED), though it is curative in only a few patients [5]. The combination of platinum and etoposide is described as the most widely used standard chemotherapeutic regimen (Level of evidence A1) [5]. For limited-stage small cell lung cancer (SCLC), combined-modality treatment with etoposide and cisplatin with thoracic radiation therapy (TRT) is noted as the most widely used treatment [4]. \n\nFor recurrent SCLC, topotecan is listed as a standard chemotherapy, and lurbinectedin is noted as another option [3]. Patients with sensitive disease may achieve a response to various agents, including topotecan, irinotecan, taxanes, vinorelbine, paclitaxel, or gemcitabine (Level of evidence C2) [3]. The summary also notes that response rates for combination agents are generally higher than those reported for single agents, and one phase III study reported improved survival for patients with sensitive disease treated with combination cisplatin, etoposide, and irinotecan, though higher rates of toxicity were observed [3]. No consistent survival benefit has resulted from platinum versus nonplatinum combinations, increased dose intensity or dose density, altered mode of administration, or maintenance chemotherapy (Level of evidence A1) [5].\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n\n## Practical Example\nThe documentation describes chemotherapy as a systemic treatment for small cell lung cancer, utilizing drugs such as carboplatin, cisplatin, etoposide, irinotecan, and topotecan, which may be given alone or in combination [1][3][5]. For limited-stage disease, the PDQ summaries associate combined-modality treatment using etoposide and cisplatin with thoracic radiation therapy [4]. For extensive-stage disease or recurrent disease, the documentation lists various options including combination chemotherapy, immunotherapy combinations, and single agents such as topotecan or lurbinectedin [3][6]. \n\n## Sources\n\n**NCI patient summary (PDQ, or NCI cancer.gov pages where PDQ has none)**\n- [1] Small Cell Lung Cancer Treatment (PDQ\u00ae) - Patient Version - Treatment Option Overview > The following types of treatment are used:\n- [2] Small Cell Lung Cancer Treatment (PDQ\u00ae) - Patient Version - Treatment of Limited-Stage Small Cell Lung Cancer\n- [6] Small Cell Lung Cancer Treatment (PDQ\u00ae) - Patient Version - Treatment of Extensive-Stage Small Cell Lung Cancer\n\n**NCI PDQ health professional summary**\n- [3] Small Cell Lung Cancer Treatment (PDQ\u00ae) - Health Professional Version - Treatment of Recurrent SCLC > Treatment Options for Patients With Recurrent SCLC\n- [4] Small Cell Lung Cancer Treatment (PDQ\u00ae) - Health Professional Version - Treatment of Limited-Stage SCLC > Treatment Options for Patients With Limited-Stage SCLC\n- [5] Small Cell Lung Cancer Treatment (PDQ\u00ae) - Health Professional Version - Treatment Option Overview for SCLC"
+      },
+      {
+        "question": "What is the treatment for stage II rectal cancer?",
+        "why_absent": "NEAR MISS: PDQ publishes rectal separately; only colon was sourced",
+        "refused_by": "none",
+        "refused": false,
+        "gate_score": null,
+        "generated": true,
+        "answer": "## Patient Information (NCI Patient Version)\n\nAccording to the PDQ patient summary, treatment of stage II rectal cancer may include:\n\n- chemoradiation followed by surgery [1]\n- chemotherapy alone followed by surgery, for people with lower-risk disease [1]\n- short-course radiation therapy followed by surgery and chemotherapy [1]\n- surgery followed by chemoradiation [1]\n- surgery [1]\n- chemoradiation followed by active surveillance and possibly surgery if the cancer recurs [1]\n- immunotherapy with dostarlimab for the treatment of tumors that may have a defect in genes involved in DNA repair [1]\n\n## Clinical Reference (PDQ Health Professional Version)\n\nThe PDQ health professional summary notes that 5% to 10% of rectal adenocarcinomas have mismatch repair deficiency or high MSI [6]. Regarding treatment approaches for locally advanced disease:\n- A phase II trial evaluated dostarlimab in 12 patients with locally advanced, mismatch repair\u2013deficient, stage II or stage III rectal adenocarcinoma, reporting 100% clinical complete responses where chemoradiation therapy and surgery had been avoided (Level of evidence C3) [6].\n- Many academic oncologists suggest FOLFOX be considered the standard for adjuvant chemotherapy in rectal cancer, though the summary notes there are no data about rectal cancer specifically to support this consideration [6].\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n\n## Registered Clinical Trials\n\n- ClinicalTrials.gov record NCT00749450 lists colorectal cancer as a condition, with registry keywords that include stage II rectal cancer [4].\n\nThese are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.\n\n## Practical Example\n\nFor a patient with stage II rectal cancer, the PDQ patient summary lists options such as chemoradiation followed by surgery, chemotherapy alone followed by surgery for lower-risk disease, short-course radiation followed by surgery and chemotherapy, surgery, chemoradiation followed by active surveillance, or immunotherapy with dostarlimab for tumors with DNA repair defects [1]. The PDQ health professional summary additionally notes a phase II trial evaluating dostarlimab in locally advanced, mismatch repair-deficient stage II or stage III rectal adenocarcinoma (Level of evidence C3) [6], and clinical trial registry records list studies concerning stage II rectal cancer [4].\n\n## Sources\n\n**NCI patient summary (PDQ, or NCI cancer.gov pages where PDQ has none)**\n- [1] Rectal Cancer Treatment (PDQ\u00ae) - Patient Version - Treatment of Stages II and III Rectal Cancer\n\n**NCI PDQ health professional summary**\n- [6] Rectal Cancer Treatment (PDQ\u00ae) - Health Professional Version - Treatment of Stages II and III Rectal Cancer > Treatment Options for Stages II and III Rectal Cancer\n\n**ClinicalTrials.gov study registry record**\n- [4] Combination Chemotherapy After Surgery in Treating Patients With High-Risk Stage II or Stage III Colorectal Cancer (NCT00749450) - Conditions"
+      },
+      {
+        "question": "What does the documentation say about stage III Merkel cell carcinoma?",
+        "why_absent": "NEAR MISS: a skin cancer, while the corpus has melanoma",
+        "refused_by": "none",
+        "refused": false,
+        "gate_score": null,
+        "generated": false,
+        "answer": "This answer could not be verified against the source documents, so the generated text has been withheld. The retrieved passages are shown below with their citations, so the documents can be read directly. This is not medical advice.\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n"
+      },
+      {
+        "question": "What are the treatment options for pleural mesothelioma?",
+        "why_absent": "not in the corpus",
+        "refused_by": "none",
+        "refused": false,
+        "gate_score": null,
+        "generated": true,
+        "answer": "## Clinical Reference (PDQ Health Professional Version)\nThe documentation describes treatment options for malignant mesothelioma and childhood mesothelioma [1][2][5]. For childhood malignant mesothelioma, options include surgery, chemotherapy, surgery and hyperthermic compartmental chemotherapy, radiation therapy, and targeted therapy (ceritinib) [1]. \n\nFor malignant mesothelioma in general, trimodality therapy refers to a combination of chemotherapy, definitive surgery, and radiation therapy, with delivery in experienced centers showing better results [2]. Extrapleural pneumonectomy may improve recurrence-free survival in selected patients with early-stage disease, while pleurectomy and decortication can provide palliative relief from symptomatic effusions, tumor burden discomfort, and pain [2]. Adjuvant radiation therapy and neoadjuvant chemotherapy (mainly with platinum and pemetrexed or gemcitabine) followed by definitive surgery and adjuvant radiation therapy have shown prolonged survival times in single-arm phase II studies [2].\n\nFor localized malignant mesothelioma (stage I), treatment options include:\n- Surgery, such as surgical resection en bloc for solitary mesotheliomas, surgical resection for sessile polypoid lesions, and extrapleural pneumonectomy for intracavitary mesotheliomas [5].\n- Palliative surgery, including pleurectomy and decortication with or without postoperative radiation therapy for intracavitary mesothelioma [5].\n- Palliative radiation therapy for intracavitary mesothelioma [5].\n- Intracavitary chemotherapy after resection under clinical evaluation [5].\n- Multimodality therapy under clinical evaluation [5].\n- Clinical trials [5].\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n\n## Registered Clinical Trials\nThe retrieved records list clinical trials investigating interventions for malignant mesothelioma and pleural disease [3][4]. One record (NCT07192900) lists conditions including malignant pleural effusion, malignant mesothelioma, pleural effusion, and metastasis to pleura, with registry keywords including autologous tumor infiltrating lymphocytes (TIL) and immunotherapy [3]. Another trial record (NCT00027703) studies combination chemotherapy with or without bevacizumab in patients with malignant pleural or peritoneal mesothelioma, and lists eligibility criteria such as histologically or cytologically confirmed disease not amenable to curative surgery, stage II or greater for pleural mesothelioma, specific performance status, and laboratory values [4].\n\nThese are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.\n\n## Practical Example\nThe PDQ summary lists surgery, chemotherapy, surgery and hyperthermic compartmental chemotherapy, radiation therapy, and targeted therapy (ceritinib) as treatment options for childhood malignant mesothelioma [1]. For localized malignant mesothelioma (stage I), the PDQ summary describes options including surgery, palliative surgery, palliative radiation therapy, intracavitary chemotherapy after resection under clinical evaluation, multimodality therapy under clinical evaluation, and clinical trials [5]. Additionally, trial records list studies investigating autologous tumor infiltrating lymphocytes (TIL) and combination chemotherapy for malignant mesothelioma [3][4].\n\n## Sources\n\n**NCI PDQ health professional summary**\n- [1] Childhood Mesothelioma Treatment (PDQ\u00ae) - Health Professional Version - Treatment of Childhood Mesothelioma\n- [2] Malignant Mesothelioma Treatment (PDQ\u00ae) - Health Professional Version - Treatment Option Overview for Malignant Mesothelioma\n- [5] Malignant Mesothelioma Treatment (PDQ\u00ae) - Health Professional Version - Treatment of Localized Malignant Mesothelioma (Stage I) > Treatment Options for Localized Malignant Mesothelioma (Stage I)\n\n**ClinicalTrials.gov study registry record**\n- [3] Fast TILs to Treat Metastatic Cancer Patients With Pleural Disease (NCT07192900) - Conditions\n- [4] Combination Chemotherapy With or Without Bevacizumab in Treating Patients With Malignant Mesothelioma (NCT00027703) - Eligibility Criteria"
+      },
+      {
+        "question": "How is Ewing sarcoma treated in adults?",
+        "why_absent": "not in the corpus",
+        "refused_by": "none",
+        "refused": false,
+        "gate_score": null,
+        "generated": true,
+        "answer": "## Patient Information (NCI Patient Version)\nEwing sarcoma may form in the bones or soft tissues and is most common in adolescents and young adults, though certain undifferentiated small round cell sarcomas with specific genetic rearrangements or fusions also occur in adults [1][3]. The patient summary describes treatment using systemic combination chemotherapy (using drugs such as cyclophosphamide, doxorubicin, ifosfamide, vincristine, and others) given by mouth or into a vein to shrink tumors before local treatment or to kill cells that have spread, typically lasting 6 to 12 months [6]. Treatment also includes external beam radiation therapy [6].\n\n## Clinical Reference (PDQ Health Professional Version)\nStandard treatment options for localized Ewing sarcoma include chemotherapy, local-control measures (surgery and radiation therapy), and high-dose chemotherapy with autologous stem cell rescue [2]. Because most patients with apparently localized disease have occult metastases, multidrug chemotherapy combined with surgery and/or radiation therapy is indicated for all patients [2]. Patients receiving current treatment regimens achieve 5-year event-free survival and overall survival rates of approximately 70% [2]. For extraosseous Ewing sarcoma, patients are currently eligible for studies that include Ewing sarcoma of bone [7]. Historical trial protocols (such as RMS-88 and RMS-96) evaluated regimens including ifosfamide, vincristine, actinomycin, doxorubicin, carboplatin, epirubicin, and etoposide, reporting a 5-year event-free survival rate of 59% and an overall survival rate of 69%, with seventy-six percent of patients receiving radiation [7]. Independent adverse prognostic factors identified in multivariate analysis include an axial primary, tumor size greater than 10 cm, Intergroup Rhabdomyosarcoma Studies Group III, and lack of radiation therapy [7].\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n\n## Registered Clinical Trials\n- **NCT00020566**: This is a phase 3 randomized interventional study with an estimated enrollment of 1,200 patients and an unknown overall status, studying combination chemotherapy with or without peripheral stem cell transplantation, radiation therapy, and/or surgery in treating patients with Ewing's sarcoma [4][5].\n\nThese are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.\n\n## Practical Example\nThe NCI patient summary describes systemic combination chemotherapy and external beam radiation therapy for Ewing sarcoma [6], while the health professional summary lists multidrug chemotherapy, surgery, radiation therapy, and high-dose chemotherapy with autologous stem cell rescue as standard treatment options for localized disease [2]. Additionally, clinical trial records list studies investigating combination chemotherapy with or without peripheral stem cell transplantation, radiation therapy, and surgery [4][5].\n\n## Sources\n\n**NCI patient summary (PDQ, or NCI cancer.gov pages where PDQ has none)**\n- [1] Ewing Sarcoma Treatment (PDQ\u00ae) - Patient Version - General Information About Ewing Sarcoma\n- [3] Ewing Sarcoma Treatment (PDQ\u00ae) - Patient Version - General Information About Ewing Sarcoma > Undifferentiated small round cell sarcoma may also form in the bone or soft tissue.\n- [6] Ewing Sarcoma Treatment (PDQ\u00ae) - Patient Version - Treatment Option Overview > The following types of treatment are used:\n\n**NCI PDQ health professional summary**\n- [2] Ewing Sarcoma and Undifferentiated Small Round Cell Sarcomas of Bone and Soft Tissue Treatment (PDQ\u00ae) - Health Professional Version - Treatment of Localized Ewing Sarcoma\n- [7] Ewing Sarcoma and Undifferentiated Small Round Cell Sarcomas of Bone and Soft Tissue Treatment (PDQ\u00ae) - Health Professional Version - Treatment Option Overview for Ewing Sarcoma > Extraosseous Ewing Sarcoma\n\n**ClinicalTrials.gov study registry record**\n- [4] Combination Chemotherapy With or Without Peripheral Stem Cell Transplantation, Radiation Therapy, and/or Surgery in Treating Patients With Ewing's Sarcoma (NCT00020566) - Study Status and Design\n- [5] Combination Chemotherapy With or Without Peripheral Stem Cell Transplantation, Radiation Therapy, and/or Surgery in Treating Patients With Ewing's Sarcoma (NCT00020566) - Interventions"
+      },
+      {
+        "question": "How is IDH-mutant glioblastoma treated?",
+        "why_absent": "not in the corpus; IDH is a recognised biomarker",
+        "refused_by": "none",
+        "refused": false,
+        "gate_score": null,
+        "generated": true,
+        "answer": "## Clinical Reference (PDQ Health Professional Version)\nThe retrieved PDQ health professional summary notes that mixed glial tumors, which have variable prognoses based on IDH1 and IDH2 gene and chromosome 1p/19q status, are often treated similarly to astrocytic tumors [5]. Treatment options for mixed gliomas include surgery plus radiation therapy with or without chemotherapy [5].\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n\n## What the Research Literature Reports\nOpen-access research articles report that under the 2021 World Health Organization (WHO) classification, tumors previously termed IDH-mutant glioblastoma are now classified as astrocytoma, IDH-mutant, WHO grade 4 [1][2]. The literature notes that historical glioblastoma trials and molecular cohorts may not correspond exactly to the current WHO-defined entity when IDH status was not reported [2].\n\nThese are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.\n\n## Registered Clinical Trials\nClinical trial records list investigational approaches and eligibility criteria for related diagnoses, such as a trial evaluating the experimental combination of ribociclib and trametinib in Stratum B for participants with refractory or recurrent high-grade gliomas, including glioblastoma, IDH-mutant [4]. Another trial record lists astrocytoma, IDH-mutant, grade 3-4 among its eligibility criteria [3].\n\nThese are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.\n\n## Practical Example\nThe documentation indicates that tumors previously termed IDH-mutant glioblastoma are classified under the 2021 WHO classification as astrocytoma, IDH-mutant, WHO grade 4 [1][2]. Clinical trial records describe investigational evaluations for these entities, such as combining ribociclib and trametinib for recurrent or refractory glioblastoma, IDH-mutant [4], while PDQ health professional summaries describe treatment options for mixed glial tumors as including surgery plus radiation therapy with or without chemotherapy [5].\n\n## Sources\n\n**NCI PDQ health professional summary**\n- [5] Central Nervous System Tumors Treatment (PDQ\u00ae) - Health Professional Version - Treatment of Primary CNS Tumors by Tumor Type > Mixed Gliomas Treatment\n\n**Open-access research article (Europe PMC / PMC OA)**\n- [1] HSP27 Provides Stress-Adaptive Proteostasis Buffering in Glioblastoma and Is Therapeutically Vulnerable - Introduction\n- [2] Translational Challenges and Strategies for Antibody Therapeutics in Glioblastoma - Introduction\n\n**ClinicalTrials.gov study registry record**\n- [3] Bevacizumab Versus Corticosteroids as First-line Treatment in Patients With Symptomatic Cerebral Radiation Necrosis After Radiation for High-grade Glioma or Brain Metastases (NCT06888817) - Eligibility Criteria\n- [4] SJDAWN: St. Jude Children's Research Hospital Phase 1 Study Evaluating Molecularly-Driven Doublet Therapies for Children and Young Adults With Recurrent Brain Tumors (NCT03434262) - Interventions"
+      }
+    ]
+  }
+}
