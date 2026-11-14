@@ -47,7 +47,7 @@ def snapshot_row(row: dict) -> dict:
             {
                 "check": f.check, "severity": f.severity, "token": f.token,
                 "detail": f.detail, "section": f.section,
-                "citations": list(f.citations), "sentence": f.sentence,
+                "citations": list(f.cited), "sentence": f.sentence,
             }
             for f in report.findings
         ],
