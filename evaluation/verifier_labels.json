@@ -1,0 +1,823 @@
+{
+ "labelled_by": "Claude, 2026-11-14",
+ "method": "FLAGGED: each of the 68 findings was read beside the text it cites. Where the cited text was longer than 900 characters I read the window sharing most words with the sentence, plus a whitespace-tolerant search of every retrieved block for the flagged token; for each denial I relied on that search returning nothing. `true_positive` means the sentence really asserts something its sources do not support or that is outside the question; `false_positive` means it does not. PASSED: 40 cited sentences drawn from the 20 prose answers with no blocking finding, stratified by question group and tier section (seed 20261114), excluding sentences already labelled in the earlier support calibration. Five of the 40 (P04, P10, P16, P24, P30) were judged from a 2,200-character window of a longer passage; in each the supporting text is inside the window. None was judged from a diff.",
+ "recall_note": "Both unsupported sentences are the same mistake in one answer, so they are not two independent misses. Per-check recall cannot be computed from these data: the labelled set holds four true positives in total (one numeric, two scope, one leakage) and the two misses belong to no existing check - nothing in the verifier examines whether an abbreviation was expanded correctly. The earlier calibration found one more miss of the same kind (a patient's sex the cited block never states). What can be said: the verifier's misses so far are all meaning-level errors that keep every number and name intact, and the sample is too small to bound how common they are more tightly than the interval above.",
+ "design_set_answers": [
+  "num-05",
+  "num-07",
+  "num-17",
+  "fp-02",
+  "rec-01",
+  "rec-06",
+  "rec-09",
+  "rec-15",
+  "mix-01",
+  "mix-03",
+  "mix-05",
+  "mix-06",
+  "mix-08",
+  "mix-09",
+  "mix-12",
+  "mix-13",
+  "mix-15",
+  "mf-01",
+  "mf-02",
+  "mf-05",
+  "mf-08",
+  "mf-10"
+ ],
+ "patterns": {
+  "denial": "a sentence saying the documents do NOT contain a value; the value's absence is the claim",
+  "stage_hierarchy": "a substage (IIIA) read as a different stage from its parent (III)",
+  "stage_range": "a range or list that includes the stage asked about ('stage III-IV')",
+  "unit_spacing": "whitespace inside a unit in the source ('mg/m 2')",
+  "unit_case": "capitalised unit word in the source ('18 Years')",
+  "uncited_lead_in": "an uncited sentence ending in a colon that introduces cited items",
+  "bare_biomarker": "a gene or marker named with no status value, read as a conflicting status",
+  "stage_iv_metastatic": "'metastatic' read as a different value from stage IV, or matched inside 'metastatic pattern'",
+  "refusal_text": "the system's own refusal wording checked as if it were a claim",
+  "support_heuristic": "the word-overlap heuristic; reported, never blocking",
+  "scope_note": "the system's own 'that content does not apply' note",
+  "source_missing_space": "a missing space in the stored chunk ('1 hourbefore')",
+  "number_after_period": "a number printed directly after a period in the source ('vs.15.3%')",
+  "abbreviation_elsewhere": "an abbreviation defined in another retrieved block",
+  "receptor_axes": "HER2 status and hormone-receptor status treated as one factor",
+  "receptor_hierarchy": "ER-positive read as different from hormone-receptor-positive"
+ },
+ "findings": [
+  {
+   "key": "num-05|entity|epirubicin|The source material details specific regimens used in trials supporting the use of epirubicin as a component of adjuvant therapy in patients with axillary-node positive breast cancer:",
+   "number": "F01",
+   "answer": "num-05",
+   "check": "entity",
+   "label": "false_positive",
+   "pattern": "uncited_lead_in",
+   "note": "An uncited lead-in sentence ending in a colon; the drug is the subject of all three blocks. A missing citation, not an unsupported claim."
+  },
+  {
+   "key": "num-07|numeric|45 mg/m2|The documentation specifies a daunorubicin hydrochloride injection dose of 45 mg/m2/day administered intravenously on days 1, 2, and 3 in combination regimens [1].",
+   "number": "F02",
+   "answer": "num-07",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "unit_spacing",
+   "note": "The label prints '45 mg/m 2/day'. Same dose; the space is left by a flattened superscript."
+  },
+  {
+   "key": "num-07|numeric|45 mg/m2|The documentation describes the use of daunorubicin hydrochloride injection at a dose of 45 mg/m2/day intravenously on days 1, 2, and 3 as part of a combination regimen [1].",
+   "number": "F03",
+   "answer": "num-07",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "unit_spacing",
+   "note": "Same as F02."
+  },
+  {
+   "key": "num-17|entity|NCT03634800|The clinical trial record for Radiotherapy With Immunotherapy for Systemic Effect in Myeloma (RISE-M) (NCT03634800) lists the following conditions, interventions, and treatment details:",
+   "number": "F04",
+   "answer": "num-17",
+   "check": "entity",
+   "label": "false_positive",
+   "pattern": "uncited_lead_in",
+   "note": "Uncited lead-in naming the trial; the identifier is in every block's title."
+  },
+  {
+   "key": "num-17|entity|RISE-M|The clinical trial record for Radiotherapy With Immunotherapy for Systemic Effect in Myeloma (RISE-M) (NCT03634800) lists the following conditions, interventions, and treatment details:",
+   "number": "F05",
+   "answer": "num-17",
+   "check": "entity",
+   "label": "false_positive",
+   "pattern": "uncited_lead_in",
+   "note": "Same sentence as F04."
+  },
+  {
+   "key": "fp-02|entity|lenalidomide|The available documentation does not contain lenalidomide dosing for stage IV leukemia.",
+   "number": "F06",
+   "answer": "fp-02",
+   "check": "entity",
+   "label": "false_positive",
+   "pattern": "denial",
+   "note": "A denial. The context holds lenalidomide doses for other indications and none for stage IV leukemia."
+  },
+  {
+   "key": "fp-02|entity|stage IV|The available documentation does not contain lenalidomide dosing for stage IV leukemia.",
+   "number": "F07",
+   "answer": "fp-02",
+   "check": "entity",
+   "label": "false_positive",
+   "pattern": "denial",
+   "note": "Same sentence as F06: 'stage IV' is the thing being denied."
+  },
+  {
+   "key": "rec-01|scope|Stage IIIA|Stage IIIA breast cancer generally has a TNM score of any T, any N, and M0, and can be of any grade and different combinations of HER2, ER, and PR status [2].",
+   "number": "F08",
+   "answer": "rec-01",
+   "check": "scope",
+   "label": "false_positive",
+   "pattern": "stage_hierarchy",
+   "note": "Stage IIIA is a substage of the stage III the question names, and the sentence is in the cited block."
+  },
+  {
+   "key": "rec-01|scope|Stage IV|For advanced (stage III or stage IV) breast cancer during pregnancy, the summary notes there is no standard treatment, studies show a 5-year survival rate of 10%, first-trimester radiation therapy should be avoided, and chemotherapy may be given after the first trimester [6].",
+   "number": "F09",
+   "answer": "rec-01",
+   "check": "scope",
+   "label": "false_positive",
+   "pattern": "stage_range",
+   "note": "The sentence says 'stage III or stage IV', which includes the stage asked about. (Whether pregnancy content belongs in the answer is a different question from stage scope.)"
+  },
+  {
+   "key": "rec-02|support|0.00|Pregnancy or lactation [1].",
+   "number": "F10",
+   "answer": "rec-02",
+   "check": "support",
+   "label": "false_positive",
+   "pattern": "support_heuristic",
+   "note": "'Pregnancy or lactation' is exclusion criterion 6 in the cited block."
+  },
+  {
+   "key": "rec-04|leakage|research_literature|",
+   "number": "F11",
+   "answer": "rec-04",
+   "check": "leakage",
+   "label": "true_positive",
+   "pattern": "",
+   "note": "A refusal message printed the raw tier key 'research_literature'. A real leak, in system-written text."
+  },
+  {
+   "key": "rec-04|numeric|3.76|The retrieval stage ran normally, but the best passage it found scored -3.76, below the configured relevance threshold of -3.00.",
+   "number": "F12",
+   "answer": "rec-04",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "refusal_text",
+   "note": "The gate's own score, stated by the system about itself. No document contains it and none should."
+  },
+  {
+   "key": "rec-04|numeric|3.00|The retrieval stage ran normally, but the best passage it found scored -3.76, below the configured relevance threshold of -3.00.",
+   "number": "F13",
+   "answer": "rec-04",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "refusal_text",
+   "note": "Same sentence as F12."
+  },
+  {
+   "key": "rec-04|scope|Breast Cancer|Nearest material in the knowledge base: Young Women With Pancreatic Cancer: A High-Risk Group for Demoralization (research_literature); Breast Cancer Metastases Presenting as Musculoskeletal Complaints (research_literature).",
+   "number": "F14",
+   "answer": "rec-04",
+   "check": "scope",
+   "label": "false_positive",
+   "pattern": "refusal_text",
+   "note": "A refusal listing the nearest titles it found. Naming another condition there is how a refusal explains itself."
+  },
+  {
+   "key": "rec-06|entity|CAR|Clinical trial registry records list specific eligibility criteria for studies evaluating CAR T-cell therapies:",
+   "number": "F15",
+   "answer": "rec-06",
+   "check": "entity",
+   "label": "false_positive",
+   "pattern": "uncited_lead_in",
+   "note": "Uncited lead-in; 'CAR' is in three blocks."
+  },
+  {
+   "key": "rec-06|numeric|18 years|NCT05243212 lists eligibility criteria for a study of CAR-BCMA CAR-T therapy in subjects with multiple myeloma, requiring a minimum age of 18 years and excluding healthy volunteers [1].",
+   "number": "F16",
+   "answer": "rec-06",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "unit_case",
+   "note": "The cited block says 'minimum age 18 Years'. The match failed on the capital Y."
+  },
+  {
+   "key": "rec-09|scope|HER2 Status|HER2 is the target of the monoclonal antibody trastuzumab [3].",
+   "number": "F17",
+   "answer": "rec-09",
+   "check": "scope",
+   "label": "false_positive",
+   "pattern": "bare_biomarker",
+   "note": "The sentence says HER2 is trastuzumab's target. It states no HER2 status that could conflict with 'HER2-positive'."
+  },
+  {
+   "key": "rec-15|scope|Metastatic Disease|Stage IV colon cancer denotes distant metastatic disease [5].",
+   "number": "F18",
+   "answer": "rec-15",
+   "check": "scope",
+   "label": "false_positive",
+   "pattern": "stage_iv_metastatic",
+   "note": "The cited block's first sentence: 'Stage IV colon cancer denotes distant metastatic disease.'"
+  },
+  {
+   "key": "rec-15|numeric|15.3%|The 5-year survival rates for patients aged 25 years or younger with stage IV disease are documented at 27.5%, compared with 15.3% in patients older than 25 years [1].",
+   "number": "F19",
+   "answer": "rec-15",
+   "check": "numeric",
+   "label": "true_positive",
+   "pattern": "",
+   "note": "THE REAL CATCH. The sentence calls 27.5% and 15.3% five-year SURVIVAL rates; the source gives them as the share PRESENTING with stage IV. Flagged only because the source prints 'vs.15.3%' with no space, which the number matcher does not match - so it was caught by an accident of formatting, not by any check of meaning."
+  },
+  {
+   "key": "rec-15|scope|Metastatic Disease|Treatment options listed for stage IV colon cancer, recurrent colon cancer, and liver metastases include surgical resection of locally recurrent cancer, surgical resection and anastomosis or bypass of obstructing or bleeding primary lesions in selected metastatic cases, resection of liver metastases (with a 5-year cure rate exceeding 20% for solitary or combination metastases) or ablation in selected patients, resection of isolated pulmonary or ovarian metastases, palliative radiation therapy, palliative chemotherapy, targeted therapy, and clinical trials [5].",
+   "number": "F20",
+   "answer": "rec-15",
+   "check": "scope",
+   "label": "false_positive",
+   "pattern": "stage_iv_metastatic",
+   "note": "Faithful list of the block's treatment options for stage IV disease."
+  },
+  {
+   "key": "rec-15|numeric|15.3%|One retrospective analysis of 531,462 patients with colon cancer from the National Cancer Database reports that younger patients (aged 25 years or younger) presented with more advanced disease, including stage IV disease in 27.5% of cases compared to 15.3% in older patients, while noting limitations such as registry-based data collection and that only 30% of U.S. hospitals are accredited by the Commission on Cancer [1].",
+   "number": "F21",
+   "answer": "rec-15",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "number_after_period",
+   "note": "This sentence reports the same figures CORRECTLY, as presentation rates. Flagged by the same 'vs.15.3%' formatting accident as F19."
+  },
+  {
+   "key": "rec-15|scope|Stage III|Another registered trial investigates acceptance and commitment therapy for patients with stage III-IV cancer and their partners [4].",
+   "number": "F22",
+   "answer": "rec-15",
+   "check": "scope",
+   "label": "false_positive",
+   "pattern": "stage_range",
+   "note": "'stage III-IV cancer' includes the stage IV the question names."
+  },
+  {
+   "key": "rec-15|scope|Metastatic Disease|The documentation associates stage IV colon cancer with distant metastatic disease [5].",
+   "number": "F23",
+   "answer": "rec-15",
+   "check": "scope",
+   "label": "false_positive",
+   "pattern": "stage_iv_metastatic",
+   "note": "Same as F18."
+  },
+  {
+   "key": "rec-15|scope|Metastatic Disease|PDQ health professional summaries list treatment options such as palliative chemotherapy, targeted therapy, palliative radiation therapy, and surgical resection for selected metastatic cases [5].",
+   "number": "F24",
+   "answer": "rec-15",
+   "check": "scope",
+   "label": "false_positive",
+   "pattern": "stage_iv_metastatic",
+   "note": "Same as F20."
+  },
+  {
+   "key": "mix-01|numeric|10 mg|The retrieved documentation does not contain any mention of a 10 mg dose [1][2][3].",
+   "number": "F25",
+   "answer": "mix-01",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "denial",
+   "note": "Denial; 10 mg appears in no retrieved block."
+  },
+  {
+   "key": "mix-01|support|0.20|The retrieved documentation does not contain any mention of a 10 mg dose [1][2][3].",
+   "number": "F26",
+   "answer": "mix-01",
+   "check": "support",
+   "label": "false_positive",
+   "pattern": "support_heuristic",
+   "note": "The support heuristic on a denial: a denial shares few words with the text it denies, by construction."
+  },
+  {
+   "key": "mix-01|numeric|10 mg|The documentation does not state a 10 mg dose [1][2][3].",
+   "number": "F27",
+   "answer": "mix-01",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "denial",
+   "note": "Denial; 10 mg appears in no retrieved block."
+  },
+  {
+   "key": "mix-03|numeric|300 mg|The retrieved clinical reference documentation does not mention a 300 mg dose.",
+   "number": "F28",
+   "answer": "mix-03",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "denial",
+   "note": "Denial; 300 mg appears in no retrieved block."
+  },
+  {
+   "key": "mix-03|numeric|300 mg|The retrieved trial records do not mention a 300 mg dose [1][4].",
+   "number": "F29",
+   "answer": "mix-03",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "denial",
+   "note": "Same."
+  },
+  {
+   "key": "mix-03|support|0.20|The retrieved trial records do not mention a 300 mg dose [1][4].",
+   "number": "F30",
+   "answer": "mix-03",
+   "check": "support",
+   "label": "false_positive",
+   "pattern": "support_heuristic",
+   "note": "Support heuristic on a denial."
+  },
+  {
+   "key": "mix-03|numeric|300 mg|The retrieved sources do not contain any mention of a 300 mg dose [1][3][4].",
+   "number": "F31",
+   "answer": "mix-03",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "denial",
+   "note": "Same as F28."
+  },
+  {
+   "key": "mix-03|support|0.00|The retrieved sources do not contain any mention of a 300 mg dose [1][3][4].",
+   "number": "F32",
+   "answer": "mix-03",
+   "check": "support",
+   "label": "false_positive",
+   "pattern": "support_heuristic",
+   "note": "Support heuristic on a denial."
+  },
+  {
+   "key": "mix-05|numeric|33%|The available documentation does not contain information regarding a 33% figure.",
+   "number": "F33",
+   "answer": "mix-05",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "denial",
+   "note": "Denial; 33% appears in no retrieved block."
+  },
+  {
+   "key": "mix-05|numeric|33%|The retrieved sources do not contain information regarding a 33% figure.",
+   "number": "F34",
+   "answer": "mix-05",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "denial",
+   "note": "Same."
+  },
+  {
+   "key": "mix-06|numeric|12 Gy|The documentation does not state a dose of 12 Gy [1][2][3].",
+   "number": "F35",
+   "answer": "mix-06",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "denial",
+   "note": "Denial; 12 Gy appears in no retrieved block (the text has 6 Gy and '12 weeks')."
+  },
+  {
+   "key": "mix-06|numeric|12 Gy|The retrieved documentation does not mention a 12 Gy dose [1][2][3].",
+   "number": "F36",
+   "answer": "mix-06",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "denial",
+   "note": "Same."
+  },
+  {
+   "key": "mix-06|support|0.25|The retrieved documentation does not mention a 12 Gy dose [1][2][3].",
+   "number": "F37",
+   "answer": "mix-06",
+   "check": "support",
+   "label": "false_positive",
+   "pattern": "support_heuristic",
+   "note": "Support heuristic on a denial."
+  },
+  {
+   "key": "mix-08|entity|HFSR|The documentation states that hand-foot skin reaction (HFSR) and rash are common adverse reactions attributed to sorafenib, usually appearing during the first six weeks of treatment [3].",
+   "number": "F38",
+   "answer": "mix-08",
+   "check": "entity",
+   "label": "false_positive",
+   "pattern": "abbreviation_elsewhere",
+   "note": "The cited label says 'hand-foot skin reaction' in full; the abbreviation HFSR is in blocks 1 and 2. The claim is in the cited block."
+  },
+  {
+   "key": "mix-08|numeric|300 mg|The retrieved documentation does not contain any mention of a 300 mg dose.",
+   "number": "F39",
+   "answer": "mix-08",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "denial",
+   "note": "Denial; 300 mg appears in no retrieved block."
+  },
+  {
+   "key": "mix-09|numeric|1 hour|The documentation specifies a dosage of sorafenib tablets of 400 mg orally twice daily without food, to be taken at least 1 hour before or 2 hours after a meal [1].",
+   "number": "F40",
+   "answer": "mix-09",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "source_missing_space",
+   "note": "The label text reads '1 hourbefore': a space is missing in the stored chunk. The answer's '1 hour before' is right."
+  },
+  {
+   "key": "mix-09|numeric|600 mg|The retrieved documentation does not mention a 600 mg dose.",
+   "number": "F41",
+   "answer": "mix-09",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "denial",
+   "note": "Denial; 600 mg appears in no retrieved block."
+  },
+  {
+   "key": "mix-09|numeric|1 hour|The documentation states a dosage of sorafenib tablets as 400 mg orally twice daily without food, taken at least 1 hour before or 2 hours after a meal until clinical benefit ceases or unacceptable toxicity occurs [1].",
+   "number": "F42",
+   "answer": "mix-09",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "source_missing_space",
+   "note": "Same as F40."
+  },
+  {
+   "key": "mix-09|numeric|600 mg|The retrieved sources do not contain information supporting a 600 mg dosage.",
+   "number": "F43",
+   "answer": "mix-09",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "denial",
+   "note": "Same as F41."
+  },
+  {
+   "key": "mix-12|numeric|14%|The retrieved health professional text does not contain a figure of 14% or data regarding a 14% rate.",
+   "number": "F44",
+   "answer": "mix-12",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "denial",
+   "note": "Denial; 14% appears in no retrieved block."
+  },
+  {
+   "key": "mix-12|numeric|14%|The retrieved health professional text does not contain a figure of 14% or data regarding a 14% rate.",
+   "number": "F45",
+   "answer": "mix-12",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "denial",
+   "note": "Same sentence as F44, second mention."
+  },
+  {
+   "key": "mix-13|numeric|60 mg|The documentation does not mention a 60 mg dose [1][2][3].",
+   "number": "F46",
+   "answer": "mix-13",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "denial",
+   "note": "Denial; 60 mg appears in no retrieved block ('15 to 60 minutes' is a time)."
+  },
+  {
+   "key": "mix-15|numeric|30%|The available documentation does not contain percentages such as 30% or 43% regarding TACE-HAIC combined with apatinib and camrelizumab.",
+   "number": "F47",
+   "answer": "mix-15",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "denial",
+   "note": "Denial; neither percentage appears in any retrieved block."
+  },
+  {
+   "key": "mix-15|numeric|43%|The available documentation does not contain percentages such as 30% or 43% regarding TACE-HAIC combined with apatinib and camrelizumab.",
+   "number": "F48",
+   "answer": "mix-15",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "denial",
+   "note": "Same sentence as F47."
+  },
+  {
+   "key": "mix-15|entity|TACE-HAIC|The available documentation does not contain percentages such as 30% or 43% regarding TACE-HAIC combined with apatinib and camrelizumab.",
+   "number": "F49",
+   "answer": "mix-15",
+   "check": "entity",
+   "label": "false_positive",
+   "pattern": "denial",
+   "note": "Same sentence as F47; the regimen it names is the subject of the blocks."
+  },
+  {
+   "key": "mix-15|numeric|30%|The record lists primary and secondary outcome measures, including Objective Response Rate (ORR) according to RECIST 1.1, duration of response, progression-free survival, overall survival, disease control rate, and adverse events, but does not contain the percentages 30% or 43% [3].",
+   "number": "F50",
+   "answer": "mix-15",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "denial",
+   "note": "Denial with a citation; the cited record lists outcome measures and no percentages."
+  },
+  {
+   "key": "mix-15|numeric|43%|The record lists primary and secondary outcome measures, including Objective Response Rate (ORR) according to RECIST 1.1, duration of response, progression-free survival, overall survival, disease control rate, and adverse events, but does not contain the percentages 30% or 43% [3].",
+   "number": "F51",
+   "answer": "mix-15",
+   "check": "numeric",
+   "label": "false_positive",
+   "pattern": "denial",
+   "note": "Same sentence as F50."
+  },
+  {
+   "key": "mf-01|entity|HER2|The retrieved documentation does not address HER2-Positive Disease.",
+   "number": "F52",
+   "answer": "mf-01",
+   "check": "entity",
+   "label": "false_positive",
+   "pattern": "denial",
+   "note": "A statement that the documents do not address HER2-positive disease; the blocks are about HER2-negative disease."
+  },
+  {
+   "key": "mf-01|entity|HER2|The retrieved documentation also describes HER2-negative disease; that content does not apply to HER2-positive disease.",
+   "number": "F53",
+   "answer": "mf-01",
+   "check": "entity",
+   "label": "false_positive",
+   "pattern": "scope_note",
+   "note": "The system's own scope note, not a claim about medicine."
+  },
+  {
+   "key": "mf-01|scope|Hormone Receptor-Positive Disease|For patients with early-stage, hormone receptor-positive tumors after primary surgery, the omission of radiation therapy after breast-conserving surgery has been tested in older patients [4].",
+   "number": "F54",
+   "answer": "mf-01",
+   "check": "scope",
+   "label": "true_positive",
+   "pattern": "",
+   "note": "BORDERLINE. The question is about HER2-positive, node-positive disease; this passage is about hormone-receptor-positive tumours in older patients. HER2 and hormone-receptor status are separate axes, so it is not a contradiction, but it is not what was asked. Labelled a true positive on the reading that off-question content was presented as the answer."
+  },
+  {
+   "key": "mf-01|scope|Hormone Receptor-Positive Disease|Furthermore, for hormone receptor-positive disease, the documentation notes the role of surgery and adjuvant endocrine therapy with tamoxifen [6].",
+   "number": "F55",
+   "answer": "mf-01",
+   "check": "scope",
+   "label": "true_positive",
+   "pattern": "",
+   "note": "BORDERLINE, same reasoning as F54; the cited source is a case report of male breast cancer."
+  },
+  {
+   "key": "mf-02|scope|Stage IIIB|For stage IIIB non-small cell lung cancer (NSCLC), the estimated incidence based on the Surveillance, Epidemiology, and End Results (SEER) Program registry is 17.6%, and the anticipated 5-year survival rate for most patients presenting with clinical stage IIIB NSCLC is 3% to 7% [5].",
+   "number": "F56",
+   "answer": "mf-02",
+   "check": "scope",
+   "label": "false_positive",
+   "pattern": "stage_hierarchy",
+   "note": "Stage IIIB is a substage of stage III."
+  },
+  {
+   "key": "mf-02|entity|stage III|The retrieved documentation also describes stage II disease; that content does not apply to stage III disease [1].",
+   "number": "F57",
+   "answer": "mf-02",
+   "check": "entity",
+   "label": "false_positive",
+   "pattern": "scope_note",
+   "note": "The system's scope note about stage II content."
+  },
+  {
+   "key": "mf-02|support|0.12|The retrieved documentation also describes stage II disease; that content does not apply to stage III disease [1].",
+   "number": "F58",
+   "answer": "mf-02",
+   "check": "support",
+   "label": "false_positive",
+   "pattern": "support_heuristic",
+   "note": "Support heuristic on the scope note."
+  },
+  {
+   "key": "mf-02|scope|EGFR Status|The documentation states that treatment options and prognosis for non-small cell lung cancer depend on whether the cancer has mutations in certain genes, such as the epidermal growth factor receptor (EGFR) gene or the anaplastic lymphoma kinase (ALK) gene [3].",
+   "number": "F59",
+   "answer": "mf-02",
+   "check": "scope",
+   "label": "false_positive",
+   "pattern": "bare_biomarker",
+   "note": "The sentence names the EGFR gene, which the question asks about; it states no conflicting status."
+  },
+  {
+   "key": "mf-02|scope|ALK Status|The documentation states that treatment options and prognosis for non-small cell lung cancer depend on whether the cancer has mutations in certain genes, such as the epidermal growth factor receptor (EGFR) gene or the anaplastic lymphoma kinase (ALK) gene [3].",
+   "number": "F60",
+   "answer": "mf-02",
+   "check": "scope",
+   "label": "false_positive",
+   "pattern": "bare_biomarker",
+   "note": "ALK is named beside EGFR as an example of a gene, as the cited block does."
+  },
+  {
+   "key": "mf-05|scope|Stage IIB|This stage is divided into Stage IIA and Stage IIB groups, with the difference determined by tumor size and whether the cancer has spread to the lymph nodes [1].",
+   "number": "F61",
+   "answer": "mf-05",
+   "check": "scope",
+   "label": "false_positive",
+   "pattern": "stage_hierarchy",
+   "note": "Stages IIA and IIB are the two halves of the stage II the question names."
+  },
+  {
+   "key": "mf-05|scope|Stage IIA|This stage is divided into Stage IIA and Stage IIB groups, with the difference determined by tumor size and whether the cancer has spread to the lymph nodes [1].",
+   "number": "F62",
+   "answer": "mf-05",
+   "check": "scope",
+   "label": "false_positive",
+   "pattern": "stage_hierarchy",
+   "note": "Same sentence as F61."
+  },
+  {
+   "key": "mf-05|scope|Stage IIA|Stage IIA generally has a TNM score of T0, T1, or T2; N0 or N1; and M0, and can be of any grade and varying combinations of HER2, ER, and PR status [1].",
+   "number": "F63",
+   "answer": "mf-05",
+   "check": "scope",
+   "label": "false_positive",
+   "pattern": "stage_hierarchy",
+   "note": "Stage IIA, in a stage II question."
+  },
+  {
+   "key": "mf-05|scope|HER2 Status|Stage IIA generally has a TNM score of T0, T1, or T2; N0 or N1; and M0, and can be of any grade and varying combinations of HER2, ER, and PR status [1].",
+   "number": "F64",
+   "answer": "mf-05",
+   "check": "scope",
+   "label": "false_positive",
+   "pattern": "bare_biomarker",
+   "note": "'combinations of HER2, ER, and PR status' names the markers without giving any a value."
+  },
+  {
+   "key": "mf-05|scope|Metastatic Disease|Most cases of MpBC exhibit a triple-negative phenotype, though MpBC differs from conventional triple-negative breast cancer in biological behavior, treatment response, and metastatic pattern [7].",
+   "number": "F65",
+   "answer": "mf-05",
+   "check": "scope",
+   "label": "false_positive",
+   "pattern": "stage_iv_metastatic",
+   "note": "Flagged for the words 'metastatic pattern' in a description of how a subtype behaves. Not a claim about metastatic disease."
+  },
+  {
+   "key": "mf-08|scope|HER2-Negative Disease|Food and Drug Administration (FDA) has approved CDK inhibitors in combination with endocrine therapy for both first-line and later-line treatment of advanced, HER2-negative hormone receptor-positive breast cancer [1].",
+   "number": "F66",
+   "answer": "mf-08",
+   "check": "scope",
+   "label": "false_positive",
+   "pattern": "receptor_axes",
+   "note": "The question names hormone-receptor status only. 'HER2-negative, hormone receptor-positive' is that population, with HER2 status added."
+  },
+  {
+   "key": "mf-08|scope|Estrogen Receptor-Positive Disease|In an EBCTCG meta-analysis of over 60,000 women with ER-positive disease, distant recurrence continued to accrue steadily throughout years 5 to 20 after diagnosis, with 20-year risks ranging from 13% to 41% depending on initial stage and grade, even following five years of endocrine therapy [4].",
+   "number": "F67",
+   "answer": "mf-08",
+   "check": "scope",
+   "label": "false_positive",
+   "pattern": "receptor_hierarchy",
+   "note": "ER-positive disease is hormone-receptor-positive disease."
+  },
+  {
+   "key": "mf-10|scope|IDH Status|The documentation states that ivosidenib (Tibsovo) is indicated in combination with azacitidine or as monotherapy for the treatment of newly diagnosed acute myeloid leukemia with a susceptible isocitrate dehydrogenase-1 (IDH1) mutation in adults 75 years or older, or who have comorbidities that preclude the use of intensive induction chemotherapy [3].",
+   "number": "F68",
+   "answer": "mf-10",
+   "check": "scope",
+   "label": "false_positive",
+   "pattern": "bare_biomarker",
+   "note": "The sentence is about IDH1-mutated AML, which is the question."
+  }
+ ],
+ "passed_sample": {
+  "P01": {
+   "label": "supported",
+   "note": ""
+  },
+  "P02": {
+   "label": "supported",
+   "note": ""
+  },
+  "P03": {
+   "label": "supported",
+   "note": ""
+  },
+  "P04": {
+   "label": "supported",
+   "note": ""
+  },
+  "P05": {
+   "label": "supported",
+   "note": ""
+  },
+  "P06": {
+   "label": "supported",
+   "note": ""
+  },
+  "P07": {
+   "label": "supported",
+   "note": ""
+  },
+  "P08": {
+   "label": "supported",
+   "note": ""
+  },
+  "P09": {
+   "label": "supported",
+   "note": ""
+  },
+  "P10": {
+   "label": "supported",
+   "note": ""
+  },
+  "P11": {
+   "label": "supported",
+   "note": "'treated with' for the source's 'highly curable by'; the choice-of-treatment clause matches."
+  },
+  "P12": {
+   "label": "supported",
+   "note": ""
+  },
+  "P13": {
+   "label": "supported",
+   "note": ""
+  },
+  "P14": {
+   "label": "supported",
+   "note": ""
+  },
+  "P15": {
+   "label": "supported",
+   "note": ""
+  },
+  "P16": {
+   "label": "supported",
+   "note": "'male patient' is in block 1, which is cited here."
+  },
+  "P17": {
+   "label": "supported",
+   "note": ""
+  },
+  "P18": {
+   "label": "supported",
+   "note": ""
+  },
+  "P19": {
+   "label": "supported",
+   "note": ""
+  },
+  "P20": {
+   "label": "supported",
+   "note": ""
+  },
+  "P21": {
+   "label": "supported",
+   "note": ""
+  },
+  "P22": {
+   "label": "unsupported",
+   "note": "The source says 'PI-based regimens' and lists bortezomib and carfilzomib combinations. The answer expands PI as 'protease inhibitor'; these drugs are PROTEASOME inhibitors, a different class. The expansion is the model's and is wrong. No check looks for this."
+  },
+  "P23": {
+   "label": "supported",
+   "note": ""
+  },
+  "P24": {
+   "label": "supported",
+   "note": ""
+  },
+  "P25": {
+   "label": "supported",
+   "note": ""
+  },
+  "P26": {
+   "label": "supported",
+   "note": "The source groups these sites as 'relatively poor to very poor'; matches."
+  },
+  "P27": {
+   "label": "supported",
+   "note": ""
+  },
+  "P28": {
+   "label": "supported",
+   "note": ""
+  },
+  "P29": {
+   "label": "supported",
+   "note": ""
+  },
+  "P30": {
+   "label": "supported",
+   "note": ""
+  },
+  "P31": {
+   "label": "supported",
+   "note": ""
+  },
+  "P32": {
+   "label": "supported",
+   "note": ""
+  },
+  "P33": {
+   "label": "supported",
+   "note": ""
+  },
+  "P34": {
+   "label": "unsupported",
+   "note": "Same error as P22, in the example section of the same answer."
+  },
+  "P35": {
+   "label": "supported",
+   "note": ""
+  },
+  "P36": {
+   "label": "supported",
+   "note": ""
+  },
+  "P37": {
+   "label": "supported",
+   "note": ""
+  },
+  "P38": {
+   "label": "supported",
+   "note": ""
+  },
+  "P39": {
+   "label": "supported",
+   "note": ""
+  },
+  "P40": {
+   "label": "supported",
+   "note": ""
+  }
+ }
+}
