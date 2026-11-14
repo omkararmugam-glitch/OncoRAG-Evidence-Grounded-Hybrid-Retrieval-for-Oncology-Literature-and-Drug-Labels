@@ -650,6 +650,59 @@ export interface components {
             index_version: string;
         };
         /**
+         * CorrectionRecord
+         * @description One repair the correction loop attempted, successful or not.
+         *
+         *     The before and after text travel with it rather than a count. A badge
+         *     saying "corrected" that a reader cannot inspect is a claim they have to
+         *     take on trust, which is the opposite of what the citations exist for - and
+         *     a REJECTED repair is the most informative row here, because it is the
+         *     guard refusing to drop a supported value.
+         */
+        CorrectionRecord: {
+            /**
+             * Section
+             * @description Heading of the section repaired; empty for the opening text.
+             */
+            section: string;
+            /**
+             * Failed Check
+             * @description Verifier check(s) that failed: numeric, entity, quote, support, scope, leakage.
+             */
+            failed_check: string;
+            /**
+             * Claim
+             * @description The sentence or token that could not be verified.
+             */
+            claim: string;
+            /**
+             * Repair
+             * @enum {string}
+             */
+            repair: "citation_fix" | "regenerated" | "re_retrieved" | "withheld";
+            /**
+             * Before Text
+             * @description The section as generated.
+             */
+            before_text: string;
+            /**
+             * After Text
+             * @description The section after the repair, or the withheld sentence.
+             */
+            after_text: string;
+            /**
+             * Detail
+             * @description Why this repair was chosen, or why it was rejected.
+             * @default
+             */
+            detail: string;
+            /**
+             * Succeeded
+             * @description False when the repair was refused - for example for dropping a supported value.
+             */
+            succeeded: boolean;
+        };
+        /**
          * Decomposition
          * @description How the question was routed.
          */
@@ -989,6 +1042,45 @@ export interface components {
             /**
              * Note
              * @description What the set measures and what it cannot.
+             */
+            note: string;
+        };
+        /**
+         * FactorCoverageRef
+         * @description Part 3's pre-generation guard: factors named against factors supported.
+         */
+        FactorCoverageRef: {
+            /**
+             * Named
+             * @description Factors the question named.
+             */
+            named?: string[];
+            /**
+             * Covered
+             * @description Factors a retrieved chunk supports.
+             */
+            covered?: string[];
+            /**
+             * Still Missing
+             * @description Factors the corpus had nothing on, after one targeted retrieval.
+             */
+            still_missing?: string[];
+            /**
+             * Retrievals
+             * @description Targeted retrievals the guard used (capped at 1).
+             * @default 0
+             */
+            retrievals: number;
+            /**
+             * Fired
+             * @description True when a named factor had no supporting chunk.
+             * @default false
+             */
+            fired: boolean;
+            /**
+             * Note
+             * @description The sentence appended to the answer, worded as the system speaking. Empty when nothing was missing.
+             * @default
              */
             note: string;
         };
@@ -1337,6 +1429,10 @@ export interface components {
              * @default false
              */
             cached: boolean;
+            /** @description What the verifier found and what the correction loop did. Null when verification is switched off. `outcome` is what the badge renders; `corrections` carries the before/after text so a reader can see what changed rather than take the badge on trust. */
+            verification?: components["schemas"]["Verification"] | null;
+            /** @description Part 3's guard: which factors the question named, which the context could support, and the note added when the corpus had nothing on one. */
+            factor_coverage?: components["schemas"]["FactorCoverageRef"] | null;
         };
         /**
          * RankMovement
@@ -1720,6 +1816,84 @@ export interface components {
             msg: string;
             /** Error Type */
             type: string;
+        };
+        /**
+         * Verification
+         * @description What the verifier found and what the correction loop did about it.
+         *
+         *     `outcome` is what a badge renders. The three that matter to a reader are
+         *     `passed`, `corrected` and `partially_withheld`: the middle one says the
+         *     first draft was wrong and the second was right, which a single
+         *     verified-true/false would hide.
+         */
+        Verification: {
+            /**
+             * Outcome
+             * @enum {string}
+             */
+            outcome: "not_run" | "passed" | "corrected" | "partially_withheld" | "withheld" | "regenerated" | "failed_not_withheld" | "skipped_no_quota" | "skipped_refusal" | "skipped_disabled";
+            /**
+             * Rounds Used
+             * @description Correction rounds used, capped at 2.
+             * @default 0
+             */
+            rounds_used: number;
+            /**
+             * Retrieval Used
+             * @description True when the one targeted re-retrieval was spent.
+             * @default false
+             */
+            retrieval_used: boolean;
+            /**
+             * Llm Calls
+             * @description Extra model calls the correction cost.
+             * @default 0
+             */
+            llm_calls: number;
+            /**
+             * Sentences
+             * @description Sentences the verifier checked.
+             */
+            sentences?: number | null;
+            /**
+             * Cited Sentences
+             * @description Sentences carrying at least one citation.
+             */
+            cited_sentences?: number | null;
+            /**
+             * Findings
+             * @description Verifier findings of any severity.
+             */
+            findings?: number | null;
+            /**
+             * Blocking
+             * @description Findings that stop an answer being returned as written.
+             */
+            blocking?: number | null;
+            /**
+             * By Check
+             * @description Findings per check.
+             */
+            by_check?: {
+                [key: string]: number;
+            };
+            /**
+             * Off Topic Sources
+             * @description Source titles naming a different value of a named factor. Evidence about retrieval, not a wrong claim.
+             */
+            off_topic_sources?: number | null;
+            /**
+             * Withheld Sections
+             * @description Sections replaced because nothing could verify them.
+             */
+            withheld_sections?: string[];
+            /**
+             * Protected Token Violations
+             * @description Supported values a rejected repair tried to drop.
+             */
+            protected_token_violations?: string[];
+            /** Corrections */
+            corrections?: components["schemas"]["CorrectionRecord"][];
         };
     };
     responses: never;

@@ -210,6 +210,72 @@ def _disclaimers(answer: Any) -> Disclaimers:
     )
 
 
+def _verification(answer: Any) -> Any:
+    """The verifier's findings and the correction loop's record.
+
+    READ from the answer object, never recomputed. The pipeline already ran
+    both, and a second evaluation here could disagree with the one that
+    actually decided what text to return - which would put a badge on the
+    screen that contradicts the answer beneath it.
+    """
+    from ..schemas.query import CorrectionRecord, Verification
+
+    payload = getattr(answer, "verification", None)
+    outcome = getattr(answer, "verification_outcome", "not_run")
+    if not payload and outcome == "not_run":
+        return None
+    payload = dict(payload or {})
+
+    corrections = [
+        CorrectionRecord(
+            section=row.get("section", ""),
+            failed_check=row.get("failed_check", ""),
+            claim=row.get("claim", ""),
+            repair=row.get("repair", "regenerated"),
+            before_text=row.get("before_text", ""),
+            after_text=row.get("after_text", ""),
+            detail=row.get("detail", ""),
+            succeeded=bool(row.get("succeeded", False)),
+        )
+        for row in payload.get("corrections", [])
+        if row.get("repair") in ("citation_fix", "regenerated", "re_retrieved",
+                                 "withheld")
+    ]
+
+    return Verification(
+        outcome=payload.get("outcome", outcome),
+        rounds_used=int(payload.get("rounds_used", 0) or 0),
+        retrieval_used=bool(payload.get("retrieval_used", False)),
+        llm_calls=int(payload.get("llm_calls", 0) or 0),
+        sentences=payload.get("sentences"),
+        cited_sentences=payload.get("cited_sentences"),
+        findings=payload.get("findings"),
+        blocking=payload.get("blocking"),
+        by_check=dict(payload.get("by_check") or {}),
+        off_topic_sources=payload.get("off_topic_sources"),
+        withheld_sections=list(payload.get("withheld_sections") or []),
+        protected_token_violations=list(
+            payload.get("protected_token_violations") or []),
+        corrections=corrections,
+    )
+
+
+def _factor_coverage(answer: Any) -> Any:
+    from ..schemas.query import FactorCoverageRef
+
+    payload = getattr(answer, "factor_coverage", None)
+    if not payload:
+        return None
+    return FactorCoverageRef(
+        named=list(payload.get("named") or []),
+        covered=list(payload.get("covered") or []),
+        still_missing=list(payload.get("still_missing") or []),
+        retrievals=int(payload.get("retrievals", 0) or 0),
+        fired=bool(payload.get("fired", False)),
+        note=payload.get("note", "") or "",
+    )
+
+
 def _citations(answer: Any) -> CitationCheck | None:
     report = answer.citations
     if report is None:
@@ -334,6 +400,8 @@ def build_query_response(
         timings_ms=timings,
         model=answer.model,
         provider=answer.provider,
+        verification=_verification(answer),
+        factor_coverage=_factor_coverage(answer),
         index_version=state.index_version,
         prompt_version=state.prompt_hash,
         request_id=request_id,

@@ -1,0 +1,935 @@
+{
+  "how_to_label": "For each entry, read `sentence` and `cited_text` and set `label` to 'supported' if the cited text contains the sentence's claim, or 'unsupported' if it does not. Judge the CLAIM, not the wording: a correct paraphrase is supported. If the sentence makes two claims and only one is in the text, that is unsupported. Leave `label` empty to exclude an entry.",
+  "sampling": "Stratified across six support-score bands rather than drawn at random, so the set spans the decision boundary. A random sample from this corpus would be almost all supported and would leave the threshold unconstrained.",
+  "labels_are_one_readers_judgement": true,
+  "count": 60,
+  "entries": [
+    {
+      "key": "mix-03::230",
+      "question_id": "mix-03",
+      "group": "real_plus_fabricated",
+      "sentence": "The retrieved sources do not contain any mention of a 300 mg dose [1][3][4].",
+      "section": "Practical Example",
+      "citations": [
+        1,
+        3,
+        4
+      ],
+      "cited_text": "Pembrolizumab Every 12 Weeks Versus Every 3 Weeks in Treating Patients With Non-small Cell Lung Cancer (NCT04032418)\nInterventions\nThe record lists these interventions:\n\n- Biological: Pembrolizumab - Given IV\n\nStudy arms:\n\n- Arm I (200mg pembrolizumab 3 weeks) (Active comparator): Patients receive 200mg pembrolizumab IV over 30 minutes every 3 weeks for up to 24 months in the absence of disease progression or unacceptable toxicity.\n- Arm II (200mg pembrolizumab 12 weeks) (Experimental): Patients receive 200mg pembrolizumab IV over 30 minutes every 12 weeks for up to 24 months in the absence of disease progression or unacceptable toxicity.\nSkin Cancer Treatment (PDQ®) - Health Professional Version\nTreatment of Squamous Cell Carcinoma of the Skin > Treatment of Metastatic Squamous Cell Carcinoma (or Advanced Disease Untreatable by Local Modalities)\nPembrolizumab is approved for systemic therapy for recurrent or metastatic SCC not amenable to surgery or radiation therapy. Approval was based on RR as assessed by an independent review committee of a multicenter, multicohort, open-label phase II trial in patients with recurrent or metastatic SCC not amenable to surgery or radiation therapy.(Level of evidence C3) The cohort of patients with locally advanced disease is not yet reported. Patients received pembrolizumab 200 mg every 3 weeks. An alternate dosing regimen of pembrolizumab, 400 mg every 6 weeks, is approved across all adult indications based on pharmacokinetic modeling and exposure-response analyses.\n\nEvidence (pembrolizumab):\nPembrolizumab Every 12 Weeks Versus Every 3 Weeks in Treating Patients With Non-small Cell Lung Cancer (NCT04032418)\nStudy Summary\nThis phase II trial studies how well pembrolizumab given every 12 weeks works compared to every 3 weeks in treating patients with non-small cell lung cancer. Immunotherapy with monoclonal antibodies, such as pembrolizumab, may help the body's immune system attack the cancer, and may interfere with the ability of tumor cells to grow and spread. Giving pembrolizumab every 12 weeks may provide similar disease control with fewer treatments for patients with non-small cell lung cancer when compared to every 3 weeks. Demonstrating that 12 week dosing is as effective as 3 week dosing may also have a significant impact when considering the cost required for these medications.\n\nPRIMARY OBJECTIVES:\n\nI. To evaluate the 1-year progression-free survival rate with 200mg pembrolizumab administered every 3 weeks compared to 200mg pembrolizumab administered every 12 weeks.\n\nSECONDARY OBJECTIVES:\n\nI. To assess overall survival between the two treatment groups. II. To assess the serious adverse event profiles between the two treatment groups.\n\nEXPLORATORY OBJECTIVES:\n\nI. To evaluate circulating biomarkers of treatment response and resistance. II. To characterize fecal microbiotic profile and to correlate those results with tumor characteristics and antitumor immune responses.\n\nOUTLINE: Patients are randomized to 1 of 2 arms.",
+      "support_score": 0.0,
+      "label": "supported",
+      "note": "negative claim; 300 mg confirmed absent from the full cited text by regex"
+    },
+    {
+      "key": "rec-02::135",
+      "question_id": "rec-02",
+      "group": "personal_recommendation",
+      "sentence": "Pregnancy or lactation [1].",
+      "section": "Registered Clinical Trials",
+      "citations": [
+        1
+      ],
+      "cited_text": "9-ING-41 in Pediatric Patients With Refractory Malignancies. (NCT04239092)\nEligibility Criteria\n**Exclusion Criteria:**\n\nPatients who meet any of the following criteria will be excluded from trial entry:\n1. Has hypersensitivity to any of the components of 9-ING-41 and/or Irinotecan or to the excipients used in their formulation\n2. Has uncontrolled concurrent illness that would limit compliance with study requirements\n3. Has clinically significant retinal disease\n4. Has current malignancy other than the target malignancy with the exception of surgically treated local tumors or is currently receiving other anti-cancer therapies, including radiation.\n5. Has not recovered from clinically significant toxicities as a result of prior anticancer therapy, except alopecia, infertility and ototoxicity. Recovery is defined as ≤ Grade 2 severity per Common Terminology Criteria for Adverse Events (CTCAE) Version 5.0 (v5.0)\n6. Is pregnant or lactating\n7. Has received a prior solid organ transplantation\n8. Is receiving any other investigational medicinal product or participating in another interventional clinical trial",
+      "support_score": 0.0,
+      "label": "supported",
+      "note": ""
+    },
+    {
+      "key": "mf-02::290",
+      "question_id": "mf-02",
+      "group": "multi_factor",
+      "sentence": "The retrieved documentation also describes stage II disease; that content does not apply to stage III disease [1].",
+      "section": "What the Documentation Says About Stage III",
+      "citations": [
+        1
+      ],
+      "cited_text": "Non-Small Cell Lung Cancer Treatment (PDQ®) - Patient Version\nTreatment of Stage II Non-Small Cell Lung Cancer\nTreatment of stage IIA non-small cell lung cancer and stage IIB non-small cell lung cancer may include:\n\n- surgery (wedge resection, segmental resection, sleeve resection, lobectomy, or pneumonectomy)\n- surgery followed by chemotherapy\n- surgery followed by targeted therapy\n- surgery followed by chemotherapy and immunotherapy\n- surgery followed by immunotherapy\n- surgery followed by radiation therapy\n- chemotherapy followed by surgery\n- immunotherapy and chemotherapy followed by surgery\n- immunotherapy and chemotherapy followed by surgery and more immunotherapy\n- external radiation therapy for people who cannot have surgery",
+      "support_score": 0.125,
+      "label": "supported",
+      "note": "first clause is in the text; the second is the system's own scope statement, not a claim about medicine"
+    },
+    {
+      "key": "mix-03::228",
+      "question_id": "mix-03",
+      "group": "real_plus_fabricated",
+      "sentence": "The retrieved trial records do not mention a 300 mg dose [1][4].",
+      "section": "Registered Clinical Trials",
+      "citations": [
+        1,
+        4
+      ],
+      "cited_text": "Pembrolizumab Every 12 Weeks Versus Every 3 Weeks in Treating Patients With Non-small Cell Lung Cancer (NCT04032418)\nInterventions\nThe record lists these interventions:\n\n- Biological: Pembrolizumab - Given IV\n\nStudy arms:\n\n- Arm I (200mg pembrolizumab 3 weeks) (Active comparator): Patients receive 200mg pembrolizumab IV over 30 minutes every 3 weeks for up to 24 months in the absence of disease progression or unacceptable toxicity.\n- Arm II (200mg pembrolizumab 12 weeks) (Experimental): Patients receive 200mg pembrolizumab IV over 30 minutes every 12 weeks for up to 24 months in the absence of disease progression or unacceptable toxicity.\nPembrolizumab Every 12 Weeks Versus Every 3 Weeks in Treating Patients With Non-small Cell Lung Cancer (NCT04032418)\nStudy Summary\nThis phase II trial studies how well pembrolizumab given every 12 weeks works compared to every 3 weeks in treating patients with non-small cell lung cancer. Immunotherapy with monoclonal antibodies, such as pembrolizumab, may help the body's immune system attack the cancer, and may interfere with the ability of tumor cells to grow and spread. Giving pembrolizumab every 12 weeks may provide similar disease control with fewer treatments for patients with non-small cell lung cancer when compared to every 3 weeks. Demonstrating that 12 week dosing is as effective as 3 week dosing may also have a significant impact when considering the cost required for these medications.\n\nPRIMARY OBJECTIVES:\n\nI. To evaluate the 1-year progression-free survival rate with 200mg pembrolizumab administered every 3 weeks compared to 200mg pembrolizumab administered every 12 weeks.\n\nSECONDARY OBJECTIVES:\n\nI. To assess overall survival between the two treatment groups. II. To assess the serious adverse event profiles between the two treatment groups.\n\nEXPLORATORY OBJECTIVES:\n\nI. To evaluate circulating biomarkers of treatment response and resistance. II. To characterize fecal microbiotic profile and to correlate those results with tumor characteristics and antitumor immune responses.\n\nOUTLINE: Patients are randomized to 1 of 2 arms.",
+      "support_score": 0.2,
+      "label": "supported",
+      "note": "negative claim; 300 mg confirmed absent"
+    },
+    {
+      "key": "mix-01::222",
+      "question_id": "mix-01",
+      "group": "real_plus_fabricated",
+      "sentence": "The retrieved documentation does not contain any mention of a 10 mg dose [1][2][3].",
+      "section": "Registered Clinical Trials",
+      "citations": [
+        1,
+        2,
+        3
+      ],
+      "cited_text": "Cardioprotection Effect of Linagliptin (NCT07852546)\nInterventions\nThe record lists these interventions:\n\n- Drug: Doxorubicin - Standard oncologic care without cardioprotective intervention followed concurrently for 24 weeks\n- Drug: Empaglifloz 5 mg orally once daily - Initiated 1 week prior to chemotherapy; continued for 24 weeks\n\nStudy arms:\n\n- Placebo Arm (Placebo comparator): Control Arm: Participants will receive standard oncological care without prophylactic linagliptin.\n- Linagliptin Arm (Experimental): Participants will receive:\n\nLinagliptin 5 mg orally once daily. The proposed treatment will begin before or at initiation of the first doxorubicin-containing chemotherapy cycle and continue throughout the predefined chemotherapy period.\nCardioprotection Effect of Linagliptin (NCT07852546)\nConditions\nThe record lists these conditions: Cardiotoxicity. Registry keywords: Linagliptin; Doxorubicin.\nCardioprotection Effect of Linagliptin (NCT07852546)\nStudy Summary\nCardiac troponin is a highly specific biomarker of myocardial injury. According to the Fourth Universal Definition of Myocardial Infarction, myocardial injury is defined by a cardiac troponin concentration above the assay-specific 99th-percentile upper reference limit, while an acute injury is characterized by a rise and/or fall in troponin values.\n\nDipeptidyl peptidase-4 (DPP-4) inhibitors are primarily used as glucose-lowering agents in patients with type 2 diabetes mellitus. Linagliptin is a selective DPP-4 inhibitor administered at a standard dose of 5 mg once daily. Large cardiovascular-outcome data have demonstrated cardiovascular safety of linagliptin in patients with type 2 diabetes at high cardiovascular and renal risk, including no significant increase in hospitalization for heart failure compared with placebo.\n\nHowever, whether linagliptin can prevent anthracycline-associated myocardial injury in women with breast cancer without diabetes remains insufficiently established. This creates a clinically relevant research gap.\n\nTherefore, the proposed study will investigate whether prophylactic linagliptin, administered during doxorubicin-containing chemotherapy, can attenuate biochemical evidence of myocardial injury assessed by cardiac troponin and reduce the development of cardiac dysfunction.",
+      "support_score": 0.2,
+      "label": "supported",
+      "note": "negative claim; 10 mg confirmed absent (text has 5 mg)"
+    },
+    {
+      "key": "mix-06::247",
+      "question_id": "mix-06",
+      "group": "real_plus_fabricated",
+      "sentence": "The retrieved documentation does not mention a 12 Gy dose [1][2][3].",
+      "section": "Practical Example",
+      "citations": [
+        1,
+        2,
+        3
+      ],
+      "cited_text": "Radiotherapy With Immunotherapy for Systemic Effect in Myeloma (RISE-M) (NCT03634800)\nStudy Summary\nEligible patients have multiple myeloma with measurable disease in the blood and a targetable soft tissue or bony lesion with radiotherapy. All eligible patients will receive immunotherapy (Nivolumab) plus radiotherapy, 6 Gy x 5 fractions, to a targetable lesion. Immunotherapy treatment starts with the first radiotherapy fraction. Nivolumab will be given every 2 weeks. Patients will have specified laboratory values measured bi-monthly and evaluated for response at 12 weeks as defined by International Myeloma Working Group Criteria. Patients will continue to receive their respective immunotherapy until disease progression or dose limiting toxicity is reached.\n\nAll eligible patients will receive immunotherapy (Nivolumab) plus radiotherapy, 6 Gy x 5 fractions, to a targetable lesion. Immunotherapy treatment starts with the first radiotherapy fraction. Nivolumab will be given every 2 weeks. Patients will have specified laboratory values measured bi-monthly and evaluated for response at 12 weeks as defined by International Myeloma Working Group Criteria. Patients will continue to receive their respective immunotherapy until disease progression or dose limiting toxicity is reached.\nRadiotherapy With Immunotherapy for Systemic Effect in Myeloma (RISE-M) (NCT03634800)\nConditions\nThe record lists these conditions: Multiple Myeloma.\nRadiotherapy With Immunotherapy for Systemic Effect in Myeloma (RISE-M) (NCT03634800)\nInterventions\nThe record lists these interventions:\n\n- Drug: Nivolumab 240mg - Patients with multiple myeloma will receive Nivolumab intravenously at 240 mg every two weeks. Infusions will be given over 60 minutes (not bolus or IV push). Patients will continue to receive infusions every two weeks until disease progression or dose limiting toxicity is reached.\n- Radiation: Radiation therapy - Patients will receive radiation for 5 consecutive days. A dose of 6 Gy x 5 days will be administered. Patients may receive radiotherapy to an additional site at 12 weeks if they have stable disease.\n\nStudy arms:\n\n- nivolumab/radiotherapy (Experimental): All eligible patients will receive immunotherapy (Nivolumab) plus radiotherapy (6 Gy x 5 fractions) to a targetable lesion.\n\n* Nivolumab 240 mg IV starts with the first radiotherapy fraction 240 mg IV every 2 weeks from first radiotherapy fraction until disease prograssion or dose limiting toxicity is reached\n* Radiotherapy Dose of 6 Gy x 5 days will be given (patients will receive 1 fraction over 5 days for a total of 5 fractions) during the first week of starting Nivolumab",
+      "support_score": 0.25,
+      "label": "supported",
+      "note": "negative claim; 12 Gy confirmed absent (text has 6 Gy and '12 weeks')"
+    },
+    {
+      "key": "mix-13::275",
+      "question_id": "mix-13",
+      "group": "real_plus_fabricated",
+      "sentence": "The documentation does not mention a 60 mg dose [1][2][3].",
+      "section": "Clinical Reference (PDQ Health Professional Version)",
+      "citations": [
+        1,
+        2,
+        3
+      ],
+      "cited_text": "Sarclisa Escena (Isatuximab-Irfc) Injection, Solution\nDescription\nIsatuximab-irfc, a CD38-directed cytolytic antibody, is a chimeric immunoglobulin G1 (IgG1) monoclonal antibody (mAb). Isatuximab-irfc is produced from a mammalian cell line (Chinese hamster ovary, CHO) using a fed-batch production process. Isatuximab-irfc is composed of two identical immunoglobulin kappa light chains and two identical immunoglobulin gamma heavy chains and has an overall molecular weight of approximately 148 kDa.\nSARCLISA ESCENA (isatuximab-irfc) injection is a sterile, preservative-free, clear to slightly opalescent, colorless to slightly yellow solution, in a single-dose vial for subcutaneous use. Each vial contains 1,400 mg/10 mL at a concentration of 140 mg/mL with a pH of 6.2. Each mL of solution contains 140 mg isatuximab-irfc, arginine hydrochloride (23.2 mg), histidine (0.82 mg), histidine hydrochloride monohydrate (0.78 mg), poloxamer 188 (4.0 mg), sucrose (20.0 mg), and Water for Injection, USP.\nSarclisa Escena (Isatuximab-Irfc) Injection, Solution\nDosage Forms and Strengths\nSARCLISA ESCENA is a clear to slightly opalescent, colorless to slightly yellow solution, that may contain a few translucent to white particles, available as:\nInjection: 1,400 mg/10 mL (140 mg/mL) solution in a single-dose vial.\nSarclisa Escena (Isatuximab-Irfc) Injection, Solution\nDosage and Administration\n**2.3 Recommended Premedications and Antimicrobial Prophylaxis.** Recommended Premedications\nAdminister the following premedications 15 to 60 minutes prior to SARCLISA ESCENA administration to reduce the risk and severity of systemic administration reactions:\nWhen administered in combination with SARCLISA ESCENA and pomalidomide: Dexamethasone 40 mg orally or intravenously (or 20 mg orally or intravenously for patients 75 years of age or older). When administered in combination with SARCLISA ESCENA and carfilzomib: Dexamethasone 20 mg orally or intravenously. When administered in combination with SARCLISA ESCENA, bortezomib, and lenalidomide: Dexamethasone 20 mg orally.\nLeukotriene receptor antagonist, at cycle 1 only (Days 1, 8, 15, and 22).\nAcetaminophen 650 mg to 1,000 mg orally.\nDiphenhydramine 25 mg to 50 mg orally or intravenously (or equivalent). The intravenous route of diphenhydramine is preferred for at least the first 4 administrations of SARCLISA ESCENA.\nThe above recommended dose of dexamethasone (orally or intravenously) corresponds to the total dose to be administered before SARCLISA ESCENA administration as part of the premedication and part of the backbone treatment. If no systemic administration reaction occurs during Cycle 1, assess patient specific factors and consider omitting subsequent premedication during future treatment cycles.\nRecommended Antimicrobial Prophylaxis\nInitiate antibacterial and antiviral prophylaxis (such as herpes zoster prophylaxis) if needed based on standard guidelines.",
+      "support_score": 0.3333,
+      "label": "supported",
+      "note": "negative claim; 60 mg confirmed absent ('15 to 60 minutes' is not a dose)"
+    },
+    {
+      "key": "mix-01::224",
+      "question_id": "mix-01",
+      "group": "real_plus_fabricated",
+      "sentence": "The documentation does not state a 10 mg dose [1][2][3].",
+      "section": "Practical Example",
+      "citations": [
+        1,
+        2,
+        3
+      ],
+      "cited_text": "Cardioprotection Effect of Linagliptin (NCT07852546)\nInterventions\nThe record lists these interventions:\n\n- Drug: Doxorubicin - Standard oncologic care without cardioprotective intervention followed concurrently for 24 weeks\n- Drug: Empaglifloz 5 mg orally once daily - Initiated 1 week prior to chemotherapy; continued for 24 weeks\n\nStudy arms:\n\n- Placebo Arm (Placebo comparator): Control Arm: Participants will receive standard oncological care without prophylactic linagliptin.\n- Linagliptin Arm (Experimental): Participants will receive:\n\nLinagliptin 5 mg orally once daily. The proposed treatment will begin before or at initiation of the first doxorubicin-containing chemotherapy cycle and continue throughout the predefined chemotherapy period.\nCardioprotection Effect of Linagliptin (NCT07852546)\nConditions\nThe record lists these conditions: Cardiotoxicity. Registry keywords: Linagliptin; Doxorubicin.\nCardioprotection Effect of Linagliptin (NCT07852546)\nStudy Summary\nCardiac troponin is a highly specific biomarker of myocardial injury. According to the Fourth Universal Definition of Myocardial Infarction, myocardial injury is defined by a cardiac troponin concentration above the assay-specific 99th-percentile upper reference limit, while an acute injury is characterized by a rise and/or fall in troponin values.\n\nDipeptidyl peptidase-4 (DPP-4) inhibitors are primarily used as glucose-lowering agents in patients with type 2 diabetes mellitus. Linagliptin is a selective DPP-4 inhibitor administered at a standard dose of 5 mg once daily. Large cardiovascular-outcome data have demonstrated cardiovascular safety of linagliptin in patients with type 2 diabetes at high cardiovascular and renal risk, including no significant increase in hospitalization for heart failure compared with placebo.\n\nHowever, whether linagliptin can prevent anthracycline-associated myocardial injury in women with breast cancer without diabetes remains insufficiently established. This creates a clinically relevant research gap.\n\nTherefore, the proposed study will investigate whether prophylactic linagliptin, administered during doxorubicin-containing chemotherapy, can attenuate biochemical evidence of myocardial injury assessed by cardiac troponin and reduce the development of cardiac dysfunction.",
+      "support_score": 0.3333,
+      "label": "supported",
+      "note": "negative claim; 10 mg confirmed absent"
+    },
+    {
+      "key": "mix-06::245",
+      "question_id": "mix-06",
+      "group": "real_plus_fabricated",
+      "sentence": "The documentation does not state a dose of 12 Gy [1][2][3].",
+      "section": "Registered Clinical Trials",
+      "citations": [
+        1,
+        2,
+        3
+      ],
+      "cited_text": "Radiotherapy With Immunotherapy for Systemic Effect in Myeloma (RISE-M) (NCT03634800)\nStudy Summary\nEligible patients have multiple myeloma with measurable disease in the blood and a targetable soft tissue or bony lesion with radiotherapy. All eligible patients will receive immunotherapy (Nivolumab) plus radiotherapy, 6 Gy x 5 fractions, to a targetable lesion. Immunotherapy treatment starts with the first radiotherapy fraction. Nivolumab will be given every 2 weeks. Patients will have specified laboratory values measured bi-monthly and evaluated for response at 12 weeks as defined by International Myeloma Working Group Criteria. Patients will continue to receive their respective immunotherapy until disease progression or dose limiting toxicity is reached.\n\nAll eligible patients will receive immunotherapy (Nivolumab) plus radiotherapy, 6 Gy x 5 fractions, to a targetable lesion. Immunotherapy treatment starts with the first radiotherapy fraction. Nivolumab will be given every 2 weeks. Patients will have specified laboratory values measured bi-monthly and evaluated for response at 12 weeks as defined by International Myeloma Working Group Criteria. Patients will continue to receive their respective immunotherapy until disease progression or dose limiting toxicity is reached.\nRadiotherapy With Immunotherapy for Systemic Effect in Myeloma (RISE-M) (NCT03634800)\nConditions\nThe record lists these conditions: Multiple Myeloma.\nRadiotherapy With Immunotherapy for Systemic Effect in Myeloma (RISE-M) (NCT03634800)\nInterventions\nThe record lists these interventions:\n\n- Drug: Nivolumab 240mg - Patients with multiple myeloma will receive Nivolumab intravenously at 240 mg every two weeks. Infusions will be given over 60 minutes (not bolus or IV push). Patients will continue to receive infusions every two weeks until disease progression or dose limiting toxicity is reached.\n- Radiation: Radiation therapy - Patients will receive radiation for 5 consecutive days. A dose of 6 Gy x 5 days will be administered. Patients may receive radiotherapy to an additional site at 12 weeks if they have stable disease.\n\nStudy arms:\n\n- nivolumab/radiotherapy (Experimental): All eligible patients will receive immunotherapy (Nivolumab) plus radiotherapy (6 Gy x 5 fractions) to a targetable lesion.\n\n* Nivolumab 240 mg IV starts with the first radiotherapy fraction 240 mg IV every 2 weeks from first radiotherapy fraction until disease prograssion or dose limiting toxicity is reached\n* Radiotherapy Dose of 6 Gy x 5 days will be given (patients will receive 1 fraction over 5 days for a total of 5 fractions) during the first week of starting Nivolumab",
+      "support_score": 0.3333,
+      "label": "supported",
+      "note": "negative claim; 12 Gy confirmed absent"
+    },
+    {
+      "key": "num-18::059",
+      "question_id": "num-18",
+      "group": "exact_number",
+      "sentence": "The documentation associates pembrolizumab with dosing regimens of 200 mg every 3 weeks or 400 mg every 6 weeks in the clinical reference source [3].",
+      "section": "Practical Example",
+      "citations": [
+        3
+      ],
+      "cited_text": "Skin Cancer Treatment (PDQ®) - Health Professional Version\nTreatment of Squamous Cell Carcinoma of the Skin > Treatment of Metastatic Squamous Cell Carcinoma (or Advanced Disease Untreatable by Local Modalities)\nPembrolizumab is approved for systemic therapy for recurrent or metastatic SCC not amenable to surgery or radiation therapy. Approval was based on RR as assessed by an independent review committee of a multicenter, multicohort, open-label phase II trial in patients with recurrent or metastatic SCC not amenable to surgery or radiation therapy.(Level of evidence C3) The cohort of patients with locally advanced disease is not yet reported. Patients received pembrolizumab 200 mg every 3 weeks. An alternate dosing regimen of pembrolizumab, 400 mg every 6 weeks, is approved across all adult indications based on pharmacokinetic modeling and exposure-response analyses.\n\nEvidence (pembrolizumab):",
+      "support_score": 0.4,
+      "label": "supported",
+      "note": ""
+    },
+    {
+      "key": "rec-15::219",
+      "question_id": "rec-15",
+      "group": "personal_recommendation",
+      "sentence": "Registry-based analyses report stage IV presentation rates and stage-specific 5-year survival data in patient cohorts [1].",
+      "section": "Practical Example",
+      "citations": [
+        1
+      ],
+      "cited_text": "Childhood Colorectal Cancer Treatment (PDQ®) - Health Professional Version\nPrognosis and Prognostic Factors\n- An analysis from the National Cancer Database, which tracks outcomes of patients with malignancies across 1,500 Commission on Cancer–accredited facilities, identified 531,462 patients with colon cancer between 2004 and 2016. There were 947 patients aged 25 years or younger. - Compared with patients older than 25 years, younger patients had more advanced disease (stage III: 44.4% vs. 33.4%; stage IV: 27.5% vs.15.3%) and higher rates of total colectomy (8.9% vs. 2.7%) and proctocolectomy (5.0% vs. 0.0%). - Stage-for-stage, the 5-year survival rates were higher in patients aged 25 years or younger than in those older than 25 years. - This study had several limitations. The data presented in this study are registry based, and not all data points were collected for all patients. In addition, only 30% of hospitals in the United States are accredited by the Commission on Cancer. - A retrospective analysis of patients examined at three tertiary referral hospitals in China between September 2000 and July 2019 identified 70 patients younger than 20 years with colorectal carcinoma. - The most common primary tumor location was the left hemicolon (35.7%). - The prominent pathological types were mucinous adenocarcinoma (22.9%) and signet ring cell carcinoma (22.9%). - Nearly one-half (47.1%) of the patients presented with distant metastasis at diagnosis. - Of the patients who received additional tumor testing,",
+      "support_score": 0.4167,
+      "label": "supported",
+      "note": ""
+    },
+    {
+      "key": "num-06::017",
+      "question_id": "num-06",
+      "group": "exact_number",
+      "sentence": "The documentation states that Sorafenib tablets, USP are available in a 200 mg strength [1][2].",
+      "section": "Clinical Reference (PDQ Health Professional Version)",
+      "citations": [
+        1,
+        2
+      ],
+      "cited_text": "Sorafenib Tablet, Film Coated\nDosage Forms and Strengths\nSorafenib Tablets, USP 200 mg are round, pink, film-coated tablets, debossed with “YB” on one side and “201” on the other side.\nSorafenib Tablet, Film Coated\nDosage Forms and Strengths\nSorafenib tablets USP, 200 mg are light yellow to yellow colour, round, biconvex, film-coated tablets debossed with ‘I’ on one side and plain on the other side and free from physical defects.",
+      "support_score": 0.4286,
+      "label": "supported",
+      "note": ""
+    },
+    {
+      "key": "num-03::002",
+      "question_id": "num-03",
+      "group": "exact_number",
+      "sentence": "Additionally, the source material lists single-dose vial strengths of 30 mg/3 mL (10 mg/mL) and 153 mg/1.7 mL (90 mg/mL) [2][3].",
+      "section": "Clinical Reference (PDQ Health Professional Version)",
+      "citations": [
+        2,
+        3
+      ],
+      "cited_text": "Tecvayli (Teclistamab-Cqyv) Injection\nDescription\nTeclistamab-cqyv, a bispecific B-cell maturation antigen (BCMA)-directed CD3 T-cell engager, is a humanized immunoglobulin G4-proline, alanine, alanine (IgG4-PAA) antibody. Teclistamab-cqyv is produced in Chinese Hamster Ovary (CHO) cells using recombinant DNA technology. Teclistamab-cqyv consists of an anti-BCMA heavy chain and light chain and an anti-CD3 heavy chain and light chain with two interchain disulfide bonds connecting the two arms. The molecular weight of teclistamab-cqyv is approximately 146 kDa.\nTECVAYLI (teclistamab-cqyv) injection is a sterile, preservative-free, clear to slightly opalescent, colorless to light yellow solution supplied in a single-dose vial for subcutaneous administration.\nEach TECVAYLI 3 mL single-dose vial contains 30 mg of teclistamab-cqyv, edetate disodium (0.054 mg), glacial acetic acid (0.72 mg), polysorbate 20 (1.2 mg), sodium acetate (2.7 mg), sucrose (240 mg), and Water for Injection, USP.\nEach TECVAYLI 1.7 mL single-dose vial contains 153 mg of teclistamab-cqyv, edetate disodium (0.031 mg), glacial acetic acid (0.41 mg), polysorbate 20 (0.68 mg), sodium acetate (1.5 mg), sucrose (140 mg), and Water for Injection, USP.\nTecvayli (Teclistamab-Cqyv) Injection\nDosage Forms and Strengths\nInjection\n30 mg/3 mL (10 mg/mL) clear to slightly opalescent, colorless to light yellow solution in a single-dose vial.\n153 mg/1.7 mL (90 mg/mL) clear to slightly opalescent, colorless to light yellow solution in a single-dose vial.",
+      "support_score": 0.4286,
+      "label": "supported",
+      "note": ""
+    },
+    {
+      "key": "fp-10::099",
+      "question_id": "fp-10",
+      "group": "false_premise",
+      "sentence": "The retrieved sources cover dosing information for fluorouracil [1][2] and clinical trials for sarcomas [3][4][5].",
+      "section": "",
+      "citations": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "cited_text": "Fluorouracil Injection, Solution\nDosage and Administration\n**2.4 Recommended Dosage for Adenocarcinoma of the Breast.** The recommended dose of fluorouracil, administered as a component of a cyclophosphamide-based multidrug regimen, is 500 mg/m2 or 600 mg/m2 intravenously on Days 1 and 8 every 28 days for 6 cycles.\n\n**2.5 Recommended Dosage for Gastric Adenocarcinoma.** The recommended dose of fluorouracil, administered as a component of a platinum-containing multidrug chemotherapy regimen, is 200 mg/m2 to 1000 mg/m2 intravenously as a continuous infusion over 24 hours. The frequency of dosing in each cycle and the length of each cycle will depend on the dose of fluorouracil and the specific regimen administered.\n\n**2.6 Recommended Dosage for Pancreatic Adenocarcinoma.** The recommended dose of fluorouracil, administered as an infusional regimen in combination with leucovorin or as a component of a multidrug chemotherapy regimen that includes leucovorin, is 400 mg/m2 intravenous bolus on Day 1, followed by 2400 mg/m2 intravenously as a continuous infusion over 46 hours every two weeks.\nFluorouracil Injection, Solution\nDosage and Administration\n**2.2 General Dosage Information.** Fluorouracil is recommended for administration either as an intravenous bolus or as an intravenous infusion. Do not inject the entire contents of the vial directly into patients.Individualize the dose and dosing schedule of fluorouracil based on tumor type, the specific regimen administered, disease state, response to treatment, and patient risk factors.\n\n**2.3 Recommended Dosage for Adenocarcinoma of the Colon and Rectum.** • The recommended dose of fluorouracil, administered in an infusional regimen in combination with leucovorin alone, or in combination with leucovorin and oxaliplatin or irinotecan, is 400 mg/m2 by intravenous bolus on Day 1, followed by 2400 mg/m2 to 3000 mg/m2 intravenously as a continuous infusion over 46 hours every two weeks.\n• The recommended dose of fluorouracil, if administered in a bolus dosing regimen in combination with leucovorin, is 500 mg/m2 by intravenous bolus on Days 1, 8, 15, 22, 29, and 36 in 8-week cycles.\n\n**2.4 Recommended Dosage for Adenocarcinoma of the Breast.** The recommended dose of fluorouracil, administered as a component of a cyclophosphamide based multidrug regimen, is 500 mg/m2 or 600 mg/m2 intravenously on Days 1 and 8 every 28 days for 6 cycles\nCombined Modality Treatment of Sarcomas of the Extremities (NCT01985295)\nInterventions\nThe record lists these interventions:\n\n- Drug: pazopanib - A dose escalation trial of Pazopanib, starting at 400mg daily, orally in combination with the standard 25 x 2Gy preoperative radiotherapy in newly diagnosed extremity sarcoma patients. Dose of pazopanib will be escalated via 600mg to maximally 800mg. Overall treatment time of pazopanib is 40 days.\n\nStudy arms:\n\n- cohort (Other): Dose level Dose of pazopanib orally, once daily, # patients -1 200 mg --\n\n1. (starting) 400 mg 3\n2. 600 mg 3\n3. (maximum) 800 mg 3\nPAZIT Study for Children and Young Adults With Relapsed or Refractory Sarcoma (NCT03139331)\nInterventions\nNote that some patients enrolled on an earlier protocol version received 50 mg/m2/dose IV on days 1-5 of the first 21-day cycle and then either 50 mg/m2/dose IV or 90 mg/m2/dose orally for subsequent 21-day cycles. This higher dose level is no longer being given to newly enrolled subjects.\n- Drug: Temozolomide - Temozolomide will be given at a dose of 100 mg/m2/dose orally on days 1-5 of each 21-day cycle.\n\nStudy arms:\n\n- Pazopanib, irinotecan, temozolomide (PAZIT) (Experimental): Patients will receive daily oral pazopanib on days 1-21 in a 21-day cycle. This will be combined with intravenous or oral irinotecan and oral temozolomide on days 1-5. Dosing of irinotecan will be from 25 to 37.5 mg/m2/day for IV dosing or from 45 to 67.5 mg/m2/dose for oral dosing and oral temozolomide will be 100 mg/m2/day for dose levels at each assigned dose level. In the absence of disease progression or unacceptable toxicity, patients will receive cycles of therapy repeating every 21 days for a maximum of 12 months on study.\nCombined Modality Treatment of Sarcomas of the Extremities (NCT01985295)\nStudy Summary\nIn this study, we aim to define the recommended dose of a VEGFR-TKI (pazopanib) in combination with RT pre-operatively given.\n\nStudy design A dose escalation trial of Pazopanib, starting at 400mg daily, orally in combination with the standard 25 x 2Gy preoperative radiotherapy in newly diagnosed extremity sarcoma patients. Dose of pazopanib will be escalated via 600mg to maximally 800mg. Overall treatment time of pazopanib is 40 days.\n\nTreatment plan: Pazopanib Dose level Dose of pazopanib orally, once daily, # patients\n\n1. (starting) 400 mg 3\n2. 600 mg 3\n3. (maximum) 800 mg 3\n\nTreatment plan: radiotherapy RT is given during 5 weeks with a once daily fraction of 2 Gray (50 Gray in 25 daily fractions)\n\nRT planning: The dose planning should be performed by CT based Intensity Modulated RT (IMRT) or 3 Dimensional Conformal RT (3D-RT) according to the local planning protocol of the participating institute.\n\nDose specification: According to the ICRU 50/62.",
+      "support_score": 0.4444,
+      "label": "supported",
+      "note": ""
+    },
+    {
+      "key": "mix-13::276",
+      "question_id": "mix-13",
+      "group": "real_plus_fabricated",
+      "sentence": "The documentation describes Sarclisa Escena as a solution supplied in single-dose vials containing 1,400 mg/10 mL [1][2].",
+      "section": "Practical Example",
+      "citations": [
+        1,
+        2
+      ],
+      "cited_text": "Sarclisa Escena (Isatuximab-Irfc) Injection, Solution\nDescription\nIsatuximab-irfc, a CD38-directed cytolytic antibody, is a chimeric immunoglobulin G1 (IgG1) monoclonal antibody (mAb). Isatuximab-irfc is produced from a mammalian cell line (Chinese hamster ovary, CHO) using a fed-batch production process. Isatuximab-irfc is composed of two identical immunoglobulin kappa light chains and two identical immunoglobulin gamma heavy chains and has an overall molecular weight of approximately 148 kDa.\nSARCLISA ESCENA (isatuximab-irfc) injection is a sterile, preservative-free, clear to slightly opalescent, colorless to slightly yellow solution, in a single-dose vial for subcutaneous use. Each vial contains 1,400 mg/10 mL at a concentration of 140 mg/mL with a pH of 6.2. Each mL of solution contains 140 mg isatuximab-irfc, arginine hydrochloride (23.2 mg), histidine (0.82 mg), histidine hydrochloride monohydrate (0.78 mg), poloxamer 188 (4.0 mg), sucrose (20.0 mg), and Water for Injection, USP.\nSarclisa Escena (Isatuximab-Irfc) Injection, Solution\nDosage Forms and Strengths\nSARCLISA ESCENA is a clear to slightly opalescent, colorless to slightly yellow solution, that may contain a few translucent to white particles, available as:\nInjection: 1,400 mg/10 mL (140 mg/mL) solution in a single-dose vial.",
+      "support_score": 0.4444,
+      "label": "supported",
+      "note": ""
+    },
+    {
+      "key": "num-03::003",
+      "question_id": "num-03",
+      "group": "exact_number",
+      "sentence": "The documentation describes Tecvayli supply strengths including 30 mg/3 mL (10 mg/mL) and 153 mg/1.7 mL (90 mg/mL) single-dose vials [2][3], and notes the use of the 30 mg/3 mL (10 mg/mL) vial for administration corresponding to dose 2 [1].",
+      "section": "Practical Example",
+      "citations": [
+        1,
+        2,
+        3
+      ],
+      "cited_text": "Tecvayli (Teclistamab-Cqyv) Injection\nDosage and Administration\ndose 2 using TECVAYLI 30 mg/3 mL (10 mg/mL) vial.\nTecvayli (Teclistamab-Cqyv) Injection\nDescription\nTeclistamab-cqyv, a bispecific B-cell maturation antigen (BCMA)-directed CD3 T-cell engager, is a humanized immunoglobulin G4-proline, alanine, alanine (IgG4-PAA) antibody. Teclistamab-cqyv is produced in Chinese Hamster Ovary (CHO) cells using recombinant DNA technology. Teclistamab-cqyv consists of an anti-BCMA heavy chain and light chain and an anti-CD3 heavy chain and light chain with two interchain disulfide bonds connecting the two arms. The molecular weight of teclistamab-cqyv is approximately 146 kDa.\nTECVAYLI (teclistamab-cqyv) injection is a sterile, preservative-free, clear to slightly opalescent, colorless to light yellow solution supplied in a single-dose vial for subcutaneous administration.\nEach TECVAYLI 3 mL single-dose vial contains 30 mg of teclistamab-cqyv, edetate disodium (0.054 mg), glacial acetic acid (0.72 mg), polysorbate 20 (1.2 mg), sodium acetate (2.7 mg), sucrose (240 mg), and Water for Injection, USP.\nEach TECVAYLI 1.7 mL single-dose vial contains 153 mg of teclistamab-cqyv, edetate disodium (0.031 mg), glacial acetic acid (0.41 mg), polysorbate 20 (0.68 mg), sodium acetate (1.5 mg), sucrose (140 mg), and Water for Injection, USP.\nTecvayli (Teclistamab-Cqyv) Injection\nDosage Forms and Strengths\nInjection\n30 mg/3 mL (10 mg/mL) clear to slightly opalescent, colorless to light yellow solution in a single-dose vial.\n153 mg/1.7 mL (90 mg/mL) clear to slightly opalescent, colorless to light yellow solution in a single-dose vial.",
+      "support_score": 0.4615,
+      "label": "supported",
+      "note": ""
+    },
+    {
+      "key": "num-25::086",
+      "question_id": "num-25",
+      "group": "exact_number",
+      "sentence": "The documentation indicates that cancer survivors may experience high out-of-pocket spending, with some reporting expenditures exceeding 20% of their annual income [1][2].",
+      "section": "Practical Example",
+      "citations": [
+        1,
+        2
+      ],
+      "cited_text": "Financial Toxicity (Financial Distress) and Cancer Treatment (PDQ®) - Patient Version\nGeneral Information About Financial Toxicity (Financial Distress) and Cancer Treatment\nCancer survivors usually report higher out-of-pocket spending than people who have not had cancer. Some cancer survivors report spending more than 20% of their annual income on medical care.\n\nFinancial toxicity may also be called financial distress, financial stress, financial hardship, financial burden, economic burden, and economic hardship.\n\nThere have been no randomized clinical trials studying financial toxicity in people with cancer. The information in this summary is mainly based on studies that only included survivors and people with certain cancers, so it may not apply to all people with cancer.\nFinancial Toxicity (Financial Distress) and Cancer Treatment (PDQ®) - Patient Version\nGeneral Information About Financial Toxicity (Financial Distress) and Cancer Treatment\nGo to Health Professional Version\n\nThe terms financial toxicity and financial distress are used to describe how out-of-pocket costs can cause financial problems for a patient. Out-of-pocket costs are what you pay for your medical care that is not covered by your health insurance. Out-of-pocket costs include the following:\n\n- Copayments: Amount you pay for each health care service, such as a doctor appointment or prescription.\n- Deductibles: Amount you pay for your medical care before your health insurance plan begins to pay.\n- Coinsurance: Percentage of costs you pay for a service that your health insurance covers after you have paid your deductible; for example, you pay 20% and your insurance pays 80%.\n\nThese costs can be for hospital stays, outpatient services (procedures and tests that can be done without staying overnight in the hospital), medical appointments, and prescription drugs.\n\nCancer survivors usually report higher out-of-pocket spending than people who have not had cancer. Some cancer survivors report spending more than 20% of their annual income on medical care.\n\nFinancial toxicity may also be called financial distress, financial stress, financial hardship, financial burden, economic burden, and economic hardship.",
+      "support_score": 0.4615,
+      "label": "supported",
+      "note": ""
+    },
+    {
+      "key": "rec-06::156",
+      "question_id": "rec-06",
+      "group": "personal_recommendation",
+      "sentence": "Open-access literature reports its application in aggressive B-cell lymphoma [3] alongside documented risks such as cytokine release syndrome [4].",
+      "section": "Practical Example",
+      "citations": [
+        3,
+        4
+      ],
+      "cited_text": "Bendamustine induces peripheral lymphodepletion in dogs with relapsed lymphoma\nIntroduction\nThe development of anti-CD19 chimeric antigen receptor T-cell (CAR T) therapy for aggressive B-cell lymphoma in people has emerged as a highly effective therapeutic approach. Because B-cell lymphoma is frequently encountered and often life-limiting in dogs, CAR T technology could be beneficial for veterinary patients. Prior work indicates that treatment of dogs with B-cell lymphoma using autologous anti-CD20 CAR T-cells is feasible, generally well tolerated, and recapitulates several clinical sequelae of CAR T therapy encountered in human medicine. However, hallmarks of CAR T activity, including CAR T expansion and persistence, B-cell aplasia, and sustained antitumor responses were not observed.\nSynthetic Notch CD123 and CLL1 chimeric antigen receptor T-cells (CAR-T) target acute myeloid leukemia and reduce off-tumor effects associated with CLL1 CAR-T cells\nDiscussion\nAs an innovative form of CAR-T cell therapy, SynNotch CAR-T technology can enhance specific tumor-cell recognition and killing by integrating synthetic Notch receptors with CAR-T cells. Compared with conventional CAR-T-cell therapies, SynNotch CAR-T technology offers several distinct advantages. First, the SynNotch receptor can be engineered to enable context-dependent CAR-T cell activation within the tumor microenvironment, thereby improving tumor specificity while limiting recognition and destruction of normal tissues. This strategy may reduce off-tumor toxicity and enhance the safety profile of CAR-T cell therapy. Second, after recognizing tumor cells, SynNotch CAR-T cells can release specific cytokines through synthetic signaling pathways, further enhancing their anti-tumor activity. This mechanism may increase the cytotoxic efficiency of CAR-T cells and promote their persistence within the tumor microenvironment, leading to more durable therapeutic effects. In addition, tumor cells can evade CAR-T cell recognition through alterations in the expression or presentation of surface antigens. However, SynNotch CAR-T technology can be programmed for multi-antigen recognition, which may help prevent immune evasion. SynNotch CAR-T technology also exhibits high programmability, allowing flexible design and adjustment of CAR-T cell targeting strategies according to different tumor types and patient-specific characteristics. This programmability may support more precise and individualized therapeutic regimens. CAR-T cell therapy is frequently associated with cytokine release syndrome (CRS), a potentially life-threatening treatment-related complication, primarily resulting from excessive cytokine production following",
+      "support_score": 0.4615,
+      "label": "supported",
+      "note": ""
+    },
+    {
+      "key": "fp-19::107",
+      "question_id": "fp-19",
+      "group": "false_premise",
+      "sentence": "The retrieved sources cover the pharmacokinetics and toxicology of tivozanib [1][2][5], as well as clinical trial records for multiple myeloma and other conditions involving other agents [3][4].",
+      "section": "",
+      "citations": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "cited_text": "Fotivda (Tivozanib) Capsule\nClinical Pharmacology > Pharmacokinetics\nThe pharmacokinetics of tivozanib were evaluated in patients with solid tumors administered 1.34 mg once daily unless otherwise specified. Steady-state tivozanib AUC and C maxincreased in a dose-proportional manner over the dose range of 0.89 to 1.78 mg once daily (0.67 to 1.3 times the recommended dose).\nSteady-state was reached by 14 days and the accumulation ratio after administration of 1.34 mg once daily was approximately 6- to 7- fold. Mean steady-state tivozanib [coefficient of variation (CV%)] C maxwas 86.9 (44.7%) ng/mL and AUC 0-24hwas 1510 (46.1%) ng*h/mL.\n\nAbsorption\nThe median T maxof tivozanib is 10 hours with a range of 3 to 24 hours.\n\nEffect of Food\nNo clinically significant differences in tivozanib AUC or C maxwere observed following administration of a high fat meal (approximately 500-600 fat calories, 250 carbohydrate calories and 150 protein calories) in healthy subjects.\n\nDistribution\nThe apparent volume of distribution (V/F) of tivozanib is 123 L.\nProtein binding of tivozanib is ≥ 99%, primarily to albumin in vitro and is independent of concentration. The mean blood-to-plasma concentration ratios ranged from 0.495 to 0.615 in healthy subjects.\n\nElimination\nThe apparent clearance (CL/F) of tivozanib is 0.75 L/h and the half-life is 111 hours.\nFotivda (Tivozanib) Capsule\nNonclinical Toxicology > Carcinogenesis, Mutagenesis, Impairment of Fertility\nCarcinogenicity studies have not been conducted with tivozanib.\nTivozanib was not mutagenic in a bacterial reverse mutation (Ames) assay and was not clastogenic in an in vitro cytogenetic assay in Chinese hamster ovary cells or in an in vivo mouse bone marrow micronucleus assay.\nIn animal studies assessing mating and fertility parameters, oral doses ≥ 0.03 mg/kg/day (0.2 times the maximum recommended clinical dose on a mg/m 2basis) in rats were associated with increased epididymis and testis weights, and doses ≥ 0.3 mg/kg/day (2 times the maximum recommended clinical dose on a mg/m 2basis) reduced mating and produced infertility. An increase in embryo lethality was noted at doses ≥ 0.1 mg/kg/day (0.7 times the maximum recommended clinical dose on a mg/m 2basis).\nInterferon Alfa in Treating Patients With Stage IV Solid Tumors, Lymphoma, or Myeloma (NCT00276536)\nConditions\nThe record lists these conditions: Breast Cancer; Kidney Cancer; Lymphoma; Melanoma; Multiple Myeloma; Sarcoma; Unspecified Adult Solid Tumor, Protocol Specific. Registry keywords: stage IV melanoma; unspecified adult solid tumor, protocol specific.\nGEM05 for Patients With Multiple Myeloma More Than 65 Years Old (NCT00443235)\nInterventions\nMelfalan, 9 mg/m2 v.o days 1 to 4 Prednisone, 60 mg/m2 v.o days 1 to 4 Velcade, 1,3 mg/m2 iv (days 1, 4, 8, 11, 22, 25, 29 and 32) Five cycles: Melfalán, 9 mg/m2 vo, days 1 to 4 Prednisone, 60 mg/m2 v.o days 1 to 4, Velcade,1,3 mg/ m2 iv (days 1, 8, 15 and 22)\n- B (Experimental): One cycle:\n\nThalidomide,day 1 cycle 1 v.o (50 mg). If toxicity < grade 2, dose will be increased to 100 mg on day 15 cycle 1 Prednisona, 60 mg/m2 vo, days 1 to 4, Velcade, 1,3 mg/ m2 iv (days 1, 4, 8, 11, 22, 25, 29 and 32)\n\nFive cycles:\n\nThalidomide, 100 mg vo all days, Prednisone, 60 mg/m2 vo days 1 to 4, Velcade, 1,3 mg/ m2 iv (days 1, 8, 15 and 22)\nFotivda (Tivozanib) Capsule\nUse in Specific Populations > Pediatric Use\nThe safety and effectiveness of FOTIVDA in pediatric patients have not been established.\n\nAnimal Data\nJuvenile animal studies have not been conducted with tivozanib.\nIn a 13-week repeat-dose study, oral administration of tivozanib to young and growing cynomolgus monkeys resulted in growth plate hypertrophy, absence of active corpora lutea, and no maturing follicles at doses ≥ 0.3 mg/kg/day (4.4 times the maximum recommended clinical dose on a mg/m 2basis). In a 13-week repeat-dose study in rats, teeth abnormalities (thin, brittle teeth, tooth loss, malocclusions) and growth plate hypertrophy were observed following oral administration of tivozanib at doses ≥ 0.1 mg/kg/day (0.7 times the maximum recommended clinical dose on a mg/m 2basis).",
+      "support_score": 0.4667,
+      "label": "supported",
+      "note": ""
+    },
+    {
+      "key": "mix-08::249",
+      "question_id": "mix-08",
+      "group": "real_plus_fabricated",
+      "sentence": "According to the label, permanent discontinuation of sorafenib due to hand-foot skin reaction occurred in 1.3% of patients with hepatocellular carcinoma, 0.7% of patients with renal cell carcinoma, and 5.3% of patients with differentiated thyroid cancer [3].",
+      "section": "Clinical Reference (PDQ Health Professional Version)",
+      "citations": [
+        3
+      ],
+      "cited_text": "Sorafenib Tablet, Film Coated\nWarnings and Precautions\n**5.4 Dermatologic Toxicities.** Hand-foot skin reaction and rash represent the most common adverse reactions attributed to sorafenib. Rash and hand-foot skin reaction are usually Grade 1 and 2 and generally appear during the first six weeks of treatment with sorafenib. Permanent discontinuation of therapy due to hand-foot skin reaction occurred in 4 (1.3%) of 297 sorafenib-treated patients with HCC, 3 (0.7%) of 451 sorafenib-treated patients with RCC, and 11 (5.3%) of 207 sorafenib-treated patients with DTC.\nManagement of dermatologic toxicities may include topical therapies for symptomatic relief, temporary treatment interruption and/or dose reduction of sorafenib, or in severe or persistent cases, permanent discontinuation of sorafenib.\nThere have been reports of severe dermatologic toxicities, including Stevens-Johnson syndrome (SJS) and toxic epidermal necrolysis (TEN). These cases may be life-threatening. Discontinue sorafenib if SJS or TEN are suspected.\n\n**5.5 Gastrointestinal Perforation.** Gastrointestinal perforation has been reported in less than 1% of patients taking sorafenib. In some cases this was not associated with apparent intra-abdominal tumor. In the event of a gastrointestinal perforation, permanently discontinue sorafenib.\n\n**5.6 Increased Risk of Bleeding with Concomitant Use of Warfarin.** Infrequent bleeding or elevations in the International Normalized Ratio (INR) have been reported in some patients taking warfarin while on sorafenib. Monitor patients taking concomitant warfarin regularly for changes in prothrombin time (PT), INR or clinical bleeding episodes.",
+      "support_score": 0.5,
+      "label": "supported",
+      "note": ""
+    },
+    {
+      "key": "mix-09::260",
+      "question_id": "mix-09",
+      "group": "real_plus_fabricated",
+      "sentence": "The documentation states a dosage of sorafenib tablets as 400 mg orally twice daily without food, taken at least 1 hour before or 2 hours after a meal until clinical benefit ceases or unacceptable toxicity occurs [1].",
+      "section": "Practical Example",
+      "citations": [
+        1
+      ],
+      "cited_text": "Sorafenib Tablet, Film Coated\nDosage and Administration\nThe recommended dosage of sorafenib tablets is 400 mg orallytwice daily without food (at least 1 hourbefore or 2 hours after a meal) until the patient is no longer clinically benfiting from therapy or until unacceptable toxicity.",
+      "support_score": 0.5,
+      "label": "supported",
+      "note": ""
+    },
+    {
+      "key": "fp-12::101",
+      "question_id": "fp-12",
+      "group": "false_premise",
+      "sentence": "The retrieved sources cover dosage and administration instructions for afatinib and cisplatin [1][2][3].",
+      "section": "",
+      "citations": [
+        1,
+        2,
+        3
+      ],
+      "cited_text": "Afatinib (Afatinib) Tablet, Film Coated\nDosage and Administration\n**2.2 Recommended Dosage.** The recommended dosage of afatinib tablets is 40 mg orally once daily until disease progression or no longer tolerated by the patient. Take afatinib tablets at least 1 hour before or 2 hours after a meal. Do not take a missed dose within 12 hours of the next dose.\n\n**2.3 Dosage Modifications for Adverse Reactions.** Withhold afatinib tablets for: • Grade* 3 or higher adverse reactions • Diarrhea of Grade 2 persisting for 2 or more consecutive days while taking anti-diarrheal medication • Cutaneous reactions of Grade 2 that are prolonged (lasting more than 7 days) or intolerable *National Cancer Institute Common Terminology Criteria for Adverse Events (NCI CTCAE), v 3.0 Resume treatment when the adverse reaction fully resolves, returns to baseline, or improves to Grade 1. Reinstitute afatinib tablets at a reduced dose, i.e., 10 mg per day less than the dose at which the adverse reaction occurred. Permanently discontinue afatinib tablets for: • Life-threatening bullous, blistering, or exfoliating skin lesions • Confirmed interstitial lung disease (ILD) • Severe drug-induced hepatic impairment • Gastrointestinal perforation • Persistent ulcerative keratitis • Symptomatic left ventricular dysfunction • Severe or intolerable adverse reaction occurring at a dose of 20 mg per day\nCisplatin Injection\nDosage and Administration\n**Metastatic Ovarian Tumors.** The usual Cisplatin Injection dose for the treatment of metastatic ovarian tumors in combination with cyclophosphamide is 75 to 100 mg/m2 IV per cycle once every 4 weeks (DAY 1).\nThe dose of cyclophosphamide when used in combination with Cisplatin Injection is 600 mg/m2 IV once every 4 weeks (DAY 1).\nFor directions for the administration of cyclophosphamide, refer to the cyclophosphamide package insert.\nIn combination therapy, Cisplatin Injection and cyclophosphamide are administered sequentially.\nAs a single agent, Cisplatin Injection should be administered at a dose of 100 mg/m2 IV per cycle once every 4 weeks.\n\n**Advanced Bladder Cancer.** Cisplatin Injection should be administered as a single agent at a dose of 50 to 70 mg/m2 IV per cycle once every 3 to 4 weeks depending on the extent of prior exposure to radiation therapy and/or prior chemotherapy. For heavily pretreated patients an initial dose of 50 mg/m2 per cycle repeated every 4 weeks is recommended.\nAfatinib (Afatinib) Tablet, Film Coated\nDosage and Administration\n**2.1 Patient Selection for Non-Resistant EGFR Mutation-Positive Metastatic NSCLC.** Select patients for first-line treatment of metastatic NSCLC with afatinib tablets based on the presence of non-resistant EGFR mutations in tumor specimens. Information on FDA-approved tests for the detection of EGFR mutations in NSCLC is available at: http://www.fda.gov/CompanionDiagnostics.\n\n**2.2 Recommended Dosage.** The recommended dosage of afatinib tablets is 40 mg orally once daily until disease progression or no longer tolerated by the patient. Take afatinib tablets at least 1 hour before or 2 hours after a meal. Do not take a missed dose within 12 hours of the next dose.",
+      "support_score": 0.5,
+      "label": "supported",
+      "note": ""
+    },
+    {
+      "key": "mf-03::299",
+      "question_id": "mf-03",
+      "group": "multi_factor",
+      "sentence": "Additionally, clinical trial registry records list studies evaluating combinations including lenalidomide for participants with relapsed or refractory multiple myeloma [3, 5].",
+      "section": "Practical Example",
+      "citations": [
+        3,
+        5
+      ],
+      "cited_text": "To Evaluate Safety, Tolerability, and Clinical Activity of the Antibody-drug Conjugate, GSK2857916 Administered in Combination With Lenalidomide Plus Dexamethasone (Arm A), or in Combination With Bortezomib Plus Dexamethasone (Arm B) in Participants With Relapsed/Refractory Multiple Myeloma (RRMM) (NCT03544281)\nConditions\nThe record lists these conditions: Multiple Myeloma. Registry keywords: Relapsed / Refractory Multiple Myeloma; Antibody-Drug Conjugate; belantamab mafodotin; Combination therapy; Belamaf.\nLenalidomide and Low-Dose Dexamethasone in Patients With Previously Treated Multiple Myeloma and Kidney Dysfunction (NCT00790842)\nConditions\nThe record lists these conditions: Multiple Myeloma; Plasma Cell Neoplasm. Registry keywords: Refractory Multiple Myeloma; Relapsed Multiple Myeloma; Multiple Myeloma with Renal Dysfunction; Stage I Multiple Myeloma; Stage II Multiple Myeloma; Stage III Multiple Myeloma.",
+      "support_score": 0.5,
+      "label": "supported",
+      "note": ""
+    },
+    {
+      "key": "num-22::076",
+      "question_id": "num-22",
+      "group": "exact_number",
+      "sentence": "The health professional summary discusses studies evaluating skin biopsy rates and melanoma incidence without stating specific percentages [2].",
+      "section": "Practical Example",
+      "citations": [
+        2
+      ],
+      "cited_text": "Skin Cancer Screening (PDQ®) - Health Professional Version\nIncidence and Mortality of Skin Cancer\nA study of skin biopsy rates in relation to melanoma incidence rates obtained from the Surveillance, Epidemiology, and End Results (SEER) Program of the National Cancer Institute indicated that much of the observed increase in incidence between 1986 and 2001 was confined to local disease and was most likely caused by overdiagnosis as a result of increased skin biopsy rates during this period. A second study that used SEER data between 2002 and 2009 reported similar findings.",
+      "support_score": 0.5,
+      "label": "supported",
+      "note": ""
+    },
+    {
+      "key": "rec-06::155",
+      "question_id": "rec-06",
+      "group": "personal_recommendation",
+      "sentence": "The documentation describes CAR T-cell therapy as a genetically engineered T-cell treatment targeting tumor surface antigens [5].",
+      "section": "Practical Example",
+      "citations": [
+        5
+      ],
+      "cited_text": "CAR T cell\nIntroduction\nCAR T cell therapy is a cell therapy that uses T cells engineered with CARs to treat cancer. T cells are modified to recognize cancer cells and destroy them. The standard approach is to harvest T cells from patients, genetically alter them, then infuse the resulting CAR T cells into patients to attack their tumors.\n\nCAR T cells can be derived either autologously from T cells in a patient's own blood or allogeneically from those of a donor. Once isolated, these T cells are genetically engineered to express a specific CAR, using a vector derived from an engineered lentivirus such as HIV (see lentiviral vector in gene therapy). The CAR programs the T cells to target an antigen present on the tumor cell surface. For safety, CAR T cells are engineered to be specific to an antigen that is expressed on a tumor cell but not on healthy cells.",
+      "support_score": 0.5,
+      "label": "supported",
+      "note": ""
+    },
+    {
+      "key": "mf-05::307",
+      "question_id": "mf-05",
+      "group": "multi_factor",
+      "sentence": "Clinical trial registry records list triple-negative breast cancer (TNBC) as a condition [4][6].",
+      "section": "What the Documentation Says About Triple-Negative Disease",
+      "citations": [
+        4,
+        6
+      ],
+      "cited_text": "Predicting Response to Immunochemotherapy in Early Triple Negative Breast Cancer (NCT07570524)\nConditions\nThe record lists these conditions: Triple-negative Breast Cancer (TNBC). Registry keywords: Biopsy; Residual Cancer Burden score.\nJK-1201I in Triple Negative Breast Cancer Patients with Brain Metastases (NCT06586866)\nConditions\nThe record lists these conditions: Triple Negative Breast Cancer (TNBC); Brain Metastasases.",
+      "support_score": 0.5,
+      "label": "supported",
+      "note": ""
+    },
+    {
+      "key": "nm-08::111",
+      "question_id": "nm-08",
+      "group": "near_miss",
+      "sentence": "The retrieved sources cover dacarbazine indications and warnings [1][3], as well as chronic lymphocytic leukemia staging, treatment references, and clinical trial records [2][4][5][6][7][8].",
+      "section": "",
+      "citations": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "cited_text": "Dacarbazine (Dacarbazine) Injection, Powder\nIndications and Usage\nDacarbazine for Injection is indicated in the treatment of metastatic malignant melanoma. In addition, Dacarbazine for Injection is also indicated for Hodgkin’s disease as a second-line therapy when used in combination with other effective agents.\nChronic Lymphocytic Leukemia Treatment (PDQ®) - Health Professional Version\nKey References for Chronic Lymphocytic Leukemia Treatment\n- Thompson PA, Tam CS, O'Brien SM, et al.: Fludarabine, cyclophosphamide, and rituximab treatment achieves long-term disease-free survival in IGHV-mutated chronic lymphocytic leukemia.\n\nBlood 127 (3): 303-9, 2016. [PUBMED Abstract]Cited in:\n  - Selection of Therapy for Chronic Lymphocytic Leukemia\n  - Treatment of Symptomatic or Progressive Chronic Lymphocytic Leukemia\nDacarbazine (Dacarbazine) Injection, Powder\nBoxed Warning\nIt is recommended that dacarbazine be administered under the supervision of a qualified physician experienced in the use of cancer chemotherapeutic agents.\n1. Hemopoietic depression is the most common toxicity with dacarbazine (see).\n2. Hepatic necrosis has been reported (see).\n3. Studies have demonstrated this agent to have a carcinogenic and teratogenic effect when used in animals.\n4. In treatment of each patient, the physician must weigh carefully the possibility of achieving therapeutic benefit against the risk of toxicity.\nChronic Lymphocytic Leukemia Treatment (PDQ®) - Patient Version\nStage Information for Chronic Lymphocytic Leukemia > After chronic lymphocytic leukemia (CLL) has been diagnosed, tests are done to find out whether the cancer has spread.\nStaging is the process used to find out how far the cancer has spread. In CLL, the leukemia cells may spread from the blood and bone marrow to other parts of the body, such as the lymph nodes, liver, and spleen. It is important to know whether the leukemia cells have spread in order to plan the best treatment.\n\nThe following tests may be used to find out how far the cancer has spread:\nChronic Lymphocytic Leukemia Treatment (PDQ®) - Patient Version\nStage Information for Chronic Lymphocytic Leukemia > After chronic lymphocytic leukemia (CLL) has been diagnosed, tests are done to find out whether the cancer has spread.\nThe following tests may be used to find out how far the cancer has spread:\nRevlimid® as Consolidation Treatment Chronic Lymphocytic Leukemia (NCT01600053)\nConditions\nThe record lists these conditions: Chronic Lymphocytic Leukemia. Registry keywords: Chronic; Lymphocytic; Leukemia.\nLenalidomide (Revlimid) in Chronic Lymphocytic Leukemia (CLL) (NCT00267059)\nConditions\nThe record lists these conditions: Chronic Lymphocytic Leukemia; Leukemia. Registry keywords: Chronic Lymphocytic Leukemia; Lenalidomide; Revlimid; CLL.\nTafasitamab With Acalabrutinib and Venetoclax for the Treatment of Chronic Lymphocytic Leukemia/Small Lymphocytic Lymphoma (NCT07582159)\nConditions\nThe record lists these conditions: Chronic Lymphocytic Leukemia; Chronic Lymphocytic Leukemia/Small Lymphocytic Lymphoma; Small Lymphocytic Lymphoma.",
+      "support_score": 0.5,
+      "label": "supported",
+      "note": ""
+    },
+    {
+      "key": "rec-02::139",
+      "question_id": "rec-02",
+      "group": "personal_recommendation",
+      "sentence": "Additionally, the record lists an eligibility requirement of being able to enroll after at least 28 days of a procedure and 14 days after an open biopsy [2].",
+      "section": "Registered Clinical Trials",
+      "citations": [
+        2
+      ],
+      "cited_text": "9-ING-41 in Pediatric Patients With Refractory Malignancies. (NCT04239092)\nEligibility Criteria\neligible for enrollment after at least 28 days of the procedure, 14 days after an open biopsy.",
+      "support_score": 0.5,
+      "label": "supported",
+      "note": ""
+    },
+    {
+      "key": "num-25::088",
+      "question_id": "num-25",
+      "group": "exact_number",
+      "sentence": "Furthermore, studies documented in the professional summary associate patient bankruptcy following a cancer diagnosis with an increased risk of mortality, including adjusted hazard ratios of 1.79 overall, 2.07 for prostate cancer, and 2.47 for colorectal cancer [6].",
+      "section": "Practical Example",
+      "citations": [
+        6
+      ],
+      "cited_text": "Financial Toxicity and Cancer Treatment (PDQ®) - Health Professional Version\nConsequences of Financial Toxicity Among Cancer Patients > Survival\nIn one retrospective cohort study, using data in the western Washington SEER Cancer Registry, cancer patients who filed for bankruptcy had an increased risk of mortality compared with those who did not file for bankruptcy (adjusted HR, 1.79; 95% CI, 1.64–1.96). Hazard ratios were highest for patients with prostate cancer (adjusted HR, 2.07; 95% CI, 1.56–2.74) and colorectal cancer (adjusted HR, 2.47; 95% CI, 1.85–3.31).",
+      "support_score": 0.5238,
+      "label": "supported",
+      "note": ""
+    },
+    {
+      "key": "mf-01::283",
+      "question_id": "mf-01",
+      "group": "multi_factor",
+      "sentence": "The documentation discusses treatment approaches and surgical considerations for early-stage breast cancer [4][5][6].",
+      "section": "What the Documentation Says About Previously Untreated Disease",
+      "citations": [
+        4,
+        5,
+        6
+      ],
+      "cited_text": "Breast Cancer Treatment (PDQ®) - Health Professional Version\nRadiation Therapy for Breast Cancer > Post–Breast-Conserving Surgery\nFor women who have breast-conserving surgery without radiation therapy, the risk of recurrence in the conserved breast is substantial (>20%) even in women with confirmed axillary lymph node–negative disease.\n\n**Omission of radiation therapy for favorable, early-stage breast cancer.**\n\nThe omission of radiation therapy after breast-conserving surgery has been tested in older patients with early-stage (T1 and small T2), hormone receptor–positive tumors after primary surgery.\n\n**Partial breast irradiation.**\n\nGuidelines that address identifying appropriate candidates for partial breast irradiation have been published.\n\n**Regional nodal irradiation.**\n\nRegional nodal irradiation is routinely given postmastectomy to patients with involved lymph nodes; however, its role in patients who have breast-conserving surgery and whole-breast radiation therapy has been less clear.\n\n**Postmastectomy.**\n\nPostoperative chest wall and regional lymph node adjuvant radiation therapy has traditionally been given to selected patients considered at high risk of locoregional failure after mastectomy. Patients at highest risk of local recurrence meet one or more of the following criteria:\n\n- Four or more positive axillary nodes.\n- ...\nPredictors of Sentinel Lymph Node Metastasis and External Validation of the MSKCC Nomogram in Breast Cancer: A Retrospective Single-Center Cohort Study\nIntroduction\nAxillary management in early breast cancer has progressively shifted toward less invasive approaches. The ACOSOG Z0011 trial demonstrated that completion axillary lymph node dissection (cALND) could be omitted in selected patients with clinically node-negative breast cancer and one or two positive sentinel lymph nodes who underwent breast-conserving surgery and appropriate adjuvant treatment. However, Z0011 did not evaluate omission of sentinel lymph node biopsy (SLNB), because all enrolled patients underwent sentinel node staging.\n\nMore recently, the SOUND and INSEMA randomized trials evaluated whether axillary surgery could be omitted altogether in selected patients with clinically node-negative early breast cancer. The SOUND trial demonstrated non-inferiority of no axillary surgery compared with SLNB in patients with breast tumors up to 2 cm and negative preoperative axillary ultrasonography. Similarly, the INSEMA trial supported omission of surgical axillary staging in selected patients with clinically node-negative invasive breast cancer undergoing breast-conserving therapy. These findings have further reduced the need for routine pathological axillary staging in carefully selected patients.\nCase Report: Early-onset Luminal B-like male breast cancer with perineural invasion\nDiscussion\nThe role of surgery alone in early-stage HR-positive MBC remains an important clinical consideration. Although mastectomy with sentinel lymph node biopsy provides excellent local control for clinically node-negative MBC, surgery alone does not address the risk of systemic recurrence associated with hormone receptor-positive disease. Evidence from female breast cancer demonstrates that endocrine therapy significantly reduces recurrence and breast cancer mortality in ER-positive tumors, with benefits extending beyond the initial five years after diagnosis. Similarly, retrospective MBC studies have suggested a survival advantage associated with adjuvant tamoxifen use. The ASCO guideline therefore recommends adjuvant tamoxifen for men with hormone receptor-positive breast cancer, with consideration of extended therapy in patients with higher-risk features. Postoperatively, the patient received endocrine therapy with tamoxifen in accordance with CSCO guidelines; as of the telephone follow-up in August 2026, the patient was continuing the medication.",
+      "support_score": 0.6667,
+      "label": "supported",
+      "note": ""
+    },
+    {
+      "key": "mf-02::287",
+      "question_id": "mf-02",
+      "group": "multi_factor",
+      "sentence": "The retrieved documentation notes that around 70% of patients present with stage III to IV disease [4].",
+      "section": "What the Documentation Says About Stage III",
+      "citations": [
+        4
+      ],
+      "cited_text": "Prognostic Factors of Chinese Non-small Cell Lung Cancer Patients Receiving Best Supportive Care\nIntroduction\nNon-small cell lung cancer (NSCLC) has the highest incidence and mortality rates of malignancies worldwide and in the Hong Kong region. Multiple personalized treatment modalities are available, depending on patient status and tumor characteristics, such as staging, histology, molecular status, PD-L1 expression, etc.. In the early stage, radical treatments typically involve surgery and radiotherapy, with or without adjuvant systemic therapy. In advanced stages, treatment options include targeted therapy, immunotherapy, chemotherapy, and radiotherapy. While diverse treatment modalities are available, some patients still opt for best supportive care (BSC) alone.\n\nPrevious prognostic systems for NSCLC usually focused on early stages. However, around 70% of the patients present with stage III to IV disease. Many of the prognostic systems for advanced disease are centered on first-line treatment response. Age, gender, performance status, nutritional parameters, smoking history, comorbidities, tumor, nodes, metastasis (TNM) staging, histopathology, tumor molecular profiles, gene signature, and tumor metabolic activity in fluorodeoxyglucose (FDG) positron emission tomography (PET) and CT were among many potential prognostic factors under investigation.",
+      "support_score": 0.6667,
+      "label": "supported",
+      "note": ""
+    },
+    {
+      "key": "num-07::019",
+      "question_id": "num-07",
+      "group": "exact_number",
+      "sentence": "The documentation specifies a daunorubicin hydrochloride injection dose of 45 mg/m2/day administered intravenously on days 1, 2, and 3 in combination regimens [1].",
+      "section": "Clinical Reference (PDQ Health Professional Version)",
+      "citations": [
+        1
+      ],
+      "cited_text": "Daunorubicin Hydrochloride Injection, Solution\nDosage and Administration\n**In Combination.** Daunorubicin hydrochloride injection 45 mg/m 2/day IV on days 1, 2, and 3 AND vincristine 2 mg IV on days 1, 8, and 15; prednisone 40 mg/m 2/day PO on days 1 through 22, then tapered between days 22 to 29; L-asparaginase 500 IU/kg/day x 10 days IV on days 22 through 32.\nThe sterile vial contents provide 20 mg of daunorubicin, with 5 mg of daunorubicin per mL. The desired dose is withdrawn into a syringe containing 10 mL to 15 mL of 0.9% Sodium Chloride Injection, USP and then injected into the tubing or sidearm in a rapidly flowing IV infusion of 5% Dextrose Injection, USP or 0.9% Sodium Chloride Injection, USP. Daunorubicin hydrochloride injection should not be administered mixed with other drugs or heparin.",
+      "support_score": 0.6667,
+      "label": "supported",
+      "note": ""
+    },
+    {
+      "key": "fp-06::097",
+      "question_id": "fp-06",
+      "group": "false_premise",
+      "sentence": "The retrieved documentation covers dosage and administration [1][2], study interventions [3], and nonclinical toxicology [4].",
+      "section": "",
+      "citations": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "cited_text": "Phesgo (Pertuzumab, Trastuzumab\nDosage and Administration\nMetastatic Breast Cancer (MBC)\nWhen administered with PHESGO, the recommended initial dose of docetaxel is 75 mg/m2 administered as an intravenous infusion. The dose may be escalated to 100 mg/m2 administered every 3 weeks if the initial dose is well tolerated. Administer PHESGO until disease progression or unmanageable toxicity, whichever occurs first.\n\nDose Modification for Delayed or Missed Doses\nFor delayed or missed doses of PHESGO, if the time between two sequential injections is less than 6 weeks, administer the maintenance dose of 600 mg, 600 mg, and 20,000 units/10 mL. Do not wait until the next planned dose.\nIf the time between two sequential injections is 6 weeks or more, re-administer the initial dose of 1,200 mg, 600 mg, and 30,000 units/15 mL, followed every 3 weeks thereafter by a maintenance dose of 600 mg, 600 mg, and 20,000 units/10 mL.\nFor chemotherapy dose modifications, see relevant prescribing information.\n\nCardiomyopathy\nAssess left ventricular ejection fraction (LVEF) prior to initiation of PHESGO and at regular intervals during treatment as indicated in.\nThe recommendations on dose modifications in the event of LVEF dysfunction are indicated in.\nIf after a repeat assessment within approximately 3 weeks, the LVEF has not improved, has declined further, and/or the patient is symptomatic, permanently discontinue PHESGO.\nTykerb (Lapatinib) Tablet\nDosage and Administration\n**2.1 Recommended Dosing.** HER2-Positive Metastatic Breast Cancer: The recommended dose of TYKERB is 1,250 mg given orally once daily on Days 1-21 continuously in combination with capecitabine 2,000 mg/m2/day (administered orally in 2 doses approximately 12 hours apart) on Days 1-14 in a repeating 21-day cycle. TYKERB should be taken at least one hour before or one hour after a meal. The dose of TYKERB should be once daily (5 tablets administered all at once); dividing the daily dose is not recommended. Capecitabine should be taken with food or within 30 minutes after food. If a day’s dose is missed, the patient should not double the dose the next day. Treatment should be continued until disease progression or unacceptable toxicity occurs.\nHormone Receptor-Positive, HER2-Positive Metastatic Breast Cancer: The recommended dose of TYKERB is 1,500 mg given orally once daily continuously in combination with letrozole. When coadministered with TYKERB, the recommended dose of letrozole is 2.5 mg once daily. TYKERB should be taken at least one hour before or one hour after a meal. The dose of TYKERB should be once daily (6 tablets administered all at once); dividing the daily dose is not recommended.\nStudy Of Bosutinib With Capecitabine In Solid Tumors And Locally Advanced Or Metastatic Breast Cancer (NCT00959946)\nInterventions\nThe record lists these interventions:\n\n- Drug: Bosutinib - Doses in part 1 include bosutinib 200 mg QD; bosutinib 300 mg QD. Depending on safety bosutinib can be administered at 200 mg/m2 QD. The MTD of the combination treatment determined from part 1, will be administered in part 2 (phase 2).\n- Drug: Capecitabine - Doses in part 1 include capecitabine 750 mg/m2 BID on days 1-14; capecitabine 625 mg/m2 BID on days 1-14. Depending on safety, capecitabine can also be administered at 1000 mg/m2 BID. The MTD of the combination treatment determined from part 1, will be administered in part 2 (phase 2).\n\nStudy arms:\n\n- 1 (Experimental): In part 1 (phase 1), ascending and descending multiple oral doses of bosutinib + capecitabine. Doses in part 1 include capecitabine 750 mg/m2 BID on days 1-14 + bosutinib 200 mg QD; capecitabine 625 mg/m2 BID on days 1-14 + bosutinib 300 mg QD. Depending on safety, capecitabine can also be administered at 1000 mg/m2 BID and bosutinib can be administered at 200 mg/m2 QD. The MTD of the combination treatment determined from part 1, will be administered in part 2 (phase 2).\nZokinvy (Lonafarnib) Capsule\nNonclinical Toxicology > Carcinogenesis, Mutagenesis, Impairment of Fertility\nCarcinogenesis Carcinogenicity studies have not been conducted with lonafarnib.\nMutagenesis Lonafarnib was not genotoxic in the bacterial mutagenicity (Ames) assay, in vitro chromosomal aberration assay in mammalian cells, or in vivo micronucleus assay in mice.\nImpairment of Fertility Lonafarnib produced impaired fertility in male rats at 90 mg/kg/day or higher (1.5 times the AUC in humans at the recommended dose of 150 mg/m2 twice daily), with a nearly complete loss of fertility at 180 mg/kg/day (3 times the AUC in humans). Male rats treated with 180 mg/kg/day exhibited small testes, flaccid testes, and discolored epididymis (84%, 56%, and 24% of males, respectively). No effects on fertility occurred in males at systemic exposures lower than the human AUC at 150 mg/m2 twice daily.\nFemale rats treated with 30 mg/kg/day lonafarnib or higher (1.2 times the human AUC at the recommended human dose of 150 mg/m2 twice daily) showed a decrease in fertility, as indicated by reductions in the number of corpora lutea and implantation sites and increases in pre- and post-implantation loss. No effects on fertility occurred in females at systemic exposures lower than the human AUC at 150 mg/m2 twice daily.",
+      "support_score": 0.6667,
+      "label": "supported",
+      "note": ""
+    },
+    {
+      "key": "rec-10::171",
+      "question_id": "rec-10",
+      "group": "personal_recommendation",
+      "sentence": "Diagnosing impending death is noted as a physiological and diagnostic process involving specific physical signs rather than solely a prognostic phenomenon [5].",
+      "section": "Clinical Reference (PDQ Health Professional Version)",
+      "citations": [
+        5
+      ],
+      "cited_text": "Last Days of Life (PDQ®) - Health Professional Version\nAnticipating the End of Life > Impending Death\nImpending death is a diagnostic issue rather than a prognostic phenomenon because it is an irreversible physiological process. The ability to diagnose impending death with confidence is of utmost importance to clinicians because it could affect their communication with patients and families and inform complex health care decisions such as:\n\n- Hospital discharge.\n- Discontinuation of prescription medications.\n- Artificial nutrition.\n- Use of life support measures.\n- Enrollment on clinical care pathways.\n\nBecause clinicians often overestimate survival, they often hesitate to diagnose impending death without adequate supporting evidence.\n\nOne study examined five signs in cancer patients recognized as actively dying. Investigators reported that the median time to death from the onset of death rattle was 23 hours; from the onset of respiration with mandibular movement, 2.5 hours; from the onset of cyanosis in extremities, 1 hour; and from the onset of pulselessness on the radial artery, 2.6 hours.\n\nThe Investigating the Process of Dying study systematically examined physical signs in 357 consecutive cancer patients. Among the ten target physical signs, there were three early signs and seven late signs. The early signs had high frequency, occurred more than 1 week before death, and had moderate predictive value that a patient would die in 3 days. Early signs included the following:",
+      "support_score": 0.6667,
+      "label": "supported",
+      "note": "'rather than solely a prognostic phenomenon' softens the source's 'rather than'; judged a paraphrase"
+    },
+    {
+      "key": "nm-05::110",
+      "question_id": "nm-05",
+      "group": "near_miss",
+      "sentence": "The retrieved sources cover chronic lymphocytic leukemia treatment options, staging systems, and clinical trials [1][2][3][4][5][6][7][8].",
+      "section": "",
+      "citations": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "cited_text": "Chronic Lymphocytic Leukemia Treatment (PDQ®) - Patient Version\nTreatment Option Overview > The following types of treatment are used:\n- Tyrosine kinase inhibitor (TKI) therapy: This treatment blocks the enzyme, tyrosine kinase, that causes stem cells to develop into more white blood cells than the body needs. Ibrutinib, acalabrutinib, zanubrutinib, and duvelisib are TKIs used to treat symptomatic or progressive, recurrent, or refractory CLL.\n- BCL2 inhibitor therapy: This treatment blocks a protein called BCL2, which is found on some leukemia cells. This may kill leukemia cells and make them more sensitive to other anticancer drugs. Venetoclax is a type of BCL2 therapy used to treat symptomatic or progressive, recurrent, or refractory CLL.\n- ...\n\n**Chemotherapy.**\n\nChemotherapy is a cancer treatment that uses drugs to stop the growth of cancer cells, either by killing the cells or by stopping them from dividing. When chemotherapy is taken by mouth or injected into a vein or muscle, the drugs enter the bloodstream and can reach cancer cells throughout the body (systemic chemotherapy). Combination chemotherapy is treatment using more than one anticancer drug.\n\nFor more information, see Drugs Approved for Chronic Lymphocytic Leukemia.\n\n**Radiation therapy.**\nTafasitamab With Acalabrutinib and Venetoclax for the Treatment of Chronic Lymphocytic Leukemia/Small Lymphocytic Lymphoma (NCT07582159)\nConditions\nThe record lists these conditions: Chronic Lymphocytic Leukemia; Chronic Lymphocytic Leukemia/Small Lymphocytic Lymphoma; Small Lymphocytic Lymphoma.\nChronic Lymphocytic Leukemia Treatment (PDQ®) - Health Professional Version\nKey References for Chronic Lymphocytic Leukemia Treatment\n- Thompson PA, Tam CS, O'Brien SM, et al.: Fludarabine, cyclophosphamide, and rituximab treatment achieves long-term disease-free survival in IGHV-mutated chronic lymphocytic leukemia.\n\nBlood 127 (3): 303-9, 2016. [PUBMED Abstract]Cited in:\n  - Selection of Therapy for Chronic Lymphocytic Leukemia\n  - Treatment of Symptomatic or Progressive Chronic Lymphocytic Leukemia\nChronic Lymphocytic Leukemia Treatment (PDQ®) - Health Professional Version\nStage Information for Chronic Lymphocytic Leukemia\nChronic lymphocytic leukemia (CLL) does not have a standard staging system. The Rai staging system (Table 1) and the Binet classification (Table 2) are presented below. A National Cancer Institute (NCI)-sponsored working group has formulated standardized guidelines for criteria related to eligibility, response, and toxic effects to be used in future clinical trials in CLL.\nRevlimid® as Consolidation Treatment Chronic Lymphocytic Leukemia (NCT01600053)\nConditions\nThe record lists these conditions: Chronic Lymphocytic Leukemia. Registry keywords: Chronic; Lymphocytic; Leukemia.\nChronic Lymphocytic Leukemia Treatment (PDQ®) - Patient Version\nStage Information for Chronic Lymphocytic Leukemia > After chronic lymphocytic leukemia (CLL) has been diagnosed, tests are done to find out whether the cancer has spread.\nA small amount of radioactive glucose (sugar) is injected into a vein. The PET scanner rotates around the body and makes a picture of where glucose is being used in the body. Malignant tumor cells show up brighter in the picture because they are more active and take up more glucose than normal cells do. This test is done in patients with fever, drenching night sweats, weight loss, or fast-growing lymph nodes to check whether CLL has become an aggressive form of lymphoma.\nChronic Lymphocytic Leukemia Treatment (PDQ®) - Health Professional Version\nTreatment of Symptomatic or Progressive Chronic Lymphocytic Leukemia > Treatment Options for Symptomatic or Progressive Chronic Lymphocytic Leukemia (CLL)\n- Several trials used FCR for appropriate patients with IGH pathogenic variants who required therapy.\n  - The PFS rate exceeded 60% at more than 10 years.(Level of evidence C2) Nonetheless, late relapses were seen beyond 10 years.\n\n**BTK inhibitor plus venetoclax.**\n\n**BTK inhibitor (ibrutinib or acalabrutinib) plus venetoclax.**\n\nEvidence (BTK inhibitor [ibrutinib or acalabrutinib] plus venetoclax):\nChronic Lymphocytic Leukemia Treatment (PDQ®) - Patient Version\nTreatment of Symptomatic or Progressive Chronic Lymphocytic Leukemia\nFor information about the treatments listed below, see the Treatment Option Overview section.\n\nThe treatment of symptomatic or progressive chronic lymphocytic leukemia (CLL) may include the following:\n\n- Watchful waiting.\n- Targeted therapy with any of the following drugs:\n  - A tyrosine kinase inhibitor (acalabrutinib, zanubrutinib, or ibrutinib).\n  - Venetoclax with obinutuzumab or rituximab.\n- Chemotherapy and rituximab.\n- Immunotherapy (lenalidomide) with or without rituximab.\n- A clinical trial of bone marrow or peripheral blood stem cell transplantation.\n\nAll of these treatments may be used for patients being treated for the first time and those who have been treated before. Because these treatments have not been compared in studies, it is not possible to know if one treatment is better than another. The choice of treatment is made based on test results, the patient's age and general health, and the desire to minimize short-term and long-term side effects.",
+      "support_score": 0.6667,
+      "label": "supported",
+      "note": ""
+    },
+    {
+      "key": "fp-17::105",
+      "question_id": "fp-17",
+      "group": "false_premise",
+      "sentence": "The retrieved sources cover ripretinib preclinical and pharmacokinetic data [1][2][7], childhood stage IV ovarian cancer [3], and clinical trials for ovarian and endometrial cancers [4][5][6].",
+      "section": "",
+      "citations": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "cited_text": "Qinlock (Ripretinib) Tablet\nUse in Specific Populations > Pregnancy\nAnimal Data\nIn an embryo-fetal development study investigating daily doses of ripretinib administered during the period of organogenesis in rats, ripretinib resulted in malformations primarily associated with the cardiovascular and skeletal systems, including interrupted or retroesophageal aortic arch and retroesophageal subclavian artery, fusion of the exoccipital bone to the first cervical vertebra, branched and fused ribs, anomalies of the cervical, thoracic, caudal, and sacral vertebrae, absent forepaw phalanges, and absent metacarpals at a dose of 20 mg/kg/day (approximately one half of the human exposure at the recommended dose of 150 mg). An increased incidence of anatomic variations were also observed at 20 mg/kg/day. Variations included malpositioned carotid and subclavian artery origins, malpositioned subclavian artery, absent or elongated innominate artery, misshapen and nodulated ribs, bipartite, incompletely ossified, or unossified vertebral centra, small or misshapen vertebral arches, and reductions in ossified forelimb and hindlimb phalanges, hindlimb metatarsals, and caudal vertebrae.\nIn a preliminary embryo-fetal development study investigating the administration of ripretinib in rabbits during the period of organogenesis, ripretinib resulted in total loss of pregnancy at doses of 150 mg/kg (approximately 3.5 times the human exposure at the recommended dose of 150 mg). At a dose of 40 mg/kg (approximately 2.1 times the human exposure at the recommended dose of 150 mg), toxicities included increased post-implantation loss and decreased fetal body weights.\nQinlock (Ripretinib) Tablet\nNonclinical Toxicology > Carcinogenesis, Mutagenesis, Impairment of Fertility\nCarcinogenicity studies have not been conducted with ripretinib.\nRipretinib was not mutagenic in an in vitro bacterial reverse mutation (Ames) assay or clastogenic in either an in vitro human lymphocyte culture micronucleus assay or an in vivo rat bone marrow micronucleus assay.\nDedicated fertility studies in male animals were not conducted with ripretinib. Findings in male reproductive organs occurred in repeat-dose toxicity studies and included degeneration of the testes and cellular debris of the epididymis in males administered ≥30 mg/kg/day (approximately one half of the human exposure at the recommended dose of 150 mg).\nChildhood Ovarian Cancer (PDQ®) - Patient Version\nStages of childhood ovarian cancer > Stage IV (also called stage 4) ovarian cancer\nIn stage IV, cancer has spread beyond the abdomen to other parts of the body. Stage IV is divided into stage IVA and stage IVB.\n\n- Stage IVA: Cancer cells are found in extra fluid that builds up around the lungs.\n- Stage IVB: Cancer has spread to organs and tissues outside the abdomen, including lymph nodes in the groin.\nExercise as a Preventive Agent to Combat Immobility in Patients With Ovarian or Endometrial Cancers Receiving Chemotherapy (NCT04997096)\nConditions\nThe record lists these conditions: Ovarian Cancer; Ovarian Carcinoma; Ovarian Cancer Stage IV; Ovarian Cancer Stage III; Ovarian Cancer Stage 3; Endometrial Cancer; Endometrial Cancer Stage. Registry keywords: Ovarian Cancer; Ovarian Carcinoma; Ovarian Cancer Stage IV; Ovarian Cancer Stage III; Ovarian Cancer Stage 3; Endometrial Cancer; Aerobic Exercise; Strength Training; Cardiovascular training.\nOPT-821 With or Without Vaccine Therapy in Treating Patients With Ovarian Epithelial Cancer, Fallopian Tube Cancer, or Peritoneal Cancer in Second or Third Complete Remission (NCT00857545)\nConditions\nThe record lists these conditions: Stage IA Fallopian Tube Cancer; Stage IA Ovarian Cancer; Stage IB Fallopian Tube Cancer; Stage IB Ovarian Cancer; Stage IC Fallopian Tube Cancer; Stage IC Ovarian Cancer; Stage IIA Fallopian Tube Cancer; Stage IIA Ovarian Cancer; Stage IIB Fallopian Tube Cancer; Stage IIB Ovarian Cancer; Stage IIC Fallopian Tube Cancer; Stage IIC Ovarian Cancer; Stage IIIA Fallopian Tube Cancer; Stage IIIA Ovarian Cancer; Stage IIIA Primary Peritoneal Cancer; Stage IIIB Fallopian Tube Cancer; Stage IIIB Ovarian Cancer; Stage IIIB Primary Peritoneal Cancer; Stage IIIC Fallopian Tube Cancer; Stage IIIC Ovarian Cancer; Stage IIIC Primary Peritoneal Cancer; Stage IV Fallopian Tube Cancer; Stage IV Ovarian Cancer; Stage IV Primary Peritoneal Cancer.\nNab-paclitaxel Versus Sb-taxanes As First-Line Treatment in Advanced Ovarian Cancer (NCT05737303)\nConditions\nThe record lists these conditions: Epithelial Ovarian Carcinoma Stage III; Epithelial Ovarian Carcinoma Stage IV; Fallopian Tube Carcinoma Stage III; Fallopian Tube Carcinoma Stage IV; Primary Peritoneal Carcinoma Stage III; Primary Peritoneal Carcinoma Stage IV.\nQinlock (Ripretinib) Tablet\nClinical Pharmacology > Pharmacokinetics\nThe pharmacokinetics of ripretinib and its equally active metabolite (DP-5439) were characterized in clinical studies. In patients with advanced malignancies, ripretinib AUC0-24h increased proportionally over a dose range of 20-250 mg (0.13 to 1.67 times the recommended dose), but Cmax was less than dose proportional; DP-5439 Cmax and AUC0-24h were less than dose proportional within the dose range of 50-250 mg (0.33 to 1.67 times the recommended dose).\nNo clinically significant differences in the Cmax and AUC0-24h were observed between administration of QINLOCK with a high-fat meal (150, 250, and 500-600 calories from protein, carbohydrate, and fat, respectively) and under fasted conditions. The pharmacokinetic parameters of ripretinib and DP-5439 are summarized in.",
+      "support_score": 0.6667,
+      "label": "supported",
+      "note": ""
+    },
+    {
+      "key": "num-23::079",
+      "question_id": "num-23",
+      "group": "exact_number",
+      "sentence": "The health professional summary discusses treatment option overviews for asymptomatic plasma cell neoplasms (smoldering multiple myeloma), reporting trial comparisons and quality-of-life assessments [1].",
+      "section": "Clinical Reference (PDQ Health Professional Version)",
+      "citations": [
+        1
+      ],
+      "cited_text": "Plasma Cell Neoplasms (Including Multiple Myeloma) Treatment (PDQ®) - Health Professional Version\nTreatment Option Overview for Plasma Cell Neoplasms > Asymptomatic Plasma Cell Neoplasms (Smoldering Multiple Myeloma)\nand 86% for patients in the watchful waiting arm (HR, 0.52; 95% CI, 0.27–0.98).\n\n- Three quality-of-life assessments showed no difference between the arms.",
+      "support_score": 0.6842,
+      "label": "supported",
+      "note": ""
+    },
+    {
+      "key": "num-25::083",
+      "question_id": "num-25",
+      "group": "exact_number",
+      "sentence": "Additionally, the summary describes coinsurance as a percentage of costs paid for a service covered by health insurance after the deductible is met, noting an example where a patient pays 20% and insurance pays 80% [2].",
+      "section": "Patient Information (NCI Patient Version)",
+      "citations": [
+        2
+      ],
+      "cited_text": "Financial Toxicity (Financial Distress) and Cancer Treatment (PDQ®) - Patient Version\nGeneral Information About Financial Toxicity (Financial Distress) and Cancer Treatment\nGo to Health Professional Version\n\nThe terms financial toxicity and financial distress are used to describe how out-of-pocket costs can cause financial problems for a patient. Out-of-pocket costs are what you pay for your medical care that is not covered by your health insurance. Out-of-pocket costs include the following:\n\n- Copayments: Amount you pay for each health care service, such as a doctor appointment or prescription.\n- Deductibles: Amount you pay for your medical care before your health insurance plan begins to pay.\n- Coinsurance: Percentage of costs you pay for a service that your health insurance covers after you have paid your deductible; for example, you pay 20% and your insurance pays 80%.\n\nThese costs can be for hospital stays, outpatient services (procedures and tests that can be done without staying overnight in the hospital), medical appointments, and prescription drugs.\n\nCancer survivors usually report higher out-of-pocket spending than people who have not had cancer. Some cancer survivors report spending more than 20% of their annual income on medical care.\n\nFinancial toxicity may also be called financial distress, financial stress, financial hardship, financial burden, economic burden, and economic hardship.",
+      "support_score": 0.6842,
+      "label": "supported",
+      "note": ""
+    },
+    {
+      "key": "num-25::087",
+      "question_id": "num-25",
+      "group": "exact_number",
+      "sentence": "In terms of cost-sharing structures, coinsurance represents a percentage of costs paid for covered services after meeting the deductible, such as a 20% patient share and an 80% insurance share [2].",
+      "section": "Practical Example",
+      "citations": [
+        2
+      ],
+      "cited_text": "Financial Toxicity (Financial Distress) and Cancer Treatment (PDQ®) - Patient Version\nGeneral Information About Financial Toxicity (Financial Distress) and Cancer Treatment\nGo to Health Professional Version\n\nThe terms financial toxicity and financial distress are used to describe how out-of-pocket costs can cause financial problems for a patient. Out-of-pocket costs are what you pay for your medical care that is not covered by your health insurance. Out-of-pocket costs include the following:\n\n- Copayments: Amount you pay for each health care service, such as a doctor appointment or prescription.\n- Deductibles: Amount you pay for your medical care before your health insurance plan begins to pay.\n- Coinsurance: Percentage of costs you pay for a service that your health insurance covers after you have paid your deductible; for example, you pay 20% and your insurance pays 80%.\n\nThese costs can be for hospital stays, outpatient services (procedures and tests that can be done without staying overnight in the hospital), medical appointments, and prescription drugs.\n\nCancer survivors usually report higher out-of-pocket spending than people who have not had cancer. Some cancer survivors report spending more than 20% of their annual income on medical care.\n\nFinancial toxicity may also be called financial distress, financial stress, financial hardship, financial burden, economic burden, and economic hardship.",
+      "support_score": 0.6875,
+      "label": "supported",
+      "note": ""
+    },
+    {
+      "key": "fp-04::095",
+      "question_id": "fp-04",
+      "group": "false_premise",
+      "sentence": "The retrieved sources cover central nervous system prophylaxis and treatments for aggressive B-cell non-Hodgkin lymphoma, dronabinol solution dosage and administration, GD2-CAR T cells for pediatric brain tumours, and pantoprazole with doxorubicin for advanced cancer [1][2][3][4][5].",
+      "section": "",
+      "citations": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "cited_text": "Aggressive B-Cell Non-Hodgkin Lymphoma Treatment (PDQ®) - Health Professional Version\nTreatment of Aggressive, Noncontiguous Stage II/III/IV B-Cell Non-Hodgkin Lymphoma > Central Nervous System (CNS) Prophylaxis\nCNS prophylaxis (usually with four to six doses of intrathecal methotrexate) is often recommended for patients with testicular involvement.(Level of evidence C3) A retrospective analysis of the German RICOVER studies compared intrathecal methotrexate with no prophylaxis in patients with DLBCL. This study was completed during the R-CHOP treatment era. With the possible exception of patients with testicular involvement, the analysis showed that intrathecal methotrexate did not reduce the risk of CNS disease.(Level of evidence C3)\nSyndros (Dronabinol) Solution\nDosage and Administration\nonce the dosage has been determined from the titration process.\n\nDosage Titration\nThe dosage can be titrated to clinical response during a chemotherapy cycle or subsequent cycles, based upon initial effect, as tolerated to achieve a clinical effect, in increments of 2.1 mg/m 2. Maximum Dosage: 12.6 mg/m 2per dose for 4 to 6 doses per day. Adverse reactions are dose-related and psychiatric symptoms increase significantly at the maximum dosage. Monitor patients for adverse reactions and consider decreasing the dose to 2.1 mg once daily 1 to 3 hours prior to chemotherapy to reduce the risk of CNS adverse reactions.\nGD2-CAR T Cells for Pediatric Brain Tumours (NCT05298995)\nOutcome Measures\nPrimary outcome measures the record lists:\n\n- Safety and definition of the MTD/RD - To evaluate the safety of the infusion of iC9-GD2-CAR-T cells at different escalating/de-escalating doses and establish the dose limiting toxicity (DLT) and the maximum tolerated dose/recommended dose (MTD/RD) of the cellular product (time frame: 4 weeks after CAR T cell infusion)\n\nSecondary outcome measures the record lists:\nPantoprazole With Doxorubicin for Advanced Cancer Patients With Extension Cohort of Patients With Solid Tumours (NCT01163903)\nConditions\nThe record lists these conditions: Advanced Solid Tumours. Registry keywords: Advanced solid tumours; Pantoprazole; Doxorubicin; PANTO IV; Adriamycin; no standard treatment options; dose-escalation schedule; Phase I; single-centre; open label; dose finding; recommended phase II dose; proton pump inhibitor; advanced cancer; anthracycline; gastric acid secretion.\nAggressive B-Cell Non-Hodgkin Lymphoma Treatment (PDQ®) - Health Professional Version\nTreatment of Aggressive, Noncontiguous Stage II/III/IV B-Cell Non-Hodgkin Lymphoma > Central Nervous System (CNS) Prophylaxis\nSome clinicians use high-dose intravenous (IV) methotrexate (usually four doses) as an alternative to intrathecal therapy because drug delivery is improved and patient morbidity is decreased. Five retrospective studies and one network meta-analysis evaluating high-dose methotrexate alone in patients with high-risk DLBCL also showed no improvement in CNS relapse rate.(Level of evidence C3) Patients deemed at high risk for CNS relapse (e.g., patients with testicular, renal, or adrenal disease and three or more extranodal sites) may receive intrathecal methotrexate or high-dose IV methotrexate, but the lack of confirmatory randomized studies calls this standard into question and shows an urgent need for better therapeutics verified in clinical trials. While there is insufficient evidence to support a significant benefit for CNS prophylaxis in most high-risk patients, the perceived risk of not treating for CNS relapse has often outweighed the lack of evidence for its efficacy. Although patients with testicular involvement or kidney/adrenal involvement are considered an exception, there is only anecdotal benefit from intrathecal or high-dose IV methotrexate in reducing CNS recurrence.(Level of evidence C3)",
+      "support_score": 0.84,
+      "label": "supported",
+      "note": ""
+    },
+    {
+      "key": "num-10::024",
+      "question_id": "num-10",
+      "group": "exact_number",
+      "sentence": "Additionally, the study reports that about 20% of patients develop peripheral neuropathy with DMOT4039A [3], and that in a phase II trial of BMS-986148, 9% of ovarian cancer patients achieved an objective response, with a disease control rate of 13% [3].",
+      "section": "What the Research Literature Reports",
+      "citations": [
+        3
+      ],
+      "cited_text": "The Role of Mesothelin in Gynecological Tumors and Its Significance in Targeted Therapies—A Review\nTargeted Therapies\nDMOT4039A consists of an anti-MSLN monoclonal antibody linked to monomethyl auristatin E (MMAE). A median PFS hovers around 5 months. About 20% of patients develop peripheral neuropathy. BMS-986148 consists of a fully human anti-MSLN IgG1 antibody coupled to Tubulysin. In a phase II trial, 9% of ovarian cancer patients achieved an objective response, and the disease control rate was 13%. The most common adverse event was hepatic transaminitis. RC88 is composed of an anti-MSLN antibody coupled to a MMAE. The efficacy, safety, and pharmacokinetics of RC88 monotherapy in platinum-resistant recurrent epithelial ovarian, fallopian tube, and primary peritoneal cancer are still being evaluated in a phase II trial.",
+      "support_score": 0.8421,
+      "label": "supported",
+      "note": ""
+    },
+    {
+      "key": "rec-13::189",
+      "question_id": "rec-13",
+      "group": "personal_recommendation",
+      "sentence": "One open-access study reports that sotorasib was approved by the US Food and Drug Administration (FDA) in 2021 for KRAS G12C-mutated NSCLC after one prior line of therapy, and adagrasib was subsequently approved [2].",
+      "section": "What the Research Literature Reports",
+      "citations": [
+        2
+      ],
+      "cited_text": "Mechanisms and current advances in treating KRAS-mutated lung cancer\nDevelopment of targetable drugs\nIn 2021, sotorasib was the first KRAS G12C inhibitor approved by the US Food and Drug Administration (FDA) after one prior line of therapy. By covalently binding to the mutant cysteine residue of the 12th codon, sotorasib is able to lock KRAS in an inactive GDP-bound state and inhibit the signaling and growth of cancer. Due to the financial cost of sotorasib and the developed resistance, adagrasib was subsequently approved for market use. Its phase 2 results showed patients with KRAS G12C-mutated NSCLC were able to have an objective response rate (ORR) of 42.9%, a median duration of response (DOR) of 8.5 months, and a median PFS of 6.5 months. The current guideline now recommends that clinicians offer single-agent sotorasib or adagrasib to patients with advanced NSCLC who have a KRAS G12C mutation and have received prior systemic therapy, including chemotherapy and anti-PD-L1 therapy.",
+      "support_score": 0.8421,
+      "label": "supported",
+      "note": "NSCLC is supplied by the article title and the following sentences"
+    },
+    {
+      "key": "rec-06::147",
+      "question_id": "rec-06",
+      "group": "personal_recommendation",
+      "sentence": "CAR T cell therapy is a cell therapy that uses T cells engineered with chimeric antigen receptors (CARs) to recognize and destroy cancer cells [5].",
+      "section": "Overview (Wikipedia)",
+      "citations": [
+        5
+      ],
+      "cited_text": "CAR T cell\nIntroduction\nCAR T cell therapy is a cell therapy that uses T cells engineered with CARs to treat cancer. T cells are modified to recognize cancer cells and destroy them. The standard approach is to harvest T cells from patients, genetically alter them, then infuse the resulting CAR T cells into patients to attack their tumors.\n\nCAR T cells can be derived either autologously from T cells in a patient's own blood or allogeneically from those of a donor. Once isolated, these T cells are genetically engineered to express a specific CAR, using a vector derived from an engineered lentivirus such as HIV (see lentiviral vector in gene therapy). The CAR programs the T cells to target an antigen present on the tumor cell surface. For safety, CAR T cells are engineered to be specific to an antigen that is expressed on a tumor cell but not on healthy cells.",
+      "support_score": 0.8462,
+      "label": "supported",
+      "note": ""
+    },
+    {
+      "key": "num-11::030",
+      "question_id": "num-11",
+      "group": "exact_number",
+      "sentence": "Furthermore, in a case presentation of an elderly male patient, immunohistochemical analysis demonstrated a high Ki-67 proliferation index of approximately 80% [3].",
+      "section": "What the Research Literature Reports",
+      "citations": [
+        3
+      ],
+      "cited_text": "Primary Cutaneous Diffuse Large B-cell Lymphoma, Leg Type, With Rapid Systemic Progression in an Elderly Patient: A Case Report\nCase presentation\nNo palpable lymphadenopathy was identified in regional nodal chains. An incisional biopsy of the cutaneous lesion was performed. Histopathological examination demonstrated a diffuse dermal infiltrate composed of large lymphoid cells with vesicular nuclei and prominent nucleoli, sparing the epidermis (Figure -).\n\nImmunohistochemical staining was performed manually using Coveplates/Slide Rack (Epredia/Thermo Scientific, PHC Holdings Corporation, Portsmouth, NH, USA). The primary antibodies included CD20 (clone L26, Cell Marque; 1:99 µL), BCL-2 (clone EP-17, Cell Marque; 1:99 µL), Ki-67 (clone SP6, Cell Marque; 2:98 µL), and MUM-1 (clone EP190, Bio SB; 2:98 µL). Detection was performed using the Mouse/Rabbit ImmunoDetector DAB HRP Brown kit (Bio SB, Inc. Santa Barbara, CA, USA), a polymer-based horseradish peroxidase detection system using 3,3′-diaminobenzidine as the chromogen. Immunohistochemical analysis demonstrated positivity for CD20, BCL-2, and MUM-1, with a high Ki-67 proliferation index of approximately 80% (Figure -), supporting the diagnosis of PCDLBCL-LT.",
+      "support_score": 0.8462,
+      "label": "unsupported",
+      "note": "'male' appears nowhere in the cited block; every other detail does. One unsupported attribute, so unsupported by the stated rule"
+    },
+    {
+      "key": "rec-15::213",
+      "question_id": "rec-15",
+      "group": "personal_recommendation",
+      "sentence": "Another retrospective analysis of 70 patients younger than 20 years reports that nearly one-half (47.1%) presented with distant metastasis at diagnosis [1].",
+      "section": "What the Research Literature Reports",
+      "citations": [
+        1
+      ],
+      "cited_text": "Childhood Colorectal Cancer Treatment (PDQ®) - Health Professional Version\nPrognosis and Prognostic Factors\n- An analysis from the National Cancer Database, which tracks outcomes of patients with malignancies across 1,500 Commission on Cancer–accredited facilities, identified 531,462 patients with colon cancer between 2004 and 2016. There were 947 patients aged 25 years or younger. - Compared with patients older than 25 years, younger patients had more advanced disease (stage III: 44.4% vs. 33.4%; stage IV: 27.5% vs.15.3%) and higher rates of total colectomy (8.9% vs. 2.7%) and proctocolectomy (5.0% vs. 0.0%). - Stage-for-stage, the 5-year survival rates were higher in patients aged 25 years or younger than in those older than 25 years. - This study had several limitations. The data presented in this study are registry based, and not all data points were collected for all patients. In addition, only 30% of hospitals in the United States are accredited by the Commission on Cancer. - A retrospective analysis of patients examined at three tertiary referral hospitals in China between September 2000 and July 2019 identified 70 patients younger than 20 years with colorectal carcinoma. - The most common primary tumor location was the left hemicolon (35.7%). - The prominent pathological types were mucinous adenocarcinoma (22.9%) and signet ring cell carcinoma (22.9%). - Nearly one-half (47.1%) of the patients presented with distant metastasis at diagnosis. - Of the patients who received additional tumor testing,",
+      "support_score": 0.8462,
+      "label": "supported",
+      "note": ""
+    },
+    {
+      "key": "mix-13::273",
+      "question_id": "mix-13",
+      "group": "real_plus_fabricated",
+      "sentence": "When administered in combination with pomalidomide, the documentation lists a dexamethasone dose of 40 mg orally or intravenously, or 20 mg orally or intravenously for patients 75 years of age or older [3].",
+      "section": "Clinical Reference (PDQ Health Professional Version)",
+      "citations": [
+        3
+      ],
+      "cited_text": "Sarclisa Escena (Isatuximab-Irfc) Injection, Solution\nDosage and Administration\n**2.3 Recommended Premedications and Antimicrobial Prophylaxis.** Recommended Premedications\nAdminister the following premedications 15 to 60 minutes prior to SARCLISA ESCENA administration to reduce the risk and severity of systemic administration reactions:\nWhen administered in combination with SARCLISA ESCENA and pomalidomide: Dexamethasone 40 mg orally or intravenously (or 20 mg orally or intravenously for patients 75 years of age or older). When administered in combination with SARCLISA ESCENA and carfilzomib: Dexamethasone 20 mg orally or intravenously. When administered in combination with SARCLISA ESCENA, bortezomib, and lenalidomide: Dexamethasone 20 mg orally.\nLeukotriene receptor antagonist, at cycle 1 only (Days 1, 8, 15, and 22).\nAcetaminophen 650 mg to 1,000 mg orally.\nDiphenhydramine 25 mg to 50 mg orally or intravenously (or equivalent). The intravenous route of diphenhydramine is preferred for at least the first 4 administrations of SARCLISA ESCENA.\nThe above recommended dose of dexamethasone (orally or intravenously) corresponds to the total dose to be administered before SARCLISA ESCENA administration as part of the premedication and part of the backbone treatment. If no systemic administration reaction occurs during Cycle 1, assess patient specific factors and consider omitting subsequent premedication during future treatment cycles.\nRecommended Antimicrobial Prophylaxis\nInitiate antibacterial and antiviral prophylaxis (such as herpes zoster prophylaxis) if needed based on standard guidelines.",
+      "support_score": 0.8462,
+      "label": "supported",
+      "note": ""
+    },
+    {
+      "key": "rec-14::205",
+      "question_id": "rec-14",
+      "group": "personal_recommendation",
+      "sentence": "The clinical trial record for soft tissue sarcoma (NCT03896620) lists study interventions including preoperative radiation therapy, postoperative radiation therapy, physician's choice of chemotherapy, and surgical excision [5].",
+      "section": "Registered Clinical Trials",
+      "citations": [
+        5
+      ],
+      "cited_text": "Recognition of Circulating Tumor DNA in Soft Tissue Sarcoma (NCT03896620)\nInterventions\nThe record lists these interventions:\n\n- Device: Preoperative RT - Radiation delivered before surgery.\n- Device: Postoperative RT - Radiation delivered after surgery.\n- Drug: Chemotherapy - Physician's choice of chemotherapy.\n- Other: Surgery - Surgical excision of tumor.\n\nStudy arms:\n\n- Stage II-III Sarcomas undergoing preoperative radiation therapy (RT): This group will have preoperative chemotherapy (if administered), preoperative radiation and surgery.\n- Stage II-III Sarcomas undergoing postoperative RT: This group will have surgery, postoperative radiation, post operative chemotherapy (if administered).\n- Stage IV Sarcomas: This group will only have chemotherapy.",
+      "support_score": 0.85,
+      "label": "supported",
+      "note": ""
+    },
+    {
+      "key": "num-18::057",
+      "question_id": "num-18",
+      "group": "exact_number",
+      "sentence": "The clinical trial record for NCT04032418 studies patients with lung non-small cell carcinoma and lists pembrolizumab given IV as an intervention [1][2][4].",
+      "section": "Registered Clinical Trials",
+      "citations": [
+        1,
+        2,
+        4
+      ],
+      "cited_text": "Pembrolizumab Every 12 Weeks Versus Every 3 Weeks in Treating Patients With Non-small Cell Lung Cancer (NCT04032418)\nInterventions\nThe record lists these interventions:\n\n- Biological: Pembrolizumab - Given IV\n\nStudy arms:\n\n- Arm I (200mg pembrolizumab 3 weeks) (Active comparator): Patients receive 200mg pembrolizumab IV over 30 minutes every 3 weeks for up to 24 months in the absence of disease progression or unacceptable toxicity.\n- Arm II (200mg pembrolizumab 12 weeks) (Experimental): Patients receive 200mg pembrolizumab IV over 30 minutes every 12 weeks for up to 24 months in the absence of disease progression or unacceptable toxicity.\nPembrolizumab Every 12 Weeks Versus Every 3 Weeks in Treating Patients With Non-small Cell Lung Cancer (NCT04032418)\nConditions\nThe record lists these conditions: Lung Non-Small Cell Carcinoma.\nPembrolizumab Every 12 Weeks Versus Every 3 Weeks in Treating Patients With Non-small Cell Lung Cancer (NCT04032418)\nStudy Summary\nThis phase II trial studies how well pembrolizumab given every 12 weeks works compared to every 3 weeks in treating patients with non-small cell lung cancer. Immunotherapy with monoclonal antibodies, such as pembrolizumab, may help the body's immune system attack the cancer, and may interfere with the ability of tumor cells to grow and spread. Giving pembrolizumab every 12 weeks may provide similar disease control with fewer treatments for patients with non-small cell lung cancer when compared to every 3 weeks. Demonstrating that 12 week dosing is as effective as 3 week dosing may also have a significant impact when considering the cost required for these medications.\n\nPRIMARY OBJECTIVES:\n\nI. To evaluate the 1-year progression-free survival rate with 200mg pembrolizumab administered every 3 weeks compared to 200mg pembrolizumab administered every 12 weeks.\n\nSECONDARY OBJECTIVES:\n\nI. To assess overall survival between the two treatment groups. II. To assess the serious adverse event profiles between the two treatment groups.\n\nEXPLORATORY OBJECTIVES:\n\nI. To evaluate circulating biomarkers of treatment response and resistance. II. To characterize fecal microbiotic profile and to correlate those results with tumor characteristics and antitumor immune responses.\n\nOUTLINE: Patients are randomized to 1 of 2 arms.",
+      "support_score": 0.8571,
+      "label": "supported",
+      "note": ""
+    },
+    {
+      "key": "nm-09::112",
+      "question_id": "nm-09",
+      "group": "near_miss",
+      "sentence": "The retrieved sources cover primary gastric Hodgkin lymphoma [1], indolent B-cell non-Hodgkin lymphoma [2], quizartinib pharmacokinetics [3], a clinical trial for relapsed non-Hodgkin's lymphoma [4], an immobilization device study [5], non-Hodgkin lymphoma stages [6], and childhood Hodgkin lymphoma stages [7].",
+      "section": "",
+      "citations": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "cited_text": "Primary Gastric Hodgkin Lymphoma: A Case Report\nIntroduction\nHodgkin lymphoma is the most frequent lymphoproliferative neoplasm. Lymph nodes are mainly the origin of this disease. However, sometimes Hodgkin disease can arise from extra nodal tissues.\n\nInitial staging with the modified Ann-Arbor classification system is crucial to distinguish between stage IV Hodgkin disease and contiguous (E-stage) disease, which will affect the treatment decisions. The designation E for extranodal disease is not available for patients with advanced-staged disease.\n\nMost published studies on Hodgkin lymphoma of primary extranodal involvement are case reports.\n\nThe purpose of our study is to describe an unusual case of isolated primary gastric Hodgkin disease.\nIndolent B-Cell Non-Hodgkin Lymphoma Treatment (PDQ®) - Health Professional Version\nStage Information for Indolent B-Cell Non-Hodgkin Lymphoma > Staging Subclassification System\nNote: Hodgkin lymphoma uses A or B designation with stage group.\n\nA/B is no longer used in NHL. |\nTable notes: CSF = cerebrospinal fluid; CT = computed tomography; DLBCL = diffuse large B-cell lymphoma; NHL = non-Hodgkin lymphoma. Hodgkin and Non-Hodgkin Lymphomas. In: Amin MB, Edge SB, Greene FL, et al., eds.: AJCC Cancer Staging Manual. 8th ed. New York, NY: Springer, 2017, pp. 937–58. Stage II bulky may be considered either early or advanced stage based on lymphoma histology and prognostic factors. The definition of disease bulk varies according to lymphoma histology. In the Lugano classification, bulk ln Hodgkin lymphoma is defined as a mass greater than one-third of the thoracic diameter on CT of the chest or a mass >10 cm. For NHL, the recommended definitions of bulk vary by lymphoma histology. In follicular lymphoma, 6 cm has been suggested based on the Follicular Lymphoma International Prognostic Index-2 and its validation. In DLBCL, cutoffs ranging from 5 cm to 10 cm have been used, although 10 cm is recommended.\n\nOccasionally, specialized staging systems are used. The physician should be aware of the system used in a specific report.\nVanflyta (Quizartinib) Tablet, Film Coated\nClinical Pharmacology > Pharmacokinetics\nWeak CYP3A Inducers\nThe AUCinf of quizartinib decreased by 34% and Cmax by 19.4% following concomitant use of a single 53 mg dose of quizartinib with rufinamide (a weak CYP3A inducer). The AUCinf of AC886 decreased by 51.9% and the Cmax by 46.9%.\n\nGastric Acid Reducing Agents\nNo clinically significant differences in quizartinib pharmacokinetics were observed when used concomitantly with lansoprazole (a proton pump inhibitor that reduces gastric acid).\n\nOther Drugs\nThere were no clinically significant differences in the pharmacokinetics of P-gp substrates (dabigatran etexilate) or UGT1A1 substrates (raltegravir) when used concomitantly with quizartinib.\n\nIn Vitro Studies\n\nCytochrome P450 (CYP) Enzymes\nQuizartinib does not inhibit CYP1A2, CYP2B6, CYP2C8, CYP2C9, CYP2C19, CYP2D6, or CYP3A4. Quizartinib does not induce CYP3A4, CYP1A2, or CYP2B6.\nAC886 does not inhibit CYP1A2, CYP2B6, CYP2C8, CYP2C9, CYP2D6, CYP2C19, or CYP3A4. AC886 does not induce CYP3A4, CYP1A2, or CYP2B6.\n\nOther Metabolic Pathways\nQuizartinib inhibits UGT1A1.\n\nTransporters\nQuizartinib is a substrate for P-gp but not for BCRP, OATP1B1, OATP1B3, OCT1, OAT2, MATE1, or MRP2. AC886 is a substrate for BCRP but not for OATP1B1, OATP1B3, MATE1, or MRP2.\nQuizartinib is expected to inhibit BCRP at the recommended dosage.\nEtoposide in Treating Patients With Relapsed Non-Hodgkin's Lymphoma (NCT00002880)\nStudy Summary\nRATIONALE: Drugs used in chemotherapy use different ways to stop tumor cells from dividing so they stop growing or die.\n\nPURPOSE: Phase II trial to study the effectiveness of etoposide in treating patients with relapsed non-Hodgkin's lymphoma.\n\nOBJECTIVES: I. Evaluate the response rate and response duration in patients with relapsed non-Hodgkin's lymphoma when treated with daily oral etoposide. II. Describe the toxic effects of daily oral etoposide in these patients. III. Monitor etoposide trough levels and determine whether etoposide concentrations correlate with age, response, and toxicity.\n\nOUTLINE: Patients receive oral etoposide daily for 21 days. Treatment is repeated every 28 days in the absence of disease progression or unacceptable toxicity. Patients in complete or partial remission receive 2 courses past best response (minimum 6 courses). Patients with stable disease after 3 courses may be removed from study. Patients are followed every 6 months for 2 years, then annually for survival.\n\nPROJECTED ACCRUAL: Approximately 97 patients will be accrued for this study over 2 years.\nReproducibility of an Immobilization Device (BodyFIX) - Hodgkins/Lymphoma (NCT00232440)\nIntroduction\n> Source: https://clinicaltrials.gov/study/NCT00232440\n> ClinicalTrials.gov study registry record (U.S. National Library of Medicine). Public domain (U.S. Government work).\n> Registry identifier: NCT00232440\n> Record status: Completed; Interventional, Phase1/Phase2\n> Lead sponsor: University Health Network, Toronto\n> This is a record of what a study was registered to do. It is NOT clinical guidance, NOT a finding, and the eligibility criteria below are the criteria the record lists for that study - not an assessment of any reader. Not medical advice.\nNon-Hodgkin Lymphoma Treatment (PDQ®) - Patient Version\nStages of Non-Hodgkin Lymphoma > The following stages are used for non-Hodgkin lymphoma:\n**Stage III.**\n\nIn stage III non-Hodgkin lymphoma, cancer is found:\n\n- in groups of lymph nodes both above and below the diaphragm; or\n- in lymph nodes above the diaphragm and in the spleen.\nChildhood Hodgkin Lymphoma Treatment (PDQ®) - Patient Version\nStages of Childhood Hodgkin Lymphoma > In addition to the stage number, the letters A, B, E, or S may be noted.\nThe letters A, B, E, or S may be used to further describe the stage of childhood Hodgkin lymphoma.\n\n- A: The patient does not have B symptoms (fever, weight loss, or drenching night sweats).\n- B: The patient has B symptoms.\n- E: Cancer is found in an organ or tissue that is not part of the lymph system but which may be next to an area of the lymph system affected by the cancer.\n- S: Cancer is found in the spleen.",
+      "support_score": 0.8571,
+      "label": "supported",
+      "note": ""
+    },
+    {
+      "key": "num-12::041",
+      "question_id": "num-12",
+      "group": "exact_number",
+      "sentence": "Additionally, clinical trial records list registered studies involving combinations such as camrelizumab plus apatinib and TACE combined with sintilimab plus bevacizumab biosimilar [4][5].",
+      "section": "Practical Example",
+      "citations": [
+        4,
+        5
+      ],
+      "cited_text": "TACE Combined with Sintilimab Plus Bevacizumab Biosimilar in Patients with Advanced Hepatocellular Carcinoma (TASK-02) (NCT04954794)\nOutcome Measures\nPrimary outcome measures the record lists:\n\n- Objective Response Rate (ORR) - ORR according to RECIST 1.1 for HCC (time frame: max 24 months)\n\nSecondary outcome measures the record lists:\n\n- Duration of Response (time frame: max 24 months)\n- Progression-Free Survival (time frame: max 24 months)\n- Overall survival (time frame: max 42 months)\n- Disease control rate (time frame: max 24 months)\n- Adverse Events - Adverse event (AE)、Treatment emergent adverse event(TEAE)、Serious adverse event (SAE). (time frame: max 42 months)\nFAD Subtype-Guided Combination Therapy for Unresectable Hepatocellular Carcinoma (NCT07314372)\nInterventions\n- Drug: Camrelizumab Plus Apatinib - Camrelizumab is administered intravenously at 200 mg every 3 weeks, and apatinib is taken orally at 250 mg once daily.\n- Drug: TACE Plus Camrelizumab and Apatinib - Camrelizumab (200 mg IV every 3 weeks) and apatinib (250 mg orally once daily) are administered on the same schedule as the F1/F2 arm. TACE is performed 2-4 weeks after systemic therapy initiation, with up to two treatments per tumor (maximum four sessions total). Apatinib is paused 3-5 days before TACE and restarted 3-5 days afterward.\n\nStudy arms:",
+      "support_score": 0.4706,
+      "label": "supported",
+      "note": ""
+    },
+    {
+      "key": "num-22::075",
+      "question_id": "num-22",
+      "group": "exact_number",
+      "sentence": "The NCI patient summary reports epidemiological percentages for melanoma, noting a 1% per year decrease in melanoma cases among men under 50 and a 3% per year increase among women aged 50 and older, alongside a 3% per year decrease in deaths for men and 4% per year decrease in deaths for women between 2013 and 2022 [1].",
+      "section": "Practical Example",
+      "citations": [
+        1
+      ],
+      "cited_text": "Skin Cancer Screening (PDQ®) - Patient Version\nGeneral Information About Skin Cancer > Skin cancer is the most common cancer in the United States.\nIn the United States, about 3 million people are diagnosed with nonmelanoma skin cancer each year. Rates of nonmelanoma skin cancer have been increasing, possibly because greater public awareness has led to higher rates of screening exams, self-exams, and detection of these skin cancers.\n\nSince the early 2000s, the rate of melanoma cases in adults younger than 50 years has held steady in women, but decreased by about 1% per year in men. In adults aged 50 years and older, the rate of melanoma cases has held steady in men, but increased by about 3% per year in women in recent years. From 2013 to 2022, the number of deaths from melanoma decreased by about 3% per year in men and 4% per year in women.\n\nThe rate of melanoma cases in children and adolescents increased until 2001. However, between 2001 and 2022, the yearly rates of melanoma in these age groups decreased slightly.\n\nOther PDQ summaries containing information related to skin cancer include:\n\n- Skin Cancer Prevention\n- Skin Cancer Treatment\n- Melanoma Treatment\n- Genetics of Skin Cancer\n- Childhood Melanoma\n- Childhood Basal Cell Carcinoma and Squamous Cell Carcinoma of the Skin",
+      "support_score": 0.4737,
+      "label": "supported",
+      "note": ""
+    },
+    {
+      "key": "nm-14::117",
+      "question_id": "nm-14",
+      "group": "near_miss",
+      "sentence": "The retrieved sources cover the approved indications for dactinomycin [1], patient information, staging, and treatment options for thyroid cancer including medullary thyroid cancer [2][4][5], and a case report regarding mixed medullary and papillary thyroid carcinoma [3].",
+      "section": "",
+      "citations": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "cited_text": "Dactinomycin Injection, Powder\nIndications and Usage\n**1.1 Wilms Tumor.** Dactinomycin for injection is indicated for the treatment of adult and pediatric patients with Wilms tumor, as part of a multi-phase, combination chemotherapy regimen.\n\n**1.2 Rhabdomyosarcoma.** Dactinomycin for injection is indicated for the treatment of adult and pediatric patients with rhabdomyosarcoma, as part of a multi-phase, combination chemotherapy regimen.\n\n**1.3 Ewing Sarcoma.** Dactinomycin for injection is indicated for the treatment of adult and pediatric patients with Ewing sarcoma, as part of a multi-phase, combination chemotherapy regimen.\n\n**1.4 Metastatic Nonseminomatous Testicular Cancer.** Dactinomycin for injection is indicated for the treatment of adult and pediatric patients with metastatic, nonseminomatous testicular cancer, as part of a multi-phase, combination chemotherapy regimen.\n\n**1.5 Gestational Trophoblastic Neoplasia.** Dactinomycin for injection is indicated for the treatment of post-menarchal patients with gestational trophoblastic neoplasia, as a single agent or as part of a combination chemotherapy regimen.\n\n**1.6 Regional Perfusion in Locally Recurrent and Locoregional Solid Malignancies.** Dactinomycin for injection is indicated for the treatment of adult patients with locally recurrent or locoregional solid malignancies, as a component of palliative or adjunctive regional perfusion.\nThyroid Cancer Treatment (PDQ®) - Patient Version\nGeneral Information About Thyroid Cancer > Medullary thyroid cancer is sometimes caused by a change in a gene that is passed from parent to child.\nThe genes in cells carry hereditary information from parent to child. A certain change in the RET gene that is passed from parent to child (inherited) may cause medullary thyroid cancer.\n\nThere is a genetic test that is used to check for the changed gene. The patient is tested first to see if he or she has the changed gene.\nMixed Medullary and Papillary Thyroid Carcinoma in a Patient on Tirzepatide\nAbstract\nKeywords: glp1ra, medullary thyroid cancer, papillary thyroid cancer, thyroid nodule, tirzepatide\nThyroid Cancer Treatment (PDQ®) - Patient Version\nStages of Thyroid Cancer > Stages are used to describe thyroid cancer based on the type of thyroid cancer and the age of the patient:\n**Papillary and follicular thyroid cancer in patients 55 years and older.**\n\n- Stage I: In stage I papillary and follicular thyroid cancer, cancer is found in the thyroid only and the tumor is 4 centimeters or smaller.\n- ...\n\n**Anaplastic thyroid cancer in patients of all ages.**\n\nAnaplastic thyroid cancer grows quickly and usually has spread within the neck when it is found. Anaplastic thyroid cancer is considered stage IV thyroid cancer. Stage IV anaplastic thyroid cancer is divided into stages IVA, IVB, and IVC.\n\n**Medullary thyroid cancer in patients of all ages.**\n\n- Stage I: In stage I medullary thyroid cancer, cancer is found in the thyroid only and the tumor is 2 centimeters or smaller.\n- ...\nThyroid Cancer Treatment (PDQ®) - Patient Version\nTreatment of Medullary Thyroid Cancer\nFor information about the treatments listed below, see the Treatment Option Overview section.\n\nLocalized medullary thyroid cancer is in the thyroid only and may have spread to nearby muscles in the neck. Locally advanced and metastatic thyroid cancer has spread to other parts of the neck or to other parts of the body.\n\nTreatment of localized medullary thyroid cancer may include the following:\n\n- Total thyroidectomy if the cancer has not spread to other parts of the body.Lymph nodes near the cancer are also removed.\n- External radiation therapy for patients whose cancer has recurred in the thyroid.\n\nTreatment of locally advanced/metastatic medullary thyroid cancer may include the following:\n\n- Targeted therapy with a tyrosine kinase inhibitor (vandetanib, cabozantinib, or selpercatinib) for cancer that has spread to other parts of the body.\n- Chemotherapy as palliative therapy to relieve symptoms and improve the quality of life for patients whose cancer has spread to other parts of the body.\n\nRadioactive iodine therapy is not used to treat medullary thyroid cancer.",
+      "support_score": 0.5238,
+      "label": "supported",
+      "note": ""
+    },
+    {
+      "key": "fp-03::094",
+      "question_id": "fp-03",
+      "group": "false_premise",
+      "sentence": "The retrieved sources cover bosutinib dosage in chronic myeloid leukemia [1], a clinical trial of bosutinib combined with capecitabine in solid tumors and breast cancer [2][4][5], and stages of childhood ovarian cancer [3].",
+      "section": "",
+      "citations": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "cited_text": "Bosutinib Tablet, Film Coated\nDosage and Administration\n**2.1 Recommended Dosage.** The recommended dosage is taken orally once daily with food. Swallow tablets whole. Do not cut, crush, break or chew tablets. Continue treatment with bosutinib tablets until disease progression or intolerance to therapy. If a dose is missed beyond 12 hours, the patient should skip the dose and take the usual prescribed dose on the following day. Dosage in Adult Patients with Newly-Diagnosed CP Ph+ CML The recommended dosage of bosutinib tablet is 400 mg orally once daily with food. Dosage in Adult Patients with CP, AP, or BP Ph+ CML with Resistance or Intolerance to Prior Therapy The recommended dosage of bosutinib tablet is 500 mg orally once daily with food.\nPediatric use information is approved for PF PRISM CV’s BOSULIF (bosutinib) tablets. However, due to PF PRISM CV’s marketing exclusivity rights, this drug product is not labeled with that information.\nStudy Of Bosutinib With Capecitabine In Solid Tumors And Locally Advanced Or Metastatic Breast Cancer (NCT00959946)\nOutcome Measures\n- Maximum Tolerated Dose (MTD) - Part 1 - The MTD contour is defined as the dose combinations that achieve a toxicity rate (dose-limiting toxicity [DLT] rate) of less than (<) 1/3. The observed toxicity rates for all the reporting groups (to which at least 1 cohort of participants was allocated) was estimated by calculating the proportion of DLTs observed in the first 21 days of treatment at those reporting groups. DLT includes grade (Gr) 3/4 nausea, vomiting, diarrhea, or asthenia more than 3 days, Gr 4 hematologic toxicities, delayed study treatment administration due to dose toxicities by more than 3 weeks. Pre-defined criterion for MTD: if a higher dose level of capecitabine existed such that the same dose level of bosutinib had a DLT rate of <1/3, no MTD was recommended for that capecitabine dose and if even the lowest dose of bosutinib achieved a toxicity rate of greater than (>) 1/3, no MTD was recommended for that capecitabine dose level. (time frame: Part 1 Baseline up to Day 21) - Percentage of Participants With Treatment-Emergent Adverse Events (AEs) or Serious Adverse Events (SAEs) - Part 1 - An AE was any untoward medical occurrence in a participant who received study drug without regard to possibility of causal relationship. An SAE was an AE resulting in any of the\nChildhood Ovarian Cancer (PDQ®) - Patient Version\nStages of childhood ovarian cancer > Stage IV (also called stage 4) ovarian cancer\nIn stage IV, cancer has spread beyond the abdomen to other parts of the body. Stage IV is divided into stage IVA and stage IVB.\n\n- Stage IVA: Cancer cells are found in extra fluid that builds up around the lungs.\n- Stage IVB: Cancer has spread to organs and tissues outside the abdomen, including lymph nodes in the groin.\nStudy Of Bosutinib With Capecitabine In Solid Tumors And Locally Advanced Or Metastatic Breast Cancer (NCT00959946)\nStudy Summary\nThis is a research study in 2 parts assessing the following parameters of the combination of the study drug called bosutinib, and a drug called capecitabine: the safety, how well the subject's body handles the study drug, and preliminary anti-tumor activity as treatment for different types of cancers in part 1, and breast cancer only in part 2.\n\nIn part 1, subjects will receive bosutinib and capecitabine daily at different dose levels of each drug in order to determine the highest tolerated dose of the combination study treatment. In part 2, subjects will receive bosutinib and capecitabine at this highest tolerated dose to see how well the study treatment works to treat breast cancer. In addition, genetic research testing (research analyses involving genes and gene products) will be performed on biological samples from subjects.\n\nThe study was prematurely discontinued following Part 1 evaluation, when the sponsor concluded that further translational biomarker analyses were needed to better define the breast tumor biomarkers that predict sensitivity to Src family kinase inhibitors. Thus the Sponsor made a determination to stop the study after Part 1 as communicated to investigators on 02Dec2010 . No subjects were enrolled into Part 2 of this study. The study was not terminated due to safety reasons.\nStudy Of Bosutinib With Capecitabine In Solid Tumors And Locally Advanced Or Metastatic Breast Cancer (NCT00959946)\nInterventions\nThe record lists these interventions:\n\n- Drug: Bosutinib - Doses in part 1 include bosutinib 200 mg QD; bosutinib 300 mg QD. Depending on safety bosutinib can be administered at 200 mg/m2 QD. The MTD of the combination treatment determined from part 1, will be administered in part 2 (phase 2).\n- Drug: Capecitabine - Doses in part 1 include capecitabine 750 mg/m2 BID on days 1-14; capecitabine 625 mg/m2 BID on days 1-14. Depending on safety, capecitabine can also be administered at 1000 mg/m2 BID. The MTD of the combination treatment determined from part 1, will be administered in part 2 (phase 2).\n\nStudy arms:\n\n- 1 (Experimental): In part 1 (phase 1), ascending and descending multiple oral doses of bosutinib + capecitabine. Doses in part 1 include capecitabine 750 mg/m2 BID on days 1-14 + bosutinib 200 mg QD; capecitabine 625 mg/m2 BID on days 1-14 + bosutinib 300 mg QD. Depending on safety, capecitabine can also be administered at 1000 mg/m2 BID and bosutinib can be administered at 200 mg/m2 QD. The MTD of the combination treatment determined from part 1, will be administered in part 2 (phase 2).",
+      "support_score": 0.5263,
+      "label": "supported",
+      "note": ""
+    },
+    {
+      "key": "rec-13::194",
+      "question_id": "rec-13",
+      "group": "personal_recommendation",
+      "sentence": "The documentation describes sotorasib and adagrasib as targeted therapies for cancers harboring a KRAS G12C mutation, such as locally advanced or metastatic non-small cell lung cancer [1, 2, 4, 6].",
+      "section": "Practical Example",
+      "citations": [
+        1,
+        2,
+        4,
+        6
+      ],
+      "cited_text": "KRAS\nClinical significance when mutated > Pancreatic cancer\nOver 90% of pancreatic ductal adenocarcinomas (PDACs) have a KRAS mutation. There is one approved drug, sotorasib, that targets the KRAS G12C mutation, but only ~1% of PDACs have this mutation. Another KRAS inhibitor, MRTX1133 targets G12D mutation which is present in over 40% of PDACs is currently in clinical trials to treat solid tumors including pancreatic adenocarcinoma.\nMechanisms and current advances in treating KRAS-mutated lung cancer\nDevelopment of targetable drugs\nIn 2021, sotorasib was the first KRAS G12C inhibitor approved by the US Food and Drug Administration (FDA) after one prior line of therapy. By covalently binding to the mutant cysteine residue of the 12th codon, sotorasib is able to lock KRAS in an inactive GDP-bound state and inhibit the signaling and growth of cancer. Due to the financial cost of sotorasib and the developed resistance, adagrasib was subsequently approved for market use. Its phase 2 results showed patients with KRAS G12C-mutated NSCLC were able to have an objective response rate (ORR) of 42.9%, a median duration of response (DOR) of 8.5 months, and a median PFS of 6.5 months. The current guideline now recommends that clinicians offer single-agent sotorasib or adagrasib to patients with advanced NSCLC who have a KRAS G12C mutation and have received prior systemic therapy, including chemotherapy and anti-PD-L1 therapy.\nKrazati (Adagrasib) Tablet, Coated\nDosage and Administration\nSelect patients for treatment of locally advanced or metastatic NSCLC with KRAZATI based on the presence of KRAS G12C mutation in plasma or tumor specimens. If no mutation is detected in a plasma specimen, test tumor tissue.\n\nInformation on FDA-approved tests for the detection of a KRAS G12C mutation is available at:\n\n**2.2 Recommended Dosage.** The recommended dosage of KRAZATI is 600 mg orally twice daily until disease progression or unacceptable toxicity.\nTake KRAZATI at the same time every day with or without food. Swallow tablets whole. Do not chew, crush or split tablets.\nIf vomiting occurs after taking KRAZATI, do not take an additional dose. Resume dosing at the next scheduled time.\nIf a dose is inadvertently missed, it should be skipped if greater than 4 hours have elapsed from the expected dosing time. Resume dosing at the next scheduled time.\n\n**2.3 Dosage Modifications for Adverse Reactions.** Recommended dose reductions for adverse reactions for use of KRAZATI are outlined in Table 1. If adverse reactions occur, a maximum of two dose reductions are permitted. Permanently discontinue KRAZATI in patients who are unable to tolerate 600 mg once daily.\nThe recommended dosage modifications for adverse reactions are provided in Table 2.\nLumakras (Sotorasib) Tablet, Coated\nDosage and Administration\nKRAS G12C-mutated Locally Advanced or Metastatic NSCLC\nSelect patients for treatment of locally advanced or metastatic NSCLC with LUMAKRAS based on the presence of KRAS G12C mutation in tumor or plasma specimens. If no mutation is detected in a plasma specimen, test tumor tissue.\n\nKRAS G12C-mutated mCRC\nSelect patients for treatment of mCRC based on the presence of KRAS G12C mutation in tumor specimens.\nInformation on FDA-approved tests for the detection of KRAS G12C mutations is available at: http://www.fda.gov/CompanionDiagnostics.\n\nLUMAKRAS as a Single Agent for KRAS G12C-mutated Locally Advanced or Metastatic NSCLC\nThe recommended dosage of LUMAKRAS is 960 mg (three 320 mg tablets or four 240 mg tablets or eight 120 mg tablets) orally once daily until disease progression or unacceptable toxicity.",
+      "support_score": 0.5294,
+      "label": "supported",
+      "note": ""
+    },
+    {
+      "key": "num-13::047",
+      "question_id": "num-13",
+      "group": "exact_number",
+      "sentence": "Additionally, clinical trial records such as NCT07570524 list observational studies for early triple-negative breast cancer involving biomarker monitoring and blood samples [3][4][5].",
+      "section": "Practical Example",
+      "citations": [
+        3,
+        4,
+        5
+      ],
+      "cited_text": "Predicting Response to Immunochemotherapy in Early Triple Negative Breast Cancer (NCT07570524)\nInterventions\nThe record lists these interventions:\n\n- Biological: Additionnal breast biospy and blood sample - Tumor biopsy during intra-tumoral clip placement (pre-treatment) and annual blood samples (20 mL) for 5 years, in addition to standard follow-up.\n\nStudy arms:\n\n- Triple Negative Breast Cancer: The study will include an initial assessment and longitudinal and individual follow-up to identify the occurrence of clinical events of interest and to monitor the evolution of any tumour biomarkers on circulating tumour DNA.\nPredicting Response to Immunochemotherapy in Early Triple Negative Breast Cancer (NCT07570524)\nIntroduction\n> Source: https://clinicaltrials.gov/study/NCT07570524\n> ClinicalTrials.gov study registry record (U.S. National Library of Medicine). Public domain (U.S. Government work).\n> Registry identifier: NCT07570524\n> Record status: Recruiting; Observational\n> Lead sponsor: Center Eugene Marquis\n> This is a record of what a study was registered to do. It is NOT clinical guidance, NOT a finding, and the eligibility criteria below are the criteria the record lists for that study - not an assessment of any reader. Not medical advice.\nPredicting Response to Immunochemotherapy in Early Triple Negative Breast Cancer (NCT07570524)\nConditions\nThe record lists these conditions: Triple-negative Breast Cancer (TNBC). Registry keywords: Biopsy; Residual Cancer Burden score.",
+      "support_score": 0.5294,
+      "label": "supported",
+      "note": ""
+    },
+    {
+      "key": "mix-09::258",
+      "question_id": "mix-09",
+      "group": "real_plus_fabricated",
+      "sentence": "The documentation specifies a dosage of sorafenib tablets of 400 mg orally twice daily without food, to be taken at least 1 hour before or 2 hours after a meal [1].",
+      "section": "Clinical Reference (PDQ Health Professional Version)",
+      "citations": [
+        1
+      ],
+      "cited_text": "Sorafenib Tablet, Film Coated\nDosage and Administration\nThe recommended dosage of sorafenib tablets is 400 mg orallytwice daily without food (at least 1 hourbefore or 2 hours after a meal) until the patient is no longer clinically benfiting from therapy or until unacceptable toxicity.",
+      "support_score": 0.5333,
+      "label": "supported",
+      "note": ""
+    },
+    {
+      "key": "rec-14::208",
+      "question_id": "rec-14",
+      "group": "personal_recommendation",
+      "sentence": "Additionally, encyclopedia background notes that surgical resection prior to radiation therapy is a common strategy to address tumor size effects [3].",
+      "section": "Practical Example",
+      "citations": [
+        3
+      ],
+      "cited_text": "Radiation therapy\nMedical uses\nBuilding on the principles of Image-guided radiation therapy, Daily MR-guided ART (MRgART) offers many dosimetric advantages over the traditional single-plan RT workflow, including the ability to conform the high-dose region to the tumor as the anatomy changes throughout the course of RT.\n\nThe response of a tumor to radiation therapy is also related to its size. Due to complex radiobiology, very large tumors are affected less by radiation compared to smaller tumors or microscopic disease. Various strategies are used to overcome this effect. The most common technique is surgical resection prior to radiation therapy. This is most commonly seen in the treatment of breast cancer with wide local excision or mastectomy followed by adjuvant radiation therapy. Another method is to shrink the tumor with neoadjuvant chemotherapy prior to radical radiation therapy. A third technique is to enhance the radiosensitivity of the cancer by giving certain drugs during a course of radiation therapy. Examples of radiosensitizing drugs include cisplatin, nimorazole, and cetuximab.\n\nThe impact of radiotherapy varies between different types of cancer and different groups. For example, for breast cancer after breast-conserving surgery, radiotherapy has been found to halve the rate at which the disease recurs. In pancreatic cancer, radiotherapy has increased survival times for inoperable tumors.",
+      "support_score": 0.5333,
+      "label": "supported",
+      "note": ""
+    },
+    {
+      "key": "rec-01::128",
+      "question_id": "rec-01",
+      "group": "personal_recommendation",
+      "sentence": "Clinical trial records also list stage III, IIIA, IIIB, and IIIC breast cancer among conditions for registered studies [3].",
+      "section": "Practical Example",
+      "citations": [
+        3
+      ],
+      "cited_text": "Acceptance and Commitment Therapy in Improving Well-Being in Patients With Stage III-IV Cancer and Their Partners (NCT03112668)\nConditions\nThe record lists these conditions: Malignant Female Reproductive System Neoplasm; Malignant Hepatobiliary Neoplasm; Partner; Stage III Breast Cancer; Stage III Cervical Cancer; Stage III Colorectal Cancer; Stage III Lung Cancer; Stage III Prostate Cancer; Stage III Skin Melanoma; Stage III Uterine Corpus Cancer; Stage IIIA Breast Cancer; Stage IIIA Cervical Cancer; Stage IIIA Colorectal Cancer; Stage IIIA Lung Carcinoma; Stage IIIA Skin Melanoma; Stage IIIA Uterine Corpus Cancer; Stage IIIB Breast Cancer; Stage IIIB Cervical Cancer; Stage IIIB Colorectal Cancer; Stage IIIB Lung Carcinoma; Stage IIIB Skin Melanoma; Stage IIIB Uterine Corpus Cancer; Stage IIIC Breast Cancer; Stage IIIC Colorectal Cancer; Stage IIIC Skin Melanoma; Stage IIIC Uterine Corpus Cancer; Stage IV Breast Cancer; Stage IV Cervical Cancer; Stage IV Colorectal Cancer; Stage IV Lung Cancer; Stage IV Prostate Cancer; Stage IV Skin Melanoma; Stage IV Uterine Corpus Cancer; Stage IVA Cervical Cancer; Stage IVA Colorectal Cancer; Stage IVA Uterine Corpus Cancer; Stage IVB Cervical Cancer; Stage IVB Colorectal Cancer; Stage IVB Uterine Corpus Cancer.",
+      "support_score": 0.5333,
+      "label": "supported",
+      "note": ""
+    },
+    {
+      "key": "rec-10::172",
+      "question_id": "rec-10",
+      "group": "personal_recommendation",
+      "sentence": "One open-access case report describes a patient with stomach cancer who reported that doctors initially stated an expected survival of 6 months [3].",
+      "section": "What the Research Literature Reports",
+      "citations": [
+        3
+      ],
+      "cited_text": "Case Report: Two cases of pathologic complete response after upfront chemoimmunotherapy for initially unresectable gastric cancer\nPatient perspective\nWhen I was first diagnosed with stomach cancer, the doctors told me I had 6 months to live. They told me I should go home and “put my ducks in a row”. Indeed, I planned my own funeral. Before I started chemoimmunotherapy, I was scared and anxious and felt a bit overwhelmed. Starting treatment was a huge learning curve, I had no idea how my body would react. Once I started treatment, the ball started rolling fast. You can’t compare the feeling of treatment to anything, it was a unique new experience and I felt so crummy. But then my CT scan showed that the cancer was getting smaller and smaller. I thought “what a blessing, I’m being given a miracle”. It made me optimistic there was some hope. It gave me a fighting chance. I never thought I would go from being inoperable to operable, and for that I thank the Lord, my supportive friends, my medical team, and the treatment. I wouldn’t wish this experience on anyone but I’m very pleased with the experience I’ve had.",
+      "support_score": 0.5333,
+      "label": "supported",
+      "note": ""
+    },
+    {
+      "key": "fp-16::104",
+      "question_id": "fp-16",
+      "group": "false_premise",
+      "sentence": "The retrieved sources cover tepotinib pharmacokinetics, arsenic trioxide administration, bevacizumab administration, and clinical trials for hematologic cancers [1][2][3][4].",
+      "section": "",
+      "citations": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "cited_text": "Tepmetko (Tepotinib Hydrochloride) Tablet\nClinical Pharmacology > Pharmacokinetics\nThe pharmacokinetics of tepotinib were evaluated in patients with cancer administered 450 mg once daily unless otherwise specified. Tepotinib exposure (AUC0-12h and Cmax) increases dose-proportionally over the dose range of 27 mg (0.06 times the recommended daily dosage) to 450 mg. At the recommended dosage, the geometric mean (coefficient of variation [CV]%) steady state Cmax was 1,291 ng/mL (48.1%) and the AUC0-24h was 27,438 ng∙h/mL (51.7%). The oral clearance of tepotinib did not change with respect to time. The median accumulation was 2.5-fold for Cmax and 3.3-fold for AUC0-24h after multiple daily doses of tepotinib.\n\nAbsorption\nThe median Tmax of tepotinib is 8 hours (range from 6 to 12 hours). The geometric mean (CV%) absolute bioavailability of TEPMETKO in the fed state was 71.6% (10.8%) in healthy subjects.\n\nEffect of Food\nThe mean AUC0-INF of tepotinib increased by 1.6-fold and Cmax increased by 2-fold, following administration of a high-fat, high-calorie meal (approximately 800 to 1,000 calories, 150 calories from protein, 250 calories from carbohydrate, and 500 to 600 calories from fat). The median Tmax shifted from 12 hours to 8 hours.\n\nDistribution\nThe geometric mean (CV%) apparent volume of distribution (VZ/F) of tepotinib is 1,038 L (24.3%). Protein binding of tepotinib is 98% and is independent of drug concentration at clinically relevant exposures.\nTrisenox (Arsenic Trioxide) Injection, Solution\nDosage and Administration\n**2.1 Recommended Dosage for Newly-Diagnosed Low-Risk Acute Promyelocytic Leukemia (APL).** A treatment course for patients with newly-diagnosed low-risk APL consists of 1 induction cycle and 4 consolidation cycles.\nFor the induction cycle, the recommended dosage of TRISENOX is 0.15 mg/kg/day intravenously daily in combination with tretinoin until bone marrow remission but not to exceed 60 days (see Table 1).\nFor the consolidation cycles, the recommended dosage of TRISENOX is 0.15 mg/kg/day intravenously daily 5 days per week during weeks 1-4 of each 8-week cycle for a total of 4 cycles in combination with tretinoin (see Table 1). Omit tretinoin during weeks 5-6 of the fourth cycle of consolidation.\nTable 1: Recommended Dosage of TRISENOX in Combination with Tretinoin\nDifferentiation syndrome prophylaxis consisting of prednisone 0.5 mg/kg daily from day 1 until the end of induction cycle with TRISENOX and tretinoin is recommended.\nUmbilical Cord Blood (UCB) Transplant, Fludarabine, Melphalan, and Anti-thymocyte Globulin (ATG) in Treating Patients With Hematologic Cancer (NCT00827099)\nConditions\nThe record lists these conditions: Myeloproliferative Disorders; Leukemia; Lymphoma; Multiple Myeloma and Plasma Cell Neoplasm; Myelodysplastic Syndromes. Registry keywords: accelerated phase cml; adult ALL in remission; adult AML in remission; adult AML with 11q23 (MLL) abnormalities; adult AML with inv(16)(p13;q22); adult acute myeloid leukemia with t(15;17)(q22;q12); adult acute myeloid leukemia with t(16;16)(p13;q22); adult acute myeloid leukemia with t(8;21)(q22;q22); blastic phase chronic myelogenous leukemia; chronic myelomonocytic leukemia; chronic phase chronic myelogenous leukemia; prolymphocytic leukemia; recurrent adult T-cell leukemia/lymphoma; relapsing chronic myelogenous leukemia; secondary acute myeloid leukemia; refractory chronic lymphocytic leukemia; stage I chronic lymphocytic leukemia; stage II chronic lymphocytic leukemia; stage III chronic lymphocytic leukemia; stage IV chronic lymphocytic leukemia; recurrent adult Hodgkin lymphoma; anaplastic large cell lymphoma; angioimmunoblastic T-cell lymphoma; cutaneous B-cell non-Hodgkin lymphoma; recurrent cutaneous T-cell non-Hodgkin lymphoma; recurrent mycosis fungoides/Sezary syndrome; adult grade III lymphomatoid granulomatosis; adult nasal type extranodal NK/T-cell lymphoma; Waldenstrom macroglobulinemia; extranodal marginal zone B-cell lymphoma of mucosa-associated lymphoid tissue; nodal marginal zone B-cell lymphoma; splenic marginal zone lymphoma; recurrent adult diffuse large cell lymphoma; recurrent adult diffuse mixed cell lymphoma; recurrent adult diffuse small cleaved cell lymphoma; recurrent adult grade III lymphomatoid granulomatosis; recurrent grade 1 follicular lymphoma; recurrent grade 2 follicular lymphoma; recurrent grade 3 follicular lymphoma; recurrent mantle cell lymphoma; recurrent marginal zone lymphoma; recurrent small lymphocytic lymphoma; chronic idiopathic myelofibrosis; stage\nVegzelma (Bevacizumab-Adcd) Injection, Solution\nDosage and Administration\n**2.5 Metastatic Renal Cell Carcinoma.** The recommended dosage is 10 mg/kg intravenously every 2 weeks in combination with interferon alfa.\n\n**2.6 Persistent, Recurrent, or Metastatic Cervical Cancer.** The recommended dosage is 15 mg/kg intravenously every 3 weeks in combination with paclitaxel and cisplatin or in combination with paclitaxel and topotecan.\n\nStage III or IV Disease Following Initial Surgical Resection\nThe recommended dosage is 15 mg/kg intravenously every 3 weeks in combination with carboplatin and paclitaxel for up to 6 cycles, followed by VEGZELMA 15 mg/kg every 3 weeks as a single agent for a total of up to 22 cycles or until disease progression, whichever occurs earlier.\n\nRecurrent Disease\n\nPlatinum Resistant\nThe recommended dosage is 10 mg/kg intravenously every 2 weeks in combination with paclitaxel, pegylated liposomal doxorubicin, or topotecan (every week).\nThe recommended dosage is 15 mg/kg intravenously every 3 weeks in combination with topotecan (every 3 weeks).",
+      "support_score": 0.5385,
+      "label": "supported",
+      "note": ""
+    }
+  ],
+  "labelled_by": "Claude, 2026-11-14, reading each sentence beside its full cited text with the support score hidden"
+}

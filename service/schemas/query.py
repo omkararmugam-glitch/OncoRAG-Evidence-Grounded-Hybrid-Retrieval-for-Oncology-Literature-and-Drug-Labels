@@ -417,6 +417,97 @@ class QueryResponse(ApiModel):
     request_id: str
     generated_at: datetime
     cached: bool = Field(default=False, description="True when served from cache. Mirrors X-Cache.")
+    verification: Verification | None = Field(
+        default=None,
+        description=(
+            "What the verifier found and what the correction loop did. Null "
+            "when verification is switched off. `outcome` is what the badge "
+            "renders; `corrections` carries the before/after text so a reader "
+            "can see what changed rather than take the badge on trust."
+        ),
+    )
+    factor_coverage: FactorCoverageRef | None = Field(
+        default=None,
+        description=(
+            "Part 3's guard: which factors the question named, which the "
+            "context could support, and the note added when the corpus had "
+            "nothing on one."
+        ),
+    )
+
+
+# --------------------------------------------------------------------------
+# Verification and the correction loop
+# --------------------------------------------------------------------------
+VerificationOutcome = Literal[
+    "not_run",
+    "passed",
+    "corrected",
+    "partially_withheld",
+    "withheld",
+    "regenerated",
+    "failed_not_withheld",
+    "skipped_no_quota",
+    "skipped_refusal",
+    "skipped_disabled",
+]
+
+RepairKind = Literal["citation_fix", "regenerated", "re_retrieved", "withheld"]
+
+
+class CorrectionRecord(ApiModel):
+    """One repair the correction loop attempted, successful or not.
+
+    The before and after text travel with it rather than a count. A badge
+    saying "corrected" that a reader cannot inspect is a claim they have to
+    take on trust, which is the opposite of what the citations exist for - and
+    a REJECTED repair is the most informative row here, because it is the
+    guard refusing to drop a supported value.
+    """
+
+    section: str = Field(description="Heading of the section repaired; empty for the opening text.")
+    failed_check: str = Field(description="Verifier check(s) that failed: numeric, entity, quote, support, scope, leakage.")
+    claim: str = Field(description="The sentence or token that could not be verified.")
+    repair: RepairKind
+    before_text: str = Field(description="The section as generated.")
+    after_text: str = Field(description="The section after the repair, or the withheld sentence.")
+    detail: str = Field(default="", description="Why this repair was chosen, or why it was rejected.")
+    succeeded: bool = Field(description="False when the repair was refused - for example for dropping a supported value.")
+
+
+class FactorCoverageRef(ApiModel):
+    """Part 3's pre-generation guard: factors named against factors supported."""
+
+    named: list[str] = Field(default_factory=list, description="Factors the question named.")
+    covered: list[str] = Field(default_factory=list, description="Factors a retrieved chunk supports.")
+    still_missing: list[str] = Field(default_factory=list, description="Factors the corpus had nothing on, after one targeted retrieval.")
+    retrievals: int = Field(default=0, description="Targeted retrievals the guard used (capped at 1).")
+    fired: bool = Field(default=False, description="True when a named factor had no supporting chunk.")
+    note: str = Field(default="", description="The sentence appended to the answer, worded as the system speaking. Empty when nothing was missing.")
+
+
+class Verification(ApiModel):
+    """What the verifier found and what the correction loop did about it.
+
+    `outcome` is what a badge renders. The three that matter to a reader are
+    `passed`, `corrected` and `partially_withheld`: the middle one says the
+    first draft was wrong and the second was right, which a single
+    verified-true/false would hide.
+    """
+
+    outcome: VerificationOutcome
+    rounds_used: int = Field(default=0, description="Correction rounds used, capped at 2.")
+    retrieval_used: bool = Field(default=False, description="True when the one targeted re-retrieval was spent.")
+    llm_calls: int = Field(default=0, description="Extra model calls the correction cost.")
+    sentences: int | None = Field(default=None, description="Sentences the verifier checked.")
+    cited_sentences: int | None = Field(default=None, description="Sentences carrying at least one citation.")
+    findings: int | None = Field(default=None, description="Verifier findings of any severity.")
+    blocking: int | None = Field(default=None, description="Findings that stop an answer being returned as written.")
+    by_check: dict[str, int] = Field(default_factory=dict, description="Findings per check.")
+    off_topic_sources: int | None = Field(default=None, description="Source titles naming a different value of a named factor. Evidence about retrieval, not a wrong claim.")
+    withheld_sections: list[str] = Field(default_factory=list, description="Sections replaced because nothing could verify them.")
+    protected_token_violations: list[str] = Field(default_factory=list, description="Supported values a rejected repair tried to drop.")
+    corrections: list[CorrectionRecord] = Field(default_factory=list)
 
 
 # --------------------------------------------------------------------------

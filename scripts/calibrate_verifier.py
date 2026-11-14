@@ -62,10 +62,21 @@ def emit(args: argparse.Namespace) -> int:
         for sentence in split_sentences(row["answer"]):
             if not sentence.citations:
                 continue
+            # The population has to be the one the support check actually
+            # scores. A line of the Sources list is a document title, not a
+            # claim, and the verifier skips it; sampling those filled two
+            # thirds of the first labelling file with bibliography entries,
+            # which calibrates the check on text it never judges.
+            if sentence.in_sources:
+                continue
             cited = [by_number[n] for n in sentence.citations if n in by_number]
             if not cited:
                 continue
-            cited_text = "\n\n".join(b["text"] for b in cited)
+            # Title and section included, exactly as `verify_answer` builds
+            # it, so the score labelled here is the score the verifier uses.
+            cited_text = "\n".join(
+                f"{b.get('title', '')}\n{b.get('section', '')}\n{b['text']}"
+                for b in cited)
             candidates.append({
                 "key": f"{row['id']}::{len(candidates):03d}",
                 "question_id": row["id"],

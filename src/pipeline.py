@@ -984,6 +984,8 @@ class RAGPipeline:
             support_floor=CONFIG.verify_support_floor,
             retrieve=lambda claim: self._retrieve_for_claim(claim, context),
             call_budget=budget,
+            # Invariant 7: a correction may not subtract an enforced line.
+            required_lines=tuple(TIER_DISCLAIMERS.values()),
         )
         self._correction_calls_used += result.llm_calls
         timings["correction_ms"] = (time.perf_counter() - started) * 1000.0

@@ -1857,6 +1857,68 @@
         "title": "CorpusStatsResponse",
         "description": "GET /corpus/stats."
       },
+      "CorrectionRecord": {
+        "properties": {
+          "section": {
+            "type": "string",
+            "title": "Section",
+            "description": "Heading of the section repaired; empty for the opening text."
+          },
+          "failed_check": {
+            "type": "string",
+            "title": "Failed Check",
+            "description": "Verifier check(s) that failed: numeric, entity, quote, support, scope, leakage."
+          },
+          "claim": {
+            "type": "string",
+            "title": "Claim",
+            "description": "The sentence or token that could not be verified."
+          },
+          "repair": {
+            "type": "string",
+            "enum": [
+              "citation_fix",
+              "regenerated",
+              "re_retrieved",
+              "withheld"
+            ],
+            "title": "Repair"
+          },
+          "before_text": {
+            "type": "string",
+            "title": "Before Text",
+            "description": "The section as generated."
+          },
+          "after_text": {
+            "type": "string",
+            "title": "After Text",
+            "description": "The section after the repair, or the withheld sentence."
+          },
+          "detail": {
+            "type": "string",
+            "title": "Detail",
+            "description": "Why this repair was chosen, or why it was rejected.",
+            "default": ""
+          },
+          "succeeded": {
+            "type": "boolean",
+            "title": "Succeeded",
+            "description": "False when the repair was refused - for example for dropping a supported value."
+          }
+        },
+        "type": "object",
+        "required": [
+          "section",
+          "failed_check",
+          "claim",
+          "repair",
+          "before_text",
+          "after_text",
+          "succeeded"
+        ],
+        "title": "CorrectionRecord",
+        "description": "One repair the correction loop attempted, successful or not.\n\nThe before and after text travel with it rather than a count. A badge\nsaying \"corrected\" that a reader cannot inspect is a claim they have to\ntake on trust, which is the opposite of what the citations exist for - and\na REJECTED repair is the most informative row here, because it is the\nguard refusing to drop a supported value."
+      },
       "Decomposition": {
         "properties": {
           "method": {
@@ -2652,6 +2714,55 @@
         "title": "EvalSetInfo",
         "description": "One evaluation set, and how much weight it carries.\n\n`synthetic` is surfaced in the API rather than left to the UI, because the\ndistinction between hand-written and LLM-generated questions is the single\nmost important caveat on these numbers, and a frontend should not have to\ninfer it from a set name."
       },
+      "FactorCoverageRef": {
+        "properties": {
+          "named": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Named",
+            "description": "Factors the question named."
+          },
+          "covered": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Covered",
+            "description": "Factors a retrieved chunk supports."
+          },
+          "still_missing": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Still Missing",
+            "description": "Factors the corpus had nothing on, after one targeted retrieval."
+          },
+          "retrievals": {
+            "type": "integer",
+            "title": "Retrievals",
+            "description": "Targeted retrievals the guard used (capped at 1).",
+            "default": 0
+          },
+          "fired": {
+            "type": "boolean",
+            "title": "Fired",
+            "description": "True when a named factor had no supporting chunk.",
+            "default": false
+          },
+          "note": {
+            "type": "string",
+            "title": "Note",
+            "description": "The sentence appended to the answer, worded as the system speaking. Empty when nothing was missing.",
+            "default": ""
+          }
+        },
+        "type": "object",
+        "title": "FactorCoverageRef",
+        "description": "Part 3's pre-generation guard: factors named against factors supported."
+      },
       "FeedbackRequest": {
         "properties": {
           "request_id": {
@@ -3401,6 +3512,28 @@
             "title": "Cached",
             "description": "True when served from cache. Mirrors X-Cache.",
             "default": false
+          },
+          "verification": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Verification"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "What the verifier found and what the correction loop did. Null when verification is switched off. `outcome` is what the badge renders; `corrections` carries the before/after text so a reader can see what changed rather than take the badge on trust."
+          },
+          "factor_coverage": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/FactorCoverageRef"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "Part 3's guard: which factors the question named, which the context could support, and the note added when the corpus had nothing on one."
           }
         },
         "type": "object",
@@ -4231,6 +4364,141 @@
           "type"
         ],
         "title": "ValidationError"
+      },
+      "Verification": {
+        "properties": {
+          "outcome": {
+            "type": "string",
+            "enum": [
+              "not_run",
+              "passed",
+              "corrected",
+              "partially_withheld",
+              "withheld",
+              "regenerated",
+              "failed_not_withheld",
+              "skipped_no_quota",
+              "skipped_refusal",
+              "skipped_disabled"
+            ],
+            "title": "Outcome"
+          },
+          "rounds_used": {
+            "type": "integer",
+            "title": "Rounds Used",
+            "description": "Correction rounds used, capped at 2.",
+            "default": 0
+          },
+          "retrieval_used": {
+            "type": "boolean",
+            "title": "Retrieval Used",
+            "description": "True when the one targeted re-retrieval was spent.",
+            "default": false
+          },
+          "llm_calls": {
+            "type": "integer",
+            "title": "Llm Calls",
+            "description": "Extra model calls the correction cost.",
+            "default": 0
+          },
+          "sentences": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Sentences",
+            "description": "Sentences the verifier checked."
+          },
+          "cited_sentences": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Cited Sentences",
+            "description": "Sentences carrying at least one citation."
+          },
+          "findings": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Findings",
+            "description": "Verifier findings of any severity."
+          },
+          "blocking": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Blocking",
+            "description": "Findings that stop an answer being returned as written."
+          },
+          "by_check": {
+            "additionalProperties": {
+              "type": "integer"
+            },
+            "type": "object",
+            "title": "By Check",
+            "description": "Findings per check."
+          },
+          "off_topic_sources": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Off Topic Sources",
+            "description": "Source titles naming a different value of a named factor. Evidence about retrieval, not a wrong claim."
+          },
+          "withheld_sections": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Withheld Sections",
+            "description": "Sections replaced because nothing could verify them."
+          },
+          "protected_token_violations": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Protected Token Violations",
+            "description": "Supported values a rejected repair tried to drop."
+          },
+          "corrections": {
+            "items": {
+              "$ref": "#/components/schemas/CorrectionRecord"
+            },
+            "type": "array",
+            "title": "Corrections"
+          }
+        },
+        "type": "object",
+        "required": [
+          "outcome"
+        ],
+        "title": "Verification",
+        "description": "What the verifier found and what the correction loop did about it.\n\n`outcome` is what a badge renders. The three that matter to a reader are\n`passed`, `corrected` and `partially_withheld`: the middle one says the\nfirst draft was wrong and the second was right, which a single\nverified-true/false would hide."
       }
     }
   }

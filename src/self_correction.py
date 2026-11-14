@@ -132,6 +132,8 @@ class CorrectionResult:
     final_report: VerificationReport | None = None
     withheld_sections: list[str] = field(default_factory=list)
     protected_token_violations: list[str] = field(default_factory=list)
+    # Enforced closing lines a correction removed and code put back.
+    disclaimers_restored: list[str] = field(default_factory=list)
 
     def summary(self) -> dict:
         return {
@@ -142,6 +144,7 @@ class CorrectionResult:
             "latency_ms": round(self.latency_ms, 1),
             "withheld_sections": list(self.withheld_sections),
             "protected_token_violations": list(self.protected_token_violations),
+            "disclaimers_restored": list(self.disclaimers_restored),
             "corrections": [
                 {
                     "section": c.section,
@@ -462,7 +465,67 @@ def classify(
 # --------------------------------------------------------------------------
 # The loop
 # --------------------------------------------------------------------------
+def restore_required_lines(
+    before: str, after: str, required_lines: tuple[str, ...]
+) -> tuple[str, list[str]]:
+    """Put back any enforced line a correction removed.
+
+    Invariant 7: safety rules and enforced disclaimers are unchanged by the
+    loop. A rewritten section can come back without its closing line, and a
+    withheld section takes its line with it; either way the answer as a whole
+    must still carry every required line it carried before. Appended at the
+    end, which is where the pipeline's own enforcement puts a missing one.
+
+    Only lines that were PRESENT BEFORE are restored. Which lines an answer
+    needs is the pipeline's decision, made from the tiers in the context; this
+    function's job is only that the loop never subtracts one.
+    """
+    missing = [line for line in dict.fromkeys(required_lines)
+               if line and line in before and line not in after]
+    if not missing:
+        return after, []
+    return after.rstrip() + "\n\n" + "\n".join(missing) + "\n", missing
+
+
 def correct_answer(
+    *,
+    question: str,
+    answer_text: str,
+    blocks: list[ContextBlock],
+    provider: Provider,
+    support_floor: float = 0.28,
+    retrieve: Callable[[str], list[ContextBlock]] | None = None,
+    max_rounds: int = MAX_ROUNDS,
+    max_retrievals: int = MAX_RETRIEVALS,
+    call_budget: int | None = None,
+    is_refusal: bool = False,
+    required_lines: tuple[str, ...] = (),
+) -> CorrectionResult:
+    """The loop, then the one guarantee that holds at every exit.
+
+    `_run_loop` has several return points; wrapping it is what makes
+    "disclaimers survive" true of all of them rather than of the ones someone
+    remembered.
+    """
+    result = _run_loop(
+        question=question, answer_text=answer_text, blocks=blocks,
+        provider=provider, support_floor=support_floor, retrieve=retrieve,
+        max_rounds=max_rounds, max_retrievals=max_retrievals,
+        call_budget=call_budget, is_refusal=is_refusal,
+    )
+    text, restored = restore_required_lines(
+        answer_text, result.text, tuple(required_lines))
+    if restored:
+        result.text = text
+        result.disclaimers_restored = restored
+        # Not re-verified: the restored lines are fixed strings the pipeline
+        # itself enforces, they carry no number, name or citation for any
+        # check to act on, and the loop's working blocks (which a
+        # re-retrieval may have extended) are not visible from here.
+    return result
+
+
+def _run_loop(
     *,
     question: str,
     answer_text: str,
@@ -725,6 +788,14 @@ def correct_answer(
         ))
 
     result.text = join_sections(sections)
+    # RE-VERIFY THE TEXT BEING RETURNED. Withholding changed it, so the report
+    # from before the withholding describes something else - and an answer
+    # whose failing section has just been replaced came out of here labelled
+    # as still carrying unsupported claims.
+    result.final_report = verify_answer(
+        result.text, working_blocks, question=question,
+        support_floor=support_floor,
+    )
     if content_sections and len(failing) >= len(content_sections):
         result.outcome = "withheld"
     elif failing:

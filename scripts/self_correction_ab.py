@@ -104,6 +104,44 @@ def false_corrections(
     return sorted(supported_before - tokens_after)
 
 
+CHECKPOINT = RESULTS / "self_correction_ab_partial.json"
+
+
+def _required_lines() -> tuple[str, ...]:
+    from src.pipeline import TIER_DISCLAIMERS
+    return tuple(dict.fromkeys(TIER_DISCLAIMERS.values()))
+
+
+REQUIRED_LINES: tuple[str, ...] = ()
+
+
+def is_daily_quota(exc: BaseException) -> bool:
+    """True for the per-DAY allowance, which no amount of waiting in-run fixes.
+
+    Separated from the per-minute limit deliberately: the per-minute one is
+    worth sleeping through, and the per-day one is worth stopping for. The
+    provider already retries the first; treating both the same way burns three
+    attempts and an hour of wall clock to learn nothing.
+    """
+    text = str(exc)
+    return ("PerDay" in text
+            or "per day limit exceeded" in text
+            or "requests per day" in text.lower())
+
+
+def load_checkpoint(fresh: bool) -> tuple[dict, dict]:
+    if fresh or not CHECKPOINT.exists():
+        return {}, {}
+    payload = json.loads(CHECKPOINT.read_text(encoding="utf-8"))
+    return (payload.get("before", {}), payload.get("after", {}))
+
+
+def save_checkpoint(before: dict, after: dict) -> None:
+    CHECKPOINT.write_text(
+        json.dumps({"before": before, "after": after}, indent=2),
+        encoding="utf-8")
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--source",
@@ -111,6 +149,8 @@ def main() -> int:
     parser.add_argument("--limit", type=int, default=0)
     parser.add_argument("--delay", type=float, default=4.0,
                         help="seconds between correction calls (free tier)")
+    parser.add_argument("--fresh", action="store_true",
+                        help="ignore the checkpoint and re-run every answer")
     parser.add_argument("--no-retrieval", action="store_true",
                         help="skip the targeted re-retrieval, to isolate the "
                              "regeneration repairs")
@@ -137,10 +177,18 @@ def main() -> int:
 
         provider = get_provider()
 
-    before_arm: list[dict] = []
-    after_arm: list[dict] = []
+    # A smoke run neither reads nor writes the full run's checkpoint.
+    smoke = bool(args.limit or args.no_retrieval)
+    global REQUIRED_LINES
+    REQUIRED_LINES = _required_lines()
+    before_done, after_done = load_checkpoint(args.fresh or smoke)
+    if after_done:
+        print(f"resuming: {len(after_done)} answers already measured", flush=True)
+    stopped_on_quota = False
 
     for index, row in enumerate(rows, 1):
+        if row["id"] in after_done:
+            continue
         blocks = blocks_of(row)
         answer = row["answer"]
         question = row["question"]
@@ -150,33 +198,56 @@ def main() -> int:
         report = verify_answer(answer, blocks, question=question,
                                support_floor=CONFIG.verify_support_floor)
         before_blocking = len(report.blocking)
-        before_arm.append({
+        # A refusal is not prose making claims about medicine, and the loop
+        # never touches one, so it is excluded from BOTH arms' denominators.
+        # Counting it put a gate score - "-3.76", which the system states
+        # about itself and no document contains - into the after arm as an
+        # unsupported claim.
+        before_done[row["id"]] = {
             "id": row["id"], "group": row["group"],
             "blocking": before_blocking,
-            "withheld": before_blocking > 0 and not refused,
-            "returned_prose": before_blocking == 0 or refused,
-            "unsupported_in_returned_prose": False if before_blocking else False,
             "refused": refused,
-        })
+            # Withhold-only: anything with a blocking finding is not shown.
+            "withheld": before_blocking > 0 and not refused,
+            "returned_prose": before_blocking == 0 and not refused,
+            "unsupported_in_returned_prose": False,
+        }
 
         # ---- AFTER: the loop, for real ----------------------------------
         started = time.perf_counter()
-        result = correct_answer(
-            question=question, answer_text=answer, blocks=blocks,
-            provider=provider,
-            support_floor=CONFIG.verify_support_floor,
-            retrieve=(None if pipeline is None
-                      else (lambda claim: pipeline._retrieve_for_claim(claim, None))),
-            is_refusal=refused,
-        )
+        try:
+            result = correct_answer(
+                question=question, answer_text=answer, blocks=blocks,
+                provider=provider,
+                support_floor=CONFIG.verify_support_floor,
+                retrieve=(None if pipeline is None
+                          else (lambda claim: pipeline._retrieve_for_claim(claim, None))),
+                is_refusal=refused,
+                required_lines=REQUIRED_LINES,
+            )
+        except Exception as exc:  # noqa: BLE001 - the message is the result
+            if not is_daily_quota(exc):
+                raise
+            smoke or save_checkpoint(before_done, after_done)
+            print(flush=True)
+            print(f"STOPPED at {row['id']} ({index}/{len(rows)}): the daily "
+                  f"request allowance is exhausted.", flush=True)
+            print(f"  {len(after_done)} answers measured and checkpointed to "
+                  f"{CHECKPOINT.name}.", flush=True)
+            print("  Re-run the same command once the allowance resets; it "
+                  "resumes from the checkpoint.", flush=True)
+            stopped_on_quota = True
+            break
         elapsed = (time.perf_counter() - started) * 1000.0
 
         final = result.final_report
         after_blocking = len(final.blocking) if final else 0
         lost = false_corrections(answer, result.text, blocks)
 
-        after_arm.append({
+        returned = result.outcome not in ("withheld",) and not refused
+        after_done[row["id"]] = {
             "id": row["id"], "group": row["group"],
+            "refused": refused,
             "outcome": result.outcome,
             "rounds_used": result.rounds_used,
             "retrieval_used": result.retrieval_used,
@@ -185,10 +256,8 @@ def main() -> int:
             "blocking": after_blocking,
             "withheld": result.outcome in ("withheld",),
             "partially_withheld": result.outcome == "partially_withheld",
-            "returned_prose": result.outcome not in ("withheld",),
-            "unsupported_in_returned_prose": (
-                after_blocking > 0 and result.outcome not in ("withheld",)
-            ),
+            "returned_prose": returned,
+            "unsupported_in_returned_prose": returned and after_blocking > 0,
             "false_corrections": lost,
             "protected_token_violations": list(result.protected_token_violations),
             "corrections": result.summary()["corrections"],
@@ -198,7 +267,8 @@ def main() -> int:
             "cited_blocks": row["cited_blocks"],
             "question": question,
             "expected_behaviour": row.get("expected_behaviour", ""),
-        })
+        }
+        smoke or save_checkpoint(before_done, after_done)
 
         print(f"  [{index}/{len(rows)}] {row['id']:9s} "
               f"{result.outcome:20s} rounds={result.rounds_used} "
@@ -209,13 +279,40 @@ def main() -> int:
         if result.llm_calls and args.delay:
             time.sleep(args.delay)
 
+    # Order the arms by the suite's order, not by completion order, so a
+    # resumed run and an uninterrupted one produce byte-identical output.
+    order = [r["id"] for r in rows]
+    before_arm = [before_done[i] for i in order if i in before_done]
+    after_arm = [after_done[i] for i in order if i in after_done]
+
+    # A PARTIAL A/B is not a small version of the real one. The suite is
+    # ordered by question group, so the answers that finished before the quota
+    # ran out are the first few groups - and a false-correction rate over those
+    # would carry a ship/no-ship verdict it has no standing to make.
+    if len(after_arm) < len(rows):
+        missing = len(rows) - len(after_arm)
+        print(flush=True)
+        print(f"INCOMPLETE: {len(after_arm)}/{len(rows)} answers measured, "
+              f"{missing} still to go.", flush=True)
+        print("  self_correction_ab.json NOT written: a partial run would "
+              "produce a verdict over the first question groups only.",
+              flush=True)
+        return 2 if stopped_on_quota else 1
+
+    # A --limit or --no-retrieval run is a smoke test, not the measurement.
+    # It goes to its own file so it can never be read as the Part 5 result.
+    is_full_run = not args.limit and not args.no_retrieval
+    out_name = ("self_correction_ab.json" if is_full_run
+                else "self_correction_ab_smoke.json")
     report_payload = summarise(before_arm, after_arm)
-    (RESULTS / "self_correction_ab.json").write_text(
+    (RESULTS / out_name).write_text(
         json.dumps({"summary": report_payload,
                     "before": before_arm, "after": after_arm}, indent=2),
         encoding="utf-8",
     )
     print_summary(report_payload)
+    if not smoke:
+        CHECKPOINT.unlink(missing_ok=True)
     return 0
 
 
@@ -227,6 +324,8 @@ def summarise(before: list[dict], after: list[dict]) -> dict:
     before_prose = [r for r in before if r["returned_prose"]]
     after_prose = [r for r in after if r["returned_prose"]]
 
+    # ONE expression for both arms, over the text each would actually return,
+    # with refusals excluded from both.
     before_unsupported = [r for r in before
                           if r["returned_prose"] and r["blocking"] > 0]
     after_unsupported = [r for r in after if r["unsupported_in_returned_prose"]]

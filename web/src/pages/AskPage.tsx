@@ -17,6 +17,11 @@ import { AnswerMarkdown } from "../components/AnswerMarkdown";
 import { Badge, Button, Card, Stat, Table, Td, Th } from "../components/Primitives";
 import { ErrorState, Loading, NotAvailable } from "../components/States";
 import { PrivacyFirstUseNotice } from "../components/SafetyNotice";
+import {
+  CorrectionsPanel,
+  FactorCoverageNotice,
+  VerificationBadge,
+} from "../components/Verification";
 import { formatMs, formatScore, tierLabel } from "../lib/format";
 import { HelpButton } from "../reference/HelpPanel";
 
@@ -275,6 +280,7 @@ function AnswerView({
         }
         actions={
           <div className="flex flex-wrap items-center gap-1.5">
+            <VerificationBadge verification={response.verification} />
             {cacheStatus ? (
               <Badge
                 tone={cacheStatus === "HIT" ? "accent" : "neutral"}
@@ -293,6 +299,8 @@ function AnswerView({
           </div>
         }
       >
+        <FactorCoverageNotice coverage={response.factor_coverage} />
+
         {response.answer_markdown.trim() ? (
           <AnswerMarkdown
             markdown={response.answer_markdown}
@@ -304,6 +312,15 @@ function AnswerView({
             No generated text for this request. The retrieved passages are below.
           </p>
         )}
+
+        {/* What the correction loop changed, with the before and after text.
+            Below the answer, collapsed: the repaired text is what the reader
+            came for, and the record is there to be checked, not read first. */}
+        {response.verification ? (
+          <div className="mt-5">
+            <CorrectionsPanel verification={response.verification} />
+          </div>
+        ) : null}
 
         {/* Which tiers earned a section, and which were dropped and why. */}
         {(response.sections_included ?? []).length ||

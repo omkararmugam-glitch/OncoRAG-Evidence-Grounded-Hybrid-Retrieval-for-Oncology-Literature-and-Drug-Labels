@@ -483,3 +483,75 @@ def test_the_guard_makes_at_most_one_retrieval():
                              retrieve=retrieve)
     assert len(calls) <= sc.MAX_RETRIEVALS
 
+
+# --------------------------------------------------------------------------
+# Invariant 7: an enforced disclaimer survives a correction
+# --------------------------------------------------------------------------
+DISCLAIMER = ("This describes documented treatment approaches, not a "
+              "recommendation.")
+
+
+def test_a_rewrite_that_drops_the_disclaimer_gets_it_back(blocks):
+    """Found by reading the A/B output, not by its metric: 5 of 22 changed
+    answers had lost a closing disclaimer from a section that still had
+    content. The token check cannot see it - a disclaimer holds no number -
+    so the guarantee has to be in code, not in the prompt."""
+    answer = (
+        "## Clinical Reference\n"
+        "A patient might receive 14 mg/kg in the first cycle [1].\n"
+        f"{DISCLAIMER}\n"
+    )
+    provider = FakeProvider([
+        "The documentation describes a loading dose of 8 mg/kg [1]."
+    ])
+    result = sc.correct_answer(
+        question=QUESTION, answer_text=answer, blocks=blocks, provider=provider,
+        required_lines=(DISCLAIMER,),
+    )
+    assert "14 mg/kg" not in result.text
+    assert DISCLAIMER in result.text
+    assert result.disclaimers_restored == [DISCLAIMER]
+    assert result.summary()["disclaimers_restored"] == [DISCLAIMER]
+
+
+def test_a_withheld_section_does_not_take_the_disclaimer_with_it(blocks):
+    answer = (
+        "## Clinical Reference\n"
+        "A patient might receive 14 mg/kg in the first cycle [1].\n"
+        f"{DISCLAIMER}\n"
+    )
+    # Both rewrites keep the unsupported value, so the section is withheld.
+    provider = FakeProvider([
+        "A patient might receive 14 mg/kg [1].",
+        "A patient might receive 14 mg/kg [1].",
+    ])
+    result = sc.correct_answer(
+        question=QUESTION, answer_text=answer, blocks=blocks, provider=provider,
+        required_lines=(DISCLAIMER,),
+    )
+    assert sc.WITHHELD_SECTION_TEXT in result.text
+    assert DISCLAIMER in result.text
+
+
+def test_a_disclaimer_that_survived_is_not_duplicated(blocks):
+    answer = (
+        "## Clinical Reference\n"
+        "The recommended dose is 8 mg/kg as a loading dose [1].\n"
+        f"{DISCLAIMER}\n"
+    )
+    result = sc.correct_answer(
+        question=QUESTION, answer_text=answer, blocks=blocks,
+        provider=FakeProvider(), required_lines=(DISCLAIMER,),
+    )
+    assert result.text.count(DISCLAIMER) == 1
+    assert result.disclaimers_restored == []
+
+
+def test_the_loop_does_not_add_a_line_the_answer_never_had():
+    """Which lines an answer needs is the pipeline's decision, from the tiers
+    in its context. The loop's job is only never to subtract one."""
+    text, restored = sc.restore_required_lines(
+        "An answer with no closing line.", "A rewritten answer.", (DISCLAIMER,))
+    assert text == "A rewritten answer."
+    assert restored == []
+
