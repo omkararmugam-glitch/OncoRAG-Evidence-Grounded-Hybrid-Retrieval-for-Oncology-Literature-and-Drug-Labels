@@ -179,6 +179,13 @@ def main() -> int:
             )
         lines.append("")
 
+    # Hand-written findings the scanner cannot make (it has no reason to
+    # flag a digit that is in the source vocabulary). Kept in their own file
+    # and appended here, so regenerating the report does not delete them.
+    addenda = CONFIG.project_root / "evaluation" / "spelling_artifacts_addenda.md"
+    if addenda.exists():
+        lines += ["", "---", "", addenda.read_text(encoding="utf-8").rstrip()]
+
     (RESULTS / "spelling_artifacts.md").write_text(
         "\n".join(lines) + "\n", encoding="utf-8"
     )

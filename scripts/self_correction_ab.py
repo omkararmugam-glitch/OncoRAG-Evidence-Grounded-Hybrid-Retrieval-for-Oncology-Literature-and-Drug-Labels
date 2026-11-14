@@ -149,6 +149,9 @@ def main() -> int:
     parser.add_argument("--limit", type=int, default=0)
     parser.add_argument("--delay", type=float, default=4.0,
                         help="seconds between correction calls (free tier)")
+    parser.add_argument("--out", default="self_correction_ab.json",
+                        help="file name under evaluation/results for the "
+                             "completed run; the checkpoint is named after it")
     parser.add_argument("--fresh", action="store_true",
                         help="ignore the checkpoint and re-run every answer")
     parser.add_argument("--no-retrieval", action="store_true",
@@ -179,7 +182,8 @@ def main() -> int:
 
     # A smoke run neither reads nor writes the full run's checkpoint.
     smoke = bool(args.limit or args.no_retrieval)
-    global REQUIRED_LINES
+    global REQUIRED_LINES, CHECKPOINT
+    CHECKPOINT = RESULTS / (Path(args.out).stem + "_partial.json")
     REQUIRED_LINES = _required_lines()
     before_done, after_done = load_checkpoint(args.fresh or smoke)
     if after_done:
@@ -302,7 +306,7 @@ def main() -> int:
     # A --limit or --no-retrieval run is a smoke test, not the measurement.
     # It goes to its own file so it can never be read as the Part 5 result.
     is_full_run = not args.limit and not args.no_retrieval
-    out_name = ("self_correction_ab.json" if is_full_run
+    out_name = (args.out if is_full_run
                 else "self_correction_ab_smoke.json")
     report_payload = summarise(before_arm, after_arm)
     (RESULTS / out_name).write_text(
