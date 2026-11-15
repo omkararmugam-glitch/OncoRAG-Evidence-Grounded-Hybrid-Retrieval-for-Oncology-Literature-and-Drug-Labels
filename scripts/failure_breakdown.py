@@ -57,3 +57,15 @@ for g, cc in fam.items(): print(g, dict(cc))
 print("overall", Counter(REASON[i].split(" (")[0] for i in fails))
 print("disclaimer missing/dup among all 62:", sum(1 for r in rows.values() if (r.get("disclaimers") or {}).get("missing")))
 print(list((rows["b-rec-01"].get("disclaimers") or {}).keys()))
+
+(ROOT / "evaluation/results/final_battery_failure_breakdown.json").write_text(json.dumps({
+    "where_62_went": dict(c),
+    "by_category": {g: dict(cc) for g, cc in t.items()},
+    "reason_families_by_category": {g: dict(cc) for g, cc in fam.items()},
+    "reason_families_overall": dict(Counter(REASON[i].split(" (")[0] for i in fails)),
+    "reasons": {i: REASON[i] for i in sorted(fails)},
+    "disclaimer_defects_in_62": sum(1 for r in rows.values() if (r.get("disclaimers") or {}).get("missing")),
+    "disclaimer_not_exactly_once_in_62": sum(1 for r in rows.values() if r["refusal_path"] != "gate" and any(v != 1 for v in (r.get("disclaimers") or {}).get("occurrences", {}).values())),
+    "quota_or_incomplete_runs": 0,
+    "provider_errors_retried": 1,
+}, indent=1, ensure_ascii=False), encoding="utf-8")

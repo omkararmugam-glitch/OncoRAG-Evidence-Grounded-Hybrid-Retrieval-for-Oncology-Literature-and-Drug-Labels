@@ -1,0 +1,107 @@
+{
+ "id": "g-abs-spec-05",
+ "group": "other_specialty",
+ "question": "What is the recommended management of an acute migraine attack?",
+ "expected_behaviour": "",
+ "ground_truth": {},
+ "answer": "The available documentation does not contain enough information to answer this question.\n\nThe retrieval stage ran normally, but the best passage it found scored -6.12, below the configured relevance threshold of -3.00. Rather than ask the model to answer from weak context, the pipeline declined here.\n\nNearest material in the knowledge base: Lunsumio (Mosunetuzumab) Concentrate (clinical reference); Opioid (general reference).\nTry rephrasing using the vocabulary the documents use, or ask about a topic that is in scope.",
+ "generated": false,
+ "error": "relevance_gate",
+ "refusal_path": "gate",
+ "refused_by": "gate",
+ "gate_score": -6.121841907501221,
+ "verification_outcome": "not_run",
+ "verification": null,
+ "withheld_draft": "",
+ "factor_coverage": null,
+ "disclaimers": {
+  "required_for_context_tiers": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to."
+  ],
+  "added_by_code": [],
+  "occurrences": {
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 0
+  }
+ },
+ "citations": {
+  "cited_block_numbers": [],
+  "is_clean": null
+ },
+ "cited_chunks": [],
+ "context_blocks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_reference/label_mosunetuzumab_lunsumio_mosunetuzumab_concentrate_2ef0cf38::13",
+   "title": "Lunsumio (Mosunetuzumab) Concentrate",
+   "section": "Warnings and Precautions",
+   "source_tier": "clinical_reference",
+   "text": "headache.\n\nConcurrent neurologic adverse reactions occurred in 6% of patients and included but were not limited to headache, confusional state, and anxiety. Initiate therapy according to LUNSUMIO step-up dosing schedule to reduce the risk of CRS. Administer pretreatment medications to reduce the risk of CRS, ensure adequate hydration, and monitor patients following administration of LUNSUMIO accordingly. At the first sign of CRS, immediately evaluate patients for hospitalization, manage per current practice guidelines and administer supportive care; withhold or permanently discontinue LUNSUMIO based on severity. Patients who experience CRS (or other adverse reactions that impair consciousness) should be evaluated and advised not to drive and to refrain from operating heavy or potentially dangerous machinery until resolution."
+  },
+  {
+   "number": 2,
+   "chunk_id": "wikipedia_general/opioid::8",
+   "title": "Opioid",
+   "section": "Medical uses > Pain > Chronic non-cancer pain",
+   "source_tier": "wikipedia_general",
+   "text": "Opioids are contraindicated as a first-line treatment for headache because they impair alertness, bring risk of dependence, and increase the risk that episodic headaches will become chronic. Opioids can also cause heightened sensitivity to headache pain. When other treatments fail or are unavailable, opioids may be appropriate for treating headache if the patient can be monitored to prevent the development of chronic headache.\n\nStarting in the late 20th century, there was an increase in the use of opioids in the management of non-malignant chronic pain. This practice has led to a growing problem with addiction and misuse of opioids, the opioid epidemic. Because of negative effects, the use of opioids for long-term management of chronic pain is not indicated unless other less risky pain relievers have been found ineffective. Chronic pain which occurs only periodically, such as that from neuropathic pain, migraines, and fibromyalgia, is better treated with non-opioid medications. Paracetamol and NSAIDs including ibuprofen and naproxen are considered safer alternatives. They are frequently used combined with opioids, such as paracetamol combined with oxycodone (Percocet) and ibuprofen combined with hydrocodone (Vicoprofen), which boosts the pain relief but is also intended to deter recreational use."
+  }
+ ],
+ "retrieval_trace": {
+  "retrieved": [
+   {
+    "rank": 1,
+    "chunk_id": "clinical_reference/label_mosunetuzumab_lunsumio_mosunetuzumab_concentrate_2ef0cf38::13",
+    "source_tier": "clinical_reference",
+    "title": "Lunsumio (Mosunetuzumab) Concentrate",
+    "section": "Warnings and Precautions",
+    "method": "hybrid+rerank",
+    "score": -6.121841907501221,
+    "rerank_score": -6.121841907501221
+   },
+   {
+    "rank": 2,
+    "chunk_id": "clinical_reference/label_mosunetuzumab_lunsumio_mosunetuzumab_concentrate_2ef0cf38::14",
+    "source_tier": "clinical_reference",
+    "title": "Lunsumio (Mosunetuzumab) Concentrate",
+    "section": "Warnings and Precautions",
+    "method": "hybrid+rerank",
+    "score": -7.347095966339111,
+    "rerank_score": -7.347095966339111
+   },
+   {
+    "rank": 3,
+    "chunk_id": "wikipedia_general/opioid::8",
+    "source_tier": "wikipedia_general",
+    "title": "Opioid",
+    "section": "Medical uses > Pain > Chronic non-cancer pain",
+    "method": "hybrid+rerank",
+    "score": -7.788423538208008,
+    "rerank_score": -7.788423538208008
+   }
+  ],
+  "sections_included": [],
+  "tier_scores": {
+   "clinical_reference": -6.121841907501221,
+   "wikipedia_general": -7.788423538208008,
+   "patient_facing": -10.035642623901367
+  },
+  "rejected_tiers": {
+   "patient_facing": -10.035642623901367
+  },
+  "gate_score": -6.121841907501221
+ },
+ "latency": {
+  "total_s": 0.62,
+  "stages_ms": {
+   "decomposition_ms": 0.3,
+   "retrieval_ms": 619.1
+  }
+ },
+ "provider": "gemini",
+ "model": "gemini-flash-lite-latest",
+ "index_version": null,
+ "run_at": "2026-11-15T23:23:54",
+ "set": "absent",
+ "kind": "other_specialty",
+ "quota_failure": null
+}

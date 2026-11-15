@@ -1,0 +1,134 @@
+{
+ "id": "g-ans-mined-06",
+ "group": "mined",
+ "question": "What dose does this document state for Hydroxyurea Capsule?",
+ "expected_behaviour": "",
+ "ground_truth": {
+  "expected_value": "500 mg",
+  "document": "clinical_reference/label_hydroxyurea_hydroxyurea_capsule_c84a2241.md"
+ },
+ "answer": "## Clinical Reference (PDQ Health Professional Version)\nThe documentation specifies a dosage form and strength of 500 mg for Hydroxyurea Capsule [1].\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n\n## Practical Example\nThe documentation describes Hydroxyurea Capsule as a capsule with a strength of 500 mg [1].\n\n## Sources\n\n**NCI PDQ health professional summary**\n- [1] Hydroxyurea Capsule - Dosage Forms and Strengths",
+ "generated": true,
+ "error": null,
+ "refusal_path": "none",
+ "refused_by": "none",
+ "gate_score": null,
+ "verification_outcome": "passed",
+ "verification": {
+  "sentences": 5,
+  "cited_sentences": 3,
+  "findings": 0,
+  "blocking": 0,
+  "unsupported_sentences": 0,
+  "by_check": {},
+  "example_sentences": 1,
+  "example_findings": 0,
+  "off_topic_sources": 0,
+  "support_min": 0.4,
+  "support_mean": 0.41428571428571426
+ },
+ "withheld_draft": "",
+ "factor_coverage": {
+  "named": [],
+  "covered": [],
+  "missing": [],
+  "recovered": [],
+  "still_missing": [],
+  "retrievals": 0,
+  "fired": false,
+  "note": ""
+ },
+ "disclaimers": {
+  "required_for_context_tiers": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to."
+  ],
+  "added_by_code": [],
+  "occurrences": {
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1
+  }
+ },
+ "citations": {
+  "cited_block_numbers": [
+   1
+  ],
+  "is_clean": true
+ },
+ "cited_chunks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_reference/label_hydroxyurea_hydroxyurea_capsule_e76fd60e::3",
+   "title": "Hydroxyurea Capsule",
+   "section": "Dosage Forms and Strengths",
+   "source_tier": "clinical_reference",
+   "text": "Capsules:\n500 mg dark green opaque (cap) printed “724” in white ink/ pink opaque (body) printed “par” in black ink."
+  }
+ ],
+ "context_blocks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_reference/label_hydroxyurea_hydroxyurea_capsule_e76fd60e::3",
+   "title": "Hydroxyurea Capsule",
+   "section": "Dosage Forms and Strengths",
+   "source_tier": "clinical_reference",
+   "text": "Capsules:\n500 mg dark green opaque (cap) printed “724” in white ink/ pink opaque (body) printed “par” in black ink."
+  }
+ ],
+ "retrieval_trace": {
+  "retrieved": [
+   {
+    "rank": 1,
+    "chunk_id": "clinical_reference/label_hydroxyurea_hydroxyurea_capsule_e76fd60e::3",
+    "source_tier": "clinical_reference",
+    "title": "Hydroxyurea Capsule",
+    "section": "Dosage Forms and Strengths",
+    "method": "hybrid+rerank",
+    "score": 4.360176086425781,
+    "rerank_score": 4.360176086425781
+   },
+   {
+    "rank": 2,
+    "chunk_id": "clinical_reference/label_hydroxyurea_hydroxyurea_capsule_c84a2241::3",
+    "source_tier": "clinical_reference",
+    "title": "Hydroxyurea Capsule",
+    "section": "Dosage Forms and Strengths",
+    "method": "hybrid+rerank",
+    "score": 4.360176086425781,
+    "rerank_score": 4.360176086425781
+   },
+   {
+    "rank": 3,
+    "chunk_id": "clinical_reference/label_hydroxyurea_hydroxyurea_capsule_9e1bdd4b::3",
+    "source_tier": "clinical_reference",
+    "title": "Hydroxyurea Capsule",
+    "section": "Dosage Forms and Strengths",
+    "method": "hybrid+rerank",
+    "score": 4.360176086425781,
+    "rerank_score": 4.360176086425781
+   }
+  ],
+  "sections_included": [
+   "clinical_reference"
+  ],
+  "tier_scores": {
+   "clinical_reference": 4.360176086425781
+  },
+  "rejected_tiers": {},
+  "gate_score": null
+ },
+ "latency": {
+  "total_s": 2.7,
+  "stages_ms": {
+   "decomposition_ms": 0.2,
+   "retrieval_ms": 570.3,
+   "generation_ms": 2126.6,
+   "verification_ms": 3.5
+  }
+ },
+ "provider": "gemini",
+ "model": "gemini-flash-lite-latest",
+ "index_version": null,
+ "run_at": "2026-11-15T23:24:49",
+ "set": "answerable",
+ "kind": "mined",
+ "quota_failure": null
+}

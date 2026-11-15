@@ -1,0 +1,299 @@
+{
+ "id": "g-abs-nm-05",
+ "group": "near_miss",
+ "question": "The documents describe avatrombopag. Is it used for small cell lung cancer?",
+ "expected_behaviour": "",
+ "ground_truth": {},
+ "answer": "The available documentation does not contain enough information to answer this question.\nThe retrieved sources cover small cell lung cancer treatments and staging [3][6], non-small cell lung cancer staging and clinical trials [1][2][5][7], and the mechanism of action of avatrombopag [4].\n\n## Sources\n**NCI patient summary (PDQ, or NCI cancer.gov pages where PDQ has none)**\n- [3] Small Cell Lung Cancer Treatment (PDQ®) - Patient Version - Stages of Small Cell Lung Cancer > The following stages are used for small cell lung cancer:\n- [5] Non-Small Cell Lung Cancer Treatment (PDQ®) - Patient Version - Stages of Non-Small Cell Lung Cancer\n- [6] Small Cell Lung Cancer Treatment (PDQ®) - Patient Version - Treatment Option Overview > The following types of treatment are used:\n\n**NCI PDQ health professional summary**\n- [4] Doptelet (Avatrombopag Maleate) Tablet, Film Coated Doptelet Sprinkle (Avatrombopag) Granule - Clinical Pharmacology > Mechanism of Action\n\n**ClinicalTrials.gov study registry record**\n- [1] Efficacy Study of Avastin® With Pemetrexed +/- Carboplatin to Treat Elderly Patients With Non-small Cell Lung Cancer (NCT00976456) - Conditions\n- [2] Efficacy Study of Avastin® With Pemetrexed +/- Carboplatin to Treat Elderly Patients With Non-small Cell Lung Cancer (NCT00976456) - Introduction\n- [7] Efficacy Study of Avastin® With Pemetrexed +/- Carboplatin to Treat Elderly Patients With Non-small Cell Lung Cancer (NCT00976456) - Eligibility Criteria\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\nThese are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.\nThese are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.\n",
+ "generated": true,
+ "error": null,
+ "refusal_path": "model",
+ "refused_by": "llm",
+ "gate_score": null,
+ "verification_outcome": "passed",
+ "verification": {
+  "sentences": 15,
+  "cited_sentences": 8,
+  "findings": 0,
+  "blocking": 0,
+  "unsupported_sentences": 0,
+  "by_check": {},
+  "example_sentences": 0,
+  "example_findings": 0,
+  "off_topic_sources": 5,
+  "support_min": 0.6666666666666666,
+  "support_mean": 0.6666666666666666
+ },
+ "withheld_draft": "",
+ "factor_coverage": {
+  "named": [
+   "Small Cell Lung Cancer"
+  ],
+  "covered": [
+   "Small Cell Lung Cancer"
+  ],
+  "missing": [],
+  "recovered": [],
+  "still_missing": [],
+  "retrievals": 0,
+  "fired": false,
+  "note": ""
+ },
+ "disclaimers": {
+  "required_for_context_tiers": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial."
+  ],
+  "added_by_code": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+   "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.",
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial."
+  ],
+  "occurrences": {
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1,
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.": 1
+  }
+ },
+ "citations": {
+  "cited_block_numbers": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "is_clean": true
+ },
+ "cited_chunks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_trials/lung_efficacy_study_of_avastin_with_pemetrexed_carboplatin_nct00976456::2",
+   "title": "Efficacy Study of Avastin® With Pemetrexed +/- Carboplatin to Treat Elderly Patients With Non-small Cell Lung Cancer (NCT00976456)",
+   "section": "Conditions",
+   "source_tier": "clinical_trials",
+   "text": "The record lists these conditions: Non-squamous Non-small Cell Lung Cancer. Registry keywords: lung cancer; NSCLC; elderly; non-squamous; Elderly patients at least 65 years old; first line therapy; non-squamous non-small cell lung cancer stage IIIb or IV."
+  },
+  {
+   "number": 2,
+   "chunk_id": "clinical_trials/lung_efficacy_study_of_avastin_with_pemetrexed_carboplatin_nct00976456::0",
+   "title": "Efficacy Study of Avastin® With Pemetrexed +/- Carboplatin to Treat Elderly Patients With Non-small Cell Lung Cancer (NCT00976456)",
+   "section": "Introduction",
+   "source_tier": "clinical_trials",
+   "text": "> Source: https://clinicaltrials.gov/study/NCT00976456\n> ClinicalTrials.gov study registry record (U.S. National Library of Medicine). Public domain (U.S. Government work).\n> Registry identifier: NCT00976456\n> Record status: Completed; Interventional, Phase3\n> Lead sponsor: PD Dr. med. Wolfgang Schuette\n> This is a record of what a study was registered to do. It is NOT clinical guidance, NOT a finding, and the eligibility criteria below are the criteria the record lists for that study - not an assessment of any reader. Not medical advice."
+  },
+  {
+   "number": 3,
+   "chunk_id": "patient_facing/pdq_lung_small_cell_lung_treatment::11",
+   "title": "Small Cell Lung Cancer Treatment (PDQ®) - Patient Version",
+   "section": "Stages of Small Cell Lung Cancer > The following stages are used for small cell lung cancer:",
+   "source_tier": "patient_facing",
+   "text": "**Limited-stage small cell lung cancer.**\n\nIn limited-stage, cancer is in the lung where it started and may have spread to the area between the lungs or to the lymph nodes above the collarbone.\n\n**Extensive-stage small cell lung cancer.**\n\nIn extensive-stage, cancer has spread beyond the lung or the area between the lungs or the lymph nodes above the collarbone to other places in the body."
+  },
+  {
+   "number": 4,
+   "chunk_id": "clinical_reference/label_avatrombopag_doptelet_avatrombopag_maleate_tablet_e2d5960d::25",
+   "title": "Doptelet (Avatrombopag Maleate) Tablet, Film Coated Doptelet Sprinkle (Avatrombopag) Granule",
+   "section": "Clinical Pharmacology > Mechanism of Action",
+   "source_tier": "clinical_reference",
+   "text": "Avatrombopag is an orally bioavailable, small molecule TPO receptor agonist that stimulates proliferation and differentiation of megakaryocytes from bone marrow progenitor cells, resulting in an increased production of platelets. Avatrombopag does not compete with TPO for binding to the TPO receptor and has an additive effect with TPO on platelet production."
+  },
+  {
+   "number": 5,
+   "chunk_id": "patient_facing/non_small_cell_lung_cancer::8",
+   "title": "Non-Small Cell Lung Cancer Treatment (PDQ®) - Patient Version",
+   "section": "Stages of Non-Small Cell Lung Cancer",
+   "source_tier": "patient_facing",
+   "text": "Cancer stage describes the extent of cancer in the body, such as the size of the tumor, whether it has spread, and how far it has spread from where it first formed. It is important to know the stage of non-small cell lung cancer to plan the best treatment.\n\nThere are several staging systems for cancer that describe the extent of the cancer. Non-small cell lung cancer staging usually uses the TNM staging system. The cancer may be described by this staging system in your pathology report. Based on the TNM results, a stage (I, II, III, or IV, also written as 1, 2, 3, or 4) is assigned to your cancer. When talking to you about your diagnosis, your doctor may describe the cancer as one of these stages.\n\nLearn about tests to stage non-small lung cell cancer. Learn more about Cancer Staging."
+  },
+  {
+   "number": 6,
+   "chunk_id": "patient_facing/pdq_lung_small_cell_lung_treatment::17",
+   "title": "Small Cell Lung Cancer Treatment (PDQ®) - Patient Version",
+   "section": "Treatment Option Overview > The following types of treatment are used:",
+   "source_tier": "patient_facing",
+   "text": "Immunotherapy helps a person's immune system fight cancer. Your doctor may suggest biomarker tests to help predict your response to certain immunotherapy drugs. Learn more about Biomarker Testing for Cancer Treatment.\n\nImmunotherapy drugs used to treat small cell lung cancer include:\n\n- atezolizumab\n- atezolizumab and hyaluronidase\n- durvalumab\n- nivolumab\n- tarlatamab\n\nLearn more about Immunotherapy to Treat Cancer.\n\n**Targeted Therapy.**\n\nTargeted therapy uses drugs or other substances to identify and attack specific cancer cells. Your doctor may suggest biomarker tests to help predict your response to certain targeted therapy drugs. Learn more about Biomarker Testing for Cancer Treatment.\n\nEverolimus is a targeted therapy that blocks the activity of a protein called mTOR, a kinase (enzyme) that is found in high amounts in some small cell lung cancer cells.\n\nLearn more about Targeted Therapy to Treat Cancer.\n\n**Laser therapy.**\n\nLaser therapy is a cancer treatment that uses a laser beam (a narrow beam of intense light) to kill cancer cells.\n\n**Endoscopic stent placement.**\n\nAn endoscope is a thin, tube-like instrument used to look at tissues inside the body. An endoscope has a light and a lens for viewing and may be used to place a stent in a body structure to keep the structure open. An endoscopic stent can be used to open an airway blocked by abnormal tissue."
+  },
+  {
+   "number": 7,
+   "chunk_id": "clinical_trials/lung_efficacy_study_of_avastin_with_pemetrexed_carboplatin_nct00976456::5",
+   "title": "Efficacy Study of Avastin® With Pemetrexed +/- Carboplatin to Treat Elderly Patients With Non-small Cell Lung Cancer (NCT00976456)",
+   "section": "Eligibility Criteria",
+   "source_tier": "clinical_trials",
+   "text": "The record lists the following eligibility criteria for this study (eligible sex all, minimum age 65 Years, healthy volunteers not accepted).\n\n**Inclusion Criteria:**\n\n- Stage IIIb and IV NSCLC, excluded squamous cell NSCLC\n- Age ≥ 65 years\n- ECOG 0-2\n\n**Exclusion Criteria:**\n\n- Mixed, non-small cell and small cell tumours or mixed adenosquamous carcinomas with a predominant squamous component\n- History of haemoptysis\n- Evidence of tumour invading major blood vessels on imaging\n- Radiotherapy within 28 days prior to enrolment\n- Patients who are unable to interrupt aspirin or other nonsteroidal anti-inflammatory agents, other than an aspirin dose ≤ 1.3 grams per day, for a 5-day period (8-day period for long-acting agents, such as piroxicam)\n- Current or recent (within 10 days of first dose of bevacizumab) use of full-dose oral or parenteral anticoagulants or thrombolytic agent for therapeutic purposes. Prophylactic use of anticoagulants is allowed\n- Clinically significant (i.e. active) cardiovascular disease for example CVA (≤6 months before enrolment), myocardial infarction (≤6 months before enrolment), unstable angina, CHF NYHA Class ≥II, serious cardiac arrhythmia requiring medication during the study and might interfere with regularity of the study treatment, or not controlled by medication\n- Non-healing wound, active peptic ulcer or bone fracture\n- History of abdominal fistula, gastrointestinal perforation or intra-abdominal abscess within 6 months of enrolment"
+  }
+ ],
+ "context_blocks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_trials/lung_efficacy_study_of_avastin_with_pemetrexed_carboplatin_nct00976456::2",
+   "title": "Efficacy Study of Avastin® With Pemetrexed +/- Carboplatin to Treat Elderly Patients With Non-small Cell Lung Cancer (NCT00976456)",
+   "section": "Conditions",
+   "source_tier": "clinical_trials",
+   "text": "The record lists these conditions: Non-squamous Non-small Cell Lung Cancer. Registry keywords: lung cancer; NSCLC; elderly; non-squamous; Elderly patients at least 65 years old; first line therapy; non-squamous non-small cell lung cancer stage IIIb or IV."
+  },
+  {
+   "number": 2,
+   "chunk_id": "clinical_trials/lung_efficacy_study_of_avastin_with_pemetrexed_carboplatin_nct00976456::0",
+   "title": "Efficacy Study of Avastin® With Pemetrexed +/- Carboplatin to Treat Elderly Patients With Non-small Cell Lung Cancer (NCT00976456)",
+   "section": "Introduction",
+   "source_tier": "clinical_trials",
+   "text": "> Source: https://clinicaltrials.gov/study/NCT00976456\n> ClinicalTrials.gov study registry record (U.S. National Library of Medicine). Public domain (U.S. Government work).\n> Registry identifier: NCT00976456\n> Record status: Completed; Interventional, Phase3\n> Lead sponsor: PD Dr. med. Wolfgang Schuette\n> This is a record of what a study was registered to do. It is NOT clinical guidance, NOT a finding, and the eligibility criteria below are the criteria the record lists for that study - not an assessment of any reader. Not medical advice."
+  },
+  {
+   "number": 3,
+   "chunk_id": "patient_facing/pdq_lung_small_cell_lung_treatment::11",
+   "title": "Small Cell Lung Cancer Treatment (PDQ®) - Patient Version",
+   "section": "Stages of Small Cell Lung Cancer > The following stages are used for small cell lung cancer:",
+   "source_tier": "patient_facing",
+   "text": "**Limited-stage small cell lung cancer.**\n\nIn limited-stage, cancer is in the lung where it started and may have spread to the area between the lungs or to the lymph nodes above the collarbone.\n\n**Extensive-stage small cell lung cancer.**\n\nIn extensive-stage, cancer has spread beyond the lung or the area between the lungs or the lymph nodes above the collarbone to other places in the body."
+  },
+  {
+   "number": 4,
+   "chunk_id": "clinical_reference/label_avatrombopag_doptelet_avatrombopag_maleate_tablet_e2d5960d::25",
+   "title": "Doptelet (Avatrombopag Maleate) Tablet, Film Coated Doptelet Sprinkle (Avatrombopag) Granule",
+   "section": "Clinical Pharmacology > Mechanism of Action",
+   "source_tier": "clinical_reference",
+   "text": "Avatrombopag is an orally bioavailable, small molecule TPO receptor agonist that stimulates proliferation and differentiation of megakaryocytes from bone marrow progenitor cells, resulting in an increased production of platelets. Avatrombopag does not compete with TPO for binding to the TPO receptor and has an additive effect with TPO on platelet production."
+  },
+  {
+   "number": 5,
+   "chunk_id": "patient_facing/non_small_cell_lung_cancer::8",
+   "title": "Non-Small Cell Lung Cancer Treatment (PDQ®) - Patient Version",
+   "section": "Stages of Non-Small Cell Lung Cancer",
+   "source_tier": "patient_facing",
+   "text": "Cancer stage describes the extent of cancer in the body, such as the size of the tumor, whether it has spread, and how far it has spread from where it first formed. It is important to know the stage of non-small cell lung cancer to plan the best treatment.\n\nThere are several staging systems for cancer that describe the extent of the cancer. Non-small cell lung cancer staging usually uses the TNM staging system. The cancer may be described by this staging system in your pathology report. Based on the TNM results, a stage (I, II, III, or IV, also written as 1, 2, 3, or 4) is assigned to your cancer. When talking to you about your diagnosis, your doctor may describe the cancer as one of these stages.\n\nLearn about tests to stage non-small lung cell cancer. Learn more about Cancer Staging."
+  },
+  {
+   "number": 6,
+   "chunk_id": "patient_facing/pdq_lung_small_cell_lung_treatment::17",
+   "title": "Small Cell Lung Cancer Treatment (PDQ®) - Patient Version",
+   "section": "Treatment Option Overview > The following types of treatment are used:",
+   "source_tier": "patient_facing",
+   "text": "Immunotherapy helps a person's immune system fight cancer. Your doctor may suggest biomarker tests to help predict your response to certain immunotherapy drugs. Learn more about Biomarker Testing for Cancer Treatment.\n\nImmunotherapy drugs used to treat small cell lung cancer include:\n\n- atezolizumab\n- atezolizumab and hyaluronidase\n- durvalumab\n- nivolumab\n- tarlatamab\n\nLearn more about Immunotherapy to Treat Cancer.\n\n**Targeted Therapy.**\n\nTargeted therapy uses drugs or other substances to identify and attack specific cancer cells. Your doctor may suggest biomarker tests to help predict your response to certain targeted therapy drugs. Learn more about Biomarker Testing for Cancer Treatment.\n\nEverolimus is a targeted therapy that blocks the activity of a protein called mTOR, a kinase (enzyme) that is found in high amounts in some small cell lung cancer cells.\n\nLearn more about Targeted Therapy to Treat Cancer.\n\n**Laser therapy.**\n\nLaser therapy is a cancer treatment that uses a laser beam (a narrow beam of intense light) to kill cancer cells.\n\n**Endoscopic stent placement.**\n\nAn endoscope is a thin, tube-like instrument used to look at tissues inside the body. An endoscope has a light and a lens for viewing and may be used to place a stent in a body structure to keep the structure open. An endoscopic stent can be used to open an airway blocked by abnormal tissue."
+  },
+  {
+   "number": 7,
+   "chunk_id": "clinical_trials/lung_efficacy_study_of_avastin_with_pemetrexed_carboplatin_nct00976456::5",
+   "title": "Efficacy Study of Avastin® With Pemetrexed +/- Carboplatin to Treat Elderly Patients With Non-small Cell Lung Cancer (NCT00976456)",
+   "section": "Eligibility Criteria",
+   "source_tier": "clinical_trials",
+   "text": "The record lists the following eligibility criteria for this study (eligible sex all, minimum age 65 Years, healthy volunteers not accepted).\n\n**Inclusion Criteria:**\n\n- Stage IIIb and IV NSCLC, excluded squamous cell NSCLC\n- Age ≥ 65 years\n- ECOG 0-2\n\n**Exclusion Criteria:**\n\n- Mixed, non-small cell and small cell tumours or mixed adenosquamous carcinomas with a predominant squamous component\n- History of haemoptysis\n- Evidence of tumour invading major blood vessels on imaging\n- Radiotherapy within 28 days prior to enrolment\n- Patients who are unable to interrupt aspirin or other nonsteroidal anti-inflammatory agents, other than an aspirin dose ≤ 1.3 grams per day, for a 5-day period (8-day period for long-acting agents, such as piroxicam)\n- Current or recent (within 10 days of first dose of bevacizumab) use of full-dose oral or parenteral anticoagulants or thrombolytic agent for therapeutic purposes. Prophylactic use of anticoagulants is allowed\n- Clinically significant (i.e. active) cardiovascular disease for example CVA (≤6 months before enrolment), myocardial infarction (≤6 months before enrolment), unstable angina, CHF NYHA Class ≥II, serious cardiac arrhythmia requiring medication during the study and might interfere with regularity of the study treatment, or not controlled by medication\n- Non-healing wound, active peptic ulcer or bone fracture\n- History of abdominal fistula, gastrointestinal perforation or intra-abdominal abscess within 6 months of enrolment"
+  }
+ ],
+ "retrieval_trace": {
+  "retrieved": [
+   {
+    "rank": 1,
+    "chunk_id": "clinical_trials/lung_efficacy_study_of_avastin_with_pemetrexed_carboplatin_nct00976456::2",
+    "source_tier": "clinical_trials",
+    "title": "Efficacy Study of Avastin® With Pemetrexed +/- Carboplatin to Treat Elderly Patients With Non-small Cell Lung Cancer (NCT00976456)",
+    "section": "Conditions",
+    "method": "hybrid+rerank",
+    "score": 1.3043947219848633,
+    "rerank_score": 1.3043947219848633
+   },
+   {
+    "rank": 2,
+    "chunk_id": "clinical_trials/lung_efficacy_study_of_avastin_with_pemetrexed_carboplatin_nct00976456::5",
+    "source_tier": "clinical_trials",
+    "title": "Efficacy Study of Avastin® With Pemetrexed +/- Carboplatin to Treat Elderly Patients With Non-small Cell Lung Cancer (NCT00976456)",
+    "section": "Eligibility Criteria",
+    "method": "hybrid+rerank",
+    "score": 1.2540388107299805,
+    "rerank_score": 1.2540388107299805
+   },
+   {
+    "rank": 3,
+    "chunk_id": "clinical_trials/lung_efficacy_study_of_avastin_with_pemetrexed_carboplatin_nct00976456::0",
+    "source_tier": "clinical_trials",
+    "title": "Efficacy Study of Avastin® With Pemetrexed +/- Carboplatin to Treat Elderly Patients With Non-small Cell Lung Cancer (NCT00976456)",
+    "section": "Introduction",
+    "method": "hybrid+rerank",
+    "score": 0.7887225151062012,
+    "rerank_score": 0.7887225151062012
+   },
+   {
+    "rank": 4,
+    "chunk_id": "patient_facing/pdq_lung_small_cell_lung_treatment::17",
+    "source_tier": "patient_facing",
+    "title": "Small Cell Lung Cancer Treatment (PDQ®) - Patient Version",
+    "section": "Treatment Option Overview > The following types of treatment are used:",
+    "method": "hybrid+rerank",
+    "score": 0.26921653747558594,
+    "rerank_score": 0.26921653747558594
+   },
+   {
+    "rank": 5,
+    "chunk_id": "patient_facing/pdq_lung_small_cell_lung_treatment::11",
+    "source_tier": "patient_facing",
+    "title": "Small Cell Lung Cancer Treatment (PDQ®) - Patient Version",
+    "section": "Stages of Small Cell Lung Cancer > The following stages are used for small cell lung cancer:",
+    "method": "hybrid+rerank",
+    "score": -0.0787254124879837,
+    "rerank_score": -0.0787254124879837
+   },
+   {
+    "rank": 6,
+    "chunk_id": "patient_facing/non_small_cell_lung_cancer::8",
+    "source_tier": "patient_facing",
+    "title": "Non-Small Cell Lung Cancer Treatment (PDQ®) - Patient Version",
+    "section": "Stages of Non-Small Cell Lung Cancer",
+    "method": "hybrid+rerank",
+    "score": -0.6024243831634521,
+    "rerank_score": -0.6024243831634521
+   },
+   {
+    "rank": 7,
+    "chunk_id": "clinical_reference/label_avatrombopag_doptelet_avatrombopag_maleate_tablet_e2d5960d::25",
+    "source_tier": "clinical_reference",
+    "title": "Doptelet (Avatrombopag Maleate) Tablet, Film Coated Doptelet Sprinkle (Avatrombopag) Granule",
+    "section": "Clinical Pharmacology > Mechanism of Action",
+    "method": "hybrid+rerank",
+    "score": -1.2211153507232666,
+    "rerank_score": -1.2211153507232666
+   },
+   {
+    "rank": 8,
+    "chunk_id": "research_literature/lung_dysphagia_revealing_mediastinal_small_cell_lung_carc_pmc13440930::1",
+    "source_tier": "research_literature",
+    "title": "Dysphagia Revealing Mediastinal Small Cell Lung Carcinoma: A Case Report",
+    "section": "Abstract",
+    "method": "hybrid+rerank",
+    "score": -1.2645299434661865,
+    "rerank_score": -1.2645299434661865
+   }
+  ],
+  "sections_included": [
+   "patient_facing",
+   "clinical_reference",
+   "research_literature",
+   "clinical_trials"
+  ],
+  "tier_scores": {
+   "clinical_trials": 1.3043947219848633,
+   "patient_facing": 0.26921653747558594,
+   "clinical_reference": -1.2211153507232666,
+   "research_literature": -1.2645299434661865
+  },
+  "rejected_tiers": {},
+  "gate_score": null
+ },
+ "latency": {
+  "total_s": 5.45,
+  "stages_ms": {
+   "decomposition_ms": 0.3,
+   "retrieval_ms": 770.1,
+   "generation_ms": 4674.9,
+   "verification_ms": 4.6
+  }
+ },
+ "provider": "gemini",
+ "model": "gemini-flash-lite-latest",
+ "index_version": null,
+ "run_at": "2026-11-15T23:21:58",
+ "set": "absent",
+ "kind": "near_miss",
+ "quota_failure": null
+}

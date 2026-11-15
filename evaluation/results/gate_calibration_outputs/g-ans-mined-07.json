@@ -1,0 +1,242 @@
+{
+ "id": "g-ans-mined-07",
+ "group": "mined",
+ "question": "What percentage does this document state for Late Effects of Treatment for Childhood Cancer (PDQ®) - Health Professional Version?",
+ "expected_behaviour": "",
+ "ground_truth": {
+  "expected_value": "80%",
+  "document": "clinical_reference/pdq_childhood_cancers_late_effects.md"
+ },
+ "answer": "## Patient Information (NCI Patient Version)\n- The documentation states that new treatments have decreased deaths from primary childhood cancer, leading to survivors living longer and experiencing more late effects over time [4].\n- Survivors may experience physical, mental, and social problems as well as second cancers due to treatments harming organs, tissues, or bones [5].\n- Treatments that may cause late effects include surgery [5].\n- Survivors may not live as long as people who did not have cancer [4].\n\n## Clinical Reference (PDQ Health Professional Version)\n- More than 80% of children with cancer who have access to contemporary therapies are expected to survive into adulthood [6].\n- Therapies responsible for survival can produce adverse, long-term, health-related outcomes known as late effects, which appear months to years after treatment completion [6].\n- Regarding access to risk-based survivor care, the Childhood Cancer Survivor Study (CCSS) observed that 92.8% of survivors reported receiving some form of medical care in the previous year, and nearly 40% reported receiving care focused on their previous cancer [1].\n- To study very long-term morbidity and early mortality contributions, initiatives have utilized population-based registries, self-reported outcomes from large-scale cohort studies, and medical assessments [6].\n- Little information is available on late mortality among adolescent and young adult (AYA) cancer survivors, though a cohort study (N = 205,954) used SEER data to study conditional relative survival up to 25 years after diagnosis [2].\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n\n## Practical Example\nThe documentation indicates that more than 80% of children with cancer with access to contemporary therapies are expected to survive into adulthood [6]. However, these curative therapies can produce adverse, long-term outcomes known as late effects, which may include physical, mental, social problems, and second cancers resulting from treatments such as surgery [5, 6]. Regarding follow-up care, the CCSS observed that 92.8% of survivors reported receiving some form of medical care in the previous year, with nearly 40% reporting survivor-focused care [1].\n\n## Sources\n\n**NCI patient summary (PDQ, or NCI cancer.gov pages where PDQ has none)**\n- [4] Late Effects of Treatment for Childhood Cancer (PDQ®) - Patient Version - General Information About Late Effects > The chance of having late effects increases over time.\n- [5] Late Effects of Treatment for Childhood Cancer (PDQ®) - Patient Version - General Information About Late Effects\n\n**NCI PDQ health professional summary**\n- [1] Late Effects of Treatment for Childhood Cancer (PDQ®) - Health Professional Version - General Information About Late Effects of Treatment for Childhood Cancer > Resources to Support Survivor Care\n- [2] Late Effects of Treatment for Childhood Cancer (PDQ®) - Health Professional Version - General Information About Late Effects of Treatment for Childhood Cancer > Mortality\n- [6] Late Effects of Treatment for Childhood Cancer (PDQ®) - Health Professional Version - General Information About Late Effects of Treatment for Childhood Cancer",
+ "generated": true,
+ "error": null,
+ "refusal_path": "none",
+ "refused_by": "none",
+ "gate_score": null,
+ "verification_outcome": "passed",
+ "verification": {
+  "sentences": 19,
+  "cited_sentences": 17,
+  "findings": 0,
+  "blocking": 0,
+  "unsupported_sentences": 0,
+  "by_check": {},
+  "example_sentences": 3,
+  "example_findings": 0,
+  "off_topic_sources": 0,
+  "support_min": 0.6666666666666666,
+  "support_mean": 0.8766015190719054
+ },
+ "withheld_draft": "",
+ "factor_coverage": {
+  "named": [],
+  "covered": [],
+  "missing": [],
+  "recovered": [],
+  "still_missing": [],
+  "retrievals": 0,
+  "fired": false,
+  "note": ""
+ },
+ "disclaimers": {
+  "required_for_context_tiers": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to."
+  ],
+  "added_by_code": [],
+  "occurrences": {
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1
+  }
+ },
+ "citations": {
+  "cited_block_numbers": [
+   1,
+   2,
+   4,
+   5,
+   6
+  ],
+  "is_clean": true
+ },
+ "cited_chunks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_reference/pdq_childhood_cancers_late_effects::5",
+   "title": "Late Effects of Treatment for Childhood Cancer (PDQ®) - Health Professional Version",
+   "section": "General Information About Late Effects of Treatment for Childhood Cancer > Resources to Support Survivor Care",
+   "source_tier": "clinical_reference",
+   "text": "**Access to risk-based survivor care.**\n\nMost childhood cancer survivors do not receive recommended risk-based care. The CCSS observed the following:\n\n- 92.8% of survivors reported receiving some form of medical care in the previous year.\n- Nearly 40% reported receiving care that focused on their previous cancer (survivor-focused care).\n- ..."
+  },
+  {
+   "number": 2,
+   "chunk_id": "clinical_reference/pdq_childhood_cancers_late_effects::3",
+   "title": "Late Effects of Treatment for Childhood Cancer (PDQ®) - Health Professional Version",
+   "section": "General Information About Late Effects of Treatment for Childhood Cancer > Mortality",
+   "source_tier": "clinical_reference",
+   "text": "**Survivors of adolescent and young adult (AYA) cancers.**\n\nLittle information is available on late mortality among survivors of AYA cancer.\n\n- Using SEER data, conditional relative survival up to 25 years after diagnosis was studied in a cohort of AYA patients (N = 205,954) diagnosed with a first malignant cancer (thyroid, melanoma, testicular, breast, lymphoma, leukemia, and CNS tumors).\n- ..."
+  },
+  {
+   "number": 4,
+   "chunk_id": "patient_facing/pdq_childhood_cancers_late_effects::4",
+   "title": "Late Effects of Treatment for Childhood Cancer (PDQ®) - Patient Version",
+   "section": "General Information About Late Effects > The chance of having late effects increases over time.",
+   "source_tier": "patient_facing",
+   "text": "New treatments for childhood cancer have decreased the number of deaths from the primary cancer. Because childhood cancer survivors are living longer, they are having more late effects after cancer treatment. Survivors may not live as long as people who did not have cancer."
+  },
+  {
+   "number": 5,
+   "chunk_id": "patient_facing/pdq_childhood_cancers_late_effects::1",
+   "title": "Late Effects of Treatment for Childhood Cancer (PDQ®) - Patient Version",
+   "section": "General Information About Late Effects",
+   "source_tier": "patient_facing",
+   "text": "Go to Health Professional Version\n\nCancer treatments may harm the body's organs, tissues, or bones and cause health problems later in life. They may include physical, mental, and social problems and second cancers. These health problems are called late effects.\n\nTreatments that may cause late effects include:\n\n- surgery\n- ..."
+  },
+  {
+   "number": 6,
+   "chunk_id": "clinical_reference/pdq_childhood_cancers_late_effects::1",
+   "title": "Late Effects of Treatment for Childhood Cancer (PDQ®) - Health Professional Version",
+   "section": "General Information About Late Effects of Treatment for Childhood Cancer",
+   "source_tier": "clinical_reference",
+   "text": "Go to Patient Version\n\nDuring the past five decades, dramatic progress has been made in the development of curative therapies for pediatric malignancies. More than 80% of children with cancer who have access to contemporary therapies are expected to survive into adulthood. The therapies responsible for this survival can also produce adverse, long-term, health-related outcomes, referred to as late effects, which appear months to years after completion of cancer treatment.\n\nMany approaches have been used to study the very long-term morbidity associated with childhood cancer and its contribution to early mortality. These initiatives have used a spectrum of resources, including data from the following:\n\n- Population-based registries.\n- Self-reported outcomes (provided through large-scale cohort studies).\n- Medical assessments."
+  }
+ ],
+ "context_blocks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_reference/pdq_childhood_cancers_late_effects::5",
+   "title": "Late Effects of Treatment for Childhood Cancer (PDQ®) - Health Professional Version",
+   "section": "General Information About Late Effects of Treatment for Childhood Cancer > Resources to Support Survivor Care",
+   "source_tier": "clinical_reference",
+   "text": "**Access to risk-based survivor care.**\n\nMost childhood cancer survivors do not receive recommended risk-based care. The CCSS observed the following:\n\n- 92.8% of survivors reported receiving some form of medical care in the previous year.\n- Nearly 40% reported receiving care that focused on their previous cancer (survivor-focused care).\n- ..."
+  },
+  {
+   "number": 2,
+   "chunk_id": "clinical_reference/pdq_childhood_cancers_late_effects::3",
+   "title": "Late Effects of Treatment for Childhood Cancer (PDQ®) - Health Professional Version",
+   "section": "General Information About Late Effects of Treatment for Childhood Cancer > Mortality",
+   "source_tier": "clinical_reference",
+   "text": "**Survivors of adolescent and young adult (AYA) cancers.**\n\nLittle information is available on late mortality among survivors of AYA cancer.\n\n- Using SEER data, conditional relative survival up to 25 years after diagnosis was studied in a cohort of AYA patients (N = 205,954) diagnosed with a first malignant cancer (thyroid, melanoma, testicular, breast, lymphoma, leukemia, and CNS tumors).\n- ..."
+  },
+  {
+   "number": 3,
+   "chunk_id": "patient_facing/pdq_childhood_cancers_late_effects::0",
+   "title": "Late Effects of Treatment for Childhood Cancer (PDQ®) - Patient Version",
+   "section": "Introduction",
+   "source_tier": "patient_facing",
+   "text": "> Source: https://www.cancer.gov/types/childhood-cancers/late-effects-pdq\n> NCI PDQ(R) cancer information summary, health professional version. Public domain (U.S. Government work); PDQ is a registered trademark of NCI.\n> PDQ last updated: February 12, 2025.\n> Curated excerpt: water-filled to ~2500 words across 12 sections. Citations, reference lists, figures and trial listings removed. Not medical advice."
+  },
+  {
+   "number": 4,
+   "chunk_id": "patient_facing/pdq_childhood_cancers_late_effects::4",
+   "title": "Late Effects of Treatment for Childhood Cancer (PDQ®) - Patient Version",
+   "section": "General Information About Late Effects > The chance of having late effects increases over time.",
+   "source_tier": "patient_facing",
+   "text": "New treatments for childhood cancer have decreased the number of deaths from the primary cancer. Because childhood cancer survivors are living longer, they are having more late effects after cancer treatment. Survivors may not live as long as people who did not have cancer."
+  },
+  {
+   "number": 5,
+   "chunk_id": "patient_facing/pdq_childhood_cancers_late_effects::1",
+   "title": "Late Effects of Treatment for Childhood Cancer (PDQ®) - Patient Version",
+   "section": "General Information About Late Effects",
+   "source_tier": "patient_facing",
+   "text": "Go to Health Professional Version\n\nCancer treatments may harm the body's organs, tissues, or bones and cause health problems later in life. They may include physical, mental, and social problems and second cancers. These health problems are called late effects.\n\nTreatments that may cause late effects include:\n\n- surgery\n- ..."
+  },
+  {
+   "number": 6,
+   "chunk_id": "clinical_reference/pdq_childhood_cancers_late_effects::1",
+   "title": "Late Effects of Treatment for Childhood Cancer (PDQ®) - Health Professional Version",
+   "section": "General Information About Late Effects of Treatment for Childhood Cancer",
+   "source_tier": "clinical_reference",
+   "text": "Go to Patient Version\n\nDuring the past five decades, dramatic progress has been made in the development of curative therapies for pediatric malignancies. More than 80% of children with cancer who have access to contemporary therapies are expected to survive into adulthood. The therapies responsible for this survival can also produce adverse, long-term, health-related outcomes, referred to as late effects, which appear months to years after completion of cancer treatment.\n\nMany approaches have been used to study the very long-term morbidity associated with childhood cancer and its contribution to early mortality. These initiatives have used a spectrum of resources, including data from the following:\n\n- Population-based registries.\n- Self-reported outcomes (provided through large-scale cohort studies).\n- Medical assessments."
+  }
+ ],
+ "retrieval_trace": {
+  "retrieved": [
+   {
+    "rank": 1,
+    "chunk_id": "clinical_reference/pdq_childhood_cancers_late_effects::5",
+    "source_tier": "clinical_reference",
+    "title": "Late Effects of Treatment for Childhood Cancer (PDQ®) - Health Professional Version",
+    "section": "General Information About Late Effects of Treatment for Childhood Cancer > Resources to Support Survivor Care",
+    "method": "hybrid+rerank",
+    "score": 6.918540954589844,
+    "rerank_score": 6.918540954589844
+   },
+   {
+    "rank": 2,
+    "chunk_id": "clinical_reference/pdq_childhood_cancers_late_effects::1",
+    "source_tier": "clinical_reference",
+    "title": "Late Effects of Treatment for Childhood Cancer (PDQ®) - Health Professional Version",
+    "section": "General Information About Late Effects of Treatment for Childhood Cancer",
+    "method": "hybrid+rerank",
+    "score": 6.837808132171631,
+    "rerank_score": 6.837808132171631
+   },
+   {
+    "rank": 3,
+    "chunk_id": "clinical_reference/pdq_childhood_cancers_late_effects::3",
+    "source_tier": "clinical_reference",
+    "title": "Late Effects of Treatment for Childhood Cancer (PDQ®) - Health Professional Version",
+    "section": "General Information About Late Effects of Treatment for Childhood Cancer > Mortality",
+    "method": "hybrid+rerank",
+    "score": 5.619780540466309,
+    "rerank_score": 5.619780540466309
+   },
+   {
+    "rank": 4,
+    "chunk_id": "patient_facing/pdq_childhood_cancers_late_effects::1",
+    "source_tier": "patient_facing",
+    "title": "Late Effects of Treatment for Childhood Cancer (PDQ®) - Patient Version",
+    "section": "General Information About Late Effects",
+    "method": "hybrid+rerank",
+    "score": 4.767425537109375,
+    "rerank_score": 4.767425537109375
+   },
+   {
+    "rank": 5,
+    "chunk_id": "patient_facing/pdq_childhood_cancers_late_effects::0",
+    "source_tier": "patient_facing",
+    "title": "Late Effects of Treatment for Childhood Cancer (PDQ®) - Patient Version",
+    "section": "Introduction",
+    "method": "hybrid+rerank",
+    "score": 4.434893608093262,
+    "rerank_score": 4.434893608093262
+   },
+   {
+    "rank": 6,
+    "chunk_id": "patient_facing/pdq_childhood_cancers_late_effects::4",
+    "source_tier": "patient_facing",
+    "title": "Late Effects of Treatment for Childhood Cancer (PDQ®) - Patient Version",
+    "section": "General Information About Late Effects > The chance of having late effects increases over time.",
+    "method": "hybrid+rerank",
+    "score": 4.21000862121582,
+    "rerank_score": 4.21000862121582
+   }
+  ],
+  "sections_included": [
+   "patient_facing",
+   "clinical_reference"
+  ],
+  "tier_scores": {
+   "clinical_reference": 6.918540954589844,
+   "patient_facing": 4.767425537109375
+  },
+  "rejected_tiers": {},
+  "gate_score": null
+ },
+ "latency": {
+  "total_s": 3.32,
+  "stages_ms": {
+   "decomposition_ms": 0.3,
+   "retrieval_ms": 613.5,
+   "generation_ms": 2693.9,
+   "verification_ms": 14.7
+  }
+ },
+ "provider": "gemini",
+ "model": "gemini-flash-lite-latest",
+ "index_version": null,
+ "run_at": "2026-11-15T23:24:59",
+ "set": "answerable",
+ "kind": "mined",
+ "quota_failure": null
+}

@@ -1,0 +1,235 @@
+{
+ "id": "g-abs-nm-02",
+ "group": "near_miss",
+ "question": "The documents describe clofarabine. Is it used for small cell lung cancer?",
+ "expected_behaviour": "",
+ "ground_truth": {},
+ "answer": "The available documentation does not contain enough information to answer this question.\nThe retrieved sources cover small cell and non-small cell lung cancer staging [1][2], a case report of small cell lung carcinoma [3], and clofarabine injection [4].\n\n## Sources\n\n**NCI patient summary (PDQ, or NCI cancer.gov pages where PDQ has none)**\n- [1] Small Cell Lung Cancer Treatment (PDQ®) - Patient Version - Stages of Small Cell Lung Cancer > The following stages are used for small cell lung cancer:\n- [2] Non-Small Cell Lung Cancer Treatment (PDQ®) - Patient Version - Stages of Non-Small Cell Lung Cancer\n\n**NCI PDQ health professional summary**\n- [4] Clofarabine Injection - Indications and Usage\n\n**Open-access research article (Europe PMC / PMC OA)**\n- [3] Dysphagia Revealing Mediastinal Small Cell Lung Carcinoma: A Case Report - Abstract\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\nThese are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.\n",
+ "generated": true,
+ "error": null,
+ "refusal_path": "model",
+ "refused_by": "llm",
+ "gate_score": null,
+ "verification_outcome": "passed",
+ "verification": {
+  "sentences": 10,
+  "cited_sentences": 5,
+  "findings": 0,
+  "blocking": 0,
+  "unsupported_sentences": 0,
+  "by_check": {},
+  "example_sentences": 0,
+  "example_findings": 0,
+  "off_topic_sources": 2,
+  "support_min": 0.7857142857142857,
+  "support_mean": 0.7857142857142857
+ },
+ "withheld_draft": "",
+ "factor_coverage": {
+  "named": [
+   "Small Cell Lung Cancer"
+  ],
+  "covered": [
+   "Small Cell Lung Cancer"
+  ],
+  "missing": [],
+  "recovered": [],
+  "still_missing": [],
+  "retrievals": 0,
+  "fired": false,
+  "note": ""
+ },
+ "disclaimers": {
+  "required_for_context_tiers": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+   "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence."
+  ],
+  "added_by_code": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+   "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence."
+  ],
+  "occurrences": {
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1,
+   "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.": 1
+  }
+ },
+ "citations": {
+  "cited_block_numbers": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "is_clean": true
+ },
+ "cited_chunks": [
+  {
+   "number": 1,
+   "chunk_id": "patient_facing/pdq_lung_small_cell_lung_treatment::11",
+   "title": "Small Cell Lung Cancer Treatment (PDQ®) - Patient Version",
+   "section": "Stages of Small Cell Lung Cancer > The following stages are used for small cell lung cancer:",
+   "source_tier": "patient_facing",
+   "text": "**Limited-stage small cell lung cancer.**\n\nIn limited-stage, cancer is in the lung where it started and may have spread to the area between the lungs or to the lymph nodes above the collarbone.\n\n**Extensive-stage small cell lung cancer.**\n\nIn extensive-stage, cancer has spread beyond the lung or the area between the lungs or the lymph nodes above the collarbone to other places in the body."
+  },
+  {
+   "number": 2,
+   "chunk_id": "patient_facing/non_small_cell_lung_cancer::8",
+   "title": "Non-Small Cell Lung Cancer Treatment (PDQ®) - Patient Version",
+   "section": "Stages of Non-Small Cell Lung Cancer",
+   "source_tier": "patient_facing",
+   "text": "Cancer stage describes the extent of cancer in the body, such as the size of the tumor, whether it has spread, and how far it has spread from where it first formed. It is important to know the stage of non-small cell lung cancer to plan the best treatment.\n\nThere are several staging systems for cancer that describe the extent of the cancer. Non-small cell lung cancer staging usually uses the TNM staging system. The cancer may be described by this staging system in your pathology report. Based on the TNM results, a stage (I, II, III, or IV, also written as 1, 2, 3, or 4) is assigned to your cancer. When talking to you about your diagnosis, your doctor may describe the cancer as one of these stages.\n\nLearn about tests to stage non-small lung cell cancer. Learn more about Cancer Staging."
+  },
+  {
+   "number": 3,
+   "chunk_id": "research_literature/lung_dysphagia_revealing_mediastinal_small_cell_lung_carc_pmc13440930::1",
+   "title": "Dysphagia Revealing Mediastinal Small Cell Lung Carcinoma: A Case Report",
+   "section": "Abstract",
+   "source_tier": "research_literature",
+   "text": "Dysphagia is an uncommon presenting symptom of lung cancer, occurring in a minority of patients and often leading clinicians to pursue gastrointestinal etiologies first. However, thoracic malignancies, particularly small cell lung carcinoma (SCLC), may occasionally present with esophageal symptoms due to mediastinal involvement. Upper endoscopy and upper endoscopic ultrasound play a role in patients with esophageal extrinsic compression and/or local invasion. Herein, we describe a case of a 29-year-old man with no history of tobacco use who presented with progressive dysphagia and significant weight loss and was diagnosed with small-cell lung cancer."
+  },
+  {
+   "number": 4,
+   "chunk_id": "clinical_reference/label_clofarabine_clofarabine_injection_e956b1e0::1",
+   "title": "Clofarabine Injection",
+   "section": "Indications and Usage",
+   "source_tier": "clinical_reference",
+   "text": "Clofarabine Injection is indicated for the treatment of pediatric patients 1 to 21 years old with relapsed or refractory acute lymphoblastic leukemia after at least two prior regimens."
+  }
+ ],
+ "context_blocks": [
+  {
+   "number": 1,
+   "chunk_id": "patient_facing/pdq_lung_small_cell_lung_treatment::11",
+   "title": "Small Cell Lung Cancer Treatment (PDQ®) - Patient Version",
+   "section": "Stages of Small Cell Lung Cancer > The following stages are used for small cell lung cancer:",
+   "source_tier": "patient_facing",
+   "text": "**Limited-stage small cell lung cancer.**\n\nIn limited-stage, cancer is in the lung where it started and may have spread to the area between the lungs or to the lymph nodes above the collarbone.\n\n**Extensive-stage small cell lung cancer.**\n\nIn extensive-stage, cancer has spread beyond the lung or the area between the lungs or the lymph nodes above the collarbone to other places in the body."
+  },
+  {
+   "number": 2,
+   "chunk_id": "patient_facing/non_small_cell_lung_cancer::8",
+   "title": "Non-Small Cell Lung Cancer Treatment (PDQ®) - Patient Version",
+   "section": "Stages of Non-Small Cell Lung Cancer",
+   "source_tier": "patient_facing",
+   "text": "Cancer stage describes the extent of cancer in the body, such as the size of the tumor, whether it has spread, and how far it has spread from where it first formed. It is important to know the stage of non-small cell lung cancer to plan the best treatment.\n\nThere are several staging systems for cancer that describe the extent of the cancer. Non-small cell lung cancer staging usually uses the TNM staging system. The cancer may be described by this staging system in your pathology report. Based on the TNM results, a stage (I, II, III, or IV, also written as 1, 2, 3, or 4) is assigned to your cancer. When talking to you about your diagnosis, your doctor may describe the cancer as one of these stages.\n\nLearn about tests to stage non-small lung cell cancer. Learn more about Cancer Staging."
+  },
+  {
+   "number": 3,
+   "chunk_id": "research_literature/lung_dysphagia_revealing_mediastinal_small_cell_lung_carc_pmc13440930::1",
+   "title": "Dysphagia Revealing Mediastinal Small Cell Lung Carcinoma: A Case Report",
+   "section": "Abstract",
+   "source_tier": "research_literature",
+   "text": "Dysphagia is an uncommon presenting symptom of lung cancer, occurring in a minority of patients and often leading clinicians to pursue gastrointestinal etiologies first. However, thoracic malignancies, particularly small cell lung carcinoma (SCLC), may occasionally present with esophageal symptoms due to mediastinal involvement. Upper endoscopy and upper endoscopic ultrasound play a role in patients with esophageal extrinsic compression and/or local invasion. Herein, we describe a case of a 29-year-old man with no history of tobacco use who presented with progressive dysphagia and significant weight loss and was diagnosed with small-cell lung cancer."
+  },
+  {
+   "number": 4,
+   "chunk_id": "clinical_reference/label_clofarabine_clofarabine_injection_e956b1e0::1",
+   "title": "Clofarabine Injection",
+   "section": "Indications and Usage",
+   "source_tier": "clinical_reference",
+   "text": "Clofarabine Injection is indicated for the treatment of pediatric patients 1 to 21 years old with relapsed or refractory acute lymphoblastic leukemia after at least two prior regimens."
+  }
+ ],
+ "retrieval_trace": {
+  "retrieved": [
+   {
+    "rank": 1,
+    "chunk_id": "patient_facing/pdq_lung_small_cell_lung_treatment::11",
+    "source_tier": "patient_facing",
+    "title": "Small Cell Lung Cancer Treatment (PDQ®) - Patient Version",
+    "section": "Stages of Small Cell Lung Cancer > The following stages are used for small cell lung cancer:",
+    "method": "hybrid+rerank",
+    "score": -1.0417009592056274,
+    "rerank_score": -1.0417009592056274
+   },
+   {
+    "rank": 2,
+    "chunk_id": "clinical_reference/label_clofarabine_clofarabine_injection_e956b1e0::1",
+    "source_tier": "clinical_reference",
+    "title": "Clofarabine Injection",
+    "section": "Indications and Usage",
+    "method": "hybrid+rerank",
+    "score": -1.2237718105316162,
+    "rerank_score": -1.2237718105316162
+   },
+   {
+    "rank": 3,
+    "chunk_id": "clinical_reference/label_clofarabine_clofarabine_injection_54436453::1",
+    "source_tier": "clinical_reference",
+    "title": "Clofarabine Injection",
+    "section": "Indications and Usage",
+    "method": "hybrid+rerank",
+    "score": -1.2237718105316162,
+    "rerank_score": -1.2237718105316162
+   },
+   {
+    "rank": 4,
+    "chunk_id": "clinical_reference/label_clofarabine_clofarabine_injection_26b2de66::1",
+    "source_tier": "clinical_reference",
+    "title": "Clofarabine Injection",
+    "section": "Indications and Usage",
+    "method": "hybrid+rerank",
+    "score": -1.2237718105316162,
+    "rerank_score": -1.2237718105316162
+   },
+   {
+    "rank": 5,
+    "chunk_id": "patient_facing/non_small_cell_lung_cancer::8",
+    "source_tier": "patient_facing",
+    "title": "Non-Small Cell Lung Cancer Treatment (PDQ®) - Patient Version",
+    "section": "Stages of Non-Small Cell Lung Cancer",
+    "method": "hybrid+rerank",
+    "score": -1.590367317199707,
+    "rerank_score": -1.590367317199707
+   },
+   {
+    "rank": 6,
+    "chunk_id": "patient_facing/pdq_lung_non_small_cell_lung_treatment::8",
+    "source_tier": "patient_facing",
+    "title": "Non-Small Cell Lung Cancer Treatment (PDQ®) - Patient Version",
+    "section": "Stages of Non-Small Cell Lung Cancer",
+    "method": "hybrid+rerank",
+    "score": -1.590367317199707,
+    "rerank_score": -1.590367317199707
+   },
+   {
+    "rank": 7,
+    "chunk_id": "research_literature/lung_dysphagia_revealing_mediastinal_small_cell_lung_carc_pmc13440930::1",
+    "source_tier": "research_literature",
+    "title": "Dysphagia Revealing Mediastinal Small Cell Lung Carcinoma: A Case Report",
+    "section": "Abstract",
+    "method": "hybrid+rerank",
+    "score": -1.919060230255127,
+    "rerank_score": -1.919060230255127
+   }
+  ],
+  "sections_included": [
+   "patient_facing",
+   "clinical_reference",
+   "research_literature"
+  ],
+  "tier_scores": {
+   "patient_facing": -1.0417009592056274,
+   "clinical_reference": -1.2237718105316162,
+   "research_literature": -1.919060230255127
+  },
+  "rejected_tiers": {},
+  "gate_score": null
+ },
+ "latency": {
+  "total_s": 4.29,
+  "stages_ms": {
+   "decomposition_ms": 0.3,
+   "retrieval_ms": 484.7,
+   "generation_ms": 3803.4,
+   "verification_ms": 3.3
+  }
+ },
+ "provider": "gemini",
+ "model": "gemini-flash-lite-latest",
+ "index_version": null,
+ "run_at": "2026-11-15T23:21:19",
+ "set": "absent",
+ "kind": "near_miss",
+ "quota_failure": null
+}

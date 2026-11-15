@@ -1,0 +1,263 @@
+{
+ "id": "g-abs-spec-04",
+ "group": "other_specialty",
+ "question": "How is community-acquired pneumonia treated with antibiotics?",
+ "expected_behaviour": "",
+ "ground_truth": {},
+ "answer": "The available documentation does not contain enough information to answer this question.\nThe retrieved sources cover a clinical case of a hypopharyngeal mass [1], hospitalization and infection burden in multiple myeloma [2][5], warnings for infections associated with Zydelig [3], and multiple drug resistance and infection prevention [4].\n\n## Sources\n\n**Open-access research article (Europe PMC / PMC OA)**\n- [1] An Unusual Case of a Hypopharyngeal Mass in a Patient Presenting With Weakness - Clinical Presentation\n- [2] Changes in Hospitalization and Infection Burden in Patients with Multiple Myeloma Before and During the COVID-19 Pandemic - Discussion\n- [5] Changes in Hospitalization and Infection Burden in Patients with Multiple Myeloma Before and During the COVID-19 Pandemic - Discussion\n\n**NCI PDQ health professional summary**\n- [3] Zydelig (Idelalisib) Tablet, Film Coated - Warnings and Precautions\n\n**Oncology concept background (Wikipedia)**\n- [4] Multiple drug resistance - Preventing the emergence of antimicrobial resistance\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\nThese are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.\n",
+ "generated": true,
+ "error": null,
+ "refusal_path": "model",
+ "refused_by": "llm",
+ "gate_score": null,
+ "verification_outcome": "passed",
+ "verification": {
+  "sentences": 11,
+  "cited_sentences": 6,
+  "findings": 0,
+  "blocking": 0,
+  "unsupported_sentences": 0,
+  "by_check": {},
+  "example_sentences": 0,
+  "example_findings": 0,
+  "off_topic_sources": 0,
+  "support_min": 0.8421052631578947,
+  "support_mean": 0.8421052631578947
+ },
+ "withheld_draft": "",
+ "factor_coverage": {
+  "named": [],
+  "covered": [],
+  "missing": [],
+  "recovered": [],
+  "still_missing": [],
+  "retrievals": 0,
+  "fired": false,
+  "note": ""
+ },
+ "disclaimers": {
+  "required_for_context_tiers": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+   "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence."
+  ],
+  "added_by_code": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+   "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence."
+  ],
+  "occurrences": {
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1,
+   "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.": 1
+  }
+ },
+ "citations": {
+  "cited_block_numbers": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "is_clean": true
+ },
+ "cited_chunks": [
+  {
+   "number": 1,
+   "chunk_id": "research_literature/head_and_neck_an_unusual_case_of_a_hypopharyngeal_mass_in_a_patien_pmc13543298::5",
+   "title": "An Unusual Case of a Hypopharyngeal Mass in a Patient Presenting With Weakness",
+   "section": "Clinical Presentation",
+   "source_tier": "research_literature",
+   "text": "The patient was diagnosed with community-acquired pneumonia and was prescribed ceftriaxone and azithromycin. Given the presence of the hypopharyngeal mass, there was concern for aspiration, and the patient was instructed to avoid oral intake for safety. Goals-of-care discussions led by the clinicians and speech and language pathologists were conducted with the patient and her son regarding gastrostomy tube (G-tube) placement for nutritional support and further diagnostic evaluation of the mass versus initiation of hospice care. The patient and her son elected to undergo further workup of the hypopharyngeal mass, but they wanted more time to consider the placement of the G-tube. The patient underwent direct laryngoscopy with biopsy of the mass and was ultimately found to have metastatic papillary thyroid carcinoma, as seen in Figures and. Following this workup, the patient was ultimately lost to follow-up."
+  },
+  {
+   "number": 2,
+   "chunk_id": "research_literature/myeloma_changes_in_hospitalization_and_infection_burden_in_p_pmc13302087::19",
+   "title": "Changes in Hospitalization and Infection Burden in Patients with Multiple Myeloma Before and During the COVID-19 Pandemic",
+   "section": "Discussion",
+   "source_tier": "research_literature",
+   "text": "Infection-control measures implemented during the pandemic may have contributed to reducing droplet transmission, which could plausibly decrease the risk of respiratory infections, including nosocomial pneumonia. However, prospective studies are needed to determine which interventions provide the greatest benefit.\n\nRespiratory infections are among the most clinically relevant complications in MM, causing significant morbidity and mortality. Several studies have identified infections as a major contributor to mortality in MM, particularly during periods of active treatment. Therefore, even modest reductions in respiratory infectious complications may translate into meaningful clinical benefits. Although our study was not designed to evaluate patient survival or treatment outcomes, the observed reduction in nosocomial pneumonia suggests that preventive strategies targeting respiratory pathogen transmission deserve further investigation in this population.\n\nThe reduction in nosocomial pneumonia deserves particular attention, because hospital-acquired respiratory infections are associated with considerable morbidity in patients with MM. These infections frequently prolong hospital stay, increase the need for antimicrobial therapy, and may delay the administration of anti-myeloma treatment. Although causality cannot be established in the present study, the significant reduction observed during the COVID-19 period suggests that selected infection-control interventions may have a measurable impact on clinically relevant complications among hospitalized patients with MM."
+  },
+  {
+   "number": 3,
+   "chunk_id": "clinical_reference/label_idelalisib_zydelig_idelalisib_tablet_film_coate_efbdafa9::9",
+   "title": "Zydelig (Idelalisib) Tablet, Film Coated",
+   "section": "Warnings and Precautions",
+   "source_tier": "clinical_reference",
+   "text": "**5.4 Infections.** Fatal and/or serious infections occurred in 48% of patients treated with Zydelig in combination with rituximab or with unapproved combination therapies. The most common infections were pneumonia, sepsis, and febrile neutropenia. Treat infections prior to initiation of Zydelig therapy. Monitor patients on Zydelig for signs and symptoms of infection, and interrupt Zydelig for Grade 3 or higher infection.\nSerious or fatal Pneumocystis jirovecii pneumonia (PJP) or cytomegalovirus (CMV) occurred in <1% of patients treated with Zydelig. Provide PJP prophylaxis during treatment with Zydelig. Interrupt Zydelig in patients with suspected PJP infection of any grade, and permanently discontinue Zydelig if PJP infection of any grade is confirmed. Regular clinical and laboratory monitoring for CMV infection is recommended in patients with history of CMV infection or positive CMV serology at the start of treatment with Zydelig. Interrupt Zydelig in the setting of positive CMV PCR or antigen test until the viremia has resolved. If Zydelig is subsequently resumed, patients should be monitored by PCR or antigen test for CMV reactivation at least monthly."
+  },
+  {
+   "number": 4,
+   "chunk_id": "wikipedia_general/multiple_drug_resistance::9",
+   "title": "Multiple drug resistance",
+   "section": "Preventing the emergence of antimicrobial resistance",
+   "source_tier": "wikipedia_general",
+   "text": "The medical community relies on education of its prescribers, and self-regulation in the form of appeals to voluntary antimicrobial stewardship, which at hospitals may take the form of an antimicrobial stewardship program. It has been argued that depending on the cultural context government can aid in educating the public on the importance of restrictive use of antibiotics for human clinical use, but unlike narcotics, there is no regulation of its use anywhere in the world at this time. Antibiotic use has been restricted or regulated for treating animals raised for human consumption with success, in Denmark for example.\n\nInfection prevention is the most efficient strategy of prevention of an infection with a MDR organism within a hospital, because there are few alternatives to antibiotics in the case of an extensively resistant or panresistant infection; if an infection is localized, removal or excision can be attempted (with MDR-TB the lung for example), but in the case of a systemic infection only generic measures like boosting the immune system with immunoglobulins may be possible. The use of bacteriophages (viruses which kill bacteria) is a developing area of possible therapeutic treatments."
+  },
+  {
+   "number": 5,
+   "chunk_id": "research_literature/myeloma_changes_in_hospitalization_and_infection_burden_in_p_pmc13302087::20",
+   "title": "Changes in Hospitalization and Infection Burden in Patients with Multiple Myeloma Before and During the COVID-19 Pandemic",
+   "section": "Discussion",
+   "source_tier": "research_literature",
+   "text": "The reduction in nosocomial pneumonia deserves particular attention, because hospital-acquired respiratory infections are associated with considerable morbidity in patients with MM. These infections frequently prolong hospital stay, increase the need for antimicrobial therapy, and may delay the administration of anti-myeloma treatment. Although causality cannot be established in the present study, the significant reduction observed during the COVID-19 period suggests that selected infection-control interventions may have a measurable impact on clinically relevant complications among hospitalized patients with MM.\n\nInterestingly, hospitalization patterns were not uniform across hematologic diseases. For example, admissions for acute leukemia increased substantially during the pandemic period, suggesting that disease-specific factors and organizational priorities may have influenced hospitalization patterns differently across diagnostic groups. Therefore, the findings observed in MM should not be extrapolated to other hematologic diseases."
+  }
+ ],
+ "context_blocks": [
+  {
+   "number": 1,
+   "chunk_id": "research_literature/head_and_neck_an_unusual_case_of_a_hypopharyngeal_mass_in_a_patien_pmc13543298::5",
+   "title": "An Unusual Case of a Hypopharyngeal Mass in a Patient Presenting With Weakness",
+   "section": "Clinical Presentation",
+   "source_tier": "research_literature",
+   "text": "The patient was diagnosed with community-acquired pneumonia and was prescribed ceftriaxone and azithromycin. Given the presence of the hypopharyngeal mass, there was concern for aspiration, and the patient was instructed to avoid oral intake for safety. Goals-of-care discussions led by the clinicians and speech and language pathologists were conducted with the patient and her son regarding gastrostomy tube (G-tube) placement for nutritional support and further diagnostic evaluation of the mass versus initiation of hospice care. The patient and her son elected to undergo further workup of the hypopharyngeal mass, but they wanted more time to consider the placement of the G-tube. The patient underwent direct laryngoscopy with biopsy of the mass and was ultimately found to have metastatic papillary thyroid carcinoma, as seen in Figures and. Following this workup, the patient was ultimately lost to follow-up."
+  },
+  {
+   "number": 2,
+   "chunk_id": "research_literature/myeloma_changes_in_hospitalization_and_infection_burden_in_p_pmc13302087::19",
+   "title": "Changes in Hospitalization and Infection Burden in Patients with Multiple Myeloma Before and During the COVID-19 Pandemic",
+   "section": "Discussion",
+   "source_tier": "research_literature",
+   "text": "Infection-control measures implemented during the pandemic may have contributed to reducing droplet transmission, which could plausibly decrease the risk of respiratory infections, including nosocomial pneumonia. However, prospective studies are needed to determine which interventions provide the greatest benefit.\n\nRespiratory infections are among the most clinically relevant complications in MM, causing significant morbidity and mortality. Several studies have identified infections as a major contributor to mortality in MM, particularly during periods of active treatment. Therefore, even modest reductions in respiratory infectious complications may translate into meaningful clinical benefits. Although our study was not designed to evaluate patient survival or treatment outcomes, the observed reduction in nosocomial pneumonia suggests that preventive strategies targeting respiratory pathogen transmission deserve further investigation in this population.\n\nThe reduction in nosocomial pneumonia deserves particular attention, because hospital-acquired respiratory infections are associated with considerable morbidity in patients with MM. These infections frequently prolong hospital stay, increase the need for antimicrobial therapy, and may delay the administration of anti-myeloma treatment. Although causality cannot be established in the present study, the significant reduction observed during the COVID-19 period suggests that selected infection-control interventions may have a measurable impact on clinically relevant complications among hospitalized patients with MM."
+  },
+  {
+   "number": 3,
+   "chunk_id": "clinical_reference/label_idelalisib_zydelig_idelalisib_tablet_film_coate_efbdafa9::9",
+   "title": "Zydelig (Idelalisib) Tablet, Film Coated",
+   "section": "Warnings and Precautions",
+   "source_tier": "clinical_reference",
+   "text": "**5.4 Infections.** Fatal and/or serious infections occurred in 48% of patients treated with Zydelig in combination with rituximab or with unapproved combination therapies. The most common infections were pneumonia, sepsis, and febrile neutropenia. Treat infections prior to initiation of Zydelig therapy. Monitor patients on Zydelig for signs and symptoms of infection, and interrupt Zydelig for Grade 3 or higher infection.\nSerious or fatal Pneumocystis jirovecii pneumonia (PJP) or cytomegalovirus (CMV) occurred in <1% of patients treated with Zydelig. Provide PJP prophylaxis during treatment with Zydelig. Interrupt Zydelig in patients with suspected PJP infection of any grade, and permanently discontinue Zydelig if PJP infection of any grade is confirmed. Regular clinical and laboratory monitoring for CMV infection is recommended in patients with history of CMV infection or positive CMV serology at the start of treatment with Zydelig. Interrupt Zydelig in the setting of positive CMV PCR or antigen test until the viremia has resolved. If Zydelig is subsequently resumed, patients should be monitored by PCR or antigen test for CMV reactivation at least monthly."
+  },
+  {
+   "number": 4,
+   "chunk_id": "wikipedia_general/multiple_drug_resistance::9",
+   "title": "Multiple drug resistance",
+   "section": "Preventing the emergence of antimicrobial resistance",
+   "source_tier": "wikipedia_general",
+   "text": "The medical community relies on education of its prescribers, and self-regulation in the form of appeals to voluntary antimicrobial stewardship, which at hospitals may take the form of an antimicrobial stewardship program. It has been argued that depending on the cultural context government can aid in educating the public on the importance of restrictive use of antibiotics for human clinical use, but unlike narcotics, there is no regulation of its use anywhere in the world at this time. Antibiotic use has been restricted or regulated for treating animals raised for human consumption with success, in Denmark for example.\n\nInfection prevention is the most efficient strategy of prevention of an infection with a MDR organism within a hospital, because there are few alternatives to antibiotics in the case of an extensively resistant or panresistant infection; if an infection is localized, removal or excision can be attempted (with MDR-TB the lung for example), but in the case of a systemic infection only generic measures like boosting the immune system with immunoglobulins may be possible. The use of bacteriophages (viruses which kill bacteria) is a developing area of possible therapeutic treatments."
+  },
+  {
+   "number": 5,
+   "chunk_id": "research_literature/myeloma_changes_in_hospitalization_and_infection_burden_in_p_pmc13302087::20",
+   "title": "Changes in Hospitalization and Infection Burden in Patients with Multiple Myeloma Before and During the COVID-19 Pandemic",
+   "section": "Discussion",
+   "source_tier": "research_literature",
+   "text": "The reduction in nosocomial pneumonia deserves particular attention, because hospital-acquired respiratory infections are associated with considerable morbidity in patients with MM. These infections frequently prolong hospital stay, increase the need for antimicrobial therapy, and may delay the administration of anti-myeloma treatment. Although causality cannot be established in the present study, the significant reduction observed during the COVID-19 period suggests that selected infection-control interventions may have a measurable impact on clinically relevant complications among hospitalized patients with MM.\n\nInterestingly, hospitalization patterns were not uniform across hematologic diseases. For example, admissions for acute leukemia increased substantially during the pandemic period, suggesting that disease-specific factors and organizational priorities may have influenced hospitalization patterns differently across diagnostic groups. Therefore, the findings observed in MM should not be extrapolated to other hematologic diseases."
+  }
+ ],
+ "retrieval_trace": {
+  "retrieved": [
+   {
+    "rank": 1,
+    "chunk_id": "research_literature/head_and_neck_an_unusual_case_of_a_hypopharyngeal_mass_in_a_patien_pmc13543298::5",
+    "source_tier": "research_literature",
+    "title": "An Unusual Case of a Hypopharyngeal Mass in a Patient Presenting With Weakness",
+    "section": "Clinical Presentation",
+    "method": "hybrid+rerank",
+    "score": 0.41723406314849854,
+    "rerank_score": 0.41723406314849854
+   },
+   {
+    "rank": 2,
+    "chunk_id": "research_literature/myeloma_changes_in_hospitalization_and_infection_burden_in_p_pmc13302087::20",
+    "source_tier": "research_literature",
+    "title": "Changes in Hospitalization and Infection Burden in Patients with Multiple Myeloma Before and During the COVID-19 Pandemic",
+    "section": "Discussion",
+    "method": "hybrid+rerank",
+    "score": -3.584038734436035,
+    "rerank_score": -3.584038734436035
+   },
+   {
+    "rank": 3,
+    "chunk_id": "research_literature/myeloma_changes_in_hospitalization_and_infection_burden_in_p_pmc13302087::19",
+    "source_tier": "research_literature",
+    "title": "Changes in Hospitalization and Infection Burden in Patients with Multiple Myeloma Before and During the COVID-19 Pandemic",
+    "section": "Discussion",
+    "method": "hybrid+rerank",
+    "score": -4.513093948364258,
+    "rerank_score": -4.513093948364258
+   },
+   {
+    "rank": 4,
+    "chunk_id": "wikipedia_general/multiple_drug_resistance::9",
+    "source_tier": "wikipedia_general",
+    "title": "Multiple drug resistance",
+    "section": "Preventing the emergence of antimicrobial resistance",
+    "method": "hybrid+rerank",
+    "score": -4.583847522735596,
+    "rerank_score": -4.583847522735596
+   },
+   {
+    "rank": 5,
+    "chunk_id": "clinical_reference/label_idelalisib_zydelig_idelalisib_tablet_film_coate_efbdafa9::9",
+    "source_tier": "clinical_reference",
+    "title": "Zydelig (Idelalisib) Tablet, Film Coated",
+    "section": "Warnings and Precautions",
+    "method": "hybrid+rerank",
+    "score": -6.310288429260254,
+    "rerank_score": -6.310288429260254
+   },
+   {
+    "rank": 6,
+    "chunk_id": "patient_facing/pdq_childhood_cancers_late_effects::25",
+    "source_tier": "patient_facing",
+    "title": "Late Effects of Treatment for Childhood Cancer (PDQ®) - Patient Version",
+    "section": "Immune System > Children who have had their spleen removed or have lost vaccine immunity may need antibiotics or booster vaccine doses to lessen the risk of infection.",
+    "method": "hybrid+rerank",
+    "score": -7.395750999450684,
+    "rerank_score": -7.395750999450684
+   },
+   {
+    "rank": 7,
+    "chunk_id": "clinical_reference/label_duvelisib_copiktra_duvelisib_capsule_e3c5ac56::7",
+    "source_tier": "clinical_reference",
+    "title": "Copiktra (Duvelisib) Capsule",
+    "section": "Warnings and Precautions",
+    "method": "hybrid+rerank",
+    "score": -7.884997367858887,
+    "rerank_score": -7.884997367858887
+   },
+   {
+    "rank": 8,
+    "chunk_id": "clinical_reference/label_duvelisib_copiktra_duvelisib_capsule_47547f93::5",
+    "source_tier": "clinical_reference",
+    "title": "Copiktra (Duvelisib) Capsule",
+    "section": "Warnings and Precautions",
+    "method": "hybrid+rerank",
+    "score": -7.90280294418335,
+    "rerank_score": -7.90280294418335
+   }
+  ],
+  "sections_included": [
+   "wikipedia_general",
+   "patient_facing",
+   "clinical_reference",
+   "research_literature"
+  ],
+  "tier_scores": {
+   "research_literature": 0.41723406314849854,
+   "wikipedia_general": -4.583847522735596,
+   "clinical_reference": -6.310288429260254,
+   "patient_facing": -7.395750999450684,
+   "clinical_trials": -11.008750915527344
+  },
+  "rejected_tiers": {
+   "clinical_trials": -11.008750915527344
+  },
+  "gate_score": null
+ },
+ "latency": {
+  "total_s": 8.93,
+  "stages_ms": {
+   "decomposition_ms": 0.1,
+   "retrieval_ms": 603.0,
+   "generation_ms": 8320.9,
+   "verification_ms": 2.9
+  }
+ },
+ "provider": "gemini",
+ "model": "gemini-flash-lite-latest",
+ "index_version": null,
+ "run_at": "2026-11-15T23:23:47",
+ "set": "absent",
+ "kind": "other_specialty",
+ "quota_failure": null
+}

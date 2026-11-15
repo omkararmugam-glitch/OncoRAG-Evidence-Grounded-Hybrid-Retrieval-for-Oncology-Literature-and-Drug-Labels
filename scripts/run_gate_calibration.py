@@ -27,7 +27,8 @@ def main():
             break
         if fail == "daily":
             print("daily quota reached at", q["id"], flush=True); return 2
-        row = rb.record({"id": q["id"], "group": q["kind"], "question": q["question"], **q.get("detail", {}) if isinstance(q.get("detail"), dict) else {}}, a, el)
+        extra = q["detail"] if isinstance(q.get("detail"), dict) else {}
+        row = rb.record({"id": q["id"], "group": q["kind"], "question": q["question"], **extra}, a, el)
         row["set"] = q["set"]; row["kind"] = q["kind"]; row["quota_failure"] = fail
         if fail or (a.error and not a.refused and not a.generated and a.error != "verification_withheld"):
             # a failed generation is kept apart, never counted as an answer

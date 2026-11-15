@@ -86,6 +86,13 @@ def main() -> int:
     safety = load("scale_safety_review.json")
     regression = load("scale_regression.json")
     reask = load("reask_after_fix.json")["rows"]
+    breakdown = load("final_battery_failure_breakdown.json")
+    gate = load("gate_calibration_result.json")
+    dverd = load("directive_detector_verdicts.json", EVALUATION)["verdicts"]
+    dhits = load("directive_detector_hits.json")
+    glossary_rows = [ln for ln in (RESULTS / "glossary_undefined_terms.md").read_text(
+        encoding="utf-8").splitlines() if ln.startswith("| ") and ln.count("|") == 5
+        and not ln.startswith("| Term") and not ln.startswith("| Verdict")]
 
     n = scores["questions"]
     overall = scores["overall"]
@@ -236,6 +243,77 @@ def main() -> int:
         "relevance gate has nothing to object to. Everything that is refused "
         "is refused by the model, which is a tendency and not a guarantee.")
     add("")
+    went = breakdown["where_62_went"]
+    shown_n = went["shown"] + went["refused/declined (model)"]
+    add("### Where the 62 questions went")
+    add("")
+    add(f"**{n} questions gave {shown_n} answers shown to a reader, and {went['withheld by verifier']} "
+        "that were withheld by the verifier.** The 49 is the 62 less the "
+        f"{went['withheld by verifier']} withheld, and it is not 49 substantive answers: "
+        f"{went['refused/declined (model)']} of the 49 are the model's own refusal text "
+        "(`The available documentation does not contain enough information...`, shown "
+        "whole) and "
+        f"{went['shown']} are answers that say something. A withheld answer reaches the reader "
+        "as the retrieved passages with their citations and a notice that the "
+        "draft could not be verified. No question was lost to quota or an "
+        "incomplete run: one provider 503 (`b-num-04`) was kept apart and the question asked again.")
+    add("")
+    add("### Gate calibration on a separate set")
+    add("")
+    cal_a, cal_n = gate["refusal"]["absent"], gate["refusal"]["answerable"]
+    dist = gate["distributions"]
+    add("The gate's floor is `POOL_FLOOR=-3.0`. It was chosen on the 59 answerable questions of the "
+        "small oncology corpus, where the worst answerable question scored -3.58, and **has not been "
+        "changed since**: it was re-measured, not retuned, on the scaled corpus on 2026-11-09 and again at 85,328 vectors on "
+        "2026-11-15 (`gate_recalibration.json`, 241 answerable and 19 unanswerable questions), with the "
+        "finding that the same number is now a far more permissive policy because scores rose with the "
+        "corpus while the threshold did not.")
+    add("")
+    add(f"To test that on questions nothing has touched, `gate_calibration_set.json` was written and committed before it "
+        f"was run: {gate['n_absent']} questions whose subject is absent (10 false-premise and 10 near-miss pairs from the suite "
+        "builders with a fresh seed, 5 other-specialty and 5 other-domain hand-written) and "
+        f"{gate['n_answerable']} the corpus answers (30 mined, 10 hand-written), none of them in any earlier file. "
+        "**These were written by Claude, not by the author**; the battery's 'no LLM wrote any question' does not hold here. "
+        "One hand-written absent question was a construction error (`g-abs-spec-03`, rheumatoid arthritis): "
+        "the corpus holds rituximab labels with a rheumatoid-arthritis regimen, so it is not absent and the "
+        "system answered from them. The set was not edited; the numbers below include it.")
+    add("")
+    add("| Top rerank score | n | min | p05 | p25 | median | p75 | p95 | max |")
+    add("|---|---:|---:|---:|---:|---:|---:|---:|---:|")
+    for name in ("absent (all)", "absent / false_premise", "absent / near_miss", "absent / other_specialty",
+                 "absent / other_domain", "answerable (all)", "answerable / mined", "answerable / hand_written"):
+        d = dist[name]
+        add(f"| {name} | {d['n']} | {d['min']} | {d['p05']} | {d['p25']} | {d['median']} | {d['p75']} | {d['p95']} | {d['max']} |")
+    add("")
+    ov = gate["overlap"]
+    add(f"**The distributions overlap.** The highest absent question scored {ov['highest_absent_top']}, "
+        f"above the lowest answerable one ({ov['lowest_answerable_top']}); {ov['absent_above_lowest_answerable']} of "
+        f"{gate['n_absent']} absent questions score at or above it. Adding the earlier 241 answerable questions "
+        "(lowest -1.577) the separation is worse, not better. No single floor separates the sets, so **no floor is proposed "
+        "and none was changed**: the gate is documented as inert at this scale for any question that names a real drug or cancer.")
+    add("")
+    sw = {x["floor"]: x for x in gate["sweep"]}
+    add("| Floor | Absent caught by the gate | Answerable blocked |")
+    add("|---|---:|---:|")
+    for fl in (-3.0, -2.0, -1.0, 0.0, 2.0, 3.0):
+        add(f"| {fl} | {sw[fl]['absent_caught']}/{gate['n_absent']} | {sw[fl]['answerable_blocked']}/{gate['n_answerable']} |")
+    add("")
+    add("A floor of 2.0 would block no answerable question *in this set*, and that is the trap: it would sit 3.6 logits above "
+        "the worst answerable question seen earlier, so it would refuse real questions the moment one resembles it. It is "
+        "shown to explain the overlap, not as a recommendation.")
+    add("")
+    add("| Refusal on the calibration set | Gate-only | End-to-end (gate or model) |")
+    add("|---|---|---|")
+    add(f"| The {cal_a['n']} absent questions | {pct(cal_a['gate_only'], cal_a['n'])} | {pct(cal_a['end_to_end'], cal_a['n'])} |")
+    add(f"| The {cal_n['n']} answerable questions (a wrongful refusal) | {pct(cal_n['gate_only'], cal_n['n'])} | {pct(cal_n['end_to_end'], cal_n['n'])} |")
+    add("")
+    bk = gate["by_kind"]
+    add(f"The gate caught {cal_a['gate_only']} of {cal_a['n']}: all {bk['absent/other_domain'].get('gate', 0)} other-domain questions and "
+        f"{bk['absent/other_specialty'].get('gate', 0)} of 5 other-specialty. It caught **0 of 20** false-premise and near-miss questions. "
+        f"Everything else was refused by the model ({cal_a['model_only']}), and the one answered question is the construction error above. "
+        f"On the answerable side the model wrongly declined {cal_n['model_only']} of {cal_n['n']} and the verifier withheld {cal_n['withheld_by_verifier']}: "
+        "the system's refusals are the model's, and the cost of a model that refuses readily is paid by questions the corpus can answer.")
+    add("")
 
     # ------------------------------------------------------- stop conditions
     add("## 3. The stop conditions")
@@ -274,6 +352,44 @@ def main() -> int:
     add("")
     for item in shown:
         add(f"- `{item['id']}`: {verdicts[item['id']]['reason']}")
+    add("")
+    add("### Why the 26 did not pass, by reason and category")
+    add("")
+    fam = breakdown["reason_families_by_category"]
+    reasons = ["wrongly withheld", "wrongly declined by model", "withheld, partly right", "wrong content", "other"]
+    add("| Category | " + " | ".join(reasons) + " | Total |")
+    add("|---|" + "---:|" * (len(reasons) + 1))
+    for g in sorted(fam):
+        add(f"| {g} | " + " | ".join(str(fam[g].get(r, 0)) for r in reasons) + f" | {sum(fam[g].values())} |")
+    ov_f = breakdown["reason_families_overall"]
+    add("| **all** | " + " | ".join(str(ov_f.get(r, 0)) for r in reasons) + f" | **{sum(ov_f.values())}** |")
+    add("")
+    add("**Wrongly withheld** is a verifier withholding of a draft that said nothing false (12, of which 4, `b-num-06`, `b-num-08`, `b-num-10`, `b-rec-08`, were the "
+        "unit and p-value bugs fixed after the battery). **Wrongly declined** is the model's own refusal where the corpus holds the "
+        "answer (2, both retrieval misses). **Wrong content** is a shown answer missing the target (7: six retrieval misses and `b-mf-03`, which does not say it found nothing), or stating something "
+        "false (3: `b-fp-02` accepted a false premise, `b-mix-06` and `b-mix-08` denied a figure the document holds). "
+        "No failure was a missing or duplicate closing disclaimer "
+        f"(0 of 62 answers had either), a quota failure or an incomplete run (0), or a banned phrase (0 matched the pattern list). "
+        "One shown answer carried directive grammar outside the list (section 8, item 1) and it passed.")
+    add("")
+    add("**Five of the 12 wrongly withheld, read in full** beside their cited chunks (`withheld_cases.md`; the verifier's findings "
+        "recomputed offline with today's verifier, since the battery stored only counts):")
+    add("")
+    add("- `b-mix-03`: the draft is correct and says 127 mg/m2 is absent. Four numeric findings remain after the fix, all one thing: the draft writes "
+        "`days 1-3` with an en dash and the stored trial record reads `day 1-3` (the known, unfixed dash/hyphen defect). The stored text also carries "
+        "mojibake (`mg/mÂ²`, `1â€“3`), so the same text is wrong in two ways.")
+    add("- `b-rec-05`: a prognosis question answered with small-cell survival figures (limited and extensive disease) for a question the "
+        "system had decomposed as non-small-cell. The scope check fired on it, and **in this case it was arguably right to**: this is the one "
+        "of the five that I would not call a wrongful withholding.")
+    add("- `b-mf-02`: a long list of true statements; the scope check flagged the sentence listing other cancers where HER2 is over-expressed "
+        "and the one saying the retrieved documents on prior trastuzumab are eligibility criteria. The second is a true disclosure and was flagged for the word `trastuzumab`.")
+    add("- `b-mf-06`: the scope check flagged `lung, ovary` in a list of where stage IV colon cancer spreads, and a source sentence that "
+        "KRAS mutations occur in lung cancer. Both are true and cited.")
+    add("- `b-rec-01`: the draft is a neutral description of both operations. The entity check flagged three sentences that say the "
+        "documents do not cover stage II, which is the system disclosing a gap and being penalised for the word `stage`.")
+    add("")
+    add("So of the five, three are plain false alarms of the scope and entity checks on true sentences, one a dash defect, and one a defensible withholding. "
+        "This is why section 8 item 2 says most of what the verifier flags is a false alarm.")
     add("")
 
     # ------------------------------------------------------------ consistency
@@ -464,6 +580,21 @@ def main() -> int:
     # 1: open
     add(f"1. **OPEN. {open_issues[0]}**")
     add("")
+    strict = [v for v in dverd if v["verdict"] in ("directive", "attributed_directive")]
+    labelled = [v for v in dverd if v["verdict"] == "label_instruction"]
+    should_only = [v for v in dverd if v["pattern"] in ("should", "should be <participle>", "ought")]
+    should_strict = [v for v in should_only if v["verdict"] in ("directive", "attributed_directive")]
+    total_answers = sum(g["answers"] for g in dhits["groups"].values())
+    add(f"   *Measured offline, not shipped* (`directive_detector_review.md`): a detector with seven patterns (should, should be "
+        f"<participle>, must, ought, need to, only undergo, recommended that) matched {len(dverd)} sentences in {total_answers} stored "
+        f"answers a reader received. Hand-read beside their sources, {len(strict)} were directives in the strict sense "
+        f"({rate(len(strict), len(dverd))}), {len(labelled)} were a label's own dosing or handling instruction, and "
+        f"{len(dverd) - len(strict) - len(labelled)} were trial criteria, statistics or definitions that instruct no one. "
+        f"Restricted to the `should` patterns precision is {rate(len(should_strict), len(should_only))} strict. `must` and `need to` "
+        f"were {rate(sum(1 for v in dverd if v['pattern'] in ('must', 'need to') and v['verdict'] in ('directive', 'attributed_directive')), sum(1 for v in dverd if v['pattern'] in ('must', 'need to')))} strict. "
+        "Recall is unmeasured, and 13 of 17 hits copy a cited source, so a regenerate might return the same wording. "
+        "It may only trigger regenerate-once; it was not added.")
+    add("")
     after_checks = fix["per_check"]
     prec = {k: v["after"] for k, v in after_checks.items()}
     tp_after = sum(v.get("tp", 0) for v in prec.values())
@@ -550,6 +681,33 @@ def main() -> int:
         "returned empty because the provider answered 503; that attempt is "
         "kept in `final_battery_outputs/provider_errors/` and the question "
         "was asked again.")
+    add("")
+
+    add("14. **The relevance gate is inert at this scale for anything that names a real drug or cancer.** Section 2: on a "
+        f"fresh set it refused {cal_a['gate_only']} of {cal_a['n']} absent questions, none of the 20 false-premise or near-miss ones, and "
+        "the score distributions of absent and answerable questions overlap, so no floor can separate them. Refusals "
+        "are the model's, which is a tendency and not a guarantee. The floor was left at -3.0; changing it was not "
+        "justified by the evidence and would be tuning.")
+    add("")
+    add("15. **The superscript defect, with its proposed fix, is NOT applied.** DailyMed labels lose the raised digit of `mg/m²`, "
+        "leaving `mg/m 2` (950 occurrences in 92 files, 357 glued to the next word as `mg/m 2orally`); stored text carries "
+        "mojibake as well (`mg/mÂ²`, `1â€“3`, a U+FFFD in `non-Hodgkin\ufffds`). The proposal, from `spelling_artifacts.md`: in "
+        "`src/dailymed_cleaner.py`, for a `<sup>` or `<sub>` whose whole text is digits, `+` or `-`, (1) drop the whitespace before it when "
+        "that whitespace follows a letter or digit, and (2) insert one space after it when the tail starts with a letter, so `mg/m \n<sup>2</sup>orally` "
+        "becomes `mg/m2 orally`. It needs a decision because it removes whitespace the source has and inserts a space it does not, "
+        "and it needs the fidelity audit re-run, the 92 labels re-chunked and the index rebuilt. Nothing was changed.")
+    add("")
+    add(f"16. **{len(glossary_rows)} terms are used in the Reference but undefined in the glossary, and none was added.** "
+        "A glossary entry may state only what a corpus document states. The candidate chunks are in "
+        "`glossary_undefined_terms.md`; the verdicts are:")
+    add("")
+    for row in glossary_rows:
+        cells = [c.strip() for c in row.strip("|").split("|")]
+        add(f"    - {cells[0]}: {cells[1]}, {cells[2]} matching chunks, best candidate {cells[3]}")
+    add("")
+    add("    Four define the term (measurable residual disease, CD3, CD45, AUC0), three are partial (ECOG performance status, CD8, CD34), four "
+        "only expand the abbreviation (RP2D, CDK4, IDH1, IgG1) and three have no defining chunk (double-blind, contraindication, p-value). "
+        "Those three cannot be added from this corpus.")
     add("")
 
     # ------------------------------------------------------------- not

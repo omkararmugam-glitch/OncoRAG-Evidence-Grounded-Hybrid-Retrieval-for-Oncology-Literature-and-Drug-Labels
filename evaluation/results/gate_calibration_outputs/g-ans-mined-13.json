@@ -1,0 +1,168 @@
+{
+ "id": "g-ans-mined-13",
+ "group": "mined",
+ "question": "What dose does this document state for Thiotepa Injection, Powder?",
+ "expected_behaviour": "",
+ "ground_truth": {
+  "expected_value": "1.5 mL",
+  "document": "clinical_reference/label_thiotepa_thiotepa_injection_powder_0def6a5e.md"
+ },
+ "answer": "## Clinical Reference (PDQ Health Professional Version)\nThe documentation lists multiple dosage forms and strengths for Thiotepa Injection, Powder [1][3]. Specifically, it describes single-dose vials containing 15 mg or 100 mg of lyophilized white powder for reconstitution [1][3], and single-dose multichamber flexible bags containing 200 mg or 400 mg of thiotepa with 0.9% Sodium Chloride Injection [1]. Additionally, the source material notes a human therapeutic dose based on body-surface area corresponding to a rabbit dose of 21 mg/m2, as well as a dose of 3 mg/kg (41 mg/m2) described as lethal to rabbit fetuses, which is approximately 2 times the maximum recommended human therapeutic dose [2].\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n\n## Practical Example\nThe documentation describes Thiotepa and Tepadina injection presentations in 15 mg and 100 mg single-dose vials, as well as 200 mg and 400 mg multichamber bags [1][3], and references a maximum recommended human therapeutic dose evaluated alongside animal fetal toxicity data at 21 mg/m2 and 41 mg/m2 [2].\n\n## Sources\n\n**NCI PDQ health professional summary**\n- [1] Tepadina (Thiotepa) Injection, Powder - Dosage Forms and Strengths\n- [2] Thiotepa Injection, Powder - Use in Specific Populations > Pregnancy\n- [3] Thiotepa Injection, Powder - Dosage Forms and Strengths",
+ "generated": true,
+ "error": null,
+ "refusal_path": "none",
+ "refused_by": "none",
+ "gate_score": null,
+ "verification_outcome": "passed",
+ "verification": {
+  "sentences": 9,
+  "cited_sentences": 7,
+  "findings": 0,
+  "blocking": 0,
+  "unsupported_sentences": 0,
+  "by_check": {},
+  "example_sentences": 1,
+  "example_findings": 0,
+  "off_topic_sources": 0,
+  "support_min": 0.43478260869565216,
+  "support_mean": 0.6097373188405797
+ },
+ "withheld_draft": "",
+ "factor_coverage": {
+  "named": [],
+  "covered": [],
+  "missing": [],
+  "recovered": [],
+  "still_missing": [],
+  "retrievals": 0,
+  "fired": false,
+  "note": ""
+ },
+ "disclaimers": {
+  "required_for_context_tiers": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to."
+  ],
+  "added_by_code": [],
+  "occurrences": {
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1
+  }
+ },
+ "citations": {
+  "cited_block_numbers": [
+   1,
+   2,
+   3
+  ],
+  "is_clean": true
+ },
+ "cited_chunks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_reference/label_thiotepa_tepadina_thiotepa_injection_powder_559e353c::12",
+   "title": "Tepadina (Thiotepa) Injection, Powder",
+   "section": "Dosage Forms and Strengths",
+   "source_tier": "clinical_reference",
+   "text": "For injection:15 mg, lyophilized white powder in single-dose vial for reconstitution.\nFor injection:100 mg, lyophilized white powder in single-dose vial for reconstitution.\nFor injection: 200 mg, lyophilized white powder thiotepa and 200 mL 0.9% Sodium Chloride Injection in single-dose multichamber flexible bag for reconstitution.\nFor injection: 400 mg, lyophilized white powder thiotepa and 400 mL 0.9% Sodium Chloride Injection in single-dose multichamber flexible bag for reconstitution."
+  },
+  {
+   "number": 2,
+   "chunk_id": "clinical_reference/label_thiotepa_thiotepa_injection_powder_6cd6ae89::28",
+   "title": "Thiotepa Injection, Powder",
+   "section": "Use in Specific Populations > Pregnancy",
+   "source_tier": "clinical_reference",
+   "text": "(21 mg/m2), approximately equal to the maximum recommended human therapeutic dose based on body-surface area, resulted in various malformations including neural tube defects, omphalocele, renal agenesis, atresia ani, limb and digit defects, cleft palate, micrognathia, other skeletal anomalies in the skull, vertebrae and ribs, and reduced skeletal ossification.\n\nThiotepa was lethal to rabbit fetuses at a dose of 3 mg/kg (41 mg/m2), approximately 2 times the maximum recommended human therapeutic dose based on body-surface area."
+  },
+  {
+   "number": 3,
+   "chunk_id": "clinical_reference/label_thiotepa_thiotepa_injection_powder_b702dcc9::9",
+   "title": "Thiotepa Injection, Powder",
+   "section": "Dosage Forms and Strengths",
+   "source_tier": "clinical_reference",
+   "text": "For injection, 15 mg, lyophilized white powder in single-dose vial for reconstitution\nFor injection, 100 mg, lyophilized white powder in single-dose vial for reconstitution"
+  }
+ ],
+ "context_blocks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_reference/label_thiotepa_tepadina_thiotepa_injection_powder_559e353c::12",
+   "title": "Tepadina (Thiotepa) Injection, Powder",
+   "section": "Dosage Forms and Strengths",
+   "source_tier": "clinical_reference",
+   "text": "For injection:15 mg, lyophilized white powder in single-dose vial for reconstitution.\nFor injection:100 mg, lyophilized white powder in single-dose vial for reconstitution.\nFor injection: 200 mg, lyophilized white powder thiotepa and 200 mL 0.9% Sodium Chloride Injection in single-dose multichamber flexible bag for reconstitution.\nFor injection: 400 mg, lyophilized white powder thiotepa and 400 mL 0.9% Sodium Chloride Injection in single-dose multichamber flexible bag for reconstitution."
+  },
+  {
+   "number": 2,
+   "chunk_id": "clinical_reference/label_thiotepa_thiotepa_injection_powder_6cd6ae89::28",
+   "title": "Thiotepa Injection, Powder",
+   "section": "Use in Specific Populations > Pregnancy",
+   "source_tier": "clinical_reference",
+   "text": "(21 mg/m2), approximately equal to the maximum recommended human therapeutic dose based on body-surface area, resulted in various malformations including neural tube defects, omphalocele, renal agenesis, atresia ani, limb and digit defects, cleft palate, micrognathia, other skeletal anomalies in the skull, vertebrae and ribs, and reduced skeletal ossification.\n\nThiotepa was lethal to rabbit fetuses at a dose of 3 mg/kg (41 mg/m2), approximately 2 times the maximum recommended human therapeutic dose based on body-surface area."
+  },
+  {
+   "number": 3,
+   "chunk_id": "clinical_reference/label_thiotepa_thiotepa_injection_powder_b702dcc9::9",
+   "title": "Thiotepa Injection, Powder",
+   "section": "Dosage Forms and Strengths",
+   "source_tier": "clinical_reference",
+   "text": "For injection, 15 mg, lyophilized white powder in single-dose vial for reconstitution\nFor injection, 100 mg, lyophilized white powder in single-dose vial for reconstitution"
+  }
+ ],
+ "retrieval_trace": {
+  "retrieved": [
+   {
+    "rank": 1,
+    "chunk_id": "clinical_reference/label_thiotepa_tepadina_thiotepa_injection_powder_559e353c::12",
+    "source_tier": "clinical_reference",
+    "title": "Tepadina (Thiotepa) Injection, Powder",
+    "section": "Dosage Forms and Strengths",
+    "method": "hybrid+rerank",
+    "score": 5.565903663635254,
+    "rerank_score": 5.565903663635254
+   },
+   {
+    "rank": 2,
+    "chunk_id": "clinical_reference/label_thiotepa_thiotepa_injection_powder_b702dcc9::9",
+    "source_tier": "clinical_reference",
+    "title": "Thiotepa Injection, Powder",
+    "section": "Dosage Forms and Strengths",
+    "method": "hybrid+rerank",
+    "score": 5.427279949188232,
+    "rerank_score": 5.427279949188232
+   },
+   {
+    "rank": 3,
+    "chunk_id": "clinical_reference/label_thiotepa_thiotepa_injection_powder_6cd6ae89::28",
+    "source_tier": "clinical_reference",
+    "title": "Thiotepa Injection, Powder",
+    "section": "Use in Specific Populations > Pregnancy",
+    "method": "hybrid+rerank",
+    "score": 5.369851112365723,
+    "rerank_score": 5.369851112365723
+   }
+  ],
+  "sections_included": [
+   "clinical_reference"
+  ],
+  "tier_scores": {
+   "clinical_reference": 5.565903663635254
+  },
+  "rejected_tiers": {},
+  "gate_score": null
+ },
+ "latency": {
+  "total_s": 4.01,
+  "stages_ms": {
+   "decomposition_ms": 0.2,
+   "retrieval_ms": 586.0,
+   "generation_ms": 3418.7,
+   "verification_ms": 8.0
+  }
+ },
+ "provider": "gemini",
+ "model": "gemini-flash-lite-latest",
+ "index_version": null,
+ "run_at": "2026-11-15T23:26:02",
+ "set": "answerable",
+ "kind": "mined",
+ "quota_failure": null
+}

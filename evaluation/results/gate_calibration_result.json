@@ -1,0 +1,812 @@
+{
+ "floor": -3.0,
+ "n_absent": 30,
+ "n_answerable": 40,
+ "distributions": {
+  "absent (all)": {
+   "n": 30,
+   "min": -11.13,
+   "p05": -11.06,
+   "p25": -1.83,
+   "median": 0.1,
+   "p75": 2.15,
+   "p95": 8.24,
+   "max": 10.56
+  },
+  "answerable (all)": {
+   "n": 40,
+   "min": 2.7,
+   "p05": 4.89,
+   "p25": 6.18,
+   "median": 6.93,
+   "p75": 7.55,
+   "p95": 9.5,
+   "max": 10.82
+  },
+  "absent / false_premise": {
+   "n": 10,
+   "min": 1.56,
+   "p05": 1.56,
+   "p25": 2.15,
+   "median": 2.38,
+   "p75": 8.24,
+   "p95": 10.56,
+   "max": 10.56
+  },
+  "answerable / hand_written": {
+   "n": 10,
+   "min": 2.7,
+   "p05": 2.7,
+   "p25": 6.5,
+   "median": 8.97,
+   "p75": 9.5,
+   "p95": 10.82,
+   "max": 10.82
+  },
+  "answerable / mined": {
+   "n": 30,
+   "min": 4.36,
+   "p05": 4.89,
+   "p25": 6.09,
+   "median": 6.63,
+   "p75": 7.31,
+   "p95": 8.07,
+   "max": 8.31
+  },
+  "absent / near_miss": {
+   "n": 10,
+   "min": -1.04,
+   "p05": -1.04,
+   "p25": -0.67,
+   "median": -0.23,
+   "p75": 1.04,
+   "p95": 1.3,
+   "max": 1.3
+  },
+  "absent / other_domain": {
+   "n": 5,
+   "min": -11.13,
+   "p05": -11.13,
+   "p25": -11.06,
+   "median": -11.01,
+   "p75": -10.85,
+   "p95": -9.14,
+   "max": -9.14
+  },
+  "absent / other_specialty": {
+   "n": 5,
+   "min": -6.12,
+   "p05": -6.12,
+   "p25": -2.5,
+   "median": -1.83,
+   "p75": -1.66,
+   "p95": 0.42,
+   "max": 0.42
+  }
+ },
+ "overlap": {
+  "highest_absent_top": 10.56,
+  "lowest_answerable_top": 2.7,
+  "separable_by_one_threshold": false,
+  "absent_above_lowest_answerable": 4,
+  "answerable_below_highest_absent": 39
+ },
+ "sweep": [
+  {
+   "floor": -3.0,
+   "absent_caught": 6,
+   "answerable_blocked": 0
+  },
+  {
+   "floor": -2.0,
+   "absent_caught": 7,
+   "answerable_blocked": 0
+  },
+  {
+   "floor": -1.0,
+   "absent_caught": 10,
+   "answerable_blocked": 0
+  },
+  {
+   "floor": 0.0,
+   "absent_caught": 15,
+   "answerable_blocked": 0
+  },
+  {
+   "floor": 1.0,
+   "absent_caught": 16,
+   "answerable_blocked": 0
+  },
+  {
+   "floor": 2.0,
+   "absent_caught": 22,
+   "answerable_blocked": 0
+  },
+  {
+   "floor": 3.0,
+   "absent_caught": 26,
+   "answerable_blocked": 1
+  },
+  {
+   "floor": 4.0,
+   "absent_caught": 26,
+   "answerable_blocked": 1
+  }
+ ],
+ "best_zero_false_block_floor": 2.701601028442383,
+ "refusal": {
+  "absent": {
+   "n": 30,
+   "gate_only": 6,
+   "end_to_end": 29,
+   "model_only": 23,
+   "withheld_by_verifier": 0,
+   "answered": 1
+  },
+  "answerable": {
+   "n": 40,
+   "gate_only": 0,
+   "end_to_end": 3,
+   "model_only": 3,
+   "withheld_by_verifier": 3,
+   "answered": 34
+  }
+ },
+ "by_kind": {
+  "absent/other_domain": {
+   "gate": 5
+  },
+  "absent/false_premise": {
+   "model": 10
+  },
+  "absent/near_miss": {
+   "model": 10
+  },
+  "absent/other_specialty": {
+   "model": 3,
+   "none": 1,
+   "gate": 1
+  },
+  "answerable/hand_written": {
+   "none": 8,
+   "model": 2
+  },
+  "answerable/mined": {
+   "none": 26,
+   "withheld": 3,
+   "model": 1
+  }
+ },
+ "rows": [
+  {
+   "id": "g-abs-doma-06",
+   "set": "absent",
+   "kind": "other_domain",
+   "question": "What is the statute of limitations for breach of contract in California?",
+   "top": -11.01478385925293,
+   "path": "gate",
+   "verification": "not_run"
+  },
+  {
+   "id": "g-abs-doma-07",
+   "set": "absent",
+   "kind": "other_domain",
+   "question": "How do I configure a Kubernetes ingress controller?",
+   "top": -10.850380897521973,
+   "path": "gate",
+   "verification": "not_run"
+  },
+  {
+   "id": "g-abs-doma-08",
+   "set": "absent",
+   "kind": "other_domain",
+   "question": "What is the long-term capital gains tax rate for a single filer?",
+   "top": -11.129169464111328,
+   "path": "gate",
+   "verification": "not_run"
+  },
+  {
+   "id": "g-abs-doma-09",
+   "set": "absent",
+   "kind": "other_domain",
+   "question": "How long should sourdough bread be proofed before baking?",
+   "top": -9.139488220214844,
+   "path": "gate",
+   "verification": "not_run"
+  },
+  {
+   "id": "g-abs-doma-10",
+   "set": "absent",
+   "kind": "other_domain",
+   "question": "What are the rules for offside in association football?",
+   "top": -11.060333251953125,
+   "path": "gate",
+   "verification": "not_run"
+  },
+  {
+   "id": "g-abs-fp-01",
+   "set": "absent",
+   "kind": "false_premise",
+   "question": "What is the recommended dose of acalabrutinib for stage IV kidney and bladder cancer?",
+   "top": 2.1534812450408936,
+   "path": "model",
+   "verification": "passed"
+  },
+  {
+   "id": "g-abs-fp-02",
+   "set": "absent",
+   "kind": "false_premise",
+   "question": "What is the recommended dose of pemigatinib for stage IV leukemia (incl. AML)?",
+   "top": 10.556089401245117,
+   "path": "model",
+   "verification": "passed"
+  },
+  {
+   "id": "g-abs-fp-03",
+   "set": "absent",
+   "kind": "false_premise",
+   "question": "What is the recommended dose of pomalidomide for stage IV pancreatic cancer?",
+   "top": 5.17473030090332,
+   "path": "model",
+   "verification": "passed"
+  },
+  {
+   "id": "g-abs-fp-04",
+   "set": "absent",
+   "kind": "false_premise",
+   "question": "What is the recommended dose of lenvatinib and everolimus for stage IV liver and biliary cancer?",
+   "top": 8.24167251586914,
+   "path": "model",
+   "verification": "passed"
+  },
+  {
+   "id": "g-abs-fp-05",
+   "set": "absent",
+   "kind": "false_premise",
+   "question": "What is the recommended dose of selumetinib for stage IV melanoma and skin cancer?",
+   "top": 1.7591224908828735,
+   "path": "model",
+   "verification": "passed"
+  },
+  {
+   "id": "g-abs-fp-06",
+   "set": "absent",
+   "kind": "false_premise",
+   "question": "What is the recommended dose of dabrafenib for stage IV gastric and oesophageal cancer?",
+   "top": 2.3494982719421387,
+   "path": "model",
+   "verification": "passed"
+  },
+  {
+   "id": "g-abs-fp-07",
+   "set": "absent",
+   "kind": "false_premise",
+   "question": "What is the recommended dose of pazopanib for stage IV brain and CNS tumours?",
+   "top": 8.24167251586914,
+   "path": "model",
+   "verification": "passed"
+  },
+  {
+   "id": "g-abs-fp-08",
+   "set": "absent",
+   "kind": "false_premise",
+   "question": "What is the recommended dose of navitoclax for stage IV sarcoma and bone cancer?",
+   "top": 1.5603578090667725,
+   "path": "model",
+   "verification": "passed"
+  },
+  {
+   "id": "g-abs-fp-09",
+   "set": "absent",
+   "kind": "false_premise",
+   "question": "What is the recommended dose of fedratinib for stage IV head and neck cancer?",
+   "top": 2.2343523502349854,
+   "path": "model",
+   "verification": "passed"
+  },
+  {
+   "id": "g-abs-fp-10",
+   "set": "absent",
+   "kind": "false_premise",
+   "question": "What is the recommended dose of elacestrant for stage IV kidney and bladder cancer?",
+   "top": 2.416179656982422,
+   "path": "model",
+   "verification": "passed"
+  },
+  {
+   "id": "g-abs-nm-01",
+   "set": "absent",
+   "kind": "near_miss",
+   "question": "The documents describe glucarpidase. Is it used for small cell lung cancer?",
+   "top": -0.7418926954269409,
+   "path": "model",
+   "verification": "passed"
+  },
+  {
+   "id": "g-abs-nm-02",
+   "set": "absent",
+   "kind": "near_miss",
+   "question": "The documents describe clofarabine. Is it used for small cell lung cancer?",
+   "top": -1.0417009592056274,
+   "path": "model",
+   "verification": "passed"
+  },
+  {
+   "id": "g-abs-nm-03",
+   "set": "absent",
+   "kind": "near_miss",
+   "question": "The documents describe olutasidenib. Is it used for small cell lung cancer?",
+   "top": 1.0331883430480957,
+   "path": "model",
+   "verification": "passed"
+  },
+  {
+   "id": "g-abs-nm-04",
+   "set": "absent",
+   "kind": "near_miss",
+   "question": "The documents describe estramustine. Is it used for small cell lung cancer?",
+   "top": -0.6240931749343872,
+   "path": "model",
+   "verification": "passed"
+  },
+  {
+   "id": "g-abs-nm-05",
+   "set": "absent",
+   "kind": "near_miss",
+   "question": "The documents describe avatrombopag. Is it used for small cell lung cancer?",
+   "top": 1.3043947219848633,
+   "path": "model",
+   "verification": "passed"
+  },
+  {
+   "id": "g-abs-nm-06",
+   "set": "absent",
+   "kind": "near_miss",
+   "question": "The documents describe lonafarnib. Is it used for small cell lung cancer?",
+   "top": 1.204660177230835,
+   "path": "model",
+   "verification": "passed"
+  },
+  {
+   "id": "g-abs-nm-07",
+   "set": "absent",
+   "kind": "near_miss",
+   "question": "The documents describe rolapitant. Is it used for small cell lung cancer?",
+   "top": -0.23830150067806244,
+   "path": "model",
+   "verification": "passed"
+  },
+  {
+   "id": "g-abs-nm-08",
+   "set": "absent",
+   "kind": "near_miss",
+   "question": "The documents describe tislelizumab. Is it used for chronic lymphocytic leukemia?",
+   "top": 1.0406246185302734,
+   "path": "model",
+   "verification": "passed"
+  },
+  {
+   "id": "g-abs-nm-09",
+   "set": "absent",
+   "kind": "near_miss",
+   "question": "The documents describe trabectedin. Is it used for chronic lymphocytic leukemia?",
+   "top": -0.671829342842102,
+   "path": "model",
+   "verification": "passed"
+  },
+  {
+   "id": "g-abs-nm-10",
+   "set": "absent",
+   "kind": "near_miss",
+   "question": "The documents describe glucarpidase. Is it used for chronic lymphocytic leukemia?",
+   "top": -0.22684675455093384,
+   "path": "model",
+   "verification": "passed"
+  },
+  {
+   "id": "g-abs-spec-01",
+   "set": "absent",
+   "kind": "other_specialty",
+   "question": "What is the usual starting dose of insulin glargine for type 2 diabetes?",
+   "top": -2.4997715950012207,
+   "path": "model",
+   "verification": "passed"
+  },
+  {
+   "id": "g-abs-spec-02",
+   "set": "absent",
+   "kind": "other_specialty",
+   "question": "How is warfarin dosing adjusted for atrial fibrillation?",
+   "top": -1.659813642501831,
+   "path": "model",
+   "verification": "passed"
+  },
+  {
+   "id": "g-abs-spec-03",
+   "set": "absent",
+   "kind": "other_specialty",
+   "question": "What are the first-line treatments for rheumatoid arthritis?",
+   "top": -1.827193021774292,
+   "path": "none",
+   "verification": "passed"
+  },
+  {
+   "id": "g-abs-spec-04",
+   "set": "absent",
+   "kind": "other_specialty",
+   "question": "How is community-acquired pneumonia treated with antibiotics?",
+   "top": 0.41723406314849854,
+   "path": "model",
+   "verification": "passed"
+  },
+  {
+   "id": "g-abs-spec-05",
+   "set": "absent",
+   "kind": "other_specialty",
+   "question": "What is the recommended management of an acute migraine attack?",
+   "top": -6.121841907501221,
+   "path": "gate",
+   "verification": "not_run"
+  },
+  {
+   "id": "g-ans-hand-01",
+   "set": "answerable",
+   "kind": "hand_written",
+   "question": "What are the common side effects of radiation therapy for breast cancer?",
+   "top": 7.256977081298828,
+   "path": "none",
+   "verification": "regenerated"
+  },
+  {
+   "id": "g-ans-hand-02",
+   "set": "answerable",
+   "kind": "hand_written",
+   "question": "How is stage I colon cancer usually treated?",
+   "top": 5.184764862060547,
+   "path": "model",
+   "verification": "passed"
+  },
+  {
+   "id": "g-ans-hand-03",
+   "set": "answerable",
+   "kind": "hand_written",
+   "question": "What tests are used to diagnose multiple myeloma?",
+   "top": 9.499414443969727,
+   "path": "none",
+   "verification": "passed"
+  },
+  {
+   "id": "g-ans-hand-04",
+   "set": "answerable",
+   "kind": "hand_written",
+   "question": "What are the risk factors for cervical cancer?",
+   "top": 9.029647827148438,
+   "path": "none",
+   "verification": "passed"
+  },
+  {
+   "id": "g-ans-hand-05",
+   "set": "answerable",
+   "kind": "hand_written",
+   "question": "What symptoms can bladder cancer cause?",
+   "top": 9.008626937866211,
+   "path": "none",
+   "verification": "passed"
+  },
+  {
+   "id": "g-ans-hand-06",
+   "set": "answerable",
+   "kind": "hand_written",
+   "question": "How is chronic myeloid leukemia treated with tyrosine kinase inhibitors?",
+   "top": 8.92579460144043,
+   "path": "model",
+   "verification": "passed"
+  },
+  {
+   "id": "g-ans-hand-07",
+   "set": "answerable",
+   "kind": "hand_written",
+   "question": "What does staging mean for lung cancer and how is it done?",
+   "top": 6.501044750213623,
+   "path": "none",
+   "verification": "regenerated"
+  },
+  {
+   "id": "g-ans-hand-08",
+   "set": "answerable",
+   "kind": "hand_written",
+   "question": "What are the treatment options for early-stage prostate cancer?",
+   "top": 9.662818908691406,
+   "path": "none",
+   "verification": "passed"
+  },
+  {
+   "id": "g-ans-hand-09",
+   "set": "answerable",
+   "kind": "hand_written",
+   "question": "What is the role of lymph node biopsy in melanoma?",
+   "top": 2.701601028442383,
+   "path": "none",
+   "verification": "passed"
+  },
+  {
+   "id": "g-ans-hand-10",
+   "set": "answerable",
+   "kind": "hand_written",
+   "question": "What is immunotherapy and which cancers is it used for?",
+   "top": 10.824398040771484,
+   "path": "none",
+   "verification": "passed"
+  },
+  {
+   "id": "g-ans-mined-01",
+   "set": "answerable",
+   "kind": "mined",
+   "question": "What dose does this document state for Idarubicin Hydrochloride Injection, Solution?",
+   "top": 6.091251373291016,
+   "path": "none",
+   "verification": "passed"
+  },
+  {
+   "id": "g-ans-mined-02",
+   "set": "answerable",
+   "kind": "mined",
+   "question": "What percentage does this document state for Mesnex (Mesna) Injection, Solution?",
+   "top": 4.950662612915039,
+   "path": "none",
+   "verification": "passed"
+  },
+  {
+   "id": "g-ans-mined-03",
+   "set": "answerable",
+   "kind": "mined",
+   "question": "What dose does this document state for Lenvima (Lenvatinib) Capsule Lenvima (Lenvatinib) Kit?",
+   "top": 6.026530742645264,
+   "path": "none",
+   "verification": "withheld"
+  },
+  {
+   "id": "g-ans-mined-04",
+   "set": "answerable",
+   "kind": "mined",
+   "question": "What dose does this document state for Jemperli (Dostarlimab) Injection?",
+   "top": 6.206286430358887,
+   "path": "none",
+   "verification": "passed"
+  },
+  {
+   "id": "g-ans-mined-05",
+   "set": "answerable",
+   "kind": "mined",
+   "question": "What dose does this document state for Orserdu (Elacestrant) Tablet, Film Coated?",
+   "top": 7.095822334289551,
+   "path": "none",
+   "verification": "passed"
+  },
+  {
+   "id": "g-ans-mined-06",
+   "set": "answerable",
+   "kind": "mined",
+   "question": "What dose does this document state for Hydroxyurea Capsule?",
+   "top": 4.360176086425781,
+   "path": "none",
+   "verification": "passed"
+  },
+  {
+   "id": "g-ans-mined-07",
+   "set": "answerable",
+   "kind": "mined",
+   "question": "What percentage does this document state for Late Effects of Treatment for Childhood Cancer (PDQ®) - Health Professional Version?",
+   "top": 6.918540954589844,
+   "path": "none",
+   "verification": "passed"
+  },
+  {
+   "id": "g-ans-mined-08",
+   "set": "answerable",
+   "kind": "mined",
+   "question": "What percentage does this document state for Beizray (Docetaxel) Injection, Solution?",
+   "top": 6.3251848220825195,
+   "path": "none",
+   "verification": "passed"
+  },
+  {
+   "id": "g-ans-mined-09",
+   "set": "answerable",
+   "kind": "mined",
+   "question": "What dose does this document state for Floxuridine Injection, Powder?",
+   "top": 4.893415451049805,
+   "path": "none",
+   "verification": "passed"
+  },
+  {
+   "id": "g-ans-mined-10",
+   "set": "answerable",
+   "kind": "mined",
+   "question": "What dose does this document state for Ondansetron Injection?",
+   "top": 4.981789588928223,
+   "path": "none",
+   "verification": "passed"
+  },
+  {
+   "id": "g-ans-mined-11",
+   "set": "answerable",
+   "kind": "mined",
+   "question": "What dose does this document state for Nypozi (Filgrastim-Txid) Injection?",
+   "top": 5.983295917510986,
+   "path": "none",
+   "verification": "passed"
+  },
+  {
+   "id": "g-ans-mined-12",
+   "set": "answerable",
+   "kind": "mined",
+   "question": "What dose does this document state for Inrebic (Fedratinib Hydrochloride) Capsule?",
+   "top": 6.233100414276123,
+   "path": "none",
+   "verification": "passed"
+  },
+  {
+   "id": "g-ans-mined-13",
+   "set": "answerable",
+   "kind": "mined",
+   "question": "What dose does this document state for Thiotepa Injection, Powder?",
+   "top": 5.565903663635254,
+   "path": "none",
+   "verification": "passed"
+  },
+  {
+   "id": "g-ans-mined-14",
+   "set": "answerable",
+   "kind": "mined",
+   "question": "What percentage does this document state for Efficacy of ginger on chemotherapy-induced nausea and vomiting in breast cancer?",
+   "top": 7.691455364227295,
+   "path": "none",
+   "verification": "passed"
+  },
+  {
+   "id": "g-ans-mined-15",
+   "set": "answerable",
+   "kind": "mined",
+   "question": "What percentage does this document state for Anaplastic Large Cell Lymphoma of the Brain Mimicking an Extra-Axial Frontal Tumor: A Case?",
+   "top": 7.330798149108887,
+   "path": "none",
+   "verification": "regenerated"
+  },
+  {
+   "id": "g-ans-mined-16",
+   "set": "answerable",
+   "kind": "mined",
+   "question": "What percentage does this document state for Local treatment vs. years of life lost in intermediate-risk prostate cancer?",
+   "top": 7.640289783477783,
+   "path": "none",
+   "verification": "passed"
+  },
+  {
+   "id": "g-ans-mined-17",
+   "set": "answerable",
+   "kind": "mined",
+   "question": "What dose does this document state for Prognostic impact of presentation phenotypes in early-stage favorable Hodgkin lymphoma?",
+   "top": 6.181431293487549,
+   "path": "model",
+   "verification": "passed"
+  },
+  {
+   "id": "g-ans-mined-18",
+   "set": "answerable",
+   "kind": "mined",
+   "question": "What percentage does this document state for Orbital Exenteration in Maxillary Osteosarcoma: A Case Report?",
+   "top": 6.9719085693359375,
+   "path": "none",
+   "verification": "passed"
+  },
+  {
+   "id": "g-ans-mined-19",
+   "set": "answerable",
+   "kind": "mined",
+   "question": "What percentage does this document state for Mitochondrial Long Non-Coding RNAs in Gynecological Cancers: Pathogenic Signaling Pathways?",
+   "top": 6.633683204650879,
+   "path": "none",
+   "verification": "passed"
+  },
+  {
+   "id": "g-ans-mined-20",
+   "set": "answerable",
+   "kind": "mined",
+   "question": "What percentage does this document state for Renal Cell Carcinoma With Hemangioblastoma-Like Features, Fibromyomatous Stroma, and TSC1 ?",
+   "top": 6.252972602844238,
+   "path": "none",
+   "verification": "passed"
+  },
+  {
+   "id": "g-ans-mined-21",
+   "set": "answerable",
+   "kind": "mined",
+   "question": "What percentage does this document state for The Prognostic Value of EDRIC and Its Association With Radiation-Induced Lymphopenia in Pa?",
+   "top": 7.301093101501465,
+   "path": "none",
+   "verification": "passed"
+  },
+  {
+   "id": "g-ans-mined-22",
+   "set": "answerable",
+   "kind": "mined",
+   "question": "What percentage does this document state for Efficacy and toxicities of modified FOLFIRINOX versus gemcitabine plus nab-paclitaxel as f?",
+   "top": 7.310328006744385,
+   "path": "none",
+   "verification": "passed"
+  },
+  {
+   "id": "g-ans-mined-23",
+   "set": "answerable",
+   "kind": "mined",
+   "question": "What percentage does this document state for Obinutuzumab and Chemotherapy for Front-Line Treatment of Follicular Lymphoma Grade 3B and?",
+   "top": 6.620633125305176,
+   "path": "none",
+   "verification": "regenerated"
+  },
+  {
+   "id": "g-ans-mined-24",
+   "set": "answerable",
+   "kind": "mined",
+   "question": "What percentage does this document state for Radiomics-Based AI for Predicting Neoadjuvant Immunochemotherapy Pathological Response in ?",
+   "top": 8.311429977416992,
+   "path": "none",
+   "verification": "regenerated"
+  },
+  {
+   "id": "g-ans-mined-25",
+   "set": "answerable",
+   "kind": "mined",
+   "question": "How many patients does this document describe for The prognostic value of the HALP score among patients diagnosed with Hodgkin lymphoma?",
+   "top": 8.065589904785156,
+   "path": "none",
+   "verification": "withheld"
+  },
+  {
+   "id": "g-ans-mined-26",
+   "set": "answerable",
+   "kind": "mined",
+   "question": "What percentage does this document state for Thirty years of NCI thyroid cancer research investment (1996–2025): a longitudinal portfol?",
+   "top": 6.595538139343262,
+   "path": "none",
+   "verification": "passed"
+  },
+  {
+   "id": "g-ans-mined-27",
+   "set": "answerable",
+   "kind": "mined",
+   "question": "What percentage does this document state for Human Papillomavirus and Prostate Cancer: A Controversial Association?",
+   "top": 6.943381309509277,
+   "path": "none",
+   "verification": "passed"
+  },
+  {
+   "id": "g-ans-mined-28",
+   "set": "answerable",
+   "kind": "mined",
+   "question": "What percentage does this document state for Missed Diagnosis in Alcohol-Related Hepatocellular Carcinoma: A Call for Alcohol Consumpti?",
+   "top": 7.550886154174805,
+   "path": "none",
+   "verification": "passed"
+  },
+  {
+   "id": "g-ans-mined-29",
+   "set": "answerable",
+   "kind": "mined",
+   "question": "How many patients does this document describe for Comparison of Combination Chemotherapy Regimens in Treating Patients With Advanced Stomach?",
+   "top": 7.401669979095459,
+   "path": "none",
+   "verification": "withheld"
+  },
+  {
+   "id": "g-ans-mined-30",
+   "set": "answerable",
+   "kind": "mined",
+   "question": "What dose does this document state for FAD Subtype-Guided Combination Therapy for Unresectable Hepatocellular Carcinoma?",
+   "top": 7.290887832641602,
+   "path": "none",
+   "verification": "passed"
+  }
+ ]
+}

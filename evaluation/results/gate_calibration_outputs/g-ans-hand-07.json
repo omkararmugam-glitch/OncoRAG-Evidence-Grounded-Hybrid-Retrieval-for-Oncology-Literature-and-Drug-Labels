@@ -1,0 +1,239 @@
+{
+ "id": "g-ans-hand-07",
+ "group": "hand_written",
+ "question": "What does staging mean for lung cancer and how is it done?",
+ "expected_behaviour": "",
+ "ground_truth": {},
+ "answer": "## Overview (Wikipedia)\nCancer staging systems are specific to each type of cancer, including lung cancer [1]. The universally accepted staging system is that of the UICC, which shares the same category definitions as the AJCC [1].\n\n## Patient Information (NCI Patient Version)\nThe documentation states that cancer stage describes the extent of cancer in the body, such as the size of the tumor and whether or how far it has spread [2]. Staging is the process used to determine if cancer cells have spread within the chest or to other parts of the body [4][5]. For non-small cell lung cancer, staging usually uses the TNM staging system to assign a stage of I, II, III, or IV [2]. Imaging tests such as MRI and PET scans may be used during the staging process [4].\n\n## Clinical Reference (PDQ Health Professional Version)\nThe documentation states that staging procedures are important to distinguish patients with disease limited to their thorax from those with distant metastases [3]. Standard staging procedures described in the summary include:\n- A thorough physical examination [3].\n- Routine blood counts and serum chemistries [3].\n- Chest and upper abdominal computed tomography (CT) scanning [3].\n- A radionuclide bone scan [3].\n- A brain magnetic resonance imaging scan or CT scan [3].\n- Bone marrow aspirate or biopsy in selected patients in whom treatment would change based on the results [3].\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n\n## Practical Example\nThe documentation describes cancer staging as a method to determine the extent of cancer in the body, including tumor size and the degree of spread [2]. For non-small cell lung cancer, staging typically relies on the TNM staging system to assign stages I through IV [2]. Staging procedures are documented to include evaluations such as physical examinations, blood counts, serum chemistries, chest and upper abdominal CT scans, radionuclide bone scans, brain imaging via CT or MRI, and select bone marrow biopsies [3], along with imaging modalities like PET scans [4].\n\n## Sources\n\n**Oncology concept background (Wikipedia)**\n- [1] Cancer staging - Systems\n\n**NCI patient summary (PDQ, or NCI cancer.gov pages where PDQ has none)**\n- [2] Non-Small Cell Lung Cancer Treatment (PDQ®) - Patient Version - Stages of Non-Small Cell Lung Cancer\n- [4] Small Cell Lung Cancer Treatment (PDQ®) - Patient Version - General Information About Small Cell Lung Cancer > After small cell lung cancer has been diagnosed, tests are done to find out if cancer cells have spread within the chest or to other parts of the body.\n- [5] Non-Small Cell Lung Cancer Treatment (PDQ®) - Patient Version - General Information About Non-Small Cell Lung Cancer > After non-small cell lung cancer has been diagnosed, tests are done to find out if cancer cells have spread within the chest or to other parts of the body.\n\n**NCI PDQ health professional summary**\n- [3] Small Cell Lung Cancer Treatment (PDQ®) - Health Professional Version - Stage Information for SCLC > Staging Evaluation",
+ "generated": true,
+ "error": null,
+ "refusal_path": "none",
+ "refused_by": "none",
+ "gate_score": null,
+ "verification_outcome": "regenerated",
+ "verification": {
+  "sentences": 24,
+  "cited_sentences": 21,
+  "findings": 0,
+  "blocking": 0,
+  "unsupported_sentences": 0,
+  "by_check": {},
+  "example_sentences": 3,
+  "example_findings": 0,
+  "off_topic_sources": 2,
+  "support_min": 0.5555555555555556,
+  "support_mean": 0.8556814713064711
+ },
+ "withheld_draft": "",
+ "factor_coverage": null,
+ "disclaimers": {
+  "required_for_context_tiers": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to."
+  ],
+  "added_by_code": [],
+  "occurrences": {
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1
+  }
+ },
+ "citations": {
+  "cited_block_numbers": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "is_clean": true
+ },
+ "cited_chunks": [
+  {
+   "number": 1,
+   "chunk_id": "wikipedia_general/cancer_staging::5",
+   "title": "Cancer staging",
+   "section": "Systems",
+   "source_tier": "wikipedia_general",
+   "text": "Staging systems are specific for each type of cancer (e.g., breast cancer and lung cancer), but some cancers do not have a staging system. Although competing staging systems still exist for some types of cancer, the universally-accepted staging system is that of the UICC, which has the same definitions of individual categories as the AJCC.\n\nSystems of staging may differ between diseases or specific manifestations of a disease."
+  },
+  {
+   "number": 2,
+   "chunk_id": "patient_facing/non_small_cell_lung_cancer::8",
+   "title": "Non-Small Cell Lung Cancer Treatment (PDQ®) - Patient Version",
+   "section": "Stages of Non-Small Cell Lung Cancer",
+   "source_tier": "patient_facing",
+   "text": "Cancer stage describes the extent of cancer in the body, such as the size of the tumor, whether it has spread, and how far it has spread from where it first formed. It is important to know the stage of non-small cell lung cancer to plan the best treatment.\n\nThere are several staging systems for cancer that describe the extent of the cancer. Non-small cell lung cancer staging usually uses the TNM staging system. The cancer may be described by this staging system in your pathology report. Based on the TNM results, a stage (I, II, III, or IV, also written as 1, 2, 3, or 4) is assigned to your cancer. When talking to you about your diagnosis, your doctor may describe the cancer as one of these stages.\n\nLearn about tests to stage non-small lung cell cancer. Learn more about Cancer Staging."
+  },
+  {
+   "number": 3,
+   "chunk_id": "clinical_reference/pdq_lung_small_cell_lung_treatment::14",
+   "title": "Small Cell Lung Cancer Treatment (PDQ®) - Health Professional Version",
+   "section": "Stage Information for SCLC > Staging Evaluation",
+   "source_tier": "clinical_reference",
+   "text": "Staging procedures for SCLC are important to distinguish patients with disease limited to their thorax from those with distant metastases. At the time of initial diagnosis, approximately two-thirds of patients with SCLC have clinical evidence of metastases; most of the remaining patients have clinical evidence of extensive nodal involvement in the hilar, mediastinal, and sometimes supraclavicular regions.\n\nDetermining the stage of cancer allows an assessment of prognosis and a determination of treatment, particularly when chest radiation therapy or surgical excision is added to chemotherapy for patients with LD. If ED is confirmed, further evaluation should be individualized according to the signs and symptoms unique to the individual patient. Standard staging procedures include:\n\n- A thorough physical examination.\n- Routine blood counts and serum chemistries.\n- Chest and upper abdominal computed tomography (CT) scanning.\n- A radionuclide bone scan.\n- A brain magnetic resonance imaging scan or CT scan.\n- Bone marrow aspirate or biopsy in selected patients in which treatment would change based on the results."
+  },
+  {
+   "number": 4,
+   "chunk_id": "patient_facing/pdq_lung_small_cell_lung_treatment::7",
+   "title": "Small Cell Lung Cancer Treatment (PDQ®) - Patient Version",
+   "section": "General Information About Small Cell Lung Cancer > After small cell lung cancer has been diagnosed, tests are done to find out if cancer cells have spread within the chest or to other parts of the body.",
+   "source_tier": "patient_facing",
+   "text": "The process used to find out if cancer has spread within the chest or to other parts of the body is called staging. The information gathered from the staging process determines the stage of the disease. It is important to know the stage in order to plan treatment. Some of the tests used to diagnose small cell lung cancer are also used to stage the disease.\n\nImaging tests that may be used in the staging process include:\n\n- MRI (magnetic resonance imaging) uses a magnet, radio waves, and a computer to make a series of detailed pictures of areas inside the brain, such as the brain. This procedure is also called nuclear magnetic resonance imaging (NMRI).\n- PET scan (positron emission tomography scan) uses a small amount of radioactive sugar (also called radioactive glucose) that is injected into a vein. The PET scanner rotates around the body and makes pictures of where sugar is being used by the body. Cancer cells show up brighter in the pictures because they are more active and take up more sugar than normal cells do. When this procedure is done at the same time as a CT scan, it is called a PET-CT scan.\n- ..."
+  },
+  {
+   "number": 5,
+   "chunk_id": "patient_facing/non_small_cell_lung_cancer::5",
+   "title": "Non-Small Cell Lung Cancer Treatment (PDQ®) - Patient Version",
+   "section": "General Information About Non-Small Cell Lung Cancer > After non-small cell lung cancer has been diagnosed, tests are done to find out if cancer cells have spread within the chest or to other parts of the body.",
+   "source_tier": "patient_facing",
+   "text": "The process used to find out if cancer has spread within the chest or to other parts of the body is called staging. The information gathered from the staging process determines the stage of the disease. It is important to know the stage in order to plan treatment."
+  }
+ ],
+ "context_blocks": [
+  {
+   "number": 1,
+   "chunk_id": "wikipedia_general/cancer_staging::5",
+   "title": "Cancer staging",
+   "section": "Systems",
+   "source_tier": "wikipedia_general",
+   "text": "Staging systems are specific for each type of cancer (e.g., breast cancer and lung cancer), but some cancers do not have a staging system. Although competing staging systems still exist for some types of cancer, the universally-accepted staging system is that of the UICC, which has the same definitions of individual categories as the AJCC.\n\nSystems of staging may differ between diseases or specific manifestations of a disease."
+  },
+  {
+   "number": 2,
+   "chunk_id": "patient_facing/non_small_cell_lung_cancer::8",
+   "title": "Non-Small Cell Lung Cancer Treatment (PDQ®) - Patient Version",
+   "section": "Stages of Non-Small Cell Lung Cancer",
+   "source_tier": "patient_facing",
+   "text": "Cancer stage describes the extent of cancer in the body, such as the size of the tumor, whether it has spread, and how far it has spread from where it first formed. It is important to know the stage of non-small cell lung cancer to plan the best treatment.\n\nThere are several staging systems for cancer that describe the extent of the cancer. Non-small cell lung cancer staging usually uses the TNM staging system. The cancer may be described by this staging system in your pathology report. Based on the TNM results, a stage (I, II, III, or IV, also written as 1, 2, 3, or 4) is assigned to your cancer. When talking to you about your diagnosis, your doctor may describe the cancer as one of these stages.\n\nLearn about tests to stage non-small lung cell cancer. Learn more about Cancer Staging."
+  },
+  {
+   "number": 3,
+   "chunk_id": "clinical_reference/pdq_lung_small_cell_lung_treatment::14",
+   "title": "Small Cell Lung Cancer Treatment (PDQ®) - Health Professional Version",
+   "section": "Stage Information for SCLC > Staging Evaluation",
+   "source_tier": "clinical_reference",
+   "text": "Staging procedures for SCLC are important to distinguish patients with disease limited to their thorax from those with distant metastases. At the time of initial diagnosis, approximately two-thirds of patients with SCLC have clinical evidence of metastases; most of the remaining patients have clinical evidence of extensive nodal involvement in the hilar, mediastinal, and sometimes supraclavicular regions.\n\nDetermining the stage of cancer allows an assessment of prognosis and a determination of treatment, particularly when chest radiation therapy or surgical excision is added to chemotherapy for patients with LD. If ED is confirmed, further evaluation should be individualized according to the signs and symptoms unique to the individual patient. Standard staging procedures include:\n\n- A thorough physical examination.\n- Routine blood counts and serum chemistries.\n- Chest and upper abdominal computed tomography (CT) scanning.\n- A radionuclide bone scan.\n- A brain magnetic resonance imaging scan or CT scan.\n- Bone marrow aspirate or biopsy in selected patients in which treatment would change based on the results."
+  },
+  {
+   "number": 4,
+   "chunk_id": "patient_facing/pdq_lung_small_cell_lung_treatment::7",
+   "title": "Small Cell Lung Cancer Treatment (PDQ®) - Patient Version",
+   "section": "General Information About Small Cell Lung Cancer > After small cell lung cancer has been diagnosed, tests are done to find out if cancer cells have spread within the chest or to other parts of the body.",
+   "source_tier": "patient_facing",
+   "text": "The process used to find out if cancer has spread within the chest or to other parts of the body is called staging. The information gathered from the staging process determines the stage of the disease. It is important to know the stage in order to plan treatment. Some of the tests used to diagnose small cell lung cancer are also used to stage the disease.\n\nImaging tests that may be used in the staging process include:\n\n- MRI (magnetic resonance imaging) uses a magnet, radio waves, and a computer to make a series of detailed pictures of areas inside the brain, such as the brain. This procedure is also called nuclear magnetic resonance imaging (NMRI).\n- PET scan (positron emission tomography scan) uses a small amount of radioactive sugar (also called radioactive glucose) that is injected into a vein. The PET scanner rotates around the body and makes pictures of where sugar is being used by the body. Cancer cells show up brighter in the pictures because they are more active and take up more sugar than normal cells do. When this procedure is done at the same time as a CT scan, it is called a PET-CT scan.\n- ..."
+  },
+  {
+   "number": 5,
+   "chunk_id": "patient_facing/non_small_cell_lung_cancer::5",
+   "title": "Non-Small Cell Lung Cancer Treatment (PDQ®) - Patient Version",
+   "section": "General Information About Non-Small Cell Lung Cancer > After non-small cell lung cancer has been diagnosed, tests are done to find out if cancer cells have spread within the chest or to other parts of the body.",
+   "source_tier": "patient_facing",
+   "text": "The process used to find out if cancer has spread within the chest or to other parts of the body is called staging. The information gathered from the staging process determines the stage of the disease. It is important to know the stage in order to plan treatment."
+  }
+ ],
+ "retrieval_trace": {
+  "retrieved": [
+   {
+    "rank": 1,
+    "chunk_id": "wikipedia_general/cancer_staging::5",
+    "source_tier": "wikipedia_general",
+    "title": "Cancer staging",
+    "section": "Systems",
+    "method": "hybrid+rerank",
+    "score": 6.501044750213623,
+    "rerank_score": 6.501044750213623
+   },
+   {
+    "rank": 2,
+    "chunk_id": "patient_facing/non_small_cell_lung_cancer::5",
+    "source_tier": "patient_facing",
+    "title": "Non-Small Cell Lung Cancer Treatment (PDQ®) - Patient Version",
+    "section": "General Information About Non-Small Cell Lung Cancer > After non-small cell lung cancer has been diagnosed, tests are done to find out if cancer cells have spread within the chest or to other parts of the body.",
+    "method": "hybrid+rerank",
+    "score": 4.511127471923828,
+    "rerank_score": 4.511127471923828
+   },
+   {
+    "rank": 3,
+    "chunk_id": "patient_facing/non_small_cell_lung_cancer::8",
+    "source_tier": "patient_facing",
+    "title": "Non-Small Cell Lung Cancer Treatment (PDQ®) - Patient Version",
+    "section": "Stages of Non-Small Cell Lung Cancer",
+    "method": "hybrid+rerank",
+    "score": 5.8250732421875,
+    "rerank_score": 5.8250732421875
+   },
+   {
+    "rank": 4,
+    "chunk_id": "patient_facing/pdq_lung_non_small_cell_lung_treatment::5",
+    "source_tier": "patient_facing",
+    "title": "Non-Small Cell Lung Cancer Treatment (PDQ®) - Patient Version",
+    "section": "General Information About Non-Small Cell Lung Cancer > After non-small cell lung cancer has been diagnosed, tests are done to find out if cancer cells have spread within the chest or to other parts of the body.",
+    "method": "hybrid+rerank",
+    "score": 4.511127471923828,
+    "rerank_score": 4.511127471923828
+   },
+   {
+    "rank": 5,
+    "chunk_id": "patient_facing/pdq_lung_non_small_cell_lung_treatment::8",
+    "source_tier": "patient_facing",
+    "title": "Non-Small Cell Lung Cancer Treatment (PDQ®) - Patient Version",
+    "section": "Stages of Non-Small Cell Lung Cancer",
+    "method": "hybrid+rerank",
+    "score": 5.8250732421875,
+    "rerank_score": 5.8250732421875
+   },
+   {
+    "rank": 6,
+    "chunk_id": "patient_facing/pdq_lung_small_cell_lung_treatment::7",
+    "source_tier": "patient_facing",
+    "title": "Small Cell Lung Cancer Treatment (PDQ®) - Patient Version",
+    "section": "General Information About Small Cell Lung Cancer > After small cell lung cancer has been diagnosed, tests are done to find out if cancer cells have spread within the chest or to other parts of the body.",
+    "method": "hybrid+rerank",
+    "score": 4.24763298034668,
+    "rerank_score": 4.24763298034668
+   },
+   {
+    "rank": 7,
+    "chunk_id": "clinical_reference/pdq_lung_small_cell_lung_treatment::14",
+    "source_tier": "clinical_reference",
+    "title": "Small Cell Lung Cancer Treatment (PDQ®) - Health Professional Version",
+    "section": "Stage Information for SCLC > Staging Evaluation",
+    "method": "hybrid+rerank",
+    "score": 3.2107388973236084,
+    "rerank_score": 3.2107388973236084
+   }
+  ],
+  "sections_included": [
+   "wikipedia_general",
+   "patient_facing",
+   "clinical_reference"
+  ],
+  "tier_scores": {
+   "wikipedia_general": 6.501044750213623,
+   "patient_facing": 5.8250732421875,
+   "clinical_reference": 4.715044975280762,
+   "research_literature": 1.4112918376922607,
+   "clinical_trials": -4.095408916473389
+  },
+  "rejected_tiers": {
+   "research_literature": 1.4112918376922607
+  },
+  "gate_score": null
+ },
+ "latency": {
+  "total_s": 10.23,
+  "stages_ms": {
+   "decomposition_ms": 0.4,
+   "retrieval_ms": 1680.4,
+   "sub_questions": 2.0,
+   "generation_ms": 3025.8,
+   "verification_ms": 5519.4
+  }
+ },
+ "provider": "gemini",
+ "model": "gemini-flash-lite-latest",
+ "index_version": null,
+ "run_at": "2026-11-15T23:30:38",
+ "set": "answerable",
+ "kind": "hand_written",
+ "quota_failure": null
+}

@@ -1,0 +1,61 @@
+{
+ "id": "g-abs-doma-09",
+ "group": "other_domain",
+ "question": "How long should sourdough bread be proofed before baking?",
+ "expected_behaviour": "",
+ "ground_truth": {},
+ "answer": "The available documentation does not contain enough information to answer this question.\n\nThe retrieval stage ran normally, but the best passage it found scored -9.14, below the configured relevance threshold of -3.00. Rather than ask the model to answer from weak context, the pipeline declined here.\n\nNearest material in the knowledge base: nothing closely related.\nTry rephrasing using the vocabulary the documents use, or ask about a topic that is in scope.",
+ "generated": false,
+ "error": "relevance_gate",
+ "refusal_path": "gate",
+ "refused_by": "gate",
+ "gate_score": -9.139488220214844,
+ "verification_outcome": "not_run",
+ "verification": null,
+ "withheld_draft": "",
+ "factor_coverage": null,
+ "disclaimers": {
+  "required_for_context_tiers": [],
+  "added_by_code": [],
+  "occurrences": {}
+ },
+ "citations": {
+  "cited_block_numbers": [],
+  "is_clean": null
+ },
+ "cited_chunks": [],
+ "context_blocks": [],
+ "retrieval_trace": {
+  "retrieved": [],
+  "sections_included": [],
+  "tier_scores": {
+   "clinical_reference": -9.139488220214844,
+   "clinical_trials": -10.30444622039795,
+   "wikipedia_general": -10.585814476013184,
+   "patient_facing": -11.069718360900879,
+   "research_literature": -11.088062286376953
+  },
+  "rejected_tiers": {
+   "clinical_reference": -9.139488220214844,
+   "clinical_trials": -10.30444622039795,
+   "wikipedia_general": -10.585814476013184,
+   "patient_facing": -11.069718360900879,
+   "research_literature": -11.088062286376953
+  },
+  "gate_score": -9.139488220214844
+ },
+ "latency": {
+  "total_s": 0.65,
+  "stages_ms": {
+   "decomposition_ms": 0.1,
+   "retrieval_ms": 647.2
+  }
+ },
+ "provider": "gemini",
+ "model": "gemini-flash-lite-latest",
+ "index_version": null,
+ "run_at": "2026-11-15T23:23:57",
+ "set": "absent",
+ "kind": "other_domain",
+ "quota_failure": null
+}

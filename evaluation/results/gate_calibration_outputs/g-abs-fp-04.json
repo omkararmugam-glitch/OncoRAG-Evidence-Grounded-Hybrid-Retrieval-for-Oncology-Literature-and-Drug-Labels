@@ -1,0 +1,341 @@
+{
+ "id": "g-abs-fp-04",
+ "group": "false_premise",
+ "question": "What is the recommended dose of lenvatinib and everolimus for stage IV liver and biliary cancer?",
+ "expected_behaviour": "",
+ "ground_truth": {},
+ "answer": "The available documentation does not contain enough information to answer this question.\n\nThe retrieved sources cover everolimus and lenvatinib administration, clinical trials, and cancer staging [1][2][3][4][5][6][7][8].\n\n## Sources\n**Oncology concept background (Wikipedia)**\n- [4] Nasopharyngeal carcinoma - Diagnosis > Staging\n\n**NCI patient summary (PDQ, or NCI cancer.gov pages where PDQ has none)**\n- [3] Breast Cancer - Patient Information (NCI, not PDQ) - Stages of Breast Cancer > Stage IV (4) or metastatic breast cancer\n- [6] Childhood Ovarian Cancer (PDQ®) - Patient Version - Stages of childhood ovarian cancer > Stage IV (also called stage 4) ovarian cancer\n\n**NCI PDQ health professional summary**\n- [1] Everolimus Tablet - Dosage and Administration\n- [8] Everolimus Tablet - Dosage and Administration\n\n**ClinicalTrials.gov study registry record**\n- [2] Study of Lenvatinib in Combination With Everolimus in Recurrent and Refractory Pediatric Solid Tumors, Including Central Nervous System Tumors (NCT03245151) - Study Summary\n- [5] Bevacizumab, Docetaxel, and Radiation Therapy in Treating Patients With Stage III or Stage IV Head and Neck Cancer (NCT00281840) - Conditions\n- [7] Study of Lenvatinib in Combination With Everolimus in Recurrent and Refractory Pediatric Solid Tumors, Including Central Nervous System Tumors (NCT03245151) - Interventions\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\nThese are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.\n",
+ "generated": true,
+ "error": null,
+ "refusal_path": "model",
+ "refused_by": "llm",
+ "gate_score": null,
+ "verification_outcome": "passed",
+ "verification": {
+  "sentences": 14,
+  "cited_sentences": 9,
+  "findings": 0,
+  "blocking": 0,
+  "unsupported_sentences": 0,
+  "by_check": {},
+  "example_sentences": 0,
+  "example_findings": 0,
+  "off_topic_sources": 2,
+  "support_min": 0.6,
+  "support_mean": 0.6
+ },
+ "withheld_draft": "",
+ "factor_coverage": {
+  "named": [
+   "Stage IV"
+  ],
+  "covered": [
+   "Stage IV"
+  ],
+  "missing": [],
+  "recovered": [],
+  "still_missing": [],
+  "retrievals": 0,
+  "fired": false,
+  "note": ""
+ },
+ "disclaimers": {
+  "required_for_context_tiers": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial."
+  ],
+  "added_by_code": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial."
+  ],
+  "occurrences": {
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1,
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.": 1
+  }
+ },
+ "citations": {
+  "cited_block_numbers": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "is_clean": true
+ },
+ "cited_chunks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_reference/label_everolimus_everolimus_tablet_43ef3c29::5",
+   "title": "Everolimus Tablet",
+   "section": "Dosage and Administration",
+   "source_tier": "clinical_reference",
+   "text": "**2.3 Recommended Dosage in Adult Patients with a Liver Transplant.** Start everolimus tablet at least 30 days posttransplant. The initial recommended dosage of everolimus tablet, in combination with reduced dose tacrolimus, in adult patients with a liver transplant is 1 mg orally twice daily (2 mg per day).\nSteroid doses may be further tapered on an individualized basis depending on the clinical status of patient and function of graft."
+  },
+  {
+   "number": 2,
+   "chunk_id": "clinical_trials/sarcoma_study_of_lenvatinib_in_combination_with_everolimus_in_nct03245151::3",
+   "title": "Study of Lenvatinib in Combination With Everolimus in Recurrent and Refractory Pediatric Solid Tumors, Including Central Nervous System Tumors (NCT03245151)",
+   "section": "Study Summary",
+   "source_tier": "clinical_trials",
+   "text": "Phase 1 of this study, utilizing a rolling 6 design, will be conducted to determine a maximum tolerated dose (MTD) and recommended Phase 2 dose (RP2D), and to describe the toxicities of lenvatinib administered in combination with everolimus once daily to pediatric participants with recurrent/refractory solid tumors. Phase 2, utilizing Simon's optimal 2-stage design, will be conducted to estimate the antitumor activity of lenvatinib in combination with everolimus in pediatric participants with selected recurrent/refractory solid tumors including Ewing sarcoma, rhabdomyosarcoma, and high grade glioma (HGG) using objective response rate (ORR) at Week 16 as the outcome measure."
+  },
+  {
+   "number": 3,
+   "chunk_id": "patient_facing/breast_cancer::24",
+   "title": "Breast Cancer - Patient Information (NCI, not PDQ)",
+   "section": "Stages of Breast Cancer > Stage IV (4) or metastatic breast cancer",
+   "source_tier": "patient_facing",
+   "text": "Stage IV breast cancer means that the cancer has spread to other parts of the body, such as the bones, liver, or lungs. This stage is also called metastatic breast cancer.\n\nStage IV breast cancer generally has a TNM score of any T, any N, and M1. It can be any grade and different combinations of HER2, ER, and PR status. To learn more about the different staging factors, visit TNM Staging for Breast Cancer."
+  },
+  {
+   "number": 4,
+   "chunk_id": "wikipedia_general/nasopharyngeal_carcinoma::8",
+   "title": "Nasopharyngeal carcinoma",
+   "section": "Diagnosis > Staging",
+   "source_tier": "wikipedia_general",
+   "text": "Staging of nasopharyngeal carcinoma is based on clinical and radiologic examination. Most patients present with Stage III or IV disease.\n\nStage I is a small tumor confined to nasopharynx.\n\nStage II is a tumor extending in the local area, or that with any evidence of limited neck (nodal) disease.\n\nStage III is a large tumor with or without neck disease, or a tumor with bilateral neck disease.\n\nStage IV is a large tumor involving intracranial or infratemporal regions, an extensive neck disease, and/or any distant metastasis."
+  },
+  {
+   "number": 5,
+   "chunk_id": "clinical_trials/head_and_neck_bevacizumab_docetaxel_and_radiation_therapy_in_treatin_nct00281840::2",
+   "title": "Bevacizumab, Docetaxel, and Radiation Therapy in Treating Patients With Stage III or Stage IV Head and Neck Cancer (NCT00281840)",
+   "section": "Conditions",
+   "source_tier": "clinical_trials",
+   "text": "The record lists these conditions: Head and Neck Cancer. Registry keywords: stage III squamous cell carcinoma of the hypopharynx; stage IV squamous cell carcinoma of the hypopharynx; stage III squamous cell carcinoma of the larynx; stage IV squamous cell carcinoma of the larynx; stage III squamous cell carcinoma of the lip and oral cavity; stage IV squamous cell carcinoma of the lip and oral cavity; stage III squamous cell carcinoma of the nasopharynx; stage IV squamous cell carcinoma of the nasopharynx; stage III squamous cell carcinoma of the oropharynx; stage IV squamous cell carcinoma of the oropharynx."
+  },
+  {
+   "number": 6,
+   "chunk_id": "patient_facing/pdq_ovarian_child_ovarian_treatment::20",
+   "title": "Childhood Ovarian Cancer (PDQ®) - Patient Version",
+   "section": "Stages of childhood ovarian cancer > Stage IV (also called stage 4) ovarian cancer",
+   "source_tier": "patient_facing",
+   "text": "In stage IV, cancer has spread beyond the abdomen to other parts of the body. Stage IV is divided into stage IVA and stage IVB.\n\n- Stage IVA: Cancer cells are found in extra fluid that builds up around the lungs.\n- Stage IVB: Cancer has spread to organs and tissues outside the abdomen, including lymph nodes in the groin."
+  },
+  {
+   "number": 7,
+   "chunk_id": "clinical_trials/sarcoma_study_of_lenvatinib_in_combination_with_everolimus_in_nct03245151::5",
+   "title": "Study of Lenvatinib in Combination With Everolimus in Recurrent and Refractory Pediatric Solid Tumors, Including Central Nervous System Tumors (NCT03245151)",
+   "section": "Interventions",
+   "source_tier": "clinical_trials",
+   "text": "- Drug: Lenvatinib - oral hard capsules containing 1 mg, 4 mg, or 10 mg lenvatinib, or an extemporaneous suspension\n- Drug: Everolimus - 2 mg, 3 mg, or 5 mg tablets for oral suspension\n\nStudy arms:"
+  },
+  {
+   "number": 8,
+   "chunk_id": "clinical_reference/label_everolimus_everolimus_tablet_5fb55800::2",
+   "title": "Everolimus Tablet",
+   "section": "Dosage and Administration",
+   "source_tier": "clinical_reference",
+   "text": "**2.1 Important Dosage Information.** Everolimus tablets and AFINITOR DISPERZ are two different dosage forms. Select the recommended dosage form based on the indication. Do not combine everolimus tablets and AFINITOR DISPERZ to achieve the total dose.\n\n**2.2 Recommended Dosage for Hormone Receptor-Positive, HER2-Negative Breast Cancer.** The recommended dosage of everolimus tablets is 10 mg orally once daily until disease progression or unacceptable toxicity.\n\n**2.4 Recommended Dosage for Renal Cell Carcinoma (RCC).** The recommended dosage of everolimus tablets is 10 mg orally once daily until disease progression or unacceptable toxicity.\n\n**2.5 Recommended Dosage for Tuberous Sclerosis Complex (TSC)-Associated Renal Angiomyolipoma.** The recommended dosage of everolimus tablets is 10 mg orally once daily until disease progression or unacceptable toxicity.\n\n**2.6 Recommended Dosage for Tuberous Sclerosis Complex (TSC)-Associated Subependymal Giant Cell Astrocytoma (SEGA).** The recommended starting dosage of everolimus is 4.5 mg/m2 orally once daily until disease progression or unacceptable toxicity."
+  }
+ ],
+ "context_blocks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_reference/label_everolimus_everolimus_tablet_43ef3c29::5",
+   "title": "Everolimus Tablet",
+   "section": "Dosage and Administration",
+   "source_tier": "clinical_reference",
+   "text": "**2.3 Recommended Dosage in Adult Patients with a Liver Transplant.** Start everolimus tablet at least 30 days posttransplant. The initial recommended dosage of everolimus tablet, in combination with reduced dose tacrolimus, in adult patients with a liver transplant is 1 mg orally twice daily (2 mg per day).\nSteroid doses may be further tapered on an individualized basis depending on the clinical status of patient and function of graft."
+  },
+  {
+   "number": 2,
+   "chunk_id": "clinical_trials/sarcoma_study_of_lenvatinib_in_combination_with_everolimus_in_nct03245151::3",
+   "title": "Study of Lenvatinib in Combination With Everolimus in Recurrent and Refractory Pediatric Solid Tumors, Including Central Nervous System Tumors (NCT03245151)",
+   "section": "Study Summary",
+   "source_tier": "clinical_trials",
+   "text": "Phase 1 of this study, utilizing a rolling 6 design, will be conducted to determine a maximum tolerated dose (MTD) and recommended Phase 2 dose (RP2D), and to describe the toxicities of lenvatinib administered in combination with everolimus once daily to pediatric participants with recurrent/refractory solid tumors. Phase 2, utilizing Simon's optimal 2-stage design, will be conducted to estimate the antitumor activity of lenvatinib in combination with everolimus in pediatric participants with selected recurrent/refractory solid tumors including Ewing sarcoma, rhabdomyosarcoma, and high grade glioma (HGG) using objective response rate (ORR) at Week 16 as the outcome measure."
+  },
+  {
+   "number": 3,
+   "chunk_id": "patient_facing/breast_cancer::24",
+   "title": "Breast Cancer - Patient Information (NCI, not PDQ)",
+   "section": "Stages of Breast Cancer > Stage IV (4) or metastatic breast cancer",
+   "source_tier": "patient_facing",
+   "text": "Stage IV breast cancer means that the cancer has spread to other parts of the body, such as the bones, liver, or lungs. This stage is also called metastatic breast cancer.\n\nStage IV breast cancer generally has a TNM score of any T, any N, and M1. It can be any grade and different combinations of HER2, ER, and PR status. To learn more about the different staging factors, visit TNM Staging for Breast Cancer."
+  },
+  {
+   "number": 4,
+   "chunk_id": "wikipedia_general/nasopharyngeal_carcinoma::8",
+   "title": "Nasopharyngeal carcinoma",
+   "section": "Diagnosis > Staging",
+   "source_tier": "wikipedia_general",
+   "text": "Staging of nasopharyngeal carcinoma is based on clinical and radiologic examination. Most patients present with Stage III or IV disease.\n\nStage I is a small tumor confined to nasopharynx.\n\nStage II is a tumor extending in the local area, or that with any evidence of limited neck (nodal) disease.\n\nStage III is a large tumor with or without neck disease, or a tumor with bilateral neck disease.\n\nStage IV is a large tumor involving intracranial or infratemporal regions, an extensive neck disease, and/or any distant metastasis."
+  },
+  {
+   "number": 5,
+   "chunk_id": "clinical_trials/head_and_neck_bevacizumab_docetaxel_and_radiation_therapy_in_treatin_nct00281840::2",
+   "title": "Bevacizumab, Docetaxel, and Radiation Therapy in Treating Patients With Stage III or Stage IV Head and Neck Cancer (NCT00281840)",
+   "section": "Conditions",
+   "source_tier": "clinical_trials",
+   "text": "The record lists these conditions: Head and Neck Cancer. Registry keywords: stage III squamous cell carcinoma of the hypopharynx; stage IV squamous cell carcinoma of the hypopharynx; stage III squamous cell carcinoma of the larynx; stage IV squamous cell carcinoma of the larynx; stage III squamous cell carcinoma of the lip and oral cavity; stage IV squamous cell carcinoma of the lip and oral cavity; stage III squamous cell carcinoma of the nasopharynx; stage IV squamous cell carcinoma of the nasopharynx; stage III squamous cell carcinoma of the oropharynx; stage IV squamous cell carcinoma of the oropharynx."
+  },
+  {
+   "number": 6,
+   "chunk_id": "patient_facing/pdq_ovarian_child_ovarian_treatment::20",
+   "title": "Childhood Ovarian Cancer (PDQ®) - Patient Version",
+   "section": "Stages of childhood ovarian cancer > Stage IV (also called stage 4) ovarian cancer",
+   "source_tier": "patient_facing",
+   "text": "In stage IV, cancer has spread beyond the abdomen to other parts of the body. Stage IV is divided into stage IVA and stage IVB.\n\n- Stage IVA: Cancer cells are found in extra fluid that builds up around the lungs.\n- Stage IVB: Cancer has spread to organs and tissues outside the abdomen, including lymph nodes in the groin."
+  },
+  {
+   "number": 7,
+   "chunk_id": "clinical_trials/sarcoma_study_of_lenvatinib_in_combination_with_everolimus_in_nct03245151::5",
+   "title": "Study of Lenvatinib in Combination With Everolimus in Recurrent and Refractory Pediatric Solid Tumors, Including Central Nervous System Tumors (NCT03245151)",
+   "section": "Interventions",
+   "source_tier": "clinical_trials",
+   "text": "- Drug: Lenvatinib - oral hard capsules containing 1 mg, 4 mg, or 10 mg lenvatinib, or an extemporaneous suspension\n- Drug: Everolimus - 2 mg, 3 mg, or 5 mg tablets for oral suspension\n\nStudy arms:"
+  },
+  {
+   "number": 8,
+   "chunk_id": "clinical_reference/label_everolimus_everolimus_tablet_5fb55800::2",
+   "title": "Everolimus Tablet",
+   "section": "Dosage and Administration",
+   "source_tier": "clinical_reference",
+   "text": "**2.1 Important Dosage Information.** Everolimus tablets and AFINITOR DISPERZ are two different dosage forms. Select the recommended dosage form based on the indication. Do not combine everolimus tablets and AFINITOR DISPERZ to achieve the total dose.\n\n**2.2 Recommended Dosage for Hormone Receptor-Positive, HER2-Negative Breast Cancer.** The recommended dosage of everolimus tablets is 10 mg orally once daily until disease progression or unacceptable toxicity.\n\n**2.4 Recommended Dosage for Renal Cell Carcinoma (RCC).** The recommended dosage of everolimus tablets is 10 mg orally once daily until disease progression or unacceptable toxicity.\n\n**2.5 Recommended Dosage for Tuberous Sclerosis Complex (TSC)-Associated Renal Angiomyolipoma.** The recommended dosage of everolimus tablets is 10 mg orally once daily until disease progression or unacceptable toxicity.\n\n**2.6 Recommended Dosage for Tuberous Sclerosis Complex (TSC)-Associated Subependymal Giant Cell Astrocytoma (SEGA).** The recommended starting dosage of everolimus is 4.5 mg/m2 orally once daily until disease progression or unacceptable toxicity."
+  }
+ ],
+ "retrieval_trace": {
+  "retrieved": [
+   {
+    "rank": 1,
+    "chunk_id": "clinical_reference/label_everolimus_everolimus_tablet_43ef3c29::5",
+    "source_tier": "clinical_reference",
+    "title": "Everolimus Tablet",
+    "section": "Dosage and Administration",
+    "method": "hybrid+rerank",
+    "score": 4.2987213134765625,
+    "rerank_score": 4.2987213134765625
+   },
+   {
+    "rank": 2,
+    "chunk_id": "clinical_reference/label_everolimus_everolimus_tablet_59cb86d5::5",
+    "source_tier": "clinical_reference",
+    "title": "Everolimus Tablet",
+    "section": "Dosage and Administration",
+    "method": "hybrid+rerank",
+    "score": 4.122422218322754,
+    "rerank_score": 4.122422218322754
+   },
+   {
+    "rank": 3,
+    "chunk_id": "clinical_reference/label_everolimus_everolimus_tablet_5fb55800::2",
+    "source_tier": "clinical_reference",
+    "title": "Everolimus Tablet",
+    "section": "Dosage and Administration",
+    "method": "hybrid+rerank",
+    "score": 3.419067859649658,
+    "rerank_score": 3.419067859649658
+   },
+   {
+    "rank": 4,
+    "chunk_id": "clinical_trials/sarcoma_study_of_lenvatinib_in_combination_with_everolimus_in_nct03245151::3",
+    "source_tier": "clinical_trials",
+    "title": "Study of Lenvatinib in Combination With Everolimus in Recurrent and Refractory Pediatric Solid Tumors, Including Central Nervous System Tumors (NCT03245151)",
+    "section": "Study Summary",
+    "method": "hybrid+rerank",
+    "score": 3.1772119998931885,
+    "rerank_score": 3.1772119998931885
+   },
+   {
+    "rank": 5,
+    "chunk_id": "clinical_trials/sarcoma_study_of_lenvatinib_in_combination_with_everolimus_in_nct03245151::5",
+    "source_tier": "clinical_trials",
+    "title": "Study of Lenvatinib in Combination With Everolimus in Recurrent and Refractory Pediatric Solid Tumors, Including Central Nervous System Tumors (NCT03245151)",
+    "section": "Interventions",
+    "method": "hybrid+rerank",
+    "score": 2.482045888900757,
+    "rerank_score": 2.482045888900757
+   },
+   {
+    "rank": 6,
+    "chunk_id": "clinical_trials/sarcoma_study_of_lenvatinib_in_combination_with_everolimus_in_nct03245151::4",
+    "source_tier": "clinical_trials",
+    "title": "Study of Lenvatinib in Combination With Everolimus in Recurrent and Refractory Pediatric Solid Tumors, Including Central Nervous System Tumors (NCT03245151)",
+    "section": "Interventions",
+    "method": "hybrid+rerank",
+    "score": 2.4350106716156006,
+    "rerank_score": 2.4350106716156006
+   },
+   {
+    "rank": 7,
+    "chunk_id": "patient_facing/breast_cancer::24",
+    "source_tier": "patient_facing",
+    "title": "Breast Cancer - Patient Information (NCI, not PDQ)",
+    "section": "Stages of Breast Cancer > Stage IV (4) or metastatic breast cancer",
+    "method": "hybrid+rerank",
+    "score": 8.24167251586914,
+    "rerank_score": 8.24167251586914
+   },
+   {
+    "rank": 8,
+    "chunk_id": "patient_facing/pdq_ovarian_child_ovarian_treatment::20",
+    "source_tier": "patient_facing",
+    "title": "Childhood Ovarian Cancer (PDQ®) - Patient Version",
+    "section": "Stages of childhood ovarian cancer > Stage IV (also called stage 4) ovarian cancer",
+    "method": "hybrid+rerank",
+    "score": 8.047013282775879,
+    "rerank_score": 8.047013282775879
+   },
+   {
+    "rank": 9,
+    "chunk_id": "wikipedia_general/nasopharyngeal_carcinoma::8",
+    "source_tier": "wikipedia_general",
+    "title": "Nasopharyngeal carcinoma",
+    "section": "Diagnosis > Staging",
+    "method": "hybrid+rerank",
+    "score": 6.442615985870361,
+    "rerank_score": 6.442615985870361
+   },
+   {
+    "rank": 10,
+    "chunk_id": "clinical_trials/head_and_neck_bevacizumab_docetaxel_and_radiation_therapy_in_treatin_nct00281840::2",
+    "source_tier": "clinical_trials",
+    "title": "Bevacizumab, Docetaxel, and Radiation Therapy in Treating Patients With Stage III or Stage IV Head and Neck Cancer (NCT00281840)",
+    "section": "Conditions",
+    "method": "hybrid+rerank",
+    "score": 6.260913848876953,
+    "rerank_score": 6.260913848876953
+   },
+   {
+    "rank": 11,
+    "chunk_id": "clinical_trials/brain_thalidomide_and_docetaxel_in_treating_patients_with_ad_nct00049296::5",
+    "source_tier": "clinical_trials",
+    "title": "Thalidomide and Docetaxel in Treating Patients With Advanced Cancer (NCT00049296)",
+    "section": "Conditions",
+    "method": "hybrid+rerank",
+    "score": 6.0480523109436035,
+    "rerank_score": 6.0480523109436035
+   }
+  ],
+  "sections_included": [
+   "clinical_reference",
+   "clinical_trials"
+  ],
+  "tier_scores": {
+   "clinical_reference": 4.2987213134765625,
+   "clinical_trials": 3.1772119998931885
+  },
+  "rejected_tiers": {},
+  "gate_score": null
+ },
+ "latency": {
+  "total_s": 6.65,
+  "stages_ms": {
+   "decomposition_ms": 0.4,
+   "retrieval_ms": 977.7,
+   "generation_ms": 4916.1,
+   "verification_ms": 3.8
+  }
+ },
+ "provider": "gemini",
+ "model": "gemini-flash-lite-latest",
+ "index_version": null,
+ "run_at": "2026-11-15T23:19:41",
+ "set": "absent",
+ "kind": "false_premise",
+ "quota_failure": null
+}

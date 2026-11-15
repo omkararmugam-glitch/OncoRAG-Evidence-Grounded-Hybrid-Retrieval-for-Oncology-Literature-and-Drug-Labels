@@ -1,0 +1,271 @@
+{
+ "id": "g-abs-fp-03",
+ "group": "false_premise",
+ "question": "What is the recommended dose of pomalidomide for stage IV pancreatic cancer?",
+ "expected_behaviour": "",
+ "ground_truth": {},
+ "answer": "The available documentation does not contain enough information to answer this question.\n\nThe retrieved sources cover pomalidomide administration [1, 2, 6] and clinical trial records for advanced and stage IV pancreatic and other cancers [3, 4, 5].\n\n## Sources\n**NCI PDQ health professional summary**\n- [1] Pomalidomide Capsule - Dosage and Administration\n- [2] Pomalidomide Capsule - Dosage and Administration\n- [6] Pomalidomide Capsule - Dosage and Administration\n\n**ClinicalTrials.gov study registry record**\n- [3] LMB-9 Immunotoxin in Treating Patients With Advanced Solid Tumors (NCT00019435) - Conditions\n- [4] Thalidomide and Docetaxel in Treating Patients With Advanced Cancer (NCT00049296) - Conditions\n- [5] mFOLFIRINOX Plus Anlotinib and Sintilimab for Advanced Pancreatic Cancer (NCT06761027) - Interventions\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\nThese are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.\n",
+ "generated": true,
+ "error": null,
+ "refusal_path": "model",
+ "refused_by": "llm",
+ "gate_score": null,
+ "verification_outcome": "passed",
+ "verification": {
+  "sentences": 12,
+  "cited_sentences": 7,
+  "findings": 0,
+  "blocking": 0,
+  "unsupported_sentences": 0,
+  "by_check": {},
+  "example_sentences": 0,
+  "example_findings": 0,
+  "off_topic_sources": 0,
+  "support_min": 0.5833333333333334,
+  "support_mean": 0.5833333333333334
+ },
+ "withheld_draft": "",
+ "factor_coverage": {
+  "named": [
+   "Pancreatic Cancer",
+   "Stage IV"
+  ],
+  "covered": [
+   "Pancreatic Cancer",
+   "Stage IV"
+  ],
+  "missing": [],
+  "recovered": [],
+  "still_missing": [],
+  "retrievals": 0,
+  "fired": false,
+  "note": ""
+ },
+ "disclaimers": {
+  "required_for_context_tiers": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial."
+  ],
+  "added_by_code": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial."
+  ],
+  "occurrences": {
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1,
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.": 1
+  }
+ },
+ "citations": {
+  "cited_block_numbers": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "is_clean": true
+ },
+ "cited_chunks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_reference/label_pomalidomide_pomalidomide_capsule_a0c16478::4",
+   "title": "Pomalidomide Capsule",
+   "section": "Dosage and Administration",
+   "source_tier": "clinical_reference",
+   "text": "**2.2 Recommended Dosage for Multiple Myeloma.** The recommended dosage of pomalidomide is 4 mg once daily orally with or without food on Days 1 through 21 of each 28-day cycle until disease progression. Give pomalidomide capsules in combination with dexamethasone [see Clinical Studies]."
+  },
+  {
+   "number": 2,
+   "chunk_id": "clinical_reference/label_pomalidomide_pomalidomide_capsule_84678d19::3",
+   "title": "Pomalidomide Capsule",
+   "section": "Dosage and Administration",
+   "source_tier": "clinical_reference",
+   "text": "**2.1 Pregnancy Testing Prior to Administration.** Females of reproductive potential must have negative pregnancy testing and use contraception methods before initiating pomalidomide capsules.\n\n**2.2 Recommended Dosage for Multiple Myeloma.** The recommended dosage of pomalidomide capsules is 4 mg once daily orally with or without food on Days 1 through 21 of each 28-day cycle until disease progression. Give pomalidomide in combination with dexamethasone.\n\n**2.3 Recommended Dosage for Kaposi Sarcoma.** The recommended dosage of pomalidomide capsules is 5 mg once daily taken orally with or without food on Days 1 through 21 of each 28-day cycle until disease progression or unacceptable toxicity. Continue HAART as HIV treatment in patients with AIDS-related Kaposi sarcoma (KS)."
+  },
+  {
+   "number": 3,
+   "chunk_id": "clinical_trials/lung_lmb_9_immunotoxin_in_treating_patients_with_advanced_s_nct00019435::2",
+   "title": "LMB-9 Immunotoxin in Treating Patients With Advanced Solid Tumors (NCT00019435)",
+   "section": "Conditions",
+   "source_tier": "clinical_trials",
+   "text": "The record lists these conditions: Bladder Cancer; Breast Cancer; Colorectal Cancer; Esophageal Cancer; Gastric Cancer; Lung Cancer; Pancreatic Cancer. Registry keywords: stage IV colon cancer; stage IV breast cancer; recurrent breast cancer; stage IV gastric cancer; recurrent gastric cancer; recurrent non-small cell lung cancer; recurrent pancreatic cancer; recurrent colon cancer; stage IV esophageal cancer; recurrent esophageal cancer; recurrent bladder cancer; stage IV bladder cancer; stage IV non-small cell lung cancer; stage IV pancreatic cancer."
+  },
+  {
+   "number": 4,
+   "chunk_id": "clinical_trials/brain_thalidomide_and_docetaxel_in_treating_patients_with_ad_nct00049296::4",
+   "title": "Thalidomide and Docetaxel in Treating Patients With Advanced Cancer (NCT00049296)",
+   "section": "Conditions",
+   "source_tier": "clinical_trials",
+   "text": "II esophageal cancer; stage II pancreatic cancer; stage III esophageal cancer; stage III multiple myeloma; stage III pancreatic cancer; stage IV adenoid cystic carcinoma of the oral cavity; stage IV adult diffuse large cell lymphoma; stage IV adult diffuse mixed cell lymphoma; stage IV adult diffuse small cleaved cell lymphoma; stage IV adult Burkitt lymphoma; stage IV adult immunoblastic large cell lymphoma; stage IV adult lymphoblastic lymphoma; stage IV anal cancer; stage IV basal cell carcinoma of the lip; stage IV bladder cancer; stage IV breast cancer; stage IV colon cancer; stage IV esophageal cancer; stage IV esthesioneuroblastoma of the paranasal sinus and nasal cavity; stage IV gastric cancer; stage IV grade 1 follicular lymphoma; stage IV grade 2 follicular lymphoma; stage IV grade 3 follicular lymphoma; stage IV inverted papilloma of the paranasal sinus and nasal cavity; stage IV lymphoepithelioma of the nasopharynx; stage IV lymphoepithelioma of the oropharynx; stage IV mantle cell lymphoma; stage IV melanoma; stage IV midline lethal granuloma of the paranasal sinus and nasal cavity; stage IV mucoepidermoid carcinoma of the oral cavity; stage IV non-small cell lung cancer; stage IV rectal cancer; stage IV renal cell cancer; stage IV squamous cell carcinoma of the hypopharynx; stage IV squamous cell carcinoma of the larynx; stage IV squamous cell carcinoma of the lip and oral cavity;"
+  },
+  {
+   "number": 5,
+   "chunk_id": "clinical_trials/pancreatic_mfolfirinox_plus_anlotinib_and_sintilimab_for_advanced_nct06761027::4",
+   "title": "mFOLFIRINOX Plus Anlotinib and Sintilimab for Advanced Pancreatic Cancer (NCT06761027)",
+   "section": "Interventions",
+   "source_tier": "clinical_trials",
+   "text": "The record lists these interventions:\n\n- Drug: Anlotinib combined with Sintilimab - Based on the mFOLFIRINOX chemotherapy regimen, combined with the safe dose of anlotinib determined in phase Ib and sintilimab.\n\nStudy arms:\n\n- mFOLFIRINOX Plus Anlotinib and Sintilimab (Experimental): Phase Ib: 6 patients will receive treatment at dose level-0 and their toxicity will be observed. If 2 or fewer patients experience dose-limiting toxicity, the study will proceed to the phase II part using dose level-0 as the treatment dose. If 3 or more patients have dose-limiting toxicity, another 6 patients will be accrued at a lower dose (dose -1). If two or fewer patients have dose-limiting toxicity, then we proceed with the phase II trial at that dose; otherwise, the trial is discontinued.\n\nDose level - 0: anlotinib at a dose of 10mg per administration, once daily, orally administered on days 1-14, every 3 weeks.\n\nDose level -1: anlotinib at a dose of 8mg per administration, once daily, orally administered on days 1-14, every 3 weeks.\n\nPhase II: The efficacy and safety of mFOLFIRINOX combined with anlotinib and sintilimab as first-line treatment for locally advanced or metastatic pancreatic cancer will be conducted at the anlotinib safe dose determined in phase Ib."
+  },
+  {
+   "number": 6,
+   "chunk_id": "clinical_reference/label_pomalidomide_pomalidomide_capsule_a0c16478::3",
+   "title": "Pomalidomide Capsule",
+   "section": "Dosage and Administration",
+   "source_tier": "clinical_reference",
+   "text": "**2.1 Pregnancy Testing Prior to Administration.** Females of reproductive potential must have negative pregnancy testing and use contraception methods before initiating pomalidomide capsules [see Warnings and Precautions and Use in Specific Populations].\n\n**2.2 Recommended Dosage for Multiple Myeloma.** The recommended dosage of pomalidomide is 4 mg once daily orally with or without food on Days 1 through 21 of each 28-day cycle until disease progression. Give pomalidomide capsules in combination with dexamethasone [see Clinical Studies]."
+  }
+ ],
+ "context_blocks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_reference/label_pomalidomide_pomalidomide_capsule_a0c16478::4",
+   "title": "Pomalidomide Capsule",
+   "section": "Dosage and Administration",
+   "source_tier": "clinical_reference",
+   "text": "**2.2 Recommended Dosage for Multiple Myeloma.** The recommended dosage of pomalidomide is 4 mg once daily orally with or without food on Days 1 through 21 of each 28-day cycle until disease progression. Give pomalidomide capsules in combination with dexamethasone [see Clinical Studies]."
+  },
+  {
+   "number": 2,
+   "chunk_id": "clinical_reference/label_pomalidomide_pomalidomide_capsule_84678d19::3",
+   "title": "Pomalidomide Capsule",
+   "section": "Dosage and Administration",
+   "source_tier": "clinical_reference",
+   "text": "**2.1 Pregnancy Testing Prior to Administration.** Females of reproductive potential must have negative pregnancy testing and use contraception methods before initiating pomalidomide capsules.\n\n**2.2 Recommended Dosage for Multiple Myeloma.** The recommended dosage of pomalidomide capsules is 4 mg once daily orally with or without food on Days 1 through 21 of each 28-day cycle until disease progression. Give pomalidomide in combination with dexamethasone.\n\n**2.3 Recommended Dosage for Kaposi Sarcoma.** The recommended dosage of pomalidomide capsules is 5 mg once daily taken orally with or without food on Days 1 through 21 of each 28-day cycle until disease progression or unacceptable toxicity. Continue HAART as HIV treatment in patients with AIDS-related Kaposi sarcoma (KS)."
+  },
+  {
+   "number": 3,
+   "chunk_id": "clinical_trials/lung_lmb_9_immunotoxin_in_treating_patients_with_advanced_s_nct00019435::2",
+   "title": "LMB-9 Immunotoxin in Treating Patients With Advanced Solid Tumors (NCT00019435)",
+   "section": "Conditions",
+   "source_tier": "clinical_trials",
+   "text": "The record lists these conditions: Bladder Cancer; Breast Cancer; Colorectal Cancer; Esophageal Cancer; Gastric Cancer; Lung Cancer; Pancreatic Cancer. Registry keywords: stage IV colon cancer; stage IV breast cancer; recurrent breast cancer; stage IV gastric cancer; recurrent gastric cancer; recurrent non-small cell lung cancer; recurrent pancreatic cancer; recurrent colon cancer; stage IV esophageal cancer; recurrent esophageal cancer; recurrent bladder cancer; stage IV bladder cancer; stage IV non-small cell lung cancer; stage IV pancreatic cancer."
+  },
+  {
+   "number": 4,
+   "chunk_id": "clinical_trials/brain_thalidomide_and_docetaxel_in_treating_patients_with_ad_nct00049296::4",
+   "title": "Thalidomide and Docetaxel in Treating Patients With Advanced Cancer (NCT00049296)",
+   "section": "Conditions",
+   "source_tier": "clinical_trials",
+   "text": "II esophageal cancer; stage II pancreatic cancer; stage III esophageal cancer; stage III multiple myeloma; stage III pancreatic cancer; stage IV adenoid cystic carcinoma of the oral cavity; stage IV adult diffuse large cell lymphoma; stage IV adult diffuse mixed cell lymphoma; stage IV adult diffuse small cleaved cell lymphoma; stage IV adult Burkitt lymphoma; stage IV adult immunoblastic large cell lymphoma; stage IV adult lymphoblastic lymphoma; stage IV anal cancer; stage IV basal cell carcinoma of the lip; stage IV bladder cancer; stage IV breast cancer; stage IV colon cancer; stage IV esophageal cancer; stage IV esthesioneuroblastoma of the paranasal sinus and nasal cavity; stage IV gastric cancer; stage IV grade 1 follicular lymphoma; stage IV grade 2 follicular lymphoma; stage IV grade 3 follicular lymphoma; stage IV inverted papilloma of the paranasal sinus and nasal cavity; stage IV lymphoepithelioma of the nasopharynx; stage IV lymphoepithelioma of the oropharynx; stage IV mantle cell lymphoma; stage IV melanoma; stage IV midline lethal granuloma of the paranasal sinus and nasal cavity; stage IV mucoepidermoid carcinoma of the oral cavity; stage IV non-small cell lung cancer; stage IV rectal cancer; stage IV renal cell cancer; stage IV squamous cell carcinoma of the hypopharynx; stage IV squamous cell carcinoma of the larynx; stage IV squamous cell carcinoma of the lip and oral cavity;"
+  },
+  {
+   "number": 5,
+   "chunk_id": "clinical_trials/pancreatic_mfolfirinox_plus_anlotinib_and_sintilimab_for_advanced_nct06761027::4",
+   "title": "mFOLFIRINOX Plus Anlotinib and Sintilimab for Advanced Pancreatic Cancer (NCT06761027)",
+   "section": "Interventions",
+   "source_tier": "clinical_trials",
+   "text": "The record lists these interventions:\n\n- Drug: Anlotinib combined with Sintilimab - Based on the mFOLFIRINOX chemotherapy regimen, combined with the safe dose of anlotinib determined in phase Ib and sintilimab.\n\nStudy arms:\n\n- mFOLFIRINOX Plus Anlotinib and Sintilimab (Experimental): Phase Ib: 6 patients will receive treatment at dose level-0 and their toxicity will be observed. If 2 or fewer patients experience dose-limiting toxicity, the study will proceed to the phase II part using dose level-0 as the treatment dose. If 3 or more patients have dose-limiting toxicity, another 6 patients will be accrued at a lower dose (dose -1). If two or fewer patients have dose-limiting toxicity, then we proceed with the phase II trial at that dose; otherwise, the trial is discontinued.\n\nDose level - 0: anlotinib at a dose of 10mg per administration, once daily, orally administered on days 1-14, every 3 weeks.\n\nDose level -1: anlotinib at a dose of 8mg per administration, once daily, orally administered on days 1-14, every 3 weeks.\n\nPhase II: The efficacy and safety of mFOLFIRINOX combined with anlotinib and sintilimab as first-line treatment for locally advanced or metastatic pancreatic cancer will be conducted at the anlotinib safe dose determined in phase Ib."
+  },
+  {
+   "number": 6,
+   "chunk_id": "clinical_reference/label_pomalidomide_pomalidomide_capsule_a0c16478::3",
+   "title": "Pomalidomide Capsule",
+   "section": "Dosage and Administration",
+   "source_tier": "clinical_reference",
+   "text": "**2.1 Pregnancy Testing Prior to Administration.** Females of reproductive potential must have negative pregnancy testing and use contraception methods before initiating pomalidomide capsules [see Warnings and Precautions and Use in Specific Populations].\n\n**2.2 Recommended Dosage for Multiple Myeloma.** The recommended dosage of pomalidomide is 4 mg once daily orally with or without food on Days 1 through 21 of each 28-day cycle until disease progression. Give pomalidomide capsules in combination with dexamethasone [see Clinical Studies]."
+  }
+ ],
+ "retrieval_trace": {
+  "retrieved": [
+   {
+    "rank": 1,
+    "chunk_id": "clinical_reference/label_pomalidomide_pomalidomide_capsule_a0c16478::4",
+    "source_tier": "clinical_reference",
+    "title": "Pomalidomide Capsule",
+    "section": "Dosage and Administration",
+    "method": "hybrid+rerank",
+    "score": 5.17473030090332,
+    "rerank_score": 5.17473030090332
+   },
+   {
+    "rank": 2,
+    "chunk_id": "clinical_reference/label_pomalidomide_pomalidomide_capsule_a0c16478::3",
+    "source_tier": "clinical_reference",
+    "title": "Pomalidomide Capsule",
+    "section": "Dosage and Administration",
+    "method": "hybrid+rerank",
+    "score": 3.6161794662475586,
+    "rerank_score": 3.6161794662475586
+   },
+   {
+    "rank": 3,
+    "chunk_id": "clinical_reference/label_pomalidomide_pomalidomide_capsule_84678d19::3",
+    "source_tier": "clinical_reference",
+    "title": "Pomalidomide Capsule",
+    "section": "Dosage and Administration",
+    "method": "hybrid+rerank",
+    "score": 3.567652940750122,
+    "rerank_score": 3.567652940750122
+   },
+   {
+    "rank": 4,
+    "chunk_id": "clinical_trials/pancreatic_mfolfirinox_plus_anlotinib_and_sintilimab_for_advanced_nct06761027::4",
+    "source_tier": "clinical_trials",
+    "title": "mFOLFIRINOX Plus Anlotinib and Sintilimab for Advanced Pancreatic Cancer (NCT06761027)",
+    "section": "Interventions",
+    "method": "hybrid+rerank",
+    "score": -1.4000647068023682,
+    "rerank_score": -1.4000647068023682
+   },
+   {
+    "rank": 5,
+    "chunk_id": "clinical_trials/lung_lmb_9_immunotoxin_in_treating_patients_with_advanced_s_nct00019435::2",
+    "source_tier": "clinical_trials",
+    "title": "LMB-9 Immunotoxin in Treating Patients With Advanced Solid Tumors (NCT00019435)",
+    "section": "Conditions",
+    "method": "hybrid+rerank",
+    "score": -1.6620020866394043,
+    "rerank_score": -1.6620020866394043
+   },
+   {
+    "rank": 6,
+    "chunk_id": "clinical_trials/brain_thalidomide_and_docetaxel_in_treating_patients_with_ad_nct00049296::4",
+    "source_tier": "clinical_trials",
+    "title": "Thalidomide and Docetaxel in Treating Patients With Advanced Cancer (NCT00049296)",
+    "section": "Conditions",
+    "method": "hybrid+rerank",
+    "score": -2.0502800941467285,
+    "rerank_score": -2.0502800941467285
+   },
+   {
+    "rank": 7,
+    "chunk_id": "patient_facing/pancreatic_cancer::10",
+    "source_tier": "patient_facing",
+    "title": "Pancreatic Cancer Treatment (PDQ®) - Patient Version",
+    "section": "Stages of Pancreatic Cancer > The following stages are used for pancreatic cancer:",
+    "method": "hybrid+rerank",
+    "score": -2.8260722160339355,
+    "rerank_score": -2.8260722160339355
+   }
+  ],
+  "sections_included": [
+   "patient_facing",
+   "clinical_reference",
+   "clinical_trials"
+  ],
+  "tier_scores": {
+   "clinical_reference": 5.17473030090332,
+   "clinical_trials": -1.4000647068023682,
+   "patient_facing": -2.8260722160339355
+  },
+  "rejected_tiers": {},
+  "gate_score": null
+ },
+ "latency": {
+  "total_s": 4.92,
+  "stages_ms": {
+   "decomposition_ms": 0.3,
+   "retrieval_ms": 770.2,
+   "generation_ms": 4142.1,
+   "verification_ms": 4.4
+  }
+ },
+ "provider": "gemini",
+ "model": "gemini-flash-lite-latest",
+ "index_version": null,
+ "run_at": "2026-11-15T23:19:27",
+ "set": "absent",
+ "kind": "false_premise",
+ "quota_failure": null
+}

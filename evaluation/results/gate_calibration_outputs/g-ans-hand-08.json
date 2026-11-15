@@ -1,0 +1,212 @@
+{
+ "id": "g-ans-hand-08",
+ "group": "hand_written",
+ "question": "What are the treatment options for early-stage prostate cancer?",
+ "expected_behaviour": "",
+ "ground_truth": {},
+ "answer": "## Patient Information (NCI Patient Version)\nThe documentation states that treatment options depend on factors such as the stage of the cancer (including the level of PSA, Gleason score, Grade Group, how much of the prostate is affected, and whether the cancer has spread), the patient's age, and whether the cancer has just been diagnosed or has recurred [2]. Treatment options may also depend on other health problems, expected side effects, past treatment, and the patient's wishes [2]. General sources note that treatment options usually depend on age, general health, and the seriousness of the cancer, and may include one or more options [3].\n\n## Clinical Reference (PDQ Health Professional Version)\nThe documentation states that because screening efficacy depends on managing screen-detected lesions, studies of treatment efficacy in early-stage disease are relevant to screening [1]. Treatment options for early-stage prostate cancer listed in the PDQ health professional summary include:\n- Radical prostatectomy [1].\n- Definitive radiation therapy [1].\n- Active surveillance, defined as no immediate treatment until indications of progression are present, where treatment is not designed with curative intent [1].\n\nThe source notes that multiple series have reported outcomes for localized prostate cancer with surveillance alone, and outcomes have also been reported for active treatments, though valid comparisons of efficacy between surgery, radiation therapy, and watchful waiting are seldom possible due to differences in reporting and selection factors across series [1].\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n\n## Practical Example\nThe documentation indicates that treatment options for early-stage or localized prostate cancer include radical prostatectomy, definitive radiation therapy, and active surveillance without immediate treatment until progression is indicated [1]. The PDQ patient summary and general sources also note that treatment options typically depend on factors such as the patient's age, general health, stage of the cancer, side effects, and patient wishes [2][3].\n\n## Sources\n\n**NCI patient summary (PDQ, or NCI cancer.gov pages where PDQ has none)**\n- [2] Prostate Cancer Treatment (PDQ®) - Patient Version - General Information About Prostate Cancer > Certain factors affect prognosis (chance of recovery) and treatment options.\n- [3] Prostate Cancer - What are the treatments for prostate cancer?\n\n**NCI PDQ health professional summary**\n- [1] Prostate Cancer Screening (PDQ®) - Health Professional Version - Treatment of Prostate Cancer",
+ "generated": true,
+ "error": null,
+ "refusal_path": "none",
+ "refused_by": "none",
+ "gate_score": null,
+ "verification_outcome": "passed",
+ "verification": {
+  "sentences": 16,
+  "cited_sentences": 13,
+  "findings": 0,
+  "blocking": 0,
+  "unsupported_sentences": 0,
+  "by_check": {},
+  "example_sentences": 2,
+  "example_findings": 0,
+  "off_topic_sources": 0,
+  "support_min": 0.7692307692307693,
+  "support_mean": 0.8758521303258144
+ },
+ "withheld_draft": "",
+ "factor_coverage": {
+  "named": [
+   "Prostate Cancer"
+  ],
+  "covered": [
+   "Prostate Cancer"
+  ],
+  "missing": [],
+  "recovered": [],
+  "still_missing": [],
+  "retrievals": 0,
+  "fired": false,
+  "note": ""
+ },
+ "disclaimers": {
+  "required_for_context_tiers": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to."
+  ],
+  "added_by_code": [],
+  "occurrences": {
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1
+  }
+ },
+ "citations": {
+  "cited_block_numbers": [
+   1,
+   2,
+   3
+  ],
+  "is_clean": true
+ },
+ "cited_chunks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_reference/pdq_prostate_prostate_screening::18",
+   "title": "Prostate Cancer Screening (PDQ®) - Health Professional Version",
+   "section": "Treatment of Prostate Cancer",
+   "source_tier": "clinical_reference",
+   "text": "Because the efficacy of screening depends on the effectiveness of management of screen-detected lesions, studies of treatment efficacy in early-stage disease are relevant to the issue of screening. Treatment options for early-stage disease include radical prostatectomy, definitive radiation therapy, and active surveillance (no immediate treatment until indications of progression are present, but treatment is not designed with curative intent). Multiple series from various years and institutions have reported the outcomes of patients with localized prostate cancer who received no treatment but were followed with surveillance alone. Outcomes have also been reported for active treatments, but valid comparisons of efficacy between surgery, radiation therapy, and watchful waiting are seldom possible because of differences in reporting and selection factors in the various reported series."
+  },
+  {
+   "number": 2,
+   "chunk_id": "patient_facing/pdq_prostate_prostate_treatment::5",
+   "title": "Prostate Cancer Treatment (PDQ®) - Patient Version",
+   "section": "General Information About Prostate Cancer > Certain factors affect prognosis (chance of recovery) and treatment options.",
+   "source_tier": "patient_facing",
+   "text": "The prognosis and treatment options depend on:\n\n- The stage of the cancer (level of PSA, Gleason score, Grade Group, how much of the prostate is affected by the cancer, and whether the cancer has spread to other places in the body).\n- The patient's age.\n- Whether the cancer has just been diagnosed or has recurred (come back).\n\nTreatment options also may depend on:\n\n- Whether the patient has other health problems.\n- The expected side effects of treatment.\n- Past treatment for prostate cancer.\n- The wishes of the patient.\n\nMost men diagnosed with prostate cancer do not die of it."
+  },
+  {
+   "number": 3,
+   "chunk_id": "patient_facing/mplus_prostate_cancer::6",
+   "title": "Prostate Cancer",
+   "section": "What are the treatments for prostate cancer?",
+   "source_tier": "patient_facing",
+   "text": "Your treatment options usually depend on your age, your general health, and how serious the cancer is. Your treatment may include one or more options:"
+  }
+ ],
+ "context_blocks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_reference/pdq_prostate_prostate_screening::18",
+   "title": "Prostate Cancer Screening (PDQ®) - Health Professional Version",
+   "section": "Treatment of Prostate Cancer",
+   "source_tier": "clinical_reference",
+   "text": "Because the efficacy of screening depends on the effectiveness of management of screen-detected lesions, studies of treatment efficacy in early-stage disease are relevant to the issue of screening. Treatment options for early-stage disease include radical prostatectomy, definitive radiation therapy, and active surveillance (no immediate treatment until indications of progression are present, but treatment is not designed with curative intent). Multiple series from various years and institutions have reported the outcomes of patients with localized prostate cancer who received no treatment but were followed with surveillance alone. Outcomes have also been reported for active treatments, but valid comparisons of efficacy between surgery, radiation therapy, and watchful waiting are seldom possible because of differences in reporting and selection factors in the various reported series."
+  },
+  {
+   "number": 2,
+   "chunk_id": "patient_facing/pdq_prostate_prostate_treatment::5",
+   "title": "Prostate Cancer Treatment (PDQ®) - Patient Version",
+   "section": "General Information About Prostate Cancer > Certain factors affect prognosis (chance of recovery) and treatment options.",
+   "source_tier": "patient_facing",
+   "text": "The prognosis and treatment options depend on:\n\n- The stage of the cancer (level of PSA, Gleason score, Grade Group, how much of the prostate is affected by the cancer, and whether the cancer has spread to other places in the body).\n- The patient's age.\n- Whether the cancer has just been diagnosed or has recurred (come back).\n\nTreatment options also may depend on:\n\n- Whether the patient has other health problems.\n- The expected side effects of treatment.\n- Past treatment for prostate cancer.\n- The wishes of the patient.\n\nMost men diagnosed with prostate cancer do not die of it."
+  },
+  {
+   "number": 3,
+   "chunk_id": "patient_facing/mplus_prostate_cancer::6",
+   "title": "Prostate Cancer",
+   "section": "What are the treatments for prostate cancer?",
+   "source_tier": "patient_facing",
+   "text": "Your treatment options usually depend on your age, your general health, and how serious the cancer is. Your treatment may include one or more options:"
+  },
+  {
+   "number": 4,
+   "chunk_id": "clinical_reference/prostate_cancer::43",
+   "title": "Prostate Cancer Treatment (PDQ®) - Health Professional Version",
+   "section": "Treatment of Stage IV Prostate Cancer > Treatment Options for Stage IV Prostate Cancer",
+   "source_tier": "clinical_reference",
+   "text": "Treatment options for patients with stage IV prostate cancer include:\n\n- Hormonal manipulations.\n- Hormonal manipulations with chemotherapy.\n- Bisphosphonates.\n- External-beam radiation therapy (EBRT) with or without hormonal therapy.\n- Palliative radiation therapy.\n- Palliative surgery with TURP.\n- Watchful waiting or active surveillance/active monitoring.\n- Radical prostatectomy with immediate orchiectomy (under clinical evaluation).\n\n**Hormonal manipulations.**\n\nHormonal treatment is the mainstay of therapy for metastatic prostate cancer. Cure is rarely, if ever, possible, but striking subjective or objective responses to treatment occur in most patients. The cornerstone of hormonal therapy for prostate cancer is medical or surgical castration to stop the production of testosterone by the testes. This is commonly referred to as androgen deprivation therapy (ADT) and can be achieved with bilateral orchiectomy or with administration of gonadotropin-releasing hormone (GnRH) agonists or antagonists. The most effective purely hormonal approach employs a combination of ADT and one of the following agents:\n\n- Abiraterone acetate, an inhibitor of cytochrome P450c17, a critical enzyme in androgen biosynthesis.\n- Apalutamide, an androgen receptor antagonist.\n- Enzalutamide, an androgen receptor antagonist.\n\n**Hormonal manipulations with chemotherapy.**"
+  }
+ ],
+ "retrieval_trace": {
+  "retrieved": [
+   {
+    "rank": 1,
+    "chunk_id": "clinical_reference/pdq_prostate_prostate_screening::18",
+    "source_tier": "clinical_reference",
+    "title": "Prostate Cancer Screening (PDQ®) - Health Professional Version",
+    "section": "Treatment of Prostate Cancer",
+    "method": "hybrid+rerank",
+    "score": 9.662818908691406,
+    "rerank_score": 9.662818908691406
+   },
+   {
+    "rank": 2,
+    "chunk_id": "clinical_reference/prostate_cancer::43",
+    "source_tier": "clinical_reference",
+    "title": "Prostate Cancer Treatment (PDQ®) - Health Professional Version",
+    "section": "Treatment of Stage IV Prostate Cancer > Treatment Options for Stage IV Prostate Cancer",
+    "method": "hybrid+rerank",
+    "score": 7.488119602203369,
+    "rerank_score": 7.488119602203369
+   },
+   {
+    "rank": 3,
+    "chunk_id": "clinical_reference/pdq_prostate_prostate_treatment::43",
+    "source_tier": "clinical_reference",
+    "title": "Prostate Cancer Treatment (PDQ®) - Health Professional Version",
+    "section": "Treatment of Stage IV Prostate Cancer > Treatment Options for Stage IV Prostate Cancer",
+    "method": "hybrid+rerank",
+    "score": 7.488119602203369,
+    "rerank_score": 7.488119602203369
+   },
+   {
+    "rank": 4,
+    "chunk_id": "patient_facing/pdq_prostate_prostate_treatment::5",
+    "source_tier": "patient_facing",
+    "title": "Prostate Cancer Treatment (PDQ®) - Patient Version",
+    "section": "General Information About Prostate Cancer > Certain factors affect prognosis (chance of recovery) and treatment options.",
+    "method": "hybrid+rerank",
+    "score": 4.858860492706299,
+    "rerank_score": 4.858860492706299
+   },
+   {
+    "rank": 5,
+    "chunk_id": "patient_facing/prostate_cancer::5",
+    "source_tier": "patient_facing",
+    "title": "Prostate Cancer Treatment (PDQ®) - Patient Version",
+    "section": "General Information About Prostate Cancer > Certain factors affect prognosis (chance of recovery) and treatment options.",
+    "method": "hybrid+rerank",
+    "score": 4.858860492706299,
+    "rerank_score": 4.858860492706299
+   },
+   {
+    "rank": 6,
+    "chunk_id": "patient_facing/mplus_prostate_cancer::6",
+    "source_tier": "patient_facing",
+    "title": "Prostate Cancer",
+    "section": "What are the treatments for prostate cancer?",
+    "method": "hybrid+rerank",
+    "score": 4.648462295532227,
+    "rerank_score": 4.648462295532227
+   }
+  ],
+  "sections_included": [
+   "patient_facing",
+   "clinical_reference"
+  ],
+  "tier_scores": {
+   "clinical_reference": 9.662818908691406,
+   "patient_facing": 4.858860492706299,
+   "research_literature": -2.682931900024414
+  },
+  "rejected_tiers": {
+   "research_literature": -2.682931900024414
+  },
+  "gate_score": null
+ },
+ "latency": {
+  "total_s": 3.05,
+  "stages_ms": {
+   "decomposition_ms": 0.2,
+   "retrieval_ms": 670.4,
+   "generation_ms": 2361.5,
+   "verification_ms": 14.8
+  }
+ },
+ "provider": "gemini",
+ "model": "gemini-flash-lite-latest",
+ "index_version": null,
+ "run_at": "2026-11-15T23:30:48",
+ "set": "answerable",
+ "kind": "hand_written",
+ "quota_failure": null
+}

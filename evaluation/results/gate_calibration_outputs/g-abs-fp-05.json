@@ -1,0 +1,259 @@
+{
+ "id": "g-abs-fp-05",
+ "group": "false_premise",
+ "question": "What is the recommended dose of selumetinib for stage IV melanoma and skin cancer?",
+ "expected_behaviour": "",
+ "ground_truth": {},
+ "answer": "The available documentation does not contain enough information to answer this question.\nThe retrieved sources cover drug dosage and administration information [1][2][5], clinical trial records for melanoma [3][6], and a clinical trial record for sarcomas [4].\n\n## Sources\n\n**NCI PDQ health professional summary**\n- [1] Vegzelma (Bevacizumab-Adcd) Injection, Solution - Dosage and Administration\n- [2] Zelboraf (Vemurafenib) Tablet, Film Coated - Dosage and Administration\n- [5] Braftovi (Encorafenib) Capsule - Dosage and Administration\n\n**ClinicalTrials.gov study registry record**\n- [3] O6-benzylguanine and Carmustine in Treating Patients With Unresectable Locally Recurrent or Metastatic Melanoma (NCT00005961) - Conditions\n- [4] Trial of Selumetinib and Bromodomain Inhibitor With Durvalumab for Sarcomas (NCT05253131) - Interventions\n- [6] Paclitaxel and Carboplatin or Temozolomide in Treating Patients With Stage IV Melanoma (NCT00568451) - Conditions\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\nThese are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.\n",
+ "generated": true,
+ "error": null,
+ "refusal_path": "model",
+ "refused_by": "llm",
+ "gate_score": null,
+ "verification_outcome": "passed",
+ "verification": {
+  "sentences": 12,
+  "cited_sentences": 7,
+  "findings": 0,
+  "blocking": 0,
+  "unsupported_sentences": 0,
+  "by_check": {},
+  "example_sentences": 0,
+  "example_findings": 0,
+  "off_topic_sources": 1,
+  "support_min": 0.6153846153846154,
+  "support_mean": 0.6153846153846154
+ },
+ "withheld_draft": "",
+ "factor_coverage": {
+  "named": [
+   "Melanoma",
+   "Stage IV"
+  ],
+  "covered": [
+   "Melanoma",
+   "Stage IV"
+  ],
+  "missing": [],
+  "recovered": [],
+  "still_missing": [],
+  "retrievals": 0,
+  "fired": false,
+  "note": ""
+ },
+ "disclaimers": {
+  "required_for_context_tiers": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial."
+  ],
+  "added_by_code": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial."
+  ],
+  "occurrences": {
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1,
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.": 1
+  }
+ },
+ "citations": {
+  "cited_block_numbers": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "is_clean": true
+ },
+ "cited_chunks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_reference/label_bevacizumab_vegzelma_bevacizumab_adcd_injection_4cdcccda::4",
+   "title": "Vegzelma (Bevacizumab-Adcd) Injection, Solution",
+   "section": "Dosage and Administration",
+   "source_tier": "clinical_reference",
+   "text": "**2.5 Metastatic Renal Cell Carcinoma.** The recommended dosage is 10 mg/kg intravenously every 2 weeks in combination with interferon alfa.\n\n**2.6 Persistent, Recurrent, or Metastatic Cervical Cancer.** The recommended dosage is 15 mg/kg intravenously every 3 weeks in combination with paclitaxel and cisplatin or in combination with paclitaxel and topotecan.\n\nStage III or IV Disease Following Initial Surgical Resection\nThe recommended dosage is 15 mg/kg intravenously every 3 weeks in combination with carboplatin and paclitaxel for up to 6 cycles, followed by VEGZELMA 15 mg/kg every 3 weeks as a single agent for a total of up to 22 cycles or until disease progression, whichever occurs earlier.\n\nRecurrent Disease\n\nPlatinum Resistant\nThe recommended dosage is 10 mg/kg intravenously every 2 weeks in combination with paclitaxel, pegylated liposomal doxorubicin, or topotecan (every week).\nThe recommended dosage is 15 mg/kg intravenously every 3 weeks in combination with topotecan (every 3 weeks)."
+  },
+  {
+   "number": 2,
+   "chunk_id": "clinical_reference/label_vemurafenib_zelboraf_vemurafenib_tablet_film_coa_38eea320::2",
+   "title": "Zelboraf (Vemurafenib) Tablet, Film Coated",
+   "section": "Dosage and Administration",
+   "source_tier": "clinical_reference",
+   "text": "**2.1 Patient Selection for Treatment of Melanoma.** Confirm the presence of BRAF V600E mutation in melanoma tumor specimens prior to initiation of treatment with ZELBORAF. Information on FDA-approved tests for the detection of BRAF V600 mutations in melanoma is available at http://www.fda.gov/CompanionDiagnostics.\n\n**2.2 Recommended Dose.** The recommended dose of ZELBORAF is 960 mg (four 240 mg tablets) orally every 12 hours with or without a meal. A missed dose can be taken up to 4 hours prior to the next dose.\nTreat patients with ZELBORAF until disease progression or unacceptable toxicity occurs.\nDo not take an additional dose if vomiting occurs after ZELBORAF administration, but continue with the next scheduled dose.\nDo not crush or chew the tablets.\n\nFor New Primary Cutaneous Malignancies: No dose modifications are recommended."
+  },
+  {
+   "number": 3,
+   "chunk_id": "clinical_trials/melanoma_o6_benzylguanine_and_carmustine_in_treating_patients_w_nct00005961::2",
+   "title": "O6-benzylguanine and Carmustine in Treating Patients With Unresectable Locally Recurrent or Metastatic Melanoma (NCT00005961)",
+   "section": "Conditions",
+   "source_tier": "clinical_trials",
+   "text": "The record lists these conditions: Melanoma (Skin). Registry keywords: stage III melanoma; stage IV melanoma; recurrent melanoma."
+  },
+  {
+   "number": 4,
+   "chunk_id": "clinical_trials/sarcoma_trial_of_selumetinib_and_bromodomain_inhibitor_with_du_nct05253131::6",
+   "title": "Trial of Selumetinib and Bromodomain Inhibitor With Durvalumab for Sarcomas (NCT05253131)",
+   "section": "Interventions",
+   "source_tier": "clinical_trials",
+   "text": "The record lists these interventions:\n\n- Combination product: Selumetinib + ZEN-3694 ± Durvalumab - Selumetinib and ZEN-3694 administered per protocol, with durvalumab added in later study parts.\n\nStudy arms:\n\n- Phase 1 and 2 Study of Selumentinib, ZEN-3694 and Durvalumab (Experimental): Part A will be a phase 1 dose escalation study of the combination with selumetinib and ZEN-3694.\n\nPart B will be phase 1 study combining the determined dose of selumetinib and ZEN-3694 from Part A with durvalumab.\n\nPart C will be a phase 2 study combining selumetinib, ZEN-3694 with durvalumab in MPNST patients at the recommended doses from part B. A Simon's two-stage design will be used in the phase 2 trial to determine the clinical benefit in patients with unresectable or metastatic NF associated MPNST."
+  },
+  {
+   "number": 5,
+   "chunk_id": "clinical_reference/label_encorafenib_braftovi_encorafenib_capsule_235dfc38::3",
+   "title": "Braftovi (Encorafenib) Capsule",
+   "section": "Dosage and Administration",
+   "source_tier": "clinical_reference",
+   "text": "**2.2 Recommended Dosage for BRAF V600E or V600K Mutation-Positive Unresectable or Metastatic Melanoma and for BRAF V600E Mutation-Positive Metastatic Non-Small Cell Lung Cancer (NSCLC).** The recommended dosage of BRAFTOVI is 450 mg (six 75 mg capsules) orally once daily in combination with binimetinib until disease progression or unacceptable toxicity. Refer to the binimetinib prescribing information for recommended binimetinib dosing information.\n\n**2.3 Recommended Dosage for BRAF V600E Mutation-Positive Metastatic Colorectal Cancer (CRC).** The recommended dosage of BRAFTOVI is 300 mg (four 75 mg capsules) orally once daily until disease progression or unacceptable toxicity in combination with:\nbiweekly cetuximab and mFOLFOX6 (fluorouracil, leucovorin and oxaliplatin) or biweekly cetuximab and FOLFIRI (fluorouracil, leucovorin and irinotecan)\nweekly cetuximab [see].\n\n**2.4 Administration.** BRAFTOVI may be taken with or without food. Do not take a missed dose of BRAFTOVI within 12 hours of the next dose of BRAFTOVI.\nDo not take an additional dose if vomiting occurs after BRAFTOVI administration but continue with the next scheduled dose."
+  },
+  {
+   "number": 6,
+   "chunk_id": "clinical_trials/melanoma_paclitaxel_and_carboplatin_or_temozolomide_in_treating_nct00568451::2",
+   "title": "Paclitaxel and Carboplatin or Temozolomide in Treating Patients With Stage IV Melanoma (NCT00568451)",
+   "section": "Conditions",
+   "source_tier": "clinical_trials",
+   "text": "The record lists these conditions: Melanoma (Skin). Registry keywords: stage IV melanoma; recurrent melanoma."
+  }
+ ],
+ "context_blocks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_reference/label_bevacizumab_vegzelma_bevacizumab_adcd_injection_4cdcccda::4",
+   "title": "Vegzelma (Bevacizumab-Adcd) Injection, Solution",
+   "section": "Dosage and Administration",
+   "source_tier": "clinical_reference",
+   "text": "**2.5 Metastatic Renal Cell Carcinoma.** The recommended dosage is 10 mg/kg intravenously every 2 weeks in combination with interferon alfa.\n\n**2.6 Persistent, Recurrent, or Metastatic Cervical Cancer.** The recommended dosage is 15 mg/kg intravenously every 3 weeks in combination with paclitaxel and cisplatin or in combination with paclitaxel and topotecan.\n\nStage III or IV Disease Following Initial Surgical Resection\nThe recommended dosage is 15 mg/kg intravenously every 3 weeks in combination with carboplatin and paclitaxel for up to 6 cycles, followed by VEGZELMA 15 mg/kg every 3 weeks as a single agent for a total of up to 22 cycles or until disease progression, whichever occurs earlier.\n\nRecurrent Disease\n\nPlatinum Resistant\nThe recommended dosage is 10 mg/kg intravenously every 2 weeks in combination with paclitaxel, pegylated liposomal doxorubicin, or topotecan (every week).\nThe recommended dosage is 15 mg/kg intravenously every 3 weeks in combination with topotecan (every 3 weeks)."
+  },
+  {
+   "number": 2,
+   "chunk_id": "clinical_reference/label_vemurafenib_zelboraf_vemurafenib_tablet_film_coa_38eea320::2",
+   "title": "Zelboraf (Vemurafenib) Tablet, Film Coated",
+   "section": "Dosage and Administration",
+   "source_tier": "clinical_reference",
+   "text": "**2.1 Patient Selection for Treatment of Melanoma.** Confirm the presence of BRAF V600E mutation in melanoma tumor specimens prior to initiation of treatment with ZELBORAF. Information on FDA-approved tests for the detection of BRAF V600 mutations in melanoma is available at http://www.fda.gov/CompanionDiagnostics.\n\n**2.2 Recommended Dose.** The recommended dose of ZELBORAF is 960 mg (four 240 mg tablets) orally every 12 hours with or without a meal. A missed dose can be taken up to 4 hours prior to the next dose.\nTreat patients with ZELBORAF until disease progression or unacceptable toxicity occurs.\nDo not take an additional dose if vomiting occurs after ZELBORAF administration, but continue with the next scheduled dose.\nDo not crush or chew the tablets.\n\nFor New Primary Cutaneous Malignancies: No dose modifications are recommended."
+  },
+  {
+   "number": 3,
+   "chunk_id": "clinical_trials/melanoma_o6_benzylguanine_and_carmustine_in_treating_patients_w_nct00005961::2",
+   "title": "O6-benzylguanine and Carmustine in Treating Patients With Unresectable Locally Recurrent or Metastatic Melanoma (NCT00005961)",
+   "section": "Conditions",
+   "source_tier": "clinical_trials",
+   "text": "The record lists these conditions: Melanoma (Skin). Registry keywords: stage III melanoma; stage IV melanoma; recurrent melanoma."
+  },
+  {
+   "number": 4,
+   "chunk_id": "clinical_trials/sarcoma_trial_of_selumetinib_and_bromodomain_inhibitor_with_du_nct05253131::6",
+   "title": "Trial of Selumetinib and Bromodomain Inhibitor With Durvalumab for Sarcomas (NCT05253131)",
+   "section": "Interventions",
+   "source_tier": "clinical_trials",
+   "text": "The record lists these interventions:\n\n- Combination product: Selumetinib + ZEN-3694 ± Durvalumab - Selumetinib and ZEN-3694 administered per protocol, with durvalumab added in later study parts.\n\nStudy arms:\n\n- Phase 1 and 2 Study of Selumentinib, ZEN-3694 and Durvalumab (Experimental): Part A will be a phase 1 dose escalation study of the combination with selumetinib and ZEN-3694.\n\nPart B will be phase 1 study combining the determined dose of selumetinib and ZEN-3694 from Part A with durvalumab.\n\nPart C will be a phase 2 study combining selumetinib, ZEN-3694 with durvalumab in MPNST patients at the recommended doses from part B. A Simon's two-stage design will be used in the phase 2 trial to determine the clinical benefit in patients with unresectable or metastatic NF associated MPNST."
+  },
+  {
+   "number": 5,
+   "chunk_id": "clinical_reference/label_encorafenib_braftovi_encorafenib_capsule_235dfc38::3",
+   "title": "Braftovi (Encorafenib) Capsule",
+   "section": "Dosage and Administration",
+   "source_tier": "clinical_reference",
+   "text": "**2.2 Recommended Dosage for BRAF V600E or V600K Mutation-Positive Unresectable or Metastatic Melanoma and for BRAF V600E Mutation-Positive Metastatic Non-Small Cell Lung Cancer (NSCLC).** The recommended dosage of BRAFTOVI is 450 mg (six 75 mg capsules) orally once daily in combination with binimetinib until disease progression or unacceptable toxicity. Refer to the binimetinib prescribing information for recommended binimetinib dosing information.\n\n**2.3 Recommended Dosage for BRAF V600E Mutation-Positive Metastatic Colorectal Cancer (CRC).** The recommended dosage of BRAFTOVI is 300 mg (four 75 mg capsules) orally once daily until disease progression or unacceptable toxicity in combination with:\nbiweekly cetuximab and mFOLFOX6 (fluorouracil, leucovorin and oxaliplatin) or biweekly cetuximab and FOLFIRI (fluorouracil, leucovorin and irinotecan)\nweekly cetuximab [see].\n\n**2.4 Administration.** BRAFTOVI may be taken with or without food. Do not take a missed dose of BRAFTOVI within 12 hours of the next dose of BRAFTOVI.\nDo not take an additional dose if vomiting occurs after BRAFTOVI administration but continue with the next scheduled dose."
+  },
+  {
+   "number": 6,
+   "chunk_id": "clinical_trials/melanoma_paclitaxel_and_carboplatin_or_temozolomide_in_treating_nct00568451::2",
+   "title": "Paclitaxel and Carboplatin or Temozolomide in Treating Patients With Stage IV Melanoma (NCT00568451)",
+   "section": "Conditions",
+   "source_tier": "clinical_trials",
+   "text": "The record lists these conditions: Melanoma (Skin). Registry keywords: stage IV melanoma; recurrent melanoma."
+  }
+ ],
+ "retrieval_trace": {
+  "retrieved": [
+   {
+    "rank": 1,
+    "chunk_id": "clinical_reference/label_bevacizumab_vegzelma_bevacizumab_adcd_injection_4cdcccda::4",
+    "source_tier": "clinical_reference",
+    "title": "Vegzelma (Bevacizumab-Adcd) Injection, Solution",
+    "section": "Dosage and Administration",
+    "method": "hybrid+rerank",
+    "score": 1.7591224908828735,
+    "rerank_score": 1.7591224908828735
+   },
+   {
+    "rank": 2,
+    "chunk_id": "clinical_trials/melanoma_paclitaxel_and_carboplatin_or_temozolomide_in_treating_nct00568451::2",
+    "source_tier": "clinical_trials",
+    "title": "Paclitaxel and Carboplatin or Temozolomide in Treating Patients With Stage IV Melanoma (NCT00568451)",
+    "section": "Conditions",
+    "method": "hybrid+rerank",
+    "score": 0.6523019075393677,
+    "rerank_score": 0.6523019075393677
+   },
+   {
+    "rank": 3,
+    "chunk_id": "clinical_reference/label_vemurafenib_zelboraf_vemurafenib_tablet_film_coa_38eea320::2",
+    "source_tier": "clinical_reference",
+    "title": "Zelboraf (Vemurafenib) Tablet, Film Coated",
+    "section": "Dosage and Administration",
+    "method": "hybrid+rerank",
+    "score": 0.508264422416687,
+    "rerank_score": 0.508264422416687
+   },
+   {
+    "rank": 4,
+    "chunk_id": "clinical_reference/label_encorafenib_braftovi_encorafenib_capsule_235dfc38::3",
+    "source_tier": "clinical_reference",
+    "title": "Braftovi (Encorafenib) Capsule",
+    "section": "Dosage and Administration",
+    "method": "hybrid+rerank",
+    "score": 0.43063366413116455,
+    "rerank_score": 0.43063366413116455
+   },
+   {
+    "rank": 5,
+    "chunk_id": "clinical_trials/melanoma_o6_benzylguanine_and_carmustine_in_treating_patients_w_nct00005961::2",
+    "source_tier": "clinical_trials",
+    "title": "O6-benzylguanine and Carmustine in Treating Patients With Unresectable Locally Recurrent or Metastatic Melanoma (NCT00005961)",
+    "section": "Conditions",
+    "method": "hybrid+rerank",
+    "score": -0.22031795978546143,
+    "rerank_score": -0.22031795978546143
+   },
+   {
+    "rank": 6,
+    "chunk_id": "clinical_trials/sarcoma_trial_of_selumetinib_and_bromodomain_inhibitor_with_du_nct05253131::6",
+    "source_tier": "clinical_trials",
+    "title": "Trial of Selumetinib and Bromodomain Inhibitor With Durvalumab for Sarcomas (NCT05253131)",
+    "section": "Interventions",
+    "method": "hybrid+rerank",
+    "score": -1.0846312046051025,
+    "rerank_score": -1.0846312046051025
+   }
+  ],
+  "sections_included": [
+   "clinical_reference",
+   "clinical_trials"
+  ],
+  "tier_scores": {
+   "clinical_reference": 1.7591224908828735,
+   "clinical_trials": 0.6523019075393677
+  },
+  "rejected_tiers": {},
+  "gate_score": null
+ },
+ "latency": {
+  "total_s": 4.83,
+  "stages_ms": {
+   "decomposition_ms": 0.3,
+   "retrieval_ms": 805.3,
+   "generation_ms": 4019.0,
+   "verification_ms": 4.4
+  }
+ },
+ "provider": "gemini",
+ "model": "gemini-flash-lite-latest",
+ "index_version": null,
+ "run_at": "2026-11-15T23:19:53",
+ "set": "absent",
+ "kind": "false_premise",
+ "quota_failure": null
+}

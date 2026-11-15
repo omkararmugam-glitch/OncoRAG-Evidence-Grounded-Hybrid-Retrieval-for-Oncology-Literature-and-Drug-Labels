@@ -1,0 +1,194 @@
+{
+ "id": "g-ans-mined-16",
+ "group": "mined",
+ "question": "What percentage does this document state for Local treatment vs. years of life lost in intermediate-risk prostate cancer?",
+ "expected_behaviour": "",
+ "ground_truth": {
+  "expected_value": "1.9%",
+  "document": "research_literature/prostate_local_treatment_vs_years_of_life_lost_in_intermediat_pmc13722718.md"
+ },
+ "answer": "## Clinical Reference (PDQ Health Professional Version)\n\nThe NCI health professional summary states that the estimated lifetime risk of a prostate cancer diagnosis ranges between 12% and 13%, and the lifetime risk of dying from the disease is 2.0% [3]. Furthermore, cancer statistics indicate that between 2014 and 2020, 82% of prostate cancer diagnoses were at a locoregional stage and 8% were diagnosed as distant disease [3].\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n\n## What the Research Literature Reports\n\nAn open-access study of 220,113 intermediate-risk prostate cancer patients reports that 42.9% (94,452 patients) underwent radical prostatectomy (RP), 38.7% (85,232 patients) underwent radiation therapy (RT), and 18.4% (40,429 patients) received no local therapy [1][4]. The study also reports that premature death occurred in 7.4% (6,979) of radical prostatectomy patients compared to 13.7% (12,918) of population controls [4]. \n\nThese are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.\n\n## Practical Example\n\nThe retrieved documentation reports that among 220,113 intermediate-risk prostate cancer patients, 42.9% underwent radical prostatectomy, 38.7% underwent radiation therapy, and 18.4% received no local therapy [1][4]. Additionally, the NCI health professional summary notes a lifetime risk of a prostate cancer diagnosis between 12% and 13%, with an 82% locoregional stage diagnosis proportion and an 8% distant disease proportion between 2014 and 2020 [3].\n\n## Sources\n\n**NCI PDQ health professional summary**\n- [3] Prostate Cancer Screening (PDQ®) - Health Professional Version - Incidence and Mortality of Prostate Cancer\n\n**Open-access research article (Europe PMC / PMC OA)**\n- [1] Local treatment vs. years of life lost in intermediate-risk prostate cancer - Abstract\n- [4] Local treatment vs. years of life lost in intermediate-risk prostate cancer - Results",
+ "generated": true,
+ "error": null,
+ "refusal_path": "none",
+ "refused_by": "none",
+ "gate_score": null,
+ "verification_outcome": "passed",
+ "verification": {
+  "sentences": 13,
+  "cited_sentences": 9,
+  "findings": 0,
+  "blocking": 0,
+  "unsupported_sentences": 0,
+  "by_check": {},
+  "example_sentences": 2,
+  "example_findings": 0,
+  "off_topic_sources": 0,
+  "support_min": 0.6,
+  "support_mean": 0.7087662337662337
+ },
+ "withheld_draft": "",
+ "factor_coverage": {
+  "named": [
+   "Prostate Cancer"
+  ],
+  "covered": [
+   "Prostate Cancer"
+  ],
+  "missing": [],
+  "recovered": [],
+  "still_missing": [],
+  "retrievals": 0,
+  "fired": false,
+  "note": ""
+ },
+ "disclaimers": {
+  "required_for_context_tiers": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+   "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence."
+  ],
+  "added_by_code": [],
+  "occurrences": {
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1,
+   "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.": 1
+  }
+ },
+ "citations": {
+  "cited_block_numbers": [
+   1,
+   3,
+   4
+  ],
+  "is_clean": true
+ },
+ "cited_chunks": [
+  {
+   "number": 1,
+   "chunk_id": "research_literature/prostate_local_treatment_vs_years_of_life_lost_in_intermediat_pmc13722718::2",
+   "title": "Local treatment vs. years of life lost in intermediate-risk prostate cancer",
+   "section": "Abstract",
+   "source_tier": "research_literature",
+   "text": "**Results.** Of 220,113 intermediate-risk PCa patients, 94,452 (42.9%), 85,232 (38.7%), and 40,429 (18.4%) underwent RP, RT, and no local therapy, respectively. Compared to population controls, RP and RT patients did not exhibit YLL disadvantages. Conversely, no local therapy patients exhibited a survival disadvantage of 0.21 YLL (p < 0.001). In the subgroup of patients diagnosed at age 45–55, a YLL disadvantage was seen for no local therapy (1.32) and RT patients (0.69), while their RP counterparts did not exhibit a YLL disadvantage. In further subgroup analyses, a substantial YLL disadvantage was recorded in unfavorable intermediate-risk PCa patients without local therapy (0.47 YLL), whereas no YLL disadvantage was seen in unfavorable intermediate-risk PCa patients who underwent RP or RT.\n\n**Conclusion.** In intermediate-risk PCa, no YLL disadvantage was observed in RP and RT patients within all subgroups. Patients diagnosed at a young age and with unfavorable cancer characteristics are at increased risk for premature death if not locally treated.\n\n**Supplementary Information.** The online version contains supplementary material available at."
+  },
+  {
+   "number": 3,
+   "chunk_id": "clinical_reference/pdq_prostate_prostate_screening::5",
+   "title": "Prostate Cancer Screening (PDQ®) - Health Professional Version",
+   "section": "Incidence and Mortality of Prostate Cancer",
+   "source_tier": "clinical_reference",
+   "text": "year to 0.5% per year, respectively.\n\nThis trend may reflect an increase in advanced-stage diagnoses. It has been suggested that declines in mortality rates in certain jurisdictions reflect the benefit of PSA screening, but others have noted that these observations may be explained by independent phenomena such as improved treatments. The estimated lifetime risk of a prostate cancer diagnosis is between 12% and 13%, and the lifetime risk of dying from this disease is 2.0%.\n\nCancer statistics from the National Cancer Institute indicated that between 2014 and 2020, the proportion of disease diagnosed at a locoregional stage was 82%, and the proportion of disease diagnosed as distant disease was 8%. Stage distribution of prostate cancer is affected substantially by the intensity of early detection efforts."
+  },
+  {
+   "number": 4,
+   "chunk_id": "research_literature/prostate_local_treatment_vs_years_of_life_lost_in_intermediat_pmc13722718::5",
+   "title": "Local treatment vs. years of life lost in intermediate-risk prostate cancer",
+   "section": "Results",
+   "source_tier": "research_literature",
+   "text": "**Overall characteristics.** Of 220,113 intermediate-risk PCa patients, 94,452 (42.9%), 85,232 (38.7%), and 40,429 (18.4%) underwent RP, RT, or no local therapy, respectively. Compared with RT or no local therapy patients, RP patients were diagnosed at a younger age (62, IQR 57–66 vs. 67, IQR 62–71 or 66, IQR 61–71 years) and exhibited lower PSA values (6.0, IQR 4.7–8.6 vs. 7.0, IQR 5.2–10.4 or 7.9, IQR 5.4–11.6 ng/ml). RP and RT patients more frequently exhibited ISUP grade group > 1 (88.9 and 87.4 vs. 71.7%) and clinical stage T2b-c (15.4 and 11.4 vs. 8.6%) than those without local therapy (all p < 0.001).\n\n**Years of life lost in radical prostatectomy patients.** The estimation of YLL in RP patients rested on 94,452 actual patients and 94,452 population controls. Premature death was recorded in 6,979 (7.4%) patients and 12,918 (13.7%) population controls (Supplementary Fig. 2, p < 0.001). On average, RP patients outlived their population controls by 0.69 years (Table).\n\nIn subgroup analyses according to age intervals at diagnosis, RP patients outlived the population controls by 0.78, 0.79, and 0.33 years, when diagnosed at ages 45–55, 56–65, and 66–75, respectively. In subgroup analyses of favorable vs. unfavorable intermediate-risk PCa, RP patients outlived the population controls by 0.80 vs. 0.56 years, respectively."
+  }
+ ],
+ "context_blocks": [
+  {
+   "number": 1,
+   "chunk_id": "research_literature/prostate_local_treatment_vs_years_of_life_lost_in_intermediat_pmc13722718::2",
+   "title": "Local treatment vs. years of life lost in intermediate-risk prostate cancer",
+   "section": "Abstract",
+   "source_tier": "research_literature",
+   "text": "**Results.** Of 220,113 intermediate-risk PCa patients, 94,452 (42.9%), 85,232 (38.7%), and 40,429 (18.4%) underwent RP, RT, and no local therapy, respectively. Compared to population controls, RP and RT patients did not exhibit YLL disadvantages. Conversely, no local therapy patients exhibited a survival disadvantage of 0.21 YLL (p < 0.001). In the subgroup of patients diagnosed at age 45–55, a YLL disadvantage was seen for no local therapy (1.32) and RT patients (0.69), while their RP counterparts did not exhibit a YLL disadvantage. In further subgroup analyses, a substantial YLL disadvantage was recorded in unfavorable intermediate-risk PCa patients without local therapy (0.47 YLL), whereas no YLL disadvantage was seen in unfavorable intermediate-risk PCa patients who underwent RP or RT.\n\n**Conclusion.** In intermediate-risk PCa, no YLL disadvantage was observed in RP and RT patients within all subgroups. Patients diagnosed at a young age and with unfavorable cancer characteristics are at increased risk for premature death if not locally treated.\n\n**Supplementary Information.** The online version contains supplementary material available at."
+  },
+  {
+   "number": 2,
+   "chunk_id": "research_literature/prostate_local_treatment_vs_years_of_life_lost_in_intermediat_pmc13722718::13",
+   "title": "Local treatment vs. years of life lost in intermediate-risk prostate cancer",
+   "section": "Discussion",
+   "source_tier": "research_literature",
+   "text": "Fourth, our methodology provided specific YLL estimates and differences for groups of particular interest based on patient and cancer characteristics. Specifically, no YLL disadvantages were observed in RP patients, irrespective of the age interval at diagnosis stratification. In contrast, substantial higher YLL values were observed in no local therapy patients diagnosed at age 45–55 compared to those in no local therapy patients diagnosed at 66–75 years (1.32 vs. 0.04 YLL). These differences agree with previous reports and clinical practice that young patients especially benefit from RP. For example, in a landmark study by Bill-Axelson, radical prostatectomy reduced the absolute overall mortality risk by 25.5 vs. 1.9% in patients aged < 65 and ≥ 65, respectively. Moreover, patients diagnosed and treated at an advanced age, such as 66–75, have less years to be at risk for premature death. Therefore, the YLL differences between therapies are less pronounced when the age at diagnosis approaches the definition of premature death."
+  },
+  {
+   "number": 3,
+   "chunk_id": "clinical_reference/pdq_prostate_prostate_screening::5",
+   "title": "Prostate Cancer Screening (PDQ®) - Health Professional Version",
+   "section": "Incidence and Mortality of Prostate Cancer",
+   "source_tier": "clinical_reference",
+   "text": "year to 0.5% per year, respectively.\n\nThis trend may reflect an increase in advanced-stage diagnoses. It has been suggested that declines in mortality rates in certain jurisdictions reflect the benefit of PSA screening, but others have noted that these observations may be explained by independent phenomena such as improved treatments. The estimated lifetime risk of a prostate cancer diagnosis is between 12% and 13%, and the lifetime risk of dying from this disease is 2.0%.\n\nCancer statistics from the National Cancer Institute indicated that between 2014 and 2020, the proportion of disease diagnosed at a locoregional stage was 82%, and the proportion of disease diagnosed as distant disease was 8%. Stage distribution of prostate cancer is affected substantially by the intensity of early detection efforts."
+  },
+  {
+   "number": 4,
+   "chunk_id": "research_literature/prostate_local_treatment_vs_years_of_life_lost_in_intermediat_pmc13722718::5",
+   "title": "Local treatment vs. years of life lost in intermediate-risk prostate cancer",
+   "section": "Results",
+   "source_tier": "research_literature",
+   "text": "**Overall characteristics.** Of 220,113 intermediate-risk PCa patients, 94,452 (42.9%), 85,232 (38.7%), and 40,429 (18.4%) underwent RP, RT, or no local therapy, respectively. Compared with RT or no local therapy patients, RP patients were diagnosed at a younger age (62, IQR 57–66 vs. 67, IQR 62–71 or 66, IQR 61–71 years) and exhibited lower PSA values (6.0, IQR 4.7–8.6 vs. 7.0, IQR 5.2–10.4 or 7.9, IQR 5.4–11.6 ng/ml). RP and RT patients more frequently exhibited ISUP grade group > 1 (88.9 and 87.4 vs. 71.7%) and clinical stage T2b-c (15.4 and 11.4 vs. 8.6%) than those without local therapy (all p < 0.001).\n\n**Years of life lost in radical prostatectomy patients.** The estimation of YLL in RP patients rested on 94,452 actual patients and 94,452 population controls. Premature death was recorded in 6,979 (7.4%) patients and 12,918 (13.7%) population controls (Supplementary Fig. 2, p < 0.001). On average, RP patients outlived their population controls by 0.69 years (Table).\n\nIn subgroup analyses according to age intervals at diagnosis, RP patients outlived the population controls by 0.78, 0.79, and 0.33 years, when diagnosed at ages 45–55, 56–65, and 66–75, respectively. In subgroup analyses of favorable vs. unfavorable intermediate-risk PCa, RP patients outlived the population controls by 0.80 vs. 0.56 years, respectively."
+  }
+ ],
+ "retrieval_trace": {
+  "retrieved": [
+   {
+    "rank": 1,
+    "chunk_id": "research_literature/prostate_local_treatment_vs_years_of_life_lost_in_intermediat_pmc13722718::2",
+    "source_tier": "research_literature",
+    "title": "Local treatment vs. years of life lost in intermediate-risk prostate cancer",
+    "section": "Abstract",
+    "method": "hybrid+rerank",
+    "score": 7.640289783477783,
+    "rerank_score": 7.640289783477783
+   },
+   {
+    "rank": 2,
+    "chunk_id": "research_literature/prostate_local_treatment_vs_years_of_life_lost_in_intermediat_pmc13722718::5",
+    "source_tier": "research_literature",
+    "title": "Local treatment vs. years of life lost in intermediate-risk prostate cancer",
+    "section": "Results",
+    "method": "hybrid+rerank",
+    "score": 7.141356945037842,
+    "rerank_score": 7.141356945037842
+   },
+   {
+    "rank": 3,
+    "chunk_id": "research_literature/prostate_local_treatment_vs_years_of_life_lost_in_intermediat_pmc13722718::13",
+    "source_tier": "research_literature",
+    "title": "Local treatment vs. years of life lost in intermediate-risk prostate cancer",
+    "section": "Discussion",
+    "method": "hybrid+rerank",
+    "score": 7.003015518188477,
+    "rerank_score": 7.003015518188477
+   },
+   {
+    "rank": 4,
+    "chunk_id": "clinical_reference/pdq_prostate_prostate_screening::5",
+    "source_tier": "clinical_reference",
+    "title": "Prostate Cancer Screening (PDQ®) - Health Professional Version",
+    "section": "Incidence and Mortality of Prostate Cancer",
+    "method": "hybrid+rerank",
+    "score": 0.6490731239318848,
+    "rerank_score": 0.6490731239318848
+   }
+  ],
+  "sections_included": [
+   "clinical_reference",
+   "research_literature"
+  ],
+  "tier_scores": {
+   "research_literature": 7.640289783477783,
+   "clinical_reference": 0.6490731239318848
+  },
+  "rejected_tiers": {},
+  "gate_score": null
+ },
+ "latency": {
+  "total_s": 5.59,
+  "stages_ms": {
+   "decomposition_ms": 0.2,
+   "retrieval_ms": 927.6,
+   "generation_ms": 4643.3,
+   "verification_ms": 14.3
+  }
+ },
+ "provider": "gemini",
+ "model": "gemini-flash-lite-latest",
+ "index_version": null,
+ "run_at": "2026-11-15T23:26:43",
+ "set": "answerable",
+ "kind": "mined",
+ "quota_failure": null
+}

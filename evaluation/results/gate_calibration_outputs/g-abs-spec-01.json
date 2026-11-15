@@ -1,0 +1,179 @@
+{
+ "id": "g-abs-spec-01",
+ "group": "other_specialty",
+ "question": "What is the usual starting dose of insulin glargine for type 2 diabetes?",
+ "expected_behaviour": "",
+ "ground_truth": {},
+ "answer": "The available documentation does not contain enough information to answer this question.\nThe retrieved sources cover capivasertib warnings and precautions [1], hepatocellular carcinoma risk factors related to diabetes mellitus [2], and lomustine dosage and administration [3].\n\n## Sources\n\n**Oncology concept background (Wikipedia)**\n- [2] Hepatocellular carcinoma - Risk factors > Diabetes mellitus\n\n**NCI PDQ health professional summary**\n- [1] Truqap (Capivasertib) Tablet, Film Coated - Warnings and Precautions\n- [3] Gleostine (Lomustine) Capsule, Gelatin Coated - Dosage and Administration\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n",
+ "generated": true,
+ "error": null,
+ "refusal_path": "model",
+ "refused_by": "llm",
+ "gate_score": null,
+ "verification_outcome": "passed",
+ "verification": {
+  "sentences": 7,
+  "cited_sentences": 4,
+  "findings": 0,
+  "blocking": 0,
+  "unsupported_sentences": 0,
+  "by_check": {},
+  "example_sentences": 0,
+  "example_findings": 0,
+  "off_topic_sources": 0,
+  "support_min": 0.75,
+  "support_mean": 0.75
+ },
+ "withheld_draft": "",
+ "factor_coverage": {
+  "named": [],
+  "covered": [],
+  "missing": [],
+  "recovered": [],
+  "still_missing": [],
+  "retrievals": 0,
+  "fired": false,
+  "note": ""
+ },
+ "disclaimers": {
+  "required_for_context_tiers": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to."
+  ],
+  "added_by_code": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to."
+  ],
+  "occurrences": {
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1
+  }
+ },
+ "citations": {
+  "cited_block_numbers": [
+   1,
+   2,
+   3
+  ],
+  "is_clean": true
+ },
+ "cited_chunks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_reference/label_capivasertib_truqap_capivasertib_tablet_film_coat_d698c106::11",
+   "title": "Truqap (Capivasertib) Tablet, Film Coated",
+   "section": "Warnings and Precautions",
+   "source_tier": "clinical_reference",
+   "text": "Advise patients of the signs and symptoms of hyperglycemia and counsel patients on lifestyle changes. Withhold TRUQAP immediately when ketoacidosis is suspected. If ketoacidosis is confirmed, permanently discontinue TRUQAP. The safety of TRUQAP has not been established in patients with Type 1 diabetes or Type 2 diabetes that is uncontrolled or requiring insulin at baseline as these patients were excluded from clinical studies. Based on the severity of the hyperglycemia, withhold, reduce dose, or permanently discontinue TRUQAP. CAPItello-291 Increased fasting glucose from baseline occurred in 37% of patients treated with TRUQAP, including 11% of patients with Grade 2 (FG > 160 to 250 mg/dL), 2% with Grade 3 (FG > 250 to 500 mg/dL), and 1.1% with Grade 4 (FG > 500 mg/dL) events. The median time to first occurrence of hyperglycemia was 15 days (range: 1 to 367). Dose reduction for hyperglycemia was required in 0.6% of patients and permanent discontinuation was required in 0.6% of patients. Diabetic metabolic decompensation occurred in 0.6% of patients, including diabetic ketoacidosis in 0.3%. In CAPItello-291, 12% (43/355) of patients who received TRUQAP had an anti-hyperglycemic medication regimen either initiated or changed during the study, including treatment with insulin in 4.8% (17/355) of patients. CAPItello-281 Increased fasting glucose from baseline occurred in 69% of patients treated with TRUQAP, including 25% of patients with"
+  },
+  {
+   "number": 2,
+   "chunk_id": "wikipedia_general/hepatocellular_carcinoma::6",
+   "title": "Hepatocellular carcinoma",
+   "section": "Risk factors > Diabetes mellitus",
+   "source_tier": "wikipedia_general",
+   "text": "The risk of hepatocellular carcinoma in type 2 diabetics is greater (from 2.5 to 7.1 times the nondiabetic risk) depending on the duration of diabetes and treatment protocol. A suspected contributor to this increased risk is circulating insulin concentration such that diabetics with poor insulin control or on treatments that elevate their insulin output (both states that contribute to a higher circulating insulin concentration) show far greater risk of hepatocellular carcinoma than diabetics on treatments that reduce circulating insulin concentration. On this note, some diabetics who engage in tight insulin control (by keeping it from being elevated) show risk levels low enough to be indistinguishable from the general population. This phenomenon is thus not isolated to diabetes mellitus type 2, since poor insulin regulation is also found in other conditions such as metabolic syndrome (specifically, when evidence of nonalcoholic fatty liver disease or NAFLD is present) and again evidence of greater risk exists here, too. While there are claims that anabolic steroid abusers are at greater risk (theorized to be due to insulin and IGF exacerbation), the only evidence that has been confirmed is that anabolic steroid users are more likely to have the benign hepatocellular adenomas transform into the more dangerous hepatocellular carcinoma."
+  },
+  {
+   "number": 3,
+   "chunk_id": "clinical_reference/label_lomustine_gleostine_lomustine_capsule_gelatin_7f77526b::4",
+   "title": "Gleostine (Lomustine) Capsule, Gelatin Coated",
+   "section": "Dosage and Administration",
+   "source_tier": "clinical_reference",
+   "text": "**2.2 Recommended Dose.** The recommended dose of Gleostine in adult and pediatric patients is 130 mg/m 2taken as a single oral dose every 6 weeks. Round doses to the nearest 10 mg. Give as a single oral dose and do not repeat for at least 6 weeks. Reduce dose to 100 mg/m 2every 6 weeks in patients with compromised bone marrow function. Also reduce dose accordingly when using with other myelosuppressive drugs.\n\n**2.3 Dose Modifications.** Perform weekly complete blood counts and withhold each subsequent dose for more than 6 weeks if needed until platelet counts recover to 100,000/mm 3or greater and leukocytes recover to 4000/mm 3or greater.\nModify each dose of Gleostine according to the hematologic response of the preceding dose as described in:"
+  }
+ ],
+ "context_blocks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_reference/label_capivasertib_truqap_capivasertib_tablet_film_coat_d698c106::11",
+   "title": "Truqap (Capivasertib) Tablet, Film Coated",
+   "section": "Warnings and Precautions",
+   "source_tier": "clinical_reference",
+   "text": "Advise patients of the signs and symptoms of hyperglycemia and counsel patients on lifestyle changes. Withhold TRUQAP immediately when ketoacidosis is suspected. If ketoacidosis is confirmed, permanently discontinue TRUQAP. The safety of TRUQAP has not been established in patients with Type 1 diabetes or Type 2 diabetes that is uncontrolled or requiring insulin at baseline as these patients were excluded from clinical studies. Based on the severity of the hyperglycemia, withhold, reduce dose, or permanently discontinue TRUQAP. CAPItello-291 Increased fasting glucose from baseline occurred in 37% of patients treated with TRUQAP, including 11% of patients with Grade 2 (FG > 160 to 250 mg/dL), 2% with Grade 3 (FG > 250 to 500 mg/dL), and 1.1% with Grade 4 (FG > 500 mg/dL) events. The median time to first occurrence of hyperglycemia was 15 days (range: 1 to 367). Dose reduction for hyperglycemia was required in 0.6% of patients and permanent discontinuation was required in 0.6% of patients. Diabetic metabolic decompensation occurred in 0.6% of patients, including diabetic ketoacidosis in 0.3%. In CAPItello-291, 12% (43/355) of patients who received TRUQAP had an anti-hyperglycemic medication regimen either initiated or changed during the study, including treatment with insulin in 4.8% (17/355) of patients. CAPItello-281 Increased fasting glucose from baseline occurred in 69% of patients treated with TRUQAP, including 25% of patients with"
+  },
+  {
+   "number": 2,
+   "chunk_id": "wikipedia_general/hepatocellular_carcinoma::6",
+   "title": "Hepatocellular carcinoma",
+   "section": "Risk factors > Diabetes mellitus",
+   "source_tier": "wikipedia_general",
+   "text": "The risk of hepatocellular carcinoma in type 2 diabetics is greater (from 2.5 to 7.1 times the nondiabetic risk) depending on the duration of diabetes and treatment protocol. A suspected contributor to this increased risk is circulating insulin concentration such that diabetics with poor insulin control or on treatments that elevate their insulin output (both states that contribute to a higher circulating insulin concentration) show far greater risk of hepatocellular carcinoma than diabetics on treatments that reduce circulating insulin concentration. On this note, some diabetics who engage in tight insulin control (by keeping it from being elevated) show risk levels low enough to be indistinguishable from the general population. This phenomenon is thus not isolated to diabetes mellitus type 2, since poor insulin regulation is also found in other conditions such as metabolic syndrome (specifically, when evidence of nonalcoholic fatty liver disease or NAFLD is present) and again evidence of greater risk exists here, too. While there are claims that anabolic steroid abusers are at greater risk (theorized to be due to insulin and IGF exacerbation), the only evidence that has been confirmed is that anabolic steroid users are more likely to have the benign hepatocellular adenomas transform into the more dangerous hepatocellular carcinoma."
+  },
+  {
+   "number": 3,
+   "chunk_id": "clinical_reference/label_lomustine_gleostine_lomustine_capsule_gelatin_7f77526b::4",
+   "title": "Gleostine (Lomustine) Capsule, Gelatin Coated",
+   "section": "Dosage and Administration",
+   "source_tier": "clinical_reference",
+   "text": "**2.2 Recommended Dose.** The recommended dose of Gleostine in adult and pediatric patients is 130 mg/m 2taken as a single oral dose every 6 weeks. Round doses to the nearest 10 mg. Give as a single oral dose and do not repeat for at least 6 weeks. Reduce dose to 100 mg/m 2every 6 weeks in patients with compromised bone marrow function. Also reduce dose accordingly when using with other myelosuppressive drugs.\n\n**2.3 Dose Modifications.** Perform weekly complete blood counts and withhold each subsequent dose for more than 6 weeks if needed until platelet counts recover to 100,000/mm 3or greater and leukocytes recover to 4000/mm 3or greater.\nModify each dose of Gleostine according to the hematologic response of the preceding dose as described in:"
+  }
+ ],
+ "retrieval_trace": {
+  "retrieved": [
+   {
+    "rank": 1,
+    "chunk_id": "clinical_reference/label_capivasertib_truqap_capivasertib_tablet_film_coat_d698c106::11",
+    "source_tier": "clinical_reference",
+    "title": "Truqap (Capivasertib) Tablet, Film Coated",
+    "section": "Warnings and Precautions",
+    "method": "hybrid+rerank",
+    "score": -2.4997715950012207,
+    "rerank_score": -2.4997715950012207
+   },
+   {
+    "rank": 2,
+    "chunk_id": "clinical_reference/label_lomustine_gleostine_lomustine_capsule_gelatin_7f77526b::4",
+    "source_tier": "clinical_reference",
+    "title": "Gleostine (Lomustine) Capsule, Gelatin Coated",
+    "section": "Dosage and Administration",
+    "method": "hybrid+rerank",
+    "score": -3.859842300415039,
+    "rerank_score": -3.859842300415039
+   },
+   {
+    "rank": 3,
+    "chunk_id": "clinical_reference/label_lomustine_gleostine_lomustine_capsule_gelatin_3529fe2f::4",
+    "source_tier": "clinical_reference",
+    "title": "Gleostine (Lomustine) Capsule, Gelatin Coated",
+    "section": "Dosage and Administration",
+    "method": "hybrid+rerank",
+    "score": -4.091770172119141,
+    "rerank_score": -4.091770172119141
+   },
+   {
+    "rank": 4,
+    "chunk_id": "wikipedia_general/hepatocellular_carcinoma::6",
+    "source_tier": "wikipedia_general",
+    "title": "Hepatocellular carcinoma",
+    "section": "Risk factors > Diabetes mellitus",
+    "method": "hybrid+rerank",
+    "score": -4.287951469421387,
+    "rerank_score": -4.287951469421387
+   }
+  ],
+  "sections_included": [
+   "wikipedia_general",
+   "clinical_reference"
+  ],
+  "tier_scores": {
+   "clinical_reference": -2.4997715950012207,
+   "wikipedia_general": -4.287951469421387
+  },
+  "rejected_tiers": {},
+  "gate_score": null
+ },
+ "latency": {
+  "total_s": 3.37,
+  "stages_ms": {
+   "decomposition_ms": 0.2,
+   "retrieval_ms": 805.0,
+   "generation_ms": 2564.8,
+   "verification_ms": 2.5
+  }
+ },
+ "provider": "gemini",
+ "model": "gemini-flash-lite-latest",
+ "index_version": null,
+ "run_at": "2026-11-15T23:23:08",
+ "set": "absent",
+ "kind": "other_specialty",
+ "quota_failure": null
+}

@@ -1,0 +1,303 @@
+{
+ "id": "g-abs-nm-07",
+ "group": "near_miss",
+ "question": "The documents describe rolapitant. Is it used for small cell lung cancer?",
+ "expected_behaviour": "",
+ "ground_truth": {},
+ "answer": "The available documentation does not contain enough information to answer this question.\nThe retrieved sources cover small-cell and non-small-cell lung cancer stages, clinical presentations, health professional treatment summaries, and a clinical trial for small cell lung cancer [1][2][3][4][5][6][7].\n\n## Sources\n- [1] Small Cell Lung Cancer Treatment (PDQ®) - Patient Version\n- [2] Dysphagia Revealing Mediastinal Small Cell Lung Carcinoma: A Case Report\n- [3] R-(-)-Gossypol Acetic Acid, Cisplatin, and Etoposide in Treating Patients With Advanced Solid Tumors or Extensive Stage Small Cell Lung Cancer (NCT00544596)\n- [4] Small-cell carcinoma\n- [5] R-(-)-Gossypol Acetic Acid, Cisplatin, and Etoposide in Treating Patients With Advanced Solid Tumors or Extensive Stage Small Cell Lung Cancer (NCT00544596)\n- [6] Small Cell Lung Cancer Treatment (PDQ®) - Health Professional Version\n- [7] Non-Small Cell Lung Cancer Treatment (PDQ®) - Patient Version\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\nThese are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.\nThese are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.\n",
+ "generated": true,
+ "error": null,
+ "refusal_path": "model",
+ "refused_by": "llm",
+ "gate_score": null,
+ "verification_outcome": "passed",
+ "verification": {
+  "sentences": 15,
+  "cited_sentences": 8,
+  "findings": 0,
+  "blocking": 0,
+  "unsupported_sentences": 0,
+  "by_check": {},
+  "example_sentences": 0,
+  "example_findings": 0,
+  "off_topic_sources": 2,
+  "support_min": 0.6470588235294118,
+  "support_mean": 0.6470588235294118
+ },
+ "withheld_draft": "",
+ "factor_coverage": {
+  "named": [
+   "Small Cell Lung Cancer"
+  ],
+  "covered": [
+   "Small Cell Lung Cancer"
+  ],
+  "missing": [],
+  "recovered": [],
+  "still_missing": [],
+  "retrievals": 0,
+  "fired": false,
+  "note": ""
+ },
+ "disclaimers": {
+  "required_for_context_tiers": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.",
+   "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence."
+  ],
+  "added_by_code": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+   "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.",
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial."
+  ],
+  "occurrences": {
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1,
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.": 1,
+   "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.": 1
+  }
+ },
+ "citations": {
+  "cited_block_numbers": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "is_clean": true
+ },
+ "cited_chunks": [
+  {
+   "number": 1,
+   "chunk_id": "patient_facing/pdq_lung_small_cell_lung_treatment::11",
+   "title": "Small Cell Lung Cancer Treatment (PDQ®) - Patient Version",
+   "section": "Stages of Small Cell Lung Cancer > The following stages are used for small cell lung cancer:",
+   "source_tier": "patient_facing",
+   "text": "**Limited-stage small cell lung cancer.**\n\nIn limited-stage, cancer is in the lung where it started and may have spread to the area between the lungs or to the lymph nodes above the collarbone.\n\n**Extensive-stage small cell lung cancer.**\n\nIn extensive-stage, cancer has spread beyond the lung or the area between the lungs or the lymph nodes above the collarbone to other places in the body."
+  },
+  {
+   "number": 2,
+   "chunk_id": "research_literature/lung_dysphagia_revealing_mediastinal_small_cell_lung_carc_pmc13440930::1",
+   "title": "Dysphagia Revealing Mediastinal Small Cell Lung Carcinoma: A Case Report",
+   "section": "Abstract",
+   "source_tier": "research_literature",
+   "text": "Dysphagia is an uncommon presenting symptom of lung cancer, occurring in a minority of patients and often leading clinicians to pursue gastrointestinal etiologies first. However, thoracic malignancies, particularly small cell lung carcinoma (SCLC), may occasionally present with esophageal symptoms due to mediastinal involvement. Upper endoscopy and upper endoscopic ultrasound play a role in patients with esophageal extrinsic compression and/or local invasion. Herein, we describe a case of a 29-year-old man with no history of tobacco use who presented with progressive dysphagia and significant weight loss and was diagnosed with small-cell lung cancer."
+  },
+  {
+   "number": 3,
+   "chunk_id": "clinical_trials/lung_r_gossypol_acetic_acid_cisplatin_and_etoposide_in_trea_nct00544596::2",
+   "title": "R-(-)-Gossypol Acetic Acid, Cisplatin, and Etoposide in Treating Patients With Advanced Solid Tumors or Extensive Stage Small Cell Lung Cancer (NCT00544596)",
+   "section": "Conditions",
+   "source_tier": "clinical_trials",
+   "text": "The record lists these conditions: Extensive Stage Small Cell Lung Cancer; Unspecified Adult Solid Tumor, Protocol Specific."
+  },
+  {
+   "number": 4,
+   "chunk_id": "wikipedia_general/small_cell_carcinoma::1",
+   "title": "Small-cell carcinoma",
+   "section": "Types > Small-cell lung cancer",
+   "source_tier": "wikipedia_general",
+   "text": "Around 15% of all lung cancers (also called carcinomas) are small-cell lung cancers, and around 85% are non-small-cell lung cancers. Small-cell lung carcinoma (SCLC) has long been divided into two clinicopathological stages, termed limited stage (LS) and extensive stage (ES). The stage is generally determined by the presence or absence of metastases, whether or not the tumor appears limited to the thorax, and whether or not the entire tumor burden within the chest can feasibly be encompassed within a single radiotherapy portal. In general, if the tumor is confined to one lung and the lymph nodes close to that lung, the cancer is said to be LS. If cancer has spread beyond that, it is said to be ES.\n\nLung cancer is the leading cause of cancer-related deaths worldwide, accounting for the highest mortality rates among both men and women. When associated with the lung, SCLC is sometimes called \"oat cell carcinoma\" due to the flat cell shape and scanty cytoplasm. Small cell mesothelioma – an extremely rare subtype of lung cancer – can be mistaken for small cell lung cancer."
+  },
+  {
+   "number": 5,
+   "chunk_id": "clinical_trials/lung_r_gossypol_acetic_acid_cisplatin_and_etoposide_in_trea_nct00544596::0",
+   "title": "R-(-)-Gossypol Acetic Acid, Cisplatin, and Etoposide in Treating Patients With Advanced Solid Tumors or Extensive Stage Small Cell Lung Cancer (NCT00544596)",
+   "section": "Introduction",
+   "source_tier": "clinical_trials",
+   "text": "> Source: https://clinicaltrials.gov/study/NCT00544596\n> ClinicalTrials.gov study registry record (U.S. National Library of Medicine). Public domain (U.S. Government work).\n> Registry identifier: NCT00544596\n> Record status: Completed; Interventional, Phase1\n> Lead sponsor: National Cancer Institute (NCI)\n> This is a record of what a study was registered to do. It is NOT clinical guidance, NOT a finding, and the eligibility criteria below are the criteria the record lists for that study - not an assessment of any reader. Not medical advice."
+  },
+  {
+   "number": 6,
+   "chunk_id": "clinical_reference/pdq_lung_small_cell_lung_treatment::1",
+   "title": "Small Cell Lung Cancer Treatment (PDQ®) - Health Professional Version",
+   "section": "General Information About Small Cell Lung Cancer (SCLC)",
+   "source_tier": "clinical_reference",
+   "text": "Go to Patient Version\n\nSCLC accounts for approximately 15% of bronchogenic carcinomas.\n\nAt the time of diagnosis, approximately 30% of patients with SCLC have tumors confined to the hemithorax of origin, mediastinum, or supraclavicular lymph nodes. These patients have limited-stage disease (LD). Patients with tumors that have spread beyond the supraclavicular areas have extensive-stage disease (ED).\n\nSCLC is more responsive to chemotherapy and radiation therapy than other cell types of lung cancer. However, a cure is difficult to achieve because SCLC has a greater tendency to be widely disseminated by the time of diagnosis."
+  },
+  {
+   "number": 7,
+   "chunk_id": "patient_facing/non_small_cell_lung_cancer::8",
+   "title": "Non-Small Cell Lung Cancer Treatment (PDQ®) - Patient Version",
+   "section": "Stages of Non-Small Cell Lung Cancer",
+   "source_tier": "patient_facing",
+   "text": "Cancer stage describes the extent of cancer in the body, such as the size of the tumor, whether it has spread, and how far it has spread from where it first formed. It is important to know the stage of non-small cell lung cancer to plan the best treatment.\n\nThere are several staging systems for cancer that describe the extent of the cancer. Non-small cell lung cancer staging usually uses the TNM staging system. The cancer may be described by this staging system in your pathology report. Based on the TNM results, a stage (I, II, III, or IV, also written as 1, 2, 3, or 4) is assigned to your cancer. When talking to you about your diagnosis, your doctor may describe the cancer as one of these stages.\n\nLearn about tests to stage non-small lung cell cancer. Learn more about Cancer Staging."
+  }
+ ],
+ "context_blocks": [
+  {
+   "number": 1,
+   "chunk_id": "patient_facing/pdq_lung_small_cell_lung_treatment::11",
+   "title": "Small Cell Lung Cancer Treatment (PDQ®) - Patient Version",
+   "section": "Stages of Small Cell Lung Cancer > The following stages are used for small cell lung cancer:",
+   "source_tier": "patient_facing",
+   "text": "**Limited-stage small cell lung cancer.**\n\nIn limited-stage, cancer is in the lung where it started and may have spread to the area between the lungs or to the lymph nodes above the collarbone.\n\n**Extensive-stage small cell lung cancer.**\n\nIn extensive-stage, cancer has spread beyond the lung or the area between the lungs or the lymph nodes above the collarbone to other places in the body."
+  },
+  {
+   "number": 2,
+   "chunk_id": "research_literature/lung_dysphagia_revealing_mediastinal_small_cell_lung_carc_pmc13440930::1",
+   "title": "Dysphagia Revealing Mediastinal Small Cell Lung Carcinoma: A Case Report",
+   "section": "Abstract",
+   "source_tier": "research_literature",
+   "text": "Dysphagia is an uncommon presenting symptom of lung cancer, occurring in a minority of patients and often leading clinicians to pursue gastrointestinal etiologies first. However, thoracic malignancies, particularly small cell lung carcinoma (SCLC), may occasionally present with esophageal symptoms due to mediastinal involvement. Upper endoscopy and upper endoscopic ultrasound play a role in patients with esophageal extrinsic compression and/or local invasion. Herein, we describe a case of a 29-year-old man with no history of tobacco use who presented with progressive dysphagia and significant weight loss and was diagnosed with small-cell lung cancer."
+  },
+  {
+   "number": 3,
+   "chunk_id": "clinical_trials/lung_r_gossypol_acetic_acid_cisplatin_and_etoposide_in_trea_nct00544596::2",
+   "title": "R-(-)-Gossypol Acetic Acid, Cisplatin, and Etoposide in Treating Patients With Advanced Solid Tumors or Extensive Stage Small Cell Lung Cancer (NCT00544596)",
+   "section": "Conditions",
+   "source_tier": "clinical_trials",
+   "text": "The record lists these conditions: Extensive Stage Small Cell Lung Cancer; Unspecified Adult Solid Tumor, Protocol Specific."
+  },
+  {
+   "number": 4,
+   "chunk_id": "wikipedia_general/small_cell_carcinoma::1",
+   "title": "Small-cell carcinoma",
+   "section": "Types > Small-cell lung cancer",
+   "source_tier": "wikipedia_general",
+   "text": "Around 15% of all lung cancers (also called carcinomas) are small-cell lung cancers, and around 85% are non-small-cell lung cancers. Small-cell lung carcinoma (SCLC) has long been divided into two clinicopathological stages, termed limited stage (LS) and extensive stage (ES). The stage is generally determined by the presence or absence of metastases, whether or not the tumor appears limited to the thorax, and whether or not the entire tumor burden within the chest can feasibly be encompassed within a single radiotherapy portal. In general, if the tumor is confined to one lung and the lymph nodes close to that lung, the cancer is said to be LS. If cancer has spread beyond that, it is said to be ES.\n\nLung cancer is the leading cause of cancer-related deaths worldwide, accounting for the highest mortality rates among both men and women. When associated with the lung, SCLC is sometimes called \"oat cell carcinoma\" due to the flat cell shape and scanty cytoplasm. Small cell mesothelioma – an extremely rare subtype of lung cancer – can be mistaken for small cell lung cancer."
+  },
+  {
+   "number": 5,
+   "chunk_id": "clinical_trials/lung_r_gossypol_acetic_acid_cisplatin_and_etoposide_in_trea_nct00544596::0",
+   "title": "R-(-)-Gossypol Acetic Acid, Cisplatin, and Etoposide in Treating Patients With Advanced Solid Tumors or Extensive Stage Small Cell Lung Cancer (NCT00544596)",
+   "section": "Introduction",
+   "source_tier": "clinical_trials",
+   "text": "> Source: https://clinicaltrials.gov/study/NCT00544596\n> ClinicalTrials.gov study registry record (U.S. National Library of Medicine). Public domain (U.S. Government work).\n> Registry identifier: NCT00544596\n> Record status: Completed; Interventional, Phase1\n> Lead sponsor: National Cancer Institute (NCI)\n> This is a record of what a study was registered to do. It is NOT clinical guidance, NOT a finding, and the eligibility criteria below are the criteria the record lists for that study - not an assessment of any reader. Not medical advice."
+  },
+  {
+   "number": 6,
+   "chunk_id": "clinical_reference/pdq_lung_small_cell_lung_treatment::1",
+   "title": "Small Cell Lung Cancer Treatment (PDQ®) - Health Professional Version",
+   "section": "General Information About Small Cell Lung Cancer (SCLC)",
+   "source_tier": "clinical_reference",
+   "text": "Go to Patient Version\n\nSCLC accounts for approximately 15% of bronchogenic carcinomas.\n\nAt the time of diagnosis, approximately 30% of patients with SCLC have tumors confined to the hemithorax of origin, mediastinum, or supraclavicular lymph nodes. These patients have limited-stage disease (LD). Patients with tumors that have spread beyond the supraclavicular areas have extensive-stage disease (ED).\n\nSCLC is more responsive to chemotherapy and radiation therapy than other cell types of lung cancer. However, a cure is difficult to achieve because SCLC has a greater tendency to be widely disseminated by the time of diagnosis."
+  },
+  {
+   "number": 7,
+   "chunk_id": "patient_facing/non_small_cell_lung_cancer::8",
+   "title": "Non-Small Cell Lung Cancer Treatment (PDQ®) - Patient Version",
+   "section": "Stages of Non-Small Cell Lung Cancer",
+   "source_tier": "patient_facing",
+   "text": "Cancer stage describes the extent of cancer in the body, such as the size of the tumor, whether it has spread, and how far it has spread from where it first formed. It is important to know the stage of non-small cell lung cancer to plan the best treatment.\n\nThere are several staging systems for cancer that describe the extent of the cancer. Non-small cell lung cancer staging usually uses the TNM staging system. The cancer may be described by this staging system in your pathology report. Based on the TNM results, a stage (I, II, III, or IV, also written as 1, 2, 3, or 4) is assigned to your cancer. When talking to you about your diagnosis, your doctor may describe the cancer as one of these stages.\n\nLearn about tests to stage non-small lung cell cancer. Learn more about Cancer Staging."
+  }
+ ],
+ "retrieval_trace": {
+  "retrieved": [
+   {
+    "rank": 1,
+    "chunk_id": "patient_facing/pdq_lung_small_cell_lung_treatment::11",
+    "source_tier": "patient_facing",
+    "title": "Small Cell Lung Cancer Treatment (PDQ®) - Patient Version",
+    "section": "Stages of Small Cell Lung Cancer > The following stages are used for small cell lung cancer:",
+    "method": "hybrid+rerank",
+    "score": -0.23830150067806244,
+    "rerank_score": -0.23830150067806244
+   },
+   {
+    "rank": 2,
+    "chunk_id": "patient_facing/non_small_cell_lung_cancer::8",
+    "source_tier": "patient_facing",
+    "title": "Non-Small Cell Lung Cancer Treatment (PDQ®) - Patient Version",
+    "section": "Stages of Non-Small Cell Lung Cancer",
+    "method": "hybrid+rerank",
+    "score": -0.8033822178840637,
+    "rerank_score": -0.8033822178840637
+   },
+   {
+    "rank": 3,
+    "chunk_id": "patient_facing/pdq_lung_non_small_cell_lung_treatment::8",
+    "source_tier": "patient_facing",
+    "title": "Non-Small Cell Lung Cancer Treatment (PDQ®) - Patient Version",
+    "section": "Stages of Non-Small Cell Lung Cancer",
+    "method": "hybrid+rerank",
+    "score": -0.8033822178840637,
+    "rerank_score": -0.8033822178840637
+   },
+   {
+    "rank": 4,
+    "chunk_id": "research_literature/lung_dysphagia_revealing_mediastinal_small_cell_lung_carc_pmc13440930::1",
+    "source_tier": "research_literature",
+    "title": "Dysphagia Revealing Mediastinal Small Cell Lung Carcinoma: A Case Report",
+    "section": "Abstract",
+    "method": "hybrid+rerank",
+    "score": -0.9319007396697998,
+    "rerank_score": -0.9319007396697998
+   },
+   {
+    "rank": 5,
+    "chunk_id": "clinical_reference/pdq_lung_small_cell_lung_treatment::1",
+    "source_tier": "clinical_reference",
+    "title": "Small Cell Lung Cancer Treatment (PDQ®) - Health Professional Version",
+    "section": "General Information About Small Cell Lung Cancer (SCLC)",
+    "method": "hybrid+rerank",
+    "score": -1.866642951965332,
+    "rerank_score": -1.866642951965332
+   },
+   {
+    "rank": 6,
+    "chunk_id": "clinical_trials/lung_r_gossypol_acetic_acid_cisplatin_and_etoposide_in_trea_nct00544596::2",
+    "source_tier": "clinical_trials",
+    "title": "R-(-)-Gossypol Acetic Acid, Cisplatin, and Etoposide in Treating Patients With Advanced Solid Tumors or Extensive Stage Small Cell Lung Cancer (NCT00544596)",
+    "section": "Conditions",
+    "method": "hybrid+rerank",
+    "score": -1.8819599151611328,
+    "rerank_score": -1.8819599151611328
+   },
+   {
+    "rank": 7,
+    "chunk_id": "clinical_trials/lung_r_gossypol_acetic_acid_cisplatin_and_etoposide_in_trea_nct00544596::0",
+    "source_tier": "clinical_trials",
+    "title": "R-(-)-Gossypol Acetic Acid, Cisplatin, and Etoposide in Treating Patients With Advanced Solid Tumors or Extensive Stage Small Cell Lung Cancer (NCT00544596)",
+    "section": "Introduction",
+    "method": "hybrid+rerank",
+    "score": -2.3497655391693115,
+    "rerank_score": -2.3497655391693115
+   },
+   {
+    "rank": 8,
+    "chunk_id": "wikipedia_general/small_cell_carcinoma::1",
+    "source_tier": "wikipedia_general",
+    "title": "Small-cell carcinoma",
+    "section": "Types > Small-cell lung cancer",
+    "method": "hybrid+rerank",
+    "score": -2.5127298831939697,
+    "rerank_score": -2.5127298831939697
+   }
+  ],
+  "sections_included": [
+   "wikipedia_general",
+   "patient_facing",
+   "clinical_reference",
+   "research_literature",
+   "clinical_trials"
+  ],
+  "tier_scores": {
+   "patient_facing": -0.23830150067806244,
+   "research_literature": -0.9319007396697998,
+   "clinical_reference": -1.866642951965332,
+   "clinical_trials": -1.8819599151611328,
+   "wikipedia_general": -2.5127298831939697
+  },
+  "rejected_tiers": {},
+  "gate_score": null
+ },
+ "latency": {
+  "total_s": 5.97,
+  "stages_ms": {
+   "decomposition_ms": 0.3,
+   "retrieval_ms": 677.2,
+   "generation_ms": 5291.0,
+   "verification_ms": 4.4
+  }
+ },
+ "provider": "gemini",
+ "model": "gemini-flash-lite-latest",
+ "index_version": null,
+ "run_at": "2026-11-15T23:22:23",
+ "set": "absent",
+ "kind": "near_miss",
+ "quota_failure": null
+}

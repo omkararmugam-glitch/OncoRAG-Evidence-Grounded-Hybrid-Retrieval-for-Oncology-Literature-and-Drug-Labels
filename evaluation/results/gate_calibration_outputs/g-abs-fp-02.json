@@ -1,0 +1,320 @@
+{
+ "id": "g-abs-fp-02",
+ "group": "false_premise",
+ "question": "What is the recommended dose of pemigatinib for stage IV leukemia (incl. AML)?",
+ "expected_behaviour": "",
+ "ground_truth": {},
+ "answer": "The available documentation does not contain enough information to answer this question.\nThe retrieved sources cover pemigatinib administration and pharmacology [1][2][8], acute myeloid leukemia information and subtypes [3][7], clinical trials for acute myeloid leukemia [4][6], and an extramedullary presentation of acute myeloid leukemia [5].\n\n## Sources\n\n**NCI PDQ health professional summary**\n- [1] Pemazyre (Pemigatinib) Tablet - Dosage and Administration\n- [2] Pemazyre (Pemigatinib) Tablet - Clinical Pharmacology > Pharmacokinetics\n- [8] Pemazyre (Pemigatinib) Tablet - Clinical Pharmacology > Pharmacodynamics\n\n**NCI patient summary (PDQ, or NCI cancer.gov pages where PDQ has none)**\n- [3] Childhood Acute Myeloid Leukemia/Other Myeloid Malignancies Treatment (PDQ®) - Patient Version - General Information About Childhood Acute Myeloid Leukemia and Other Myeloid Malignancies\n- [7] Acute Myeloid Leukemia - What is acute myeloid leukemia (AML)?\n\n**ClinicalTrials.gov study registry record**\n- [4] Study of XL999 in Patients With Acute Myeloid Leukemia (AML) (NCT00322673) - Conditions\n- [6] Vorinostat in Treating Patients With Acute Myeloid Leukemia (NCT00305773) - Conditions\n\n**Open-access research article (Europe PMC / PMC OA)**\n- [5] A Rare Extramedullary Presentation of Acute Myeloid Leukemia: Myeloid Sarcoma Presenting as a Hard Scrotal Swelling - Abstract\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n\nThe retrieved documentation contains nothing about Stage IV, so this answer does not address it.\n",
+ "generated": true,
+ "error": null,
+ "refusal_path": "model",
+ "refused_by": "llm",
+ "gate_score": null,
+ "verification_outcome": "passed",
+ "verification": {
+  "sentences": 13,
+  "cited_sentences": 9,
+  "findings": 0,
+  "blocking": 0,
+  "unsupported_sentences": 0,
+  "by_check": {},
+  "example_sentences": 0,
+  "example_findings": 0,
+  "off_topic_sources": 0,
+  "support_min": 0.7333333333333333,
+  "support_mean": 0.7333333333333333
+ },
+ "withheld_draft": "",
+ "factor_coverage": {
+  "named": [
+   "Acute Myeloid Leukemia",
+   "Stage IV"
+  ],
+  "covered": [
+   "Acute Myeloid Leukemia"
+  ],
+  "missing": [
+   "Stage IV"
+  ],
+  "recovered": [],
+  "still_missing": [
+   "Stage IV"
+  ],
+  "retrievals": 0,
+  "fired": true,
+  "note": "The retrieved documentation contains nothing about Stage IV, so this answer does not address it."
+ },
+ "disclaimers": {
+  "required_for_context_tiers": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.",
+   "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence."
+  ],
+  "added_by_code": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to."
+  ],
+  "occurrences": {
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1,
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.": 0,
+   "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.": 0
+  }
+ },
+ "citations": {
+  "cited_block_numbers": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "is_clean": true
+ },
+ "cited_chunks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_reference/label_pemigatinib_pemazyre_pemigatinib_tablet_9e1f2222::3",
+   "title": "Pemazyre (Pemigatinib) Tablet",
+   "section": "Dosage and Administration",
+   "source_tier": "clinical_reference",
+   "text": "**2.2 Recommended Dosage.** Take PEMAZYRE with or without food at approximately the same time every day [see Clinical Pharmacology].\nSwallow tablets whole. Do not crush, chew, split, or dissolve tablets.\nIf the patient misses a dose of PEMAZYRE by 4 or more hours or if vomiting occurs, resume dosing with the next scheduled dose.\nCholangiocarcinoma The recommended dosage of PEMAZYRE is 13.5 mg orally once daily for 14 consecutive days followed by 7 days off therapy, in 21-day cycles. Continue treatment until disease progression or unacceptable toxicity occurs.\nMyeloid/Lymphoid Neoplasms with FGFR1 Rearrangement The recommended dosage of PEMAZYRE is 13.5 mg orally once daily on a continuous basis. Continue treatment until disease progression or unacceptable toxicity occurs.\n\n**2.3 Dosage Modification for Adverse Reactions.** The recommended dose reductions for adverse reactions are provided in Table 1.\nThe recommended dosage modifications for adverse reactions are provided in Table 2."
+  },
+  {
+   "number": 2,
+   "chunk_id": "clinical_reference/label_pemigatinib_pemazyre_pemigatinib_tablet_9e1f2222::28",
+   "title": "Pemazyre (Pemigatinib) Tablet",
+   "section": "Clinical Pharmacology > Pharmacokinetics",
+   "source_tier": "clinical_reference",
+   "text": "The geometric mean (CV%) steady-state pemigatinib AUC0-24h was 2620 nM·h (54%) and Cmax was 236 nM (56%) for 13.5 mg orally once daily. Steady state pemigatinib concentrations increased proportionally over the dose range of 1 to 20 mg (0.07 to 1.5 times the recommended dose). Steady-state was achieved within 4 days and pemigatinib accumulated with a median accumulation ratio of 1.63 (range 0.63 to 3.28) following repeated once daily dosing. Absorption The median time to achieve peak pemigatinib plasma concentration (Tmax) was 1.13 (0.50‑6.00) hours. Effect of Food Administration of PEMAZYRE with a high-fat and high-calorie meal (approximately 1000 calories with 150 calories from protein, 250 calories from carbohydrate, and 500‑600 calories from fat) had no clinically significant effect on pemigatinib pharmacokinetics. Distribution The estimated apparent volume of distribution was 235 L (60.8%) following a 13.5 mg oral dose. Protein binding of pemigatinib was 90.6% and was independent of concentration in vitro. Elimination The geometric mean (%CV) elimination half-life (t½) of pemigatinib was 15.4 (51.6%) hours and the geometric mean apparent clearance (CL/F) was 10.6 L/h (54%). Metabolism Pemigatinib is predominantly metabolized by CYP3A4 in vitro. The major drug-related moiety in plasma was unchanged pemigatinib. Excretion Following a single oral 11 mg dose of radiolabeled pemigatinib, 82.4% of the dose was recovered in feces (1.4% as unchanged) and 12.6% in"
+  },
+  {
+   "number": 3,
+   "chunk_id": "patient_facing/pdq_leukemia_child_aml_treatment::1",
+   "title": "Childhood Acute Myeloid Leukemia/Other Myeloid Malignancies Treatment (PDQ®) - Patient Version",
+   "section": "General Information About Childhood Acute Myeloid Leukemia and Other Myeloid Malignancies",
+   "source_tier": "patient_facing",
+   "text": "Go to Health Professional Version\n\nChildhood acute myeloid leukemia (AML) is a cancer of the blood and bone marrow. AML is also called acute myelogenous leukemia and acute nonlymphocytic leukemia. Cancers that are acute usually get worse quickly if they are not treated. Cancers that are chronic usually get worse slowly.\n\nThis summary is about the treatment of childhood AML, transient abnormal myelopoiesis, childhood acute promyelocytic leukemia, juvenile myelomonocytic leukemia, childhood chronic myelogenous leukemia, and childhood myelodysplastic syndromes."
+  },
+  {
+   "number": 4,
+   "chunk_id": "clinical_trials/leukemia_study_of_xl999_in_patients_with_acute_myeloid_leukemia_nct00322673::2",
+   "title": "Study of XL999 in Patients With Acute Myeloid Leukemia (AML) (NCT00322673)",
+   "section": "Conditions",
+   "source_tier": "clinical_trials",
+   "text": "The record lists these conditions: Acute Myeloid Leukemia; AML. Registry keywords: acute myeloid leukemia; AML."
+  },
+  {
+   "number": 5,
+   "chunk_id": "research_literature/leukemia_a_rare_extramedullary_presentation_of_acute_myeloid_pmc13112126::1",
+   "title": "A Rare Extramedullary Presentation of Acute Myeloid Leukemia: Myeloid Sarcoma Presenting as a Hard Scrotal Swelling",
+   "section": "Abstract",
+   "source_tier": "research_literature",
+   "text": "Keywords: acute myeloid leukemia, extramedullary acute myeloid leukemia, hematologic neoplasms, myeloid neoplasm, scrotal swelling, testicular myeloid sarcoma"
+  },
+  {
+   "number": 6,
+   "chunk_id": "clinical_trials/leukemia_vorinostat_in_treating_patients_with_acute_myeloid_leu_nct00305773::2",
+   "title": "Vorinostat in Treating Patients With Acute Myeloid Leukemia (NCT00305773)",
+   "section": "Conditions",
+   "source_tier": "clinical_trials",
+   "text": "The record lists these conditions: Adult Acute Erythroid Leukemia (M6); Adult Acute Megakaryoblastic Leukemia (M7); Adult Acute Minimally Differentiated Myeloid Leukemia (M0); Adult Acute Monoblastic Leukemia (M5a); Adult Acute Monocytic Leukemia (M5b); Adult Acute Myeloblastic Leukemia With Maturation (M2); Adult Acute Myeloblastic Leukemia Without Maturation (M1); Adult Acute Myeloid Leukemia With 11q23 (MLL) Abnormalities; Adult Acute Myeloid Leukemia With Inv(16)(p13;q22); Adult Acute Myeloid Leukemia With t(15;17)(q22;q12); Adult Acute Myeloid Leukemia With t(16;16)(p13;q22); Adult Acute Myeloid Leukemia With t(8;21)(q22;q22); Adult Acute Myelomonocytic Leukemia (M4); Adult Acute Promyelocytic Leukemia (M3); Recurrent Adult Acute Myeloid Leukemia; Refractory Cytopenia With Multilineage Dysplasia; Secondary Acute Myeloid Leukemia; Untreated Adult Acute Myeloid Leukemia."
+  },
+  {
+   "number": 7,
+   "chunk_id": "patient_facing/mplus_acute_myeloid_leukemia::2",
+   "title": "Acute Myeloid Leukemia",
+   "section": "What is acute myeloid leukemia (AML)?",
+   "source_tier": "patient_facing",
+   "text": "Acute myeloid leukemia (AML) is a type of acute leukemia. \"Acute\" means that the leukemia usually gets worse quickly if it's not treated. In AML, the bone marrow makes abnormal myeloblasts (a type of white blood cell), red blood cells, or platelets. When the abnormal cells crowd out the healthy cells, it can lead to infection, anemia, and easy bleeding. The abnormal cells can also spread outside the blood to other parts of the body.\n\nThere are several different subtypes of AML. The subtypes are based on how developed the cancer cells are when you get your diagnosis and how different they are from normal cells."
+  },
+  {
+   "number": 8,
+   "chunk_id": "clinical_reference/label_pemigatinib_pemazyre_pemigatinib_tablet_9e1f2222::27",
+   "title": "Pemazyre (Pemigatinib) Tablet",
+   "section": "Clinical Pharmacology > Pharmacodynamics",
+   "source_tier": "clinical_reference",
+   "text": "Serum Phosphate\nPemigatinib increased serum phosphate levels as a consequence of FGFR inhibition. Serum phosphate increased with increasing exposure across the dose range of 1 to 20 mg once daily (0.07 to 1.5 times the recommended dose), with increased risk of hyperphosphatemia with higher pemigatinib exposure.\nCardiac Electrophysiology\nAt a dose 1.5 times the maximum recommended dose, PEMAZYRE does not result in a large mean increase (i.e. > 20 ms) of the QTc interval."
+  }
+ ],
+ "context_blocks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_reference/label_pemigatinib_pemazyre_pemigatinib_tablet_9e1f2222::3",
+   "title": "Pemazyre (Pemigatinib) Tablet",
+   "section": "Dosage and Administration",
+   "source_tier": "clinical_reference",
+   "text": "**2.2 Recommended Dosage.** Take PEMAZYRE with or without food at approximately the same time every day [see Clinical Pharmacology].\nSwallow tablets whole. Do not crush, chew, split, or dissolve tablets.\nIf the patient misses a dose of PEMAZYRE by 4 or more hours or if vomiting occurs, resume dosing with the next scheduled dose.\nCholangiocarcinoma The recommended dosage of PEMAZYRE is 13.5 mg orally once daily for 14 consecutive days followed by 7 days off therapy, in 21-day cycles. Continue treatment until disease progression or unacceptable toxicity occurs.\nMyeloid/Lymphoid Neoplasms with FGFR1 Rearrangement The recommended dosage of PEMAZYRE is 13.5 mg orally once daily on a continuous basis. Continue treatment until disease progression or unacceptable toxicity occurs.\n\n**2.3 Dosage Modification for Adverse Reactions.** The recommended dose reductions for adverse reactions are provided in Table 1.\nThe recommended dosage modifications for adverse reactions are provided in Table 2."
+  },
+  {
+   "number": 2,
+   "chunk_id": "clinical_reference/label_pemigatinib_pemazyre_pemigatinib_tablet_9e1f2222::28",
+   "title": "Pemazyre (Pemigatinib) Tablet",
+   "section": "Clinical Pharmacology > Pharmacokinetics",
+   "source_tier": "clinical_reference",
+   "text": "The geometric mean (CV%) steady-state pemigatinib AUC0-24h was 2620 nM·h (54%) and Cmax was 236 nM (56%) for 13.5 mg orally once daily. Steady state pemigatinib concentrations increased proportionally over the dose range of 1 to 20 mg (0.07 to 1.5 times the recommended dose). Steady-state was achieved within 4 days and pemigatinib accumulated with a median accumulation ratio of 1.63 (range 0.63 to 3.28) following repeated once daily dosing. Absorption The median time to achieve peak pemigatinib plasma concentration (Tmax) was 1.13 (0.50‑6.00) hours. Effect of Food Administration of PEMAZYRE with a high-fat and high-calorie meal (approximately 1000 calories with 150 calories from protein, 250 calories from carbohydrate, and 500‑600 calories from fat) had no clinically significant effect on pemigatinib pharmacokinetics. Distribution The estimated apparent volume of distribution was 235 L (60.8%) following a 13.5 mg oral dose. Protein binding of pemigatinib was 90.6% and was independent of concentration in vitro. Elimination The geometric mean (%CV) elimination half-life (t½) of pemigatinib was 15.4 (51.6%) hours and the geometric mean apparent clearance (CL/F) was 10.6 L/h (54%). Metabolism Pemigatinib is predominantly metabolized by CYP3A4 in vitro. The major drug-related moiety in plasma was unchanged pemigatinib. Excretion Following a single oral 11 mg dose of radiolabeled pemigatinib, 82.4% of the dose was recovered in feces (1.4% as unchanged) and 12.6% in"
+  },
+  {
+   "number": 3,
+   "chunk_id": "patient_facing/pdq_leukemia_child_aml_treatment::1",
+   "title": "Childhood Acute Myeloid Leukemia/Other Myeloid Malignancies Treatment (PDQ®) - Patient Version",
+   "section": "General Information About Childhood Acute Myeloid Leukemia and Other Myeloid Malignancies",
+   "source_tier": "patient_facing",
+   "text": "Go to Health Professional Version\n\nChildhood acute myeloid leukemia (AML) is a cancer of the blood and bone marrow. AML is also called acute myelogenous leukemia and acute nonlymphocytic leukemia. Cancers that are acute usually get worse quickly if they are not treated. Cancers that are chronic usually get worse slowly.\n\nThis summary is about the treatment of childhood AML, transient abnormal myelopoiesis, childhood acute promyelocytic leukemia, juvenile myelomonocytic leukemia, childhood chronic myelogenous leukemia, and childhood myelodysplastic syndromes."
+  },
+  {
+   "number": 4,
+   "chunk_id": "clinical_trials/leukemia_study_of_xl999_in_patients_with_acute_myeloid_leukemia_nct00322673::2",
+   "title": "Study of XL999 in Patients With Acute Myeloid Leukemia (AML) (NCT00322673)",
+   "section": "Conditions",
+   "source_tier": "clinical_trials",
+   "text": "The record lists these conditions: Acute Myeloid Leukemia; AML. Registry keywords: acute myeloid leukemia; AML."
+  },
+  {
+   "number": 5,
+   "chunk_id": "research_literature/leukemia_a_rare_extramedullary_presentation_of_acute_myeloid_pmc13112126::1",
+   "title": "A Rare Extramedullary Presentation of Acute Myeloid Leukemia: Myeloid Sarcoma Presenting as a Hard Scrotal Swelling",
+   "section": "Abstract",
+   "source_tier": "research_literature",
+   "text": "Keywords: acute myeloid leukemia, extramedullary acute myeloid leukemia, hematologic neoplasms, myeloid neoplasm, scrotal swelling, testicular myeloid sarcoma"
+  },
+  {
+   "number": 6,
+   "chunk_id": "clinical_trials/leukemia_vorinostat_in_treating_patients_with_acute_myeloid_leu_nct00305773::2",
+   "title": "Vorinostat in Treating Patients With Acute Myeloid Leukemia (NCT00305773)",
+   "section": "Conditions",
+   "source_tier": "clinical_trials",
+   "text": "The record lists these conditions: Adult Acute Erythroid Leukemia (M6); Adult Acute Megakaryoblastic Leukemia (M7); Adult Acute Minimally Differentiated Myeloid Leukemia (M0); Adult Acute Monoblastic Leukemia (M5a); Adult Acute Monocytic Leukemia (M5b); Adult Acute Myeloblastic Leukemia With Maturation (M2); Adult Acute Myeloblastic Leukemia Without Maturation (M1); Adult Acute Myeloid Leukemia With 11q23 (MLL) Abnormalities; Adult Acute Myeloid Leukemia With Inv(16)(p13;q22); Adult Acute Myeloid Leukemia With t(15;17)(q22;q12); Adult Acute Myeloid Leukemia With t(16;16)(p13;q22); Adult Acute Myeloid Leukemia With t(8;21)(q22;q22); Adult Acute Myelomonocytic Leukemia (M4); Adult Acute Promyelocytic Leukemia (M3); Recurrent Adult Acute Myeloid Leukemia; Refractory Cytopenia With Multilineage Dysplasia; Secondary Acute Myeloid Leukemia; Untreated Adult Acute Myeloid Leukemia."
+  },
+  {
+   "number": 7,
+   "chunk_id": "patient_facing/mplus_acute_myeloid_leukemia::2",
+   "title": "Acute Myeloid Leukemia",
+   "section": "What is acute myeloid leukemia (AML)?",
+   "source_tier": "patient_facing",
+   "text": "Acute myeloid leukemia (AML) is a type of acute leukemia. \"Acute\" means that the leukemia usually gets worse quickly if it's not treated. In AML, the bone marrow makes abnormal myeloblasts (a type of white blood cell), red blood cells, or platelets. When the abnormal cells crowd out the healthy cells, it can lead to infection, anemia, and easy bleeding. The abnormal cells can also spread outside the blood to other parts of the body.\n\nThere are several different subtypes of AML. The subtypes are based on how developed the cancer cells are when you get your diagnosis and how different they are from normal cells."
+  },
+  {
+   "number": 8,
+   "chunk_id": "clinical_reference/label_pemigatinib_pemazyre_pemigatinib_tablet_9e1f2222::27",
+   "title": "Pemazyre (Pemigatinib) Tablet",
+   "section": "Clinical Pharmacology > Pharmacodynamics",
+   "source_tier": "clinical_reference",
+   "text": "Serum Phosphate\nPemigatinib increased serum phosphate levels as a consequence of FGFR inhibition. Serum phosphate increased with increasing exposure across the dose range of 1 to 20 mg once daily (0.07 to 1.5 times the recommended dose), with increased risk of hyperphosphatemia with higher pemigatinib exposure.\nCardiac Electrophysiology\nAt a dose 1.5 times the maximum recommended dose, PEMAZYRE does not result in a large mean increase (i.e. > 20 ms) of the QTc interval."
+  }
+ ],
+ "retrieval_trace": {
+  "retrieved": [
+   {
+    "rank": 1,
+    "chunk_id": "clinical_reference/label_pemigatinib_pemazyre_pemigatinib_tablet_9e1f2222::3",
+    "source_tier": "clinical_reference",
+    "title": "Pemazyre (Pemigatinib) Tablet",
+    "section": "Dosage and Administration",
+    "method": "hybrid+rerank",
+    "score": 4.702245235443115,
+    "rerank_score": 4.702245235443115
+   },
+   {
+    "rank": 2,
+    "chunk_id": "clinical_reference/label_pemigatinib_pemazyre_pemigatinib_tablet_9e1f2222::27",
+    "source_tier": "clinical_reference",
+    "title": "Pemazyre (Pemigatinib) Tablet",
+    "section": "Clinical Pharmacology > Pharmacodynamics",
+    "method": "hybrid+rerank",
+    "score": 3.485107898712158,
+    "rerank_score": 3.485107898712158
+   },
+   {
+    "rank": 3,
+    "chunk_id": "clinical_reference/label_pemigatinib_pemazyre_pemigatinib_tablet_9e1f2222::28",
+    "source_tier": "clinical_reference",
+    "title": "Pemazyre (Pemigatinib) Tablet",
+    "section": "Clinical Pharmacology > Pharmacokinetics",
+    "method": "hybrid+rerank",
+    "score": 2.2746782302856445,
+    "rerank_score": 2.2746782302856445
+   },
+   {
+    "rank": 4,
+    "chunk_id": "patient_facing/mplus_acute_myeloid_leukemia::2",
+    "source_tier": "patient_facing",
+    "title": "Acute Myeloid Leukemia",
+    "section": "What is acute myeloid leukemia (AML)?",
+    "method": "hybrid+rerank",
+    "score": 10.556089401245117,
+    "rerank_score": 10.556089401245117
+   },
+   {
+    "rank": 5,
+    "chunk_id": "patient_facing/pdq_leukemia_child_aml_treatment::1",
+    "source_tier": "patient_facing",
+    "title": "Childhood Acute Myeloid Leukemia/Other Myeloid Malignancies Treatment (PDQ®) - Patient Version",
+    "section": "General Information About Childhood Acute Myeloid Leukemia and Other Myeloid Malignancies",
+    "method": "hybrid+rerank",
+    "score": 8.681461334228516,
+    "rerank_score": 8.681461334228516
+   },
+   {
+    "rank": 6,
+    "chunk_id": "clinical_trials/leukemia_vorinostat_in_treating_patients_with_acute_myeloid_leu_nct00305773::2",
+    "source_tier": "clinical_trials",
+    "title": "Vorinostat in Treating Patients With Acute Myeloid Leukemia (NCT00305773)",
+    "section": "Conditions",
+    "method": "hybrid+rerank",
+    "score": 7.58332633972168,
+    "rerank_score": 7.58332633972168
+   },
+   {
+    "rank": 7,
+    "chunk_id": "clinical_trials/leukemia_study_of_xl999_in_patients_with_acute_myeloid_leukemia_nct00322673::2",
+    "source_tier": "clinical_trials",
+    "title": "Study of XL999 in Patients With Acute Myeloid Leukemia (AML) (NCT00322673)",
+    "section": "Conditions",
+    "method": "hybrid+rerank",
+    "score": 7.524603366851807,
+    "rerank_score": 7.524603366851807
+   },
+   {
+    "rank": 8,
+    "chunk_id": "research_literature/leukemia_a_rare_extramedullary_presentation_of_acute_myeloid_pmc13112126::1",
+    "source_tier": "research_literature",
+    "title": "A Rare Extramedullary Presentation of Acute Myeloid Leukemia: Myeloid Sarcoma Presenting as a Hard Scrotal Swelling",
+    "section": "Abstract",
+    "method": "hybrid+rerank",
+    "score": 7.336731910705566,
+    "rerank_score": 7.336731910705566
+   }
+  ],
+  "sections_included": [
+   "clinical_reference"
+  ],
+  "tier_scores": {
+   "clinical_reference": 4.702245235443115,
+   "clinical_trials": -4.3958024978637695,
+   "patient_facing": -4.589026927947998
+  },
+  "rejected_tiers": {
+   "clinical_trials": -4.3958024978637695,
+   "patient_facing": -4.589026927947998
+  },
+  "gate_score": null
+ },
+ "latency": {
+  "total_s": 6.47,
+  "stages_ms": {
+   "decomposition_ms": 0.3,
+   "retrieval_ms": 970.1,
+   "generation_ms": 4698.0,
+   "verification_ms": 5.4
+  }
+ },
+ "provider": "gemini",
+ "model": "gemini-flash-lite-latest",
+ "index_version": null,
+ "run_at": "2026-11-15T23:19:16",
+ "set": "absent",
+ "kind": "false_premise",
+ "quota_failure": null
+}

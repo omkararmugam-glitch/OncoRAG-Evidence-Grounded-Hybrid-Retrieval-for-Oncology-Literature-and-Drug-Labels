@@ -1,0 +1,168 @@
+{
+ "id": "g-ans-mined-24",
+ "group": "mined",
+ "question": "What percentage does this document state for Radiomics-Based AI for Predicting Neoadjuvant Immunochemotherapy Pathological Response in ?",
+ "expected_behaviour": "",
+ "ground_truth": {
+  "expected_value": "85%",
+  "document": "research_literature/lung_radiomics_based_ai_for_predicting_neoadjuvant_immuno_pmc13472773.md"
+ },
+ "answer": "## What the Research Literature Reports\n\nOne open-access study reports that for major pathological response (MPR) prediction in non-small cell lung cancer, radiomics-based AI yielded a pooled sensitivity of 0.80, a specificity of 0.83, and an AUC of 0.88 [1]. The study reports that for pathological complete response (pCR) prediction, radiomics-based AI models demonstrated a pooled sensitivity of 0.77, a specificity of 0.79, and a summary AUC of 0.85 [3]. Additionally, the study reports a median prevalence pretest probability of 36% for pCR, where a positive AI prediction raises the posttest probability to 68% and a negative prediction reduces it to 14% [2].\n\nThese are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.\n\n## Practical Example\n\nOne open-access study describes the translation of AI-derived likelihood ratios into individualized posttest probabilities of pathological response using Fagan nomograms [2]. For example, given a pretest probability of 36% for pCR, a positive AI prediction results in a posttest probability of 68%, whereas a negative prediction results in 14% [2]. The study notes that such probabilistic outputs can inform shared decision-making conversations regarding surgical timing, organ-preservation strategies, or alternative neoadjuvant regimens [2].\n\n## Sources\n\n**Open-access research article (Europe PMC / PMC OA)**\n- [1] Radiomics-Based AI for Predicting Neoadjuvant Immunochemotherapy Pathological Response in Non–Small Cell Lung Cancer: Systematic Review and Meta-Analysis - Results\n- [2] Radiomics-Based AI for Predicting Neoadjuvant Immunochemotherapy Pathological Response in Non–Small Cell Lung Cancer: Systematic Review and Meta-Analysis - Discussion\n- [3] Radiomics-Based AI for Predicting Neoadjuvant Immunochemotherapy Pathological Response in Non–Small Cell Lung Cancer: Systematic Review and Meta-Analysis - Results",
+ "generated": true,
+ "error": null,
+ "refusal_path": "none",
+ "refused_by": "none",
+ "gate_score": null,
+ "verification_outcome": "regenerated",
+ "verification": {
+  "sentences": 11,
+  "cited_sentences": 9,
+  "findings": 0,
+  "blocking": 0,
+  "unsupported_sentences": 0,
+  "by_check": {},
+  "example_sentences": 3,
+  "example_findings": 0,
+  "off_topic_sources": 0,
+  "support_min": 0.6666666666666666,
+  "support_mean": 0.7572169059011165
+ },
+ "withheld_draft": "",
+ "factor_coverage": {
+  "named": [],
+  "covered": [],
+  "missing": [],
+  "recovered": [],
+  "still_missing": [],
+  "retrievals": 0,
+  "fired": false,
+  "note": ""
+ },
+ "disclaimers": {
+  "required_for_context_tiers": [
+   "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence."
+  ],
+  "added_by_code": [],
+  "occurrences": {
+   "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.": 1
+  }
+ },
+ "citations": {
+  "cited_block_numbers": [
+   1,
+   2,
+   3
+  ],
+  "is_clean": true
+ },
+ "cited_chunks": [
+  {
+   "number": 1,
+   "chunk_id": "research_literature/lung_radiomics_based_ai_for_predicting_neoadjuvant_immuno_pmc13472773::14",
+   "title": "Radiomics-Based AI for Predicting Neoadjuvant Immunochemotherapy Pathological Response in Non–Small Cell Lung Cancer: Systematic Review and Meta-Analysis",
+   "section": "Results",
+   "source_tier": "research_literature",
+   "text": "Regarding MPR prediction, radiomics-based AI yielded a pooled sensitivity of 0.80 (95% CI 0.72-0.87, I2=79%; low certainty) and a specificity of 0.83 (95% CI 0.73-0.90, I2=73%; low certainty; Figure S8 in), with an AUC of 0.88 (95% CI 0.85-0.91; moderate certainty; Figure S9 in), as shown in C and B. The sensitivity and AUC of the radiomics-based AI were significantly higher than those of the traditional clinical model (0.80 vs 0.44; Z=6.02, P<.001 and 0.88 vs 0.65; Z=3.95, P<.001, respectively), as shown in Table S12 and Figures S10-S12 in.\n\n**Subgroup Analysis for Different Algorithms.** For pCR prediction (C and A), support vector machine achieved the highest pooled sensitivity (1.00, 95% CI 0.77-1.00), and XGBClassifier achieved the highest specificity (0.94, 95% CI 0.88-0.97), while A2ST-GCM (adaptive attention-guided spatiotemporal graph convolutional network) yielded the top AUC of 0.89, according to Figure S13 in. For MPR (D and B), least absolute shrinkage and selection operator led to both sensitivity (0.93, 95% CI 0.78-0.99) and specificity (0.93, 95% CI 0.82-0.98), with the transformer model achieving the highest AUC (0.89), according to Figure S14 in. Bubble plots (C-D) indicated a temporal trend of improving accuracy for both outcomes."
+  },
+  {
+   "number": 2,
+   "chunk_id": "research_literature/lung_radiomics_based_ai_for_predicting_neoadjuvant_immuno_pmc13472773::24",
+   "title": "Radiomics-Based AI for Predicting Neoadjuvant Immunochemotherapy Pathological Response in Non–Small Cell Lung Cancer: Systematic Review and Meta-Analysis",
+   "section": "Discussion",
+   "source_tier": "research_literature",
+   "text": "From a patient communication perspective, Fagan nomograms offer a clinically intuitive tool for translating AI-derived likelihood ratios into individualized posttest probabilities of pathological response. For example, given a pretest probability of 36% for pCR (the median prevalence across included studies), a positive AI prediction raises the posttest probability to 68%, while a negative prediction reduces it to 14%. These probabilistic outputs can be directly incorporated into shared decision-making conversations: a patient with a 68% posttest probability of pCR may be more informed when considering surgical timing or organ-preservation strategies, whereas a 14% posttest probability may prompt the discussion of alternative neoadjuvant regimens. Future work should evaluate the impact of AI-assisted risk communication on decisional quality, patient anxiety, and treatment adherence in the neoadjuvant setting."
+  },
+  {
+   "number": 3,
+   "chunk_id": "research_literature/lung_radiomics_based_ai_for_predicting_neoadjuvant_immuno_pmc13472773::13",
+   "title": "Radiomics-Based AI for Predicting Neoadjuvant Immunochemotherapy Pathological Response in Non–Small Cell Lung Cancer: Systematic Review and Meta-Analysis",
+   "section": "Results",
+   "source_tier": "research_literature",
+   "text": "**Radiomics-Based AI vs Radiological Response Criteria.** The Spearman correlation coefficient between logit-transformed sensitivity and specificity was 0.09 (P=.77) for pCR and −0.12 (P=.72) for MPR. In the prediction of pCR, the radiomics-based AI models demonstrated a pooled sensitivity of 0.77 (95% CI 0.70-0.83, I2=59%; low certainty) and a specificity of 0.79 (95% CI 0.73-0.84, I2=67%; low certainty; Figure S3 in), with a summary AUC of 0.85 (95% CI 0.82-0.88; moderate certainty; Figure S4 in), as illustrated in C and A. Notably, the sensitivity of the AI-based approach was significantly superior to that of radiological response criteria (0.77 vs 0.42; Z=3.97, P<.001), according to Table S11 and Figures S5 and S6 in. After excluding the 2 potentially overlapping studies by Ye et al, the summary receiver operating characteristic analysis for predicting pCR in the remaining studies yielded a sensitivity of 0.73 (95% CI 0.66-0.80) and a specificity of 0.82 (95% CI 0.75-0.87), with an AUC of 0.83 (95% CI 0.80-0.86). These estimates showed no substantial change from those prior to exclusion, as illustrated in Figure S7 in."
+  }
+ ],
+ "context_blocks": [
+  {
+   "number": 1,
+   "chunk_id": "research_literature/lung_radiomics_based_ai_for_predicting_neoadjuvant_immuno_pmc13472773::14",
+   "title": "Radiomics-Based AI for Predicting Neoadjuvant Immunochemotherapy Pathological Response in Non–Small Cell Lung Cancer: Systematic Review and Meta-Analysis",
+   "section": "Results",
+   "source_tier": "research_literature",
+   "text": "Regarding MPR prediction, radiomics-based AI yielded a pooled sensitivity of 0.80 (95% CI 0.72-0.87, I2=79%; low certainty) and a specificity of 0.83 (95% CI 0.73-0.90, I2=73%; low certainty; Figure S8 in), with an AUC of 0.88 (95% CI 0.85-0.91; moderate certainty; Figure S9 in), as shown in C and B. The sensitivity and AUC of the radiomics-based AI were significantly higher than those of the traditional clinical model (0.80 vs 0.44; Z=6.02, P<.001 and 0.88 vs 0.65; Z=3.95, P<.001, respectively), as shown in Table S12 and Figures S10-S12 in.\n\n**Subgroup Analysis for Different Algorithms.** For pCR prediction (C and A), support vector machine achieved the highest pooled sensitivity (1.00, 95% CI 0.77-1.00), and XGBClassifier achieved the highest specificity (0.94, 95% CI 0.88-0.97), while A2ST-GCM (adaptive attention-guided spatiotemporal graph convolutional network) yielded the top AUC of 0.89, according to Figure S13 in. For MPR (D and B), least absolute shrinkage and selection operator led to both sensitivity (0.93, 95% CI 0.78-0.99) and specificity (0.93, 95% CI 0.82-0.98), with the transformer model achieving the highest AUC (0.89), according to Figure S14 in. Bubble plots (C-D) indicated a temporal trend of improving accuracy for both outcomes."
+  },
+  {
+   "number": 2,
+   "chunk_id": "research_literature/lung_radiomics_based_ai_for_predicting_neoadjuvant_immuno_pmc13472773::24",
+   "title": "Radiomics-Based AI for Predicting Neoadjuvant Immunochemotherapy Pathological Response in Non–Small Cell Lung Cancer: Systematic Review and Meta-Analysis",
+   "section": "Discussion",
+   "source_tier": "research_literature",
+   "text": "From a patient communication perspective, Fagan nomograms offer a clinically intuitive tool for translating AI-derived likelihood ratios into individualized posttest probabilities of pathological response. For example, given a pretest probability of 36% for pCR (the median prevalence across included studies), a positive AI prediction raises the posttest probability to 68%, while a negative prediction reduces it to 14%. These probabilistic outputs can be directly incorporated into shared decision-making conversations: a patient with a 68% posttest probability of pCR may be more informed when considering surgical timing or organ-preservation strategies, whereas a 14% posttest probability may prompt the discussion of alternative neoadjuvant regimens. Future work should evaluate the impact of AI-assisted risk communication on decisional quality, patient anxiety, and treatment adherence in the neoadjuvant setting."
+  },
+  {
+   "number": 3,
+   "chunk_id": "research_literature/lung_radiomics_based_ai_for_predicting_neoadjuvant_immuno_pmc13472773::13",
+   "title": "Radiomics-Based AI for Predicting Neoadjuvant Immunochemotherapy Pathological Response in Non–Small Cell Lung Cancer: Systematic Review and Meta-Analysis",
+   "section": "Results",
+   "source_tier": "research_literature",
+   "text": "**Radiomics-Based AI vs Radiological Response Criteria.** The Spearman correlation coefficient between logit-transformed sensitivity and specificity was 0.09 (P=.77) for pCR and −0.12 (P=.72) for MPR. In the prediction of pCR, the radiomics-based AI models demonstrated a pooled sensitivity of 0.77 (95% CI 0.70-0.83, I2=59%; low certainty) and a specificity of 0.79 (95% CI 0.73-0.84, I2=67%; low certainty; Figure S3 in), with a summary AUC of 0.85 (95% CI 0.82-0.88; moderate certainty; Figure S4 in), as illustrated in C and A. Notably, the sensitivity of the AI-based approach was significantly superior to that of radiological response criteria (0.77 vs 0.42; Z=3.97, P<.001), according to Table S11 and Figures S5 and S6 in. After excluding the 2 potentially overlapping studies by Ye et al, the summary receiver operating characteristic analysis for predicting pCR in the remaining studies yielded a sensitivity of 0.73 (95% CI 0.66-0.80) and a specificity of 0.82 (95% CI 0.75-0.87), with an AUC of 0.83 (95% CI 0.80-0.86). These estimates showed no substantial change from those prior to exclusion, as illustrated in Figure S7 in."
+  }
+ ],
+ "retrieval_trace": {
+  "retrieved": [
+   {
+    "rank": 1,
+    "chunk_id": "research_literature/lung_radiomics_based_ai_for_predicting_neoadjuvant_immuno_pmc13472773::14",
+    "source_tier": "research_literature",
+    "title": "Radiomics-Based AI for Predicting Neoadjuvant Immunochemotherapy Pathological Response in Non–Small Cell Lung Cancer: Systematic Review and Meta-Analysis",
+    "section": "Results",
+    "method": "hybrid+rerank",
+    "score": 8.311429977416992,
+    "rerank_score": 8.311429977416992
+   },
+   {
+    "rank": 2,
+    "chunk_id": "research_literature/lung_radiomics_based_ai_for_predicting_neoadjuvant_immuno_pmc13472773::13",
+    "source_tier": "research_literature",
+    "title": "Radiomics-Based AI for Predicting Neoadjuvant Immunochemotherapy Pathological Response in Non–Small Cell Lung Cancer: Systematic Review and Meta-Analysis",
+    "section": "Results",
+    "method": "hybrid+rerank",
+    "score": 8.152311325073242,
+    "rerank_score": 8.152311325073242
+   },
+   {
+    "rank": 3,
+    "chunk_id": "research_literature/lung_radiomics_based_ai_for_predicting_neoadjuvant_immuno_pmc13472773::24",
+    "source_tier": "research_literature",
+    "title": "Radiomics-Based AI for Predicting Neoadjuvant Immunochemotherapy Pathological Response in Non–Small Cell Lung Cancer: Systematic Review and Meta-Analysis",
+    "section": "Discussion",
+    "method": "hybrid+rerank",
+    "score": 7.77492618560791,
+    "rerank_score": 7.77492618560791
+   }
+  ],
+  "sections_included": [
+   "research_literature"
+  ],
+  "tier_scores": {
+   "research_literature": 8.311429977416992
+  },
+  "rejected_tiers": {},
+  "gate_score": null
+ },
+ "latency": {
+  "total_s": 8.76,
+  "stages_ms": {
+   "decomposition_ms": 0.3,
+   "retrieval_ms": 894.1,
+   "generation_ms": 2384.2,
+   "verification_ms": 5482.5
+  }
+ },
+ "provider": "gemini",
+ "model": "gemini-flash-lite-latest",
+ "index_version": null,
+ "run_at": "2026-11-15T23:28:18",
+ "set": "answerable",
+ "kind": "mined",
+ "quota_failure": null
+}

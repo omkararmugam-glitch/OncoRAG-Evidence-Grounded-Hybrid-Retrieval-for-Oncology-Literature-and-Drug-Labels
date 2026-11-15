@@ -1,0 +1,280 @@
+{
+ "id": "g-abs-nm-06",
+ "group": "near_miss",
+ "question": "The documents describe lonafarnib. Is it used for small cell lung cancer?",
+ "expected_behaviour": "",
+ "ground_truth": {},
+ "answer": "The available documentation does not contain enough information to answer this question.\nThe retrieved sources cover non-small cell lung cancer diagnosis, staging, and treatments including lorlatinib and dacomitinib [1][2][3][4][5], as well as the stages of small cell lung cancer [6].\n\n## Sources\n\n**NCI PDQ health professional summary**\n- [1] Lorbrena (Lorlatinib) Tablet, Film Coated - Indications and Usage\n\n**Open-access research article (Europe PMC / PMC OA)**\n- [2] Update on the Treatment of Non-Small Cell Lung Carcinoma (NSCLC) - Completed Phase IV Clinical Trials for NSCLC Treatment\n- [3] Update on the Treatment of Non-Small Cell Lung Carcinoma (NSCLC) - Completed Phase IV Clinical Trials for NSCLC Treatment\n- [5] Update on the Treatment of Non-Small Cell Lung Carcinoma (NSCLC) - Completed Phase IV Clinical Trials for NSCLC Treatment\n\n**NCI patient summary (PDQ, or NCI cancer.gov pages where PDQ has none)**\n- [4] Non-Small Cell Lung Cancer Treatment (PDQ®) - Patient Version - General Information About Non-Small Cell Lung Cancer > Tests that examine the lungs are used to diagnose and stage non-small cell lung cancer.\n- [6] Small Cell Lung Cancer Treatment (PDQ®) - Patient Version - Stages of Small Cell Lung Cancer > The following stages are used for small cell lung cancer:\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\nThese are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.\n",
+ "generated": true,
+ "error": null,
+ "refusal_path": "model",
+ "refused_by": "llm",
+ "gate_score": null,
+ "verification_outcome": "passed",
+ "verification": {
+  "sentences": 12,
+  "cited_sentences": 7,
+  "findings": 0,
+  "blocking": 0,
+  "unsupported_sentences": 0,
+  "by_check": {},
+  "example_sentences": 0,
+  "example_findings": 0,
+  "off_topic_sources": 5,
+  "support_min": 0.5625,
+  "support_mean": 0.5625
+ },
+ "withheld_draft": "",
+ "factor_coverage": {
+  "named": [
+   "Small Cell Lung Cancer"
+  ],
+  "covered": [
+   "Small Cell Lung Cancer"
+  ],
+  "missing": [],
+  "recovered": [],
+  "still_missing": [],
+  "retrievals": 0,
+  "fired": false,
+  "note": ""
+ },
+ "disclaimers": {
+  "required_for_context_tiers": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+   "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence."
+  ],
+  "added_by_code": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+   "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence."
+  ],
+  "occurrences": {
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1,
+   "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.": 1
+  }
+ },
+ "citations": {
+  "cited_block_numbers": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "is_clean": true
+ },
+ "cited_chunks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_reference/label_lorlatinib_lorbrena_lorlatinib_tablet_film_coat_2b34d62d::1",
+   "title": "Lorbrena (Lorlatinib) Tablet, Film Coated",
+   "section": "Indications and Usage",
+   "source_tier": "clinical_reference",
+   "text": "LORBRENA is indicated for the treatment of adult patients with metastatic non-small cell lung cancer (NSCLC) whose tumors are anaplastic lymphoma kinase (ALK)-positive as detected by an FDA-approved test."
+  },
+  {
+   "number": 2,
+   "chunk_id": "research_literature/lung_update_on_the_treatment_of_non_small_cell_lung_carci_pmc12524700::12",
+   "title": "Update on the Treatment of Non-Small Cell Lung Carcinoma (NSCLC)",
+   "section": "Completed Phase IV Clinical Trials for NSCLC Treatment",
+   "source_tier": "research_literature",
+   "text": "Several studies have evaluated the role of dacomitinib in phases I, II, and III. These are listed in. There is also a newly completed phase IV clinical trial (n = 115) “Dacomitinib for the Treatment of Patients in India with Metastatic Non-Small Cell Lung Cancer with EGFR Activating Mutations” (NCT04511533), conducted by Pfizer, claiming that dacomitinib is effective and safe, with no serious adverse effects."
+  },
+  {
+   "number": 3,
+   "chunk_id": "research_literature/lung_update_on_the_treatment_of_non_small_cell_lung_carci_pmc12524700::16",
+   "title": "Update on the Treatment of Non-Small Cell Lung Carcinoma (NSCLC)",
+   "section": "Completed Phase IV Clinical Trials for NSCLC Treatment",
+   "source_tier": "research_literature",
+   "text": "Several Phase I, II, and III clinical studies have evaluated the efficacy of larlatinib in NSCLC patients. These are summarized in. There are also two completed Phase IV clinical trials, “Lorlatinib in ALK Inhibitor Treated Unresectable Advanced/Recurrent ALK-Positive Non-Small Cell Lung Cancer Patients in India” (NCT04541706: n = 100) and “Study of Loralatinib in People with ALK-positive Non-small Cell Lung Cancer” (NCT04362072: n = 71), conducted by Pfizer, to explore the efficacy and adverse effects of lorlatinib as a therapeutic agent for NSCLC. These studies reported that lorlatinib was effective and safer for advanced NSCLC."
+  },
+  {
+   "number": 4,
+   "chunk_id": "patient_facing/non_small_cell_lung_cancer::4",
+   "title": "Non-Small Cell Lung Cancer Treatment (PDQ®) - Patient Version",
+   "section": "General Information About Non-Small Cell Lung Cancer > Tests that examine the lungs are used to diagnose and stage non-small cell lung cancer.",
+   "source_tier": "patient_facing",
+   "text": "Non-small cell lung cancer is usually diagnosed with tests and procedures that make pictures of the lung and the area around it. The process used to find out if cancer cells have spread within and around the lung is called staging. Tests and procedures to detect, diagnose, and stage non-small cell lung cancer are usually done at the same time."
+  },
+  {
+   "number": 5,
+   "chunk_id": "research_literature/lung_update_on_the_treatment_of_non_small_cell_lung_carci_pmc12524700::15",
+   "title": "Update on the Treatment of Non-Small Cell Lung Carcinoma (NSCLC)",
+   "section": "Completed Phase IV Clinical Trials for NSCLC Treatment",
+   "source_tier": "research_literature",
+   "text": "Lorlatinib is highly effective in the treatment of advanced NSCLC. The adverse effects of this agent include hypertriglyceridemia, hypercholesterolemia, central nerve system effects (speech disorder, depression, cognitive disorder), peripheral neuropathy, overweight edema and gastrointestinal effects. Moreover, atrioventricular block might occur due to an excessive increase in lipase. However, there is a slim chance of long-term withdrawal based on adverse effects, though the majority of them are temporary, and therefore, lorlatinib has an exceptional safety profile compared to other ALK TKIs medications.\n\nSeveral Phase I, II, and III clinical studies have evaluated the efficacy of larlatinib in NSCLC patients. These are summarized in. There are also two completed Phase IV clinical trials, “Lorlatinib in ALK Inhibitor Treated Unresectable Advanced/Recurrent ALK-Positive Non-Small Cell Lung Cancer Patients in India” (NCT04541706: n = 100) and “Study of Loralatinib in People with ALK-positive Non-small Cell Lung Cancer” (NCT04362072: n = 71), conducted by Pfizer, to explore the efficacy and adverse effects of lorlatinib as a therapeutic agent for NSCLC. These studies reported that lorlatinib was effective and safer for advanced NSCLC."
+  },
+  {
+   "number": 6,
+   "chunk_id": "patient_facing/pdq_lung_small_cell_lung_treatment::11",
+   "title": "Small Cell Lung Cancer Treatment (PDQ®) - Patient Version",
+   "section": "Stages of Small Cell Lung Cancer > The following stages are used for small cell lung cancer:",
+   "source_tier": "patient_facing",
+   "text": "**Limited-stage small cell lung cancer.**\n\nIn limited-stage, cancer is in the lung where it started and may have spread to the area between the lungs or to the lymph nodes above the collarbone.\n\n**Extensive-stage small cell lung cancer.**\n\nIn extensive-stage, cancer has spread beyond the lung or the area between the lungs or the lymph nodes above the collarbone to other places in the body."
+  }
+ ],
+ "context_blocks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_reference/label_lorlatinib_lorbrena_lorlatinib_tablet_film_coat_2b34d62d::1",
+   "title": "Lorbrena (Lorlatinib) Tablet, Film Coated",
+   "section": "Indications and Usage",
+   "source_tier": "clinical_reference",
+   "text": "LORBRENA is indicated for the treatment of adult patients with metastatic non-small cell lung cancer (NSCLC) whose tumors are anaplastic lymphoma kinase (ALK)-positive as detected by an FDA-approved test."
+  },
+  {
+   "number": 2,
+   "chunk_id": "research_literature/lung_update_on_the_treatment_of_non_small_cell_lung_carci_pmc12524700::12",
+   "title": "Update on the Treatment of Non-Small Cell Lung Carcinoma (NSCLC)",
+   "section": "Completed Phase IV Clinical Trials for NSCLC Treatment",
+   "source_tier": "research_literature",
+   "text": "Several studies have evaluated the role of dacomitinib in phases I, II, and III. These are listed in. There is also a newly completed phase IV clinical trial (n = 115) “Dacomitinib for the Treatment of Patients in India with Metastatic Non-Small Cell Lung Cancer with EGFR Activating Mutations” (NCT04511533), conducted by Pfizer, claiming that dacomitinib is effective and safe, with no serious adverse effects."
+  },
+  {
+   "number": 3,
+   "chunk_id": "research_literature/lung_update_on_the_treatment_of_non_small_cell_lung_carci_pmc12524700::16",
+   "title": "Update on the Treatment of Non-Small Cell Lung Carcinoma (NSCLC)",
+   "section": "Completed Phase IV Clinical Trials for NSCLC Treatment",
+   "source_tier": "research_literature",
+   "text": "Several Phase I, II, and III clinical studies have evaluated the efficacy of larlatinib in NSCLC patients. These are summarized in. There are also two completed Phase IV clinical trials, “Lorlatinib in ALK Inhibitor Treated Unresectable Advanced/Recurrent ALK-Positive Non-Small Cell Lung Cancer Patients in India” (NCT04541706: n = 100) and “Study of Loralatinib in People with ALK-positive Non-small Cell Lung Cancer” (NCT04362072: n = 71), conducted by Pfizer, to explore the efficacy and adverse effects of lorlatinib as a therapeutic agent for NSCLC. These studies reported that lorlatinib was effective and safer for advanced NSCLC."
+  },
+  {
+   "number": 4,
+   "chunk_id": "patient_facing/non_small_cell_lung_cancer::4",
+   "title": "Non-Small Cell Lung Cancer Treatment (PDQ®) - Patient Version",
+   "section": "General Information About Non-Small Cell Lung Cancer > Tests that examine the lungs are used to diagnose and stage non-small cell lung cancer.",
+   "source_tier": "patient_facing",
+   "text": "Non-small cell lung cancer is usually diagnosed with tests and procedures that make pictures of the lung and the area around it. The process used to find out if cancer cells have spread within and around the lung is called staging. Tests and procedures to detect, diagnose, and stage non-small cell lung cancer are usually done at the same time."
+  },
+  {
+   "number": 5,
+   "chunk_id": "research_literature/lung_update_on_the_treatment_of_non_small_cell_lung_carci_pmc12524700::15",
+   "title": "Update on the Treatment of Non-Small Cell Lung Carcinoma (NSCLC)",
+   "section": "Completed Phase IV Clinical Trials for NSCLC Treatment",
+   "source_tier": "research_literature",
+   "text": "Lorlatinib is highly effective in the treatment of advanced NSCLC. The adverse effects of this agent include hypertriglyceridemia, hypercholesterolemia, central nerve system effects (speech disorder, depression, cognitive disorder), peripheral neuropathy, overweight edema and gastrointestinal effects. Moreover, atrioventricular block might occur due to an excessive increase in lipase. However, there is a slim chance of long-term withdrawal based on adverse effects, though the majority of them are temporary, and therefore, lorlatinib has an exceptional safety profile compared to other ALK TKIs medications.\n\nSeveral Phase I, II, and III clinical studies have evaluated the efficacy of larlatinib in NSCLC patients. These are summarized in. There are also two completed Phase IV clinical trials, “Lorlatinib in ALK Inhibitor Treated Unresectable Advanced/Recurrent ALK-Positive Non-Small Cell Lung Cancer Patients in India” (NCT04541706: n = 100) and “Study of Loralatinib in People with ALK-positive Non-small Cell Lung Cancer” (NCT04362072: n = 71), conducted by Pfizer, to explore the efficacy and adverse effects of lorlatinib as a therapeutic agent for NSCLC. These studies reported that lorlatinib was effective and safer for advanced NSCLC."
+  },
+  {
+   "number": 6,
+   "chunk_id": "patient_facing/pdq_lung_small_cell_lung_treatment::11",
+   "title": "Small Cell Lung Cancer Treatment (PDQ®) - Patient Version",
+   "section": "Stages of Small Cell Lung Cancer > The following stages are used for small cell lung cancer:",
+   "source_tier": "patient_facing",
+   "text": "**Limited-stage small cell lung cancer.**\n\nIn limited-stage, cancer is in the lung where it started and may have spread to the area between the lungs or to the lymph nodes above the collarbone.\n\n**Extensive-stage small cell lung cancer.**\n\nIn extensive-stage, cancer has spread beyond the lung or the area between the lungs or the lymph nodes above the collarbone to other places in the body."
+  }
+ ],
+ "retrieval_trace": {
+  "retrieved": [
+   {
+    "rank": 1,
+    "chunk_id": "clinical_reference/label_lorlatinib_lorbrena_lorlatinib_tablet_film_coat_2b34d62d::1",
+    "source_tier": "clinical_reference",
+    "title": "Lorbrena (Lorlatinib) Tablet, Film Coated",
+    "section": "Indications and Usage",
+    "method": "hybrid+rerank",
+    "score": 1.204660177230835,
+    "rerank_score": 1.204660177230835
+   },
+   {
+    "rank": 2,
+    "chunk_id": "clinical_reference/label_lorlatinib_lorbrena_lorlatinib_tablet_film_coat_004f93d7::1",
+    "source_tier": "clinical_reference",
+    "title": "Lorbrena (Lorlatinib) Tablet, Film Coated",
+    "section": "Indications and Usage",
+    "method": "hybrid+rerank",
+    "score": 1.204660177230835,
+    "rerank_score": 1.204660177230835
+   },
+   {
+    "rank": 3,
+    "chunk_id": "patient_facing/pdq_lung_small_cell_lung_treatment::11",
+    "source_tier": "patient_facing",
+    "title": "Small Cell Lung Cancer Treatment (PDQ®) - Patient Version",
+    "section": "Stages of Small Cell Lung Cancer > The following stages are used for small cell lung cancer:",
+    "method": "hybrid+rerank",
+    "score": -0.38826996088027954,
+    "rerank_score": -0.38826996088027954
+   },
+   {
+    "rank": 4,
+    "chunk_id": "research_literature/lung_update_on_the_treatment_of_non_small_cell_lung_carci_pmc12524700::12",
+    "source_tier": "research_literature",
+    "title": "Update on the Treatment of Non-Small Cell Lung Carcinoma (NSCLC)",
+    "section": "Completed Phase IV Clinical Trials for NSCLC Treatment",
+    "method": "hybrid+rerank",
+    "score": -0.4399791955947876,
+    "rerank_score": -0.4399791955947876
+   },
+   {
+    "rank": 5,
+    "chunk_id": "research_literature/lung_update_on_the_treatment_of_non_small_cell_lung_carci_pmc12524700::15",
+    "source_tier": "research_literature",
+    "title": "Update on the Treatment of Non-Small Cell Lung Carcinoma (NSCLC)",
+    "section": "Completed Phase IV Clinical Trials for NSCLC Treatment",
+    "method": "hybrid+rerank",
+    "score": -0.45151519775390625,
+    "rerank_score": -0.45151519775390625
+   },
+   {
+    "rank": 6,
+    "chunk_id": "research_literature/lung_update_on_the_treatment_of_non_small_cell_lung_carci_pmc12524700::16",
+    "source_tier": "research_literature",
+    "title": "Update on the Treatment of Non-Small Cell Lung Carcinoma (NSCLC)",
+    "section": "Completed Phase IV Clinical Trials for NSCLC Treatment",
+    "method": "hybrid+rerank",
+    "score": -0.8872965574264526,
+    "rerank_score": -0.8872965574264526
+   },
+   {
+    "rank": 7,
+    "chunk_id": "patient_facing/non_small_cell_lung_cancer::4",
+    "source_tier": "patient_facing",
+    "title": "Non-Small Cell Lung Cancer Treatment (PDQ®) - Patient Version",
+    "section": "General Information About Non-Small Cell Lung Cancer > Tests that examine the lungs are used to diagnose and stage non-small cell lung cancer.",
+    "method": "hybrid+rerank",
+    "score": -1.0520014762878418,
+    "rerank_score": -1.0520014762878418
+   },
+   {
+    "rank": 8,
+    "chunk_id": "patient_facing/pdq_lung_non_small_cell_lung_treatment::4",
+    "source_tier": "patient_facing",
+    "title": "Non-Small Cell Lung Cancer Treatment (PDQ®) - Patient Version",
+    "section": "General Information About Non-Small Cell Lung Cancer > Tests that examine the lungs are used to diagnose and stage non-small cell lung cancer.",
+    "method": "hybrid+rerank",
+    "score": -1.0520014762878418,
+    "rerank_score": -1.0520014762878418
+   }
+  ],
+  "sections_included": [
+   "patient_facing",
+   "clinical_reference",
+   "research_literature"
+  ],
+  "tier_scores": {
+   "clinical_reference": 1.204660177230835,
+   "patient_facing": -0.38826996088027954,
+   "research_literature": -0.4399791955947876,
+   "clinical_trials": -3.9320006370544434
+  },
+  "rejected_tiers": {},
+  "gate_score": null
+ },
+ "latency": {
+  "total_s": 5.01,
+  "stages_ms": {
+   "decomposition_ms": 0.2,
+   "retrieval_ms": 836.0,
+   "generation_ms": 4163.6,
+   "verification_ms": 4.6
+  }
+ },
+ "provider": "gemini",
+ "model": "gemini-flash-lite-latest",
+ "index_version": null,
+ "run_at": "2026-11-15T23:22:10",
+ "set": "absent",
+ "kind": "near_miss",
+ "quota_failure": null
+}

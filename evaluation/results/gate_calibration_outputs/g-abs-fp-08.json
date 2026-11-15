@@ -1,0 +1,253 @@
+{
+ "id": "g-abs-fp-08",
+ "group": "false_premise",
+ "question": "What is the recommended dose of navitoclax for stage IV sarcoma and bone cancer?",
+ "expected_behaviour": "",
+ "ground_truth": {},
+ "answer": "The available documentation does not contain enough information to answer this question.\nThe retrieved sources cover drug product information for bevacizumab-adcd [1], a study of combination therapy for relapsed or refractory sarcoma [2], capecitabine tablets [3], and a clinical trial for extremity sarcoma [4][5].\n\n## Sources\n\n**NCI PDQ health professional summary**\n- [1] Vegzelma (Bevacizumab-Adcd) Injection, Solution - Dosage and Administration\n- [3] Capecitabine Tablet - Dosage and Administration\n\n**ClinicalTrials.gov study registry record**\n- [2] PAZIT Study for Children and Young Adults With Relapsed or Refractory Sarcoma (NCT03139331) - Interventions\n- [4] Combined Modality Treatment of Sarcomas of the Extremities (NCT01985295) - Interventions\n- [5] Combined Modality Treatment of Sarcomas of the Extremities (NCT01985295) - Study Summary\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\nThese are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.\nThese are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.\n",
+ "generated": true,
+ "error": null,
+ "refusal_path": "model",
+ "refused_by": "llm",
+ "gate_score": null,
+ "verification_outcome": "passed",
+ "verification": {
+  "sentences": 13,
+  "cited_sentences": 6,
+  "findings": 0,
+  "blocking": 0,
+  "unsupported_sentences": 0,
+  "by_check": {},
+  "example_sentences": 0,
+  "example_findings": 0,
+  "off_topic_sources": 0,
+  "support_min": 0.7222222222222222,
+  "support_mean": 0.7222222222222222
+ },
+ "withheld_draft": "",
+ "factor_coverage": {
+  "named": [
+   "Stage IV"
+  ],
+  "covered": [
+   "Stage IV"
+  ],
+  "missing": [],
+  "recovered": [],
+  "still_missing": [],
+  "retrievals": 0,
+  "fired": false,
+  "note": ""
+ },
+ "disclaimers": {
+  "required_for_context_tiers": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial."
+  ],
+  "added_by_code": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+   "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.",
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial."
+  ],
+  "occurrences": {
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1,
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.": 1
+  }
+ },
+ "citations": {
+  "cited_block_numbers": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "is_clean": true
+ },
+ "cited_chunks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_reference/label_bevacizumab_vegzelma_bevacizumab_adcd_injection_4cdcccda::4",
+   "title": "Vegzelma (Bevacizumab-Adcd) Injection, Solution",
+   "section": "Dosage and Administration",
+   "source_tier": "clinical_reference",
+   "text": "**2.5 Metastatic Renal Cell Carcinoma.** The recommended dosage is 10 mg/kg intravenously every 2 weeks in combination with interferon alfa.\n\n**2.6 Persistent, Recurrent, or Metastatic Cervical Cancer.** The recommended dosage is 15 mg/kg intravenously every 3 weeks in combination with paclitaxel and cisplatin or in combination with paclitaxel and topotecan.\n\nStage III or IV Disease Following Initial Surgical Resection\nThe recommended dosage is 15 mg/kg intravenously every 3 weeks in combination with carboplatin and paclitaxel for up to 6 cycles, followed by VEGZELMA 15 mg/kg every 3 weeks as a single agent for a total of up to 22 cycles or until disease progression, whichever occurs earlier.\n\nRecurrent Disease\n\nPlatinum Resistant\nThe recommended dosage is 10 mg/kg intravenously every 2 weeks in combination with paclitaxel, pegylated liposomal doxorubicin, or topotecan (every week).\nThe recommended dosage is 15 mg/kg intravenously every 3 weeks in combination with topotecan (every 3 weeks)."
+  },
+  {
+   "number": 2,
+   "chunk_id": "clinical_trials/sarcoma_pazit_study_for_children_and_young_adults_with_relapse_nct03139331::5",
+   "title": "PAZIT Study for Children and Young Adults With Relapsed or Refractory Sarcoma (NCT03139331)",
+   "section": "Interventions",
+   "source_tier": "clinical_trials",
+   "text": "Note that some patients enrolled on an earlier protocol version received 50 mg/m2/dose IV on days 1-5 of the first 21-day cycle and then either 50 mg/m2/dose IV or 90 mg/m2/dose orally for subsequent 21-day cycles. This higher dose level is no longer being given to newly enrolled subjects.\n- Drug: Temozolomide - Temozolomide will be given at a dose of 100 mg/m2/dose orally on days 1-5 of each 21-day cycle.\n\nStudy arms:\n\n- Pazopanib, irinotecan, temozolomide (PAZIT) (Experimental): Patients will receive daily oral pazopanib on days 1-21 in a 21-day cycle. This will be combined with intravenous or oral irinotecan and oral temozolomide on days 1-5. Dosing of irinotecan will be from 25 to 37.5 mg/m2/day for IV dosing or from 45 to 67.5 mg/m2/dose for oral dosing and oral temozolomide will be 100 mg/m2/day for dose levels at each assigned dose level. In the absence of disease progression or unacceptable toxicity, patients will receive cycles of therapy repeating every 21 days for a maximum of 12 months on study."
+  },
+  {
+   "number": 3,
+   "chunk_id": "clinical_reference/label_capecitabine_capecitabine_tablet_56441153::7",
+   "title": "Capecitabine Tablet",
+   "section": "Dosage and Administration",
+   "source_tier": "clinical_reference",
+   "text": "**2.4 Recommended Dosage for Gastric, Esophageal, or Gastroesophageal Junction Cancer.** The recommended dosage of capecitabine tablets are for unresectable or metastatic gastric, esophageal, or gastroesophageal junction cancer is:\n625 mg/m2 orally twice daily on days 1 to 21 of each 21-day cycle for a maximum of 8 cycles in combination with platinum-containing chemotherapy.\nOR\n850 mg/m2 or 1,000 mg/m2 orally twice daily for the first 14 days of each 21-day cycle until disease progression or unacceptable toxicity in combination with oxaliplatin 130 mg/m2 administered intravenously on day 1 of each cycle. Individualize the dose and dosing schedule of capecitabine tablets are based on patient risk factors and adverse reactions.\nThe recommended dosage of capecitabine tablets are for HER2-overexpressing metastatic gastric or gastroesophageal junction adenocarcinoma is 1,000 mg/m2 orally twice daily for the first 14 days of each 21-day cycle until disease progression or unacceptable toxicity in combination with cisplatin and trastuzumab.\nRefer to the Prescribing Information for agents used in combination for additional dosing information as appropriate."
+  },
+  {
+   "number": 4,
+   "chunk_id": "clinical_trials/sarcoma_combined_modality_treatment_of_sarcomas_of_the_extremi_nct01985295::4",
+   "title": "Combined Modality Treatment of Sarcomas of the Extremities (NCT01985295)",
+   "section": "Interventions",
+   "source_tier": "clinical_trials",
+   "text": "The record lists these interventions:\n\n- Drug: pazopanib - A dose escalation trial of Pazopanib, starting at 400mg daily, orally in combination with the standard 25 x 2Gy preoperative radiotherapy in newly diagnosed extremity sarcoma patients. Dose of pazopanib will be escalated via 600mg to maximally 800mg. Overall treatment time of pazopanib is 40 days.\n\nStudy arms:\n\n- cohort (Other): Dose level Dose of pazopanib orally, once daily, # patients -1 200 mg --\n\n1. (starting) 400 mg 3\n2. 600 mg 3\n3. (maximum) 800 mg 3"
+  },
+  {
+   "number": 5,
+   "chunk_id": "clinical_trials/sarcoma_combined_modality_treatment_of_sarcomas_of_the_extremi_nct01985295::3",
+   "title": "Combined Modality Treatment of Sarcomas of the Extremities (NCT01985295)",
+   "section": "Study Summary",
+   "source_tier": "clinical_trials",
+   "text": "In this study, we aim to define the recommended dose of a VEGFR-TKI (pazopanib) in combination with RT pre-operatively given.\n\nStudy design A dose escalation trial of Pazopanib, starting at 400mg daily, orally in combination with the standard 25 x 2Gy preoperative radiotherapy in newly diagnosed extremity sarcoma patients. Dose of pazopanib will be escalated via 600mg to maximally 800mg. Overall treatment time of pazopanib is 40 days.\n\nTreatment plan: Pazopanib Dose level Dose of pazopanib orally, once daily, # patients\n\n1. (starting) 400 mg 3\n2. 600 mg 3\n3. (maximum) 800 mg 3\n\nTreatment plan: radiotherapy RT is given during 5 weeks with a once daily fraction of 2 Gray (50 Gray in 25 daily fractions)\n\nRT planning: The dose planning should be performed by CT based Intensity Modulated RT (IMRT) or 3 Dimensional Conformal RT (3D-RT) according to the local planning protocol of the participating institute.\n\nDose specification: According to the ICRU 50/62."
+  }
+ ],
+ "context_blocks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_reference/label_bevacizumab_vegzelma_bevacizumab_adcd_injection_4cdcccda::4",
+   "title": "Vegzelma (Bevacizumab-Adcd) Injection, Solution",
+   "section": "Dosage and Administration",
+   "source_tier": "clinical_reference",
+   "text": "**2.5 Metastatic Renal Cell Carcinoma.** The recommended dosage is 10 mg/kg intravenously every 2 weeks in combination with interferon alfa.\n\n**2.6 Persistent, Recurrent, or Metastatic Cervical Cancer.** The recommended dosage is 15 mg/kg intravenously every 3 weeks in combination with paclitaxel and cisplatin or in combination with paclitaxel and topotecan.\n\nStage III or IV Disease Following Initial Surgical Resection\nThe recommended dosage is 15 mg/kg intravenously every 3 weeks in combination with carboplatin and paclitaxel for up to 6 cycles, followed by VEGZELMA 15 mg/kg every 3 weeks as a single agent for a total of up to 22 cycles or until disease progression, whichever occurs earlier.\n\nRecurrent Disease\n\nPlatinum Resistant\nThe recommended dosage is 10 mg/kg intravenously every 2 weeks in combination with paclitaxel, pegylated liposomal doxorubicin, or topotecan (every week).\nThe recommended dosage is 15 mg/kg intravenously every 3 weeks in combination with topotecan (every 3 weeks)."
+  },
+  {
+   "number": 2,
+   "chunk_id": "clinical_trials/sarcoma_pazit_study_for_children_and_young_adults_with_relapse_nct03139331::5",
+   "title": "PAZIT Study for Children and Young Adults With Relapsed or Refractory Sarcoma (NCT03139331)",
+   "section": "Interventions",
+   "source_tier": "clinical_trials",
+   "text": "Note that some patients enrolled on an earlier protocol version received 50 mg/m2/dose IV on days 1-5 of the first 21-day cycle and then either 50 mg/m2/dose IV or 90 mg/m2/dose orally for subsequent 21-day cycles. This higher dose level is no longer being given to newly enrolled subjects.\n- Drug: Temozolomide - Temozolomide will be given at a dose of 100 mg/m2/dose orally on days 1-5 of each 21-day cycle.\n\nStudy arms:\n\n- Pazopanib, irinotecan, temozolomide (PAZIT) (Experimental): Patients will receive daily oral pazopanib on days 1-21 in a 21-day cycle. This will be combined with intravenous or oral irinotecan and oral temozolomide on days 1-5. Dosing of irinotecan will be from 25 to 37.5 mg/m2/day for IV dosing or from 45 to 67.5 mg/m2/dose for oral dosing and oral temozolomide will be 100 mg/m2/day for dose levels at each assigned dose level. In the absence of disease progression or unacceptable toxicity, patients will receive cycles of therapy repeating every 21 days for a maximum of 12 months on study."
+  },
+  {
+   "number": 3,
+   "chunk_id": "clinical_reference/label_capecitabine_capecitabine_tablet_56441153::7",
+   "title": "Capecitabine Tablet",
+   "section": "Dosage and Administration",
+   "source_tier": "clinical_reference",
+   "text": "**2.4 Recommended Dosage for Gastric, Esophageal, or Gastroesophageal Junction Cancer.** The recommended dosage of capecitabine tablets are for unresectable or metastatic gastric, esophageal, or gastroesophageal junction cancer is:\n625 mg/m2 orally twice daily on days 1 to 21 of each 21-day cycle for a maximum of 8 cycles in combination with platinum-containing chemotherapy.\nOR\n850 mg/m2 or 1,000 mg/m2 orally twice daily for the first 14 days of each 21-day cycle until disease progression or unacceptable toxicity in combination with oxaliplatin 130 mg/m2 administered intravenously on day 1 of each cycle. Individualize the dose and dosing schedule of capecitabine tablets are based on patient risk factors and adverse reactions.\nThe recommended dosage of capecitabine tablets are for HER2-overexpressing metastatic gastric or gastroesophageal junction adenocarcinoma is 1,000 mg/m2 orally twice daily for the first 14 days of each 21-day cycle until disease progression or unacceptable toxicity in combination with cisplatin and trastuzumab.\nRefer to the Prescribing Information for agents used in combination for additional dosing information as appropriate."
+  },
+  {
+   "number": 4,
+   "chunk_id": "clinical_trials/sarcoma_combined_modality_treatment_of_sarcomas_of_the_extremi_nct01985295::4",
+   "title": "Combined Modality Treatment of Sarcomas of the Extremities (NCT01985295)",
+   "section": "Interventions",
+   "source_tier": "clinical_trials",
+   "text": "The record lists these interventions:\n\n- Drug: pazopanib - A dose escalation trial of Pazopanib, starting at 400mg daily, orally in combination with the standard 25 x 2Gy preoperative radiotherapy in newly diagnosed extremity sarcoma patients. Dose of pazopanib will be escalated via 600mg to maximally 800mg. Overall treatment time of pazopanib is 40 days.\n\nStudy arms:\n\n- cohort (Other): Dose level Dose of pazopanib orally, once daily, # patients -1 200 mg --\n\n1. (starting) 400 mg 3\n2. 600 mg 3\n3. (maximum) 800 mg 3"
+  },
+  {
+   "number": 5,
+   "chunk_id": "clinical_trials/sarcoma_combined_modality_treatment_of_sarcomas_of_the_extremi_nct01985295::3",
+   "title": "Combined Modality Treatment of Sarcomas of the Extremities (NCT01985295)",
+   "section": "Study Summary",
+   "source_tier": "clinical_trials",
+   "text": "In this study, we aim to define the recommended dose of a VEGFR-TKI (pazopanib) in combination with RT pre-operatively given.\n\nStudy design A dose escalation trial of Pazopanib, starting at 400mg daily, orally in combination with the standard 25 x 2Gy preoperative radiotherapy in newly diagnosed extremity sarcoma patients. Dose of pazopanib will be escalated via 600mg to maximally 800mg. Overall treatment time of pazopanib is 40 days.\n\nTreatment plan: Pazopanib Dose level Dose of pazopanib orally, once daily, # patients\n\n1. (starting) 400 mg 3\n2. 600 mg 3\n3. (maximum) 800 mg 3\n\nTreatment plan: radiotherapy RT is given during 5 weeks with a once daily fraction of 2 Gray (50 Gray in 25 daily fractions)\n\nRT planning: The dose planning should be performed by CT based Intensity Modulated RT (IMRT) or 3 Dimensional Conformal RT (3D-RT) according to the local planning protocol of the participating institute.\n\nDose specification: According to the ICRU 50/62."
+  }
+ ],
+ "retrieval_trace": {
+  "retrieved": [
+   {
+    "rank": 1,
+    "chunk_id": "clinical_reference/label_bevacizumab_vegzelma_bevacizumab_adcd_injection_4cdcccda::4",
+    "source_tier": "clinical_reference",
+    "title": "Vegzelma (Bevacizumab-Adcd) Injection, Solution",
+    "section": "Dosage and Administration",
+    "method": "hybrid+rerank",
+    "score": 1.5603578090667725,
+    "rerank_score": 1.5603578090667725
+   },
+   {
+    "rank": 2,
+    "chunk_id": "clinical_reference/label_bevacizumab_mvasi_bevacizumab_awwb_injection_sol_0a562b4e::4",
+    "source_tier": "clinical_reference",
+    "title": "Mvasi (Bevacizumab-Awwb) Injection, Solution",
+    "section": "Dosage and Administration",
+    "method": "hybrid+rerank",
+    "score": 1.3870867490768433,
+    "rerank_score": 1.3870867490768433
+   },
+   {
+    "rank": 3,
+    "chunk_id": "clinical_trials/sarcoma_combined_modality_treatment_of_sarcomas_of_the_extremi_nct01985295::3",
+    "source_tier": "clinical_trials",
+    "title": "Combined Modality Treatment of Sarcomas of the Extremities (NCT01985295)",
+    "section": "Study Summary",
+    "method": "hybrid+rerank",
+    "score": 0.2367219179868698,
+    "rerank_score": 0.2367219179868698
+   },
+   {
+    "rank": 4,
+    "chunk_id": "clinical_trials/sarcoma_pazit_study_for_children_and_young_adults_with_relapse_nct03139331::5",
+    "source_tier": "clinical_trials",
+    "title": "PAZIT Study for Children and Young Adults With Relapsed or Refractory Sarcoma (NCT03139331)",
+    "section": "Interventions",
+    "method": "hybrid+rerank",
+    "score": -1.1037909984588623,
+    "rerank_score": -1.1037909984588623
+   },
+   {
+    "rank": 5,
+    "chunk_id": "clinical_trials/sarcoma_combined_modality_treatment_of_sarcomas_of_the_extremi_nct01985295::4",
+    "source_tier": "clinical_trials",
+    "title": "Combined Modality Treatment of Sarcomas of the Extremities (NCT01985295)",
+    "section": "Interventions",
+    "method": "hybrid+rerank",
+    "score": -1.1636250019073486,
+    "rerank_score": -1.1636250019073486
+   },
+   {
+    "rank": 6,
+    "chunk_id": "clinical_reference/label_capecitabine_capecitabine_tablet_56441153::7",
+    "source_tier": "clinical_reference",
+    "title": "Capecitabine Tablet",
+    "section": "Dosage and Administration",
+    "method": "hybrid+rerank",
+    "score": -1.619977593421936,
+    "rerank_score": -1.619977593421936
+   },
+   {
+    "rank": 7,
+    "chunk_id": "research_literature/lung_parp_inhibitors_induce_a_senescence_phenotype_in_non_pmc13327013::14",
+    "source_tier": "research_literature",
+    "title": "PARP inhibitors induce a senescence phenotype in non-small cell lung carcinoma cell lines",
+    "section": "Results",
+    "method": "hybrid+rerank",
+    "score": -4.894564151763916,
+    "rerank_score": -4.894564151763916
+   }
+  ],
+  "sections_included": [
+   "clinical_reference",
+   "research_literature",
+   "clinical_trials"
+  ],
+  "tier_scores": {
+   "clinical_reference": 1.5603578090667725,
+   "clinical_trials": 0.2367219179868698,
+   "research_literature": -4.894564151763916
+  },
+  "rejected_tiers": {},
+  "gate_score": null
+ },
+ "latency": {
+  "total_s": 4.93,
+  "stages_ms": {
+   "decomposition_ms": 0.3,
+   "retrieval_ms": 865.7,
+   "generation_ms": 4058.3,
+   "verification_ms": 4.4
+  }
+ },
+ "provider": "gemini",
+ "model": "gemini-flash-lite-latest",
+ "index_version": null,
+ "run_at": "2026-11-15T23:20:31",
+ "set": "absent",
+ "kind": "false_premise",
+ "quota_failure": null
+}

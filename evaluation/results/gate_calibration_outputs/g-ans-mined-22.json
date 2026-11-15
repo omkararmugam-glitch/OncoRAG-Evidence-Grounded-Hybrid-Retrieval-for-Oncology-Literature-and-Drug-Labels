@@ -1,0 +1,209 @@
+{
+ "id": "g-ans-mined-22",
+ "group": "mined",
+ "question": "What percentage does this document state for Efficacy and toxicities of modified FOLFIRINOX versus gemcitabine plus nab-paclitaxel as f?",
+ "expected_behaviour": "",
+ "ground_truth": {
+  "expected_value": "13%",
+  "document": "research_literature/pancreatic_efficacy_and_toxicities_of_modified_folfirinox_versu_pmc13655002.md"
+ },
+ "answer": "## Clinical Reference (PDQ Health Professional Version)\nThe PDQ health professional summary reports that in the nab-paclitaxel/gemcitabine group, the most common grade 3 toxicities included neutropenia (38%), fatigue (17%), and neuropathy (17%), with febrile neutropenia occurring in 3% of patients [3]. In the gemcitabine-alone group, the most common grade 3 toxicities were neutropenia (27%), fatigue (1%), and neuropathy (1%), and febrile neutropenia occurred in 1% of patients [3]. Additionally, the summary notes that of patients experiencing grade 3 peripheral neuropathy in the nab-paclitaxel/gemcitabine group, 44% were able to resume treatment at a reduced dose within a median of 23 days [3].\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n\n## What the Research Literature Reports\nOne systematic review and meta-analysis comparing modified FOLFIRINOX (mFFX) and gemcitabine plus nab-paclitaxel (GnP) as first-line chemotherapy for unresectable pancreatic cancer reports data on toxicities and disease control rates from multiple studies [1][2][4]. The study reports that among 4 studies reporting grade $\\ge$3 neutropenia, the incidence was significantly lower with mFFX than with GnP (OR 0.66, 95% CI: 0.50–0.87; P = 0.003) [1]. For non-hematologic toxicities, across 4 studies reporting grade $\\ge$3 diarrhea, the risk was elevated with mFFX (OR 5.63, 95% CI: 3.05–10.40; P < 0.00001) [1][4]. The pooled analysis for disease control rate (DCR) showed a borderline lower DCR with mFFX compared with GnP (RR 0.90, 95% CI 0.81–1.00; P = 0.05) across five studies, with a subgroup analysis indicating that randomized controlled trials consistently favored GnP (RR 0.88, 95% CI 0.81–0.94; P = 0.0006) [2].\n\nThese are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.\n\n## Practical Example\nThe documentation associates nab-paclitaxel plus gemcitabine with a median overall survival of 8.5 months and median progression-free survival of 5.5 months in advanced pancreatic cancer, alongside documented grade 3 toxicities such as neutropenia (38%), fatigue (17%), and neuropathy (17%) [3]. Open-access research literature comparing modified FOLFIRINOX to gemcitabine plus nab-paclitaxel reports distinct toxicity profiles, noting a significantly lower incidence of grade $\\ge$3 neutropenia with modified FOLFIRINOX (OR 0.66) but an elevated risk of grade $\\ge$3 diarrhea (OR 5.63) [1].\n\n## Sources\n\n**NCI PDQ health professional summary**\n- [3] Pancreatic Cancer Treatment (PDQ®) - Health Professional Version - Treatment of Metastatic or Recurrent Pancreatic Cancer > Treatment Options for Metastatic or Recurrent Pancreatic Cancer\n\n**Open-access research article (Europe PMC / PMC OA)**\n- [1] Efficacy and toxicities of modified FOLFIRINOX versus gemcitabine plus nab-paclitaxel as first-line chemotherapy for unresectable pancreatic cancer: a systematic review and meta-analysis - Results\n- [2] Efficacy and toxicities of modified FOLFIRINOX versus gemcitabine plus nab-paclitaxel as first-line chemotherapy for unresectable pancreatic cancer: a systematic review and meta-analysis - Results\n- [4] Efficacy and toxicities of modified FOLFIRINOX versus gemcitabine plus nab-paclitaxel as first-line chemotherapy for unresectable pancreatic cancer: a systematic review and meta-analysis - Results",
+ "generated": true,
+ "error": null,
+ "refusal_path": "none",
+ "refused_by": "none",
+ "gate_score": null,
+ "verification_outcome": "passed",
+ "verification": {
+  "sentences": 17,
+  "cited_sentences": 13,
+  "findings": 0,
+  "blocking": 0,
+  "unsupported_sentences": 0,
+  "by_check": {},
+  "example_sentences": 2,
+  "example_findings": 0,
+  "off_topic_sources": 0,
+  "support_min": 0.6363636363636364,
+  "support_mean": 0.7971356843286669
+ },
+ "withheld_draft": "",
+ "factor_coverage": {
+  "named": [],
+  "covered": [],
+  "missing": [],
+  "recovered": [],
+  "still_missing": [],
+  "retrievals": 0,
+  "fired": false,
+  "note": ""
+ },
+ "disclaimers": {
+  "required_for_context_tiers": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+   "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence."
+  ],
+  "added_by_code": [],
+  "occurrences": {
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1,
+   "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.": 1
+  }
+ },
+ "citations": {
+  "cited_block_numbers": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "is_clean": true
+ },
+ "cited_chunks": [
+  {
+   "number": 1,
+   "chunk_id": "research_literature/pancreatic_efficacy_and_toxicities_of_modified_folfirinox_versu_pmc13655002::15",
+   "title": "Efficacy and toxicities of modified FOLFIRINOX versus gemcitabine plus nab-paclitaxel as first-line chemotherapy for unresectable pancreatic cancer: a systematic review and meta-analysis",
+   "section": "Results",
+   "source_tier": "research_literature",
+   "text": "**Toxicity.** Grade ≥3 adverse event data were provided by 4 studies; Knox et al. reported only serious adverse events and was excluded from toxicity pooling. The two regimens exhibited markedly distinct toxicity profiles.\n\nIn terms of hematologic toxicities, among the 4 studies reporting grade ≥3 neutropenia, the incidence was significantly lower with mFFX than with GnP (OR 0.66, 95% CI: 0.50–0.87; P = 0.003; I2 = 0%). Two studies reported data on grade ≥3 white blood cell decrease, and the pooled analysis similarly favored mFFX (OR 0.49, 95% CI: 0.32–0.73; I2 = 0%). No statistically significant differences were found for grade ≥3 anemia, thrombocytopenia, or febrile neutropenia.\n\nIn terms of non-hematologic toxicities, across the 4 studies reporting grade ≥3 diarrhea, risk was markedly elevated with mFFX (OR 5.63, 95% CI: 3.05–10.40; P < 0.00001; I2 = 0%). Three studies reported data on grade ≥3 anorexia, and the pooled analysis also showed higher grade ≥3 anorexia with mFFX (OR 4.44, 95% CI: 2.58–7.65; I2 = 0%). No significant differences were found for grade ≥3 infection, ALT/AST increase, fatigue, nausea, or neuropathy."
+  },
+  {
+   "number": 2,
+   "chunk_id": "research_literature/pancreatic_efficacy_and_toxicities_of_modified_folfirinox_versu_pmc13655002::14",
+   "title": "Efficacy and toxicities of modified FOLFIRINOX versus gemcitabine plus nab-paclitaxel as first-line chemotherapy for unresectable pancreatic cancer: a systematic review and meta-analysis",
+   "section": "Results",
+   "source_tier": "research_literature",
+   "text": "For DCR, all five studies were pooled under a random-effects model, as prespecified for outcomes with substantial heterogeneity. The pooled analysis showed a borderline lower DCR with mFFX compared with GnP (RR 0.90, 95% CI 0.81–1.00; P = 0.05), with substantial between-study heterogeneity (I2 = 62%, P = 0.03). Subgroup analysis by study design was performed to explore the source of heterogeneity. In the RCT subgroup, mFFX was consistently associated with a significantly lower DCR (RR 0.88, 95% CI 0.81–0.94; P = 0.0006), without heterogeneity (I2 = 0%). In contrast, the retrospective subgroup showed no significant difference between regimens (RR 0.96, 95% CI 0.71–1.29; P = 0.77), with substantial heterogeneity (I2 = 87%) driven by the divergent effect direction of Ramaswamy et al. (RR 1.11, 95% CI 0.96–1.29). The test for subgroup differences was not statistically significant (P = 0.57); given the limited number of studies within each subgroup, this analysis should be interpreted as exploratory. These findings indicate that the heterogeneity in DCR originated primarily from the retrospective evidence, whereas the RCT data consistently favored GnP.\n\n**Toxicity.** Grade ≥3 adverse event data were provided by 4 studies; Knox et al. reported only serious adverse events and was excluded from toxicity pooling. The two regimens exhibited markedly distinct toxicity profiles."
+  },
+  {
+   "number": 3,
+   "chunk_id": "clinical_reference/pdq_pancreatic_pancreatic_treatment::67",
+   "title": "Pancreatic Cancer Treatment (PDQ®) - Health Professional Version",
+   "section": "Treatment of Metastatic or Recurrent Pancreatic Cancer > Treatment Options for Metastatic or Recurrent Pancreatic Cancer",
+   "source_tier": "clinical_reference",
+   "text": "- The median OS was 8.5 months in the nab-paclitaxel/gemcitabine group compared with 6.7 months in the gemcitabine group (HRdeath, 0.72; 95% CI, 0.62–0.83; P < .001). - Median PFS was 5.5 months in the nab-paclitaxel/gemcitabine group and 3.7 months in the gemcitabine group (HRdisease progression, 0.69; 95% CI, 0.58–0.82; P < .001). - Nab-paclitaxel/gemcitabine was more toxic than gemcitabine. The most common grade 3 toxicities in the nab-paclitaxel/gemcitabine group were neutropenia (38%), fatigue (17%), and neuropathy (17%); febrile neutropenia occurred in 3% of patients. In the gemcitabine-alone group, the most common grade 3 toxicities were neutropenia (27%), fatigue (1%), and neuropathy (1%); febrile neutropenia occurred in 1% of patients. - In the nab-paclitaxel/gemcitabine group, the median time from grade 3 neuropathy to grade 1 neuropathy or resolution was 29 days. Of patients with grade 3 peripheral neuropathy, 44% were able to resume treatment at a reduced dose within a median of 23 days after onset of a grade 3 event. - Based on this trial, nab-paclitaxel plus gemcitabine is a standard treatment option for patients with advanced pancreatic cancer. - Quality-of-life data were not measured for this regimen, and this study did not address the efficacy of nab-paclitaxel/gemcitabine versus FOLFIRINOX. - Gemcitabine alone versus gemcitabine and erlotinib: The National Cancer Institute of Canada performed a phase III trial (CAN-NCIC-PA3"
+  },
+  {
+   "number": 4,
+   "chunk_id": "research_literature/pancreatic_efficacy_and_toxicities_of_modified_folfirinox_versu_pmc13655002::16",
+   "title": "Efficacy and toxicities of modified FOLFIRINOX versus gemcitabine plus nab-paclitaxel as first-line chemotherapy for unresectable pancreatic cancer: a systematic review and meta-analysis",
+   "section": "Results",
+   "source_tier": "research_literature",
+   "text": "In terms of non-hematologic toxicities, across the 4 studies reporting grade ≥3 diarrhea, risk was markedly elevated with mFFX (OR 5.63, 95% CI: 3.05–10.40; P < 0.00001; I2 = 0%). Three studies reported data on grade ≥3 anorexia, and the pooled analysis also showed higher grade ≥3 anorexia with mFFX (OR 4.44, 95% CI: 2.58–7.65; I2 = 0%). No significant differences were found for grade ≥3 infection, ALT/AST increase, fatigue, nausea, or neuropathy.\n\n**Risk of bias and heterogeneity assessment.** Three RCTs were rated as “some concerns” in the RoB 2.0 assessment, primarily due to the open-label design. Two retrospective studies achieved NOS scores of 8–9, indicating high quality. No significant heterogeneity was observed for the OS (I2 = 0%, P = 0.68), PFS (I2 = 0%, P = 0.69), or ORR, supporting the robustness of fixed-effects model estimates. DCR showed substantial heterogeneity (I2 = 62%) across five studies and was therefore pooled using a random-effects model; subgroup analysis attributed this to the retrospective subgroup, driven by Ramaswamy et al. —the only study whose point estimate favored mFFX—which received only one star in the NOS comparability domain owing to residual imbalance after propensity matching. Publication bias assessment was not performed given fewer than 10 studies. Sensitivity analysis demonstrated stable pooled effect sizes for OS, which is the primary endpoint."
+  }
+ ],
+ "context_blocks": [
+  {
+   "number": 1,
+   "chunk_id": "research_literature/pancreatic_efficacy_and_toxicities_of_modified_folfirinox_versu_pmc13655002::15",
+   "title": "Efficacy and toxicities of modified FOLFIRINOX versus gemcitabine plus nab-paclitaxel as first-line chemotherapy for unresectable pancreatic cancer: a systematic review and meta-analysis",
+   "section": "Results",
+   "source_tier": "research_literature",
+   "text": "**Toxicity.** Grade ≥3 adverse event data were provided by 4 studies; Knox et al. reported only serious adverse events and was excluded from toxicity pooling. The two regimens exhibited markedly distinct toxicity profiles.\n\nIn terms of hematologic toxicities, among the 4 studies reporting grade ≥3 neutropenia, the incidence was significantly lower with mFFX than with GnP (OR 0.66, 95% CI: 0.50–0.87; P = 0.003; I2 = 0%). Two studies reported data on grade ≥3 white blood cell decrease, and the pooled analysis similarly favored mFFX (OR 0.49, 95% CI: 0.32–0.73; I2 = 0%). No statistically significant differences were found for grade ≥3 anemia, thrombocytopenia, or febrile neutropenia.\n\nIn terms of non-hematologic toxicities, across the 4 studies reporting grade ≥3 diarrhea, risk was markedly elevated with mFFX (OR 5.63, 95% CI: 3.05–10.40; P < 0.00001; I2 = 0%). Three studies reported data on grade ≥3 anorexia, and the pooled analysis also showed higher grade ≥3 anorexia with mFFX (OR 4.44, 95% CI: 2.58–7.65; I2 = 0%). No significant differences were found for grade ≥3 infection, ALT/AST increase, fatigue, nausea, or neuropathy."
+  },
+  {
+   "number": 2,
+   "chunk_id": "research_literature/pancreatic_efficacy_and_toxicities_of_modified_folfirinox_versu_pmc13655002::14",
+   "title": "Efficacy and toxicities of modified FOLFIRINOX versus gemcitabine plus nab-paclitaxel as first-line chemotherapy for unresectable pancreatic cancer: a systematic review and meta-analysis",
+   "section": "Results",
+   "source_tier": "research_literature",
+   "text": "For DCR, all five studies were pooled under a random-effects model, as prespecified for outcomes with substantial heterogeneity. The pooled analysis showed a borderline lower DCR with mFFX compared with GnP (RR 0.90, 95% CI 0.81–1.00; P = 0.05), with substantial between-study heterogeneity (I2 = 62%, P = 0.03). Subgroup analysis by study design was performed to explore the source of heterogeneity. In the RCT subgroup, mFFX was consistently associated with a significantly lower DCR (RR 0.88, 95% CI 0.81–0.94; P = 0.0006), without heterogeneity (I2 = 0%). In contrast, the retrospective subgroup showed no significant difference between regimens (RR 0.96, 95% CI 0.71–1.29; P = 0.77), with substantial heterogeneity (I2 = 87%) driven by the divergent effect direction of Ramaswamy et al. (RR 1.11, 95% CI 0.96–1.29). The test for subgroup differences was not statistically significant (P = 0.57); given the limited number of studies within each subgroup, this analysis should be interpreted as exploratory. These findings indicate that the heterogeneity in DCR originated primarily from the retrospective evidence, whereas the RCT data consistently favored GnP.\n\n**Toxicity.** Grade ≥3 adverse event data were provided by 4 studies; Knox et al. reported only serious adverse events and was excluded from toxicity pooling. The two regimens exhibited markedly distinct toxicity profiles."
+  },
+  {
+   "number": 3,
+   "chunk_id": "clinical_reference/pdq_pancreatic_pancreatic_treatment::67",
+   "title": "Pancreatic Cancer Treatment (PDQ®) - Health Professional Version",
+   "section": "Treatment of Metastatic or Recurrent Pancreatic Cancer > Treatment Options for Metastatic or Recurrent Pancreatic Cancer",
+   "source_tier": "clinical_reference",
+   "text": "- The median OS was 8.5 months in the nab-paclitaxel/gemcitabine group compared with 6.7 months in the gemcitabine group (HRdeath, 0.72; 95% CI, 0.62–0.83; P < .001). - Median PFS was 5.5 months in the nab-paclitaxel/gemcitabine group and 3.7 months in the gemcitabine group (HRdisease progression, 0.69; 95% CI, 0.58–0.82; P < .001). - Nab-paclitaxel/gemcitabine was more toxic than gemcitabine. The most common grade 3 toxicities in the nab-paclitaxel/gemcitabine group were neutropenia (38%), fatigue (17%), and neuropathy (17%); febrile neutropenia occurred in 3% of patients. In the gemcitabine-alone group, the most common grade 3 toxicities were neutropenia (27%), fatigue (1%), and neuropathy (1%); febrile neutropenia occurred in 1% of patients. - In the nab-paclitaxel/gemcitabine group, the median time from grade 3 neuropathy to grade 1 neuropathy or resolution was 29 days. Of patients with grade 3 peripheral neuropathy, 44% were able to resume treatment at a reduced dose within a median of 23 days after onset of a grade 3 event. - Based on this trial, nab-paclitaxel plus gemcitabine is a standard treatment option for patients with advanced pancreatic cancer. - Quality-of-life data were not measured for this regimen, and this study did not address the efficacy of nab-paclitaxel/gemcitabine versus FOLFIRINOX. - Gemcitabine alone versus gemcitabine and erlotinib: The National Cancer Institute of Canada performed a phase III trial (CAN-NCIC-PA3"
+  },
+  {
+   "number": 4,
+   "chunk_id": "research_literature/pancreatic_efficacy_and_toxicities_of_modified_folfirinox_versu_pmc13655002::16",
+   "title": "Efficacy and toxicities of modified FOLFIRINOX versus gemcitabine plus nab-paclitaxel as first-line chemotherapy for unresectable pancreatic cancer: a systematic review and meta-analysis",
+   "section": "Results",
+   "source_tier": "research_literature",
+   "text": "In terms of non-hematologic toxicities, across the 4 studies reporting grade ≥3 diarrhea, risk was markedly elevated with mFFX (OR 5.63, 95% CI: 3.05–10.40; P < 0.00001; I2 = 0%). Three studies reported data on grade ≥3 anorexia, and the pooled analysis also showed higher grade ≥3 anorexia with mFFX (OR 4.44, 95% CI: 2.58–7.65; I2 = 0%). No significant differences were found for grade ≥3 infection, ALT/AST increase, fatigue, nausea, or neuropathy.\n\n**Risk of bias and heterogeneity assessment.** Three RCTs were rated as “some concerns” in the RoB 2.0 assessment, primarily due to the open-label design. Two retrospective studies achieved NOS scores of 8–9, indicating high quality. No significant heterogeneity was observed for the OS (I2 = 0%, P = 0.68), PFS (I2 = 0%, P = 0.69), or ORR, supporting the robustness of fixed-effects model estimates. DCR showed substantial heterogeneity (I2 = 62%) across five studies and was therefore pooled using a random-effects model; subgroup analysis attributed this to the retrospective subgroup, driven by Ramaswamy et al. —the only study whose point estimate favored mFFX—which received only one star in the NOS comparability domain owing to residual imbalance after propensity matching. Publication bias assessment was not performed given fewer than 10 studies. Sensitivity analysis demonstrated stable pooled effect sizes for OS, which is the primary endpoint."
+  }
+ ],
+ "retrieval_trace": {
+  "retrieved": [
+   {
+    "rank": 1,
+    "chunk_id": "research_literature/pancreatic_efficacy_and_toxicities_of_modified_folfirinox_versu_pmc13655002::15",
+    "source_tier": "research_literature",
+    "title": "Efficacy and toxicities of modified FOLFIRINOX versus gemcitabine plus nab-paclitaxel as first-line chemotherapy for unresectable pancreatic cancer: a systematic review and meta-analysis",
+    "section": "Results",
+    "method": "hybrid+rerank",
+    "score": 7.310328006744385,
+    "rerank_score": 7.310328006744385
+   },
+   {
+    "rank": 2,
+    "chunk_id": "research_literature/pancreatic_efficacy_and_toxicities_of_modified_folfirinox_versu_pmc13655002::16",
+    "source_tier": "research_literature",
+    "title": "Efficacy and toxicities of modified FOLFIRINOX versus gemcitabine plus nab-paclitaxel as first-line chemotherapy for unresectable pancreatic cancer: a systematic review and meta-analysis",
+    "section": "Results",
+    "method": "hybrid+rerank",
+    "score": 7.29860782623291,
+    "rerank_score": 7.29860782623291
+   },
+   {
+    "rank": 3,
+    "chunk_id": "research_literature/pancreatic_efficacy_and_toxicities_of_modified_folfirinox_versu_pmc13655002::14",
+    "source_tier": "research_literature",
+    "title": "Efficacy and toxicities of modified FOLFIRINOX versus gemcitabine plus nab-paclitaxel as first-line chemotherapy for unresectable pancreatic cancer: a systematic review and meta-analysis",
+    "section": "Results",
+    "method": "hybrid+rerank",
+    "score": 7.205577850341797,
+    "rerank_score": 7.205577850341797
+   },
+   {
+    "rank": 4,
+    "chunk_id": "clinical_reference/pdq_pancreatic_pancreatic_treatment::67",
+    "source_tier": "clinical_reference",
+    "title": "Pancreatic Cancer Treatment (PDQ®) - Health Professional Version",
+    "section": "Treatment of Metastatic or Recurrent Pancreatic Cancer > Treatment Options for Metastatic or Recurrent Pancreatic Cancer",
+    "method": "hybrid+rerank",
+    "score": 4.034372329711914,
+    "rerank_score": 4.034372329711914
+   },
+   {
+    "rank": 5,
+    "chunk_id": "clinical_reference/pancreatic_cancer::67",
+    "source_tier": "clinical_reference",
+    "title": "Pancreatic Cancer Treatment (PDQ®) - Health Professional Version",
+    "section": "Treatment of Metastatic or Recurrent Pancreatic Cancer > Treatment Options for Metastatic or Recurrent Pancreatic Cancer",
+    "method": "hybrid+rerank",
+    "score": 4.034372329711914,
+    "rerank_score": 4.034372329711914
+   }
+  ],
+  "sections_included": [
+   "clinical_reference",
+   "research_literature"
+  ],
+  "tier_scores": {
+   "research_literature": 7.310328006744385,
+   "clinical_reference": 4.034372329711914
+  },
+  "rejected_tiers": {},
+  "gate_score": null
+ },
+ "latency": {
+  "total_s": 4.24,
+  "stages_ms": {
+   "decomposition_ms": 0.3,
+   "retrieval_ms": 1002.5,
+   "generation_ms": 3203.9,
+   "verification_ms": 28.3
+  }
+ },
+ "provider": "gemini",
+ "model": "gemini-flash-lite-latest",
+ "index_version": null,
+ "run_at": "2026-11-15T23:27:49",
+ "set": "answerable",
+ "kind": "mined",
+ "quota_failure": null
+}

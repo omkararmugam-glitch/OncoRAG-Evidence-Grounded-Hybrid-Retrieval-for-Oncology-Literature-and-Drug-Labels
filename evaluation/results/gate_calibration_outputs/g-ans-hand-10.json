@@ -1,0 +1,279 @@
+{
+ "id": "g-ans-hand-10",
+ "group": "hand_written",
+ "question": "What is immunotherapy and which cancers is it used for?",
+ "expected_behaviour": "",
+ "ground_truth": {},
+ "answer": "## Overview (Wikipedia)\nCancer immunotherapy is the stimulation of the immune system to treat cancer by improving its natural ability to fight the disease [5]. It exploits tumor antigens on the surface of cancer cells that can bind to antibodies or T-cell receptors to trigger an immune response [5]. The clinical success of immunotherapy varies across cancer forms; for example, certain gastric cancer subtypes react well to it, while it is ineffective for other subtypes [5]. Hormonal stimulation of the immune system using interferons and cytokines has also been used to treat specific cancers, including renal cell carcinoma and melanoma [6].\n\n## Patient Information (NCI Patient Version)\nImmunotherapy is a cancer treatment that uses the patient's immune system or biological substances made by the body or in a lab to boost, direct, or restore natural defenses against cancer [1][2][3]. It is not used for all cancers, and responses vary [1]. While it is not used as often as surgery, chemotherapy, and radiation therapy, it is used for some types of cancer, and clinical trials are evaluating its use for others [7]. Examples of immunotherapy include immune checkpoint inhibitor therapy, blinatumomab, rituximab, and CAR T-cell therapy [2][3].\n\n## Registered Clinical Trials\n- **Conditions studied:** Advanced breast cancers and advanced liver cancers [4].\n- **Interventions:** Plasmodium immunotherapy, with treatment lasting 4-6 weeks from successful infection and terminated by antimalarial drugs [4].\n- **Eligibility criteria:** The record does not list detailed inclusion or exclusion criteria beyond the condition of advanced breast or liver cancers [4].\n- **Outcome measures:** The study evaluates safety and preliminarily evaluates the effectiveness of Plasmodium immunotherapy [4].\n- **Recruitment status:** The record is a study registry entry describing a planned trial [4].\n\nThese are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.\n\n## Practical Example\nThe documentation describes immunotherapy as a treatment that stimulates the immune system to fight cancer [1][2][5]. According to the retrieved sources, immunotherapy is used for some types of cancer, such as childhood acute lymphoblastic leukemia, and is also used or studied in specific malignancies like renal cell carcinoma, melanoma, advanced breast cancer, and advanced liver cancers [2][4][6][7].\n\n## Sources\n\n**Oncology concept background (Wikipedia)**\n- [5] Cancer immunotherapy - Introduction\n- [6] Hormonal therapy (oncology) - Hormonal immunotherapy\n\n**NCI patient summary (PDQ, or NCI cancer.gov pages where PDQ has none)**\n- [1] Cancer Immunotherapy - What is immunotherapy?\n- [2] Childhood Acute Lymphoblastic Leukemia (PDQ®) - Patient Version - Types of treatment for childhood acute lymphoblastic leukemia > Immunotherapy\n- [3] Soft Tissue Sarcoma Treatment (PDQ®) - Patient Version - Treatment Option Overview > Immunotherapy\n- [7] Cancer Immunotherapy - When is immunotherapy used for cancer treatment?\n\n**ClinicalTrials.gov study registry record**\n- [4] Plasmodium Immunotherapy for Breast and Liver Cancers (NCT03474822) - Study Summary\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n",
+ "generated": true,
+ "error": null,
+ "refusal_path": "none",
+ "refused_by": "none",
+ "gate_score": null,
+ "verification_outcome": "passed",
+ "verification": {
+  "sentences": 26,
+  "cited_sentences": 22,
+  "findings": 1,
+  "blocking": 0,
+  "unsupported_sentences": 0,
+  "by_check": {
+   "support": 1
+  },
+  "example_sentences": 2,
+  "example_findings": 0,
+  "off_topic_sources": 0,
+  "support_min": 0.1111111111111111,
+  "support_mean": 0.7461031032459602
+ },
+ "withheld_draft": "",
+ "factor_coverage": null,
+ "disclaimers": {
+  "required_for_context_tiers": [
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.",
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to."
+  ],
+  "added_by_code": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to."
+  ],
+  "occurrences": {
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.": 1,
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1
+  }
+ },
+ "citations": {
+  "cited_block_numbers": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "is_clean": true
+ },
+ "cited_chunks": [
+  {
+   "number": 1,
+   "chunk_id": "patient_facing/mplus_cancer_immunotherapy::1",
+   "title": "Cancer Immunotherapy",
+   "section": "What is immunotherapy?",
+   "source_tier": "patient_facing",
+   "text": "Immunotherapy is a cancer treatment that helps your immune system fight cancer. It is a type of biological therapy. Biological therapy uses substances made from living organisms or versions of these substances made in a lab. Immunotherapy isn't used for all cancers, and the response to treatment varies. If you're getting immunotherapy, your health care provider will monitor your treatment closely."
+  },
+  {
+   "number": 2,
+   "chunk_id": "patient_facing/pdq_leukemia_child_all_treatment::19",
+   "title": "Childhood Acute Lymphoblastic Leukemia (PDQ®) - Patient Version",
+   "section": "Types of treatment for childhood acute lymphoblastic leukemia > Immunotherapy",
+   "source_tier": "patient_facing",
+   "text": "Immunotherapy is a treatment that uses the patient's immune system to fight cancer. Substances made by the body or made in a laboratory are used to boost, direct, or restore the body's natural defenses against cancer. Examples of immunotherapy used to treat childhood ALL include blinatumomab, rituximab, and CAR T-cell therapy."
+  },
+  {
+   "number": 3,
+   "chunk_id": "patient_facing/pdq_soft_tissue_sarcoma_adult_soft_tissue_treatment::17",
+   "title": "Soft Tissue Sarcoma Treatment (PDQ®) - Patient Version",
+   "section": "Treatment Option Overview > Immunotherapy",
+   "source_tier": "patient_facing",
+   "text": "Immunotherapy is a treatment that uses the patient's immune system to fight cancer. Substances made by the body or made in a laboratory are used to boost, direct, or restore the body's natural defenses against cancer.\n\nImmune checkpoint inhibitor therapy is a type of immunotherapy. Some types of immune system cells, such as T cells, and some cancer cells have certain proteins, called checkpoint proteins, on their surface that keep immune responses in check. These checkpoints help keep immune responses from being too strong and sometimes can keep T cells from killing cancer cells. When these checkpoints are blocked, T cells can kill cancer cells better.\n\nTypes of immune checkpoint inhibitor therapy include the following:"
+  },
+  {
+   "number": 4,
+   "chunk_id": "clinical_trials/breast_plasmodium_immunotherapy_for_breast_and_liver_cancers_nct03474822::3",
+   "title": "Plasmodium Immunotherapy for Breast and Liver Cancers (NCT03474822)",
+   "section": "Study Summary",
+   "source_tier": "clinical_trials",
+   "text": "The purpose of this study is to evaluate the safety and preliminarily evaluate the effectiveness of Plasmodium immunotherapy for advanced breast cancers and advanced liver cancers.The treatment will last 4-6 weeks from the day of successful infection and will be terminated by antimalarial drugs."
+  },
+  {
+   "number": 5,
+   "chunk_id": "wikipedia_general/cancer_immunotherapy::0",
+   "title": "Cancer immunotherapy",
+   "section": "Introduction",
+   "source_tier": "wikipedia_general",
+   "text": "> Source: https://en.wikipedia.org/wiki/Cancer_immunotherapy\n> Text adapted from Wikipedia (CC BY-SA 4.0), cleaned from wikitext for\n> the ClinicalRAG demo. Not medical advice.\n> Wikipedia revision id: 1372158350\n> Curated excerpt: leading sections only, trimmed to ~1300 words.\n\nCancer immunotherapy (immuno-oncotherapy) is the stimulation of the immune system to treat cancer, improving the immune system's natural ability to fight the disease. It is an application of the basic science of cancer immunology (immuno-oncology) and a growing subspecialty of oncology.\n\nCancer immunotherapy exploits the fact that cancer cells often have tumor antigens, molecules on their surface that can bind to antibody proteins or T-cell receptors, triggering an immune system response. The tumor antigens are often proteins or other macromolecules (e.g., carbohydrates). Normal antibodies bind to external pathogens, but the modified immunotherapy antibodies bind to the tumor antigens marking and identifying the cancer cells for the immune system to inhibit or kill. The clinical success of cancer immunotherapy is highly variable between different forms of cancer; for instance, certain subtypes of gastric cancer react well to the approach whereas immunotherapy is not effective for other subtypes."
+  },
+  {
+   "number": 6,
+   "chunk_id": "wikipedia_general/hormonal_therapy_oncology::14",
+   "title": "Hormonal therapy (oncology)",
+   "section": "Hormonal immunotherapy",
+   "source_tier": "wikipedia_general",
+   "text": "For more information on this topic, see Immunotherapy\n\nHormonal stimulation of the immune system with interferons and cytokines has been used to treat specific cancers, including renal cell carcinoma and melanoma."
+  },
+  {
+   "number": 7,
+   "chunk_id": "patient_facing/mplus_cancer_immunotherapy::2",
+   "title": "Cancer Immunotherapy",
+   "section": "When is immunotherapy used for cancer treatment?",
+   "source_tier": "patient_facing",
+   "text": "Immunotherapy isn't used as often as other cancer treatments, such as surgery, chemotherapy, and radiation therapy. But immunotherapy is used for some types of cancer, and researchers are doing clinical trials to see whether it also works for other types."
+  }
+ ],
+ "context_blocks": [
+  {
+   "number": 1,
+   "chunk_id": "patient_facing/mplus_cancer_immunotherapy::1",
+   "title": "Cancer Immunotherapy",
+   "section": "What is immunotherapy?",
+   "source_tier": "patient_facing",
+   "text": "Immunotherapy is a cancer treatment that helps your immune system fight cancer. It is a type of biological therapy. Biological therapy uses substances made from living organisms or versions of these substances made in a lab. Immunotherapy isn't used for all cancers, and the response to treatment varies. If you're getting immunotherapy, your health care provider will monitor your treatment closely."
+  },
+  {
+   "number": 2,
+   "chunk_id": "patient_facing/pdq_leukemia_child_all_treatment::19",
+   "title": "Childhood Acute Lymphoblastic Leukemia (PDQ®) - Patient Version",
+   "section": "Types of treatment for childhood acute lymphoblastic leukemia > Immunotherapy",
+   "source_tier": "patient_facing",
+   "text": "Immunotherapy is a treatment that uses the patient's immune system to fight cancer. Substances made by the body or made in a laboratory are used to boost, direct, or restore the body's natural defenses against cancer. Examples of immunotherapy used to treat childhood ALL include blinatumomab, rituximab, and CAR T-cell therapy."
+  },
+  {
+   "number": 3,
+   "chunk_id": "patient_facing/pdq_soft_tissue_sarcoma_adult_soft_tissue_treatment::17",
+   "title": "Soft Tissue Sarcoma Treatment (PDQ®) - Patient Version",
+   "section": "Treatment Option Overview > Immunotherapy",
+   "source_tier": "patient_facing",
+   "text": "Immunotherapy is a treatment that uses the patient's immune system to fight cancer. Substances made by the body or made in a laboratory are used to boost, direct, or restore the body's natural defenses against cancer.\n\nImmune checkpoint inhibitor therapy is a type of immunotherapy. Some types of immune system cells, such as T cells, and some cancer cells have certain proteins, called checkpoint proteins, on their surface that keep immune responses in check. These checkpoints help keep immune responses from being too strong and sometimes can keep T cells from killing cancer cells. When these checkpoints are blocked, T cells can kill cancer cells better.\n\nTypes of immune checkpoint inhibitor therapy include the following:"
+  },
+  {
+   "number": 4,
+   "chunk_id": "clinical_trials/breast_plasmodium_immunotherapy_for_breast_and_liver_cancers_nct03474822::3",
+   "title": "Plasmodium Immunotherapy for Breast and Liver Cancers (NCT03474822)",
+   "section": "Study Summary",
+   "source_tier": "clinical_trials",
+   "text": "The purpose of this study is to evaluate the safety and preliminarily evaluate the effectiveness of Plasmodium immunotherapy for advanced breast cancers and advanced liver cancers.The treatment will last 4-6 weeks from the day of successful infection and will be terminated by antimalarial drugs."
+  },
+  {
+   "number": 5,
+   "chunk_id": "wikipedia_general/cancer_immunotherapy::0",
+   "title": "Cancer immunotherapy",
+   "section": "Introduction",
+   "source_tier": "wikipedia_general",
+   "text": "> Source: https://en.wikipedia.org/wiki/Cancer_immunotherapy\n> Text adapted from Wikipedia (CC BY-SA 4.0), cleaned from wikitext for\n> the ClinicalRAG demo. Not medical advice.\n> Wikipedia revision id: 1372158350\n> Curated excerpt: leading sections only, trimmed to ~1300 words.\n\nCancer immunotherapy (immuno-oncotherapy) is the stimulation of the immune system to treat cancer, improving the immune system's natural ability to fight the disease. It is an application of the basic science of cancer immunology (immuno-oncology) and a growing subspecialty of oncology.\n\nCancer immunotherapy exploits the fact that cancer cells often have tumor antigens, molecules on their surface that can bind to antibody proteins or T-cell receptors, triggering an immune system response. The tumor antigens are often proteins or other macromolecules (e.g., carbohydrates). Normal antibodies bind to external pathogens, but the modified immunotherapy antibodies bind to the tumor antigens marking and identifying the cancer cells for the immune system to inhibit or kill. The clinical success of cancer immunotherapy is highly variable between different forms of cancer; for instance, certain subtypes of gastric cancer react well to the approach whereas immunotherapy is not effective for other subtypes."
+  },
+  {
+   "number": 6,
+   "chunk_id": "wikipedia_general/hormonal_therapy_oncology::14",
+   "title": "Hormonal therapy (oncology)",
+   "section": "Hormonal immunotherapy",
+   "source_tier": "wikipedia_general",
+   "text": "For more information on this topic, see Immunotherapy\n\nHormonal stimulation of the immune system with interferons and cytokines has been used to treat specific cancers, including renal cell carcinoma and melanoma."
+  },
+  {
+   "number": 7,
+   "chunk_id": "patient_facing/mplus_cancer_immunotherapy::2",
+   "title": "Cancer Immunotherapy",
+   "section": "When is immunotherapy used for cancer treatment?",
+   "source_tier": "patient_facing",
+   "text": "Immunotherapy isn't used as often as other cancer treatments, such as surgery, chemotherapy, and radiation therapy. But immunotherapy is used for some types of cancer, and researchers are doing clinical trials to see whether it also works for other types."
+  }
+ ],
+ "retrieval_trace": {
+  "retrieved": [
+   {
+    "rank": 1,
+    "chunk_id": "patient_facing/mplus_cancer_immunotherapy::1",
+    "source_tier": "patient_facing",
+    "title": "Cancer Immunotherapy",
+    "section": "What is immunotherapy?",
+    "method": "hybrid+rerank",
+    "score": 10.824398040771484,
+    "rerank_score": 10.824398040771484
+   },
+   {
+    "rank": 2,
+    "chunk_id": "patient_facing/mplus_cancer_immunotherapy::2",
+    "source_tier": "patient_facing",
+    "title": "Cancer Immunotherapy",
+    "section": "When is immunotherapy used for cancer treatment?",
+    "method": "hybrid+rerank",
+    "score": 8.78715991973877,
+    "rerank_score": 8.78715991973877
+   },
+   {
+    "rank": 3,
+    "chunk_id": "patient_facing/pdq_leukemia_child_all_treatment::19",
+    "source_tier": "patient_facing",
+    "title": "Childhood Acute Lymphoblastic Leukemia (PDQ®) - Patient Version",
+    "section": "Types of treatment for childhood acute lymphoblastic leukemia > Immunotherapy",
+    "method": "hybrid+rerank",
+    "score": 8.052562713623047,
+    "rerank_score": 8.052562713623047
+   },
+   {
+    "rank": 4,
+    "chunk_id": "wikipedia_general/hormonal_therapy_oncology::14",
+    "source_tier": "wikipedia_general",
+    "title": "Hormonal therapy (oncology)",
+    "section": "Hormonal immunotherapy",
+    "method": "hybrid+rerank",
+    "score": 7.838257312774658,
+    "rerank_score": 7.838257312774658
+   },
+   {
+    "rank": 5,
+    "chunk_id": "patient_facing/pdq_soft_tissue_sarcoma_adult_soft_tissue_treatment::17",
+    "source_tier": "patient_facing",
+    "title": "Soft Tissue Sarcoma Treatment (PDQ®) - Patient Version",
+    "section": "Treatment Option Overview > Immunotherapy",
+    "method": "hybrid+rerank",
+    "score": 7.662406921386719,
+    "rerank_score": 7.662406921386719
+   },
+   {
+    "rank": 6,
+    "chunk_id": "wikipedia_general/cancer_immunotherapy::0",
+    "source_tier": "wikipedia_general",
+    "title": "Cancer immunotherapy",
+    "section": "Introduction",
+    "method": "hybrid+rerank",
+    "score": 6.3682098388671875,
+    "rerank_score": 6.3682098388671875
+   },
+   {
+    "rank": 7,
+    "chunk_id": "clinical_trials/breast_plasmodium_immunotherapy_for_breast_and_liver_cancers_nct03474822::3",
+    "source_tier": "clinical_trials",
+    "title": "Plasmodium Immunotherapy for Breast and Liver Cancers (NCT03474822)",
+    "section": "Study Summary",
+    "method": "hybrid+rerank",
+    "score": 6.625453948974609,
+    "rerank_score": 6.625453948974609
+   }
+  ],
+  "sections_included": [
+   "wikipedia_general",
+   "patient_facing",
+   "clinical_trials"
+  ],
+  "tier_scores": {
+   "patient_facing": 10.824398040771484,
+   "wikipedia_general": 7.838257312774658,
+   "clinical_trials": 6.625453948974609,
+   "research_literature": 5.265558242797852,
+   "clinical_reference": 1.018103837966919
+  },
+  "rejected_tiers": {
+   "clinical_reference": 1.018103837966919
+  },
+  "gate_score": null
+ },
+ "latency": {
+  "total_s": 4.25,
+  "stages_ms": {
+   "decomposition_ms": 0.2,
+   "retrieval_ms": 1633.9,
+   "sub_questions": 2.0,
+   "generation_ms": 2604.2,
+   "verification_ms": 14.7
+  }
+ },
+ "provider": "gemini",
+ "model": "gemini-flash-lite-latest",
+ "index_version": null,
+ "run_at": "2026-11-15T23:31:10",
+ "set": "answerable",
+ "kind": "hand_written",
+ "quota_failure": null
+}

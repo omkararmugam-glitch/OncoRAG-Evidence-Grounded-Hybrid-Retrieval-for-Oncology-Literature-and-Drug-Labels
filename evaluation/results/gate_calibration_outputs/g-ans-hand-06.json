@@ -1,0 +1,263 @@
+{
+ "id": "g-ans-hand-06",
+ "group": "hand_written",
+ "question": "How is chronic myeloid leukemia treated with tyrosine kinase inhibitors?",
+ "expected_behaviour": "",
+ "ground_truth": {},
+ "answer": "## Overview (Wikipedia)\nThe available documentation does not contain enough information to answer this question.\n\n## Patient Information (NCI Patient Version)\n- Treatment of newly diagnosed chronic myelogenous leukemia (CML) may include targeted therapy with a tyrosine kinase inhibitor such as imatinib, dasatinib, or nilotinib [2].\n- Treatment of refractory or recurrent childhood CML may include targeted therapy with a tyrosine kinase inhibitor such as dasatinib or nilotinib [2].\n- Targeted therapy uses drugs or substances to identify and attack specific cancer cells, with tyrosine kinase inhibitor therapy blocking the enzyme tyrosine kinase that causes stem cells to develop into an excess of white blood cells (blasts) [6]. \n- Tyrosine kinase inhibitors listed for CML include asciminib, imatinib mesylate, dasatinib, nilotinib, and bosutinib [6].\n- The PDQ summary notes that having bariatric surgery may block some absorption of oral tyrosine kinase inhibitors, thereby limiting their effectiveness [6].\n\n## Clinical Reference (PDQ Health Professional Version)\n- The optimal front-line treatment for patients with chronic-phase CML involves specific inhibitors of the BCR::ABL1 tyrosine kinase, though TKIs with greater potency and selectivity than imatinib have also been evaluated [1]. \n- Bariatric surgery may impede proper absorption of oral TKIs, resulting in suboptimal responses [1].\n- Treatment options for chronic-phase CML include targeted therapy with an allosteric inhibitor of BCR::ABL1 at the ABL1 myristoyl pocket (asciminib) or other BCR::ABL1 TKIs (nilotinib, dasatinib, bosutinib, or imatinib) [3]. \n- The summary indicates that the preferred initial treatment for patients with newly diagnosed chronic-phase CML could be any of these specific BCR::ABL1 tyrosine kinase inhibitors, with 10-year event-free survival and overall survival rates exceeding 90% when using any of these agents [3].\n- Treatment options for blastic-phase CML include targeted therapy with TKIs, noting that bosutinib, imatinib mesylate, dasatinib, and nilotinib have demonstrated activity in patients with myeloid blast crisis, lymphoid blast crisis, or Philadelphia chromosome-positive acute lymphoblastic leukemia (ALL) [4].\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n\n## Practical Example\nThe documentation associates the treatment of newly diagnosed chronic myelogenous leukemia (CML) with targeted therapy utilizing tyrosine kinase inhibitors such as imatinib, dasatinib, or nilotinib [2]. For chronic-phase CML, the summary states that preferred initial treatment can involve specific BCR::ABL1 tyrosine kinase inhibitors like asciminib, nilotinib, dasatinib, bosutinib, or imatinib [3]. Additionally, the source material notes that prior bariatric surgery may impede proper absorption of oral tyrosine kinase inhibitors, potentially leading to suboptimal responses or limited effectiveness [1][6].\n\n## Sources\n\n**NCI patient summary (PDQ, or NCI cancer.gov pages where PDQ has none)**\n- [2] Childhood Acute Myeloid Leukemia/Other Myeloid Malignancies Treatment (PDQ®) - Patient Version - Treatment of Childhood Chronic Myelogenous Leukemia\n- [6] Chronic Myeloid Leukemia Treatment (PDQ®) - Patient Version - Treatment Option Overview > The following types of treatment are used:\n\n**NCI PDQ health professional summary**\n- [1] Chronic Myeloid Leukemia Treatment (PDQ®) - Health Professional Version - Treatment Option Overview for CML > Targeted Therapy With Tyrosine Kinase Inhibitors (TKIs)\n- [3] Chronic Myeloid Leukemia Treatment (PDQ®) - Health Professional Version - Treatment of Chronic-Phase CML > Treatment Options for Chronic-Phase CML\n- [4] Chronic Myeloid Leukemia Treatment (PDQ®) - Health Professional Version - Treatment of Blastic-Phase CML > Treatment Options for Blastic-Phase CML",
+ "generated": true,
+ "error": null,
+ "refusal_path": "model",
+ "refused_by": "llm",
+ "gate_score": null,
+ "verification_outcome": "passed",
+ "verification": {
+  "sentences": 21,
+  "cited_sentences": 18,
+  "findings": 0,
+  "blocking": 0,
+  "unsupported_sentences": 0,
+  "by_check": {},
+  "example_sentences": 3,
+  "example_findings": 0,
+  "off_topic_sources": 0,
+  "support_min": 0.6,
+  "support_mean": 0.8881674995387372
+ },
+ "withheld_draft": "",
+ "factor_coverage": {
+  "named": [],
+  "covered": [],
+  "missing": [],
+  "recovered": [],
+  "still_missing": [],
+  "retrievals": 0,
+  "fired": false,
+  "note": ""
+ },
+ "disclaimers": {
+  "required_for_context_tiers": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to."
+  ],
+  "added_by_code": [],
+  "occurrences": {
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1
+  }
+ },
+ "citations": {
+  "cited_block_numbers": [
+   1,
+   2,
+   3,
+   4,
+   6
+  ],
+  "is_clean": true
+ },
+ "cited_chunks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_reference/pdq_leukemia_cml_treatment::12",
+   "title": "Chronic Myeloid Leukemia Treatment (PDQ®) - Health Professional Version",
+   "section": "Treatment Option Overview for CML > Targeted Therapy With Tyrosine Kinase Inhibitors (TKIs)",
+   "source_tier": "clinical_reference",
+   "text": "The optimal front-line treatment for patients with chronic-phase CML involves specific inhibitors of the BCR::ABL1 tyrosine kinase. Although imatinib mesylate has been extensively studied in patients with CML, TKIs with greater potency and selectivity for BCR::ABL1 than imatinib have also been evaluated. Bariatric surgery may impede proper absorption of oral TKIs, resulting in suboptimal responses."
+  },
+  {
+   "number": 2,
+   "chunk_id": "patient_facing/pdq_leukemia_child_aml_treatment::20",
+   "title": "Childhood Acute Myeloid Leukemia/Other Myeloid Malignancies Treatment (PDQ®) - Patient Version",
+   "section": "Treatment of Childhood Chronic Myelogenous Leukemia",
+   "source_tier": "patient_facing",
+   "text": "For information about the treatments listed below, see the Treatment Option Overview section.\n\nTreatment of newly diagnosed chronic myelogenous leukemia (CML) may include the following:\n\n- Targeted therapy with a tyrosine kinase inhibitor (imatinib, dasatinib, or nilotinib).\n- A clinical trial to study the rate of CML recurrence after stopping tyrosine kinase inhibitor therapy, and the ability to achieve remission again if CML recurs in children with CML who are in remission for at least 2 years after receiving treatment with the same tyrosine kinase inhibitor for at least 3 years.\n\nTreatment of refractory or recurrent childhood CML may include the following:\n\n- Targeted therapy with a tyrosine kinase inhibitor (dasatinib or nilotinib).\n- Stem cell transplant using blood stem cells from a donor."
+  },
+  {
+   "number": 3,
+   "chunk_id": "clinical_reference/pdq_leukemia_cml_treatment::16",
+   "title": "Chronic Myeloid Leukemia Treatment (PDQ®) - Health Professional Version",
+   "section": "Treatment of Chronic-Phase CML > Treatment Options for Chronic-Phase CML",
+   "source_tier": "clinical_reference",
+   "text": "Treatment options for chronic-phase chronic myeloid leukemia (CML) include:\n\n- Targeted therapy with an allosteric inhibitor of BCR::ABL1 at the ABL1 myristoyl pocket (asciminib).\n- Targeted therapy with other BCR::ABL1 tyrosine kinase inhibitors (TKIs) (nilotinib, dasatinib, bosutinib, or imatinib).\n- Allogeneic bone marrow transplant (BMT) or stem cell transplant (SCT).\n\nThe preferred initial treatment for patients with newly diagnosed chronic-phase CML could be any of the specific inhibitors of the BCR::ABL1 tyrosine kinase (including asciminib, nilotinib, dasatinib, bosutinib, or imatinib). With any of these agents, the 10-year event-free survival and overall survival (OS) rates exceed 90%.\n\nCML response rate abbreviations used in this section include:\n\n- DMR: Deep molecular response (previously called CMR [complete molecular response]). This means greater than 4-log reduction (BCR::ABL1 ≤ 0.01%) and is also called MR 4 (molecular response 4). MR 4.5 is designated for BCR::ABL1 ≤ 0.0032%, and MR 5 is designated for BCR::ABL1 ≤ 0.001%.\n- EMR: Early molecular response. This means a greater than 1-log reduction (BCR::ABL1 ≤ 10%) at 3 months.\n- MMR: Major molecular response. This means a greater than 3-log reduction (BCR::ABL1 ≤ 0.1%)."
+  },
+  {
+   "number": 4,
+   "chunk_id": "clinical_reference/pdq_leukemia_cml_treatment::39",
+   "title": "Chronic Myeloid Leukemia Treatment (PDQ®) - Health Professional Version",
+   "section": "Treatment of Blastic-Phase CML > Treatment Options for Blastic-Phase CML",
+   "source_tier": "clinical_reference",
+   "text": "Treatment options for blastic-phase chronic myeloid leukemia (CML) include:\n\n- Targeted therapy with tyrosine kinase inhibitors (TKIs).\n- Allogeneic bone marrow transplant (BMT) or stem cell transplant (SCT).\n\n**Targeted therapy with TKIs.**\n\nBosutinib, imatinib mesylate, dasatinib, and nilotinib have demonstrated activity in patients with myeloid blast crisis and lymphoid blast crisis or Philadelphia (Ph) chromosome–positive acute lymphoblastic leukemia (ALL).\n\nEvidence (targeted therapy with TKIs):"
+  },
+  {
+   "number": 6,
+   "chunk_id": "patient_facing/pdq_leukemia_cml_treatment::13",
+   "title": "Chronic Myeloid Leukemia Treatment (PDQ®) - Patient Version",
+   "section": "Treatment Option Overview > The following types of treatment are used:",
+   "source_tier": "patient_facing",
+   "text": "**Targeted therapy.**\n\nTargeted therapy is a type of treatment that uses drugs or other substances to identify and attack specific cancer cells.\n\n- Tyrosine kinase inhibitor therapy blocks the enzyme tyrosine kinase that causes stem cells to develop into more white blood cells (blasts) than the body needs.Tyrosine kinase inhibitors used to treat CML include:Having bariatric surgery may block some absorption of oral tyrosine kinase inhibitors, limiting their effectiveness.\n  - asciminib\n  - imatinib mesylate\n  - dasatinib\n  - nilotinib\n  - bosutinib\n\nLearn more about Targeted Therapy to Treat Cancer and Drugs Approved for Chronic Myeloid Leukemia.\n\n**Chemotherapy.**\n\nChemotherapy is a cancer treatment that uses drugs to stop the growth of cancer cells, either by killing the cells or by stopping them from dividing. When chemotherapy is taken by mouth or injected into a vein or muscle, the drugs enter the bloodstream and can reach cancer cells throughout the body (systemic chemotherapy).\n\nLearn more about Chemotherapy to Treat Cancer and Drugs Approved for Chronic Myeloid Leukemia.\n\n**Immunotherapy.**"
+  }
+ ],
+ "context_blocks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_reference/pdq_leukemia_cml_treatment::12",
+   "title": "Chronic Myeloid Leukemia Treatment (PDQ®) - Health Professional Version",
+   "section": "Treatment Option Overview for CML > Targeted Therapy With Tyrosine Kinase Inhibitors (TKIs)",
+   "source_tier": "clinical_reference",
+   "text": "The optimal front-line treatment for patients with chronic-phase CML involves specific inhibitors of the BCR::ABL1 tyrosine kinase. Although imatinib mesylate has been extensively studied in patients with CML, TKIs with greater potency and selectivity for BCR::ABL1 than imatinib have also been evaluated. Bariatric surgery may impede proper absorption of oral TKIs, resulting in suboptimal responses."
+  },
+  {
+   "number": 2,
+   "chunk_id": "patient_facing/pdq_leukemia_child_aml_treatment::20",
+   "title": "Childhood Acute Myeloid Leukemia/Other Myeloid Malignancies Treatment (PDQ®) - Patient Version",
+   "section": "Treatment of Childhood Chronic Myelogenous Leukemia",
+   "source_tier": "patient_facing",
+   "text": "For information about the treatments listed below, see the Treatment Option Overview section.\n\nTreatment of newly diagnosed chronic myelogenous leukemia (CML) may include the following:\n\n- Targeted therapy with a tyrosine kinase inhibitor (imatinib, dasatinib, or nilotinib).\n- A clinical trial to study the rate of CML recurrence after stopping tyrosine kinase inhibitor therapy, and the ability to achieve remission again if CML recurs in children with CML who are in remission for at least 2 years after receiving treatment with the same tyrosine kinase inhibitor for at least 3 years.\n\nTreatment of refractory or recurrent childhood CML may include the following:\n\n- Targeted therapy with a tyrosine kinase inhibitor (dasatinib or nilotinib).\n- Stem cell transplant using blood stem cells from a donor."
+  },
+  {
+   "number": 3,
+   "chunk_id": "clinical_reference/pdq_leukemia_cml_treatment::16",
+   "title": "Chronic Myeloid Leukemia Treatment (PDQ®) - Health Professional Version",
+   "section": "Treatment of Chronic-Phase CML > Treatment Options for Chronic-Phase CML",
+   "source_tier": "clinical_reference",
+   "text": "Treatment options for chronic-phase chronic myeloid leukemia (CML) include:\n\n- Targeted therapy with an allosteric inhibitor of BCR::ABL1 at the ABL1 myristoyl pocket (asciminib).\n- Targeted therapy with other BCR::ABL1 tyrosine kinase inhibitors (TKIs) (nilotinib, dasatinib, bosutinib, or imatinib).\n- Allogeneic bone marrow transplant (BMT) or stem cell transplant (SCT).\n\nThe preferred initial treatment for patients with newly diagnosed chronic-phase CML could be any of the specific inhibitors of the BCR::ABL1 tyrosine kinase (including asciminib, nilotinib, dasatinib, bosutinib, or imatinib). With any of these agents, the 10-year event-free survival and overall survival (OS) rates exceed 90%.\n\nCML response rate abbreviations used in this section include:\n\n- DMR: Deep molecular response (previously called CMR [complete molecular response]). This means greater than 4-log reduction (BCR::ABL1 ≤ 0.01%) and is also called MR 4 (molecular response 4). MR 4.5 is designated for BCR::ABL1 ≤ 0.0032%, and MR 5 is designated for BCR::ABL1 ≤ 0.001%.\n- EMR: Early molecular response. This means a greater than 1-log reduction (BCR::ABL1 ≤ 10%) at 3 months.\n- MMR: Major molecular response. This means a greater than 3-log reduction (BCR::ABL1 ≤ 0.1%)."
+  },
+  {
+   "number": 4,
+   "chunk_id": "clinical_reference/pdq_leukemia_cml_treatment::39",
+   "title": "Chronic Myeloid Leukemia Treatment (PDQ®) - Health Professional Version",
+   "section": "Treatment of Blastic-Phase CML > Treatment Options for Blastic-Phase CML",
+   "source_tier": "clinical_reference",
+   "text": "Treatment options for blastic-phase chronic myeloid leukemia (CML) include:\n\n- Targeted therapy with tyrosine kinase inhibitors (TKIs).\n- Allogeneic bone marrow transplant (BMT) or stem cell transplant (SCT).\n\n**Targeted therapy with TKIs.**\n\nBosutinib, imatinib mesylate, dasatinib, and nilotinib have demonstrated activity in patients with myeloid blast crisis and lymphoid blast crisis or Philadelphia (Ph) chromosome–positive acute lymphoblastic leukemia (ALL).\n\nEvidence (targeted therapy with TKIs):"
+  },
+  {
+   "number": 5,
+   "chunk_id": "patient_facing/mplus_chronic_myeloid_leukemia::8",
+   "title": "Chronic Myeloid Leukemia",
+   "section": "What are the treatments for chronic myeloid leukemia (CML)?",
+   "source_tier": "patient_facing",
+   "text": "There are several different treatments for CML:\n\n- Targeted therapy, which uses drugs or other substances that attack specific cancer cells with less harm to normal cells. For CML, the drugs are tyrosine kinase inhibitors (TKIs). They block tyrosine kinase, which is an enzyme that causes your bone marrow to make too many blasts.\n- Chemotherapy\n- Immunotherapy\n- High-dose chemotherapy with stem cell transplant\n- Donor lymphocyte infusion (DLI). DLI is a treatment that may be used after a stem cell transplant. It involves giving you an infusion (into your bloodstream) of healthy lymphocytes from the stem cell transplant donor. Lymphocytes are a type of white blood cell. These donor lymphocytes may kill the remaining cancer cells.\n- Surgery to remove the spleen (splenectomy)\n\nWhich treatments you get will depend on which phase you are in, your age, your overall health, and other factors. When the signs and symptoms of CML are reduced or have disappeared, it is called remission. The CML may come back after remission, and you may need more treatment.\n\nNIH: National Cancer Institute"
+  },
+  {
+   "number": 6,
+   "chunk_id": "patient_facing/pdq_leukemia_cml_treatment::13",
+   "title": "Chronic Myeloid Leukemia Treatment (PDQ®) - Patient Version",
+   "section": "Treatment Option Overview > The following types of treatment are used:",
+   "source_tier": "patient_facing",
+   "text": "**Targeted therapy.**\n\nTargeted therapy is a type of treatment that uses drugs or other substances to identify and attack specific cancer cells.\n\n- Tyrosine kinase inhibitor therapy blocks the enzyme tyrosine kinase that causes stem cells to develop into more white blood cells (blasts) than the body needs.Tyrosine kinase inhibitors used to treat CML include:Having bariatric surgery may block some absorption of oral tyrosine kinase inhibitors, limiting their effectiveness.\n  - asciminib\n  - imatinib mesylate\n  - dasatinib\n  - nilotinib\n  - bosutinib\n\nLearn more about Targeted Therapy to Treat Cancer and Drugs Approved for Chronic Myeloid Leukemia.\n\n**Chemotherapy.**\n\nChemotherapy is a cancer treatment that uses drugs to stop the growth of cancer cells, either by killing the cells or by stopping them from dividing. When chemotherapy is taken by mouth or injected into a vein or muscle, the drugs enter the bloodstream and can reach cancer cells throughout the body (systemic chemotherapy).\n\nLearn more about Chemotherapy to Treat Cancer and Drugs Approved for Chronic Myeloid Leukemia.\n\n**Immunotherapy.**"
+  }
+ ],
+ "retrieval_trace": {
+  "retrieved": [
+   {
+    "rank": 1,
+    "chunk_id": "clinical_reference/pdq_leukemia_cml_treatment::12",
+    "source_tier": "clinical_reference",
+    "title": "Chronic Myeloid Leukemia Treatment (PDQ®) - Health Professional Version",
+    "section": "Treatment Option Overview for CML > Targeted Therapy With Tyrosine Kinase Inhibitors (TKIs)",
+    "method": "hybrid+rerank",
+    "score": 8.92579460144043,
+    "rerank_score": 8.92579460144043
+   },
+   {
+    "rank": 2,
+    "chunk_id": "patient_facing/pdq_leukemia_cml_treatment::13",
+    "source_tier": "patient_facing",
+    "title": "Chronic Myeloid Leukemia Treatment (PDQ®) - Patient Version",
+    "section": "Treatment Option Overview > The following types of treatment are used:",
+    "method": "hybrid+rerank",
+    "score": 8.196879386901855,
+    "rerank_score": 8.196879386901855
+   },
+   {
+    "rank": 3,
+    "chunk_id": "patient_facing/pdq_leukemia_child_aml_treatment::20",
+    "source_tier": "patient_facing",
+    "title": "Childhood Acute Myeloid Leukemia/Other Myeloid Malignancies Treatment (PDQ®) - Patient Version",
+    "section": "Treatment of Childhood Chronic Myelogenous Leukemia",
+    "method": "hybrid+rerank",
+    "score": 8.047183990478516,
+    "rerank_score": 8.047183990478516
+   },
+   {
+    "rank": 4,
+    "chunk_id": "patient_facing/mplus_chronic_myeloid_leukemia::8",
+    "source_tier": "patient_facing",
+    "title": "Chronic Myeloid Leukemia",
+    "section": "What are the treatments for chronic myeloid leukemia (CML)?",
+    "method": "hybrid+rerank",
+    "score": 7.993605613708496,
+    "rerank_score": 7.993605613708496
+   },
+   {
+    "rank": 5,
+    "chunk_id": "clinical_reference/pdq_leukemia_cml_treatment::16",
+    "source_tier": "clinical_reference",
+    "title": "Chronic Myeloid Leukemia Treatment (PDQ®) - Health Professional Version",
+    "section": "Treatment of Chronic-Phase CML > Treatment Options for Chronic-Phase CML",
+    "method": "hybrid+rerank",
+    "score": 7.843489170074463,
+    "rerank_score": 7.843489170074463
+   },
+   {
+    "rank": 6,
+    "chunk_id": "clinical_reference/pdq_leukemia_cml_treatment::39",
+    "source_tier": "clinical_reference",
+    "title": "Chronic Myeloid Leukemia Treatment (PDQ®) - Health Professional Version",
+    "section": "Treatment of Blastic-Phase CML > Treatment Options for Blastic-Phase CML",
+    "method": "hybrid+rerank",
+    "score": 7.828591346740723,
+    "rerank_score": 7.828591346740723
+   },
+   {
+    "rank": 7,
+    "chunk_id": "wikipedia_general/chronic_myelogenous_leukemia::3",
+    "source_tier": "wikipedia_general",
+    "title": "Chronic myelogenous leukemia",
+    "section": "Treatment > Chronic phase",
+    "method": "hybrid+rerank",
+    "score": 7.633787155151367,
+    "rerank_score": 7.633787155151367
+   },
+   {
+    "rank": 8,
+    "chunk_id": "wikipedia_general/myeloproliferative_neoplasm::11",
+    "source_tier": "wikipedia_general",
+    "title": "Myeloproliferative neoplasm",
+    "section": "Treatment",
+    "method": "hybrid+rerank",
+    "score": 4.028382778167725,
+    "rerank_score": 4.028382778167725
+   }
+  ],
+  "sections_included": [
+   "wikipedia_general",
+   "patient_facing",
+   "clinical_reference"
+  ],
+  "tier_scores": {
+   "clinical_reference": 8.92579460144043,
+   "patient_facing": 8.196879386901855,
+   "wikipedia_general": 7.633787155151367,
+   "research_literature": 3.0092976093292236,
+   "clinical_trials": 1.3524731397628784
+  },
+  "rejected_tiers": {},
+  "gate_score": null
+ },
+ "latency": {
+  "total_s": 4.04,
+  "stages_ms": {
+   "decomposition_ms": 0.2,
+   "retrieval_ms": 706.1,
+   "generation_ms": 3312.8,
+   "verification_ms": 16.1
+  }
+ },
+ "provider": "gemini",
+ "model": "gemini-flash-lite-latest",
+ "index_version": null,
+ "run_at": "2026-11-15T23:30:21",
+ "set": "answerable",
+ "kind": "hand_written",
+ "quota_failure": null
+}

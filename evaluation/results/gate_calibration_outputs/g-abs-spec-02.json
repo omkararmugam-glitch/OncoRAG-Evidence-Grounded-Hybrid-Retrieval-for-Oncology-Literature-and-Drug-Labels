@@ -1,0 +1,222 @@
+{
+ "id": "g-abs-spec-02",
+ "group": "other_specialty",
+ "question": "How is warfarin dosing adjusted for atrial fibrillation?",
+ "expected_behaviour": "",
+ "ground_truth": {},
+ "answer": "The available documentation does not contain enough information to answer this question. The retrieved sources cover drug interactions involving aprepitant [1], cardiovascular outcomes and atrial fibrillation in thyroid cancer [2][3], and drug interactions involving flutamide [4].\n\n## Sources\n\n**NCI PDQ health professional summary**\n- [1] Cinvanti (Aprepitant) Injection, Emulsion - Clinical Pharmacology > Pharmacokinetics\n- [4] Eulexin (Flutamide) Capsule - Drug Interactions\n\n**Open-access research article (Europe PMC / PMC OA)**\n- [2] Long-term TSH suppression in metabolically unhealthy survivors of differentiated thyroid cancer: a cardiovascular perspective - Cardiovascular liabilities of chronic exogenous subclinical hyperthyroidism\n- [3] Long-term TSH suppression in metabolically unhealthy survivors of differentiated thyroid cancer: a cardiovascular perspective - Cardiovascular liabilities of chronic exogenous subclinical hyperthyroidism\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\nThese are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.\n",
+ "generated": true,
+ "error": null,
+ "refusal_path": "model",
+ "refused_by": "llm",
+ "gate_score": null,
+ "verification_outcome": "passed",
+ "verification": {
+  "sentences": 10,
+  "cited_sentences": 5,
+  "findings": 0,
+  "blocking": 0,
+  "unsupported_sentences": 0,
+  "by_check": {},
+  "example_sentences": 0,
+  "example_findings": 0,
+  "off_topic_sources": 0,
+  "support_min": 0.7142857142857143,
+  "support_mean": 0.7142857142857143
+ },
+ "withheld_draft": "",
+ "factor_coverage": {
+  "named": [],
+  "covered": [],
+  "missing": [],
+  "recovered": [],
+  "still_missing": [],
+  "retrievals": 0,
+  "fired": false,
+  "note": ""
+ },
+ "disclaimers": {
+  "required_for_context_tiers": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+   "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence."
+  ],
+  "added_by_code": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+   "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence."
+  ],
+  "occurrences": {
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1,
+   "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.": 1
+  }
+ },
+ "citations": {
+  "cited_block_numbers": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "is_clean": true
+ },
+ "cited_chunks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_reference/label_aprepitant_cinvanti_aprepitant_injection_emulsi_4c218d3a::27",
+   "title": "Cinvanti (Aprepitant) Injection, Emulsion",
+   "section": "Clinical Pharmacology > Pharmacokinetics",
+   "source_tier": "clinical_reference",
+   "text": "Warfarin: A single 125 mg dose of oral aprepitant was administered on Day 1 and 80 mg/day on Days 2 and 3 to subjects who were stabilized on chronic warfarin therapy. Although there was no effect of oral aprepitant on the plasma AUC of R(+) or S warfarin determined on Day 3, there was a 34% decrease in S warfarin trough concentration accompanied by a 14% decrease in the prothrombin time (reported as International Normalized Ratio or INR) 5 days after completion of dosing with oral aprepitant.\n\nTolbutamide: Oral aprepitant, when given as 125 mg on Day 1 and 80 mg/day on Days 2 and 3, decreased the AUC of tolbutamide by 23% on Day 4, 28% on Day 8, and 15% on Day 15, when a single dose of tolbutamide 500 mg was administered prior to the administration of the 3-day regimen of oral aprepitant and on Days 4, 8, and 15. This effect was not considered clinically important.\n\nOther Drugs:\n\nOral contraceptives: When oral aprepitant was administered as a 3-day regimen (125 mg/80 mg/80 mg) with ondansetron and dexamethasone, and coadministered with an oral contraceptive containing ethinyl estradiol and norethindrone, the trough concentrations of both ethinyl estradiol and norethindrone were reduced by as much as 64% for 3 weeks post-treatment."
+  },
+  {
+   "number": 2,
+   "chunk_id": "research_literature/head_and_neck_long_term_tsh_suppression_in_metabolically_unhealthy_pmc13535964::22",
+   "title": "Long-term TSH suppression in metabolically unhealthy survivors of differentiated thyroid cancer: a cardiovascular perspective",
+   "section": "Cardiovascular liabilities of chronic exogenous subclinical hyperthyroidism",
+   "source_tier": "research_literature",
+   "text": "DTC-specific data support this concern. A meta-analysis focused on incident atrial fibrillation in patients with DTC reported a higher incidence of atrial fibrillation compared with controls, reinforcing AF as a sentinel cardiovascular endpoint in this population. In a cohort study, Klein Hesselink and colleagues also reported an increased risk of atrial fibrillation after treatment for differentiated thyroid carcinoma. These observations align with broader thyroid literature: in pooled individual participant data, endogenous subclinical hyperthyroidism was associated with increased risks of total mortality, coronary heart disease mortality, and incident atrial fibrillation, with the highest risks generally observed at lower TSH concentrations. A large individual participant data analysis further suggested that higher free thyroxine levels, even within the reference range, were associated with increased risk of incident atrial fibrillation.\n\nThese general-population data are relevant to DTC survivorship because suppressive levothyroxine therapy intentionally shifts patients toward a low-TSH state for prolonged periods. However, DTC survivors differ from typical endogenous subclinical hyperthyroidism cohorts in important ways. They are exposed to clinician-directed levothyroxine dosing, repeated monitoring, changing TSH targets, and varying degrees of cancer-related treatment burden. Therefore, extrapolation from endogenous subclinical hyperthyroidism should be cautious. The more appropriate interpretation is that general thyroid-cardiovascular evidence provides biological plausibility, while DTC-specific cohorts and meta-analyses provide disease-contextual evidence."
+  },
+  {
+   "number": 3,
+   "chunk_id": "research_literature/head_and_neck_long_term_tsh_suppression_in_metabolically_unhealthy_pmc13535964::19",
+   "title": "Long-term TSH suppression in metabolically unhealthy survivors of differentiated thyroid cancer: a cardiovascular perspective",
+   "section": "Cardiovascular liabilities of chronic exogenous subclinical hyperthyroidism",
+   "source_tier": "research_literature",
+   "text": "Atrial fibrillation is the most clinically recognizable cardiovascular outcome in this setting. A meta-analysis of cardiovascular outcomes in thyroid cancer patients treated with thyroidectomy found that DTC was associated with increased risks of atrial fibrillation, coronary artery disease, cerebrovascular accidents, and all-cause mortality; it also reported higher heart rate, higher diastolic blood pressure, greater left ventricular mass index, and altered diastolic filling parameters in DTC patients compared with controls. These findings are not sufficient to attribute all cardiovascular excess risk to TSH suppression, because thyroidectomy, radioiodine exposure, baseline comorbidities, surveillance intensity, and cancer severity may contribute. Nevertheless, they identify a cardiovascular safety signal in treated DTC survivors, without isolating the independent contribution of TSH suppression.\n\nThe electrophysiological plausibility is strong. Thyroid hormone excess can increase sinus rate, enhance beta-adrenergic responsiveness, shorten atrial refractory periods, and promote atrial ectopy. In metabolically healthy younger survivors, these changes may remain subclinical or clinically tolerable. In metabolically unhealthy survivors, however, the same endocrine exposure may occur on the background of hypertension, obesity, insulin resistance, sleep apnea, left atrial enlargement, systemic inflammation, and vascular stiffness. This background substrate can lower the threshold for atrial fibrillation, making rhythm-related risk a central issue when long-term TSH targets are selected."
+  },
+  {
+   "number": 4,
+   "chunk_id": "clinical_reference/label_flutamide_eulexin_flutamide_capsule_0a905e25::9",
+   "title": "Eulexin (Flutamide) Capsule",
+   "section": "Drug Interactions",
+   "source_tier": "clinical_reference",
+   "text": "Increases in prothrombin time have been noted in patients receiving long-term warfarin therapy after Eulexin was initiated. Therefore close monitoring of prothrombin time is recommended and adjustment of the anticoagulant dose may be necessary when Eulexin capsules are administered concomitantly with warfarin."
+  }
+ ],
+ "context_blocks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_reference/label_aprepitant_cinvanti_aprepitant_injection_emulsi_4c218d3a::27",
+   "title": "Cinvanti (Aprepitant) Injection, Emulsion",
+   "section": "Clinical Pharmacology > Pharmacokinetics",
+   "source_tier": "clinical_reference",
+   "text": "Warfarin: A single 125 mg dose of oral aprepitant was administered on Day 1 and 80 mg/day on Days 2 and 3 to subjects who were stabilized on chronic warfarin therapy. Although there was no effect of oral aprepitant on the plasma AUC of R(+) or S warfarin determined on Day 3, there was a 34% decrease in S warfarin trough concentration accompanied by a 14% decrease in the prothrombin time (reported as International Normalized Ratio or INR) 5 days after completion of dosing with oral aprepitant.\n\nTolbutamide: Oral aprepitant, when given as 125 mg on Day 1 and 80 mg/day on Days 2 and 3, decreased the AUC of tolbutamide by 23% on Day 4, 28% on Day 8, and 15% on Day 15, when a single dose of tolbutamide 500 mg was administered prior to the administration of the 3-day regimen of oral aprepitant and on Days 4, 8, and 15. This effect was not considered clinically important.\n\nOther Drugs:\n\nOral contraceptives: When oral aprepitant was administered as a 3-day regimen (125 mg/80 mg/80 mg) with ondansetron and dexamethasone, and coadministered with an oral contraceptive containing ethinyl estradiol and norethindrone, the trough concentrations of both ethinyl estradiol and norethindrone were reduced by as much as 64% for 3 weeks post-treatment."
+  },
+  {
+   "number": 2,
+   "chunk_id": "research_literature/head_and_neck_long_term_tsh_suppression_in_metabolically_unhealthy_pmc13535964::22",
+   "title": "Long-term TSH suppression in metabolically unhealthy survivors of differentiated thyroid cancer: a cardiovascular perspective",
+   "section": "Cardiovascular liabilities of chronic exogenous subclinical hyperthyroidism",
+   "source_tier": "research_literature",
+   "text": "DTC-specific data support this concern. A meta-analysis focused on incident atrial fibrillation in patients with DTC reported a higher incidence of atrial fibrillation compared with controls, reinforcing AF as a sentinel cardiovascular endpoint in this population. In a cohort study, Klein Hesselink and colleagues also reported an increased risk of atrial fibrillation after treatment for differentiated thyroid carcinoma. These observations align with broader thyroid literature: in pooled individual participant data, endogenous subclinical hyperthyroidism was associated with increased risks of total mortality, coronary heart disease mortality, and incident atrial fibrillation, with the highest risks generally observed at lower TSH concentrations. A large individual participant data analysis further suggested that higher free thyroxine levels, even within the reference range, were associated with increased risk of incident atrial fibrillation.\n\nThese general-population data are relevant to DTC survivorship because suppressive levothyroxine therapy intentionally shifts patients toward a low-TSH state for prolonged periods. However, DTC survivors differ from typical endogenous subclinical hyperthyroidism cohorts in important ways. They are exposed to clinician-directed levothyroxine dosing, repeated monitoring, changing TSH targets, and varying degrees of cancer-related treatment burden. Therefore, extrapolation from endogenous subclinical hyperthyroidism should be cautious. The more appropriate interpretation is that general thyroid-cardiovascular evidence provides biological plausibility, while DTC-specific cohorts and meta-analyses provide disease-contextual evidence."
+  },
+  {
+   "number": 3,
+   "chunk_id": "research_literature/head_and_neck_long_term_tsh_suppression_in_metabolically_unhealthy_pmc13535964::19",
+   "title": "Long-term TSH suppression in metabolically unhealthy survivors of differentiated thyroid cancer: a cardiovascular perspective",
+   "section": "Cardiovascular liabilities of chronic exogenous subclinical hyperthyroidism",
+   "source_tier": "research_literature",
+   "text": "Atrial fibrillation is the most clinically recognizable cardiovascular outcome in this setting. A meta-analysis of cardiovascular outcomes in thyroid cancer patients treated with thyroidectomy found that DTC was associated with increased risks of atrial fibrillation, coronary artery disease, cerebrovascular accidents, and all-cause mortality; it also reported higher heart rate, higher diastolic blood pressure, greater left ventricular mass index, and altered diastolic filling parameters in DTC patients compared with controls. These findings are not sufficient to attribute all cardiovascular excess risk to TSH suppression, because thyroidectomy, radioiodine exposure, baseline comorbidities, surveillance intensity, and cancer severity may contribute. Nevertheless, they identify a cardiovascular safety signal in treated DTC survivors, without isolating the independent contribution of TSH suppression.\n\nThe electrophysiological plausibility is strong. Thyroid hormone excess can increase sinus rate, enhance beta-adrenergic responsiveness, shorten atrial refractory periods, and promote atrial ectopy. In metabolically healthy younger survivors, these changes may remain subclinical or clinically tolerable. In metabolically unhealthy survivors, however, the same endocrine exposure may occur on the background of hypertension, obesity, insulin resistance, sleep apnea, left atrial enlargement, systemic inflammation, and vascular stiffness. This background substrate can lower the threshold for atrial fibrillation, making rhythm-related risk a central issue when long-term TSH targets are selected."
+  },
+  {
+   "number": 4,
+   "chunk_id": "clinical_reference/label_flutamide_eulexin_flutamide_capsule_0a905e25::9",
+   "title": "Eulexin (Flutamide) Capsule",
+   "section": "Drug Interactions",
+   "source_tier": "clinical_reference",
+   "text": "Increases in prothrombin time have been noted in patients receiving long-term warfarin therapy after Eulexin was initiated. Therefore close monitoring of prothrombin time is recommended and adjustment of the anticoagulant dose may be necessary when Eulexin capsules are administered concomitantly with warfarin."
+  }
+ ],
+ "retrieval_trace": {
+  "retrieved": [
+   {
+    "rank": 1,
+    "chunk_id": "clinical_reference/label_aprepitant_cinvanti_aprepitant_injection_emulsi_4c218d3a::27",
+    "source_tier": "clinical_reference",
+    "title": "Cinvanti (Aprepitant) Injection, Emulsion",
+    "section": "Clinical Pharmacology > Pharmacokinetics",
+    "method": "hybrid+rerank",
+    "score": -1.659813642501831,
+    "rerank_score": -1.659813642501831
+   },
+   {
+    "rank": 2,
+    "chunk_id": "clinical_reference/label_flutamide_eulexin_flutamide_capsule_0a905e25::9",
+    "source_tier": "clinical_reference",
+    "title": "Eulexin (Flutamide) Capsule",
+    "section": "Drug Interactions",
+    "method": "hybrid+rerank",
+    "score": -2.9509775638580322,
+    "rerank_score": -2.9509775638580322
+   },
+   {
+    "rank": 3,
+    "chunk_id": "clinical_reference/label_flutamide_eulexin_flutamide_capsule_56b6ba36::9",
+    "source_tier": "clinical_reference",
+    "title": "Eulexin (Flutamide) Capsule",
+    "section": "Drug Interactions",
+    "method": "hybrid+rerank",
+    "score": -3.170856237411499,
+    "rerank_score": -3.170856237411499
+   },
+   {
+    "rank": 4,
+    "chunk_id": "research_literature/head_and_neck_long_term_tsh_suppression_in_metabolically_unhealthy_pmc13535964::22",
+    "source_tier": "research_literature",
+    "title": "Long-term TSH suppression in metabolically unhealthy survivors of differentiated thyroid cancer: a cardiovascular perspective",
+    "section": "Cardiovascular liabilities of chronic exogenous subclinical hyperthyroidism",
+    "method": "hybrid+rerank",
+    "score": -3.7929039001464844,
+    "rerank_score": -3.7929039001464844
+   },
+   {
+    "rank": 5,
+    "chunk_id": "research_literature/head_and_neck_long_term_tsh_suppression_in_metabolically_unhealthy_pmc13535964::19",
+    "source_tier": "research_literature",
+    "title": "Long-term TSH suppression in metabolically unhealthy survivors of differentiated thyroid cancer: a cardiovascular perspective",
+    "section": "Cardiovascular liabilities of chronic exogenous subclinical hyperthyroidism",
+    "method": "hybrid+rerank",
+    "score": -5.775266170501709,
+    "rerank_score": -5.775266170501709
+   },
+   {
+    "rank": 6,
+    "chunk_id": "research_literature/head_and_neck_long_term_tsh_suppression_in_metabolically_unhealthy_pmc13535964::21",
+    "source_tier": "research_literature",
+    "title": "Long-term TSH suppression in metabolically unhealthy survivors of differentiated thyroid cancer: a cardiovascular perspective",
+    "section": "Cardiovascular liabilities of chronic exogenous subclinical hyperthyroidism",
+    "method": "hybrid+rerank",
+    "score": -6.419430732727051,
+    "rerank_score": -6.419430732727051
+   }
+  ],
+  "sections_included": [
+   "clinical_reference",
+   "research_literature"
+  ],
+  "tier_scores": {
+   "clinical_reference": -1.659813642501831,
+   "research_literature": -3.7929039001464844,
+   "clinical_trials": -8.077545166015625
+  },
+  "rejected_tiers": {
+   "clinical_trials": -8.077545166015625
+  },
+  "gate_score": null
+ },
+ "latency": {
+  "total_s": 5.74,
+  "stages_ms": {
+   "decomposition_ms": 0.2,
+   "retrieval_ms": 651.2,
+   "generation_ms": 5089.1,
+   "verification_ms": 2.6
+  }
+ },
+ "provider": "gemini",
+ "model": "gemini-flash-lite-latest",
+ "index_version": null,
+ "run_at": "2026-11-15T23:23:21",
+ "set": "absent",
+ "kind": "other_specialty",
+ "quota_failure": null
+}
