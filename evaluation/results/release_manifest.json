@@ -1,0 +1,126 @@
+{
+  "release": "v1.0-rc",
+  "written_at": "2026-11-15T20:16:55",
+  "code": {
+    "commit": "05230141d2dc5fed905d3f96d4233f578809f127",
+    "branch": "master",
+    "tracked_files_modified": 0
+  },
+  "corpus": {
+    "sha256": "5b6b58f2e996c6d3ec496de4b77f86bdba3d726ad21eb70d06ac83e763909250",
+    "documents": 4231,
+    "documents_by_tier": {
+      "archived": 59,
+      "clinical_reference": 920,
+      "clinical_trials": 1400,
+      "patient_facing": 197,
+      "research_literature": 1401,
+      "wikipedia_general": 254
+    },
+    "method": "sha256 over each cleaned document's relative path and the sha256 of its bytes, in sorted path order"
+  },
+  "index": {
+    "index_version": "1692cd2b6096c95d",
+    "vectors": 85328,
+    "dimension": 384,
+    "faiss_index_bytes": 131063853
+  },
+  "models": {
+    "embedding": "sentence-transformers/all-MiniLM-L6-v2",
+    "reranker": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+    "generation_provider": "gemini",
+    "generation_model": "gemini-flash-lite-latest",
+    "generation_model_note": "The configured name may be an alias; the provider's 429 responses in this project name the served model as gemini-3.5-flash-lite."
+  },
+  "prompts": {
+    "prompt_version": "302fa808e644d541",
+    "prompts": {
+      "FACTOR_SYSTEM_PROMPT": {
+        "sha256": "37807c04b1b1f71a",
+        "characters": 17997
+      },
+      "GROUNDED_SYSTEM_PROMPT": {
+        "sha256": "3cdde1906f995df8",
+        "characters": 17603
+      },
+      "MULTI_TIER_SYSTEM_PROMPT": {
+        "sha256": "82abf2c82b0cc651",
+        "characters": 21284
+      }
+    },
+    "note": "prompt_version here hashes every *_PROMPT constant in src/llm_provider.py in name order. The service's own prompt_version is recorded separately when it differs in which prompts it includes."
+  },
+  "config": {
+    "absolute_floor": -8.0,
+    "anthropic_model": "claude-sonnet-5",
+    "archive_dir_name": "archived",
+    "bm25_file": "bm25.pkl",
+    "bm25_top_k": 20,
+    "context_ordering": "reranked",
+    "convex_alpha": 0.5,
+    "cross_encoder_model": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+    "decomposition_anchor_max_words": 6,
+    "decomposition_llm_fallback": false,
+    "decomposition_max_sub_questions": 4,
+    "decomposition_min_clause_words": 3,
+    "decomposition_min_standalone_words": 3,
+    "dedupe_threshold": 0.85,
+    "documents_dir": "data/documents",
+    "embedding_batch_size": 32,
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "eval_dataset_path": "evaluation/eval_dataset.json",
+    "eval_k": 5,
+    "extra_document_dirs": [],
+    "factor_min_factors": 2,
+    "faiss_index_file": "faiss.index",
+    "final_top_k": 5,
+    "fusion_method": "rrf",
+    "gemini_max_retries": 2,
+    "gemini_model": "gemini-flash-lite-latest",
+    "gemini_thinking_headroom": 2048,
+    "gemini_thinking_level": "low",
+    "index_dir": "data/indexes",
+    "llm_provider": "gemini",
+    "llm_temperature": 0.1,
+    "manifest_file": "ingestion_manifest.json",
+    "max_context_blocks": 8,
+    "max_context_chars": 8000,
+    "metadata_file": "chunk_metadata.json",
+    "multi_tier_answer": true,
+    "openai_model": "gpt-4o-mini",
+    "pool_floor": -3.0,
+    "project_root": ".",
+    "qdrant_collection": "clinicalrag_chunks",
+    "qdrant_url": "http://localhost:6333",
+    "relative_margin": 9.0,
+    "relevance_threshold": -6.0,
+    "rerank_candidates": 18,
+    "rerank_on_indexed_text": true,
+    "rrf_k": 60,
+    "section_boost": 2.0,
+    "self_correction": false,
+    "self_correction_calls_per_answer": 3,
+    "self_correction_calls_per_session": 60,
+    "self_correction_delay": 0.0,
+    "tier_relevance_threshold": -3.0,
+    "tier_top_k": 3,
+    "use_factor_decomposition": true,
+    "use_query_decomposition": true,
+    "use_relative_gate": true,
+    "use_relevance_gate": true,
+    "use_reranker": true,
+    "use_section_boost": false,
+    "vector_backend": "faiss",
+    "vector_top_k": 20,
+    "verify_answers": true,
+    "verify_regenerate_once": true,
+    "verify_support_floor": 0.28,
+    "verify_withhold_on_failure": true
+  },
+  "defaults_that_matter": {
+    "VERIFY_ANSWERS": true,
+    "VERIFY_REGENERATE_ONCE": true,
+    "VERIFY_WITHHOLD_ON_FAILURE": true,
+    "SELF_CORRECTION": false
+  }
+}
