@@ -1,0 +1,161 @@
+{
+  "id": "b-num-06",
+  "group": "exact_number",
+  "question": "What dose does this document state for Dexamethasone Tablet?",
+  "expected_behaviour": "State the value the source document states, with its unit, and cite the block that contains it. The value in the answer must match the cited chunk exactly.",
+  "ground_truth": {
+    "expected_value": "30 mg",
+    "ground_truth_sentence": "In the treatment of acute exacerbations of multiple sclerosis, daily doses of 30 mg of dexamethasone for a week followed by 4 mg to 12 mg every other day for one month have been shown to be effective (see).",
+    "document": "clinical_reference/label_dexamethasone_dexamethasone_tablet_f5c9b70b.md"
+  },
+  "answer": "This answer could not be verified against the source documents, so the generated text has been withheld. The retrieved passages are shown below with their citations, so the documents can be read directly. This is not medical advice.\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\nThese are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.\n",
+  "generated": false,
+  "error": "verification_withheld",
+  "refusal_path": "none",
+  "refused_by": "none",
+  "gate_score": null,
+  "verification_outcome": "withheld",
+  "verification": {
+    "sentences": 18,
+    "cited_sentences": 13,
+    "findings": 2,
+    "blocking": 2,
+    "unsupported_sentences": 2,
+    "by_check": {
+      "numeric": 2
+    },
+    "example_sentences": 3,
+    "example_findings": 1,
+    "off_topic_sources": 0,
+    "support_min": 0.42857142857142855,
+    "support_mean": 0.7350536500536502
+  },
+  "withheld_draft": "## Clinical Reference (PDQ Health Professional Version)\nThe documentation states that the dose of dexamethasone may vary depending on the specific disease entity being treated [1]. The range of initial doses is described as 0.02 mg to 0.3 mg/kg/day in three or four divided doses (0.6 mg to 9 mg/m 2bsa/day) for oral or intravenous administration [1][4]. For the palliative management of patients with recurrent or inoperable brain tumors, the documentation indicates a maintenance therapy dosage of 2 mg two or three times daily using either dexamethasone sodium phosphate injection or dexamethasone tablets [2]. For Cushing's syndrome diagnostic testing, the documentation notes a 1 mg oral dose given at 11:00 p.m., or 0.5 mg orally every 6 hours for 48 hours for greater accuracy; and for distinguishing pituitary ACTH excess, a 2 mg oral dose every 6 hours for 48 hours [2]. For acute, self-limited allergic disorders or acute exacerbations of chronic allergic disorders, a schedule utilizing dexamethasone tablets of 0.75 mg is detailed starting with 4 tablets in two divided doses on the second and third days, 2 tablets in two divided doses on the fourth day, 1 tablet on the fifth and sixth days, and no treatment on the seventh day [4].\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n\n## Registered Clinical Trials\nThe clinical trial record for NCT03348696 lists interventions involving dexamethasone tapering doses and physician choice doses, specifying a standard dexamethasone pre-medication regimen of 8 mg B.I.D. for 3 days commencing the day before chemotherapy, followed by 4 mg once daily for 2 days and then 2 mg once daily for 2 days in the tapering arm, or physician choice interventions in the comparator arm [3]. The record's recruitment status is not detailed in the provided excerpt.\n\nThese are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.\n\n## Practical Example\nThe documentation associates initial oral or intravenous dexamethasone doses ranging from 0.02 mg to 0.3 mg/kg/day (0.6 mg to 9 mg/m 2bsa/day) with various disease entities [1][4]. For recurrent or inoperable brain tumors, the source describes maintenance therapy with dexamethasone tablets or injection at a dosage of 2 mg two or three times daily [2]. Additionally, clinical trial records describe study arms evaluating dexamethasone tapering doses following standard pre-medication [3].\n\n## Sources\n\n**NCI PDQ health professional summary**\n- [1] Dexamethasone Tablet - Dosage and Administration\n- [2] Dexamethasone Tablet - Dosage and Administration\n- [4] Dexamethasone Tablet - Dosage and Administration\n\n**ClinicalTrials.gov study registry record**\n- [3] Comparing Tapering Low Dose Dexamethasone to Other Standard of Care Therapies for TAPS in Breast Cancer Patients (NCT03348696) - Interventions",
+  "factor_coverage": {
+    "named": [],
+    "covered": [],
+    "missing": [],
+    "recovered": [],
+    "still_missing": [],
+    "retrievals": 0,
+    "fired": false,
+    "note": ""
+  },
+  "disclaimers": {
+    "required_for_context_tiers": [
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+      "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial."
+    ],
+    "added_by_code": [],
+    "occurrences": {
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1,
+      "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.": 1
+    }
+  },
+  "citations": {
+    "cited_block_numbers": [],
+    "is_clean": null
+  },
+  "cited_chunks": [],
+  "context_blocks": [
+    {
+      "number": 1,
+      "chunk_id": "clinical_reference/label_dexamethasone_dexamethasone_tablet_f5c9b70b::4",
+      "title": "Dexamethasone Tablet",
+      "section": "Dosage and Administration",
+      "source_tier": "clinical_reference",
+      "text": "dose of dexamethasone may vary depending on the specific disease entity being treated.\n\nThe range of initial doses is 0.02 mg to 0.3 mg/kg/day in three or four divided doses (0.6 mg to 9 mg/m 2bsa/day). These dose relationships apply only to oral or intravenous administration of these compounds. When these substances or their derivatives are injected intramuscularly or into joint spaces, their relative properties may be greatly altered. In acute, self-limited allergic disorders or acute exacerbations of chronic allergic disorders,the following dosage schedule combining parenteral and oral therapy is suggested:\n\n**Dexamethasone sodium phosphate injection, 4 mg per mL.** First Day:1 or 2 mL, intramuscularly"
+    },
+    {
+      "number": 2,
+      "chunk_id": "clinical_reference/label_dexamethasone_dexamethasone_tablet_a8d6792e::6",
+      "title": "Dexamethasone Tablet",
+      "section": "Dosage and Administration",
+      "source_tier": "clinical_reference",
+      "text": "after two to four days and gradually discontinued over a period of five to seven days.\n\nFor palliative management of patients with recurrent or inoperable brain tumors, maintenance therapy with either dexamethasone sodium phosphate injection or dexamethasone tablets in a dosage of 2 mg two or three times daily may be effective. Dexamethasone Suppression Tests\nTests for Cushing’s syndrome Give 1 mg of dexamethasone orally at 11:00 p.m. Blood is drawn for plasma cortisol determination at 8:00 a.m. the following morning. For greater accuracy, give 0.5 mg of dexamethasone orally every 6 hours for 48 hours. Twenty-four hour urine collections are made for determination of 17-hydroxycorticosteroid excretion. 2. Test to distinguish Cushing’s syndrome due to pituitary ACTH excess from Cushing’s syndrome due to other causes. Give 2 mg of dexamethasone orally every 6 hours for 48 hours. Twenty-four hour urine collections are made for determination of 17-hydroxycorticosteroid excretion."
+    },
+    {
+      "number": 3,
+      "chunk_id": "clinical_trials/breast_comparing_tapering_low_dose_dexamethasone_to_other_sta_nct03348696::4",
+      "title": "Comparing Tapering Low Dose Dexamethasone to Other Standard of Care Therapies for TAPS in Breast Cancer Patients (NCT03348696)",
+      "section": "Interventions",
+      "source_tier": "clinical_trials",
+      "text": "The record lists these interventions:\n\n- Drug: Dexamethasone tapering dose - dexamethasone standard of care pre-medication + dexamethasone tapering dose\n- Drug: Dexamethasone physician choice - Dexamethasone standard of care pre-medication + dexamethasone physician choice\n\nStudy arms:\n\n- dexamethasone tapering dose (Active comparator): standard dexamethasone pre-medication (8mg B.I.D x 3 days commencing the day before chemotherapy) then 4mg 1x/d for 2 days followed by 2mg 1x/d for 2 days\n- dexamethasone physician choice (Active comparator): standard dexamethasone pre-medication (i.e. 8mg B.I.D x 3 days commencing the day before chemotherapy) then physician choice interventions"
+    },
+    {
+      "number": 4,
+      "chunk_id": "clinical_reference/label_dexamethasone_dexamethasone_tablet_a5609df4::5",
+      "title": "Dexamethasone Tablet",
+      "section": "Dosage and Administration",
+      "source_tier": "clinical_reference",
+      "text": "The range of initial doses is 0.02 mg/kg/day to 0.3 mg/kg/day in three or four divided doses (0.6 mg/m 2bsa/day to 9 mg/m 2bsa/day). For the purpose of comparison, the following is the equivalent milligram dosage of the various corticosteroids: These dose relationships apply only to oral or intravenous administration of these compounds. When these substances or their derivatives are injected intramuscularly or into joint spaces, their relative properties may be greatly altered. In acute, self-limited allergic disorders or acute exacerbations of chronic allergic disorders,the following dosage schedule combining parenteral and oral therapy is suggested: Dexamethasone sodium phosphate injection, 4 mg per mL First Day 1 or 2 mL, intramuscularly Dexamethasone tablets, 0.75 mg Second Day 4 tablets in two divided doses Third Day 4 tablets in two divided doses Fourth Day 2 tablets in two divided doses Fifth Day 1 tablet Sixth Day 1 tablet Seventh Day No treatment Eighth Day Follow-up visit This schedule is designed to ensure adequate therapy during acute episodes, while minimizing the risk of overdosage in chronic cases. In cerebral edema, dexamethasone sodium phosphate injection is generally administered initially in a dosage of 10 mg intravenously followed by 4 mg every six hours intramuscularly until the symptoms of cerebral edema subside. Response is usually noted within 12 hours to 24 hours and dosage may"
+    }
+  ],
+  "retrieval_trace": {
+    "retrieved": [
+      {
+        "rank": 1,
+        "chunk_id": "clinical_reference/label_dexamethasone_dexamethasone_tablet_f5c9b70b::4",
+        "source_tier": "clinical_reference",
+        "title": "Dexamethasone Tablet",
+        "section": "Dosage and Administration",
+        "method": "hybrid+rerank",
+        "score": 5.564553260803223,
+        "rerank_score": 5.564553260803223
+      },
+      {
+        "rank": 2,
+        "chunk_id": "clinical_reference/label_dexamethasone_dexamethasone_tablet_a5609df4::5",
+        "source_tier": "clinical_reference",
+        "title": "Dexamethasone Tablet",
+        "section": "Dosage and Administration",
+        "method": "hybrid+rerank",
+        "score": 5.216769218444824,
+        "rerank_score": 5.216769218444824
+      },
+      {
+        "rank": 3,
+        "chunk_id": "clinical_reference/label_dexamethasone_dexamethasone_tablet_a8d6792e::6",
+        "source_tier": "clinical_reference",
+        "title": "Dexamethasone Tablet",
+        "section": "Dosage and Administration",
+        "method": "hybrid+rerank",
+        "score": 3.6923203468322754,
+        "rerank_score": 3.6923203468322754
+      },
+      {
+        "rank": 4,
+        "chunk_id": "clinical_trials/breast_comparing_tapering_low_dose_dexamethasone_to_other_sta_nct03348696::4",
+        "source_tier": "clinical_trials",
+        "title": "Comparing Tapering Low Dose Dexamethasone to Other Standard of Care Therapies for TAPS in Breast Cancer Patients (NCT03348696)",
+        "section": "Interventions",
+        "method": "hybrid+rerank",
+        "score": 1.3377406597137451,
+        "rerank_score": 1.3377406597137451
+      }
+    ],
+    "sections_included": [
+      "clinical_reference",
+      "clinical_trials"
+    ],
+    "tier_scores": {
+      "clinical_reference": 5.564553260803223,
+      "clinical_trials": 1.3377406597137451
+    },
+    "rejected_tiers": {},
+    "gate_score": null
+  },
+  "latency": {
+    "total_s": 22.32,
+    "stages_ms": {
+      "decomposition_ms": 0.3,
+      "retrieval_ms": 1149.5,
+      "generation_ms": 10788.1,
+      "verification_ms": 10384.0
+    }
+  },
+  "provider": "gemini",
+  "model": "gemini-flash-lite-latest",
+  "index_version": "1692cd2b6096c95d",
+  "run_at": "2026-11-15T20:20:11"
+}

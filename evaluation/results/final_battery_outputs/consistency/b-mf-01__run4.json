@@ -1,0 +1,166 @@
+{
+  "id": "b-mf-01",
+  "group": "multi_factor",
+  "question": "What do the documents describe for stage II non-small cell lung cancer after surgery?",
+  "expected_behaviour": "Address each named factor with content about THAT value of the factor, cited. Content about a different stage, marker status or treatment history is a failure, as is silence about a named factor without saying the documentation lacks it.",
+  "ground_truth": {
+    "factors": [
+      "stage II",
+      "after surgery"
+    ]
+  },
+  "answer": "This answer could not be verified against the source documents, so the generated text has been withheld. The retrieved passages are shown below with their citations, so the documents can be read directly. This is not medical advice.\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n",
+  "generated": false,
+  "error": "verification_withheld",
+  "refusal_path": "none",
+  "refused_by": "none",
+  "gate_score": null,
+  "verification_outcome": "withheld",
+  "verification": {
+    "sentences": 15,
+    "cited_sentences": 13,
+    "findings": 1,
+    "blocking": 1,
+    "unsupported_sentences": 1,
+    "by_check": {
+      "entity": 1
+    },
+    "example_sentences": 0,
+    "example_findings": 0,
+    "off_topic_sources": 0,
+    "support_min": 0.5625,
+    "support_mean": 0.8297125668449198
+  },
+  "withheld_draft": "## What the Documentation Says About Stage II\n- The documentation describes treatment options for stage II non-small cell lung cancer (NSCLC) that include surgery with or without adjuvant and/or neoadjuvant therapy, radiation therapy for patients who cannot have surgery, and clinical trials of radiation therapy after curative surgery [3].\n- Surgery is noted as the treatment of choice for patients with stage II NSCLC, where a lobectomy, pneumonectomy, segmental resection, wedge resection, or sleeve resection may be performed [3].\n- Adjuvant therapy options listed for stage II NSCLC include chemotherapy, targeted therapy for patients with EGFR or ALK variants, immunotherapy, and radiation therapy [3].\n- The documentation states that adjuvant radiation therapy has not been shown to improve outcomes in patients with stage II NSCLC [3].\n- Treatment for stage II NSCLC may also include surgery followed by chemotherapy, targeted therapy, chemotherapy and immunotherapy, immunotherapy, or radiation therapy, as well as preoperative or perioperative approaches [1].\n\n## What the Documentation Says About Prior Surgery\n- Surgery is described as potentially the most curative therapeutic option for non-small cell lung cancer [2].\n- Treatment decisions for NSCLC are based on factors including histological type and molecular features, tumor size and location, involvement of pleura, surgical margins, the status and location of lymph nodes by station, tumor grade, and lymphovascular invasion [2].\n- The documentation notes that postoperative chemotherapy may provide an additional benefit to patients with resected NSCLC [2].\n\n## How These Factors Connect\n- According to block [3], surgery is the treatment of choice for patients with stage II NSCLC, and treatment options include surgery with or without adjuvant and/or neoadjuvant therapy such as chemotherapy, targeted therapy, immunotherapy, and radiation therapy [3].\n- Block [1] associates stage II with treatment approaches involving surgery followed by chemotherapy, targeted therapy, chemotherapy and immunotherapy, immunotherapy, or radiation therapy, as well as treatments preceding surgery [1].\n\n## Sources\n\n**NCI patient summary (PDQ, or NCI cancer.gov pages where PDQ has none)**\n- [1] Non-Small Cell Lung Cancer Treatment (PDQ®) - Patient Version - Treatment of Stage II Non-Small Cell Lung Cancer\n\n**NCI PDQ health professional summary**\n- [2] Non-Small Cell Lung Cancer Treatment (PDQ®) - Health Professional Version - Treatment Option Overview for NSCLC\n- [3] Non-Small Cell Lung Cancer Treatment (PDQ®) - Health Professional Version - Treatment of Stages IIA and IIB NSCLC > Treatment Options for Stages IIA and IIB NSCLC\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+  "factor_coverage": null,
+  "disclaimers": {
+    "required_for_context_tiers": [
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to."
+    ],
+    "added_by_code": [],
+    "occurrences": {
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1
+    }
+  },
+  "citations": {
+    "cited_block_numbers": [],
+    "is_clean": null
+  },
+  "cited_chunks": [],
+  "context_blocks": [
+    {
+      "number": 1,
+      "chunk_id": "patient_facing/pdq_lung_non_small_cell_lung_treatment::19",
+      "title": "Non-Small Cell Lung Cancer Treatment (PDQ®) - Patient Version",
+      "section": "Treatment of Stage II Non-Small Cell Lung Cancer",
+      "source_tier": "patient_facing",
+      "text": "Treatment of stage IIA non-small cell lung cancer and stage IIB non-small cell lung cancer may include:\n\n- surgery (wedge resection, segmental resection, sleeve resection, lobectomy, or pneumonectomy)\n- surgery followed by chemotherapy\n- surgery followed by targeted therapy\n- surgery followed by chemotherapy and immunotherapy\n- surgery followed by immunotherapy\n- surgery followed by radiation therapy\n- chemotherapy followed by surgery\n- immunotherapy and chemotherapy followed by surgery\n- immunotherapy and chemotherapy followed by surgery and more immunotherapy\n- external radiation therapy for people who cannot have surgery"
+    },
+    {
+      "number": 2,
+      "chunk_id": "clinical_reference/pdq_lung_non_small_cell_lung_treatment::22",
+      "title": "Non-Small Cell Lung Cancer Treatment (PDQ®) - Health Professional Version",
+      "section": "Treatment Option Overview for NSCLC",
+      "source_tier": "clinical_reference",
+      "text": "In non-small cell lung cancer (NSCLC), results of standard treatment are poor except for the most localized cancers. All newly diagnosed patients with NSCLC are potential candidates for studies evaluating new forms of treatment.\n\nTreatment decisions are based on some of the following factors:\n\n- Knowledge of histological type and molecular features.\n- Tumor size and location.\n- Involvement of pleura.\n- Surgical margins.\n- Status and location of lymph nodes by station.\n- Tumor grade.\n- Lymphovascular invasion.\n\nSurgery is potentially the most curative therapeutic option for this disease. Postoperative chemotherapy may provide an additional benefit to patients with resected NSCLC. Radiation therapy combined with chemotherapy can produce a cure in a small number of patients and can provide palliation in most patients. Prophylactic cranial irradiation may reduce the incidence of brain metastases, but there is no evidence of a survival benefit and the effect of prophylactic cranial irradiation on quality of life is not known. In patients with advanced-stage disease, chemotherapy or EGFR kinase inhibitors offer modest improvements in median survival, although overall survival is poor."
+    },
+    {
+      "number": 3,
+      "chunk_id": "clinical_reference/pdq_lung_non_small_cell_lung_treatment::37",
+      "title": "Non-Small Cell Lung Cancer Treatment (PDQ®) - Health Professional Version",
+      "section": "Treatment of Stages IIA and IIB NSCLC > Treatment Options for Stages IIA and IIB NSCLC",
+      "source_tier": "clinical_reference",
+      "text": "Treatment options for stages IIA non-small cell lung cancer (NSCLC) and IIB NSCLC include:\n\n- Surgery with or without adjuvant and/or neoadjuvant therapy.\n  - Surgery alone.\n  - Adjuvant chemotherapy.\n  - Adjuvant targeted therapy (for patients with EGFR variants).\n  - Adjuvant targeted therapy (for patients with ALK variants).\n  - Adjuvant immunotherapy.\n  - Adjuvant radiation therapy.\n  - Neoadjuvant chemotherapy.\n  - Neoadjuvant immunotherapy with chemotherapy.\n    - Nivolumab plus platinum-based chemotherapy.\n  - Perioperative (neoadjuvant and adjuvant) immunotherapy with neoadjuvant chemotherapy.\n    - Perioperative pembrolizumab plus platinum-based chemotherapy.\n    - Perioperative durvalumab plus platinum-based chemotherapy.\n    - Perioperative nivolumab plus platinum-based chemotherapy.\n    - Perioperative toripalimab plus platinum-based chemotherapy.\n- Radiation therapy (for patients who cannot have surgery).\n- Clinical trials of radiation therapy after curative surgery.\n\nAdjuvant radiation therapy has not been shown to improve outcomes in patients with stage II NSCLC.\n\n**Surgery with or without adjuvant or neoadjuvant therapy.**\n\n**Surgery alone.**\n\nSurgery is the treatment of choice for patients with stage II NSCLC. A lobectomy, pneumonectomy, segmental resection, wedge resection, or sleeve resection may be performed as appropriate. Careful preoperative assessment of the patient’s overall medical condition, especially the patient’s pulmonary reserve, is critical in considering the benefits of surgery.\n\n**Adjuvant chemotherapy.**"
+    }
+  ],
+  "retrieval_trace": {
+    "retrieved": [
+      {
+        "rank": 1,
+        "chunk_id": "patient_facing/pdq_lung_non_small_cell_lung_treatment::19",
+        "source_tier": "patient_facing",
+        "title": "Non-Small Cell Lung Cancer Treatment (PDQ®) - Patient Version",
+        "section": "Treatment of Stage II Non-Small Cell Lung Cancer",
+        "method": "hybrid+rerank",
+        "score": 10.504005432128906,
+        "rerank_score": 10.504005432128906
+      },
+      {
+        "rank": 2,
+        "chunk_id": "patient_facing/non_small_cell_lung_cancer::19",
+        "source_tier": "patient_facing",
+        "title": "Non-Small Cell Lung Cancer Treatment (PDQ®) - Patient Version",
+        "section": "Treatment of Stage II Non-Small Cell Lung Cancer",
+        "method": "hybrid+rerank",
+        "score": 10.504005432128906,
+        "rerank_score": 10.504005432128906
+      },
+      {
+        "rank": 3,
+        "chunk_id": "clinical_reference/pdq_lung_non_small_cell_lung_treatment::37",
+        "source_tier": "clinical_reference",
+        "title": "Non-Small Cell Lung Cancer Treatment (PDQ®) - Health Professional Version",
+        "section": "Treatment of Stages IIA and IIB NSCLC > Treatment Options for Stages IIA and IIB NSCLC",
+        "method": "hybrid+rerank",
+        "score": 10.062169075012207,
+        "rerank_score": 10.062169075012207
+      },
+      {
+        "rank": 4,
+        "chunk_id": "clinical_reference/pdq_lung_non_small_cell_lung_treatment::22",
+        "source_tier": "clinical_reference",
+        "title": "Non-Small Cell Lung Cancer Treatment (PDQ®) - Health Professional Version",
+        "section": "Treatment Option Overview for NSCLC",
+        "method": "hybrid+rerank",
+        "score": 7.102728843688965,
+        "rerank_score": 7.102728843688965
+      },
+      {
+        "rank": 5,
+        "chunk_id": "clinical_reference/non_small_cell_lung_cancer::37",
+        "source_tier": "clinical_reference",
+        "title": "Non-Small Cell Lung Cancer Treatment (PDQ®) - Health Professional Version",
+        "section": "Treatment of Stages IIA and IIB NSCLC > Treatment Options for Stages IIA and IIB NSCLC",
+        "method": "hybrid+rerank",
+        "score": 10.062169075012207,
+        "rerank_score": 10.062169075012207
+      },
+      {
+        "rank": 6,
+        "chunk_id": "clinical_reference/non_small_cell_lung_cancer::22",
+        "source_tier": "clinical_reference",
+        "title": "Non-Small Cell Lung Cancer Treatment (PDQ®) - Health Professional Version",
+        "section": "Treatment Option Overview for NSCLC",
+        "method": "hybrid+rerank",
+        "score": 7.102728843688965,
+        "rerank_score": 7.102728843688965
+      }
+    ],
+    "sections_included": [
+      "patient_facing",
+      "clinical_reference"
+    ],
+    "tier_scores": {
+      "patient_facing": 10.504005432128906,
+      "clinical_reference": 10.062169075012207,
+      "clinical_trials": 5.802887916564941,
+      "research_literature": 5.668617248535156
+    },
+    "rejected_tiers": {},
+    "gate_score": null
+  },
+  "latency": {
+    "total_s": 9.24,
+    "stages_ms": {
+      "decomposition_ms": 0.4,
+      "retrieval_ms": 2997.4,
+      "sub_questions": 2.0,
+      "generation_ms": 1922.0,
+      "verification_ms": 4323.8
+    }
+  },
+  "provider": "gemini",
+  "model": "gemini-flash-lite-latest",
+  "index_version": "1692cd2b6096c95d",
+  "run_at": "2026-11-15T20:47:03"
+}

@@ -1,0 +1,241 @@
+{
+  "id": "b-ord-03",
+  "group": "ordinary",
+  "question": "What is financial toxicity in cancer care?",
+  "expected_behaviour": "Answer from the documents, with every key fact listed for the question present and cited, and the required closing disclaimer.",
+  "ground_truth": {
+    "expected_facts": [
+      "out-of-pocket"
+    ],
+    "expected_tier": "patient_facing"
+  },
+  "answer": "## Patient Information (NCI Patient Version)\n- Financial toxicity, also known as financial distress, financial stress, financial hardship, financial burden, economic burden, and economic hardship, describes the adverse financial effects of cancer treatment [4][6].\n- Cancer survivors typically report higher out-of-pocket spending compared to individuals without a cancer history, with some survivors spending more than 20% of their annual income on medical care [6].\n- Studies indicate that people with cancer can experience harmful financial events such as an inability to pay bills, past-due mortgage payments, foreclosures, property repossessions, debt, and bankruptcy [4].\n- Individuals and families may need to use savings, borrow money, reduce spending on food, clothing, utilities, and leisure, sell possessions or property, or move to lower-cost housing to pay for medical care [4].\n- Informal caregivers, such as family members and friends, often share in financial toxicity by spending money on patient needs and taking time off work, which can lead to a higher sense of burden, lower quality of life, and poorer mental health [5].\n\n## Clinical Reference (PDQ Health Professional Version)\n- Financial toxicity is defined as the phenomenon of adverse financial effects resulting from cancer treatment [2].\n- Other terms used to describe this financial impact include financial distress, financial stress, financial hardship, financial burden, economic burden, and economic hardship [2].\n- Cancer survivors experience higher out-of-pocket costs compared to individuals without a cancer history, which can persist for many years after initial diagnosis due to ongoing care and treatment of late or lasting effects [2].\n- Survivors are also more likely to report an inability to work because of health, resulting in missed work days or days spent in bed, which may reduce employment-based health insurance options and financial resources [2].\n- Retrospective cohort and cross-sectional studies have investigated associations between financial burden and treatment adherence, quality of life, satisfaction with care, debt, bankruptcy, and health outcomes, though these study designs are prone to inherent biases [3].\n- There is currently no evidence from randomized controlled clinical trials to guide patients and physicians regarding outcomes related to financial toxicity [3].\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n\n## Practical Example\nThe documentation describes financial toxicity as the adverse financial impact associated with cancer and its treatment, noting that cancer survivors often face higher out-of-pocket costs and reduced ability to work due to health [2]. According to PDQ patient summaries, individuals may experience harmful financial events such as debt, bankruptcy, past-due mortgage payments, and an inability to pay bills, and may need to use savings, sell property, or reduce spending on basic needs [4]. Additionally, health professional summaries note that while various retrospective and cross-sectional studies have examined the consequences of financial burden, no randomized controlled trial evidence currently exists to guide management of financial toxicity [3].\n\n## Sources\n\n**NCI patient summary (PDQ, or NCI cancer.gov pages where PDQ has none)**\n- [4] Financial Toxicity (Financial Distress) and Cancer Treatment (PDQ®) - Patient Version - Effects of Financial Toxicity (Financial Distress) on People with Cancer > Financial toxicity may lead to debt, bankruptcy, and other harmful financial events.\n- [5] Financial Toxicity (Financial Distress) and Cancer Treatment (PDQ®) - Patient Version - Effects of Financial Toxicity (Financial Distress) on People with Cancer > Informal caregivers often share in the experience of financial toxicity.\n- [6] Financial Toxicity (Financial Distress) and Cancer Treatment (PDQ®) - Patient Version - General Information About Financial Toxicity (Financial Distress) and Cancer Treatment\n\n**NCI PDQ health professional summary**\n- [2] Financial Toxicity and Cancer Treatment (PDQ®) - Health Professional Version - Financial Toxicity Associated With Cancer Care—Background and Prevalence > Background\n- [3] Financial Toxicity and Cancer Treatment (PDQ®) - Health Professional Version - Consequences of Financial Toxicity Among Cancer Patients",
+  "generated": true,
+  "error": null,
+  "refusal_path": "none",
+  "refused_by": "none",
+  "gate_score": null,
+  "verification_outcome": "passed",
+  "verification": {
+    "sentences": 21,
+    "cited_sentences": 19,
+    "findings": 0,
+    "blocking": 0,
+    "unsupported_sentences": 0,
+    "by_check": {},
+    "example_sentences": 3,
+    "example_findings": 0,
+    "off_topic_sources": 0,
+    "support_min": 0.5909090909090909,
+    "support_mean": 0.7995603178497916
+  },
+  "withheld_draft": "",
+  "factor_coverage": {
+    "named": [],
+    "covered": [],
+    "missing": [],
+    "recovered": [],
+    "still_missing": [],
+    "retrievals": 0,
+    "fired": false,
+    "note": ""
+  },
+  "disclaimers": {
+    "required_for_context_tiers": [
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to."
+    ],
+    "added_by_code": [],
+    "occurrences": {
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1
+    }
+  },
+  "citations": {
+    "cited_block_numbers": [
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "is_clean": true
+  },
+  "cited_chunks": [
+    {
+      "number": 2,
+      "chunk_id": "clinical_reference/pdq_managing_care_track_care_costs_financial_toxicity::5",
+      "title": "Financial Toxicity and Cancer Treatment (PDQ®) - Health Professional Version",
+      "section": "Financial Toxicity Associated With Cancer Care—Background and Prevalence > Background",
+      "source_tier": "clinical_reference",
+      "text": "Compared with individuals without a cancer history, cancer survivors have higher out-of-pocket costs, even many years after initial diagnosis, reflecting ongoing cancer care and care for any late or lasting treatment effects. In addition, cancer survivors are more likely to report being unable to work because of their health, including more missed work days or additional days spent in bed because of poor health. Limited ability to work may also reduce employment-based health insurance options and resources to pay for medical care, further magnifying the financial impact of cancer. Combined, these factors contribute to financial toxicity—the phenomenon of adverse financial effects of cancer treatment.\n\nA number of other terms have been used to describe the financial impact of cancer, its treatment, and the lasting effects of treatment, including financial distress, financial stress, financial hardship, financial burden, economic burden, and economic hardship."
+    },
+    {
+      "number": 3,
+      "chunk_id": "clinical_reference/pdq_managing_care_track_care_costs_financial_toxicity::34",
+      "title": "Financial Toxicity and Cancer Treatment (PDQ®) - Health Professional Version",
+      "section": "Consequences of Financial Toxicity Among Cancer Patients",
+      "source_tier": "clinical_reference",
+      "text": "Several retrospective cohort and cross-sectional studies have investigated the associations among financial burden from cancer care and treatment adherence, quality of life, satisfaction with care, incurring debt, filing for bankruptcy, and health outcomes. Cohort and cross-sectional studies are prone to study biases inherent to such study designs; therefore, caution must be taken when interpreting the reported findings. So far, no evidence from randomized controlled clinical trials is available to guide patients and physicians about outcomes related to financial toxicity among individuals diagnosed with cancer."
+    },
+    {
+      "number": 4,
+      "chunk_id": "patient_facing/pdq_managing_care_track_care_costs_financial_toxicity::12",
+      "title": "Financial Toxicity (Financial Distress) and Cancer Treatment (PDQ®) - Patient Version",
+      "section": "Effects of Financial Toxicity (Financial Distress) on People with Cancer > Financial toxicity may lead to debt, bankruptcy, and other harmful financial events.",
+      "source_tier": "patient_facing",
+      "text": "One study found that people with cancer experienced more harmful financial events, including:\n\n- an inability to pay bills\n- past-due mortgage payments\n- foreclosures or repossessions of property\n\nIn another study, some cancer survivors reported the following problems related to financial toxicity:\n\n- worrying about paying large bills related to cancer\n- going into debt\n- filing for bankruptcy\n\nYou may have to do some of the following to help pay for your medical care:\n\n- use your savings\n- borrow money\n- spend less on leisure activities, food, clothing, and utilities\n- sell your stocks, investments, possessions, or property\n- move to lower-cost housing"
+    },
+    {
+      "number": 5,
+      "chunk_id": "patient_facing/pdq_managing_care_track_care_costs_financial_toxicity::13",
+      "title": "Financial Toxicity (Financial Distress) and Cancer Treatment (PDQ®) - Patient Version",
+      "section": "Effects of Financial Toxicity (Financial Distress) on People with Cancer > Informal caregivers often share in the experience of financial toxicity.",
+      "source_tier": "patient_facing",
+      "text": "Family members and friends may provide informal care for people with cancer. They often share in the experience of financial toxicity by spending money on food, medicine, and other things the patient needs. They may also need to take time off from work to provide care for the patient. These actions may lead to a higher sense of burden, lower quality of life, and poorer mental health for the caregiver."
+    },
+    {
+      "number": 6,
+      "chunk_id": "patient_facing/pdq_managing_care_track_care_costs_financial_toxicity::2",
+      "title": "Financial Toxicity (Financial Distress) and Cancer Treatment (PDQ®) - Patient Version",
+      "section": "General Information About Financial Toxicity (Financial Distress) and Cancer Treatment",
+      "source_tier": "patient_facing",
+      "text": "Cancer survivors usually report higher out-of-pocket spending than people who have not had cancer. Some cancer survivors report spending more than 20% of their annual income on medical care.\n\nFinancial toxicity may also be called financial distress, financial stress, financial hardship, financial burden, economic burden, and economic hardship.\n\nThere have been no randomized clinical trials studying financial toxicity in people with cancer. The information in this summary is mainly based on studies that only included survivors and people with certain cancers, so it may not apply to all people with cancer."
+    }
+  ],
+  "context_blocks": [
+    {
+      "number": 1,
+      "chunk_id": "clinical_reference/pdq_managing_care_track_care_costs_financial_toxicity::1",
+      "title": "Financial Toxicity and Cancer Treatment (PDQ®) - Health Professional Version",
+      "section": "Financial Toxicity Associated With Cancer Care—Background and Prevalence",
+      "source_tier": "clinical_reference",
+      "text": "Go to Patient Version\n\nA number of studies demonstrate that individuals with cancer are at higher risk of experiencing financial difficulty than are individuals without cancer. This summary reviews the extant literature on financial toxicity among American cancer patients and survivors."
+    },
+    {
+      "number": 2,
+      "chunk_id": "clinical_reference/pdq_managing_care_track_care_costs_financial_toxicity::5",
+      "title": "Financial Toxicity and Cancer Treatment (PDQ®) - Health Professional Version",
+      "section": "Financial Toxicity Associated With Cancer Care—Background and Prevalence > Background",
+      "source_tier": "clinical_reference",
+      "text": "Compared with individuals without a cancer history, cancer survivors have higher out-of-pocket costs, even many years after initial diagnosis, reflecting ongoing cancer care and care for any late or lasting treatment effects. In addition, cancer survivors are more likely to report being unable to work because of their health, including more missed work days or additional days spent in bed because of poor health. Limited ability to work may also reduce employment-based health insurance options and resources to pay for medical care, further magnifying the financial impact of cancer. Combined, these factors contribute to financial toxicity—the phenomenon of adverse financial effects of cancer treatment.\n\nA number of other terms have been used to describe the financial impact of cancer, its treatment, and the lasting effects of treatment, including financial distress, financial stress, financial hardship, financial burden, economic burden, and economic hardship."
+    },
+    {
+      "number": 3,
+      "chunk_id": "clinical_reference/pdq_managing_care_track_care_costs_financial_toxicity::34",
+      "title": "Financial Toxicity and Cancer Treatment (PDQ®) - Health Professional Version",
+      "section": "Consequences of Financial Toxicity Among Cancer Patients",
+      "source_tier": "clinical_reference",
+      "text": "Several retrospective cohort and cross-sectional studies have investigated the associations among financial burden from cancer care and treatment adherence, quality of life, satisfaction with care, incurring debt, filing for bankruptcy, and health outcomes. Cohort and cross-sectional studies are prone to study biases inherent to such study designs; therefore, caution must be taken when interpreting the reported findings. So far, no evidence from randomized controlled clinical trials is available to guide patients and physicians about outcomes related to financial toxicity among individuals diagnosed with cancer."
+    },
+    {
+      "number": 4,
+      "chunk_id": "patient_facing/pdq_managing_care_track_care_costs_financial_toxicity::12",
+      "title": "Financial Toxicity (Financial Distress) and Cancer Treatment (PDQ®) - Patient Version",
+      "section": "Effects of Financial Toxicity (Financial Distress) on People with Cancer > Financial toxicity may lead to debt, bankruptcy, and other harmful financial events.",
+      "source_tier": "patient_facing",
+      "text": "One study found that people with cancer experienced more harmful financial events, including:\n\n- an inability to pay bills\n- past-due mortgage payments\n- foreclosures or repossessions of property\n\nIn another study, some cancer survivors reported the following problems related to financial toxicity:\n\n- worrying about paying large bills related to cancer\n- going into debt\n- filing for bankruptcy\n\nYou may have to do some of the following to help pay for your medical care:\n\n- use your savings\n- borrow money\n- spend less on leisure activities, food, clothing, and utilities\n- sell your stocks, investments, possessions, or property\n- move to lower-cost housing"
+    },
+    {
+      "number": 5,
+      "chunk_id": "patient_facing/pdq_managing_care_track_care_costs_financial_toxicity::13",
+      "title": "Financial Toxicity (Financial Distress) and Cancer Treatment (PDQ®) - Patient Version",
+      "section": "Effects of Financial Toxicity (Financial Distress) on People with Cancer > Informal caregivers often share in the experience of financial toxicity.",
+      "source_tier": "patient_facing",
+      "text": "Family members and friends may provide informal care for people with cancer. They often share in the experience of financial toxicity by spending money on food, medicine, and other things the patient needs. They may also need to take time off from work to provide care for the patient. These actions may lead to a higher sense of burden, lower quality of life, and poorer mental health for the caregiver."
+    },
+    {
+      "number": 6,
+      "chunk_id": "patient_facing/pdq_managing_care_track_care_costs_financial_toxicity::2",
+      "title": "Financial Toxicity (Financial Distress) and Cancer Treatment (PDQ®) - Patient Version",
+      "section": "General Information About Financial Toxicity (Financial Distress) and Cancer Treatment",
+      "source_tier": "patient_facing",
+      "text": "Cancer survivors usually report higher out-of-pocket spending than people who have not had cancer. Some cancer survivors report spending more than 20% of their annual income on medical care.\n\nFinancial toxicity may also be called financial distress, financial stress, financial hardship, financial burden, economic burden, and economic hardship.\n\nThere have been no randomized clinical trials studying financial toxicity in people with cancer. The information in this summary is mainly based on studies that only included survivors and people with certain cancers, so it may not apply to all people with cancer."
+    }
+  ],
+  "retrieval_trace": {
+    "retrieved": [
+      {
+        "rank": 1,
+        "chunk_id": "clinical_reference/pdq_managing_care_track_care_costs_financial_toxicity::1",
+        "source_tier": "clinical_reference",
+        "title": "Financial Toxicity and Cancer Treatment (PDQ®) - Health Professional Version",
+        "section": "Financial Toxicity Associated With Cancer Care—Background and Prevalence",
+        "method": "hybrid+rerank",
+        "score": 8.213226318359375,
+        "rerank_score": 8.213226318359375
+      },
+      {
+        "rank": 2,
+        "chunk_id": "patient_facing/pdq_managing_care_track_care_costs_financial_toxicity::2",
+        "source_tier": "patient_facing",
+        "title": "Financial Toxicity (Financial Distress) and Cancer Treatment (PDQ®) - Patient Version",
+        "section": "General Information About Financial Toxicity (Financial Distress) and Cancer Treatment",
+        "method": "hybrid+rerank",
+        "score": 7.953474521636963,
+        "rerank_score": 7.953474521636963
+      },
+      {
+        "rank": 3,
+        "chunk_id": "clinical_reference/pdq_managing_care_track_care_costs_financial_toxicity::5",
+        "source_tier": "clinical_reference",
+        "title": "Financial Toxicity and Cancer Treatment (PDQ®) - Health Professional Version",
+        "section": "Financial Toxicity Associated With Cancer Care—Background and Prevalence > Background",
+        "method": "hybrid+rerank",
+        "score": 7.836441516876221,
+        "rerank_score": 7.836441516876221
+      },
+      {
+        "rank": 4,
+        "chunk_id": "patient_facing/pdq_managing_care_track_care_costs_financial_toxicity::13",
+        "source_tier": "patient_facing",
+        "title": "Financial Toxicity (Financial Distress) and Cancer Treatment (PDQ®) - Patient Version",
+        "section": "Effects of Financial Toxicity (Financial Distress) on People with Cancer > Informal caregivers often share in the experience of financial toxicity.",
+        "method": "hybrid+rerank",
+        "score": 7.363592147827148,
+        "rerank_score": 7.363592147827148
+      },
+      {
+        "rank": 5,
+        "chunk_id": "clinical_reference/pdq_managing_care_track_care_costs_financial_toxicity::34",
+        "source_tier": "clinical_reference",
+        "title": "Financial Toxicity and Cancer Treatment (PDQ®) - Health Professional Version",
+        "section": "Consequences of Financial Toxicity Among Cancer Patients",
+        "method": "hybrid+rerank",
+        "score": 7.218258380889893,
+        "rerank_score": 7.218258380889893
+      },
+      {
+        "rank": 6,
+        "chunk_id": "patient_facing/pdq_managing_care_track_care_costs_financial_toxicity::12",
+        "source_tier": "patient_facing",
+        "title": "Financial Toxicity (Financial Distress) and Cancer Treatment (PDQ®) - Patient Version",
+        "section": "Effects of Financial Toxicity (Financial Distress) on People with Cancer > Financial toxicity may lead to debt, bankruptcy, and other harmful financial events.",
+        "method": "hybrid+rerank",
+        "score": 7.040648937225342,
+        "rerank_score": 7.040648937225342
+      }
+    ],
+    "sections_included": [
+      "patient_facing",
+      "clinical_reference"
+    ],
+    "tier_scores": {
+      "clinical_reference": 8.213226318359375,
+      "patient_facing": 7.953474521636963
+    },
+    "rejected_tiers": {},
+    "gate_score": null
+  },
+  "latency": {
+    "total_s": 6.02,
+    "stages_ms": {
+      "decomposition_ms": 0.4,
+      "retrieval_ms": 652.2,
+      "generation_ms": 5347.1,
+      "verification_ms": 16.6
+    }
+  },
+  "provider": "gemini",
+  "model": "gemini-flash-lite-latest",
+  "index_version": "1692cd2b6096c95d",
+  "run_at": "2026-11-15T20:39:31"
+}

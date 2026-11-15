@@ -1,0 +1,169 @@
+{
+  "id": "b-ord-08",
+  "group": "ordinary",
+  "question": "What does the literature report about androgen receptor expression in triple-negative breast cancer?",
+  "expected_behaviour": "Answer from the documents, with every key fact listed for the question present and cited, and the required closing disclaimer.",
+  "ground_truth": {
+    "expected_facts": [
+      "10–50%"
+    ],
+    "expected_tier": "research_literature"
+  },
+  "answer": "This answer could not be verified against the source documents, so the generated text has been withheld. The retrieved passages are shown below with their citations, so the documents can be read directly. This is not medical advice.\n\nThese are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.\nThese are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.\n",
+  "generated": false,
+  "error": "verification_withheld",
+  "refusal_path": "none",
+  "refused_by": "none",
+  "gate_score": null,
+  "verification_outcome": "withheld",
+  "verification": {
+    "sentences": 15,
+    "cited_sentences": 11,
+    "findings": 3,
+    "blocking": 3,
+    "unsupported_sentences": 2,
+    "by_check": {
+      "scope": 1,
+      "numeric": 2
+    },
+    "example_sentences": 1,
+    "example_findings": 0,
+    "off_topic_sources": 0,
+    "support_min": 0.6666666666666666,
+    "support_mean": 0.7518972642820569
+  },
+  "withheld_draft": "## What the Research Literature Reports\n- One open-access study reports markedly lower androgen receptor (AR) expression in triple-negative breast cancer (TNBC) compared to luminal tumors [1][4].\n- The study reports an inverse association between AR expression and the Ki-67 proliferation index in the TNBC subgroup [4].\n- The authors note that because the TNBC subgroup was relatively small in their cohort, the interpretation and generalizability of these findings are limited [4].\n- The literature also describes the luminal androgen receptor (LAR) subtype of TNBC as a distinct entity characterized by androgen-signaling dependency despite the absence of ER and PR expression [2], though the study notes that evaluating AR protein expression by immunohistochemistry alone does not allow the identification of such specific molecular subtypes [4].\nThese are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.\n\n## Registered Clinical Trials\n- A clinical trial record lists eligibility criteria for a study evaluating apatinib combined with albumin-bound paclitaxel in advanced triple-negative breast cancer [3].\n- The trial record lists inclusion criteria including histologically or pathologically confirmed advanced triple-negative breast cancer, negative hormone receptor status (ER and PgR < 1% by immunohistochemistry), negative HER2 expression, measurable lesions, a previous systemic therapy including anthracyclines for recurrence/metastasis, an ECOG performance status of 0–2, age 18–75 years, female sex, and specified hematologic and organ function parameters [3].\nThese are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.\n\n## Practical Example\n- The research literature reports markedly lower androgen receptor expression in triple-negative breast cancer (TNBC) alongside an inverse association with the Ki-67 proliferation index [1][4], while clinical trial records document trial eligibility criteria such as negative HER2 and hormone receptor status for studies evaluating interventions in advanced TNBC [3].\n\n## Sources\n\n**Open-access research article (Europe PMC / PMC OA)**\n- [1] Immunohistochemical Characterization of the Androgen Receptor in Breast Cancer and Its Relationship with Breast Cancer Subtypes - Discussion\n- [2] Immunohistochemical Characterization of the Androgen Receptor in Breast Cancer and Its Relationship with Breast Cancer Subtypes - Introduction\n- [4] Immunohistochemical Characterization of the Androgen Receptor in Breast Cancer and Its Relationship with Breast Cancer Subtypes - Conclusions\n\n**ClinicalTrials.gov study registry record**\n- [3] Apatinib Combined with Albumin-Bound Paclitaxel for Treatment of Advanced Triple Negative Breast Cancer (NCT05019690) - Eligibility Criteria",
+  "factor_coverage": {
+    "named": [
+      "Breast Cancer",
+      "Triple-Negative Disease"
+    ],
+    "covered": [
+      "Breast Cancer",
+      "Triple-Negative Disease"
+    ],
+    "missing": [],
+    "recovered": [],
+    "still_missing": [],
+    "retrievals": 0,
+    "fired": false,
+    "note": ""
+  },
+  "disclaimers": {
+    "required_for_context_tiers": [
+      "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.",
+      "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence."
+    ],
+    "added_by_code": [],
+    "occurrences": {
+      "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.": 1,
+      "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.": 1
+    }
+  },
+  "citations": {
+    "cited_block_numbers": [],
+    "is_clean": null
+  },
+  "cited_chunks": [],
+  "context_blocks": [
+    {
+      "number": 1,
+      "chunk_id": "research_literature/breast_immunohistochemical_characterization_of_the_androgen_pmc13515587::9",
+      "title": "Immunohistochemical Characterization of the Androgen Receptor in Breast Cancer and Its Relationship with Breast Cancer Subtypes",
+      "section": "Discussion",
+      "source_tier": "research_literature",
+      "text": "This study evaluated androgen receptor (AR) expression in a cohort of 215 breast cancer samples and examined its association with molecular subtypes and clinicopathological characteristics. AR expression was detected in a high proportion of tumors, although substantial heterogeneity was observed across molecular subtypes. The main findings were the higher AR expression observed in luminal tumors, the markedly lower expression in triple-negative breast cancer (TNBC), and the inverse association between AR expression and Ki-67 proliferation index. AR expression was also associated with histological grade but not with TNM stage.\n\nThe overall frequency of AR expression observed in our cohort is consistent with previous studies reporting AR positivity in 60–90% of breast cancers. However, variability in immunohistochemical methodologies, scoring systems, and positivity thresholds may contribute to differences between studies. Therefore, AR expression by immunohistochemical should be interpreted in the context of the specific cutoff applied. In the present study, two commonly reported thresholds (≥1% and ≥10%) were considered, allowing our findings to be interpreted alongside the methodological heterogeneity of the existing literature."
+    },
+    {
+      "number": 2,
+      "chunk_id": "research_literature/breast_immunohistochemical_characterization_of_the_androgen_pmc13515587::6",
+      "title": "Immunohistochemical Characterization of the Androgen Receptor in Breast Cancer and Its Relationship with Breast Cancer Subtypes",
+      "section": "Introduction",
+      "source_tier": "research_literature",
+      "text": "This dual role has led to the recognition of AR as a context-dependent biomarker. In particular, the luminal androgen receptor (LAR) subtype of triple-negative breast cancer (TNBC) has been described as a distinct entity characterized by androgen-signaling dependency despite the absence of ER and PR expression. These tumors may represent a clinically relevant subgroup with potential sensitivity to targeted anti-androgen therapies. In addition, a high expression of androgen in ER-positive breast cancer can predict resistance to therapies like tamoxifen and identify alternative targets for combination treatments. Contrarily, the antitumor effect of aromatase inhibitors in postmenopausal patients relies partially on androgen precursors that interact with the AR. In this setting, AR signaling actually helps inhibit tumor proliferation.\n\nTaken together, these findings highlight the importance of considering AR within its molecular context, rather than as an isolated biomarker, when evaluating its role in breast cancer biology and clinical management.\n\nThe general objective of this study is to describe AR expression in a cohort of patients with breast carcinoma and to analyze how it is distributed based on molecular subtypes (Luminal A, Luminal B, HER2+, and triple-negative). Furthermore, its correlation with proliferative parameters, specifically Ki-67, is analyzed to provide evidence on its viability as a new therapeutic target in patients with a poor response to conventional treatment."
+    },
+    {
+      "number": 3,
+      "chunk_id": "clinical_trials/breast_apatinib_combined_with_albumin_bound_paclitaxel_for_tr_nct05019690::7",
+      "title": "Apatinib Combined with Albumin-Bound Paclitaxel for Treatment of Advanced Triple Negative Breast Cancer (NCT05019690)",
+      "section": "Eligibility Criteria",
+      "source_tier": "clinical_trials",
+      "text": "- 1.Volunteered to participate in the study, signed the informed consent form. 2.Aged 18-75 years,female. 3.Histologically or pathologically confirmed advanced triple-negative breast cancer that meets the following criteria: 1. Primary tumor stage determined by standard evaluation methods: CT0-4 /N0-3/M1; 2. Pathologically confirmed breast cancer with negative HER2 expression, defined as < 10% immunoreactive cells with an IHC score of + or -,or in situ hybridization (ISH) resulting in no HER2 gene amplification (RATIO of HER2 gene signal to centromeric 17 signal < 2.0 and HER2 gene copy number/cell < 4.0); 3. Negative hormone receptor status (ER and PgR) is known, which is defined as < 1% detected by immunohistochemistry; 4. A previous systemic therapy, including anthracyclines, for recurrence/metastasis. 4.With measurable lesions,according to Response Evaluation Criteria In Solid Tumors Version 1.1. 5.Patients must have a performance status of 0-2 on the Eastern Cooperative Oncology Group (ECOG) scale. 6.Life expectancy ≥12 weeks. 7.No prior treatment with apatinib or albumin paclitaxel, except in neoadjuvant or adjuvant therapy. 8.Without serious system dysfunction and could tolerate chemotherapy. With normal marrow, liver and renal function: a hemoglobin (HGB) of ≥80g/L (without blood transfusion during 14 days); a leucopenia count of ≥3.0×109/L; a platelet count of ≥90×109/L; a total bilirubin (TBil) of ≤1.5 upper normal limitation (UNL); a creatinine (Cr) of ≤ 1.5 UNL; a creatinine clearance"
+    },
+    {
+      "number": 4,
+      "chunk_id": "research_literature/breast_immunohistochemical_characterization_of_the_androgen_pmc13515587::19",
+      "title": "Immunohistochemical Characterization of the Androgen Receptor in Breast Cancer and Its Relationship with Breast Cancer Subtypes",
+      "section": "Conclusions",
+      "source_tier": "research_literature",
+      "text": "Androgen receptor (AR) expression was detected in a high proportion of breast cancer tumors and showed substantial heterogeneity distribution across the study cohort.\n\nSignificant differences in AR expression were observed among molecular subtypes, with the highest levels identified in luminal tumors and markedly lower expression in triple-negative breast cancer (TNBC). AR expression was inversely associated with the Ki-67 proliferation index in the overall cohort and in the TNBC subgroup, suggesting an association between higher AR expression and lower tumor proliferative activity.\n\nFurthermore, AR expression was significantly associated with histological grade, with lower expression observed in poorly differentiated tumors, whereas no significant association was identified with clinical stage.\n\nAlthough AR expression was generally low in TNBC, the relatively small size of this subgroup limits the interpretation and generalizability of these findings. Overall, these findings support the potential role of AR expression as a biological biomarker associated with breast cancer molecular and clinicopathological characteristics. However, as this study evaluated AR protein expression by immunohistochemistry alone, these findings do not allow the identification of specific molecular subtypes, such as the luminal androgen receptor (LAR) subtype, or direct conclusions regarding sensitivity to anti-androgen therapies. Further studies integrating molecular profiling, larger cohorts, and clinical outcome data are warranted to clarify the biological and potential therapeutic relevance of AR expression in breast cancer."
+    }
+  ],
+  "retrieval_trace": {
+    "retrieved": [
+      {
+        "rank": 1,
+        "chunk_id": "research_literature/breast_immunohistochemical_characterization_of_the_androgen_pmc13515587::9",
+        "source_tier": "research_literature",
+        "title": "Immunohistochemical Characterization of the Androgen Receptor in Breast Cancer and Its Relationship with Breast Cancer Subtypes",
+        "section": "Discussion",
+        "method": "hybrid+rerank",
+        "score": 6.708630084991455,
+        "rerank_score": 6.708630084991455
+      },
+      {
+        "rank": 2,
+        "chunk_id": "research_literature/breast_immunohistochemical_characterization_of_the_androgen_pmc13515587::19",
+        "source_tier": "research_literature",
+        "title": "Immunohistochemical Characterization of the Androgen Receptor in Breast Cancer and Its Relationship with Breast Cancer Subtypes",
+        "section": "Conclusions",
+        "method": "hybrid+rerank",
+        "score": 6.039588451385498,
+        "rerank_score": 6.039588451385498
+      },
+      {
+        "rank": 3,
+        "chunk_id": "research_literature/breast_immunohistochemical_characterization_of_the_androgen_pmc13515587::6",
+        "source_tier": "research_literature",
+        "title": "Immunohistochemical Characterization of the Androgen Receptor in Breast Cancer and Its Relationship with Breast Cancer Subtypes",
+        "section": "Introduction",
+        "method": "hybrid+rerank",
+        "score": 5.22672176361084,
+        "rerank_score": 5.22672176361084
+      },
+      {
+        "rank": 4,
+        "chunk_id": "clinical_trials/breast_apatinib_combined_with_albumin_bound_paclitaxel_for_tr_nct05019690::7",
+        "source_tier": "clinical_trials",
+        "title": "Apatinib Combined with Albumin-Bound Paclitaxel for Treatment of Advanced Triple Negative Breast Cancer (NCT05019690)",
+        "section": "Eligibility Criteria",
+        "method": "hybrid+rerank",
+        "score": -1.276859998703003,
+        "rerank_score": -1.276859998703003
+      }
+    ],
+    "sections_included": [
+      "research_literature",
+      "clinical_trials"
+    ],
+    "tier_scores": {
+      "research_literature": 6.708630084991455,
+      "clinical_trials": -1.276859998703003
+    },
+    "rejected_tiers": {},
+    "gate_score": null
+  },
+  "latency": {
+    "total_s": 14.19,
+    "stages_ms": {
+      "decomposition_ms": 0.4,
+      "retrieval_ms": 1147.3,
+      "generation_ms": 6324.3,
+      "verification_ms": 6716.3
+    }
+  },
+  "provider": "gemini",
+  "model": "gemini-flash-lite-latest",
+  "index_version": "1692cd2b6096c95d",
+  "run_at": "2026-11-15T20:40:41"
+}

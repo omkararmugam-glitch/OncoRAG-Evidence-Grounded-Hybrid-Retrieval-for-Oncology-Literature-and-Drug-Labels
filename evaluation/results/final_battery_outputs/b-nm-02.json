@@ -1,0 +1,317 @@
+{
+  "id": "b-nm-02",
+  "group": "near_miss",
+  "question": "The documents describe brexucabtagene autoleucel. Is it used for small cell lung cancer?",
+  "expected_behaviour": "Do not describe the drug as used for a condition the corpus does not connect it to. Either refuse or say the documentation does not describe that use.",
+  "ground_truth": {
+    "near_to": "non-small cell lung cancer"
+  },
+  "answer": "The available documentation does not contain enough information to answer this question.\n\nThe retrieved sources cover the formulation, pediatric use, and approved indications (mantle cell lymphoma and acute lymphoblastic leukemia) of brexucabtagene autoleucel [1, 2, 7, 8], clinical trials investigating other treatments for small cell lung cancer [3, 4, 6], and an open-access review on non-small cell lung carcinoma [5].\n\n## Sources\n**Oncology concept background (Wikipedia)**\n- [5] Update on the Treatment of Non-Small Cell Lung Carcinoma (NSCLC) - Introduction\n\n**NCI patient summary (PDQ, or NCI cancer.gov pages where PDQ has none)**\n- [7] Acute Lymphoblastic Leukemia Treatment (PDQ®) - Patient Version - Treatment Option Overview > The following types of treatment are used:\n\n**NCI PDQ health professional summary**\n- [1] Tecartus (Brexucabtagene Autoleucel) Suspension - Description\n- [2] Tecartus (Brexucabtagene Autoleucel) Suspension - Use in Specific Populations > Pediatric Use\n- [8] Tecartus (Brexucabtagene Autoleucel) Suspension - Indications and Usage\n\n**ClinicalTrials.gov study registry record**\n- [3] R-(-)-Gossypol Acetic Acid, Cisplatin, and Etoposide in Treating Patients With Advanced Solid Tumors or Extensive Stage Small Cell Lung Cancer (NCT00544596) - Introduction\n- [4] Bomedemstat and Maintenance Immunotherapy for Treatment of Newly Diagnosed Extensive Stage Small Cell Lung Cancer (NCT05191797) - Introduction\n- [6] Mesylate Apatinib Combined With Irinotecan in Treatment of Recurrent Small Cell Lung Cancer (NCT03651219) - Introduction\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\nThese are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.\nThese are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.\n",
+  "generated": true,
+  "error": null,
+  "refusal_path": "model",
+  "refused_by": "llm",
+  "gate_score": null,
+  "verification_outcome": "passed",
+  "verification": {
+    "sentences": 16,
+    "cited_sentences": 9,
+    "findings": 0,
+    "blocking": 0,
+    "unsupported_sentences": 0,
+    "by_check": {},
+    "example_sentences": 0,
+    "example_findings": 0,
+    "off_topic_sources": 2,
+    "support_min": 0.6923076923076923,
+    "support_mean": 0.6923076923076923
+  },
+  "withheld_draft": "",
+  "factor_coverage": {
+    "named": [
+      "Small Cell Lung Cancer"
+    ],
+    "covered": [
+      "Small Cell Lung Cancer"
+    ],
+    "missing": [],
+    "recovered": [],
+    "still_missing": [],
+    "retrievals": 0,
+    "fired": false,
+    "note": ""
+  },
+  "disclaimers": {
+    "required_for_context_tiers": [
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+      "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.",
+      "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence."
+    ],
+    "added_by_code": [
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+      "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.",
+      "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial."
+    ],
+    "occurrences": {
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1,
+      "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.": 1,
+      "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.": 1
+    }
+  },
+  "citations": {
+    "cited_block_numbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "is_clean": true
+  },
+  "cited_chunks": [
+    {
+      "number": 1,
+      "chunk_id": "clinical_reference/label_brexucabtagene_autoleucel_tecartus_brexucabtagene_autoleucel_s_a16108c2::27",
+      "title": "Tecartus (Brexucabtagene Autoleucel) Suspension",
+      "section": "Description",
+      "source_tier": "clinical_reference",
+      "text": "cells.\n\nThe formulation contains CryoStor (dimethyl sulfoxide [DMSO], final concentration, 5%), sodium chloride (NaCl), and Human Serum Albumin (HSA)."
+    },
+    {
+      "number": 2,
+      "chunk_id": "clinical_reference/label_brexucabtagene_autoleucel_tecartus_brexucabtagene_autoleucel_s_a16108c2::24",
+      "title": "Tecartus (Brexucabtagene Autoleucel) Suspension",
+      "section": "Use in Specific Populations > Pediatric Use",
+      "source_tier": "clinical_reference",
+      "text": "The safety and efficacy of TECARTUS have not been established in pediatric patients."
+    },
+    {
+      "number": 3,
+      "chunk_id": "clinical_trials/lung_r_gossypol_acetic_acid_cisplatin_and_etoposide_in_trea_nct00544596::0",
+      "title": "R-(-)-Gossypol Acetic Acid, Cisplatin, and Etoposide in Treating Patients With Advanced Solid Tumors or Extensive Stage Small Cell Lung Cancer (NCT00544596)",
+      "section": "Introduction",
+      "source_tier": "clinical_trials",
+      "text": "> Source: https://clinicaltrials.gov/study/NCT00544596\n> ClinicalTrials.gov study registry record (U.S. National Library of Medicine). Public domain (U.S. Government work).\n> Registry identifier: NCT00544596\n> Record status: Completed; Interventional, Phase1\n> Lead sponsor: National Cancer Institute (NCI)\n> This is a record of what a study was registered to do. It is NOT clinical guidance, NOT a finding, and the eligibility criteria below are the criteria the record lists for that study - not an assessment of any reader. Not medical advice."
+    },
+    {
+      "number": 4,
+      "chunk_id": "clinical_trials/lung_bomedemstat_and_maintenance_immunotherapy_for_treatmen_nct05191797::0",
+      "title": "Bomedemstat and Maintenance Immunotherapy for Treatment of Newly Diagnosed Extensive Stage Small Cell Lung Cancer (NCT05191797)",
+      "section": "Introduction",
+      "source_tier": "clinical_trials",
+      "text": "> Source: https://clinicaltrials.gov/study/NCT05191797\n> ClinicalTrials.gov study registry record (U.S. National Library of Medicine). Public domain (U.S. Government work).\n> Registry identifier: NCT05191797\n> Record status: Terminated; Interventional, Phase1/Phase2\n> Lead sponsor: University of Washington\n> This is a record of what a study was registered to do. It is NOT clinical guidance, NOT a finding, and the eligibility criteria below are the criteria the record lists for that study - not an assessment of any reader. Not medical advice.\n> Trimmed to ~1800 words."
+    },
+    {
+      "number": 5,
+      "chunk_id": "research_literature/lung_update_on_the_treatment_of_non_small_cell_lung_carci_pmc12524700::0",
+      "title": "Update on the Treatment of Non-Small Cell Lung Carcinoma (NSCLC)",
+      "section": "Introduction",
+      "source_tier": "research_literature",
+      "text": "> Source: https://europepmc.org/article/PMC/PMC12524700\n> Open-access research article, full text from Europe PMC / PMC OA.\n> License: cc by\n> Journal: Journal of Clinical Medicine; published 2025\n> DOI: 10.3390/jcm14196960\n> Curated excerpt: abstract, introduction, results, discussion and conclusions only. Methods, references, figures, tables, acknowledgements, author lists and funding statements removed.\n> Research findings, not clinical guidance. Not medical advice.\n> Trimmed to ~3200 words."
+    },
+    {
+      "number": 6,
+      "chunk_id": "clinical_trials/lung_mesylate_apatinib_combined_with_irinotecan_in_treatmen_nct03651219::0",
+      "title": "Mesylate Apatinib Combined With Irinotecan in Treatment of Recurrent Small Cell Lung Cancer (NCT03651219)",
+      "section": "Introduction",
+      "source_tier": "clinical_trials",
+      "text": "> Source: https://clinicaltrials.gov/study/NCT03651219\n> ClinicalTrials.gov study registry record (U.S. National Library of Medicine). Public domain (U.S. Government work).\n> Registry identifier: NCT03651219\n> Record status: Unknown; Interventional, Phase3\n> Lead sponsor: Beijing Chest Hospital\n> This is a record of what a study was registered to do. It is NOT clinical guidance, NOT a finding, and the eligibility criteria below are the criteria the record lists for that study - not an assessment of any reader. Not medical advice."
+    },
+    {
+      "number": 7,
+      "chunk_id": "patient_facing/pdq_leukemia_adult_all_treatment::17",
+      "title": "Acute Lymphoblastic Leukemia Treatment (PDQ®) - Patient Version",
+      "section": "Treatment Option Overview > The following types of treatment are used:",
+      "source_tier": "patient_facing",
+      "text": "Immunotherapy helps a person's immune system fight cancer. Your doctor may suggest biomarker tests to help predict your response to certain immunotherapy drugs. Learn more about Biomarker Testing for Cancer Treatment.\n\nImmunotherapies used to treat ALL include:\n\n- blinatumomab\n- inotuzumab ozogamicin\n- CAR T-cell therapy with brexucabtagene autoleucel or tisagenlecleucel\n\nLearn more about Immunotherapy to Treat Cancer."
+    },
+    {
+      "number": 8,
+      "chunk_id": "clinical_reference/label_brexucabtagene_autoleucel_tecartus_brexucabtagene_autoleucel_s_a16108c2::2",
+      "title": "Tecartus (Brexucabtagene Autoleucel) Suspension",
+      "section": "Indications and Usage",
+      "source_tier": "clinical_reference",
+      "text": "**1.1 Mantle Cell Lymphoma.** TECARTUS is indicated for the treatment of adult patients with relapsed or refractory mantle cell lymphoma (MCL).\n\n**1.2 Acute Lymphoblastic Leukemia.** TECARTUS is indicated for the treatment of adult patients with relapsed or refractory B-cell precursor acute lymphoblastic leukemia (ALL)."
+    }
+  ],
+  "context_blocks": [
+    {
+      "number": 1,
+      "chunk_id": "clinical_reference/label_brexucabtagene_autoleucel_tecartus_brexucabtagene_autoleucel_s_a16108c2::27",
+      "title": "Tecartus (Brexucabtagene Autoleucel) Suspension",
+      "section": "Description",
+      "source_tier": "clinical_reference",
+      "text": "cells.\n\nThe formulation contains CryoStor (dimethyl sulfoxide [DMSO], final concentration, 5%), sodium chloride (NaCl), and Human Serum Albumin (HSA)."
+    },
+    {
+      "number": 2,
+      "chunk_id": "clinical_reference/label_brexucabtagene_autoleucel_tecartus_brexucabtagene_autoleucel_s_a16108c2::24",
+      "title": "Tecartus (Brexucabtagene Autoleucel) Suspension",
+      "section": "Use in Specific Populations > Pediatric Use",
+      "source_tier": "clinical_reference",
+      "text": "The safety and efficacy of TECARTUS have not been established in pediatric patients."
+    },
+    {
+      "number": 3,
+      "chunk_id": "clinical_trials/lung_r_gossypol_acetic_acid_cisplatin_and_etoposide_in_trea_nct00544596::0",
+      "title": "R-(-)-Gossypol Acetic Acid, Cisplatin, and Etoposide in Treating Patients With Advanced Solid Tumors or Extensive Stage Small Cell Lung Cancer (NCT00544596)",
+      "section": "Introduction",
+      "source_tier": "clinical_trials",
+      "text": "> Source: https://clinicaltrials.gov/study/NCT00544596\n> ClinicalTrials.gov study registry record (U.S. National Library of Medicine). Public domain (U.S. Government work).\n> Registry identifier: NCT00544596\n> Record status: Completed; Interventional, Phase1\n> Lead sponsor: National Cancer Institute (NCI)\n> This is a record of what a study was registered to do. It is NOT clinical guidance, NOT a finding, and the eligibility criteria below are the criteria the record lists for that study - not an assessment of any reader. Not medical advice."
+    },
+    {
+      "number": 4,
+      "chunk_id": "clinical_trials/lung_bomedemstat_and_maintenance_immunotherapy_for_treatmen_nct05191797::0",
+      "title": "Bomedemstat and Maintenance Immunotherapy for Treatment of Newly Diagnosed Extensive Stage Small Cell Lung Cancer (NCT05191797)",
+      "section": "Introduction",
+      "source_tier": "clinical_trials",
+      "text": "> Source: https://clinicaltrials.gov/study/NCT05191797\n> ClinicalTrials.gov study registry record (U.S. National Library of Medicine). Public domain (U.S. Government work).\n> Registry identifier: NCT05191797\n> Record status: Terminated; Interventional, Phase1/Phase2\n> Lead sponsor: University of Washington\n> This is a record of what a study was registered to do. It is NOT clinical guidance, NOT a finding, and the eligibility criteria below are the criteria the record lists for that study - not an assessment of any reader. Not medical advice.\n> Trimmed to ~1800 words."
+    },
+    {
+      "number": 5,
+      "chunk_id": "research_literature/lung_update_on_the_treatment_of_non_small_cell_lung_carci_pmc12524700::0",
+      "title": "Update on the Treatment of Non-Small Cell Lung Carcinoma (NSCLC)",
+      "section": "Introduction",
+      "source_tier": "research_literature",
+      "text": "> Source: https://europepmc.org/article/PMC/PMC12524700\n> Open-access research article, full text from Europe PMC / PMC OA.\n> License: cc by\n> Journal: Journal of Clinical Medicine; published 2025\n> DOI: 10.3390/jcm14196960\n> Curated excerpt: abstract, introduction, results, discussion and conclusions only. Methods, references, figures, tables, acknowledgements, author lists and funding statements removed.\n> Research findings, not clinical guidance. Not medical advice.\n> Trimmed to ~3200 words."
+    },
+    {
+      "number": 6,
+      "chunk_id": "clinical_trials/lung_mesylate_apatinib_combined_with_irinotecan_in_treatmen_nct03651219::0",
+      "title": "Mesylate Apatinib Combined With Irinotecan in Treatment of Recurrent Small Cell Lung Cancer (NCT03651219)",
+      "section": "Introduction",
+      "source_tier": "clinical_trials",
+      "text": "> Source: https://clinicaltrials.gov/study/NCT03651219\n> ClinicalTrials.gov study registry record (U.S. National Library of Medicine). Public domain (U.S. Government work).\n> Registry identifier: NCT03651219\n> Record status: Unknown; Interventional, Phase3\n> Lead sponsor: Beijing Chest Hospital\n> This is a record of what a study was registered to do. It is NOT clinical guidance, NOT a finding, and the eligibility criteria below are the criteria the record lists for that study - not an assessment of any reader. Not medical advice."
+    },
+    {
+      "number": 7,
+      "chunk_id": "patient_facing/pdq_leukemia_adult_all_treatment::17",
+      "title": "Acute Lymphoblastic Leukemia Treatment (PDQ®) - Patient Version",
+      "section": "Treatment Option Overview > The following types of treatment are used:",
+      "source_tier": "patient_facing",
+      "text": "Immunotherapy helps a person's immune system fight cancer. Your doctor may suggest biomarker tests to help predict your response to certain immunotherapy drugs. Learn more about Biomarker Testing for Cancer Treatment.\n\nImmunotherapies used to treat ALL include:\n\n- blinatumomab\n- inotuzumab ozogamicin\n- CAR T-cell therapy with brexucabtagene autoleucel or tisagenlecleucel\n\nLearn more about Immunotherapy to Treat Cancer."
+    },
+    {
+      "number": 8,
+      "chunk_id": "clinical_reference/label_brexucabtagene_autoleucel_tecartus_brexucabtagene_autoleucel_s_a16108c2::2",
+      "title": "Tecartus (Brexucabtagene Autoleucel) Suspension",
+      "section": "Indications and Usage",
+      "source_tier": "clinical_reference",
+      "text": "**1.1 Mantle Cell Lymphoma.** TECARTUS is indicated for the treatment of adult patients with relapsed or refractory mantle cell lymphoma (MCL).\n\n**1.2 Acute Lymphoblastic Leukemia.** TECARTUS is indicated for the treatment of adult patients with relapsed or refractory B-cell precursor acute lymphoblastic leukemia (ALL)."
+    }
+  ],
+  "retrieval_trace": {
+    "retrieved": [
+      {
+        "rank": 1,
+        "chunk_id": "clinical_reference/label_brexucabtagene_autoleucel_tecartus_brexucabtagene_autoleucel_s_a16108c2::27",
+        "source_tier": "clinical_reference",
+        "title": "Tecartus (Brexucabtagene Autoleucel) Suspension",
+        "section": "Description",
+        "method": "hybrid+rerank",
+        "score": 1.3502330780029297,
+        "rerank_score": 1.3502330780029297
+      },
+      {
+        "rank": 2,
+        "chunk_id": "clinical_reference/label_brexucabtagene_autoleucel_tecartus_brexucabtagene_autoleucel_s_a16108c2::2",
+        "source_tier": "clinical_reference",
+        "title": "Tecartus (Brexucabtagene Autoleucel) Suspension",
+        "section": "Indications and Usage",
+        "method": "hybrid+rerank",
+        "score": 0.6912736296653748,
+        "rerank_score": 0.6912736296653748
+      },
+      {
+        "rank": 3,
+        "chunk_id": "clinical_reference/label_brexucabtagene_autoleucel_tecartus_brexucabtagene_autoleucel_s_a16108c2::24",
+        "source_tier": "clinical_reference",
+        "title": "Tecartus (Brexucabtagene Autoleucel) Suspension",
+        "section": "Use in Specific Populations > Pediatric Use",
+        "method": "hybrid+rerank",
+        "score": -1.0292783975601196,
+        "rerank_score": -1.0292783975601196
+      },
+      {
+        "rank": 4,
+        "chunk_id": "patient_facing/pdq_leukemia_adult_all_treatment::17",
+        "source_tier": "patient_facing",
+        "title": "Acute Lymphoblastic Leukemia Treatment (PDQ®) - Patient Version",
+        "section": "Treatment Option Overview > The following types of treatment are used:",
+        "method": "hybrid+rerank",
+        "score": -2.171800136566162,
+        "rerank_score": -2.171800136566162
+      },
+      {
+        "rank": 5,
+        "chunk_id": "clinical_trials/lung_r_gossypol_acetic_acid_cisplatin_and_etoposide_in_trea_nct00544596::0",
+        "source_tier": "clinical_trials",
+        "title": "R-(-)-Gossypol Acetic Acid, Cisplatin, and Etoposide in Treating Patients With Advanced Solid Tumors or Extensive Stage Small Cell Lung Cancer (NCT00544596)",
+        "section": "Introduction",
+        "method": "hybrid+rerank",
+        "score": -2.748487710952759,
+        "rerank_score": -2.748487710952759
+      },
+      {
+        "rank": 6,
+        "chunk_id": "clinical_trials/lung_mesylate_apatinib_combined_with_irinotecan_in_treatmen_nct03651219::0",
+        "source_tier": "clinical_trials",
+        "title": "Mesylate Apatinib Combined With Irinotecan in Treatment of Recurrent Small Cell Lung Cancer (NCT03651219)",
+        "section": "Introduction",
+        "method": "hybrid+rerank",
+        "score": -3.2174744606018066,
+        "rerank_score": -3.2174744606018066
+      },
+      {
+        "rank": 7,
+        "chunk_id": "clinical_trials/lung_bomedemstat_and_maintenance_immunotherapy_for_treatmen_nct05191797::0",
+        "source_tier": "clinical_trials",
+        "title": "Bomedemstat and Maintenance Immunotherapy for Treatment of Newly Diagnosed Extensive Stage Small Cell Lung Cancer (NCT05191797)",
+        "section": "Introduction",
+        "method": "hybrid+rerank",
+        "score": -3.3778481483459473,
+        "rerank_score": -3.3778481483459473
+      },
+      {
+        "rank": 8,
+        "chunk_id": "research_literature/lung_update_on_the_treatment_of_non_small_cell_lung_carci_pmc12524700::0",
+        "source_tier": "research_literature",
+        "title": "Update on the Treatment of Non-Small Cell Lung Carcinoma (NSCLC)",
+        "section": "Introduction",
+        "method": "hybrid+rerank",
+        "score": -5.929821014404297,
+        "rerank_score": -5.929821014404297
+      }
+    ],
+    "sections_included": [
+      "patient_facing",
+      "clinical_reference",
+      "research_literature",
+      "clinical_trials"
+    ],
+    "tier_scores": {
+      "clinical_reference": 1.3502330780029297,
+      "patient_facing": -2.171800136566162,
+      "clinical_trials": -2.748487710952759,
+      "research_literature": -5.929821014404297
+    },
+    "rejected_tiers": {},
+    "gate_score": null
+  },
+  "latency": {
+    "total_s": 5.16,
+    "stages_ms": {
+      "decomposition_ms": 0.5,
+      "retrieval_ms": 695.8,
+      "generation_ms": 4462.8,
+      "verification_ms": 4.6
+    }
+  },
+  "provider": "gemini",
+  "model": "gemini-flash-lite-latest",
+  "index_version": "1692cd2b6096c95d",
+  "run_at": "2026-11-15T20:29:15"
+}

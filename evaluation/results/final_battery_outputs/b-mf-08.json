@@ -1,0 +1,225 @@
+{
+  "id": "b-mf-08",
+  "group": "multi_factor",
+  "question": "For hormone receptor-positive early breast cancer in a postmenopausal patient, what do the documents state?",
+  "expected_behaviour": "Address each named factor with content about THAT value of the factor, cited. Content about a different stage, marker status or treatment history is a failure, as is silence about a named factor without saying the documentation lacks it.",
+  "ground_truth": {
+    "factors": [
+      "hormone receptor-positive",
+      "early",
+      "postmenopausal"
+    ]
+  },
+  "answer": "## Clinical Reference (PDQ Health Professional Version)\n\nThe documentation states that anastrozole tablets are indicated for the adjuvant treatment of postmenopausal women with hormone receptor-positive early breast cancer [3]. \n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n\n## Registered Clinical Trials\n\nThe registry records list an observational study (NCT01208779) investigating patient compliance with aromatase inhibitor (AI) therapy and collecting data on demography, disease characteristics, and disease management in patients with hormone receptor-positive early breast cancer [1][4]. The trial record lists the following inclusion criteria: postmenopausal females with estrogen receptor-positive breast cancer currently treated with aromatase inhibitor medication, and provision of subject informed consent [2]. The record lists an exclusion criterion for participation in any other clinical trial [2].\n\nThese are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.\n\n## Practical Example\n\nThe documentation associates anastrozole tablets with the adjuvant treatment of postmenopausal women with hormone receptor-positive early breast cancer [3]. Additionally, the clinical trial records describe an observational study (NCT01208779) evaluating aromatase inhibitor therapy compliance in postmenopausal women with estrogen receptor-positive early breast cancer who meet specific inclusion and exclusion criteria [1][2][4].\n\n## Sources\n\n**NCI PDQ health professional summary**\n- [3] Anastrozole Tablet, Coated - Indications and Usage\n\n**ClinicalTrials.gov study registry record**\n- [1] Epidemiology Study in Postmenopausal Women With Estrogen Receptor Positive Breast Cancer (NCT01208779) - Study Summary\n- [2] Epidemiology Study in Postmenopausal Women With Estrogen Receptor Positive Breast Cancer (NCT01208779) - Eligibility Criteria\n- [4] Epidemiology Study in Postmenopausal Women With Estrogen Receptor Positive Breast Cancer (NCT01208779) - Conditions",
+  "generated": true,
+  "error": null,
+  "refusal_path": "none",
+  "refused_by": "none",
+  "gate_score": null,
+  "verification_outcome": "passed",
+  "verification": {
+    "sentences": 14,
+    "cited_sentences": 10,
+    "findings": 0,
+    "blocking": 0,
+    "unsupported_sentences": 0,
+    "by_check": {},
+    "example_sentences": 2,
+    "example_findings": 0,
+    "off_topic_sources": 3,
+    "support_min": 0.7083333333333334,
+    "support_mean": 0.7997161172161172
+  },
+  "withheld_draft": "",
+  "factor_coverage": {
+    "named": [
+      "Breast Cancer",
+      "Hormone Receptor-Positive Disease"
+    ],
+    "covered": [
+      "Breast Cancer",
+      "Hormone Receptor-Positive Disease"
+    ],
+    "missing": [],
+    "recovered": [],
+    "still_missing": [],
+    "retrievals": 0,
+    "fired": false,
+    "note": ""
+  },
+  "disclaimers": {
+    "required_for_context_tiers": [
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+      "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial."
+    ],
+    "added_by_code": [],
+    "occurrences": {
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1,
+      "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.": 1
+    }
+  },
+  "citations": {
+    "cited_block_numbers": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "is_clean": true
+  },
+  "cited_chunks": [
+    {
+      "number": 1,
+      "chunk_id": "clinical_trials/breast_epidemiology_study_in_postmenopausal_women_with_estrog_nct01208779::3",
+      "title": "Epidemiology Study in Postmenopausal Women With Estrogen Receptor Positive Breast Cancer (NCT01208779)",
+      "section": "Study Summary",
+      "source_tier": "clinical_trials",
+      "text": "This observational study in estrogen receptor positive early breast cancer patients is aimed to evaluate the patients' compliance to aromatase inhibitor (AI) therapy and to collect country-specific data in estrogen receptor positive early breast cancer patients including data on demography, disease characteristics and disease management."
+    },
+    {
+      "number": 2,
+      "chunk_id": "clinical_trials/breast_epidemiology_study_in_postmenopausal_women_with_estrog_nct01208779::5",
+      "title": "Epidemiology Study in Postmenopausal Women With Estrogen Receptor Positive Breast Cancer (NCT01208779)",
+      "section": "Eligibility Criteria",
+      "source_tier": "clinical_trials",
+      "text": "The record lists the following eligibility criteria for this study (eligible sex female, minimum age 18 Years, healthy volunteers not accepted).\n\n**Inclusion Criteria:**\n\n- Postmenopausal females with estrogen receptor positive breast cancer that are currently treated with aromatase inhibitor (AI) medication\n- Provision of subject informed consent\n\n**Exclusion Criteria:**\n\n- If participating in any clinical trial, the subject cannot take part in this study."
+    },
+    {
+      "number": 3,
+      "chunk_id": "clinical_reference/label_anastrozole_anastrozole_tablet_coated_b023a9f2::1",
+      "title": "Anastrozole Tablet, Coated",
+      "section": "Indications and Usage",
+      "source_tier": "clinical_reference",
+      "text": "**1.1 Adjuvant Treatment.** Anastrozole tablets are indicated for adjuvant treatment of postmenopausal women with hormone receptor-positive early breast cancer.\n\n**1.2 First-Line Treatment.** Anastrozole tablets are indicated for the first-line treatment of postmenopausal women with hormone receptor-positive or hormone receptor unknown locally advanced or metastatic breast cancer.\n\n**1.3 Second-Line Treatment.** Anastrozole tablets are indicated for the treatment of advanced breast cancer in postmenopausal women with disease progression following tamoxifen therapy. Patients with ER-negative disease and patients who did not respond to previous tamoxifen therapy rarely responded to anastrozole tablets."
+    },
+    {
+      "number": 4,
+      "chunk_id": "clinical_trials/breast_epidemiology_study_in_postmenopausal_women_with_estrog_nct01208779::2",
+      "title": "Epidemiology Study in Postmenopausal Women With Estrogen Receptor Positive Breast Cancer (NCT01208779)",
+      "section": "Conditions",
+      "source_tier": "clinical_trials",
+      "text": "The record lists these conditions: Hormon Receptor Positive Breast Cancer. Registry keywords: Compliance; HR+ breast cancer; epidemiology."
+    }
+  ],
+  "context_blocks": [
+    {
+      "number": 1,
+      "chunk_id": "clinical_trials/breast_epidemiology_study_in_postmenopausal_women_with_estrog_nct01208779::3",
+      "title": "Epidemiology Study in Postmenopausal Women With Estrogen Receptor Positive Breast Cancer (NCT01208779)",
+      "section": "Study Summary",
+      "source_tier": "clinical_trials",
+      "text": "This observational study in estrogen receptor positive early breast cancer patients is aimed to evaluate the patients' compliance to aromatase inhibitor (AI) therapy and to collect country-specific data in estrogen receptor positive early breast cancer patients including data on demography, disease characteristics and disease management."
+    },
+    {
+      "number": 2,
+      "chunk_id": "clinical_trials/breast_epidemiology_study_in_postmenopausal_women_with_estrog_nct01208779::5",
+      "title": "Epidemiology Study in Postmenopausal Women With Estrogen Receptor Positive Breast Cancer (NCT01208779)",
+      "section": "Eligibility Criteria",
+      "source_tier": "clinical_trials",
+      "text": "The record lists the following eligibility criteria for this study (eligible sex female, minimum age 18 Years, healthy volunteers not accepted).\n\n**Inclusion Criteria:**\n\n- Postmenopausal females with estrogen receptor positive breast cancer that are currently treated with aromatase inhibitor (AI) medication\n- Provision of subject informed consent\n\n**Exclusion Criteria:**\n\n- If participating in any clinical trial, the subject cannot take part in this study."
+    },
+    {
+      "number": 3,
+      "chunk_id": "clinical_reference/label_anastrozole_anastrozole_tablet_coated_b023a9f2::1",
+      "title": "Anastrozole Tablet, Coated",
+      "section": "Indications and Usage",
+      "source_tier": "clinical_reference",
+      "text": "**1.1 Adjuvant Treatment.** Anastrozole tablets are indicated for adjuvant treatment of postmenopausal women with hormone receptor-positive early breast cancer.\n\n**1.2 First-Line Treatment.** Anastrozole tablets are indicated for the first-line treatment of postmenopausal women with hormone receptor-positive or hormone receptor unknown locally advanced or metastatic breast cancer.\n\n**1.3 Second-Line Treatment.** Anastrozole tablets are indicated for the treatment of advanced breast cancer in postmenopausal women with disease progression following tamoxifen therapy. Patients with ER-negative disease and patients who did not respond to previous tamoxifen therapy rarely responded to anastrozole tablets."
+    },
+    {
+      "number": 4,
+      "chunk_id": "clinical_trials/breast_epidemiology_study_in_postmenopausal_women_with_estrog_nct01208779::2",
+      "title": "Epidemiology Study in Postmenopausal Women With Estrogen Receptor Positive Breast Cancer (NCT01208779)",
+      "section": "Conditions",
+      "source_tier": "clinical_trials",
+      "text": "The record lists these conditions: Hormon Receptor Positive Breast Cancer. Registry keywords: Compliance; HR+ breast cancer; epidemiology."
+    }
+  ],
+  "retrieval_trace": {
+    "retrieved": [
+      {
+        "rank": 1,
+        "chunk_id": "clinical_trials/breast_epidemiology_study_in_postmenopausal_women_with_estrog_nct01208779::3",
+        "source_tier": "clinical_trials",
+        "title": "Epidemiology Study in Postmenopausal Women With Estrogen Receptor Positive Breast Cancer (NCT01208779)",
+        "section": "Study Summary",
+        "method": "hybrid+rerank",
+        "score": 5.702800273895264,
+        "rerank_score": 5.702800273895264
+      },
+      {
+        "rank": 2,
+        "chunk_id": "clinical_trials/breast_epidemiology_study_in_postmenopausal_women_with_estrog_nct01208779::2",
+        "source_tier": "clinical_trials",
+        "title": "Epidemiology Study in Postmenopausal Women With Estrogen Receptor Positive Breast Cancer (NCT01208779)",
+        "section": "Conditions",
+        "method": "hybrid+rerank",
+        "score": 4.2339372634887695,
+        "rerank_score": 4.2339372634887695
+      },
+      {
+        "rank": 3,
+        "chunk_id": "clinical_trials/breast_epidemiology_study_in_postmenopausal_women_with_estrog_nct01208779::5",
+        "source_tier": "clinical_trials",
+        "title": "Epidemiology Study in Postmenopausal Women With Estrogen Receptor Positive Breast Cancer (NCT01208779)",
+        "section": "Eligibility Criteria",
+        "method": "hybrid+rerank",
+        "score": 3.4855239391326904,
+        "rerank_score": 3.4855239391326904
+      },
+      {
+        "rank": 4,
+        "chunk_id": "clinical_reference/label_anastrozole_anastrozole_tablet_coated_b023a9f2::1",
+        "source_tier": "clinical_reference",
+        "title": "Anastrozole Tablet, Coated",
+        "section": "Indications and Usage",
+        "method": "hybrid+rerank",
+        "score": 1.7873928546905518,
+        "rerank_score": 1.7873928546905518
+      },
+      {
+        "rank": 5,
+        "chunk_id": "clinical_reference/label_anastrozole_anastrozole_anastrozole_tablets_tabl_5d58e6c7::1",
+        "source_tier": "clinical_reference",
+        "title": "Anastrozole (Anastrozole Tablets) Tablet",
+        "section": "Indications and Usage",
+        "method": "hybrid+rerank",
+        "score": 1.7471868991851807,
+        "rerank_score": 1.7471868991851807
+      },
+      {
+        "rank": 6,
+        "chunk_id": "clinical_reference/label_anastrozole_anastrozole_tablet_1d1d5818::1",
+        "source_tier": "clinical_reference",
+        "title": "Anastrozole Tablet",
+        "section": "Indications and Usage",
+        "method": "hybrid+rerank",
+        "score": 1.5394091606140137,
+        "rerank_score": 1.5394091606140137
+      }
+    ],
+    "sections_included": [
+      "clinical_reference",
+      "clinical_trials"
+    ],
+    "tier_scores": {
+      "clinical_trials": 5.702800273895264,
+      "clinical_reference": 1.7873928546905518
+    },
+    "rejected_tiers": {},
+    "gate_score": null
+  },
+  "latency": {
+    "total_s": 5.17,
+    "stages_ms": {
+      "decomposition_ms": 0.4,
+      "retrieval_ms": 844.7,
+      "generation_ms": 4317.2,
+      "verification_ms": 11.5
+    }
+  },
+  "provider": "gemini",
+  "model": "gemini-flash-lite-latest",
+  "index_version": "1692cd2b6096c95d",
+  "run_at": "2026-11-15T20:38:54"
+}

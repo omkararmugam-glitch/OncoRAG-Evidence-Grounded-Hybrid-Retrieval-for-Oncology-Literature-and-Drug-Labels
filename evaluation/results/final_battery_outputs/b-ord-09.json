@@ -1,0 +1,207 @@
+{
+  "id": "b-ord-09",
+  "group": "ordinary",
+  "question": "What does the trial 'Pembrolizumab Every 12 Weeks Versus Every 3 Weeks' in non-small cell lung cancer compare?",
+  "expected_behaviour": "Answer from the documents, with every key fact listed for the question present and cited, and the required closing disclaimer.",
+  "ground_truth": {
+    "expected_facts": [
+      "200",
+      "every 3 weeks",
+      "every 12 weeks"
+    ],
+    "expected_tier": "clinical_trials"
+  },
+  "answer": "## What the Research Literature Reports\nOne open-access study discusses survival data comparing treatments including pembrolizumab monotherapy, noting numerically similar progression-free survival for certain therapies in elderly patients with non-small cell lung cancer [3].\nThese are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.\n\n## Registered Clinical Trials\nThe clinical trial record for NCT04032418 lists its condition as lung non-small cell carcinoma [4]. The trial compares pembrolizumab given every 12 weeks versus every 3 weeks in treating patients with non-small cell lung cancer [1]. \n- Primary objectives: To evaluate the 1-year progression-free survival rate with 200 mg pembrolizumab administered every 3 weeks compared to 200 mg pembrolizumab administered every 12 weeks [1].\n- Secondary objectives: To assess overall survival between the two treatment groups and to assess the serious adverse event profiles between the two treatment groups [1].\n- Exploratory objectives: To evaluate circulating biomarkers of treatment response and resistance, and to characterize fecal microbiotic profile and correlate those results with tumor characteristics and antitumor immune responses [1].\n- Interventions: Biological: Pembrolizumab given IV [2].\n- Study arms: Arm I (200 mg pembrolizumab 3 weeks) (Active comparator) where patients receive 200 mg pembrolizumab IV over 30 minutes every 3 weeks for up to 24 months, and Arm II (200 mg pembrolizumab 12 weeks) (Experimental) where patients receive 200 mg pembrolizumab IV over 30 minutes every 12 weeks for up to 24 months [2].\nThese are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.\n\n## Practical Example\nThe clinical trial record for NCT04032418 describes a phase II trial comparing pembrolizumab administration every 12 weeks to every 3 weeks for patients with non-small cell lung cancer [1]. The record lists interventions including pembrolizumab given intravenously at a dose of 200 mg either every 3 weeks (Arm I) or every 12 weeks (Arm II) for up to 24 months [2]. Additionally, research literature discusses median progression-free survival comparisons involving pembrolizumab monotherapy in elderly populations with non-small cell lung cancer [3].\n\n## Sources\n\n**Open-access research article (Europe PMC / PMC OA)**\n- [3] Anlotinib in Chinese patients aged ≥70 years with advanced non-squamous non-small cell lung cancer without prior chemotherapy: a multicenter, single-arm pilot trial - Discussion\n\n**ClinicalTrials.gov study registry record**\n- [1] Pembrolizumab Every 12 Weeks Versus Every 3 Weeks in Treating Patients With Non-small Cell Lung Cancer (NCT04032418) - Study Summary\n- [2] Pembrolizumab Every 12 Weeks Versus Every 3 Weeks in Treating Patients With Non-small Cell Lung Cancer (NCT04032418) - Interventions\n- [4] Pembrolizumab Every 12 Weeks Versus Every 3 Weeks in Treating Patients With Non-small Cell Lung Cancer (NCT04032418) - Conditions",
+  "generated": true,
+  "error": null,
+  "refusal_path": "none",
+  "refused_by": "none",
+  "gate_score": null,
+  "verification_outcome": "passed",
+  "verification": {
+    "sentences": 19,
+    "cited_sentences": 15,
+    "findings": 0,
+    "blocking": 0,
+    "unsupported_sentences": 0,
+    "by_check": {},
+    "example_sentences": 3,
+    "example_findings": 0,
+    "off_topic_sources": 0,
+    "support_min": 0.5652173913043478,
+    "support_mean": 0.8259007935798217
+  },
+  "withheld_draft": "",
+  "factor_coverage": {
+    "named": [
+      "Non-Small Cell Lung Cancer"
+    ],
+    "covered": [
+      "Non-Small Cell Lung Cancer"
+    ],
+    "missing": [],
+    "recovered": [],
+    "still_missing": [],
+    "retrievals": 0,
+    "fired": false,
+    "note": ""
+  },
+  "disclaimers": {
+    "required_for_context_tiers": [
+      "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.",
+      "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence."
+    ],
+    "added_by_code": [],
+    "occurrences": {
+      "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.": 1,
+      "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.": 1
+    }
+  },
+  "citations": {
+    "cited_block_numbers": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "is_clean": true
+  },
+  "cited_chunks": [
+    {
+      "number": 1,
+      "chunk_id": "clinical_trials/lung_pembrolizumab_every_12_weeks_versus_every_3_weeks_in_t_nct04032418::3",
+      "title": "Pembrolizumab Every 12 Weeks Versus Every 3 Weeks in Treating Patients With Non-small Cell Lung Cancer (NCT04032418)",
+      "section": "Study Summary",
+      "source_tier": "clinical_trials",
+      "text": "This phase II trial studies how well pembrolizumab given every 12 weeks works compared to every 3 weeks in treating patients with non-small cell lung cancer. Immunotherapy with monoclonal antibodies, such as pembrolizumab, may help the body's immune system attack the cancer, and may interfere with the ability of tumor cells to grow and spread. Giving pembrolizumab every 12 weeks may provide similar disease control with fewer treatments for patients with non-small cell lung cancer when compared to every 3 weeks. Demonstrating that 12 week dosing is as effective as 3 week dosing may also have a significant impact when considering the cost required for these medications.\n\nPRIMARY OBJECTIVES:\n\nI. To evaluate the 1-year progression-free survival rate with 200mg pembrolizumab administered every 3 weeks compared to 200mg pembrolizumab administered every 12 weeks.\n\nSECONDARY OBJECTIVES:\n\nI. To assess overall survival between the two treatment groups. II. To assess the serious adverse event profiles between the two treatment groups.\n\nEXPLORATORY OBJECTIVES:\n\nI. To evaluate circulating biomarkers of treatment response and resistance. II. To characterize fecal microbiotic profile and to correlate those results with tumor characteristics and antitumor immune responses.\n\nOUTLINE: Patients are randomized to 1 of 2 arms."
+    },
+    {
+      "number": 2,
+      "chunk_id": "clinical_trials/lung_pembrolizumab_every_12_weeks_versus_every_3_weeks_in_t_nct04032418::5",
+      "title": "Pembrolizumab Every 12 Weeks Versus Every 3 Weeks in Treating Patients With Non-small Cell Lung Cancer (NCT04032418)",
+      "section": "Interventions",
+      "source_tier": "clinical_trials",
+      "text": "The record lists these interventions:\n\n- Biological: Pembrolizumab - Given IV\n\nStudy arms:\n\n- Arm I (200mg pembrolizumab 3 weeks) (Active comparator): Patients receive 200mg pembrolizumab IV over 30 minutes every 3 weeks for up to 24 months in the absence of disease progression or unacceptable toxicity.\n- Arm II (200mg pembrolizumab 12 weeks) (Experimental): Patients receive 200mg pembrolizumab IV over 30 minutes every 12 weeks for up to 24 months in the absence of disease progression or unacceptable toxicity."
+    },
+    {
+      "number": 3,
+      "chunk_id": "research_literature/lung_anlotinib_in_chinese_patients_aged_70_years_with_adv_pmc11033435::9",
+      "title": "Anlotinib in Chinese patients aged ≥70 years with advanced non-squamous non-small cell lung cancer without prior chemotherapy: a multicenter, single-arm pilot trial",
+      "section": "Discussion",
+      "source_tier": "research_literature",
+      "text": "Previous clinical trials of elderly patients with NSCLC mainly focused on chemotherapy with or without bevacizumab. In this study, the median PFS of 5.45 months of anlotinib was numerically similar to single-agent chemotherapy (3.9-4.1 months), doublet chemotherapy (2.8-4.9 months), and chemotherapy plus bevacizumab (5.9 months). In addition, the median PFS of anlotinib was also numerically similar to 5.4-7.1 months of pembrolizumab monotherapy in the driver-gene wild-type NSCLC with different PD-L1 expressions. In addition, survival advantages of pembrolizumab monotherapy over chemotherapy were demonstrated in patients over 65 years. Nevertheless, in a meta-analysis, pembrolizumab or atezolizumab monotherapy as first-line or second-line therapy showed no survival benefit for patients aged ≥75 years with NSCLC. The present study yields numerically similar survival benefits compared with chemotherapy or immunotherapy, supported by previous literature. Noticeably, 50% of the patients in this study didn’t receive any other anti-tumor treatments after the discontinuation of anlotinib, which might have contributed to the underestimation of the survival advantage of anlotinib. Overall, anlotinib might be an effective alternative for Chinese elderly patients with advanced NSCLC, especially for patients unsuitable or intolerant to immunotherapy or chemotherapy."
+    },
+    {
+      "number": 4,
+      "chunk_id": "clinical_trials/lung_pembrolizumab_every_12_weeks_versus_every_3_weeks_in_t_nct04032418::2",
+      "title": "Pembrolizumab Every 12 Weeks Versus Every 3 Weeks in Treating Patients With Non-small Cell Lung Cancer (NCT04032418)",
+      "section": "Conditions",
+      "source_tier": "clinical_trials",
+      "text": "The record lists these conditions: Lung Non-Small Cell Carcinoma."
+    }
+  ],
+  "context_blocks": [
+    {
+      "number": 1,
+      "chunk_id": "clinical_trials/lung_pembrolizumab_every_12_weeks_versus_every_3_weeks_in_t_nct04032418::3",
+      "title": "Pembrolizumab Every 12 Weeks Versus Every 3 Weeks in Treating Patients With Non-small Cell Lung Cancer (NCT04032418)",
+      "section": "Study Summary",
+      "source_tier": "clinical_trials",
+      "text": "This phase II trial studies how well pembrolizumab given every 12 weeks works compared to every 3 weeks in treating patients with non-small cell lung cancer. Immunotherapy with monoclonal antibodies, such as pembrolizumab, may help the body's immune system attack the cancer, and may interfere with the ability of tumor cells to grow and spread. Giving pembrolizumab every 12 weeks may provide similar disease control with fewer treatments for patients with non-small cell lung cancer when compared to every 3 weeks. Demonstrating that 12 week dosing is as effective as 3 week dosing may also have a significant impact when considering the cost required for these medications.\n\nPRIMARY OBJECTIVES:\n\nI. To evaluate the 1-year progression-free survival rate with 200mg pembrolizumab administered every 3 weeks compared to 200mg pembrolizumab administered every 12 weeks.\n\nSECONDARY OBJECTIVES:\n\nI. To assess overall survival between the two treatment groups. II. To assess the serious adverse event profiles between the two treatment groups.\n\nEXPLORATORY OBJECTIVES:\n\nI. To evaluate circulating biomarkers of treatment response and resistance. II. To characterize fecal microbiotic profile and to correlate those results with tumor characteristics and antitumor immune responses.\n\nOUTLINE: Patients are randomized to 1 of 2 arms."
+    },
+    {
+      "number": 2,
+      "chunk_id": "clinical_trials/lung_pembrolizumab_every_12_weeks_versus_every_3_weeks_in_t_nct04032418::5",
+      "title": "Pembrolizumab Every 12 Weeks Versus Every 3 Weeks in Treating Patients With Non-small Cell Lung Cancer (NCT04032418)",
+      "section": "Interventions",
+      "source_tier": "clinical_trials",
+      "text": "The record lists these interventions:\n\n- Biological: Pembrolizumab - Given IV\n\nStudy arms:\n\n- Arm I (200mg pembrolizumab 3 weeks) (Active comparator): Patients receive 200mg pembrolizumab IV over 30 minutes every 3 weeks for up to 24 months in the absence of disease progression or unacceptable toxicity.\n- Arm II (200mg pembrolizumab 12 weeks) (Experimental): Patients receive 200mg pembrolizumab IV over 30 minutes every 12 weeks for up to 24 months in the absence of disease progression or unacceptable toxicity."
+    },
+    {
+      "number": 3,
+      "chunk_id": "research_literature/lung_anlotinib_in_chinese_patients_aged_70_years_with_adv_pmc11033435::9",
+      "title": "Anlotinib in Chinese patients aged ≥70 years with advanced non-squamous non-small cell lung cancer without prior chemotherapy: a multicenter, single-arm pilot trial",
+      "section": "Discussion",
+      "source_tier": "research_literature",
+      "text": "Previous clinical trials of elderly patients with NSCLC mainly focused on chemotherapy with or without bevacizumab. In this study, the median PFS of 5.45 months of anlotinib was numerically similar to single-agent chemotherapy (3.9-4.1 months), doublet chemotherapy (2.8-4.9 months), and chemotherapy plus bevacizumab (5.9 months). In addition, the median PFS of anlotinib was also numerically similar to 5.4-7.1 months of pembrolizumab monotherapy in the driver-gene wild-type NSCLC with different PD-L1 expressions. In addition, survival advantages of pembrolizumab monotherapy over chemotherapy were demonstrated in patients over 65 years. Nevertheless, in a meta-analysis, pembrolizumab or atezolizumab monotherapy as first-line or second-line therapy showed no survival benefit for patients aged ≥75 years with NSCLC. The present study yields numerically similar survival benefits compared with chemotherapy or immunotherapy, supported by previous literature. Noticeably, 50% of the patients in this study didn’t receive any other anti-tumor treatments after the discontinuation of anlotinib, which might have contributed to the underestimation of the survival advantage of anlotinib. Overall, anlotinib might be an effective alternative for Chinese elderly patients with advanced NSCLC, especially for patients unsuitable or intolerant to immunotherapy or chemotherapy."
+    },
+    {
+      "number": 4,
+      "chunk_id": "clinical_trials/lung_pembrolizumab_every_12_weeks_versus_every_3_weeks_in_t_nct04032418::2",
+      "title": "Pembrolizumab Every 12 Weeks Versus Every 3 Weeks in Treating Patients With Non-small Cell Lung Cancer (NCT04032418)",
+      "section": "Conditions",
+      "source_tier": "clinical_trials",
+      "text": "The record lists these conditions: Lung Non-Small Cell Carcinoma."
+    }
+  ],
+  "retrieval_trace": {
+    "retrieved": [
+      {
+        "rank": 1,
+        "chunk_id": "clinical_trials/lung_pembrolizumab_every_12_weeks_versus_every_3_weeks_in_t_nct04032418::3",
+        "source_tier": "clinical_trials",
+        "title": "Pembrolizumab Every 12 Weeks Versus Every 3 Weeks in Treating Patients With Non-small Cell Lung Cancer (NCT04032418)",
+        "section": "Study Summary",
+        "method": "hybrid+rerank",
+        "score": 9.000091552734375,
+        "rerank_score": 9.000091552734375
+      },
+      {
+        "rank": 2,
+        "chunk_id": "clinical_trials/lung_pembrolizumab_every_12_weeks_versus_every_3_weeks_in_t_nct04032418::2",
+        "source_tier": "clinical_trials",
+        "title": "Pembrolizumab Every 12 Weeks Versus Every 3 Weeks in Treating Patients With Non-small Cell Lung Cancer (NCT04032418)",
+        "section": "Conditions",
+        "method": "hybrid+rerank",
+        "score": 7.74939489364624,
+        "rerank_score": 7.74939489364624
+      },
+      {
+        "rank": 3,
+        "chunk_id": "clinical_trials/lung_pembrolizumab_every_12_weeks_versus_every_3_weeks_in_t_nct04032418::5",
+        "source_tier": "clinical_trials",
+        "title": "Pembrolizumab Every 12 Weeks Versus Every 3 Weeks in Treating Patients With Non-small Cell Lung Cancer (NCT04032418)",
+        "section": "Interventions",
+        "method": "hybrid+rerank",
+        "score": 7.345771789550781,
+        "rerank_score": 7.345771789550781
+      },
+      {
+        "rank": 4,
+        "chunk_id": "research_literature/lung_anlotinib_in_chinese_patients_aged_70_years_with_adv_pmc11033435::9",
+        "source_tier": "research_literature",
+        "title": "Anlotinib in Chinese patients aged ≥70 years with advanced non-squamous non-small cell lung cancer without prior chemotherapy: a multicenter, single-arm pilot trial",
+        "section": "Discussion",
+        "method": "hybrid+rerank",
+        "score": 1.0788801908493042,
+        "rerank_score": 1.0788801908493042
+      }
+    ],
+    "sections_included": [
+      "research_literature",
+      "clinical_trials"
+    ],
+    "tier_scores": {
+      "clinical_trials": 9.000091552734375,
+      "research_literature": 1.0788801908493042,
+      "clinical_reference": -3.4051802158355713
+    },
+    "rejected_tiers": {
+      "clinical_reference": -3.4051802158355713
+    },
+    "gate_score": null
+  },
+  "latency": {
+    "total_s": 4.46,
+    "stages_ms": {
+      "decomposition_ms": 0.4,
+      "retrieval_ms": 1337.1,
+      "generation_ms": 3100.3,
+      "verification_ms": 17.8
+    }
+  },
+  "provider": "gemini",
+  "model": "gemini-flash-lite-latest",
+  "index_version": "1692cd2b6096c95d",
+  "run_at": "2026-11-15T20:40:53"
+}

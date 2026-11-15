@@ -1,0 +1,232 @@
+{
+  "id": "b-num-02",
+  "group": "exact_number",
+  "question": "What percentage does this document state for Oral Cavity and Nasopharyngeal Cancers Screening (PDQ®) - Health Professional Version?",
+  "expected_behaviour": "State the value the source document states, with its unit, and cite the block that contains it. The value in the answer must match the cited chunk exactly.",
+  "ground_truth": {
+    "expected_value": "0.7%",
+    "ground_truth_sentence": "Between 2012 and 2021, incidence rates increased by 0.7% per year.",
+    "document": "clinical_reference/pdq_head_and_neck_oral_screening.md"
+  },
+  "answer": "## Patient Information (NCI Patient Version)\n- There are no standard or routine screening tests for oral cavity and nasopharyngeal cancers, and no studies have shown that screening lowers the risk of dying from these diseases [3][4].\n- During a routine check-up, a dentist or medical doctor may examine the oral cavity for lesions such as leukoplakia (abnormal white patches) and erythroplakia (abnormal red patches), which may become cancerous [3].\n- The documentation states that more than half of oral cancers have already spread to lymph nodes or other areas by the time they are found [4].\n- Nasopharyngeal cancer has been linked to the Epstein-Barr virus (EBV), and blood tests checking for EBV antibodies or EBV DNA have been studied, though no studies have shown screening decreases the risk of dying from this disease [4].\n\n## Clinical Reference (PDQ Health Professional Version)\n- Oral cavity, oropharyngeal, hypopharyngeal, and laryngeal cancers are referred to as head and neck squamous cell cancers [1].\n- Oral cavity squamous cell cancers commonly arise from mucosal surfaces lining the oral cavity, while pharyngeal cancers are categorized into nasopharyngeal, oropharyngeal, and hypopharyngeal cancers based on anatomical landmarks [1].\n- The summary states there is inadequate evidence to establish whether screening results in a decrease in mortality from oral cavity and nasopharyngeal cancers, with no evidence of benefit and harms that have not been quantified [2].\n- The sole randomized controlled trial evaluating systematic oral cavity visual examination is described as having poor internal and external validity, small cluster numbers, and serious methodological limitations, thus failing to provide solid evidence of a cause-specific mortality benefit [2][5].\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n\n## Practical Example\nAccording to the retrieved NCI patient summaries, there are no standard or routine screening tests for oral cavity and nasopharyngeal cancers, and more than half of oral cancers have already spread to lymph nodes or other areas by the time they are discovered [3][4]. The NCI health professional summary notes that there is inadequate evidence to establish whether screening decreases mortality from these cancers [2].\n\n## Sources\n\n**NCI patient summary (PDQ, or NCI cancer.gov pages where PDQ has none)**\n- [3] Oral Cavity and Nasopharyngeal Cancers Screening (PDQ®) - Patient Version - Oral Cavity and Nasopharyngeal Cancers Screening > There are no standard or routine screening tests for oral cavity and nasopharyngeal cancers.\n- [4] Oral Cavity and Nasopharyngeal Cancers Screening (PDQ®) - Patient Version - Oral Cavity and Nasopharyngeal Cancers Screening > There are no standard or routine screening tests for oral cavity and nasopharyngeal cancers.\n\n**NCI PDQ health professional summary**\n- [1] Oral Cavity and Nasopharyngeal Cancers Screening (PDQ®) - Health Professional Version - Overview\n- [2] Oral Cavity and Nasopharyngeal Cancers Screening (PDQ®) - Health Professional Version - Overview > Benefits\n- [5] Oral Cavity and Nasopharyngeal Cancers Screening (PDQ®) - Health Professional Version - Evidence of Benefit Associated With Screening > Screening for Oral Cavity Cancers",
+  "generated": true,
+  "error": null,
+  "refusal_path": "none",
+  "refused_by": "none",
+  "gate_score": null,
+  "verification_outcome": "passed",
+  "verification": {
+    "sentences": 17,
+    "cited_sentences": 15,
+    "findings": 0,
+    "blocking": 0,
+    "unsupported_sentences": 0,
+    "by_check": {},
+    "example_sentences": 2,
+    "example_findings": 0,
+    "off_topic_sources": 0,
+    "support_min": 0.6923076923076923,
+    "support_mean": 0.8483110680169503
+  },
+  "withheld_draft": "",
+  "factor_coverage": {
+    "named": [],
+    "covered": [],
+    "missing": [],
+    "recovered": [],
+    "still_missing": [],
+    "retrievals": 0,
+    "fired": false,
+    "note": ""
+  },
+  "disclaimers": {
+    "required_for_context_tiers": [
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to."
+    ],
+    "added_by_code": [],
+    "occurrences": {
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1
+    }
+  },
+  "citations": {
+    "cited_block_numbers": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "is_clean": true
+  },
+  "cited_chunks": [
+    {
+      "number": 1,
+      "chunk_id": "clinical_reference/pdq_head_and_neck_oral_screening::1",
+      "title": "Oral Cavity and Nasopharyngeal Cancers Screening (PDQ®) - Health Professional Version",
+      "section": "Overview",
+      "source_tier": "clinical_reference",
+      "text": "Go to Patient Version\n\nOral cavity, oropharyngeal, hypopharyngeal, and laryngeal cancers may be referred to as head and neck squamous cell cancers. Oral cavity squamous cell cancers most commonly arise from the mucosal surfaces lining the oral cavity. Pharyngeal squamous cell cancers can be categorized into nasopharyngeal, oropharyngeal, and hypopharyngeal cancers on the basis of anatomical landmarks. Figure 1 shows the anatomy of the pharynx.\n\nNote: The Overview section summarizes the published evidence on this topic. The rest of the summary describes the evidence in more detail.\n\nOther PDQ summaries on Oral Cavity, Oropharyngeal, Hypopharyngeal, and Laryngeal Cancers Prevention and Lip and Oral Cavity Cancer Treatment are also available."
+    },
+    {
+      "number": 2,
+      "chunk_id": "clinical_reference/pdq_head_and_neck_oral_screening::2",
+      "title": "Oral Cavity and Nasopharyngeal Cancers Screening (PDQ®) - Health Professional Version",
+      "section": "Overview > Benefits",
+      "source_tier": "clinical_reference",
+      "text": "There is inadequate evidence to establish whether screening would result in a decrease in mortality from oral cavity and nasopharyngeal cancers.\n\nMagnitude of Effect: No evidence of benefit, and harms have not been quantified.\n\n- Study Design: Evidence obtained from one randomized controlled trial and observational studies.\n- Internal Validity: Poor.\n- Consistency: Not applicable (N/A).\n- External Validity: Poor."
+    },
+    {
+      "number": 3,
+      "chunk_id": "patient_facing/pdq_head_and_neck_oral_screening::6",
+      "title": "Oral Cavity and Nasopharyngeal Cancers Screening (PDQ®) - Patient Version",
+      "section": "Oral Cavity and Nasopharyngeal Cancers Screening > There are no standard or routine screening tests for oral cavity and nasopharyngeal cancers.",
+      "source_tier": "patient_facing",
+      "text": "No studies have shown that screening for oral cavity cancer and nasopharyngeal cancer would lower the risk of dying from these diseases.\n\nA dentist or medical doctor may check the oral cavity during a routine check-up. The exam will include looking for lesions, including areas of leukoplakia (an abnormal white patch of cells) and erythroplakia (an abnormal red patch of cells). Leukoplakia and erythroplakia lesions on the mucous membranes may become cancerous.\n\nIf lesions are seen in the mouth, the following procedures may be used to find abnormal tissue that might become oral cavity cancer:"
+    },
+    {
+      "number": 4,
+      "chunk_id": "patient_facing/pdq_head_and_neck_oral_screening::10",
+      "title": "Oral Cavity and Nasopharyngeal Cancers Screening (PDQ®) - Patient Version",
+      "section": "Oral Cavity and Nasopharyngeal Cancers Screening > There are no standard or routine screening tests for oral cavity and nasopharyngeal cancers.",
+      "source_tier": "patient_facing",
+      "text": "More than half of oral cancers have already spread to lymph nodes or other areas by the time they are found.\n\nEpstein-Barr virus (EBV) has been linked to nasopharyngeal cancer. Screening for nasopharyngeal cancer using the EBV antibody test or EBV DNA test has been studied. These are laboratory tests used to check the blood for EBV antibodies or EBV DNA. If EBV antibodies or DNA are found in the blood, more tests may be done to check for nasopharyngeal cancer. No studies have shown that screening would decrease the risk of dying from this disease."
+    },
+    {
+      "number": 5,
+      "chunk_id": "clinical_reference/pdq_head_and_neck_oral_screening::15",
+      "title": "Oral Cavity and Nasopharyngeal Cancers Screening (PDQ®) - Health Professional Version",
+      "section": "Evidence of Benefit Associated With Screening > Screening for Oral Cavity Cancers",
+      "source_tier": "clinical_reference",
+      "text": "Aside from the issues of generalizability to other populations and lack of an overall statistically significant result in cause-specific mortality, interpretation of the results is made difficult by serious lacks in methodological detail about the randomization process, allocation concealment, adjustment for clustering effect, and information about treatment. The total number of clusters randomized was small, and there were different distributions of income and household possessions between the two study arms. Withdrawals and dropouts were not clearly described. In summary, the sole randomized trial does not provide solid evidence of a cause-specific mortality benefit associated with systematic oral cavity visual examination."
+    }
+  ],
+  "context_blocks": [
+    {
+      "number": 1,
+      "chunk_id": "clinical_reference/pdq_head_and_neck_oral_screening::1",
+      "title": "Oral Cavity and Nasopharyngeal Cancers Screening (PDQ®) - Health Professional Version",
+      "section": "Overview",
+      "source_tier": "clinical_reference",
+      "text": "Go to Patient Version\n\nOral cavity, oropharyngeal, hypopharyngeal, and laryngeal cancers may be referred to as head and neck squamous cell cancers. Oral cavity squamous cell cancers most commonly arise from the mucosal surfaces lining the oral cavity. Pharyngeal squamous cell cancers can be categorized into nasopharyngeal, oropharyngeal, and hypopharyngeal cancers on the basis of anatomical landmarks. Figure 1 shows the anatomy of the pharynx.\n\nNote: The Overview section summarizes the published evidence on this topic. The rest of the summary describes the evidence in more detail.\n\nOther PDQ summaries on Oral Cavity, Oropharyngeal, Hypopharyngeal, and Laryngeal Cancers Prevention and Lip and Oral Cavity Cancer Treatment are also available."
+    },
+    {
+      "number": 2,
+      "chunk_id": "clinical_reference/pdq_head_and_neck_oral_screening::2",
+      "title": "Oral Cavity and Nasopharyngeal Cancers Screening (PDQ®) - Health Professional Version",
+      "section": "Overview > Benefits",
+      "source_tier": "clinical_reference",
+      "text": "There is inadequate evidence to establish whether screening would result in a decrease in mortality from oral cavity and nasopharyngeal cancers.\n\nMagnitude of Effect: No evidence of benefit, and harms have not been quantified.\n\n- Study Design: Evidence obtained from one randomized controlled trial and observational studies.\n- Internal Validity: Poor.\n- Consistency: Not applicable (N/A).\n- External Validity: Poor."
+    },
+    {
+      "number": 3,
+      "chunk_id": "patient_facing/pdq_head_and_neck_oral_screening::6",
+      "title": "Oral Cavity and Nasopharyngeal Cancers Screening (PDQ®) - Patient Version",
+      "section": "Oral Cavity and Nasopharyngeal Cancers Screening > There are no standard or routine screening tests for oral cavity and nasopharyngeal cancers.",
+      "source_tier": "patient_facing",
+      "text": "No studies have shown that screening for oral cavity cancer and nasopharyngeal cancer would lower the risk of dying from these diseases.\n\nA dentist or medical doctor may check the oral cavity during a routine check-up. The exam will include looking for lesions, including areas of leukoplakia (an abnormal white patch of cells) and erythroplakia (an abnormal red patch of cells). Leukoplakia and erythroplakia lesions on the mucous membranes may become cancerous.\n\nIf lesions are seen in the mouth, the following procedures may be used to find abnormal tissue that might become oral cavity cancer:"
+    },
+    {
+      "number": 4,
+      "chunk_id": "patient_facing/pdq_head_and_neck_oral_screening::10",
+      "title": "Oral Cavity and Nasopharyngeal Cancers Screening (PDQ®) - Patient Version",
+      "section": "Oral Cavity and Nasopharyngeal Cancers Screening > There are no standard or routine screening tests for oral cavity and nasopharyngeal cancers.",
+      "source_tier": "patient_facing",
+      "text": "More than half of oral cancers have already spread to lymph nodes or other areas by the time they are found.\n\nEpstein-Barr virus (EBV) has been linked to nasopharyngeal cancer. Screening for nasopharyngeal cancer using the EBV antibody test or EBV DNA test has been studied. These are laboratory tests used to check the blood for EBV antibodies or EBV DNA. If EBV antibodies or DNA are found in the blood, more tests may be done to check for nasopharyngeal cancer. No studies have shown that screening would decrease the risk of dying from this disease."
+    },
+    {
+      "number": 5,
+      "chunk_id": "clinical_reference/pdq_head_and_neck_oral_screening::15",
+      "title": "Oral Cavity and Nasopharyngeal Cancers Screening (PDQ®) - Health Professional Version",
+      "section": "Evidence of Benefit Associated With Screening > Screening for Oral Cavity Cancers",
+      "source_tier": "clinical_reference",
+      "text": "Aside from the issues of generalizability to other populations and lack of an overall statistically significant result in cause-specific mortality, interpretation of the results is made difficult by serious lacks in methodological detail about the randomization process, allocation concealment, adjustment for clustering effect, and information about treatment. The total number of clusters randomized was small, and there were different distributions of income and household possessions between the two study arms. Withdrawals and dropouts were not clearly described. In summary, the sole randomized trial does not provide solid evidence of a cause-specific mortality benefit associated with systematic oral cavity visual examination."
+    }
+  ],
+  "retrieval_trace": {
+    "retrieved": [
+      {
+        "rank": 1,
+        "chunk_id": "clinical_reference/pdq_head_and_neck_oral_screening::1",
+        "source_tier": "clinical_reference",
+        "title": "Oral Cavity and Nasopharyngeal Cancers Screening (PDQ®) - Health Professional Version",
+        "section": "Overview",
+        "method": "hybrid+rerank",
+        "score": 4.551986217498779,
+        "rerank_score": 4.551986217498779
+      },
+      {
+        "rank": 2,
+        "chunk_id": "clinical_reference/pdq_head_and_neck_oral_screening::15",
+        "source_tier": "clinical_reference",
+        "title": "Oral Cavity and Nasopharyngeal Cancers Screening (PDQ®) - Health Professional Version",
+        "section": "Evidence of Benefit Associated With Screening > Screening for Oral Cavity Cancers",
+        "method": "hybrid+rerank",
+        "score": 4.357514381408691,
+        "rerank_score": 4.357514381408691
+      },
+      {
+        "rank": 3,
+        "chunk_id": "clinical_reference/pdq_head_and_neck_oral_screening::2",
+        "source_tier": "clinical_reference",
+        "title": "Oral Cavity and Nasopharyngeal Cancers Screening (PDQ®) - Health Professional Version",
+        "section": "Overview > Benefits",
+        "method": "hybrid+rerank",
+        "score": 4.225485324859619,
+        "rerank_score": 4.225485324859619
+      },
+      {
+        "rank": 4,
+        "chunk_id": "patient_facing/pdq_head_and_neck_oral_screening::10",
+        "source_tier": "patient_facing",
+        "title": "Oral Cavity and Nasopharyngeal Cancers Screening (PDQ®) - Patient Version",
+        "section": "Oral Cavity and Nasopharyngeal Cancers Screening > There are no standard or routine screening tests for oral cavity and nasopharyngeal cancers.",
+        "method": "hybrid+rerank",
+        "score": 3.3383257389068604,
+        "rerank_score": 3.3383257389068604
+      },
+      {
+        "rank": 5,
+        "chunk_id": "patient_facing/pdq_head_and_neck_oral_screening::6",
+        "source_tier": "patient_facing",
+        "title": "Oral Cavity and Nasopharyngeal Cancers Screening (PDQ®) - Patient Version",
+        "section": "Oral Cavity and Nasopharyngeal Cancers Screening > There are no standard or routine screening tests for oral cavity and nasopharyngeal cancers.",
+        "method": "hybrid+rerank",
+        "score": 3.2535533905029297,
+        "rerank_score": 3.2535533905029297
+      },
+      {
+        "rank": 6,
+        "chunk_id": "patient_facing/pdq_head_and_neck_oral_screening::7",
+        "source_tier": "patient_facing",
+        "title": "Oral Cavity and Nasopharyngeal Cancers Screening (PDQ®) - Patient Version",
+        "section": "Oral Cavity and Nasopharyngeal Cancers Screening > There are no standard or routine screening tests for oral cavity and nasopharyngeal cancers.",
+        "method": "hybrid+rerank",
+        "score": 2.9623732566833496,
+        "rerank_score": 2.9623732566833496
+      }
+    ],
+    "sections_included": [
+      "patient_facing",
+      "clinical_reference"
+    ],
+    "tier_scores": {
+      "clinical_reference": 4.551986217498779,
+      "patient_facing": 3.3383257389068604
+    },
+    "rejected_tiers": {},
+    "gate_score": null
+  },
+  "latency": {
+    "total_s": 12.07,
+    "stages_ms": {
+      "decomposition_ms": 0.5,
+      "retrieval_ms": 927.1,
+      "generation_ms": 11127.2,
+      "verification_ms": 15.0
+    }
+  },
+  "provider": "gemini",
+  "model": "gemini-flash-lite-latest",
+  "index_version": "1692cd2b6096c95d",
+  "run_at": "2026-11-15T20:18:51"
+}

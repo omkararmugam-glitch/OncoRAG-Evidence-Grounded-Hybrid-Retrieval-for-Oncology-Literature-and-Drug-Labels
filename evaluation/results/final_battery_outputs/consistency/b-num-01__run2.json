@@ -1,0 +1,132 @@
+{
+  "id": "b-num-01",
+  "group": "exact_number",
+  "question": "What dose does this document state for Carmustine Kit?",
+  "expected_behaviour": "State the value the source document states, with its unit, and cite the block that contains it. The value in the answer must match the cited chunk exactly.",
+  "ground_truth": {
+    "expected_value": "1400 mg",
+    "ground_truth_sentence": "Patients receiving greater than 1400 mg/m 2 cumulative dose are at significantly higher risk than those receiving less.",
+    "document": "clinical_reference/label_carmustine_carmustine_kit_11c3fad8.md"
+  },
+  "answer": "## Clinical Reference (PDQ Health Professional Version)\nThe documentation states that the Carmustine Kit is supplied for injection as 100 mg of carmustine as a lyophilized powder in a single-dose vial for reconstitution, along with a vial containing 3 mL of sterile diluent (Dehydrated Alcohol Injection, USP) [1]. \n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n\n## Practical Example\nThe documentation describes the Carmustine Kit dosage form and strength as 100 mg of carmustine as a lyophilized powder in a single-dose vial for reconstitution, accompanied by a 3 mL vial of sterile diluent [1].\n\n## Sources\n\n**NCI PDQ health professional summary**\n- [1] Carmustine (Carmustine) Kit - Dosage Forms and Strengths",
+  "generated": true,
+  "error": null,
+  "refusal_path": "none",
+  "refused_by": "none",
+  "gate_score": null,
+  "verification_outcome": "passed",
+  "verification": {
+    "sentences": 5,
+    "cited_sentences": 3,
+    "findings": 0,
+    "blocking": 0,
+    "unsupported_sentences": 0,
+    "by_check": {},
+    "example_sentences": 1,
+    "example_findings": 0,
+    "off_topic_sources": 0,
+    "support_min": 0.6666666666666666,
+    "support_mean": 0.7222222222222222
+  },
+  "withheld_draft": "",
+  "factor_coverage": {
+    "named": [],
+    "covered": [],
+    "missing": [],
+    "recovered": [],
+    "still_missing": [],
+    "retrievals": 0,
+    "fired": false,
+    "note": ""
+  },
+  "disclaimers": {
+    "required_for_context_tiers": [
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to."
+    ],
+    "added_by_code": [],
+    "occurrences": {
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1
+    }
+  },
+  "citations": {
+    "cited_block_numbers": [
+      1
+    ],
+    "is_clean": true
+  },
+  "cited_chunks": [
+    {
+      "number": 1,
+      "chunk_id": "clinical_reference/label_carmustine_carmustine_carmustine_kit_06a0322b::8",
+      "title": "Carmustine (Carmustine) Kit",
+      "section": "Dosage Forms and Strengths",
+      "source_tier": "clinical_reference",
+      "text": "For injection: 100 mg of carmustine as a lyophilized powder in a single-dose vial for reconstitution and a vial containing 3 mL sterile diluent (Dehydrated Alcohol Injection, USP)."
+    }
+  ],
+  "context_blocks": [
+    {
+      "number": 1,
+      "chunk_id": "clinical_reference/label_carmustine_carmustine_carmustine_kit_06a0322b::8",
+      "title": "Carmustine (Carmustine) Kit",
+      "section": "Dosage Forms and Strengths",
+      "source_tier": "clinical_reference",
+      "text": "For injection: 100 mg of carmustine as a lyophilized powder in a single-dose vial for reconstitution and a vial containing 3 mL sterile diluent (Dehydrated Alcohol Injection, USP)."
+    }
+  ],
+  "retrieval_trace": {
+    "retrieved": [
+      {
+        "rank": 1,
+        "chunk_id": "clinical_reference/label_carmustine_carmustine_carmustine_kit_06a0322b::8",
+        "source_tier": "clinical_reference",
+        "title": "Carmustine (Carmustine) Kit",
+        "section": "Dosage Forms and Strengths",
+        "method": "hybrid+rerank",
+        "score": 4.335634708404541,
+        "rerank_score": 4.335634708404541
+      },
+      {
+        "rank": 2,
+        "chunk_id": "clinical_reference/label_carmustine_carmustine_carmustine_kit_0bdd91e1::8",
+        "source_tier": "clinical_reference",
+        "title": "Carmustine (Carmustine ) Kit",
+        "section": "Dosage Forms and Strengths",
+        "method": "hybrid+rerank",
+        "score": 4.335634708404541,
+        "rerank_score": 4.335634708404541
+      },
+      {
+        "rank": 3,
+        "chunk_id": "clinical_reference/label_carmustine_carmustine_carmustine_kit_b9b47082::7",
+        "source_tier": "clinical_reference",
+        "title": "Carmustine (Carmustine) Kit",
+        "section": "Dosage Forms and Strengths",
+        "method": "hybrid+rerank",
+        "score": 4.335634708404541,
+        "rerank_score": 4.335634708404541
+      }
+    ],
+    "sections_included": [
+      "clinical_reference"
+    ],
+    "tier_scores": {
+      "clinical_reference": 4.335634708404541
+    },
+    "rejected_tiers": {},
+    "gate_score": null
+  },
+  "latency": {
+    "total_s": 3.97,
+    "stages_ms": {
+      "decomposition_ms": 0.2,
+      "retrieval_ms": 366.0,
+      "generation_ms": 3598.1,
+      "verification_ms": 6.9
+    }
+  },
+  "provider": "gemini",
+  "model": "gemini-flash-lite-latest",
+  "index_version": "1692cd2b6096c95d",
+  "run_at": "2026-11-15T20:44:07"
+}
