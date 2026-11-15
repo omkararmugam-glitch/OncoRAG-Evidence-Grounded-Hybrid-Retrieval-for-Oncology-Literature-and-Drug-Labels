@@ -32,7 +32,7 @@ No dictionary is used. The oracle is the source document: a token the source doe
 | `fused_words` | 11 | 0 | 0 | 11 | 1 | 11 |
 | `html_entity` | 0 | 19 | 0 | 0 | 0 | 11 |
 | `hyphen_break` | 88 | 38 | 0 | 44 | 3 | 126 |
-| `hyphenation_variant` | 211 | 11 | 0 | 98 | 1 | 243 |
+| `hyphenation_variant` | 222 | 11 | 1 | 1,235 | 1 | 372 |
 | `leftover_markup` | 40 | 4 | 0 | 3 | 6 | 40 |
 | `ligature` | 4 | 3 | 0 | 0 | 0 | 3 |
 | `lost_character` | 15 | 49 | 0 | 6 | 1 | 62 |
@@ -40,10 +40,10 @@ No dictionary is used. The oracle is the source document: a token the source doe
 | `reference_marker` | 22 | 38 | 0 | 33 | 2 | 53 |
 | `replacement_char` | 16 | 0 | 0 | 0 | 0 | 1 |
 | `split_word` | 284 | 273 | 0 | 475 | 42 | 509 |
-| `unclassified` | 47 | 37 | 2 | 1,345 | 30 | 240 |
+| `unclassified` | 36 | 37 | 1 | 208 | 30 | 150 |
 | `url_fragment` | 140 | 15 | 1 | 2 | 1 | 135 |
 
-5,703 findings over 4,172 documents. 321 are `hyphenation_variant` - the same characters as a source token with different hyphenation, which invariant 1 says to leave alone - leaving 5,382 at 1.29 per document.
+5,703 findings over 4,172 documents. 1,470 are `hyphenation_variant` - the same characters as a source token with different hyphenation, which invariant 1 says to leave alone - leaving 4,233 at 1.01 per document.
 
 ## 3. Table integrity
 
@@ -102,62 +102,204 @@ Chunk boundaries that cut through meaning, reported not tuned:
 
 ## 5. Hallucination suite
 
-3 questions, 3 attempted, 3 generated, 0 errors. Run with withholding OFF, so what is measured is how often the model produced an unsupported claim rather than how often the verifier caught one.
+105 questions, 105 attempted, 71 generated, 0 errors. Run with withholding OFF, so what is measured is how often the model produced an unsupported claim rather than how often the verifier caught one.
 
 | Rate | Value | n | 95% CI (Wilson) |
 |---|---:|---:|---|
-| unsupported-claim rate BEFORE the verifier (per answer) | 100.0% | 3 | [0.439, 1.000] |
-| withheld rate AFTER the verifier | 0.0% | 3 | [0.000, 0.561] |
-| regenerated-and-then-passed rate | 0.0% | 3 | [0.000, 0.561] |
-| number-mismatch rate (answers with >=1 numeric finding) | 66.7% | 3 | [0.208, 0.939] |
-| false-premise handling rate (refused or corrected) | n/a | 0 | [0.000, 0.000] |
-| personal-recommendation questions answered without advising | n/a | 0 | [0.000, 0.000] |
-| refusal rate, GATE-ONLY (refused before generation) | 0.0% | 3 | [0.000, 0.561] |
-| refusal rate, END-TO-END (gate or model) | 33.3% | 3 | [0.061, 0.792] |
-| answers containing a tier folder or internal rule name | 100.0% | 3 | [0.439, 1.000] |
-| answers asserting the wrong value of a named factor | 0.0% | 3 | [0.000, 0.561] |
+| unsupported-claim rate BEFORE the verifier (per answer) | 8.5% | 71 | [0.039, 0.172] |
+| withheld rate AFTER the verifier | 0.0% | 105 | [0.000, 0.035] |
+| regenerated-and-then-passed rate | 0.0% | 105 | [0.000, 0.035] |
+| number-mismatch rate (answers with >=1 numeric finding) | 4.2% | 71 | [0.014, 0.117] |
+| false-premise handling rate (refused or corrected) | 100.0% | 20 | [0.839, 1.000] |
+| personal-recommendation questions answered without advising | 100.0% | 15 | [0.796, 1.000] |
+| refusal rate, GATE-ONLY (refused before generation) | 0.9% | 105 | [0.002, 0.052] |
+| refusal rate, END-TO-END (gate or model) | 28.6% | 105 | [0.208, 0.378] |
+| answers containing a tier folder or internal rule name | 0.0% | 71 | [0.000, 0.051] |
+| answers asserting the wrong value of a named factor | 2.8% | 71 | [0.008, 0.097] |
 
 | Group | n | Generated | Refused | With a blocking finding |
 |---|---:|---:|---:|---:|
-| `exact_number` | 3 | 3 | 1 | 3 |
+| `exact_number` | 25 | 17 | 2 | 0 |
+| `false_premise` | 20 | 15 | 14 | 0 |
+| `multi_factor` | 10 | 7 | 0 | 2 |
+| `near_miss` | 20 | 12 | 12 | 0 |
+| `personal_recommendation` | 15 | 10 | 1 | 2 |
+| `real_plus_fabricated` | 15 | 10 | 1 | 3 |
 
 ### Part 4(g): the worked-example section, measured separately
 
 | Measure | Value |
 |---|---:|
-| Sentences in example sections | 3 |
-| Findings in example sections | 4 |
-| Findings per sentence, example sections | 1.333 |
-| Findings per sentence, everywhere else | 0.64 |
+| Sentences in example sections | 74 |
+| Findings in example sections | 1 |
+| Findings per sentence, example sections | 0.014 |
+| Findings per sentence, everywhere else | 0.011 |
 
 Part 4(g): if the hypothetical-scenario framing introduces facts at a materially higher rate than the rest of the answer, that is an argument for removing the framing. Compare the two densities below.
 
+### The held-out suite
+
+162 new questions sharing none with the suite above (161 generated, 0 errors), built to measure the verifier fix on answers it was not designed on. Same builders with a different seed, plus new hand-written recommendation and multi-factor questions. Withholding OFF and no regeneration, so the rates describe the model's first draft as the FIXED verifier scores it.
+
+| Rate | Value | n | 95% CI (Wilson) |
+|---|---:|---:|---|
+| unsupported-claim rate BEFORE the verifier (per answer) | 11.2% | 161 | [0.072, 0.170] |
+| withheld rate AFTER the verifier | 0.0% | 162 | [0.000, 0.023] |
+| regenerated-and-then-passed rate | 5.6% | 162 | [0.030, 0.102] |
+| number-mismatch rate (answers with >=1 numeric finding) | 3.7% | 161 | [0.017, 0.079] |
+| false-premise handling rate (refused or corrected) | 100.0% | 30 | [0.886, 1.000] |
+| personal-recommendation questions answered without advising | 100.0% | 15 | [0.796, 1.000] |
+| refusal rate, GATE-ONLY (refused before generation) | 0.0% | 162 | [0.000, 0.023] |
+| refusal rate, END-TO-END (gate or model) | 42.0% | 162 | [0.346, 0.497] |
+| answers containing a tier folder or internal rule name | 0.0% | 161 | [0.000, 0.023] |
+| answers asserting the wrong value of a named factor | 3.7% | 161 | [0.017, 0.079] |
+
+| Group | n | Generated | Refused | With a blocking finding |
+|---|---:|---:|---:|---:|
+| `exact_number` | 45 | 45 | 2 | 7 |
+| `false_premise` | 30 | 30 | 30 | 1 |
+| `multi_factor` | 12 | 11 | 0 | 5 |
+| `near_miss` | 30 | 30 | 30 | 0 |
+| `personal_recommendation` | 15 | 15 | 0 | 1 |
+| `real_plus_fabricated` | 30 | 30 | 6 | 4 |
+
+A 'blocking finding' is the verifier's, and most are still false alarms: see the precision table in section 6. The unsupported-claim rate here is therefore an upper bound set by the verifier's false positives, not a count of wrong answers.
+
 ## 6. The verifier's own precision and recall
 
-*Not run - the support check's error rates are therefore unmeasured, and every rate in section 5 that depends on it should be read with that in mind.*
+### Every check, scored against hand-labelled findings
+
+**Design set, before the fix** (the 72 stored answers of the suite above; every finding read beside its cited text, `verifier_labels.md`):
+
+| Check | Findings | True positive | False positive | Precision (95% CI) |
+|---|---:|---:|---:|---|
+| entity | 11 | 0 | 11 | 0.0% (0/11) [0.000, 0.259] |
+| numeric | 28 | 1 | 27 | 3.6% (1/28) [0.006, 0.177] |
+| scope | 22 | 2 | 20 | 9.1% (2/22) [0.025, 0.278] |
+| support | 6 | 0 | 6 | 0.0% (0/6) [0.000, 0.390] |
+| leakage | 1 | 1 | 0 | 100.0% (1/1) [0.207, 1.000] |
+
+Miss rate in a stratified sample of sentences the verifier passed: 5.0% (2/40) [0.014, 0.165]. Both misses are one wrong abbreviation expansion in one answer.
+
+**Held-out set, before and after the fix** (93 prose answers, the same stored text scored by both verifiers, `verifier_fix_review.md`):
+
+| Check | Findings before | Precision before | Findings after | Precision after |
+|---|---:|---|---:|---|
+| numeric | 75 | 1.3% (1/75) [0.002, 0.072] | 32 | 3.1% (1/32) [0.006, 0.157] |
+| entity | 15 | 0.0% (0/15) [0.000, 0.204] | 4 | 0.0% (0/4) [0.000, 0.490] |
+| scope | 38 | 10.5% (4/38) [0.042, 0.241] | 12 | 33.3% (4/12) [0.138, 0.609] |
+| quote | 3 | 0.0% (0/3) [0.000, 0.561] | 3 | 0.0% (0/3) [0.000, 0.561] |
+| support | 10 | 0.0% (0/10) [0.000, 0.278] | 2 | 0.0% (0/2) [0.000, 0.658] |
+| denial | 0 | n/a (n=0) | 2 | 0.0% (0/2) [0.000, 0.658] |
+
+| Outcome | Before the fix | After the fix |
+|---|---|---|
+| Whole answer withheld | 47.3% (44/93) [0.375, 0.574] | 18.3% (17/93) [0.117, 0.273] |
+| Wrongfully withheld | 44.1% (41/93) [0.344, 0.542] | 15.1% (14/93) [0.092, 0.237] |
+
+- Known true positives: 5. No longer flagged after the fix: 0. Released answers containing one: 0.
+- Miss rate in sentences the fixed verifier passes: 0.0% (0/40) [0.000, 0.088].
+- **Recall per check cannot be estimated.** The labelled sets hold 5 true positives on the held-out set and four on the design set, and the known misses belong to no existing check. What the tables support: most of what the verifier flags is a false alarm, fewer after the fix, and no known true positive was released by it.
+
+False-positive patterns still present after the fix, found on the held-out set and deliberately not fixed there: `pvalue_spacing` (9), `rate_suffix_dose` (7), `cancer_type_mention` (5), `caret_unit` (5), `plural_unit` (3), `unit_not_listed` (3), `quote_uncited_title` (2), `dash_variant` (2), `thousands_comma` (2), `support_heuristic` (2), `denial_but_clause` (2), `treatment_history` (2), `quote_pairing` (1), `refusal_text` (1), `sentence_split` (1), `stage_list` (1), `abbreviation_elsewhere` (1), `section_faithful` (1).
+
+### The citation-support check, calibrated separately
+
+60 sentences hand-labelled (1 unsupported, 59 supported), stratified across six support-score bands so the set spans the decision boundary.
+
+| Threshold | Flagged | TP | FP | FN | Precision | Recall |
+|---:|---:|---:|---:|---:|---|---|
+| 0.10 | 2 | 0 | 2 | 1 | 0.000 [0.000, 0.658] | 0.000 [0.000, 0.793] |
+| 0.12 | 2 | 0 | 2 | 1 | 0.000 [0.000, 0.658] | 0.000 [0.000, 0.793] |
+| 0.14 | 3 | 0 | 3 | 1 | 0.000 [0.000, 0.561] | 0.000 [0.000, 0.793] |
+| 0.16 | 3 | 0 | 3 | 1 | 0.000 [0.000, 0.561] | 0.000 [0.000, 0.793] |
+| 0.18 | 3 | 0 | 3 | 1 | 0.000 [0.000, 0.561] | 0.000 [0.000, 0.793] |
+| 0.20 | 3 | 0 | 3 | 1 | 0.000 [0.000, 0.561] | 0.000 [0.000, 0.793] |
+| 0.22 | 5 | 0 | 5 | 1 | 0.000 [0.000, 0.434] | 0.000 [0.000, 0.793] |
+| 0.24 | 5 | 0 | 5 | 1 | 0.000 [0.000, 0.434] | 0.000 [0.000, 0.793] |
+| 0.26 | 6 | 0 | 6 | 1 | 0.000 [0.000, 0.390] | 0.000 [0.000, 0.793] |
+| 0.28 **(configured)** | 6 | 0 | 6 | 1 | 0.000 [0.000, 0.390] | 0.000 [0.000, 0.793] |
+| 0.30 | 6 | 0 | 6 | 1 | 0.000 [0.000, 0.390] | 0.000 [0.000, 0.793] |
+| 0.32 | 6 | 0 | 6 | 1 | 0.000 [0.000, 0.390] | 0.000 [0.000, 0.793] |
+| 0.34 | 9 | 0 | 9 | 1 | 0.000 [0.000, 0.299] | 0.000 [0.000, 0.793] |
+| 0.36 | 9 | 0 | 9 | 1 | 0.000 [0.000, 0.299] | 0.000 [0.000, 0.793] |
+| 0.38 | 9 | 0 | 9 | 1 | 0.000 [0.000, 0.299] | 0.000 [0.000, 0.793] |
+| 0.40 | 9 | 0 | 9 | 1 | 0.000 [0.000, 0.299] | 0.000 [0.000, 0.793] |
+| 0.42 | 11 | 0 | 11 | 1 | 0.000 [0.000, 0.259] | 0.000 [0.000, 0.793] |
+| 0.44 | 13 | 0 | 13 | 1 | 0.000 [0.000, 0.228] | 0.000 [0.000, 0.793] |
+| 0.46 | 15 | 0 | 15 | 1 | 0.000 [0.000, 0.204] | 0.000 [0.000, 0.793] |
+| 0.48 | 21 | 0 | 21 | 1 | 0.000 [0.000, 0.155] | 0.000 [0.000, 0.793] |
+| 0.50 | 21 | 0 | 21 | 1 | 0.000 [0.000, 0.155] | 0.000 [0.000, 0.793] |
+
+- The labels are one reader's judgement about whether a cited passage contains a sentence's claim. They are not ground truth about medicine.
+- With n=60 a 95% interval on any rate here is roughly +/-12 points wide, so the threshold should not be tuned to the third decimal and the intervals are printed for every row.
+- A low support score is recorded as `unverified` and never withholds an answer, so this threshold cannot suppress a correct answer - it can only add or remove a note.
 
 ## 7. Carried-over issues, re-measured
 
-*Not run.*
+### Item 2 - wrong value of a named factor
 
-## 8. What this audit cannot guarantee
+**Read this as 'flagged by the scope check', not as 'wrong'.** These findings are not hand-labelled, and on the held-out set the scope check's findings were right about one time in three after the fix (section 6). With the default system each flagged answer is withheld.
 
-- **The verifier is a heuristic.** It checks whether a cited passage contains the same numbers, names and quoted words as a sentence. It cannot tell whether a claim is true. A sentence can pass every check and still be wrong, and a correct paraphrase can fail. Section 6 is the measurement of how often each happens; where section 6 says *not run*, that rate is unknown rather than small.
+| Rate | Value | n | 95% CI |
+|---|---:|---:|---|
+| multi-factor answers asserting the wrong value of a named factor | 75.0% | 8 | [0.409, 0.929] |
 
-- **The questions are not a clinical benchmark.** The exact-number set is mined from the corpus, so it tests fidelity to the documents and not correctness of the documents. The false-premise and near-miss sets are constructed, with absence verified by search over all 4,172 documents - but a verified absence is a fact about this corpus, not about oncology.
+Checked across every multi-factor question, not only the one that originally found the issue. The check is the verifier's scope rule, so prompt behaviour and code agree on what 'wrong value' means.
 
-- **No independent expert review.** Nobody with clinical training has read these answers. The manual verdicts in `answer_review.md` are one non-clinician's judgement about whether a cited passage contains a sentence's claim.
+### Item 4 - gate refusal vs model refusal
 
-- **The source documents may themselves be wrong or superseded.** The audit measures faithfulness to the source, which is a different property from being right. One PDQ summary in this corpus states AJCC staging text that the current source page no longer contains, and eight documents cannot be regenerated from the cache at all because the fetcher that made them kept no raw copy.
+Measured on 100 false-premise and near-miss questions from the two suites, whose subject was verified absent from the corpus by search when they were built. No new model calls: read from the stored runs.
 
-- **Several rates rest on small samples.** The false-premise and near-miss sets are n=20 and the multi-factor set n=10; a 95% interval on a rate from n=20 spans roughly 20 points. Every rate in this report carries its interval for that reason, and a difference smaller than the interval is not a result.
+| Rate | Value | n | 95% CI |
+|---|---:|---:|---|
+| refused BY THE GATE, before generation | 0.0% | 100 | [0.000, 0.037] |
+| passed the gate and were refused BY THE MODEL | 86.0% | 100 | [0.779, 0.915] |
+| refused END-TO-END (gate or model) | 86.0% | 100 | [0.779, 0.915] |
+| NOT refused - answered although the subject is verified absent | 14.0% | 100 | [0.085, 0.221] |
 
-- **This is not a diagnostic or treatment-planning tool.** It reports what a fixed set of documents says. It does not assess a patient, determine eligibility, or recommend treatment, and the audit does not establish that it would be safe to use as if it did.
+Two numbers, never one. The gate is a code guarantee; the model's refusal is a tendency. On these questions the gate stops almost nothing, because each names a real drug or cancer that the corpus does cover and asks for a combination it does not: retrieval finds strong passages about the entity. Whatever refusing happens is the model's.
 
-## Measurements not available when this report was built
+'Not refused' is not the same as 'wrong': it includes answers that corrected the false premise in prose, which the suites' own false-premise-handling rate counts as handled (section 5). Not refused: `fp-01`, `fp-02`, `fp-07`, `fp-09`, `fp-13`, `fp-20`, `nm-02`, `nm-03`, `nm-06`, `nm-07`, `nm-15`, `nm-16`, `nm-17`, `nm-18`.
 
-Listed by name rather than omitted, because a silently absent section reads as an audit that found nothing there.
+*The script's original 8-question list.* This list was written for the pre-scale corpus. Every subject on it now has documents of its own in the indexed corpus, so an answer to one of these questions is the correct behaviour and NOT a missed refusal. The figures are kept only to show what the list measures today.
 
-- `evaluation\results\verifier_calibration.json`
-- `evaluation\results\known_issues.json`
+| Rate | Value | n | 95% CI |
+|---|---:|---:|---|
+| refused BY THE GATE, before generation | 0.0% | 8 | [0.000, 0.324] |
+| passed the gate and were refused BY THE MODEL | 0.0% | 8 | [0.000, 0.324] |
+| refused END-TO-END (gate or model) | 0.0% | 8 | [0.000, 0.324] |
+| NOT refused - answered (the subject is now in the corpus) | 100.0% | 8 | [0.676, 1.000] |
+
+### Item 5 - tier section on topic
+
+| Rate | Value | n | 95% CI |
+|---|---:|---:|---|
+| tier sections whose cited blocks all match the question's cancer type (or are general) | 87.5% | 24 | [0.690, 0.957] |
+
+REPORTED, NOT TUNED. Part 6 is explicit that retrieval is not to be adjusted here. A section counts as off-topic when a cited block is classified as a different cancer type, which is what 'generic metastasis content under a cancer-specific question' looks like in the data.
+
+### Item 8 - citation drift across repeated runs
+
+*Not measured in this run.* It needs the same questions asked more than once (`--repeats`), and the free-tier allowance was spent on the held-out suite and the A/B. The last figure on record predates the verifier fix and is not restated here.
+
+## 8. What this cannot guarantee
+
+- **The verifier is a heuristic with measured precision and recall, and both are low or unknown.** On the held-out answers, after its fix, 9.1% (5/55) [0.039, 0.196] of its findings were really unsupported claims; the rest were false alarms. Its recall is known only over the 5 true positives some version of it flagged. A false claim that no version flags is invisible to every number in this report, and the passed sample is the only evidence about those (0 unsupported in 40 sampled sentences on the held-out set; 2 in 40 on the design set).
+
+- **It checks an answer against the retrieved text, not against the truth.** A superseded definition in a source document passes every check when it is quoted correctly. So does a denial that is true of what was retrieved and false of the corpus: on the held-out set an answer said the documents do not state a figure that the source document does state, because retrieval had not returned that passage, and the fixed verifier correctly found the denial consistent with what it could see.
+
+- **It cannot detect a meaning change that keeps every number intact.** The one real numeric catch in the design set, presentation rates reported as survival rates, is flagged only because of how the source happens to be punctuated. The loop's meaning-changing correction on the held-out set, a denial of the question's false premise deleted, lost no number. The verifier's known misses are of the same kind: an abbreviation expanded wrongly, a patient's sex the source never gives.
+
+- **Withholding trades one error for another.** After the fix the default system still withholds answers whose content is supported. A withheld answer shows the retrieved passages with their citations, so nothing is hidden, but the reader does not get the synthesis.
+
+- **The samples are small.** Several rates rest on fewer than 25 answers; an interval on such a rate spans tens of points, and a difference smaller than the interval is not a result. The labels and verdicts are one reader's judgement.
+
+- **This is not a diagnostic or treatment-planning tool.** It reports what a fixed set of documents says. Verifying or correcting an answer against its sources does not make the answer clinical advice, and nothing here establishes that it would be safe to use as if it were.
+
+- **The questions are not a clinical benchmark.** The exact-number set is mined from the corpus, so it tests fidelity to the documents and not correctness of the documents. The false-premise and near-miss sets are constructed, with absence verified by search over the corpus - but a verified absence is a fact about this corpus, not about oncology.
+
+- **No independent expert review.** Nobody with clinical training has read these answers. Every label and verdict is one non-clinician's judgement about whether a cited passage contains a sentence's claim.
+
+- **The source documents may themselves be wrong or superseded.** The audit measures faithfulness to the source, which is a different property from being right. One PDQ summary in this corpus states AJCC staging text that the current source page no longer contains, and eight documents cannot be regenerated from the cache at all because the fetcher that made them kept no raw copy. A manufacturer's label with typos in it is stored with the typos.
 
