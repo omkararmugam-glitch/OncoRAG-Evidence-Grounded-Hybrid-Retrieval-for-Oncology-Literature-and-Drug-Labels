@@ -15,7 +15,7 @@
     "title": "What this is, and what it does with your question",
     "heading": "What happens to a question",
     "anchor": "what-happens-to-a-question",
-    "text": "What happens to a question Five things happen, in order, and the dashboard will show you all of them. 1. Split, if needed. A question naming several clinical factors is broken into parts by a fixed rule, and each part is searched separately. 2. Search twice. Keyword search and meaning-based search run over 85,328 passages independently. 3. Merge. The two ranked lists are combined by position, not by score. 4. Re-score the shortlist. A slower model reads the question and each shortlisted passage together and re-orders them. This is the most expensive step at 1,205 ms p95 (n=120). 5. Write, or decline. If the best passage is not close enough, the code declines before any writing happens. Otherwise the surviving passages are numbered and a language model writes from those passages only. The whole search half takes 1.789 s p95 against a 1.5 s target (MISSED, n=120 queries)."
+    "text": "What happens to a question Five things happen, in order, and the dashboard will show you all of them. 1. Split, if needed. A question naming several clinical factors is broken into parts by a fixed rule, and each part is searched separately. 2. Search twice. Keyword search and meaning-based search run over 85,328 passages independently. 3. Merge. The two ranked lists are combined by position, not by score. 4. Re-score the shortlist. A slower model reads the question and each shortlisted passage together and re-orders them. This is the most expensive step at 789 ms p95 (n=120). 5. Write, or decline. If the best passage is not close enough, the code declines before any writing happens. Otherwise the surviving passages are numbered and a language model writes from those passages only. The whole search half takes 1.289 s p95 against a 1.5 s target (met, n=120 queries)."
   },
   {
     "kind": "page",
@@ -69,7 +69,7 @@
     "title": "Architecture overview",
     "heading": "Measured characteristics",
     "anchor": "measured-characteristics",
-    "text": "Measured characteristics Property Value --- --- Corpus 4,172 documents, 85,328 chunks, 9,503,386 words Index 1692cd2b6096c95d, built 10 November 2026 Embeddings sentence-transformers/all-MiniLM-L6-v2, 384 dimensions Retrieval p95 1.789 s p95 against a 1.5 s target (MISSED, n=120 queries) Recall@5 0.917 (95% CI 0.804\u20131.000, n=24, hand-written) Gate-only refusal 3 of 9 (gate only) End-to-end refusal 9 of 9 (end to end) Tests 1,067 fast, 174 integration Educational and research tool. Not medical advice, not for diagnosis or treatment planning, and not clinically validated."
+    "text": "Measured characteristics Property Value --- --- Corpus 4,172 documents, 85,328 chunks, 9,503,386 words Index 1692cd2b6096c95d, built 10 November 2026 Embeddings sentence-transformers/all-MiniLM-L6-v2, 384 dimensions Retrieval p95 1.289 s p95 against a 1.5 s target (met, n=120 queries) Recall@5 0.917 (95% CI 0.804\u20131.000, n=24, hand-written) Gate-only refusal 3 of 9 (gate only) End-to-end refusal 9 of 9 (end to end) Tests 1,194 fast, 174 integration Educational and research tool. Not medical advice, not for diagnosis or treatment planning, and not clinically validated."
   },
   {
     "kind": "page",
@@ -582,7 +582,7 @@
     "title": "Comparing the four retrieval methods",
     "heading": "The four methods",
     "anchor": "the-four-methods",
-    "text": "The four methods - BM25 is keyword matching. Finds exact terms reliably; misses paraphrase entirely. - Vector is meaning-based. Finds paraphrase; can miss an exact term. - Hybrid merges the two ranked lists by position. - Hybrid + rerank adds a slower model that reads question and passage together and re-orders the shortlist. Measured on the hand-written question set, each finding the right document: - BM25 alone: 0.500 (95% CI 0.296\u20130.704, n=24, hand-written) - Vector alone: 0.708 (95% CI 0.523\u20130.894, n=24, hand-written) - Hybrid: 0.875 (95% CI 0.740\u20131.000, n=24, hand-written) - Hybrid + rerank: 0.917 (95% CI 0.804\u20131.000, n=24, hand-written) The intervals overlap in places. Where they do, the honest reading is that this sample cannot separate those two methods."
+    "text": "The four methods - BM25 is keyword matching. Finds exact terms reliably; misses paraphrase entirely. - Vector is meaning-based. Finds paraphrase; can miss an exact term. - Hybrid merges the two ranked lists by position. - Hybrid + rerank adds a slower model that reads question and passage together and re-orders the shortlist. Measured on the hand-written question set, each finding the right document: - BM25 alone: 0.500 (95% CI 0.296\u20130.704, n=24, hand-written) - Vector alone: 0.708 (95% CI 0.523\u20130.894, n=24, hand-written) - Hybrid: 0.833 (95% CI 0.681\u20130.986, n=24, hand-written) - Hybrid + rerank: 0.917 (95% CI 0.804\u20131.000, n=24, hand-written) The intervals overlap in places. Where they do, the honest reading is that this sample cannot separate those two methods."
   },
   {
     "kind": "page",
@@ -618,7 +618,7 @@
     "title": "Retrieval methods and their measured behaviour",
     "heading": "The methods",
     "anchor": "the-methods",
-    "text": "The methods Method Mechanism Cost (p95) --- --- --- BM25 Okapi over indexed text 656 ms p95 (n=120) Vector FAISS IndexFlatIP , exhaustive 73 ms p95 (n=120) Hybrid RRF over both rankings 0 ms p95 (n=120) to fuse + rerank cross-encoder over 18 1,205 ms p95 (n=120) Total retrieval: 1.789 s p95 against a 1.5 s target (MISSED, n=120 queries)."
+    "text": "The methods Method Mechanism Cost (p95) --- --- --- BM25 Okapi over indexed text 522 ms p95 (n=120) Vector FAISS IndexFlatIP , exhaustive 70 ms p95 (n=120) Hybrid RRF over both rankings 0 ms p95 (n=120) to fuse + rerank cross-encoder over 18 789 ms p95 (n=120) Total retrieval: 1.289 s p95 against a 1.5 s target (met, n=120 queries)."
   },
   {
     "kind": "page",
@@ -627,7 +627,7 @@
     "title": "Retrieval methods and their measured behaviour",
     "heading": "Recall@5, hand-written set",
     "anchor": "recall-5-hand-written-set",
-    "text": "Recall@5, hand-written set Method Recall@5 --- --- BM25 0.500 (95% CI 0.296\u20130.704, n=24, hand-written) Vector 0.708 (95% CI 0.523\u20130.894, n=24, hand-written) Hybrid 0.875 (95% CI 0.740\u20131.000, n=24, hand-written) Hybrid + rerank 0.917 (95% CI 0.804\u20131.000, n=24, hand-written)"
+    "text": "Recall@5, hand-written set Method Recall@5 --- --- BM25 0.500 (95% CI 0.296\u20130.704, n=24, hand-written) Vector 0.708 (95% CI 0.523\u20130.894, n=24, hand-written) Hybrid 0.833 (95% CI 0.681\u20130.986, n=24, hand-written) Hybrid + rerank 0.917 (95% CI 0.804\u20131.000, n=24, hand-written)"
   },
   {
     "kind": "page",
@@ -636,7 +636,7 @@
     "title": "Retrieval methods and their measured behaviour",
     "heading": "The same, on the synthetic set",
     "anchor": "the-same-on-the-synthetic-set",
-    "text": "The same, on the synthetic set Method Recall@5 --- --- BM25 0.884 (95% CI 0.840\u20130.929, n=199, synthetic, LLM-generated questions) Vector 0.779 (95% CI 0.721\u20130.837, n=199, synthetic, LLM-generated questions) Hybrid 0.884 (95% CI 0.840\u20130.929, n=199, synthetic, LLM-generated questions) Hybrid + rerank 0.904 (95% CI 0.864\u20130.946, n=199, synthetic, LLM-generated questions) BM25's position changes completely between the two sets. A question generated from a passage inherits that passage's vocabulary, which is exactly what keyword matching rewards. This is the clearest single reason the two sets are never pooled."
+    "text": "The same, on the synthetic set Method Recall@5 --- --- BM25 0.879 (95% CI 0.834\u20130.925, n=199, synthetic, LLM-generated questions) Vector 0.779 (95% CI 0.721\u20130.837, n=199, synthetic, LLM-generated questions) Hybrid 0.879 (95% CI 0.834\u20130.925, n=199, synthetic, LLM-generated questions) Hybrid + rerank 0.904 (95% CI 0.864\u20130.946, n=199, synthetic, LLM-generated questions) BM25's position changes completely between the two sets. A question generated from a passage inherits that passage's vocabulary, which is exactly what keyword matching rewards. This is the clearest single reason the two sets are never pooled."
   },
   {
     "kind": "page",
@@ -645,7 +645,7 @@
     "title": "Retrieval methods and their measured behaviour",
     "heading": "MRR, hand-written set",
     "anchor": "mrr-hand-written-set",
-    "text": "MRR, hand-written set Method MRR --- --- BM25 0.285 (95% CI 0.136\u20130.433, n=24, hand-written) Vector 0.378 (95% CI 0.231\u20130.524, n=24, hand-written) Hybrid 0.487 (95% CI 0.350\u20130.624, n=24, hand-written) Hybrid + rerank 0.566 (95% CI 0.430\u20130.702, n=24, hand-written) The reranker moves MRR more than recall, which is the expected shape: fusion decides the shortlist, the cross-encoder decides its order."
+    "text": "MRR, hand-written set Method MRR --- --- BM25 0.281 (95% CI 0.133\u20130.430, n=24, hand-written) Vector 0.378 (95% CI 0.231\u20130.524, n=24, hand-written) Hybrid 0.478 (95% CI 0.338\u20130.619, n=24, hand-written) Hybrid + rerank 0.573 (95% CI 0.438\u20130.708, n=24, hand-written) The reranker moves MRR more than recall, which is the expected shape: fusion decides the shortlist, the cross-encoder decides its order."
   },
   {
     "kind": "page",
@@ -843,7 +843,7 @@
     "title": "How this was measured, and how much to trust it",
     "heading": "The headline numbers",
     "anchor": "the-headline-numbers",
-    "text": "The headline numbers Finding the right document with the full pipeline: - Hand-written: 0.917 (95% CI 0.804\u20131.000, n=24, hand-written) - Synthetic: 0.904 (95% CI 0.864\u20130.946, n=199, synthetic, LLM-generated questions) The gap between those two is the point, not a detail. Keyword search alone scores 0.500 (95% CI 0.296\u20130.704, n=24, hand-written) on hand-written questions and 0.884 (95% CI 0.840\u20130.929, n=199, synthetic, LLM-generated questions) on synthetic ones, because a question written from a passage inherits that passage's vocabulary. The synthetic set is easier, which is why it is labelled everywhere it appears."
+    "text": "The headline numbers Finding the right document with the full pipeline: - Hand-written: 0.917 (95% CI 0.804\u20131.000, n=24, hand-written) - Synthetic: 0.904 (95% CI 0.864\u20130.946, n=199, synthetic, LLM-generated questions) The gap between those two is the point, not a detail. Keyword search alone scores 0.500 (95% CI 0.296\u20130.704, n=24, hand-written) on hand-written questions and 0.879 (95% CI 0.834\u20130.925, n=199, synthetic, LLM-generated questions) on synthetic ones, because a question written from a passage inherits that passage's vocabulary. The synthetic set is easier, which is why it is labelled everywhere it appears."
   },
   {
     "kind": "page",
@@ -915,7 +915,7 @@
     "title": "Evaluation methodology",
     "heading": "What the synthetic set is, precisely",
     "anchor": "what-the-synthetic-set-is-precisely",
-    "text": "What the synthetic set is, precisely One question per randomly sampled chunk, generated by a model, with that chunk as the only ground truth. Three consequences, all of which bound its use: 1. It is easier. BM25 scores 0.884 (95% CI 0.840\u20130.929, n=199, synthetic, LLM-generated questions) there against 0.500 (95% CI 0.296\u20130.704, n=24, hand-written) on hand-written questions. 2. Precision@K is a floor, not an estimate. Other chunks may genuinely answer the question and are scored as wrong. 3. Its self-rated confidence was useless. The generating model rated every question 5/5, so the audit sample had to be drawn from retrieval failures plus random controls instead, and scored separately."
+    "text": "What the synthetic set is, precisely One question per randomly sampled chunk, generated by a model, with that chunk as the only ground truth. Three consequences, all of which bound its use: 1. It is easier. BM25 scores 0.879 (95% CI 0.834\u20130.925, n=199, synthetic, LLM-generated questions) there against 0.500 (95% CI 0.296\u20130.704, n=24, hand-written) on hand-written questions. 2. Precision@K is a floor, not an estimate. Other chunks may genuinely answer the question and are scored as wrong. 3. Its self-rated confidence was useless. The generating model rated every question 5/5, so the audit sample had to be drawn from retrieval failures plus random controls instead, and scored separately."
   },
   {
     "kind": "page",
@@ -978,7 +978,7 @@
     "title": "Limitations, stated plainly",
     "heading": "Performance limits",
     "anchor": "performance-limits",
-    "text": "Performance limits - Retrieval p95 is 1.789 s p95 against a 1.5 s target (MISSED, n=120 queries). The dominant cost is the re-scoring step, which does not grow with the corpus. - Generation depends on an external model with a free-tier quota that cannot sustain real traffic."
+    "text": "Performance limits - Retrieval p95 is 1.289 s p95 against a 1.5 s target (met, n=120 queries). The dominant cost is the re-scoring step, which does not grow with the corpus. - Generation depends on an external model with a free-tier quota that cannot sustain real traffic."
   },
   {
     "kind": "page",
@@ -1005,7 +1005,7 @@
     "title": "Limitations and known defects",
     "heading": "Measured failures",
     "anchor": "measured-failures",
-    "text": "Measured failures What Measured --- --- Retrieval misses the expected document 0.917 (95% CI 0.804\u20131.000, n=24, hand-written) of hand-written questions found it Questions that regressed when the corpus grew 2 of 32 (6.25%) Retrieval latency against its target 1.789 s p95 against a 1.5 s target (MISSED, n=120 queries) Gate false-block rate 0.0% (0 of 241 answerable questions, 95% CI 0.00\u20131.57%) Factor-value misfiles 5 citations across 4 of 10 multi-factor answers"
+    "text": "Measured failures What Measured --- --- Retrieval misses the expected document 0.917 (95% CI 0.804\u20131.000, n=24, hand-written) of hand-written questions found it Questions that regressed when the corpus grew 2 of 32 (6.25%) Retrieval latency against its target 1.289 s p95 against a 1.5 s target (met, n=120 queries) Gate false-block rate 0.0% (0 of 241 answerable questions, 95% CI 0.00\u20131.57%) Factor-value misfiles 5 citations across 4 of 10 multi-factor answers"
   },
   {
     "kind": "page",
@@ -1041,7 +1041,7 @@
     "title": "Limitations and known defects",
     "heading": "Calibration that did not transfer",
     "anchor": "calibration-that-did-not-transfer",
-    "text": "Calibration that did not transfer POOL FLOOR is unchanged at -3 while the worst answerable question's score moved to -0.342. The same constant now implements a materially more permissive policy than the one it was chosen to implement. Recorded in evaluation/results/relevance gate history.md ; the decision not to move it is recorded there too, with the measurement that argued against moving it. Educational and research tool. Not medical advice, not for diagnosis or treatment planning, and not clinically validated."
+    "text": "Calibration that did not transfer POOL FLOOR is unchanged at -3 while the worst answerable question's score moved to -1.577. The same constant now implements a materially more permissive policy than the one it was chosen to implement. Recorded in evaluation/results/relevance gate history.md ; the decision not to move it is recorded there too, with the measurement that argued against moving it. Educational and research tool. Not medical advice, not for diagnosis or treatment planning, and not clinically validated."
   },
   {
     "kind": "page",
@@ -1446,7 +1446,7 @@
     "title": "Glossary",
     "heading": "hybrid retrieval",
     "anchor": "hybrid-retrieval",
-    "text": "hybrid retrieval Keyword search and dense search fail in different ways, so a passage missed by one is often found by the other. Hybrid retrieval runs both and merges the two ranked lists. On this project's hand-written question set, keyword search alone found the right document 0.500 (95% CI 0.296\u20130.704, n=24, hand-written) of the time and dense search alone 0.708 (95% CI 0.523\u20130.894, n=24, hand-written); combining them reached 0.875 (95% CI 0.740\u20131.000, n=24, hand-written), and adding a reranker on top reached 0.917 (95% CI 0.804\u20131.000, n=24, hand-written). Related: rrf , dense-retrieval , bm25 , reranker"
+    "text": "hybrid retrieval Keyword search and dense search fail in different ways, so a passage missed by one is often found by the other. Hybrid retrieval runs both and merges the two ranked lists. On this project's hand-written question set, keyword search alone found the right document 0.500 (95% CI 0.296\u20130.704, n=24, hand-written) of the time and dense search alone 0.708 (95% CI 0.523\u20130.894, n=24, hand-written); combining them reached 0.833 (95% CI 0.681\u20130.986, n=24, hand-written), and adding a reranker on top reached 0.917 (95% CI 0.804\u20131.000, n=24, hand-written). Related: rrf , dense-retrieval , bm25 , reranker"
   },
   {
     "kind": "page",
@@ -1563,7 +1563,7 @@
     "title": "Glossary",
     "heading": "synthetic questions",
     "anchor": "synthetic-questions",
-    "text": "synthetic questions One evaluation set here has 5-tier coverage and 199 questions, each generated by a model from a single chunk, with that chunk treated as the only correct answer. Because the question inherits the chunk's vocabulary, keyword search does unusually well on it: BM25 scores 0.884 (95% CI 0.840\u20130.929, n=199, synthetic, LLM-generated questions) there against 0.500 (95% CI 0.296\u20130.704, n=24, hand-written) on hand-written questions. The two sets are never pooled and the synthetic one is always labelled. Related: recall-at-k , confidence-interval"
+    "text": "synthetic questions One evaluation set here has 5-tier coverage and 199 questions, each generated by a model from a single chunk, with that chunk treated as the only correct answer. Because the question inherits the chunk's vocabulary, keyword search does unusually well on it: BM25 scores 0.879 (95% CI 0.834\u20130.925, n=199, synthetic, LLM-generated questions) there against 0.500 (95% CI 0.296\u20130.704, n=24, hand-written) on hand-written questions. The two sets are never pooled and the synthetic one is always labelled. Related: recall-at-k , confidence-interval"
   },
   {
     "kind": "page",
@@ -1599,7 +1599,7 @@
     "title": "Glossary",
     "heading": "FAISS",
     "anchor": "faiss",
-    "text": "FAISS This system uses FAISS in its simplest, exhaustive mode: every passage is compared with the question. That is slower than the approximate alternatives but it is exact, so no correct result is ever missed because of a shortcut. At 85,328 chunks the search takes 73 ms p95 (n=120). Related: dense-retrieval , cosine-similarity , hnsw"
+    "text": "FAISS This system uses FAISS in its simplest, exhaustive mode: every passage is compared with the question. That is slower than the approximate alternatives but it is exact, so no correct result is ever missed because of a shortcut. At 85,328 chunks the search takes 70 ms p95 (n=120). Related: dense-retrieval , cosine-similarity , hnsw"
   },
   {
     "kind": "page",
@@ -1734,7 +1734,7 @@
     "title": "Glossary",
     "heading": "dense retrieval",
     "anchor": "dense-retrieval",
-    "text": "dense retrieval Embeddings come from sentence-transformers/all-MiniLM-L6-v2 (384 dimensions, L2-normalised) and are searched with a FAISS IndexFlatIP - an exhaustive inner-product scan, which for unit vectors is cosine similarity on a clean -1, 1 scale. Exhaustive, so exact: there is no recall traded away. Measured 73 ms p95 (n=120) at 85,328 chunks. A pluggable backend exists ( src/vector store.py ) and Qdrant was measured against it; FAISS remains the default because it meets its budget and is exact. Related: embedding , cosine-similarity , bm25 , hybrid-retrieval , faiss"
+    "text": "dense retrieval Embeddings come from sentence-transformers/all-MiniLM-L6-v2 (384 dimensions, L2-normalised) and are searched with a FAISS IndexFlatIP - an exhaustive inner-product scan, which for unit vectors is cosine similarity on a clean -1, 1 scale. Exhaustive, so exact: there is no recall traded away. Measured 70 ms p95 (n=120) at 85,328 chunks. A pluggable backend exists ( src/vector store.py ) and Qdrant was measured against it; FAISS remains the default because it meets its budget and is exact. Related: embedding , cosine-similarity , bm25 , hybrid-retrieval , faiss"
   },
   {
     "kind": "page",
@@ -1743,7 +1743,7 @@
     "title": "Glossary",
     "heading": "BM25",
     "anchor": "bm25",
-    "text": "BM25 rank bm25 's Okapi BM25 over the same indexed text the dense index embeds, tokenized by src/bm25 index.py . Vocabulary at the current corpus is about 84,000 terms. Measured 656 ms p95 (n=120), which is the second-largest stage in the pipeline. bm25s was evaluated as a faster drop-in and NOT adopted: behind the identical tokenizer it reproduced the same top-1 for 22 of 25 queries but an identical ranking for 0 of 25, because it defaults to the Lucene BM25 variant where rank bm25 uses Okapi. Related: dense-retrieval , hybrid-retrieval , indexed-text"
+    "text": "BM25 rank bm25 's Okapi BM25 over the same indexed text the dense index embeds, tokenized by src/bm25 index.py . Vocabulary at the current corpus is about 84,000 terms. Measured 522 ms p95 (n=120), which is the second-largest stage in the pipeline. bm25s was evaluated as a faster drop-in and NOT adopted: behind the identical tokenizer it reproduced the same top-1 for 22 of 25 queries but an identical ranking for 0 of 25, because it defaults to the Lucene BM25 variant where rank bm25 uses Okapi. Related: dense-retrieval , hybrid-retrieval , indexed-text"
   },
   {
     "kind": "page",
@@ -1770,7 +1770,7 @@
     "title": "Glossary",
     "heading": "reranker (cross-encoder)",
     "anchor": "reranker-cross-encoder",
-    "text": "reranker (cross-encoder) cross-encoder/ms-marco-MiniLM-L-6-v2 over the top 18 fused candidates, returning 5. Measured 1,205 ms p95 (n=120) - the dominant cost, and the reason the overall retrieval p95 is 1.789 s p95 against a 1.5 s target (MISSED, n=120 queries). Its cost is set by the candidate count, not the corpus size, so it does not grow as the corpus does. Its output logits are the scores both relevance gates are calibrated against, which is why disabling the reranker also stands the gates down. Related: rrf , relevance-gate , hybrid-retrieval"
+    "text": "reranker (cross-encoder) cross-encoder/ms-marco-MiniLM-L-6-v2 over the top 18 fused candidates, returning 5. Measured 789 ms p95 (n=120) - the dominant cost, and the reason the overall retrieval p95 is 1.289 s p95 against a 1.5 s target (met, n=120 queries). Its cost is set by the candidate count, not the corpus size, so it does not grow as the corpus does. Its output logits are the scores both relevance gates are calibrated against, which is why disabling the reranker also stands the gates down. Related: rrf , relevance-gate , hybrid-retrieval"
   },
   {
     "kind": "page",
@@ -1788,7 +1788,7 @@
     "title": "Glossary",
     "heading": "POOL_FLOOR",
     "anchor": "pool-floor",
-    "text": "POOL FLOOR A cross-encoder logit, so it is only meaningful on the reranker's scale. The calibration did not survive the corpus growing: the number is unchanged at -3 while the worst answerable question's top score moved to -0.342, so the same constant now implements a materially more permissive policy than the one it was chosen to implement. A strictly better floor was identified and deliberately not adopted, because the end-to-end measurement showed the grounding prompt already refuses everything the gate misses. Both findings are recorded in evaluation/results/relevance gate history.md . Related: relevance-gate , reranker"
+    "text": "POOL FLOOR A cross-encoder logit, so it is only meaningful on the reranker's scale. The calibration did not survive the corpus growing: the number is unchanged at -3 while the worst answerable question's top score moved to -1.577, so the same constant now implements a materially more permissive policy than the one it was chosen to implement. A strictly better floor was identified and deliberately not adopted, because the end-to-end measurement showed the grounding prompt already refuses everything the gate misses. Both findings are recorded in evaluation/results/relevance gate history.md . Related: relevance-gate , reranker"
   },
   {
     "kind": "page",
@@ -2049,7 +2049,7 @@
     "title": "Engineering questions",
     "heading": "Why `IndexFlatIP` and not HNSW?",
     "anchor": "why-indexflatip-and-not-hnsw",
-    "text": "Why IndexFlatIP and not HNSW? Exhaustive search has no recall to trade away, and at 85,328 chunks it costs 73 ms p95 (n=120) - a small fraction of the budget, which is dominated by reranking. A pluggable backend exists and Qdrant was measured against it: under exact search the two agreed on every determined ranking decision across 300 queries, and under Qdrant's default HNSW graph 63 of 300 queries returned a genuinely lower-scoring chunk. Flat search crosses a 100 ms p95 budget at 970,026 vectors (11.4x the current corpus). Full numbers in evaluation/results/vector backend.md ."
+    "text": "Why IndexFlatIP and not HNSW? Exhaustive search has no recall to trade away, and at 85,328 chunks it costs 70 ms p95 (n=120) - a small fraction of the budget, which is dominated by reranking. A pluggable backend exists and Qdrant was measured against it: under exact search the two agreed on every determined ranking decision across 300 queries, and under Qdrant's default HNSW graph 63 of 300 queries returned a genuinely lower-scoring chunk. Flat search crosses a 100 ms p95 budget at 970,026 vectors (11.4x the current corpus). Full numbers in evaluation/results/vector backend.md ."
   },
   {
     "kind": "page",
@@ -2157,7 +2157,7 @@
     "title": "Reciprocal Rank Fusion",
     "heading": "Measured effect",
     "anchor": "measured-effect",
-    "text": "Measured effect Method Recall@5 MRR --- --- --- BM25 0.500 (95% CI 0.296\u20130.704, n=24, hand-written) 0.285 (95% CI 0.136\u20130.433, n=24, hand-written) Vector 0.708 (95% CI 0.523\u20130.894, n=24, hand-written) 0.378 (95% CI 0.231\u20130.524, n=24, hand-written) Hybrid (RRF) 0.875 (95% CI 0.740\u20131.000, n=24, hand-written) 0.487 (95% CI 0.350\u20130.624, n=24, hand-written) Fusion improves recall over either input. The reranker then improves MRR more than recall, which is the division of labour the design intends. Educational and research tool. Not medical advice, not for diagnosis or treatment planning, and not clinically validated."
+    "text": "Measured effect Method Recall@5 MRR --- --- --- BM25 0.500 (95% CI 0.296\u20130.704, n=24, hand-written) 0.281 (95% CI 0.133\u20130.430, n=24, hand-written) Vector 0.708 (95% CI 0.523\u20130.894, n=24, hand-written) 0.378 (95% CI 0.231\u20130.524, n=24, hand-written) Hybrid (RRF) 0.833 (95% CI 0.681\u20130.986, n=24, hand-written) 0.478 (95% CI 0.338\u20130.619, n=24, hand-written) Fusion improves recall over either input. The reranker then improves MRR more than recall, which is the division of labour the design intends. Educational and research tool. Not medical advice, not for diagnosis or treatment planning, and not clinically validated."
   },
   {
     "kind": "page",
@@ -2193,7 +2193,7 @@
     "title": "The relevance gates",
     "heading": "Measured behaviour",
     "anchor": "measured-behaviour",
-    "text": "Measured behaviour At -3 --- --- False-block rate 0.0% (0 of 241 answerable questions, 95% CI 0.00\u20131.57%) Gate-only catch rate 57.9% (11 of 19 unanswerable questions, 95% CI 36.3\u201376.9%) Worst answerable question's top score -0.342"
+    "text": "Measured behaviour At -3 --- --- False-block rate 0.0% (0 of 241 answerable questions, 95% CI 0.00\u20131.57%) Gate-only catch rate 57.9% (11 of 19 unanswerable questions, 95% CI 36.3\u201376.9%) Worst answerable question's top score -1.577"
   },
   {
     "kind": "page",
@@ -2481,7 +2481,7 @@
     "title": "Changelog",
     "heading": "Scale-up: 24 to 4,172 documents",
     "anchor": "scale-up-24-to-4-172-documents",
-    "text": "Scale-up: 24 to 4,172 documents Five tiers, all real documents with per-document provenance. Build 43 minutes. Retrieval p95 1.789 s p95 against a 1.5 s target (MISSED, n=120 queries) - the target was missed, and the dominant stage is reranking, which does not scale with the corpus. Regressions: 2 of 32 (6.25%). Both are multi-factor questions where a general summary was displaced by the drug label for the exact drug the question's marker implies. Found: PDQ tier contamination - 115 of 197 patient-facing documents held health-professional text, caught by reading a generated answer's source list. Then manifest loss on the partial re-fetch, caught by the integrity test added after the first bug."
+    "text": "Scale-up: 24 to 4,172 documents Five tiers, all real documents with per-document provenance. Build 43 minutes. Retrieval p95 1.289 s p95 against a 1.5 s target (met, n=120 queries) - the target was missed, and the dominant stage is reranking, which does not scale with the corpus. Regressions: 2 of 32 (6.25%). Both are multi-factor questions where a general summary was displaced by the drug label for the exact drug the question's marker implies. Found: PDQ tier contamination - 115 of 197 patient-facing documents held health-professional text, caught by reading a generated answer's source list. Then manifest loss on the partial re-fetch, caught by the integrity test added after the first bug."
   },
   {
     "kind": "page",

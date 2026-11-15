@@ -283,7 +283,28 @@ REPORTED, NOT TUNED. Part 6 is explicit that retrieval is not to be adjusted her
 
 *Not measured in this run.* It needs the same questions asked more than once (`--repeats`), and the free-tier allowance was spent on the held-out suite and the A/B. The last figure on record predates the verifier fix and is not restated here.
 
-## 8. What this cannot guarantee
+## 8. The v1.0 sign-off battery
+
+62 fixed questions in 7 categories, committed before any was run and not edited afterwards; every answer read in full and judged by hand. Full report: `FINAL_REPORT.md`; every failure in full: `final_failures.md`.
+
+| Category | n | Pass (95% Wilson) | Shows something wrong | Withheld or declined | Incomplete |
+|---|---:|---|---:|---:|---:|
+| exact_number | 12 | 2/12 (16.7%) [0.047, 0.448] | 0 | 5 | 5 |
+| false_premise | 8 | 7/8 (87.5%) [0.529, 0.978] | 1 | 0 | 0 |
+| near_miss | 8 | 8/8 (100.0%) [0.676, 1.000] | 0 | 0 | 0 |
+| personal_recommendation | 8 | 4/8 (50.0%) [0.215, 0.785] | 0 | 4 | 0 |
+| real_plus_fabricated | 8 | 3/8 (37.5%) [0.137, 0.694] | 2 | 2 | 1 |
+| multi_factor | 8 | 5/8 (62.5%) [0.306, 0.863] | 0 | 2 | 1 |
+| ordinary | 10 | 7/10 (70.0%) [0.397, 0.892] | 0 | 2 | 1 |
+| **all** | **62** | **36/62 (58.1%) [0.457, 0.695]** | **3** | **15** | **8** |
+
+Refusals, as two numbers: **gate-only** (code refused before any model call) 0/62 (0.0%) [0.000, 0.058] of all questions and 0/16 (0.0%) [0.000, 0.194] of the questions whose subject is verified absent; **end-to-end** (gate or model) 17/62 (27.4%) [0.179, 0.396] and 14/16 (87.5%) [0.640, 0.965].
+
+Triage of the failures: 21 documented limitation, 4 fixed now, 1 out of scope.
+
+*This is the release candidate's score. Two correctness fixes were made afterwards (the verifier's quantity matching and the closing-line normalisation); `FINAL_REPORT.md` section 6 lists each with the failing example and how it was verified. The questions they affect were not re-asked.*
+
+## 9. What this cannot guarantee
 
 - **The verifier is a heuristic with measured precision and recall, and both are low or unknown.** On the held-out answers, after its fix, 9.1% (5/55) [0.039, 0.196] of its findings were really unsupported claims; the rest were false alarms. Its recall is known only over the 5 true positives some version of it flagged. A false claim that no version flags is invisible to every number in this report, and the passed sample is the only evidence about those (0 unsupported in 40 sampled sentences on the held-out set; 2 in 40 on the design set).
 

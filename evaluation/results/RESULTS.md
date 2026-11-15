@@ -1,3 +1,6 @@
+<!-- superseded-banner -->
+> **SUPERSEDED.** Measured on the 28-document medical corpus, long before the final 85,328-chunk index. Kept as measured; it is not a statement about v1.0. Current numbers: [`FINAL_REPORT.md`](FINAL_REPORT.md).
+
 # ClinicalRAG - Experiment Results
 
 Generated: 2026-09-07T09:51:11.892777+00:00

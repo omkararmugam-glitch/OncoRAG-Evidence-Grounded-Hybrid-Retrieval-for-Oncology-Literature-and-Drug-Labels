@@ -9,15 +9,23 @@ search**, **BM25 keyword search**, **Reciprocal Rank Fusion** and
 grounded in the retrieved passages, cited back to them, and **reported, never
 recommended**.
 
-Everything runs as Python scripts in a terminal. No backend, no frontend, no
-database, no Docker — by design.
+The core runs as Python scripts in a terminal, with nothing else to
+install or host. An optional service and web dashboard (FastAPI and React,
+`service/` and `web/`; see `docs/ARCHITECTURE.md` and `docs/RUNBOOK.md`) sit
+on the same pipeline, and a `docker-compose.yml` runs them together. They add
+no behaviour of their own: the answer, its citations and its refusals come
+from the same code the terminal demo runs.
 
 **Scale (default oncology corpus):** 4,172 documents across 5 tiers → 85,328 chunks, 9,503,386 indexed words ·
 16 cancer types, largest 11.2% of the corpus ·
 24-question regression sweep · 150+ chunk-grounded, 22 unanswerable and 10
-multi-factor evaluation questions · 980 unit tests. Every document is
+multi-factor evaluation questions · 1,194 unit tests. Every document is
 about cancer; nothing else is indexed. Every document is real published text
 with its source URL and licence recorded. Numbers: [`SCALE_REPORT.md`](evaluation/results/SCALE_REPORT.md).
+
+<!-- final-run:status:begin -->
+> **Release status: `v1.0-with-open-issues`.** Final battery of 62 fixed questions, each answer read and judged by hand: **36/62 (58.1%) [0.457, 0.695]** passed (3 showed something wrong, 15 were withheld or declined, 8 were incomplete). On the questions whose subject is verified absent from the corpus, **gate-only** refusal was 0/16 (0.0%) [0.000, 0.194] and **end-to-end** refusal was 14/16 (87.5%) [0.640, 0.965]. Self-correction is **off** by default. Results by category with intervals, the known-limitations list, the post-battery changes and what this system is not: [`FINAL_REPORT.md`](evaluation/results/FINAL_REPORT.md).
+<!-- final-run:status:end -->
 
 > **This is categorically not a diagnostic or treatment-planning tool.** It
 > reports what PDQ documents say about a cancer type, a stage, a biomarker or a
@@ -232,7 +240,7 @@ python scripts/query.py                    # 2. interactive demo
 python scripts/coverage_sweep.py --no-llm  # 3. is every document reachable? (24 questions)
 python scripts/oncology_eval.py            # 4. multi-factor answers + out-of-corpus refusal
                                            #    (live LLM calls; full answer text saved)
-python -m pytest                           # 5. 980 unit tests (plus 174 integration)
+python -m pytest                           # 5. 1,194 unit tests (plus 174 integration)
 
 # Corpus builders - only needed to (re)fetch source documents
 python scripts/fetch_pdq.py                # NCI PDQ patient + professional summaries
@@ -946,6 +954,10 @@ chemotherapy *is* describes no treatment for anyone and carries none.
 
 ## 7. Results
 
+
+<!-- final-run:superseded-7:begin -->
+> **Superseded numbers.** Sections 7 to 7d report runs on the archived general-medical and legal corpus, and section 7e on an earlier, smaller oncology corpus (23 to 24 documents). They are kept as measured, with their corpus stated, and they are **not** the current system's numbers. The current system is the 4,172-document, 85,328-chunk index; its numbers are in [`FINAL_REPORT.md`](evaluation/results/FINAL_REPORT.md), [`AUDIT_REPORT.md`](evaluation/results/AUDIT_REPORT.md) and [`SCALE_REPORT.md`](evaluation/results/SCALE_REPORT.md).
+<!-- final-run:superseded-7:end -->
 > **Sections 7 to 7d were measured on the ARCHIVED general-medical + legal corpus** (59 documents, 516 chunks), before the narrowing to oncology. They are kept because they are the project's measured engineering history, and every one of them can be reproduced by rebuilding that corpus (§5). Results on the oncology corpus are in §7e.
 
 Full detail in **[`evaluation/results/SUMMARY.md`](evaluation/results/SUMMARY.md)**.
@@ -1404,6 +1416,10 @@ Full write-up: [`evaluation/results/DECOMPOSITION.md`](evaluation/results/DECOMP
 
 ## 7e. The oncology corpus: coverage, multi-factor answers, refusal
 
+<!-- final-run:superseded-7e:begin -->
+> **Superseded, with the current figures.** The coverage and refusal numbers below are from the 23- to 24-document corpus. On the final index the coverage sweep passes **13/24**, and reading the 10 failures shows 7 of them answer the question correctly from newer documents on the same disease that outrank the sweep's expected original document (`evaluation/results/coverage_failures.md`). Refusal on the 16 verified-absent questions of the final battery: **gate-only** 0/16 (0.0%) [0.000, 0.194], **end-to-end** 14/16 (87.5%) [0.640, 0.965].
+<!-- final-run:superseded-7e:end -->
+
 Multi-factor and refusal results were measured on the 23-document version of
 the oncology corpus (760 chunks), before the breast patient document and the
 Wikipedia sentence filter were added; coverage was re-run on the current 24.
@@ -1509,7 +1525,7 @@ near-misses to one that is:
 ## 8. Testing
 
 ```powershell
-python -m pytest              # 980 fast tests, ~55s (174 integration tests deselected)
+python -m pytest              # 1,194 fast tests, ~55s (174 integration tests deselected)
 python -m pytest -k rrf       # one module
 ```
 
@@ -1656,7 +1672,7 @@ clinicalrag/
 │         test_context_and_gate,test_section_patterns,test_legal_cleaner,
 │         test_legal_reference_cleaner,test_domain_leakage,
 │         test_decomposition,test_abstention,test_pdq_cleaner,
-│         test_clinical_factors}.py                     980 unit tests (section 8)
+│         test_clinical_factors}.py                     1,194 unit tests (section 8)
 ├── docs/reference/<topic>.{small,medium,large}.md   the Reference section's source
 ├── docs/reference/{glossary.yml,AUTHORING.md,_examples/}  one glossary, how to add a page
 ├── evaluation/eval_dataset.json       67 retrieval + 19 leakage questions (archived corpus)

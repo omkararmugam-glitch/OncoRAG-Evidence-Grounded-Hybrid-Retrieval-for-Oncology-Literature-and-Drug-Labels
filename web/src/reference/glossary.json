@@ -113,7 +113,7 @@
     "term": "dense retrieval",
     "short": "Finding passages by meaning rather than by exact words, by comparing numeric representations of text.",
     "medium": "Each passage is converted into a list of 384 numbers that represents its meaning, and a question is converted the same way. Passages whose numbers point in a similar direction to the question's are returned. This finds a passage about \"cardiac toxicity\" for a question about \"heart damage\", which exact-word search cannot - and it can also miss a passage that uses an exact term the question uses, which is why this system runs both.",
-    "large": "Embeddings come from sentence-transformers/all-MiniLM-L6-v2 (384 dimensions, L2-normalised) and are searched with a FAISS `IndexFlatIP` - an exhaustive inner-product scan, which for unit vectors is cosine similarity on a clean [-1, 1] scale. Exhaustive, so exact: there is no recall traded away. Measured 73 ms p95 (n=120) at 85,328 chunks. A pluggable backend exists (`src/vector_store.py`) and Qdrant was measured against it; FAISS remains the default because it meets its budget and is exact.",
+    "large": "Embeddings come from sentence-transformers/all-MiniLM-L6-v2 (384 dimensions, L2-normalised) and are searched with a FAISS `IndexFlatIP` - an exhaustive inner-product scan, which for unit vectors is cosine similarity on a clean [-1, 1] scale. Exhaustive, so exact: there is no recall traded away. Measured 70 ms p95 (n=120) at 85,328 chunks. A pluggable backend exists (`src/vector_store.py`) and Qdrant was measured against it; FAISS remains the default because it meets its budget and is exact.",
     "related": [
       "embedding",
       "cosine-similarity",
@@ -131,7 +131,7 @@
     "term": "BM25",
     "short": "Keyword search. It ranks passages by how often your exact words appear in them, adjusted for how common those words are overall.",
     "medium": "BM25 is the opposite strength to dense retrieval: it will reliably find a passage containing \"Gleason\" when you ask about Gleason scoring, and it will entirely miss a passage about the same concept worded differently. Rare words count for more than common ones, so a specific drug name carries more weight than \"treatment\". Running it alongside dense search is why the combination beats either alone.",
-    "large": "`rank_bm25`'s Okapi BM25 over the same `indexed_text` the dense index embeds, tokenized by `src/bm25_index.py`. Vocabulary at the current corpus is about 84,000 terms. Measured 656 ms p95 (n=120), which is the second-largest stage in the pipeline. `bm25s` was evaluated as a faster drop-in and NOT adopted: behind the identical tokenizer it reproduced the same top-1 for 22 of 25 queries but an identical ranking for 0 of 25, because it defaults to the Lucene BM25 variant where `rank_bm25` uses Okapi.",
+    "large": "`rank_bm25`'s Okapi BM25 over the same `indexed_text` the dense index embeds, tokenized by `src/bm25_index.py`. Vocabulary at the current corpus is about 84,000 terms. Measured 522 ms p95 (n=120), which is the second-largest stage in the pipeline. `bm25s` was evaluated as a faster drop-in and NOT adopted: behind the identical tokenizer it reproduced the same top-1 for 22 of 25 queries but an identical ranking for 0 of 25, because it defaults to the Lucene BM25 variant where `rank_bm25` uses Okapi.",
     "related": [
       "dense-retrieval",
       "hybrid-retrieval",
@@ -146,7 +146,7 @@
     "id": "hybrid-retrieval",
     "term": "hybrid retrieval",
     "short": "Running keyword search and meaning-based search together and combining their rankings.",
-    "medium": "Keyword search and dense search fail in different ways, so a passage missed by one is often found by the other. Hybrid retrieval runs both and merges the two ranked lists. On this project's hand-written question set, keyword search alone found the right document 0.500 (95% CI 0.296\u20130.704, n=24, hand-written) of the time and dense search alone 0.708 (95% CI 0.523\u20130.894, n=24, hand-written); combining them reached 0.875 (95% CI 0.740\u20131.000, n=24, hand-written), and adding a reranker on top reached 0.917 (95% CI 0.804\u20131.000, n=24, hand-written).",
+    "medium": "Keyword search and dense search fail in different ways, so a passage missed by one is often found by the other. Hybrid retrieval runs both and merges the two ranked lists. On this project's hand-written question set, keyword search alone found the right document 0.500 (95% CI 0.296\u20130.704, n=24, hand-written) of the time and dense search alone 0.708 (95% CI 0.523\u20130.894, n=24, hand-written); combining them reached 0.833 (95% CI 0.681\u20130.986, n=24, hand-written), and adding a reranker on top reached 0.917 (95% CI 0.804\u20131.000, n=24, hand-written).",
     "large": "Fusion is Reciprocal Rank Fusion (`src/rrf.py`), not score averaging. The two retrievers' scores are not comparable - cosine similarity in [-1, 1] against unbounded BM25 - so only their RANKS are combined. Candidate pools are 20 dense and 20 sparse; the fused pool is truncated to 18 before reranking.",
     "related": [
       "rrf",
@@ -179,7 +179,7 @@
     "term": "reranker (cross-encoder)",
     "short": "A second, slower model that re-scores the shortlist by reading each passage together with the question.",
     "medium": "The first two search methods compare a question and a passage separately. A cross-encoder reads them together, which is much more accurate and far too slow to run over a whole corpus - so it runs over the shortlist only. It is the stage that most improves which passage ends up first, and it is also the slowest stage in the pipeline.",
-    "large": "`cross-encoder/ms-marco-MiniLM-L-6-v2` over the top 18 fused candidates, returning 5. Measured 1,205 ms p95 (n=120) - the dominant cost, and the reason the overall retrieval p95 is 1.789 s p95 against a 1.5 s target (MISSED, n=120 queries). Its cost is set by the candidate count, not the corpus size, so it does not grow as the corpus does. Its output logits are the scores both relevance gates are calibrated against, which is why disabling the reranker also stands the gates down.",
+    "large": "`cross-encoder/ms-marco-MiniLM-L-6-v2` over the top 18 fused candidates, returning 5. Measured 789 ms p95 (n=120) - the dominant cost, and the reason the overall retrieval p95 is 1.289 s p95 against a 1.5 s target (met, n=120 queries). Its cost is set by the candidate count, not the corpus size, so it does not grow as the corpus does. Its output logits are the scores both relevance gates are calibrated against, which is why disabling the reranker also stands the gates down.",
     "related": [
       "rrf",
       "relevance-gate",
@@ -212,7 +212,7 @@
     "term": "POOL_FLOOR",
     "short": "The minimum score the best passage must reach before the system will attempt an answer. Currently -3.",
     "medium": "This is the single number the first relevance gate compares against. It is set from measurement, not intuition: at its current value it blocks 0.0% (0 of 241 answerable questions, 95% CI 0.00\u20131.57%) and catches 57.9% (11 of 19 unanswerable questions, 95% CI 36.3\u201376.9%). Raising it would refuse more unanswerable questions and risk refusing answerable ones.",
-    "large": "A cross-encoder logit, so it is only meaningful on the reranker's scale. The calibration did not survive the corpus growing: the number is unchanged at -3 while the worst answerable question's top score moved to -0.342, so the same constant now implements a materially more permissive policy than the one it was chosen to implement. A strictly better floor was identified and deliberately not adopted, because the end-to-end measurement showed the grounding prompt already refuses everything the gate misses. Both findings are recorded in `evaluation/results/relevance_gate_history.md`.",
+    "large": "A cross-encoder logit, so it is only meaningful on the reranker's scale. The calibration did not survive the corpus growing: the number is unchanged at -3 while the worst answerable question's top score moved to -1.577, so the same constant now implements a materially more permissive policy than the one it was chosen to implement. A strictly better floor was identified and deliberately not adopted, because the end-to-end measurement showed the grounding prompt already refuses everything the gate misses. Both findings are recorded in `evaluation/results/relevance_gate_history.md`.",
     "related": [
       "relevance-gate",
       "reranker"
@@ -353,7 +353,7 @@
     "id": "synthetic-questions",
     "term": "synthetic questions",
     "short": "Questions written by a language model from a passage, rather than by a person. Useful for scale, but easier than real questions.",
-    "medium": "One evaluation set here has 5-tier coverage and 199 questions, each generated by a model from a single chunk, with that chunk treated as the only correct answer. Because the question inherits the chunk's vocabulary, keyword search does unusually well on it: BM25 scores 0.884 (95% CI 0.840\u20130.929, n=199, synthetic, LLM-generated questions) there against 0.500 (95% CI 0.296\u20130.704, n=24, hand-written) on hand-written questions. The two sets are never pooled and the synthetic one is always labelled.",
+    "medium": "One evaluation set here has 5-tier coverage and 199 questions, each generated by a model from a single chunk, with that chunk treated as the only correct answer. Because the question inherits the chunk's vocabulary, keyword search does unusually well on it: BM25 scores 0.879 (95% CI 0.834\u20130.925, n=199, synthetic, LLM-generated questions) there against 0.500 (95% CI 0.296\u20130.704, n=24, hand-written) on hand-written questions. The two sets are never pooled and the synthetic one is always labelled.",
     "large": "Set (b) in `scripts/build_scale_evalset.py`. Two further limits are documented rather than worked around: the generating model rated its own confidence 5/5 for every question, making that signal useless for sampling, so the human audit sample (`evaluation/results/human_audit_sample.md`) is drawn from retrieval failures plus random controls and scored separately; and no independent expert has reviewed the set. The reference build fails if a synthetic number is rendered without its label.",
     "related": [
       "recall-at-k",
@@ -415,7 +415,7 @@
     "id": "faiss",
     "term": "FAISS",
     "short": "The library that stores the numeric representations of passages and finds the closest ones to a question.",
-    "medium": "This system uses FAISS in its simplest, exhaustive mode: every passage is compared with the question. That is slower than the approximate alternatives but it is exact, so no correct result is ever missed because of a shortcut. At 85,328 chunks the search takes 73 ms p95 (n=120).",
+    "medium": "This system uses FAISS in its simplest, exhaustive mode: every passage is compared with the question. That is slower than the approximate alternatives but it is exact, so no correct result is ever missed because of a shortcut. At 85,328 chunks the search takes 70 ms p95 (n=120).",
     "large": "`IndexFlatIP`, 125 MB on disk. A pluggable backend interface (`src/vector_store.py`) allows Qdrant instead, and it was measured: under exact search the two agreed on every determined ranking decision over 300 queries, and under Qdrant's default HNSW graph 63 of 300 queries returned a genuinely lower-scoring chunk. Flat search crosses a 100 ms p95 budget at roughly 970,000 vectors - about 11 times this corpus - so FAISS stays the default.",
     "related": [
       "dense-retrieval",

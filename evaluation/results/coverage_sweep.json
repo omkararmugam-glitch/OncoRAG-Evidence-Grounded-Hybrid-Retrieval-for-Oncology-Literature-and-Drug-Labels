@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-14T17:38:30.897793+00:00",
+  "generated_at": "2026-11-15T16:54:14.501196+00:00",
   "config": {
     "vector_top_k": 20,
     "bm25_top_k": 20,
@@ -11,13 +11,13 @@
   },
   "summary": {
     "total": 24,
-    "passed": 14,
-    "failed": 10,
+    "passed": 13,
+    "failed": 11,
     "marginal": 0,
     "by_tier": {
       "patient_facing": {
         "n": 8,
-        "pass": 5,
+        "pass": 3,
         "marginal": 0
       },
       "clinical_reference": {
@@ -27,26 +27,27 @@
       },
       "wikipedia_general": {
         "n": 8,
-        "pass": 6,
+        "pass": 7,
         "marginal": 0
       }
     },
     "failure_stages": {
-      "GENERATION stage": 9,
+      "GENERATION stage": 10,
       "RERANK stage": 1
     },
     "marginal_documents": [],
     "failed_documents": [
       "patient_facing/acute_myeloid_leukemia",
+      "patient_facing/colon_cancer",
       "patient_facing/hodgkin_lymphoma",
       "patient_facing/non_small_cell_lung_cancer",
+      "patient_facing/prostate_cancer",
       "clinical_reference/breast_cancer",
       "clinical_reference/non_small_cell_lung_cancer",
       "clinical_reference/colon_cancer",
       "clinical_reference/prostate_cancer",
       "clinical_reference/hodgkin_lymphoma",
-      "wikipedia_general/cancer_staging",
-      "wikipedia_general/chemotherapy"
+      "wikipedia_general/metastasis"
     ]
   },
   "rows": [
@@ -109,8 +110,8 @@
       "threshold_margin": 11.659,
       "global_threshold_margin": 14.659,
       "cleared_threshold": true,
-      "cited_in_answer": true,
-      "verdict": "generated",
+      "cited_in_answer": false,
+      "verdict": "ConnectError: [Errno 11001] getaddrinfo failed",
       "sections_included": [
         "wikipedia_general",
         "patient_facing",
@@ -118,8 +119,8 @@
         "research_literature",
         "clinical_trials"
       ],
-      "pass": true,
-      "failure_stage": null,
+      "pass": false,
+      "failure_stage": "GENERATION stage - reached the prompt but the model did not cite it",
       "marginal": false
     },
     {
@@ -183,7 +184,7 @@
       "global_threshold_margin": 15.456,
       "cleared_threshold": true,
       "cited_in_answer": false,
-      "verdict": "generated",
+      "verdict": "RemoteProtocolError: Server disconnected without sending a response.",
       "sections_included": [
         "patient_facing",
         "clinical_reference",
@@ -230,15 +231,15 @@
       "threshold_margin": 11.41,
       "global_threshold_margin": 14.41,
       "cleared_threshold": true,
-      "cited_in_answer": true,
-      "verdict": "generated",
+      "cited_in_answer": false,
+      "verdict": "Gemini reported a server-side error. This is usually transient - retry in a moment.\n  Original: ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
       "sections_included": [
         "wikipedia_general",
         "patient_facing",
         "clinical_reference"
       ],
-      "pass": true,
-      "failure_stage": null,
+      "pass": false,
+      "failure_stage": "GENERATION stage - reached the prompt but the model did not cite it",
       "marginal": false
     },
     {
@@ -493,16 +494,16 @@
       "threshold_margin": 11.811,
       "global_threshold_margin": 14.811,
       "cleared_threshold": true,
-      "cited_in_answer": false,
-      "verdict": "verification_withheld",
+      "cited_in_answer": true,
+      "verdict": "generated",
       "sections_included": [
         "wikipedia_general",
         "patient_facing",
         "clinical_reference",
         "clinical_trials"
       ],
-      "pass": false,
-      "failure_stage": "GENERATION stage - reached the prompt but the model did not cite it",
+      "pass": true,
+      "failure_stage": null,
       "marginal": false
     },
     {
@@ -518,15 +519,15 @@
       "threshold_margin": 8.335,
       "global_threshold_margin": 11.335,
       "cleared_threshold": true,
-      "cited_in_answer": false,
-      "verdict": "RemoteProtocolError: Server disconnected without sending a response.",
+      "cited_in_answer": true,
+      "verdict": "generated",
       "sections_included": [
         "wikipedia_general",
         "patient_facing",
         "clinical_trials"
       ],
-      "pass": false,
-      "failure_stage": "GENERATION stage - reached the prompt but the model did not cite it",
+      "pass": true,
+      "failure_stage": null,
       "marginal": false
     },
     {
@@ -542,15 +543,15 @@
       "threshold_margin": 11.189,
       "global_threshold_margin": 14.189,
       "cleared_threshold": true,
-      "cited_in_answer": true,
-      "verdict": "generated",
+      "cited_in_answer": false,
+      "verdict": "Gemini reported a server-side error. This is usually transient - retry in a moment.\n  Original: ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
       "sections_included": [
         "wikipedia_general",
         "clinical_reference",
         "research_literature"
       ],
-      "pass": true,
-      "failure_stage": null,
+      "pass": false,
+      "failure_stage": "GENERATION stage - reached the prompt but the model did not cite it",
       "marginal": false
     },
     {

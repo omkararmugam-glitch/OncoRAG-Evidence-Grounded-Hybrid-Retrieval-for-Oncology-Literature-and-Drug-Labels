@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-08T01:09:58",
-  "chunks_in_index": 85153,
+  "generated_at": "2026-11-15T23:06:21",
+  "chunks_in_index": 85328,
   "config_at_measurement": {
     "pool_floor": -3.0,
     "tier_relevance_threshold": -3.0,
@@ -14,14 +14,14 @@
   "distributions": {
     "answerable (all)": {
       "n": 241,
-      "min": -0.342,
-      "p05": 3.194,
+      "min": -1.577,
+      "p05": 3.197,
       "p25": 5.184,
       "median": 6.573,
-      "p75": 7.648,
+      "p75": 7.607,
       "p95": 9.112,
       "max": 11.028,
-      "mean": 6.343
+      "mean": 6.336
     },
     "answerable (hand-written)": {
       "n": 42,
@@ -32,18 +32,18 @@
       "p75": 8.652,
       "p95": 10.24,
       "max": 11.028,
-      "mean": 6.919
+      "mean": 6.922
     },
     "answerable (synthetic, set b)": {
       "n": 199,
-      "min": -0.342,
+      "min": -1.577,
       "p05": 2.985,
       "p25": 5.257,
-      "median": 6.532,
-      "p75": 7.455,
+      "median": 6.508,
+      "p75": 7.439,
       "p95": 8.51,
       "max": 10.416,
-      "mean": 6.221
+      "mean": 6.212
     },
     "unanswerable (all)": {
       "n": 19,
@@ -53,7 +53,7 @@
       "median": -4.402,
       "p75": -1.723,
       "p95": 0.288,
-      "max": 1.026,
+      "max": 1.031,
       "mean": -4.992
     },
     "unanswerable - other_domain": {
@@ -85,14 +85,14 @@
       "p25": -3.504,
       "median": -1.781,
       "p75": -0.05,
-      "p95": 0.657,
-      "max": 1.026,
-      "mean": -1.922
+      "p95": 0.66,
+      "max": 1.031,
+      "mean": -1.921
     }
   },
   "separable_by_absolute_threshold": false,
-  "worst_answerable_top_score": -0.342,
-  "best_unanswerable_top_score": 1.026,
+  "worst_answerable_top_score": -1.577,
+  "best_unanswerable_top_score": 1.031,
   "pool_floor_sweep": [
     {
       "pool_floor": -8.0,
@@ -330,12 +330,12 @@
     },
     {
       "pool_floor": -1.5,
-      "answerable_blocked": 0,
+      "answerable_blocked": 1,
       "answerable_total": 241,
-      "false_block_rate": 0.0,
+      "false_block_rate": 0.41,
       "false_block_ci": [
-        0.0,
-        1.57
+        0.07,
+        2.31
       ],
       "unanswerable_caught": 14,
       "unanswerable_total": 19,
@@ -344,16 +344,18 @@
         51.21,
         88.19
       ],
-      "blocked_questions": []
+      "blocked_questions": [
+        "Why might dialysis be ineffective for treating a patient with a nilutamide overdose?"
+      ]
     },
     {
       "pool_floor": -1.0,
-      "answerable_blocked": 0,
+      "answerable_blocked": 1,
       "answerable_total": 241,
-      "false_block_rate": 0.0,
+      "false_block_rate": 0.41,
       "false_block_ci": [
-        0.0,
-        1.57
+        0.07,
+        2.31
       ],
       "unanswerable_caught": 15,
       "unanswerable_total": 19,
@@ -362,16 +364,18 @@
         56.67,
         91.49
       ],
-      "blocked_questions": []
+      "blocked_questions": [
+        "Why might dialysis be ineffective for treating a patient with a nilutamide overdose?"
+      ]
     },
     {
       "pool_floor": -0.5,
-      "answerable_blocked": 0,
+      "answerable_blocked": 1,
       "answerable_total": 241,
-      "false_block_rate": 0.0,
+      "false_block_rate": 0.41,
       "false_block_ci": [
-        0.0,
-        1.57
+        0.07,
+        2.31
       ],
       "unanswerable_caught": 15,
       "unanswerable_total": 19,
@@ -380,7 +384,9 @@
         56.67,
         91.49
       ],
-      "blocked_questions": []
+      "blocked_questions": [
+        "Why might dialysis be ineffective for treating a patient with a nilutamide overdose?"
+      ]
     },
     {
       "pool_floor": 0.0,
@@ -439,7 +445,7 @@
         0.9368
       ],
       "median_rank_when_found": 1.0,
-      "p95_rank_when_found": 7.0
+      "p95_rank_when_found": 6.8
     },
     {
       "multiplier": 2,
@@ -463,9 +469,8 @@
   ],
   "recommendations": [
     "POOL_FLOOR -3.0 blocks 0.0% of answerable questions - no evidence of a false-block problem, so NO CHANGE is justified on that side.",
-    "A STRICTLY BETTER FLOOR EXISTS. POOL_FLOOR -3.0 catches 57.9% (11/19) with 0.0% false blocks. POOL_FLOOR -2.0 catches 73.7% (14/19) with the same 0.0% false blocks (0/241), and keeps 1.66 logits of margin to the worst answerable question (-0.342) - more than 4x the 0.36-logit sensitivity the gate history records. RECOMMENDED.",
-    "NOT recommended despite looking better: POOL_FLOOR -1.0 catches 79.0% at 0.0% measured false blocks, but leaves only 0.66 logits to the worst answerable question - at or below the 0.36-logit shift that a formatting change has already been observed to cause. That is inside the noise of the system being gated.",
-    "CALIBRATION TRANSFER: the floor sits +2.66 logits from the worst answerable question (-0.342). Pre-scale it sat -0.58 from it (worst answerable -3.579 against a -3.0 floor), which is why it blocked 1 of 59 answerable questions then and blocks 0 of 241 now. The scores moved up with the corpus; the threshold did not, so the SAME NUMBER now implements a materially more permissive policy than the one it was chosen to implement.",
+    "NOT recommended despite looking better: POOL_FLOOR -2.0 catches 73.7% at 0.0% measured false blocks, but leaves only 0.42 logits to the worst answerable question - at or below the 0.36-logit shift that a formatting change has already been observed to cause. That is inside the noise of the system being gated.",
+    "CALIBRATION TRANSFER: the floor sits +1.42 logits from the worst answerable question (-1.577). Pre-scale it sat -0.58 from it (worst answerable -3.579 against a -3.0 floor), which is why it blocked 1 of 59 answerable questions then and blocks 0 of 241 now. The scores moved up with the corpus; the threshold did not, so the SAME NUMBER now implements a materially more permissive policy than the one it was chosen to implement.",
     "Doubling the k values changes pool recall by +0.004 (0.961 -> 0.966); the confidence intervals OVERLAP, so this sample cannot distinguish them and the cheaper setting stands."
   ],
   "answerable_rows": [
@@ -699,7 +704,7 @@
       "top_score": 7.452,
       "top_document": "patient_facing/pdq_prostate_prostate_treatment",
       "top_tier": "patient_facing",
-      "expected_rank": 7,
+      "expected_rank": 8,
       "pool_size": 18,
       "scores": [
         7.452,
@@ -719,14 +724,14 @@
       "top_score": 7.785,
       "top_document": "clinical_reference/pdq_leukemia_child_aml_treatment",
       "top_tier": "clinical_reference",
-      "expected_rank": 3,
+      "expected_rank": 2,
       "pool_size": 18,
       "scores": [
         7.785,
         7.742,
-        7.742,
         7.692,
-        7.692
+        7.692,
+        7.597
       ]
     },
     {
@@ -744,8 +749,8 @@
       "scores": [
         6.413,
         6.413,
-        5.725,
         5.716,
+        5.692,
         5.692
       ]
     },
@@ -784,7 +789,7 @@
       "scores": [
         6.984,
         5.946,
-        4.661,
+        4.852,
         4.145,
         3.098
       ]
@@ -1008,14 +1013,14 @@
       "source": "multi_factor_prescale",
       "hand_written": true,
       "expected_documents": [],
-      "top_score": 4.687,
+      "top_score": 4.657,
       "top_document": "research_literature/melanoma_dissecting_the_spectrum_of_rare_braf_mutations_in_me_pmc13092998",
       "top_tier": "research_literature",
       "expected_rank": null,
       "pool_size": 18,
       "scores": [
-        4.687,
-        4.3,
+        4.657,
+        4.271,
         3.948,
         3.896,
         3.664
@@ -1080,13 +1085,13 @@
       "source": "multi_factor_prescale",
       "hand_written": true,
       "expected_documents": [],
-      "top_score": 4.912,
-      "top_document": "clinical_reference/hodgkin_lymphoma",
+      "top_score": 5.033,
+      "top_document": "clinical_reference/pdq_lymphoma_adult_hodgkin_treatment",
       "top_tier": "clinical_reference",
       "expected_rank": null,
       "pool_size": 18,
       "scores": [
-        4.912,
+        5.033,
         4.912,
         4.825,
         4.037,
@@ -1586,13 +1591,13 @@
       "expected_documents": [
         "clinical_reference/pdq_brain_child_astrocytoma_glioma_treatment"
       ],
-      "top_score": 6.029,
+      "top_score": 5.835,
       "top_document": "research_literature/head_and_neck_targeted_therapy_in_thyroid_cancer_molecular_alterat_pmc13278885",
       "top_tier": "research_literature",
       "expected_rank": 5,
       "pool_size": 18,
       "scores": [
-        6.029,
+        5.835,
         5.083,
         5.063,
         5.013,
@@ -1813,7 +1818,7 @@
       "pool_size": 18,
       "scores": [
         6.323,
-        1.988,
+        1.821,
         -0.354,
         -1.511,
         -1.606
@@ -1902,7 +1907,7 @@
       "scores": [
         6.913,
         6.089,
-        5.701,
+        5.724,
         0.313,
         -1.477
       ]
@@ -1991,7 +1996,7 @@
         8.705,
         7.63,
         5.961,
-        5.409,
+        5.177,
         3.456
       ]
     },
@@ -2058,7 +2063,7 @@
         7.433,
         4.726,
         3.09,
-        2.178
+        2.205
       ]
     },
     {
@@ -2070,17 +2075,17 @@
       "expected_documents": [
         "clinical_reference/label_nilutamide_nilutamide_tablet_d5740b8f"
       ],
-      "top_score": -0.342,
-      "top_document": "clinical_reference/label_alectinib_alecensa_alectinib_hydrochloride_cap_42c49deb",
+      "top_score": -1.577,
+      "top_document": "clinical_reference/label_bicalutamide_bicalutamide_tablet_8e7747d8",
       "top_tier": "clinical_reference",
-      "expected_rank": 7,
+      "expected_rank": 6,
       "pool_size": 18,
       "scores": [
-        -0.342,
         -1.577,
         -1.577,
         -1.577,
-        -1.577
+        -1.577,
+        -1.883
       ]
     },
     {
@@ -2146,7 +2151,7 @@
         4.928,
         1.37,
         -1.07,
-        -2.258
+        -2.509
       ]
     },
     {
@@ -2540,8 +2545,8 @@
       "scores": [
         4.727,
         3.294,
+        2.723,
         2.648,
-        2.467,
         2.085
       ]
     },
@@ -2628,7 +2633,7 @@
       "scores": [
         5.98,
         4.346,
-        2.94,
+        2.942,
         2.659,
         2.579
       ]
@@ -2672,8 +2677,8 @@
       "scores": [
         8.156,
         5.236,
-        3.881,
         3.698,
+        3.601,
         3.574
       ]
     },
@@ -2708,17 +2713,17 @@
       "expected_documents": [
         "research_literature/general_impact_of_the_covid_19_pandemic_on_diagnosis_treatme_pmc13681103"
       ],
-      "top_score": 8.6,
+      "top_score": 8.716,
       "top_document": "research_literature/general_impact_of_the_covid_19_pandemic_on_diagnosis_treatme_pmc13681103",
       "top_tier": "research_literature",
       "expected_rank": 1,
       "pool_size": 18,
       "scores": [
-        8.6,
+        8.716,
         8.516,
-        7.556,
-        7.444,
-        7.412
+        7.721,
+        7.438,
+        7.107
       ]
     },
     {
@@ -2730,17 +2735,17 @@
       "expected_documents": [
         "research_literature/genitourinary_dietary_polyphenol_acteoside_related_molecular_signa_pmc13539215"
       ],
-      "top_score": 9.326,
+      "top_score": 9.38,
       "top_document": "research_literature/genitourinary_dietary_polyphenol_acteoside_related_molecular_signa_pmc13539215",
       "top_tier": "research_literature",
       "expected_rank": 1,
       "pool_size": 18,
       "scores": [
-        9.326,
+        9.38,
         8.795,
         8.292,
         8.145,
-        7.588
+        7.568
       ]
     },
     {
@@ -2760,9 +2765,9 @@
       "scores": [
         7.168,
         6.492,
-        6.3,
-        6.246,
-        6.226
+        6.378,
+        6.226,
+        6.215
       ]
     },
     {
@@ -2774,13 +2779,13 @@
       "expected_documents": [
         "research_literature/leukemia_association_between_hematopoietic_recovery_indicator_pmc13638423"
       ],
-      "top_score": 8.484,
+      "top_score": 8.481,
       "top_document": "research_literature/leukemia_association_between_hematopoietic_recovery_indicator_pmc13638423",
       "top_tier": "research_literature",
       "expected_rank": 1,
       "pool_size": 18,
       "scores": [
-        8.484,
+        8.481,
         5.765,
         1.902,
         0.698,
@@ -2804,7 +2809,7 @@
       "scores": [
         6.793,
         5.627,
-        5.094,
+        5.186,
         4.856,
         4.843
       ]
@@ -2840,14 +2845,14 @@
       "expected_documents": [
         "research_literature/lymphoma_rare_leukemic_phase_of_follicular_lymphoma_with_a_hi_pmc13312254"
       ],
-      "top_score": 3.194,
+      "top_score": 3.39,
       "top_document": "research_literature/lymphoma_rare_leukemic_phase_of_follicular_lymphoma_with_a_hi_pmc13312254",
       "top_tier": "research_literature",
       "expected_rank": 1,
       "pool_size": 18,
       "scores": [
-        3.194,
-        3.007,
+        3.39,
+        2.996,
         2.782,
         1.512,
         1.113
@@ -2906,15 +2911,15 @@
       "expected_documents": [
         "research_literature/ovarian_harmine_hydrochloride_from_peganum_harmala_l_targets_pmc13610283"
       ],
-      "top_score": 7.094,
+      "top_score": 7.124,
       "top_document": "research_literature/ovarian_harmine_hydrochloride_from_peganum_harmala_l_targets_pmc13610283",
       "top_tier": "research_literature",
       "expected_rank": 1,
       "pool_size": 18,
       "scores": [
-        7.094,
-        5.8,
-        4.107,
+        7.124,
+        5.846,
+        4.053,
         0.786,
         0.117
       ]
@@ -2937,8 +2942,8 @@
         7.033,
         2.766,
         1.852,
-        1.836,
-        1.419
+        1.499,
+        1.337
       ]
     },
     {
@@ -2957,10 +2962,10 @@
       "pool_size": 18,
       "scores": [
         3.197,
-        1.257,
+        1.043,
         -0.751,
-        -1.359,
-        -2.166
+        -0.751,
+        -1.428
       ]
     },
     {
@@ -3025,8 +3030,8 @@
         3.009,
         -1.888,
         -2.184,
-        -3.261,
-        -3.636
+        -3.216,
+        -3.225
       ]
     },
     {
@@ -3114,7 +3119,7 @@
         3.375,
         3.038,
         1.753,
-        0.176
+        0.33
       ]
     },
     {
@@ -3400,7 +3405,7 @@
         5.824,
         5.718,
         5.712,
-        4.204
+        4.401
       ]
     },
     {
@@ -3948,9 +3953,9 @@
       "scores": [
         7.132,
         6.909,
-        5.401,
         4.906,
-        4.906
+        4.906,
+        4.231
       ]
     },
     {
@@ -4233,10 +4238,10 @@
       "pool_size": 18,
       "scores": [
         7.399,
-        6.681,
+        7.194,
+        6.77,
         5.055,
-        4.35,
-        4.248
+        4.35
       ]
     },
     {
@@ -4255,10 +4260,10 @@
       "pool_size": 18,
       "scores": [
         8.374,
+        6.183,
         6.124,
-        6.029,
-        5.879,
-        5.727
+        5.968,
+        5.879
       ]
     },
     {
@@ -4292,13 +4297,13 @@
       "expected_documents": [
         "research_literature/colorectal_report_from_the_27th_annual_western_canadian_gastroi_pmc13408683"
       ],
-      "top_score": 6.659,
+      "top_score": 6.423,
       "top_document": "research_literature/colorectal_report_from_the_27th_annual_western_canadian_gastroi_pmc13408683",
       "top_tier": "research_literature",
       "expected_rank": 1,
       "pool_size": 18,
       "scores": [
-        6.659,
+        6.423,
         5.55,
         5.507,
         5.273,
@@ -4314,14 +4319,14 @@
       "expected_documents": [
         "research_literature/gastric_slc12a7_promotes_malignant_phenotypes_of_gastric_can_pmc13656039"
       ],
-      "top_score": 7.663,
+      "top_score": 7.378,
       "top_document": "research_literature/gastric_slc12a7_promotes_malignant_phenotypes_of_gastric_can_pmc13656039",
       "top_tier": "research_literature",
       "expected_rank": 1,
       "pool_size": 18,
       "scores": [
-        7.663,
-        6.563,
+        7.378,
+        6.99,
         6.225,
         6.191,
         5.981
@@ -4336,15 +4341,15 @@
       "expected_documents": [
         "research_literature/general_occupational_sun_exposure_and_skin_neoplasms_in_a_de_pmc13210744"
       ],
-      "top_score": 6.027,
+      "top_score": 6.177,
       "top_document": "research_literature/general_occupational_sun_exposure_and_skin_neoplasms_in_a_de_pmc13210744",
       "top_tier": "research_literature",
       "expected_rank": 1,
       "pool_size": 18,
       "scores": [
-        6.027,
-        1.592,
-        1.25,
+        6.177,
+        1.626,
+        1.301,
         -1.521,
         -2.835
       ]
@@ -4367,8 +4372,8 @@
         8.279,
         7.24,
         4.878,
-        4.573,
-        4.019
+        4.637,
+        4.536
       ]
     },
     {
@@ -4380,17 +4385,17 @@
       "expected_documents": [
         "research_literature/head_and_neck_targeted_therapy_in_thyroid_cancer_molecular_alterat_pmc13278885"
       ],
-      "top_score": 6.636,
+      "top_score": 6.633,
       "top_document": "research_literature/head_and_neck_targeted_therapy_in_thyroid_cancer_molecular_alterat_pmc13278885",
       "top_tier": "research_literature",
       "expected_rank": 1,
       "pool_size": 18,
       "scores": [
-        6.636,
+        6.633,
+        4.66,
         4.652,
         4.596,
-        4.576,
-        4.5
+        4.567
       ]
     },
     {
@@ -4512,14 +4517,14 @@
       "expected_documents": [
         "research_literature/myeloma_immunoglobulin_a_subtype_and_survival_after_upfront_pmc13664181"
       ],
-      "top_score": 6.566,
+      "top_score": 6.599,
       "top_document": "research_literature/myeloma_immunoglobulin_a_subtype_and_survival_after_upfront_pmc13664181",
       "top_tier": "research_literature",
       "expected_rank": 1,
       "pool_size": 18,
       "scores": [
-        6.566,
-        4.843,
+        6.599,
+        4.91,
         3.683,
         2.803,
         2.504
@@ -4585,10 +4590,10 @@
       "pool_size": 18,
       "scores": [
         7.254,
-        3.405,
+        3.408,
+        3.048,
         2.239,
-        1.954,
-        1.875
+        2.007
       ]
     },
     {
@@ -4696,9 +4701,9 @@
       "scores": [
         6.164,
         6.093,
-        4.688,
-        3.231,
-        2.894
+        4.61,
+        3.168,
+        3.101
       ]
     },
     {
@@ -4761,8 +4766,8 @@
       "pool_size": 18,
       "scores": [
         6.431,
-        3.039,
-        1.036,
+        3.26,
+        0.896,
         0.531,
         0.005
       ]
@@ -4851,7 +4856,7 @@
         5.123,
         -0.142,
         -1.068,
-        -3.108,
+        -3.166,
         -3.403
       ]
     },
@@ -5040,17 +5045,17 @@
       "expected_documents": [
         "clinical_reference/label_megestrol_acetate_megestrol_acetate_suspension_edef65d1"
       ],
-      "top_score": 5.069,
-      "top_document": "clinical_reference/label_megestrol_megestrol_acetate_suspension_2dc921d5",
+      "top_score": 4.611,
+      "top_document": "clinical_reference/label_megestrol_acetate_megestrol_acetate_suspension_2d5b58cd",
       "top_tier": "clinical_reference",
-      "expected_rank": 7,
+      "expected_rank": 8,
       "pool_size": 18,
       "scores": [
-        5.069,
         4.611,
         4.611,
-        4.365,
-        4.297
+        4.611,
+        4.579,
+        4.365
       ]
     },
     {
@@ -5093,7 +5098,7 @@
         7.509,
         5.85,
         5.418,
-        2.99,
+        2.7,
         2.031
       ]
     },
@@ -5107,7 +5112,7 @@
         "clinical_reference/label_cytarabine_cytarabine_injection_solution_21e8e8e6"
       ],
       "top_score": 7.947,
-      "top_document": "clinical_reference/label_cytarabine_cytarabine_injection_solution_277597b0",
+      "top_document": "clinical_reference/label_cytarabine_cytarabine_injection_solution_e3a8c0e9",
       "top_tier": "clinical_reference",
       "expected_rank": 3,
       "pool_size": 18,
@@ -5137,8 +5142,8 @@
         7.101,
         7.101,
         7.101,
-        6.948,
-        6.676
+        6.914,
+        6.706
       ]
     },
     {
@@ -5358,7 +5363,7 @@
         0.362,
         -0.419,
         -0.759,
-        -2.717
+        -2.665
       ]
     },
     {
@@ -5580,7 +5585,7 @@
       "pool_size": 18,
       "scores": [
         5.705,
-        4.683,
+        4.648,
         3.785,
         3.653,
         3.606
@@ -5642,16 +5647,16 @@
         "clinical_reference/label_dabrafenib_tafinlar_dabrafenib_capsule_tafinlar_fee1e6b1",
         "clinical_reference/label_encorafenib_braftovi_encorafenib_capsule_235dfc38"
       ],
-      "top_score": 5.105,
-      "top_document": "research_literature/melanoma_association_of_braf_mutation_status_with_histopathol_pmc13410214",
-      "top_tier": "research_literature",
-      "expected_rank": 2,
+      "top_score": 5.147,
+      "top_document": "clinical_reference/label_encorafenib_braftovi_encorafenib_capsule_235dfc38",
+      "top_tier": "clinical_reference",
+      "expected_rank": 1,
       "pool_size": 18,
       "scores": [
+        5.147,
         5.105,
-        5.099,
+        4.801,
         4.688,
-        4.633,
         4.423
       ]
     },
@@ -5718,7 +5723,7 @@
         -10.935,
         -11.056,
         -11.074,
-        -11.1,
+        -11.104,
         -11.127
       ]
     },
@@ -5738,7 +5743,7 @@
         -9.075,
         -9.145,
         -9.263,
-        -9.541
+        -9.593
       ]
     },
     {
@@ -5757,7 +5762,7 @@
         -11.143,
         -11.171,
         -11.184,
-        -11.191
+        -11.196
       ]
     },
     {
@@ -5795,7 +5800,7 @@
         -10.764,
         -10.794,
         -10.912,
-        -10.937
+        -10.93
       ]
     },
     {
@@ -5888,9 +5893,9 @@
       "scores": [
         -2.267,
         -4.823,
-        -4.925,
         -5.077,
-        -5.129
+        -5.129,
+        -5.234
       ]
     },
     {
@@ -6051,14 +6056,14 @@
       "source": "unanswerable_scale",
       "distance": "near_miss",
       "expected_documents": [],
-      "top_score": 1.026,
-      "top_document": "clinical_reference/pdq_soft_tissue_sarcoma_child_vascular_tumors_treatment",
-      "top_tier": "clinical_reference",
+      "top_score": 1.031,
+      "top_document": "research_literature/sarcoma_sinonasal_sarcomas_management_an_international_conse_pmc12761347",
+      "top_tier": "research_literature",
       "expected_rank": null,
       "pool_size": 18,
       "scores": [
+        1.031,
         1.026,
-        1.003,
         -0.151,
         -0.251,
         -0.84

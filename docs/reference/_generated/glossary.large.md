@@ -69,13 +69,13 @@ Related: **citation**, **context-block**
 
 ### dense retrieval
 
-Embeddings come from sentence-transformers/all-MiniLM-L6-v2 (384 dimensions, L2-normalised) and are searched with a FAISS `IndexFlatIP` - an exhaustive inner-product scan, which for unit vectors is cosine similarity on a clean [-1, 1] scale. Exhaustive, so exact: there is no recall traded away. Measured 73 ms p95 (n=120) at 85,328 chunks. A pluggable backend exists (`src/vector_store.py`) and Qdrant was measured against it; FAISS remains the default because it meets its budget and is exact.
+Embeddings come from sentence-transformers/all-MiniLM-L6-v2 (384 dimensions, L2-normalised) and are searched with a FAISS `IndexFlatIP` - an exhaustive inner-product scan, which for unit vectors is cosine similarity on a clean [-1, 1] scale. Exhaustive, so exact: there is no recall traded away. Measured 70 ms p95 (n=120) at 85,328 chunks. A pluggable backend exists (`src/vector_store.py`) and Qdrant was measured against it; FAISS remains the default because it meets its budget and is exact.
 
 Related: **embedding**, **cosine-similarity**, **bm25**, **hybrid-retrieval**, **faiss**
 
 ### BM25
 
-`rank_bm25`'s Okapi BM25 over the same `indexed_text` the dense index embeds, tokenized by `src/bm25_index.py`. Vocabulary at the current corpus is about 84,000 terms. Measured 656 ms p95 (n=120), which is the second-largest stage in the pipeline. `bm25s` was evaluated as a faster drop-in and NOT adopted: behind the identical tokenizer it reproduced the same top-1 for 22 of 25 queries but an identical ranking for 0 of 25, because it defaults to the Lucene BM25 variant where `rank_bm25` uses Okapi.
+`rank_bm25`'s Okapi BM25 over the same `indexed_text` the dense index embeds, tokenized by `src/bm25_index.py`. Vocabulary at the current corpus is about 84,000 terms. Measured 522 ms p95 (n=120), which is the second-largest stage in the pipeline. `bm25s` was evaluated as a faster drop-in and NOT adopted: behind the identical tokenizer it reproduced the same top-1 for 22 of 25 queries but an identical ranking for 0 of 25, because it defaults to the Lucene BM25 variant where `rank_bm25` uses Okapi.
 
 Related: **dense-retrieval**, **hybrid-retrieval**, **indexed-text**
 
@@ -100,7 +100,7 @@ Related: **hybrid-retrieval**, **reranker**
 
 ### reranker (cross-encoder)
 
-`cross-encoder/ms-marco-MiniLM-L-6-v2` over the top 18 fused candidates, returning 5. Measured 1,205 ms p95 (n=120) - the dominant cost, and the reason the overall retrieval p95 is 1.789 s p95 against a 1.5 s target (MISSED, n=120 queries). Its cost is set by the candidate count, not the corpus size, so it does not grow as the corpus does. Its output logits are the scores both relevance gates are calibrated against, which is why disabling the reranker also stands the gates down.
+`cross-encoder/ms-marco-MiniLM-L-6-v2` over the top 18 fused candidates, returning 5. Measured 789 ms p95 (n=120) - the dominant cost, and the reason the overall retrieval p95 is 1.289 s p95 against a 1.5 s target (met, n=120 queries). Its cost is set by the candidate count, not the corpus size, so it does not grow as the corpus does. Its output logits are the scores both relevance gates are calibrated against, which is why disabling the reranker also stands the gates down.
 
 Related: **rrf**, **relevance-gate**, **hybrid-retrieval**
 
@@ -126,7 +126,7 @@ Related: **gate-only-refusal**, **end-to-end-refusal**, **reranker**, **pool-flo
 
 ### POOL_FLOOR
 
-A cross-encoder logit, so it is only meaningful on the reranker's scale. The calibration did not survive the corpus growing: the number is unchanged at -3 while the worst answerable question's top score moved to -0.342, so the same constant now implements a materially more permissive policy than the one it was chosen to implement. A strictly better floor was identified and deliberately not adopted, because the end-to-end measurement showed the grounding prompt already refuses everything the gate misses. Both findings are recorded in `evaluation/results/relevance_gate_history.md`.
+A cross-encoder logit, so it is only meaningful on the reranker's scale. The calibration did not survive the corpus growing: the number is unchanged at -3 while the worst answerable question's top score moved to -1.577, so the same constant now implements a materially more permissive policy than the one it was chosen to implement. A strictly better floor was identified and deliberately not adopted, because the end-to-end measurement showed the grounding prompt already refuses everything the gate misses. Both findings are recorded in `evaluation/results/relevance_gate_history.md`.
 
 Related: **relevance-gate**, **reranker**
 

@@ -101,6 +101,10 @@ Generated from `src/config.py::Config`. These are the constants every published 
 | `RERANK_ON_INDEXED_TEXT` | `True` |  |
 | `RRF_K` | `60` | fusion |
 | `SECTION_BOOST` | `2.0` |  |
+| `SELF_CORRECTION` | `False` |  |
+| `SELF_CORRECTION_CALLS_PER_ANSWER` | `3` |  |
+| `SELF_CORRECTION_CALLS_PER_SESSION` | `60` |  |
+| `SELF_CORRECTION_DELAY` | `0.0` |  |
 | `TIER_RELEVANCE_THRESHOLD` | `-3.0` | tier selection |
 | `TIER_TOP_K` | `3` |  |
 | `USE_FACTOR_DECOMPOSITION` | `True` |  |

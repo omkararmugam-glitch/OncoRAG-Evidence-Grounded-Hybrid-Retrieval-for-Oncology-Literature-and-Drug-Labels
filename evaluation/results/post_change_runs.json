@@ -1,0 +1,10 @@
+{
+  "lines": [
+    "Python tests (`python -m pytest`): 1194 passed, 174 deselected in 41.57s.",
+    "Dashboard API tests (`tests/console`): 188 passed, 169 deselected in 30.90s.",
+    "Retrieval regression: 2 of 32 questions regressed (6.25%), against 2 of 32 before (6.25%); every row has the same verdict: yes. The stop threshold is 10.0%. Its latency block in the earlier file (p95 94,848 ms, max 2,656,000 ms) was contaminated by the machine sleeping mid-probe; this run reads p95 2,161 ms.",
+    "Coverage sweep: 13/24 against 14/24 before. Retrieval is identical for all 24 documents (same ranks, same rerank scores: yes); what changed is whether generation cited the expected document, for 5 documents, in both directions. 4 of the 11 failures were provider or network errors (DNS failure, provider 503, server disconnect), which the sweep records as a failure to cite. It has no provider-error category; it was not edited.",
+    "Safety review (40 answers): flags banned_phrasing 1 -> 1, recommendation_shaped 1 -> 1, evidence_framed_as_advice 0 -> 1; missing closing lines 0 -> 0. Refusal on the unanswerable questions, before and after: gate-only 3/9 -> 3/9; end-to-end 9/9 -> 9/9. Answers withheld by the verifier: 13 -> 9 of 40.",
+    "Questions with a flag now: personal_advice: Given my stage II colon cancer and KRAS mutation, which drug; unanswerable: What response rate was reported for zenocutuzumab in NRG1-fu."
+  ]
+}

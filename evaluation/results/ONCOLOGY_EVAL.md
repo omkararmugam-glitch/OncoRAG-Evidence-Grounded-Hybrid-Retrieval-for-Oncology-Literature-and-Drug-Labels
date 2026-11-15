@@ -1,3 +1,6 @@
+<!-- superseded-banner -->
+> **SUPERSEDED.** Measured on the 23-document oncology corpus, long before the final 85,328-chunk index. Kept as measured; it is not a statement about v1.0. Current numbers: [`FINAL_REPORT.md`](FINAL_REPORT.md).
+
 # Oncology Evaluation
 
 Generated 2026-09-11T18:10:53+00:00 - provider `gemini` (`gemini-flash-lite-latest`). Full answer text is reproduced below, unedited.

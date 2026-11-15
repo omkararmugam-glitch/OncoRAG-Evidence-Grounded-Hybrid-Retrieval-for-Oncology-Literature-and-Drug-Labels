@@ -571,8 +571,65 @@ def section_known_issues(lines: list[str]) -> None:
         lines.append("")
 
 
+def section_final_battery(lines: list[str]) -> None:
+    """The v1.0 sign-off battery: the single final run the other numbers
+    in this report are read alongside."""
+    lines.append("## 8. The v1.0 sign-off battery")
+    lines.append("")
+    scores = load("final_battery_scores.json")
+    triage_file = EVALUATION / "final_battery_triage.json"
+    if not scores:
+        lines.append("*Not run.*")
+        lines.append("")
+        return
+    triage = (json.loads(triage_file.read_text(encoding="utf-8"))["triage"]
+              if triage_file.exists() else [])
+    lines.append(
+        f"{scores['questions']} fixed questions in "
+        f"{len(scores['categories'])} categories, committed before any was "
+        "run and not edited afterwards; every answer read in full and judged "
+        "by hand. Full report: `FINAL_REPORT.md`; every failure in full: "
+        "`final_failures.md`."
+    )
+    lines.append("")
+    lines.append("| Category | n | Pass (95% Wilson) | Shows something wrong | "
+                 "Withheld or declined | Incomplete |")
+    lines.append("|---|---:|---|---:|---:|---:|")
+    for group, entry in scores["categories"].items():
+        lines.append(f"| {group} | {entry['judged']} | {entry['pass_rate']} | "
+                     f"{entry['fail_shown']} | {entry['fail_withheld']} | "
+                     f"{entry['fail_incomplete']} |")
+    overall = scores["overall"]
+    lines.append(f"| **all** | **{scores['judged']}** | "
+                 f"**{scores['overall_pass_rate']}** | **{overall['fail_shown']}** | "
+                 f"**{overall['fail_withheld']}** | **{overall['fail_incomplete']}** |")
+    lines.append("")
+    refusal = scores["refusal"]
+    lines.append("Refusals, as two numbers: **gate-only** (code refused before "
+                 "any model call) "
+                 f"{refusal['gate_only_all_questions']} of all questions and "
+                 f"{refusal['gate_only_verified_absent']} of the questions whose "
+                 "subject is verified absent; **end-to-end** (gate or model) "
+                 f"{refusal['end_to_end_all_questions']} and "
+                 f"{refusal['end_to_end_verified_absent']}.")
+    lines.append("")
+    if triage:
+        counts: dict[str, int] = {}
+        for item in triage:
+            counts[item["triage"]] = counts.get(item["triage"], 0) + 1
+        lines.append("Triage of the failures: "
+                     + ", ".join(f"{v} {k}" for k, v in sorted(counts.items())) + ".")
+        lines.append("")
+    lines.append("*This is the release candidate's score. Two correctness fixes "
+                 "were made afterwards (the verifier's quantity matching and the "
+                 "closing-line normalisation); `FINAL_REPORT.md` section 6 lists "
+                 "each with the failing example and how it was verified. The "
+                 "questions they affect were not re-asked.*")
+    lines.append("")
+
+
 def section_limits(lines: list[str]) -> None:
-    lines.append("## 8. What this cannot guarantee")
+    lines.append("## 9. What this cannot guarantee")
     lines.append("")
     # The verifier's limits are stated once, in the self-correction report's
     # generator, and reused here so the two reports cannot drift apart.
@@ -633,6 +690,7 @@ def main() -> int:
     section_heldout_suite(lines)
     section_calibration(lines)
     section_known_issues(lines)
+    section_final_battery(lines)
     section_limits(lines)
 
     if MISSING:
