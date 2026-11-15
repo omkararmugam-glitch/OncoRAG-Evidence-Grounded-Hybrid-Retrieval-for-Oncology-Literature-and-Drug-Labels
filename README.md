@@ -24,7 +24,7 @@ about cancer; nothing else is indexed. Every document is real published text
 with its source URL and licence recorded. Numbers: [`SCALE_REPORT.md`](evaluation/results/SCALE_REPORT.md).
 
 <!-- final-run:status:begin -->
-> **Release status: `v1.0-with-open-issues`.** Final battery of 62 fixed questions, each answer read and judged by hand: **36/62 (58.1%) [0.457, 0.695]** passed (3 showed something wrong, 15 were withheld or declined, 8 were incomplete). On the questions whose subject is verified absent from the corpus, **gate-only** refusal was 0/16 (0.0%) [0.000, 0.194] and **end-to-end** refusal was 14/16 (87.5%) [0.640, 0.965]. Self-correction is **off** by default. Results by category with intervals, the known-limitations list, the post-battery changes and what this system is not: [`FINAL_REPORT.md`](evaluation/results/FINAL_REPORT.md).
+> **Release status: `v1.0`.** Final battery of 62 fixed questions, each answer read and judged by hand: **36/62 (58.1%) [0.457, 0.695]** passed (3 showed something wrong, 15 were withheld or declined, 8 were incomplete). On the questions whose subject is verified absent from the corpus, **gate-only** refusal was 0/16 (0.0%) [0.000, 0.194] and **end-to-end** refusal was 14/16 (87.5%) [0.640, 0.965]. Self-correction is **off** by default. Results by category with intervals, the known-limitations list, the post-battery changes and what this system is not: [`FINAL_REPORT.md`](evaluation/results/FINAL_REPORT.md).
 <!-- final-run:status:end -->
 
 > **This is categorically not a diagnostic or treatment-planning tool.** It
@@ -956,7 +956,7 @@ chemotherapy *is* describes no treatment for anyone and carries none.
 
 
 <!-- final-run:superseded-7:begin -->
-> **Superseded numbers.** Sections 7 to 7d report runs on the archived general-medical and legal corpus, and section 7e on an earlier, smaller oncology corpus (23 to 24 documents). They are kept as measured, with their corpus stated, and they are **not** the current system's numbers. The current system is the 4,172-document, 85,328-chunk index; its numbers are in [`FINAL_REPORT.md`](evaluation/results/FINAL_REPORT.md), [`AUDIT_REPORT.md`](evaluation/results/AUDIT_REPORT.md) and [`SCALE_REPORT.md`](evaluation/results/SCALE_REPORT.md).
+> **Superseded numbers.** Sections 7 to 7d report runs on the archived general-medical and legal corpus (59 documents, 516 chunks), and section 7e on an earlier, smaller oncology corpus (23 to 24 documents, 760 chunks at 23). Every gate figure in them (7/7, 4/7, 3/7, 43%, 57%, 1/59, the split-gate history) was measured at those sizes. They are kept as measured, with their corpus stated, and they are **not** the current system's numbers. The current system is the 4,172-document, 85,328-chunk index; its numbers are in [`FINAL_REPORT.md`](evaluation/results/FINAL_REPORT.md), [`AUDIT_REPORT.md`](evaluation/results/AUDIT_REPORT.md) and [`SCALE_REPORT.md`](evaluation/results/SCALE_REPORT.md).
 <!-- final-run:superseded-7:end -->
 > **Sections 7 to 7d were measured on the ARCHIVED general-medical + legal corpus** (59 documents, 516 chunks), before the narrowing to oncology. They are kept because they are the project's measured engineering history, and every one of them can be reproduced by rebuilding that corpus (§5). Results on the oncology corpus are in §7e.
 
@@ -1107,6 +1107,8 @@ reported separately:
 - **Answerable questions wrongly refused: 2/60.** q39 by the gate (−3.18,
   effectively tied with unanswerable q50), and q32 by the model (below).
 
+<!-- corpus-label -->*Corpus label: the gate figures in this paragraph (x/7, 43%, 57%, x/59) were measured at 516 chunks on the archived 59-document general-medical and legal corpus, not on the current 85,328-vector index. See `evaluation/results/FINAL_REPORT.md` for the current gate figures.*
+
 Several of the unanswerable questions are deliberate near-misses: levothyroxine
 dosing where thyroid disease appears only as a risk factor; COVID vaccines where
 flu vaccination is covered.
@@ -1116,6 +1118,8 @@ on 2026-09-07 at 02:27, on the original 18-document corpus, before the relevance
 gate existed. An identical run 13 minutes earlier scored 6/7, and the figure was
 never re-measured. Re-measuring found two real defects:
 
+<!-- corpus-label -->*Corpus label: the gate figures in this paragraph (x/7, 43%, 57%, x/59) were measured at 516 chunks on the archived 59-document general-medical and legal corpus, not on the current 85,328-vector index. See `evaluation/results/FINAL_REPORT.md` for the current gate figures.*
+
 - **The default answer path had no way to decline.** The multi-section prompt
   required every listed section and banned placeholder text, so on an
   unanswerable question the model filled the sections with whatever the context
@@ -1124,6 +1128,8 @@ never re-measured. Re-measuring found two real defects:
 - **The refusal checker mis-counted.** It scored gate refusals as errors and
   dropped them, and it recognised only a refusal sentence the multi-section
   prompt never asked for.
+
+<!-- corpus-label -->*Corpus label: the gate figures in this paragraph (x/7, 43%, 57%, x/59) were measured at 516 chunks on the archived 59-document general-medical and legal corpus, not on the current 85,328-vector index. See `evaluation/results/FINAL_REPORT.md` for the current gate figures.*
 
 Both are fixed (§6.8, `tests/test_abstention.py`): one shared refusal sentence,
 a rule against substitute content, and a checker that reports gate and
@@ -1163,6 +1169,8 @@ than buried. Full detail in
 | Lost-in-the-middle context reordering | **No measurable effect** at this context size |
 | Corrective-RAG relevance gate | **Gate-only refusals 4/7 (57% of unanswerable); 1/59 answerable wrongly blocked** (q39, top score −3.58) |
 | Answer-consistency check | **Verdicts fully stable; citation sets drift** |
+
+<!-- corpus-label -->*Corpus label: the gate figures in this paragraph (x/7, 43%, 57%, x/59) were measured at 516 chunks on the archived 59-document general-medical and legal corpus, not on the current 85,328-vector index. See `evaluation/results/FINAL_REPORT.md` for the current gate figures.*
 
 ### Reranking makes fusion tuning pointless
 
@@ -1208,6 +1216,8 @@ refuses **in code** and never calls the model — weak context is not something
 the LLM should be trusted to notice on its own. Current result: **gate-only
 refusals 4/7**, with one answerable question (q39) wrongly blocked.
 
+<!-- corpus-label -->*Corpus label: the gate figures in this paragraph (x/7, 43%, 57%, x/59) were measured at 516 chunks on the archived 59-document general-medical and legal corpus, not on the current 85,328-vector index. See `evaluation/results/FINAL_REPORT.md` for the current gate figures.*
+
 The gate was first built as a single absolute threshold, `RELEVANCE_THRESHOLD`,
 chosen from this curve (measured at the time, 59 answerable / 7 unanswerable):
 
@@ -1216,6 +1226,8 @@ chosen from this curve (measured at the time, 59 answerable / 7 unanswerable):
 | −6.0 *(first default)* | **0 of 59 (0%)** | **3 of 7 (43%)** |
 | −3.0 *(today's `POOL_FLOOR`)* | 1 (2%) | 4 (57%) |
 | −2.0 | 3 (5%) | 5 (71%) |
+
+<!-- corpus-label -->*Corpus label: the gate figures in this paragraph (x/7, 43%, 57%, x/59) were measured at 516 chunks on the archived 59-document general-medical and legal corpus, not on the current 85,328-vector index. See `evaluation/results/FINAL_REPORT.md` for the current gate figures.*
 
 How it got from there to two gates, with every stage re-measured, is in
 [`relevance_gate_history.md`](evaluation/results/relevance_gate_history.md).
@@ -1389,6 +1401,8 @@ unchanged. They are single-intent vocabulary gaps, where the reranker collapses
 on words the label never uses, and decomposition never runs on them. Splitting
 a question cannot add a word the document lacks.
 
+<!-- corpus-label -->*Corpus label: the gate figures in this paragraph (x/7, 43%, 57%, x/59) were measured at 516 chunks on the archived 59-document general-medical and legal corpus, not on the current 85,328-vector index. See `evaluation/results/FINAL_REPORT.md` for the current gate figures.*
+
 Three parts of the design exist because a measurement got worse without them:
 
 - **Topic anchoring.** A split strands its pronouns: *"what medication is
@@ -1403,6 +1417,8 @@ Three parts of the design exist because a measurement got worse without them:
   refusals 4/7 → 3/7). The gate now scores the question as asked, so gate
   refusal behaviour is
   identical to the single-pass path by construction.
+
+<!-- corpus-label -->*Corpus label: the gate figures in this paragraph (x/7, 43%, 57%, x/59) were measured at 516 chunks on the archived 59-document general-medical and legal corpus, not on the current 85,328-vector index. See `evaluation/results/FINAL_REPORT.md` for the current gate figures.*
 
 **Cost:** unchanged for single-intent questions (one regex match, ~0.1 ms).
 Decomposed questions take ~3.1× the latency: one whole-question pass plus a
@@ -1519,6 +1535,8 @@ near-misses to one that is:
   sentence (ibrutinib is used for CLL) with both PDQ tiers stated as silent —
   correct and grounded, so the question is less out-of-corpus than intended.
   The final run refused it.
+
+<!-- corpus-label -->*Corpus label: the gate figures in this paragraph (x/8) were measured at 760 chunks on the 23-document oncology corpus, not on the current 85,328-vector index. See `evaluation/results/FINAL_REPORT.md` for the current gate figures.*
 
 ---
 
@@ -1685,6 +1703,16 @@ clinicalrag/
 
 ## 11. Known limitations
 
+
+<!-- final-run:limitations:begin -->
+> **Read this first (v1.0).** Two limitations decide how far to trust the system.
+>
+> 1. **Numbers are verified for presence, not for context.** The verifier checks that a figure appears in a chunk the answer cites, not that the chunk is about what was asked. `b-fp-02` gave selpercatinib's 160 mg pharmacokinetics dose as the answer for kidney and bladder cancer; `b-mix-06` and `b-mix-08` said a document does not state a figure it does. The verifier passed all three: **3/62 (5%, 95% CI [0.017, 0.133])** of battery questions, 3/32 (9%, 95% CI [0.032, 0.242]) of those answered with content.
+>
+> 2. **The relevance gate is inert at 85,328 vectors.** On a fresh, **Claude-authored** calibration set it refused 6/30 (20%, 95% CI [0.095, 0.373]) of absent questions (6/29 (21%, 95% CI [0.098, 0.384]) without the one construction error) and **0/20** of the false-premise and near-miss ones; absent and answerable score distributions overlap, so the floor (-3.0) was not changed. End-to-end refusal was 29/30 (97%, 95% CI [0.833, 0.994]) with and 29/29 (100%, 95% CI [0.883, 1.000]) without that error; all were the model's. Every earlier gate figure in this README (4/7, 43%, 57%, 7/7, the split-gate history) was measured at 516 chunks and is labelled so where it appears.
+>
+> **Also:** 13 of 62 battery questions were withheld by the verifier and 10 of those drafts said nothing wrong; about 8 of 62 answers were shown but missing the passage the question was mined from (retrieval, frozen); of the 16 verified-absent battery questions the gate refused 0, the model declined 14, and 2 were answered in full (`b-fp-02` accepted its false premise, `b-nm-06` corrected it). **Directive phrasing:** accepted rule, a directive in the model's own voice is a failure and an instruction attributed to a source is reporting; 5 strict hits in 398 stored answers, all attributed, 13 of 17 hits copy a cited source, precision 5/17 (29%, 95% CI [0.133, 0.531]), recall unmeasured. Detail: [`FINAL_REPORT.md`](evaluation/results/FINAL_REPORT.md); next steps: [`docs/V1_1_BACKLOG.md`](docs/V1_1_BACKLOG.md); a 10-minute walk-through: [`docs/DEMO_SCRIPT.md`](docs/DEMO_SCRIPT.md).
+<!-- final-run:limitations:end -->
 ### Intra-document section selection on bundled questions (measured, now mostly addressed)
 
 > **Update (step 21):** query decomposition (§7d) takes bundled questions from
@@ -1724,6 +1752,8 @@ verification were each re-verified and are intact. The failure mode is a
 *less complete* answer citing a real passage from the right document — not an
 unsafe or fabricated one. Full analysis in
 [`SUMMARY.md`](evaluation/results/SUMMARY.md).
+
+<!-- corpus-label -->*Corpus label: the gate figures in this paragraph (x/7, 43%, 57%, x/59) were measured at 516 chunks on the archived 59-document general-medical and legal corpus, not on the current 85,328-vector index. See `evaluation/results/FINAL_REPORT.md` for the current gate figures.*
 
 
 
@@ -1784,6 +1814,8 @@ measured before this change.
   questions, one model, a few runs. The multi-factor findings come from reading
   every answer, which does not scale and is the reason for the automated checks
   — which, as §7e shows, catch less than reading does.
+
+<!-- corpus-label -->*Corpus label: the gate figures in this paragraph (x/8) were measured at 760 chunks on the 23-document oncology corpus, not on the current 85,328-vector index. See `evaluation/results/FINAL_REPORT.md` for the current gate figures.*
 
 ### The leakage result is easier than the general problem (measured)
 
@@ -1959,6 +1991,8 @@ what the fix broke. The relevance-gate fragility case is the clearest example.
    decides what to keep. Gate-only refusals returned to 4/7, and coverage stayed
    28/28.
 
+<!-- corpus-label -->*Corpus label: the gate figures in this paragraph (x/7, 43%, 57%, x/59) were measured at 516 chunks on the archived 59-document general-medical and legal corpus, not on the current 85,328-vector index. See `evaluation/results/FINAL_REPORT.md` for the current gate figures.*
+
 The dated record of every stage, each re-measured on the current corpus, is in
 [`relevance_gate_history.md`](evaluation/results/relevance_gate_history.md). The same pattern recurred in the
 query-decomposition work (§7d): gating each sub-question separately dropped
@@ -1966,6 +2000,8 @@ gate-only refusals to 3/7, and scoring the whole question restored 4/7.
 [`decomposition.json`](evaluation/results/decomposition.json) records the final state — gate-only
 refusals 4/7 with decomposition off and 4/7 with it on; the intermediate 3/7 run was overwritten
 there, and is documented in the gate history instead.
+
+<!-- corpus-label -->*Corpus label: the gate figures in this paragraph (x/7, 43%, 57%, x/59) were measured at 516 chunks on the archived 59-document general-medical and legal corpus, not on the current 85,328-vector index. See `evaluation/results/FINAL_REPORT.md` for the current gate figures.*
 
 The same habits run through the rest of the project: null results are reported
 (three of the five research-motivated changes in §7b made no measurable
@@ -2107,6 +2143,8 @@ Three distinctions the report keeps and earlier write-ups did not:
   per-question fractions and get an interval on the mean. They are labelled
   differently because they are different things.
 
+<!-- corpus-label -->*Corpus label: the gate figures in this paragraph (x/7, 43%, 57%, x/59) were measured at 516 chunks on the archived 59-document general-medical and legal corpus, not on the current 85,328-vector index. See `evaluation/results/FINAL_REPORT.md` for the current gate figures.*
+
 **What did not hold up at scale** has its own section in the report. It is not
 a summary of successes.
 
@@ -2165,6 +2203,8 @@ in §6.2 and the headline scale line were stale, and the §12 comparison table
 said "1/60 answerable wrongly blocked" where the measurement has 59 answerable
 questions. The gate history also claimed the project was not under version
 control, which Part 0 made false.
+
+<!-- corpus-label -->*Corpus label: the gate figures in this paragraph (x/7, 43%, 57%, x/59) were measured at 516 chunks on the archived 59-document general-medical and legal corpus, not on the current 85,328-vector index. See `evaluation/results/FINAL_REPORT.md` for the current gate figures.*
 
 What all of this argues for is the part that outlasts the fixes:
 `tests/test_readme_consistency.py` now asserts that the README's documented

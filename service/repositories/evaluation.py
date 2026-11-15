@@ -82,17 +82,17 @@ KNOWN_RUNS: dict[str, tuple[str, str, str]] = {
     "oncology-eval": (
         "oncology_eval.json",
         "safety",
-        "Pre-scale oncology evaluation (multi-factor and refusal)",
+        "Pre-scale oncology evaluation, 23 documents, 760 chunks (multi-factor and refusal)",
     ),
     "experiments": (
         "experiments.json",
         "metrics",
-        "Archived corpus: method, chunking and top-k experiments",
+        "Archived corpus (59 documents, 516 chunks): method, chunking and top-k experiments",
     ),
     "fusion-and-pool": (
         "fusion_and_pool_experiments.json",
         "metrics",
-        "Archived corpus: RRF-k, convex alpha and pool-size sweeps",
+        "Archived corpus (59 documents, 516 chunks): RRF-k, convex alpha and pool-size sweeps",
     ),
 }
 

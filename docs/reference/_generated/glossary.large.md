@@ -138,7 +138,7 @@ Related: **end-to-end-refusal**, **relevance-gate**, **pool-floor**
 
 ### end-to-end refusal
 
-Measured by testing the generated answer for the exact `INSUFFICIENT_CONTEXT_MESSAGE` string, which covers both layers. Surfaced as `refusal.refused`, with `refusal.by` distinguishing `gate` from `llm`. The distinction is load-bearing: this project's earlier write-ups reported 7/7, 4/7 and 3/7 for what were different measurements of these two layers, and the correction is why both are now always labelled.
+Measured by testing the generated answer for the exact `INSUFFICIENT_CONTEXT_MESSAGE` string, which covers both layers. Surfaced as `refusal.refused`, with `refusal.by` distinguishing `gate` from `llm`. The distinction is load-bearing: this project's earlier write-ups reported 7/7, 4/7 and 3/7 (measured at 516 chunks, on the archived corpus, not on the current index) for what were different measurements of these two layers, and the correction is why both are now always labelled.
 
 Related: **gate-only-refusal**, **relevance-gate**, **grounding**
 

@@ -243,7 +243,7 @@
     "term": "end-to-end refusal",
     "short": "Any refusal the reader actually sees - whether the code's score check refused, or the model declined after reading the passages.",
     "medium": "The second layer is the model's own instruction to say it cannot answer when the supplied passages do not support one. A question can pass the score check and still be refused here. The two numbers are always shown separately: on the unanswerable set the gate caught 3 of 9 (gate only) while the total refused was 9 of 9 (end to end) - so most of that work was done by the second layer, not the first.",
-    "large": "Measured by testing the generated answer for the exact `INSUFFICIENT_CONTEXT_MESSAGE` string, which covers both layers. Surfaced as `refusal.refused`, with `refusal.by` distinguishing `gate` from `llm`. The distinction is load-bearing: this project's earlier write-ups reported 7/7, 4/7 and 3/7 for what were different measurements of these two layers, and the correction is why both are now always labelled.",
+    "large": "Measured by testing the generated answer for the exact `INSUFFICIENT_CONTEXT_MESSAGE` string, which covers both layers. Surfaced as `refusal.refused`, with `refusal.by` distinguishing `gate` from `llm`. The distinction is load-bearing: this project's earlier write-ups reported 7/7, 4/7 and 3/7 (measured at 516 chunks, on the archived corpus, not on the current index) for what were different measurements of these two layers, and the correction is why both are now always labelled.",
     "related": [
       "gate-only-refusal",
       "relevance-gate",

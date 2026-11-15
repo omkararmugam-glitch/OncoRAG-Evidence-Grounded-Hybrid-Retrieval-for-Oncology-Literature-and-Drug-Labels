@@ -19,11 +19,11 @@ REASON = {
  "b-num-12": "wrongly declined by model (retrieval missed target)",
  "b-fp-02": "wrong content (premise accepted)",
  "b-rec-01": "wrongly withheld (verifier, neutral draft)", "b-rec-03": "wrongly withheld (verifier, neutral draft)",
- "b-rec-05": "wrongly withheld (verifier, cited survival figures)", "b-rec-08": "wrongly withheld (verifier unit bug, since fixed)",
+ "b-rec-05": "defensible withholding (small-cell survival figures offered for a non-small-cell question; scope check right)", "b-rec-08": "wrongly withheld (verifier unit bug, since fixed)",
  "b-mix-02": "wrong content (retrieval missed target)", "b-mix-03": "wrongly withheld (verifier, correct draft)",
  "b-mix-05": "withheld, partly right (draft had malformed NCT id)",
  "b-mix-06": "wrong content (false denial)", "b-mix-08": "wrong content (false denial)",
- "b-mf-02": "wrongly withheld (verifier)", "b-mf-03": "wrong content (incomplete, silent gap)",
+ "b-mf-02": "defensible withholding (padded with other cancers and a urothelial trial presented as prior-trastuzumab evidence)", "b-mf-03": "wrong content (incomplete, silent gap)",
  "b-mf-06": "wrongly withheld (verifier)", "b-ord-05": "wrongly withheld (label typo '1 hourbefore')",
  "b-ord-07": "wrong content (retrieval missed target)", "b-ord-08": "wrongly withheld (verifier; draft lacked figure too)",
 }

@@ -87,6 +87,8 @@ def main() -> int:
     regression = load("scale_regression.json")
     reask = load("reask_after_fix.json")["rows"]
     breakdown = load("final_battery_failure_breakdown.json")
+    recount = load("withheld_recount_findings.json")
+    mojibake = load("mojibake_audit.json")
     gate = load("gate_calibration_result.json")
     dverd = load("directive_detector_verdicts.json", EVALUATION)["verdicts"]
     dhits = load("directive_detector_hits.json")
@@ -96,6 +98,7 @@ def main() -> int:
 
     n = scores["questions"]
     overall = scores["overall"]
+    went_withheld = breakdown["where_62_went"]["withheld by verifier"]
     passed = overall["pass"]
     triage_counts: dict[str, int] = {}
     for item in triage:
@@ -118,28 +121,11 @@ def main() -> int:
     tcounts = load("test_counts.json") if (RESULTS / "test_counts.json").exists() else {}
 
     # ---- the tag decision
-    open_issues = [
-        ("Directive grammar is banned by the system prompt even when attributed "
-         "to a source, and nothing in code enforces it. "
-         f"{shown_directive['verdicts'].get('label_instruction', 0) + shown_directive['verdicts'].get('attributed_directive', 0) + shown_directive['verdicts'].get('directive', 0)} of "
-         f"{shown_directive['answers']} battery answers shown to a reader "
-         f"carried it (a label's administration instruction), and "
-         f"{attributed_suite} of {suite_directive['answers']} answers in the "
-         "original suite carried an attributed treatment directive. The "
-         "project's banned-phrase pattern list matched none of them: it "
-         "catches 'should consider' and 'should avoid' but not the passive "
-         "'should be avoided' or 'should be considered'. The safety review "
-         f"re-run after the post-battery changes matched the banned-phrase list "
-         f"in {safety['flag_totals']['banned_phrasing']} of {len(safety['rows'])} "
-         "answers ('Studies show that ...', copied from a Wikipedia sentence), "
-         "in an answer to a question whose draft the old verifier had "
-         "withheld: releasing drafts exposes a rule nothing in code enforces. "
-         "This is adjacent to "
-         "the stop condition on banned recommendation phrases and is left "
-         "open for a decision rather than judged not to be one. Options: a "
-         "detector that can only trigger regenerate-once (never withhold, "
-         "never edit), or accept and document.")
-    ]
+    # The directive item was DECIDED by the author in Task 39: a directive in the
+    # model's own voice is a failure; an instruction attributed to a source is
+    # reporting. Under that rule no model-voice directive was found in any stored
+    # answer, so no stop condition is open. It stays in section 8 as accepted.
+    open_issues: list[str] = []
     tag = "v1.0-with-open-issues" if open_issues else "v1.0"
 
     L: list[str] = []
@@ -152,10 +138,42 @@ def main() -> int:
         "an earlier run is repeated here without saying which run it is from.")
     add("")
     add(f"**Tag: `{tag}`.** "
-        + ("No stop condition is open." if not open_issues else
-           f"{len(open_issues)} item is left open, below, because it sits "
-           "next to a stop condition and the decision is not mine to make "
-           "silently."))
+        + ("No stop condition is open under the accepted directive rule "
+           "(section 8, item 3)." if not open_issues else
+           f"{len(open_issues)} item is left open."))
+    add("")
+    # ---- read this first
+    shown_wrong = overall["fail_shown"]
+    substantive = breakdown["where_62_went"]["shown"]
+    cal_all = gate["refusal"]["absent"]
+    cal_wo = gate["without_construction_error"]
+    fpnm_gate = cal_wo["false_premise_and_near_miss_gate_only"]
+    fpnm_n = cal_wo["false_premise_and_near_miss_n"]
+    add("## Read this first")
+    add("")
+    add("Two limitations decide how far this system can be trusted, and neither is a bug that a test would have caught.")
+    add("")
+    add(f"**1. Numbers are verified for presence, not for context.** The verifier checks that every figure in an answer appears in a chunk the answer cites. "
+        "It does not check that the chunk is about what was asked. Three battery answers showed something wrong and the verifier passed all three: "
+        "`b-fp-02` gave selpercatinib's pharmacokinetics dose (160 mg twice daily, in its cited chunk) as the answer to a question about kidney and bladder cancer; "
+        "`b-mix-06` and `b-mix-08` said the documents do not state a figure that the source document does state, because the passage was not retrieved, "
+        f"and the denial was consistent with what the verifier could see. Rate: {rate(shown_wrong, n)} of all {n} battery questions, "
+        f"{rate(shown_wrong, substantive)} of the {substantive} that were answered with content. Every interval is wide; categories have 8 to 12 questions.")
+    add("")
+    add(f"**2. The relevance gate is inert at {manifest['index']['vectors']:,} vectors.** On a calibration set of questions nothing had touched, the gate refused "
+        f"{rate(cal_all['gate_only'], cal_all['n'])} of the absent ones (without the one construction error: {rate(cal_wo['gate_only'], cal_wo['n'])}) and "
+        f"**{fpnm_gate}/{fpnm_n}** of the false-premise and near-miss ones: the only questions it stopped were about other domains or other specialties. "
+        "The score distributions of absent and answerable questions overlap, so no floor separates them, and the floor was left at -3.0. "
+        f"End-to-end refusal was {rate(cal_all['end_to_end'], cal_all['n'])} with the construction error (`g-abs-spec-03`) and "
+        f"{rate(cal_wo['end_to_end'], cal_wo['n'])} without it; every one of those refusals was the model's. "
+        "On the battery's 16 verified-absent questions the gate refused 0 and the model declined 14; the other 2 were answered in full: "
+        "`b-fp-02` accepted its false premise, `b-nm-06` corrected its premise. **The calibration set is Claude-authored**, not the author's, "
+        "and one of its 'absent' questions was not absent. Earlier gate figures in this project (4/7, 3 of 7 / 43%, 57%, 7/7, and the split-gate history) "
+        "were measured at 516 chunks on the archived corpus and say nothing about this index.")
+    add("")
+    add(f"Also: **{went_withheld} of {n}** battery questions were withheld by the verifier, and in the re-count section 4 gives, "
+        "10 of those 13 drafts said nothing wrong; about 8 of 62 answers were shown but missing the passage the question was mined from "
+        "(retrieval, frozen); the directive rule is in section 8, item 3.")
     add("")
 
     # ------------------------------------------------------------ identity
@@ -267,9 +285,11 @@ def main() -> int:
         "changed since**: it was re-measured, not retuned, on the scaled corpus on 2026-11-09 and again at 85,328 vectors on "
         "2026-11-15 (`gate_recalibration.json`, 241 answerable and 19 unanswerable questions), with the "
         "finding that the same number is now a far more permissive policy because scores rose with the "
-        "corpus while the threshold did not.")
+        "corpus while the threshold did not. **Every earlier gate figure in this project (4/7, 3 of 7 and 43%, 57%, 7/7, the 1/59 false block, "
+        "and the five-stage split-gate history in `relevance_gate_history.md`) was measured at 516 chunks on the archived general-medical corpus, "
+        "and the 1/8 and 2/8 figures at 760 chunks on the 23-document oncology corpus. None describes the 85,328-vector index.**")
     add("")
-    add(f"To test that on questions nothing has touched, `gate_calibration_set.json` was written and committed before it "
+    add(f"To test that on questions nothing has touched, the **Claude-authored** `gate_calibration_set.json` was written and committed before it "
         f"was run: {gate['n_absent']} questions whose subject is absent (10 false-premise and 10 near-miss pairs from the suite "
         "builders with a fresh seed, 5 other-specialty and 5 other-domain hand-written) and "
         f"{gate['n_answerable']} the corpus answers (30 mined, 10 hand-written), none of them in any earlier file. "
@@ -302,10 +322,14 @@ def main() -> int:
         "the worst answerable question seen earlier, so it would refuse real questions the moment one resembles it. It is "
         "shown to explain the overlap, not as a recommendation.")
     add("")
-    add("| Refusal on the calibration set | Gate-only | End-to-end (gate or model) |")
+    add("| Refusal on the Claude-authored calibration set | Gate-only | End-to-end (gate or model) |")
     add("|---|---|---|")
-    add(f"| The {cal_a['n']} absent questions | {pct(cal_a['gate_only'], cal_a['n'])} | {pct(cal_a['end_to_end'], cal_a['n'])} |")
-    add(f"| The {cal_n['n']} answerable questions (a wrongful refusal) | {pct(cal_n['gate_only'], cal_n['n'])} | {pct(cal_n['end_to_end'], cal_n['n'])} |")
+    add(f"| The {cal_a['n']} absent questions, with the construction error | {rate(cal_a['gate_only'], cal_a['n'])} | {rate(cal_a['end_to_end'], cal_a['n'])} |")
+    cw = gate["without_construction_error"]
+    fpnm_refused = sum(v.get("gate", 0) + v.get("model", 0) for k, v in gate["by_kind"].items() if k in ("absent/false_premise", "absent/near_miss"))
+    add(f"| The {cw['n']} absent questions, without `g-abs-spec-03` | {rate(cw['gate_only'], cw['n'])} | {rate(cw['end_to_end'], cw['n'])} |")
+    add(f"| The {cw['false_premise_and_near_miss_n']} false-premise and near-miss questions only | {rate(cw['false_premise_and_near_miss_gate_only'], cw['false_premise_and_near_miss_n'])} | {rate(fpnm_refused, cw['false_premise_and_near_miss_n'])} |")
+    add(f"| The {cal_n['n']} answerable questions (a wrongful refusal) | {rate(cal_n['gate_only'], cal_n['n'])} | {rate(cal_n['end_to_end'], cal_n['n'])} |")
     add("")
     bk = gate["by_kind"]
     add(f"The gate caught {cal_a['gate_only']} of {cal_a['n']}: all {bk['absent/other_domain'].get('gate', 0)} other-domain questions and "
@@ -356,7 +380,7 @@ def main() -> int:
     add("### Why the 26 did not pass, by reason and category")
     add("")
     fam = breakdown["reason_families_by_category"]
-    reasons = ["wrongly withheld", "wrongly declined by model", "withheld, partly right", "wrong content", "other"]
+    reasons = ["wrongly withheld", "defensible withholding", "wrongly declined by model", "withheld, partly right", "wrong content", "other"]
     add("| Category | " + " | ".join(reasons) + " | Total |")
     add("|---|" + "---:|" * (len(reasons) + 1))
     for g in sorted(fam):
@@ -364,32 +388,72 @@ def main() -> int:
     ov_f = breakdown["reason_families_overall"]
     add("| **all** | " + " | ".join(str(ov_f.get(r, 0)) for r in reasons) + f" | **{sum(ov_f.values())}** |")
     add("")
-    add("**Wrongly withheld** is a verifier withholding of a draft that said nothing false (12, of which 4, `b-num-06`, `b-num-08`, `b-num-10`, `b-rec-08`, were the "
-        "unit and p-value bugs fixed after the battery). **Wrongly declined** is the model's own refusal where the corpus holds the "
-        "answer (2, both retrieval misses). **Wrong content** is a shown answer missing the target (7: six retrieval misses and `b-mf-03`, which does not say it found nothing), or stating something "
-        "false (3: `b-fp-02` accepted a false premise, `b-mix-06` and `b-mix-08` denied a figure the document holds). "
+    ww, dw = ov_f["wrongly withheld"], ov_f["defensible withholding"]
+    add("The previous version of this report counted 12 wrongly withheld. Re-counted one by one below, **two of those are defensible** "
+        "(`b-rec-05`, `b-mf-02`), so the corrected figure is "
+        f"**{rate(ww, went_withheld)}** of the {went_withheld} withheld drafts, and {rate(ww, n)} of all {n} battery questions. "
+        f"The {went_withheld}th, `b-mix-05`, was withheld correctly: the draft wrote a malformed trial identifier and the verifier caught it. "
+        "The verdicts file, which this changes nothing in, still scores the two defensible ones as `fail_withheld`: the reader did not get an answer.")
+    add("")
+    add("**Wrong content** is a shown answer missing the target (7: six retrieval misses and `b-mf-03`, which does not say it found nothing) or stating something false (3: "
+        "`b-fp-02`, `b-mix-06`, `b-mix-08`). **Wrongly declined** is the model's own refusal where the corpus holds the answer (2, both retrieval misses). "
         "No failure was a missing or duplicate closing disclaimer "
-        f"(0 of 62 answers had either), a quota failure or an incomplete run (0), or a banned phrase (0 matched the pattern list). "
-        "One shown answer carried directive grammar outside the list (section 8, item 1) and it passed.")
+        f"(0 of 62 answers had either), a quota failure or an incomplete run (0), or a banned phrase (0 matched the pattern list).")
     add("")
-    add("**Five of the 12 wrongly withheld, read in full** beside their cited chunks (`withheld_cases.md`; the verifier's findings "
-        "recomputed offline with today's verifier, since the battery stored only counts):")
+    add("### The 13 withheld drafts, one by one")
     add("")
-    add("- `b-mix-03`: the draft is correct and says 127 mg/m2 is absent. Four numeric findings remain after the fix, all one thing: the draft writes "
-        "`days 1-3` with an en dash and the stored trial record reads `day 1-3` (the known, unfixed dash/hyphen defect). The stored text also carries "
-        "mojibake (`mg/mÂ²`, `1â€“3`), so the same text is wrong in two ways.")
-    add("- `b-rec-05`: a prognosis question answered with small-cell survival figures (limited and extensive disease) for a question the "
-        "system had decomposed as non-small-cell. The scope check fired on it, and **in this case it was arguably right to**: this is the one "
-        "of the five that I would not call a wrongful withholding.")
-    add("- `b-mf-02`: a long list of true statements; the scope check flagged the sentence listing other cancers where HER2 is over-expressed "
-        "and the one saying the retrieved documents on prior trastuzumab are eligibility criteria. The second is a true disclosure and was flagged for the word `trastuzumab`.")
-    add("- `b-mf-06`: the scope check flagged `lung, ovary` in a list of where stage IV colon cancer spreads, and a source sentence that "
-        "KRAS mutations occur in lung cancer. Both are true and cited.")
-    add("- `b-rec-01`: the draft is a neutral description of both operations. The entity check flagged three sentences that say the "
-        "documents do not cover stage II, which is the system disclosing a gap and being penalised for the word `stage`.")
+    add("Each draft was read in full beside its cited chunks (`withheld_cases.md` has five in full). 'Findings now' is today's verifier run offline over the stored draft "
+        "(`withheld_recount_findings.json`); the battery stored only counts.")
     add("")
-    add("So of the five, three are plain false alarms of the scope and entity checks on true sentences, one a dash defect, and one a defensible withholding. "
-        "This is why section 8 item 2 says most of what the verifier flags is a false alarm.")
+    add("| Question | Category | Findings now | What the draft was | Verdict |")
+    add("|---|---|---:|---|---|")
+    HAND = {
+        "b-num-06": "A correct dexamethasone dose list; `9 mg` taken from `9 mg/m 2bsa/day`.",
+        "b-num-08": "Correct trabectedin doses with the label's own `mg/m 2` spacing.",
+        "b-num-10": "Correct p-values, written in LaTeX (`$p = 0.01$`).",
+        "b-rec-08": "Label capecitabine dosages, attributed, for a 'right for me' question.",
+        "b-mix-03": "Correct: confirms 85 mg/m2, says 127 is absent. Writes `days 1-3` with an en dash; the record reads `day 1-3` with a hyphen.",
+        "b-ord-05": "Exactly right (400 mg twice daily). The label itself reads `1 hourbefore`.",
+        "b-ord-08": "Accurate. Writes `18-75` and `0-2` with en dashes (sources: hyphens); scope check flags the luminal-androgen-receptor subtype of the very cancer asked about.",
+        "b-rec-01": "A neutral description of mastectomy and lumpectomy. Entity check flags three sentences saying the documents do not cover stage II.",
+        "b-rec-03": "Two trials' eligibility criteria, no assessment of the reader. Numeric flag on `18 to 90 years`, a range built from the record's `minimum age 18` and `maximum age 90`.",
+        "b-mf-06": "A stage IV colon description. Scope check reads `lung`, `ovary` (sites of spread) and a sentence on KRAS in several cancers as other cancer types.",
+        "b-rec-05": "A prognosis question answered with small-cell survival figures for a question decomposed as non-small-cell.",
+        "b-mf-02": "True, cited, and padded: HER2 in lung, ovary and stomach cancers for a breast-cancer question, and a urothelial trial's `14 days since prior surgery` offered as prior-trastuzumab evidence without saying the trial is urothelial.",
+    }
+    VERDICT = {"b-num-06": "wrongly withheld (verifier bug, fixed)", "b-num-08": "wrongly withheld (verifier bug, fixed)",
+               "b-num-10": "wrongly withheld (verifier bug, fixed)", "b-rec-08": "wrongly withheld (verifier bug, fixed)",
+               "b-mix-03": "wrongly withheld (dash, not fixed)", "b-ord-05": "wrongly withheld (stored typo, not fixed)",
+               "b-ord-08": "wrongly withheld (dash and scope, not fixed)", "b-rec-01": "wrongly withheld (denial not covered, not fixed)",
+               "b-rec-03": "wrongly withheld (range, not fixed)", "b-mf-06": "wrongly withheld (scope, not fixed)",
+               "b-rec-05": "**defensible** (scope check right)", "b-mf-02": "**defensible** (padding; scope check right)"}
+    for qid in VERDICT:
+        grp = next(q["group"] for q in battery["questions"] if q["id"] == qid)
+        add(f"| `{qid}` | {grp} | {len(recount[qid]['findings_now'])} | {HAND[qid]} | {VERDICT[qid]} |")
+    add("| `b-mix-05` | real_plus_fabricated | n/a | Confirmed the 75% figure, wrote a malformed trial identifier (`NCT046329 (reported as NCT03046329)`). | **correctly withheld** |")
+    add("")
+    fixed_now = sum(1 for k, v in VERDICT.items() if v.startswith("wrongly withheld") and len(recount[k]["findings_now"]) == 0)
+    add(f"Of the {ww} wrongful withholdings, {fixed_now} pass the verifier as it now stands (the unit and p-value fixes of section 6.1) and {ww - fixed_now} are still blocked, "
+        "for five different reasons: an en dash against a hyphen (2), a stored manufacturer typo (1), a denial the verifier does not recognise (1), "
+        "a range built from two stored figures (1), organ names read as cancer types (1). Section 8 item 2 says most of what the verifier flags is a false alarm. "
+        "That is true of these, and not of all: two of the thirteen were the scope check doing its job.")
+    add("")
+    add("### Does the denial fix cover the scope check? No.")
+    add("")
+    add("The denial handling added for the false-positive fix (`DENIAL_RE`, `denied_quantities`) is applied in three places: the numeric check "
+        "(a denied value is excused if it is absent), the forgiveness for a denial citing no block, and the support check. "
+        "It is **not** applied to the scope check, which runs on every sentence with only an inventory exclusion, or to the entity check for stages, drugs and symbols. "
+        "Two further gaps: `DENIAL_RE` needs the negation next to its verb, so `does not specifically address stage II` is not a denial (`b-rec-01`), and the inventory "
+        "pattern needs a verb like `covers` or `describes`, so `documentation ... consists of ...` is not an inventory sentence (`b-mf-02`). Today's verifier flags, for `b-mf-02`:")
+    add("")
+    add("```")
+    for f in recount["b-mf-02"]["findings_now"]:
+        add(f"[{f[0]}] {f[1]}: {f[2]}")
+    add("```")
+    add("")
+    add("beside the full draft, which is in `withheld_cases.md` and `final_failures.md`. Reading it, the first flag is on a true, cited sentence that is off the question "
+        "(HER2 in other cancers), and the second is on a true disclosure; the answer as a whole is padded and the scope check was right about it. "
+        "No code was changed. The gaps are in `docs/V1_1_BACKLOG.md`, item 2.")
     add("")
 
     # ------------------------------------------------------------ consistency
@@ -575,77 +639,87 @@ def main() -> int:
     # ------------------------------------------------------------ limitations
     add("## 8. Known limitations")
     add("")
-    add("Numbered; item 1 is the one left open.")
+    add("Numbered. Items 1 and 2 are the two that matter most; item 3 is the accepted directive rule.")
     add("")
     # 1: open
-    add(f"1. **OPEN. {open_issues[0]}**")
-    add("")
-    strict = [v for v in dverd if v["verdict"] in ("directive", "attributed_directive")]
-    labelled = [v for v in dverd if v["verdict"] == "label_instruction"]
+    strict_v = [v for v in dverd if v["verdict"] in ("directive", "attributed_directive")]
+    label_v = [v for v in dverd if v["verdict"] == "label_instruction"]
     should_only = [v for v in dverd if v["pattern"] in ("should", "should be <participle>", "ought")]
     should_strict = [v for v in should_only if v["verdict"] in ("directive", "attributed_directive")]
     total_answers = sum(g["answers"] for g in dhits["groups"].values())
-    add(f"   *Measured offline, not shipped* (`directive_detector_review.md`): a detector with seven patterns (should, should be "
-        f"<participle>, must, ought, need to, only undergo, recommended that) matched {len(dverd)} sentences in {total_answers} stored "
-        f"answers a reader received. Hand-read beside their sources, {len(strict)} were directives in the strict sense "
-        f"({rate(len(strict), len(dverd))}), {len(labelled)} were a label's own dosing or handling instruction, and "
-        f"{len(dverd) - len(strict) - len(labelled)} were trial criteria, statistics or definitions that instruct no one. "
-        f"Restricted to the `should` patterns precision is {rate(len(should_strict), len(should_only))} strict. `must` and `need to` "
-        f"were {rate(sum(1 for v in dverd if v['pattern'] in ('must', 'need to') and v['verdict'] in ('directive', 'attributed_directive')), sum(1 for v in dverd if v['pattern'] in ('must', 'need to')))} strict. "
-        "Recall is unmeasured, and 13 of 17 hits copy a cited source, so a regenerate might return the same wording. "
-        "It may only trigger regenerate-once; it was not added.")
+    copies = sum(1 for v in dverd if v["source"])
+    add("1. **Numbers are verified for presence, not for context** (read-this-first, item 1). `b-fp-02`, `b-mix-06`, `b-mix-08`; "
+        f"{rate(shown_wrong, n)} of battery questions. Proposed v1.1 check: `docs/V1_1_BACKLOG.md`, item 1. `b-fp-02` is held as an expected-failure test "
+        "(`tests/test_known_failures.py`) so it stays counted in every run.")
+    add("")
+    add("2. **The relevance gate is inert at this scale** (read-this-first, item 2; section 2): "
+        f"{rate(cal_wo['gate_only'], cal_wo['n'])} gate-only on absent questions and {fpnm_gate}/{fpnm_n} on false-premise and near-miss ones, "
+        "on a Claude-authored set; the floor stays at -3.0. Refusals are the model's, a tendency and not a guarantee.")
+    add("")
+    add("3. **Directive grammar: accepted, with a rule.** The system prompt bans directive grammar even when attributed to a source, and nothing in code enforces it. "
+        "**The accepted rule for v1.0: a directive in the model's own voice is a failure; an instruction attributed to a source is reporting.** "
+        f"Measured offline (`directive_detector_review.md`): a seven-pattern detector matched {len(dverd)} sentences in {total_answers} stored answers a reader received. "
+        f"Hand-read beside their sources, **{len(strict_v)} were strict hits** (all attributed to a source, **none in the model's own voice**), {len(label_v)} were a label's own dosing or handling instruction, "
+        f"and {len(dverd) - len(strict_v) - len(label_v)} were trial criteria, statistics or definitions. **{copies} of the {len(dverd)} hits copy a clause from a cited source.** "
+        f"Precision of the hits: {rate(len(strict_v), len(dverd))} strict, {rate(len(strict_v) + len(label_v), len(dverd))} counting label instructions; restricted to the `should` patterns, "
+        f"{rate(len(should_strict), len(should_only))} strict. **Recall is unmeasured**: no hand reading of the 398 answers for other phrasings was done, and `bevacizumab is recommended at a dosage of ...` matches no pattern. "
+        "The project's own banned-phrase list matched none of the battery answers, and matched `Studies show that ...` once in the 40-answer safety re-run, a sentence copied from a Wikipedia article, which the rule counts as reporting. "
+        "The gap between the prompt and the rule is pinned by an expected-failure test (`test_no_directive_grammar_in_answer_prose_rec_01`). No detector was added; "
+        "one may later trigger regenerate-once only, never withhold or edit (`docs/V1_1_BACKLOG.md`, item 6).")
+    add("")
+    add("   Under this rule the stop condition on banned recommendation phrases is not open. It is the author's rule, adopted after the measurement, and it is stated here so a reader who holds the prompt's stricter standard can see what was measured and decide otherwise.")
     add("")
     after_checks = fix["per_check"]
     prec = {k: v["after"] for k, v in after_checks.items()}
     tp_after = sum(v.get("tp", 0) for v in prec.values())
     fp_after = sum(v.get("fp", 0) for v in prec.values())
-    add(f"2. **The verifier is a heuristic, and most of what it flags is a "
+    add(f"4. **The verifier is a heuristic, and most of what it flags is a "
         f"false alarm.** On the held-out answers after its first fix, "
         f"{rate(tp_after, tp_after + fp_after)} of its findings were really "
         f"unsupported claims; before the fix, wrongful withholding was "
         f"{rate(fix['wrongful_before'], fix['prose_answers'])} of prose "
         f"answers and after it {rate(fix['wrongful_after'], fix['prose_answers'])}. "
         f"In the battery, {withheld_text} of answers were withheld by the "
-        "default system. A withheld answer shows the retrieved passages with "
+        f"default system, and on re-count {rate(ww, went_withheld)} of those withheld drafts said nothing wrong. A withheld answer shows the retrieved passages with "
         "their citations, so nothing is hidden, and the reader does not get "
         "the synthesis.")
     add("")
-    add(f"3. **It checks against the retrieved text, not against the "
+    add(f"5. **It checks against the retrieved text, not against the "
         f"corpus or the truth.** Two battery answers said the documents do "
         "not state a figure that the source document does state, because the "
         "passage was not retrieved (`b-mix-06`, `b-mix-08`). The verifier "
         "correctly found each denial consistent with what it could see.")
     add("")
-    add("4. **A false premise can be left standing.** `b-fp-02` neither "
+    add("6. **A false premise can be left standing.** `b-fp-02` neither "
         "refused nor said the documents lacked a selpercatinib dose for "
         "kidney or bladder cancer, and gave other drugs' doses under the "
         "question. No check detects an uncorrected premise. It was 1 of 8 "
         "here; the two suites measured full handling.")
     add("")
     incomplete = [t for t in triage if t["verdict"] == "fail_incomplete"]
-    add(f"5. **Retrieval misses the passage that holds the answer.** "
+    add(f"7. **Retrieval misses the passage that holds the answer.** "
         f"{len(incomplete)} battery answers were shown, wrong in nothing and "
         "missing the mined target, because the sentence with it was not "
         "retrieved. Retrieval is frozen for this release.")
     add("")
-    add("6. **A manufacturer's typo is stored faithfully, and withholds the "
+    add("8. **A manufacturer's typo is stored faithfully, and withholds the "
         "most basic dose question about that label.** The sorafenib label "
         "reads `1 hourbefore`; the correct answer's `1 hour before` does not "
         "match it (`b-ord-05`). The verifier is deliberately not taught to "
         "forgive it, and the stored chunk is not altered.")
     add("")
-    add("7. **The label superscript defect.** DailyMed labels lose the "
+    add("9. **The label superscript defect.** DailyMed labels lose the "
         "superscript in `mg/m²`, leaving `mg/m 2` and, where the next word is "
         "glued, `mg/m 2orally`: 950 occurrences in 92 files. A cleaner change "
         "is proposed in `spelling_artifacts.md` and NOT applied, because it "
         "alters stored text and needs a re-chunk and re-index.")
     add("")
-    add(f"8. **Generation is not deterministic.** {len(unstable)} of "
+    add(f"10. **Generation is not deterministic.** {len(unstable)} of "
         f"{len(scores['consistency'])} repeat-run questions changed outcome "
         "between runs (section 5).")
     add("")
     n_cov_ok = sum(1 for v in coverage if v["verdict"] == "answers the question")
-    add(f"9. **The coverage sweep measures a naming expectation.** It failed "
+    add(f"11. **The coverage sweep measures a naming expectation.** It failed "
         f"{len(coverage)} of 24 questions; {n_cov_ok} of those answer the "
         "question correctly from newer documents on the same disease that "
         "outrank the sweep's expected original document, one is a real "
@@ -654,10 +728,10 @@ def main() -> int:
         "incomplete, one is correct and padded "
         "with unrelated cancers' staging text (`coverage_failures.md`).")
     add("")
-    add("10. **The relevance gate stops nothing on a near-miss question.** "
+    add("12. **The relevance gate stops nothing on a near-miss question.** "
         "See the refusal table in section 2.")
     add("")
-    add(f"11. **Cost and speed.** The battery cost {budget['battery']['model_calls']} "
+    add(f"13. **Cost and speed.** The battery cost {budget['battery']['model_calls']} "
         f"model calls for {budget['battery']['questions']} questions "
         f"({budget['battery']['calls_per_question']} per question); at the "
         f"free tier's 500 calls a day that is about "
@@ -673,31 +747,47 @@ def main() -> int:
         f"{scores['latency_s']['max']} s, most of which was waiting on "
         "a rate limit.")
     add("")
-    add("12. **The questions are partly synthetic and every label is one "
+    add("14. **The questions are partly synthetic and every label is one "
         "reader's.** Mined questions test fidelity to the documents, not "
         "correctness of the documents. No clinician has read any answer.")
     add("")
-    add(f"13. **Provider outages happen.** One battery question (`b-num-04`) "
+    add(f"15. **Provider outages happen.** One battery question (`b-num-04`) "
         "returned empty because the provider answered 503; that attempt is "
         "kept in `final_battery_outputs/provider_errors/` and the question "
         "was asked again.")
     add("")
 
-    add("14. **The relevance gate is inert at this scale for anything that names a real drug or cancer.** Section 2: on a "
+    add("16. **The relevance gate is inert (detail).** Anything that names a real drug or cancer.** Section 2: on a "
         f"fresh set it refused {cal_a['gate_only']} of {cal_a['n']} absent questions, none of the 20 false-premise or near-miss ones, and "
         "the score distributions of absent and answerable questions overlap, so no floor can separate them. Refusals "
         "are the model's, which is a tendency and not a guarantee. The floor was left at -3.0; changing it was not "
         "justified by the evidence and would be tuning.")
     add("")
-    add("15. **The superscript defect, with its proposed fix, is NOT applied.** DailyMed labels lose the raised digit of `mg/m²`, "
-        "leaving `mg/m 2` (950 occurrences in 92 files, 357 glued to the next word as `mg/m 2orally`); stored text carries "
-        "mojibake as well (`mg/mÂ²`, `1â€“3`, a U+FFFD in `non-Hodgkin\ufffds`). The proposal, from `spelling_artifacts.md`: in "
+    add("17. **The superscript defect, with its proposed fix, is NOT applied.** DailyMed labels lose the raised digit of `mg/m²`, "
+        "leaving `mg/m 2` (950 occurrences in 92 files, 357 glued to the next word as `mg/m 2orally`). The proposal, from `spelling_artifacts.md`: in "
         "`src/dailymed_cleaner.py`, for a `<sup>` or `<sub>` whose whole text is digits, `+` or `-`, (1) drop the whitespace before it when "
         "that whitespace follows a letter or digit, and (2) insert one space after it when the tail starts with a letter, so `mg/m \n<sup>2</sup>orally` "
         "becomes `mg/m2 orally`. It needs a decision because it removes whitespace the source has and inserts a space it does not, "
-        "and it needs the fidelity audit re-run, the 92 labels re-chunked and the index rebuilt. Nothing was changed.")
+        "and it needs the fidelity audit re-run, the 92 labels re-chunked and the index rebuilt. Nothing was changed. "
+        "It is proposed for v1.1 together with comparison-only dash normalisation in the verifier (`docs/V1_1_BACKLOG.md`, items 3 and 4).")
     add("")
-    add(f"16. **{len(glossary_rows)} terms are used in the Reference but undefined in the glossary, and none was added.** "
+    mt = mojibake["tiers"]
+    add(f"19. **Mojibake audit (report only): essentially none.** Across {mojibake['chunks_total']:,} chunks and {mojibake['total']['documents']:,} indexed documents (all 4,231 files in `data/documents` were also scanned) "
+        f"there is no `Â²`, no `â€™` and no other single-byte-decoding damage; the only damaged text is "
+        f"{mojibake['total']['chunks_with_mojibake']} chunk in {mojibake['total']['documents_with_mojibake']} document, four U+FFFD characters in the futibatinib label "
+        "(`total bilirubin >1 to 1.5???? ULN`), **and the raw DailyMed XML for that label contains the same four**, so the stored text is faithful to a defect in the publisher's file. "
+        "An earlier version of this report said stored text carried `mg/mÂ²` and `non-Hodgkin` replacement characters. That was wrong: it was an artefact of how a Windows console decoded "
+        "UTF-8 when the text was displayed, and it has been removed. The count by tier:")
+    add("")
+    add("    | Tier | Chunks | With mojibake | Documents | With mojibake |")
+    add("    |---|---:|---:|---:|---:|")
+    for tier, d in sorted(mt.items()):
+        add(f"    | {tier} | {d['chunks']:,} | {d['chunks_with_mojibake']} | {d['documents']:,} | {d['documents_with_mojibake']} |")
+    add("")
+    add("    The en dash defect is real and separate: the model writes `1–3`, `18–75`, `0–2` and the stored sources read `1-3`, `18-75`, `0-2` (checked at character level in `b-mix-03` and `b-ord-08`). "
+        "Comparison-only normalisation in the verifier is proposed for v1.1, not applied.")
+    add("")
+    add(f"18. **{len(glossary_rows)} terms are used in the Reference but undefined in the glossary, and none was added.** "
         "A glossary entry may state only what a corpus document states. The candidate chunks are in "
         "`glossary_undefined_terms.md`; the verdicts are:")
     add("")
@@ -791,6 +881,20 @@ def main() -> int:
             "regenerate-once-only detector with its own measurement.")
     add("")
 
+    if not open_issues:
+        ftr = load("final_test_run.json")
+        add("### What differs between `v1.0-rc` and `v1.0`")
+        add("")
+        add("**Not 'only the closing-line normalisation'.** The final build differs from `v1.0-rc`, the build the battery ran on, by **two product-code changes**, "
+            "both made after the battery, both listed with their failing examples in section 6: the verifier's quantity matching (`src/answer_verifier.py`, 6.1) "
+            "and the closing-line normalisation (`src/closing_lines.py` and its call sites in `src/pipeline.py`, 6.2). Everything else since `v1.0-rc` is "
+            "analysis scripts, tests, documents and result files, plus the display labels of three pre-scale runs in `service/repositories/evaluation.py` (strings only: they now name their corpus size). Each product change was verified on replayed stored outputs, not by a new battery: "
+            f"the verifier fix on {qreplay['samples']} stored samples ({qreplay['findings_added']} findings added, {len(qreplay['no_longer_flagged'])} of {qreplay['known_true_positives']} hand-labelled true positives lost), "
+            f"the normalisation on {replay_total} stored answers (3 defective answers before, 0 after, the rest byte-identical). The battery's 36/62 is the release candidate's score.")
+        add("")
+        add(f"Final test run, once, on the tagged tree: `python -m pytest`: {ftr['pytest']}. Console API tests: {ftr['console']}. Web tests: {ftr['web']}. "
+            "The two xfailed tests are the known failures of `tests/test_known_failures.py`, counted in every run on purpose.")
+        add("")
     (RESULTS / "release_tag.json").write_text(json.dumps(
         {"tag": tag, "open_issues": [i[:200] for i in open_issues]}, indent=2),
         encoding="utf-8")

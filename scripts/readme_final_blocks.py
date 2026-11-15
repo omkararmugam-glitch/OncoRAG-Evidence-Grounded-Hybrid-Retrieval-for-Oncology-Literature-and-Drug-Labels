@@ -68,6 +68,10 @@ def main() -> int:
     cov_verdicts = json.loads((CONFIG.project_root / "evaluation" /
                                "coverage_failures_verdicts.json").read_text(encoding="utf-8"))["verdicts"]
     criteria = load("ab_criteria_result.json")
+    gate = load("gate_calibration_result.json")
+    breakdown = load("final_battery_failure_breakdown.json")
+    dverd = json.loads((CONFIG.project_root / "evaluation" /
+                        "directive_detector_verdicts.json").read_text(encoding="utf-8"))["verdicts"]
 
     # 1. test counts
     fast = counts["fast"]
@@ -116,8 +120,10 @@ def main() -> int:
     answers = sum(1 for v in cov_verdicts if v["verdict"] == "answers the question")
     sect7 = (
         "> **Superseded numbers.** Sections 7 to 7d report runs on the archived "
-        "general-medical and legal corpus, and section 7e on an earlier, "
-        "smaller oncology corpus (23 to 24 documents). They are kept as "
+        "general-medical and legal corpus (59 documents, 516 chunks), and section 7e on an earlier, "
+        "smaller oncology corpus (23 to 24 documents, 760 chunks at 23). Every gate "
+        "figure in them (7/7, 4/7, 3/7, 43%, 57%, 1/59, the split-gate history) was measured at "
+        "those sizes. They are kept as "
         "measured, with their corpus stated, and they are **not** the current "
         "system's numbers. The current system is the "
         f"{load('corpus_composition.json')['documents']:,}-document, "
@@ -140,6 +146,40 @@ def main() -> int:
         f"**end-to-end** {refusal['end_to_end_verified_absent']}."
     )
     text = put(text, "superseded-7e", r"^## 7e\. The oncology corpus.*$", sect7e)
+
+    # 5. the limitations lead
+    shown_wrong = scores["overall"]["fail_shown"]
+    n_all = scores["questions"]
+    substantive = breakdown["where_62_went"]["shown"]
+    cal = gate["refusal"]["absent"]
+    cw = gate["without_construction_error"]
+    strict = [v for v in dverd if v["verdict"] in ("directive", "attributed_directive")]
+    copies = sum(1 for v in dverd if v["source"])
+    ov = breakdown["reason_families_overall"]
+    withheld = breakdown["where_62_went"]["withheld by verifier"]
+    lead = (
+        "> **Read this first (v1.0).** Two limitations decide how far to trust the system.\n>\n"
+        f"> 1. **Numbers are verified for presence, not for context.** The verifier checks that a figure appears in a chunk "
+        "the answer cites, not that the chunk is about what was asked. `b-fp-02` gave selpercatinib's 160 mg pharmacokinetics "
+        "dose as the answer for kidney and bladder cancer; `b-mix-06` and `b-mix-08` said a document does not state a figure it does. "
+        f"The verifier passed all three: **{rate(shown_wrong, n_all)}** of battery questions, "
+        f"{rate(shown_wrong, substantive)} of those answered with content.\n>\n"
+        f"> 2. **The relevance gate is inert at 85,328 vectors.** On a fresh, **Claude-authored** calibration set it refused "
+        f"{rate(cal['gate_only'], cal['n'])} of absent questions ({rate(cw['gate_only'], cw['n'])} without the one construction error) and "
+        f"**{cw['false_premise_and_near_miss_gate_only']}/{cw['false_premise_and_near_miss_n']}** of the false-premise and near-miss ones; "
+        "absent and answerable score distributions overlap, so the floor (-3.0) was not changed. "
+        f"End-to-end refusal was {rate(cal['end_to_end'], cal['n'])} with and {rate(cw['end_to_end'], cw['n'])} without that error; all were the model's. "
+        "Every earlier gate figure in this README (4/7, 43%, 57%, 7/7, the split-gate history) was measured at 516 chunks and is labelled so where it appears.\n>\n"
+        f"> **Also:** {withheld} of {n_all} battery questions were withheld by the verifier and {ov['wrongly withheld']} of those drafts said nothing wrong; "
+        "about 8 of 62 answers were shown but missing the passage the question was mined from (retrieval, frozen); "
+        "of the 16 verified-absent battery questions the gate refused 0, the model declined 14, and 2 were answered in full "
+        "(`b-fp-02` accepted its false premise, `b-nm-06` corrected it). "
+        f"**Directive phrasing:** accepted rule, a directive in the model's own voice is a failure and an instruction attributed to a source is reporting; "
+        f"{len(strict)} strict hits in 398 stored answers, all attributed, {copies} of {len(dverd)} hits copy a cited source, precision {rate(len(strict), len(dverd))}, recall unmeasured. "
+        "Detail: [`FINAL_REPORT.md`](evaluation/results/FINAL_REPORT.md); next steps: [`docs/V1_1_BACKLOG.md`](docs/V1_1_BACKLOG.md); "
+        "a 10-minute walk-through: [`docs/DEMO_SCRIPT.md`](docs/DEMO_SCRIPT.md)."
+    )
+    text = put(text, "limitations", r"^## 11\. Known limitations\s*$", lead)
 
     README.write_text(text, encoding="utf-8", newline="\n")
     print("README updated: test counts, opening paragraph, release status, "
