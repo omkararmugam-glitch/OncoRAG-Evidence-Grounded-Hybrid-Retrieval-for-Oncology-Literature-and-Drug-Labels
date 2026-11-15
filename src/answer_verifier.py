@@ -63,34 +63,36 @@ from .oncology_drugs import ALL_DRUGS
 # --------------------------------------------------------------------------
 # Numbers that carry meaning. A bare "2" in "Figure 2" is noise; a dose, a
 # percentage, a hazard ratio, a p-value and a year are what an answer turns on.
-# LONGEST FIRST. Every compound unit must appear before its own prefix, or
-# the alternation stops early: with `mg` ahead of `mg/mL` the extractor
-# turned "10 mg/mL" into "10 mg", and the matcher then refused to find it
-# inside "10 mg/mL" - by the same guard that correctly stops
-# "8 mg" matching "8 mg/kg". The extractor and the matcher have to
-# agree about where a unit ends, and this ordering is how.
+# THE EXTRACTOR AND THE MATCHER MUST AGREE ABOUT WHERE A QUANTITY ENDS.
+# The matcher refuses "8 mg" against "8 mg/kg" (a different dose) because the
+# source's unit continues past where the answer's token stopped. That guard is
+# right, and it means the extractor has to capture the WHOLE unit: when it
+# stopped early, a correct answer was refused by its own source. The first
+# version fixed this by listing compound units one at a time (mg/mL, mg/kg,
+# mg/m2/day ...), and every unit not on the list failed the same way: g/L,
+# IU/L, mg/day, mg/kg/dose, mg/m^2, "mg/m 2" (the label's superscript with its
+# stray space). So the unit is now a base unit followed by any chain of
+# "/word" segments, where "m" may carry an area exponent in any of its forms.
 #
-# PER-DAY RATES come first for the same reason. "45 mg/m2/day" was extracted
-# as "45 mg/m2", and the matcher then refused the source's "45 mg/m 2/day"
-# because the quantity continued past where the token stopped (labels F02,
-# F03). Only the per-area and per-weight daily rates are listed: those are
-# the forms in the labelled findings.
-_UNIT = (
-    r"mg/m2/day|mg/m²/day|mg/kg/day|mcg/kg/day|IU/kg/day|"
-    r"mg/m2|mg/m²|mg/kg|mg/mL|mg/ml|mg/dL|mg/dl|mcg/kg|mcg/mL|"
-    r"µg/mL|ug/mL|units?/mL|IU/mL|mmol/L|mEq/L|"
-    r"mg|mcg|µg|ug|ng|g|kg|mL|ml|L|"
-    r"Gy|cGy|IU|mmol|mol|nM|µM|uM|mm|cm|"
-    r"months?|weeks?|days?|years?|cycles?|fractions?|hours?"
+# A NUMBER MAY CARRY THOUSANDS SEPARATORS. "1,000 mg/m2" was extracted from its
+# second half, as "000 mg/m2". That made a correct answer fail - and made a
+# WRONG one pass, because "000 mg" is present inside "2,000 mg".
+_NUM = r"(?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?"
+_UNIT_BASE = (
+    r"mcg|mg|µg|ug|ng|kg|mEq|mmol|mol|mL|ml|dL|dl|cGy|Gy|IU|U(?=/)|nM|µM|uM|"
+    r"mm|cm|g|L|units?"
 )
+_UNIT_WORD = r"months?|weeks?|days?|years?|cycles?|fractions?|hours?"
+_UNIT_SUFFIX = r"(?:/(?:m(?:\s?\^?[2²](?:bsa)?)?|[A-Za-z]+))*"
+_UNIT = rf"(?:{_UNIT_BASE}){_UNIT_SUFFIX}"
 _QUANTITY_RE = re.compile(
     r"\d+(?:[.,]\d+)?\s*%"
     r"|[pP]\s*[<>=≤≥]{1,2}\s*0?\.\d+"
     r"|\d+(?:\.\d+)?\s*(?:[-‐-―−]|to)\s*\d+(?:\.\d+)?"
     # A RATIO OF TWO QUANTITIES is one token: "30 mg/3 mL" is a strength,
     # not a 30 mg dose. Captured whole so the matcher sees what the source wrote.
-    rf"|\d+(?:\.\d+)?\s*(?:{_UNIT})\s*/\s*\d+(?:\.\d+)?\s*(?:{_UNIT})\b"
-    rf"|\d+(?:\.\d+)?\s*(?:{_UNIT})\b"
+    rf"|{_NUM}\s*{_UNIT}\s*/\s*{_NUM}\s*{_UNIT}\b"
+    rf"|{_NUM}\s*(?:{_UNIT}|{_UNIT_WORD})\b"
     r"|\b(?:19|20)\d{2}\b"
     r"|\d+\.\d+"
 )
@@ -201,7 +203,7 @@ SCOPE_NOTE_RE = re.compile(r"\bthat content does not apply to\b", re.IGNORECASE)
 _WORD_UNIT_RE = re.compile(
     r"(?:months?|weeks?|days?|years?|cycles?|fractions?|hours?)$", re.IGNORECASE)
 
-_RATE_SUFFIX_RE = re.compile(r"\s*/\s*day$", re.IGNORECASE)
+_RATE_SUFFIX_RE = re.compile(r"\s*/\s*(?:day|dose)$", re.IGNORECASE)
 
 
 # The answer's bibliography. Everything under it is a reference label.
@@ -631,6 +633,9 @@ def _quantity_pattern(token: str) -> str:
             character.isdigit() != following.isdigit()
             or character in "/-"
             or following in "/-"
+            # Sources write "p = 0.01"; the compact form is "p=0.01".
+            or character in "<>=≤≥"
+            or following in "<>=≤≥"
         )
         if boundary:
             parts.append(r"\s*")
@@ -652,9 +657,19 @@ def _token_present(token: str, haystack: str) -> bool:
     if not haystack:
         return False
     pattern = _quantity_pattern(token)
-    flags = re.IGNORECASE if _WORD_UNIT_RE.search(token) else 0
+    # Word units ("18 Years") and the letter of a p-value ("P = 0.916") are
+    # capitalised either way in sources. Symbols (mg, Gy) stay case-sensitive.
+    flags = re.IGNORECASE if (_WORD_UNIT_RE.search(token)
+                              or re.match(r"[pP]\s*[<>=≤≥]", token)) else 0
+    # An area unit is followed by a letter in the stored text when the source's
+    # superscript was flattened ("mg/m 2orally", "mg/m 2or"), so a letter
+    # directly after "m2" is the extraction defect and not a longer unit.
+    # Nothing else may be followed by a letter.
+    letters = "" if re.search(r"m\s?\^?[2²]$", token) else "|[A-Za-z]"
     return re.search(
-        rf"(?<![\d.]){pattern}(?![\d]|[A-Za-z]|\s*/)", haystack, flags
+        # The LEADING guard treats "1," as part of the number as well as a
+        # digit or a point: "250 mg" must not be found inside "1,250 mg".
+        rf"(?<![\d.])(?<!\d,){pattern}(?![\d]{letters}|\s*/)", haystack, flags
     ) is not None
 
 

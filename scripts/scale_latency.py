@@ -141,7 +141,7 @@ def time_stages(retriever, query: str) -> dict[str, float]:
     start = time.perf_counter()
     fused = fuse(
         ranked_lists={
-            "vector": [(chunk, score) for chunk, score in dense_hits],
+            "vector": [(hit.chunk, hit.score) for hit in dense_hits],
             "bm25": [(chunk, score) for chunk, score in sparse_hits],
         },
         key_fn=lambda chunk: chunk.chunk_id,

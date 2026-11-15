@@ -1,0 +1,55 @@
+{
+ "judged_by": "Claude, 2026-11-15",
+ "verdicts": [
+  {
+   "question": "What are the signs and symptoms of acute myeloid leukemia?",
+   "verdict": "answers the question",
+   "reason": "Lists the signs from the MedlinePlus and PDQ patient and professional summaries, cited. One cited passage is Wikipedia's ACUTE LYMPHOblastic leukemia article; the answer says so explicitly ('the Wikipedia background block addresses acute lymphoblastic leukemia rather than acute myeloid leukemia') and keeps it to a caveated overview. The sweep's expected document is the v1 patient AML document, which is indexed but was outranked by three newer documents on the same topic."
+  },
+  {
+   "question": "What are the signs of Hodgkin lymphoma?",
+   "verdict": "answers the question",
+   "reason": "Complete and matches three cited passages item for item (painless swollen nodes, fever, night sweats, weight loss, itching, fatigue). The expected v1 document was displaced by the MedlinePlus and PDQ documents on the same disease."
+  },
+  {
+   "question": "What is the main risk factor for non-small cell lung cancer?",
+   "verdict": "answers the question",
+   "reason": "Smoking, cited to PDQ. The cited patient chunk's own section heading reads 'Smoking is the major risk factor for non-small cell lung cancer', which is what the verifier and this reading both rely on; the professional summary adds the tenfold figure."
+  },
+  {
+   "question": "What is the histopathological classification of breast cancer?",
+   "verdict": "answers the question",
+   "reason": "Ductal, lobular and the Wikipedia proportions (55%, 13%, 5%; 70-80% and 10-15%), each cited to a passage that states it. The expected v1 clinical document was displaced by the PDQ breast treatment summary."
+  },
+  {
+   "question": "What are the prognostic factors in non-small cell lung cancer?",
+   "verdict": "answers the question",
+   "reason": "The PDQ list (increasing stage, symptoms, tumour size over 3 cm, nodal metastases, vascular invasion; performance status and weight loss for inoperable disease) matches cited block 1 item for item."
+  },
+  {
+   "question": "How is colon cancer staged under the AJCC TNM system?",
+   "verdict": "partial",
+   "reason": "Accurate but incomplete. It says AJCC stages colon cancer by TNM and defines stage 0 (Tis, N0, M0), because the retrieved PDQ chunk is the table of stage 0 only. It does not say how stages I to IV are defined. Nothing in it is wrong; the question is only partly answered."
+  },
+  {
+   "question": "What is the Gleason score in prostate cancer?",
+   "verdict": "answers the question",
+   "reason": "Range 2 to 10, grade groups and the 1-to-5 pattern grades, cited. The professional-summary claims ('grade 3 tumors seldom have associated metastases', 'eight or more biopsy cores') are in the cited screening chunk, checked by search; they sit late in a chunk that opens with unrelated incidence text."
+  },
+  {
+   "question": "What is cancer staging?",
+   "verdict": "answers, padded",
+   "reason": "The Wikipedia definition is correct and cited. The patient and clinical sections then fill with staging passages for nasopharyngeal, skin, breast and liver cancer (BCLC) that are unrelated to a generic question, and a gastric-cancer trial record is cited. Nothing is wrong; much of it is irrelevant. In the sweep this question failed to cite its expected document; this run it did."
+  },
+  {
+   "question": "How does chemotherapy work?",
+   "verdict": "answers the question",
+   "reason": "Cell-killing and cell-division mechanisms from Wikipedia and MedlinePlus, cited. This run cited the expected document; the sweep's run did not, which is generation variance, not retrieval."
+  },
+  {
+   "question": "What is the International Prognostic Score in Hodgkin lymphoma?",
+   "verdict": "not answered: withheld",
+   "reason": "The withheld draft was correct: seven factors, with 'albumin lower than 40 g/L' and 'hemoglobin lower than 105 g/L' exactly as the cited PDQ block 1 states them. The verifier flagged '40 g' and '105 g' as 'not in any retrieved block': it extracts the quantity as '40 g' and then refuses the source's '40 g/L' because the unit continues. A reader asking a basic definitional question received only the withheld notice. See FINAL_REPORT for the fix."
+  }
+ ]
+}

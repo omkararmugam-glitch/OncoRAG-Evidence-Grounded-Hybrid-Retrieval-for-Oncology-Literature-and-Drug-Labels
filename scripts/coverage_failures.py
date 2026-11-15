@@ -39,6 +39,20 @@ def document_of(chunk_id: str) -> str:
     return chunk_id.split("::", 1)[0]
 
 
+def draft_findings(answer, blocks) -> list[dict]:
+    """The verifier's blocking findings on a withheld draft, if there is one."""
+    if not answer.withheld_answer:
+        return []
+    from src.answer_verifier import verify_answer
+
+    report = verify_answer(answer.withheld_answer, blocks,
+                           question=answer.question,
+                           support_floor=CONFIG.verify_support_floor)
+    return [{"check": f.check, "token": f.token, "sentence": f.sentence[:300],
+             "severity": f.severity}
+            for f in report.findings if f.severity != "unverified"]
+
+
 def run(args: argparse.Namespace) -> int:
     sweep = json.loads((RESULTS / "coverage_sweep.json").read_text(encoding="utf-8"))
     failing = [r for r in sweep["rows"] if str(r["pass"]) != "True"]
@@ -87,6 +101,14 @@ def run(args: argparse.Namespace) -> int:
                  "text": b.text}
                 for b in blocks if b.number in cited],
             "context_documents": sorted({document_of(b.chunk_id) for b in blocks}),
+            # A withheld answer carries no citations, so `cited_chunks` is
+            # empty for it. The context blocks and what the verifier found in
+            # the withheld draft are kept so the withholding can be read.
+            "context_blocks": [
+                {"number": b.number, "chunk_id": b.chunk_id, "title": b.title,
+                 "section": b.section, "source_tier": b.source_tier,
+                 "text": b.text} for b in blocks],
+            "draft_findings": draft_findings(answer, blocks),
         }
         OUT.write_text(json.dumps({"rows": list(done.values())}, indent=2,
                                   ensure_ascii=False), encoding="utf-8")
@@ -147,8 +169,20 @@ def report() -> int:
         ]
         for line in (row["answer"] or "(empty)").splitlines():
             lines.append("> " + line if line.strip() else ">")
-        lines += ["", f"**Cited chunks ({len(row['cited_chunks'])}):**", ""]
-        for block in row["cited_chunks"]:
+        shown = row["cited_chunks"]
+        label = "Cited chunks"
+        if not shown and row.get("withheld_draft"):
+            cited = {int(n) for n in re.findall(r"\[(\d+)\]", row["withheld_draft"])}
+            shown = [b for b in row.get("context_blocks", []) if b["number"] in cited]
+            label = "Chunks the withheld draft cites"
+            lines += ["", "**The draft the verifier withheld (not shown to the reader):**", ""]
+            for line in row["withheld_draft"].splitlines():
+                lines.append("> " + line if line.strip() else ">")
+            lines += ["", "**Verifier findings on that draft:** "
+                      + (json.dumps(row.get("draft_findings", []), ensure_ascii=False)
+                         or "none")]
+        lines += ["", f"**{label} ({len(shown)}):**", ""]
+        for block in shown:
             lines += [f"**[{block['number']}]** `{block['chunk_id']}` — "
                       f"{block['title']} / {block['section']}", "", "```",
                       block["text"], "```", ""]

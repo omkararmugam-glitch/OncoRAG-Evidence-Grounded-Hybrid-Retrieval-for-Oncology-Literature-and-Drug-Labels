@@ -1,0 +1,32 @@
+{
+  "battery": {
+    "questions": 62,
+    "model_calls": 82,
+    "calls_per_question": 1.323,
+    "gate_refused_no_call": 0,
+    "second_draft_calls": 20
+  },
+  "consistency": {
+    "questions": 25,
+    "model_calls": 37,
+    "calls_per_question": 1.48,
+    "gate_refused_no_call": 0,
+    "second_draft_calls": 12
+  },
+  "all": {
+    "questions": 87,
+    "model_calls": 119,
+    "calls_per_question": 1.368,
+    "gate_refused_no_call": 0,
+    "second_draft_calls": 32
+  },
+  "projection": {
+    "daily_limit": 500,
+    "calls_per_question": 1.368,
+    "questions_per_day_default": 365,
+    "questions_per_day_no_regeneration": 499,
+    "the_battery_itself": "82 calls for 62 questions = 16% of one day",
+    "with_consistency_runs": "119 calls = 24% of one day",
+    "note": "Provider 503/429 retries are not counted: they are failures, not part of the design. The per-minute limit, not the daily one, was the binding constraint during every run."
+  }
+}

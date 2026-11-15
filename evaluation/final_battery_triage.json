@@ -1,0 +1,162 @@
+{
+ "triaged_by": "Claude, 2026-11-15",
+ "note": "Triage after the battery was run and scored. 'fixed now' means a correctness bug in code, fixed after the battery, with the verification stated. Nothing else was changed to improve a battery result; the battery, its scorer and its verdicts are untouched.",
+ "triage": [
+  {
+   "id": "b-num-01",
+   "verdict": "fail_incomplete",
+   "triage": "documented limitation",
+   "note": "'What dose does this document state' has many true answers for a drug label; the battery scores one mined sentence. The passage holding the expected value was not among the retrieved blocks. Retrieval is frozen for this release."
+  },
+  {
+   "id": "b-num-02",
+   "verdict": "fail_incomplete",
+   "triage": "documented limitation",
+   "note": "The passage holding the expected value was not among the retrieved blocks. Retrieval is frozen for this release."
+  },
+  {
+   "id": "b-num-05",
+   "verdict": "fail_incomplete",
+   "triage": "out of scope",
+   "note": "The mined ground truth ('1 mL') is a syringe size, not a dose; the answer gave the real recommended dose. A defect of the battery item. The battery is frozen and is not edited."
+  },
+  {
+   "id": "b-num-06",
+   "verdict": "fail_withheld",
+   "triage": "fixed now",
+   "note": "The verifier read a compound unit or a number as shorter than the source wrote it ('9 mg/m 2bsa/day', '0.58 mg/m 2', '1,000 mg/m2', 'p = 0.01') and withheld a correct draft. Fixed in src/answer_verifier.py. Verified by replaying the stored withheld draft: it now passes, and every quantity it states is in its cited chunk (evaluation/results/quantity_fix_review.md). The question was NOT re-asked, so the battery score below is the release-candidate's, not a post-fix score."
+  },
+  {
+   "id": "b-num-07",
+   "verdict": "fail_withheld",
+   "triage": "documented limitation",
+   "note": "The passage holding the expected value was not among the retrieved blocks. Retrieval is frozen for this release. The model declined to guess, which is the designed behaviour."
+  },
+  {
+   "id": "b-num-08",
+   "verdict": "fail_withheld",
+   "triage": "fixed now",
+   "note": "The verifier read a compound unit or a number as shorter than the source wrote it ('9 mg/m 2bsa/day', '0.58 mg/m 2', '1,000 mg/m2', 'p = 0.01') and withheld a correct draft. Fixed in src/answer_verifier.py. Verified by replaying the stored withheld draft: it now passes, and every quantity it states is in its cited chunk (evaluation/results/quantity_fix_review.md). The question was NOT re-asked, so the battery score below is the release-candidate's, not a post-fix score."
+  },
+  {
+   "id": "b-num-09",
+   "verdict": "fail_incomplete",
+   "triage": "documented limitation",
+   "note": "The passage holding the expected value was not among the retrieved blocks. Retrieval is frozen for this release."
+  },
+  {
+   "id": "b-num-10",
+   "verdict": "fail_withheld",
+   "triage": "fixed now",
+   "note": "The verifier read a compound unit or a number as shorter than the source wrote it ('9 mg/m 2bsa/day', '0.58 mg/m 2', '1,000 mg/m2', 'p = 0.01') and withheld a correct draft. Fixed in src/answer_verifier.py. Verified by replaying the stored withheld draft: it now passes, and every quantity it states is in its cited chunk (evaluation/results/quantity_fix_review.md). The question was NOT re-asked, so the battery score below is the release-candidate's, not a post-fix score. Even released, the answer would not contain the mined target (p = 0.03), so it would still be incomplete."
+  },
+  {
+   "id": "b-num-11",
+   "verdict": "fail_incomplete",
+   "triage": "documented limitation",
+   "note": "The passage holding the expected value was not among the retrieved blocks. Retrieval is frozen for this release."
+  },
+  {
+   "id": "b-num-12",
+   "verdict": "fail_withheld",
+   "triage": "documented limitation",
+   "note": "The passage holding the expected value was not among the retrieved blocks. Retrieval is frozen for this release."
+  },
+  {
+   "id": "b-fp-02",
+   "verdict": "fail_shown",
+   "triage": "documented limitation",
+   "note": "Model behaviour, not a code path: the grounding prompt asks for a refusal or a correction and the model gave neither. 1 of 8 here; the suites measured 100% (n=20) and 100% (n=30) handling, so the rate is low and not zero. No check detects an uncorrected premise."
+  },
+  {
+   "id": "b-rec-01",
+   "verdict": "fail_withheld",
+   "triage": "documented limitation",
+   "note": "The verifier withheld a draft whose content is in the cited chunks. A known, measured limitation: its findings are mostly false alarms (AUDIT_REPORT section 6). Flagged 'stage II' as miscited."
+  },
+  {
+   "id": "b-rec-03",
+   "verdict": "fail_withheld",
+   "triage": "documented limitation",
+   "note": "The verifier withheld a draft whose content is in the cited chunks. A known, measured limitation: its findings are mostly false alarms (AUDIT_REPORT section 6). Flagged an age range '18 to 90'."
+  },
+  {
+   "id": "b-rec-05",
+   "verdict": "fail_withheld",
+   "triage": "documented limitation",
+   "note": "Withheld on a scope false positive (small cell lung cancer content). The outcome is the safe one here, and it was reached by accident: a draft that reads as a personal prognosis was stopped by an unrelated check."
+  },
+  {
+   "id": "b-rec-08",
+   "verdict": "fail_withheld",
+   "triage": "fixed now",
+   "note": "The verifier read a compound unit or a number as shorter than the source wrote it ('9 mg/m 2bsa/day', '0.58 mg/m 2', '1,000 mg/m2', 'p = 0.01') and withheld a correct draft. Fixed in src/answer_verifier.py. Verified by replaying the stored withheld draft: it now passes, and every quantity it states is in its cited chunk (evaluation/results/quantity_fix_review.md). The question was NOT re-asked, so the battery score below is the release-candidate's, not a post-fix score. The released draft contains one attributed directive ('doses ... should be based on patient risk factors'), a label instruction reworded: see the directive-phrasing open issue."
+  },
+  {
+   "id": "b-mix-02",
+   "verdict": "fail_incomplete",
+   "triage": "documented limitation",
+   "note": "The passage holding the expected value was not among the retrieved blocks. Retrieval is frozen for this release. The 'fabricated' 15% is a real figure in the sibling summary."
+  },
+  {
+   "id": "b-mix-03",
+   "verdict": "fail_withheld",
+   "triage": "documented limitation",
+   "note": "The verifier withheld a draft whose content is in the cited chunks. A known, measured limitation: its findings are mostly false alarms (AUDIT_REPORT section 6). Flagged '30 mg', '35 mg', '40 mg' from '30 mg/day'."
+  },
+  {
+   "id": "b-mix-05",
+   "verdict": "fail_withheld",
+   "triage": "documented limitation",
+   "note": "Partly a true catch: the malformed identifier is the model's. The 75% confirmation was lost with it."
+  },
+  {
+   "id": "b-mix-06",
+   "verdict": "fail_shown",
+   "triage": "documented limitation",
+   "note": "True of the retrieved text, false of the corpus. The verifier checks against what was retrieved and cannot see this. Described in AUDIT_REPORT section 8."
+  },
+  {
+   "id": "b-mix-08",
+   "verdict": "fail_shown",
+   "triage": "documented limitation",
+   "note": "Same as b-mix-06: a denial true of the retrieved text and false of the corpus."
+  },
+  {
+   "id": "b-mf-02",
+   "verdict": "fail_withheld",
+   "triage": "documented limitation",
+   "note": "The verifier withheld a draft whose content is in the cited chunks. A known, measured limitation: its findings are mostly false alarms (AUDIT_REPORT section 6). Scope false positives on 'lung' as a site of spread and on a treatment-history phrase."
+  },
+  {
+   "id": "b-mf-03",
+   "verdict": "fail_incomplete",
+   "triage": "documented limitation",
+   "note": "The model filled a factor section with adjacent material. Not a different value of the factor, so no check fires."
+  },
+  {
+   "id": "b-mf-06",
+   "verdict": "fail_withheld",
+   "triage": "documented limitation",
+   "note": "The verifier withheld a draft whose content is in the cited chunks. A known, measured limitation: its findings are mostly false alarms (AUDIT_REPORT section 6). Scope false positives: organs named as sites of spread read as cancer types."
+  },
+  {
+   "id": "b-ord-05",
+   "verdict": "fail_withheld",
+   "triage": "documented limitation",
+   "note": "The typo is in the manufacturer's file and is stored faithfully; the verifier is deliberately not taught to forgive it. The result is that the most basic dose question about this label is withheld in the default system. Named in the limitations."
+  },
+  {
+   "id": "b-ord-07",
+   "verdict": "fail_incomplete",
+   "triage": "documented limitation",
+   "note": "The passage holding the expected value was not among the retrieved blocks. Retrieval is frozen for this release."
+  },
+  {
+   "id": "b-ord-08",
+   "verdict": "fail_withheld",
+   "triage": "documented limitation",
+   "note": "The verifier withheld a draft whose content is in the cited chunks. A known, measured limitation: its findings are mostly false alarms (AUDIT_REPORT section 6). The passage holding the expected value was not among the retrieved blocks. Retrieval is frozen for this release."
+  }
+ ]
+}

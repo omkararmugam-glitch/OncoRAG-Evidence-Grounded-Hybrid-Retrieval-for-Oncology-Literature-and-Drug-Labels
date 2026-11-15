@@ -136,6 +136,11 @@ class RAGAnswer:
     # so prompt compliance stays measurable after the code guarantee is added -
     # otherwise adding the guarantee would destroy the evidence for needing it.
     disclaimers_added: list[str] = field(default_factory=list)
+    # What `normalize_closing_lines` removed from the model's text: repeated
+    # copies of a required line, a copy cut off by the token limit, a section
+    # holding nothing else. Empty almost always; recorded because it is an
+    # edit to the model's output, however small.
+    disclaimers_normalized: list[str] = field(default_factory=list)
     # How the question was routed. Always populated - a single-intent question
     # records method="single" - so a run can never be ambiguous about whether
     # decomposition happened.
@@ -526,9 +531,17 @@ class RAGPipeline:
         # code what must not depend on the model noticing - so the missing line
         # is appended here rather than hoped for, and what was appended is
         # recorded so prompt compliance can still be measured.
+        # Normalise the system's own closing lines FIRST (repeats, a copy cut
+        # off by the token limit, a section holding only a line), so the
+        # exact-match enforcement below does not append a full copy beside a
+        # fragment. Recorded on the answer object, never silent.
+        response_text, normalized = self._normalize_closing_lines(response.text)
         answer_text, added = self._ensure_disclaimers(
-            response.text, sections_included or list(context_tiers(context))
+            response_text, sections_included or list(context_tiers(context))
         )
+        if normalized:
+            logger.info("CLOSING_LINES_NORMALIZED for %r: %s", question[:70],
+                        "; ".join(normalized))
         if added:
             logger.info(
                 "DISCLAIMER_ADDED: model omitted %d required closing line(s) for %r",
@@ -582,6 +595,7 @@ class RAGPipeline:
             tier_scores=dict(selection.tier_scores) if selection else {},
             rejected_tiers=dict(selection.rejected_tiers) if selection else {},
             disclaimers_added=added,
+            disclaimers_normalized=normalized,
             verification=verification.summary(),
             verification_outcome=outcome,
             withheld_answer=withheld,
@@ -818,9 +832,17 @@ class RAGPipeline:
                 timings=timings,
             )
 
+        # Normalise the system's own closing lines FIRST (repeats, a copy cut
+        # off by the token limit, a section holding only a line), so the
+        # exact-match enforcement below does not append a full copy beside a
+        # fragment. Recorded on the answer object, never silent.
+        response_text, normalized = self._normalize_closing_lines(response.text)
         answer_text, added = self._ensure_disclaimers(
-            response.text, sections_included or list(context_tiers(context))
+            response_text, sections_included or list(context_tiers(context))
         )
+        if normalized:
+            logger.info("CLOSING_LINES_NORMALIZED for %r: %s", question[:70],
+                        "; ".join(normalized))
         if added:
             logger.info(
                 "DISCLAIMER_ADDED: model omitted %d required closing line(s) for %r",
@@ -877,6 +899,7 @@ class RAGPipeline:
             tier_scores=dict(merged.tier_scores),
             rejected_tiers=dict(merged.rejected_tiers),
             disclaimers_added=added,
+            disclaimers_normalized=normalized,
             decomposition=decomposition,
             sub_retrievals=sub_retrievals,
             chunk_sources=dict(merged.chunk_sources),
@@ -932,8 +955,9 @@ class RAGPipeline:
             retry_prompt = user_prompt + "\n\n" + regeneration_note(report)
             retry = self.provider.generate(system_prompt, retry_prompt)
             if retry.ok and retry.text:
+                retry_text, _ = self._normalize_closing_lines(retry.text)
                 second_text, _ = self._ensure_disclaimers(
-                    retry.text, list(context_tiers(context))
+                    retry_text, list(context_tiers(context))
                 )
                 second = verify_answer(
                     second_text, context.blocks, question=question,
@@ -1117,6 +1141,13 @@ class RAGPipeline:
                         claim[:50], gate, CONFIG.pool_floor)
             return []
         return build_context(retrieved).blocks
+
+    @staticmethod
+    def _normalize_closing_lines(text: str) -> tuple[str, list[str]]:
+        """See src/closing_lines.py. Returns (text, notes)."""
+        from .closing_lines import normalize
+
+        return normalize(text, list(dict.fromkeys(TIER_DISCLAIMERS.values())))
 
     @classmethod
     def withheld_answer_text(cls, tiers: list[str]) -> str:
