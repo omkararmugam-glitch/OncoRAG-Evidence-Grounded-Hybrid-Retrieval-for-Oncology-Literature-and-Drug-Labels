@@ -22,7 +22,10 @@ try {
   execFileSync(
     process.platform === "win32" ? "npx.cmd" : "npx",
     ["openapi-typescript", "src/api/openapi.json", "-o", temporary],
-    { stdio: "pipe" },
+    // `shell` on Windows: since Node 20.12 / 22 spawning a .cmd without a shell
+    // fails with EINVAL (the CVE-2024-27980 fix). Every argument here is a
+    // fixed string or a path made by mkdtempSync, so there is no injection.
+    { stdio: "pipe", shell: process.platform === "win32" },
   );
 
   const current = readFileSync(committed, "utf8").replace(/\r\n/g, "\n");

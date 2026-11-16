@@ -152,6 +152,22 @@ Metrics carry their sample size and, where the source file provides one, a 95% c
 
 Responses: `200`, `401`, `404`, `422`, `429`
 
+### `POST /api/v1/explain`
+
+Extend a section or term to Medium or Large depth
+
+Retrieves more passages for the section's topic through the existing retrieval pipeline and returns them VERBATIM with their source links and licences. The original answer is never replaced.
+
+`summary=true` adds ONE verified plain-language summary of only the returned passages (a second call only if the first fails verification). It is stricter-limited than /query and counted against a per-session budget; a cache hit costs nothing.
+
+When no model is available, or the budget is spent, the passages are still returned: `mode` is `retrieval_only` or `summary_status` says why there is no summary. When the documentation holds nothing more above the gate, `no_more_detail` is true and no prose is generated.
+
+| Parameter | In | Required | Description |
+|---|---|---|---|
+| `x-session-id` | header | no |  |
+
+Responses: `200`, `401`, `422`, `429`, `500`, `503`
+
 ### `POST /api/v1/feedback`
 
 Rate an answer
@@ -159,6 +175,26 @@ Rate an answer
 Attaches a rating to a previous answer by its `request_id`. The comment is redacted before storage and is subject to the same retention window as the query log.
 
 Responses: `200`, `401`, `422`, `429`, `500`
+
+### `GET /api/v1/glossary`
+
+Clinical glossary: defined only by corpus chunks
+
+Every term with its status. A term is `defined` only when a chunk of the corpus says what it is; the definition is that chunk's wording, verbatim, with the chunk cited. Other terms are `no_definition_available`. No language model is involved.
+
+Responses: `200`, `401`, `429`, `500`
+
+### `GET /api/v1/glossary/{term}`
+
+One glossary term
+
+A single term by name or id. A term that exists in the glossary but has no defining passage in the corpus returns **200** with `status: no_definition_available` and a null definition, so a client can say so; a name that is not in the glossary at all returns 404. No language model is involved.
+
+| Parameter | In | Required | Description |
+|---|---|---|---|
+| `term` | path | yes |  |
+
+Responses: `200`, `401`, `404`, `422`, `429`, `500`
 
 ### `POST /api/v1/query`
 

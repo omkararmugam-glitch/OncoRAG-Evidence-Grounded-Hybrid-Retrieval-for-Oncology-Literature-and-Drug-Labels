@@ -80,5 +80,13 @@ recorded there too, with the measurement that argued against moving it.
   set it stopped {{eval.gate_calibration.gate_only_absent}} absent questions
   and {{eval.gate_calibration.gate_only_answerable}}. Most refusals come from
   the writing step: {{eval.gate_calibration.end_to_end_absent}}.
-- **Older gate figures describe a much smaller collection** of five hundred
-  and sixteen chunks and are not evidence about this index.
+- **Summaries are verified for numbers and names, not for meaning.** The
+  checks confirm that each figure, drug, gene symbol and stage in a summary
+  appears in the passages shown. A summary can still say something the
+  passages do not mean.
+- **Extractive expansions can show loosely related passages.** The passages are
+  the closest the search returned, shown word for word. When the gate does not
+  filter them, some may concern a nearby topic rather than the exact cancer
+  type, stage or drug in the section.
+- **Older gate figures describe a much smaller, archived collection** and are
+  not evidence about this index.

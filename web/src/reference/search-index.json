@@ -942,7 +942,7 @@
     "title": "Limitations",
     "heading": "Limitations",
     "anchor": "limitations",
-    "text": "No doctor has reviewed the answers this tool produces. Nothing here has been checked by a cancer specialist. The documents are a snapshot and will fall behind. Research papers are limited to those with a reuse licence. Trial records say what a study planned to do, not what it found. Some of the testing used questions written by a language model, which are easier than real ones. The set of complex multi-part questions is small. The search misses the right document some of the time, and the measured rates are on these pages rather than hidden. Two checks have limits worth knowing. A number is checked for appearing in a passage that was cited, not for whether that passage is about the same thing. And the score check that can stop an answer does very little on a collection this large. What this is not Not medical advice. Not a tool for diagnosis or treatment planning. Not a substitute for an oncologist, who has your full clinical picture and this system does not."
+    "text": "No doctor has reviewed the answers this tool produces. Nothing here has been checked by a cancer specialist. The documents are a snapshot and will fall behind. Research papers are limited to those with a reuse licence. Trial records say what a study planned to do, not what it found. Some of the testing used questions written by a language model, which are easier than real ones. The set of complex multi-part questions is small. The search misses the right document some of the time, and the measured rates are on these pages rather than hidden. Two checks have limits worth knowing. A number is checked for appearing in a passage that was cited, not for whether that passage is about the same thing. And the score check that can stop an answer does very little on a collection this large. A summary is checked for numbers and names, not for meaning. And the extra passages shown under Medium and Large can be loosely related to the section when the score check does not filter them. What this is not Not medical advice. Not a tool for diagnosis or treatment planning. Not a substitute for an oncologist, who has your full clinical picture and this system does not."
   },
   {
     "kind": "page",
@@ -996,7 +996,7 @@
     "title": "Limitations, stated plainly",
     "heading": "Limits of the checks",
     "anchor": "limits-of-the-checks",
-    "text": "Limits of the checks - No independent expert review. The question sets, the glossary and the summaries were read by the people who built them, not by a clinician. - Numbers are checked for presence, not context. The verifier confirms a figure appears in a cited passage. It does not confirm the passage is about the same drug, condition or population. - The relevance gate is nearly inert at this size. The index holds 85,328 vectors. At 85,328 chunks the gate's floor separates answerable from unanswerable questions poorly: on a calibration set it stopped 6 of 30 (gate only) absent questions and 0 of 40 answerable (gate only). Most refusals come from the writing step: 29 of 30 (end to end). - Older gate figures describe a much smaller collection of five hundred and sixteen chunks and are not evidence about this index."
+    "text": "Limits of the checks - No independent expert review. The question sets, the glossary and the summaries were read by the people who built them, not by a clinician. - Numbers are checked for presence, not context. The verifier confirms a figure appears in a cited passage. It does not confirm the passage is about the same drug, condition or population. - The relevance gate is nearly inert at this size. The index holds 85,328 vectors. At 85,328 chunks the gate's floor separates answerable from unanswerable questions poorly: on a calibration set it stopped 6 of 30 (gate only) absent questions and 0 of 40 answerable (gate only). Most refusals come from the writing step: 29 of 30 (end to end). - Summaries are verified for numbers and names, not for meaning. The checks confirm that each figure, drug, gene symbol and stage in a summary appears in the passages shown. A summary can still say something the passages do not mean. - Extractive expansions can show loosely related passages. The passages are the closest the search returned, shown word for word. When the gate does not filter them, some may concern a nearby topic rather than the exact cancer type, stage or drug in the section. - Older"
   },
   {
     "kind": "page",
@@ -1059,7 +1059,7 @@
     "title": "Limitations and known defects",
     "heading": "Limits of the checks",
     "anchor": "limits-of-the-checks",
-    "text": "Limits of the checks - No independent expert review. The question sets, the glossary and the summaries were read by the people who built them, not by a clinician. - Numbers are checked for presence, not context. The verifier confirms a figure appears in a cited passage. It does not confirm the passage is about the same drug, condition or population. - The relevance gate is nearly inert at this size. The index holds 85,328 vectors. At 85,328 chunks the gate's floor separates answerable from unanswerable questions poorly: on a calibration set it stopped 6 of 30 (gate only) absent questions and 0 of 40 answerable (gate only). Most refusals come from the writing step: 29 of 30 (end to end). - Older gate figures describe a much smaller collection of five hundred and sixteen chunks and are not evidence about this index."
+    "text": "Limits of the checks - No independent expert review. The question sets, the glossary and the summaries were read by the people who built them, not by a clinician. - Numbers are checked for presence, not context. The verifier confirms a figure appears in a cited passage. It does not confirm the passage is about the same drug, condition or population. - The relevance gate is nearly inert at this size. The index holds 85,328 vectors. At 85,328 chunks the gate's floor separates answerable from unanswerable questions poorly: on a calibration set it stopped 6 of 30 (gate only) absent questions and 0 of 40 answerable (gate only). Most refusals come from the writing step: 29 of 30 (end to end). - Summaries are verified for numbers and names, not for meaning. The checks confirm that each figure, drug, gene symbol and stage in a summary appears in the passages shown. A summary can still say something the passages do not mean. - Extractive expansions can show loosely related passages. The passages are the closest the search returned, shown word for word. When the gate does not filter them, some may concern a nearby topic rather than the exact cancer type, stage or drug in the section. - Older"
   },
   {
     "kind": "page",
@@ -2506,9 +2506,36 @@
     "topic": "api",
     "depth": "large",
     "title": "API reference",
+    "heading": "`POST /api/v1/explain`",
+    "anchor": "post-api-v1-explain",
+    "text": "POST /api/v1/explain Extend a section or term to Medium or Large depth Retrieves more passages for the section's topic through the existing retrieval pipeline and returns them VERBATIM with their source links and licences. The original answer is never replaced. summary=true adds ONE verified plain-language summary of only the returned passages (a second call only if the first fails verification). It is stricter-limited than /query and counted against a per-session budget; a cache hit costs nothing. When no model is available, or the budget is spent, the passages are still returned: mode is retrieval only or summary status says why there is no summary. When the documentation holds nothing more above the gate, no more detail is true and no prose is generated. Parameter In Required Description --- --- --- --- x-session-id header no Responses: 200 , 401 , 422 , 429 , 500 , 503"
+  },
+  {
+    "kind": "page",
+    "topic": "api",
+    "depth": "large",
+    "title": "API reference",
     "heading": "`POST /api/v1/feedback`",
     "anchor": "post-api-v1-feedback",
     "text": "POST /api/v1/feedback Rate an answer Attaches a rating to a previous answer by its request id . The comment is redacted before storage and is subject to the same retention window as the query log. Responses: 200 , 401 , 422 , 429 , 500"
+  },
+  {
+    "kind": "page",
+    "topic": "api",
+    "depth": "large",
+    "title": "API reference",
+    "heading": "`GET /api/v1/glossary`",
+    "anchor": "get-api-v1-glossary",
+    "text": "GET /api/v1/glossary Clinical glossary: defined only by corpus chunks Every term with its status. A term is defined only when a chunk of the corpus says what it is; the definition is that chunk's wording, verbatim, with the chunk cited. Other terms are no definition available . No language model is involved. Responses: 200 , 401 , 429 , 500"
+  },
+  {
+    "kind": "page",
+    "topic": "api",
+    "depth": "large",
+    "title": "API reference",
+    "heading": "`GET /api/v1/glossary/{term}`",
+    "anchor": "get-api-v1-glossary-term",
+    "text": "GET /api/v1/glossary/{term} One glossary term A single term by name or id. A term that exists in the glossary but has no defining passage in the corpus returns 200 with status: no definition available and a null definition, so a client can say so; a name that is not in the glossary at all returns 404. No language model is involved. Parameter In Required Description --- --- --- --- term path yes Responses: 200 , 401 , 404 , 422 , 429 , 500"
   },
   {
     "kind": "page",

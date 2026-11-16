@@ -25,6 +25,10 @@ passage that was cited, not for whether that passage is about the same thing.
 And the score check that can stop an answer does very little on a collection
 this large.
 
+A summary is checked for numbers and names, not for meaning. And the extra
+passages shown under Medium and Large can be loosely related to the section
+when the score check does not filter them.
+
 > **What this is not**
 >
 > Not medical advice. Not a tool for diagnosis or treatment planning. Not a
