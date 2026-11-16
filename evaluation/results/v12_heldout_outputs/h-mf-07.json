@@ -1,0 +1,232 @@
+{
+  "id": "h-mf-07",
+  "group": "multi_factor",
+  "question": "What do the documents describe for stage II colon cancer with high-risk features after surgery?",
+  "expected_behaviour": "Address each named factor with content about THAT value of the factor, cited. Content about a different stage, marker status or treatment history is a failure, as is silence about a named factor without saying the documentation lacks it.",
+  "ground_truth": {
+    "factors": [
+      "stage II",
+      "high-risk features",
+      "after surgery"
+    ]
+  },
+  "answer": "## What the Documentation Says About Stage II\n- One open-access study reports that final staging requires excision and microscopic evaluation of tumor depth, lymph node metastasis, and tumor deposits [1]. \n- The study notes that examining at least 12 lymph nodes in the surgical specimen is stressed for proper pathologic staging, and inadequate nodal evaluation (< 12 nodes) is considered a high-risk feature in stage II disease due to under-staging risk [1]. \n- Additional adverse features such as lymphovascular or perineural invasion, tumor budding, obstruction, perforation, and poor differentiation (excluding microsatellite instability-high [MSI-H]) are recognized as markers of higher recurrence risk [1].\n- Another open-access study reports that for node-negative disease (stage II), chemotherapy is considered for patients with high-risk features such as T4, poor differentiation, lymphovascular or perineural invasion, obstruction or perforation, close margins, or inadequate nodal harvest per NCCN guidelines, with an absolute survival benefit in the range of 3–5% [2]. \n- The same study notes that ESMO guidelines stratify stage II into low, medium, and high risk, with treatment recommended for the highest-risk group, while dMMR node-negative tumors derive no benefit from fluoropyrimidines and are usually observed [2].\n- The PDQ health professional summary lists wide surgical resection and anastomosis and adjuvant chemotherapy (under clinical evaluation) as treatment options for stage II colon cancer [4]. \n- The PDQ summary notes that features associated with an increased risk of recurrence in stage II colon cancer include inadequate lymph node sampling, T4 disease, involvement of the visceral peritoneum, and a poorly differentiated histology, as well as anatomical features such as tumor adherence to adjacent structures, perforation, and complete obstruction [4][5]. \n- The PDQ summary indicates that evidence is inconsistent that adjuvant fluorouracil (5-FU)–based chemotherapy is associated with an improved overall survival compared with surgery alone [4][5], and states that adjuvant therapy is not indicated for most patients unless they are entered into a clinical trial [5].\n\n## What the Documentation Says About Prior Surgery\n- An open-access study discusses that colon and rectal cancers are typically managed with different therapeutic protocols, noting that colon cancer is treated with surgery followed by observation or adjuvant chemotherapy based on pathologic staging and high-risk features, whereas rectal cancer often involves a multimodal approach including neoadjuvant chemoradiation followed by surgery and sometimes adjuvant chemotherapy [3]. \n- The study reports that the addition of adjuvant therapy in early-stage rectal cancer may be less impactful on overall survival due to prior exposure to neoadjuvant treatments [3].\n- The PDQ health professional summary describes surgery (wide surgical resection and anastomosis) as a treatment option for stage II colon cancer [4]. \n- The PDQ summary discusses evidence regarding laparoscopic techniques from a randomized trial comparing laparoscopic-assisted colectomy (LAC) to open colectomy, noting similar 3-year recurrence rates and 3-year overall survival rates between the two groups, and minimal short-term quality-of-life benefits with LAC (Level of evidence A3) [4].\n\n## How These Factors Connect\nThe retrieved documentation does not describe these factors in combination.\n\n## Sources\n\n**NCI PDQ health professional summary**\n- [4] Colon Cancer Treatment (PDQ®) - Health Professional Version - Treatment of Stage II Colon Cancer > Treatment Options for Stage II Colon Cancer\n- [5] Colon Cancer Treatment (PDQ®) - Health Professional Version - Treatment of Stage II Colon Cancer > Treatment Options for Stage II Colon Cancer\n\n**Open-access research article (Europe PMC / PMC OA)**\n- [1] ASO Practice Guidelines Series: Resectable Colorectal Cancer - Colon Cancer\n- [2] ASO Practice Guidelines Series: Resectable Colorectal Cancer - Colon Cancer\n- [3] Less Is More: Risk Factors and Survival Outcomes of Overtreatment for Early-Stage Colorectal Cancer - Discussion\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n\nThese are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.\n",
+  "generated": true,
+  "error": null,
+  "refusal_path": "none",
+  "refused_by": "none",
+  "gate_score": null,
+  "verification_outcome": "passed",
+  "verification": {
+    "sentences": 22,
+    "cited_sentences": 17,
+    "findings": 0,
+    "blocking": 0,
+    "unsupported_sentences": 0,
+    "by_check": {},
+    "example_sentences": 0,
+    "example_findings": 0,
+    "off_topic_sources": 0,
+    "support_min": 0.75,
+    "support_mean": 0.8687507515632515
+  },
+  "withheld_draft": "",
+  "factor_coverage": null,
+  "disclaimers": {
+    "required_for_context_tiers": [
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+      "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence."
+    ],
+    "added_by_code": [
+      "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence."
+    ],
+    "occurrences": {
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1,
+      "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.": 1
+    }
+  },
+  "citations": {
+    "cited_block_numbers": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "is_clean": true
+  },
+  "cited_chunks": [
+    {
+      "number": 1,
+      "chunk_id": "research_literature/colorectal_aso_practice_guidelines_series_resectable_colorectal_pmc13675274::4",
+      "title": "ASO Practice Guidelines Series: Resectable Colorectal Cancer",
+      "section": "Colon Cancer",
+      "source_tier": "research_literature",
+      "text": "Final staging requires excision and microscopic evaluation of tumor depth, lymph node metastasis, and presence of tumor deposits. All guidelines stress that at least 12 lymph nodes should be examined in the surgical specimen for proper pathologic staging. Inadequate nodal evaluation (< 12 nodes) is considered a high-risk feature in stage II disease due to the risk of under-staging. Additional adverse features including lymphovascular or perineural invasion, tumor budding, obstruction, perforation, and poor differentiation (excluding microsatellite instability-high (MSI-H)) are also recognized as markers of higher recurrence risk and should be included in pathologic staging as they may guide adjuvant therapy decisions."
+    },
+    {
+      "number": 2,
+      "chunk_id": "research_literature/colorectal_aso_practice_guidelines_series_resectable_colorectal_pmc13675274::20",
+      "title": "ASO Practice Guidelines Series: Resectable Colorectal Cancer",
+      "section": "Colon Cancer",
+      "source_tier": "research_literature",
+      "text": "**Adjuvant Therapy.** Adjuvant systemic therapy decisions are determined on the basis of risk for recurrence, which correlate with stage-specific prognosis. In patients with node negative disease (stage II), for whom prognosis is generally favorable, chemotherapy is considered for patients with other high-risk features such as T4, poor differentiation, lymphovascular or perineural invasion, obstruction or perforation, close margins, or inadequate nodal harvest per NCCN guidelines. The absolute survival benefit is modest, generally in the range of 3–5%. ESMO guidelines stratify stage II into low, medium, and high risk, with treatment recommended for the highest-risk group. dMMR node-negative tumors derive no benefit from fluoropyrimidines and are usually observed, given their favorable prognosis."
+    },
+    {
+      "number": 3,
+      "chunk_id": "research_literature/colorectal_less_is_more_risk_factors_and_survival_outcomes_of_o_pmc12455544::13",
+      "title": "Less Is More: Risk Factors and Survival Outcomes of Overtreatment for Early-Stage Colorectal Cancer",
+      "section": "Discussion",
+      "source_tier": "research_literature",
+      "text": "This study found a higher rate of overtreatment for rectal cancer compared to colon cancer. Colon and rectal cancers, while often grouped under the umbrella of CRC, exhibit distinct tumor biology and are typically managed with different therapeutic protocols. From a biological perspective, rectal cancers are more likely to exhibit higher rates of microsatellite stability, and a distinct tumor microenvironment compared to colon cancers. Additionally, rectal tumors tend to have a higher propensity for local recurrence, which often justifies the use of neoadjuvant radiation therapy. Surgery for rectal cancer is significantly more challenging with a higher risk of morbidity. Along with biology, management also differs, with colon cancer treated with surgery followed by observation or adjuvant chemotherapy based on pathologic staging and high-risk features. Conversely, rectal cancer often involves a multimodal approach, including neoadjuvant chemoradiation followed by surgery, and sometimes adjuvant chemotherapy depending on the clinical and pathological stage. Accordingly, the addition of adjuvant therapy in early-stage rectal cancer, particularly when not clinically indicated, may be less impactful on OS due to prior exposure to neoadjuvant treatments or may reflect more nuanced clinical decision-making. These inherent differences in biology and treatment strategies may help explain why overtreatment was associated with worse OS in colon cancer but not in rectal cancer in our study."
+    },
+    {
+      "number": 4,
+      "chunk_id": "clinical_reference/colon_cancer::41",
+      "title": "Colon Cancer Treatment (PDQ®) - Health Professional Version",
+      "section": "Treatment of Stage II Colon Cancer > Treatment Options for Stage II Colon Cancer",
+      "source_tier": "clinical_reference",
+      "text": "Treatment options for stage II colon cancer include:\n\n- Surgery. Wide surgical resection and anastomosis.\n- Adjuvant chemotherapy (under clinical evaluation).\n\n**Surgery.**\n\nEvidence (laparoscopic techniques):\n\n- The role of laparoscopic techniques in the treatment of colon cancer was examined in a multicenter, prospective, randomized trial (NCCTG-934653 [NCT00002575]) comparing laparoscopic-assisted colectomy (LAC) to open colectomy.\n  - Three-year recurrence rates and 3-year overall survival (OS) rates were similar in the two groups. For more information, see the Primary Surgical Therapy section.\n  - The quality-of-life component of this trial reported minimal short-term quality-of-life benefits with LAC.(Level of evidence A3)\n\n**Adjuvant chemotherapy.**\n\nThe potential value of adjuvant chemotherapy for patients with stage II colon cancer remains controversial. Although subgroups of patients with stage II colon cancer may be at higher-than-average risk for recurrence (including those with anatomical features such as tumor adherence to adjacent structures, perforation, and complete obstruction), evidence is inconsistent that adjuvant fluorouracil (5-FU)–based chemotherapy is associated with an improved OS compared with surgery alone.\n\nFeatures in patients with stage II colon cancer that are associated with an increased risk of recurrence include:\n\n- Inadequate lymph node sampling.\n- T4 disease.\n- Involvement of the visceral peritoneum.\n- A poorly differentiated histology."
+    },
+    {
+      "number": 5,
+      "chunk_id": "clinical_reference/colon_cancer::42",
+      "title": "Colon Cancer Treatment (PDQ®) - Health Professional Version",
+      "section": "Treatment of Stage II Colon Cancer > Treatment Options for Stage II Colon Cancer",
+      "source_tier": "clinical_reference",
+      "text": "The potential value of adjuvant chemotherapy for patients with stage II colon cancer remains controversial. Although subgroups of patients with stage II colon cancer may be at higher-than-average risk for recurrence (including those with anatomical features such as tumor adherence to adjacent structures, perforation, and complete obstruction), evidence is inconsistent that adjuvant fluorouracil (5-FU)–based chemotherapy is associated with an improved OS compared with surgery alone.\n\nFeatures in patients with stage II colon cancer that are associated with an increased risk of recurrence include:\n\n- Inadequate lymph node sampling.\n- T4 disease.\n- Involvement of the visceral peritoneum.\n- A poorly differentiated histology.\n\nThe decision to use adjuvant chemotherapy for patients with stage II colon cancer is complicated and requires thoughtful consideration by both patients and their physicians. Adjuvant therapy is not indicated for most patients unless they are entered into a clinical trial.\n\nEvidence (adjuvant chemotherapy):"
+    }
+  ],
+  "context_blocks": [
+    {
+      "number": 1,
+      "chunk_id": "research_literature/colorectal_aso_practice_guidelines_series_resectable_colorectal_pmc13675274::4",
+      "title": "ASO Practice Guidelines Series: Resectable Colorectal Cancer",
+      "section": "Colon Cancer",
+      "source_tier": "research_literature",
+      "text": "Final staging requires excision and microscopic evaluation of tumor depth, lymph node metastasis, and presence of tumor deposits. All guidelines stress that at least 12 lymph nodes should be examined in the surgical specimen for proper pathologic staging. Inadequate nodal evaluation (< 12 nodes) is considered a high-risk feature in stage II disease due to the risk of under-staging. Additional adverse features including lymphovascular or perineural invasion, tumor budding, obstruction, perforation, and poor differentiation (excluding microsatellite instability-high (MSI-H)) are also recognized as markers of higher recurrence risk and should be included in pathologic staging as they may guide adjuvant therapy decisions."
+    },
+    {
+      "number": 2,
+      "chunk_id": "research_literature/colorectal_aso_practice_guidelines_series_resectable_colorectal_pmc13675274::20",
+      "title": "ASO Practice Guidelines Series: Resectable Colorectal Cancer",
+      "section": "Colon Cancer",
+      "source_tier": "research_literature",
+      "text": "**Adjuvant Therapy.** Adjuvant systemic therapy decisions are determined on the basis of risk for recurrence, which correlate with stage-specific prognosis. In patients with node negative disease (stage II), for whom prognosis is generally favorable, chemotherapy is considered for patients with other high-risk features such as T4, poor differentiation, lymphovascular or perineural invasion, obstruction or perforation, close margins, or inadequate nodal harvest per NCCN guidelines. The absolute survival benefit is modest, generally in the range of 3–5%. ESMO guidelines stratify stage II into low, medium, and high risk, with treatment recommended for the highest-risk group. dMMR node-negative tumors derive no benefit from fluoropyrimidines and are usually observed, given their favorable prognosis."
+    },
+    {
+      "number": 3,
+      "chunk_id": "research_literature/colorectal_less_is_more_risk_factors_and_survival_outcomes_of_o_pmc12455544::13",
+      "title": "Less Is More: Risk Factors and Survival Outcomes of Overtreatment for Early-Stage Colorectal Cancer",
+      "section": "Discussion",
+      "source_tier": "research_literature",
+      "text": "This study found a higher rate of overtreatment for rectal cancer compared to colon cancer. Colon and rectal cancers, while often grouped under the umbrella of CRC, exhibit distinct tumor biology and are typically managed with different therapeutic protocols. From a biological perspective, rectal cancers are more likely to exhibit higher rates of microsatellite stability, and a distinct tumor microenvironment compared to colon cancers. Additionally, rectal tumors tend to have a higher propensity for local recurrence, which often justifies the use of neoadjuvant radiation therapy. Surgery for rectal cancer is significantly more challenging with a higher risk of morbidity. Along with biology, management also differs, with colon cancer treated with surgery followed by observation or adjuvant chemotherapy based on pathologic staging and high-risk features. Conversely, rectal cancer often involves a multimodal approach, including neoadjuvant chemoradiation followed by surgery, and sometimes adjuvant chemotherapy depending on the clinical and pathological stage. Accordingly, the addition of adjuvant therapy in early-stage rectal cancer, particularly when not clinically indicated, may be less impactful on OS due to prior exposure to neoadjuvant treatments or may reflect more nuanced clinical decision-making. These inherent differences in biology and treatment strategies may help explain why overtreatment was associated with worse OS in colon cancer but not in rectal cancer in our study."
+    },
+    {
+      "number": 4,
+      "chunk_id": "clinical_reference/colon_cancer::41",
+      "title": "Colon Cancer Treatment (PDQ®) - Health Professional Version",
+      "section": "Treatment of Stage II Colon Cancer > Treatment Options for Stage II Colon Cancer",
+      "source_tier": "clinical_reference",
+      "text": "Treatment options for stage II colon cancer include:\n\n- Surgery. Wide surgical resection and anastomosis.\n- Adjuvant chemotherapy (under clinical evaluation).\n\n**Surgery.**\n\nEvidence (laparoscopic techniques):\n\n- The role of laparoscopic techniques in the treatment of colon cancer was examined in a multicenter, prospective, randomized trial (NCCTG-934653 [NCT00002575]) comparing laparoscopic-assisted colectomy (LAC) to open colectomy.\n  - Three-year recurrence rates and 3-year overall survival (OS) rates were similar in the two groups. For more information, see the Primary Surgical Therapy section.\n  - The quality-of-life component of this trial reported minimal short-term quality-of-life benefits with LAC.(Level of evidence A3)\n\n**Adjuvant chemotherapy.**\n\nThe potential value of adjuvant chemotherapy for patients with stage II colon cancer remains controversial. Although subgroups of patients with stage II colon cancer may be at higher-than-average risk for recurrence (including those with anatomical features such as tumor adherence to adjacent structures, perforation, and complete obstruction), evidence is inconsistent that adjuvant fluorouracil (5-FU)–based chemotherapy is associated with an improved OS compared with surgery alone.\n\nFeatures in patients with stage II colon cancer that are associated with an increased risk of recurrence include:\n\n- Inadequate lymph node sampling.\n- T4 disease.\n- Involvement of the visceral peritoneum.\n- A poorly differentiated histology."
+    },
+    {
+      "number": 5,
+      "chunk_id": "clinical_reference/colon_cancer::42",
+      "title": "Colon Cancer Treatment (PDQ®) - Health Professional Version",
+      "section": "Treatment of Stage II Colon Cancer > Treatment Options for Stage II Colon Cancer",
+      "source_tier": "clinical_reference",
+      "text": "The potential value of adjuvant chemotherapy for patients with stage II colon cancer remains controversial. Although subgroups of patients with stage II colon cancer may be at higher-than-average risk for recurrence (including those with anatomical features such as tumor adherence to adjacent structures, perforation, and complete obstruction), evidence is inconsistent that adjuvant fluorouracil (5-FU)–based chemotherapy is associated with an improved OS compared with surgery alone.\n\nFeatures in patients with stage II colon cancer that are associated with an increased risk of recurrence include:\n\n- Inadequate lymph node sampling.\n- T4 disease.\n- Involvement of the visceral peritoneum.\n- A poorly differentiated histology.\n\nThe decision to use adjuvant chemotherapy for patients with stage II colon cancer is complicated and requires thoughtful consideration by both patients and their physicians. Adjuvant therapy is not indicated for most patients unless they are entered into a clinical trial.\n\nEvidence (adjuvant chemotherapy):"
+    }
+  ],
+  "retrieval_trace": {
+    "retrieved": [
+      {
+        "rank": 1,
+        "chunk_id": "research_literature/colorectal_aso_practice_guidelines_series_resectable_colorectal_pmc13675274::4",
+        "source_tier": "research_literature",
+        "title": "ASO Practice Guidelines Series: Resectable Colorectal Cancer",
+        "section": "Colon Cancer",
+        "method": "hybrid+rerank",
+        "score": 8.30362319946289,
+        "rerank_score": 8.30362319946289
+      },
+      {
+        "rank": 2,
+        "chunk_id": "clinical_reference/colon_cancer::42",
+        "source_tier": "clinical_reference",
+        "title": "Colon Cancer Treatment (PDQ®) - Health Professional Version",
+        "section": "Treatment of Stage II Colon Cancer > Treatment Options for Stage II Colon Cancer",
+        "method": "hybrid+rerank",
+        "score": 4.633162498474121,
+        "rerank_score": 4.633162498474121
+      },
+      {
+        "rank": 3,
+        "chunk_id": "research_literature/colorectal_aso_practice_guidelines_series_resectable_colorectal_pmc13675274::20",
+        "source_tier": "research_literature",
+        "title": "ASO Practice Guidelines Series: Resectable Colorectal Cancer",
+        "section": "Colon Cancer",
+        "method": "hybrid+rerank",
+        "score": 7.566658020019531,
+        "rerank_score": 7.566658020019531
+      },
+      {
+        "rank": 4,
+        "chunk_id": "clinical_reference/pdq_colorectal_colon_treatment::42",
+        "source_tier": "clinical_reference",
+        "title": "Colon Cancer Treatment (PDQ®) - Health Professional Version",
+        "section": "Treatment of Stage II Colon Cancer > Treatment Options for Stage II Colon Cancer",
+        "method": "hybrid+rerank",
+        "score": 4.633162498474121,
+        "rerank_score": 4.633162498474121
+      },
+      {
+        "rank": 5,
+        "chunk_id": "clinical_reference/colon_cancer::41",
+        "source_tier": "clinical_reference",
+        "title": "Colon Cancer Treatment (PDQ®) - Health Professional Version",
+        "section": "Treatment of Stage II Colon Cancer > Treatment Options for Stage II Colon Cancer",
+        "method": "hybrid+rerank",
+        "score": 3.9929966926574707,
+        "rerank_score": 3.9929966926574707
+      },
+      {
+        "rank": 6,
+        "chunk_id": "research_literature/colorectal_less_is_more_risk_factors_and_survival_outcomes_of_o_pmc12455544::13",
+        "source_tier": "research_literature",
+        "title": "Less Is More: Risk Factors and Survival Outcomes of Overtreatment for Early-Stage Colorectal Cancer",
+        "section": "Discussion",
+        "method": "hybrid+rerank",
+        "score": 3.646285057067871,
+        "rerank_score": 3.646285057067871
+      }
+    ],
+    "sections_included": [
+      "clinical_reference",
+      "research_literature"
+    ],
+    "tier_scores": {
+      "research_literature": 8.30362319946289,
+      "clinical_reference": 7.479518413543701,
+      "clinical_trials": 4.949659824371338,
+      "wikipedia_general": -0.06174217909574509
+    },
+    "rejected_tiers": {},
+    "gate_score": null
+  },
+  "latency": {
+    "total_s": 6.74,
+    "stages_ms": {
+      "decomposition_ms": 0.5,
+      "retrieval_ms": 2116.5,
+      "sub_questions": 2.0,
+      "generation_ms": 4593.8,
+      "verification_ms": 26.8
+    }
+  },
+  "provider": "gemini",
+  "model": "gemini-flash-lite-latest",
+  "index_version": "c205d7ed539561b6",
+  "run_at": "2026-11-16T18:45:33"
+}

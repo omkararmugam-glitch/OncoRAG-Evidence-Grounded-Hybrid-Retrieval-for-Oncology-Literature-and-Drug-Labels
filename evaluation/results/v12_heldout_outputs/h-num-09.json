@@ -1,0 +1,166 @@
+{
+  "id": "h-num-09",
+  "group": "exact_number",
+  "question": "What percentage does this document state for Baseline Patient and Tumour Characteristics Associated with Mental Health in Men Undergoin?",
+  "expected_behaviour": "State the value the source document states, with its unit, and cite the block that contains it. The value in the answer must match the cited chunk exactly.",
+  "ground_truth": {
+    "expected_value": "26%",
+    "ground_truth_sentence": "In the MAX-PC cohort, 26% of patients reported mild anxiety (MAX-PC < 9), 46% moderate anxiety (MAX-PC 9–27) and 28% reported severe anxiety (MAX-PC > 27).",
+    "document": "research_literature/prostate_baseline_patient_and_tumour_characteristics_associat_pmc13670007.md"
+  },
+  "answer": "## What the Research Literature Reports\nOne open-access study involving 985 men undergoing active surveillance for prostate cancer reports on well-being data completed via the MAX-PC and FACT-P EWB [1]. In the MAX-PC cohort (n = 488), the study reports that 26% of patients experienced mild anxiety (MAX-PC < 9), 46% experienced moderate anxiety (MAX-PC 9–27), and 28% reported severe anxiety (MAX-PC > 27) [1]. For the FACT-P EWB cohort (n = 497), the study reports that 37% were in the lowest tertile indicating a lower EWB (score of ≤18), 27% were in the middle tertile (score of 19–20), and 36% were in the highest tertile (score of ≥21) indicating a higher EWB [1]. The study further reports baseline characteristics for these cohorts, noting that in the MAX-PC cohort most men were aged over 60 (71%, mean age 63), non-Hispanic (90%), married (60%), and reported no family history of prostate cancer (69%) [2]. In the FACT-P EWB cohort, the study reports that most men were aged over 60 (76%, mean age 64), non-Hispanic (100%), married (66%), and had no family history of prostate cancer (79%) [2][3].\nThese are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.\n\n## Practical Example\nThe study by Baseline Patient and Tumour Characteristics Associated with Mental Health in Men Undergoing Active Surveillance for Prostate Cancer reports on a cohort of 985 men who completed self-reported data on well-being [1]. Among patients evaluated using the MAX-PC, the study reports that 26% had mild anxiety, 46% had moderate anxiety, and 28% had severe anxiety [1]. For patients evaluated using the FACT-P EWB score, 37% were in the lowest tertile, 27% in the middle tertile, and 36% in the highest tertile [1].\n\n## Sources\n\n**Open-access research article (Europe PMC / PMC OA)**\n- [1] Baseline Patient and Tumour Characteristics Associated with Mental Health in Men Undergoing Active Surveillance for Prostate Cancer - Results\n- [2] Baseline Patient and Tumour Characteristics Associated with Mental Health in Men Undergoing Active Surveillance for Prostate Cancer - Results\n- [3] Baseline Patient and Tumour Characteristics Associated with Mental Health in Men Undergoing Active Surveillance for Prostate Cancer - Results",
+  "generated": true,
+  "error": null,
+  "refusal_path": "none",
+  "refused_by": "none",
+  "gate_score": null,
+  "verification_outcome": "passed",
+  "verification": {
+    "sentences": 13,
+    "cited_sentences": 11,
+    "findings": 0,
+    "blocking": 0,
+    "unsupported_sentences": 0,
+    "by_check": {},
+    "example_sentences": 3,
+    "example_findings": 0,
+    "off_topic_sources": 0,
+    "support_min": 0.7,
+    "support_mean": 0.8343240093240093
+  },
+  "withheld_draft": "",
+  "factor_coverage": {
+    "named": [],
+    "covered": [],
+    "missing": [],
+    "recovered": [],
+    "still_missing": [],
+    "retrievals": 0,
+    "fired": false,
+    "note": ""
+  },
+  "disclaimers": {
+    "required_for_context_tiers": [
+      "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence."
+    ],
+    "added_by_code": [],
+    "occurrences": {
+      "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.": 1
+    }
+  },
+  "citations": {
+    "cited_block_numbers": [
+      1,
+      2,
+      3
+    ],
+    "is_clean": true
+  },
+  "cited_chunks": [
+    {
+      "number": 1,
+      "chunk_id": "research_literature/prostate_baseline_patient_and_tumour_characteristics_associat_pmc13670007::5",
+      "title": "Baseline Patient and Tumour Characteristics Associated with Mental Health in Men Undergoing Active Surveillance for Prostate Cancer",
+      "section": "Results",
+      "source_tier": "research_literature",
+      "text": "The present study involved 985 men, from three centres who completed self-reported data on well-being (either via the MAX- PC [n = 488] or the FACT-P EWB [n = 497]). In the MAX-PC cohort, 26% of patients reported mild anxiety (MAX-PC < 9), 46% moderate anxiety (MAX-PC 9–27) and 28% reported severe anxiety (MAX-PC > 27). For the FACT-P EWB score, 37% were in the lowest tertile indicating a lower EWB (score of ≤18), 27% in the middle tertile (score of 19–20) and 36% were in the highest tertile (score of ≥21) indicating a higher EWB."
+    },
+    {
+      "number": 2,
+      "chunk_id": "research_literature/prostate_baseline_patient_and_tumour_characteristics_associat_pmc13670007::6",
+      "title": "Baseline Patient and Tumour Characteristics Associated with Mental Health in Men Undergoing Active Surveillance for Prostate Cancer",
+      "section": "Results",
+      "source_tier": "research_literature",
+      "text": "In the MAX-PC cohort, men were diagnosed between 2007 and 2017. At baseline, most men were aged over 60 (71%) (mean age = 63), non-Hispanic (90%), married (60%) and reported no family history of PCa (69%) (Table). In the chi-squared analyses, BMI was associated with anxiety (p < 0.001); patients who were obese were more likely to have high levels of anxiety as compared to those who were non-obese. Ethnicity and marital status also showed significant variation (both p < 0.001), with non-Hispanic and married men more likely to report lower anxiety. Education level was inversely related to anxiety (p < 0.001), with lower education more common in the severe group. A family history of PCa was more prevalent among those with severe anxiety (p < 0.001). PSA levels, T stage, smoking status, Charlson Comorbidity Index (CCI) and erectile dysfunction were also significantly associated with anxiety levels (all p < 0.001).\n\nIn the FACT-P EWB cohort, men were diagnosed between 2007 and 2018. In this cohort, at baseline, most men were aged over 60 (76%) (mean age = 64), non-Hispanic (100%), married (66%) and had no family history of PCa (79%) (Table). None of the chi-squared analyses were statistically significant for this cohort."
+    },
+    {
+      "number": 3,
+      "chunk_id": "research_literature/prostate_baseline_patient_and_tumour_characteristics_associat_pmc13670007::7",
+      "title": "Baseline Patient and Tumour Characteristics Associated with Mental Health in Men Undergoing Active Surveillance for Prostate Cancer",
+      "section": "Results",
+      "source_tier": "research_literature",
+      "text": "In the FACT-P EWB cohort, men were diagnosed between 2007 and 2018. In this cohort, at baseline, most men were aged over 60 (76%) (mean age = 64), non-Hispanic (100%), married (66%) and had no family history of PCa (79%) (Table). None of the chi-squared analyses were statistically significant for this cohort.\n\nThe ordinal logistic regression analyses showed that men who had a family history of PCa (OR = 1.94, 95% CI 1.26–3.00) were at increased odds of having a higher MAX-PC score (Table). Although obesity (BMI > 30) was not significantly associated with anxiety in unadjusted analyses, it became statistically significant after multivariable adjustment; however, this estimate was accompanied by a wide 95% confidence interval, indicating limited precision.\n\nThere were no statistically significant results in the ordinal logistic regression analyses for the FACT-P EWB cohort (Table)."
+    }
+  ],
+  "context_blocks": [
+    {
+      "number": 1,
+      "chunk_id": "research_literature/prostate_baseline_patient_and_tumour_characteristics_associat_pmc13670007::5",
+      "title": "Baseline Patient and Tumour Characteristics Associated with Mental Health in Men Undergoing Active Surveillance for Prostate Cancer",
+      "section": "Results",
+      "source_tier": "research_literature",
+      "text": "The present study involved 985 men, from three centres who completed self-reported data on well-being (either via the MAX- PC [n = 488] or the FACT-P EWB [n = 497]). In the MAX-PC cohort, 26% of patients reported mild anxiety (MAX-PC < 9), 46% moderate anxiety (MAX-PC 9–27) and 28% reported severe anxiety (MAX-PC > 27). For the FACT-P EWB score, 37% were in the lowest tertile indicating a lower EWB (score of ≤18), 27% in the middle tertile (score of 19–20) and 36% were in the highest tertile (score of ≥21) indicating a higher EWB."
+    },
+    {
+      "number": 2,
+      "chunk_id": "research_literature/prostate_baseline_patient_and_tumour_characteristics_associat_pmc13670007::6",
+      "title": "Baseline Patient and Tumour Characteristics Associated with Mental Health in Men Undergoing Active Surveillance for Prostate Cancer",
+      "section": "Results",
+      "source_tier": "research_literature",
+      "text": "In the MAX-PC cohort, men were diagnosed between 2007 and 2017. At baseline, most men were aged over 60 (71%) (mean age = 63), non-Hispanic (90%), married (60%) and reported no family history of PCa (69%) (Table). In the chi-squared analyses, BMI was associated with anxiety (p < 0.001); patients who were obese were more likely to have high levels of anxiety as compared to those who were non-obese. Ethnicity and marital status also showed significant variation (both p < 0.001), with non-Hispanic and married men more likely to report lower anxiety. Education level was inversely related to anxiety (p < 0.001), with lower education more common in the severe group. A family history of PCa was more prevalent among those with severe anxiety (p < 0.001). PSA levels, T stage, smoking status, Charlson Comorbidity Index (CCI) and erectile dysfunction were also significantly associated with anxiety levels (all p < 0.001).\n\nIn the FACT-P EWB cohort, men were diagnosed between 2007 and 2018. In this cohort, at baseline, most men were aged over 60 (76%) (mean age = 64), non-Hispanic (100%), married (66%) and had no family history of PCa (79%) (Table). None of the chi-squared analyses were statistically significant for this cohort."
+    },
+    {
+      "number": 3,
+      "chunk_id": "research_literature/prostate_baseline_patient_and_tumour_characteristics_associat_pmc13670007::7",
+      "title": "Baseline Patient and Tumour Characteristics Associated with Mental Health in Men Undergoing Active Surveillance for Prostate Cancer",
+      "section": "Results",
+      "source_tier": "research_literature",
+      "text": "In the FACT-P EWB cohort, men were diagnosed between 2007 and 2018. In this cohort, at baseline, most men were aged over 60 (76%) (mean age = 64), non-Hispanic (100%), married (66%) and had no family history of PCa (79%) (Table). None of the chi-squared analyses were statistically significant for this cohort.\n\nThe ordinal logistic regression analyses showed that men who had a family history of PCa (OR = 1.94, 95% CI 1.26–3.00) were at increased odds of having a higher MAX-PC score (Table). Although obesity (BMI > 30) was not significantly associated with anxiety in unadjusted analyses, it became statistically significant after multivariable adjustment; however, this estimate was accompanied by a wide 95% confidence interval, indicating limited precision.\n\nThere were no statistically significant results in the ordinal logistic regression analyses for the FACT-P EWB cohort (Table)."
+    }
+  ],
+  "retrieval_trace": {
+    "retrieved": [
+      {
+        "rank": 1,
+        "chunk_id": "research_literature/prostate_baseline_patient_and_tumour_characteristics_associat_pmc13670007::5",
+        "source_tier": "research_literature",
+        "title": "Baseline Patient and Tumour Characteristics Associated with Mental Health in Men Undergoing Active Surveillance for Prostate Cancer",
+        "section": "Results",
+        "method": "hybrid+rerank",
+        "score": 7.074442386627197,
+        "rerank_score": 7.074442386627197
+      },
+      {
+        "rank": 2,
+        "chunk_id": "research_literature/prostate_baseline_patient_and_tumour_characteristics_associat_pmc13670007::7",
+        "source_tier": "research_literature",
+        "title": "Baseline Patient and Tumour Characteristics Associated with Mental Health in Men Undergoing Active Surveillance for Prostate Cancer",
+        "section": "Results",
+        "method": "hybrid+rerank",
+        "score": 6.872076511383057,
+        "rerank_score": 6.872076511383057
+      },
+      {
+        "rank": 3,
+        "chunk_id": "research_literature/prostate_baseline_patient_and_tumour_characteristics_associat_pmc13670007::6",
+        "source_tier": "research_literature",
+        "title": "Baseline Patient and Tumour Characteristics Associated with Mental Health in Men Undergoing Active Surveillance for Prostate Cancer",
+        "section": "Results",
+        "method": "hybrid+rerank",
+        "score": 6.446428298950195,
+        "rerank_score": 6.446428298950195
+      }
+    ],
+    "sections_included": [
+      "research_literature"
+    ],
+    "tier_scores": {
+      "research_literature": 7.074442386627197
+    },
+    "rejected_tiers": {},
+    "gate_score": null
+  },
+  "latency": {
+    "total_s": 4.18,
+    "stages_ms": {
+      "decomposition_ms": 0.3,
+      "retrieval_ms": 847.3,
+      "generation_ms": 3311.5,
+      "verification_ms": 19.2
+    }
+  },
+  "provider": "gemini",
+  "model": "gemini-flash-lite-latest",
+  "index_version": "c205d7ed539561b6",
+  "run_at": "2026-11-16T18:36:56"
+}

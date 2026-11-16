@@ -1,0 +1,166 @@
+{
+  "id": "h-num-07",
+  "group": "exact_number",
+  "question": "What dose does this document state for Campath (Alemtuzumab) Injection?",
+  "expected_behaviour": "State the value the source document states, with its unit, and cite the block that contains it. The value in the answer must match the cited chunk exactly.",
+  "ground_truth": {
+    "expected_value": "30 mg",
+    "ground_truth_sentence": "Single doses of CAMPATH greater than 30 mg or cumulative doses greater than 90 mg per week increase the incidence of pancytopenia.",
+    "document": "clinical_reference/label_alemtuzumab_campath_alemtuzumab_injection_4f5f7255.md"
+  },
+  "answer": "## Clinical Reference (PDQ Health Professional Version)\nThe documentation lists the dosage form and strength of Campath (Alemtuzumab) Injection as 30 mg/1 mL in a single-dose vial [1]. Pharmacokinetic studies describe a 30 mg dose administered to previously treated B-CLL patients [3]. Overdosage reports note a maximum single dose received of 90 mg, with serious complications such as bone marrow aplasia, infections, severe infusion-related reactions, acute bronchospasm, and death occurring in patients who received doses higher than recommended, including 80 mg and 90 mg doses [2].\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n\n## Practical Example\nThe documentation describes Campath (Alemtuzumab) Injection as a solution supplied at 30 mg/1 mL in single-dose vials [1]. Clinical pharmacology evaluations describe a 30 mg dose administered in a study of previously treated B-CLL patients [3]. Additionally, the documentation notes overdosage events where patients received higher doses, such as an 80 mg dose resulting in acute bronchospasm and death, and 90 mg doses resulting in rapid bone marrow aplasia [2].\n\n## Sources\n\n**NCI PDQ health professional summary**\n- [1] Campath (Alemtuzumab) Injection - Dosage Forms and Strengths\n- [2] Campath (Alemtuzumab) Injection - Overdosage\n- [3] Campath (Alemtuzumab) Injection - Clinical Pharmacology > Pharmacokinetics",
+  "generated": true,
+  "error": null,
+  "refusal_path": "none",
+  "refused_by": "none",
+  "gate_score": null,
+  "verification_outcome": "passed",
+  "verification": {
+    "sentences": 11,
+    "cited_sentences": 9,
+    "findings": 0,
+    "blocking": 0,
+    "unsupported_sentences": 0,
+    "by_check": {},
+    "example_sentences": 3,
+    "example_findings": 0,
+    "off_topic_sources": 0,
+    "support_min": 0.5555555555555556,
+    "support_mean": 0.680769094453305
+  },
+  "withheld_draft": "",
+  "factor_coverage": {
+    "named": [],
+    "covered": [],
+    "missing": [],
+    "recovered": [],
+    "still_missing": [],
+    "retrievals": 0,
+    "fired": false,
+    "note": ""
+  },
+  "disclaimers": {
+    "required_for_context_tiers": [
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to."
+    ],
+    "added_by_code": [],
+    "occurrences": {
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1
+    }
+  },
+  "citations": {
+    "cited_block_numbers": [
+      1,
+      2,
+      3
+    ],
+    "is_clean": true
+  },
+  "cited_chunks": [
+    {
+      "number": 1,
+      "chunk_id": "clinical_reference/label_alemtuzumab_campath_alemtuzumab_injection_4f5f7255::8",
+      "title": "Campath (Alemtuzumab) Injection",
+      "section": "Dosage Forms and Strengths",
+      "source_tier": "clinical_reference",
+      "text": "Injection: 30 mg/1 mL as a clear, colorless solution in single-dose vial"
+    },
+    {
+      "number": 2,
+      "chunk_id": "clinical_reference/label_alemtuzumab_campath_alemtuzumab_injection_4f5f7255::28",
+      "title": "Campath (Alemtuzumab) Injection",
+      "section": "Overdosage",
+      "source_tier": "clinical_reference",
+      "text": "Across all clinical experience, the reported maximum single dose received was 90 mg. Bone marrow aplasia, infections, or severe infusion-related reactions occurred in patients who received a dose higher than recommended.\nOne patient who received an 80 mg dose intravenously experienced acute bronchospasm, cough, and dyspnea, followed by anuria and death. Another patient received two 90 mg doses intravenously one day apart during the second week of treatment and experienced a rapid onset of bone marrow aplasia.\nThere is no known specific antidote for CAMPATH overdosage. Discontinue CAMPATH and provide supportive therapy."
+    },
+    {
+      "number": 3,
+      "chunk_id": "clinical_reference/label_alemtuzumab_campath_alemtuzumab_injection_4f5f7255::32",
+      "title": "Campath (Alemtuzumab) Injection",
+      "section": "Clinical Pharmacology > Pharmacokinetics",
+      "source_tier": "clinical_reference",
+      "text": "CAMPATH pharmacokinetics were characterized in a study of 30 previously treated B-CLL patients in whom CAMPATH was administered at the recommended dose and schedule. After 12 weeks of dosing, patients exhibited a 7-fold increase in mean AUC.\n\nDistribution\nAfter the last 30 mg dose, the mean volume of distribution at steady-state was 0.18 L/kg (range 0.1 to 0.4 L/kg).\n\nElimination\nCAMPATH pharmacokinetics displayed nonlinear elimination kinetics. Systemic clearance decreased with repeated administration due to decreased receptor-mediated clearance (i.e., loss of CD52 receptors in the periphery). Mean half-life was 11 hours (range 2 to 32 hours) after the first 30 mg dose and was 6 days (range 1 to 14 days) after the last 30 mg dose.\n\nSpecific Populations\nThe effects of renal or hepatic impairment on the pharmacokinetics of CAMPATH have not been studied."
+    }
+  ],
+  "context_blocks": [
+    {
+      "number": 1,
+      "chunk_id": "clinical_reference/label_alemtuzumab_campath_alemtuzumab_injection_4f5f7255::8",
+      "title": "Campath (Alemtuzumab) Injection",
+      "section": "Dosage Forms and Strengths",
+      "source_tier": "clinical_reference",
+      "text": "Injection: 30 mg/1 mL as a clear, colorless solution in single-dose vial"
+    },
+    {
+      "number": 2,
+      "chunk_id": "clinical_reference/label_alemtuzumab_campath_alemtuzumab_injection_4f5f7255::28",
+      "title": "Campath (Alemtuzumab) Injection",
+      "section": "Overdosage",
+      "source_tier": "clinical_reference",
+      "text": "Across all clinical experience, the reported maximum single dose received was 90 mg. Bone marrow aplasia, infections, or severe infusion-related reactions occurred in patients who received a dose higher than recommended.\nOne patient who received an 80 mg dose intravenously experienced acute bronchospasm, cough, and dyspnea, followed by anuria and death. Another patient received two 90 mg doses intravenously one day apart during the second week of treatment and experienced a rapid onset of bone marrow aplasia.\nThere is no known specific antidote for CAMPATH overdosage. Discontinue CAMPATH and provide supportive therapy."
+    },
+    {
+      "number": 3,
+      "chunk_id": "clinical_reference/label_alemtuzumab_campath_alemtuzumab_injection_4f5f7255::32",
+      "title": "Campath (Alemtuzumab) Injection",
+      "section": "Clinical Pharmacology > Pharmacokinetics",
+      "source_tier": "clinical_reference",
+      "text": "CAMPATH pharmacokinetics were characterized in a study of 30 previously treated B-CLL patients in whom CAMPATH was administered at the recommended dose and schedule. After 12 weeks of dosing, patients exhibited a 7-fold increase in mean AUC.\n\nDistribution\nAfter the last 30 mg dose, the mean volume of distribution at steady-state was 0.18 L/kg (range 0.1 to 0.4 L/kg).\n\nElimination\nCAMPATH pharmacokinetics displayed nonlinear elimination kinetics. Systemic clearance decreased with repeated administration due to decreased receptor-mediated clearance (i.e., loss of CD52 receptors in the periphery). Mean half-life was 11 hours (range 2 to 32 hours) after the first 30 mg dose and was 6 days (range 1 to 14 days) after the last 30 mg dose.\n\nSpecific Populations\nThe effects of renal or hepatic impairment on the pharmacokinetics of CAMPATH have not been studied."
+    }
+  ],
+  "retrieval_trace": {
+    "retrieved": [
+      {
+        "rank": 1,
+        "chunk_id": "clinical_reference/label_alemtuzumab_campath_alemtuzumab_injection_4f5f7255::8",
+        "source_tier": "clinical_reference",
+        "title": "Campath (Alemtuzumab) Injection",
+        "section": "Dosage Forms and Strengths",
+        "method": "hybrid+rerank",
+        "score": 6.030845642089844,
+        "rerank_score": 6.030845642089844
+      },
+      {
+        "rank": 2,
+        "chunk_id": "clinical_reference/label_alemtuzumab_campath_alemtuzumab_injection_4f5f7255::32",
+        "source_tier": "clinical_reference",
+        "title": "Campath (Alemtuzumab) Injection",
+        "section": "Clinical Pharmacology > Pharmacokinetics",
+        "method": "hybrid+rerank",
+        "score": 5.73813533782959,
+        "rerank_score": 5.73813533782959
+      },
+      {
+        "rank": 3,
+        "chunk_id": "clinical_reference/label_alemtuzumab_campath_alemtuzumab_injection_4f5f7255::28",
+        "source_tier": "clinical_reference",
+        "title": "Campath (Alemtuzumab) Injection",
+        "section": "Overdosage",
+        "method": "hybrid+rerank",
+        "score": 5.693597793579102,
+        "rerank_score": 5.693597793579102
+      }
+    ],
+    "sections_included": [
+      "clinical_reference"
+    ],
+    "tier_scores": {
+      "clinical_reference": 6.030845642089844
+    },
+    "rejected_tiers": {},
+    "gate_score": null
+  },
+  "latency": {
+    "total_s": 4.84,
+    "stages_ms": {
+      "decomposition_ms": 0.2,
+      "retrieval_ms": 667.7,
+      "generation_ms": 4161.7,
+      "verification_ms": 11.2
+    }
+  },
+  "provider": "gemini",
+  "model": "gemini-flash-lite-latest",
+  "index_version": "c205d7ed539561b6",
+  "run_at": "2026-11-16T18:36:29"
+}

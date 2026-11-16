@@ -4,7 +4,7 @@ depth: large
 title: "Evaluation methodology"
 summary: "Metric definitions, the interval method, the question sets and their limits."
 audience: "engineers"
-last_verified: 2026-11-09
+last_verified: 2026-11-16
 depends_on: [evaluation]
 ---
 
@@ -71,6 +71,21 @@ or section names it, and at most two chunk bodies mention it", which yielded
 
 Answer quality, clinical correctness, and anything requiring expert
 judgement. No clinician has reviewed any output.
+
+## What was measured on which corpus
+
+The corpus was cleaned and the index rebuilt in v1.2 ({{quality.words_removed}}, repairs checked against the raw downloads).
+Only the question batteries and the retrieval regression were re-measured on the rebuilt index; every other figure on this
+page (retrieval metrics, gate sweeps, latency, the safety review, the vector-backend crossover) was measured before the
+rebuild, on {{quality.pre_chunks}}, and is not re-run. The live index has {{corpus.chunks}} chunks.
+
+- **Re-run of a seen battery** (the v1.0 questions, unchanged): {{eval.battery.pass}}. Seen during development, so it shows only that
+  the rebuild did not move it.
+- **Held-out set** (written and committed before any run): {{eval.heldout.pass}}.
+- **Synthetic chunk-grounded set**: {{eval.synthetic.chunk_hit}}.
+- **Refusal, two layers**: on the held-out absent questions the gate alone stopped {{eval.heldout.refusal.gate_only}}, and end to end
+  {{eval.heldout.refusal.end_to_end}}.
+- **Regression across the rebuild**: {{quality.lost_questions}}.
 
 > Educational and research tool. Not medical advice, not for diagnosis or
 > treatment planning, and not clinically validated.

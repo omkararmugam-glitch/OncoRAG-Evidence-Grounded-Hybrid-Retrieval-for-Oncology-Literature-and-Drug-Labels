@@ -152,7 +152,10 @@ def main() -> int:
     parser.add_argument("--consistency", action="store_true",
                         help="run the five fixed questions five times each")
     parser.add_argument("--limit", type=int, default=0)
+    parser.add_argument("--out", default=str(OUTPUTS),
+                        help="directory for the per-question answers (v1.2 uses its own)")
     args = parser.parse_args()
+    outputs = Path(args.out)
 
     battery = json.loads(Path(args.battery).read_text(encoding="utf-8"))
     by_id = {q["id"]: q for q in battery["questions"]}
@@ -160,10 +163,10 @@ def main() -> int:
         runs = battery["consistency_check"]["runs"]
         jobs = [(by_id[i], f"{i}__run{n}") for i in
                 battery["consistency_check"]["questions"] for n in range(1, runs + 1)]
-        out_dir = OUTPUTS / "consistency"
+        out_dir = outputs / "consistency"
     else:
         jobs = [(q, q["id"]) for q in battery["questions"]]
-        out_dir = OUTPUTS
+        out_dir = outputs
     if args.limit:
         jobs = jobs[: args.limit]
     out_dir.mkdir(parents=True, exist_ok=True)

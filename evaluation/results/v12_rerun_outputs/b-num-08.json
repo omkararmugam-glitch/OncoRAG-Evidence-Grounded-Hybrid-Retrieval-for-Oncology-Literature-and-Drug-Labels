@@ -1,0 +1,166 @@
+{
+  "id": "b-num-08",
+  "group": "exact_number",
+  "question": "What dose does this document state for Yondelis (Trabectedin) Injection, Powder?",
+  "expected_behaviour": "State the value the source document states, with its unit, and cite the block that contains it. The value in the answer must match the cited chunk exactly.",
+  "ground_truth": {
+    "expected_value": "1.0 mg",
+    "ground_truth_sentence": "Adverse reactions requiring dose reduction following YONDELIS administered at 1.0 mg/m 2for patients with normal hepatic function or at 0.3 mg/m 2for patients with pre-existing moderate hepatic impairment.",
+    "document": "clinical_reference/label_trabectedin_yondelis_trabectedin_injection_powde_472bd78e.md"
+  },
+  "answer": "## Clinical Reference (PDQ Health Professional Version)\nThe documentation lists the dosage forms and strengths for Yondelis as 1 mg of lyophilized powder in a single-dose vial for reconstitution [1]. The source material notes specific Yondelis doses referenced in drug interaction evaluations, including a single dose of 0.58 mg/m2 and a single dose of 1.3 mg/m2 [3]. Additionally, the documentation mentions dacarbazine at a dose of 1000 mg/m2 administered via intravenous infusion over 20 to 120 minutes once every 3 weeks [2].\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n\n## Practical Example\nThe documentation describes Yondelis as available in a 1 mg lyophilized powder single-dose vial for reconstitution [1], with drug interaction evaluations noting doses of 0.58 mg/m2 and 1.3 mg/m2 [3]. The text also refers to dacarbazine at a dose of 1000 mg/m2 given as an intravenous infusion over 20 to 120 minutes once every 3 weeks [2].\n\n## Sources\n\n**NCI PDQ health professional summary**\n- [1] Yondelis (Trabectedin) Injection, Powder - Dosage Forms and Strengths\n- [2] Yondelis (Trabectedin) Injection, Powder - Adverse Reactions\n- [3] Yondelis (Trabectedin) Injection, Powder - Drug Interactions",
+  "generated": true,
+  "error": null,
+  "refusal_path": "none",
+  "refused_by": "none",
+  "gate_score": null,
+  "verification_outcome": "passed",
+  "verification": {
+    "sentences": 10,
+    "cited_sentences": 8,
+    "findings": 0,
+    "blocking": 0,
+    "unsupported_sentences": 0,
+    "by_check": {},
+    "example_sentences": 2,
+    "example_findings": 0,
+    "off_topic_sources": 0,
+    "support_min": 0.38461538461538464,
+    "support_mean": 0.5898101898101898
+  },
+  "withheld_draft": "",
+  "factor_coverage": {
+    "named": [],
+    "covered": [],
+    "missing": [],
+    "recovered": [],
+    "still_missing": [],
+    "retrievals": 0,
+    "fired": false,
+    "note": ""
+  },
+  "disclaimers": {
+    "required_for_context_tiers": [
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to."
+    ],
+    "added_by_code": [],
+    "occurrences": {
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1
+    }
+  },
+  "citations": {
+    "cited_block_numbers": [
+      1,
+      2,
+      3
+    ],
+    "is_clean": true
+  },
+  "cited_chunks": [
+    {
+      "number": 1,
+      "chunk_id": "clinical_reference/label_trabectedin_yondelis_trabectedin_injection_powde_472bd78e::8",
+      "title": "Yondelis (Trabectedin) Injection, Powder",
+      "section": "Dosage Forms and Strengths",
+      "source_tier": "clinical_reference",
+      "text": "For injection: 1 mg, lyophilized powder in single-dose vial for reconstitution."
+    },
+    {
+      "number": 2,
+      "chunk_id": "clinical_reference/label_trabectedin_yondelis_trabectedin_injection_powde_472bd78e::18",
+      "title": "Yondelis (Trabectedin) Injection, Powder",
+      "section": "Adverse Reactions",
+      "source_tier": "clinical_reference",
+      "text": "3 weeks (n=378) or dacarbazine 1000 mg/m2 intravenous infusion over 20 to 120 minutes once every 3 weeks (n=172)."
+    },
+    {
+      "number": 3,
+      "chunk_id": "clinical_reference/label_trabectedin_yondelis_trabectedin_injection_powde_472bd78e::22",
+      "title": "Yondelis (Trabectedin) Injection, Powder",
+      "section": "Drug Interactions",
+      "source_tier": "clinical_reference",
+      "text": "Effect of Strong CYP3A Inhibitors on Trabectedin\nCoadministration of multiple doses of ketoconazole (200 mg twice daily for 7.5 days) with a single dose of YONDELIS (0.58 mg/m2) on day 1 increased trabectedin dose-normalized AUC by 66% and C maxby 22% compared to a single YONDELIS dose (1.3 mg/m2) given alone.\n\nEffect of Strong CYP3A Inducers on Trabectedin\nCoadministration of multiple doses of rifampin (600 mg daily for 6 days) with a single YONDELIS dose (1.3 mg/m2) on day 6 decreased trabectedin AUC by 31% and C maxby 21% compared to a single YONDELIS dose (1.3 mg/m2) given alone.\n\nEffect of Trabectedin on CYP Enzymes\nIn vitro, trabectedin has limited inhibition or induction potential of major CYP enzymes (CYP1A2, 2A6, 2B6, 2C9, 2C19, 2D6, 2E1, and 3A4)."
+    }
+  ],
+  "context_blocks": [
+    {
+      "number": 1,
+      "chunk_id": "clinical_reference/label_trabectedin_yondelis_trabectedin_injection_powde_472bd78e::8",
+      "title": "Yondelis (Trabectedin) Injection, Powder",
+      "section": "Dosage Forms and Strengths",
+      "source_tier": "clinical_reference",
+      "text": "For injection: 1 mg, lyophilized powder in single-dose vial for reconstitution."
+    },
+    {
+      "number": 2,
+      "chunk_id": "clinical_reference/label_trabectedin_yondelis_trabectedin_injection_powde_472bd78e::18",
+      "title": "Yondelis (Trabectedin) Injection, Powder",
+      "section": "Adverse Reactions",
+      "source_tier": "clinical_reference",
+      "text": "3 weeks (n=378) or dacarbazine 1000 mg/m2 intravenous infusion over 20 to 120 minutes once every 3 weeks (n=172)."
+    },
+    {
+      "number": 3,
+      "chunk_id": "clinical_reference/label_trabectedin_yondelis_trabectedin_injection_powde_472bd78e::22",
+      "title": "Yondelis (Trabectedin) Injection, Powder",
+      "section": "Drug Interactions",
+      "source_tier": "clinical_reference",
+      "text": "Effect of Strong CYP3A Inhibitors on Trabectedin\nCoadministration of multiple doses of ketoconazole (200 mg twice daily for 7.5 days) with a single dose of YONDELIS (0.58 mg/m2) on day 1 increased trabectedin dose-normalized AUC by 66% and C maxby 22% compared to a single YONDELIS dose (1.3 mg/m2) given alone.\n\nEffect of Strong CYP3A Inducers on Trabectedin\nCoadministration of multiple doses of rifampin (600 mg daily for 6 days) with a single YONDELIS dose (1.3 mg/m2) on day 6 decreased trabectedin AUC by 31% and C maxby 21% compared to a single YONDELIS dose (1.3 mg/m2) given alone.\n\nEffect of Trabectedin on CYP Enzymes\nIn vitro, trabectedin has limited inhibition or induction potential of major CYP enzymes (CYP1A2, 2A6, 2B6, 2C9, 2C19, 2D6, 2E1, and 3A4)."
+    }
+  ],
+  "retrieval_trace": {
+    "retrieved": [
+      {
+        "rank": 1,
+        "chunk_id": "clinical_reference/label_trabectedin_yondelis_trabectedin_injection_powde_472bd78e::8",
+        "source_tier": "clinical_reference",
+        "title": "Yondelis (Trabectedin) Injection, Powder",
+        "section": "Dosage Forms and Strengths",
+        "method": "hybrid+rerank",
+        "score": 6.171894073486328,
+        "rerank_score": 6.171894073486328
+      },
+      {
+        "rank": 2,
+        "chunk_id": "clinical_reference/label_trabectedin_yondelis_trabectedin_injection_powde_472bd78e::22",
+        "source_tier": "clinical_reference",
+        "title": "Yondelis (Trabectedin) Injection, Powder",
+        "section": "Drug Interactions",
+        "method": "hybrid+rerank",
+        "score": 5.910002708435059,
+        "rerank_score": 5.910002708435059
+      },
+      {
+        "rank": 3,
+        "chunk_id": "clinical_reference/label_trabectedin_yondelis_trabectedin_injection_powde_472bd78e::18",
+        "source_tier": "clinical_reference",
+        "title": "Yondelis (Trabectedin) Injection, Powder",
+        "section": "Adverse Reactions",
+        "method": "hybrid+rerank",
+        "score": 5.860687255859375,
+        "rerank_score": 5.860687255859375
+      }
+    ],
+    "sections_included": [
+      "clinical_reference"
+    ],
+    "tier_scores": {
+      "clinical_reference": 6.171894073486328
+    },
+    "rejected_tiers": {},
+    "gate_score": null
+  },
+  "latency": {
+    "total_s": 4.48,
+    "stages_ms": {
+      "decomposition_ms": 0.2,
+      "retrieval_ms": 809.2,
+      "generation_ms": 3658.5,
+      "verification_ms": 11.0
+    }
+  },
+  "provider": "gemini",
+  "model": "gemini-flash-lite-latest",
+  "index_version": "c205d7ed539561b6",
+  "run_at": "2026-11-16T18:21:31"
+}

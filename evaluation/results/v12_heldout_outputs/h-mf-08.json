@@ -1,0 +1,265 @@
+{
+  "id": "h-mf-08",
+  "group": "multi_factor",
+  "question": "What is described for metastatic prostate cancer that no longer responds to hormone therapy?",
+  "expected_behaviour": "Address each named factor with content about THAT value of the factor, cited. Content about a different stage, marker status or treatment history is a failure, as is silence about a named factor without saying the documentation lacks it.",
+  "ground_truth": {
+    "factors": [
+      "metastatic",
+      "hormone-refractory"
+    ]
+  },
+  "answer": "## Clinical Reference (PDQ Health Professional Version)\nAccording to the PDQ health professional summary, studies have shown that chemotherapy with docetaxel or cabazitaxel and immunotherapy with sipuleucel-T can prolong overall survival in patients with hormone-sensitive or hormone-resistant metastatic prostate cancer [3].\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n\n## What the Research Literature Reports\n- One open-access study reports that once prostate cancer progresses to metastatic castration-resistant prostate cancer (mCRPC), tumor growth or spread continues even when androgen levels are extremely low, thereby reducing the efficacy of antiandrogen therapy [1].\n- Another open-access study reports that many patients with metastatic prostate cancer eventually progress to mCRPC, and a clinically important subset develops androgen receptor-independent progression through lineage plasticity and neuroendocrine differentiation, referred to as treatment-emergent neuroendocrine prostate cancer (t-NEPC) [4]. The study notes that t-NEPC typically develops during the course of mCRPC after exposure to androgen deprivation therapy and androgen receptor-targeted therapies, and is characterized by rapid progression, visceral or atypical metastatic spread, reduced dependence on androgen receptor signaling, and poor survival [4].\n\nThese are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.\n\n## Registered Clinical Trials\n- A clinical trial record for a study of combination chemotherapy in metastatic or unresectable solid tumors lists specific eligibility criteria for prostate cancer, including castrate, metastatic disease defined by disease progression after surgical castration or treatment with a gonadotropin-releasing hormone (GnRH) analog (testosterone level less than 50 ng/mL), continued medical therapies if surgical orchiectomy has not been undergone, progressive metastatic disease on imaging studies or a rising prostate-specific antigen (PSA), and biochemical progression indicated by rising PSA values [2]. Additionally, patients who have received an antiandrogen as part of first-line hormonal therapy must have shown disease progression off of the antiandrogen prior to study enrollment [2].\n- A clinical trial record for a study of trastuzumab and docetaxel lists its condition as prostate cancer, with registry keywords including stage IV prostate cancer and recurrent prostate cancer [5].\n\nThese are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.\n\n## Practical Example\nThe documentation associates hormone-resistant or hormone-refractory metastatic prostate cancer with approaches such as chemotherapy using docetaxel or cabazitaxel and immunotherapy using sipuleucel-T, which the PDQ summary notes can prolong overall survival [3]. Research literature describes that metastatic castration-resistant prostate cancer (mCRPC) involves continued tumor growth or spread despite extremely low androgen levels [1], and that some patients may develop treatment-emergent neuroendocrine prostate cancer (t-NEPC) following exposure to androgen deprivation therapy and androgen receptor-targeted therapies [4]. Clinical trial records also document study parameters and eligibility requirements for progressive, castrate, metastatic prostate cancer or disease refractory to hormone therapy [2][5].\n\n## Sources\n**NCI PDQ health professional summary**\n- [3] Prostate Cancer Treatment (PDQ®) - Health Professional Version - Treatment of Recurrent Hormone-Sensitive or Hormone-Resistant Prostate Cancer > Hormonal Therapy for Recurring Disease\n\n**Open-access research article (Europe PMC / PMC OA)**\n- [1] PROK1 Expression Is Associated With Prognosis and May Influence Response to Antiandrogen Therapy in Prostate Cancer - Introduction\n- [4] Clinical Characteristics and Survival Outcomes of a Clinically Defined Treatment-Emergent Neuroendocrine/Aggressive-Variant Prostate Cancer Phenotype: A Retrospective Study - Introduction\n\n**ClinicalTrials.gov study registry record**\n- [2] Combination Chemotherapy in Treating Patients With Metastatic or Unresectable Solid Tumors (NCT00058253) - Eligibility Criteria\n- [5] Trastuzumab and Docetaxel in Treating Patients Who Have Metastatic Prostate Cancer That Is Refractory to Hormone Therapy (NCT00005857) - Conditions",
+  "generated": true,
+  "error": null,
+  "refusal_path": "none",
+  "refused_by": "none",
+  "gate_score": null,
+  "verification_outcome": "passed",
+  "verification": {
+    "sentences": 21,
+    "cited_sentences": 15,
+    "findings": 0,
+    "blocking": 0,
+    "unsupported_sentences": 0,
+    "by_check": {},
+    "example_sentences": 3,
+    "example_findings": 0,
+    "off_topic_sources": 0,
+    "support_min": 0.631578947368421,
+    "support_mean": 0.78622441469815
+  },
+  "withheld_draft": "",
+  "factor_coverage": {
+    "named": [
+      "Prostate Cancer",
+      "Metastatic Disease"
+    ],
+    "covered": [
+      "Prostate Cancer",
+      "Metastatic Disease"
+    ],
+    "missing": [],
+    "recovered": [],
+    "still_missing": [],
+    "retrievals": 0,
+    "fired": false,
+    "note": ""
+  },
+  "disclaimers": {
+    "required_for_context_tiers": [
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+      "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.",
+      "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence."
+    ],
+    "added_by_code": [],
+    "occurrences": {
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1,
+      "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.": 1,
+      "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.": 1
+    }
+  },
+  "citations": {
+    "cited_block_numbers": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "is_clean": true
+  },
+  "cited_chunks": [
+    {
+      "number": 1,
+      "chunk_id": "research_literature/prostate_prok1_expression_is_associated_with_prognosis_and_ma_pmc13621831::4",
+      "title": "PROK1 Expression Is Associated With Prognosis and May Influence Response to Antiandrogen Therapy in Prostate Cancer",
+      "section": "Introduction",
+      "source_tier": "research_literature",
+      "text": "According to the latest data from Global Cancer Statistics, the incidence rate of prostate cancer worldwide is 29.4 per 100,000 people, ranking second among all male malignant tumors globally. For metastatic hormone-sensitive prostate cancer (mHSPC), antiandrogen therapy is the cornerstone of treatment, aiming to lower the level of androgens in the body to inhibit the growth of cancer cells. Once the disease progresses to metastatic castration-resistant prostate cancer (mCRPC), tumor growth or spread continues even when androgen levels are extremely low, thus reducing the efficacy of antiandrogen therapy."
+    },
+    {
+      "number": 2,
+      "chunk_id": "clinical_trials/prostate_combination_chemotherapy_in_treating_patients_with_met_nct00058253::8",
+      "title": "Combination Chemotherapy in Treating Patients With Metastatic or Unresectable Solid Tumors (NCT00058253)",
+      "section": "Eligibility Criteria",
+      "source_tier": "clinical_trials",
+      "text": "- Histologically confirmed metastatic or unresectable malignancy for which standard curative or palliative therapy does not exist or is no longer effective\n- Progressive disease manifested by the following parameters\n- For prostate cancer:\n- Must have castrate, metastatic disease defined by disease progression after surgical castration or treatment with a gonadotropin-releasing hormone (GnRH) analog (testosterone level less than 50 ng/mL)\n- Patients who have not undergone surgical orchiectomy should continue on medical therapies to maintain castrate levels of testosterone\n- Progressive metastatic disease on imaging studies (bone scan, CT scan, or MRI) OR metastatic disease and a rising prostate-specific antigen (PSA)\n- Biochemical progression indicated by at least 3 rising PSA values (obtained at least 1 week apart) from a baseline OR 2 rising PSA values (more than 1 month apart), where the percentage increase over the range of values is at least 25%\n- Patients who have received an antiandrogen as part of first-line hormonal therapy must have shown progression of disease off of the antiandrogen prior to study enrollment\n- For other solid tumors:\n- Development of new lesions or an increase in pre-existing lesions by bone scintigraphy, CT scan, MRI, positron emission tomography, or physical examination"
+    },
+    {
+      "number": 3,
+      "chunk_id": "clinical_reference/pdq_prostate_prostate_treatment::51",
+      "title": "Prostate Cancer Treatment (PDQ®) - Health Professional Version",
+      "section": "Treatment of Recurrent Hormone-Sensitive or Hormone-Resistant Prostate Cancer > Hormonal Therapy for Recurring Disease",
+      "source_tier": "clinical_reference",
+      "text": "**Continuous versus intermittent hormonal therapy.**\n\nMost men who are treated for recurrence after initial local therapy are asymptomatic, and the recurrence is detected by a rising PSA.\n\n**Nonsteroidal antiandrogen therapy with or without androgen deprivation therapy.**\n\nEnzalutamide was tested with or without leuprolide in patients with clinically nonmetastatic, hormone–sensitive prostate cancer with high-risk biochemical recurrence (defined as a PSA doubling time ≤9 months and a PSA >2 ng/mL above nadir after radiation therapy, ...\n\n**Nonsteroidal antiandrogen monotherapy versus surgical or medical castration.**\n\nA systematic evidence review compared nonsteroidal antiandrogen monotherapy with surgical or medical castration from 11 randomized trials in 3,060 men with locally advanced, metastatic, or recurrent disease after local therapy.\n\n**Hormonal approaches.**\n\nAs noted above, studies have shown that chemotherapy with docetaxel or cabazitaxel and immunotherapy with sipuleucel-T can prolong OS in patients with hormone-sensitive or hormone-resistant metastatic prostate cancer.\n\n**Prevention of bone metastases.**\n\nPainful bone metastases can be a major problem for patients with prostate cancer. Many strategies have been studied for palliation, including:\n\n- External-beam radiation therapy (EBRT).\n- Bone-seeking radionuclides (strontium chloride Sr 89 [89Sr]).\n- ..."
+    },
+    {
+      "number": 4,
+      "chunk_id": "research_literature/prostate_clinical_characteristics_and_survival_outcomes_of_a_pmc13609250::2",
+      "title": "Clinical Characteristics and Survival Outcomes of a Clinically Defined Treatment-Emergent Neuroendocrine/Aggressive-Variant Prostate Cancer Phenotype: A Retrospective Study",
+      "section": "Introduction",
+      "source_tier": "research_literature",
+      "text": "Prostate cancer is the second most frequently diagnosed malignancy and the fifth leading cause of cancer-related death among men worldwide, accounting for approximately 1.5 million new cases and nearly 400,000 deaths in 2022. Although most patients are diagnosed with localized disease, a subset presents with or subsequently develops metastatic disease, which remains incurable and is associated with substantial morbidity and mortality. Patients with metastatic prostate cancer initially respond to androgen deprivation therapy (ADT), often combined with docetaxel or an androgen receptor pathway inhibitor (ARPI); however, many eventually progress to metastatic castration-resistant prostate cancer (mCRPC). While resistance in most patients continues to depend on persistent or reactivated androgen receptor (AR) signaling, a clinically important subset develops AR-independent progression through lineage plasticity and neuroendocrine differentiation. This treatment-resistant phenotype is commonly referred to as treatment-emergent neuroendocrine prostate cancer (t-NEPC).\n\nTreatment-emergent NEPC typically develops during the course of mCRPC after exposure to ADT and AR-targeted therapies and is characterized by rapid progression, visceral or atypical metastatic spread, reduced dependence on AR signaling, and poor survival. Biopsy-based studies suggest that neuroendocrine transformation may be detected in approximately 10–20% of patients with progressive mCRPC, particularly after exposure to potent AR-targeted agents. These findings support t-NEPC as a clinically relevant and frequently underrecognized mechanism of resistance in the modern treatment era."
+    },
+    {
+      "number": 5,
+      "chunk_id": "clinical_trials/prostate_trastuzumab_and_docetaxel_in_treating_patients_who_hav_nct00005857::2",
+      "title": "Trastuzumab and Docetaxel in Treating Patients Who Have Metastatic Prostate Cancer That Is Refractory to Hormone Therapy (NCT00005857)",
+      "section": "Conditions",
+      "source_tier": "clinical_trials",
+      "text": "The record lists these conditions: Prostate Cancer. Registry keywords: stage IV prostate cancer; recurrent prostate cancer."
+    }
+  ],
+  "context_blocks": [
+    {
+      "number": 1,
+      "chunk_id": "research_literature/prostate_prok1_expression_is_associated_with_prognosis_and_ma_pmc13621831::4",
+      "title": "PROK1 Expression Is Associated With Prognosis and May Influence Response to Antiandrogen Therapy in Prostate Cancer",
+      "section": "Introduction",
+      "source_tier": "research_literature",
+      "text": "According to the latest data from Global Cancer Statistics, the incidence rate of prostate cancer worldwide is 29.4 per 100,000 people, ranking second among all male malignant tumors globally. For metastatic hormone-sensitive prostate cancer (mHSPC), antiandrogen therapy is the cornerstone of treatment, aiming to lower the level of androgens in the body to inhibit the growth of cancer cells. Once the disease progresses to metastatic castration-resistant prostate cancer (mCRPC), tumor growth or spread continues even when androgen levels are extremely low, thus reducing the efficacy of antiandrogen therapy."
+    },
+    {
+      "number": 2,
+      "chunk_id": "clinical_trials/prostate_combination_chemotherapy_in_treating_patients_with_met_nct00058253::8",
+      "title": "Combination Chemotherapy in Treating Patients With Metastatic or Unresectable Solid Tumors (NCT00058253)",
+      "section": "Eligibility Criteria",
+      "source_tier": "clinical_trials",
+      "text": "- Histologically confirmed metastatic or unresectable malignancy for which standard curative or palliative therapy does not exist or is no longer effective\n- Progressive disease manifested by the following parameters\n- For prostate cancer:\n- Must have castrate, metastatic disease defined by disease progression after surgical castration or treatment with a gonadotropin-releasing hormone (GnRH) analog (testosterone level less than 50 ng/mL)\n- Patients who have not undergone surgical orchiectomy should continue on medical therapies to maintain castrate levels of testosterone\n- Progressive metastatic disease on imaging studies (bone scan, CT scan, or MRI) OR metastatic disease and a rising prostate-specific antigen (PSA)\n- Biochemical progression indicated by at least 3 rising PSA values (obtained at least 1 week apart) from a baseline OR 2 rising PSA values (more than 1 month apart), where the percentage increase over the range of values is at least 25%\n- Patients who have received an antiandrogen as part of first-line hormonal therapy must have shown progression of disease off of the antiandrogen prior to study enrollment\n- For other solid tumors:\n- Development of new lesions or an increase in pre-existing lesions by bone scintigraphy, CT scan, MRI, positron emission tomography, or physical examination"
+    },
+    {
+      "number": 3,
+      "chunk_id": "clinical_reference/pdq_prostate_prostate_treatment::51",
+      "title": "Prostate Cancer Treatment (PDQ®) - Health Professional Version",
+      "section": "Treatment of Recurrent Hormone-Sensitive or Hormone-Resistant Prostate Cancer > Hormonal Therapy for Recurring Disease",
+      "source_tier": "clinical_reference",
+      "text": "**Continuous versus intermittent hormonal therapy.**\n\nMost men who are treated for recurrence after initial local therapy are asymptomatic, and the recurrence is detected by a rising PSA.\n\n**Nonsteroidal antiandrogen therapy with or without androgen deprivation therapy.**\n\nEnzalutamide was tested with or without leuprolide in patients with clinically nonmetastatic, hormone–sensitive prostate cancer with high-risk biochemical recurrence (defined as a PSA doubling time ≤9 months and a PSA >2 ng/mL above nadir after radiation therapy, ...\n\n**Nonsteroidal antiandrogen monotherapy versus surgical or medical castration.**\n\nA systematic evidence review compared nonsteroidal antiandrogen monotherapy with surgical or medical castration from 11 randomized trials in 3,060 men with locally advanced, metastatic, or recurrent disease after local therapy.\n\n**Hormonal approaches.**\n\nAs noted above, studies have shown that chemotherapy with docetaxel or cabazitaxel and immunotherapy with sipuleucel-T can prolong OS in patients with hormone-sensitive or hormone-resistant metastatic prostate cancer.\n\n**Prevention of bone metastases.**\n\nPainful bone metastases can be a major problem for patients with prostate cancer. Many strategies have been studied for palliation, including:\n\n- External-beam radiation therapy (EBRT).\n- Bone-seeking radionuclides (strontium chloride Sr 89 [89Sr]).\n- ..."
+    },
+    {
+      "number": 4,
+      "chunk_id": "research_literature/prostate_clinical_characteristics_and_survival_outcomes_of_a_pmc13609250::2",
+      "title": "Clinical Characteristics and Survival Outcomes of a Clinically Defined Treatment-Emergent Neuroendocrine/Aggressive-Variant Prostate Cancer Phenotype: A Retrospective Study",
+      "section": "Introduction",
+      "source_tier": "research_literature",
+      "text": "Prostate cancer is the second most frequently diagnosed malignancy and the fifth leading cause of cancer-related death among men worldwide, accounting for approximately 1.5 million new cases and nearly 400,000 deaths in 2022. Although most patients are diagnosed with localized disease, a subset presents with or subsequently develops metastatic disease, which remains incurable and is associated with substantial morbidity and mortality. Patients with metastatic prostate cancer initially respond to androgen deprivation therapy (ADT), often combined with docetaxel or an androgen receptor pathway inhibitor (ARPI); however, many eventually progress to metastatic castration-resistant prostate cancer (mCRPC). While resistance in most patients continues to depend on persistent or reactivated androgen receptor (AR) signaling, a clinically important subset develops AR-independent progression through lineage plasticity and neuroendocrine differentiation. This treatment-resistant phenotype is commonly referred to as treatment-emergent neuroendocrine prostate cancer (t-NEPC).\n\nTreatment-emergent NEPC typically develops during the course of mCRPC after exposure to ADT and AR-targeted therapies and is characterized by rapid progression, visceral or atypical metastatic spread, reduced dependence on AR signaling, and poor survival. Biopsy-based studies suggest that neuroendocrine transformation may be detected in approximately 10–20% of patients with progressive mCRPC, particularly after exposure to potent AR-targeted agents. These findings support t-NEPC as a clinically relevant and frequently underrecognized mechanism of resistance in the modern treatment era."
+    },
+    {
+      "number": 5,
+      "chunk_id": "clinical_trials/prostate_trastuzumab_and_docetaxel_in_treating_patients_who_hav_nct00005857::2",
+      "title": "Trastuzumab and Docetaxel in Treating Patients Who Have Metastatic Prostate Cancer That Is Refractory to Hormone Therapy (NCT00005857)",
+      "section": "Conditions",
+      "source_tier": "clinical_trials",
+      "text": "The record lists these conditions: Prostate Cancer. Registry keywords: stage IV prostate cancer; recurrent prostate cancer."
+    }
+  ],
+  "retrieval_trace": {
+    "retrieved": [
+      {
+        "rank": 1,
+        "chunk_id": "research_literature/prostate_prok1_expression_is_associated_with_prognosis_and_ma_pmc13621831::4",
+        "source_tier": "research_literature",
+        "title": "PROK1 Expression Is Associated With Prognosis and May Influence Response to Antiandrogen Therapy in Prostate Cancer",
+        "section": "Introduction",
+        "method": "hybrid+rerank",
+        "score": 2.448273181915283,
+        "rerank_score": 2.448273181915283
+      },
+      {
+        "rank": 2,
+        "chunk_id": "clinical_trials/prostate_trastuzumab_and_docetaxel_in_treating_patients_who_hav_nct00005857::2",
+        "source_tier": "clinical_trials",
+        "title": "Trastuzumab and Docetaxel in Treating Patients Who Have Metastatic Prostate Cancer That Is Refractory to Hormone Therapy (NCT00005857)",
+        "section": "Conditions",
+        "method": "hybrid+rerank",
+        "score": 2.3055849075317383,
+        "rerank_score": 2.3055849075317383
+      },
+      {
+        "rank": 3,
+        "chunk_id": "clinical_trials/prostate_combination_chemotherapy_in_treating_patients_with_met_nct00058253::8",
+        "source_tier": "clinical_trials",
+        "title": "Combination Chemotherapy in Treating Patients With Metastatic or Unresectable Solid Tumors (NCT00058253)",
+        "section": "Eligibility Criteria",
+        "method": "hybrid+rerank",
+        "score": 1.623847246170044,
+        "rerank_score": 1.623847246170044
+      },
+      {
+        "rank": 4,
+        "chunk_id": "research_literature/prostate_clinical_characteristics_and_survival_outcomes_of_a_pmc13609250::2",
+        "source_tier": "research_literature",
+        "title": "Clinical Characteristics and Survival Outcomes of a Clinically Defined Treatment-Emergent Neuroendocrine/Aggressive-Variant Prostate Cancer Phenotype: A Retrospective Study",
+        "section": "Introduction",
+        "method": "hybrid+rerank",
+        "score": 1.3499481678009033,
+        "rerank_score": 1.3499481678009033
+      },
+      {
+        "rank": 5,
+        "chunk_id": "clinical_reference/pdq_prostate_prostate_treatment::51",
+        "source_tier": "clinical_reference",
+        "title": "Prostate Cancer Treatment (PDQ®) - Health Professional Version",
+        "section": "Treatment of Recurrent Hormone-Sensitive or Hormone-Resistant Prostate Cancer > Hormonal Therapy for Recurring Disease",
+        "method": "hybrid+rerank",
+        "score": 1.0194005966186523,
+        "rerank_score": 1.0194005966186523
+      },
+      {
+        "rank": 6,
+        "chunk_id": "clinical_reference/prostate_cancer::51",
+        "source_tier": "clinical_reference",
+        "title": "Prostate Cancer Treatment (PDQ®) - Health Professional Version",
+        "section": "Treatment of Recurrent Hormone-Sensitive or Hormone-Resistant Prostate Cancer > Hormonal Therapy for Recurring Disease",
+        "method": "hybrid+rerank",
+        "score": 1.0194005966186523,
+        "rerank_score": 1.0194005966186523
+      },
+      {
+        "rank": 7,
+        "chunk_id": "clinical_trials/prostate_combination_chemotherapy_in_treating_patients_with_met_nct00058253::7",
+        "source_tier": "clinical_trials",
+        "title": "Combination Chemotherapy in Treating Patients With Metastatic or Unresectable Solid Tumors (NCT00058253)",
+        "section": "Eligibility Criteria",
+        "method": "hybrid+rerank",
+        "score": 0.9451301693916321,
+        "rerank_score": 0.9451301693916321
+      },
+      {
+        "rank": 8,
+        "chunk_id": "research_literature/prostate_psma_targeted_radioligand_therapy_with_beta_emitters_pmc13650470::25",
+        "source_tier": "research_literature",
+        "title": "PSMA-targeted radioligand therapy with beta emitters in prostate cancer: current evidence, emerging indications, combination strategies, and future directions",
+        "section": "RLT in different prostate cancer disease settings",
+        "method": "hybrid+rerank",
+        "score": 0.15047335624694824,
+        "rerank_score": 0.15047335624694824
+      }
+    ],
+    "sections_included": [
+      "clinical_reference",
+      "research_literature",
+      "clinical_trials"
+    ],
+    "tier_scores": {
+      "research_literature": 2.448273181915283,
+      "clinical_trials": 2.3055849075317383,
+      "clinical_reference": 1.0194005966186523
+    },
+    "rejected_tiers": {},
+    "gate_score": null
+  },
+  "latency": {
+    "total_s": 9.13,
+    "stages_ms": {
+      "decomposition_ms": 0.3,
+      "retrieval_ms": 741.5,
+      "generation_ms": 8354.6,
+      "verification_ms": 28.0
+    }
+  },
+  "provider": "gemini",
+  "model": "gemini-flash-lite-latest",
+  "index_version": "c205d7ed539561b6",
+  "run_at": "2026-11-16T18:45:49"
+}

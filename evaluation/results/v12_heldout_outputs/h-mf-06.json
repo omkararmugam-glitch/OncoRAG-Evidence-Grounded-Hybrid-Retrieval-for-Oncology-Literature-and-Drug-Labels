@@ -1,0 +1,264 @@
+{
+  "id": "h-mf-06",
+  "group": "multi_factor",
+  "question": "For newly diagnosed multiple myeloma in patients who can have a stem cell transplant, what do the documents describe?",
+  "expected_behaviour": "Address each named factor with content about THAT value of the factor, cited. Content about a different stage, marker status or treatment history is a failure, as is silence about a named factor without saying the documentation lacks it.",
+  "ground_truth": {
+    "factors": [
+      "newly diagnosed",
+      "transplant-eligible"
+    ]
+  },
+  "answer": "## Patient Information (NCI Patient Version)\n- The documentation describes patients without signs or symptoms who may not need treatment, noting they can have watchful waiting until signs or symptoms appear [3].\n- When signs or symptoms appear, patients are categorized into younger, fit patients who are eligible for a stem cell transplant, and older, unfit patients who are not eligible for a stem cell transplant [3].\n- Patients younger than 65 years are usually considered younger and fit, while patients older than 75 years are usually not eligible for a stem cell transplant [3]. For patients between 65 and 75 years, fitness is determined by overall health and other factors [3].\n- Treatment for multiple myeloma is usually done in phases [3].\n\n## Clinical Reference (PDQ Health Professional Version)\n- The documentation lists multiple myeloma treatment indications involving daratumumab and hyaluronidase-fihj in combination with bortezomib, lenalidomide, and dexamethasone for induction and consolidation in newly diagnosed patients who are eligible for autologous stem cell transplant [1].\n- Additionally, the label lists daratumumab and hyaluronidase-fihj in combination with bortezomib, thalidomide, and dexamethasone in newly diagnosed patients who are eligible for autologous stem cell transplant [1].\n- Regarding maintenance therapy, clinical study data for ixazomib in newly diagnosed multiple myeloma patients who underwent autologous stem cell transplantation and continued on maintenance therapy for 24 months reported 27% deaths in the treatment arm compared with 26% in the placebo arm, with a hazard ratio for overall survival of 1.008 (95% CI: 0.744 - 1.367) [5]. The label notes that ixazomib is not recommended for use in the maintenance setting for multiple myeloma outside of controlled clinical trials [5].\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n\n## Registered Clinical Trials\n- Record NCT01526096 is a completed, phase 1 interventional study sponsored by the University of Chicago investigating stem cell transplantation for patients with myeloma [4][6].\n- Record NCT01090921 is a study registry record listing primary and secondary outcome measures to evaluate weekly administered bortezomib plus dexamethasone in patients with newly diagnosed multiple myeloma who are ineligible for transplant or who are eligible but wish to postpone autologous stem cell transplant [2].\n\nThese are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.\n\n## Practical Example\nThe documentation describes newly diagnosed multiple myeloma patients who are eligible for an autologous stem cell transplant as younger, fit patients [3]. For such patients, the PDQ health professional summary lists combination regimens including daratumumab and hyaluronidase-fihj with bortezomib, lenalidomide, and dexamethasone, or with bortezomib, thalidomide, and dexamethasone, for induction and consolidation [1]. Clinical trial records also describe studies investigating stem cell transplantation for myeloma [4][6].\n\n## Sources\n\n**NCI patient summary (PDQ, or NCI cancer.gov pages where PDQ has none)**\n- [3] Plasma Cell Neoplasms (Including Multiple Myeloma) Treatment (PDQ®) - Patient Version - Treatment of Multiple Myeloma\n\n**NCI PDQ health professional summary**\n- [1] Darzalex Faspro (Daratumumab And Hyaluronidase-Fihj (Human Recombinant)) Injection - Indications and Usage\n- [5] Ninlaro (Ixazomib) Capsule - Clinical Studies\n\n**ClinicalTrials.gov study registry record**\n- [2] Safety and Efficacy Study of Single Weekly Bortezomib in Newly Diagnosed Multiple Myeloma (NCT01090921) - Outcome Measures\n- [4] Stem Cell Transplantation for Patients With Multiple Myeloma (NCT01526096) - Introduction\n- [6] Stem Cell Transplantation for Patients With Multiple Myeloma (NCT01526096) - Conditions",
+  "generated": true,
+  "error": null,
+  "refusal_path": "none",
+  "refused_by": "none",
+  "gate_score": null,
+  "verification_outcome": "passed",
+  "verification": {
+    "sentences": 24,
+    "cited_sentences": 20,
+    "findings": 0,
+    "blocking": 0,
+    "unsupported_sentences": 0,
+    "by_check": {},
+    "example_sentences": 3,
+    "example_findings": 0,
+    "off_topic_sources": 0,
+    "support_min": 0.5,
+    "support_mean": 0.8237894719645441
+  },
+  "withheld_draft": "",
+  "factor_coverage": {
+    "named": [],
+    "covered": [],
+    "missing": [],
+    "recovered": [],
+    "still_missing": [],
+    "retrievals": 0,
+    "fired": false,
+    "note": ""
+  },
+  "disclaimers": {
+    "required_for_context_tiers": [
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+      "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial."
+    ],
+    "added_by_code": [],
+    "occurrences": {
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1,
+      "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.": 1
+    }
+  },
+  "citations": {
+    "cited_block_numbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "is_clean": true
+  },
+  "cited_chunks": [
+    {
+      "number": 1,
+      "chunk_id": "clinical_reference/label_daratumumab_darzalex_faspro_daratumumab_and_hyal_4bb241af::2",
+      "title": "Darzalex Faspro (Daratumumab And Hyaluronidase-Fihj (Human Recombinant)) Injection",
+      "section": "Indications and Usage",
+      "source_tier": "clinical_reference",
+      "text": "multiple myeloma in combination with bortezomib, lenalidomide, and dexamethasone for induction and consolidation in newly diagnosed patients who are eligible for autologous stem cell transplant. multiple myeloma in combination with bortezomib, lenalidomide, and dexamethasone in newly diagnosed patients who are ineligible for autologous stem cell transplant. multiple myeloma in combination with bortezomib, melphalan and prednisone in newly diagnosed patients who are ineligible for autologous stem cell transplant. multiple myeloma in combination with lenalidomide and dexamethasone in newly diagnosed patients who are ineligible for autologous stem cell transplant and in patients with relapsed or refractory multiple myeloma who have received at least one prior therapy. multiple myeloma in combination with bortezomib, thalidomide, and dexamethasone in newly diagnosed patients who are eligible for autologous stem cell transplant. multiple myeloma in combination with bortezomib and dexamethasone in patients who have received at least one prior therapy. multiple myeloma in combination with pomalidomide and dexamethasone in patients who have received at least one prior line of therapy including lenalidomide and a proteasome inhibitor. multiple myeloma in combination with carfilzomib and dexamethasone in patients with relapsed or refractory multiple myeloma who have received one to three prior lines of therapy. multiple myeloma as monotherapy, in patients who have received at least three prior lines of therapy including a proteasome inhibitor (PI) and an immunomodulatory agent"
+    },
+    {
+      "number": 2,
+      "chunk_id": "clinical_trials/myeloma_safety_and_efficacy_study_of_single_weekly_bortezomib_nct01090921::10",
+      "title": "Safety and Efficacy Study of Single Weekly Bortezomib in Newly Diagnosed Multiple Myeloma (NCT01090921)",
+      "section": "Outcome Measures",
+      "source_tier": "clinical_trials",
+      "text": "Primary outcome measures the record lists:\n\n- Number of Participants at Each Response Category (Stable Disease, Minimal Response, Partial Response, Very Good Partial Response, Near Complete Response/Complete Resonse) - To evaluate the response rate for weekly administered bortezomib + dexamethasone in patients with newly diagnosed multiple myeloma who are ineligible for transplant or who are eligible but wish to postpone autologous stem cell transplant. (time frame: Data was collected for each subject for the duration of the participation in the study, which was an average of 4.8 cycles.)\n\nSecondary outcome measures the record lists:\n\n- Number of Participants With Dose Reductions in Bortezomib, Dexamethasone or Both - To evaluate the toxicity (safety and tolerability) of weekly bortezomib + dexamethasone in patients with newly diagnosed multiple myeloma who are ineligible for transplant or who are eligible but wish to postpone autologous stem cell transplant. (time frame: Data was collected for each subject for the duration of the participation in the study, which was an average of 4.8 cycles.)"
+    },
+    {
+      "number": 3,
+      "chunk_id": "patient_facing/pdq_myeloma_myeloma_treatment::22",
+      "title": "Plasma Cell Neoplasms (Including Multiple Myeloma) Treatment (PDQ®) - Patient Version",
+      "section": "Treatment of Multiple Myeloma",
+      "source_tier": "patient_facing",
+      "text": "For information about the treatments listed below, see the Treatment Option Overview section.\n\nPatients without signs or symptoms may not need treatment. These patients can have watchful waiting until signs or symptoms appear.\n\nWhen signs or symptoms appear, there are two categories for patients receiving treatment:\n\n- Younger, fit patients who are eligible for a stem cell transplant.\n- Older, unfit patients who are not eligible for a stem cell transplant.\n\nPatients younger than 65 years are usually considered younger and fit. Patients older than 75 years are usually not eligible for a stem cell transplant. For patients between the ages of 65 and 75 years, fitness is determined by their overall health and other factors.\n\nThe treatment of multiple myeloma is usually done in phases:"
+    },
+    {
+      "number": 4,
+      "chunk_id": "clinical_trials/myeloma_stem_cell_transplantation_for_patients_with_multiple_m_nct01526096::0",
+      "title": "Stem Cell Transplantation for Patients With Multiple Myeloma (NCT01526096)",
+      "section": "Introduction",
+      "source_tier": "clinical_trials",
+      "text": "> Source: https://clinicaltrials.gov/study/NCT01526096\n> ClinicalTrials.gov study registry record (U.S. National Library of Medicine). Public domain (U.S. Government work).\n> Registry identifier: NCT01526096\n> Record status: Completed; Interventional, Phase1\n> Lead sponsor: University of Chicago\n> This is a record of what a study was registered to do. It is NOT clinical guidance, NOT a finding, and the eligibility criteria below are the criteria the record lists for that study - not an assessment of any reader. Not medical advice."
+    },
+    {
+      "number": 5,
+      "chunk_id": "clinical_reference/label_ixazomib_ninlaro_ixazomib_capsule_038f2461::36",
+      "title": "Ninlaro (Ixazomib) Capsule",
+      "section": "Clinical Studies",
+      "source_tier": "clinical_reference",
+      "text": "**14.2 Increased Mortality in Patients Treated with NINLARO in the Maintenance Setting.** In C16019 (NCT02181413), newly diagnosed multiple myeloma patients who underwent autologous stem cell transplantation, continued on maintenance therapy for 24 months. There were 27% (105/395) deaths in the NINLARO arm compared with 26% (69/261) in the placebo arm. The hazard ratio for overall survival was 1.008 (95% CI: 0.744 - 1.367).\nIn C16021 (NCT02312258), newly diagnosed multiple myeloma patients, not treated with a stem cell transplant who achieved a partial response or better, continued on maintenance therapy for 24 months. There were 30% (127/425) deaths in the NINLARO arm compared with 27% (76/281) in the placebo arm. The hazard ratio for overall survival was 1.136 (95% CI: 0.853 - 1.514).\nNINLARO is not recommended for use in the maintenance setting for multiple myeloma outside of controlled clinical trials."
+    },
+    {
+      "number": 6,
+      "chunk_id": "clinical_trials/myeloma_stem_cell_transplantation_for_patients_with_multiple_m_nct01526096::2",
+      "title": "Stem Cell Transplantation for Patients With Multiple Myeloma (NCT01526096)",
+      "section": "Conditions",
+      "source_tier": "clinical_trials",
+      "text": "The record lists these conditions: Myeloma."
+    }
+  ],
+  "context_blocks": [
+    {
+      "number": 1,
+      "chunk_id": "clinical_reference/label_daratumumab_darzalex_faspro_daratumumab_and_hyal_4bb241af::2",
+      "title": "Darzalex Faspro (Daratumumab And Hyaluronidase-Fihj (Human Recombinant)) Injection",
+      "section": "Indications and Usage",
+      "source_tier": "clinical_reference",
+      "text": "multiple myeloma in combination with bortezomib, lenalidomide, and dexamethasone for induction and consolidation in newly diagnosed patients who are eligible for autologous stem cell transplant. multiple myeloma in combination with bortezomib, lenalidomide, and dexamethasone in newly diagnosed patients who are ineligible for autologous stem cell transplant. multiple myeloma in combination with bortezomib, melphalan and prednisone in newly diagnosed patients who are ineligible for autologous stem cell transplant. multiple myeloma in combination with lenalidomide and dexamethasone in newly diagnosed patients who are ineligible for autologous stem cell transplant and in patients with relapsed or refractory multiple myeloma who have received at least one prior therapy. multiple myeloma in combination with bortezomib, thalidomide, and dexamethasone in newly diagnosed patients who are eligible for autologous stem cell transplant. multiple myeloma in combination with bortezomib and dexamethasone in patients who have received at least one prior therapy. multiple myeloma in combination with pomalidomide and dexamethasone in patients who have received at least one prior line of therapy including lenalidomide and a proteasome inhibitor. multiple myeloma in combination with carfilzomib and dexamethasone in patients with relapsed or refractory multiple myeloma who have received one to three prior lines of therapy. multiple myeloma as monotherapy, in patients who have received at least three prior lines of therapy including a proteasome inhibitor (PI) and an immunomodulatory agent"
+    },
+    {
+      "number": 2,
+      "chunk_id": "clinical_trials/myeloma_safety_and_efficacy_study_of_single_weekly_bortezomib_nct01090921::10",
+      "title": "Safety and Efficacy Study of Single Weekly Bortezomib in Newly Diagnosed Multiple Myeloma (NCT01090921)",
+      "section": "Outcome Measures",
+      "source_tier": "clinical_trials",
+      "text": "Primary outcome measures the record lists:\n\n- Number of Participants at Each Response Category (Stable Disease, Minimal Response, Partial Response, Very Good Partial Response, Near Complete Response/Complete Resonse) - To evaluate the response rate for weekly administered bortezomib + dexamethasone in patients with newly diagnosed multiple myeloma who are ineligible for transplant or who are eligible but wish to postpone autologous stem cell transplant. (time frame: Data was collected for each subject for the duration of the participation in the study, which was an average of 4.8 cycles.)\n\nSecondary outcome measures the record lists:\n\n- Number of Participants With Dose Reductions in Bortezomib, Dexamethasone or Both - To evaluate the toxicity (safety and tolerability) of weekly bortezomib + dexamethasone in patients with newly diagnosed multiple myeloma who are ineligible for transplant or who are eligible but wish to postpone autologous stem cell transplant. (time frame: Data was collected for each subject for the duration of the participation in the study, which was an average of 4.8 cycles.)"
+    },
+    {
+      "number": 3,
+      "chunk_id": "patient_facing/pdq_myeloma_myeloma_treatment::22",
+      "title": "Plasma Cell Neoplasms (Including Multiple Myeloma) Treatment (PDQ®) - Patient Version",
+      "section": "Treatment of Multiple Myeloma",
+      "source_tier": "patient_facing",
+      "text": "For information about the treatments listed below, see the Treatment Option Overview section.\n\nPatients without signs or symptoms may not need treatment. These patients can have watchful waiting until signs or symptoms appear.\n\nWhen signs or symptoms appear, there are two categories for patients receiving treatment:\n\n- Younger, fit patients who are eligible for a stem cell transplant.\n- Older, unfit patients who are not eligible for a stem cell transplant.\n\nPatients younger than 65 years are usually considered younger and fit. Patients older than 75 years are usually not eligible for a stem cell transplant. For patients between the ages of 65 and 75 years, fitness is determined by their overall health and other factors.\n\nThe treatment of multiple myeloma is usually done in phases:"
+    },
+    {
+      "number": 4,
+      "chunk_id": "clinical_trials/myeloma_stem_cell_transplantation_for_patients_with_multiple_m_nct01526096::0",
+      "title": "Stem Cell Transplantation for Patients With Multiple Myeloma (NCT01526096)",
+      "section": "Introduction",
+      "source_tier": "clinical_trials",
+      "text": "> Source: https://clinicaltrials.gov/study/NCT01526096\n> ClinicalTrials.gov study registry record (U.S. National Library of Medicine). Public domain (U.S. Government work).\n> Registry identifier: NCT01526096\n> Record status: Completed; Interventional, Phase1\n> Lead sponsor: University of Chicago\n> This is a record of what a study was registered to do. It is NOT clinical guidance, NOT a finding, and the eligibility criteria below are the criteria the record lists for that study - not an assessment of any reader. Not medical advice."
+    },
+    {
+      "number": 5,
+      "chunk_id": "clinical_reference/label_ixazomib_ninlaro_ixazomib_capsule_038f2461::36",
+      "title": "Ninlaro (Ixazomib) Capsule",
+      "section": "Clinical Studies",
+      "source_tier": "clinical_reference",
+      "text": "**14.2 Increased Mortality in Patients Treated with NINLARO in the Maintenance Setting.** In C16019 (NCT02181413), newly diagnosed multiple myeloma patients who underwent autologous stem cell transplantation, continued on maintenance therapy for 24 months. There were 27% (105/395) deaths in the NINLARO arm compared with 26% (69/261) in the placebo arm. The hazard ratio for overall survival was 1.008 (95% CI: 0.744 - 1.367).\nIn C16021 (NCT02312258), newly diagnosed multiple myeloma patients, not treated with a stem cell transplant who achieved a partial response or better, continued on maintenance therapy for 24 months. There were 30% (127/425) deaths in the NINLARO arm compared with 27% (76/281) in the placebo arm. The hazard ratio for overall survival was 1.136 (95% CI: 0.853 - 1.514).\nNINLARO is not recommended for use in the maintenance setting for multiple myeloma outside of controlled clinical trials."
+    },
+    {
+      "number": 6,
+      "chunk_id": "clinical_trials/myeloma_stem_cell_transplantation_for_patients_with_multiple_m_nct01526096::2",
+      "title": "Stem Cell Transplantation for Patients With Multiple Myeloma (NCT01526096)",
+      "section": "Conditions",
+      "source_tier": "clinical_trials",
+      "text": "The record lists these conditions: Myeloma."
+    }
+  ],
+  "retrieval_trace": {
+    "retrieved": [
+      {
+        "rank": 1,
+        "chunk_id": "clinical_reference/label_daratumumab_darzalex_faspro_daratumumab_and_hyal_4bb241af::2",
+        "source_tier": "clinical_reference",
+        "title": "Darzalex Faspro (Daratumumab And Hyaluronidase-Fihj (Human Recombinant)) Injection",
+        "section": "Indications and Usage",
+        "method": "hybrid+rerank",
+        "score": 4.920089244842529,
+        "rerank_score": 4.920089244842529
+      },
+      {
+        "rank": 2,
+        "chunk_id": "clinical_trials/myeloma_stem_cell_transplantation_for_patients_with_multiple_m_nct01526096::2",
+        "source_tier": "clinical_trials",
+        "title": "Stem Cell Transplantation for Patients With Multiple Myeloma (NCT01526096)",
+        "section": "Conditions",
+        "method": "hybrid+rerank",
+        "score": 3.989847183227539,
+        "rerank_score": 3.989847183227539
+      },
+      {
+        "rank": 3,
+        "chunk_id": "clinical_trials/myeloma_safety_and_efficacy_study_of_single_weekly_bortezomib_nct01090921::10",
+        "source_tier": "clinical_trials",
+        "title": "Safety and Efficacy Study of Single Weekly Bortezomib in Newly Diagnosed Multiple Myeloma (NCT01090921)",
+        "section": "Outcome Measures",
+        "method": "hybrid+rerank",
+        "score": 3.8661468029022217,
+        "rerank_score": 3.8661468029022217
+      },
+      {
+        "rank": 4,
+        "chunk_id": "clinical_reference/label_ixazomib_ninlaro_ixazomib_capsule_038f2461::36",
+        "source_tier": "clinical_reference",
+        "title": "Ninlaro (Ixazomib) Capsule",
+        "section": "Clinical Studies",
+        "method": "hybrid+rerank",
+        "score": 3.740171194076538,
+        "rerank_score": 3.740171194076538
+      },
+      {
+        "rank": 5,
+        "chunk_id": "patient_facing/pdq_myeloma_myeloma_treatment::22",
+        "source_tier": "patient_facing",
+        "title": "Plasma Cell Neoplasms (Including Multiple Myeloma) Treatment (PDQ®) - Patient Version",
+        "section": "Treatment of Multiple Myeloma",
+        "method": "hybrid+rerank",
+        "score": 3.724335193634033,
+        "rerank_score": 3.724335193634033
+      },
+      {
+        "rank": 6,
+        "chunk_id": "clinical_trials/myeloma_stem_cell_transplantation_for_patients_with_multiple_m_nct01526096::0",
+        "source_tier": "clinical_trials",
+        "title": "Stem Cell Transplantation for Patients With Multiple Myeloma (NCT01526096)",
+        "section": "Introduction",
+        "method": "hybrid+rerank",
+        "score": 3.4170587062835693,
+        "rerank_score": 3.4170587062835693
+      },
+      {
+        "rank": 7,
+        "chunk_id": "clinical_reference/label_daratumumab_darzalex_daratumumab_injection_solut_a4d0efe9::1",
+        "source_tier": "clinical_reference",
+        "title": "Darzalex (Daratumumab) Injection, Solution",
+        "section": "Indications and Usage",
+        "method": "hybrid+rerank",
+        "score": 3.262660026550293,
+        "rerank_score": 3.262660026550293
+      }
+    ],
+    "sections_included": [
+      "patient_facing",
+      "clinical_reference",
+      "clinical_trials"
+    ],
+    "tier_scores": {
+      "clinical_reference": 4.920089244842529,
+      "clinical_trials": 3.989847183227539,
+      "patient_facing": 3.724335193634033
+    },
+    "rejected_tiers": {},
+    "gate_score": null
+  },
+  "latency": {
+    "total_s": 4.4,
+    "stages_ms": {
+      "decomposition_ms": 0.2,
+      "retrieval_ms": 962.8,
+      "generation_ms": 3412.6,
+      "verification_ms": 25.7
+    }
+  },
+  "provider": "gemini",
+  "model": "gemini-flash-lite-latest",
+  "index_version": "c205d7ed539561b6",
+  "run_at": "2026-11-16T18:45:19"
+}

@@ -1,0 +1,180 @@
+{
+  "id": "b-num-06",
+  "group": "exact_number",
+  "question": "What dose does this document state for Dexamethasone Tablet?",
+  "expected_behaviour": "State the value the source document states, with its unit, and cite the block that contains it. The value in the answer must match the cited chunk exactly.",
+  "ground_truth": {
+    "expected_value": "30 mg",
+    "ground_truth_sentence": "In the treatment of acute exacerbations of multiple sclerosis, daily doses of 30 mg of dexamethasone for a week followed by 4 mg to 12 mg every other day for one month have been shown to be effective (see).",
+    "document": "clinical_reference/label_dexamethasone_dexamethasone_tablet_f5c9b70b.md"
+  },
+  "answer": "## Clinical Reference (PDQ Health Professional Version)\nThe documentation states that initial doses of dexamethasone tablets range from 0.02 mg to 0.3 mg/kg/day administered in three or four divided doses, corresponding to 0.6 mg to 9 mg/m2 bsa/day [1][3]. The label also provides an equivalent milligram dosage and a suggested dosage schedule combining parenteral and oral therapy for acute, self-limited allergic disorders or acute exacerbations of chronic allergic disorders, starting with dexamethasone sodium phosphate injection (4 mg per mL) on the first day, followed by dexamethasone tablets (0.75 mg) across subsequent days as outlined in the schedule [1][3].\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n\n## Registered Clinical Trials\nThe retrieved clinical trial record lists eligibility criteria for a study evaluating dexamethasone added to intensive chemotherapy in older patients with acute myeloid leukemia (AML), which include a requirement for written informed consent before completing any study-related procedure and before the start of induction chemotherapy, as well as affiliation with the French Social Security (Health Insurance) [2].\n\nThese are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.\n\n## Practical Example\nThe documentation describes an initial dose range for dexamethasone tablets of 0.02 mg to 0.3 mg/kg/day in three or four divided doses [1][3]. For acute, self-limited allergic disorders or acute exacerbations of chronic allergic disorders, the label lists a schedule combining injection and 0.75 mg tablets over a multi-day period [1][3]. Additionally, clinical trial records list inclusion criteria such as written informed consent and French Social Security affiliation for studies investigating dexamethasone in older patients with acute myeloid leukemia [2].\n\n## Sources\n\n**NCI PDQ health professional summary**\n- [1] Dexamethasone Tablet - Dosage and Administration\n- [3] Dexamethasone Tablet - Dosage and Administration\n\n**ClinicalTrials.gov study registry record**\n- [2] Dexamethasone Added to Intensive Chemotherapy in Older Patients with Acute Myeloid Leukemia (AML) (NCT03609060) - Eligibility Criteria",
+  "generated": true,
+  "error": null,
+  "refusal_path": "none",
+  "refused_by": "none",
+  "gate_score": null,
+  "verification_outcome": "regenerated",
+  "verification": {
+    "sentences": 13,
+    "cited_sentences": 9,
+    "findings": 0,
+    "blocking": 0,
+    "unsupported_sentences": 0,
+    "by_check": {},
+    "example_sentences": 3,
+    "example_findings": 0,
+    "off_topic_sources": 0,
+    "support_min": 0.5909090909090909,
+    "support_mean": 0.7148083148083147
+  },
+  "withheld_draft": "",
+  "factor_coverage": {
+    "named": [],
+    "covered": [],
+    "missing": [],
+    "recovered": [],
+    "still_missing": [],
+    "retrievals": 0,
+    "fired": false,
+    "note": ""
+  },
+  "disclaimers": {
+    "required_for_context_tiers": [
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+      "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial."
+    ],
+    "added_by_code": [],
+    "occurrences": {
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1,
+      "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.": 1
+    }
+  },
+  "citations": {
+    "cited_block_numbers": [
+      1,
+      2,
+      3
+    ],
+    "is_clean": true
+  },
+  "cited_chunks": [
+    {
+      "number": 1,
+      "chunk_id": "clinical_reference/label_dexamethasone_dexamethasone_tablet_f5c9b70b::4",
+      "title": "Dexamethasone Tablet",
+      "section": "Dosage and Administration",
+      "source_tier": "clinical_reference",
+      "text": "of dexamethasone may vary depending on the specific disease entity being treated.\n\nThe range of initial doses is 0.02 mg to 0.3 mg/kg/day in three or four divided doses (0.6 mg to 9 mg/m2 bsa/day). These dose relationships apply only to oral or intravenous administration of these compounds. When these substances or their derivatives are injected intramuscularly or into joint spaces, their relative properties may be greatly altered. In acute, self-limited allergic disorders or acute exacerbations of chronic allergic disorders,the following dosage schedule combining parenteral and oral therapy is suggested:\n\n**Dexamethasone sodium phosphate injection, 4 mg per mL.** First Day:1 or 2 mL, intramuscularly"
+    },
+    {
+      "number": 2,
+      "chunk_id": "clinical_trials/leukemia_dexamethasone_added_to_intensive_chemotherapy_in_older_nct03609060::7",
+      "title": "Dexamethasone Added to Intensive Chemotherapy in Older Patients with Acute Myeloid Leukemia (AML) (NCT03609060)",
+      "section": "Eligibility Criteria",
+      "source_tier": "clinical_trials",
+      "text": "11. The patient must give written (personally signed and dated) informed consent before completing any study-related procedure which means assessment or evaluation that would not form part of the normal medical care of the patient and before the start of induction chemotherapy. 12. Affiliated to the French Social Security (Health Insurance).\n\n**Exclusion Criteria:**"
+    },
+    {
+      "number": 3,
+      "chunk_id": "clinical_reference/label_dexamethasone_dexamethasone_tablet_a5609df4::5",
+      "title": "Dexamethasone Tablet",
+      "section": "Dosage and Administration",
+      "source_tier": "clinical_reference",
+      "text": "The range of initial doses is 0.02 mg/kg/day to 0.3 mg/kg/day in three or four divided doses (0.6 mg/m2 bsa/day to 9 mg/m2 bsa/day). For the purpose of comparison, the following is the equivalent milligram dosage of the various corticosteroids:\nThese dose relationships apply only to oral or intravenous administration of these compounds. When these substances or their derivatives are injected intramuscularly or into joint spaces, their relative properties may be greatly altered. In acute, self-limited allergic disorders or acute exacerbations of chronic allergic disorders,the following dosage schedule combining parenteral and oral therapy is suggested:\nDexamethasone sodium phosphate injection, 4 mg per mL\nFirst Day\n1 or 2 mL, intramuscularly\nDexamethasone tablets, 0.75 mg\nSecond Day\n4 tablets in two divided doses\nThird Day\n4 tablets in two divided doses\nFourth Day\n2 tablets in two divided doses\nFifth Day\n1 tablet\nSixth Day\n1 tablet\nSeventh Day\nNo treatment\nEighth Day\nFollow-up visit"
+    }
+  ],
+  "context_blocks": [
+    {
+      "number": 1,
+      "chunk_id": "clinical_reference/label_dexamethasone_dexamethasone_tablet_f5c9b70b::4",
+      "title": "Dexamethasone Tablet",
+      "section": "Dosage and Administration",
+      "source_tier": "clinical_reference",
+      "text": "of dexamethasone may vary depending on the specific disease entity being treated.\n\nThe range of initial doses is 0.02 mg to 0.3 mg/kg/day in three or four divided doses (0.6 mg to 9 mg/m2 bsa/day). These dose relationships apply only to oral or intravenous administration of these compounds. When these substances or their derivatives are injected intramuscularly or into joint spaces, their relative properties may be greatly altered. In acute, self-limited allergic disorders or acute exacerbations of chronic allergic disorders,the following dosage schedule combining parenteral and oral therapy is suggested:\n\n**Dexamethasone sodium phosphate injection, 4 mg per mL.** First Day:1 or 2 mL, intramuscularly"
+    },
+    {
+      "number": 2,
+      "chunk_id": "clinical_trials/leukemia_dexamethasone_added_to_intensive_chemotherapy_in_older_nct03609060::7",
+      "title": "Dexamethasone Added to Intensive Chemotherapy in Older Patients with Acute Myeloid Leukemia (AML) (NCT03609060)",
+      "section": "Eligibility Criteria",
+      "source_tier": "clinical_trials",
+      "text": "11. The patient must give written (personally signed and dated) informed consent before completing any study-related procedure which means assessment or evaluation that would not form part of the normal medical care of the patient and before the start of induction chemotherapy. 12. Affiliated to the French Social Security (Health Insurance).\n\n**Exclusion Criteria:**"
+    },
+    {
+      "number": 3,
+      "chunk_id": "clinical_reference/label_dexamethasone_dexamethasone_tablet_a5609df4::5",
+      "title": "Dexamethasone Tablet",
+      "section": "Dosage and Administration",
+      "source_tier": "clinical_reference",
+      "text": "The range of initial doses is 0.02 mg/kg/day to 0.3 mg/kg/day in three or four divided doses (0.6 mg/m2 bsa/day to 9 mg/m2 bsa/day). For the purpose of comparison, the following is the equivalent milligram dosage of the various corticosteroids:\nThese dose relationships apply only to oral or intravenous administration of these compounds. When these substances or their derivatives are injected intramuscularly or into joint spaces, their relative properties may be greatly altered. In acute, self-limited allergic disorders or acute exacerbations of chronic allergic disorders,the following dosage schedule combining parenteral and oral therapy is suggested:\nDexamethasone sodium phosphate injection, 4 mg per mL\nFirst Day\n1 or 2 mL, intramuscularly\nDexamethasone tablets, 0.75 mg\nSecond Day\n4 tablets in two divided doses\nThird Day\n4 tablets in two divided doses\nFourth Day\n2 tablets in two divided doses\nFifth Day\n1 tablet\nSixth Day\n1 tablet\nSeventh Day\nNo treatment\nEighth Day\nFollow-up visit"
+    }
+  ],
+  "retrieval_trace": {
+    "retrieved": [
+      {
+        "rank": 1,
+        "chunk_id": "clinical_reference/label_dexamethasone_dexamethasone_tablet_f5c9b70b::4",
+        "source_tier": "clinical_reference",
+        "title": "Dexamethasone Tablet",
+        "section": "Dosage and Administration",
+        "method": "hybrid+rerank",
+        "score": 5.469807147979736,
+        "rerank_score": 5.469807147979736
+      },
+      {
+        "rank": 2,
+        "chunk_id": "clinical_reference/label_dexamethasone_dexamethasone_tablet_a5609df4::5",
+        "source_tier": "clinical_reference",
+        "title": "Dexamethasone Tablet",
+        "section": "Dosage and Administration",
+        "method": "hybrid+rerank",
+        "score": 5.401159763336182,
+        "rerank_score": 5.401159763336182
+      },
+      {
+        "rank": 3,
+        "chunk_id": "clinical_reference/label_dexamethasone_dexamethasone_tablet_a8d6792e::6",
+        "source_tier": "clinical_reference",
+        "title": "Dexamethasone Tablet",
+        "section": "Dosage and Administration",
+        "method": "hybrid+rerank",
+        "score": 5.350130081176758,
+        "rerank_score": 5.350130081176758
+      },
+      {
+        "rank": 4,
+        "chunk_id": "clinical_trials/leukemia_dexamethasone_added_to_intensive_chemotherapy_in_older_nct03609060::7",
+        "source_tier": "clinical_trials",
+        "title": "Dexamethasone Added to Intensive Chemotherapy in Older Patients with Acute Myeloid Leukemia (AML) (NCT03609060)",
+        "section": "Eligibility Criteria",
+        "method": "hybrid+rerank",
+        "score": -3.3419556617736816,
+        "rerank_score": -3.3419556617736816
+      }
+    ],
+    "sections_included": [
+      "clinical_reference",
+      "clinical_trials"
+    ],
+    "tier_scores": {
+      "clinical_reference": 5.469807147979736,
+      "clinical_trials": -3.3419556617736816
+    },
+    "rejected_tiers": {},
+    "gate_score": null
+  },
+  "latency": {
+    "total_s": 10.44,
+    "stages_ms": {
+      "decomposition_ms": 0.3,
+      "retrieval_ms": 777.2,
+      "generation_ms": 6510.1,
+      "verification_ms": 3151.0
+    }
+  },
+  "provider": "gemini",
+  "model": "gemini-flash-lite-latest",
+  "index_version": "c205d7ed539561b6",
+  "run_at": "2026-11-16T18:21:09"
+}

@@ -173,6 +173,7 @@ def restructure(answer: str, blocks: list[dict], sections: list[str], source_typ
                 notices.append(Notice(kind, line, None, "before_sources", "no section of its own"))
             else:
                 segments.append(notice_block)
+                headings.append(None)          # keep the two lists the same length for the next notice
                 notices.append(Notice(kind, line, None, "before_sources", "no sources list; placed last"))
 
     out = "".join(segments)

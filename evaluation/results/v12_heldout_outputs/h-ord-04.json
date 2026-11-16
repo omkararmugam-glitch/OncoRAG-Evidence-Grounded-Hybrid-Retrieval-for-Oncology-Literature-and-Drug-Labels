@@ -1,0 +1,199 @@
+{
+  "id": "h-ord-04",
+  "group": "ordinary",
+  "question": "What makes a person more likely to develop anal cancer?",
+  "expected_behaviour": "Answer from the documents, with every key fact listed for the question present and cited, and the required closing disclaimer.",
+  "ground_truth": {
+    "expected_facts": [
+      "HPV",
+      "immune system",
+      "smoke"
+    ],
+    "expected_tier": "patient_facing"
+  },
+  "answer": "## Patient Information (NCI Patient Version)\nThe NCI patient summary states that anyone can get anal cancer, but certain factors increase the likelihood of developing it:\n- Having an infection with high-risk human papillomavirus (HPV), especially certain types, as most anal cancers are related to HPV infection [1].\n- Having a weakened immune system due to conditions such as HIV or medicines required after an organ transplant [1].\n- Having a history of vulvar, vaginal, or cervical cancer [1].\n- Having many sexual partners [1].\n- Engaging in anal sex [1].\n- Smoking cigarettes [1].\n\n## Clinical Reference (PDQ Health Professional Version)\nThe PDQ health professional summaries note that oncogenic HPV strains are typically cleared rapidly in healthy individuals, but persistence is more likely in individuals with compromised immune systems, leading to a much higher risk of squamous cell anal cancer in these populations [2]. Behaviors that facilitate HPV transmission also increase risk, though data are very limited on whether these conditions or behaviors have an independent effect in the absence of HPV [2]. \n- Medical conditions and behaviors associated with HPV infection are linked to increased risk [2].\n- A history of cervical, vaginal, and vulvar cancer is associated with increased risk [2].\n- HIV infection and AIDS are associated with increased risk [3].\n- Individuals with other HPV-associated cancers, such as cancer of the oropharynx, are hypothesized to be at increased risk, with data estimating a twofold observed-to-expected ratio for anal cancer among people with oropharyngeal cancer [3].\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n\n## Practical Example\nThe documentation associates several factors with an increased likelihood of developing anal cancer, including high-risk HPV infection, a weakened immune system such as from HIV or post-transplant medications, smoking cigarettes, engaging in anal sex, having multiple sexual partners, and a personal history of cervical, vaginal, or vulvar cancer [1][2][3]. The professional summaries also note that persistence of oncogenic HPV strains is more likely in individuals with compromised immune systems, raising the risk of squamous cell anal cancer [2].\n\n## Sources\n\n**NCI patient summary (PDQ, or NCI cancer.gov pages where PDQ has none)**\n- [1] Anal Cancer - Who is more likely to develop anal cancer?\n\n**NCI PDQ health professional summary**\n- [2] Anal Cancer Prevention (PDQ®) - Health Professional Version - Risk Factors > Factors Associated With Increased Risk of Anal Cancer\n- [3] Anal Cancer Prevention (PDQ®) - Health Professional Version - Risk Factors > Factors Associated With Increased Risk of Anal Cancer",
+  "generated": true,
+  "error": null,
+  "refusal_path": "none",
+  "refused_by": "none",
+  "gate_score": null,
+  "verification_outcome": "passed",
+  "verification": {
+    "sentences": 20,
+    "cited_sentences": 17,
+    "findings": 0,
+    "blocking": 0,
+    "unsupported_sentences": 0,
+    "by_check": {},
+    "example_sentences": 2,
+    "example_findings": 0,
+    "off_topic_sources": 0,
+    "support_min": 0.5,
+    "support_mean": 0.7899286103330221
+  },
+  "withheld_draft": "",
+  "factor_coverage": {
+    "named": [],
+    "covered": [],
+    "missing": [],
+    "recovered": [],
+    "still_missing": [],
+    "retrievals": 0,
+    "fired": false,
+    "note": ""
+  },
+  "disclaimers": {
+    "required_for_context_tiers": [
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to."
+    ],
+    "added_by_code": [],
+    "occurrences": {
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1
+    }
+  },
+  "citations": {
+    "cited_block_numbers": [
+      1,
+      2,
+      3
+    ],
+    "is_clean": true
+  },
+  "cited_chunks": [
+    {
+      "number": 1,
+      "chunk_id": "patient_facing/mplus_anal_cancer::2",
+      "title": "Anal Cancer",
+      "section": "Who is more likely to develop anal cancer?",
+      "source_tier": "patient_facing",
+      "text": "Anyone can get anal cancer, but you are more likely to develop it if you:\n\n- You have an infection with high-risk HPV, especially if you have certain types. Most anal cancers are related to HPV infection.\n- Have a weakened immune system, from conditions such as HIV or because of medicines you need to take after an organ transplant.\n- Have had vulvar, vaginal, or cervical cancer.\n- Have many sexual partners.\n- Have anal sex.\n- Smoke cigarettes."
+    },
+    {
+      "number": 2,
+      "chunk_id": "clinical_reference/pdq_anal_anal_prevention::15",
+      "title": "Anal Cancer Prevention (PDQ®) - Health Professional Version",
+      "section": "Risk Factors > Factors Associated With Increased Risk of Anal Cancer",
+      "source_tier": "clinical_reference",
+      "text": "HPVs are typically cleared rapidly in healthy individuals. Persistence of the oncogenic HPV strains is more likely in individuals with compromised immune systems; therefore, the risk of squamous cell anal cancer is much higher in these individuals. Behaviors that facilitate transmission of HPVs also increase risk. While these conditions or behaviors will probably have, at most, little independent effect on squamous cell anal cancer risk (that is, in the absence of HPV), data that fully address this hypothesis are very limited.\n\nGiven the paucity of cases of anal adenocarcinoma and other nonsquamous histological subtypes, it is unknown what role, if any, HPV plays in the development of these lesions.\n\n**Behaviors or medical conditions associated with HPV infection.**\n\n**History of cervical, vaginal, and vulvar cancer.**"
+    },
+    {
+      "number": 3,
+      "chunk_id": "clinical_reference/pdq_anal_anal_prevention::21",
+      "title": "Anal Cancer Prevention (PDQ®) - Health Professional Version",
+      "section": "Risk Factors > Factors Associated With Increased Risk of Anal Cancer",
+      "source_tier": "clinical_reference",
+      "text": "Individuals with cancer of the oropharynx and penis, two other HPV-associated cancers, are hypothesized to be at increased risk of anal cancer. From 1973 to 2007 (more than 1 million person-years), it was estimated that the observed-to-expected ratio for anal cancer among people with oropharyngeal cancer was twofold (significantly different from one). In that same data source, it was also estimated that no anal cancers occurred after penile cancer, although the expected number of cases was 0.36.\n\n**HIV infection/AIDS.**"
+    }
+  ],
+  "context_blocks": [
+    {
+      "number": 1,
+      "chunk_id": "patient_facing/mplus_anal_cancer::2",
+      "title": "Anal Cancer",
+      "section": "Who is more likely to develop anal cancer?",
+      "source_tier": "patient_facing",
+      "text": "Anyone can get anal cancer, but you are more likely to develop it if you:\n\n- You have an infection with high-risk HPV, especially if you have certain types. Most anal cancers are related to HPV infection.\n- Have a weakened immune system, from conditions such as HIV or because of medicines you need to take after an organ transplant.\n- Have had vulvar, vaginal, or cervical cancer.\n- Have many sexual partners.\n- Have anal sex.\n- Smoke cigarettes."
+    },
+    {
+      "number": 2,
+      "chunk_id": "clinical_reference/pdq_anal_anal_prevention::15",
+      "title": "Anal Cancer Prevention (PDQ®) - Health Professional Version",
+      "section": "Risk Factors > Factors Associated With Increased Risk of Anal Cancer",
+      "source_tier": "clinical_reference",
+      "text": "HPVs are typically cleared rapidly in healthy individuals. Persistence of the oncogenic HPV strains is more likely in individuals with compromised immune systems; therefore, the risk of squamous cell anal cancer is much higher in these individuals. Behaviors that facilitate transmission of HPVs also increase risk. While these conditions or behaviors will probably have, at most, little independent effect on squamous cell anal cancer risk (that is, in the absence of HPV), data that fully address this hypothesis are very limited.\n\nGiven the paucity of cases of anal adenocarcinoma and other nonsquamous histological subtypes, it is unknown what role, if any, HPV plays in the development of these lesions.\n\n**Behaviors or medical conditions associated with HPV infection.**\n\n**History of cervical, vaginal, and vulvar cancer.**"
+    },
+    {
+      "number": 3,
+      "chunk_id": "clinical_reference/pdq_anal_anal_prevention::21",
+      "title": "Anal Cancer Prevention (PDQ®) - Health Professional Version",
+      "section": "Risk Factors > Factors Associated With Increased Risk of Anal Cancer",
+      "source_tier": "clinical_reference",
+      "text": "Individuals with cancer of the oropharynx and penis, two other HPV-associated cancers, are hypothesized to be at increased risk of anal cancer. From 1973 to 2007 (more than 1 million person-years), it was estimated that the observed-to-expected ratio for anal cancer among people with oropharyngeal cancer was twofold (significantly different from one). In that same data source, it was also estimated that no anal cancers occurred after penile cancer, although the expected number of cases was 0.36.\n\n**HIV infection/AIDS.**"
+    },
+    {
+      "number": 4,
+      "chunk_id": "patient_facing/mplus_colorectal_cancer::3",
+      "title": "Colorectal Cancer",
+      "section": "Who is more likely to develop colorectal cancer?",
+      "source_tier": "patient_facing",
+      "text": "Anyone can get colorectal cancer, but certain factors make you more likely to develop it:\n\n- Being older; your risk of getting colorectal cancer increases as you age.\n- Having a personal or family history of colorectal cancer.\n- Having a history of adenomas. Adenomas are colorectal polyps (growths) that look abnormal under a microscope or are 1 centimeter or larger. Adenomas are not cancer, but they can sometimes turn into cancer over time.\n- Having a genetic syndrome such as familial adenomatous polyposis (FAP) or Lynch syndrome (hereditary non-polyposis colorectal cancer).\n- Having chronic ulcerative colitis or Crohn disease for 8 years or more.\n- Having three or more alcoholic drinks per day.\n- Smoking cigarettes.\n- Being Black; Black people have an increased risk of colorectal cancer and death from colorectal cancer compared to other races.\n- Having obesity."
+    }
+  ],
+  "retrieval_trace": {
+    "retrieved": [
+      {
+        "rank": 1,
+        "chunk_id": "patient_facing/mplus_anal_cancer::2",
+        "source_tier": "patient_facing",
+        "title": "Anal Cancer",
+        "section": "Who is more likely to develop anal cancer?",
+        "method": "hybrid+rerank",
+        "score": 8.712930679321289,
+        "rerank_score": 8.712930679321289
+      },
+      {
+        "rank": 2,
+        "chunk_id": "patient_facing/mplus_colorectal_cancer::3",
+        "source_tier": "patient_facing",
+        "title": "Colorectal Cancer",
+        "section": "Who is more likely to develop colorectal cancer?",
+        "method": "hybrid+rerank",
+        "score": 4.71378755569458,
+        "rerank_score": 4.71378755569458
+      },
+      {
+        "rank": 3,
+        "chunk_id": "clinical_reference/pdq_anal_anal_prevention::15",
+        "source_tier": "clinical_reference",
+        "title": "Anal Cancer Prevention (PDQ®) - Health Professional Version",
+        "section": "Risk Factors > Factors Associated With Increased Risk of Anal Cancer",
+        "method": "hybrid+rerank",
+        "score": 4.260983943939209,
+        "rerank_score": 4.260983943939209
+      },
+      {
+        "rank": 4,
+        "chunk_id": "clinical_reference/pdq_anal_anal_prevention::21",
+        "source_tier": "clinical_reference",
+        "title": "Anal Cancer Prevention (PDQ®) - Health Professional Version",
+        "section": "Risk Factors > Factors Associated With Increased Risk of Anal Cancer",
+        "method": "hybrid+rerank",
+        "score": 3.233814001083374,
+        "rerank_score": 3.233814001083374
+      },
+      {
+        "rank": 5,
+        "chunk_id": "clinical_reference/pdq_anal_anal_prevention::20",
+        "source_tier": "clinical_reference",
+        "title": "Anal Cancer Prevention (PDQ®) - Health Professional Version",
+        "section": "Risk Factors > Factors Associated With Increased Risk of Anal Cancer",
+        "method": "hybrid+rerank",
+        "score": 2.5839383602142334,
+        "rerank_score": 2.5839383602142334
+      }
+    ],
+    "sections_included": [
+      "patient_facing",
+      "clinical_reference"
+    ],
+    "tier_scores": {
+      "patient_facing": 8.712930679321289,
+      "clinical_reference": 4.260983943939209
+    },
+    "rejected_tiers": {},
+    "gate_score": null
+  },
+  "latency": {
+    "total_s": 3.59,
+    "stages_ms": {
+      "decomposition_ms": 0.3,
+      "retrieval_ms": 752.8,
+      "generation_ms": 2813.8,
+      "verification_ms": 19.4
+    }
+  },
+  "provider": "gemini",
+  "model": "gemini-flash-lite-latest",
+  "index_version": "c205d7ed539561b6",
+  "run_at": "2026-11-16T18:46:49"
+}

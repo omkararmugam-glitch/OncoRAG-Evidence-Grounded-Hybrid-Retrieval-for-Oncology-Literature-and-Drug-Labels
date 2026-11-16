@@ -172,3 +172,29 @@ def test_gate_summary_is_one_page_and_names_every_check():
     for name in ("no mojibake", "boilerplate rate", "no lost superscripts", "no empty headings",
                  "content-word preservation"):
         assert name in text
+
+
+# ------------------------------------------------------- k discovered in Part 8
+def test_budget_trim_marker_found_and_a_complete_list_is_not():
+    cut = doc("- The primary tumors of most cases were associated with the adrenal gland.\n- ...\n\n**Exonic variants.**\n")
+    assert "list_cut_to_ellipsis" in kinds(cl.detect_budget_trim(corpus(cut)))
+    table = doc("| a | b |\n| --- | --- |\n| 1 | 2 |\n(table truncated)\n")
+    assert "table_truncated" in kinds(cl.detect_budget_trim(corpus(table)))
+    assert not cl.detect_budget_trim(corpus(doc("- Surgery.\n- Radiation therapy.\n"))).hits
+
+
+def test_spanning_cell_duplication_found_and_distinct_cells_are_not():
+    row = "| MDS with defining genetic abnormalities: | MDS with defining genetic abnormalities: | | | |\n"
+    assert "adjacent_identical_cells" in kinds(cl.detect_table_spanning_cells(corpus(doc(row))))
+    assert not cl.detect_table_spanning_cells(corpus(doc("| T1 | Tumor limited to one subsite. |\n"))).hits
+
+
+def test_discovered_classes_are_report_only_not_auto_fixed():
+    from src import corpus_repair
+    assert not hasattr(corpus_repair, "repair_budget_trim") and not hasattr(corpus_repair, "repair_spanning_cells")
+
+
+def test_empty_brackets_found_and_filled_brackets_are_not():
+    assert "empty_pair" in kinds(cl.detect_empty_brackets(corpus(doc("Enrollment: 150 (). Start date: 2000-09.\n"))))
+    assert "empty_pair" in kinds(cl.detect_empty_brackets(corpus(doc("risks and contraception. (,)\n"))))
+    assert not cl.detect_empty_brackets(corpus(doc("Enrollment: 150 (Actual). Squamous cell carcinoma (8070/3).\n"))).hits

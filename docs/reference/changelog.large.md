@@ -11,6 +11,17 @@ depends_on: []
 Phases, each with the measurement that justified it. Dates are the measurement
 dates; the current index is {{index.version}}, built {{index.built_at}}.
 
+## v1.2: corpus-wide data-quality repairs
+
+Each defect class was found corpus-wide and fixed once, in the cleaner that caused it, then checked against the raw
+download: {{quality.words_removed}} and {{quality.words_inserted}} (restored units; every inserted word exists in the raw text).
+The index was rebuilt once ({{corpus.chunks}} chunks). {{quality.lost_questions}}.
+
+**Measured:** re-run of a seen battery {{eval.battery.pass}}; held-out set {{eval.heldout.pass}}.
+
+**Found:** list items and table rows cut by the PDQ per-document word budget, repeated spanning table cells and empty brackets
+- reported, not auto-fixed. Summaries stay off by default: {{quality.summary_unsupported}}.
+
 ## Scale-up: 24 to {{corpus.documents}} documents
 
 Five tiers, all real documents with per-document provenance. Build

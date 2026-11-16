@@ -1,0 +1,234 @@
+{
+  "id": "h-ord-10",
+  "group": "ordinary",
+  "question": "What primary outcome does the study comparing GLIM criteria and PG-SGA list?",
+  "expected_behaviour": "Answer from the documents, with every key fact listed for the question present and cited, and the required closing disclaimer.",
+  "ground_truth": {
+    "expected_facts": [
+      "GLIM",
+      "PG-SGA",
+      "malnutrition"
+    ],
+    "expected_tier": "clinical_trials"
+  },
+  "answer": "## What the Research Literature Reports\n\nThe study reports pairwise Spearman correlations among nutritional, clinical, and psychosocial variables in patients with HIV-associated lymphoma, noting that the Patient-Generated Subjective Global Assessment (PG-SGA) total score was positively correlated with the MDASI total score ($\\rho = 0.47$, adjusted $p < 0.001$) and weakly correlated with the family closeness score ($\\rho = 0.19$, adjusted $p = 0.031$) [3]. Negative correlations were observed between the PG-SGA total score and CD4+ T-cell count ($\\rho = -0.53$, adjusted $p < 0.001$) as well as serum albumin concentration ($\\rho = -0.59$, adjusted $p < 0.001$) [3]. Correlations with ZBI total score, CD-RISC total score, BMI, and recent weight loss were not statistically significant after Benjamini-Hochberg FDR correction [3].\n\nThese are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.\n\n## Registered Clinical Trials\n\nThe clinical trial record for NCT07057895 lists the primary outcome measure as the diagnostic consistency between GLIM criteria and PG-SGA, assessed by the consistency in diagnosing malnutrition (yes/no) and quantified using Cohen's kappa coefficient ($\\kappa$), with a kappa value of 0.61-0.80 interpreted as substantial agreement, evaluated within 24 hours of hospital admission [1]. The record lists the recruitment status and interventions including the Global Leadership Initiative on Malnutrition (GLIM) Criteria Assessment and the Patient-Generated Subjective Global Assessment (PG-SGA) [1][2][4].\n\nThese are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.\n\n## Practical Example\n\nThe documentation describes a clinical trial (NCT07057895) designed to evaluate the diagnostic consistency between the GLIM criteria and the PG-SGA for identifying malnutrition in patients with pancreatic malignant tumors [4]. According to the study registry record, the primary outcome measures include the diagnostic consistency between the GLIM criteria and the PG-SGA, assessed within 24 hours of hospital admission [1]. Additionally, open-access research reports correlations between PG-SGA total scores and variables such as serum albumin concentration and CD4+ T-cell counts in patients with HIV-associated lymphoma [3].\n\n## Sources\n\n**Open-access research article (Europe PMC / PMC OA)**\n- [3] Caregiver burden and malnutrition in patients with HIV-associated lymphoma: indirect pathways via symptom distress and family closeness, and a test of resilience as a mediator - Results\n\n**ClinicalTrials.gov study registry record**\n- [1] Diagnostic Consistency of GLIM and PG-SGA for Malnutrition in Pancreatic Cancer (NCT07057895) - Outcome Measures\n- [2] Diagnostic Consistency of GLIM and PG-SGA for Malnutrition in Pancreatic Cancer (NCT07057895) - Interventions\n- [4] Diagnostic Consistency of GLIM and PG-SGA for Malnutrition in Pancreatic Cancer (NCT07057895) - Study Summary\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n",
+  "generated": true,
+  "error": null,
+  "refusal_path": "none",
+  "refused_by": "none",
+  "gate_score": null,
+  "verification_outcome": "passed",
+  "verification": {
+    "sentences": 18,
+    "cited_sentences": 12,
+    "findings": 0,
+    "blocking": 0,
+    "unsupported_sentences": 0,
+    "by_check": {},
+    "example_sentences": 3,
+    "example_findings": 0,
+    "off_topic_sources": 0,
+    "support_min": 0.6470588235294118,
+    "support_mean": 0.8177486296242635
+  },
+  "withheld_draft": "",
+  "factor_coverage": {
+    "named": [],
+    "covered": [],
+    "missing": [],
+    "recovered": [],
+    "still_missing": [],
+    "retrievals": 0,
+    "fired": false,
+    "note": ""
+  },
+  "disclaimers": {
+    "required_for_context_tiers": [
+      "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.",
+      "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence."
+    ],
+    "added_by_code": [
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to."
+    ],
+    "occurrences": {
+      "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.": 1,
+      "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.": 1
+    }
+  },
+  "citations": {
+    "cited_block_numbers": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "is_clean": true
+  },
+  "cited_chunks": [
+    {
+      "number": 1,
+      "chunk_id": "clinical_trials/pancreatic_diagnostic_consistency_of_glim_and_pg_sga_for_malnutri_nct07057895::6",
+      "title": "Diagnostic Consistency of GLIM and PG-SGA for Malnutrition in Pancreatic Cancer (NCT07057895)",
+      "section": "Outcome Measures",
+      "source_tier": "clinical_trials",
+      "text": "Primary outcome measures the record lists:\n\n- Diagnostic Consistency between GLIM Criteria and PG-SGA - The consistency in diagnosing malnutrition (yes/no) between the GLIM criteria and the PG-SGA was assessed. The agreement was quantified using Cohen's kappa coefficient (κ). A kappa value of 0.61-0.80 was interpreted as substantial agreement. (time frame: Assessed once within 24 hours of hospital admission.)\n\nSecondary outcome measures the record lists:\n\n- Prevalence of Malnutrition according to GLIM Criteria - The percentage of patients diagnosed with malnutrition based on the GLIM criteria, which requires at least one phenotypic criterion (non-volitional weight loss, low BMI, or reduced muscle mass) and one etiologic criterion (reduced food intake/assimilation or inflammation/disease burden). (time frame: Assessed once within 24 hours of hospital admission.)\n- Prevalence of Malnutrition according to PG-SGA - The percentage of patients identified as malnourished based on the PG-SGA. A total score of ≥2 was considered indicative of malnutrition. (time frame: Assessed once within 24 hours of hospital admission.)\n- Correlation of Assessment Tools with Nutritional Indicators - The correlation between the malnutrition diagnosis (by GLIM and PG-SGA) and traditional nutritional indicators was assessed using Pearson correlation analysis. The indicators included mid-upper arm circumference (AC), calf circumference (CC), Body Mass Index (BMI), serum albumin (Alb), and hemoglobin (Hb). (time frame: Assessed at baseline (within 24 hours of admission).)"
+    },
+    {
+      "number": 2,
+      "chunk_id": "clinical_trials/pancreatic_diagnostic_consistency_of_glim_and_pg_sga_for_malnutri_nct07057895::4",
+      "title": "Diagnostic Consistency of GLIM and PG-SGA for Malnutrition in Pancreatic Cancer (NCT07057895)",
+      "section": "Interventions",
+      "source_tier": "clinical_trials",
+      "text": "The record lists these interventions:\n\n- Diagnostic test: Global Leadership Initiative on Malnutrition (GLIM) Criteria Assessment - Malnutrition was diagnosed according to the GLIM consensus criteria. This required at least one phenotypic criterion (non-volitional weight loss, low BMI, or reduced muscle mass) and one etiologic criterion (reduced food intake/assimilation or inflammation/disease burden). Reduced muscle mass was assessed by bioelectrical impedance analysis (BIA). The assessment was performed once for each patient within 24 hours of hospital admission.\n- Diagnostic test: Patient-Generated Subjective Global Assessment (PG-SGA) - A comprehensive nutritional assessment administered by trained clinical staff. The tool comprises patient-reported sections (weight history, food intake, symptoms, activities/function) and clinician-assessed sections (disease, metabolic demand, physical exam). For this study, a total score of ≥2 was considered indicative of malnutrition. The assessment was performed once for each patient within 24 hours of hospital admission.\n\nStudy arms:\n\n- Nutritional Assessment Cohort (Experimental): A single cohort of patients with pancreatic cancer and nutritional risk (NRS 2002 ≥ 3) who underwent comprehensive nutritional assessment using both the GLIM criteria and the PG-SGA to evaluate the diagnostic consistency between the two tools. All participants in this arm receive all listed diagnostic procedures."
+    },
+    {
+      "number": 3,
+      "chunk_id": "research_literature/lymphoma_caregiver_burden_and_malnutrition_in_patients_with_h_pmc13654734::12",
+      "title": "Caregiver burden and malnutrition in patients with HIV-associated lymphoma: indirect pathways via symptom distress and family closeness, and a test of resilience as a mediator",
+      "section": "Results",
+      "source_tier": "research_literature",
+      "text": "**Correlation analysis among key study variables.** Pairwise Spearman correlations among the nutritional, clinical, and psychosocial variables are presented in. After Benjamini–Hochberg FDR correction across all 36 comparisons, the PG-SGA total score was positively correlated with MDASI total score (ρ = 0.47, adjusted p < 0.001) and weakly correlated with family closeness score (ρ = 0.19, adjusted p = 0.031). Negative correlations were observed between PG-SGA total score and CD4 + T-cell count (ρ = −0.53, adjusted p < 0.001) and between PG-SGA total score and serum albumin concentration (ρ = −0.59, adjusted p < 0.001). Correlations of PG-SGA total score with ZBI total score, CD-RISC total score, BMI, and recent weight loss were not statistically significant after FDR correction.\n\nThe correlations of PG-SGA total score with the selected study variables, together with bootstrap 95% confidence intervals, are summarized in. The largest absolute correlation involving PG-SGA was observed with serum albumin concentration, followed by CD4 + T-cell count and MDASI total score. The bootstrap confidence intervals for these correlations did not include zero. The correlation with family closeness was comparatively weak, despite remaining statistically significant after FDR correction. No statistically significant bivariate correlation was observed between PG-SGA total score and caregiver burden as measured using the ZBI."
+    },
+    {
+      "number": 4,
+      "chunk_id": "clinical_trials/pancreatic_diagnostic_consistency_of_glim_and_pg_sga_for_malnutri_nct07057895::3",
+      "title": "Diagnostic Consistency of GLIM and PG-SGA for Malnutrition in Pancreatic Cancer (NCT07057895)",
+      "section": "Study Summary",
+      "source_tier": "clinical_trials",
+      "text": "This study aimed to evaluate the diagnostic consistency between the Global Leadership Initiative on Malnutrition (GLIM) criteria and the Patient-Generated Subjective Global Assessment (PG-SGA) for identifying malnutrition in patients with pancreatic malignant tumors. The goal is to determine if the GLIM criteria, a newer and more streamlined tool, shows substantial agreement with the well-established PG-SGA, thereby supporting its use in this high-risk clinical population.\n\nPancreatic cancer is a highly aggressive malignancy often associated with severe nutritional decline. While the Nutritional Risk Screening 2002 (NRS 2002) is used for initial screening and the Patient-Generated Subjective Global Assessment (PG-SGA) is a recognized standard for detailed nutritional assessment, the PG-SGA can be time-consuming. The Global Leadership Initiative on Malnutrition (GLIM) criteria were developed to provide a globally harmonized, two-step framework for diagnosing malnutrition. This prospective observational study was designed to compare the performance of GLIM criteria against the PG-SGA in patients with pancreatic cancer. Patients admitted to the hospital were screened with NRS 2002. Those at nutritional risk (NRS 2002 ≥ 3) were then comprehensively assessed using both PG-SGA and GLIM criteria. The study hypothesis is that the GLIM criteria and PG-SGA will demonstrate good consistency in diagnosing malnutrition in this population, validating GLIM as a practical and reliable assessment tool in clinical settings."
+    }
+  ],
+  "context_blocks": [
+    {
+      "number": 1,
+      "chunk_id": "clinical_trials/pancreatic_diagnostic_consistency_of_glim_and_pg_sga_for_malnutri_nct07057895::6",
+      "title": "Diagnostic Consistency of GLIM and PG-SGA for Malnutrition in Pancreatic Cancer (NCT07057895)",
+      "section": "Outcome Measures",
+      "source_tier": "clinical_trials",
+      "text": "Primary outcome measures the record lists:\n\n- Diagnostic Consistency between GLIM Criteria and PG-SGA - The consistency in diagnosing malnutrition (yes/no) between the GLIM criteria and the PG-SGA was assessed. The agreement was quantified using Cohen's kappa coefficient (κ). A kappa value of 0.61-0.80 was interpreted as substantial agreement. (time frame: Assessed once within 24 hours of hospital admission.)\n\nSecondary outcome measures the record lists:\n\n- Prevalence of Malnutrition according to GLIM Criteria - The percentage of patients diagnosed with malnutrition based on the GLIM criteria, which requires at least one phenotypic criterion (non-volitional weight loss, low BMI, or reduced muscle mass) and one etiologic criterion (reduced food intake/assimilation or inflammation/disease burden). (time frame: Assessed once within 24 hours of hospital admission.)\n- Prevalence of Malnutrition according to PG-SGA - The percentage of patients identified as malnourished based on the PG-SGA. A total score of ≥2 was considered indicative of malnutrition. (time frame: Assessed once within 24 hours of hospital admission.)\n- Correlation of Assessment Tools with Nutritional Indicators - The correlation between the malnutrition diagnosis (by GLIM and PG-SGA) and traditional nutritional indicators was assessed using Pearson correlation analysis. The indicators included mid-upper arm circumference (AC), calf circumference (CC), Body Mass Index (BMI), serum albumin (Alb), and hemoglobin (Hb). (time frame: Assessed at baseline (within 24 hours of admission).)"
+    },
+    {
+      "number": 2,
+      "chunk_id": "clinical_trials/pancreatic_diagnostic_consistency_of_glim_and_pg_sga_for_malnutri_nct07057895::4",
+      "title": "Diagnostic Consistency of GLIM and PG-SGA for Malnutrition in Pancreatic Cancer (NCT07057895)",
+      "section": "Interventions",
+      "source_tier": "clinical_trials",
+      "text": "The record lists these interventions:\n\n- Diagnostic test: Global Leadership Initiative on Malnutrition (GLIM) Criteria Assessment - Malnutrition was diagnosed according to the GLIM consensus criteria. This required at least one phenotypic criterion (non-volitional weight loss, low BMI, or reduced muscle mass) and one etiologic criterion (reduced food intake/assimilation or inflammation/disease burden). Reduced muscle mass was assessed by bioelectrical impedance analysis (BIA). The assessment was performed once for each patient within 24 hours of hospital admission.\n- Diagnostic test: Patient-Generated Subjective Global Assessment (PG-SGA) - A comprehensive nutritional assessment administered by trained clinical staff. The tool comprises patient-reported sections (weight history, food intake, symptoms, activities/function) and clinician-assessed sections (disease, metabolic demand, physical exam). For this study, a total score of ≥2 was considered indicative of malnutrition. The assessment was performed once for each patient within 24 hours of hospital admission.\n\nStudy arms:\n\n- Nutritional Assessment Cohort (Experimental): A single cohort of patients with pancreatic cancer and nutritional risk (NRS 2002 ≥ 3) who underwent comprehensive nutritional assessment using both the GLIM criteria and the PG-SGA to evaluate the diagnostic consistency between the two tools. All participants in this arm receive all listed diagnostic procedures."
+    },
+    {
+      "number": 3,
+      "chunk_id": "research_literature/lymphoma_caregiver_burden_and_malnutrition_in_patients_with_h_pmc13654734::12",
+      "title": "Caregiver burden and malnutrition in patients with HIV-associated lymphoma: indirect pathways via symptom distress and family closeness, and a test of resilience as a mediator",
+      "section": "Results",
+      "source_tier": "research_literature",
+      "text": "**Correlation analysis among key study variables.** Pairwise Spearman correlations among the nutritional, clinical, and psychosocial variables are presented in. After Benjamini–Hochberg FDR correction across all 36 comparisons, the PG-SGA total score was positively correlated with MDASI total score (ρ = 0.47, adjusted p < 0.001) and weakly correlated with family closeness score (ρ = 0.19, adjusted p = 0.031). Negative correlations were observed between PG-SGA total score and CD4 + T-cell count (ρ = −0.53, adjusted p < 0.001) and between PG-SGA total score and serum albumin concentration (ρ = −0.59, adjusted p < 0.001). Correlations of PG-SGA total score with ZBI total score, CD-RISC total score, BMI, and recent weight loss were not statistically significant after FDR correction.\n\nThe correlations of PG-SGA total score with the selected study variables, together with bootstrap 95% confidence intervals, are summarized in. The largest absolute correlation involving PG-SGA was observed with serum albumin concentration, followed by CD4 + T-cell count and MDASI total score. The bootstrap confidence intervals for these correlations did not include zero. The correlation with family closeness was comparatively weak, despite remaining statistically significant after FDR correction. No statistically significant bivariate correlation was observed between PG-SGA total score and caregiver burden as measured using the ZBI."
+    },
+    {
+      "number": 4,
+      "chunk_id": "clinical_trials/pancreatic_diagnostic_consistency_of_glim_and_pg_sga_for_malnutri_nct07057895::3",
+      "title": "Diagnostic Consistency of GLIM and PG-SGA for Malnutrition in Pancreatic Cancer (NCT07057895)",
+      "section": "Study Summary",
+      "source_tier": "clinical_trials",
+      "text": "This study aimed to evaluate the diagnostic consistency between the Global Leadership Initiative on Malnutrition (GLIM) criteria and the Patient-Generated Subjective Global Assessment (PG-SGA) for identifying malnutrition in patients with pancreatic malignant tumors. The goal is to determine if the GLIM criteria, a newer and more streamlined tool, shows substantial agreement with the well-established PG-SGA, thereby supporting its use in this high-risk clinical population.\n\nPancreatic cancer is a highly aggressive malignancy often associated with severe nutritional decline. While the Nutritional Risk Screening 2002 (NRS 2002) is used for initial screening and the Patient-Generated Subjective Global Assessment (PG-SGA) is a recognized standard for detailed nutritional assessment, the PG-SGA can be time-consuming. The Global Leadership Initiative on Malnutrition (GLIM) criteria were developed to provide a globally harmonized, two-step framework for diagnosing malnutrition. This prospective observational study was designed to compare the performance of GLIM criteria against the PG-SGA in patients with pancreatic cancer. Patients admitted to the hospital were screened with NRS 2002. Those at nutritional risk (NRS 2002 ≥ 3) were then comprehensively assessed using both PG-SGA and GLIM criteria. The study hypothesis is that the GLIM criteria and PG-SGA will demonstrate good consistency in diagnosing malnutrition in this population, validating GLIM as a practical and reliable assessment tool in clinical settings."
+    }
+  ],
+  "retrieval_trace": {
+    "retrieved": [
+      {
+        "rank": 1,
+        "chunk_id": "clinical_trials/pancreatic_diagnostic_consistency_of_glim_and_pg_sga_for_malnutri_nct07057895::6",
+        "source_tier": "clinical_trials",
+        "title": "Diagnostic Consistency of GLIM and PG-SGA for Malnutrition in Pancreatic Cancer (NCT07057895)",
+        "section": "Outcome Measures",
+        "method": "hybrid+rerank",
+        "score": 7.252816200256348,
+        "rerank_score": 7.252816200256348
+      },
+      {
+        "rank": 2,
+        "chunk_id": "clinical_trials/pancreatic_diagnostic_consistency_of_glim_and_pg_sga_for_malnutri_nct07057895::3",
+        "source_tier": "clinical_trials",
+        "title": "Diagnostic Consistency of GLIM and PG-SGA for Malnutrition in Pancreatic Cancer (NCT07057895)",
+        "section": "Study Summary",
+        "method": "hybrid+rerank",
+        "score": 5.386936187744141,
+        "rerank_score": 5.386936187744141
+      },
+      {
+        "rank": 3,
+        "chunk_id": "clinical_trials/pancreatic_diagnostic_consistency_of_glim_and_pg_sga_for_malnutri_nct07057895::4",
+        "source_tier": "clinical_trials",
+        "title": "Diagnostic Consistency of GLIM and PG-SGA for Malnutrition in Pancreatic Cancer (NCT07057895)",
+        "section": "Interventions",
+        "method": "hybrid+rerank",
+        "score": 3.8297231197357178,
+        "rerank_score": 3.8297231197357178
+      },
+      {
+        "rank": 4,
+        "chunk_id": "research_literature/lymphoma_caregiver_burden_and_malnutrition_in_patients_with_h_pmc13654734::12",
+        "source_tier": "research_literature",
+        "title": "Caregiver burden and malnutrition in patients with HIV-associated lymphoma: indirect pathways via symptom distress and family closeness, and a test of resilience as a mediator",
+        "section": "Results",
+        "method": "hybrid+rerank",
+        "score": 0.4391603469848633,
+        "rerank_score": 0.4391603469848633
+      },
+      {
+        "rank": 5,
+        "chunk_id": "research_literature/lymphoma_caregiver_burden_and_malnutrition_in_patients_with_h_pmc13654734::15",
+        "source_tier": "research_literature",
+        "title": "Caregiver burden and malnutrition in patients with HIV-associated lymphoma: indirect pathways via symptom distress and family closeness, and a test of resilience as a mediator",
+        "section": "Results",
+        "method": "hybrid+rerank",
+        "score": 0.04643155634403229,
+        "rerank_score": 0.04643155634403229
+      },
+      {
+        "rank": 6,
+        "chunk_id": "research_literature/lymphoma_caregiver_burden_and_malnutrition_in_patients_with_h_pmc13654734::17",
+        "source_tier": "research_literature",
+        "title": "Caregiver burden and malnutrition in patients with HIV-associated lymphoma: indirect pathways via symptom distress and family closeness, and a test of resilience as a mediator",
+        "section": "Results",
+        "method": "hybrid+rerank",
+        "score": -0.19005703926086426,
+        "rerank_score": -0.19005703926086426
+      },
+      {
+        "rank": 7,
+        "chunk_id": "clinical_reference/pdq_treatment_side_effects_appetite_loss_nutrition::20",
+        "source_tier": "clinical_reference",
+        "title": "Nutrition in Cancer Care (PDQ®) - Health Professional Version",
+        "section": "Nutrition Screening and Assessment > Screening",
+        "method": "hybrid+rerank",
+        "score": -0.6978563070297241,
+        "rerank_score": -0.6978563070297241
+      }
+    ],
+    "sections_included": [
+      "clinical_reference",
+      "research_literature",
+      "clinical_trials"
+    ],
+    "tier_scores": {
+      "clinical_trials": 7.252816200256348,
+      "research_literature": 0.4391603469848633,
+      "clinical_reference": -0.6978563070297241
+    },
+    "rejected_tiers": {},
+    "gate_score": null
+  },
+  "latency": {
+    "total_s": 9.13,
+    "stages_ms": {
+      "decomposition_ms": 0.4,
+      "retrieval_ms": 804.6,
+      "generation_ms": 8304.8,
+      "verification_ms": 21.0
+    }
+  },
+  "provider": "gemini",
+  "model": "gemini-flash-lite-latest",
+  "index_version": "c205d7ed539561b6",
+  "run_at": "2026-11-16T18:48:18"
+}

@@ -24,11 +24,17 @@ async function expectNoAxeViolations(page: Page) {
 }
 
 // An answer whose first section mentions a glossary term, so a term can be clicked.
-const WITH_TERM = {
-  ...ANSWER_RESPONSE,
-  answer_markdown: ANSWER_RESPONSE.answer_markdown.replace(
+const mentionTerm = (text: string) =>
+  text.replace(
     "whether it should be given before or after surgery",
     "whether PD-1 treatment should be given before or after surgery",
+  );
+// The page shows answer_display_markdown when the API sends it, so both fields carry the term.
+const WITH_TERM = {
+  ...ANSWER_RESPONSE,
+  answer_markdown: mentionTerm(ANSWER_RESPONSE.answer_markdown),
+  answer_display_markdown: mentionTerm(
+    (ANSWER_RESPONSE as { answer_display_markdown?: string }).answer_display_markdown ?? ANSWER_RESPONSE.answer_markdown,
   ),
 };
 
@@ -52,7 +58,7 @@ test.describe("depth control", () => {
 
     await control.locator("label", { hasText: /^Medium/ }).click();
     await expect(page.getByRole("heading", { name: /medium detail/i })).toBeVisible();
-    await expect(page.getByText("Different types of treatment are available").first()).toBeVisible();
+    await expect(page.getByText(/first decision regarding systemic therapy/i).first()).toBeVisible();
     await expectNoAxeViolations(page);
 
     await control.locator("label", { hasText: /^Large/ }).click();
@@ -85,7 +91,7 @@ test.describe("depth control", () => {
     await mockApi(page);
     await ask(page);
     await page.getByRole("button", { name: /i don.t understand this/i }).first().click();
-    const chip = page.getByRole("button", { name: /^\[1\] / }).last();
+    const chip = page.getByRole("button", { name: /^\[M1\] / }).last();
     await chip.click();
     await expect(chip).toHaveAttribute("aria-expanded", "true");
     await expect(page.getByText(/passage id:/i).first()).toBeVisible();
@@ -166,3 +172,62 @@ test.describe("reference tab", () => {
   });
 });
 
+
+test.describe("namespaced citations and the tier badge", () => {
+  test("an expansion chip is M1, the answer chip is [1], and neither opens the other", async ({ page }) => {
+    await mockApi(page);
+    await ask(page);
+    await page.getByRole("button", { name: /i don.t understand this/i }).first().click();
+    await page.getByRole("switch", { name: /plain-language summary/i }).check();
+
+    // The summary cites its passage as M1, never as a bare [1].
+    const summaryChip = page.getByRole("button", { name: /open passage m1/i }).first();
+    await expect(summaryChip).toBeVisible();
+    await expect(page.getByLabel(/plain-language summary, checked against/i)).not.toContainText("[1]");
+
+    await summaryChip.click();
+    const passageChip = page.getByRole("button", { name: /^\[M1\] / }).first();
+    await expect(passageChip).toHaveAttribute("aria-expanded", "true");
+    // The answer's own source panel did NOT open.
+    await expect(page.getByText(/^Source \[1\]/)).toHaveCount(0);
+
+    // And the answer's [1] chip opens the answer's source, leaving M1 as it was.
+    await page.getByRole("button", { name: /open cited source 1/i }).first().click();
+    await expect(page.getByText(/Source \[1\]/).first()).toBeVisible();
+    await expect(passageChip).toHaveAttribute("aria-expanded", "true");
+    await expectNoAxeViolations(page);
+  });
+
+  test("a Large expansion labels its passages L1, L2", async ({ page }) => {
+    await mockApi(page);
+    await ask(page);
+    await page.getByRole("button", { name: /more technical detail/i }).first().click();
+    await expect(page.getByRole("button", { name: /^\[L1\] / }).first()).toBeVisible();
+    await expect(page.getByRole("button", { name: /^\[M1\] / })).toHaveCount(0);
+  });
+
+  test("a one-tier answer shows the tier once per section with compact chips", async ({ page }) => {
+    await mockApi(page);
+    await ask(page);
+    await expect(page.getByTestId("tier-badge").first()).toContainText(/clinical reference/i);
+    const chipTexts = await page.locator(".answer-markdown button[aria-label^='Open cited source']").allTextContents();
+    expect(chipTexts.length).toBeGreaterThan(0);
+    for (const text of chipTexts) expect(text.trim()).toBe("↗");
+  });
+
+  test("an answer spanning tiers names the tier on each chip and shows no section badge", async ({ page }) => {
+    const base = ANSWER_RESPONSE as unknown as { context_blocks: Record<string, unknown>[] };
+    const twoTiers = {
+      ...ANSWER_RESPONSE,
+      context_blocks: [
+        ...base.context_blocks,
+        { ...base.context_blocks[0], number: 2, chunk_id: "patient_facing/x::0", source_tier: "patient_facing" },
+      ],
+    };
+    await mockApi(page, { queryResponse: twoTiers });
+    await ask(page);
+    await expect(page.getByTestId("tier-badge")).toHaveCount(0);
+    const chipTexts = await page.locator(".answer-markdown button[aria-label^='Open cited source']").allTextContents();
+    expect(chipTexts.some((t) => /clinical reference|patient facing/i.test(t))).toBe(true);
+  });
+});

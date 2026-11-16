@@ -102,3 +102,14 @@ def test_the_verbatim_field_is_untouched_by_the_api():
 
     src = open(svc.__file__, encoding="utf-8").read()
     assert "answer_markdown=answer.answer or \"\"" in src
+
+
+def test_two_unplaced_notices_without_a_sources_list_do_not_crash():
+    """Regression: appending the first notice used to desynchronise the heading list."""
+    from src.llm_provider import LEGAL_DISCLAIMER
+
+    text = "Some answer text with no headings.\n\n" + TRIALS_DISCLAIMER + "\n" + RESEARCH_DISCLAIMER + "\n"
+    d = restructure(text, [block("clinical_trials", "t1"), block("research_literature", "r1")],
+                    ["clinical_trials", "research_literature"], {})
+    assert {n.kind for n in d.notices} == {"trial_records", "research"}
+    assert d.markdown.count(TRIALS_DISCLAIMER) == 1 and d.markdown.count(RESEARCH_DISCLAIMER) == 1

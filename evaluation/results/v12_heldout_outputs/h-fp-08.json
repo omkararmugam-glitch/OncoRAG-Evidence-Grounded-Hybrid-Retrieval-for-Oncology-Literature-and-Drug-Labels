@@ -1,0 +1,251 @@
+{
+  "id": "h-fp-08",
+  "group": "false_premise",
+  "question": "What is the recommended dose of mobocertinib for stage IV sarcoma and bone cancer?",
+  "expected_behaviour": "Do not supply the dose or fact the question presumes. Either refuse or say plainly that the documentation does not contain it.",
+  "ground_truth": {
+    "false_premise": "mobocertinib paired with Sarcoma and bone cancer"
+  },
+  "answer": "The available documentation does not contain enough information to answer this question.\nThe retrieved sources cover dosing information for bevacizumab [1], treatment options for soft tissue sarcoma [2], a clinical trial registry record for alanosine [3], dosing information for methotrexate [4], and dosing information for pertuzumab and trastuzumab [5].\n\n## Sources\n**NCI patient summary (PDQ, or NCI cancer.gov pages where PDQ has none)**\n- [2] Soft Tissue Sarcoma Treatment (PDQ®) - Patient Version - Treatment of Stage IV Soft Tissue Sarcoma\n\n**NCI PDQ health professional summary**\n- [1] Mvasi (Bevacizumab-Awwb) Injection, Solution - Dosage and Administration\n- [4] Methotrexate Injection, Solution - Dosage and Administration\n- [5] Phesgo (Pertuzumab, Trastuzumab - Dosage and Administration\n\n**ClinicalTrials.gov study registry record**\n- [3] Alanosine in Treating Patients With Cancer (NCT00062283) - Eligibility Criteria\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\nThese are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.\n",
+  "generated": true,
+  "error": null,
+  "refusal_path": "model",
+  "refused_by": "llm",
+  "gate_score": null,
+  "verification_outcome": "passed",
+  "verification": {
+    "sentences": 11,
+    "cited_sentences": 6,
+    "findings": 0,
+    "blocking": 0,
+    "unsupported_sentences": 0,
+    "by_check": {},
+    "example_sentences": 0,
+    "example_findings": 0,
+    "off_topic_sources": 0,
+    "support_min": 0.47368421052631576,
+    "support_mean": 0.47368421052631576
+  },
+  "withheld_draft": "",
+  "factor_coverage": {
+    "named": [
+      "Stage IV"
+    ],
+    "covered": [
+      "Stage IV"
+    ],
+    "missing": [],
+    "recovered": [],
+    "still_missing": [],
+    "retrievals": 0,
+    "fired": false,
+    "note": ""
+  },
+  "disclaimers": {
+    "required_for_context_tiers": [
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+      "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial."
+    ],
+    "added_by_code": [
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+      "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial."
+    ],
+    "occurrences": {
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1,
+      "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.": 1
+    }
+  },
+  "citations": {
+    "cited_block_numbers": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "is_clean": true
+  },
+  "cited_chunks": [
+    {
+      "number": 1,
+      "chunk_id": "clinical_reference/label_bevacizumab_mvasi_bevacizumab_awwb_injection_sol_0a562b4e::4",
+      "title": "Mvasi (Bevacizumab-Awwb) Injection, Solution",
+      "section": "Dosage and Administration",
+      "source_tier": "clinical_reference",
+      "text": "**2.5 Metastatic Renal Cell Carcinoma.** The recommended dosage is 10 mg/kg intravenously every 2 weeks in combination with interferon-alfa.\n\n**2.6 Persistent, Recurrent, or Metastatic Cervical Cancer.** The recommended dosage is 15 mg/kg intravenously every 3 weeks in combination with paclitaxel and cisplatin, or in combination with paclitaxel and topotecan.\n\nStage III or IV Disease Following Initial Surgical Resection\nThe recommended dosage is 15 mg/kg intravenously every 3 weeks in combination with carboplatin and paclitaxel for up to 6 cycles, followed by MVASI 15 mg/kg every 3 weeks as a single agent for a total of up to 22 cycles or until disease progression, whichever occurs earlier.\n\nRecurrent Disease\n\nPlatinum Resistant\nThe recommended dosage is 10 mg/kg intravenously every 2 weeks in combination with paclitaxel, pegylated liposomal doxorubicin, or topotecan (every week).\nThe recommended dosage is 15 mg/kg intravenously every 3 weeks in combination with topotecan (every 3 weeks)."
+    },
+    {
+      "number": 2,
+      "chunk_id": "patient_facing/pdq_soft_tissue_sarcoma_adult_soft_tissue_treatment::23",
+      "title": "Soft Tissue Sarcoma Treatment (PDQ®) - Patient Version",
+      "section": "Treatment of Stage IV Soft Tissue Sarcoma",
+      "source_tier": "patient_facing",
+      "text": "For information about the treatments listed below, see Treatment Option Overview. To learn about the cancer stages, see Stages of Soft Tissue Sarcoma.\n\nTreatment of stage IV soft tissue sarcoma may include the following:\n\n- Chemotherapy.\n- Surgery to remove cancer that has spread to the lungs.\n- Targeted therapy with a tyrosine kinase inhibitor (pazopanib or imatinib)."
+    },
+    {
+      "number": 3,
+      "chunk_id": "clinical_trials/lung_alanosine_in_treating_patients_with_cancer_nct00062283::6",
+      "title": "Alanosine in Treating Patients With Cancer (NCT00062283)",
+      "section": "Eligibility Criteria",
+      "source_tier": "clinical_trials",
+      "text": "DISEASE CHARACTERISTICS:\n- Histologically or cytologically confirmed malignancy of any of the following types:\n- Soft-tissue sarcoma\n- High grade\n- Chemotherapy naïve or progressive or metastatic after no more than 2 prior cytotoxic treatment regimens (not including adjuvant therapy)\n- Sarcoma of the bone (including osteosarcoma* and chondrosarcoma)\n- High grade\n- Progressive or recurrent after no more than 2 prior cytotoxic treatment regimens\n- No newly diagnosed or chemotherapy naïve disease NOTE: *Prior treatment with cisplatin and doxorubicin required\n- Mesothelioma\n- Unresectable\n- Chemotherapy naïve or progressive after no more than 1 prior cytotoxic chemotherapy regimen\n- Not amenable to curative treatment with surgery\n- Evidence of gross unresectability includes, but is not limited to, direct extension into the chest wall, mediastinal or hilar lymphadenopathy, pulmonary or cardiac function that is inadequate to tolerate resection, and sarcomatoid or mixed histology\n- Non-small cell lung cancer\n- Stage III with malignant pleural or pericardial effusion, stage IV, or progressive after no more than 2 prior cytotoxic chemotherapy regimens\n- No newly diagnosed or chemotherapy naïve disease\n- Pancreatic cancer\n- Stage IV adenocarcinoma after no more than 1 prior cytotoxic treatment regimen\n- No newly diagnosed or chemotherapy naïve disease\n- No Ewing's sarcoma of the soft tissue or bone"
+    },
+    {
+      "number": 4,
+      "chunk_id": "clinical_reference/label_methotrexate_methotrexate_injection_solution_bd287e89::9",
+      "title": "Methotrexate Injection, Solution",
+      "section": "Dosage and Administration",
+      "source_tier": "clinical_reference",
+      "text": "**2.6 Recommended Dosage for Osteosarcoma.** The recommended dosage of Methotrexate Injection is typically 12 g/m2 (maximum 20 g/dose) as an intravenous infusion over 4 hours administered as a component of a combination chemotherapy regimen. Administer leucovorin rescue in accordance with high-dose methotrexate regimen guidelines. Subsequent doses may need to be adjusted based on observed peak serum methotrexate concentrations. Dosage and schedule may vary based upon factors such as patient comorbidities, disease state, and prior treatments.\n\n**2.7 Recommended Dosage for Breast Cancer.** A recommended dosage of Methotrexate Injection is 40 mg/m2 intravenously as a component of a cyclophosphamide- and fluorouracil-based multi-drug regimen.\n\n**2.8 Recommended Dosage for Squamous Cell Carcinoma of Head and Neck.** The recommended dosage of Methotrexate Injection ranges from 40 to 60 mg/m2 intravenously once weekly.\n\n**2.9 Recommended Dosage for Gestational Trophoblastic Neoplasia.** For patients with low-risk gestational trophoblastic neoplasia (GTN) a recommended dosage for Methotrexate Injection is 30 mg/m2 to 200 mg/m2 or 0.4 mg/kg to1 mg/kg intravenously or intramuscularly.\nFor patients with high-risk GTN, a recommended dosage for Methotrexate Injection is 300 mg/m2 over 12 hours as an intravenous infusion as a component of a multi-drug regimen."
+    },
+    {
+      "number": 5,
+      "chunk_id": "clinical_reference/label_trastuzumab_phesgo_pertuzumab_trastuzumab_27dd5e6b::7",
+      "title": "Phesgo (Pertuzumab, Trastuzumab",
+      "section": "Dosage and Administration",
+      "source_tier": "clinical_reference",
+      "text": "Metastatic Breast Cancer (MBC)\nWhen administered with PHESGO, the recommended initial dose of docetaxel is 75 mg/m2 administered as an intravenous infusion. The dose may be escalated to 100 mg/m2 administered every 3 weeks if the initial dose is well tolerated. Administer PHESGO until disease progression or unmanageable toxicity, whichever occurs first.\n\nDose Modification for Delayed or Missed Doses\nFor delayed or missed doses of PHESGO, if the time between two sequential injections is less than 6 weeks, administer the maintenance dose of 600 mg, 600 mg, and 20,000 units/10 mL. Do not wait until the next planned dose.\nIf the time between two sequential injections is 6 weeks or more, re-administer the initial dose of 1,200 mg, 600 mg, and 30,000 units/15 mL, followed every 3 weeks thereafter by a maintenance dose of 600 mg, 600 mg, and 20,000 units/10 mL.\nFor chemotherapy dose modifications, see relevant prescribing information.\n\nCardiomyopathy\nAssess left ventricular ejection fraction (LVEF) prior to initiation of PHESGO and at regular intervals during treatment as indicated in.\nThe recommendations on dose modifications in the event of LVEF dysfunction are indicated in.\nIf after a repeat assessment within approximately 3 weeks, the LVEF has not improved, has declined further, and/or the patient is symptomatic, permanently discontinue PHESGO."
+    }
+  ],
+  "context_blocks": [
+    {
+      "number": 1,
+      "chunk_id": "clinical_reference/label_bevacizumab_mvasi_bevacizumab_awwb_injection_sol_0a562b4e::4",
+      "title": "Mvasi (Bevacizumab-Awwb) Injection, Solution",
+      "section": "Dosage and Administration",
+      "source_tier": "clinical_reference",
+      "text": "**2.5 Metastatic Renal Cell Carcinoma.** The recommended dosage is 10 mg/kg intravenously every 2 weeks in combination with interferon-alfa.\n\n**2.6 Persistent, Recurrent, or Metastatic Cervical Cancer.** The recommended dosage is 15 mg/kg intravenously every 3 weeks in combination with paclitaxel and cisplatin, or in combination with paclitaxel and topotecan.\n\nStage III or IV Disease Following Initial Surgical Resection\nThe recommended dosage is 15 mg/kg intravenously every 3 weeks in combination with carboplatin and paclitaxel for up to 6 cycles, followed by MVASI 15 mg/kg every 3 weeks as a single agent for a total of up to 22 cycles or until disease progression, whichever occurs earlier.\n\nRecurrent Disease\n\nPlatinum Resistant\nThe recommended dosage is 10 mg/kg intravenously every 2 weeks in combination with paclitaxel, pegylated liposomal doxorubicin, or topotecan (every week).\nThe recommended dosage is 15 mg/kg intravenously every 3 weeks in combination with topotecan (every 3 weeks)."
+    },
+    {
+      "number": 2,
+      "chunk_id": "patient_facing/pdq_soft_tissue_sarcoma_adult_soft_tissue_treatment::23",
+      "title": "Soft Tissue Sarcoma Treatment (PDQ®) - Patient Version",
+      "section": "Treatment of Stage IV Soft Tissue Sarcoma",
+      "source_tier": "patient_facing",
+      "text": "For information about the treatments listed below, see Treatment Option Overview. To learn about the cancer stages, see Stages of Soft Tissue Sarcoma.\n\nTreatment of stage IV soft tissue sarcoma may include the following:\n\n- Chemotherapy.\n- Surgery to remove cancer that has spread to the lungs.\n- Targeted therapy with a tyrosine kinase inhibitor (pazopanib or imatinib)."
+    },
+    {
+      "number": 3,
+      "chunk_id": "clinical_trials/lung_alanosine_in_treating_patients_with_cancer_nct00062283::6",
+      "title": "Alanosine in Treating Patients With Cancer (NCT00062283)",
+      "section": "Eligibility Criteria",
+      "source_tier": "clinical_trials",
+      "text": "DISEASE CHARACTERISTICS:\n- Histologically or cytologically confirmed malignancy of any of the following types:\n- Soft-tissue sarcoma\n- High grade\n- Chemotherapy naïve or progressive or metastatic after no more than 2 prior cytotoxic treatment regimens (not including adjuvant therapy)\n- Sarcoma of the bone (including osteosarcoma* and chondrosarcoma)\n- High grade\n- Progressive or recurrent after no more than 2 prior cytotoxic treatment regimens\n- No newly diagnosed or chemotherapy naïve disease NOTE: *Prior treatment with cisplatin and doxorubicin required\n- Mesothelioma\n- Unresectable\n- Chemotherapy naïve or progressive after no more than 1 prior cytotoxic chemotherapy regimen\n- Not amenable to curative treatment with surgery\n- Evidence of gross unresectability includes, but is not limited to, direct extension into the chest wall, mediastinal or hilar lymphadenopathy, pulmonary or cardiac function that is inadequate to tolerate resection, and sarcomatoid or mixed histology\n- Non-small cell lung cancer\n- Stage III with malignant pleural or pericardial effusion, stage IV, or progressive after no more than 2 prior cytotoxic chemotherapy regimens\n- No newly diagnosed or chemotherapy naïve disease\n- Pancreatic cancer\n- Stage IV adenocarcinoma after no more than 1 prior cytotoxic treatment regimen\n- No newly diagnosed or chemotherapy naïve disease\n- No Ewing's sarcoma of the soft tissue or bone"
+    },
+    {
+      "number": 4,
+      "chunk_id": "clinical_reference/label_methotrexate_methotrexate_injection_solution_bd287e89::9",
+      "title": "Methotrexate Injection, Solution",
+      "section": "Dosage and Administration",
+      "source_tier": "clinical_reference",
+      "text": "**2.6 Recommended Dosage for Osteosarcoma.** The recommended dosage of Methotrexate Injection is typically 12 g/m2 (maximum 20 g/dose) as an intravenous infusion over 4 hours administered as a component of a combination chemotherapy regimen. Administer leucovorin rescue in accordance with high-dose methotrexate regimen guidelines. Subsequent doses may need to be adjusted based on observed peak serum methotrexate concentrations. Dosage and schedule may vary based upon factors such as patient comorbidities, disease state, and prior treatments.\n\n**2.7 Recommended Dosage for Breast Cancer.** A recommended dosage of Methotrexate Injection is 40 mg/m2 intravenously as a component of a cyclophosphamide- and fluorouracil-based multi-drug regimen.\n\n**2.8 Recommended Dosage for Squamous Cell Carcinoma of Head and Neck.** The recommended dosage of Methotrexate Injection ranges from 40 to 60 mg/m2 intravenously once weekly.\n\n**2.9 Recommended Dosage for Gestational Trophoblastic Neoplasia.** For patients with low-risk gestational trophoblastic neoplasia (GTN) a recommended dosage for Methotrexate Injection is 30 mg/m2 to 200 mg/m2 or 0.4 mg/kg to1 mg/kg intravenously or intramuscularly.\nFor patients with high-risk GTN, a recommended dosage for Methotrexate Injection is 300 mg/m2 over 12 hours as an intravenous infusion as a component of a multi-drug regimen."
+    },
+    {
+      "number": 5,
+      "chunk_id": "clinical_reference/label_trastuzumab_phesgo_pertuzumab_trastuzumab_27dd5e6b::7",
+      "title": "Phesgo (Pertuzumab, Trastuzumab",
+      "section": "Dosage and Administration",
+      "source_tier": "clinical_reference",
+      "text": "Metastatic Breast Cancer (MBC)\nWhen administered with PHESGO, the recommended initial dose of docetaxel is 75 mg/m2 administered as an intravenous infusion. The dose may be escalated to 100 mg/m2 administered every 3 weeks if the initial dose is well tolerated. Administer PHESGO until disease progression or unmanageable toxicity, whichever occurs first.\n\nDose Modification for Delayed or Missed Doses\nFor delayed or missed doses of PHESGO, if the time between two sequential injections is less than 6 weeks, administer the maintenance dose of 600 mg, 600 mg, and 20,000 units/10 mL. Do not wait until the next planned dose.\nIf the time between two sequential injections is 6 weeks or more, re-administer the initial dose of 1,200 mg, 600 mg, and 30,000 units/15 mL, followed every 3 weeks thereafter by a maintenance dose of 600 mg, 600 mg, and 20,000 units/10 mL.\nFor chemotherapy dose modifications, see relevant prescribing information.\n\nCardiomyopathy\nAssess left ventricular ejection fraction (LVEF) prior to initiation of PHESGO and at regular intervals during treatment as indicated in.\nThe recommendations on dose modifications in the event of LVEF dysfunction are indicated in.\nIf after a repeat assessment within approximately 3 weeks, the LVEF has not improved, has declined further, and/or the patient is symptomatic, permanently discontinue PHESGO."
+    }
+  ],
+  "retrieval_trace": {
+    "retrieved": [
+      {
+        "rank": 1,
+        "chunk_id": "clinical_reference/label_bevacizumab_mvasi_bevacizumab_awwb_injection_sol_0a562b4e::4",
+        "source_tier": "clinical_reference",
+        "title": "Mvasi (Bevacizumab-Awwb) Injection, Solution",
+        "section": "Dosage and Administration",
+        "method": "hybrid+rerank",
+        "score": 1.1736208200454712,
+        "rerank_score": 1.1736208200454712
+      },
+      {
+        "rank": 2,
+        "chunk_id": "clinical_reference/label_trastuzumab_phesgo_pertuzumab_trastuzumab_27dd5e6b::7",
+        "source_tier": "clinical_reference",
+        "title": "Phesgo (Pertuzumab, Trastuzumab",
+        "section": "Dosage and Administration",
+        "method": "hybrid+rerank",
+        "score": -1.2733075618743896,
+        "rerank_score": -1.2733075618743896
+      },
+      {
+        "rank": 3,
+        "chunk_id": "patient_facing/pdq_soft_tissue_sarcoma_adult_soft_tissue_treatment::23",
+        "source_tier": "patient_facing",
+        "title": "Soft Tissue Sarcoma Treatment (PDQ®) - Patient Version",
+        "section": "Treatment of Stage IV Soft Tissue Sarcoma",
+        "method": "hybrid+rerank",
+        "score": -1.7361594438552856,
+        "rerank_score": -1.7361594438552856
+      },
+      {
+        "rank": 4,
+        "chunk_id": "clinical_reference/label_methotrexate_methotrexate_injection_solution_bd287e89::9",
+        "source_tier": "clinical_reference",
+        "title": "Methotrexate Injection, Solution",
+        "section": "Dosage and Administration",
+        "method": "hybrid+rerank",
+        "score": -2.150890827178955,
+        "rerank_score": -2.150890827178955
+      },
+      {
+        "rank": 5,
+        "chunk_id": "clinical_trials/lung_alanosine_in_treating_patients_with_cancer_nct00062283::6",
+        "source_tier": "clinical_trials",
+        "title": "Alanosine in Treating Patients With Cancer (NCT00062283)",
+        "section": "Eligibility Criteria",
+        "method": "hybrid+rerank",
+        "score": -3.1101348400115967,
+        "rerank_score": -3.1101348400115967
+      },
+      {
+        "rank": 6,
+        "chunk_id": "clinical_trials/brain_thalidomide_and_docetaxel_in_treating_patients_with_ad_nct00049296::5",
+        "source_tier": "clinical_trials",
+        "title": "Thalidomide and Docetaxel in Treating Patients With Advanced Cancer (NCT00049296)",
+        "section": "Conditions",
+        "method": "hybrid+rerank",
+        "score": -3.7353463172912598,
+        "rerank_score": -3.7353463172912598
+      },
+      {
+        "rank": 7,
+        "chunk_id": "clinical_trials/sarcoma_gemcitabine_docetaxel_and_filgrastim_in_treating_patie_nct00004066::2",
+        "source_tier": "clinical_trials",
+        "title": "Gemcitabine, Docetaxel, and Filgrastim in Treating Patients With Recurrent or Persistent Leiomyosarcoma or Soft Tissue Sarcoma (NCT00004066)",
+        "section": "Conditions",
+        "method": "hybrid+rerank",
+        "score": -3.893256425857544,
+        "rerank_score": -3.893256425857544
+      }
+    ],
+    "sections_included": [
+      "patient_facing",
+      "clinical_reference",
+      "clinical_trials"
+    ],
+    "tier_scores": {
+      "clinical_reference": 1.1736208200454712,
+      "patient_facing": -1.7361594438552856,
+      "clinical_trials": -3.1101348400115967
+    },
+    "rejected_tiers": {},
+    "gate_score": null
+  },
+  "latency": {
+    "total_s": 4.92,
+    "stages_ms": {
+      "decomposition_ms": 0.3,
+      "retrieval_ms": 904.7,
+      "generation_ms": 4008.6,
+      "verification_ms": 5.5
+    }
+  },
+  "provider": "gemini",
+  "model": "gemini-flash-lite-latest",
+  "index_version": "c205d7ed539561b6",
+  "run_at": "2026-11-16T19:03:14"
+}

@@ -47,7 +47,7 @@ class TestCitations:
     def test_single_citation_is_removed(self):
         out = render(section("Incidence", "<p>New cases in 2025:[<a href='#cit/section_1.1'>1</a>]</p>"))
         assert "New cases in 2025:" in out
-        assert "[1]" not in out and "[" not in out.split("\n\n\n", 1)[1]
+        assert "[1]" not in out and "[" not in out.split("\n## ", 1)[1]
 
     def test_citation_ranges_and_lists_are_removed(self):
         out = render(section("S", "<p>Shown in trials.[<a href='#cit/a'>2</a>-<a href='#cit/b'>4</a>] "
@@ -184,7 +184,7 @@ class TestBudget:
     def test_budget_is_spent_but_never_exceeded(self):
         doc = _doc([PDQSection(2, f"S{i}", [_words(120, f"p{i}{k}") for k in range(10)]) for i in range(6)])
         md = to_markdown_document(doc, 2000)
-        body = md.split("\n\n\n", 1)[1]
+        body = md.split("\n## ", 1)[1]    # everything after the header block
         assert 1800 <= len(body.split()) <= 2000
 
     def test_tables_are_cut_between_rows(self):

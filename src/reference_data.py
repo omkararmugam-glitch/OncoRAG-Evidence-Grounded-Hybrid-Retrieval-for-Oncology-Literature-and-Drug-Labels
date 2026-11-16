@@ -337,6 +337,31 @@ def _release(key: str) -> Resolved:
     return Resolved(_format_number(value), value, source)
 
 
+def _quality(key: str) -> Resolved:
+    """quality.* - from evaluation/results/data_quality.json (the v1.2 data-quality run).
+
+    Every figure here comes from ONE run (scripts/build_quality_report.py), so a page
+    cannot mix a before-figure with an after-figure by accident. The `pre_*` keys name
+    the corpus the not-re-measured evaluation figures were taken on."""
+    q = _load("data_quality.json")
+    src = "evaluation/results/data_quality.json"
+    c, w = q["corpus"], q["words"]
+    lookup: dict[str, tuple[str, Any]] = {
+        "pre_chunks": (f"{_format_number(c['chunks_before'])} chunks", c["chunks_before"]),
+        "pre_documents": (f"{_format_number(c['indexed_documents_before'])} documents", c["indexed_documents_before"]),
+        "words_removed": (f"{_format_number(w['removed'])} words removed", w["removed"]),
+        "words_inserted": (f"{_format_number(w['inserted'])} words inserted", w["inserted"]),
+        "lost_questions": (f"{q['regression']['lost']} of {q['regression']['previously_retrievable']} "
+                           "previously retrievable questions lost their expected document", q["regression"]["lost"]),
+        "summary_unsupported": (f"{q['summary_audit']['not_found']} of {q['summary_audit']['sentences']} "
+                                "summary sentences not found in the cited passage", q["summary_audit"]["not_found"]),
+    }
+    if key not in lookup:
+        raise PlaceholderError(f"quality.{key} is not known. Available: {sorted(lookup)}")
+    text, value = lookup[key]
+    return Resolved(text, value, src)
+
+
 def _glossary(key: str) -> Resolved:
     """glossary.* - counts from docs/reference/glossary_clinical.json."""
     path = REFERENCE_DIR / "glossary_clinical.json"
@@ -349,6 +374,12 @@ def _glossary(key: str) -> Resolved:
         raise PlaceholderError(f"glossary.{key} is not known. Available: {sorted(lookup)}")
     return Resolved(_format_number(lookup[key]), lookup[key],
                     "docs/reference/glossary_clinical.json")
+
+
+def _of(rate: str) -> str:
+    """'110/125 (88.0%) [..]' -> '110 of 125 (88.0%) [..]', so the sample size reads as words."""
+    head, _, tail = rate.partition(" ")
+    return f"{head.replace('/', ' of ')} {tail}".strip()
 
 
 def _eval_v11(parts: list[str]) -> Resolved | None:
@@ -371,22 +402,30 @@ def _eval_v11(parts: list[str]) -> Resolved | None:
     if head == "safety_review" and parts[1:] == ["n"]:
         n = _load("scale_safety_review.json")["questions"]
         return Resolved(_format_number(n), n, "evaluation/results/scale_safety_review.json")
-    if head == "battery":
-        b = _load("final_battery_scores.json")
-        source = "evaluation/results/final_battery_scores.json"
+    if head in ("battery", "heldout"):
+        # battery = the v1.0 battery RE-RUN on the v1.2 corpus (a seen set, labelled so);
+        # heldout = the v1.2 held-out set, written and committed before any run.
+        filename, what = (("v12_rerun_scores.json", "re-run of a seen battery") if head == "battery"
+                          else ("v12_heldout_scores.json", "held-out set"))
+        b = _load(filename)
+        source = f"evaluation/results/{filename}"
         if parts[1:] == ["pass"]:
             return Resolved(f"{b['overall']['pass']} of {b['judged']} questions passed "
-                            f"({b['overall_pass_rate'].split(' (')[1].replace(') ', ', 95% interval ')})",
+                            f"({b['overall_pass_rate'].split(' (')[1].replace(') ', ', 95% interval ')}; {what})",
                             b["overall"]["pass"], source, requires_sample_size=True)
         if parts[1:] == ["refusal", "gate_only"]:
             r = b["refusal"]["gate_only_verified_absent"]
-            return Resolved(f"{r} verified-absent questions (gate only)", r, source,
+            return Resolved(f"{_of(r)} verified-absent questions (gate only; {what})", r, source,
                             requires_sample_size=True)
         if parts[1:] == ["refusal", "end_to_end"]:
             r = b["refusal"]["end_to_end_verified_absent"]
-            return Resolved(f"{r} verified-absent questions (end to end)", r, source,
+            return Resolved(f"{_of(r)} verified-absent questions (end to end; {what})", r, source,
                             requires_sample_size=True)
-        raise PlaceholderError("eval.battery.pass | eval.battery.refusal.gate_only | .end_to_end")
+        raise PlaceholderError(f"eval.{head}.pass | eval.{head}.refusal.gate_only | .end_to_end")
+    if head == "synthetic" and parts[1:] == ["chunk_hit"]:
+        s = _load("v12_synthetic_results.json")["summary"]
+        return Resolved(f"source chunk in the top 5 for {_of(s['chunk_hit_at_5'])} (n={s['n']}, SYNTHETIC questions)",
+                        s["n"], "evaluation/results/v12_synthetic_results.json", requires_sample_size=True)
     if head == "gate_calibration":
         g = _load("gate_calibration_result.json")
         source = "evaluation/results/gate_calibration_result.json"
@@ -738,6 +777,7 @@ NAMESPACES = {
     "index": _index,
     "eval": _eval,
     "release": _release,
+    "quality": _quality,
     "glossary": _glossary,
     "tests": _tests,
     "example": _example,

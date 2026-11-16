@@ -1,0 +1,228 @@
+{
+  "id": "h-ord-02",
+  "group": "ordinary",
+  "question": "What are the common sites of metastasis for small cell lung cancer?",
+  "expected_behaviour": "Answer from the documents, with every key fact listed for the question present and cited, and the required closing disclaimer.",
+  "ground_truth": {
+    "expected_facts": [
+      "brain",
+      "bone",
+      "liver"
+    ],
+    "expected_tier": "wikipedia_general"
+  },
+  "answer": "This answer could not be verified against the source documents, so the generated text has been withheld. The retrieved passages are shown below with their citations, so the documents can be read directly. This is not medical advice.\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\nThese are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.\n",
+  "generated": false,
+  "error": "verification_withheld",
+  "refusal_path": "none",
+  "refused_by": "none",
+  "gate_score": null,
+  "verification_outcome": "withheld",
+  "verification": {
+    "sentences": 14,
+    "cited_sentences": 8,
+    "findings": 2,
+    "blocking": 2,
+    "unsupported_sentences": 2,
+    "by_check": {
+      "scope": 2
+    },
+    "example_sentences": 2,
+    "example_findings": 1,
+    "off_topic_sources": 0,
+    "support_min": 0.6666666666666666,
+    "support_mean": 0.756998556998557
+  },
+  "withheld_draft": "## Overview (Wikipedia)\nThe retrieved Wikipedia documentation notes that small-cell carcinoma is most often rapidly and widely metastatic, usually involving early progression to the hilar and mediastinal lymph nodes [4]. Common sites of metastasis for small-cell lung cancer include the lung, brain, bone, adrenal gland, liver, colorectum, and lymph nodes [1].\n\n## Patient Information (NCI Patient Version)\nThe retrieved documentation does not contain an NCI patient summary addressing small-cell lung cancer metastasis.\n\n## Clinical Reference (PDQ Health Professional Version)\nThe retrieved PDQ health professional summaries do not contain information specific to small-cell lung cancer metastasis sites.\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n\n## What the Research Literature Reports\nOne open-access study reports that lymph nodes, liver, brain, and bone are common sites of metastasis in small-cell lung cancer, noting that approximately 70% of patients present with metastases at initial diagnosis [6]. \nThese are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.\n\n## Practical Example\nAccording to the retrieved sources, small-cell lung cancer commonly metastasizes to sites including the lung, brain, bone, adrenal gland, liver, colorectum, and lymph nodes [1]. Similarly, an open-access study reports that lymph nodes, liver, brain, and bone metastases are common at the time of initial diagnosis [6].\n\n## Sources\n\n**Oncology concept background (Wikipedia)**\n- [1] Small-cell carcinoma - Diagnosis > ES-SCLC\n- [4] Small-cell carcinoma - Types > Small-cell lung cancer\n\n**Open-access research article (Europe PMC / PMC OA)**\n- [6] Rectal metastasis from primary small-cell lung cancer: A case report and literature review - Discussion",
+  "factor_coverage": {
+    "named": [
+      "Small Cell Lung Cancer"
+    ],
+    "covered": [
+      "Small Cell Lung Cancer"
+    ],
+    "missing": [],
+    "recovered": [],
+    "still_missing": [],
+    "retrievals": 0,
+    "fired": false,
+    "note": ""
+  },
+  "disclaimers": {
+    "required_for_context_tiers": [
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+      "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence."
+    ],
+    "added_by_code": [],
+    "occurrences": {
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1,
+      "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.": 1
+    }
+  },
+  "citations": {
+    "cited_block_numbers": [],
+    "is_clean": null
+  },
+  "cited_chunks": [],
+  "context_blocks": [
+    {
+      "number": 1,
+      "chunk_id": "wikipedia_general/small_cell_carcinoma::11",
+      "title": "Small-cell carcinoma",
+      "section": "Diagnosis > ES-SCLC",
+      "source_tier": "wikipedia_general",
+      "text": "The common metastasis sites of SCLC include the lung, brain, bone, adrenal gland, liver, colorectum, and lymph nodes.\n\nIf the tumor metastasises to the brain, It is necessary to comprehensively evaluate the patient's condition in combination with PET/CT and MRI. In patients with brain metastases from small cell lung cancer, MRI has specificity and sensitivity of 75% to 90% and 70% to 85%, respectively. In MRI, T1- and T2-weighted images had medium-to-high signal intensity. Presently, brain metastasis diagnosis by FDG-PET/CT often uses TBR ≥1.6 of increased absorption as the appropriate diagnostic index for positive brain metastasis. Researchers also found cerebellum is the risk site with a high incidence of metastasis. In patients with SCLC brain metastasis, the general manifestation on plain CT is of low and medium density, and high-density signals of lesions are rare. However, the imaging with enhanced CT is more clear, showing obvious enhanced signals of cancer lesions. The extensive low-density edema zone of finger edema can be observed. What's more, it is difficult to detect small metastasis in the brain 6 months from initial therapy should be retreated with the original chemotherapy regimen. For patients who relapse in < 6 months, single-agent chemotherapy either topotecan second-line therapy, or paclitaxel can be used."
+    },
+    {
+      "number": 2,
+      "chunk_id": "research_literature/lung_right_adrenal_metastasis_from_left_apical_non_small_pmc13181246::2",
+      "title": "Right adrenal metastasis from left apical non-small cell lung carcinoma with contiguous tumor thrombus extending through the inferior vena cava into the right atrium",
+      "section": "Introduction",
+      "source_tier": "research_literature",
+      "text": "Lung cancer remains the leading cause of cancer-related mortality worldwide, with non-small cell lung carcinoma (NSCLC), including adenocarcinoma, squamous cell carcinoma, and large cell carcinoma subtypes, accounting for approximately 85% of cases. Metastatic spread is common at the time of diagnosis, most commonly involving bone, the central nervous system, liver, and adrenal glands. Adrenal metastases occur in up to 20%-45% of patients with lung cancer in autopsy series and typically present as isolated nodules confined to the gland. However, extension of metastatic NSCLC from the adrenal gland into the inferior vena cava (IVC) and cardiac chambers is exceedingly rare, only being reported in isolated case reports, and represents an aggressive pattern of spread."
+    },
+    {
+      "number": 3,
+      "chunk_id": "clinical_reference/pdq_unknown_primary_unknown_primary_treatment::3",
+      "title": "Cancer of Unknown Primary (CUP) Treatment (PDQ®) - Health Professional Version",
+      "section": "General Information About Cancer of Unknown Primary > Patterns of Metastases",
+      "source_tier": "clinical_reference",
+      "text": "Conceptually, CUP is a type of tumor that tends to metastasize early, unlike more common cases, in which the primary tumor is apparent, with or without metastasis. The pattern of spread of CUP at diagnosis can provide clues to the likelihood of the primary site being above or below the diaphragm. Lung metastases are twice as common in primary sites ultimately found to be above the diaphragm. Liver metastases are more common from primary disease sites below the diaphragm. A cancer presenting as CUP may have a significantly different pattern of metastasis than what is typically expected. For instance, when presenting as CUP, bone metastases are more common from pancreatic cancer and less common from lung cancer, unlike their typical presentation."
+    },
+    {
+      "number": 4,
+      "chunk_id": "wikipedia_general/small_cell_carcinoma::2",
+      "title": "Small-cell carcinoma",
+      "section": "Types > Small-cell lung cancer",
+      "source_tier": "wikipedia_general",
+      "text": "Lung cancer is the leading cause of cancer-related deaths worldwide, accounting for the highest mortality rates among both men and women. When associated with the lung, SCLC is sometimes called \"oat cell carcinoma\" due to the flat cell shape and scanty cytoplasm. Small cell mesothelioma – an extremely rare subtype of lung cancer – can be mistaken for small cell lung cancer.\n\nSmall-cell carcinoma is most often more rapidly and widely metastatic than non-small-cell lung carcinoma (and hence staged differently). There is usually early involvement of the hilar and mediastinal lymph nodes. The mechanisms of its metastatic progression are not well understood."
+    },
+    {
+      "number": 5,
+      "chunk_id": "research_literature/genitourinary_histologic_heterogeneity_of_metastases_in_clear_cell_pmc13207079::7",
+      "title": "Histologic Heterogeneity of Metastases in Clear Cell Renal Cell Carcinoma with Sarcomatoid Differentiation",
+      "section": "Results",
+      "source_tier": "research_literature",
+      "text": "The majority of patients (57.7%) were male, and the average age was 62 years. The most common sites of metastasis were the regional lymph node (29 sites from 11 different patients), adrenal gland (8 sites from 8 patients), liver (7 sites from 4 patients), lung (4 sites from 4 patients), bone (3 sites from 3 patients), and non-regional lymph nodes (4 sites from 4 patients). The remaining metastatic sites included omentum (1 site), brain (1 site), muscle (2 sites from 2 patients), colon or small bowel (2 sites from 1 patient), pituitary (1 site), and scalp (1 site). Fifteen patients (58%) had two or more sites of resected metastatic disease, and eight patients (31%) had three or more sites.. The majority of metastases were synchronous and resected at the time of nephrectomy, while nine (14%) were metachronous and resected subsequently after nephrectomy."
+    },
+    {
+      "number": 6,
+      "chunk_id": "research_literature/lung_rectal_metastasis_from_primary_small_cell_lung_cance_pmc13166636::8",
+      "title": "Rectal metastasis from primary small-cell lung cancer: A case report and literature review",
+      "section": "Discussion",
+      "source_tier": "research_literature",
+      "text": "SCLC is a highly malignant subtype of lung cancer. In the initial diagnosis of SCLC, inoperability and metastasis are the leading causes of death and treatment failure. Lymph nodes, liver, brain, and bone metastasis are common sites of SCLC, and about 70% of patients have metastases at the time of diagnosis. However, rectal metastasis from SCLC is very rare. The incidence of colonic metastasis is only 0.1%. Most gastrointestinal metastases of lung cancers are asymptomatic, with only 0.2% to 0.5% of patients presenting symptoms. Shinji Mukawa had report a patient with hyperintestinal peristalsis and diarrhea. He was diagnosed with rectal metastasis from lung cancer,based on immunohistochemical analysis by EUS-FNB and image findings."
+    }
+  ],
+  "retrieval_trace": {
+    "retrieved": [
+      {
+        "rank": 1,
+        "chunk_id": "wikipedia_general/small_cell_carcinoma::11",
+        "source_tier": "wikipedia_general",
+        "title": "Small-cell carcinoma",
+        "section": "Diagnosis > ES-SCLC",
+        "method": "hybrid+rerank",
+        "score": 8.204629898071289,
+        "rerank_score": 8.204629898071289
+      },
+      {
+        "rank": 2,
+        "chunk_id": "research_literature/lung_rectal_metastasis_from_primary_small_cell_lung_cance_pmc13166636::8",
+        "source_tier": "research_literature",
+        "title": "Rectal metastasis from primary small-cell lung cancer: A case report and literature review",
+        "section": "Discussion",
+        "method": "hybrid+rerank",
+        "score": 6.897353172302246,
+        "rerank_score": 6.897353172302246
+      },
+      {
+        "rank": 3,
+        "chunk_id": "research_literature/lung_right_adrenal_metastasis_from_left_apical_non_small_pmc13181246::2",
+        "source_tier": "research_literature",
+        "title": "Right adrenal metastasis from left apical non-small cell lung carcinoma with contiguous tumor thrombus extending through the inferior vena cava into the right atrium",
+        "section": "Introduction",
+        "method": "hybrid+rerank",
+        "score": 5.964024543762207,
+        "rerank_score": 5.964024543762207
+      },
+      {
+        "rank": 4,
+        "chunk_id": "research_literature/genitourinary_histologic_heterogeneity_of_metastases_in_clear_cell_pmc13207079::7",
+        "source_tier": "research_literature",
+        "title": "Histologic Heterogeneity of Metastases in Clear Cell Renal Cell Carcinoma with Sarcomatoid Differentiation",
+        "section": "Results",
+        "method": "hybrid+rerank",
+        "score": 5.864476680755615,
+        "rerank_score": 5.864476680755615
+      },
+      {
+        "rank": 5,
+        "chunk_id": "clinical_reference/pdq_unknown_primary_unknown_primary_treatment::3",
+        "source_tier": "clinical_reference",
+        "title": "Cancer of Unknown Primary (CUP) Treatment (PDQ®) - Health Professional Version",
+        "section": "General Information About Cancer of Unknown Primary > Patterns of Metastases",
+        "method": "hybrid+rerank",
+        "score": 2.3651528358459473,
+        "rerank_score": 2.3651528358459473
+      },
+      {
+        "rank": 6,
+        "chunk_id": "wikipedia_general/small_cell_carcinoma::2",
+        "source_tier": "wikipedia_general",
+        "title": "Small-cell carcinoma",
+        "section": "Types > Small-cell lung cancer",
+        "method": "hybrid+rerank",
+        "score": 1.7458592653274536,
+        "rerank_score": 1.7458592653274536
+      },
+      {
+        "rank": 7,
+        "chunk_id": "wikipedia_general/small_cell_carcinoma::1",
+        "source_tier": "wikipedia_general",
+        "title": "Small-cell carcinoma",
+        "section": "Types > Small-cell lung cancer",
+        "method": "hybrid+rerank",
+        "score": 1.5112898349761963,
+        "rerank_score": 1.5112898349761963
+      },
+      {
+        "rank": 8,
+        "chunk_id": "patient_facing/mplus_lung_cancer::1",
+        "source_tier": "patient_facing",
+        "title": "Lung Cancer",
+        "section": "What is lung cancer?",
+        "method": "hybrid+rerank",
+        "score": -0.6016185879707336,
+        "rerank_score": -0.6016185879707336
+      }
+    ],
+    "sections_included": [
+      "wikipedia_general",
+      "patient_facing",
+      "clinical_reference",
+      "research_literature"
+    ],
+    "tier_scores": {
+      "wikipedia_general": 8.204629898071289,
+      "research_literature": 6.897353172302246,
+      "clinical_reference": 2.3651528358459473,
+      "patient_facing": -0.6016185879707336
+    },
+    "rejected_tiers": {},
+    "gate_score": null
+  },
+  "latency": {
+    "total_s": 21.71,
+    "stages_ms": {
+      "decomposition_ms": 0.3,
+      "retrieval_ms": 733.1,
+      "generation_ms": 12029.5,
+      "verification_ms": 8949.9
+    }
+  },
+  "provider": "gemini",
+  "model": "gemini-flash-lite-latest",
+  "index_version": "c205d7ed539561b6",
+  "run_at": "2026-11-16T18:46:29"
+}

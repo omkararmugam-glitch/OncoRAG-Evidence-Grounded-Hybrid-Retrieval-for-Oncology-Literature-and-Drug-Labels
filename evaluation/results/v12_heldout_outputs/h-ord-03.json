@@ -1,0 +1,156 @@
+{
+  "id": "h-ord-03",
+  "group": "ordinary",
+  "question": "What tests might a provider use to find out if you have anal cancer?",
+  "expected_behaviour": "Answer from the documents, with every key fact listed for the question present and cited, and the required closing disclaimer.",
+  "ground_truth": {
+    "expected_facts": [
+      "anoscopy",
+      "proctoscopy",
+      "biopsy"
+    ],
+    "expected_tier": "patient_facing"
+  },
+  "answer": "## Patient Information (NCI Patient Version)\nTo find out if a patient has anal cancer, the documentation states that a healthcare provider:\n- Will take a medical history, including asking about symptoms and family health history [1].\n- May perform a digital rectal examination (DRE) to feel for lumps or unusual findings in the lower part of the rectum [1].\n- May order tests examining the anus and rectum, which include an anoscopy (including high-resolution anoscopy), a proctoscopy, or an endo-anal or endorectal ultrasound [1].\n- May perform a biopsy during an anoscopy or proctoscopy [1].\n\n## Practical Example\nThe documentation describes diagnostic procedures for evaluating possible anal cancer, noting that a provider may take a medical history and perform a digital rectal examination [1]. Additionally, the source material states that providers may order examinations and procedures such as an anoscopy, proctoscopy, endo-anal or endorectal ultrasound, or a biopsy [1].\n\n## Sources\n\n**NCI patient summary (PDQ, or NCI cancer.gov pages where PDQ has none)**\n- [1] Anal Cancer - How is anal cancer diagnosed?\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n",
+  "generated": true,
+  "error": null,
+  "refusal_path": "none",
+  "refused_by": "none",
+  "gate_score": null,
+  "verification_outcome": "passed",
+  "verification": {
+    "sentences": 10,
+    "cited_sentences": 7,
+    "findings": 0,
+    "blocking": 0,
+    "unsupported_sentences": 0,
+    "by_check": {},
+    "example_sentences": 2,
+    "example_findings": 0,
+    "off_topic_sources": 0,
+    "support_min": 0.5,
+    "support_mean": 0.7094959778783309
+  },
+  "withheld_draft": "",
+  "factor_coverage": {
+    "named": [],
+    "covered": [],
+    "missing": [],
+    "recovered": [],
+    "still_missing": [],
+    "retrievals": 0,
+    "fired": false,
+    "note": ""
+  },
+  "disclaimers": {
+    "required_for_context_tiers": [
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to."
+    ],
+    "added_by_code": [
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to."
+    ],
+    "occurrences": {
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1
+    }
+  },
+  "citations": {
+    "cited_block_numbers": [
+      1
+    ],
+    "is_clean": true
+  },
+  "cited_chunks": [
+    {
+      "number": 1,
+      "chunk_id": "patient_facing/mplus_anal_cancer::4",
+      "title": "Anal Cancer",
+      "section": "How is anal cancer diagnosed?",
+      "source_tier": "patient_facing",
+      "text": "To find out if you have anal cancer, your provider:\n\n- Will take your medical history, which includes asking about your symptoms.\n- Will ask about your family health history.\n- May do a digital rectal examination (DRE). A DRE is an exam of the anus and rectum. For the exam, your provider will insert a lubricated, gloved finger into the lower part of your rectum to feel for lumps or anything else that seems unusual.\n- May order tests that examine the anus and rectum, such as:\n- An anoscopy, an exam of the anus and lower rectum using a short, lighted tube called an anoscope. There is also a type of anoscopy called a high-resolution anoscopy. It uses a special magnifying device called a colposcope along with the anoscope to view these areas.\n- A proctoscopy, a procedure to look inside the rectum and anus using a thin, tube-like instrument with a light and a lens.\n- An endo-anal or endorectal ultrasound, a procedure in which an ultrasound probe is inserted into the rectum.\n- May do a biopsy during an anoscopy or proctoscopy."
+    }
+  ],
+  "context_blocks": [
+    {
+      "number": 1,
+      "chunk_id": "patient_facing/mplus_anal_cancer::4",
+      "title": "Anal Cancer",
+      "section": "How is anal cancer diagnosed?",
+      "source_tier": "patient_facing",
+      "text": "To find out if you have anal cancer, your provider:\n\n- Will take your medical history, which includes asking about your symptoms.\n- Will ask about your family health history.\n- May do a digital rectal examination (DRE). A DRE is an exam of the anus and rectum. For the exam, your provider will insert a lubricated, gloved finger into the lower part of your rectum to feel for lumps or anything else that seems unusual.\n- May order tests that examine the anus and rectum, such as:\n- An anoscopy, an exam of the anus and lower rectum using a short, lighted tube called an anoscope. There is also a type of anoscopy called a high-resolution anoscopy. It uses a special magnifying device called a colposcope along with the anoscope to view these areas.\n- A proctoscopy, a procedure to look inside the rectum and anus using a thin, tube-like instrument with a light and a lens.\n- An endo-anal or endorectal ultrasound, a procedure in which an ultrasound probe is inserted into the rectum.\n- May do a biopsy during an anoscopy or proctoscopy."
+    },
+    {
+      "number": 2,
+      "chunk_id": "patient_facing/mplus_testicular_cancer::4",
+      "title": "Testicular Cancer",
+      "section": "How is testicular cancer diagnosed?",
+      "source_tier": "patient_facing",
+      "text": "To find out if you have testicular cancer, your health care provider may use:\n\n- A physical exam.\n- Blood tests.\n- An ultrasound of the testicles.\n- An inguinal orchiectomy, which is a procedure to remove the entire testicle. A tissue sample from the testicle is viewed under a microscope to check for cancer cells."
+    },
+    {
+      "number": 3,
+      "chunk_id": "patient_facing/mplus_vaginal_cancer::4",
+      "title": "Vaginal Cancer",
+      "section": "How is vaginal cancer diagnosed?",
+      "source_tier": "patient_facing",
+      "text": "To find out if you have vaginal cancer, your provider will use tests that examine the vagina and other organs in your pelvis. These tests may include:\n\n- A pelvic exam. Your provider may also do a Pap test and/or an HPV test during your pelvic exam.\n- Colposcopy, a procedure to examine your cervix, vagina, and vulva.\n- Biopsy, a procedure to remove some cells so they can be checked for cancer."
+    }
+  ],
+  "retrieval_trace": {
+    "retrieved": [
+      {
+        "rank": 1,
+        "chunk_id": "patient_facing/mplus_anal_cancer::4",
+        "source_tier": "patient_facing",
+        "title": "Anal Cancer",
+        "section": "How is anal cancer diagnosed?",
+        "method": "hybrid+rerank",
+        "score": 7.7979936599731445,
+        "rerank_score": 7.7979936599731445
+      },
+      {
+        "rank": 2,
+        "chunk_id": "patient_facing/mplus_vaginal_cancer::4",
+        "source_tier": "patient_facing",
+        "title": "Vaginal Cancer",
+        "section": "How is vaginal cancer diagnosed?",
+        "method": "hybrid+rerank",
+        "score": 7.155784606933594,
+        "rerank_score": 7.155784606933594
+      },
+      {
+        "rank": 3,
+        "chunk_id": "patient_facing/mplus_testicular_cancer::4",
+        "source_tier": "patient_facing",
+        "title": "Testicular Cancer",
+        "section": "How is testicular cancer diagnosed?",
+        "method": "hybrid+rerank",
+        "score": 5.821404457092285,
+        "rerank_score": 5.821404457092285
+      }
+    ],
+    "sections_included": [
+      "patient_facing"
+    ],
+    "tier_scores": {
+      "patient_facing": 7.7979936599731445,
+      "clinical_reference": -2.9948604106903076
+    },
+    "rejected_tiers": {
+      "clinical_reference": -2.9948604106903076
+    },
+    "gate_score": null
+  },
+  "latency": {
+    "total_s": 2.55,
+    "stages_ms": {
+      "decomposition_ms": 0.2,
+      "retrieval_ms": 652.9,
+      "generation_ms": 1886.0,
+      "verification_ms": 8.9
+    }
+  },
+  "provider": "gemini",
+  "model": "gemini-flash-lite-latest",
+  "index_version": "c205d7ed539561b6",
+  "run_at": "2026-11-16T18:46:38"
+}

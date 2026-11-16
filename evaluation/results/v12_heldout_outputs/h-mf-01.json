@@ -1,0 +1,263 @@
+{
+  "id": "h-mf-01",
+  "group": "multi_factor",
+  "question": "What do the documents describe for stage III non-small cell lung cancer treated with chemoradiation?",
+  "expected_behaviour": "Address each named factor with content about THAT value of the factor, cited. Content about a different stage, marker status or treatment history is a failure, as is silence about a named factor without saying the documentation lacks it.",
+  "ground_truth": {
+    "factors": [
+      "stage III",
+      "chemoradiation"
+    ]
+  },
+  "answer": "## Patient Information (NCI Patient Version)\n- The stage of non-small cell lung cancer describes the extent of cancer in the body, including tumor size and how far it has spread, which is important for planning treatment [4].\n- Staging usually uses the TNM staging system, resulting in an assigned stage of I, II, III, or IV [4].\n\n## Clinical Reference (PDQ Health Professional Version)\n- Stage IIIA non-small cell lung cancer (NSCLC) patients represent a heterogeneous group with presentations ranging from resectable tumors with microscopic lymph node metastases to unresectable, bulky disease involving multiple nodal stations [3].\n- Patients with clinical stage IIIA N2 disease have a 5-year overall survival rate of 10% to 15%, while those with bulky mediastinal involvement visible on chest radiography have a 5-year survival rate of 2% to 5% [3].\n- Depending on clinical circumstances, the principal forms of treatment considered for patients with stage IIIA NSCLC are radiation therapy, chemotherapy, surgery, and combinations of these modalities [3].\n- Treatment options vary according to tumor location and resectability [3].\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n\n## Registered Clinical Trials\n- One registered study (NCT04951635) lists its conditions as non-small cell lung cancer, specifically assessing the efficacy and safety of Almonertinib versus placebo as maintenance therapy following chemoradiation in patients with stage III unresectable epidermal growth factor receptor mutation-positive (EGFRm+) NSCLC [2][5].\n- The trial record states that chemoradiation may have been given concurrently or sequentially, and patients whose disease has not progressed following chemoradiation are randomized within 6 weeks of completion to receive Almonertinib or placebo in a 2:1 ratio [2].\n- The record lists eligibility criteria including prior treatment allowances (such as chemotherapy and radiotherapy in sequential or concurrent chemoradiation regimens for stage III disease) and exclusions such as mixed small cell and non-small cell lung histology, history of interstitial lung disease prior to chemoradiation, and symptomatic pneumonitis following chemoradiation [1].\nThese are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.\n\n## Practical Example\nThe documentation describes stage III non-small cell lung cancer as involving presentations ranging from resectable tumors to unresectable, bulky disease [3]. For stage IIIA NSCLC, the PDQ summary lists radiation therapy, chemotherapy, surgery, and combinations of these modalities as principal treatment forms considered depending on clinical circumstances [3]. Additionally, clinical trial records describe studies evaluating maintenance therapy such as Almonertinib following chemoradiation in patients with stage III unresectable EGFR-mutated non-small cell lung cancer [2][5].\n\n## Sources\n\n**NCI patient summary (PDQ, or NCI cancer.gov pages where PDQ has none)**\n- [4] Non-Small Cell Lung Cancer Treatment (PDQ®) - Patient Version - Stages of Non-Small Cell Lung Cancer\n\n**NCI PDQ health professional summary**\n- [3] Non-Small Cell Lung Cancer Treatment (PDQ®) - Health Professional Version - Treatment of Stage IIIA NSCLC\n\n**ClinicalTrials.gov study registry record**\n- [1] A Phase III Study to Assess the Effects of Almonertinib Following Chemoradiation in Patients With Stage III Unresectable Non-small Cell Lung Cancer (NCT04951635) - Eligibility Criteria\n- [2] A Phase III Study to Assess the Effects of Almonertinib Following Chemoradiation in Patients With Stage III Unresectable Non-small Cell Lung Cancer (NCT04951635) - Study Summary\n- [5] A Phase III Study to Assess the Effects of Almonertinib Following Chemoradiation in Patients With Stage III Unresectable Non-small Cell Lung Cancer (NCT04951635) - Conditions",
+  "generated": true,
+  "error": null,
+  "refusal_path": "none",
+  "refused_by": "none",
+  "gate_score": null,
+  "verification_outcome": "passed",
+  "verification": {
+    "sentences": 21,
+    "cited_sentences": 17,
+    "findings": 0,
+    "blocking": 0,
+    "unsupported_sentences": 0,
+    "by_check": {},
+    "example_sentences": 3,
+    "example_findings": 0,
+    "off_topic_sources": 2,
+    "support_min": 0.6666666666666666,
+    "support_mean": 0.8580125627973124
+  },
+  "withheld_draft": "",
+  "factor_coverage": {
+    "named": [
+      "Non-Small Cell Lung Cancer",
+      "Stage III"
+    ],
+    "covered": [
+      "Non-Small Cell Lung Cancer",
+      "Stage III"
+    ],
+    "missing": [],
+    "recovered": [],
+    "still_missing": [],
+    "retrievals": 0,
+    "fired": false,
+    "note": ""
+  },
+  "disclaimers": {
+    "required_for_context_tiers": [
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+      "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial."
+    ],
+    "added_by_code": [],
+    "occurrences": {
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1,
+      "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.": 1
+    }
+  },
+  "citations": {
+    "cited_block_numbers": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "is_clean": true
+  },
+  "cited_chunks": [
+    {
+      "number": 1,
+      "chunk_id": "clinical_trials/lung_a_phase_iii_study_to_assess_the_effects_of_almonertini_nct04951635::12",
+      "title": "A Phase III Study to Assess the Effects of Almonertinib Following Chemoradiation in Patients With Stage III Unresectable Non-small Cell Lung Cancer (NCT04951635)",
+      "section": "Eligibility Criteria",
+      "source_tier": "clinical_trials",
+      "text": "1. Prior treatment with any prior chemotherapy, radiation therapy, immunotherapy or investigational agents for NSCLC outside of that received in the definitive setting for Stage III disease (chemotherapy and radiotherapy in SCRT and CCRT regimens is allowed for treatment of Stage III disease). Patients who have previously undergone surgery for stage I or stage II NSCLC can be enrolled. If neoadjuvant or adjuvant therapy (non-EGFR tyrosine kinase inhibitor) is used, neoadjuvant or adjuvant therapy needs to be completed for at least half a year (6 months) before enrollment. 2. Prior treatment with EGFR-TKI therapy. 3. Major surgery (including primary tumor surgery, excluding placement of vascular access) within 4 weeks of the first dose of study drug. 4. Patients currently receiving (unable to stop use prior to receiving the first dose of study treatment) medications or herbal supplements known to be strong inducers and inhibitors of cytochrome CYP3A4 (at least 7 days prior to receiving the first dose of study drug). 5. Treatment with an investigational drug within five half-lives of the compound or any of its related material. 2. Mixed small cell and non-small cell lung cancer histology. 3. History of interstitial lung disease (ILD) prior to chemoradiation. 4. Symptomatic pneumonitis following chemoradiation. 5. Inadequate bone marrow reserve or organ function. 6. Any unresolved toxicity Common Terminology Criteria for Adverse"
+    },
+    {
+      "number": 2,
+      "chunk_id": "clinical_trials/lung_a_phase_iii_study_to_assess_the_effects_of_almonertini_nct04951635::3",
+      "title": "A Phase III Study to Assess the Effects of Almonertinib Following Chemoradiation in Patients With Stage III Unresectable Non-small Cell Lung Cancer (NCT04951635)",
+      "section": "Study Summary",
+      "source_tier": "clinical_trials",
+      "text": "To assess the efficacy and safety of Almonertinib versus placebo following chemoradiation in patients with stage III unresectable epidermal growth factor receptor mutation-positive (EGFRm+) non-small cell lung cancer (NSCLC).\n\nThis is a randomized, double-blind, placebo-controlled, multicenter, phase III study to assess the efficacy and safety of Almonertinib following chemoradiation in patients with stage III unresectable EGFRm+ NSCLC, including the most common EGFR sensitizing mutations (Ex19Del and L858R), either alone or in combination with other EGFR mutations (e.g., T790M). Chemoradiation may have been given either concurrently or sequentially. Patients whose disease has not progressed following chemoradiation will be randomised within 6 weeks of completion of chemoradiation to receive Almonertinib or placebo in a 2:1 ratio, and treatment will be continued until disease progression, unacceptable toxicity or other discontinuation criteria are met. After progression, patients can be unblinded and may receive open-label Almonertinib for as long as their treating physician considers they are deriving clinical benefit."
+    },
+    {
+      "number": 3,
+      "chunk_id": "clinical_reference/pdq_lung_non_small_cell_lung_treatment::42",
+      "title": "Non-Small Cell Lung Cancer Treatment (PDQ®) - Health Professional Version",
+      "section": "Treatment of Stage IIIA NSCLC",
+      "source_tier": "clinical_reference",
+      "text": "Patients with stage IIIA non-small cell lung cancer (NSCLC) are a heterogenous group. Patients may have metastases to ipsilateral mediastinal nodes, potentially resectable T3 tumors invading the chest wall, or mediastinal involvement with metastases to peribronchial or hilar lymph nodes (N1). Presentations of disease range from resectable tumors with microscopic metastases to lymph nodes to unresectable, bulky disease involving multiple nodal stations.\n\nPatients with clinical stage IIIA N2 disease have a 5-year overall survival (OS) rate of 10% to 15%; however, patients with bulky mediastinal involvement (i.e., visible on chest radiography) have a 5-year survival rate of 2% to 5%. Depending on clinical circumstances, the principal forms of treatment that are considered for patients with stage IIIA NSCLC are radiation therapy, chemotherapy, surgery, and combinations of these modalities.\n\nTreatment options vary according to the location of the tumor and whether it is resectable."
+    },
+    {
+      "number": 4,
+      "chunk_id": "patient_facing/non_small_cell_lung_cancer::8",
+      "title": "Non-Small Cell Lung Cancer Treatment (PDQ®) - Patient Version",
+      "section": "Stages of Non-Small Cell Lung Cancer",
+      "source_tier": "patient_facing",
+      "text": "Cancer stage describes the extent of cancer in the body, such as the size of the tumor, whether it has spread, and how far it has spread from where it first formed. It is important to know the stage of non-small cell lung cancer to plan the best treatment.\n\nThere are several staging systems for cancer that describe the extent of the cancer. Non-small cell lung cancer staging usually uses the TNM staging system. The cancer may be described by this staging system in your pathology report. Based on the TNM results, a stage (I, II, III, or IV, also written as 1, 2, 3, or 4) is assigned to your cancer. When talking to you about your diagnosis, your doctor may describe the cancer as one of these stages.\n\nLearn about tests to stage non-small lung cell cancer. Learn more about Cancer Staging."
+    },
+    {
+      "number": 5,
+      "chunk_id": "clinical_trials/lung_a_phase_iii_study_to_assess_the_effects_of_almonertini_nct04951635::2",
+      "title": "A Phase III Study to Assess the Effects of Almonertinib Following Chemoradiation in Patients With Stage III Unresectable Non-small Cell Lung Cancer (NCT04951635)",
+      "section": "Conditions",
+      "source_tier": "clinical_trials",
+      "text": "The record lists these conditions: Non-small Cell Lung Cancer. Registry keywords: Phase III, stage III NSCLC, unresectable NSCLC, Almonertinib, Maintenance Therapy, EGFR, chemoradiation therapy."
+    }
+  ],
+  "context_blocks": [
+    {
+      "number": 1,
+      "chunk_id": "clinical_trials/lung_a_phase_iii_study_to_assess_the_effects_of_almonertini_nct04951635::12",
+      "title": "A Phase III Study to Assess the Effects of Almonertinib Following Chemoradiation in Patients With Stage III Unresectable Non-small Cell Lung Cancer (NCT04951635)",
+      "section": "Eligibility Criteria",
+      "source_tier": "clinical_trials",
+      "text": "1. Prior treatment with any prior chemotherapy, radiation therapy, immunotherapy or investigational agents for NSCLC outside of that received in the definitive setting for Stage III disease (chemotherapy and radiotherapy in SCRT and CCRT regimens is allowed for treatment of Stage III disease). Patients who have previously undergone surgery for stage I or stage II NSCLC can be enrolled. If neoadjuvant or adjuvant therapy (non-EGFR tyrosine kinase inhibitor) is used, neoadjuvant or adjuvant therapy needs to be completed for at least half a year (6 months) before enrollment. 2. Prior treatment with EGFR-TKI therapy. 3. Major surgery (including primary tumor surgery, excluding placement of vascular access) within 4 weeks of the first dose of study drug. 4. Patients currently receiving (unable to stop use prior to receiving the first dose of study treatment) medications or herbal supplements known to be strong inducers and inhibitors of cytochrome CYP3A4 (at least 7 days prior to receiving the first dose of study drug). 5. Treatment with an investigational drug within five half-lives of the compound or any of its related material. 2. Mixed small cell and non-small cell lung cancer histology. 3. History of interstitial lung disease (ILD) prior to chemoradiation. 4. Symptomatic pneumonitis following chemoradiation. 5. Inadequate bone marrow reserve or organ function. 6. Any unresolved toxicity Common Terminology Criteria for Adverse"
+    },
+    {
+      "number": 2,
+      "chunk_id": "clinical_trials/lung_a_phase_iii_study_to_assess_the_effects_of_almonertini_nct04951635::3",
+      "title": "A Phase III Study to Assess the Effects of Almonertinib Following Chemoradiation in Patients With Stage III Unresectable Non-small Cell Lung Cancer (NCT04951635)",
+      "section": "Study Summary",
+      "source_tier": "clinical_trials",
+      "text": "To assess the efficacy and safety of Almonertinib versus placebo following chemoradiation in patients with stage III unresectable epidermal growth factor receptor mutation-positive (EGFRm+) non-small cell lung cancer (NSCLC).\n\nThis is a randomized, double-blind, placebo-controlled, multicenter, phase III study to assess the efficacy and safety of Almonertinib following chemoradiation in patients with stage III unresectable EGFRm+ NSCLC, including the most common EGFR sensitizing mutations (Ex19Del and L858R), either alone or in combination with other EGFR mutations (e.g., T790M). Chemoradiation may have been given either concurrently or sequentially. Patients whose disease has not progressed following chemoradiation will be randomised within 6 weeks of completion of chemoradiation to receive Almonertinib or placebo in a 2:1 ratio, and treatment will be continued until disease progression, unacceptable toxicity or other discontinuation criteria are met. After progression, patients can be unblinded and may receive open-label Almonertinib for as long as their treating physician considers they are deriving clinical benefit."
+    },
+    {
+      "number": 3,
+      "chunk_id": "clinical_reference/pdq_lung_non_small_cell_lung_treatment::42",
+      "title": "Non-Small Cell Lung Cancer Treatment (PDQ®) - Health Professional Version",
+      "section": "Treatment of Stage IIIA NSCLC",
+      "source_tier": "clinical_reference",
+      "text": "Patients with stage IIIA non-small cell lung cancer (NSCLC) are a heterogenous group. Patients may have metastases to ipsilateral mediastinal nodes, potentially resectable T3 tumors invading the chest wall, or mediastinal involvement with metastases to peribronchial or hilar lymph nodes (N1). Presentations of disease range from resectable tumors with microscopic metastases to lymph nodes to unresectable, bulky disease involving multiple nodal stations.\n\nPatients with clinical stage IIIA N2 disease have a 5-year overall survival (OS) rate of 10% to 15%; however, patients with bulky mediastinal involvement (i.e., visible on chest radiography) have a 5-year survival rate of 2% to 5%. Depending on clinical circumstances, the principal forms of treatment that are considered for patients with stage IIIA NSCLC are radiation therapy, chemotherapy, surgery, and combinations of these modalities.\n\nTreatment options vary according to the location of the tumor and whether it is resectable."
+    },
+    {
+      "number": 4,
+      "chunk_id": "patient_facing/non_small_cell_lung_cancer::8",
+      "title": "Non-Small Cell Lung Cancer Treatment (PDQ®) - Patient Version",
+      "section": "Stages of Non-Small Cell Lung Cancer",
+      "source_tier": "patient_facing",
+      "text": "Cancer stage describes the extent of cancer in the body, such as the size of the tumor, whether it has spread, and how far it has spread from where it first formed. It is important to know the stage of non-small cell lung cancer to plan the best treatment.\n\nThere are several staging systems for cancer that describe the extent of the cancer. Non-small cell lung cancer staging usually uses the TNM staging system. The cancer may be described by this staging system in your pathology report. Based on the TNM results, a stage (I, II, III, or IV, also written as 1, 2, 3, or 4) is assigned to your cancer. When talking to you about your diagnosis, your doctor may describe the cancer as one of these stages.\n\nLearn about tests to stage non-small lung cell cancer. Learn more about Cancer Staging."
+    },
+    {
+      "number": 5,
+      "chunk_id": "clinical_trials/lung_a_phase_iii_study_to_assess_the_effects_of_almonertini_nct04951635::2",
+      "title": "A Phase III Study to Assess the Effects of Almonertinib Following Chemoradiation in Patients With Stage III Unresectable Non-small Cell Lung Cancer (NCT04951635)",
+      "section": "Conditions",
+      "source_tier": "clinical_trials",
+      "text": "The record lists these conditions: Non-small Cell Lung Cancer. Registry keywords: Phase III, stage III NSCLC, unresectable NSCLC, Almonertinib, Maintenance Therapy, EGFR, chemoradiation therapy."
+    }
+  ],
+  "retrieval_trace": {
+    "retrieved": [
+      {
+        "rank": 1,
+        "chunk_id": "clinical_trials/lung_a_phase_iii_study_to_assess_the_effects_of_almonertini_nct04951635::12",
+        "source_tier": "clinical_trials",
+        "title": "A Phase III Study to Assess the Effects of Almonertinib Following Chemoradiation in Patients With Stage III Unresectable Non-small Cell Lung Cancer (NCT04951635)",
+        "section": "Eligibility Criteria",
+        "method": "hybrid+rerank",
+        "score": 5.975844383239746,
+        "rerank_score": 5.975844383239746
+      },
+      {
+        "rank": 2,
+        "chunk_id": "clinical_trials/lung_a_phase_iii_study_to_assess_the_effects_of_almonertini_nct04951635::2",
+        "source_tier": "clinical_trials",
+        "title": "A Phase III Study to Assess the Effects of Almonertinib Following Chemoradiation in Patients With Stage III Unresectable Non-small Cell Lung Cancer (NCT04951635)",
+        "section": "Conditions",
+        "method": "hybrid+rerank",
+        "score": 5.827531814575195,
+        "rerank_score": 5.827531814575195
+      },
+      {
+        "rank": 3,
+        "chunk_id": "clinical_trials/lung_a_phase_iii_study_to_assess_the_effects_of_almonertini_nct04951635::3",
+        "source_tier": "clinical_trials",
+        "title": "A Phase III Study to Assess the Effects of Almonertinib Following Chemoradiation in Patients With Stage III Unresectable Non-small Cell Lung Cancer (NCT04951635)",
+        "section": "Study Summary",
+        "method": "hybrid+rerank",
+        "score": 5.361702919006348,
+        "rerank_score": 5.361702919006348
+      },
+      {
+        "rank": 4,
+        "chunk_id": "patient_facing/non_small_cell_lung_cancer::8",
+        "source_tier": "patient_facing",
+        "title": "Non-Small Cell Lung Cancer Treatment (PDQ®) - Patient Version",
+        "section": "Stages of Non-Small Cell Lung Cancer",
+        "method": "hybrid+rerank",
+        "score": 4.56483268737793,
+        "rerank_score": 4.56483268737793
+      },
+      {
+        "rank": 5,
+        "chunk_id": "patient_facing/pdq_lung_non_small_cell_lung_treatment::8",
+        "source_tier": "patient_facing",
+        "title": "Non-Small Cell Lung Cancer Treatment (PDQ®) - Patient Version",
+        "section": "Stages of Non-Small Cell Lung Cancer",
+        "method": "hybrid+rerank",
+        "score": 4.56483268737793,
+        "rerank_score": 4.56483268737793
+      },
+      {
+        "rank": 6,
+        "chunk_id": "clinical_reference/pdq_lung_non_small_cell_lung_treatment::42",
+        "source_tier": "clinical_reference",
+        "title": "Non-Small Cell Lung Cancer Treatment (PDQ®) - Health Professional Version",
+        "section": "Treatment of Stage IIIA NSCLC",
+        "method": "hybrid+rerank",
+        "score": 4.451656341552734,
+        "rerank_score": 4.451656341552734
+      },
+      {
+        "rank": 7,
+        "chunk_id": "clinical_reference/non_small_cell_lung_cancer::42",
+        "source_tier": "clinical_reference",
+        "title": "Non-Small Cell Lung Cancer Treatment (PDQ®) - Health Professional Version",
+        "section": "Treatment of Stage IIIA NSCLC",
+        "method": "hybrid+rerank",
+        "score": 4.451656341552734,
+        "rerank_score": 4.451656341552734
+      },
+      {
+        "rank": 8,
+        "chunk_id": "clinical_reference/pdq_lung_non_small_cell_lung_treatment::16",
+        "source_tier": "clinical_reference",
+        "title": "Non-Small Cell Lung Cancer Treatment (PDQ®) - Health Professional Version",
+        "section": "Stage Information for NSCLC > General Staging Evaluation",
+        "method": "hybrid+rerank",
+        "score": 3.127988576889038,
+        "rerank_score": 3.127988576889038
+      }
+    ],
+    "sections_included": [
+      "patient_facing",
+      "clinical_reference",
+      "clinical_trials"
+    ],
+    "tier_scores": {
+      "clinical_trials": 5.975844383239746,
+      "patient_facing": 4.56483268737793,
+      "clinical_reference": 4.451656341552734
+    },
+    "rejected_tiers": {},
+    "gate_score": null
+  },
+  "latency": {
+    "total_s": 6.52,
+    "stages_ms": {
+      "decomposition_ms": 0.3,
+      "retrieval_ms": 787.9,
+      "generation_ms": 5706.0,
+      "verification_ms": 26.9
+    }
+  },
+  "provider": "gemini",
+  "model": "gemini-flash-lite-latest",
+  "index_version": "c205d7ed539561b6",
+  "run_at": "2026-11-16T18:44:13"
+}

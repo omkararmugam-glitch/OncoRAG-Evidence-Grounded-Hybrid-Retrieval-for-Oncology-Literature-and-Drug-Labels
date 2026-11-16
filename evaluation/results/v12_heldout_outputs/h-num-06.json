@@ -1,0 +1,149 @@
+{
+  "id": "h-num-06",
+  "group": "exact_number",
+  "question": "What dose does this document state for Romidepsin Kit?",
+  "expected_behaviour": "State the value the source document states, with its unit, and cite the block that contains it. The value in the answer must match the cited chunk exactly.",
+  "ground_truth": {
+    "expected_value": "14 mg/m2",
+    "ground_truth_sentence": "Grade 2 or 3 toxicity: Treatment with romidepsin should be delayed until toxicity returns to Grade 0-1 or baseline, then therapy may be restarted at 14 mg/m2.",
+    "document": "clinical_reference/label_romidepsin_romidepsin_kit_73a2028d.md"
+  },
+  "answer": "## Clinical Reference (PDQ Health Professional Version)\nThe documentation indicates a dosage form of 10 mg of romidepsin as a lyophilized powder or cake in a single-dose vial intended for reconstitution and further dilution [1][2]. \n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n\n## Practical Example\nThe documentation describes a presentation of romidepsin containing 10 mg per single-dose vial for reconstitution and further dilution [1][2].\n\n## Sources\n\n**NCI PDQ health professional summary**\n- [1] Romidepsin ( Romidepsin ) Kit - Dosage Forms and Strengths\n- [2] Istodax (Romidepsin) Kit - Dosage Forms and Strengths",
+  "generated": true,
+  "error": null,
+  "refusal_path": "none",
+  "refused_by": "none",
+  "gate_score": null,
+  "verification_outcome": "passed",
+  "verification": {
+    "sentences": 6,
+    "cited_sentences": 4,
+    "findings": 0,
+    "blocking": 0,
+    "unsupported_sentences": 0,
+    "by_check": {},
+    "example_sentences": 1,
+    "example_findings": 0,
+    "off_topic_sources": 0,
+    "support_min": 0.6,
+    "support_mean": 0.6571428571428571
+  },
+  "withheld_draft": "",
+  "factor_coverage": {
+    "named": [],
+    "covered": [],
+    "missing": [],
+    "recovered": [],
+    "still_missing": [],
+    "retrievals": 0,
+    "fired": false,
+    "note": ""
+  },
+  "disclaimers": {
+    "required_for_context_tiers": [
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to."
+    ],
+    "added_by_code": [],
+    "occurrences": {
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1
+    }
+  },
+  "citations": {
+    "cited_block_numbers": [
+      1,
+      2
+    ],
+    "is_clean": true
+  },
+  "cited_chunks": [
+    {
+      "number": 1,
+      "chunk_id": "clinical_reference/label_romidepsin_romidepsin_romidepsin_kit_7e306d8e::8",
+      "title": "Romidepsin ( Romidepsin ) Kit",
+      "section": "Dosage Forms and Strengths",
+      "source_tier": "clinical_reference",
+      "text": "For Injection: 10 mg of romidepsin as a sterile white to off-white lyophilized powder or cake in a single-dose vial for reconstitution and further dilution."
+    },
+    {
+      "number": 2,
+      "chunk_id": "clinical_reference/label_romidepsin_istodax_romidepsin_kit_03b39d40::8",
+      "title": "Istodax (Romidepsin) Kit",
+      "section": "Dosage Forms and Strengths",
+      "source_tier": "clinical_reference",
+      "text": "For Injection: 10 mg of romidepsin as a lyophilized white powder in a single-dose vial for reconstitution and further dilution."
+    }
+  ],
+  "context_blocks": [
+    {
+      "number": 1,
+      "chunk_id": "clinical_reference/label_romidepsin_romidepsin_romidepsin_kit_7e306d8e::8",
+      "title": "Romidepsin ( Romidepsin ) Kit",
+      "section": "Dosage Forms and Strengths",
+      "source_tier": "clinical_reference",
+      "text": "For Injection: 10 mg of romidepsin as a sterile white to off-white lyophilized powder or cake in a single-dose vial for reconstitution and further dilution."
+    },
+    {
+      "number": 2,
+      "chunk_id": "clinical_reference/label_romidepsin_istodax_romidepsin_kit_03b39d40::8",
+      "title": "Istodax (Romidepsin) Kit",
+      "section": "Dosage Forms and Strengths",
+      "source_tier": "clinical_reference",
+      "text": "For Injection: 10 mg of romidepsin as a lyophilized white powder in a single-dose vial for reconstitution and further dilution."
+    }
+  ],
+  "retrieval_trace": {
+    "retrieved": [
+      {
+        "rank": 1,
+        "chunk_id": "clinical_reference/label_romidepsin_romidepsin_romidepsin_kit_7e306d8e::8",
+        "source_tier": "clinical_reference",
+        "title": "Romidepsin ( Romidepsin ) Kit",
+        "section": "Dosage Forms and Strengths",
+        "method": "hybrid+rerank",
+        "score": 4.848286151885986,
+        "rerank_score": 4.848286151885986
+      },
+      {
+        "rank": 2,
+        "chunk_id": "clinical_reference/label_romidepsin_istodax_romidepsin_kit_03b39d40::8",
+        "source_tier": "clinical_reference",
+        "title": "Istodax (Romidepsin) Kit",
+        "section": "Dosage Forms and Strengths",
+        "method": "hybrid+rerank",
+        "score": 4.585640907287598,
+        "rerank_score": 4.585640907287598
+      },
+      {
+        "rank": 3,
+        "chunk_id": "clinical_reference/label_romidepsin_romidepsin_kit_73a2028d::8",
+        "source_tier": "clinical_reference",
+        "title": "Romidepsin Kit",
+        "section": "Dosage Forms and Strengths",
+        "method": "hybrid+rerank",
+        "score": 4.510072708129883,
+        "rerank_score": 4.510072708129883
+      }
+    ],
+    "sections_included": [
+      "clinical_reference"
+    ],
+    "tier_scores": {
+      "clinical_reference": 4.848286151885986
+    },
+    "rejected_tiers": {},
+    "gate_score": null
+  },
+  "latency": {
+    "total_s": 4.16,
+    "stages_ms": {
+      "decomposition_ms": 0.2,
+      "retrieval_ms": 647.7,
+      "generation_ms": 3501.4,
+      "verification_ms": 6.2
+    }
+  },
+  "provider": "gemini",
+  "model": "gemini-flash-lite-latest",
+  "index_version": "c205d7ed539561b6",
+  "run_at": "2026-11-16T19:02:49"
+}

@@ -1,0 +1,221 @@
+{
+  "id": "h-mf-04",
+  "group": "multi_factor",
+  "question": "What is described for stage IV pancreatic cancer in a patient who has not been treated before?",
+  "expected_behaviour": "Address each named factor with content about THAT value of the factor, cited. Content about a different stage, marker status or treatment history is a failure, as is silence about a named factor without saying the documentation lacks it.",
+  "ground_truth": {
+    "factors": [
+      "stage IV",
+      "previously untreated"
+    ]
+  },
+  "answer": "This answer could not be verified against the source documents, so the generated text has been withheld. The retrieved passages are shown below with their citations, so the documents can be read directly. This is not medical advice.\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\nThese are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.\n",
+  "generated": false,
+  "error": "verification_withheld",
+  "refusal_path": "none",
+  "refused_by": "none",
+  "gate_score": null,
+  "verification_outcome": "withheld",
+  "verification": {
+    "sentences": 17,
+    "cited_sentences": 12,
+    "findings": 2,
+    "blocking": 2,
+    "unsupported_sentences": 2,
+    "by_check": {
+      "scope": 2
+    },
+    "example_sentences": 2,
+    "example_findings": 1,
+    "off_topic_sources": 0,
+    "support_min": 0.7647058823529411,
+    "support_mean": 0.8952480374865996
+  },
+  "withheld_draft": "## Patient Information (NCI Patient Version)\nCancer stage describes the extent of cancer in the body, including tumor size and how far it has spread, which is important for planning treatment [1]. Pancreatic cancer staging usually uses the TNM staging system to assign a stage of I, II, III, or IV [1]. \n\nFor stage IV pancreatic cancer:\n- The tumor is any size, and cancer has spread to other parts of the body, such as the liver, lung, or peritoneal cavity [5].\n- Stage IV pancreatic cancer is also called metastatic pancreatic cancer, which occurs when cancer cells travel through the lymphatic system or blood to form tumors in other parts of the body [5].\n\n## Registered Clinical Trials\nThe clinical trials record for study NCT01050283 lists eligibility criteria for a study evaluating [18F]-FDG PET in patients with pancreatic cancer, specifying an inclusion criterion of a diagnosis of Stage IV pancreatic adenocarcinoma with distant metastases in patients who have not received prior systemic therapy for advanced pancreatic adenocarcinoma [2]. The record also lists that patients are scheduled to receive standard chemotherapy containing gemcitabine, must be available for periodic blood sampling, study-related assessments, and management at the treating institution, and must be at least 35 years of age with healthy volunteers not accepted [2]. Exclusion criteria listed in the record include open abdominal surgery within 6 weeks of the screening visit, prior radiotherapy to the thorax, abdomen, or pelvis within 6 months of the screening visit, active infection, inflammation, or unresolved bowel obstruction, and poorly controlled diabetes [2].\n\nThese are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.\n\n## Practical Example\nThe NCI patient summary describes stage IV pancreatic cancer as a stage where the tumor is any size and has spread to other parts of the body, such as the liver, lung, or peritoneal cavity [5]. Additionally, the clinical trials registry record for study NCT01050283 lists eligibility criteria for patients with a diagnosis of stage IV pancreatic adenocarcinoma with distant metastases who have not received prior systemic therapy for advanced pancreatic adenocarcinoma and are scheduled to receive standard chemotherapy containing gemcitabine [2].\n\n## Sources\n\n**NCI patient summary (PDQ, or NCI cancer.gov pages where PDQ has none)**\n- [1] Pancreatic Cancer Treatment (PDQ®) - Patient Version - Stages of Pancreatic Cancer > Cancer stage describes the extent of cancer in the body.\n- [5] Pancreatic Cancer Treatment (PDQ®) - Patient Version - Stages of Pancreatic Cancer > The following stages are used for pancreatic cancer:\n\n**ClinicalTrials.gov study registry record**\n- [2] A Study to Evaluate [18F]-FDG PET (Fluorodeoxyglucose-positron) in Patients With Pancreatic Cancer (MK-0000-144) (NCT01050283) - Eligibility Criteria\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n",
+  "factor_coverage": {
+    "named": [
+      "Pancreatic Cancer",
+      "Stage IV"
+    ],
+    "covered": [
+      "Pancreatic Cancer",
+      "Stage IV"
+    ],
+    "missing": [],
+    "recovered": [],
+    "still_missing": [],
+    "retrievals": 0,
+    "fired": false,
+    "note": ""
+  },
+  "disclaimers": {
+    "required_for_context_tiers": [
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+      "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial."
+    ],
+    "added_by_code": [
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to."
+    ],
+    "occurrences": {
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1,
+      "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.": 1
+    }
+  },
+  "citations": {
+    "cited_block_numbers": [],
+    "is_clean": null
+  },
+  "cited_chunks": [],
+  "context_blocks": [
+    {
+      "number": 1,
+      "chunk_id": "patient_facing/pancreatic_cancer::8",
+      "title": "Pancreatic Cancer Treatment (PDQ®) - Patient Version",
+      "section": "Stages of Pancreatic Cancer > Cancer stage describes the extent of cancer in the body.",
+      "source_tier": "patient_facing",
+      "text": "Cancer stage describes the extent of cancer in the body, such as the size of the tumor, whether it has spread, and how far it has spread from where it first formed. It is important to know the stage of the pancreatic cancer to plan the best treatment.\n\nThere are several staging systems for cancer that describe the extent of the cancer. Pancreatic cancer staging usually uses the TNM staging system. Your cancer may be described by this staging system in your pathology report. Based on the TNM results, a stage (I, II, III, or IV, also written as 1, 2, 3, or 4) is assigned to your cancer. When talking to you about your cancer, your doctor may describe it as one of these stages.\n\nTo learn how doctors stage pancreatic cancer, visit tests to diagnose and stage pancreatic cancer. Learn more about Cancer Staging.\n\nThe information in this section is about staging for exocrine pancreatic cancer, the most common type of pancreatic cancer."
+    },
+    {
+      "number": 2,
+      "chunk_id": "clinical_trials/pancreatic_a_study_to_evaluate_18f_fdg_pet_fluorodeoxyglucose_pos_nct01050283::5",
+      "title": "A Study to Evaluate [18F]-FDG PET (Fluorodeoxyglucose-positron) in Patients With Pancreatic Cancer (MK-0000-144) (NCT01050283)",
+      "section": "Eligibility Criteria",
+      "source_tier": "clinical_trials",
+      "text": "The record lists the following eligibility criteria for this study (eligible sex all, minimum age 35 Years, healthy volunteers not accepted).\n\n**Inclusion Criteria:**\n\n- Patient has a diagnosis of Stage IV pancreatic adenocarcinoma with distant metastases\n- Patient is scheduled to receive standard chemotherapy containing gemcitabine\n- Patient has not received prior systemic therapy for advanced pancreatic adenocarcinoma\n- Patient must be available for periodic blood sampling, study-related assessments, and management at the treating institution\n\n**Exclusion Criteria:**\n\n- Patient has had open abdominal surgery within 6 weeks of the screening visit\n- Patient has had radiotherapy to the thorax, abdomen, or pelvis within 6 months of the screening visit\n- Patient has an active infection, inflammation, or unresolved bowel obstruction\n- Patient has poorly controlled diabetes"
+    },
+    {
+      "number": 3,
+      "chunk_id": "clinical_reference/pdq_bladder_bladder_treatment::52",
+      "title": "Bladder Cancer Treatment (PDQ®) - Health Professional Version",
+      "section": "Treatment of Stage IV Bladder Cancer > Treatment Options for Stage IV Bladder Cancer",
+      "source_tier": "clinical_reference",
+      "text": "Enfortumab vedotin is an antibody-drug conjugate, combining an antibody that binds to nectin-4 with a microtubule inhibitor. The FDA approved enfortumab vedotin as monotherapy for patients with previously treated metastatic urothelial carcinoma. Pembrolizumab is an anti–PD-1 antibody that has been approved as monotherapy for patients with metastatic bladder cancer.\n\n**Chemotherapy plus immunotherapy.**\n\nFor many years, cisplatin-based chemotherapy was the standard-of-care first-line systemic treatment for patients with stage IV urothelial carcinoma who were eligible to receive cisplatin. A randomized, controlled, phase III trial reported longer OS when cisplatin-based chemotherapy was given with nivolumab, compared with chemotherapy alone.\n\n**Chemotherapy alone or as an adjunct to local treatment.**\n\nCisplatin-based combination chemotherapy regimens are the standard of care for first-line therapy for stage IV bladder cancer in patients who can tolerate it. The only chemotherapy regimens that have been shown to result in longer survival in randomized controlled trials are MVAC, dose-dense MVAC, and CMV.\n\n**Immunotherapy.**\n\nImmunotherapy has emerged as a treatment alternative for patients with stage IV bladder cancer. Anti−PD-1 or anti−programmed death-ligand 1 (PD-L1) immune checkpoint inhibitors have activity against urothelial carcinoma in patients who have previously been treated with, or who are ineligible for, platinum-based chemotherapy. There are several approved agents. However, pembrolizumab has the most robust data in terms of level of evidence and survival rates.\n\n**EBRT for palliation.**"
+    },
+    {
+      "number": 4,
+      "chunk_id": "patient_facing/pancreatic_cancer::9",
+      "title": "Pancreatic Cancer Treatment (PDQ®) - Patient Version",
+      "section": "Stages of Pancreatic Cancer > The following stages are used for pancreatic cancer:",
+      "source_tier": "patient_facing",
+      "text": "**Stage 0 (carcinoma in situ).**\n\nIn stage 0, abnormal cells are found in the lining of the pancreas. These abnormal cells may become cancer and spread into nearby normal tissue. Stage 0 is also called carcinoma in situ.\n\n**Stage I (also called stage 1) pancreatic cancer.**\n\nIn stage I, cancer has formed and is found in the pancreas only. Stage I is divided into stages IA and IB, depending on the size of the tumor.\n\n- Stage IA: The tumor is 2 centimeters or smaller.\n- Stage IB: The tumor is larger than 2 centimeters but not larger than 4 centimeters.\n\n**Stage II (also called stage 2) pancreatic cancer.**\n\nStage II is divided into stages IIA and IIB, depending on the size of the tumor and where the cancer has spread.\n\n- Stage IIA: The tumor is larger than 4 centimeters.\n- Stage IIB: The tumor is any size, and cancer has spread to 1 to 3 nearby lymph nodes.\n\n**Stage III (also called stage 3) pancreatic cancer.**\n\nIn stage III, the tumor is any size, and cancer has spread to:\n\n- four or more nearby lymph nodes; or\n- the major blood vessels near the pancreas.\n\n**Stage IV (also called stage 4) pancreatic cancer.**"
+    },
+    {
+      "number": 5,
+      "chunk_id": "patient_facing/pancreatic_cancer::10",
+      "title": "Pancreatic Cancer Treatment (PDQ®) - Patient Version",
+      "section": "Stages of Pancreatic Cancer > The following stages are used for pancreatic cancer:",
+      "source_tier": "patient_facing",
+      "text": "**Stage III (also called stage 3) pancreatic cancer.**\n\nIn stage III, the tumor is any size, and cancer has spread to:\n\n- four or more nearby lymph nodes; or\n- the major blood vessels near the pancreas.\n\n**Stage IV (also called stage 4) pancreatic cancer.**\n\nIn stage IV, the tumor is any size, and cancer has spread to other parts of the body, such as the liver, lung, or peritoneal cavity (the body cavity that contains most of the organs in the abdomen).\n\nStage IV pancreatic cancer is also called metastatic pancreatic cancer. Metastatic cancer happens when cancer cells travel through the lymphatic system or blood and form tumors in other parts of the body. The metastatic tumor is the same type of cancer as the primary tumor. For example, if pancreatic cancer spreads to the liver, the cancer cells in the liver are actually pancreatic cancer cells. The disease is called metastatic pancreatic cancer, not liver cancer. Learn more in Metastatic Cancer: When Cancer Spreads."
+    }
+  ],
+  "retrieval_trace": {
+    "retrieved": [
+      {
+        "rank": 1,
+        "chunk_id": "patient_facing/pancreatic_cancer::8",
+        "source_tier": "patient_facing",
+        "title": "Pancreatic Cancer Treatment (PDQ®) - Patient Version",
+        "section": "Stages of Pancreatic Cancer > Cancer stage describes the extent of cancer in the body.",
+        "method": "hybrid+rerank",
+        "score": 4.548833847045898,
+        "rerank_score": 4.548833847045898
+      },
+      {
+        "rank": 2,
+        "chunk_id": "patient_facing/pancreatic_cancer::10",
+        "source_tier": "patient_facing",
+        "title": "Pancreatic Cancer Treatment (PDQ®) - Patient Version",
+        "section": "Stages of Pancreatic Cancer > The following stages are used for pancreatic cancer:",
+        "method": "hybrid+rerank",
+        "score": 4.016044616699219,
+        "rerank_score": 4.016044616699219
+      },
+      {
+        "rank": 3,
+        "chunk_id": "clinical_trials/pancreatic_a_study_to_evaluate_18f_fdg_pet_fluorodeoxyglucose_pos_nct01050283::5",
+        "source_tier": "clinical_trials",
+        "title": "A Study to Evaluate [18F]-FDG PET (Fluorodeoxyglucose-positron) in Patients With Pancreatic Cancer (MK-0000-144) (NCT01050283)",
+        "section": "Eligibility Criteria",
+        "method": "hybrid+rerank",
+        "score": 3.132883310317993,
+        "rerank_score": 3.132883310317993
+      },
+      {
+        "rank": 4,
+        "chunk_id": "patient_facing/pancreatic_cancer::9",
+        "source_tier": "patient_facing",
+        "title": "Pancreatic Cancer Treatment (PDQ®) - Patient Version",
+        "section": "Stages of Pancreatic Cancer > The following stages are used for pancreatic cancer:",
+        "method": "hybrid+rerank",
+        "score": 2.7881393432617188,
+        "rerank_score": 2.7881393432617188
+      },
+      {
+        "rank": 5,
+        "chunk_id": "clinical_reference/pdq_bladder_bladder_treatment::52",
+        "source_tier": "clinical_reference",
+        "title": "Bladder Cancer Treatment (PDQ®) - Health Professional Version",
+        "section": "Treatment of Stage IV Bladder Cancer > Treatment Options for Stage IV Bladder Cancer",
+        "method": "hybrid+rerank",
+        "score": 0.5638095736503601,
+        "rerank_score": 0.5638095736503601
+      },
+      {
+        "rank": 6,
+        "chunk_id": "clinical_trials/lung_lmb_9_immunotoxin_in_treating_patients_with_advanced_s_nct00019435::2",
+        "source_tier": "clinical_trials",
+        "title": "LMB-9 Immunotoxin in Treating Patients With Advanced Solid Tumors (NCT00019435)",
+        "section": "Conditions",
+        "method": "hybrid+rerank",
+        "score": 0.48245230317115784,
+        "rerank_score": 0.48245230317115784
+      },
+      {
+        "rank": 7,
+        "chunk_id": "clinical_reference/pdq_pancreatic_pancreatic_treatment::10",
+        "source_tier": "clinical_reference",
+        "title": "Pancreatic Cancer Treatment (PDQ®) - Health Professional Version",
+        "section": "Stage Information for Pancreatic Cancer",
+        "method": "hybrid+rerank",
+        "score": -0.10490807890892029,
+        "rerank_score": -0.10490807890892029
+      },
+      {
+        "rank": 8,
+        "chunk_id": "clinical_reference/pancreatic_cancer::10",
+        "source_tier": "clinical_reference",
+        "title": "Pancreatic Cancer Treatment (PDQ®) - Health Professional Version",
+        "section": "Stage Information for Pancreatic Cancer",
+        "method": "hybrid+rerank",
+        "score": -0.10490807890892029,
+        "rerank_score": -0.10490807890892029
+      }
+    ],
+    "sections_included": [
+      "patient_facing",
+      "clinical_reference",
+      "clinical_trials"
+    ],
+    "tier_scores": {
+      "patient_facing": 4.548833847045898,
+      "clinical_trials": 3.132883310317993,
+      "clinical_reference": 0.5638095736503601,
+      "research_literature": -2.2336621284484863
+    },
+    "rejected_tiers": {},
+    "gate_score": null
+  },
+  "latency": {
+    "total_s": 11.02,
+    "stages_ms": {
+      "decomposition_ms": 0.3,
+      "retrieval_ms": 832.4,
+      "generation_ms": 7439.7,
+      "verification_ms": 2743.7
+    }
+  },
+  "provider": "gemini",
+  "model": "gemini-flash-lite-latest",
+  "index_version": "c205d7ed539561b6",
+  "run_at": "2026-11-16T18:45:00"
+}

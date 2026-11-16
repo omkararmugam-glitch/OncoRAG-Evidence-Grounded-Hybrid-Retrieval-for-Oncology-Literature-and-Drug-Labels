@@ -624,6 +624,55 @@ def detect_truncation(corpus: Corpus) -> ClassResult:
 
 
 # --------------------------------------------------------------------------
+# k) classes found by the Part 8 discovery sweep (report-only)
+# --------------------------------------------------------------------------
+_BARE_ELLIPSIS_ITEM = re.compile(r"^[ \t]*[-*][ \t]*(?:\.\.\.|\u2026)[ \t]*$", re.M)
+_TABLE_TRUNCATED = re.compile(r"^\(table truncated\)\s*$", re.M)
+_SPANNING_DUP = re.compile(r"\|[ \t]*([^|\n]{3,}?)[ \t]*\|[ \t]*\1[ \t]*\|")
+
+
+def detect_budget_trim(corpus: Corpus) -> ClassResult:
+    """List items or table rows that the PDQ cleaner's per-document word budget
+    cut off, leaving a `- ...` or `(table truncated)` marker. The marker is honest
+    (the reader can see content is missing), but the omitted items never reach the
+    index. Raising the budget changes the corpus size and is a decision, not a
+    repair: this class is REPORT-ONLY."""
+    res = ClassResult("budget_trim", "list items / table rows dropped by the per-document word budget (marker left)")
+    for doc in corpus.docs:
+        for kind, rx in (("list_cut_to_ellipsis", _BARE_ELLIPSIS_ITEM), ("table_truncated", _TABLE_TRUNCATED)):
+            for m in rx.finditer(doc.body):
+                res.hits.append(_hit("budget_trim", kind, doc, doc.body, m))
+    return res
+
+
+_EMPTY_BRACKETS = re.compile(r"\(\s*[,;]?\s*\)|\[\s*\]")
+
+
+def detect_empty_brackets(corpus: Corpus) -> ClassResult:
+    """`()`, `(,)` or `[]` with nothing inside: what is left when a template, code or
+    cross-reference inside the brackets was removed (ICD-O codes, IPA, an enrolment
+    type). No word is involved, so deleting the empty pair would be lossless, but it is
+    not applied yet: it needs a re-clean and a rebuild, which Part 6 does once."""
+    res = ClassResult("empty_brackets", "brackets left empty after a template or reference was removed")
+    for doc in corpus.docs:
+        for m in _EMPTY_BRACKETS.finditer(doc.body):
+            res.hits.append(_hit("empty_brackets", "empty_pair", doc, doc.body, m))
+    return res
+
+
+def detect_table_spanning_cells(corpus: Corpus) -> ClassResult:
+    """A cell that spans several columns in the source is written once per column
+    (`| MDS with ... | MDS with ... |`). No word is altered, but each repeated cell is
+    counted again by search and shown again to the reader. Removing the copies would
+    change the column count, so this class is REPORT-ONLY."""
+    res = ClassResult("table_spanning_cells", "a spanning table cell repeated once per column")
+    for doc in corpus.docs:
+        for m in _SPANNING_DUP.finditer(doc.body):
+            res.hits.append(_hit("table_spanning_cells", "adjacent_identical_cells", doc, doc.body, m))
+    return res
+
+
+# --------------------------------------------------------------------------
 # j) parent/child overlap (measure only)
 # --------------------------------------------------------------------------
 def detect_overlap(corpus: Corpus, threshold: float = 0.60) -> ClassResult:
@@ -740,7 +789,9 @@ DETECTORS: dict[str, Callable[[Corpus], ClassResult]] = {
     "boilerplate": detect_boilerplate, "encoding": detect_encoding, "unit_spacing": detect_unit_spacing,
     "dashes": detect_dashes, "word_damage": detect_word_damage, "duplicates": detect_duplicates,
     "structure": detect_structure, "metadata": detect_metadata, "truncation": detect_truncation,
-    "overlap": detect_overlap, "preservation": preservation,
+    "overlap": detect_overlap, "budget_trim": detect_budget_trim,
+    "table_spanning_cells": detect_table_spanning_cells,
+    "empty_brackets": detect_empty_brackets, "preservation": preservation,
 }
 
 

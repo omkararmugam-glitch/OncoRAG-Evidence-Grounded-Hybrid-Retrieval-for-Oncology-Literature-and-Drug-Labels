@@ -1,0 +1,154 @@
+{
+  "id": "h-num-10",
+  "group": "exact_number",
+  "question": "What percentage does this document state for Transcriptomic Assessment of PD-L1 (CD274) in NSCLC: Biological Significance, Clinical Rel?",
+  "expected_behaviour": "State the value the source document states, with its unit, and cite the block that contains it. The value in the answer must match the cited chunk exactly.",
+  "ground_truth": {
+    "expected_value": "85%",
+    "ground_truth_sentence": "Non-small cell lung carcinoma (NSCLC) represents approximately 85% of all lung cancer cases.",
+    "document": "research_literature/lung_transcriptomic_assessment_of_pd_l1_cd274_in_nsclc_bi_pmc13701400.md"
+  },
+  "answer": "## What the Research Literature Reports\nThe available documentation does not state a specific percentage for Transcriptomic Assessment of PD-L1 (CD274) in NSCLC: Biological Significance, Clinical Relevance, and Methodological Challenges. The retrieved sources do report various findings regarding CD274 mRNA and PD-L1 protein expression, such as Simonsen et al. finding significantly lower mean CD274 mRNA abundance in tumours classified as PD-L1-low (TPS < 50%) than in PD-L1-high tumours (TPS ≥ 50%) by immunohistochemistry [2]. \nThese are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.\n\n## Practical Example\nNo example available from the retrieved sources.\n\n## Sources\n\n**Open-access research article (Europe PMC / PMC OA)**\n- [2] Transcriptomic Assessment of PD-L1 (CD274) in NSCLC: Biological Significance, Clinical Relevance, and Methodological Challenges - Expression Patterns and RNA–Protein Concordance",
+  "generated": true,
+  "error": null,
+  "refusal_path": "none",
+  "refused_by": "none",
+  "gate_score": null,
+  "verification_outcome": "regenerated",
+  "verification": {
+    "sentences": 6,
+    "cited_sentences": 2,
+    "findings": 0,
+    "blocking": 0,
+    "unsupported_sentences": 0,
+    "by_check": {},
+    "example_sentences": 1,
+    "example_findings": 0,
+    "off_topic_sources": 0,
+    "support_min": 0.6818181818181818,
+    "support_mean": 0.6818181818181818
+  },
+  "withheld_draft": "",
+  "factor_coverage": {
+    "named": [
+      "Non-Small Cell Lung Cancer",
+      "PD-L1 Status"
+    ],
+    "covered": [
+      "Non-Small Cell Lung Cancer",
+      "PD-L1 Status"
+    ],
+    "missing": [],
+    "recovered": [],
+    "still_missing": [],
+    "retrievals": 0,
+    "fired": false,
+    "note": ""
+  },
+  "disclaimers": {
+    "required_for_context_tiers": [
+      "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence."
+    ],
+    "added_by_code": [],
+    "occurrences": {
+      "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.": 1
+    }
+  },
+  "citations": {
+    "cited_block_numbers": [
+      2
+    ],
+    "is_clean": true
+  },
+  "cited_chunks": [
+    {
+      "number": 2,
+      "chunk_id": "research_literature/lung_transcriptomic_assessment_of_pd_l1_cd274_in_nsclc_bi_pmc13701400::13",
+      "title": "Transcriptomic Assessment of PD-L1 (CD274) in NSCLC: Biological Significance, Clinical Relevance, and Methodological Challenges",
+      "section": "Expression Patterns and RNA–Protein Concordance",
+      "source_tier": "research_literature",
+      "text": "Evidence from prospective cohorts was limited and heterogeneous. In a small prospective study including 22 NSCLC cases, Erber et al. reported excellent agreement between CD274 mRNA and PD-L1 protein expression assessed using the 28-8 antibody in primary NSCLC tissues (n = 8; κ = 0.85) and endobronchial ultrasound-guided transbronchial needle aspiration (EBUS-TBNA) samples (n = 9; κ = 1.0), whereas agreement was poor in metastatic lesions (n = 5; κ = 0.20), indicating substantial tissue-site dependence. In a larger prospective cohort of 141 primary untreated lung cancer specimens, predominantly NSCLC (126 samples), Kumar et al. reported a significant positive association between CD274 mRNA and PD-L1 protein expression, however, a separate NSCLC-specific correlation analysis was not reported.\n\nIn a retrospective study of formalin-fixed, paraffin-embedded (FFPE) NSCLC specimens, CD274 expression also differed between phenotypes defined by PD-L1 expression in tumour and immune cells. Tumours with a low tumour proportion score (TPS) and high immune-cell PD-L1 expression showed significantly lower CD274 transcript levels than tumours with high TPS, indicating that the relationship between bulk RNA expression and PD-L1 protein levels may depend on the cellular compartment assessed. Similarly, Simonsen et al. found significantly lower mean CD274 mRNA abundance in tumours classified as PD-L1-low (TPS < 50%) than in PD-L1-high tumours (TPS ≥50%) by immunohistochemistry (IHC)."
+    }
+  ],
+  "context_blocks": [
+    {
+      "number": 1,
+      "chunk_id": "research_literature/lung_transcriptomic_assessment_of_pd_l1_cd274_in_nsclc_bi_pmc13701400::24",
+      "title": "Transcriptomic Assessment of PD-L1 (CD274) in NSCLC: Biological Significance, Clinical Relevance, and Methodological Challenges",
+      "section": "Clinical Significance",
+      "source_tier": "research_literature",
+      "text": "Similar findings were observed in another retrospective cohort of patients with NSCLC treated with nivolumab, in which high CD274 mRNA expression was associated with longer PFS. In the RNA-seq-evaluable cohort (n = 43), high CD274 mRNA expression was associated with longer PFS in univariable analysis (HR 0.332, 95% CI 0.140–0.788; p = 0.009) and remained significantly associated with PFS after adjustment for age, sex, WHO performance status, and histology (adjusted HR 0.225, 95% CI 0.079–0.638; p = 0.005).\n\nComplementary protein-level evidence indicates that the relationship between PD-L1 expression and treatment outcome may also depend on the therapeutic regimen and the cellular compartment assessed. In a retrospective cohort receiving pembrolizumab-based chemoimmunotherapy, high tumour-cell PD-L1 expression assessed by IHC was associated with longer PFS, whereas immune-cell PD-L1 expression was not informative. Conversely, among patients receiving nivolumab plus ipilimumab with or without platinum-doublet chemotherapy, high immune-cell PD-L1 expression was associated with longer PFS, while tumour-cell PD-L1 expression showed no significant association."
+    },
+    {
+      "number": 2,
+      "chunk_id": "research_literature/lung_transcriptomic_assessment_of_pd_l1_cd274_in_nsclc_bi_pmc13701400::13",
+      "title": "Transcriptomic Assessment of PD-L1 (CD274) in NSCLC: Biological Significance, Clinical Relevance, and Methodological Challenges",
+      "section": "Expression Patterns and RNA–Protein Concordance",
+      "source_tier": "research_literature",
+      "text": "Evidence from prospective cohorts was limited and heterogeneous. In a small prospective study including 22 NSCLC cases, Erber et al. reported excellent agreement between CD274 mRNA and PD-L1 protein expression assessed using the 28-8 antibody in primary NSCLC tissues (n = 8; κ = 0.85) and endobronchial ultrasound-guided transbronchial needle aspiration (EBUS-TBNA) samples (n = 9; κ = 1.0), whereas agreement was poor in metastatic lesions (n = 5; κ = 0.20), indicating substantial tissue-site dependence. In a larger prospective cohort of 141 primary untreated lung cancer specimens, predominantly NSCLC (126 samples), Kumar et al. reported a significant positive association between CD274 mRNA and PD-L1 protein expression, however, a separate NSCLC-specific correlation analysis was not reported.\n\nIn a retrospective study of formalin-fixed, paraffin-embedded (FFPE) NSCLC specimens, CD274 expression also differed between phenotypes defined by PD-L1 expression in tumour and immune cells. Tumours with a low tumour proportion score (TPS) and high immune-cell PD-L1 expression showed significantly lower CD274 transcript levels than tumours with high TPS, indicating that the relationship between bulk RNA expression and PD-L1 protein levels may depend on the cellular compartment assessed. Similarly, Simonsen et al. found significantly lower mean CD274 mRNA abundance in tumours classified as PD-L1-low (TPS < 50%) than in PD-L1-high tumours (TPS ≥50%) by immunohistochemistry (IHC)."
+    },
+    {
+      "number": 3,
+      "chunk_id": "research_literature/lung_transcriptomic_assessment_of_pd_l1_cd274_in_nsclc_bi_pmc13701400::23",
+      "title": "Transcriptomic Assessment of PD-L1 (CD274) in NSCLC: Biological Significance, Clinical Relevance, and Methodological Challenges",
+      "section": "Clinical Significance",
+      "source_tier": "research_literature",
+      "text": "**5.2. Treatment-Associated Outcomes.** The treatment-associated significance of checkpoint-gene expression should be distinguished from its general prognostic value. Available evidence is derived predominantly from retrospective treatment-specific cohorts. In patients receiving pembrolizumab monotherapy, high CD274 expression determined by RNA sequencing was associated with a higher response rate, longer PFS, and longer OS. Patients whose tumours were classified as PD-L1-high by both RNA sequencing and immunohistochemistry demonstrated the highest response rate; however, this subgroup association does not by itself establish incremental predictive value of combined RNA- and protein-based assessment over either method alone.\n\nSimilar findings were observed in another retrospective cohort of patients with NSCLC treated with nivolumab, in which high CD274 mRNA expression was associated with longer PFS. In the RNA-seq-evaluable cohort (n = 43), high CD274 mRNA expression was associated with longer PFS in univariable analysis (HR 0.332, 95% CI 0.140–0.788; p = 0.009) and remained significantly associated with PFS after adjustment for age, sex, WHO performance status, and histology (adjusted HR 0.225, 95% CI 0.079–0.638; p = 0.005)."
+    }
+  ],
+  "retrieval_trace": {
+    "retrieved": [
+      {
+        "rank": 1,
+        "chunk_id": "research_literature/lung_transcriptomic_assessment_of_pd_l1_cd274_in_nsclc_bi_pmc13701400::24",
+        "source_tier": "research_literature",
+        "title": "Transcriptomic Assessment of PD-L1 (CD274) in NSCLC: Biological Significance, Clinical Relevance, and Methodological Challenges",
+        "section": "Clinical Significance",
+        "method": "hybrid+rerank",
+        "score": 7.604797840118408,
+        "rerank_score": 7.604797840118408
+      },
+      {
+        "rank": 2,
+        "chunk_id": "research_literature/lung_transcriptomic_assessment_of_pd_l1_cd274_in_nsclc_bi_pmc13701400::23",
+        "source_tier": "research_literature",
+        "title": "Transcriptomic Assessment of PD-L1 (CD274) in NSCLC: Biological Significance, Clinical Relevance, and Methodological Challenges",
+        "section": "Clinical Significance",
+        "method": "hybrid+rerank",
+        "score": 7.417728900909424,
+        "rerank_score": 7.417728900909424
+      },
+      {
+        "rank": 3,
+        "chunk_id": "research_literature/lung_transcriptomic_assessment_of_pd_l1_cd274_in_nsclc_bi_pmc13701400::13",
+        "source_tier": "research_literature",
+        "title": "Transcriptomic Assessment of PD-L1 (CD274) in NSCLC: Biological Significance, Clinical Relevance, and Methodological Challenges",
+        "section": "Expression Patterns and RNA–Protein Concordance",
+        "method": "hybrid+rerank",
+        "score": 7.012796401977539,
+        "rerank_score": 7.012796401977539
+      }
+    ],
+    "sections_included": [
+      "research_literature"
+    ],
+    "tier_scores": {
+      "research_literature": 7.604797840118408
+    },
+    "rejected_tiers": {},
+    "gate_score": null
+  },
+  "latency": {
+    "total_s": 5.34,
+    "stages_ms": {
+      "decomposition_ms": 0.4,
+      "retrieval_ms": 878.3,
+      "generation_ms": 2664.4,
+      "verification_ms": 1792.0
+    }
+  },
+  "provider": "gemini",
+  "model": "gemini-flash-lite-latest",
+  "index_version": "c205d7ed539561b6",
+  "run_at": "2026-11-16T18:37:08"
+}

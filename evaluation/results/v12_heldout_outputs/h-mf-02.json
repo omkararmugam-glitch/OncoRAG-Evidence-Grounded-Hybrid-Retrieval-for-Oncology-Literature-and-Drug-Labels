@@ -1,0 +1,213 @@
+{
+  "id": "h-mf-02",
+  "group": "multi_factor",
+  "question": "For HER2-positive stage II breast cancer, what do the documents describe?",
+  "expected_behaviour": "Address each named factor with content about THAT value of the factor, cited. Content about a different stage, marker status or treatment history is a failure, as is silence about a named factor without saying the documentation lacks it.",
+  "ground_truth": {
+    "factors": [
+      "HER2-positive",
+      "stage II"
+    ]
+  },
+  "answer": "This answer could not be verified against the source documents, so the generated text has been withheld. The retrieved passages are shown below with their citations, so the documents can be read directly. This is not medical advice.\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\nThese are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.\n",
+  "generated": false,
+  "error": "verification_withheld",
+  "refusal_path": "none",
+  "refused_by": "none",
+  "gate_score": null,
+  "verification_outcome": "withheld",
+  "verification": {
+    "sentences": 18,
+    "cited_sentences": 12,
+    "findings": 1,
+    "blocking": 1,
+    "unsupported_sentences": 1,
+    "by_check": {
+      "scope": 1
+    },
+    "example_sentences": 0,
+    "example_findings": 0,
+    "off_topic_sources": 2,
+    "support_min": 0.6,
+    "support_mean": 0.7725955576818748
+  },
+  "withheld_draft": "## What the Documentation Says About Stage II\n- The documentation indicates that pregnant women with stage I or stage II breast cancer are generally treated similarly to nonpregnant patients, with specific modifications to protect the fetus [1]. Treatment options described for early, localized, or operable breast cancer in this population include surgery (with postpartum radiation therapy potentially given for diagnoses late in pregnancy), chemotherapy following the first trimester, and endocrine therapy after delivery [1]. The documentation notes that the use of trastuzumab during pregnancy is contraindicated [1].\n- For patients with stages I, II, and III breast cancer, the initial decision regarding systemic therapy involves whether administration should occur before or after surgery [2]. Preoperative (primary or neoadjuvant) chemotherapy has traditionally been given in locally advanced cases to reduce tumor volume, allow for definitive surgery, and potentially enable breast conservation therapy for patients initially ineligible for it [2].\n- Stage II breast cancer involves cancer in the breast, nearby lymph nodes, or both, and is subdivided into Stage IIA and Stage IIB based on tumor size and lymph node involvement [3]. Stage IIA generally has a TNM score of T0, T1, or T2; N0 or N1; and M0, and can be of any grade and various combinations of HER2, ER, and PR status [3].\n\n## What the Documentation Says About HER2-Positive Disease\n- The retrieved documentation also describes HER2-negative disease; that content does not apply to HER2-positive disease.\n- The documentation states that antibody therapy targeting the HER2 pathway has been used since the 1990s and has revolutionized treatment, with several HER2-targeted agents (such as trastuzumab, pertuzumab, trastuzumab emtansine, and lapatinib) approved for the treatment of metastatic HER2-positive breast cancer [6].\n\n## How These Factors Connect\nThe retrieved documentation does not describe these factors in combination.\n\n## Sources\n\n**NCI patient summary (PDQ, or NCI cancer.gov pages where PDQ has none)**\n- [3] Breast Cancer - Patient Information (NCI, not PDQ) - Stages of Breast Cancer > Stage II (2) breast cancer\n\n**NCI PDQ health professional summary**\n- [1] Breast Cancer Treatment During Pregnancy (PDQ®) - Health Professional Version - Treatment of Early/Localized/Operable Breast Cancer During Pregnancy\n- [2] Breast Cancer Treatment (PDQ®) - Health Professional Version - Systemic Therapy for Stages I, II, and III Breast Cancer\n- [6] Breast Cancer Treatment (PDQ®) - Health Professional Version - Treatment of Metastatic Breast Cancer > Metastatic HER2-Positive Breast Cancer\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n\nThese are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.\n",
+  "factor_coverage": null,
+  "disclaimers": {
+    "required_for_context_tiers": [
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+      "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial."
+    ],
+    "added_by_code": [],
+    "occurrences": {
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1,
+      "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.": 1
+    }
+  },
+  "citations": {
+    "cited_block_numbers": [],
+    "is_clean": null
+  },
+  "cited_chunks": [],
+  "context_blocks": [
+    {
+      "number": 1,
+      "chunk_id": "clinical_reference/pdq_breast_pregnancy_breast_treatment::9",
+      "title": "Breast Cancer Treatment During Pregnancy (PDQ®) - Health Professional Version",
+      "section": "Treatment of Early/Localized/Operable Breast Cancer During Pregnancy",
+      "source_tier": "clinical_reference",
+      "text": "Generally, pregnant women with stage I or stage II breast cancer are treated in the same way as nonpregnant patients, with some modifications to protect the fetus.\n\nTreatment options for early/localized/operable breast cancer in pregnant women include:\n\n- Surgery. Postpartum radiation therapy may also be given to women diagnosed with breast cancer late in pregnancy.\n- Chemotherapy (after the first trimester).\n- Endocrine therapy (after delivery).\n\nThe use of trastuzumab during pregnancy is contraindicated."
+    },
+    {
+      "number": 2,
+      "chunk_id": "clinical_reference/pdq_breast_breast_treatment::27",
+      "title": "Breast Cancer Treatment (PDQ®) - Health Professional Version",
+      "section": "Systemic Therapy for Stages I, II, and III Breast Cancer",
+      "source_tier": "clinical_reference",
+      "text": "The first decision about the use of systemic therapy in patients with stages I, II and III breast cancer is whether it should be given before or after surgery. This section outlines factors to consider when making this decision. Information about the treatment of locally advanced or inflammatory breast cancer is also included in this section.\n\nPreoperative chemotherapy, also known as primary or neoadjuvant chemotherapy, has traditionally been given to patients with locally advanced breast cancer to reduce tumor volume and allow for definitive surgery. Treatment with preoperative chemotherapy can also allow for breast conservation therapy in patients who are not candidates for breast conservation at initial presentation."
+    },
+    {
+      "number": 3,
+      "chunk_id": "patient_facing/breast_cancer::22",
+      "title": "Breast Cancer - Patient Information (NCI, not PDQ)",
+      "section": "Stages of Breast Cancer > Stage II (2) breast cancer",
+      "source_tier": "patient_facing",
+      "text": "In stage II breast cancer, there is cancer in the breast or nearby lymph nodes or both. This stage is divided into groups: Stage IIA and Stage IIB. The difference is determined by the size of the tumor and whether the breast cancer has spread to the lymph nodes.\n\nLearn about treatment of stage II breast cancer.\n\nStage IIA breast cancer generally has a TNM score of T0, T1, or T2; N0 or N1; and M0. It can be any grade and different combinations of HER2, ER, and PR status. To learn more about the different staging factors, visit TNM Staging for Breast Cancer."
+    },
+    {
+      "number": 4,
+      "chunk_id": "clinical_trials/breast_radiation_therapy_and_m7824_in_treating_patients_with_nct03524170::1",
+      "title": "Radiation Therapy and M7824 in Treating Patients With Metastatic Hormone Receptor Positive, HER2 Negative Breast Cancer (NCT03524170)",
+      "section": "Study Status and Design",
+      "source_tier": "clinical_trials",
+      "text": "Overall status: Completed. Study type: Interventional. Phase: Phase1. Primary purpose: Treatment. Allocation: Na. Masking: None. Enrollment: 24 (Actual). Start date: 2018-04-30. Completion date: 2022-02-10."
+    },
+    {
+      "number": 5,
+      "chunk_id": "clinical_trials/breast_radiation_therapy_and_m7824_in_treating_patients_with_nct03524170::9",
+      "title": "Radiation Therapy and M7824 in Treating Patients With Metastatic Hormone Receptor Positive, HER2 Negative Breast Cancer (NCT03524170)",
+      "section": "Eligibility Criteria",
+      "source_tier": "clinical_trials",
+      "text": "signals/cell."
+    },
+    {
+      "number": 6,
+      "chunk_id": "clinical_reference/breast_cancer::52",
+      "title": "Breast Cancer Treatment (PDQ®) - Health Professional Version",
+      "section": "Treatment of Metastatic Breast Cancer > Metastatic HER2-Positive Breast Cancer",
+      "source_tier": "clinical_reference",
+      "text": "Antibody therapy targeting the HER2 pathway has been used since the 1990s and has revolutionized the treatment of HER2-positive metastatic breast cancer. Several HER2-targeted agents (e.g., trastuzumab, pertuzumab, trastuzumab emtansine, lapatinib) have been approved for treatment of this disease."
+    }
+  ],
+  "retrieval_trace": {
+    "retrieved": [
+      {
+        "rank": 1,
+        "chunk_id": "clinical_reference/pdq_breast_pregnancy_breast_treatment::9",
+        "source_tier": "clinical_reference",
+        "title": "Breast Cancer Treatment During Pregnancy (PDQ®) - Health Professional Version",
+        "section": "Treatment of Early/Localized/Operable Breast Cancer During Pregnancy",
+        "method": "hybrid+rerank",
+        "score": 8.644601821899414,
+        "rerank_score": 8.644601821899414
+      },
+      {
+        "rank": 2,
+        "chunk_id": "clinical_reference/breast_cancer::52",
+        "source_tier": "clinical_reference",
+        "title": "Breast Cancer Treatment (PDQ®) - Health Professional Version",
+        "section": "Treatment of Metastatic Breast Cancer > Metastatic HER2-Positive Breast Cancer",
+        "method": "hybrid+rerank",
+        "score": 8.593690872192383,
+        "rerank_score": 8.593690872192383
+      },
+      {
+        "rank": 3,
+        "chunk_id": "clinical_reference/pdq_breast_breast_treatment::27",
+        "source_tier": "clinical_reference",
+        "title": "Breast Cancer Treatment (PDQ®) - Health Professional Version",
+        "section": "Systemic Therapy for Stages I, II, and III Breast Cancer",
+        "method": "hybrid+rerank",
+        "score": 7.830085754394531,
+        "rerank_score": 7.830085754394531
+      },
+      {
+        "rank": 4,
+        "chunk_id": "clinical_reference/pdq_breast_breast_treatment::52",
+        "source_tier": "clinical_reference",
+        "title": "Breast Cancer Treatment (PDQ®) - Health Professional Version",
+        "section": "Treatment of Metastatic Breast Cancer > Metastatic HER2-Positive Breast Cancer",
+        "method": "hybrid+rerank",
+        "score": 8.593690872192383,
+        "rerank_score": 8.593690872192383
+      },
+      {
+        "rank": 5,
+        "chunk_id": "clinical_reference/breast_cancer::27",
+        "source_tier": "clinical_reference",
+        "title": "Breast Cancer Treatment (PDQ®) - Health Professional Version",
+        "section": "Systemic Therapy for Stages I, II, and III Breast Cancer",
+        "method": "hybrid+rerank",
+        "score": 7.830085754394531,
+        "rerank_score": 7.830085754394531
+      },
+      {
+        "rank": 6,
+        "chunk_id": "clinical_trials/breast_radiation_therapy_and_m7824_in_treating_patients_with_nct03524170::9",
+        "source_tier": "clinical_trials",
+        "title": "Radiation Therapy and M7824 in Treating Patients With Metastatic Hormone Receptor Positive, HER2 Negative Breast Cancer (NCT03524170)",
+        "section": "Eligibility Criteria",
+        "method": "hybrid+rerank",
+        "score": 7.136452674865723,
+        "rerank_score": 7.136452674865723
+      },
+      {
+        "rank": 7,
+        "chunk_id": "patient_facing/breast_cancer::22",
+        "source_tier": "patient_facing",
+        "title": "Breast Cancer - Patient Information (NCI, not PDQ)",
+        "section": "Stages of Breast Cancer > Stage II (2) breast cancer",
+        "method": "hybrid+rerank",
+        "score": 5.307682991027832,
+        "rerank_score": 5.307682991027832
+      },
+      {
+        "rank": 8,
+        "chunk_id": "clinical_trials/breast_radiation_therapy_and_m7824_in_treating_patients_with_nct03524170::1",
+        "source_tier": "clinical_trials",
+        "title": "Radiation Therapy and M7824 in Treating Patients With Metastatic Hormone Receptor Positive, HER2 Negative Breast Cancer (NCT03524170)",
+        "section": "Study Status and Design",
+        "method": "hybrid+rerank",
+        "score": 6.845758438110352,
+        "rerank_score": 6.845758438110352
+      }
+    ],
+    "sections_included": [
+      "patient_facing",
+      "clinical_reference",
+      "clinical_trials"
+    ],
+    "tier_scores": {
+      "clinical_reference": 8.644601821899414,
+      "patient_facing": 5.307682991027832,
+      "clinical_trials": 7.136452674865723,
+      "research_literature": 6.192203998565674
+    },
+    "rejected_tiers": {},
+    "gate_score": null
+  },
+  "latency": {
+    "total_s": 8.43,
+    "stages_ms": {
+      "decomposition_ms": 0.4,
+      "retrieval_ms": 1984.7,
+      "sub_questions": 2.0,
+      "generation_ms": 3113.2,
+      "verification_ms": 3329.1
+    }
+  },
+  "provider": "gemini",
+  "model": "gemini-flash-lite-latest",
+  "index_version": "c205d7ed539561b6",
+  "run_at": "2026-11-16T18:44:29"
+}

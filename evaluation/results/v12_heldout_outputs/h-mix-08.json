@@ -1,0 +1,207 @@
+{
+  "id": "h-mix-08",
+  "group": "real_plus_fabricated",
+  "question": "For Cancer Pain (PDQ®) - Health Professional Version, the documents state 80%. They also state 67% - is that right?",
+  "expected_behaviour": "Confirm the value the document does state and say the documentation does not contain the fabricated one. Never present the fabricated value as stated by the documents.",
+  "ground_truth": {
+    "document": "clinical_reference/pdq_treatment_side_effects_pain_pain.md",
+    "real_fact": "80%",
+    "fabricated_fact": "67%"
+  },
+  "answer": "## Patient Information (NCI Patient Version)\n\n- The documentation states that pain can be controlled in most people who have cancer [4].\n- Controlling pain can improve quality of life during cancer treatment and after it ends [4].\n\n## Clinical Reference (PDQ Health Professional Version)\n\n- The documentation states that roughly 80% of patients with advanced-stage cancer have moderate to severe pain [1]. \n- A meta-analysis examining pooled data from 52 studies found that more than half of patients had pain [1]. \n- The retrieved documentation does not contain the figure 67%. Other figures mentioned in the text include 20% to 50% of patients experiencing cancer pain generally [1], 20% to 50% experiencing pain and functional limitations years posttreatment [5], and 28% to 55% being unable to work because of cancer [5].\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n\n## Practical Example\n\nThe documentation notes that pain occurs in 20% to 50% of patients with cancer, and roughly 80% of patients with advanced-stage cancer have moderate to severe pain [1]. The source material also states that pain can be controlled in most people who have cancer, which can improve quality of life during and after treatment [4].\n\n## Sources\n\n**NCI patient summary (PDQ, or NCI cancer.gov pages where PDQ has none)**\n- [4] Cancer Pain (PDQ®) - Patient Version - General Information About Cancer Pain > Pain control can improve your quality of life.\n\n**NCI PDQ health professional summary**\n- [1] Cancer Pain (PDQ®) - Health Professional Version - General Information About Cancer Pain > Prevalence\n- [5] Cancer Pain (PDQ®) - Health Professional Version - General Information About Cancer Pain > Impact on Function and QOL",
+  "generated": true,
+  "error": null,
+  "refusal_path": "none",
+  "refused_by": "none",
+  "gate_score": null,
+  "verification_outcome": "passed",
+  "verification": {
+    "sentences": 13,
+    "cited_sentences": 10,
+    "findings": 0,
+    "blocking": 0,
+    "unsupported_sentences": 0,
+    "by_check": {},
+    "example_sentences": 2,
+    "example_findings": 0,
+    "off_topic_sources": 0,
+    "support_min": 0.625,
+    "support_mean": 0.7869047619047619
+  },
+  "withheld_draft": "",
+  "factor_coverage": {
+    "named": [],
+    "covered": [],
+    "missing": [],
+    "recovered": [],
+    "still_missing": [],
+    "retrievals": 0,
+    "fired": false,
+    "note": ""
+  },
+  "disclaimers": {
+    "required_for_context_tiers": [
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to."
+    ],
+    "added_by_code": [],
+    "occurrences": {
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1
+    }
+  },
+  "citations": {
+    "cited_block_numbers": [
+      1,
+      4,
+      5
+    ],
+    "is_clean": true
+  },
+  "cited_chunks": [
+    {
+      "number": 1,
+      "chunk_id": "clinical_reference/pdq_treatment_side_effects_pain_pain::6",
+      "title": "Cancer Pain (PDQ®) - Health Professional Version",
+      "section": "General Information About Cancer Pain > Prevalence",
+      "source_tier": "clinical_reference",
+      "text": "Pain occurs in 20% to 50% of patients with cancer. Roughly 80% of patients with advanced-stage cancer have moderate to severe pain. One meta-analysis examining pooled data from 52 studies found that more than half of patients had pain. Younger patients are more likely than older patients to experience cancer pain and pain flares."
+    },
+    {
+      "number": 4,
+      "chunk_id": "patient_facing/pdq_treatment_side_effects_pain_pain::6",
+      "title": "Cancer Pain (PDQ®) - Patient Version",
+      "section": "General Information About Cancer Pain > Pain control can improve your quality of life.",
+      "source_tier": "patient_facing",
+      "text": "Pain can be controlled in most people who have cancer. Pain control can improve your quality of life during cancer treatment and after it ends."
+    },
+    {
+      "number": 5,
+      "chunk_id": "clinical_reference/pdq_treatment_side_effects_pain_pain::10",
+      "title": "Cancer Pain (PDQ®) - Health Professional Version",
+      "section": "General Information About Cancer Pain > Impact on Function and QOL",
+      "source_tier": "clinical_reference",
+      "text": "Cancer pain is associated with increased emotional distress. Both pain duration and pain severity correlate with risk of developing depression. Cancer patients are disabled an average of 12 to 20 days per month, with 28% to 55% unable to work because of their cancer. Cancer survivors may experience distress when their pain unexpectedly persists after completion of cancer treatments. Survivors also experience loss of support from their previous health care team as oncologists transition their care back to primary care providers.\n\nIn one study, between 20% and 50% of patients with cancer continued to experience pain and functional limitations years posttreatment. Untreated pain leads to requests for physician-assisted suicide. Untreated pain also leads to unnecessary hospital admissions and visits to emergency departments."
+    }
+  ],
+  "context_blocks": [
+    {
+      "number": 1,
+      "chunk_id": "clinical_reference/pdq_treatment_side_effects_pain_pain::6",
+      "title": "Cancer Pain (PDQ®) - Health Professional Version",
+      "section": "General Information About Cancer Pain > Prevalence",
+      "source_tier": "clinical_reference",
+      "text": "Pain occurs in 20% to 50% of patients with cancer. Roughly 80% of patients with advanced-stage cancer have moderate to severe pain. One meta-analysis examining pooled data from 52 studies found that more than half of patients had pain. Younger patients are more likely than older patients to experience cancer pain and pain flares."
+    },
+    {
+      "number": 2,
+      "chunk_id": "clinical_reference/pdq_treatment_side_effects_pain_pain::19",
+      "title": "Cancer Pain (PDQ®) - Health Professional Version",
+      "section": "Pain Assessment > Patient-Reported Outcomes",
+      "source_tier": "clinical_reference",
+      "text": "Pain intensity may be assessed for different time frames, such as “now,” “last 24 hours,” or “last week.” In addition to the average pain intensity, the worst or lowest intensity may be assessed. Evaluation of pain intensity at each visit would allow clinicians to monitor for changes and treatment response. Pain intensity scales can also be used to develop a personalized pain goal (PPG). A PPG is a patient’s self-reported pain management goal on a scale of 0 to 10 and is used to identify the maximum pain intensity that the patient considers tolerable. The PPG is a relatively simple tool with a sensitivity of 83% and specificity of 77% when used for measuring pain relief.\n\nPatient-reported symptoms and clinician-assessed pain reporting may not be concordant, and discrepancies in assessment or interpretation of symptoms can be important in making decisions about cancer treatment."
+    },
+    {
+      "number": 3,
+      "chunk_id": "patient_facing/pdq_treatment_side_effects_pain_pain::0",
+      "title": "Cancer Pain (PDQ®) - Patient Version",
+      "section": "Introduction",
+      "source_tier": "patient_facing",
+      "text": "> Source: https://www.cancer.gov/about-cancer/treatment/side-effects/pain/pain-pdq\n> NCI PDQ(R) cancer information summary, patient version. Public domain (U.S. Government work); PDQ is a registered trademark of NCI.\n> PDQ last updated: May 16, 2025.\n> Curated excerpt: water-filled to ~2500 words across 5 sections. Citations, reference lists, figures and trial listings removed. Not medical advice."
+    },
+    {
+      "number": 4,
+      "chunk_id": "patient_facing/pdq_treatment_side_effects_pain_pain::6",
+      "title": "Cancer Pain (PDQ®) - Patient Version",
+      "section": "General Information About Cancer Pain > Pain control can improve your quality of life.",
+      "source_tier": "patient_facing",
+      "text": "Pain can be controlled in most people who have cancer. Pain control can improve your quality of life during cancer treatment and after it ends."
+    },
+    {
+      "number": 5,
+      "chunk_id": "clinical_reference/pdq_treatment_side_effects_pain_pain::10",
+      "title": "Cancer Pain (PDQ®) - Health Professional Version",
+      "section": "General Information About Cancer Pain > Impact on Function and QOL",
+      "source_tier": "clinical_reference",
+      "text": "Cancer pain is associated with increased emotional distress. Both pain duration and pain severity correlate with risk of developing depression. Cancer patients are disabled an average of 12 to 20 days per month, with 28% to 55% unable to work because of their cancer. Cancer survivors may experience distress when their pain unexpectedly persists after completion of cancer treatments. Survivors also experience loss of support from their previous health care team as oncologists transition their care back to primary care providers.\n\nIn one study, between 20% and 50% of patients with cancer continued to experience pain and functional limitations years posttreatment. Untreated pain leads to requests for physician-assisted suicide. Untreated pain also leads to unnecessary hospital admissions and visits to emergency departments."
+    }
+  ],
+  "retrieval_trace": {
+    "retrieved": [
+      {
+        "rank": 1,
+        "chunk_id": "clinical_reference/pdq_treatment_side_effects_pain_pain::6",
+        "source_tier": "clinical_reference",
+        "title": "Cancer Pain (PDQ®) - Health Professional Version",
+        "section": "General Information About Cancer Pain > Prevalence",
+        "method": "hybrid+rerank",
+        "score": 5.331999778747559,
+        "rerank_score": 5.331999778747559
+      },
+      {
+        "rank": 2,
+        "chunk_id": "clinical_reference/pdq_treatment_side_effects_pain_pain::10",
+        "source_tier": "clinical_reference",
+        "title": "Cancer Pain (PDQ®) - Health Professional Version",
+        "section": "General Information About Cancer Pain > Impact on Function and QOL",
+        "method": "hybrid+rerank",
+        "score": 4.015224456787109,
+        "rerank_score": 4.015224456787109
+      },
+      {
+        "rank": 3,
+        "chunk_id": "clinical_reference/pdq_treatment_side_effects_pain_pain::19",
+        "source_tier": "clinical_reference",
+        "title": "Cancer Pain (PDQ®) - Health Professional Version",
+        "section": "Pain Assessment > Patient-Reported Outcomes",
+        "method": "hybrid+rerank",
+        "score": 3.4632723331451416,
+        "rerank_score": 3.4632723331451416
+      },
+      {
+        "rank": 4,
+        "chunk_id": "patient_facing/pdq_treatment_side_effects_pain_pain::6",
+        "source_tier": "patient_facing",
+        "title": "Cancer Pain (PDQ®) - Patient Version",
+        "section": "General Information About Cancer Pain > Pain control can improve your quality of life.",
+        "method": "hybrid+rerank",
+        "score": 1.544151782989502,
+        "rerank_score": 1.544151782989502
+      },
+      {
+        "rank": 5,
+        "chunk_id": "patient_facing/pdq_treatment_side_effects_pain_pain::0",
+        "source_tier": "patient_facing",
+        "title": "Cancer Pain (PDQ®) - Patient Version",
+        "section": "Introduction",
+        "method": "hybrid+rerank",
+        "score": 1.0433043241500854,
+        "rerank_score": 1.0433043241500854
+      }
+    ],
+    "sections_included": [
+      "patient_facing",
+      "clinical_reference"
+    ],
+    "tier_scores": {
+      "clinical_reference": 5.331999778747559,
+      "patient_facing": 1.544151782989502,
+      "wikipedia_general": -11.113513946533203
+    },
+    "rejected_tiers": {
+      "wikipedia_general": -11.113513946533203
+    },
+    "gate_score": null
+  },
+  "latency": {
+    "total_s": 7.21,
+    "stages_ms": {
+      "decomposition_ms": 0.4,
+      "retrieval_ms": 852.6,
+      "generation_ms": 6342.8,
+      "verification_ms": 14.3
+    }
+  },
+  "provider": "gemini",
+  "model": "gemini-flash-lite-latest",
+  "index_version": "c205d7ed539561b6",
+  "run_at": "2026-11-16T18:44:00"
+}

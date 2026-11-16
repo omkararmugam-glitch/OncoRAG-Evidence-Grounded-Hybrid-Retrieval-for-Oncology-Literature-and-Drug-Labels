@@ -1,0 +1,221 @@
+{
+  "id": "b-num-07",
+  "group": "exact_number",
+  "question": "What percentage does this document state for Colon Cancer Treatment (PDQ®) - Health Professional Version?",
+  "expected_behaviour": "State the value the source document states, with its unit, and cite the block that contains it. The value in the answer must match the cited chunk exactly.",
+  "ground_truth": {
+    "expected_value": "50%",
+    "ground_truth_sentence": "Surgery is the primary form of treatment and results in cure in approximately 50% of patients.",
+    "document": "clinical_reference/pdq_colorectal_colon_treatment.md"
+  },
+  "answer": "The available documentation does not contain enough information to answer this question.\nThe retrieved sources cover colon cancer treatment, prognosis factors, and treatment option overviews [1][2][3][4].\n\n## Sources\n- [1] Colon Cancer Treatment (PDQ®) - Health Professional Version - Introduction\n- [2] Colon Cancer Treatment (PDQ®) - Patient Version - Introduction\n- [3] Colon Cancer Treatment (PDQ®) - Patient Version - General Information About Colon Cancer > Certain factors affect prognosis (chance of recovery) and treatment options.\n- [4] Colon Cancer Treatment (PDQ®) - Health Professional Version - Treatment Option Overview for Colon Cancer > Adjuvant Chemotherapy\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n",
+  "generated": true,
+  "error": null,
+  "refusal_path": "model",
+  "refused_by": "llm",
+  "gate_score": null,
+  "verification_outcome": "passed",
+  "verification": {
+    "sentences": 8,
+    "cited_sentences": 5,
+    "findings": 0,
+    "blocking": 0,
+    "unsupported_sentences": 0,
+    "by_check": {},
+    "example_sentences": 0,
+    "example_findings": 0,
+    "off_topic_sources": 0,
+    "support_min": 0.6,
+    "support_mean": 0.6
+  },
+  "withheld_draft": "",
+  "factor_coverage": {
+    "named": [
+      "Colon Cancer"
+    ],
+    "covered": [
+      "Colon Cancer"
+    ],
+    "missing": [],
+    "recovered": [],
+    "still_missing": [],
+    "retrievals": 0,
+    "fired": false,
+    "note": ""
+  },
+  "disclaimers": {
+    "required_for_context_tiers": [
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to."
+    ],
+    "added_by_code": [
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to."
+    ],
+    "occurrences": {
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1
+    }
+  },
+  "citations": {
+    "cited_block_numbers": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "is_clean": true
+  },
+  "cited_chunks": [
+    {
+      "number": 1,
+      "chunk_id": "clinical_reference/colon_cancer::0",
+      "title": "Colon Cancer Treatment (PDQ®) - Health Professional Version",
+      "section": "Introduction",
+      "source_tier": "clinical_reference",
+      "text": "> Source: https://www.cancer.gov/types/colorectal/hp/colon-treatment-pdq\n> NCI PDQ(R) cancer information summary, health professional version. Public domain (U.S. Government work); PDQ is a registered trademark of NCI.\n> Maintained by the PDQ Adult Treatment Editorial Board.\n> PDQ last updated: February 12, 2025.\n> Curated excerpt: water-filled to ~7000 words across 9 sections. Citations, reference lists, figures and trial listings removed. Not medical advice."
+    },
+    {
+      "number": 2,
+      "chunk_id": "patient_facing/colon_cancer::0",
+      "title": "Colon Cancer Treatment (PDQ®) - Patient Version",
+      "section": "Introduction",
+      "source_tier": "patient_facing",
+      "text": "> Source: https://www.cancer.gov/types/colorectal/patient/colon-treatment-pdq\n> NCI PDQ(R) cancer information summary, patient version. Public domain (U.S. Government work); PDQ is a registered trademark of NCI.\n> Maintained by the PDQ Adult Treatment Editorial Board.\n> PDQ last updated: May 16, 2025.\n> Curated excerpt: water-filled to ~2500 words across 7 sections. Citations, reference lists, figures and trial listings removed. Not medical advice."
+    },
+    {
+      "number": 3,
+      "chunk_id": "patient_facing/pdq_colorectal_colon_treatment::6",
+      "title": "Colon Cancer Treatment (PDQ®) - Patient Version",
+      "section": "General Information About Colon Cancer > Certain factors affect prognosis (chance of recovery) and treatment options.",
+      "source_tier": "patient_facing",
+      "text": "The prognosis and treatment options depend on:\n\n- the stage of the cancer (whether it affects the inner lining of the colon only, or has spread to lymph nodes, nearby organs, or other places in the body)\n- the level of CEA in the blood\n- whether the cancer is related to certain genetic changes in stool cells\n- whether the tumor has spread into or through the colon wall\n- whether the colon is blocked or has a hole in it\n- whether all of the tumor can be removed by surgery\n- the patient's general health\n- whether the cancer has just been diagnosed or has recurred (come back)"
+    },
+    {
+      "number": 4,
+      "chunk_id": "clinical_reference/colon_cancer::36",
+      "title": "Colon Cancer Treatment (PDQ®) - Health Professional Version",
+      "section": "Treatment Option Overview for Colon Cancer > Adjuvant Chemotherapy",
+      "source_tier": "clinical_reference",
+      "text": "| XELOX | Capecitabine plus oxaliplatin | Oral capecitabine (1,000 mg/m^2) administered bid for 14 d plus oxaliplatin (130 mg/m^2) on d 1 every 3 wk.\n\n|\nTable notes: 5-FU = fluorouracil; AIO = Arbeitsgemeinschaft Internistische Onkologie; bid = twice a day; IV = intravenous; LV = leucovorin."
+    }
+  ],
+  "context_blocks": [
+    {
+      "number": 1,
+      "chunk_id": "clinical_reference/colon_cancer::0",
+      "title": "Colon Cancer Treatment (PDQ®) - Health Professional Version",
+      "section": "Introduction",
+      "source_tier": "clinical_reference",
+      "text": "> Source: https://www.cancer.gov/types/colorectal/hp/colon-treatment-pdq\n> NCI PDQ(R) cancer information summary, health professional version. Public domain (U.S. Government work); PDQ is a registered trademark of NCI.\n> Maintained by the PDQ Adult Treatment Editorial Board.\n> PDQ last updated: February 12, 2025.\n> Curated excerpt: water-filled to ~7000 words across 9 sections. Citations, reference lists, figures and trial listings removed. Not medical advice."
+    },
+    {
+      "number": 2,
+      "chunk_id": "patient_facing/colon_cancer::0",
+      "title": "Colon Cancer Treatment (PDQ®) - Patient Version",
+      "section": "Introduction",
+      "source_tier": "patient_facing",
+      "text": "> Source: https://www.cancer.gov/types/colorectal/patient/colon-treatment-pdq\n> NCI PDQ(R) cancer information summary, patient version. Public domain (U.S. Government work); PDQ is a registered trademark of NCI.\n> Maintained by the PDQ Adult Treatment Editorial Board.\n> PDQ last updated: May 16, 2025.\n> Curated excerpt: water-filled to ~2500 words across 7 sections. Citations, reference lists, figures and trial listings removed. Not medical advice."
+    },
+    {
+      "number": 3,
+      "chunk_id": "patient_facing/pdq_colorectal_colon_treatment::6",
+      "title": "Colon Cancer Treatment (PDQ®) - Patient Version",
+      "section": "General Information About Colon Cancer > Certain factors affect prognosis (chance of recovery) and treatment options.",
+      "source_tier": "patient_facing",
+      "text": "The prognosis and treatment options depend on:\n\n- the stage of the cancer (whether it affects the inner lining of the colon only, or has spread to lymph nodes, nearby organs, or other places in the body)\n- the level of CEA in the blood\n- whether the cancer is related to certain genetic changes in stool cells\n- whether the tumor has spread into or through the colon wall\n- whether the colon is blocked or has a hole in it\n- whether all of the tumor can be removed by surgery\n- the patient's general health\n- whether the cancer has just been diagnosed or has recurred (come back)"
+    },
+    {
+      "number": 4,
+      "chunk_id": "clinical_reference/colon_cancer::36",
+      "title": "Colon Cancer Treatment (PDQ®) - Health Professional Version",
+      "section": "Treatment Option Overview for Colon Cancer > Adjuvant Chemotherapy",
+      "source_tier": "clinical_reference",
+      "text": "| XELOX | Capecitabine plus oxaliplatin | Oral capecitabine (1,000 mg/m^2) administered bid for 14 d plus oxaliplatin (130 mg/m^2) on d 1 every 3 wk.\n\n|\nTable notes: 5-FU = fluorouracil; AIO = Arbeitsgemeinschaft Internistische Onkologie; bid = twice a day; IV = intravenous; LV = leucovorin."
+    }
+  ],
+  "retrieval_trace": {
+    "retrieved": [
+      {
+        "rank": 1,
+        "chunk_id": "clinical_reference/colon_cancer::0",
+        "source_tier": "clinical_reference",
+        "title": "Colon Cancer Treatment (PDQ®) - Health Professional Version",
+        "section": "Introduction",
+        "method": "hybrid+rerank",
+        "score": 3.958411455154419,
+        "rerank_score": 3.958411455154419
+      },
+      {
+        "rank": 2,
+        "chunk_id": "clinical_reference/pdq_colorectal_colon_treatment::0",
+        "source_tier": "clinical_reference",
+        "title": "Colon Cancer Treatment (PDQ®) - Health Professional Version",
+        "section": "Introduction",
+        "method": "hybrid+rerank",
+        "score": 3.9498753547668457,
+        "rerank_score": 3.9498753547668457
+      },
+      {
+        "rank": 3,
+        "chunk_id": "clinical_reference/colon_cancer::36",
+        "source_tier": "clinical_reference",
+        "title": "Colon Cancer Treatment (PDQ®) - Health Professional Version",
+        "section": "Treatment Option Overview for Colon Cancer > Adjuvant Chemotherapy",
+        "method": "hybrid+rerank",
+        "score": 3.861879825592041,
+        "rerank_score": 3.861879825592041
+      },
+      {
+        "rank": 4,
+        "chunk_id": "patient_facing/colon_cancer::0",
+        "source_tier": "patient_facing",
+        "title": "Colon Cancer Treatment (PDQ®) - Patient Version",
+        "section": "Introduction",
+        "method": "hybrid+rerank",
+        "score": 2.0005624294281006,
+        "rerank_score": 2.0005624294281006
+      },
+      {
+        "rank": 5,
+        "chunk_id": "patient_facing/pdq_colorectal_colon_treatment::0",
+        "source_tier": "patient_facing",
+        "title": "Colon Cancer Treatment (PDQ®) - Patient Version",
+        "section": "Introduction",
+        "method": "hybrid+rerank",
+        "score": 1.9819140434265137,
+        "rerank_score": 1.9819140434265137
+      },
+      {
+        "rank": 6,
+        "chunk_id": "patient_facing/pdq_colorectal_colon_treatment::6",
+        "source_tier": "patient_facing",
+        "title": "Colon Cancer Treatment (PDQ®) - Patient Version",
+        "section": "General Information About Colon Cancer > Certain factors affect prognosis (chance of recovery) and treatment options.",
+        "method": "hybrid+rerank",
+        "score": 1.0064170360565186,
+        "rerank_score": 1.0064170360565186
+      }
+    ],
+    "sections_included": [
+      "patient_facing",
+      "clinical_reference"
+    ],
+    "tier_scores": {
+      "clinical_reference": 3.958411455154419,
+      "patient_facing": 2.0005624294281006
+    },
+    "rejected_tiers": {},
+    "gate_score": null
+  },
+  "latency": {
+    "total_s": 3.8,
+    "stages_ms": {
+      "decomposition_ms": 0.3,
+      "retrieval_ms": 541.4,
+      "generation_ms": 3248.9,
+      "verification_ms": 4.4
+    }
+  },
+  "provider": "gemini",
+  "model": "gemini-flash-lite-latest",
+  "index_version": "c205d7ed539561b6",
+  "run_at": "2026-11-16T18:21:20"
+}

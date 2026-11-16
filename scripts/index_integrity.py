@@ -51,7 +51,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from src.config import CONFIG  # noqa: E402
 
 RESULTS = CONFIG.project_root / "evaluation" / "results"
-INDEX_DIR = CONFIG.project_root / "data" / "indexes"
+INDEX_DIR = CONFIG.index_dir
 
 # A boundary that falls between a number and its unit, or inside a hyphenated
 # or alphanumeric term. The unit list is the same one the fidelity audit uses,

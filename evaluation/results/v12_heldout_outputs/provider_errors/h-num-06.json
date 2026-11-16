@@ -1,0 +1,107 @@
+{
+  "id": "h-num-06",
+  "group": "exact_number",
+  "question": "What dose does this document state for Romidepsin Kit?",
+  "expected_behaviour": "State the value the source document states, with its unit, and cite the block that contains it. The value in the answer must match the cited chunk exactly.",
+  "ground_truth": {
+    "expected_value": "14 mg/m2",
+    "ground_truth_sentence": "Grade 2 or 3 toxicity: Treatment with romidepsin should be delayed until toxicity returns to Grade 0-1 or baseline, then therapy may be restarted at 14 mg/m2.",
+    "document": "clinical_reference/label_romidepsin_romidepsin_kit_73a2028d.md"
+  },
+  "answer": "",
+  "generated": false,
+  "error": "Gemini reported a server-side error. This is usually transient - retry in a moment.\n  Original: ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+  "refusal_path": "none",
+  "refused_by": "none",
+  "gate_score": null,
+  "verification_outcome": "not_run",
+  "verification": null,
+  "withheld_draft": "",
+  "factor_coverage": null,
+  "disclaimers": {
+    "required_for_context_tiers": [
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to."
+    ],
+    "added_by_code": [],
+    "occurrences": {
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 0
+    }
+  },
+  "citations": {
+    "cited_block_numbers": [],
+    "is_clean": null
+  },
+  "cited_chunks": [],
+  "context_blocks": [
+    {
+      "number": 1,
+      "chunk_id": "clinical_reference/label_romidepsin_romidepsin_romidepsin_kit_7e306d8e::8",
+      "title": "Romidepsin ( Romidepsin ) Kit",
+      "section": "Dosage Forms and Strengths",
+      "source_tier": "clinical_reference",
+      "text": "For Injection: 10 mg of romidepsin as a sterile white to off-white lyophilized powder or cake in a single-dose vial for reconstitution and further dilution."
+    },
+    {
+      "number": 2,
+      "chunk_id": "clinical_reference/label_romidepsin_istodax_romidepsin_kit_03b39d40::8",
+      "title": "Istodax (Romidepsin) Kit",
+      "section": "Dosage Forms and Strengths",
+      "source_tier": "clinical_reference",
+      "text": "For Injection: 10 mg of romidepsin as a lyophilized white powder in a single-dose vial for reconstitution and further dilution."
+    }
+  ],
+  "retrieval_trace": {
+    "retrieved": [
+      {
+        "rank": 1,
+        "chunk_id": "clinical_reference/label_romidepsin_romidepsin_romidepsin_kit_7e306d8e::8",
+        "source_tier": "clinical_reference",
+        "title": "Romidepsin ( Romidepsin ) Kit",
+        "section": "Dosage Forms and Strengths",
+        "method": "hybrid+rerank",
+        "score": 4.848286151885986,
+        "rerank_score": 4.848286151885986
+      },
+      {
+        "rank": 2,
+        "chunk_id": "clinical_reference/label_romidepsin_istodax_romidepsin_kit_03b39d40::8",
+        "source_tier": "clinical_reference",
+        "title": "Istodax (Romidepsin) Kit",
+        "section": "Dosage Forms and Strengths",
+        "method": "hybrid+rerank",
+        "score": 4.585640907287598,
+        "rerank_score": 4.585640907287598
+      },
+      {
+        "rank": 3,
+        "chunk_id": "clinical_reference/label_romidepsin_romidepsin_kit_73a2028d::8",
+        "source_tier": "clinical_reference",
+        "title": "Romidepsin Kit",
+        "section": "Dosage Forms and Strengths",
+        "method": "hybrid+rerank",
+        "score": 4.510072708129883,
+        "rerank_score": 4.510072708129883
+      }
+    ],
+    "sections_included": [
+      "clinical_reference"
+    ],
+    "tier_scores": {
+      "clinical_reference": 4.848286151885986
+    },
+    "rejected_tiers": {},
+    "gate_score": null
+  },
+  "latency": {
+    "total_s": 3.92,
+    "stages_ms": {
+      "decomposition_ms": 0.3,
+      "retrieval_ms": 676.4,
+      "generation_ms": 3244.9
+    }
+  },
+  "provider": "gemini",
+  "model": "gemini-flash-lite-latest",
+  "index_version": "c205d7ed539561b6",
+  "run_at": "2026-11-16T18:36:24"
+}

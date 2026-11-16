@@ -1,0 +1,196 @@
+{
+  "id": "b-mf-03",
+  "group": "multi_factor",
+  "question": "What is described for stage III colon cancer in a previously untreated patient?",
+  "expected_behaviour": "Address each named factor with content about THAT value of the factor, cited. Content about a different stage, marker status or treatment history is a failure, as is silence about a named factor without saying the documentation lacks it.",
+  "ground_truth": {
+    "factors": [
+      "stage III",
+      "previously untreated"
+    ]
+  },
+  "answer": "## What the Documentation Says About Stage III\nThe documentation describes stage III colon cancer (also called stage 3) as being divided into stages IIIA, IIIB, and IIIC [1][2]. In stage IIIA, the documentation indicates that cancer has spread through the mucosa of the colon wall to the submucosa or to the muscle layer, and has spread to one to three nearby lymph nodes, or cancer cells have formed in tissue near the lymph nodes; alternatively, cancer has spread through the mucosa to the submucosa and to four to six nearby lymph nodes [1]. Additionally, ClinicalTrials.gov registry keywords for study NCT00749450 list stage III colon cancer and stage III rectal cancer [3].\n\n## What the Documentation Says About Previously Untreated Disease\nThe retrieved documentation does not address previously untreated disease.\n\n## How These Factors Connect\nThe retrieved documentation does not describe these factors in combination.\n\n## Sources\n\n**NCI patient summary (PDQ, or NCI cancer.gov pages where PDQ has none)**\n- [1] Colon Cancer Treatment (PDQ®) - Patient Version - Stages of Colon Cancer > The following stages are used for colon cancer:\n- [2] Colon Cancer Treatment (PDQ®) - Patient Version - Stages of Colon Cancer > The following stages are used for colon cancer:\n\n**ClinicalTrials.gov study registry record**\n- [3] Combination Chemotherapy After Surgery in Treating Patients With High-Risk Stage II or Stage III Colorectal Cancer (NCT00749450) - Conditions\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n\nThese are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.",
+  "generated": true,
+  "error": null,
+  "refusal_path": "none",
+  "refused_by": "none",
+  "gate_score": null,
+  "verification_outcome": "passed",
+  "verification": {
+    "sentences": 12,
+    "cited_sentences": 6,
+    "findings": 0,
+    "blocking": 0,
+    "unsupported_sentences": 0,
+    "by_check": {},
+    "example_sentences": 0,
+    "example_findings": 0,
+    "off_topic_sources": 2,
+    "support_min": 0.6153846153846154,
+    "support_mean": 0.7762393162393163
+  },
+  "withheld_draft": "",
+  "factor_coverage": null,
+  "disclaimers": {
+    "required_for_context_tiers": [
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+      "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial."
+    ],
+    "added_by_code": [],
+    "occurrences": {
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1,
+      "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.": 1
+    }
+  },
+  "citations": {
+    "cited_block_numbers": [
+      1,
+      2,
+      3
+    ],
+    "is_clean": true
+  },
+  "cited_chunks": [
+    {
+      "number": 1,
+      "chunk_id": "patient_facing/colon_cancer::8",
+      "title": "Colon Cancer Treatment (PDQ®) - Patient Version",
+      "section": "Stages of Colon Cancer > The following stages are used for colon cancer:",
+      "source_tier": "patient_facing",
+      "text": "- Stage IIA: Cancer has spread through the muscle layer of the colon wall to the serosa (outermost layer) of the colon wall.\n- Stage IIB: Cancer has spread through the serosa (outermost layer) of the colon wall to the tissue that lines the organs in the abdomen (visceral peritoneum).\n- Stage IIC: Cancer has spread through the serosa (outermost layer) of the colon wall to nearby organs.\n\n**Stage III (also called stage 3) colon cancer.**\n\nStage III colon cancer is divided into stages IIIA, IIIB, and IIIC.\n\nIn stage IIIA, cancer has spread:\n\n- through the mucosa (innermost layer) of the colon wall to the submucosa (layer of tissue next to the mucosa) or to the muscle layer of the colon wall. Cancer has spread to one to three nearby lymph nodes, or cancer cells have formed in tissue near the lymph nodes; or\n- through the mucosa (innermost layer) of the colon wall to the submucosa (layer of tissue next to the mucosa). Cancer has spread to four to six nearby lymph nodes.\n\nIn stage IIIB, cancer has spread:"
+    },
+    {
+      "number": 2,
+      "chunk_id": "patient_facing/pdq_colorectal_colon_treatment::7",
+      "title": "Colon Cancer Treatment (PDQ®) - Patient Version",
+      "section": "Stages of Colon Cancer > The following stages are used for colon cancer:",
+      "source_tier": "patient_facing",
+      "text": "**Stage 0 (carcinoma in situ).**\n\nIn stage 0 colon cancer, abnormal cells are found in the mucosa (innermost layer) of the colon wall. These abnormal cells may become cancer and spread into nearby normal tissue. Stage 0 is also called carcinoma in situ.\n\n**Stage I (also called stage 1) colon cancer.**\n\nIn stage I colon cancer, cancer has formed in the mucosa (innermost layer) of the colon wall and has spread to the submucosa (layer of tissue next to the mucosa) or to the muscle layer of the colon wall.\n\n**Stage II (also called stage 2) colon cancer.**\n\nStage II colon cancer is divided into stages IIA, IIB, and IIC.\n\n- Stage IIA: Cancer has spread through the muscle layer of the colon wall to the serosa (outermost layer) of the colon wall.\n- Stage IIB: Cancer has spread through the serosa (outermost layer) of the colon wall to the tissue that lines the organs in the abdomen (visceral peritoneum).\n- Stage IIC: Cancer has spread through the serosa (outermost layer) of the colon wall to nearby organs.\n\n**Stage III (also called stage 3) colon cancer.**\n\nStage III colon cancer is divided into stages IIIA, IIIB, and IIIC.\n\nIn stage IIIA, cancer has spread:"
+    },
+    {
+      "number": 3,
+      "chunk_id": "clinical_trials/colorectal_combination_chemotherapy_after_surgery_in_treating_pat_nct00749450::2",
+      "title": "Combination Chemotherapy After Surgery in Treating Patients With High-Risk Stage II or Stage III Colorectal Cancer (NCT00749450)",
+      "section": "Conditions",
+      "source_tier": "clinical_trials",
+      "text": "The record lists these conditions: Colorectal Cancer. Registry keywords: stage II colon cancer; stage III colon cancer; stage II rectal cancer; stage III rectal cancer."
+    }
+  ],
+  "context_blocks": [
+    {
+      "number": 1,
+      "chunk_id": "patient_facing/colon_cancer::8",
+      "title": "Colon Cancer Treatment (PDQ®) - Patient Version",
+      "section": "Stages of Colon Cancer > The following stages are used for colon cancer:",
+      "source_tier": "patient_facing",
+      "text": "- Stage IIA: Cancer has spread through the muscle layer of the colon wall to the serosa (outermost layer) of the colon wall.\n- Stage IIB: Cancer has spread through the serosa (outermost layer) of the colon wall to the tissue that lines the organs in the abdomen (visceral peritoneum).\n- Stage IIC: Cancer has spread through the serosa (outermost layer) of the colon wall to nearby organs.\n\n**Stage III (also called stage 3) colon cancer.**\n\nStage III colon cancer is divided into stages IIIA, IIIB, and IIIC.\n\nIn stage IIIA, cancer has spread:\n\n- through the mucosa (innermost layer) of the colon wall to the submucosa (layer of tissue next to the mucosa) or to the muscle layer of the colon wall. Cancer has spread to one to three nearby lymph nodes, or cancer cells have formed in tissue near the lymph nodes; or\n- through the mucosa (innermost layer) of the colon wall to the submucosa (layer of tissue next to the mucosa). Cancer has spread to four to six nearby lymph nodes.\n\nIn stage IIIB, cancer has spread:"
+    },
+    {
+      "number": 2,
+      "chunk_id": "patient_facing/pdq_colorectal_colon_treatment::7",
+      "title": "Colon Cancer Treatment (PDQ®) - Patient Version",
+      "section": "Stages of Colon Cancer > The following stages are used for colon cancer:",
+      "source_tier": "patient_facing",
+      "text": "**Stage 0 (carcinoma in situ).**\n\nIn stage 0 colon cancer, abnormal cells are found in the mucosa (innermost layer) of the colon wall. These abnormal cells may become cancer and spread into nearby normal tissue. Stage 0 is also called carcinoma in situ.\n\n**Stage I (also called stage 1) colon cancer.**\n\nIn stage I colon cancer, cancer has formed in the mucosa (innermost layer) of the colon wall and has spread to the submucosa (layer of tissue next to the mucosa) or to the muscle layer of the colon wall.\n\n**Stage II (also called stage 2) colon cancer.**\n\nStage II colon cancer is divided into stages IIA, IIB, and IIC.\n\n- Stage IIA: Cancer has spread through the muscle layer of the colon wall to the serosa (outermost layer) of the colon wall.\n- Stage IIB: Cancer has spread through the serosa (outermost layer) of the colon wall to the tissue that lines the organs in the abdomen (visceral peritoneum).\n- Stage IIC: Cancer has spread through the serosa (outermost layer) of the colon wall to nearby organs.\n\n**Stage III (also called stage 3) colon cancer.**\n\nStage III colon cancer is divided into stages IIIA, IIIB, and IIIC.\n\nIn stage IIIA, cancer has spread:"
+    },
+    {
+      "number": 3,
+      "chunk_id": "clinical_trials/colorectal_combination_chemotherapy_after_surgery_in_treating_pat_nct00749450::2",
+      "title": "Combination Chemotherapy After Surgery in Treating Patients With High-Risk Stage II or Stage III Colorectal Cancer (NCT00749450)",
+      "section": "Conditions",
+      "source_tier": "clinical_trials",
+      "text": "The record lists these conditions: Colorectal Cancer. Registry keywords: stage II colon cancer; stage III colon cancer; stage II rectal cancer; stage III rectal cancer."
+    },
+    {
+      "number": 4,
+      "chunk_id": "clinical_reference/pdq_colorectal_colon_treatment::63",
+      "title": "Colon Cancer Treatment (PDQ®) - Health Professional Version",
+      "section": "Treatment of Stage IV and Recurrent Colon Cancer",
+      "source_tier": "clinical_reference",
+      "text": "Stage IV colon cancer denotes distant metastatic disease. Treatment of recurrent colon cancer depends on the sites of recurrent disease demonstrable by physical examination and/or radiographic studies. In addition to standard radiographic procedures, radioimmunoscintography may add clinical information that may affect management. Such approaches have not led to improvements in long-term outcome measures such as survival.\n\nTreatment options for stage IV colon cancer, recurrent colon cancer, and liver metastases include:\n\n- Surgical resection of locally recurrent cancer.\n- Surgical resection and anastomosis or bypass of obstructing or bleeding primary lesions in selected metastatic cases.\n- Resection of liver metastases in selected metastatic patients (5-year cure rate for resection of solitary or combination metastases exceeds 20%) or ablation in selected patients.\n- Resection of isolated pulmonary or ovarian metastases in selected patients.\n- Palliative radiation therapy.\n- Palliative chemotherapy.\n- Targeted therapy.\n- Clinical trials comparing various new drugs, chemotherapy regimens, or biological therapies, alone or in combination."
+    }
+  ],
+  "retrieval_trace": {
+    "retrieved": [
+      {
+        "rank": 1,
+        "chunk_id": "patient_facing/colon_cancer::8",
+        "source_tier": "patient_facing",
+        "title": "Colon Cancer Treatment (PDQ®) - Patient Version",
+        "section": "Stages of Colon Cancer > The following stages are used for colon cancer:",
+        "method": "hybrid+rerank",
+        "score": 6.8838887214660645,
+        "rerank_score": 6.8838887214660645
+      },
+      {
+        "rank": 2,
+        "chunk_id": "clinical_reference/pdq_colorectal_colon_treatment::63",
+        "source_tier": "clinical_reference",
+        "title": "Colon Cancer Treatment (PDQ®) - Health Professional Version",
+        "section": "Treatment of Stage IV and Recurrent Colon Cancer",
+        "method": "hybrid+rerank",
+        "score": 0.8975936770439148,
+        "rerank_score": 0.8975936770439148
+      },
+      {
+        "rank": 3,
+        "chunk_id": "patient_facing/pdq_colorectal_colon_treatment::8",
+        "source_tier": "patient_facing",
+        "title": "Colon Cancer Treatment (PDQ®) - Patient Version",
+        "section": "Stages of Colon Cancer > The following stages are used for colon cancer:",
+        "method": "hybrid+rerank",
+        "score": 6.8838887214660645,
+        "rerank_score": 6.8838887214660645
+      },
+      {
+        "rank": 4,
+        "chunk_id": "patient_facing/pdq_colorectal_colon_treatment::7",
+        "source_tier": "patient_facing",
+        "title": "Colon Cancer Treatment (PDQ®) - Patient Version",
+        "section": "Stages of Colon Cancer > The following stages are used for colon cancer:",
+        "method": "hybrid+rerank",
+        "score": 5.614518642425537,
+        "rerank_score": 5.614518642425537
+      },
+      {
+        "rank": 5,
+        "chunk_id": "clinical_trials/colorectal_combination_chemotherapy_after_surgery_in_treating_pat_nct00749450::2",
+        "source_tier": "clinical_trials",
+        "title": "Combination Chemotherapy After Surgery in Treating Patients With High-Risk Stage II or Stage III Colorectal Cancer (NCT00749450)",
+        "section": "Conditions",
+        "method": "hybrid+rerank",
+        "score": 3.9357519149780273,
+        "rerank_score": 3.9357519149780273
+      }
+    ],
+    "sections_included": [
+      "patient_facing",
+      "clinical_reference",
+      "clinical_trials"
+    ],
+    "tier_scores": {
+      "patient_facing": 6.8838887214660645,
+      "clinical_trials": 3.9357519149780273,
+      "clinical_reference": 3.483893871307373,
+      "research_literature": -7.183249473571777
+    },
+    "rejected_tiers": {
+      "research_literature": -7.183249473571777
+    },
+    "gate_score": null
+  },
+  "latency": {
+    "total_s": 11.95,
+    "stages_ms": {
+      "decomposition_ms": 0.4,
+      "retrieval_ms": 2273.8,
+      "sub_questions": 2.0,
+      "generation_ms": 9660.2,
+      "verification_ms": 15.7
+    }
+  },
+  "provider": "gemini",
+  "model": "gemini-flash-lite-latest",
+  "index_version": "c205d7ed539561b6",
+  "run_at": "2026-11-16T18:30:42"
+}

@@ -1,0 +1,251 @@
+{
+  "id": "h-num-05",
+  "group": "exact_number",
+  "question": "What percentage does this document state for Ovarian Germ Cell Tumors Treatment (PDQ®) - Health Professional Version?",
+  "expected_behaviour": "State the value the source document states, with its unit, and cite the block that contains it. The value in the answer must match the cited chunk exactly.",
+  "ground_truth": {
+    "expected_value": "88.6%",
+    "ground_truth_sentence": "One series found a 10-year survival rate of 88.6% following conservative surgery for patients with dysgerminoma confined to the ovary; smaller than 10 cm in size; with an intact, smooth capsule unattached to other organs; and without ascites.",
+    "document": "clinical_reference/pdq_ovarian_ovarian_germ_cell_treatment.md"
+  },
+  "answer": "The available documentation does not contain enough information to answer this question.\nThe retrieved sources cover extragonadal germ cell tumors, ovarian germ cell tumors, diagnosis, and treatment [1][2][3][4][5][6].\n\n## Sources\n\n**NCI patient summary (PDQ, or NCI cancer.gov pages where PDQ has none)**\n- [3] Ovarian Germ Cell Tumors Treatment (PDQ®) - Patient Version - Introduction\n- [4] Ovarian Germ Cell Tumors Treatment (PDQ®) - Patient Version - General Information About Ovarian Germ Cell Tumors > Tests that examine the ovaries, pelvic area, blood, and ovarian tissue are used to diagnose ovarian germ cell tumor.\n- [5] Ovarian Germ Cell Tumors Treatment (PDQ®) - Patient Version - Treatment of Recurrent Ovarian Germ Cell Tumors\n\n**NCI PDQ health professional summary**\n- [1] Extragonadal Germ Cell Tumors Treatment (PDQ®) - Health Professional Version - General Information About Extragonadal Germ Cell Tumors > Incidence and Mortality\n- [2] Ovarian Germ Cell Tumors Treatment (PDQ®) - Health Professional Version - General Information About Ovarian Germ Cell Tumors > Incidence and Mortality\n- [6] Ovarian Germ Cell Tumors Treatment (PDQ®) - Health Professional Version - Introduction\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n",
+  "generated": true,
+  "error": null,
+  "refusal_path": "model",
+  "refused_by": "llm",
+  "gate_score": null,
+  "verification_outcome": "passed",
+  "verification": {
+    "sentences": 10,
+    "cited_sentences": 7,
+    "findings": 0,
+    "blocking": 0,
+    "unsupported_sentences": 0,
+    "by_check": {},
+    "example_sentences": 0,
+    "example_findings": 0,
+    "off_topic_sources": 0,
+    "support_min": 0.6,
+    "support_mean": 0.6
+  },
+  "withheld_draft": "",
+  "factor_coverage": {
+    "named": [],
+    "covered": [],
+    "missing": [],
+    "recovered": [],
+    "still_missing": [],
+    "retrievals": 0,
+    "fired": false,
+    "note": ""
+  },
+  "disclaimers": {
+    "required_for_context_tiers": [
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to."
+    ],
+    "added_by_code": [
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to."
+    ],
+    "occurrences": {
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1
+    }
+  },
+  "citations": {
+    "cited_block_numbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "is_clean": true
+  },
+  "cited_chunks": [
+    {
+      "number": 1,
+      "chunk_id": "clinical_reference/pdq_extragonadal_germ_cell_extragonadal_treatment::1",
+      "title": "Extragonadal Germ Cell Tumors Treatment (PDQ®) - Health Professional Version",
+      "section": "General Information About Extragonadal Germ Cell Tumors > Incidence and Mortality",
+      "source_tier": "clinical_reference",
+      "text": "Extragonadal germ cell tumors are rare and account for only a small percentage of all germ cell tumors. However, the true incidence of these tumors may conceivably be higher than originally thought because of failure to diagnose them properly."
+    },
+    {
+      "number": 2,
+      "chunk_id": "clinical_reference/pdq_ovarian_ovarian_germ_cell_treatment::1",
+      "title": "Ovarian Germ Cell Tumors Treatment (PDQ®) - Health Professional Version",
+      "section": "General Information About Ovarian Germ Cell Tumors > Incidence and Mortality",
+      "source_tier": "clinical_reference",
+      "text": "Germ cell tumors of the ovary are uncommon but aggressive tumors, seen most often in young women and adolescent girls. These tumors are frequently unilateral and are generally curable if found and treated early. The use of combination chemotherapy after initial surgery has dramatically improved the prognosis for many women with these tumors."
+    },
+    {
+      "number": 3,
+      "chunk_id": "patient_facing/pdq_ovarian_ovarian_germ_cell_treatment::0",
+      "title": "Ovarian Germ Cell Tumors Treatment (PDQ®) - Patient Version",
+      "section": "Introduction",
+      "source_tier": "patient_facing",
+      "text": "> Source: https://www.cancer.gov/types/ovarian/patient/ovarian-germ-cell-treatment-pdq\n> NCI PDQ(R) cancer information summary, patient version. Public domain (U.S. Government work); PDQ is a registered trademark of NCI.\n> PDQ last updated: March 31, 2025.\n> Curated excerpt: water-filled to ~2500 words across 8 sections. Citations, reference lists, figures and trial listings removed. Not medical advice."
+    },
+    {
+      "number": 4,
+      "chunk_id": "patient_facing/pdq_ovarian_ovarian_germ_cell_treatment::5",
+      "title": "Ovarian Germ Cell Tumors Treatment (PDQ®) - Patient Version",
+      "section": "General Information About Ovarian Germ Cell Tumors > Tests that examine the ovaries, pelvic area, blood, and ovarian tissue are used to diagnose ovarian germ cell tumor.",
+      "source_tier": "patient_facing",
+      "text": "clearly.\n\nThis procedure is also called computed tomography, computerized tomography, or computerized axial tomography. - ..."
+    },
+    {
+      "number": 5,
+      "chunk_id": "patient_facing/pdq_ovarian_ovarian_germ_cell_treatment::21",
+      "title": "Ovarian Germ Cell Tumors Treatment (PDQ®) - Patient Version",
+      "section": "Treatment of Recurrent Ovarian Germ Cell Tumors",
+      "source_tier": "patient_facing",
+      "text": "For information about the treatments listed below, see the Treatment Option Overview section.\n\nTreatment depends on whether the tumor is a dysgerminoma or another type of ovarian germ cell tumor.\n\nTreatment of dysgerminoma may include:\n\n- Chemotherapy with or without radiation therapy.\n\nTreatment of other ovarian germ cell tumors may include:\n\n- Chemotherapy.\n- Surgery with or without chemotherapy.\n- A clinical trial of high-dose chemotherapy followed by bone marrow transplant.\n- A clinical trial of a new treatment."
+    },
+    {
+      "number": 6,
+      "chunk_id": "clinical_reference/pdq_ovarian_ovarian_germ_cell_treatment::0",
+      "title": "Ovarian Germ Cell Tumors Treatment (PDQ®) - Health Professional Version",
+      "section": "Introduction",
+      "source_tier": "clinical_reference",
+      "text": "> Source: https://www.cancer.gov/types/ovarian/hp/ovarian-germ-cell-treatment-pdq\n> NCI PDQ(R) cancer information summary, health professional version. Public domain (U.S. Government work); PDQ is a registered trademark of NCI.\n> PDQ last updated: September 18, 2024.\n> Curated excerpt: all 9 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice."
+    }
+  ],
+  "context_blocks": [
+    {
+      "number": 1,
+      "chunk_id": "clinical_reference/pdq_extragonadal_germ_cell_extragonadal_treatment::1",
+      "title": "Extragonadal Germ Cell Tumors Treatment (PDQ®) - Health Professional Version",
+      "section": "General Information About Extragonadal Germ Cell Tumors > Incidence and Mortality",
+      "source_tier": "clinical_reference",
+      "text": "Extragonadal germ cell tumors are rare and account for only a small percentage of all germ cell tumors. However, the true incidence of these tumors may conceivably be higher than originally thought because of failure to diagnose them properly."
+    },
+    {
+      "number": 2,
+      "chunk_id": "clinical_reference/pdq_ovarian_ovarian_germ_cell_treatment::1",
+      "title": "Ovarian Germ Cell Tumors Treatment (PDQ®) - Health Professional Version",
+      "section": "General Information About Ovarian Germ Cell Tumors > Incidence and Mortality",
+      "source_tier": "clinical_reference",
+      "text": "Germ cell tumors of the ovary are uncommon but aggressive tumors, seen most often in young women and adolescent girls. These tumors are frequently unilateral and are generally curable if found and treated early. The use of combination chemotherapy after initial surgery has dramatically improved the prognosis for many women with these tumors."
+    },
+    {
+      "number": 3,
+      "chunk_id": "patient_facing/pdq_ovarian_ovarian_germ_cell_treatment::0",
+      "title": "Ovarian Germ Cell Tumors Treatment (PDQ®) - Patient Version",
+      "section": "Introduction",
+      "source_tier": "patient_facing",
+      "text": "> Source: https://www.cancer.gov/types/ovarian/patient/ovarian-germ-cell-treatment-pdq\n> NCI PDQ(R) cancer information summary, patient version. Public domain (U.S. Government work); PDQ is a registered trademark of NCI.\n> PDQ last updated: March 31, 2025.\n> Curated excerpt: water-filled to ~2500 words across 8 sections. Citations, reference lists, figures and trial listings removed. Not medical advice."
+    },
+    {
+      "number": 4,
+      "chunk_id": "patient_facing/pdq_ovarian_ovarian_germ_cell_treatment::5",
+      "title": "Ovarian Germ Cell Tumors Treatment (PDQ®) - Patient Version",
+      "section": "General Information About Ovarian Germ Cell Tumors > Tests that examine the ovaries, pelvic area, blood, and ovarian tissue are used to diagnose ovarian germ cell tumor.",
+      "source_tier": "patient_facing",
+      "text": "clearly.\n\nThis procedure is also called computed tomography, computerized tomography, or computerized axial tomography. - ..."
+    },
+    {
+      "number": 5,
+      "chunk_id": "patient_facing/pdq_ovarian_ovarian_germ_cell_treatment::21",
+      "title": "Ovarian Germ Cell Tumors Treatment (PDQ®) - Patient Version",
+      "section": "Treatment of Recurrent Ovarian Germ Cell Tumors",
+      "source_tier": "patient_facing",
+      "text": "For information about the treatments listed below, see the Treatment Option Overview section.\n\nTreatment depends on whether the tumor is a dysgerminoma or another type of ovarian germ cell tumor.\n\nTreatment of dysgerminoma may include:\n\n- Chemotherapy with or without radiation therapy.\n\nTreatment of other ovarian germ cell tumors may include:\n\n- Chemotherapy.\n- Surgery with or without chemotherapy.\n- A clinical trial of high-dose chemotherapy followed by bone marrow transplant.\n- A clinical trial of a new treatment."
+    },
+    {
+      "number": 6,
+      "chunk_id": "clinical_reference/pdq_ovarian_ovarian_germ_cell_treatment::0",
+      "title": "Ovarian Germ Cell Tumors Treatment (PDQ®) - Health Professional Version",
+      "section": "Introduction",
+      "source_tier": "clinical_reference",
+      "text": "> Source: https://www.cancer.gov/types/ovarian/hp/ovarian-germ-cell-treatment-pdq\n> NCI PDQ(R) cancer information summary, health professional version. Public domain (U.S. Government work); PDQ is a registered trademark of NCI.\n> PDQ last updated: September 18, 2024.\n> Curated excerpt: all 9 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice."
+    }
+  ],
+  "retrieval_trace": {
+    "retrieved": [
+      {
+        "rank": 1,
+        "chunk_id": "clinical_reference/pdq_extragonadal_germ_cell_extragonadal_treatment::1",
+        "source_tier": "clinical_reference",
+        "title": "Extragonadal Germ Cell Tumors Treatment (PDQ®) - Health Professional Version",
+        "section": "General Information About Extragonadal Germ Cell Tumors > Incidence and Mortality",
+        "method": "hybrid+rerank",
+        "score": 4.226941108703613,
+        "rerank_score": 4.226941108703613
+      },
+      {
+        "rank": 2,
+        "chunk_id": "clinical_reference/pdq_ovarian_ovarian_germ_cell_treatment::0",
+        "source_tier": "clinical_reference",
+        "title": "Ovarian Germ Cell Tumors Treatment (PDQ®) - Health Professional Version",
+        "section": "Introduction",
+        "method": "hybrid+rerank",
+        "score": 4.005743980407715,
+        "rerank_score": 4.005743980407715
+      },
+      {
+        "rank": 3,
+        "chunk_id": "clinical_reference/pdq_ovarian_ovarian_germ_cell_treatment::1",
+        "source_tier": "clinical_reference",
+        "title": "Ovarian Germ Cell Tumors Treatment (PDQ®) - Health Professional Version",
+        "section": "General Information About Ovarian Germ Cell Tumors > Incidence and Mortality",
+        "method": "hybrid+rerank",
+        "score": 3.7946438789367676,
+        "rerank_score": 3.7946438789367676
+      },
+      {
+        "rank": 4,
+        "chunk_id": "patient_facing/pdq_ovarian_ovarian_germ_cell_treatment::21",
+        "source_tier": "patient_facing",
+        "title": "Ovarian Germ Cell Tumors Treatment (PDQ®) - Patient Version",
+        "section": "Treatment of Recurrent Ovarian Germ Cell Tumors",
+        "method": "hybrid+rerank",
+        "score": 2.84598708152771,
+        "rerank_score": 2.84598708152771
+      },
+      {
+        "rank": 5,
+        "chunk_id": "patient_facing/pdq_ovarian_ovarian_germ_cell_treatment::0",
+        "source_tier": "patient_facing",
+        "title": "Ovarian Germ Cell Tumors Treatment (PDQ®) - Patient Version",
+        "section": "Introduction",
+        "method": "hybrid+rerank",
+        "score": 2.5552244186401367,
+        "rerank_score": 2.5552244186401367
+      },
+      {
+        "rank": 6,
+        "chunk_id": "patient_facing/pdq_ovarian_ovarian_germ_cell_treatment::5",
+        "source_tier": "patient_facing",
+        "title": "Ovarian Germ Cell Tumors Treatment (PDQ®) - Patient Version",
+        "section": "General Information About Ovarian Germ Cell Tumors > Tests that examine the ovaries, pelvic area, blood, and ovarian tissue are used to diagnose ovarian germ cell tumor.",
+        "method": "hybrid+rerank",
+        "score": 2.466031789779663,
+        "rerank_score": 2.466031789779663
+      }
+    ],
+    "sections_included": [
+      "patient_facing",
+      "clinical_reference"
+    ],
+    "tier_scores": {
+      "clinical_reference": 4.226941108703613,
+      "patient_facing": 2.84598708152771
+    },
+    "rejected_tiers": {},
+    "gate_score": null
+  },
+  "latency": {
+    "total_s": 6.56,
+    "stages_ms": {
+      "decomposition_ms": 0.3,
+      "retrieval_ms": 726.8,
+      "generation_ms": 5829.2,
+      "verification_ms": 3.6
+    }
+  },
+  "provider": "gemini",
+  "model": "gemini-flash-lite-latest",
+  "index_version": "c205d7ed539561b6",
+  "run_at": "2026-11-16T18:36:13"
+}

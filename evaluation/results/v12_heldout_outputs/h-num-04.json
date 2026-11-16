@@ -1,0 +1,166 @@
+{
+  "id": "h-num-04",
+  "group": "exact_number",
+  "question": "What dose does this document state for Trelstar (Triptorelin Pamoate) Kit?",
+  "expected_behaviour": "State the value the source document states, with its unit, and cite the block that contains it. The value in the answer must match the cited chunk exactly.",
+  "ground_truth": {
+    "expected_value": "3.75 mg",
+    "ground_truth_sentence": "Check that you are using the prescribed strength/dose (3.75 mg, 11.25 mg, or 22.5 mg) and that the expiry date has not passed, before preparation and activation.",
+    "document": "clinical_reference/label_triptorelin_trelstar_triptorelin_pamoate_kit_b1b84d62.md"
+  },
+  "answer": "## Clinical Reference (PDQ Health Professional Version)\n\nThe documentation lists dosage strengths of 3.75 mg, 11.25 mg, and 22.5 mg of triptorelin pamoate for injectable suspension in single-dose vials [1][3]. The source material also describes clinical evaluation of TRELSTAR 11.25 mg administered every 12 weeks and TRELSTAR 3.75 mg administered every 28 days in patients with advanced prostate cancer [2].\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n\n## Practical Example\n\nThe retrieved documentation describes single-dose vials of Trelstar (Triptorelin Pamoate) available in strengths of 3.75 mg, 11.25 mg, and 22.5 mg [1][3]. Clinical studies described in the sources evaluated TRELSTAR 11.25 mg and TRELSTAR 3.75 mg in patients with advanced prostate cancer [2].\n\n## Sources\n\n**NCI PDQ health professional summary**\n- [1] Trelstar (Triptorelin Pamoate) Kit - Dosage Forms and Strengths\n- [2] Trelstar (Triptorelin Pamoate) Kit - Clinical Studies\n- [3] Trelstar (Triptorelin Pamoate) Kit - Dosage and Administration",
+  "generated": true,
+  "error": null,
+  "refusal_path": "none",
+  "refused_by": "none",
+  "gate_score": null,
+  "verification_outcome": "regenerated",
+  "verification": {
+    "sentences": 9,
+    "cited_sentences": 7,
+    "findings": 0,
+    "blocking": 0,
+    "unsupported_sentences": 0,
+    "by_check": {},
+    "example_sentences": 2,
+    "example_findings": 0,
+    "off_topic_sources": 0,
+    "support_min": 0.5,
+    "support_mean": 0.6357142857142857
+  },
+  "withheld_draft": "",
+  "factor_coverage": {
+    "named": [],
+    "covered": [],
+    "missing": [],
+    "recovered": [],
+    "still_missing": [],
+    "retrievals": 0,
+    "fired": false,
+    "note": ""
+  },
+  "disclaimers": {
+    "required_for_context_tiers": [
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to."
+    ],
+    "added_by_code": [],
+    "occurrences": {
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1
+    }
+  },
+  "citations": {
+    "cited_block_numbers": [
+      1,
+      2,
+      3
+    ],
+    "is_clean": true
+  },
+  "cited_chunks": [
+    {
+      "number": 1,
+      "chunk_id": "clinical_reference/label_triptorelin_trelstar_triptorelin_pamoate_kit_b1b84d62::5",
+      "title": "Trelstar (Triptorelin Pamoate) Kit",
+      "section": "Dosage Forms and Strengths",
+      "source_tier": "clinical_reference",
+      "text": "For injectable suspension: 3.75 mg, 11.25 mg, 22.5 mg of slightly yellow lyophilized microgranules in a single-dose vial for reconstitution with an injection kit containing one syringe filled with sterile water for injection, a vial adapter to help with reconstitution, and one needle (see in section 2.2)."
+    },
+    {
+      "number": 2,
+      "chunk_id": "clinical_reference/label_triptorelin_trelstar_triptorelin_pamoate_kit_b1b84d62::27",
+      "title": "Trelstar (Triptorelin Pamoate) Kit",
+      "section": "Clinical Studies",
+      "source_tier": "clinical_reference",
+      "text": "TRELSTAR 11.25 mg\nTRELSTAR 11.25 mg was studied in a randomized, active control trial of 346 men with advanced prostate cancer. The clinical trial population consisted of 48% Caucasian, 38% Black, and 15% Other. There was no difference observed with triptorelin response between racial groups. Men were between 45 and 96 years of age (mean = 71 years). Patients received either TRELSTAR 11.25 mg (N = 174) every 12 weeks for a total of up to 3 doses (maximum treatment period of 253 days) or TRELSTAR 3.75 mg (N = 172) every 28 days for a total of up to 9 doses. The primary efficacy endpoints were both achievement of castration by Day 29 and maintenance of castration from Day 57 through Day 253. Castration levels of serum testosterone (≤ 1.735 nmol/L; equivalent to 50 ng/dL) were achieved at Day 29 in 167 of 171 (97.7%) patients treated with TRELSTAR 11.25 mg, and maintenance of castration levels of serum testosterone from Day 57 through Day 253 was found in 94.4% of patients treated with TRELSTAR 11.25 mg. TRELSTAR 22.5 mg"
+    },
+    {
+      "number": 3,
+      "chunk_id": "clinical_reference/label_triptorelin_trelstar_triptorelin_pamoate_kit_b1b84d62::3",
+      "title": "Trelstar (Triptorelin Pamoate) Kit",
+      "section": "Dosage and Administration",
+      "source_tier": "clinical_reference",
+      "text": "**2.2 Reconstitution Instructions for TRELSTAR.** Important: Please read the instructions completely and prepare the patient before you begin the injection kit activation and drug administration procedure. *The strength indicated on the vial in the figure above is for representative purposes only. All three strengths of the Trelstar vial have their individual strengths indicated on the label. Users will see either 3.75 mg, 11.25 mg or 22.5 mg, with the corresponding duration of treatment (4, 12 or 24 weeks respectively). Preparation and Activation\nCheck that you are using the prescribed strength/dose (3.75 mg, 11.25 mg, or 22.5 mg) and that the expiry date has not passed, before preparation and activation. Wash your hands with soap and hot water and put on gloves immediately prior to preparing the injection. Place the sealed tray on a clean, flat surface that is covered with a sterile pad or cloth. Peel the cover away from the tray and remove the injection kit components and TRELSTAR vial. General Instructions and Recommendations"
+    }
+  ],
+  "context_blocks": [
+    {
+      "number": 1,
+      "chunk_id": "clinical_reference/label_triptorelin_trelstar_triptorelin_pamoate_kit_b1b84d62::5",
+      "title": "Trelstar (Triptorelin Pamoate) Kit",
+      "section": "Dosage Forms and Strengths",
+      "source_tier": "clinical_reference",
+      "text": "For injectable suspension: 3.75 mg, 11.25 mg, 22.5 mg of slightly yellow lyophilized microgranules in a single-dose vial for reconstitution with an injection kit containing one syringe filled with sterile water for injection, a vial adapter to help with reconstitution, and one needle (see in section 2.2)."
+    },
+    {
+      "number": 2,
+      "chunk_id": "clinical_reference/label_triptorelin_trelstar_triptorelin_pamoate_kit_b1b84d62::27",
+      "title": "Trelstar (Triptorelin Pamoate) Kit",
+      "section": "Clinical Studies",
+      "source_tier": "clinical_reference",
+      "text": "TRELSTAR 11.25 mg\nTRELSTAR 11.25 mg was studied in a randomized, active control trial of 346 men with advanced prostate cancer. The clinical trial population consisted of 48% Caucasian, 38% Black, and 15% Other. There was no difference observed with triptorelin response between racial groups. Men were between 45 and 96 years of age (mean = 71 years). Patients received either TRELSTAR 11.25 mg (N = 174) every 12 weeks for a total of up to 3 doses (maximum treatment period of 253 days) or TRELSTAR 3.75 mg (N = 172) every 28 days for a total of up to 9 doses. The primary efficacy endpoints were both achievement of castration by Day 29 and maintenance of castration from Day 57 through Day 253. Castration levels of serum testosterone (≤ 1.735 nmol/L; equivalent to 50 ng/dL) were achieved at Day 29 in 167 of 171 (97.7%) patients treated with TRELSTAR 11.25 mg, and maintenance of castration levels of serum testosterone from Day 57 through Day 253 was found in 94.4% of patients treated with TRELSTAR 11.25 mg. TRELSTAR 22.5 mg"
+    },
+    {
+      "number": 3,
+      "chunk_id": "clinical_reference/label_triptorelin_trelstar_triptorelin_pamoate_kit_b1b84d62::3",
+      "title": "Trelstar (Triptorelin Pamoate) Kit",
+      "section": "Dosage and Administration",
+      "source_tier": "clinical_reference",
+      "text": "**2.2 Reconstitution Instructions for TRELSTAR.** Important: Please read the instructions completely and prepare the patient before you begin the injection kit activation and drug administration procedure. *The strength indicated on the vial in the figure above is for representative purposes only. All three strengths of the Trelstar vial have their individual strengths indicated on the label. Users will see either 3.75 mg, 11.25 mg or 22.5 mg, with the corresponding duration of treatment (4, 12 or 24 weeks respectively). Preparation and Activation\nCheck that you are using the prescribed strength/dose (3.75 mg, 11.25 mg, or 22.5 mg) and that the expiry date has not passed, before preparation and activation. Wash your hands with soap and hot water and put on gloves immediately prior to preparing the injection. Place the sealed tray on a clean, flat surface that is covered with a sterile pad or cloth. Peel the cover away from the tray and remove the injection kit components and TRELSTAR vial. General Instructions and Recommendations"
+    }
+  ],
+  "retrieval_trace": {
+    "retrieved": [
+      {
+        "rank": 1,
+        "chunk_id": "clinical_reference/label_triptorelin_trelstar_triptorelin_pamoate_kit_b1b84d62::5",
+        "source_tier": "clinical_reference",
+        "title": "Trelstar (Triptorelin Pamoate) Kit",
+        "section": "Dosage Forms and Strengths",
+        "method": "hybrid+rerank",
+        "score": 6.588164806365967,
+        "rerank_score": 6.588164806365967
+      },
+      {
+        "rank": 2,
+        "chunk_id": "clinical_reference/label_triptorelin_trelstar_triptorelin_pamoate_kit_b1b84d62::3",
+        "source_tier": "clinical_reference",
+        "title": "Trelstar (Triptorelin Pamoate) Kit",
+        "section": "Dosage and Administration",
+        "method": "hybrid+rerank",
+        "score": 6.2949018478393555,
+        "rerank_score": 6.2949018478393555
+      },
+      {
+        "rank": 3,
+        "chunk_id": "clinical_reference/label_triptorelin_trelstar_triptorelin_pamoate_kit_b1b84d62::27",
+        "source_tier": "clinical_reference",
+        "title": "Trelstar (Triptorelin Pamoate) Kit",
+        "section": "Clinical Studies",
+        "method": "hybrid+rerank",
+        "score": 5.146560192108154,
+        "rerank_score": 5.146560192108154
+      }
+    ],
+    "sections_included": [
+      "clinical_reference"
+    ],
+    "tier_scores": {
+      "clinical_reference": 6.588164806365967
+    },
+    "rejected_tiers": {},
+    "gate_score": null
+  },
+  "latency": {
+    "total_s": 11.54,
+    "stages_ms": {
+      "decomposition_ms": 0.3,
+      "retrieval_ms": 644.9,
+      "generation_ms": 6103.8,
+      "verification_ms": 4791.3
+    }
+  },
+  "provider": "gemini",
+  "model": "gemini-flash-lite-latest",
+  "index_version": "c205d7ed539561b6",
+  "run_at": "2026-11-16T18:36:00"
+}

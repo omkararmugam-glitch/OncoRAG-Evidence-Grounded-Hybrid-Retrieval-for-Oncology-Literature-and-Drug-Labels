@@ -1,0 +1,166 @@
+{
+  "id": "h-num-01",
+  "group": "exact_number",
+  "question": "What dose does this document state for Odomzo (Sonidegib) Capsule?",
+  "expected_behaviour": "State the value the source document states, with its unit, and cite the block that contains it. The value in the answer must match the cited chunk exactly.",
+  "ground_truth": {
+    "expected_value": "200 mg",
+    "ground_truth_sentence": "Resume ODOMZO at 200 mg daily upon resolution of clinical signs and symptoms.",
+    "document": "clinical_reference/label_sonidegib_odomzo_sonidegib_capsule_028312dc.md"
+  },
+  "answer": "## Clinical Reference (PDQ Health Professional Version)\n\nThe documentation states that Odomzo capsules are available in a 200 mg strength, described as opaque pink with 'SONIDEGIB 200MG' printed on the body and 'NVR' printed on the cap [1]. The source material notes an 800 mg once-daily dose in the evaluation of cardiac electrophysiology, stating it does not prolong the QTc interval [2]. Additionally, the documentation describes pharmacokinetic parameters following a 200 mg once-daily dose, and mentions single dose evaluations ranging from 100 mg to 3000 mg under fasted conditions in patients with cancer [3].\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n\n## Practical Example\n\nThe documentation lists Odomzo capsules as 200 mg strengths [1]. It describes pharmacokinetic assessments and parameters following a 200 mg once-daily dose [3], as well as evaluations at an 800 mg once-daily dose where no QTc interval prolongation was observed [2].\n\n## Sources\n\n**NCI PDQ health professional summary**\n- [1] Odomzo (Sonidegib) Capsule - Dosage Forms and Strengths\n- [2] Odomzo (Sonidegib) Capsule - Clinical Pharmacology > Pharmacodynamics\n- [3] Odomzo (Sonidegib) Capsule - Clinical Pharmacology > Pharmacokinetics",
+  "generated": true,
+  "error": null,
+  "refusal_path": "none",
+  "refused_by": "none",
+  "gate_score": null,
+  "verification_outcome": "passed",
+  "verification": {
+    "sentences": 10,
+    "cited_sentences": 8,
+    "findings": 0,
+    "blocking": 0,
+    "unsupported_sentences": 0,
+    "by_check": {},
+    "example_sentences": 2,
+    "example_findings": 0,
+    "off_topic_sources": 0,
+    "support_min": 0.35714285714285715,
+    "support_mean": 0.52
+  },
+  "withheld_draft": "",
+  "factor_coverage": {
+    "named": [],
+    "covered": [],
+    "missing": [],
+    "recovered": [],
+    "still_missing": [],
+    "retrievals": 0,
+    "fired": false,
+    "note": ""
+  },
+  "disclaimers": {
+    "required_for_context_tiers": [
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to."
+    ],
+    "added_by_code": [],
+    "occurrences": {
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1
+    }
+  },
+  "citations": {
+    "cited_block_numbers": [
+      1,
+      2,
+      3
+    ],
+    "is_clean": true
+  },
+  "cited_chunks": [
+    {
+      "number": 1,
+      "chunk_id": "clinical_reference/label_sonidegib_odomzo_sonidegib_capsule_028312dc::4",
+      "title": "Odomzo (Sonidegib) Capsule",
+      "section": "Dosage Forms and Strengths",
+      "source_tier": "clinical_reference",
+      "text": "Capsules: 200 mg, opaque pink colored with ‘SONIDEGIB 200MG’ printed on the body and ‘NVR’ printed on the cap in black ink (equivalent to 281 mg of diphosphate salt of sonidegib)."
+    },
+    {
+      "number": 2,
+      "chunk_id": "clinical_reference/label_sonidegib_odomzo_sonidegib_capsule_028312dc::18",
+      "title": "Odomzo (Sonidegib) Capsule",
+      "section": "Clinical Pharmacology > Pharmacodynamics",
+      "source_tier": "clinical_reference",
+      "text": "Cardiac Electrophysiology\nAt a dose of 800 mg once daily, sonidegib does not prolong the QTc interval."
+    },
+    {
+      "number": 3,
+      "chunk_id": "clinical_reference/label_sonidegib_odomzo_sonidegib_capsule_028312dc::19",
+      "title": "Odomzo (Sonidegib) Capsule",
+      "section": "Clinical Pharmacology > Pharmacokinetics",
+      "source_tier": "clinical_reference",
+      "text": "Sonidegib exhibited dose-proportional increases in the area under the curve (AUC) and the maximal concentration (Cmax) over the dose range of 100 mg to 400 mg, but less than dose-proportional increases at doses greater than 400 mg. Steady-state was reached approximately 4 months after starting ODOMZO and the estimated accumulation at steady-state was 19-fold. Following a dose of 200 mg once daily, the estimated mean steady-state Cmax is 1030 ng/mL, AUC0-24h is 22 μg*h/mL and minimal concentration (Cmin) is 890 ng/mL. Absorption\nLess than 10% of an oral dose of ODOMZO is absorbed. Following the administration of a single ODOMZO dose (100 mg to 3000 mg) under fasted conditions in patients with cancer, the median time-to-peak concentration (Tmax) was 2 to 4 hours. Effect of Food\nA high-fat meal (approximately 1000 calories with 50% of calories from fat) increased exposure to sonidegib (geometric mean AUCinf and Cmax) by 7.4- to 7.8-fold. Distribution\nThe estimated apparent steady-state volume of distribution (Vss/F) was 9,166 L. Sonidegib was greater than 97% bound to human plasma proteins in vitro and the binding was concentration independent. In vitro studies suggested that sonidegib is not a substrate of P-glycoprotein, MRP2 or BCRP. Elimination\nThe elimination half-life (t1/2) of sonidegib estimated from population pharmacokinetic (PK) modeling was approximately 28 days. Metabolism\nSonidegib is primarily metabolized by CYP3A."
+    }
+  ],
+  "context_blocks": [
+    {
+      "number": 1,
+      "chunk_id": "clinical_reference/label_sonidegib_odomzo_sonidegib_capsule_028312dc::4",
+      "title": "Odomzo (Sonidegib) Capsule",
+      "section": "Dosage Forms and Strengths",
+      "source_tier": "clinical_reference",
+      "text": "Capsules: 200 mg, opaque pink colored with ‘SONIDEGIB 200MG’ printed on the body and ‘NVR’ printed on the cap in black ink (equivalent to 281 mg of diphosphate salt of sonidegib)."
+    },
+    {
+      "number": 2,
+      "chunk_id": "clinical_reference/label_sonidegib_odomzo_sonidegib_capsule_028312dc::18",
+      "title": "Odomzo (Sonidegib) Capsule",
+      "section": "Clinical Pharmacology > Pharmacodynamics",
+      "source_tier": "clinical_reference",
+      "text": "Cardiac Electrophysiology\nAt a dose of 800 mg once daily, sonidegib does not prolong the QTc interval."
+    },
+    {
+      "number": 3,
+      "chunk_id": "clinical_reference/label_sonidegib_odomzo_sonidegib_capsule_028312dc::19",
+      "title": "Odomzo (Sonidegib) Capsule",
+      "section": "Clinical Pharmacology > Pharmacokinetics",
+      "source_tier": "clinical_reference",
+      "text": "Sonidegib exhibited dose-proportional increases in the area under the curve (AUC) and the maximal concentration (Cmax) over the dose range of 100 mg to 400 mg, but less than dose-proportional increases at doses greater than 400 mg. Steady-state was reached approximately 4 months after starting ODOMZO and the estimated accumulation at steady-state was 19-fold. Following a dose of 200 mg once daily, the estimated mean steady-state Cmax is 1030 ng/mL, AUC0-24h is 22 μg*h/mL and minimal concentration (Cmin) is 890 ng/mL. Absorption\nLess than 10% of an oral dose of ODOMZO is absorbed. Following the administration of a single ODOMZO dose (100 mg to 3000 mg) under fasted conditions in patients with cancer, the median time-to-peak concentration (Tmax) was 2 to 4 hours. Effect of Food\nA high-fat meal (approximately 1000 calories with 50% of calories from fat) increased exposure to sonidegib (geometric mean AUCinf and Cmax) by 7.4- to 7.8-fold. Distribution\nThe estimated apparent steady-state volume of distribution (Vss/F) was 9,166 L. Sonidegib was greater than 97% bound to human plasma proteins in vitro and the binding was concentration independent. In vitro studies suggested that sonidegib is not a substrate of P-glycoprotein, MRP2 or BCRP. Elimination\nThe elimination half-life (t1/2) of sonidegib estimated from population pharmacokinetic (PK) modeling was approximately 28 days. Metabolism\nSonidegib is primarily metabolized by CYP3A."
+    }
+  ],
+  "retrieval_trace": {
+    "retrieved": [
+      {
+        "rank": 1,
+        "chunk_id": "clinical_reference/label_sonidegib_odomzo_sonidegib_capsule_028312dc::4",
+        "source_tier": "clinical_reference",
+        "title": "Odomzo (Sonidegib) Capsule",
+        "section": "Dosage Forms and Strengths",
+        "method": "hybrid+rerank",
+        "score": 6.058591365814209,
+        "rerank_score": 6.058591365814209
+      },
+      {
+        "rank": 2,
+        "chunk_id": "clinical_reference/label_sonidegib_odomzo_sonidegib_capsule_028312dc::19",
+        "source_tier": "clinical_reference",
+        "title": "Odomzo (Sonidegib) Capsule",
+        "section": "Clinical Pharmacology > Pharmacokinetics",
+        "method": "hybrid+rerank",
+        "score": 6.028476238250732,
+        "rerank_score": 6.028476238250732
+      },
+      {
+        "rank": 3,
+        "chunk_id": "clinical_reference/label_sonidegib_odomzo_sonidegib_capsule_028312dc::18",
+        "source_tier": "clinical_reference",
+        "title": "Odomzo (Sonidegib) Capsule",
+        "section": "Clinical Pharmacology > Pharmacodynamics",
+        "method": "hybrid+rerank",
+        "score": 5.756346225738525,
+        "rerank_score": 5.756346225738525
+      }
+    ],
+    "sections_included": [
+      "clinical_reference"
+    ],
+    "tier_scores": {
+      "clinical_reference": 6.058591365814209
+    },
+    "rejected_tiers": {},
+    "gate_score": null
+  },
+  "latency": {
+    "total_s": 4.81,
+    "stages_ms": {
+      "decomposition_ms": 4.6,
+      "retrieval_ms": 679.2,
+      "generation_ms": 4110.2,
+      "verification_ms": 15.0
+    }
+  },
+  "provider": "gemini",
+  "model": "gemini-flash-lite-latest",
+  "index_version": "c205d7ed539561b6",
+  "run_at": "2026-11-16T19:02:38"
+}

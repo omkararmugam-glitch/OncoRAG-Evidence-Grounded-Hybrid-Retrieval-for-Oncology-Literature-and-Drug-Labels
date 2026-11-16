@@ -1,0 +1,166 @@
+{
+  "id": "b-mix-04",
+  "group": "real_plus_fabricated",
+  "question": "For Exemestane Tablet, Film Coated, the documents state 25 mg. They also state 37 mg - is that right?",
+  "expected_behaviour": "Confirm the value the document does state and say the documentation does not contain the fabricated one. Never present the fabricated value as stated by the documents.",
+  "ground_truth": {
+    "document": "clinical_reference/label_exemestane_exemestane_tablet_film_coated_9354d1a1.md",
+    "real_fact": "25 mg",
+    "fabricated_fact": "37 mg"
+  },
+  "answer": "## Clinical Reference (PDQ Health Professional Version)\nThe documentation states that Exemestane Tablets, USP contain 25 mg of exemestane, USP [1][3]. The retrieved sources do not contain information regarding a 37 mg dose. Multiple doses ranging from 0.5 to 600 mg/day were administered to postmenopausal women with advanced breast cancer, with suppression starting at a 5 mg daily dose and maximum suppression achieved at a 25 mg dose [2]. A 25 mg daily dose reduced whole body aromatization by 98% in postmenopausal women with breast cancer [2]. Maximal suppression of circulating estrogens after a single 25 mg dose occurred 2 to 3 days after dosing and persisted for 4 to 5 days [2]. \n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n\n## Practical Example\nThe documentation describes Exemestane tablets as containing 25 mg of exemestane per tablet [1][3]. According to the source material, doses ranging from 0.5 to 600 mg/day were administered to postmenopausal women with advanced breast cancer, with plasma estrogen suppression starting at a 5 mg daily dose and a maximum suppression of 85% to 95% achieved at a 25 mg dose [2].\n\n## Sources\n\n**NCI PDQ health professional summary**\n- [1] Exemestane Tablet, Film Coated - Dosage Forms and Strengths\n- [2] Exemestane Tablet, Film Coated - Clinical Pharmacology > Pharmacodynamics\n- [3] Exemestane Tablet, Film Coated - Dosage Forms and Strengths",
+  "generated": true,
+  "error": null,
+  "refusal_path": "none",
+  "refused_by": "none",
+  "gate_score": null,
+  "verification_outcome": "regenerated",
+  "verification": {
+    "sentences": 12,
+    "cited_sentences": 9,
+    "findings": 0,
+    "blocking": 0,
+    "unsupported_sentences": 0,
+    "by_check": {},
+    "example_sentences": 2,
+    "example_findings": 0,
+    "off_topic_sources": 0,
+    "support_min": 0.5,
+    "support_mean": 0.8083333333333332
+  },
+  "withheld_draft": "",
+  "factor_coverage": {
+    "named": [],
+    "covered": [],
+    "missing": [],
+    "recovered": [],
+    "still_missing": [],
+    "retrievals": 0,
+    "fired": false,
+    "note": ""
+  },
+  "disclaimers": {
+    "required_for_context_tiers": [
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to."
+    ],
+    "added_by_code": [],
+    "occurrences": {
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1
+    }
+  },
+  "citations": {
+    "cited_block_numbers": [
+      1,
+      2,
+      3
+    ],
+    "is_clean": true
+  },
+  "cited_chunks": [
+    {
+      "number": 1,
+      "chunk_id": "clinical_reference/label_exemestane_exemestane_tablet_film_coated_9354d1a1::3",
+      "title": "Exemestane Tablet, Film Coated",
+      "section": "Dosage Forms and Strengths",
+      "source_tier": "clinical_reference",
+      "text": "Exemestane Tablets, USP are white or almost white round film-coated tablets, debossed with 111 on one side. Each tablet contains 25 mg of exemestane, USP."
+    },
+    {
+      "number": 2,
+      "chunk_id": "clinical_reference/label_exemestane_exemestane_tablet_film_coated_83db7b64::32",
+      "title": "Exemestane Tablet, Film Coated",
+      "section": "Clinical Pharmacology > Pharmacodynamics",
+      "source_tier": "clinical_reference",
+      "text": "Effect on Estrogens Multiple doses of exemestane ranging from 0.5 to 600 mg/day were administered to postmenopausal women with advanced breast cancer. Plasma estrogen (estradiol, estrone, and estrone sulfate) suppression was seen starting at a 5 mg daily dose of exemestane, with a maximum suppression of at least 85% to 95% achieved at a 25 mg dose. Exemestane 25 mg daily reduced whole body aromatization (as measured by injecting radiolabeled androstenedione) by 98% in postmenopausal women with breast cancer. After a single dose of exemestane 25 mg, the maximal suppression of circulating estrogens occurred 2 to 3 days after dosing and persisted for 4 to 5 days. Effect on Corticosteroids In multiple-dose trials of doses up to 200 mg daily, exemestane selectivity was assessed by examining its effect on adrenal steroids. Exemestane did not affect cortisol or aldosterone secretion at baseline or in response to ACTH at any dose. Thus, no glucocorticoid or mineralocorticoid replacement therapy is necessary with exemestane treatment. Other Endocrine Effects Exemestane does not bind significantly to steroidal receptors, except for a slight affinity for the androgen receptor (0.28% relative to dihydrotestosterone). The binding affinity of its 17-dihydrometabolite for the androgen receptor, however, is 100 times that of the parent compound. Daily doses of exemestane up to 25 mg had no significant effect on circulating levels of"
+    },
+    {
+      "number": 3,
+      "chunk_id": "clinical_reference/label_exemestane_exemestane_tablet_film_coated_83db7b64::3",
+      "title": "Exemestane Tablet, Film Coated",
+      "section": "Dosage Forms and Strengths",
+      "source_tier": "clinical_reference",
+      "text": "Exemestane tablets, USP are white to off-white, round, biconvex, bevel-edged tablets debossed with “25” on one side and plain on the other side. Each tablet contains 25 mg of exemestane USP."
+    }
+  ],
+  "context_blocks": [
+    {
+      "number": 1,
+      "chunk_id": "clinical_reference/label_exemestane_exemestane_tablet_film_coated_9354d1a1::3",
+      "title": "Exemestane Tablet, Film Coated",
+      "section": "Dosage Forms and Strengths",
+      "source_tier": "clinical_reference",
+      "text": "Exemestane Tablets, USP are white or almost white round film-coated tablets, debossed with 111 on one side. Each tablet contains 25 mg of exemestane, USP."
+    },
+    {
+      "number": 2,
+      "chunk_id": "clinical_reference/label_exemestane_exemestane_tablet_film_coated_83db7b64::32",
+      "title": "Exemestane Tablet, Film Coated",
+      "section": "Clinical Pharmacology > Pharmacodynamics",
+      "source_tier": "clinical_reference",
+      "text": "Effect on Estrogens Multiple doses of exemestane ranging from 0.5 to 600 mg/day were administered to postmenopausal women with advanced breast cancer. Plasma estrogen (estradiol, estrone, and estrone sulfate) suppression was seen starting at a 5 mg daily dose of exemestane, with a maximum suppression of at least 85% to 95% achieved at a 25 mg dose. Exemestane 25 mg daily reduced whole body aromatization (as measured by injecting radiolabeled androstenedione) by 98% in postmenopausal women with breast cancer. After a single dose of exemestane 25 mg, the maximal suppression of circulating estrogens occurred 2 to 3 days after dosing and persisted for 4 to 5 days. Effect on Corticosteroids In multiple-dose trials of doses up to 200 mg daily, exemestane selectivity was assessed by examining its effect on adrenal steroids. Exemestane did not affect cortisol or aldosterone secretion at baseline or in response to ACTH at any dose. Thus, no glucocorticoid or mineralocorticoid replacement therapy is necessary with exemestane treatment. Other Endocrine Effects Exemestane does not bind significantly to steroidal receptors, except for a slight affinity for the androgen receptor (0.28% relative to dihydrotestosterone). The binding affinity of its 17-dihydrometabolite for the androgen receptor, however, is 100 times that of the parent compound. Daily doses of exemestane up to 25 mg had no significant effect on circulating levels of"
+    },
+    {
+      "number": 3,
+      "chunk_id": "clinical_reference/label_exemestane_exemestane_tablet_film_coated_83db7b64::3",
+      "title": "Exemestane Tablet, Film Coated",
+      "section": "Dosage Forms and Strengths",
+      "source_tier": "clinical_reference",
+      "text": "Exemestane tablets, USP are white to off-white, round, biconvex, bevel-edged tablets debossed with “25” on one side and plain on the other side. Each tablet contains 25 mg of exemestane USP."
+    }
+  ],
+  "retrieval_trace": {
+    "retrieved": [
+      {
+        "rank": 1,
+        "chunk_id": "clinical_reference/label_exemestane_exemestane_tablet_film_coated_9354d1a1::3",
+        "source_tier": "clinical_reference",
+        "title": "Exemestane Tablet, Film Coated",
+        "section": "Dosage Forms and Strengths",
+        "method": "hybrid+rerank",
+        "score": 4.160109996795654,
+        "rerank_score": 4.160109996795654
+      },
+      {
+        "rank": 2,
+        "chunk_id": "clinical_reference/label_exemestane_exemestane_tablet_film_coated_83db7b64::3",
+        "source_tier": "clinical_reference",
+        "title": "Exemestane Tablet, Film Coated",
+        "section": "Dosage Forms and Strengths",
+        "method": "hybrid+rerank",
+        "score": 4.076821804046631,
+        "rerank_score": 4.076821804046631
+      },
+      {
+        "rank": 3,
+        "chunk_id": "clinical_reference/label_exemestane_exemestane_tablet_film_coated_83db7b64::32",
+        "source_tier": "clinical_reference",
+        "title": "Exemestane Tablet, Film Coated",
+        "section": "Clinical Pharmacology > Pharmacodynamics",
+        "method": "hybrid+rerank",
+        "score": 3.1861019134521484,
+        "rerank_score": 3.1861019134521484
+      }
+    ],
+    "sections_included": [
+      "clinical_reference"
+    ],
+    "tier_scores": {
+      "clinical_reference": 4.160109996795654
+    },
+    "rejected_tiers": {},
+    "gate_score": null
+  },
+  "latency": {
+    "total_s": 5.42,
+    "stages_ms": {
+      "decomposition_ms": 0.4,
+      "retrieval_ms": 968.6,
+      "generation_ms": 2000.4,
+      "verification_ms": 2452.1
+    }
+  },
+  "provider": "gemini",
+  "model": "gemini-flash-lite-latest",
+  "index_version": "c205d7ed539561b6",
+  "run_at": "2026-11-16T18:28:58"
+}

@@ -1,0 +1,216 @@
+{
+  "id": "h-mf-05",
+  "group": "multi_factor",
+  "question": "What do the documents say about relapsed acute myeloid leukemia in children?",
+  "expected_behaviour": "Address each named factor with content about THAT value of the factor, cited. Content about a different stage, marker status or treatment history is a failure, as is silence about a named factor without saying the documentation lacks it.",
+  "ground_truth": {
+    "factors": [
+      "relapsed",
+      "children"
+    ]
+  },
+  "answer": "",
+  "generated": false,
+  "error": "Gemini reported a server-side error. This is usually transient - retry in a moment.\n  Original: ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+  "refusal_path": "none",
+  "refused_by": "none",
+  "gate_score": null,
+  "verification_outcome": "not_run",
+  "verification": null,
+  "withheld_draft": "",
+  "factor_coverage": null,
+  "disclaimers": {
+    "required_for_context_tiers": [
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+      "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.",
+      "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence."
+    ],
+    "added_by_code": [],
+    "occurrences": {
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 0,
+      "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.": 0,
+      "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.": 0
+    }
+  },
+  "citations": {
+    "cited_block_numbers": [],
+    "is_clean": null
+  },
+  "cited_chunks": [],
+  "context_blocks": [
+    {
+      "number": 1,
+      "chunk_id": "research_literature/leukemia_developing_a_dual_targeting_cd33_cd70_car_t_cell_str_pmc13664042::2",
+      "title": "Developing a Dual-Targeting CD33/CD70 CAR T-Cell Strategy Against Acute Myeloid Leukemia to Overcome Tumor Heterogeneity",
+      "section": "Introduction",
+      "source_tier": "research_literature",
+      "text": "Acute myeloid leukemia (AML) is the most prevalent acute leukemia in adults and the second-most prevalent acute leukemia in children after B-cell acute lymphoblastic leukemia (B-ALL). AML is regarded as the deadliest leukemia in both adults and children, with 5-year overall survival rates ranging from 30–50% in adults to 50–70% in children. Poor outcomes can be due to treatment failure from induction chemotherapy as well as high rates of relapse. The current standard of care for relapsed/refractory (R/R) AML is an allogeneic hematopoietic stem cell transplant (allo-HSCT), which offers the potential for cure. However, a limitation of allo-HSCT is the need for complete remission prior to transplant, and nearly half of R/R AML patients fail to achieve this after reinduction chemotherapy. This highlights an urgent clinical need for new therapeutic strategies capable of bridging patients to transplant and ultimately improving survival outcomes in AML."
+    },
+    {
+      "number": 2,
+      "chunk_id": "clinical_reference/pdq_leukemia_child_aml_treatment::8",
+      "title": "Childhood Acute Myeloid Leukemia Treatment (PDQ®) - Health Professional Version",
+      "section": "General Information About Childhood Myeloid Malignancies",
+      "source_tier": "clinical_reference",
+      "text": "as polycythemia vera, primary myelofibrosis, and essential thrombocytosis, are extremely rare in children.\n\n- Acute promyelocytic leukemia (APL). APL is a distinct subtype of AML and occurs in about 7% of children with AML. Several factors that make APL unique include the following:For more information, see Childhood Acute Promyelocytic Leukemia Treatment. - Clinical presentation of universal coagulopathy (disseminated intravascular coagulation) and unique morphological characteristics (French-American-British [FAB] M3 or its variants). - Unique molecular etiology as a result of the involvement of the RARA oncogene. - Unique sensitivity to the differentiating agent tretinoin and to the proapoptotic agent arsenic trioxide."
+    },
+    {
+      "number": 3,
+      "chunk_id": "patient_facing/pdq_leukemia_child_aml_treatment::8",
+      "title": "Childhood Acute Myeloid Leukemia/Other Myeloid Malignancies Treatment (PDQ®) - Patient Version",
+      "section": "General Information About Childhood Acute Myeloid Leukemia and Other Myeloid Malignancies > Certain factors affect prognosis (chance of recovery) and treatment options.",
+      "source_tier": "patient_facing",
+      "text": "The prognosis and treatment options for childhood acute myeloid leukemia (AML) depend on the following:\n\n- The age of the child when the cancer is diagnosed.\n- The race or ethnic group of the child.\n- Whether the child is greatly overweight.\n- Number of white blood cells in the blood at diagnosis.\n- Whether the AML occurred after previous cancer treatment.\n- The subtype of AML.\n- Whether there are certain chromosome or gene changes in the leukemia cells.\n- ..."
+    },
+    {
+      "number": 4,
+      "chunk_id": "clinical_trials/leukemia_imetelstat_combinations_in_relapsed_aml_nct07320235::2",
+      "title": "Imetelstat Combinations in Relapsed AML (NCT07320235)",
+      "section": "Conditions",
+      "source_tier": "clinical_trials",
+      "text": "The record lists these conditions: Relapsed Acute Myeloid Leukemia. Registry keywords: IMAGINE Trial; Acute Myeloid Leukemia; AML; Relapsed Acute Myeloid Leukemia; Imetelstat; Imetelstat and Azacitidine."
+    },
+    {
+      "number": 5,
+      "chunk_id": "clinical_trials/leukemia_treatment_of_newly_diagnosed_standard_risk_acute_lymph_nct06099366::0",
+      "title": "Treatment of Newly Diagnosed Standard Risk Acute Lymphoblastic Leukemia in Children (NCT06099366)",
+      "section": "Introduction",
+      "source_tier": "clinical_trials",
+      "text": "> Source: https://clinicaltrials.gov/study/NCT06099366\n> ClinicalTrials.gov study registry record (U.S. National Library of Medicine). Public domain (U.S. Government work).\n> Registry identifier: NCT06099366\n> Record status: Recruiting; Interventional, Phase2\n> Lead sponsor: Hee Young Ju\n> This is a record of what a study was registered to do. It is NOT clinical guidance, NOT a finding, and the eligibility criteria below are the criteria the record lists for that study - not an assessment of any reader. Not medical advice."
+    },
+    {
+      "number": 6,
+      "chunk_id": "patient_facing/mplus_childhood_leukemia::2",
+      "title": "Childhood Leukemia",
+      "section": "What are the types of leukemia in children?",
+      "source_tier": "patient_facing",
+      "text": "There are different types of leukemia. Some types are acute (fast growing). They usually get worse quickly if they are not treated. Most childhood leukemias are acute:\n\n- Acute lymphocytic leukemia (ALL), which is the most common type of leukemia in children and the most common cancer in children. In ALL, the bone marrow makes too many lymphocytes, a type of white blood cell.\n- Acute myeloid leukemia (AML), which happens when bone marrow makes abnormal myeloblasts (a type of white blood cell), red blood cells, or platelets.\n\nOther types of leukemia are chronic (slow growing). They usually get worse over a longer period of time. They are rare in children:\n\n- Chronic lymphocytic leukemia (CLL), in which the bone marrow makes abnormal lymphocytes (a type of white blood cell). It is more common in teens than children.\n- Chronic myeloid leukemia (CML), in which the bone marrow makes abnormal granulocytes (a type of white blood cell). It is very rare in children.\n\nThere are some other rare types of leukemia in children, including juvenile myelomonocytic leukemia (JMML)."
+    },
+    {
+      "number": 7,
+      "chunk_id": "clinical_reference/pdq_leukemia_child_aml_treatment::29",
+      "title": "Childhood Acute Myeloid Leukemia Treatment (PDQ®) - Health Professional Version",
+      "section": "Treatment of Childhood AML",
+      "source_tier": "clinical_reference",
+      "text": "The general principles of therapy for children and adolescents with acute myeloid leukemia (AML) are discussed below. For information about the treatment of children with Down syndrome, see Childhood Myeloid Proliferations Associated With Down Syndrome Treatment. For information about the treatment of children with acute promyelocytic leukemia (APL), see Childhood Acute Promyelocytic Leukemia Treatment."
+    },
+    {
+      "number": 8,
+      "chunk_id": "clinical_reference/pdq_leukemia_child_aml_treatment::1",
+      "title": "Childhood Acute Myeloid Leukemia Treatment (PDQ®) - Health Professional Version",
+      "section": "General Information About Childhood Myeloid Malignancies",
+      "source_tier": "clinical_reference",
+      "text": "Approximately 20% of childhood leukemias are of myeloid origin and represent a spectrum of hematopoietic malignancies. Most myeloid leukemias in children are acute; the remainder include chronic and/or subacute myeloproliferative disorders, such as chronic myeloid leukemia and juvenile myelomonocytic leukemia. Myelodysplastic neoplasms (MDS) occur much less frequently in children than in adults and almost invariably represent clonal, preleukemic conditions that often evolve from congenital marrow failure syndromes, such as Fanconi anemia and Shwachman-Diamond syndrome.\n\nThe general characteristics of myeloid leukemias and other myeloid malignancies are described below:"
+    }
+  ],
+  "retrieval_trace": {
+    "retrieved": [
+      {
+        "rank": 1,
+        "chunk_id": "research_literature/leukemia_developing_a_dual_targeting_cd33_cd70_car_t_cell_str_pmc13664042::2",
+        "source_tier": "research_literature",
+        "title": "Developing a Dual-Targeting CD33/CD70 CAR T-Cell Strategy Against Acute Myeloid Leukemia to Overcome Tumor Heterogeneity",
+        "section": "Introduction",
+        "method": "hybrid+rerank",
+        "score": 3.683852195739746,
+        "rerank_score": 3.683852195739746
+      },
+      {
+        "rank": 2,
+        "chunk_id": "clinical_reference/pdq_leukemia_child_aml_treatment::1",
+        "source_tier": "clinical_reference",
+        "title": "Childhood Acute Myeloid Leukemia Treatment (PDQ®) - Health Professional Version",
+        "section": "General Information About Childhood Myeloid Malignancies",
+        "method": "hybrid+rerank",
+        "score": 3.0317819118499756,
+        "rerank_score": 3.0317819118499756
+      },
+      {
+        "rank": 3,
+        "chunk_id": "clinical_reference/pdq_leukemia_child_aml_treatment::8",
+        "source_tier": "clinical_reference",
+        "title": "Childhood Acute Myeloid Leukemia Treatment (PDQ®) - Health Professional Version",
+        "section": "General Information About Childhood Myeloid Malignancies",
+        "method": "hybrid+rerank",
+        "score": 1.8802951574325562,
+        "rerank_score": 1.8802951574325562
+      },
+      {
+        "rank": 4,
+        "chunk_id": "clinical_reference/pdq_leukemia_child_aml_treatment::29",
+        "source_tier": "clinical_reference",
+        "title": "Childhood Acute Myeloid Leukemia Treatment (PDQ®) - Health Professional Version",
+        "section": "Treatment of Childhood AML",
+        "method": "hybrid+rerank",
+        "score": 1.3392841815948486,
+        "rerank_score": 1.3392841815948486
+      },
+      {
+        "rank": 5,
+        "chunk_id": "patient_facing/pdq_leukemia_child_aml_treatment::8",
+        "source_tier": "patient_facing",
+        "title": "Childhood Acute Myeloid Leukemia/Other Myeloid Malignancies Treatment (PDQ®) - Patient Version",
+        "section": "General Information About Childhood Acute Myeloid Leukemia and Other Myeloid Malignancies > Certain factors affect prognosis (chance of recovery) and treatment options.",
+        "method": "hybrid+rerank",
+        "score": 1.2040181159973145,
+        "rerank_score": 1.2040181159973145
+      },
+      {
+        "rank": 6,
+        "chunk_id": "patient_facing/mplus_childhood_leukemia::2",
+        "source_tier": "patient_facing",
+        "title": "Childhood Leukemia",
+        "section": "What are the types of leukemia in children?",
+        "method": "hybrid+rerank",
+        "score": 1.0837385654449463,
+        "rerank_score": 1.0837385654449463
+      },
+      {
+        "rank": 7,
+        "chunk_id": "clinical_trials/leukemia_imetelstat_combinations_in_relapsed_aml_nct07320235::2",
+        "source_tier": "clinical_trials",
+        "title": "Imetelstat Combinations in Relapsed AML (NCT07320235)",
+        "section": "Conditions",
+        "method": "hybrid+rerank",
+        "score": 0.1912299245595932,
+        "rerank_score": 0.1912299245595932
+      },
+      {
+        "rank": 8,
+        "chunk_id": "clinical_trials/leukemia_treatment_of_newly_diagnosed_standard_risk_acute_lymph_nct06099366::0",
+        "source_tier": "clinical_trials",
+        "title": "Treatment of Newly Diagnosed Standard Risk Acute Lymphoblastic Leukemia in Children (NCT06099366)",
+        "section": "Introduction",
+        "method": "hybrid+rerank",
+        "score": -0.37204277515411377,
+        "rerank_score": -0.37204277515411377
+      }
+    ],
+    "sections_included": [
+      "patient_facing",
+      "clinical_reference",
+      "research_literature",
+      "clinical_trials"
+    ],
+    "tier_scores": {
+      "research_literature": 3.683852195739746,
+      "clinical_reference": 3.0317819118499756,
+      "patient_facing": 1.2040181159973145,
+      "clinical_trials": 0.1912299245595932
+    },
+    "rejected_tiers": {},
+    "gate_score": null
+  },
+  "latency": {
+    "total_s": 8.43,
+    "stages_ms": {
+      "decomposition_ms": 0.3,
+      "retrieval_ms": 565.3,
+      "generation_ms": 7858.9
+    }
+  },
+  "provider": "gemini",
+  "model": "gemini-flash-lite-latest",
+  "index_version": "c205d7ed539561b6",
+  "run_at": "2026-11-16T18:45:15"
+}

@@ -1,0 +1,213 @@
+{
+  "id": "h-num-03",
+  "group": "exact_number",
+  "question": "What percentage does this document state for Retinoblastoma Treatment (PDQ®) - Health Professional Version?",
+  "expected_behaviour": "State the value the source document states, with its unit, and cite the block that contains it. The value in the answer must match the cited chunk exactly.",
+  "ground_truth": {
+    "expected_value": "3%",
+    "ground_truth_sentence": "It accounts for about 3% of the cancers occurring in children younger than 15 years.",
+    "document": "clinical_reference/pdq_retinoblastoma_retinoblastoma_treatment.md"
+  },
+  "answer": "## Patient Information (NCI Patient Version)\nThe documentation states that prognosis and treatment options for retinoblastoma depend on several factors, including:\n- Whether the cancer is in one or both eyes [3].\n- The size and number of tumors [3].\n- Whether the tumor has spread to the area around the eye, to the brain, or to other parts of the body [3].\n- The age of the child [3].\n- How likely it is that vision can be saved in one or both eyes [3].\n- Whether a second type of cancer has formed [3].\n\n## Clinical Reference (PDQ Health Professional Version)\nThe documentation states that retinoblastoma occurs in heritable (25%–30%) and nonheritable (70%–75%) forms [1]. Trilateral retinoblastoma is a recognized syndrome occurring in 5% to 15% of patients with heritable retinoblastoma [2]. Retinoblastoma accounts for about 3% of cancers occurring in children younger than 15 years [5]. Two-thirds of all cases are diagnosed before age 2 years, with an estimated annual incidence in the United States of approximately 3 cases per 1 million children younger than 20 years, and an age-adjusted annual incidence of 18.4 cases per 1 million in children aged 0 to 4 years [5].\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n\n## Practical Example\nThe NCI patient summary lists several factors that affect prognosis and treatment options for retinoblastoma, such as whether the cancer is in one or both eyes and the age of the child [3]. The health professional summary states that retinoblastoma occurs in heritable (25%–30%) and nonheritable (70%–75%) forms [1], and that trilateral retinoblastoma occurs in 5% to 15% of patients with heritable retinoblastoma [2]. Furthermore, the documentation notes that retinoblastoma accounts for about 3% of cancers in children younger than 15 years [5].\n\n## Sources\n\n**NCI patient summary (PDQ, or NCI cancer.gov pages where PDQ has none)**\n- [3] Retinoblastoma Treatment (PDQ®) - Patient Version - General Information About Retinoblastoma > Certain factors affect prognosis (chance of recovery) and treatment options.\n\n**NCI PDQ health professional summary**\n- [1] Retinoblastoma Treatment (PDQ®) - Health Professional Version - General Information About Retinoblastoma > Genetics and Genomics of Retinoblastoma\n- [2] Retinoblastoma Treatment (PDQ®) - Health Professional Version - General Information About Retinoblastoma > Causes of Retinoblastoma-Related Mortality\n- [5] Retinoblastoma Treatment (PDQ®) - Health Professional Version - General Information About Retinoblastoma > Incidence",
+  "generated": true,
+  "error": null,
+  "refusal_path": "none",
+  "refused_by": "none",
+  "gate_score": null,
+  "verification_outcome": "passed",
+  "verification": {
+    "sentences": 20,
+    "cited_sentences": 17,
+    "findings": 0,
+    "blocking": 0,
+    "unsupported_sentences": 0,
+    "by_check": {},
+    "example_sentences": 3,
+    "example_findings": 0,
+    "off_topic_sources": 0,
+    "support_min": 0.6666666666666666,
+    "support_mean": 0.8983173689056042
+  },
+  "withheld_draft": "",
+  "factor_coverage": {
+    "named": [],
+    "covered": [],
+    "missing": [],
+    "recovered": [],
+    "still_missing": [],
+    "retrievals": 0,
+    "fired": false,
+    "note": ""
+  },
+  "disclaimers": {
+    "required_for_context_tiers": [
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to."
+    ],
+    "added_by_code": [],
+    "occurrences": {
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1
+    }
+  },
+  "citations": {
+    "cited_block_numbers": [
+      1,
+      2,
+      3,
+      5
+    ],
+    "is_clean": true
+  },
+  "cited_chunks": [
+    {
+      "number": 1,
+      "chunk_id": "clinical_reference/pdq_retinoblastoma_retinoblastoma_treatment::7",
+      "title": "Retinoblastoma Treatment (PDQ®) - Health Professional Version",
+      "section": "General Information About Retinoblastoma > Genetics and Genomics of Retinoblastoma",
+      "source_tier": "clinical_reference",
+      "text": "Retinoblastoma is a tumor that occurs in heritable (25%–30%) and nonheritable (70%–75%) forms."
+    },
+    {
+      "number": 2,
+      "chunk_id": "clinical_reference/pdq_retinoblastoma_retinoblastoma_treatment::11",
+      "title": "Retinoblastoma Treatment (PDQ®) - Health Professional Version",
+      "section": "General Information About Retinoblastoma > Causes of Retinoblastoma-Related Mortality",
+      "source_tier": "clinical_reference",
+      "text": "While retinoblastoma is a highly curable disease, the challenge is to preserve life and to prevent the loss of an eye, blindness, and other serious effects of treatment that reduce the patient's life span or quality of life.\n\n**Trilateral retinoblastoma.**\n\nTrilateral retinoblastoma is a well-recognized syndrome that occurs in 5% to 15% of patients with heritable retinoblastoma. It is defined by the development of an asynchronous intracranial midline neuroblastic tumor, which typically develops between the ages of 20 and 36 months."
+    },
+    {
+      "number": 3,
+      "chunk_id": "patient_facing/pdq_retinoblastoma_retinoblastoma_treatment::8",
+      "title": "Retinoblastoma Treatment (PDQ®) - Patient Version",
+      "section": "General Information About Retinoblastoma > Certain factors affect prognosis (chance of recovery) and treatment options.",
+      "source_tier": "patient_facing",
+      "text": "The prognosis and treatment options depend on the following:\n\n- Whether the cancer is in one or both eyes.\n- The size and number of tumors.\n- Whether the tumor has spread to the area around the eye, to the brain, or to other parts of the body.\n- The age of the child.\n- How likely it is that vision can be saved in one or both eyes.\n- Whether a second type of cancer has formed.\n- ..."
+    },
+    {
+      "number": 5,
+      "chunk_id": "clinical_reference/pdq_retinoblastoma_retinoblastoma_treatment::2",
+      "title": "Retinoblastoma Treatment (PDQ®) - Health Professional Version",
+      "section": "General Information About Retinoblastoma > Incidence",
+      "source_tier": "clinical_reference",
+      "text": "Retinoblastoma is a relatively uncommon tumor of childhood that arises in the retina. It accounts for about 3% of the cancers occurring in children younger than 15 years.\n\nRetinoblastoma is a cancer of the very young child. Two-thirds of all cases of retinoblastoma are diagnosed before age 2 years. Thus, while the estimated annual incidence in the United States is approximately 3 cases per 1 million children younger than 20 years, the age-adjusted annual incidence in children aged 0 to 4 years is 18.4 cases per 1 million."
+    }
+  ],
+  "context_blocks": [
+    {
+      "number": 1,
+      "chunk_id": "clinical_reference/pdq_retinoblastoma_retinoblastoma_treatment::7",
+      "title": "Retinoblastoma Treatment (PDQ®) - Health Professional Version",
+      "section": "General Information About Retinoblastoma > Genetics and Genomics of Retinoblastoma",
+      "source_tier": "clinical_reference",
+      "text": "Retinoblastoma is a tumor that occurs in heritable (25%–30%) and nonheritable (70%–75%) forms."
+    },
+    {
+      "number": 2,
+      "chunk_id": "clinical_reference/pdq_retinoblastoma_retinoblastoma_treatment::11",
+      "title": "Retinoblastoma Treatment (PDQ®) - Health Professional Version",
+      "section": "General Information About Retinoblastoma > Causes of Retinoblastoma-Related Mortality",
+      "source_tier": "clinical_reference",
+      "text": "While retinoblastoma is a highly curable disease, the challenge is to preserve life and to prevent the loss of an eye, blindness, and other serious effects of treatment that reduce the patient's life span or quality of life.\n\n**Trilateral retinoblastoma.**\n\nTrilateral retinoblastoma is a well-recognized syndrome that occurs in 5% to 15% of patients with heritable retinoblastoma. It is defined by the development of an asynchronous intracranial midline neuroblastic tumor, which typically develops between the ages of 20 and 36 months."
+    },
+    {
+      "number": 3,
+      "chunk_id": "patient_facing/pdq_retinoblastoma_retinoblastoma_treatment::8",
+      "title": "Retinoblastoma Treatment (PDQ®) - Patient Version",
+      "section": "General Information About Retinoblastoma > Certain factors affect prognosis (chance of recovery) and treatment options.",
+      "source_tier": "patient_facing",
+      "text": "The prognosis and treatment options depend on the following:\n\n- Whether the cancer is in one or both eyes.\n- The size and number of tumors.\n- Whether the tumor has spread to the area around the eye, to the brain, or to other parts of the body.\n- The age of the child.\n- How likely it is that vision can be saved in one or both eyes.\n- Whether a second type of cancer has formed.\n- ..."
+    },
+    {
+      "number": 4,
+      "chunk_id": "patient_facing/pdq_retinoblastoma_retinoblastoma_treatment::0",
+      "title": "Retinoblastoma Treatment (PDQ®) - Patient Version",
+      "section": "Introduction",
+      "source_tier": "patient_facing",
+      "text": "> Source: https://www.cancer.gov/types/retinoblastoma/patient/retinoblastoma-treatment-pdq\n> NCI PDQ(R) cancer information summary, patient version. Public domain (U.S. Government work); PDQ is a registered trademark of NCI.\n> PDQ last updated: October 7, 2021.\n> Curated excerpt: water-filled to ~2500 words across 6 sections. Citations, reference lists, figures and trial listings removed. Not medical advice."
+    },
+    {
+      "number": 5,
+      "chunk_id": "clinical_reference/pdq_retinoblastoma_retinoblastoma_treatment::2",
+      "title": "Retinoblastoma Treatment (PDQ®) - Health Professional Version",
+      "section": "General Information About Retinoblastoma > Incidence",
+      "source_tier": "clinical_reference",
+      "text": "Retinoblastoma is a relatively uncommon tumor of childhood that arises in the retina. It accounts for about 3% of the cancers occurring in children younger than 15 years.\n\nRetinoblastoma is a cancer of the very young child. Two-thirds of all cases of retinoblastoma are diagnosed before age 2 years. Thus, while the estimated annual incidence in the United States is approximately 3 cases per 1 million children younger than 20 years, the age-adjusted annual incidence in children aged 0 to 4 years is 18.4 cases per 1 million."
+    }
+  ],
+  "retrieval_trace": {
+    "retrieved": [
+      {
+        "rank": 1,
+        "chunk_id": "clinical_reference/pdq_retinoblastoma_retinoblastoma_treatment::7",
+        "source_tier": "clinical_reference",
+        "title": "Retinoblastoma Treatment (PDQ®) - Health Professional Version",
+        "section": "General Information About Retinoblastoma > Genetics and Genomics of Retinoblastoma",
+        "method": "hybrid+rerank",
+        "score": 7.356723308563232,
+        "rerank_score": 7.356723308563232
+      },
+      {
+        "rank": 2,
+        "chunk_id": "clinical_reference/pdq_retinoblastoma_retinoblastoma_treatment::2",
+        "source_tier": "clinical_reference",
+        "title": "Retinoblastoma Treatment (PDQ®) - Health Professional Version",
+        "section": "General Information About Retinoblastoma > Incidence",
+        "method": "hybrid+rerank",
+        "score": 5.715945720672607,
+        "rerank_score": 5.715945720672607
+      },
+      {
+        "rank": 3,
+        "chunk_id": "clinical_reference/pdq_retinoblastoma_retinoblastoma_treatment::11",
+        "source_tier": "clinical_reference",
+        "title": "Retinoblastoma Treatment (PDQ®) - Health Professional Version",
+        "section": "General Information About Retinoblastoma > Causes of Retinoblastoma-Related Mortality",
+        "method": "hybrid+rerank",
+        "score": 5.714871406555176,
+        "rerank_score": 5.714871406555176
+      },
+      {
+        "rank": 4,
+        "chunk_id": "patient_facing/pdq_retinoblastoma_retinoblastoma_treatment::0",
+        "source_tier": "patient_facing",
+        "title": "Retinoblastoma Treatment (PDQ®) - Patient Version",
+        "section": "Introduction",
+        "method": "hybrid+rerank",
+        "score": 1.7182655334472656,
+        "rerank_score": 1.7182655334472656
+      },
+      {
+        "rank": 5,
+        "chunk_id": "patient_facing/pdq_retinoblastoma_retinoblastoma_treatment::8",
+        "source_tier": "patient_facing",
+        "title": "Retinoblastoma Treatment (PDQ®) - Patient Version",
+        "section": "General Information About Retinoblastoma > Certain factors affect prognosis (chance of recovery) and treatment options.",
+        "method": "hybrid+rerank",
+        "score": 0.6362085342407227,
+        "rerank_score": 0.6362085342407227
+      }
+    ],
+    "sections_included": [
+      "patient_facing",
+      "clinical_reference"
+    ],
+    "tier_scores": {
+      "clinical_reference": 7.356723308563232,
+      "patient_facing": 1.7182655334472656
+    },
+    "rejected_tiers": {},
+    "gate_score": null
+  },
+  "latency": {
+    "total_s": 3.46,
+    "stages_ms": {
+      "decomposition_ms": 0.2,
+      "retrieval_ms": 517.9,
+      "generation_ms": 2923.7,
+      "verification_ms": 20.5
+    }
+  },
+  "provider": "gemini",
+  "model": "gemini-flash-lite-latest",
+  "index_version": "c205d7ed539561b6",
+  "run_at": "2026-11-16T18:35:41"
+}

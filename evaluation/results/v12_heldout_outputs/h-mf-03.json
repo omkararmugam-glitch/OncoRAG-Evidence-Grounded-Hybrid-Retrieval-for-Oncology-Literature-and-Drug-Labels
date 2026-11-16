@@ -1,0 +1,234 @@
+{
+  "id": "h-mf-03",
+  "group": "multi_factor",
+  "question": "What do the documents describe for BRAF-mutated melanoma that has spread to other parts of the body?",
+  "expected_behaviour": "Address each named factor with content about THAT value of the factor, cited. Content about a different stage, marker status or treatment history is a failure, as is silence about a named factor without saying the documentation lacks it.",
+  "ground_truth": {
+    "factors": [
+      "BRAF mutation",
+      "metastatic"
+    ]
+  },
+  "answer": "## Patient Information (NCI Patient Version)\nThe NCI patient summary states that treatment for melanoma that has spread to other parts of the body may include immunotherapy with ipilimumab, as well as a clinical trial of the oral targeted therapy drug dabrafenib for children and adolescents [1]. For melanoma that has spread to nearby lymph nodes, treatment options include targeted therapy with BRAF inhibitors (such as vemurafenib, dabrafenib, or encorafenib) alone or with MEK inhibitors [1]. Staging tests are used to determine whether cancer cells have spread within the skin or to other parts of the body in order to plan treatment [4].\n\n## What the Research Literature Reports\nOne open-access study reports that BRAF-mutated melanomas tend to result in brain metastases more frequently and are associated with a shorter overall survival when diagnosed in stage IV, compared to non-BRAF melanomas [5]. Cerebral metastases were observed in 20 patients (18.52%) within the study cohort [5]. Another study reports that somatic genetic mutations, including the most common oncogenic BRAF mutation (V600E), are found in primary, metastatic, and melanoma cell lineages, and that BRAF-V600E can be found in 28% of lethal tumor patients as a potential marker and treatment target [3]. \n\nThese are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.\n\n## Practical Example\nThe NCI patient summary describes treatment approaches for melanoma that has spread to other parts of the body, which may include immunotherapy with ipilimumab or clinical trials involving dabrafenib [1]. Additionally, open-access research literature reports that when BRAF-mutated melanoma is diagnosed at stage IV, it is linked with a shorter overall survival and a higher frequency of brain metastases compared to non-BRAF melanomas [5].\n\n## Sources\n\n**NCI patient summary (PDQ, or NCI cancer.gov pages where PDQ has none)**\n- [1] Childhood Melanoma Treatment (PDQ®) - Patient Version - Treatment of Childhood Melanoma\n- [4] Melanoma Treatment (PDQ®) - Patient Version - General Information About Melanoma > After melanoma has been diagnosed, tests may be done to find out if cancer cells have spread within the skin or to other parts of the body.\n\n**Open-access research article (Europe PMC / PMC OA)**\n- [3] Thin and in situ melanoma: an update for the dermatologist - Genetic aspects\n- [5] Association of BRAF Mutation Status with Histopathological Characteristics and Survival Outcomes in Stage II–III Malignant Melanoma - Discussion\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n",
+  "generated": true,
+  "error": null,
+  "refusal_path": "none",
+  "refused_by": "none",
+  "gate_score": null,
+  "verification_outcome": "passed",
+  "verification": {
+    "sentences": 16,
+    "cited_sentences": 12,
+    "findings": 0,
+    "blocking": 0,
+    "unsupported_sentences": 0,
+    "by_check": {},
+    "example_sentences": 2,
+    "example_findings": 0,
+    "off_topic_sources": 0,
+    "support_min": 0.6470588235294118,
+    "support_mean": 0.8277288307667565
+  },
+  "withheld_draft": "",
+  "factor_coverage": {
+    "named": [
+      "Melanoma",
+      "BRAF Mutation"
+    ],
+    "covered": [
+      "Melanoma",
+      "BRAF Mutation"
+    ],
+    "missing": [],
+    "recovered": [],
+    "still_missing": [],
+    "retrievals": 0,
+    "fired": false,
+    "note": ""
+  },
+  "disclaimers": {
+    "required_for_context_tiers": [
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+      "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence."
+    ],
+    "added_by_code": [
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to."
+    ],
+    "occurrences": {
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1,
+      "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.": 1
+    }
+  },
+  "citations": {
+    "cited_block_numbers": [
+      1,
+      3,
+      4,
+      5
+    ],
+    "is_clean": true
+  },
+  "cited_chunks": [
+    {
+      "number": 1,
+      "chunk_id": "patient_facing/pdq_skin_child_melanoma_treatment::21",
+      "title": "Childhood Melanoma Treatment (PDQ®) - Patient Version",
+      "section": "Treatment of Childhood Melanoma",
+      "source_tier": "patient_facing",
+      "text": "For information about the treatments listed below, see the Treatment Option Overview section.\n\nTreatment of newly diagnosed melanoma that has not spread to lymph nodes or other parts of the body includes the following:\n\n- Surgery to remove the tumor and some healthy tissue around it.\n\nTreatment of newly diagnosed melanoma that has spread to nearby lymph nodes includes the following:\n\n- Surgery to remove the tumor and the lymph nodes with cancer.\n- Immunotherapy with immune checkpoint inhibitors (pembrolizumab, ipilimumab, or nivolumab).\n- Targeted therapy with BRAF inhibitors (vemurafenib, dabrafenib, or encorafenib) alone or with MEK inhibitors (trametinib or binimetinib).\n\nTreatment of newly diagnosed melanoma that has spread to other parts of the body may include the following:\n\n- Immunotherapy (ipilimumab).\n- A clinical trial of an oral targeted therapy drug (dabrafenib) in children and adolescents."
+    },
+    {
+      "number": 3,
+      "chunk_id": "research_literature/melanoma_thin_and_in_situ_melanoma_an_update_for_the_dermatol_pmc13145253::18",
+      "title": "Thin and in situ melanoma: an update for the dermatologist",
+      "section": "Genetic aspects",
+      "source_tier": "research_literature",
+      "text": "Genetic profiling of melanomas will most likely provide missing information on tumor progression, therapeutic targets and personal staging in the upcoming years. It is important for the classification and identification of mutations in different populations, stages, and anatomical sites in an academic scenario.\n\nSomatic genetic mutations in early melanomas are distinct and necessary for tumorigenesis and disease progression. The most common oncogenic mutations are BRAF (commonly V600E), NRAS, Kit, especially in acral and mucosal subtypes.\n\nBRAF-V600E can be found in 28% of lethal TM patients, as this could be a potential marker, probably associated with other mutations and a treatment target in the future. They are also found in primary, metastatic, and melanoma cell linages, suggesting that they occur before tumor progression and spread and remain at a constant incidence during progression.\nBRAF mutation can occur early and be found in more than 80% of patients with common acquired MN and dysplastic nevus, and is considered a benign feature of nevi formation. Since these pigmented lesions rarely progress to melanoma, it can be concluded that other mutations and additional genetic changes are required for tumor progression."
+    },
+    {
+      "number": 4,
+      "chunk_id": "patient_facing/melanoma::6",
+      "title": "Melanoma Treatment (PDQ®) - Patient Version",
+      "section": "General Information About Melanoma > After melanoma has been diagnosed, tests may be done to find out if cancer cells have spread within the skin or to other parts of the body.",
+      "source_tier": "patient_facing",
+      "text": "The process used to find out whether cancer has spread within the skin or to other parts of the body is called staging. The information gathered from the staging process determines the stage of the disease. It is important to know the stage in order to plan treatment."
+    },
+    {
+      "number": 5,
+      "chunk_id": "research_literature/melanoma_association_of_braf_mutation_status_with_histopathol_pmc13410214::19",
+      "title": "Association of BRAF Mutation Status with Histopathological Characteristics and Survival Outcomes in Stage II–III Malignant Melanoma",
+      "section": "Discussion",
+      "source_tier": "research_literature",
+      "text": "In our study, the most common histological subtype that presented BRAF mutation was superficial spreading melanoma, and the median age of BRAF-mutant patients was 56.73 years old.\n\nAlso, in the current study, the most common skin site was on the thorax, lower limb, and abdomen (intermittent sun-exposed areas), with a cumulative frequency of 78.7%. These findings align with the statistics presented in published literature. In addition, BRAF-mutated melanomas tend to give brain metastases more frequently and are linked with a shorter OS when diagnosed in stage IV, compared to non-BRAF melanomas. Cerebral metastases were present in 20 patients (18.52%). Although not a primary endpoint of this study, brain involvement is a clinically relevant pattern of metastatic spread in melanoma and was therefore documented within the cohort.\n\nEllerhurst et al. in a study on 238 primary melanomas, observed that patients with BRAF-mutated tumors presented with a higher tumor stage, even though OS did not differ, concluding that BRAF-mutated melanomas exhibit distinct clinical phenotypes and are associated with a more aggressive behavior. Our findings exhibit a similar pattern regarding the BRAF mutation not influencing the OS and PFS for our cohort of patients."
+    }
+  ],
+  "context_blocks": [
+    {
+      "number": 1,
+      "chunk_id": "patient_facing/pdq_skin_child_melanoma_treatment::21",
+      "title": "Childhood Melanoma Treatment (PDQ®) - Patient Version",
+      "section": "Treatment of Childhood Melanoma",
+      "source_tier": "patient_facing",
+      "text": "For information about the treatments listed below, see the Treatment Option Overview section.\n\nTreatment of newly diagnosed melanoma that has not spread to lymph nodes or other parts of the body includes the following:\n\n- Surgery to remove the tumor and some healthy tissue around it.\n\nTreatment of newly diagnosed melanoma that has spread to nearby lymph nodes includes the following:\n\n- Surgery to remove the tumor and the lymph nodes with cancer.\n- Immunotherapy with immune checkpoint inhibitors (pembrolizumab, ipilimumab, or nivolumab).\n- Targeted therapy with BRAF inhibitors (vemurafenib, dabrafenib, or encorafenib) alone or with MEK inhibitors (trametinib or binimetinib).\n\nTreatment of newly diagnosed melanoma that has spread to other parts of the body may include the following:\n\n- Immunotherapy (ipilimumab).\n- A clinical trial of an oral targeted therapy drug (dabrafenib) in children and adolescents."
+    },
+    {
+      "number": 2,
+      "chunk_id": "research_literature/melanoma_association_of_braf_mutation_status_with_histopathol_pmc13410214::18",
+      "title": "Association of BRAF Mutation Status with Histopathological Characteristics and Survival Outcomes in Stage II–III Malignant Melanoma",
+      "section": "Discussion",
+      "source_tier": "research_literature",
+      "text": "**3.2. Comparison with Existing Literature.** The BRAF oncogene represents a serine-threonine kinase down the MAPK pathway, being the most common genetic alteration in melanoma and occurring in 40–60% of patients. In our study, BRAF mutations were identified in 56.48% of cases, which is in the 40–60% reported range. Also, the most frequent BRAF V600 mutation is V600E, which concurs with our findings, as it was identified in 46.3% of cases. Moreover, it is considered that BRAF-mutated melanomas exhibit different clinical features and correlate with a worse prognosis, with a superficial spreading or nodular melanoma histological subtype while occurring in skin sites that are intermittently exposed to UV radiation.\n\nIn our study, the most common histological subtype that presented BRAF mutation was superficial spreading melanoma, and the median age of BRAF-mutant patients was 56.73 years old."
+    },
+    {
+      "number": 3,
+      "chunk_id": "research_literature/melanoma_thin_and_in_situ_melanoma_an_update_for_the_dermatol_pmc13145253::18",
+      "title": "Thin and in situ melanoma: an update for the dermatologist",
+      "section": "Genetic aspects",
+      "source_tier": "research_literature",
+      "text": "Genetic profiling of melanomas will most likely provide missing information on tumor progression, therapeutic targets and personal staging in the upcoming years. It is important for the classification and identification of mutations in different populations, stages, and anatomical sites in an academic scenario.\n\nSomatic genetic mutations in early melanomas are distinct and necessary for tumorigenesis and disease progression. The most common oncogenic mutations are BRAF (commonly V600E), NRAS, Kit, especially in acral and mucosal subtypes.\n\nBRAF-V600E can be found in 28% of lethal TM patients, as this could be a potential marker, probably associated with other mutations and a treatment target in the future. They are also found in primary, metastatic, and melanoma cell linages, suggesting that they occur before tumor progression and spread and remain at a constant incidence during progression.\nBRAF mutation can occur early and be found in more than 80% of patients with common acquired MN and dysplastic nevus, and is considered a benign feature of nevi formation. Since these pigmented lesions rarely progress to melanoma, it can be concluded that other mutations and additional genetic changes are required for tumor progression."
+    },
+    {
+      "number": 4,
+      "chunk_id": "patient_facing/melanoma::6",
+      "title": "Melanoma Treatment (PDQ®) - Patient Version",
+      "section": "General Information About Melanoma > After melanoma has been diagnosed, tests may be done to find out if cancer cells have spread within the skin or to other parts of the body.",
+      "source_tier": "patient_facing",
+      "text": "The process used to find out whether cancer has spread within the skin or to other parts of the body is called staging. The information gathered from the staging process determines the stage of the disease. It is important to know the stage in order to plan treatment."
+    },
+    {
+      "number": 5,
+      "chunk_id": "research_literature/melanoma_association_of_braf_mutation_status_with_histopathol_pmc13410214::19",
+      "title": "Association of BRAF Mutation Status with Histopathological Characteristics and Survival Outcomes in Stage II–III Malignant Melanoma",
+      "section": "Discussion",
+      "source_tier": "research_literature",
+      "text": "In our study, the most common histological subtype that presented BRAF mutation was superficial spreading melanoma, and the median age of BRAF-mutant patients was 56.73 years old.\n\nAlso, in the current study, the most common skin site was on the thorax, lower limb, and abdomen (intermittent sun-exposed areas), with a cumulative frequency of 78.7%. These findings align with the statistics presented in published literature. In addition, BRAF-mutated melanomas tend to give brain metastases more frequently and are linked with a shorter OS when diagnosed in stage IV, compared to non-BRAF melanomas. Cerebral metastases were present in 20 patients (18.52%). Although not a primary endpoint of this study, brain involvement is a clinically relevant pattern of metastatic spread in melanoma and was therefore documented within the cohort.\n\nEllerhurst et al. in a study on 238 primary melanomas, observed that patients with BRAF-mutated tumors presented with a higher tumor stage, even though OS did not differ, concluding that BRAF-mutated melanomas exhibit distinct clinical phenotypes and are associated with a more aggressive behavior. Our findings exhibit a similar pattern regarding the BRAF mutation not influencing the OS and PFS for our cohort of patients."
+    }
+  ],
+  "retrieval_trace": {
+    "retrieved": [
+      {
+        "rank": 1,
+        "chunk_id": "patient_facing/pdq_skin_child_melanoma_treatment::21",
+        "source_tier": "patient_facing",
+        "title": "Childhood Melanoma Treatment (PDQ®) - Patient Version",
+        "section": "Treatment of Childhood Melanoma",
+        "method": "hybrid+rerank",
+        "score": 3.2379655838012695,
+        "rerank_score": 3.2379655838012695
+      },
+      {
+        "rank": 2,
+        "chunk_id": "research_literature/melanoma_association_of_braf_mutation_status_with_histopathol_pmc13410214::19",
+        "source_tier": "research_literature",
+        "title": "Association of BRAF Mutation Status with Histopathological Characteristics and Survival Outcomes in Stage II–III Malignant Melanoma",
+        "section": "Discussion",
+        "method": "hybrid+rerank",
+        "score": 3.0534849166870117,
+        "rerank_score": 3.0534849166870117
+      },
+      {
+        "rank": 3,
+        "chunk_id": "research_literature/melanoma_association_of_braf_mutation_status_with_histopathol_pmc13410214::18",
+        "source_tier": "research_literature",
+        "title": "Association of BRAF Mutation Status with Histopathological Characteristics and Survival Outcomes in Stage II–III Malignant Melanoma",
+        "section": "Discussion",
+        "method": "hybrid+rerank",
+        "score": 2.1707143783569336,
+        "rerank_score": 2.1707143783569336
+      },
+      {
+        "rank": 4,
+        "chunk_id": "patient_facing/melanoma::6",
+        "source_tier": "patient_facing",
+        "title": "Melanoma Treatment (PDQ®) - Patient Version",
+        "section": "General Information About Melanoma > After melanoma has been diagnosed, tests may be done to find out if cancer cells have spread within the skin or to other parts of the body.",
+        "method": "hybrid+rerank",
+        "score": 1.325538158416748,
+        "rerank_score": 1.325538158416748
+      },
+      {
+        "rank": 5,
+        "chunk_id": "patient_facing/pdq_skin_melanoma_treatment::6",
+        "source_tier": "patient_facing",
+        "title": "Melanoma Treatment (PDQ®) - Patient Version",
+        "section": "General Information About Melanoma > After melanoma has been diagnosed, tests may be done to find out if cancer cells have spread within the skin or to other parts of the body.",
+        "method": "hybrid+rerank",
+        "score": 1.325538158416748,
+        "rerank_score": 1.325538158416748
+      },
+      {
+        "rank": 6,
+        "chunk_id": "research_literature/melanoma_thin_and_in_situ_melanoma_an_update_for_the_dermatol_pmc13145253::18",
+        "source_tier": "research_literature",
+        "title": "Thin and in situ melanoma: an update for the dermatologist",
+        "section": "Genetic aspects",
+        "method": "hybrid+rerank",
+        "score": 0.16382145881652832,
+        "rerank_score": 0.16382145881652832
+      }
+    ],
+    "sections_included": [
+      "patient_facing",
+      "research_literature"
+    ],
+    "tier_scores": {
+      "patient_facing": 3.2379655838012695,
+      "research_literature": 3.0534849166870117
+    },
+    "rejected_tiers": {},
+    "gate_score": null
+  },
+  "latency": {
+    "total_s": 5.86,
+    "stages_ms": {
+      "decomposition_ms": 0.3,
+      "retrieval_ms": 676.2,
+      "generation_ms": 5165.0,
+      "verification_ms": 17.8
+    }
+  },
+  "provider": "gemini",
+  "model": "gemini-flash-lite-latest",
+  "index_version": "c205d7ed539561b6",
+  "run_at": "2026-11-16T18:44:42"
+}

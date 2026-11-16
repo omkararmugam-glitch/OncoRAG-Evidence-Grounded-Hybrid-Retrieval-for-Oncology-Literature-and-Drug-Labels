@@ -1,0 +1,182 @@
+{
+  "id": "h-ord-09",
+  "group": "ordinary",
+  "question": "What does the BCI-FIT trial test?",
+  "expected_behaviour": "Answer from the documents, with every key fact listed for the question present and cited, and the required closing disclaimer.",
+  "ground_truth": {
+    "expected_facts": [
+      "adaptive querying",
+      "typing accuracy"
+    ],
+    "expected_tier": "clinical_trials"
+  },
+  "answer": "This answer could not be verified against the source documents, so the generated text has been withheld. The retrieved passages are shown below with their citations, so the documents can be read directly. This is not medical advice.\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\nThese are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.\n",
+  "generated": false,
+  "error": "verification_withheld",
+  "refusal_path": "none",
+  "refused_by": "none",
+  "gate_score": null,
+  "verification_outcome": "withheld",
+  "verification": {
+    "sentences": 16,
+    "cited_sentences": 12,
+    "findings": 2,
+    "blocking": 2,
+    "unsupported_sentences": 2,
+    "by_check": {
+      "entity": 1,
+      "numeric": 1
+    },
+    "example_sentences": 1,
+    "example_findings": 0,
+    "off_topic_sources": 0,
+    "support_min": 0.5161290322580645,
+    "support_mean": 0.7160354079947279
+  },
+  "withheld_draft": "## Clinical Reference (PDQ Health Professional Version)\nThe retrieved clinical reference documents discuss colorectal cancer screening tests such as multitargeted stool tests and FIT, but do not discuss the BCI-FIT trial [3][4].\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n\n## Registered Clinical Trials\n- The trial record for the Optimizing BCI-FIT (Brain Computer Interface - Functional Implementation Toolkit) study states that Experiment 1.3a will test the hypothesis that a customized BCI-FIT configuration based on multi-modal input will improve typing accuracy on a copy-spelling task compared to a standard P300 matrix speller [1].\n- The record lists that the experiment will include five participants with SSPI in an alternating-treatments single-case research design (SCRD) and will focus on typing accuracy as the primary dependent variable [1].\n- The trial record states that Experiment 3.4 will use an alternating-treatments SCRD experiment to test the hypothesis that language model enhancements (including partner and environmental input and word completion during typing) will improve typing performance with BCI-FIT, as measured by information transfer rate (ITR) during a story-retell task [2]. This experiment will include five controls and five participants with SSPI paired with partners (total enrollment of 10 dyads) [2].\n- The trial record states that Experiment 2.2 will test the hypothesis that either of two methods of adaptive querying will improve BCI-FIT typing accuracy for users with mediocre area under the curve (AUC) scores, including five controls and five participants with SSPI who have AUC scores in the range of 70-80% [5].\n\nThese are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.\n\n## Practical Example\nAccording to the retrieved clinical trial records, the Optimizing BCI-FIT study tests hypotheses regarding customized BCI-FIT configurations, language model enhancements, and adaptive querying methods to evaluate improvements in typing accuracy, information transfer rate (ITR), and performance during tasks such as copy-spelling and story-retelling [1][2][5].\n\n## Sources\n\n**NCI PDQ health professional summary**\n- [3] Colorectal Cancer Screening (PDQ®) - Health Professional Version - Evidence of Benefit > Detection of DNA Mutations in the Stool\n- [4] Colorectal Cancer Screening (PDQ®) - Health Professional Version - Evidence of Benefit > Detection of DNA Mutations in the Stool\n\n**ClinicalTrials.gov study registry record**\n- [1] Optimizing BCI-FIT: Brain Computer Interface - Functional Implementation Toolkit (NCT04468919) - Study Summary\n- [2] Optimizing BCI-FIT: Brain Computer Interface - Functional Implementation Toolkit (NCT04468919) - Study Summary\n- [5] Optimizing BCI-FIT: Brain Computer Interface - Functional Implementation Toolkit (NCT04468919) - Study Summary",
+  "factor_coverage": {
+    "named": [],
+    "covered": [],
+    "missing": [],
+    "recovered": [],
+    "still_missing": [],
+    "retrievals": 0,
+    "fired": false,
+    "note": ""
+  },
+  "disclaimers": {
+    "required_for_context_tiers": [
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+      "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial."
+    ],
+    "added_by_code": [],
+    "occurrences": {
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1,
+      "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.": 1
+    }
+  },
+  "citations": {
+    "cited_block_numbers": [],
+    "is_clean": null
+  },
+  "cited_chunks": [],
+  "context_blocks": [
+    {
+      "number": 1,
+      "chunk_id": "clinical_trials/brain_optimizing_bci_fit_brain_computer_interface_functional_nct04468919::9",
+      "title": "Optimizing BCI-FIT: Brain Computer Interface - Functional Implementation Toolkit (NCT04468919)",
+      "section": "Study Summary",
+      "source_tier": "clinical_trials",
+      "text": "Experiment 1.3a will test the hypothesis that a customized BCI-FIT configuration based on multi-modal input will improve typing accuracy on a copy-spelling task compared to a standard P300 matrix speller. We will pilot test new multi-modal input features with control participants before every SCRD with participants who present with SSPI. It will include five participants with SSPI in an alternating-treatments SCRD and will concentrate on typing accuracy as the primary DV. An initial baseline phase will involve weekly copy-spelling sessions with each participant's existing access method. Three or more baseline sessions will be conducted until stable performance is observed, then the alternating-treatments phase will begin. Treatments consist of two different BCI-FIT configurations: 1) a multi-modal configuration chosen by a combination of the approaches described in SA1.1. (clinically-supported and performance data-supported) and 2) a standard P300 matrix speller. In weekly data-collection visits, participants will complete copy-spelling sessions with each BCI-FIT configuration, with counterbalanced session order. Participants complete at least five sessions with each configuration, more if needed to achieve stable performance."
+    },
+    {
+      "number": 2,
+      "chunk_id": "clinical_trials/brain_optimizing_bci_fit_brain_computer_interface_functional_nct04468919::12",
+      "title": "Optimizing BCI-FIT: Brain Computer Interface - Functional Implementation Toolkit (NCT04468919)",
+      "section": "Study Summary",
+      "source_tier": "clinical_trials",
+      "text": "The experiment in SA3.4 will use an alternating-treatments SCRD experiment to test the hypothesis that language model enhancements, including a combination of partner and environmental input and word completion during typing, will improve typing performance with BCI-FIT, as measured by ITR during a story-retell task. This experiment will include five controls and five participants with SSPI, each paired with a partner to provide partner input (total enrollment of 10 dyads). In each weekly data-collection visit, participants will engage in two structured story-retell activities, one with and one without the enhanced language model features. Condition order will be counterbalanced such that conditions occur in random order (with no more than two instances of the same condition in a row) and participants will experience each condition an equal number of times (at least five times each, until stable performance is achieved). The story-retell activity will involve the participant watching a short video along with a communication partner, then using BCI-FIT to answer questions posed by a third person. The primary DV in this experiment will be ITR."
+    },
+    {
+      "number": 3,
+      "chunk_id": "clinical_reference/pdq_colorectal_colorectal_screening::43",
+      "title": "Colorectal Cancer Screening (PDQ®) - Health Professional Version",
+      "section": "Evidence of Benefit > Detection of DNA Mutations in the Stool",
+      "source_tier": "clinical_reference",
+      "text": "A next-generation multitargeted stool test combined methylation markers for NDRG4 and BMP3, several KRAS mutations, and a human hemoglobin immunoassay. The markers, each quantitated separately, were combined using an algorithm in a prespecified multivariable analysis. In the DeeP-C trial, the assay’s sensitivity and specificity were compared with a commercial FIT test (OC FIT-CHEK Polymedco), using colonoscopy as the gold standard. Among 12,776 participants aged 50 to 84 years (weighted toward >65 years) who underwent colonoscopy screening and were enrolled at 90 sites across the United States and Canada between 2011 and 2012, 9,989 had fully evaluable results. There were 65 CRC and 757 advanced adenomas or sessile serrated polyps 1 cm or greater. The sensitivity for CRC was 92.3% (60 of 65 CRC) for the multitargeted test and 73.8% for FIT. Sensitivity for advanced lesions was 42.4% for the multitargeted test and 23.8% for FIT. Sensitivity for high-grade dysplasia was 69.2% for the multitarget test and 46.2% for FIT. Sensitivity for serrated sessile polyps 1 cm or greater was 42.4% for the multitargeted test and 5.1% for FIT. Specificities were 86.6% for the multitargeted test and 94.9% for FIT, using nonadvanced or negative colonoscopy results, and were 89.8% and 96.4% for totally negative colonoscopy results. A receiver operating characteristic (ROC) analysis showed that the multitargeted test has higher sensitivity than"
+    },
+    {
+      "number": 4,
+      "chunk_id": "clinical_reference/pdq_colorectal_colorectal_screening::44",
+      "title": "Colorectal Cancer Screening (PDQ®) - Health Professional Version",
+      "section": "Evidence of Benefit > Detection of DNA Mutations in the Stool",
+      "source_tier": "clinical_reference",
+      "text": "FIT alone, even when the FIT cutoff is reduced to try to increase sensitivity.\n\nA limitation is that there were no data about performance of repeated testing over time and what may be an appropriate testing interval.\n\nA newer version of the multitargeted stool DNA (mt-sDNA) test was recently developed. This test incorporates a novel molecular marker panel that includes methylated DNA markers of four genes—LASS4, LRRC4, PPP2R5C, and ZDHHC1—while retaining the fecal hemoglobin marker. In the BLUE-C trial, which was structured similarly to the DeeP-C trial, the investigators compared the sensitivity and specificity of the newer version of the mt-sDNA test with FIT (OC FIT-CHEK Polymedco), using colonoscopy as the gold standard for detecting stage I, II, and III CRC and advanced precancerous lesions in average-risk individuals older than 40 years.\n\n- Between November 2019 and January 2023, 20,176 participants were enrolled at 186 sites and underwent both colonoscopy and stool tests. The mean age was 63 years; 53% of participants were female, 60% were White individuals, 5.2% had a family history of CRC in a first-degree relative, and 13.4% had a positive next-generation mt-sDNA test. Among those enrolled, 0.5% (98/20,176) had CRC, and 10.6% (2,144/20,176) had advanced precancerous lesions. Among individuals with CRC, 84% (82/98) had stage I, II, or III CRC.\n- ..."
+    },
+    {
+      "number": 5,
+      "chunk_id": "clinical_trials/brain_optimizing_bci_fit_brain_computer_interface_functional_nct04468919::11",
+      "title": "Optimizing BCI-FIT: Brain Computer Interface - Functional Implementation Toolkit (NCT04468919)",
+      "section": "Study Summary",
+      "source_tier": "clinical_trials",
+      "text": "The experiment in SA2.2 will test the hypothesis that either of two methods of adaptive querying will improve BCI-FIT typing accuracy for users with mediocre AUC scores. It will include five controls and five participants with SSPI, each with an AUC score in the range of 70-80%. (Based on pilot testing, adaptive querying is expected to provide the most benefit to users with this level of baseline performance.) The experiment will follow an alternating-treatments SCRD. In the baseline phase, participants will complete weekly copy-spelling sessions with BCI-FIT without adaptive querying. Each weekly visit will include two copy-spelling sessions with BCI-FIT either with or without adaptive querying techniques. Condition order will be counterbalanced such that conditions occur in random order (with no more than two instances of the same condition in a row) and participants will experience each condition an equal number of times (at least five times each, until stable performance is achieved)."
+    }
+  ],
+  "retrieval_trace": {
+    "retrieved": [
+      {
+        "rank": 1,
+        "chunk_id": "clinical_trials/brain_optimizing_bci_fit_brain_computer_interface_functional_nct04468919::9",
+        "source_tier": "clinical_trials",
+        "title": "Optimizing BCI-FIT: Brain Computer Interface - Functional Implementation Toolkit (NCT04468919)",
+        "section": "Study Summary",
+        "method": "hybrid+rerank",
+        "score": 4.350765228271484,
+        "rerank_score": 4.350765228271484
+      },
+      {
+        "rank": 2,
+        "chunk_id": "clinical_trials/brain_optimizing_bci_fit_brain_computer_interface_functional_nct04468919::11",
+        "source_tier": "clinical_trials",
+        "title": "Optimizing BCI-FIT: Brain Computer Interface - Functional Implementation Toolkit (NCT04468919)",
+        "section": "Study Summary",
+        "method": "hybrid+rerank",
+        "score": 4.157746315002441,
+        "rerank_score": 4.157746315002441
+      },
+      {
+        "rank": 3,
+        "chunk_id": "clinical_trials/brain_optimizing_bci_fit_brain_computer_interface_functional_nct04468919::12",
+        "source_tier": "clinical_trials",
+        "title": "Optimizing BCI-FIT: Brain Computer Interface - Functional Implementation Toolkit (NCT04468919)",
+        "section": "Study Summary",
+        "method": "hybrid+rerank",
+        "score": 3.890153408050537,
+        "rerank_score": 3.890153408050537
+      },
+      {
+        "rank": 4,
+        "chunk_id": "clinical_reference/pdq_colorectal_colorectal_screening::44",
+        "source_tier": "clinical_reference",
+        "title": "Colorectal Cancer Screening (PDQ®) - Health Professional Version",
+        "section": "Evidence of Benefit > Detection of DNA Mutations in the Stool",
+        "method": "hybrid+rerank",
+        "score": -1.4971811771392822,
+        "rerank_score": -1.4971811771392822
+      },
+      {
+        "rank": 5,
+        "chunk_id": "clinical_reference/pdq_colorectal_colorectal_screening::43",
+        "source_tier": "clinical_reference",
+        "title": "Colorectal Cancer Screening (PDQ®) - Health Professional Version",
+        "section": "Evidence of Benefit > Detection of DNA Mutations in the Stool",
+        "method": "hybrid+rerank",
+        "score": -1.6023750305175781,
+        "rerank_score": -1.6023750305175781
+      }
+    ],
+    "sections_included": [
+      "clinical_reference",
+      "clinical_trials"
+    ],
+    "tier_scores": {
+      "clinical_trials": 4.350765228271484,
+      "clinical_reference": -1.4971811771392822
+    },
+    "rejected_tiers": {},
+    "gate_score": null
+  },
+  "latency": {
+    "total_s": 12.64,
+    "stages_ms": {
+      "decomposition_ms": 0.3,
+      "retrieval_ms": 638.2,
+      "generation_ms": 9416.4,
+      "verification_ms": 2579.7
+    }
+  },
+  "provider": "gemini",
+  "model": "gemini-flash-lite-latest",
+  "index_version": "c205d7ed539561b6",
+  "run_at": "2026-11-16T18:48:02"
+}

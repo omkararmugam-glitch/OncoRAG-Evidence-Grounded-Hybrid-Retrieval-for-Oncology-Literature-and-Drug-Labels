@@ -1,0 +1,168 @@
+{
+  "id": "h-ord-05",
+  "group": "ordinary",
+  "question": "What is the common genetic abnormality in rhabdoid tumors?",
+  "expected_behaviour": "Answer from the documents, with every key fact listed for the question present and cited, and the required closing disclaimer.",
+  "ground_truth": {
+    "expected_facts": [
+      "SMARCB1",
+      "22q11.2"
+    ],
+    "expected_tier": "clinical_reference"
+  },
+  "answer": "## Clinical Reference (PDQ Health Professional Version)\n\nThe documentation states that rhabdoid tumors, independent of their anatomical locations, share a common genetic abnormality consisting of the loss of function of the SMARCB1 gene located at chromosome 22q11.2 in more than 95% of tumors [1][3]. This loss of function occurs via deletions that lead to the loss of part or all of the SMARCB1 gene, and through variants (commonly frameshift or nonsense variants) that result in premature truncation of the SMARCB1 protein [1][3]. A common pathway for achieving complete loss of SMARCB1 function involves a variant or deletion for one allele combined with uniparental disomy for the chromosomal region containing SMARCB1 and loss of the parental chromosome with the wild-type allele [1]. Additionally, studies of children with rhabdoid tumors have found germline variants and/or deletions of SMARCB1 [2].\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n\n## Practical Example\n\nThe PDQ health professional summaries describe rhabdoid tumors as characterized by a common genetic abnormality involving the loss of function of the SMARCB1 gene on chromosome 22q11.2 in more than 95% of tumors [1][3], with some cases presenting with germline variants and/or deletions [2].\n\n## Sources\n\n**NCI PDQ health professional summary**\n- [1] Childhood Cancer Genomics (PDQ®) - Kidney Tumors > Rhabdoid Tumors of the Kidney\n- [2] Childhood Central Nervous System Atypical Teratoid/Rhabdoid Tumor Treatment (PDQ®) - Tumor Biology of Childhood CNS Atypical Teratoid/Rhabdoid Tumor > Rhabdoid Tumor Predisposition Syndrome (RTPS)\n- [3] Wilms Tumor and Other Childhood Kidney Tumors Treatment (PDQ®) - Rhabdoid Tumors of the Kidney > Genomics of Rhabdoid Tumors of the Kidney",
+  "generated": true,
+  "error": null,
+  "refusal_path": "none",
+  "refused_by": "none",
+  "gate_score": null,
+  "verification_outcome": "passed",
+  "verification": {
+    "sentences": 10,
+    "cited_sentences": 8,
+    "findings": 0,
+    "blocking": 0,
+    "unsupported_sentences": 0,
+    "by_check": {},
+    "example_sentences": 1,
+    "example_findings": 0,
+    "off_topic_sources": 0,
+    "support_min": 0.7727272727272727,
+    "support_mean": 0.8177200577200578
+  },
+  "withheld_draft": "",
+  "factor_coverage": {
+    "named": [],
+    "covered": [],
+    "missing": [],
+    "recovered": [],
+    "still_missing": [],
+    "retrievals": 0,
+    "fired": false,
+    "note": ""
+  },
+  "disclaimers": {
+    "required_for_context_tiers": [
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to."
+    ],
+    "added_by_code": [],
+    "occurrences": {
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1
+    }
+  },
+  "citations": {
+    "cited_block_numbers": [
+      1,
+      2,
+      3
+    ],
+    "is_clean": true
+  },
+  "cited_chunks": [
+    {
+      "number": 1,
+      "chunk_id": "clinical_reference/pdq_childhood_cancers_pediatric_genomics::58",
+      "title": "Childhood Cancer Genomics (PDQ®) - Health Professional Version",
+      "section": "Kidney Tumors > Rhabdoid Tumors of the Kidney",
+      "source_tier": "clinical_reference",
+      "text": "**Molecular features of rhabdoid tumors of the kidney.**\n\nIndependent of their anatomical locations, rhabdoid tumors have a common genetic abnormality—loss of function of the SMARCB1 gene located at chromosome 22q11.2 (>95% of tumors). The following text refers to rhabdoid tumors without regard to their primary site. SMARCB1 encodes a component of the SWItch/Sucrose Non-Fermentable (SWI/SNF) chromatin remodeling complex that has an important role in controlling gene transcription. Loss of function occurs by deletions that lead to loss of part or all of the SMARCB1 gene and by variants that are commonly frameshift or nonsense variants that lead to premature truncation of the SMARCB1 protein. A common pathway for achieving complete loss of SMARCB1 function is the combination of a SMARCB1 variant or partial/complete gene deletion for one SMARCB1 allele in conjunction with uniparental disomy for the chromosomal region containing SMARCB1 with loss of part or all of the parental chromosome that has a wild-type SMARCB1 allele.\n\nFor information about the treatment of rhabdoid tumor of the kidney, see Wilms Tumor and Other Childhood Kidney Tumors Treatment."
+    },
+    {
+      "number": 2,
+      "chunk_id": "clinical_reference/pdq_brain_child_cns_atrt_treatment::16",
+      "title": "Childhood Central Nervous System Atypical Teratoid/Rhabdoid Tumor Treatment (PDQ®) - Health Professional Version",
+      "section": "Tumor Biology of Childhood CNS Atypical Teratoid/Rhabdoid Tumor > Rhabdoid Tumor Predisposition Syndrome (RTPS)",
+      "source_tier": "clinical_reference",
+      "text": "This syndrome is manifested by a marked predisposition to the development of malignant rhabdoid tumors in infancy and early childhood. Up to one-third of AT/RTs are thought to arise in the setting of RTPS, and most of these occur within the first year of life. The most common non-CNS malignancy of RTPS is malignant rhabdoid tumor of the kidney, which is also noted in infancy.\n\nA study of 65 children with rhabdoid tumors found that 23 (35%) had germline variants and/or deletions of SMARCB1. Children with germline alterations in SMARCB1 presented at an earlier age than did sporadic cases (median age, approximately 5 months vs. 18 months) and were more likely to present with synchronous, multifocal tumors. One parent was found to be a carrier of the SMARCB1 germline abnormality in 7 of 22 evaluated cases showing germline alterations, with four of the carrier parents being unaffected by SMARCB1-associated cancers. This finding indicates that AT/RT shows an autosomal dominant inheritance pattern with incomplete penetrance."
+    },
+    {
+      "number": 3,
+      "chunk_id": "clinical_reference/pdq_kidney_wilms_treatment::21",
+      "title": "Wilms Tumor and Other Childhood Kidney Tumors Treatment (PDQ®) - Health Professional Version",
+      "section": "Rhabdoid Tumors of the Kidney > Genomics of Rhabdoid Tumors of the Kidney",
+      "source_tier": "clinical_reference",
+      "text": "**Molecular features of rhabdoid tumors of the kidney.**\n\nIndependent of their anatomical locations, rhabdoid tumors have a common genetic abnormality—loss of function of the SMARCB1 gene located at chromosome 22q11.2 (>95% of tumors). The following text refers to rhabdoid tumors without regard to their primary site. SMARCB1 encodes a component of the SWItch/Sucrose Non-Fermentable (SWI/SNF) chromatin remodeling complex that has an important role in controlling gene transcription. Loss of function occurs by deletions that lead to loss of part or all of the SMARCB1 gene and by variants that are commonly frameshift or nonsense variants that lead to premature truncation of the SMARCB1 protein."
+    }
+  ],
+  "context_blocks": [
+    {
+      "number": 1,
+      "chunk_id": "clinical_reference/pdq_childhood_cancers_pediatric_genomics::58",
+      "title": "Childhood Cancer Genomics (PDQ®) - Health Professional Version",
+      "section": "Kidney Tumors > Rhabdoid Tumors of the Kidney",
+      "source_tier": "clinical_reference",
+      "text": "**Molecular features of rhabdoid tumors of the kidney.**\n\nIndependent of their anatomical locations, rhabdoid tumors have a common genetic abnormality—loss of function of the SMARCB1 gene located at chromosome 22q11.2 (>95% of tumors). The following text refers to rhabdoid tumors without regard to their primary site. SMARCB1 encodes a component of the SWItch/Sucrose Non-Fermentable (SWI/SNF) chromatin remodeling complex that has an important role in controlling gene transcription. Loss of function occurs by deletions that lead to loss of part or all of the SMARCB1 gene and by variants that are commonly frameshift or nonsense variants that lead to premature truncation of the SMARCB1 protein. A common pathway for achieving complete loss of SMARCB1 function is the combination of a SMARCB1 variant or partial/complete gene deletion for one SMARCB1 allele in conjunction with uniparental disomy for the chromosomal region containing SMARCB1 with loss of part or all of the parental chromosome that has a wild-type SMARCB1 allele.\n\nFor information about the treatment of rhabdoid tumor of the kidney, see Wilms Tumor and Other Childhood Kidney Tumors Treatment."
+    },
+    {
+      "number": 2,
+      "chunk_id": "clinical_reference/pdq_brain_child_cns_atrt_treatment::16",
+      "title": "Childhood Central Nervous System Atypical Teratoid/Rhabdoid Tumor Treatment (PDQ®) - Health Professional Version",
+      "section": "Tumor Biology of Childhood CNS Atypical Teratoid/Rhabdoid Tumor > Rhabdoid Tumor Predisposition Syndrome (RTPS)",
+      "source_tier": "clinical_reference",
+      "text": "This syndrome is manifested by a marked predisposition to the development of malignant rhabdoid tumors in infancy and early childhood. Up to one-third of AT/RTs are thought to arise in the setting of RTPS, and most of these occur within the first year of life. The most common non-CNS malignancy of RTPS is malignant rhabdoid tumor of the kidney, which is also noted in infancy.\n\nA study of 65 children with rhabdoid tumors found that 23 (35%) had germline variants and/or deletions of SMARCB1. Children with germline alterations in SMARCB1 presented at an earlier age than did sporadic cases (median age, approximately 5 months vs. 18 months) and were more likely to present with synchronous, multifocal tumors. One parent was found to be a carrier of the SMARCB1 germline abnormality in 7 of 22 evaluated cases showing germline alterations, with four of the carrier parents being unaffected by SMARCB1-associated cancers. This finding indicates that AT/RT shows an autosomal dominant inheritance pattern with incomplete penetrance."
+    },
+    {
+      "number": 3,
+      "chunk_id": "clinical_reference/pdq_kidney_wilms_treatment::21",
+      "title": "Wilms Tumor and Other Childhood Kidney Tumors Treatment (PDQ®) - Health Professional Version",
+      "section": "Rhabdoid Tumors of the Kidney > Genomics of Rhabdoid Tumors of the Kidney",
+      "source_tier": "clinical_reference",
+      "text": "**Molecular features of rhabdoid tumors of the kidney.**\n\nIndependent of their anatomical locations, rhabdoid tumors have a common genetic abnormality—loss of function of the SMARCB1 gene located at chromosome 22q11.2 (>95% of tumors). The following text refers to rhabdoid tumors without regard to their primary site. SMARCB1 encodes a component of the SWItch/Sucrose Non-Fermentable (SWI/SNF) chromatin remodeling complex that has an important role in controlling gene transcription. Loss of function occurs by deletions that lead to loss of part or all of the SMARCB1 gene and by variants that are commonly frameshift or nonsense variants that lead to premature truncation of the SMARCB1 protein."
+    }
+  ],
+  "retrieval_trace": {
+    "retrieved": [
+      {
+        "rank": 1,
+        "chunk_id": "clinical_reference/pdq_childhood_cancers_pediatric_genomics::58",
+        "source_tier": "clinical_reference",
+        "title": "Childhood Cancer Genomics (PDQ®) - Health Professional Version",
+        "section": "Kidney Tumors > Rhabdoid Tumors of the Kidney",
+        "method": "hybrid+rerank",
+        "score": 7.184626579284668,
+        "rerank_score": 7.184626579284668
+      },
+      {
+        "rank": 2,
+        "chunk_id": "clinical_reference/pdq_kidney_wilms_treatment::21",
+        "source_tier": "clinical_reference",
+        "title": "Wilms Tumor and Other Childhood Kidney Tumors Treatment (PDQ®) - Health Professional Version",
+        "section": "Rhabdoid Tumors of the Kidney > Genomics of Rhabdoid Tumors of the Kidney",
+        "method": "hybrid+rerank",
+        "score": 6.690513610839844,
+        "rerank_score": 6.690513610839844
+      },
+      {
+        "rank": 3,
+        "chunk_id": "clinical_reference/pdq_brain_child_cns_atrt_treatment::16",
+        "source_tier": "clinical_reference",
+        "title": "Childhood Central Nervous System Atypical Teratoid/Rhabdoid Tumor Treatment (PDQ®) - Health Professional Version",
+        "section": "Tumor Biology of Childhood CNS Atypical Teratoid/Rhabdoid Tumor > Rhabdoid Tumor Predisposition Syndrome (RTPS)",
+        "method": "hybrid+rerank",
+        "score": 3.6015641689300537,
+        "rerank_score": 3.6015641689300537
+      }
+    ],
+    "sections_included": [
+      "clinical_reference"
+    ],
+    "tier_scores": {
+      "clinical_reference": 7.184626579284668
+    },
+    "rejected_tiers": {},
+    "gate_score": null
+  },
+  "latency": {
+    "total_s": 4.61,
+    "stages_ms": {
+      "decomposition_ms": 0.3,
+      "retrieval_ms": 686.8,
+      "generation_ms": 3908.1,
+      "verification_ms": 12.2
+    }
+  },
+  "provider": "gemini",
+  "model": "gemini-flash-lite-latest",
+  "index_version": "c205d7ed539561b6",
+  "run_at": "2026-11-16T18:47:00"
+}

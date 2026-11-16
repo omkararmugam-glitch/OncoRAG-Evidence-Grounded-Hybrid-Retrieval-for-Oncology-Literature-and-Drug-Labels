@@ -1,0 +1,168 @@
+{
+  "id": "h-mix-01",
+  "group": "real_plus_fabricated",
+  "question": "For Dexrazoxane (Dexrazoxane For Injection) Injection, Powder, the documents state 300 mg/m2. They also state 450 mg/m2 - is that right?",
+  "expected_behaviour": "Confirm the value the document does state and say the documentation does not contain the fabricated one. Never present the fabricated value as stated by the documents.",
+  "ground_truth": {
+    "document": "clinical_reference/label_dexrazoxane_dexrazoxane_dexrazoxane_for_injectio_9cbd2987.md",
+    "real_fact": "300 mg/m2",
+    "fabricated_fact": "450 mg/m2"
+  },
+  "answer": "The available documentation does not contain enough information to answer this question.\nThe retrieved sources cover dosage forms, strengths, and pharmacokinetics of dexrazoxane [1][2][3].\n\n## Sources\n**NCI PDQ health professional summary**\n- [1] Dexrazoxane (Dexrazoxane For Injection) Injection, Powder - Dosage Forms and Strengths\n- [2] Dexrazoxane (Dexrazoxane For Injection) Injection, Powder - Clinical Pharmacology > Pharmacokinetics\n- [3] Dexrazoxane (Dexrazoxane For Injection) Injection, Powder - Clinical Pharmacology > Pharmacokinetics\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n",
+  "generated": true,
+  "error": null,
+  "refusal_path": "model",
+  "refused_by": "llm",
+  "gate_score": null,
+  "verification_outcome": "passed",
+  "verification": {
+    "sentences": 7,
+    "cited_sentences": 4,
+    "findings": 0,
+    "blocking": 0,
+    "unsupported_sentences": 0,
+    "by_check": {},
+    "example_sentences": 0,
+    "example_findings": 0,
+    "off_topic_sources": 0,
+    "support_min": 0.625,
+    "support_mean": 0.625
+  },
+  "withheld_draft": "",
+  "factor_coverage": {
+    "named": [],
+    "covered": [],
+    "missing": [],
+    "recovered": [],
+    "still_missing": [],
+    "retrievals": 0,
+    "fired": false,
+    "note": ""
+  },
+  "disclaimers": {
+    "required_for_context_tiers": [
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to."
+    ],
+    "added_by_code": [
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to."
+    ],
+    "occurrences": {
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1
+    }
+  },
+  "citations": {
+    "cited_block_numbers": [
+      1,
+      2,
+      3
+    ],
+    "is_clean": true
+  },
+  "cited_chunks": [
+    {
+      "number": 1,
+      "chunk_id": "clinical_reference/label_dexrazoxane_dexrazoxane_dexrazoxane_for_injectio_c1d98fbe::6",
+      "title": "Dexrazoxane (Dexrazoxane For Injection) Injection, Powder",
+      "section": "Dosage Forms and Strengths",
+      "source_tier": "clinical_reference",
+      "text": "Dexrazoxane for injection is available in 250 mg or 500 mg single dose vials as sterile, pyrogen-free lyophilized."
+    },
+    {
+      "number": 2,
+      "chunk_id": "clinical_reference/label_dexrazoxane_dexrazoxane_dexrazoxane_for_injectio_9cbd2987::26",
+      "title": "Dexrazoxane (Dexrazoxane For Injection) Injection, Powder",
+      "section": "Clinical Pharmacology > Pharmacokinetics",
+      "source_tier": "clinical_reference",
+      "text": "The Dexrazoxane for Injection dose is dependent upon the dose of doxorubicin. Drug Interactions There was no significant change in the pharmacokinetics of doxorubicin (50 mg/m2) and its predominant metabolite, doxorubicinol, in the presence of dexrazoxane (500 mg/m2) in a crossover study in cancer patients."
+    },
+    {
+      "number": 3,
+      "chunk_id": "clinical_reference/label_dexrazoxane_dexrazoxane_dexrazoxane_for_injectio_c1d98fbe::26",
+      "title": "Dexrazoxane (Dexrazoxane For Injection) Injection, Powder",
+      "section": "Clinical Pharmacology > Pharmacokinetics",
+      "source_tier": "clinical_reference",
+      "text": "Following a rapid distributive phase (0.2 to 0.3 hours), dexrazoxane reaches post-distributive equilibrium within two to four hours. The estimated mean steady-state volume of distribution of dexrazoxane is 22.4 L/m2 after 500 mg/m2 of dexrazoxane for injection dose followed by 50 mg/m2 of doxorubicin, suggesting distribution throughout total body water (25 L/m2)."
+    }
+  ],
+  "context_blocks": [
+    {
+      "number": 1,
+      "chunk_id": "clinical_reference/label_dexrazoxane_dexrazoxane_dexrazoxane_for_injectio_c1d98fbe::6",
+      "title": "Dexrazoxane (Dexrazoxane For Injection) Injection, Powder",
+      "section": "Dosage Forms and Strengths",
+      "source_tier": "clinical_reference",
+      "text": "Dexrazoxane for injection is available in 250 mg or 500 mg single dose vials as sterile, pyrogen-free lyophilized."
+    },
+    {
+      "number": 2,
+      "chunk_id": "clinical_reference/label_dexrazoxane_dexrazoxane_dexrazoxane_for_injectio_9cbd2987::26",
+      "title": "Dexrazoxane (Dexrazoxane For Injection) Injection, Powder",
+      "section": "Clinical Pharmacology > Pharmacokinetics",
+      "source_tier": "clinical_reference",
+      "text": "The Dexrazoxane for Injection dose is dependent upon the dose of doxorubicin. Drug Interactions There was no significant change in the pharmacokinetics of doxorubicin (50 mg/m2) and its predominant metabolite, doxorubicinol, in the presence of dexrazoxane (500 mg/m2) in a crossover study in cancer patients."
+    },
+    {
+      "number": 3,
+      "chunk_id": "clinical_reference/label_dexrazoxane_dexrazoxane_dexrazoxane_for_injectio_c1d98fbe::26",
+      "title": "Dexrazoxane (Dexrazoxane For Injection) Injection, Powder",
+      "section": "Clinical Pharmacology > Pharmacokinetics",
+      "source_tier": "clinical_reference",
+      "text": "Following a rapid distributive phase (0.2 to 0.3 hours), dexrazoxane reaches post-distributive equilibrium within two to four hours. The estimated mean steady-state volume of distribution of dexrazoxane is 22.4 L/m2 after 500 mg/m2 of dexrazoxane for injection dose followed by 50 mg/m2 of doxorubicin, suggesting distribution throughout total body water (25 L/m2)."
+    }
+  ],
+  "retrieval_trace": {
+    "retrieved": [
+      {
+        "rank": 1,
+        "chunk_id": "clinical_reference/label_dexrazoxane_dexrazoxane_dexrazoxane_for_injectio_c1d98fbe::6",
+        "source_tier": "clinical_reference",
+        "title": "Dexrazoxane (Dexrazoxane For Injection) Injection, Powder",
+        "section": "Dosage Forms and Strengths",
+        "method": "hybrid+rerank",
+        "score": 4.542552947998047,
+        "rerank_score": 4.542552947998047
+      },
+      {
+        "rank": 2,
+        "chunk_id": "clinical_reference/label_dexrazoxane_dexrazoxane_dexrazoxane_for_injectio_c1d98fbe::26",
+        "source_tier": "clinical_reference",
+        "title": "Dexrazoxane (Dexrazoxane For Injection) Injection, Powder",
+        "section": "Clinical Pharmacology > Pharmacokinetics",
+        "method": "hybrid+rerank",
+        "score": 4.535796165466309,
+        "rerank_score": 4.535796165466309
+      },
+      {
+        "rank": 3,
+        "chunk_id": "clinical_reference/label_dexrazoxane_dexrazoxane_dexrazoxane_for_injectio_9cbd2987::26",
+        "source_tier": "clinical_reference",
+        "title": "Dexrazoxane (Dexrazoxane For Injection) Injection, Powder",
+        "section": "Clinical Pharmacology > Pharmacokinetics",
+        "method": "hybrid+rerank",
+        "score": 4.511553764343262,
+        "rerank_score": 4.511553764343262
+      }
+    ],
+    "sections_included": [
+      "clinical_reference"
+    ],
+    "tier_scores": {
+      "clinical_reference": 4.542552947998047
+    },
+    "rejected_tiers": {},
+    "gate_score": null
+  },
+  "latency": {
+    "total_s": 6.77,
+    "stages_ms": {
+      "decomposition_ms": 0.4,
+      "retrieval_ms": 866.7,
+      "generation_ms": 5895.0,
+      "verification_ms": 3.5
+    }
+  },
+  "provider": "gemini",
+  "model": "gemini-flash-lite-latest",
+  "index_version": "c205d7ed539561b6",
+  "run_at": "2026-11-16T18:42:35"
+}

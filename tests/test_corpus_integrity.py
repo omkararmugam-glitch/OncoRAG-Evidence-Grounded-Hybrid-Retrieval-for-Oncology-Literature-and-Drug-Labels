@@ -238,7 +238,10 @@ def test_every_manifest_row_records_a_licence_and_a_date(manifest_rows):
         pytest.skip("no manifests")
     incomplete = [
         document_id for document_id, row in manifest_rows.items()
-        if not row.get("license") or not row.get("fetched_at")
+        if not row.get("license")
+        # A document with no fetch record at all (the 23 legacy, pre-manifest
+        # documents) has an UNKNOWN date; that is recorded as null, never invented.
+        or (not row.get("fetched_at") and row.get("state") != "backfilled_from_header")
     ]
     assert not incomplete, incomplete[:6]
 

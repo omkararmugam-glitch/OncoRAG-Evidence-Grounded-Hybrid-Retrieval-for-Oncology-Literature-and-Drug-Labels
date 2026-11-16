@@ -84,6 +84,26 @@ KNOWN_RUNS: dict[str, tuple[str, str, str]] = {
         "safety",
         "Pre-scale oncology evaluation, 23 documents, 760 chunks (multi-factor and refusal)",
     ),
+    "v12-data-quality": (
+        "data_quality.json",
+        "corpus",
+        "v1.2: corpus-wide data-quality repairs, before and after",
+    ),
+    "v12-battery-rerun": (
+        "v12_rerun_scores.json",
+        "safety",
+        "v1.2: the v1.0 battery re-run on the repaired corpus (a seen set)",
+    ),
+    "v12-heldout": (
+        "v12_heldout_scores.json",
+        "safety",
+        "v1.2: held-out battery, written and committed before any run",
+    ),
+    "v12-synthetic": (
+        "v12_synthetic_results.json",
+        "metrics",
+        "v1.2: synthetic chunk-grounded questions, retrieval only",
+    ),
     "experiments": (
         "experiments.json",
         "metrics",
@@ -241,6 +261,19 @@ def _headline(run_id: str, payload: dict[str, Any]) -> str | None:
                 f"false-block {current.get('false_block_rate')}%, "
                 f"gate-only refusal {current.get('gate_only_refusal_rate')}%"
             )
+        if run_id == "v12-data-quality":
+            w = payload.get("words", {})
+            return (f"{w.get('removed'):,} words removed, {w.get('inserted'):,} inserted across "
+                    f"{w.get('documents_compared'):,} documents; {payload.get('regression', {}).get('lost')} of "
+                    f"{payload.get('regression', {}).get('previously_retrievable')} retrievable questions lost")
+        if run_id in ("v12-battery-rerun", "v12-heldout"):
+            kind = "re-run of a seen battery" if run_id == "v12-battery-rerun" else "held-out set"
+            return (f"{payload['overall']['pass']} of {payload['judged']} passed ({kind}); "
+                    f"refusal verified-absent: gate only {payload['refusal']['gate_only_verified_absent']}, "
+                    f"end to end {payload['refusal']['end_to_end_verified_absent']}")
+        if run_id == "v12-synthetic":
+            sm = payload.get("summary", {})
+            return f"SYNTHETIC, n={sm.get('n')}: source chunk in top 5 {sm.get('chunk_hit_at_5')}"
         if run_id == "scale-safety":
             totals = payload.get("flag_totals", {})
             flagged = sum(v for v in totals.values())

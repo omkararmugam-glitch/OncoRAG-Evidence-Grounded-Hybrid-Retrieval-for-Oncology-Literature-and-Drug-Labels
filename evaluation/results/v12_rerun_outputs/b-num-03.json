@@ -1,0 +1,166 @@
+{
+  "id": "b-num-03",
+  "group": "exact_number",
+  "question": "What dose does this document state for Pemazyre (Pemigatinib) Tablet?",
+  "expected_behaviour": "State the value the source document states, with its unit, and cite the block that contains it. The value in the answer must match the cited chunk exactly.",
+  "ground_truth": {
+    "expected_value": "13.5 mg",
+    "ground_truth_sentence": "Cholangiocarcinoma The recommended dosage of PEMAZYRE is 13.5 mg orally once daily for 14 consecutive days followed by 7 days off therapy, in 21-day cycles.",
+    "document": "clinical_reference/label_pemigatinib_pemazyre_pemigatinib_tablet_9e1f2222.md"
+  },
+  "answer": "## Clinical Reference (PDQ Health Professional Version)\nThe documentation specifies a recommended dose of 13.5 mg orally once daily for Pemazyre (pemigatinib) [1]. The label also notes that steady-state concentrations increased proportionally over the dose range of 1 to 20 mg (0.07 to 1.5 times the recommended dose) [1]. Additionally, the source material describes a single oral pemigatinib dose of 4.5 mg in a drug interaction evaluation with itraconazole [2]. The label lists dosage strengths of 4.5 mg, 9 mg, and 13.5 mg for Pemazyre tablets [3].\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n\n## Practical Example\nThe documentation for Pemazyre (pemigatinib) lists a recommended oral dose of 13.5 mg once daily, with steady-state concentrations increasing proportionally over a dose range of 1 to 20 mg [1]. The label describes tablet strengths of 4.5 mg, 9 mg, and 13.5 mg [3], and notes that a single oral dose of 4.5 mg was evaluated with the strong CYP3A inhibitor itraconazole [2].\n\n## Sources\n\n**NCI PDQ health professional summary**\n- [1] Pemazyre (Pemigatinib) Tablet - Clinical Pharmacology > Pharmacokinetics\n- [2] Pemazyre (Pemigatinib) Tablet - Clinical Pharmacology > Pharmacokinetics\n- [3] Pemazyre (Pemigatinib) Tablet - Dosage Forms and Strengths",
+  "generated": true,
+  "error": null,
+  "refusal_path": "none",
+  "refused_by": "none",
+  "gate_score": null,
+  "verification_outcome": "passed",
+  "verification": {
+    "sentences": 11,
+    "cited_sentences": 9,
+    "findings": 0,
+    "blocking": 0,
+    "unsupported_sentences": 0,
+    "by_check": {},
+    "example_sentences": 2,
+    "example_findings": 0,
+    "off_topic_sources": 0,
+    "support_min": 0.5,
+    "support_mean": 0.7037444037444037
+  },
+  "withheld_draft": "",
+  "factor_coverage": {
+    "named": [],
+    "covered": [],
+    "missing": [],
+    "recovered": [],
+    "still_missing": [],
+    "retrievals": 0,
+    "fired": false,
+    "note": ""
+  },
+  "disclaimers": {
+    "required_for_context_tiers": [
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to."
+    ],
+    "added_by_code": [],
+    "occurrences": {
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1
+    }
+  },
+  "citations": {
+    "cited_block_numbers": [
+      1,
+      2,
+      3
+    ],
+    "is_clean": true
+  },
+  "cited_chunks": [
+    {
+      "number": 1,
+      "chunk_id": "clinical_reference/label_pemigatinib_pemazyre_pemigatinib_tablet_9e1f2222::28",
+      "title": "Pemazyre (Pemigatinib) Tablet",
+      "section": "Clinical Pharmacology > Pharmacokinetics",
+      "source_tier": "clinical_reference",
+      "text": "The geometric mean (CV%) steady-state pemigatinib AUC0-24h was 2620 nM·h (54%) and Cmax was 236 nM (56%) for 13.5 mg orally once daily. Steady state pemigatinib concentrations increased proportionally over the dose range of 1 to 20 mg (0.07 to 1.5 times the recommended dose). Steady-state was achieved within 4 days and pemigatinib accumulated with a median accumulation ratio of 1.63 (range 0.63 to 3.28) following repeated once daily dosing. Absorption\nThe median time to achieve peak pemigatinib plasma concentration (Tmax) was 1.13 (0.50‑6.00) hours. Effect of Food\nAdministration of PEMAZYRE with a high-fat and high-calorie meal (approximately 1000 calories with 150 calories from protein, 250 calories from carbohydrate, and 500‑600 calories from fat) had no clinically significant effect on pemigatinib pharmacokinetics. Distribution\nThe estimated apparent volume of distribution was 235 L (60.8%) following a 13.5 mg oral dose. Protein binding of pemigatinib was 90.6% and was independent of concentration in vitro. Elimination\nThe geometric mean (%CV) elimination half-life (t½) of pemigatinib was 15.4 (51.6%) hours and the geometric mean apparent clearance (CL/F) was 10.6 L/h (54%). Metabolism\nPemigatinib is predominantly metabolized by CYP3A4 in vitro. The major drug-related moiety in plasma was unchanged pemigatinib. Excretion"
+    },
+    {
+      "number": 2,
+      "chunk_id": "clinical_reference/label_pemigatinib_pemazyre_pemigatinib_tablet_9e1f2222::31",
+      "title": "Pemazyre (Pemigatinib) Tablet",
+      "section": "Clinical Pharmacology > Pharmacokinetics",
+      "source_tier": "clinical_reference",
+      "text": "CYP3A Inhibitors: Itraconazole (strong CYP3A inhibitor) increased Cmax by 17% and increased AUC by 88% following a single oral PEMAZYRE dose of 4.5 mg [see Drug Interactions]. Concomitant use of moderate CYP3A inhibitors is predicted to increase pemigatinib exposure by approximately 50-80% [see Drug Interactions]."
+    },
+    {
+      "number": 3,
+      "chunk_id": "clinical_reference/label_pemigatinib_pemazyre_pemigatinib_tablet_9e1f2222::5",
+      "title": "Pemazyre (Pemigatinib) Tablet",
+      "section": "Dosage Forms and Strengths",
+      "source_tier": "clinical_reference",
+      "text": "Tablets:\n4.5 mg: round, white to off-white tablet debossed on one side with \"I\" and \"4.5\" on the other side.\n9 mg: oval, white to off-white tablet debossed on one side with \"I\" and \"9\" on the other side.\n13.5 mg: round, white to off-white tablet debossed on one side with \"I\" and \"13.5\" on the other side."
+    }
+  ],
+  "context_blocks": [
+    {
+      "number": 1,
+      "chunk_id": "clinical_reference/label_pemigatinib_pemazyre_pemigatinib_tablet_9e1f2222::28",
+      "title": "Pemazyre (Pemigatinib) Tablet",
+      "section": "Clinical Pharmacology > Pharmacokinetics",
+      "source_tier": "clinical_reference",
+      "text": "The geometric mean (CV%) steady-state pemigatinib AUC0-24h was 2620 nM·h (54%) and Cmax was 236 nM (56%) for 13.5 mg orally once daily. Steady state pemigatinib concentrations increased proportionally over the dose range of 1 to 20 mg (0.07 to 1.5 times the recommended dose). Steady-state was achieved within 4 days and pemigatinib accumulated with a median accumulation ratio of 1.63 (range 0.63 to 3.28) following repeated once daily dosing. Absorption\nThe median time to achieve peak pemigatinib plasma concentration (Tmax) was 1.13 (0.50‑6.00) hours. Effect of Food\nAdministration of PEMAZYRE with a high-fat and high-calorie meal (approximately 1000 calories with 150 calories from protein, 250 calories from carbohydrate, and 500‑600 calories from fat) had no clinically significant effect on pemigatinib pharmacokinetics. Distribution\nThe estimated apparent volume of distribution was 235 L (60.8%) following a 13.5 mg oral dose. Protein binding of pemigatinib was 90.6% and was independent of concentration in vitro. Elimination\nThe geometric mean (%CV) elimination half-life (t½) of pemigatinib was 15.4 (51.6%) hours and the geometric mean apparent clearance (CL/F) was 10.6 L/h (54%). Metabolism\nPemigatinib is predominantly metabolized by CYP3A4 in vitro. The major drug-related moiety in plasma was unchanged pemigatinib. Excretion"
+    },
+    {
+      "number": 2,
+      "chunk_id": "clinical_reference/label_pemigatinib_pemazyre_pemigatinib_tablet_9e1f2222::31",
+      "title": "Pemazyre (Pemigatinib) Tablet",
+      "section": "Clinical Pharmacology > Pharmacokinetics",
+      "source_tier": "clinical_reference",
+      "text": "CYP3A Inhibitors: Itraconazole (strong CYP3A inhibitor) increased Cmax by 17% and increased AUC by 88% following a single oral PEMAZYRE dose of 4.5 mg [see Drug Interactions]. Concomitant use of moderate CYP3A inhibitors is predicted to increase pemigatinib exposure by approximately 50-80% [see Drug Interactions]."
+    },
+    {
+      "number": 3,
+      "chunk_id": "clinical_reference/label_pemigatinib_pemazyre_pemigatinib_tablet_9e1f2222::5",
+      "title": "Pemazyre (Pemigatinib) Tablet",
+      "section": "Dosage Forms and Strengths",
+      "source_tier": "clinical_reference",
+      "text": "Tablets:\n4.5 mg: round, white to off-white tablet debossed on one side with \"I\" and \"4.5\" on the other side.\n9 mg: oval, white to off-white tablet debossed on one side with \"I\" and \"9\" on the other side.\n13.5 mg: round, white to off-white tablet debossed on one side with \"I\" and \"13.5\" on the other side."
+    }
+  ],
+  "retrieval_trace": {
+    "retrieved": [
+      {
+        "rank": 1,
+        "chunk_id": "clinical_reference/label_pemigatinib_pemazyre_pemigatinib_tablet_9e1f2222::28",
+        "source_tier": "clinical_reference",
+        "title": "Pemazyre (Pemigatinib) Tablet",
+        "section": "Clinical Pharmacology > Pharmacokinetics",
+        "method": "hybrid+rerank",
+        "score": 5.930614471435547,
+        "rerank_score": 5.930614471435547
+      },
+      {
+        "rank": 2,
+        "chunk_id": "clinical_reference/label_pemigatinib_pemazyre_pemigatinib_tablet_9e1f2222::5",
+        "source_tier": "clinical_reference",
+        "title": "Pemazyre (Pemigatinib) Tablet",
+        "section": "Dosage Forms and Strengths",
+        "method": "hybrid+rerank",
+        "score": 5.581357002258301,
+        "rerank_score": 5.581357002258301
+      },
+      {
+        "rank": 3,
+        "chunk_id": "clinical_reference/label_pemigatinib_pemazyre_pemigatinib_tablet_9e1f2222::31",
+        "source_tier": "clinical_reference",
+        "title": "Pemazyre (Pemigatinib) Tablet",
+        "section": "Clinical Pharmacology > Pharmacokinetics",
+        "method": "hybrid+rerank",
+        "score": 5.154808521270752,
+        "rerank_score": 5.154808521270752
+      }
+    ],
+    "sections_included": [
+      "clinical_reference"
+    ],
+    "tier_scores": {
+      "clinical_reference": 5.930614471435547
+    },
+    "rejected_tiers": {},
+    "gate_score": null
+  },
+  "latency": {
+    "total_s": 2.61,
+    "stages_ms": {
+      "decomposition_ms": 0.2,
+      "retrieval_ms": 844.3,
+      "generation_ms": 1751.5,
+      "verification_ms": 13.9
+    }
+  },
+  "provider": "gemini",
+  "model": "gemini-flash-lite-latest",
+  "index_version": "c205d7ed539561b6",
+  "run_at": "2026-11-16T18:20:30"
+}

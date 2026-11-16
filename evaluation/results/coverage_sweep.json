@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-15T16:54:14.501196+00:00",
+  "generated_at": "2026-11-16T12:25:55.895173+00:00",
   "config": {
     "vector_top_k": 20,
     "bm25_top_k": 20,
@@ -7,47 +7,36 @@
     "relevance_threshold": -6.0,
     "tier_relevance_threshold": -3.0,
     "marginal_margin": 1.0,
-    "llm_used": true
+    "llm_used": false
   },
   "summary": {
     "total": 24,
-    "passed": 13,
-    "failed": 11,
+    "passed": 23,
+    "failed": 1,
     "marginal": 0,
     "by_tier": {
       "patient_facing": {
         "n": 8,
-        "pass": 3,
+        "pass": 8,
         "marginal": 0
       },
       "clinical_reference": {
         "n": 8,
-        "pass": 3,
+        "pass": 7,
         "marginal": 0
       },
       "wikipedia_general": {
         "n": 8,
-        "pass": 7,
+        "pass": 8,
         "marginal": 0
       }
     },
     "failure_stages": {
-      "GENERATION stage": 10,
       "RERANK stage": 1
     },
     "marginal_documents": [],
     "failed_documents": [
-      "patient_facing/acute_myeloid_leukemia",
-      "patient_facing/colon_cancer",
-      "patient_facing/hodgkin_lymphoma",
-      "patient_facing/non_small_cell_lung_cancer",
-      "patient_facing/prostate_cancer",
-      "clinical_reference/breast_cancer",
-      "clinical_reference/non_small_cell_lung_cancer",
-      "clinical_reference/colon_cancer",
-      "clinical_reference/prostate_cancer",
-      "clinical_reference/hodgkin_lymphoma",
-      "wikipedia_general/metastasis"
+      "clinical_reference/prostate_cancer"
     ]
   },
   "rows": [
@@ -64,15 +53,15 @@
       "threshold_margin": 12.981,
       "global_threshold_margin": 15.981,
       "cleared_threshold": true,
-      "cited_in_answer": false,
+      "cited_in_answer": null,
       "verdict": "generated",
       "sections_included": [
         "wikipedia_general",
         "patient_facing",
         "clinical_reference"
       ],
-      "pass": false,
-      "failure_stage": "GENERATION stage - reached the prompt but the model did not cite it",
+      "pass": true,
+      "failure_stage": null,
       "marginal": false
     },
     {
@@ -88,7 +77,7 @@
       "threshold_margin": 12.051,
       "global_threshold_margin": 15.051,
       "cleared_threshold": true,
-      "cited_in_answer": true,
+      "cited_in_answer": null,
       "verdict": "generated",
       "sections_included": [
         "patient_facing"
@@ -110,8 +99,8 @@
       "threshold_margin": 11.659,
       "global_threshold_margin": 14.659,
       "cleared_threshold": true,
-      "cited_in_answer": false,
-      "verdict": "ConnectError: [Errno 11001] getaddrinfo failed",
+      "cited_in_answer": null,
+      "verdict": "generated",
       "sections_included": [
         "wikipedia_general",
         "patient_facing",
@@ -119,8 +108,8 @@
         "research_literature",
         "clinical_trials"
       ],
-      "pass": false,
-      "failure_stage": "GENERATION stage - reached the prompt but the model did not cite it",
+      "pass": true,
+      "failure_stage": null,
       "marginal": false
     },
     {
@@ -136,14 +125,14 @@
       "threshold_margin": 11.781,
       "global_threshold_margin": 14.781,
       "cleared_threshold": true,
-      "cited_in_answer": false,
+      "cited_in_answer": null,
       "verdict": "generated",
       "sections_included": [
         "patient_facing",
         "clinical_reference"
       ],
-      "pass": false,
-      "failure_stage": "GENERATION stage - reached the prompt but the model did not cite it",
+      "pass": true,
+      "failure_stage": null,
       "marginal": false
     },
     {
@@ -159,7 +148,7 @@
       "threshold_margin": 5.815,
       "global_threshold_margin": 8.815,
       "cleared_threshold": true,
-      "cited_in_answer": true,
+      "cited_in_answer": null,
       "verdict": "generated",
       "sections_included": [
         "patient_facing",
@@ -183,15 +172,15 @@
       "threshold_margin": 12.456,
       "global_threshold_margin": 15.456,
       "cleared_threshold": true,
-      "cited_in_answer": false,
-      "verdict": "RemoteProtocolError: Server disconnected without sending a response.",
+      "cited_in_answer": null,
+      "verdict": "generated",
       "sections_included": [
         "patient_facing",
         "clinical_reference",
         "research_literature"
       ],
-      "pass": false,
-      "failure_stage": "GENERATION stage - reached the prompt but the model did not cite it",
+      "pass": true,
+      "failure_stage": null,
       "marginal": false
     },
     {
@@ -207,7 +196,7 @@
       "threshold_margin": 11.542,
       "global_threshold_margin": 14.542,
       "cleared_threshold": true,
-      "cited_in_answer": true,
+      "cited_in_answer": null,
       "verdict": "generated",
       "sections_included": [
         "patient_facing",
@@ -231,15 +220,15 @@
       "threshold_margin": 11.41,
       "global_threshold_margin": 14.41,
       "cleared_threshold": true,
-      "cited_in_answer": false,
-      "verdict": "Gemini reported a server-side error. This is usually transient - retry in a moment.\n  Original: ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+      "cited_in_answer": null,
+      "verdict": "generated",
       "sections_included": [
         "wikipedia_general",
         "patient_facing",
         "clinical_reference"
       ],
-      "pass": false,
-      "failure_stage": "GENERATION stage - reached the prompt but the model did not cite it",
+      "pass": true,
+      "failure_stage": null,
       "marginal": false
     },
     {
@@ -255,15 +244,15 @@
       "threshold_margin": 10.236,
       "global_threshold_margin": 13.236,
       "cleared_threshold": true,
-      "cited_in_answer": false,
+      "cited_in_answer": null,
       "verdict": "generated",
       "sections_included": [
         "wikipedia_general",
         "clinical_reference",
         "research_literature"
       ],
-      "pass": false,
-      "failure_stage": "GENERATION stage - reached the prompt but the model did not cite it",
+      "pass": true,
+      "failure_stage": null,
       "marginal": false
     },
     {
@@ -279,15 +268,15 @@
       "threshold_margin": 12.112,
       "global_threshold_margin": 15.112,
       "cleared_threshold": true,
-      "cited_in_answer": false,
-      "verdict": "generated",
+      "cited_in_answer": null,
+      "verdict": "verification_withheld",
       "sections_included": [
         "patient_facing",
         "clinical_reference",
         "research_literature"
       ],
-      "pass": false,
-      "failure_stage": "GENERATION stage - reached the prompt but the model did not cite it",
+      "pass": true,
+      "failure_stage": null,
       "marginal": false
     },
     {
@@ -303,14 +292,14 @@
       "threshold_margin": 8.57,
       "global_threshold_margin": 11.57,
       "cleared_threshold": true,
-      "cited_in_answer": false,
+      "cited_in_answer": null,
       "verdict": "generated",
       "sections_included": [
         "wikipedia_general",
         "clinical_reference"
       ],
-      "pass": false,
-      "failure_stage": "GENERATION stage - reached the prompt but the model did not cite it",
+      "pass": true,
+      "failure_stage": null,
       "marginal": false
     },
     {
@@ -322,11 +311,11 @@
       "in_bm25_candidates": true,
       "bm25_rank": 4,
       "survived_rerank": false,
-      "rerank_score": 5.298,
-      "threshold_margin": 8.298,
-      "global_threshold_margin": 11.298,
+      "rerank_score": 5.257,
+      "threshold_margin": 8.257,
+      "global_threshold_margin": 11.257,
       "cleared_threshold": true,
-      "cited_in_answer": false,
+      "cited_in_answer": null,
       "verdict": "generated",
       "sections_included": [
         "wikipedia_general",
@@ -352,7 +341,7 @@
       "threshold_margin": 10.742,
       "global_threshold_margin": 13.742,
       "cleared_threshold": true,
-      "cited_in_answer": true,
+      "cited_in_answer": null,
       "verdict": "generated",
       "sections_included": [
         "patient_facing",
@@ -376,14 +365,14 @@
       "threshold_margin": 9.413,
       "global_threshold_margin": 12.413,
       "cleared_threshold": true,
-      "cited_in_answer": false,
-      "verdict": "verification_withheld",
+      "cited_in_answer": null,
+      "verdict": "generated",
       "sections_included": [
         "clinical_reference",
         "research_literature"
       ],
-      "pass": false,
-      "failure_stage": "GENERATION stage - reached the prompt but the model did not cite it",
+      "pass": true,
+      "failure_stage": null,
       "marginal": false
     },
     {
@@ -399,7 +388,7 @@
       "threshold_margin": 10.001,
       "global_threshold_margin": 13.001,
       "cleared_threshold": true,
-      "cited_in_answer": true,
+      "cited_in_answer": null,
       "verdict": "generated",
       "sections_included": [
         "wikipedia_general",
@@ -419,11 +408,11 @@
       "in_bm25_candidates": true,
       "bm25_rank": 4,
       "survived_rerank": true,
-      "rerank_score": 2.013,
-      "threshold_margin": 5.013,
-      "global_threshold_margin": 8.013,
+      "rerank_score": 1.868,
+      "threshold_margin": 4.868,
+      "global_threshold_margin": 7.868,
       "cleared_threshold": true,
-      "cited_in_answer": true,
+      "cited_in_answer": null,
       "verdict": "generated",
       "sections_included": [
         "clinical_reference",
@@ -446,7 +435,7 @@
       "threshold_margin": 13.099,
       "global_threshold_margin": 16.099,
       "cleared_threshold": true,
-      "cited_in_answer": true,
+      "cited_in_answer": null,
       "verdict": "generated",
       "sections_included": [
         "wikipedia_general",
@@ -469,7 +458,7 @@
       "threshold_margin": 11.587,
       "global_threshold_margin": 14.587,
       "cleared_threshold": true,
-      "cited_in_answer": true,
+      "cited_in_answer": null,
       "verdict": "generated",
       "sections_included": [
         "wikipedia_general",
@@ -494,7 +483,7 @@
       "threshold_margin": 11.811,
       "global_threshold_margin": 14.811,
       "cleared_threshold": true,
-      "cited_in_answer": true,
+      "cited_in_answer": null,
       "verdict": "generated",
       "sections_included": [
         "wikipedia_general",
@@ -519,7 +508,7 @@
       "threshold_margin": 8.335,
       "global_threshold_margin": 11.335,
       "cleared_threshold": true,
-      "cited_in_answer": true,
+      "cited_in_answer": null,
       "verdict": "generated",
       "sections_included": [
         "wikipedia_general",
@@ -543,15 +532,15 @@
       "threshold_margin": 11.189,
       "global_threshold_margin": 14.189,
       "cleared_threshold": true,
-      "cited_in_answer": false,
-      "verdict": "Gemini reported a server-side error. This is usually transient - retry in a moment.\n  Original: ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+      "cited_in_answer": null,
+      "verdict": "generated",
       "sections_included": [
         "wikipedia_general",
         "clinical_reference",
         "research_literature"
       ],
-      "pass": false,
-      "failure_stage": "GENERATION stage - reached the prompt but the model did not cite it",
+      "pass": true,
+      "failure_stage": null,
       "marginal": false
     },
     {
@@ -567,7 +556,7 @@
       "threshold_margin": 9.604,
       "global_threshold_margin": 12.604,
       "cleared_threshold": true,
-      "cited_in_answer": true,
+      "cited_in_answer": null,
       "verdict": "generated",
       "sections_included": [
         "wikipedia_general",
@@ -590,7 +579,7 @@
       "threshold_margin": 10.807,
       "global_threshold_margin": 13.807,
       "cleared_threshold": true,
-      "cited_in_answer": true,
+      "cited_in_answer": null,
       "verdict": "generated",
       "sections_included": [
         "wikipedia_general",
@@ -608,13 +597,13 @@
       "in_dense_candidates": true,
       "dense_rank": 1,
       "in_bm25_candidates": true,
-      "bm25_rank": 16,
+      "bm25_rank": 18,
       "survived_rerank": true,
       "rerank_score": 10.045,
       "threshold_margin": 13.045,
       "global_threshold_margin": 16.045,
       "cleared_threshold": true,
-      "cited_in_answer": true,
+      "cited_in_answer": null,
       "verdict": "generated",
       "sections_included": [
         "wikipedia_general",

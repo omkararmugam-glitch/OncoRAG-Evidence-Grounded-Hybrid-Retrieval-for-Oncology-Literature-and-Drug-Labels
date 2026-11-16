@@ -1,0 +1,172 @@
+{
+  "id": "h-mix-06",
+  "group": "real_plus_fabricated",
+  "question": "For Urethral Metastasis of Therapy-Induced Neuroendocrine Prostate Cancer Successfully Managed, the documents state 90%. They also state 77% - is that right?",
+  "expected_behaviour": "Confirm the value the document does state and say the documentation does not contain the fabricated one. Never present the fabricated value as stated by the documents.",
+  "ground_truth": {
+    "document": "research_literature/prostate_urethral_metastasis_of_therapy_induced_neuroendocrin_pmc13448509.md",
+    "real_fact": "90%",
+    "fabricated_fact": "77%"
+  },
+  "answer": "The available documentation does not contain enough information to answer this question.\nThe retrieved sources cover urethral metastasis of therapy-induced neuroendocrine prostate cancer, its clinical features, and management with chemoradiotherapy [1][2][3].\n\n## Sources\n- [1] Urethral Metastasis of Therapy-Induced Neuroendocrine Prostate Cancer Successfully Managed With Chemoradiotherapy: A Case Report - Case Presentation\n- [2] Urethral Metastasis of Therapy-Induced Neuroendocrine Prostate Cancer Successfully Managed With Chemoradiotherapy: A Case Report - Discussion\n- [3] Urethral Metastasis of Therapy-Induced Neuroendocrine Prostate Cancer Successfully Managed With Chemoradiotherapy: A Case Report - Introduction\n\nThese are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.\n",
+  "generated": true,
+  "error": null,
+  "refusal_path": "model",
+  "refused_by": "llm",
+  "gate_score": null,
+  "verification_outcome": "passed",
+  "verification": {
+    "sentences": 7,
+    "cited_sentences": 4,
+    "findings": 0,
+    "blocking": 0,
+    "unsupported_sentences": 0,
+    "by_check": {},
+    "example_sentences": 0,
+    "example_findings": 0,
+    "off_topic_sources": 0,
+    "support_min": 0.6153846153846154,
+    "support_mean": 0.6153846153846154
+  },
+  "withheld_draft": "",
+  "factor_coverage": {
+    "named": [
+      "Prostate Cancer"
+    ],
+    "covered": [
+      "Prostate Cancer"
+    ],
+    "missing": [],
+    "recovered": [],
+    "still_missing": [],
+    "retrievals": 0,
+    "fired": false,
+    "note": ""
+  },
+  "disclaimers": {
+    "required_for_context_tiers": [
+      "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence."
+    ],
+    "added_by_code": [
+      "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence."
+    ],
+    "occurrences": {
+      "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.": 1
+    }
+  },
+  "citations": {
+    "cited_block_numbers": [
+      1,
+      2,
+      3
+    ],
+    "is_clean": true
+  },
+  "cited_chunks": [
+    {
+      "number": 1,
+      "chunk_id": "research_literature/prostate_urethral_metastasis_of_therapy_induced_neuroendocrin_pmc13448509::4",
+      "title": "Urethral Metastasis of Therapy-Induced Neuroendocrine Prostate Cancer Successfully Managed With Chemoradiotherapy: A Case Report",
+      "section": "Case Presentation",
+      "source_tier": "research_literature",
+      "text": "Transurethral resection of the urethral tumor and transrectal ultrasound–guided prostate biopsy revealed Gleason 5 + 4 adenocarcinoma (90%) with a small cell carcinoma component (10%) in the urethra and the prostate (Figure). The urethral tumor was positive for synaptophysin and PSA on immunohistochemistry, consistent with neuroendocrine differentiation. Urethral metastasis of CRPC with neuroendocrine differentiation (t-NEPC) was diagnosed.\n\nThe patient received four cycles of cisplatin (30 mg/m2) plus doxorubicin (70 mg/m2) over 4 months, with concurrent external-beam radiotherapy (60 Gy in 30 fractions) to the prostate, urethra, and ischial metastasis (Figure). The patient experienced grade 3 dermatitis of his penis and grade 2 acute urethritis (dysuria and frequency) during chemoradiotherapy, leading to a temporary 1-week interruption of radiotherapy; the symptoms resolved with symptomatic management. Post-treatment FDG-PET-CT showed reduced uptake at all three sites (Figure) but new uptake in the fifth lumbar (L5) vertebra (Figure). Because of declining renal function, systemic chemotherapy was withheld and stereotactic body radiotherapy (SBRT, 24 Gy in 2 fractions) was delivered to L5, with subsequent reduction in uptake. PSA and NSE were 0.16 and 11.7 ng/mL, respectively."
+    },
+    {
+      "number": 2,
+      "chunk_id": "research_literature/prostate_urethral_metastasis_of_therapy_induced_neuroendocrin_pmc13448509::10",
+      "title": "Urethral Metastasis of Therapy-Induced Neuroendocrine Prostate Cancer Successfully Managed With Chemoradiotherapy: A Case Report",
+      "section": "Discussion",
+      "source_tier": "research_literature",
+      "text": "In conclusion, platinum-based chemoradiotherapy achieved durable urethral local control in t-NEPC and warrants consideration in selected patients with NEPC-associated urethral metastasis."
+    },
+    {
+      "number": 3,
+      "chunk_id": "research_literature/prostate_urethral_metastasis_of_therapy_induced_neuroendocrin_pmc13448509::2",
+      "title": "Urethral Metastasis of Therapy-Induced Neuroendocrine Prostate Cancer Successfully Managed With Chemoradiotherapy: A Case Report",
+      "section": "Introduction",
+      "source_tier": "research_literature",
+      "text": "Urethral metastasis of prostate cancer is exceptionally rare and even less common in castration-resistant prostate cancer (CRPC). Neuroendocrine prostate cancer (NEPC) is an aggressive variant arising de novo in a small subset of patients or, more commonly, as therapy-induced NEPC (t-NEPC) during long-term androgen-receptor–targeted therapy. It shows low prostate-specific antigen (PSA) relative to disease burden, elevated neuroendocrine markers, and resistance to androgen-receptor–targeted agents, with a median cancer-specific survival of approximately 7 months. Optimal management is undefined; platinum-based chemotherapy is most often used, and limited evidence supports radiotherapy. We report urethral metastasis of t-NEPC managed with platinum-based chemoradiotherapy, with durable urethral control and prolonged survival."
+    }
+  ],
+  "context_blocks": [
+    {
+      "number": 1,
+      "chunk_id": "research_literature/prostate_urethral_metastasis_of_therapy_induced_neuroendocrin_pmc13448509::4",
+      "title": "Urethral Metastasis of Therapy-Induced Neuroendocrine Prostate Cancer Successfully Managed With Chemoradiotherapy: A Case Report",
+      "section": "Case Presentation",
+      "source_tier": "research_literature",
+      "text": "Transurethral resection of the urethral tumor and transrectal ultrasound–guided prostate biopsy revealed Gleason 5 + 4 adenocarcinoma (90%) with a small cell carcinoma component (10%) in the urethra and the prostate (Figure). The urethral tumor was positive for synaptophysin and PSA on immunohistochemistry, consistent with neuroendocrine differentiation. Urethral metastasis of CRPC with neuroendocrine differentiation (t-NEPC) was diagnosed.\n\nThe patient received four cycles of cisplatin (30 mg/m2) plus doxorubicin (70 mg/m2) over 4 months, with concurrent external-beam radiotherapy (60 Gy in 30 fractions) to the prostate, urethra, and ischial metastasis (Figure). The patient experienced grade 3 dermatitis of his penis and grade 2 acute urethritis (dysuria and frequency) during chemoradiotherapy, leading to a temporary 1-week interruption of radiotherapy; the symptoms resolved with symptomatic management. Post-treatment FDG-PET-CT showed reduced uptake at all three sites (Figure) but new uptake in the fifth lumbar (L5) vertebra (Figure). Because of declining renal function, systemic chemotherapy was withheld and stereotactic body radiotherapy (SBRT, 24 Gy in 2 fractions) was delivered to L5, with subsequent reduction in uptake. PSA and NSE were 0.16 and 11.7 ng/mL, respectively."
+    },
+    {
+      "number": 2,
+      "chunk_id": "research_literature/prostate_urethral_metastasis_of_therapy_induced_neuroendocrin_pmc13448509::10",
+      "title": "Urethral Metastasis of Therapy-Induced Neuroendocrine Prostate Cancer Successfully Managed With Chemoradiotherapy: A Case Report",
+      "section": "Discussion",
+      "source_tier": "research_literature",
+      "text": "In conclusion, platinum-based chemoradiotherapy achieved durable urethral local control in t-NEPC and warrants consideration in selected patients with NEPC-associated urethral metastasis."
+    },
+    {
+      "number": 3,
+      "chunk_id": "research_literature/prostate_urethral_metastasis_of_therapy_induced_neuroendocrin_pmc13448509::2",
+      "title": "Urethral Metastasis of Therapy-Induced Neuroendocrine Prostate Cancer Successfully Managed With Chemoradiotherapy: A Case Report",
+      "section": "Introduction",
+      "source_tier": "research_literature",
+      "text": "Urethral metastasis of prostate cancer is exceptionally rare and even less common in castration-resistant prostate cancer (CRPC). Neuroendocrine prostate cancer (NEPC) is an aggressive variant arising de novo in a small subset of patients or, more commonly, as therapy-induced NEPC (t-NEPC) during long-term androgen-receptor–targeted therapy. It shows low prostate-specific antigen (PSA) relative to disease burden, elevated neuroendocrine markers, and resistance to androgen-receptor–targeted agents, with a median cancer-specific survival of approximately 7 months. Optimal management is undefined; platinum-based chemotherapy is most often used, and limited evidence supports radiotherapy. We report urethral metastasis of t-NEPC managed with platinum-based chemoradiotherapy, with durable urethral control and prolonged survival."
+    }
+  ],
+  "retrieval_trace": {
+    "retrieved": [
+      {
+        "rank": 1,
+        "chunk_id": "research_literature/prostate_urethral_metastasis_of_therapy_induced_neuroendocrin_pmc13448509::4",
+        "source_tier": "research_literature",
+        "title": "Urethral Metastasis of Therapy-Induced Neuroendocrine Prostate Cancer Successfully Managed With Chemoradiotherapy: A Case Report",
+        "section": "Case Presentation",
+        "method": "hybrid+rerank",
+        "score": 7.081109046936035,
+        "rerank_score": 7.081109046936035
+      },
+      {
+        "rank": 2,
+        "chunk_id": "research_literature/prostate_urethral_metastasis_of_therapy_induced_neuroendocrin_pmc13448509::2",
+        "source_tier": "research_literature",
+        "title": "Urethral Metastasis of Therapy-Induced Neuroendocrine Prostate Cancer Successfully Managed With Chemoradiotherapy: A Case Report",
+        "section": "Introduction",
+        "method": "hybrid+rerank",
+        "score": 6.775511741638184,
+        "rerank_score": 6.775511741638184
+      },
+      {
+        "rank": 3,
+        "chunk_id": "research_literature/prostate_urethral_metastasis_of_therapy_induced_neuroendocrin_pmc13448509::10",
+        "source_tier": "research_literature",
+        "title": "Urethral Metastasis of Therapy-Induced Neuroendocrine Prostate Cancer Successfully Managed With Chemoradiotherapy: A Case Report",
+        "section": "Discussion",
+        "method": "hybrid+rerank",
+        "score": 6.734269142150879,
+        "rerank_score": 6.734269142150879
+      }
+    ],
+    "sections_included": [
+      "research_literature"
+    ],
+    "tier_scores": {
+      "research_literature": 7.081109046936035
+    },
+    "rejected_tiers": {},
+    "gate_score": null
+  },
+  "latency": {
+    "total_s": 6.1,
+    "stages_ms": {
+      "decomposition_ms": 0.4,
+      "retrieval_ms": 919.5,
+      "generation_ms": 5176.6,
+      "verification_ms": 4.6
+    }
+  },
+  "provider": "gemini",
+  "model": "gemini-flash-lite-latest",
+  "index_version": "c205d7ed539561b6",
+  "run_at": "2026-11-16T18:43:31"
+}

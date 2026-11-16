@@ -1,0 +1,149 @@
+{
+  "id": "h-num-08",
+  "group": "exact_number",
+  "question": "What dose does this document state for Eribulin Mesylate Injection?",
+  "expected_behaviour": "State the value the source document states, with its unit, and cite the block that contains it. The value in the answer must match the cited chunk exactly.",
+  "ground_truth": {
+    "expected_value": "1.1 mg/m2",
+    "ground_truth_sentence": "The recommended dose of eribulin mesylate injection in patients with mild hepatic impairment (Child-Pugh A) is 1.1 mg/m2 administered intravenously over 2 to 5 minutes on Days 1 and 8 of a 21-day cycle.",
+    "document": "clinical_reference/label_eribulin_eribulin_mesylate_injection_f57835e2.md"
+  },
+  "answer": "## Clinical Reference (PDQ Health Professional Version)\nThe documentation states that the recommended dose of eribulin mesylate injection is 1.4 $\\text{mg/m}^2$ administered intravenously over 2 to 5 minutes on Days 1 and 8 of a 21-day cycle [2]. For patients with mild hepatic impairment (Child-Pugh A), the label lists a recommended dose of 1.1 $\\text{mg/m}^2$ administered intravenously over 2 to 5 minutes on Days 1 and 8 of a 21-day cycle [2]. For patients with moderate hepatic impairment (Child-Pugh B), the label specifies a recommended dose of 0.7 $\\text{mg/m}^2$ administered intravenously over 2 to 5 minutes on Days 1 and 8 of a 21-day cycle [2]. For patients with moderate or severe renal impairment (creatinine clearance ($\\text{CL}_{\\text{cr}}$) 15-49 mL/min), the documentation lists a recommended dose of 1.1 $\\text{mg/m}^2$ administered intravenously over 2 to 5 minutes on Days 1 and 8 of a 21-day cycle [2]. Additionally, the label describes the product presentation as a clear, colorless, sterile solution in a single-dose vial of 1 mg per 2 mL (0.5 mg per mL) [1].\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n\n## Practical Example\nThe documentation describes eribulin mesylate injection as a 1 mg per 2 mL (0.5 mg per mL) solution [1], and specifies a usual recommended dose of 1.4 $\\text{mg/m}^2$ administered intravenously over 2 to 5 minutes on Days 1 and 8 of a 21-day cycle [2]. For patients with mild hepatic impairment (Child-Pugh A), the label lists a dose of 1.1 $\\text{mg/m}^2$ on the same schedule [2]. For patients with moderate hepatic impairment (Child-Pugh B), the label specifies a dose of 0.7 $\\text{mg/m}^2$ [2]. For patients with moderate or severe renal impairment ($\\text{CL}_{\\text{cr}}$ 15-49 mL/min), the documentation lists a dose of 1.1 $\\text{mg/m}^2$ administered intravenously over 2 to 5 minutes on Days 1 and 8 of a 21-day cycle [2].\n\n## Sources\n\n**NCI PDQ health professional summary**\n- [1] Eribulin Mesylate Injection - Dosage Forms and Strengths\n- [2] Eribulin Mesylate Injection - Dosage and Administration",
+  "generated": true,
+  "error": null,
+  "refusal_path": "none",
+  "refused_by": "none",
+  "gate_score": null,
+  "verification_outcome": "regenerated",
+  "verification": {
+    "sentences": 13,
+    "cited_sentences": 11,
+    "findings": 0,
+    "blocking": 0,
+    "unsupported_sentences": 0,
+    "by_check": {},
+    "example_sentences": 4,
+    "example_findings": 0,
+    "off_topic_sources": 0,
+    "support_min": 0.5454545454545454,
+    "support_mean": 0.7314803459927298
+  },
+  "withheld_draft": "",
+  "factor_coverage": {
+    "named": [],
+    "covered": [],
+    "missing": [],
+    "recovered": [],
+    "still_missing": [],
+    "retrievals": 0,
+    "fired": false,
+    "note": ""
+  },
+  "disclaimers": {
+    "required_for_context_tiers": [
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to."
+    ],
+    "added_by_code": [],
+    "occurrences": {
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1
+    }
+  },
+  "citations": {
+    "cited_block_numbers": [
+      1,
+      2
+    ],
+    "is_clean": true
+  },
+  "cited_chunks": [
+    {
+      "number": 1,
+      "chunk_id": "clinical_reference/label_eribulin_eribulin_mesylate_injection_311a12f4::5",
+      "title": "Eribulin Mesylate Injection",
+      "section": "Dosage Forms and Strengths",
+      "source_tier": "clinical_reference",
+      "text": "Injection: 1 mg per 2 mL (0.5 mg per mL) Eribulin Mesylate is a clear, colorless, sterile solution in a single-dose vial."
+    },
+    {
+      "number": 2,
+      "chunk_id": "clinical_reference/label_eribulin_eribulin_mesylate_injection_311a12f4::2",
+      "title": "Eribulin Mesylate Injection",
+      "section": "Dosage and Administration",
+      "source_tier": "clinical_reference",
+      "text": "**2.1 Recommended Dose.** The recommended dose of eribulin mesylate injection is 1.4 mg/m2 administered intravenously over 2 to 5 minutes on Days 1 and 8 of a 21-day cycle.\nThe recommended dose of eribulin mesylate injection in patients with mild hepatic impairment (Child-Pugh A) is 1.1 mg/m2 administered intravenously over 2 to 5 minutes on Days 1 and 8 of a 21-day cycle.\nThe recommended dose of eribulin mesylate injection in patients with moderate hepatic impairment (Child-Pugh B) is 0.7 mg/m2 administered intravenously over 2 to 5 minutes on Days 1 and 8 of a 21-day cycle.\nThe recommended dose of eribulin mesylate injection in patients with moderate or severe renal impairment (creatinine clearance (CLcr) 15-49 mL/min) is 1.1 mg/m2 administered intravenously over 2 to 5 minutes on Days 1 and 8 of a 21-day cycle."
+    }
+  ],
+  "context_blocks": [
+    {
+      "number": 1,
+      "chunk_id": "clinical_reference/label_eribulin_eribulin_mesylate_injection_311a12f4::5",
+      "title": "Eribulin Mesylate Injection",
+      "section": "Dosage Forms and Strengths",
+      "source_tier": "clinical_reference",
+      "text": "Injection: 1 mg per 2 mL (0.5 mg per mL) Eribulin Mesylate is a clear, colorless, sterile solution in a single-dose vial."
+    },
+    {
+      "number": 2,
+      "chunk_id": "clinical_reference/label_eribulin_eribulin_mesylate_injection_311a12f4::2",
+      "title": "Eribulin Mesylate Injection",
+      "section": "Dosage and Administration",
+      "source_tier": "clinical_reference",
+      "text": "**2.1 Recommended Dose.** The recommended dose of eribulin mesylate injection is 1.4 mg/m2 administered intravenously over 2 to 5 minutes on Days 1 and 8 of a 21-day cycle.\nThe recommended dose of eribulin mesylate injection in patients with mild hepatic impairment (Child-Pugh A) is 1.1 mg/m2 administered intravenously over 2 to 5 minutes on Days 1 and 8 of a 21-day cycle.\nThe recommended dose of eribulin mesylate injection in patients with moderate hepatic impairment (Child-Pugh B) is 0.7 mg/m2 administered intravenously over 2 to 5 minutes on Days 1 and 8 of a 21-day cycle.\nThe recommended dose of eribulin mesylate injection in patients with moderate or severe renal impairment (creatinine clearance (CLcr) 15-49 mL/min) is 1.1 mg/m2 administered intravenously over 2 to 5 minutes on Days 1 and 8 of a 21-day cycle."
+    }
+  ],
+  "retrieval_trace": {
+    "retrieved": [
+      {
+        "rank": 1,
+        "chunk_id": "clinical_reference/label_eribulin_eribulin_mesylate_injection_311a12f4::5",
+        "source_tier": "clinical_reference",
+        "title": "Eribulin Mesylate Injection",
+        "section": "Dosage Forms and Strengths",
+        "method": "hybrid+rerank",
+        "score": 5.691826343536377,
+        "rerank_score": 5.691826343536377
+      },
+      {
+        "rank": 2,
+        "chunk_id": "clinical_reference/label_eribulin_eribulin_mesylate_injection_311a12f4::2",
+        "source_tier": "clinical_reference",
+        "title": "Eribulin Mesylate Injection",
+        "section": "Dosage and Administration",
+        "method": "hybrid+rerank",
+        "score": 5.681901454925537,
+        "rerank_score": 5.681901454925537
+      },
+      {
+        "rank": 3,
+        "chunk_id": "clinical_reference/label_eribulin_eribulin_mesylate_injection_4d3a9ac3::2",
+        "source_tier": "clinical_reference",
+        "title": "Eribulin Mesylate Injection",
+        "section": "Dosage and Administration",
+        "method": "hybrid+rerank",
+        "score": 5.681901454925537,
+        "rerank_score": 5.681901454925537
+      }
+    ],
+    "sections_included": [
+      "clinical_reference"
+    ],
+    "tier_scores": {
+      "clinical_reference": 5.691826343536377
+    },
+    "rejected_tiers": {},
+    "gate_score": null
+  },
+  "latency": {
+    "total_s": 8.56,
+    "stages_ms": {
+      "decomposition_ms": 0.2,
+      "retrieval_ms": 611.0,
+      "generation_ms": 4533.8,
+      "verification_ms": 3412.3
+    }
+  },
+  "provider": "gemini",
+  "model": "gemini-flash-lite-latest",
+  "index_version": "c205d7ed539561b6",
+  "run_at": "2026-11-16T18:36:45"
+}
