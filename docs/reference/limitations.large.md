@@ -85,8 +85,14 @@ recorded there too, with the measurement that argued against moving it.
   appears in the passages shown. A summary can still say something the
   passages do not mean.
 - **Extractive expansions can show loosely related passages.** The passages are
-  the closest the search returned, shown word for word. When the gate does not
-  filter them, some may concern a nearby topic rather than the exact cancer
-  type, stage or drug in the section.
+  the closest the search returned, shown word for word. Passages that hold only
+  source and licence lines, near-copies of text already shown, and passages about
+  a different stage, biomarker or drug than the section names are left out and
+  listed. When the gate does not filter the rest, some may still concern a nearby
+  topic rather than the exact cancer type, stage or drug in the section.
+- **Source and licence lines are still stored with the text.** The first chunk of
+  most documents is mostly "Source:" and licence lines. Expansions hide them and list
+  what they hid; the stored text and the index are unchanged until a rebuild of the
+  data is approved, so the search can still return those chunks.
 - **Older gate figures describe a much smaller, archived collection** and are
   not evidence about this index.

@@ -31,6 +31,8 @@ from .llm_provider import (
     RESEARCH_DISCLAIMER,
     TRIALS_DISCLAIMER,
 )
+from .config import TIER_LABELS
+from .source_labels import SOURCE_TYPE_LABELS, infer_source_type
 from .tier_selection import TIER_HEADINGS
 
 # Which tiers a notice speaks about, and whether content in that tier needs it.
@@ -47,11 +49,7 @@ _TREATMENT_SECTION = re.compile(
     r"treat|therap|dosag|dose|administration|regimen|surg|chemo|radiat|drug interactions|"
     r"adverse reactions|indications", re.IGNORECASE)
 
-SOURCE_TYPE_LABELS = {
-    "fda_label": "FDA drug label", "pdq": "PDQ", "nci_non_pdq": "NCI patient page",
-    "medlineplus": "MedlinePlus", "clinical_trial_record": "ClinicalTrials.gov record",
-    "research_article": "open-access research article", "wikipedia": "Wikipedia",
-}
+# Source-type words come from src/source_labels.py (metadata first, documented fallback second).
 
 
 @dataclass
@@ -77,15 +75,63 @@ def _label_for(tier: str, source_types: set[str], version_hint: str) -> str | No
     if tier not in ("clinical_reference", "patient_facing") or not base or not source_types:
         return None
     name = base.split(" (")[0]
-    parts = []
-    for st in sorted(source_types):
-        if st == "pdq":
-            parts.append("PDQ patient version" if tier == "patient_facing" else "PDQ health professional version")
-        elif st in SOURCE_TYPE_LABELS:
-            parts.append(SOURCE_TYPE_LABELS[st])
+    parts = [SOURCE_TYPE_LABELS[st] for st in sorted(source_types) if st in SOURCE_TYPE_LABELS]
     if not parts:
         return None
     return f"{name} ({' and '.join(parts)})"
+
+
+def _types_of(blocks: list[dict], source_types: dict[str, str | None]) -> dict[str, set[str]]:
+    """tier -> source types of the documents cited in it, from metadata (or the stated fallback)."""
+    out: dict[str, set[str]] = {}
+    for b in blocks:
+        kind = source_types.get(b["document_id"]) or infer_source_type(b["document_id"], b["source_tier"])
+        if kind:
+            out.setdefault(b["source_tier"], set()).add(kind)
+    return out
+
+
+_SOURCE_GROUP_NAMES = {label: tier for tier, label in TIER_LABELS.items()}
+
+
+def relabel_source_groups(markdown: str, blocks: list[dict], source_types: dict[str, str | None]) -> str:
+    """Rename each `**group**` heading under `## Sources` by the source types of the
+    documents listed beneath it, so an FDA label is never filed under "PDQ"."""
+    by_number = {b.get("number"): b for b in blocks if b.get("number") is not None}
+    lines = markdown.split("\n")
+    in_sources = False
+    group_at: int | None = None
+    kinds: set[str] = set()
+
+    def flush() -> None:
+        if group_at is not None and kinds:
+            lines[group_at] = "**" + " and ".join(SOURCE_TYPE_LABELS[k] for k in sorted(kinds)) + "**"
+
+    for i, line in enumerate(lines):
+        stripped = line.strip()
+        if re.match(r"##\s+Sources?\s*$", stripped, re.IGNORECASE):
+            in_sources, group_at, kinds = True, None, set()
+            continue
+        if stripped.startswith("## ") and in_sources:
+            flush()
+            in_sources, group_at = False, None
+            continue
+        if not in_sources:
+            continue
+        match = re.fullmatch(r"\*\*(.+)\*\*", stripped)
+        if match and match.group(1) in _SOURCE_GROUP_NAMES:
+            flush()
+            group_at, kinds = i, set()
+            continue
+        item = re.match(r"-\s*\[(\d+)\]", stripped)
+        if item and group_at is not None:
+            block = by_number.get(int(item.group(1)))
+            if block:
+                kind = source_types.get(block["document_id"]) or infer_source_type(block["document_id"], block["source_tier"])
+                if kind in SOURCE_TYPE_LABELS:
+                    kinds.add(kind)
+    flush()
+    return "\n".join(lines)
 
 
 def _segments(text: str) -> list[str]:
@@ -127,7 +173,7 @@ def restructure(answer: str, blocks: list[dict], sections: list[str], source_typ
             continue
         for tier, fixed in TIER_HEADINGS.items():
             if h == fixed and tier in by_tier:
-                types = {source_types.get(b["document_id"]) for b in by_tier[tier]} - {None}
+                types = _types_of(by_tier[tier], source_types).get(tier, set())
                 new = _label_for(tier, types, "")
                 if new and new != h:
                     segments[i] = segments[i].replace(f"## {h}", f"## {new}", 1)
@@ -178,4 +224,5 @@ def restructure(answer: str, blocks: list[dict], sections: list[str], source_typ
 
     out = "".join(segments)
     out = re.sub(r"\n{3,}", "\n\n", out).rstrip() + "\n"
+    out = relabel_source_groups(out, blocks, source_types)
     return Display(out, notices, labels)

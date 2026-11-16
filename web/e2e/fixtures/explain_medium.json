@@ -4,6 +4,28 @@
     {
       "number": 1,
       "label": "M1",
+      "chunk_id": "patient_facing/pdq_breast_treatment::4",
+      "document_id": "patient_facing/pdq_breast_treatment",
+      "title": "Breast Cancer Treatment (PDQ) - Patient Version",
+      "section": "Treatment Option Overview",
+      "text": "Different types of treatment are available for people with breast cancer, including surgery, radiation therapy and medicines.",
+      "tier": "patient-facing summary",
+      "url": "https://www.cancer.gov/types/breast/patient/breast-treatment-pdq",
+      "license": "public domain (U.S. Government work)",
+      "reading_seconds": 5,
+      "source_type": null,
+      "source_label": "NCI PDQ",
+      "why": "Matches breast cancer; section: Treatment Option Overview",
+      "title_incomplete": false,
+      "title_issues": [],
+      "whole_section": false,
+      "chunk_ids": [
+        "patient_facing/pdq_breast_treatment::4"
+      ]
+    },
+    {
+      "number": 2,
+      "label": "M2",
       "chunk_id": "clinical_reference/breast_cancer::12",
       "document_id": "clinical_reference/breast_cancer",
       "title": "Breast Cancer Treatment (PDQ) - Health Professional Version",
@@ -12,7 +34,16 @@
       "tier": "clinical reference",
       "url": "https://www.cancer.gov/types/breast/hp/breast-treatment-pdq",
       "license": "public domain (U.S. Government work)",
-      "reading_seconds": 5
+      "reading_seconds": 5,
+      "source_type": null,
+      "source_label": "NCI PDQ",
+      "why": "Matches breast cancer; section: Systemic Therapy for Stages I, II, and III Breast Cancer",
+      "title_incomplete": false,
+      "title_issues": [],
+      "whole_section": false,
+      "chunk_ids": [
+        "clinical_reference/breast_cancer::12"
+      ]
     }
   ],
   "summary": null,
@@ -22,16 +53,37 @@
     "outcome": "not_run",
     "failed_checks": []
   },
-  "withheld_passages": [],
-  "withheld_note": null,
+  "withheld_passages": [
+    {
+      "chunk_id": "clinical_trials/breast_a_study_nct01234567::0",
+      "title": "A Study of X in Early Breast Cancer",
+      "section": "Eligibility Criteria",
+      "reason": "describes stage IV, while this section is about Stage II"
+    }
+  ],
+  "withheld_note": "These passages were not shown because they describe something different from what this section is about. They are listed so nothing is hidden.",
+  "dropped_passages": [],
+  "dropped_note": null,
+  "topic_query": "breast cancer. stage II",
+  "query_evidence": {
+    "titles": [],
+    "headings": [],
+    "factors": [
+      "breast cancer",
+      "stage II"
+    ],
+    "drugs": []
+  },
+  "drug_coverage": [],
+  "summary_support": [],
   "no_more_detail": false,
   "message": null,
   "mode": "full",
   "index_version": "5ebca85c362e1f9a",
-  "reading_seconds": 5,
+  "reading_seconds": 10,
   "llm_calls": 0,
   "cached": false,
   "summaries_remaining": 6,
-  "request_id": "67885c553aee4027",
-  "generated_at": "2026-11-16T11:33:28.555103Z"
+  "request_id": "0f5e1feed67441e2",
+  "generated_at": "2026-11-16T15:36:35.831817Z"
 }

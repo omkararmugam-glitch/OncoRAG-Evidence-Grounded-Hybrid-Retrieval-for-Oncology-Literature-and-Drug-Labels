@@ -93,6 +93,9 @@ const retrieveAll = fixture<{
 export const INDEX_VERSION: string = readyz.index_version;
 
 export const ANSWER_RESPONSE = queryAnswer;
+export const EXPLAIN_MEDIUM = explainMedium;
+export const EXPLAIN_LARGE = explainLarge;
+export const EXPLAIN_MEDIUM_SUMMARY = explainMediumSummary;
 export const REFUSAL_RESPONSE = queryRefusal;
 export const RETRIEVAL_ONLY_RESPONSE = queryRetrievalOnly;
 export const RETRIEVE_RESPONSE = retrieveAll;
@@ -122,7 +125,13 @@ function json(route: Route, body: unknown, headers: Record<string, string> = {})
  */
 export async function mockApi(
   page: Page,
-  options: { queryResponse?: unknown; adminAuthorized?: boolean; explainStatus?: number } = {},
+  options: {
+    queryResponse?: unknown;
+    adminAuthorized?: boolean;
+    explainStatus?: number;
+    /** Replace the expansion a spec gets for a request; return undefined to use the fixture. */
+    explainResponse?: (body: { depth?: string; summary?: boolean; term?: string }) => unknown;
+  } = {},
 ): Promise<void> {
   const queryBody = options.queryResponse ?? ANSWER_RESPONSE;
 
@@ -190,6 +199,8 @@ export async function mockApi(
       summary?: boolean;
       term?: string;
     };
+    const custom = options.explainResponse?.(body);
+    if (custom !== undefined) return json(route, custom);
     if (body.term) return json(route, explainTerm);
     if (body.summary) return json(route, explainMediumSummary);
     return json(route, body.depth === "large" ? explainLarge : explainMedium);

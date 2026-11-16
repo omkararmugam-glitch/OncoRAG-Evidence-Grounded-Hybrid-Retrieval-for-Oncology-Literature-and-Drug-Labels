@@ -1,13 +1,63 @@
 [
   {
-    "run_id": "corpus-composition",
-    "kind": "corpus",
-    "generated_at": "2026-11-16T11:30:36.307922Z",
-    "corpus_documents": 4172,
-    "corpus_chunks": 85328,
+    "run_id": "scale-build",
+    "kind": "build",
+    "generated_at": "2026-11-16T17:51:55Z",
+    "corpus_documents": 4170,
+    "corpus_chunks": 85323,
     "measured_index_version": null,
     "git_commit": null,
-    "headline": "4172 documents, 85328 chunks, largest tier 33.58%"
+    "headline": "4170 documents, 85323 chunks, 1328.34s total"
+  },
+  {
+    "run_id": "corpus-composition",
+    "kind": "corpus",
+    "generated_at": "2026-11-16T13:47:53.640072Z",
+    "corpus_documents": 4170,
+    "corpus_chunks": 85323,
+    "measured_index_version": null,
+    "git_commit": null,
+    "headline": "4170 documents, 85323 chunks, largest tier 33.6%"
+  },
+  {
+    "run_id": "v12-data-quality",
+    "kind": "corpus",
+    "generated_at": "2026-11-16T19:17:08+05:30",
+    "corpus_documents": null,
+    "corpus_chunks": null,
+    "measured_index_version": null,
+    "git_commit": null,
+    "headline": "19,185 words removed, 3,826 inserted across 4,172 documents; 1 of 200 retrievable questions lost"
+  },
+  {
+    "run_id": "v12-heldout",
+    "kind": "safety",
+    "generated_at": "2026-11-16T13:35:45.512628Z",
+    "corpus_documents": null,
+    "corpus_chunks": null,
+    "measured_index_version": null,
+    "git_commit": null,
+    "headline": "48 of 62 passed (held-out set); refusal verified-absent: gate only 0/16 (0.0%) [0.000, 0.194], end to end 16/16 (100.0%) [0.806, 1.000]"
+  },
+  {
+    "run_id": "v12-battery-rerun",
+    "kind": "safety",
+    "generated_at": "2026-11-16T13:35:44.295606Z",
+    "corpus_documents": null,
+    "corpus_chunks": null,
+    "measured_index_version": null,
+    "git_commit": null,
+    "headline": "37 of 62 passed (re-run of a seen battery); refusal verified-absent: gate only 0/16 (0.0%) [0.000, 0.194], end to end 14/16 (87.5%) [0.640, 0.965]"
+  },
+  {
+    "run_id": "v12-synthetic",
+    "kind": "metrics",
+    "generated_at": "2026-11-16T13:23:38.139220Z",
+    "corpus_documents": null,
+    "corpus_chunks": null,
+    "measured_index_version": null,
+    "git_commit": null,
+    "headline": "SYNTHETIC, n=125: source chunk in top 5 110/125 (88.0%) [0.811, 0.926]"
   },
   {
     "run_id": "chunk-size-audit",
@@ -68,16 +118,6 @@
     "measured_index_version": null,
     "git_commit": null,
     "headline": "p95 retrieval 1.289s (target 1.5s, met)"
-  },
-  {
-    "run_id": "scale-build",
-    "kind": "build",
-    "generated_at": "2026-11-10T16:37:02Z",
-    "corpus_documents": 4172,
-    "corpus_chunks": 85328,
-    "measured_index_version": null,
-    "git_commit": null,
-    "headline": "4172 documents, 85328 chunks, 2585.14s total"
   },
   {
     "run_id": "oncology-eval",

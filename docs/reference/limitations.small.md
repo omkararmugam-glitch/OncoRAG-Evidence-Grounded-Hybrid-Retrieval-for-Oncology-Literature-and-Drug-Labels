@@ -27,7 +27,7 @@ this large.
 
 A summary is checked for numbers and names, not for meaning. And the extra
 passages shown under Medium and Large can be loosely related to the section
-when the score check does not filter them.
+when the score check does not filter them. Source lines stay in the stored text.
 
 > **What this is not**
 >

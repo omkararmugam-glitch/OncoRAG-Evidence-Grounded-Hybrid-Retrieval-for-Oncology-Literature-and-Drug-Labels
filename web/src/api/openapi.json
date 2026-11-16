@@ -2465,6 +2465,122 @@
         "title": "DocumentSummary",
         "description": "One row in the corpus table."
       },
+      "DroppedPassage": {
+        "properties": {
+          "chunk_id": {
+            "type": "string",
+            "title": "Chunk Id"
+          },
+          "title": {
+            "type": "string",
+            "title": "Title"
+          },
+          "section": {
+            "type": "string",
+            "title": "Section"
+          },
+          "text": {
+            "type": "string",
+            "title": "Text",
+            "description": "The whole original chunk, unedited."
+          },
+          "reason_code": {
+            "type": "string",
+            "title": "Reason Code"
+          },
+          "reason": {
+            "type": "string",
+            "title": "Reason"
+          },
+          "source_label": {
+            "type": "string",
+            "title": "Source Label",
+            "default": ""
+          }
+        },
+        "type": "object",
+        "required": [
+          "chunk_id",
+          "title",
+          "section",
+          "text",
+          "reason_code",
+          "reason"
+        ],
+        "title": "DroppedPassage",
+        "description": "A retrieved passage that was NOT shown, with the full original chunk and why."
+      },
+      "DrugCoverageModel": {
+        "properties": {
+          "drug": {
+            "type": "string",
+            "title": "Drug"
+          },
+          "total": {
+            "type": "integer",
+            "title": "Total",
+            "description": "Every document in the corpus whose active moiety or title contains the drug."
+          },
+          "documents": {
+            "items": {
+              "$ref": "#/components/schemas/DrugDocumentRow"
+            },
+            "type": "array",
+            "title": "Documents"
+          }
+        },
+        "type": "object",
+        "required": [
+          "drug",
+          "total",
+          "documents"
+        ],
+        "title": "DrugCoverageModel"
+      },
+      "DrugDocumentRow": {
+        "properties": {
+          "document_id": {
+            "type": "string",
+            "title": "Document Id"
+          },
+          "title": {
+            "type": "string",
+            "title": "Title"
+          },
+          "source_label": {
+            "type": "string",
+            "title": "Source Label"
+          },
+          "shown": {
+            "type": "boolean",
+            "title": "Shown"
+          },
+          "in_answer": {
+            "type": "boolean",
+            "title": "In Answer"
+          },
+          "dropped_reason": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Dropped Reason"
+          }
+        },
+        "type": "object",
+        "required": [
+          "document_id",
+          "title",
+          "source_label",
+          "shown",
+          "in_answer"
+        ],
+        "title": "DrugDocumentRow"
+      },
       "ErrorDetail": {
         "properties": {
           "field": {
@@ -3013,6 +3129,57 @@
           "reading_seconds": {
             "type": "integer",
             "title": "Reading Seconds"
+          },
+          "source_type": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Source Type",
+            "description": "From document metadata: fda_label, pdq, nci_non_pdq, ..."
+          },
+          "source_label": {
+            "type": "string",
+            "title": "Source Label",
+            "description": "Reader-facing source type from metadata, e.g. 'FDA drug label'. Never 'PDQ' for DailyMed.",
+            "default": ""
+          },
+          "why": {
+            "type": "string",
+            "title": "Why",
+            "description": "One line saying why this passage is shown, built from metadata, not generated.",
+            "default": ""
+          },
+          "title_incomplete": {
+            "type": "boolean",
+            "title": "Title Incomplete",
+            "description": "The stored title looks truncated or repeats its own name; it is shown as stored.",
+            "default": false
+          },
+          "title_issues": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Title Issues"
+          },
+          "whole_section": {
+            "type": "boolean",
+            "title": "Whole Section",
+            "description": "True when the whole parent section (under 600 words) is shown, not only the matched chunk.",
+            "default": false
+          },
+          "chunk_ids": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Chunk Ids",
+            "description": "Every chunk the text is made of."
           }
         },
         "type": "object",
@@ -3105,6 +3272,15 @@
             "maxItems": 60,
             "title": "Exclude Chunk Ids",
             "description": "Chunks the original answer already cited; not repeated."
+          },
+          "section_chunk_ids": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "maxItems": 60,
+            "title": "Section Chunk Ids",
+            "description": "Chunks THIS section cited. The expansion query is built from their stored titles and headings plus the named factors; the user's own wording is never reused."
           }
         },
         "additionalProperties": false,
@@ -3187,6 +3363,48 @@
               }
             ],
             "title": "Withheld Note"
+          },
+          "dropped_passages": {
+            "items": {
+              "$ref": "#/components/schemas/DroppedPassage"
+            },
+            "type": "array",
+            "title": "Dropped Passages"
+          },
+          "dropped_note": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Dropped Note"
+          },
+          "topic_query": {
+            "type": "string",
+            "title": "Topic Query",
+            "description": "The query that was built from the section's evidence and handed to retrieval.",
+            "default": ""
+          },
+          "query_evidence": {
+            "$ref": "#/components/schemas/QueryEvidence"
+          },
+          "drug_coverage": {
+            "items": {
+              "$ref": "#/components/schemas/DrugCoverageModel"
+            },
+            "type": "array",
+            "title": "Drug Coverage",
+            "description": "Large only: every document naming the section's drug, and what became of it."
+          },
+          "summary_support": {
+            "items": {
+              "$ref": "#/components/schemas/SummarySupportRow"
+            },
+            "type": "array",
+            "title": "Summary Support"
           },
           "no_more_detail": {
             "type": "boolean",
@@ -3999,6 +4217,40 @@
           "mean_total_ms"
         ],
         "title": "QueryAggregate"
+      },
+      "QueryEvidence": {
+        "properties": {
+          "titles": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Titles"
+          },
+          "headings": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Headings"
+          },
+          "factors": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Factors"
+          },
+          "drugs": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Drugs"
+          }
+        },
+        "type": "object",
+        "title": "QueryEvidence"
       },
       "QueryLogRow": {
         "properties": {
@@ -5052,6 +5304,51 @@
         ],
         "title": "SubRetrieval",
         "description": "One sub-question's own retrieval pass and gate outcome."
+      },
+      "SummarySupportRow": {
+        "properties": {
+          "sentence": {
+            "type": "string",
+            "title": "Sentence"
+          },
+          "supported": {
+            "type": "boolean",
+            "title": "Supported"
+          },
+          "passage": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Passage"
+          },
+          "substring": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Substring"
+          },
+          "why": {
+            "type": "string",
+            "title": "Why",
+            "default": ""
+          }
+        },
+        "type": "object",
+        "required": [
+          "sentence",
+          "supported"
+        ],
+        "title": "SummarySupportRow"
       },
       "TierSection": {
         "properties": {

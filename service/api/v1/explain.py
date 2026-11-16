@@ -56,7 +56,8 @@ def build_cache_key(payload: ExplainRequest, state: object) -> str:
         model=state.model_name,  # type: ignore[attr-defined]
         prompt_version=(
             f"{EXPLAIN_PROMPT_VERSION}:{state.prompt_hash}:"  # type: ignore[attr-defined]
-            f"{(payload.question or '').strip()}:{','.join(sorted(payload.exclude_chunk_ids))}"
+            f"{(payload.question or '').strip()}:{','.join(sorted(payload.exclude_chunk_ids))}:"
+            f"{','.join(sorted(payload.section_chunk_ids))}"
         ),
         index_version=state.index_version,  # type: ignore[attr-defined]
     )
@@ -117,13 +118,36 @@ def post_explain(
 
     corpus = get_corpus()
     lookup = svc.doc_lookup_factory(corpus)
-    query = core.topic_query(question=payload.question or "", section_text=section_text, term=term)
+    # The query comes from the section's own evidence (the stored titles and headings of
+    # the chunks it cited, plus the named factors), never from the user's wording.
+    cited = []
+    for chunk_id in payload.section_chunk_ids or payload.exclude_chunk_ids[:6]:
+        chunk = corpus.get_chunk(chunk_id)
+        if chunk is not None:
+            cited.append({"title": chunk.title, "section": chunk.section, "document_id": chunk.document_id})
+    parts = core.topic_query(question=payload.question or "", section_text=section_text, term=term, cited=cited)
+    query = parts.query
     method = "hybrid_rerank" if CONFIG.use_reranker else "hybrid"
     flags = {"budget_exhausted": False}
+    answer_texts = {}
+    for chunk_id in payload.exclude_chunk_ids:
+        chunk = corpus.get_chunk(chunk_id)
+        if chunk is not None:
+            answer_texts[chunk_id] = chunk.text
+    answer_documents = {cid.split("::")[0] for cid in payload.exclude_chunk_ids}
+
+    def document_cancer(document_id: str) -> str | None:
+        record = corpus.get_document(document_id)
+        return record.cancer_type if record else None
+
+    section_cancers = {
+        kind for kind in (document_cancer(c["document_id"]) for c in cited if c.get("document_id")) if kind and kind != "general"
+    }
 
     def run() -> core.ExplainOutcome:
-        retrieved = state.retriever.retrieve(
-            query, method=method, top_k=core.BUDGETS[payload.depth]["top_k"]
+        retrieved = (
+            state.retriever.retrieve(query, method=method, top_k=core.BUDGETS[payload.depth]["top_k"])
+            if query.strip() else []
         )
         outcome = core.select_passages(
             retrieved,
@@ -132,7 +156,17 @@ def post_explain(
             section_text=section_text or term,
             exclude_chunk_ids=set(payload.exclude_chunk_ids),
             lookup=lookup,
+            answer_chunk_texts=answer_texts,
+            section_chunks=corpus.section_chunks,
+            query_parts=parts,
+            section_cancers=section_cancers,
+            document_cancer=document_cancer,
         )
+        if payload.depth == "large" and parts.drugs:
+            outcome.drug_coverage = core.drug_coverage(
+                parts.drugs, documents_for_drug=corpus.documents_for_drug,
+                outcome=outcome, answer_document_ids=answer_documents,
+            )
         wants_summary = (
             payload.summary
             and outcome.passages

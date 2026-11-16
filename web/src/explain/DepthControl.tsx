@@ -12,6 +12,7 @@ export type Subject =
       sectionText: string;
       question: string;
       excludeChunkIds: string[];
+      sectionChunkIds?: string[];
     }
   | { kind: "term"; term: string; question?: string };
 
@@ -84,6 +85,7 @@ function requestFor(subject: Subject, depth: "medium" | "large", summary: boolea
     depth,
     summary,
     exclude_chunk_ids: subject.excludeChunkIds,
+    section_chunk_ids: subject.sectionChunkIds ?? [],
   };
 }
 

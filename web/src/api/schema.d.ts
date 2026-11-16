@@ -888,6 +888,59 @@ export interface components {
             fetched_at?: string | null;
         };
         /**
+         * DroppedPassage
+         * @description A retrieved passage that was NOT shown, with the full original chunk and why.
+         */
+        DroppedPassage: {
+            /** Chunk Id */
+            chunk_id: string;
+            /** Title */
+            title: string;
+            /** Section */
+            section: string;
+            /**
+             * Text
+             * @description The whole original chunk, unedited.
+             */
+            text: string;
+            /** Reason Code */
+            reason_code: string;
+            /** Reason */
+            reason: string;
+            /**
+             * Source Label
+             * @default
+             */
+            source_label: string;
+        };
+        /** DrugCoverageModel */
+        DrugCoverageModel: {
+            /** Drug */
+            drug: string;
+            /**
+             * Total
+             * @description Every document in the corpus whose active moiety or title contains the drug.
+             */
+            total: number;
+            /** Documents */
+            documents: components["schemas"]["DrugDocumentRow"][];
+        };
+        /** DrugDocumentRow */
+        DrugDocumentRow: {
+            /** Document Id */
+            document_id: string;
+            /** Title */
+            title: string;
+            /** Source Label */
+            source_label: string;
+            /** Shown */
+            shown: boolean;
+            /** In Answer */
+            in_answer: boolean;
+            /** Dropped Reason */
+            dropped_reason?: string | null;
+        };
+        /**
          * ErrorDetail
          * @description One field-level problem, for validation errors.
          */
@@ -1148,6 +1201,42 @@ export interface components {
             license?: string | null;
             /** Reading Seconds */
             reading_seconds: number;
+            /**
+             * Source Type
+             * @description From document metadata: fda_label, pdq, nci_non_pdq, ...
+             */
+            source_type?: string | null;
+            /**
+             * Source Label
+             * @description Reader-facing source type from metadata, e.g. 'FDA drug label'. Never 'PDQ' for DailyMed.
+             * @default
+             */
+            source_label: string;
+            /**
+             * Why
+             * @description One line saying why this passage is shown, built from metadata, not generated.
+             * @default
+             */
+            why: string;
+            /**
+             * Title Incomplete
+             * @description The stored title looks truncated or repeats its own name; it is shown as stored.
+             * @default false
+             */
+            title_incomplete: boolean;
+            /** Title Issues */
+            title_issues?: string[];
+            /**
+             * Whole Section
+             * @description True when the whole parent section (under 600 words) is shown, not only the matched chunk.
+             * @default false
+             */
+            whole_section: boolean;
+            /**
+             * Chunk Ids
+             * @description Every chunk the text is made of.
+             */
+            chunk_ids?: string[];
         };
         /**
          * ExplainRequest
@@ -1190,6 +1279,11 @@ export interface components {
              * @description Chunks the original answer already cited; not repeated.
              */
             exclude_chunk_ids?: string[];
+            /**
+             * Section Chunk Ids
+             * @description Chunks THIS section cited. The expansion query is built from their stored titles and headings plus the named factors; the user's own wording is never reused.
+             */
+            section_chunk_ids?: string[];
         };
         /** ExplainResponse */
         ExplainResponse: {
@@ -1218,6 +1312,24 @@ export interface components {
             withheld_passages?: components["schemas"]["WithheldPassage"][];
             /** Withheld Note */
             withheld_note?: string | null;
+            /** Dropped Passages */
+            dropped_passages?: components["schemas"]["DroppedPassage"][];
+            /** Dropped Note */
+            dropped_note?: string | null;
+            /**
+             * Topic Query
+             * @description The query that was built from the section's evidence and handed to retrieval.
+             * @default
+             */
+            topic_query: string;
+            query_evidence?: components["schemas"]["QueryEvidence"];
+            /**
+             * Drug Coverage
+             * @description Large only: every document naming the section's drug, and what became of it.
+             */
+            drug_coverage?: components["schemas"]["DrugCoverageModel"][];
+            /** Summary Support */
+            summary_support?: components["schemas"]["SummarySupportRow"][];
             /**
              * No More Detail
              * @description True when nothing above the gate adds to the original; passages are then the closest ones, with no generated prose.
@@ -1587,6 +1699,17 @@ export interface components {
             refusal_rate: number;
             /** Mean Total Ms */
             mean_total_ms: number;
+        };
+        /** QueryEvidence */
+        QueryEvidence: {
+            /** Titles */
+            titles?: string[];
+            /** Headings */
+            headings?: string[];
+            /** Factors */
+            factors?: string[];
+            /** Drugs */
+            drugs?: string[];
         };
         /**
          * QueryLogRow
@@ -2087,6 +2210,22 @@ export interface components {
             kept: number;
             /** Gated Out */
             gated_out: boolean;
+        };
+        /** SummarySupportRow */
+        SummarySupportRow: {
+            /** Sentence */
+            sentence: string;
+            /** Supported */
+            supported: boolean;
+            /** Passage */
+            passage?: string | null;
+            /** Substring */
+            substring?: string | null;
+            /**
+             * Why
+             * @default
+             */
+            why: string;
         };
         /**
          * TierSection

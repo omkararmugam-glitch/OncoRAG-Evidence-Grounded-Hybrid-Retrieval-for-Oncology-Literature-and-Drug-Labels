@@ -336,7 +336,7 @@ function AnswerView({
                   {(response.sections_included ?? []).map((section) => (
                     <li key={section.tier} className="flex items-baseline justify-between gap-2">
                       <span>
-                        {section.heading}
+                        {response.heading_labels?.[section.heading] ?? section.heading}
                         <HelpButton term="tier-heading" label="a tier heading" />
                       </span>
                       <span className="tabular-nums text-xs text-muted">

@@ -5,7 +5,7 @@ import { describe, expect, it, vi } from "vitest";
 import { AnswerMarkdown } from "../components/AnswerMarkdown";
 import { allCopy, COPY } from "./copy";
 import { ExplainView } from "./ExplainView";
-import { readingLabel, readingSeconds } from "./readingTime";
+import { contentWords, readingLabel, readingSeconds } from "./readingTime";
 import { splitSections } from "./sections";
 import { markTerms, TermContext } from "./TermPanel";
 import type { ExplainResponse, GlossaryTerm } from "../api/client";
@@ -49,6 +49,14 @@ describe("sections", () => {
 });
 
 describe("reading time", () => {
+  it("counts content words only: citation markers and provenance lines are not read", () => {
+    const header = "> Source: https://example.org\n> Labeler: Acme\n";
+    const body = "word ".repeat(200);
+    expect(contentWords(header)).toBe(0);
+    expect(readingSeconds(header + body)).toBe(readingSeconds(body));
+    expect(contentWords("A claim [1] and another [M2] and more [L3].")).toBe(6);
+    expect(readingSeconds(header)).toBe(0);
+  });
   it("never invents a value", () => {
     expect(readingSeconds("")).toBe(0);
     expect(readingLabel(0)).toBeNull();
@@ -97,6 +105,8 @@ function response(over: Partial<ExplainResponse>): ExplainResponse {
 const passage = {
   number: 1, label: "M1", chunk_id: "a::1", document_id: "a", title: "Doc A", section: "Dosage",
   text: "Take 125 mg once daily.", tier: "clinical reference", url: null, license: null, reading_seconds: 5,
+  source_type: "fda_label", source_label: "FDA drug label", why: "Matches trastuzumab; section: Dosage",
+  title_incomplete: false, title_issues: [], whole_section: false, chunk_ids: ["a::1"],
 };
 function view(data: ExplainResponse | undefined, extra: Partial<Parameters<typeof ExplainView>[0]> = {}) {
   const client = new QueryClient();
@@ -115,15 +125,83 @@ describe("ExplainView states", () => {
     expect(screen.getByText(COPY.sourceLinkMissing)).toBeTruthy();
     expect(screen.getByText(COPY.licenseMissing)).toBeTruthy();
   });
-  it("shows the no-more-detail message with the closest passages", () => {
-    view(response({ no_more_detail: true, passages: [passage] }));
+  it("shows the no-more-detail message and lists what was dropped, never passages as content", () => {
+    view(response({
+      no_more_detail: true, passages: [],
+      dropped_passages: [{ chunk_id: "h::0", title: "Ibrance Kit", section: "Introduction", text: "> Source: https://x", reason_code: "header_only", reason: "0 content words", source_label: "FDA drug label" }],
+    }));
     expect(screen.getByText(COPY.noMoreDetail)).toBeTruthy();
-    expect(screen.getByText(COPY.closestPassages)).toBeTruthy();
+    expect(screen.getByTestId("dropped").textContent).toContain("0 content words");
+    expect(screen.queryByTestId("document-group")).toBeNull();
+    expect(screen.queryByRole("switch")).toBeNull();          // nothing to summarise
+  });
+  it("keeps the whole original text of a dropped passage reachable", async () => {
+    view(response({
+      passages: [passage],
+      dropped_passages: [{ chunk_id: "h::0", title: "Ibrance Kit", section: "Introduction", text: "> Source: https://x\n> Labeler: Acme", reason_code: "header_only", reason: "0 content words", source_label: "FDA drug label" }],
+    }));
+    expect(screen.getByText(`${COPY.droppedTitle} (1)`)).toBeTruthy();
+    expect(screen.getByText(/> Labeler: Acme/)).toBeTruthy();
+  });
+  it("labels each passage with its source type from metadata and says why it is shown", () => {
+    view(response({ passages: [passage] }));
+    expect(screen.getByRole("button", { name: /\[M1\] FDA drug label/ })).toBeTruthy();
+    expect(screen.queryByText(/PDQ/)).toBeNull();
+    expect(screen.getByTestId("why-shown").textContent).toContain("Matches trastuzumab; section: Dosage");
+  });
+  it("shows the stored title as stored and marks one that may be incomplete", () => {
+    view(response({ passages: [{ ...passage, title: "Ogivri (Trastuzumab-Dkst) Kit Ogivri (Trastuzumab-Dkst) Injection", title_incomplete: true, title_issues: ["repeats_its_own_name"] }] }));
+    expect(screen.getAllByText("Ogivri (Trastuzumab-Dkst) Kit Ogivri (Trastuzumab-Dkst) Injection").length).toBeGreaterThan(0);
+    expect(screen.getByText(COPY.titleIncomplete)).toBeTruthy();
+  });
+  it("groups passages by document and marks a whole section", () => {
+    const second = { ...passage, number: 2, label: "M2", chunk_id: "a::2", whole_section: true };
+    const other = { ...passage, number: 3, label: "M3", chunk_id: "b::1", document_id: "b", title: "Doc B" };
+    view(response({ passages: [passage, second, other] }));
+    expect(screen.getAllByTestId("document-group")).toHaveLength(2);
+    expect(screen.getByText(COPY.wholeSection)).toBeTruthy();
+  });
+  it("lists every document for a named drug with what became of it", () => {
+    view(response({
+      depth: "large", passages: [passage],
+      drug_coverage: [{ drug: "trastuzumab", total: 2, documents: [
+        { document_id: "a", title: "Doc A", source_label: "FDA drug label", shown: true, in_answer: false, dropped_reason: null },
+        { document_id: "c", title: "Doc C", source_label: "FDA drug label", shown: false, in_answer: false, dropped_reason: "header_only: 0 content words" },
+      ] }],
+    }));
+    const text = screen.getByTestId("drug-coverage").textContent ?? "";
+    expect(text).toContain("trastuzumab (2)");
+    expect(text).toContain("Doc A");
+    expect(text).toContain("header_only: 0 content words");
   });
   it("shows the unverified message and keeps the passages when a summary failed", () => {
     view(response({ passages: [passage], summary_status: "failed", summary_message: "x" }), { summaryOn: true });
     expect(screen.getByText(COPY.summaryUnverified)).toBeTruthy();
     expect(screen.getByText("Take 125 mg once daily.")).toBeTruthy();
+  });
+  it("never renders an empty summary box: whitespace, a failed check and an outage all say so in words", () => {
+    for (const [summary, status, expected] of [
+      ["   ", "failed", COPY.summaryUnverified],
+      [null, "failed", COPY.summaryUnverified],
+      [null, "unavailable", COPY.summaryUnavailable],
+      [null, "not_requested", COPY.summaryUnavailable],
+      [null, "budget_exhausted", COPY.summaryBudget],
+    ] as const) {
+      const { unmount } = view(response({ passages: [passage], summary, summary_status: status }), { summaryOn: true });
+      expect(screen.getByRole("status").textContent).toBe(expected);
+      expect(screen.queryByLabelText(COPY.summaryHeading)).toBeNull();
+      expect(screen.getByText("Take 125 mg once daily.")).toBeTruthy();       // the passages stay
+      unmount();
+    }
+    expect(COPY.summaryUnavailable).toBe("Summary unavailable");
+  });
+  it("shows a verified summary with a chip that opens its own passage, labelled M1 not [1]", async () => {
+    view(response({ passages: [passage], summary: "A dose is stated [M1].", summary_status: "verified" }), { summaryOn: true });
+    const chip = screen.getByRole("button", { name: /Open passage M1: Doc A/ });
+    expect(chip.textContent).toBe("M1");
+    await userEvent.click(chip);
+    expect(screen.getByText("Passage id:")).toBeTruthy();
+    expect(screen.getByText("a::1")).toBeTruthy();
   });
   it("disables the summary in retrieval-only mode", () => {
     view(response({ passages: [passage], mode: "retrieval_only" }));

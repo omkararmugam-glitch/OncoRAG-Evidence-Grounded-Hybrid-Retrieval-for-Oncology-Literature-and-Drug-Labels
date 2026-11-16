@@ -336,7 +336,8 @@ def _display(answer: Any, blocks: list[Any]) -> Any:
     try:
         return restructure(
             text,
-            [{"source_tier": b.source_tier, "document_id": b.document_id, "section": b.section} for b in blocks],
+            [{"number": b.number, "source_tier": b.source_tier, "document_id": b.document_id, "section": b.section}
+             for b in blocks],
             list(answer.sections_included or []),
             source_types,
         )

@@ -98,7 +98,7 @@ def main() -> int:
             source_tier="patient_facing",
             title="Breast Cancer Treatment (PDQ) - Patient Version",
             section="Treatment Option Overview",
-            text="Different types of treatment are available for people with breast cancer.",
+            text="Different types of treatment are available for people with breast cancer, including surgery, radiation therapy and medicines.",
             source_url="https://www.cancer.gov/types/breast/patient/breast-treatment-pdq",
             section_role="medical:treatment",
         ),
@@ -108,11 +108,16 @@ def main() -> int:
             source_tier="clinical_trials",
             title="A Study of X in Early Breast Cancer",
             section="Eligibility Criteria",
-            text="Inclusion: histologically confirmed invasive breast carcinoma.",
+            text="Inclusion: histologically confirmed invasive breast carcinoma, adequate organ function, and no prior systemic therapy for metastatic disease.",
             source_url="https://clinicaltrials.gov/study/NCT01234567",
             section_role="trial_record:eligibility",
         ),
     ]
+
+    # The pipeline's own near-duplicate filter compares `indexed_text`; the fakes share one default,
+    # so without this every fake chunk looks identical to the first and all but one are merged away.
+    for _chunk in chunks:
+        _chunk.indexed_text = f"{_chunk.title}. {_chunk.section}. {_chunk.text}"
 
     class MethodVaryingRetriever(FakeRetriever):
         """A retriever whose results differ between methods.

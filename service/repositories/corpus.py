@@ -33,6 +33,7 @@ from __future__ import annotations
 
 import contextlib
 import json
+import re
 import statistics
 from collections.abc import Iterable
 from dataclasses import dataclass, field
@@ -258,6 +259,58 @@ class CorpusRepository:
 
     def get_chunk(self, chunk_id: str) -> Any | None:
         return self._chunks.get(chunk_id)
+
+    # ----------------------------------------------- expansion lookups (read-only)
+    def section_chunks(self, document_id: str, section: str) -> list[Any]:
+        """Every chunk of one document under the same heading path, in document order."""
+        return [
+            self._chunks[cid]
+            for cid in self._by_document.get(document_id, [])
+            if self._chunks[cid].section == section
+        ]
+
+    def active_moieties(self) -> dict[str, set[str]]:
+        """document_id -> active moieties, read from the `> Active moiety:` line of a
+        document's first chunk. A metadata lookup; no retrieval is involved."""
+        cached = getattr(self, "_moieties", None)
+        if cached is not None:
+            return cached
+        found: dict[str, set[str]] = {}
+        for document_id, ids in self._by_document.items():
+            if not ids:
+                continue
+            head = self._chunks[ids[0]].text
+            match = re.search(r"^>\s*Active moiety:\s*(.+)$", head, re.MULTILINE | re.IGNORECASE)
+            if match:
+                found[document_id] = {
+                    part.strip().lower() for part in re.split(r"[;,]", match.group(1)) if part.strip()
+                }
+        self._moieties = found
+        return found
+
+    def documents_for_drug(self, drug: str) -> list[dict[str, str]]:
+        """Every document whose active moiety or title contains `drug`, labelled by its
+        source type. Order: FDA labels first, then everything else, each by title."""
+        from src.source_labels import source_label
+
+        needle = drug.strip().lower()
+        if not needle:
+            return []
+        moieties = self.active_moieties()
+        rows = []
+        for document_id, record in self._documents.items():
+            in_moiety = any(needle in m for m in moieties.get(document_id, ()))
+            if in_moiety or needle in record.title.lower():
+                rows.append({
+                    "document_id": document_id,
+                    "title": record.title,
+                    "source_label": source_label(record.source_type, document_id, record.source_tier),
+                    "_rank": "0" if in_moiety else "1",
+                })
+        rows.sort(key=lambda r: (r["_rank"], r["title"].lower()))
+        for row in rows:
+            row.pop("_rank")
+        return rows
 
     def chunk_position(self, chunk_id: str) -> int | None:
         chunk = self._chunks.get(chunk_id)

@@ -68,7 +68,7 @@ def test_headings_are_labelled_from_the_documents_not_a_fixed_string():
     assert d.heading_labels == {CLIN: "Clinical Reference (FDA drug label)"}
     mixed = restructure(text, [block("clinical_reference", "l1"), block("clinical_reference", "l2")],
                         ["clinical_reference"], {"l1": "fda_label", "l2": "pdq"})
-    assert "FDA drug label and PDQ health professional version" in mixed.markdown
+    assert "FDA drug label and NCI PDQ" in mixed.markdown
 
 
 def test_nothing_else_changes_and_no_word_is_added():
@@ -113,3 +113,25 @@ def test_two_unplaced_notices_without_a_sources_list_do_not_crash():
                     ["clinical_trials", "research_literature"], {})
     assert {n.kind for n in d.notices} == {"trial_records", "research"}
     assert d.markdown.count(TRIALS_DISCLAIMER) == 1 and d.markdown.count(RESEARCH_DISCLAIMER) == 1
+
+
+def test_sources_groups_are_labelled_from_metadata_and_never_say_pdq_for_dailymed():
+    text = ("## " + CLIN + "\n\nA label states a dose [1]. A summary states a stage [2].\n\n## Sources\n\n"
+            "**NCI PDQ health professional summary**\n- [1] Carmustine (Carmustine) Kit - Dosage\n\n"
+            "**Open-access research article (Europe PMC / PMC OA)**\n- [2] A study - Results\n")
+    blocks = [{"number": 1, "source_tier": "clinical_reference", "document_id": "clinical_reference/label_carmustine_x", "section": "Dosage"},
+              {"number": 2, "source_tier": "research_literature", "document_id": "research_literature/a_study_pmc1", "section": "Results"}]
+    d = restructure(text, blocks, ["clinical_reference", "research_literature"],
+                    {"clinical_reference/label_carmustine_x": "fda_label", "research_literature/a_study_pmc1": "research_article"})
+    sources = d.markdown.split("## Sources", 1)[1]
+    assert "**FDA drug label**" in sources and "**Europe PMC article**" in sources
+    assert "PDQ" not in sources
+    assert "- [1] Carmustine (Carmustine) Kit - Dosage" in sources            # the list items are untouched
+
+
+def test_sources_group_falls_back_to_the_document_id_when_no_type_was_recorded():
+    text = "## " + CLIN + "\n\nA label states a dose [1].\n\n## Sources\n\n**NCI PDQ health professional summary**\n- [1] X - Dosage\n"
+    d = restructure(text, [{"number": 1, "source_tier": "clinical_reference",
+                            "document_id": "clinical_reference/label_x_abc", "section": "Dosage"}],
+                    ["clinical_reference"], {})
+    assert "**FDA drug label**" in d.markdown and "**NCI PDQ health professional summary**" not in d.markdown

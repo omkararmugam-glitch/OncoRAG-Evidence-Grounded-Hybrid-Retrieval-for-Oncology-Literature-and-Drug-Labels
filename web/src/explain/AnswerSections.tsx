@@ -24,6 +24,15 @@ export function AnswerSections({
   onCitationClick?: (blockNumber: number) => void;
 }) {
   const excludeChunkIds = (blocks ?? []).map((block) => block.chunk_id);
+  // The chunks THIS section cites: the expansion query is built from their titles and headings.
+  const chunkIdsCitedIn = (markdown: string): string[] => {
+    const ids: string[] = [];
+    for (const match of markdown.matchAll(/\[(\d+)\]/g)) {
+      const block = (blocks ?? []).find((b) => b.number === Number.parseInt(match[1]!, 10));
+      if (block && !ids.includes(block.chunk_id)) ids.push(block.chunk_id);
+    }
+    return ids;
+  };
   const segments = splitSections(markdown);
   // One tier badge per section when the whole answer rests on one tier; when
   // the answer spans tiers, each citation chip names its own tier instead.
@@ -54,6 +63,7 @@ export function AnswerSections({
                 sectionText: segment.markdown,
                 question,
                 excludeChunkIds,
+                sectionChunkIds: chunkIdsCitedIn(segment.markdown),
               }}
             />
           ) : null}

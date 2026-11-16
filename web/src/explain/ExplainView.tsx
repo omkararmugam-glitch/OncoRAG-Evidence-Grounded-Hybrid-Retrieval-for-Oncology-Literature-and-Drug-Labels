@@ -5,7 +5,9 @@ import { ErrorState, Loading } from "../components/States";
 import { COPY } from "./copy";
 import { readingLabel } from "./readingTime";
 
-/** A passage, verbatim, with its tier label, link and licence. */
+const safeId = (chunkId: string) => chunkId.replace(/[^a-zA-Z0-9]/g, "-");
+
+/** A passage, verbatim, with its source type, link, licence and why it is shown. */
 function PassageCard({
   passage,
   open,
@@ -15,10 +17,10 @@ function PassageCard({
   open: boolean;
   onToggle: () => void;
 }) {
-  const detailsId = `passage-${passage.chunk_id.replace(/[^a-zA-Z0-9]/g, "-")}`;
+  const detailsId = `passage-${safeId(passage.chunk_id)}`;
   return (
     <article
-      id={`passage-card-${passage.chunk_id.replace(/[^a-zA-Z0-9]/g, "-")}`}
+      id={`passage-card-${safeId(passage.chunk_id)}`}
       className="rounded-md border border-border bg-surface p-3"
       aria-label={`Passage ${passage.label}: ${passage.title}`}
     >
@@ -31,11 +33,26 @@ function PassageCard({
           title={open ? COPY.passageDetailsClose : COPY.passageDetailsOpen}
           className="rounded border border-accent/40 bg-accent/10 px-1.5 py-0.5 font-medium text-accent hover:bg-accent/20"
         >
-          [{passage.label}] {passage.tier}
+          [{passage.label}] {passage.source_label || passage.tier}
         </button>
+        {/* The stored title, exactly as stored: no re-casing, no trimming. */}
         <span className="font-medium">{passage.title}</span>
+        {passage.title_incomplete ? (
+          <span className="rounded border border-warn/40 bg-warn/10 px-1 text-[0.7rem]">
+            {COPY.titleIncomplete}
+          </span>
+        ) : null}
         <span className="text-muted">— {passage.section}</span>
+        {passage.whole_section ? (
+          <span className="rounded border border-border px-1 text-[0.7rem] text-muted">{COPY.wholeSection}</span>
+        ) : null}
       </header>
+
+      {passage.why ? (
+        <p className="mt-1 text-xs text-muted" data-testid="why-shown">
+          <span className="font-medium">{COPY.whyLabel}:</span> {passage.why}
+        </p>
+      ) : null}
 
       {/* Verbatim: no trimming, no re-wording. pre-wrap keeps the stored
           line breaks; nothing here edits the text. */}
@@ -81,9 +98,9 @@ function PassageCard({
 }
 
 /**
- * The summary text with each `[n]` marker followed by a chip that opens ITS OWN
- * passage. Markers are shown as `[M1]` / `[L1]` so they cannot be mistaken for
- * the answer's `[1]`; the stored summary text is untouched.
+ * The summary text with each `[M1]` / `[L1]` marker followed by a chip that opens ITS OWN
+ * passage. Labels are shown as written, so they cannot be mistaken for the answer's `[1]`;
+ * the stored summary text is untouched.
  */
 function SummaryText({
   text,
@@ -94,14 +111,15 @@ function SummaryText({
   passages: ExplainPassage[];
   onOpen: (passage: ExplainPassage) => void;
 }) {
-  const byNumber = new Map(passages.map((p) => [p.number, p]));
+  const byLabel = new Map(passages.map((p) => [p.label, p]));
+  const byNumber = new Map(passages.map((p) => [String(p.number), p]));
   const parts: React.ReactNode[] = [];
-  const pattern = /\[(\d+)\]/g;
+  const pattern = /\[([ML]?\d+)\]/g;
   let last = 0;
   let match: RegExpExecArray | null;
   while ((match = pattern.exec(text)) !== null) {
     if (match.index > last) parts.push(text.slice(last, match.index));
-    const passage = byNumber.get(Number.parseInt(match[1]!, 10));
+    const passage = byLabel.get(match[1]!) ?? byNumber.get(match[1]!);
     if (passage) {
       parts.push(
         <button
@@ -123,10 +141,27 @@ function SummaryText({
   return <>{parts}</>;
 }
 
+/** Passages grouped by document, in the order the API returned them. */
+function groupByDocument(passages: ExplainPassage[]) {
+  const groups: { documentId: string; passages: ExplainPassage[] }[] = [];
+  for (const passage of passages) {
+    const last = groups[groups.length - 1];
+    if (last && last.documentId === passage.document_id) last.passages.push(passage);
+    else groups.push({ documentId: passage.document_id, passages: [passage] });
+  }
+  return groups;
+}
+
+function summaryMessage(data: ExplainResponse): string {
+  if (data.summary_status === "failed") return COPY.summaryUnverified;
+  if (data.summary_status === "budget_exhausted") return COPY.summaryBudget;
+  return COPY.summaryUnavailable;
+}
+
 /**
- * Everything an expansion shows: the optional summary, the passages, the
- * withheld note, and the empty / retrieval-only states. It renders only what
- * the API returned and never fills a missing field with a default.
+ * Everything an expansion shows: the optional summary, the passages grouped by document,
+ * what was withheld or dropped, the same-drug coverage and the empty / retrieval-only states.
+ * It renders only what the API returned and never fills a missing field with a default.
  */
 export function ExplainView({
   data,
@@ -157,9 +192,7 @@ export function ExplainView({
     });
   const openAndShow = (passage: ExplainPassage) => {
     setOpenIds((current) => new Set(current).add(passage.chunk_id));
-    document
-      .getElementById(`passage-card-${passage.chunk_id.replace(/[^a-zA-Z0-9]/g, "-")}`)
-      ?.scrollIntoView({ block: "nearest" });
+    document.getElementById(`passage-card-${safeId(passage.chunk_id)}`)?.scrollIntoView?.({ block: "nearest" });
   };
 
   if (isLoading) return <Loading label={COPY.loading} />;
@@ -175,6 +208,11 @@ export function ExplainView({
 
   const retrievalOnly = data.mode === "retrieval_only";
   const withheld = data.withheld_passages ?? [];
+  const dropped = data.dropped_passages ?? [];
+  const drugCoverage = data.drug_coverage ?? [];
+  const evidence = data.query_evidence;
+  const groups = groupByDocument(data.passages);
+  const summaryText = (data.summary ?? "").trim();
 
   return (
     <section aria-label={depthHeading} className="space-y-3">
@@ -194,7 +232,6 @@ export function ExplainView({
       {data.no_more_detail ? (
         <div role="status" className="rounded-md border border-border bg-surface-2 p-3 text-sm">
           <p className="font-medium">{COPY.noMoreDetail}</p>
-          {data.passages.length ? <p className="mt-1 text-muted">{COPY.closestPassages}</p> : null}
         </div>
       ) : (
         <div className="flex flex-wrap items-center gap-3">
@@ -217,34 +254,78 @@ export function ExplainView({
 
       {summaryOn && summaryLoading ? <Loading label={COPY.summaryLoading} className="p-2" /> : null}
 
-      {summaryOn && !summaryLoading && data.summary ? (
-        <div className="rounded-md border border-accent/40 bg-accent/5 p-3" aria-label={COPY.summaryHeading}>
-          <p className="text-xs font-medium uppercase tracking-wide text-muted">{COPY.summaryHeading}</p>
-          <p className="mt-1 whitespace-pre-wrap text-sm leading-relaxed">
-            <SummaryText text={data.summary} passages={data.passages} onOpen={openAndShow} />
+      {/* With the toggle on this is ALWAYS one of two things: a verified summary, or a plain
+          statement of why there is none. A box with nothing in it is never rendered. */}
+      {summaryOn && !summaryLoading && !data.no_more_detail ? (
+        summaryText ? (
+          <div className="rounded-md border border-accent/40 bg-accent/5 p-3" aria-label={COPY.summaryHeading}>
+            <p className="text-xs font-medium uppercase tracking-wide text-muted">{COPY.summaryHeading}</p>
+            <p className="mt-1 whitespace-pre-wrap text-sm leading-relaxed">
+              <SummaryText text={summaryText} passages={data.passages} onOpen={openAndShow} />
+            </p>
+          </div>
+        ) : (
+          <p role="status" className="rounded-md border border-border bg-surface-2 p-2 text-sm">
+            {summaryMessage(data)}
           </p>
-        </div>
-      ) : null}
-      {summaryOn && !summaryLoading && !data.summary && data.summary_message ? (
-        <p role="status" className="rounded-md border border-border bg-surface-2 p-2 text-sm">
-          {data.summary_status === "failed"
-            ? COPY.summaryUnverified
-            : data.summary_status === "budget_exhausted"
-              ? COPY.summaryBudget
-              : COPY.summaryUnavailable}
-        </p>
+        )
       ) : null}
 
-      <div className="space-y-2">
-        {data.passages.map((passage) => (
-          <PassageCard
-            key={passage.chunk_id}
-            passage={passage}
-            open={openIds.has(passage.chunk_id)}
-            onToggle={() => toggle(passage.chunk_id)}
-          />
-        ))}
+      <div className="space-y-3">
+        {groups.map((group) => {
+          const first = group.passages[0]!;
+          return (
+            <div key={group.documentId} data-testid="document-group" className="space-y-2">
+              {group.passages.length > 1 ? (
+                <p className="text-xs text-muted">
+                  {group.passages.length} passages from <span className="font-medium">{first.title}</span> (
+                  {first.source_label || first.tier})
+                </p>
+              ) : null}
+              {group.passages.map((passage) => (
+                <PassageCard
+                  key={passage.chunk_id}
+                  passage={passage}
+                  open={openIds.has(passage.chunk_id)}
+                  onToggle={() => toggle(passage.chunk_id)}
+                />
+              ))}
+            </div>
+          );
+        })}
       </div>
+
+      {drugCoverage.length ? (
+        <div className="space-y-2" data-testid="drug-coverage">
+          {drugCoverage.map((coverage) => (
+            <details key={coverage.drug} className="rounded-md border border-border bg-surface-2 p-2 text-sm">
+              <summary className="cursor-pointer font-medium">
+                {COPY.drugCoverageTitle} {coverage.drug} ({coverage.total})
+              </summary>
+              <ul className="mt-1 space-y-1 text-xs">
+                {coverage.documents.map((doc) => (
+                  <li key={doc.document_id}>
+                    <span className="font-medium">{doc.title}</span> ({doc.source_label}):{" "}
+                    {[
+                      doc.shown ? COPY.drugShown : null,
+                      doc.in_answer ? COPY.drugInAnswer : null,
+                      !doc.shown && !doc.in_answer ? COPY.drugNotShown : null,
+                    ]
+                      .filter(Boolean)
+                      .join(", ")}
+                    {doc.dropped_reason ? ` — ${doc.dropped_reason}` : ""}
+                  </li>
+                ))}
+              </ul>
+              {coverage.total > coverage.documents.length ? (
+                <p className="mt-1 text-xs text-muted">
+                  Showing {coverage.documents.length} of {coverage.total} documents.
+                </p>
+              ) : null}
+            </details>
+          ))}
+        </div>
+      ) : null}
 
       {withheld.length ? (
         <details className="rounded-md border border-border bg-surface-2 p-2 text-sm">
@@ -259,6 +340,39 @@ export function ExplainView({
               </li>
             ))}
           </ul>
+        </details>
+      ) : null}
+
+      {dropped.length ? (
+        <details className="rounded-md border border-border bg-surface-2 p-2 text-sm" data-testid="dropped">
+          <summary className="cursor-pointer font-medium">
+            {COPY.droppedTitle} ({dropped.length})
+          </summary>
+          <p className="mt-1 text-xs text-muted">{COPY.droppedIntro}</p>
+          <ul className="mt-1 space-y-1 text-xs">
+            {dropped.map((item) => (
+              <li key={item.chunk_id}>
+                <span className="font-medium">{item.title}</span> — {item.section} ({item.source_label}): {item.reason}
+                <details className="ml-3 mt-0.5">
+                  <summary className="cursor-pointer text-muted">{COPY.droppedShowText}</summary>
+                  <p className="mt-1 whitespace-pre-wrap rounded bg-surface p-2">{item.text}</p>
+                </details>
+              </li>
+            ))}
+          </ul>
+        </details>
+      ) : null}
+
+      {data.topic_query ? (
+        <details className="text-xs text-muted" data-testid="how-found">
+          <summary className="cursor-pointer">{COPY.howFoundTitle}</summary>
+          <p className="mt-1">{COPY.howFoundIntro}</p>
+          <p className="mt-1 break-words font-mono">{data.topic_query}</p>
+          {evidence ? (
+            <p className="mt-1">
+              {[...(evidence.drugs ?? []), ...(evidence.factors ?? [])].join("; ")}
+            </p>
+          ) : null}
         </details>
       ) : null}
     </section>

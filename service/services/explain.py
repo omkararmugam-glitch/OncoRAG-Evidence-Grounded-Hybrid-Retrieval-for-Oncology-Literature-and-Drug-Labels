@@ -14,12 +14,17 @@ from src.config import CONFIG
 
 from ..core.config import Settings
 from ..schemas.explain import (
+    DroppedPassage,
+    DrugCoverageModel,
+    DrugDocumentRow,
     ExplainPassage,
     ExplainResponse,
     ExplainVerifier,
     GlossaryList,
     GlossarySource,
     GlossaryTerm,
+    QueryEvidence,
+    SummarySupportRow,
     WithheldPassage,
 )
 
@@ -29,6 +34,10 @@ _budget: core.SessionBudget | None = None
 WITHHELD_NOTE = (
     "These passages were not shown because they describe something different "
     "from what this section is about. They are listed so nothing is hidden."
+)
+DROPPED_NOTE = (
+    "These passages were retrieved for this topic but not shown, each for the reason given. "
+    "The whole original text of each is listed so nothing is hidden."
 )
 SUMMARY_BUDGET_MESSAGE = (
     "The plain-language summary limit for this session has been reached. "
@@ -58,7 +67,11 @@ def doc_lookup_factory(corpus: Any):
         doc = corpus.get_document(document_id)
         if doc is None:
             return {}
-        return {"url": getattr(doc, "source_url", None), "license": getattr(doc, "license", None)}
+        return {
+            "url": getattr(doc, "source_url", None),
+            "license": getattr(doc, "license", None),
+            "source_type": getattr(doc, "source_type", None),
+        }
 
     return lookup
 
@@ -76,7 +89,7 @@ def to_response(
     passages = [
         ExplainPassage(
             number=p.number,
-            label=("M" if outcome.depth == "medium" else "L") + str(p.number),
+            label=p.label or (("M" if outcome.depth == "medium" else "L") + str(p.number)),
             chunk_id=p.chunk_id,
             document_id=p.document_id,
             title=p.title,
@@ -86,6 +99,13 @@ def to_response(
             url=p.url,
             license=p.license,
             reading_seconds=core.reading_time_seconds(p.text),
+            source_type=p.source_type,
+            source_label=p.source_label,
+            why=p.why,
+            title_incomplete=bool(p.title_issues),
+            title_issues=p.title_issues,
+            whole_section=p.whole_section,
+            chunk_ids=p.chunk_ids,
         )
         for p in outcome.passages
     ]
@@ -118,6 +138,31 @@ def to_response(
             for w in outcome.withheld
         ],
         withheld_note=WITHHELD_NOTE if outcome.withheld else None,
+        dropped_passages=[
+            DroppedPassage(chunk_id=d.chunk_id, title=d.title, section=d.section, text=d.text,
+                           reason_code=d.reason_code, reason=d.reason, source_label=d.source_label)
+            for d in outcome.dropped
+        ],
+        dropped_note=DROPPED_NOTE if outcome.dropped else None,
+        topic_query=outcome.query,
+        query_evidence=QueryEvidence(
+            titles=outcome.query_parts.titles, headings=outcome.query_parts.headings,
+            factors=outcome.query_parts.factors, drugs=outcome.query_parts.drugs,
+        ),
+        drug_coverage=[
+            DrugCoverageModel(
+                drug=c.drug, total=c.total,
+                documents=[DrugDocumentRow(document_id=d.document_id, title=d.title, source_label=d.source_label,
+                                           shown=d.shown, in_answer=d.in_answer, dropped_reason=d.dropped_reason)
+                           for d in c.documents],
+            )
+            for c in outcome.drug_coverage
+        ],
+        summary_support=[
+            SummarySupportRow(sentence=c.sentence, supported=c.supported, passage=c.passage,
+                              substring=c.substring, why=c.why)
+            for c in outcome.support
+        ],
         no_more_detail=outcome.no_more_detail,
         message=outcome.message,
         mode=mode,  # type: ignore[arg-type]

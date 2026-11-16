@@ -2,7 +2,7 @@ import { expect, test } from "@playwright/test";
 import type { Page } from "@playwright/test";
 import AxeBuilder from "@axe-core/playwright";
 
-import { ANSWER_RESPONSE, mockApi } from "./fixtures";
+import { ANSWER_RESPONSE, EXPLAIN_LARGE, EXPLAIN_MEDIUM, EXPLAIN_MEDIUM_SUMMARY, mockApi } from "./fixtures";
 
 type AxePage = ConstructorParameters<typeof AxeBuilder>[0]["page"];
 
@@ -229,5 +229,106 @@ test.describe("namespaced citations and the tier badge", () => {
     await expect(page.getByTestId("tier-badge")).toHaveCount(0);
     const chipTexts = await page.locator(".answer-markdown button[aria-label^='Open cited source']").allTextContents();
     expect(chipTexts.some((t) => /clinical reference|patient facing/i.test(t))).toBe(true);
+  });
+});
+
+
+// -------------------------------------------------------------------------
+// Task 44: what a reader sees when the expansion is filtered, labelled and summarised
+// -------------------------------------------------------------------------
+test.describe("expansion quality", () => {
+  test("Small to Medium to Large, each passage labelled by source type with a why line", async ({ page }) => {
+    await mockApi(page);
+    await ask(page);
+    const control = page.getByTestId("depth-control").first();
+    await expect(control.getByRole("radio", { name: /^Small/ })).toBeChecked();
+    await control.locator("label", { hasText: /^Medium/ }).click();
+    await expect(page.getByRole("heading", { name: /medium detail/i })).toBeVisible();
+    await expect(page.getByRole("button", { name: /^\[M1\] NCI PDQ/ }).first()).toBeVisible();
+    await expect(page.getByTestId("why-shown").first()).toContainText("Why this is shown");
+    await expectNoAxeViolations(page);
+    await control.locator("label", { hasText: /^Large/ }).click();
+    await expect(page.getByRole("heading", { name: /large detail/i })).toBeVisible();
+    await expect(page.getByRole("button", { name: /^\[L1\] NCI PDQ/ }).first()).toBeVisible();
+    await expectNoAxeViolations(page);
+  });
+
+  test("an unverified summary says so in words, keeps the passages and never shows an empty box", async ({ page }) => {
+    await mockApi(page, {
+      explainResponse: (body) =>
+        body.summary
+          ? { ...EXPLAIN_MEDIUM_SUMMARY, summary: null, summary_status: "failed", summary_message: "unverified",
+              verifier: { outcome: "failed", failed_checks: ["unsupported_sentence"] } }
+          : undefined,
+    });
+    await ask(page);
+    await page.getByRole("button", { name: /i don.t understand this/i }).first().click();
+    await page.getByRole("switch", { name: /plain-language summary/i }).check();
+    await expect(page.getByText("This summary could not be verified against the documentation")).toBeVisible();
+    await expect(page.getByLabel(/plain-language summary, checked against/i)).toHaveCount(0);
+    await expect(page.getByText("Different types of treatment are available").first()).toBeVisible();   // passages stay
+    await expectNoAxeViolations(page);
+  });
+
+  test("when the model is unavailable the box says Summary unavailable and the passages stay", async ({ page }) => {
+    await mockApi(page, {
+      explainResponse: (body) =>
+        body.summary
+          ? { ...EXPLAIN_MEDIUM_SUMMARY, summary: null, summary_status: "unavailable", summary_message: "x",
+              verifier: { outcome: "unavailable", failed_checks: [] } }
+          : undefined,
+    });
+    await ask(page);
+    await page.getByRole("button", { name: /i don.t understand this/i }).first().click();
+    await page.getByRole("switch", { name: /plain-language summary/i }).check();
+    await expect(page.getByText("Summary unavailable", { exact: true })).toBeVisible();
+    await expect(page.getByLabel(/plain-language summary, checked against/i)).toHaveCount(0);
+    await expect(page.getByText("Different types of treatment are available").first()).toBeVisible();
+  });
+
+  test("passages that were dropped are listed with their reason and the whole original text", async ({ page }) => {
+    const dropped = [{ chunk_id: "clinical_reference/label_x::0", title: "Ogivri (Trastuzumab-Dkst) Kit", section: "Introduction",
+                       text: "> Source: https://dailymed.nlm.nih.gov/x\n> Labeler: Acme", reason_code: "header_only",
+                       reason: "0 content words once source and provenance lines are removed (minimum 12)", source_label: "FDA drug label" }];
+    await mockApi(page, {
+      explainResponse: (body) => (body.depth === "large" ? { ...EXPLAIN_LARGE, dropped_passages: dropped, dropped_note: "n" } : undefined),
+    });
+    await ask(page);
+    await page.getByRole("button", { name: /more technical detail/i }).first().click();
+    const box = page.getByTestId("dropped");
+    await expect(box).toContainText("Retrieved but not shown (1)");
+    await box.locator("summary").first().click();
+    await expect(box).toContainText("0 content words");
+    await box.getByText("Show the original text").click();
+    await expect(box).toContainText("> Labeler: Acme");
+    await expectNoAxeViolations(page);
+  });
+
+  test("a section with nothing but header chunks shows the no-detail message and no passage cards", async ({ page }) => {
+    await mockApi(page, {
+      explainResponse: () => ({ ...EXPLAIN_MEDIUM, passages: [], no_more_detail: true,
+                                message: "The documentation does not contain more detail on this topic." }),
+    });
+    await ask(page);
+    await page.getByRole("button", { name: /i don.t understand this/i }).first().click();
+    await expect(page.getByText("The documentation does not contain more detail on this topic")).toBeVisible();
+    await expect(page.getByTestId("document-group")).toHaveCount(0);
+    await expect(page.getByRole("switch", { name: /plain-language summary/i })).toHaveCount(0);
+  });
+
+  test("same-drug coverage lists every document for the named drug", async ({ page }) => {
+    const coverage = [{ drug: "trastuzumab", total: 2, documents: [
+      { document_id: "a", title: "Hercessi (Trastuzumab-Strf) Injection", source_label: "FDA drug label", shown: true, in_answer: false, dropped_reason: null },
+      { document_id: "b", title: "Kanjinti (Trastuzumab-Anns) Injection", source_label: "FDA drug label", shown: false, in_answer: true, dropped_reason: null },
+    ] }];
+    await mockApi(page, { explainResponse: (body) => (body.depth === "large" ? { ...EXPLAIN_LARGE, drug_coverage: coverage } : undefined) });
+    await ask(page);
+    await page.getByRole("button", { name: /more technical detail/i }).first().click();
+    const panel = page.getByTestId("drug-coverage");
+    await panel.locator("summary").first().click();
+    await expect(panel).toContainText("trastuzumab (2)");
+    await expect(panel).toContainText("shown here");
+    await expect(panel).toContainText("in the answer");
+    await expectNoAxeViolations(page);
   });
 });

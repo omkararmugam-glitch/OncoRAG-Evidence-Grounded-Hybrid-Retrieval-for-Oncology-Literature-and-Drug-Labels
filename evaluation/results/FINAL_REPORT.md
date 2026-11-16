@@ -363,6 +363,12 @@ Numbered. Items 1 and 2 are the two that matter most; item 3 is the accepted dir
 
     Four define the term (measurable residual disease, CD3, CD45, AUC0), three are partial (ECOG performance status, CD8, CD34), four only expand the abbreviation (RP2D, CDK4, IDH1, IgG1) and three have no defining chunk (double-blind, contraindication, p-value). Those three cannot be added from this corpus.
 
+20. **Extractive expansions can show loosely related passages.** Medium and Large show the chunks retrieval returned, word for word. Header-only chunks, near-duplicates and passages about a different value of a named factor are now filtered or withheld and listed, but when the relevance gate does not filter the rest, some passages still concern a nearby topic rather than the exact cancer type, stage or drug in the section. Measured in `depth_review.md`.
+
+21. **Summaries are verified for numbers and names, not for meaning.** A summary must pass the answer verifier (every figure, drug, gene symbol and stage appears in the passages shown) and a sentence-to-passage support check (each sentence cites a passage that holds its claim). A summary can pass both and still say something the passages do not mean. The summary toggle is off by default; the measured support rate is in `depth_review.md`.
+
+22. **Provenance headers remain in stored chunks until the data-quality re-index is approved.** The first chunk of a document is mostly `> Source:` lines (the licence line, the active moiety, the labeler, the effective date). 6,313 of 85,323 chunks have fewer than 12 content words once those lines are removed and 3,916 have none, so they are indexed and can be retrieved. The expansion view drops them at display time and lists each one under "Retrieved but not shown"; nothing in the index, the stored text or retrieval was changed.
+
 ## 9. What this system is not
 
 - **It is not a diagnostic or treatment-planning tool.** It reports what a fixed set of documents says. It does not assess a patient, determine eligibility, or recommend treatment, and nothing here establishes that it would be safe to use as if it did.
