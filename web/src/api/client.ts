@@ -36,9 +36,32 @@ export type ErrorEnvelope = components["schemas"]["ErrorEnvelope"];
 export type RetrievedItem = components["schemas"]["RetrievedItem"];
 export type RankMovement = components["schemas"]["RankMovement"];
 export type ContextBlockRef = components["schemas"]["ContextBlockRef"];
+export type ExplainRequest = components["schemas"]["ExplainRequest"];
+export type ExplainResponse = components["schemas"]["ExplainResponse"];
+export type ExplainPassage = components["schemas"]["ExplainPassage"];
+export type GlossaryList = components["schemas"]["GlossaryList"];
+export type GlossaryTerm = components["schemas"]["GlossaryTerm"];
 export type RetrievalMethod = "bm25" | "vector" | "hybrid" | "hybrid_rerank";
 
 const BASE = "/api/v1";
+const SESSION_KEY = "clinicalrag.session";
+
+/**
+ * A random id for this browser tab, used only to meter language-model
+ * summaries per session. Not an identity and not stored beyond the tab.
+ */
+export function getSessionId(): string {
+  try {
+    let id = sessionStorage.getItem(SESSION_KEY);
+    if (!id) {
+      id = (globalThis.crypto?.randomUUID?.() ?? `s${Date.now()}${Math.random()}`).replace(/[^a-zA-Z0-9-]/g, "");
+      sessionStorage.setItem(SESSION_KEY, id);
+    }
+    return id;
+  } catch {
+    return "anonymous-session";
+  }
+}
 const TOKEN_KEY = "clinicalrag.token";
 
 export function setToken(token: string | null): void {
@@ -149,6 +172,18 @@ export const api = {
       method: "POST",
       body: JSON.stringify(body),
     }),
+
+  postExplain: (body: ExplainRequest) =>
+    request<ExplainResponse>("/explain", {
+      method: "POST",
+      body: JSON.stringify(body),
+      headers: { "X-Session-Id": getSessionId() },
+    }),
+
+  getGlossary: () => request<GlossaryList>("/glossary"),
+
+  getGlossaryTerm: (term: string) =>
+    request<GlossaryTerm>(`/glossary/${encodeURIComponent(term)}`),
 
   postFeedback: (body: FeedbackRequest) =>
     request<FeedbackResponse>("/feedback", {

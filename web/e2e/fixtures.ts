@@ -26,6 +26,13 @@ const documents = fixture<{
 }>("documents");
 const evalRuns = fixture<{ run_id: string; kind: string; headline: string | null }[]>("eval_runs");
 const feedback = fixture("feedback");
+const explainMedium = fixture("explain_medium");
+const explainLarge = fixture("explain_large");
+const explainMediumSummary = fixture("explain_medium_summary");
+const explainTerm = fixture("explain_term_medium");
+const glossary = fixture("glossary");
+const glossaryDefined = fixture("glossary_term_defined");
+const glossaryUndefined = fixture("glossary_term_undefined");
 // The two fields the specs read off the answer fixture are named here so the
 // spec is type-checked rather than asserting against `unknown`.
 // The shape the specs read. Only the fields they touch are declared: the
@@ -115,7 +122,7 @@ function json(route: Route, body: unknown, headers: Record<string, string> = {})
  */
 export async function mockApi(
   page: Page,
-  options: { queryResponse?: unknown; adminAuthorized?: boolean } = {},
+  options: { queryResponse?: unknown; adminAuthorized?: boolean; explainStatus?: number } = {},
 ): Promise<void> {
   const queryBody = options.queryResponse ?? ANSWER_RESPONSE;
 
@@ -161,6 +168,39 @@ export async function mockApi(
     return json(route, isDetail ? evalRunDetail : evalRuns);
   });
   await page.route("**/api/v1/feedback", (route) => json(route, feedback));
+
+  // Depth control. One handler dispatches on the request body so every depth
+  // is served; `explainStatus` lets a spec force a failure.
+  await page.route("**/api/v1/explain", (route) => {
+    if (options.explainStatus) {
+      return route.fulfill({
+        status: options.explainStatus,
+        contentType: "application/json",
+        body: JSON.stringify({
+          error: options.explainStatus === 429 ? "rate_limited" : "internal_error",
+          message: options.explainStatus === 429 ? "Too many requests." : "Something went wrong.",
+          details: [],
+          request_id: "e2e0000000000020",
+          retry_after_seconds: 20,
+        }),
+      });
+    }
+    const body = JSON.parse(route.request().postData() ?? "{}") as {
+      depth?: string;
+      summary?: boolean;
+      term?: string;
+    };
+    if (body.term) return json(route, explainTerm);
+    if (body.summary) return json(route, explainMediumSummary);
+    return json(route, body.depth === "large" ? explainLarge : explainMedium);
+  });
+  await page.route(/\/api\/v1\/glossary(\/[^?]*)?(\?.*)?$/, (route) => {
+    const path = decodeURIComponent(new URL(route.request().url()).pathname);
+    if (/\/glossary\/[^/]+/.test(path)) {
+      return json(route, /ECOG/i.test(path) ? glossaryUndefined : glossaryDefined);
+    }
+    return json(route, glossary);
+  });
 
   if (options.adminAuthorized) {
     await page.route("**/api/v1/admin/runtime**", (route) => json(route, adminRuntime));

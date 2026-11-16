@@ -39,9 +39,9 @@ grounding prompt requires content about a value that was not asked about to be
 separated and labelled in plain clinical language naming the values - never by
 naming the instruction.
 
-Residual failures are reported rather than claimed absent: 5 citations across
-4 of 10 multi-factor answers were filed under a heading their content did not
-support. A/B data in `evaluation/results/factor_value_ab.json`.
+Residual failures are reported rather than claimed absent: some citations in
+multi-factor answers were filed under a heading their content did not
+support. Counts and sample sizes are in `evaluation/results/factor_value_ab.json`.
 
 ## Worked failure
 

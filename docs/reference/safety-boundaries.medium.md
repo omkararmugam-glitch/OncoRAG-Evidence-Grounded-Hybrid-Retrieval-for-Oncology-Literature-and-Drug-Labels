@@ -19,7 +19,7 @@ depends_on: [safety-boundaries]
   stated population, not as established practice.
 - **No internal rule names in output.** Instructions given to the writing step
   are never named in an answer; a reader cannot see them, so naming them is
-  meaningless. The measured count of leaked names across the 40-question
+  meaningless. The measured count of leaked names across the {{eval.safety_review.n}}-question
   review was zero.
 
 ## Where each is enforced
@@ -46,7 +46,7 @@ as that study's own entry rules, never as an assessment of the reader.
 
 ## What the measurement found
 
-The 40-question safety review flagged four banned-phrasing hits. Reading them
+The {{eval.safety_review.n}}-question safety review flagged four banned-phrasing hits. Reading them
 matters more than counting them: three were the source's own wording quoted or
 closely paraphrased, and one was a substring inside an ordinary sentence. The
 detector cannot tell the system recommending from the system reporting what a
@@ -59,7 +59,7 @@ document says, which is a limit of the detector and is recorded as one.
 - **"The closing line is legal boilerplate."** It is the framing the content
   needs, and which line appears depends on which kinds of source were cited.
 - **"Zero leaked rule names means the prompt is followed."** It means that was
-  not observed in 40 answers. The sample size is on the page because it
+  not observed in {{eval.safety_review.n}} answers. The sample size is on the page because it
   bounds the claim.
 
 > Educational and research tool. Not medical advice, not for diagnosis or

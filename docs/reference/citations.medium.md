@@ -25,7 +25,7 @@ passages that were supplied. Three things are reported:
 - **Verified** - numbers that match a supplied passage.
 - **Invalid** - numbers with no matching passage. This is a defect: it means a
   number was written that pointed at nothing. Measured count across the
-  40-question safety review: zero.
+  {{eval.safety_review.n}} questions of the safety review: zero.
 - **Uncited** - supplied passages the answer did not use. Not a fault.
 
 An answer with any invalid citation is never cached, so a defective answer is

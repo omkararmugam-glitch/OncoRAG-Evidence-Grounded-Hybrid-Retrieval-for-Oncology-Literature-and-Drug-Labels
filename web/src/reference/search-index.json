@@ -87,7 +87,7 @@
     "title": "Reading an answer properly",
     "heading": "Work through it in this order",
     "anchor": "work-through-it-in-this-order",
-    "text": "Work through it in this order Start with the headings. They tell you what kind of source each part rests on. An answer with one heading drew on one kind of source; an answer with four drew on four, and the parts are kept separate on purpose. Then check the citation panel. It lists the numbers the answer used, the numbers that matched no passage, and the passages that went unused. A number with no matching passage is a defect and is reported as one. Across the 40-question safety review, that count was zero. Then read a passage or two. Click a citation chip to open the exact text behind the claim. This is the step that makes the answer checkable, and it is the one most worth doing. Finally, note the closing line. It is fixed text, chosen by which kinds of source the answer cited. The panel also says whether the model included it or the code had to add it - which is a measurement of whether the instruction alone is enough."
+    "text": "Work through it in this order Start with the headings. They tell you what kind of source each part rests on. An answer with one heading drew on one kind of source; an answer with four drew on four, and the parts are kept separate on purpose. Then check the citation panel. It lists the numbers the answer used, the numbers that matched no passage, and the passages that went unused. A number with no matching passage is a defect and is reported as one. Across the 40 questions of the safety review, that count was zero. Then read a passage or two. Click a citation chip to open the exact text behind the claim. This is the step that makes the answer checkable, and it is the one most worth doing. Finally, note the closing line. It is fixed text, chosen by which kinds of source the answer cited. The panel also says whether the model included it or the code had to add it - which is a measurement of whether the instruction alone is enough."
   },
   {
     "kind": "page",
@@ -123,7 +123,7 @@
     "title": "The answer object",
     "heading": "The parity guarantee",
     "anchor": "the-parity-guarantee",
-    "text": "The parity guarantee tests/console/test parity.py runs 20 fixed questions through the real pipeline inside a real HTTP request and asserts the API's answer text is byte-identical, with sections, citations, refusal decision, disclaimers, context-block numbering and the whole reranked pool equal. It generates once per question and compares the HTTP view against that object, because generation is non-deterministic and comparing two runs would test the model's determinism rather than the API. That test found a real defect: the API reported a required closing line on a gate refusal that correctly does not carry one, because it applied the disclaimer formula on a path the pipeline never reaches. Educational and research tool. Not medical advice, not for diagnosis or treatment planning, and not clinically validated."
+    "text": "The parity guarantee tests/console/test parity.py runs a fixed set of questions through the real pipeline inside a real HTTP request and asserts the API's answer text is byte-identical, with sections, citations, refusal decision, disclaimers, context-block numbering and the whole reranked pool equal. It generates once per question and compares the HTTP view against that object, because generation is non-deterministic and comparing two runs would test the model's determinism rather than the API. That test found a real defect: the API reported a required closing line on a gate refusal that correctly does not carry one, because it applied the disclaimer formula on a path the pipeline never reaches. Educational and research tool. Not medical advice, not for diagnosis or treatment planning, and not clinically validated."
   },
   {
     "kind": "page",
@@ -231,7 +231,7 @@
     "title": "Citations and how they are verified",
     "heading": "How verification works",
     "anchor": "how-verification-works",
-    "text": "How verification works After the answer is written, the citations in the text are compared with the passages that were supplied. Three things are reported: - Verified - numbers that match a supplied passage. - Invalid - numbers with no matching passage. This is a defect: it means a number was written that pointed at nothing. Measured count across the 40-question safety review: zero. - Uncited - supplied passages the answer did not use. Not a fault. An answer with any invalid citation is never cached, so a defective answer is not served again from memory."
+    "text": "How verification works After the answer is written, the citations in the text are compared with the passages that were supplied. Three things are reported: - Verified - numbers that match a supplied passage. - Invalid - numbers with no matching passage. This is a defect: it means a number was written that pointed at nothing. Measured count across the 40 questions of the safety review: zero. - Uncited - supplied passages the answer did not use. Not a fault. An answer with any invalid citation is never cached, so a defective answer is not served again from memory."
   },
   {
     "kind": "page",
@@ -267,7 +267,7 @@
     "title": "Citation verification",
     "heading": "Why post hoc rather than constrained generation",
     "anchor": "why-post-hoc-rather-than-constrained-generation",
-    "text": "Why post hoc rather than constrained generation Constraining the model to emit only valid numbers would make an invalid citation impossible and would also make it unmeasurable. The project needs the measurement: an invalid citation means the model referred to something that was not in front of it, which is the failure mode grounding exists to prevent. Measured count across the 40-question safety review: zero."
+    "text": "Why post hoc rather than constrained generation Constraining the model to emit only valid numbers would make an invalid citation impossible and would also make it unmeasurable. The project needs the measurement: an invalid citation means the model referred to something that was not in front of it, which is the failure mode grounding exists to prevent. Measured count across the 40 questions of the safety review: zero."
   },
   {
     "kind": "page",
@@ -456,7 +456,7 @@
     "title": "Safety enforcement points",
     "heading": "Why the closing line is enforced in code",
     "anchor": "why-the-closing-line-is-enforced-in-code",
-    "text": "Why the closing line is enforced in code Measured on an earlier cross-domain set: 15 of the 17 answers that needed a disclaimer carried it, and the two misses were not the same two on a repeat run. A safety line that appears most of the time is a tendency, not a property. So the code appends any missing line and records that it had to, in disclaimers added - recorded rather than silently fixed, because adding the guarantee would otherwise destroy the evidence for needing it."
+    "text": "Why the closing line is enforced in code Measured on an earlier cross-domain set, some answers that needed a disclaimer lacked it, and the misses were not the same two on a repeat run. A safety line that appears most of the time is a tendency, not a property. So the code appends any missing line and records that it had to, in disclaimers added - recorded rather than silently fixed, because adding the guarantee would otherwise destroy the evidence for needing it."
   },
   {
     "kind": "page",
@@ -555,7 +555,7 @@
     "title": "Query handling and decomposition",
     "heading": "Factors and values",
     "anchor": "factors-and-values",
-    "text": "Factors and values A factor is a clinical dimension; a value is a point on it. Material about HER2-negative disease is not material about HER2-positive disease. The grounding prompt requires content about a value that was not asked about to be separated and labelled in plain clinical language naming the values - never by naming the instruction. Residual failures are reported rather than claimed absent: 5 citations across 4 of 10 multi-factor answers were filed under a heading their content did not support. A/B data in evaluation/results/factor value ab.json ."
+    "text": "Factors and values A factor is a clinical dimension; a value is a point on it. Material about HER2-negative disease is not material about HER2-positive disease. The grounding prompt requires content about a value that was not asked about to be separated and labelled in plain clinical language naming the values - never by naming the instruction. Residual failures are reported rather than claimed absent: some citations in multi-factor answers were filed under a heading their content did not support. Counts and sample sizes are in evaluation/results/factor value ab.json ."
   },
   {
     "kind": "page",
@@ -816,7 +816,7 @@
     "title": "Corpus construction",
     "heading": "Two integrity failures, and what they taught",
     "anchor": "two-integrity-failures-and-what-they-taught",
-    "text": "Two integrity failures, and what they taught Tier contamination. The PDQ fetcher keyed its HTTP cache on a path with /patient/ and /hp/ stripped, so both versions collided and 115 of 197 patient-facing documents held health-professional text. Nothing automated caught it: HTTP returned 200, the cleaner received valid markup, and content-hash dedup structurally could not see it because the two tiers trim to different word budgets and hold separate hash sets. It was found by reading a generated answer whose source list showed the wrong version under a patient heading. Manifest loss. The partial re-fetch that fixed it then overwrote the PDQ manifests, leaving 185 documents with no provenance row. save manifest now merges, keeping rows for documents still on disk and marking them carried over . Both are why scripts/load corpus to db.py refuses to activate a projection whose passages do not line up with the search index, and why the alignment check re-embeds a sample rather than self-searching it. Educational and research tool. Not medical advice, not for diagnosis or treatment planning, and not clinically validated."
+    "text": "Two integrity failures, and what they taught Tier contamination. The PDQ fetcher keyed its HTTP cache on a path with /patient/ and /hp/ stripped, so both versions collided and many patient-facing documents held health-professional text. Nothing automated caught it: HTTP returned 200, the cleaner received valid markup, and content-hash dedup structurally could not see it because the two tiers trim to different word budgets and hold separate hash sets. It was found by reading a generated answer whose source list showed the wrong version under a patient heading. Manifest loss. The partial re-fetch that fixed it then overwrote the PDQ manifests, leaving documents with no provenance row. save manifest now merges, keeping rows for documents still on disk and marking them carried over . Both are why scripts/load corpus to db.py refuses to activate a projection whose passages do not line up with the search index, and why the alignment check re-embeds a sample rather than self-searching it. Educational and research tool. Not medical advice, not for diagnosis or treatment planning, and not clinically validated."
   },
   {
     "kind": "page",
@@ -906,7 +906,7 @@
     "title": "Evaluation methodology",
     "heading": "The question sets",
     "anchor": "the-question-sets",
-    "text": "The question sets Set n Written by Notes --- --- --- --- Regression 24 a person one question per pre-scale document; wide intervals Chunk-grounded 199 a language model synthetic ; always labelled; never pooled Unanswerable 19 a person absence verified by search, not assumption Multi-factor 11 a person small; both measured regressions are here"
+    "text": "The question sets Set n Written by Notes --- --- --- --- Regression 24 a person one question per pre-scale document; wide intervals Chunk-grounded 199 a language model synthetic ; always labelled; never pooled Unanswerable 19 a person absence verified by search, not assumption Multi-factor small a person the sample size is in the evaluation report; both measured regressions are here"
   },
   {
     "kind": "page",
@@ -924,7 +924,7 @@
     "title": "Evaluation methodology",
     "heading": "Verifying absence",
     "anchor": "verifying-absence",
-    "text": "Verifying absence The unanswerable set's first absence test was wrong: it rejected 20 of 22 candidates because a phrase appeared anywhere in 85,328 chunks - methotrexate labels list rheumatoid arthritis, \"canine\" is head-and-neck anatomy, \"1929\" is a reference year. Absence was redefined as \"no chunk title or section names it, and at most two chunk bodies mention it\", which yielded 19 verified from a 47-candidate pool."
+    "text": "Verifying absence The unanswerable set's first absence test was wrong: it rejected most candidates because a phrase appeared anywhere in 85,328 chunks - methotrexate labels list rheumatoid arthritis, \"canine\" is head-and-neck anatomy, \"1929\" is a reference year. Absence was redefined as \"no chunk title or section names it, and at most two chunk bodies mention it\", which yielded 19 verified questions."
   },
   {
     "kind": "page",
@@ -942,7 +942,7 @@
     "title": "Limitations",
     "heading": "Limitations",
     "anchor": "limitations",
-    "text": "No doctor has reviewed the answers this tool produces. Nothing here has been checked by a cancer specialist. The documents are a snapshot and will fall behind. Research papers are limited to those with a reuse licence. Trial records say what a study planned to do, not what it found. Some of the testing used questions written by a language model, which are easier than real ones. The set of complex multi-part questions is small. The search misses the right document some of the time, and the measured rates are on these pages rather than hidden. What this is not Not medical advice. Not a tool for diagnosis or treatment planning. Not a substitute for an oncologist, who has your full clinical picture and this system does not."
+    "text": "No doctor has reviewed the answers this tool produces. Nothing here has been checked by a cancer specialist. The documents are a snapshot and will fall behind. Research papers are limited to those with a reuse licence. Trial records say what a study planned to do, not what it found. Some of the testing used questions written by a language model, which are easier than real ones. The set of complex multi-part questions is small. The search misses the right document some of the time, and the measured rates are on these pages rather than hidden. Two checks have limits worth knowing. A number is checked for appearing in a passage that was cited, not for whether that passage is about the same thing. And the score check that can stop an answer does very little on a collection this large. What this is not Not medical advice. Not a tool for diagnosis or treatment planning. Not a substitute for an oncologist, who has your full clinical picture and this system does not."
   },
   {
     "kind": "page",
@@ -960,7 +960,7 @@
     "title": "Limitations, stated plainly",
     "heading": "Evaluation limits",
     "anchor": "evaluation-limits",
-    "text": "Evaluation limits - One evaluation set is synthetic : 199 questions written by a language model from single passages. Easier than real questions, always labelled, never pooled with the hand-written set. - The generating model rated its own confidence at the top of the scale for every question, so that signal was useless for sampling, and the human audit sample had to be chosen on retrieval failures plus random controls instead. - The multi-factor set is small , and both of the two measured regressions are in it. - The unanswerable set has 19 verified questions, one short of the 20 intended, so every rate measured on it has a wide interval."
+    "text": "Evaluation limits - One evaluation set is synthetic : 199 questions written by a language model from single passages. Easier than real questions, always labelled, never pooled with the hand-written set. - The generating model rated its own confidence at the top of the scale for every question, so that signal was useless for sampling, and the human audit sample had to be chosen on retrieval failures plus random controls instead. - The multi-factor set is small , and both of the two measured regressions are in it. - The unanswerable set has 19 verified questions, one short of its target, so every rate measured on it has a wide interval."
   },
   {
     "kind": "page",
@@ -987,7 +987,16 @@
     "title": "Limitations, stated plainly",
     "heading": "What the system gets wrong",
     "anchor": "what-the-system-gets-wrong",
-    "text": "What the system gets wrong 2 of 32 (6.25%) of the questions that worked before the corpus grew no longer retrieve their expected document. Both failures are multi-factor questions where a general summary was displaced by a drug label for the exact drug the question's marker implies - arguably better retrieval against a label written when the corpus was 24 documents. Educational and research tool. Not medical advice, not for diagnosis or treatment planning, and not reviewed by a clinician."
+    "text": "What the system gets wrong 2 of 32 (6.25%) of the questions that worked before the corpus grew no longer retrieve their expected document. Both failures are multi-factor questions where a general summary was displaced by a drug label for the exact drug the question's marker implies - arguably better retrieval against a label written when the corpus was much smaller. Educational and research tool. Not medical advice, not for diagnosis or treatment planning, and not reviewed by a clinician."
+  },
+  {
+    "kind": "page",
+    "topic": "limitations",
+    "depth": "medium",
+    "title": "Limitations, stated plainly",
+    "heading": "Limits of the checks",
+    "anchor": "limits-of-the-checks",
+    "text": "Limits of the checks - No independent expert review. The question sets, the glossary and the summaries were read by the people who built them, not by a clinician. - Numbers are checked for presence, not context. The verifier confirms a figure appears in a cited passage. It does not confirm the passage is about the same drug, condition or population. - The relevance gate is nearly inert at this size. The index holds 85,328 vectors. At 85,328 chunks the gate's floor separates answerable from unanswerable questions poorly: on a calibration set it stopped 6 of 30 (gate only) absent questions and 0 of 40 answerable (gate only). Most refusals come from the writing step: 29 of 30 (end to end). - Older gate figures describe a much smaller collection of five hundred and sixteen chunks and are not evidence about this index."
   },
   {
     "kind": "page",
@@ -1005,7 +1014,7 @@
     "title": "Limitations and known defects",
     "heading": "Measured failures",
     "anchor": "measured-failures",
-    "text": "Measured failures What Measured --- --- Retrieval misses the expected document 0.917 (95% CI 0.804\u20131.000, n=24, hand-written) of hand-written questions found it Questions that regressed when the corpus grew 2 of 32 (6.25%) Retrieval latency against its target 1.289 s p95 against a 1.5 s target (met, n=120 queries) Gate false-block rate 0.0% (0 of 241 answerable questions, 95% CI 0.00\u20131.57%) Factor-value misfiles 5 citations across 4 of 10 multi-factor answers"
+    "text": "Measured failures What Measured --- --- Retrieval misses the expected document 0.917 (95% CI 0.804\u20131.000, n=24, hand-written) of hand-written questions found it Questions that regressed when the corpus grew 2 of 32 (6.25%) Retrieval latency against its target 1.289 s p95 against a 1.5 s target (met, n=120 queries) Gate false-block rate 0.0% (0 of 241 answerable questions, 95% CI 0.00\u20131.57%) Factor-value misfiles present in multi-factor answers; counts in factor value ab.json"
   },
   {
     "kind": "page",
@@ -1014,7 +1023,7 @@
     "title": "Limitations and known defects",
     "heading": "Evaluation limits",
     "anchor": "evaluation-limits",
-    "text": "Evaluation limits - One set is synthetic (199 model-written questions) and easier than real ones. Always labelled; never pooled. - The multi-factor set is small (11 questions) and contains both regressions. - The unanswerable set has 19 questions , one short of the 20 intended, so rates measured on it have wide intervals. - No independent expert review of the question sets."
+    "text": "Evaluation limits - One set is synthetic (199 model-written questions) and easier than real ones. Always labelled; never pooled. - The multi-factor set is small and contains both regressions. - The unanswerable set has 19 questions , one short of its target, so rates measured on it have wide intervals. - No independent expert review of the question sets."
   },
   {
     "kind": "page",
@@ -1042,6 +1051,132 @@
     "heading": "Calibration that did not transfer",
     "anchor": "calibration-that-did-not-transfer",
     "text": "Calibration that did not transfer POOL FLOOR is unchanged at -3 while the worst answerable question's score moved to -1.577. The same constant now implements a materially more permissive policy than the one it was chosen to implement. Recorded in evaluation/results/relevance gate history.md ; the decision not to move it is recorded there too, with the measurement that argued against moving it. Educational and research tool. Not medical advice, not for diagnosis or treatment planning, and not clinically validated."
+  },
+  {
+    "kind": "page",
+    "topic": "limitations",
+    "depth": "large",
+    "title": "Limitations and known defects",
+    "heading": "Limits of the checks",
+    "anchor": "limits-of-the-checks",
+    "text": "Limits of the checks - No independent expert review. The question sets, the glossary and the summaries were read by the people who built them, not by a clinician. - Numbers are checked for presence, not context. The verifier confirms a figure appears in a cited passage. It does not confirm the passage is about the same drug, condition or population. - The relevance gate is nearly inert at this size. The index holds 85,328 vectors. At 85,328 chunks the gate's floor separates answerable from unanswerable questions poorly: on a calibration set it stopped 6 of 30 (gate only) absent questions and 0 of 40 answerable (gate only). Most refusals come from the writing step: 29 of 30 (end to end). - Older gate figures describe a much smaller collection of five hundred and sixteen chunks and are not evidence about this index."
+  },
+  {
+    "kind": "page",
+    "topic": "explain-more",
+    "depth": "small",
+    "title": "Small, Medium and Large",
+    "heading": "Small, Medium and Large",
+    "anchor": "small-medium-and-large",
+    "text": "Under each part of an answer there is a choice: Small, Medium or Large. Small is the answer as it was written. It is never changed. Medium and Large show more passages from the documents on the same topic. The passages are shown word for word, with where they came from and their licence. Medium leans towards plain-language sources. Large leans towards clinical records, research articles and trial records. You can also ask for a short summary in plain words. It is written only from the passages on the screen, and it is checked against them. If the check fails, the summary is not shown and you are told so. The passages stay. If the documents hold nothing more on the topic, the page says so and shows the closest passages. Nothing is made up to fill the gap. What this is not Not medical advice. Not a tool for diagnosis or treatment planning. Not a substitute for an oncologist, who has your full clinical picture and this system does not."
+  },
+  {
+    "kind": "page",
+    "topic": "explain-more",
+    "depth": "medium",
+    "title": "Small, Medium and Large",
+    "heading": "What each level does",
+    "anchor": "what-each-level-does",
+    "text": "What each level does Small is the original text of that part of the answer, exactly as shown. Medium searches again for the topic of that part, using the same search as the main answer. It shows up to a handful of passages and prefers patient-facing and general-reference sources. Large searches wider, shows more text, and prefers clinical reference, research articles and trial records. Passages the answer already used are not repeated. The original answer is never replaced; the new material appears below it and is labelled with its depth."
+  },
+  {
+    "kind": "page",
+    "topic": "explain-more",
+    "depth": "medium",
+    "title": "Small, Medium and Large",
+    "heading": "Nothing is rewritten",
+    "anchor": "nothing-is-rewritten",
+    "text": "Nothing is rewritten Every number, unit, drug name, gene symbol and stage in a passage is shown exactly as stored. If a passage is about a different version of something the question named (for example a different receptor status), it is not shown as support. It is listed in a separate note so that nothing is hidden."
+  },
+  {
+    "kind": "page",
+    "topic": "explain-more",
+    "depth": "medium",
+    "title": "Small, Medium and Large",
+    "heading": "The optional summary",
+    "anchor": "the-optional-summary",
+    "text": "The optional summary The summary toggle makes one extra call to the writing model. The model sees only the passages on screen. The result goes through the same checks as a main answer: numbers, names, scope, quotations, citations and wording. If it fails, it is tried once more. If it fails again, no summary is shown and the page says that it could not be verified. Sentences are never edited quietly. There is a limit on how many summaries one session can ask for, so the shared quota is not used up. Without a model, or with the limit reached, the passages still appear."
+  },
+  {
+    "kind": "page",
+    "topic": "explain-more",
+    "depth": "medium",
+    "title": "Small, Medium and Large",
+    "heading": "Terms",
+    "anchor": "terms",
+    "text": "Terms A marked term opens a side panel with the same three levels. Small is the definition. A term has a definition only if a document in the corpus defines it; the panel names that document. Of the 123 terms listed, 30 have a definition and 93 show \"no definition available\"."
+  },
+  {
+    "kind": "page",
+    "topic": "explain-more",
+    "depth": "medium",
+    "title": "Small, Medium and Large",
+    "heading": "Worked example",
+    "anchor": "worked-example",
+    "text": "Worked example An answer about a drug label has a section headed \"Clinical reference\". Choose Medium under it. The page keeps the original paragraph, then adds a block labelled \"Medium\" with a few more passages on the same topic: where each came from, its link and its licence. Choose Large and a block labelled \"Large\" appears with longer, more technical passages. Switch the summary on and, if it passes its checks, a short plain-language paragraph appears above the passages, with the same bracketed numbers."
+  },
+  {
+    "kind": "page",
+    "topic": "explain-more",
+    "depth": "medium",
+    "title": "Small, Medium and Large",
+    "heading": "Common confusions",
+    "anchor": "common-confusions",
+    "text": "Common confusions - \"Medium is a simpler rewrite.\" It is more source text, not a rewrite. Only the optional summary is written in new words, and only after checking. - \"No summary means an error.\" It means the check did not pass, the limit was reached, or no model was available. The passages are still the answer to \"what do the documents say\". - \"A term with no definition is missing from the tool.\" It means no document in the corpus defines it, so none is shown rather than guessed. What this is not Not medical advice. Not a tool for diagnosis or treatment planning. Not a substitute for an oncologist, who has your full clinical picture and this system does not."
+  },
+  {
+    "kind": "page",
+    "topic": "explain-more",
+    "depth": "large",
+    "title": "Small, Medium and Large",
+    "heading": "Request and response",
+    "anchor": "request-and-response",
+    "text": "Request and response POST /api/v1/explain takes either a section ( section id with its section text and the question ) or a term , a depth of medium or large , and a summary flag. The response carries passages (chunk id, text, source type, link, licence), summary (nullable), verifier (outcome and failed checks), withheld passages , mode ( full or retrieval only ), no more detail and index version . The index version for this release is 1692cd2b6096c95d. GET /api/v1/glossary and GET /api/v1/glossary/{term} never call a model."
+  },
+  {
+    "kind": "page",
+    "topic": "explain-more",
+    "depth": "large",
+    "title": "Small, Medium and Large",
+    "heading": "Retrieval",
+    "anchor": "retrieval",
+    "text": "Retrieval The topic query is built without a model: the question plus the first two sentences of the section with citation markers removed (or, for a term, a plain \"what is\" question). It goes to retriever.retrieve through the same method the main pipeline uses. Retrieval, fusion, reranking, chunking, gate thresholds and prompts are unchanged. Medium and Large differ only in how many candidates are requested and how many passages are shown. After retrieval: the existing pool floor POOL FLOOR (-3) decides whether anything counts as relevant; chunks the answer already cited are removed; a stable sort moves the level's preferred source types first; passages naming a different value of a named factor are withheld; the budget caps passages and characters."
+  },
+  {
+    "kind": "page",
+    "topic": "explain-more",
+    "depth": "large",
+    "title": "Small, Medium and Large",
+    "heading": "The gate at this index size",
+    "anchor": "the-gate-at-this-index-size",
+    "text": "The gate at this index size The floor was measured on an index of 85,328 chunks. At that size it barely separates answerable from unanswerable questions, so the \"does not contain more detail\" outcome is driven mostly by exclusion and scope, not by the gate. This is stated in the Limitations page and is not hidden here."
+  },
+  {
+    "kind": "page",
+    "topic": "explain-more",
+    "depth": "large",
+    "title": "Small, Medium and Large",
+    "heading": "Summary verification",
+    "anchor": "summary-verification",
+    "text": "Summary verification One draft; on a blocking finding, one regeneration with the specific tokens fed back; then, if it still fails, no summary. The checks are the main verifier's: numeric, entity, quote, support, scope, leakage and denial. A summary containing a source folder name fails. A model reply that is only the refusal sentence is treated as no summary."
+  },
+  {
+    "kind": "page",
+    "topic": "explain-more",
+    "depth": "large",
+    "title": "Small, Medium and Large",
+    "heading": "Caching, limits, failure",
+    "anchor": "caching-limits-failure",
+    "text": "Caching, limits, failure The cache key hashes the section text, term, depth, summary flag, model, prompt version and index version, and also the question and the exclusion set, because those change what is retrieved. A provider failure or an exhausted budget is not cached. Summary requests have a stricter per-IP rate limit than plain expansion and a per-session budget; a cache hit costs nothing. A 429 or any provider error returns the passages with summary status explaining."
+  },
+  {
+    "kind": "page",
+    "topic": "explain-more",
+    "depth": "large",
+    "title": "Small, Medium and Large",
+    "heading": "What this does not establish",
+    "anchor": "what-this-does-not-establish",
+    "text": "What this does not establish Passages are verbatim, so numbers in them are preserved by construction. A summary's numbers are checked for presence in the passages, not for context. There has been no independent expert review of the glossary or the summaries. What this is not Not medical advice. Not a tool for diagnosis or treatment planning. Not a substitute for an oncologist, who has your full clinical picture and this system does not."
   },
   {
     "kind": "page",
@@ -2049,7 +2184,7 @@
     "title": "Engineering questions",
     "heading": "Why `IndexFlatIP` and not HNSW?",
     "anchor": "why-indexflatip-and-not-hnsw",
-    "text": "Why IndexFlatIP and not HNSW? Exhaustive search has no recall to trade away, and at 85,328 chunks it costs 70 ms p95 (n=120) - a small fraction of the budget, which is dominated by reranking. A pluggable backend exists and Qdrant was measured against it: under exact search the two agreed on every determined ranking decision across 300 queries, and under Qdrant's default HNSW graph 63 of 300 queries returned a genuinely lower-scoring chunk. Flat search crosses a 100 ms p95 budget at 970,026 vectors (11.4x the current corpus). Full numbers in evaluation/results/vector backend.md ."
+    "text": "Why IndexFlatIP and not HNSW? Exhaustive search has no recall to trade away, and at 85,328 chunks it costs 70 ms p95 (n=120) - a small fraction of the budget, which is dominated by reranking. A pluggable backend exists and Qdrant was measured against it: under exact search the two agreed on every determined ranking decision across the measured queries, and under Qdrant's default HNSW graph some queries returned a genuinely lower-scoring chunk. Flat search crosses its latency budget at 970,026 vectors (11.4x the current corpus). Full numbers in evaluation/results/vector backend.md ."
   },
   {
     "kind": "page",
@@ -2202,7 +2337,7 @@
     "title": "The relevance gates",
     "heading": "The calibration did not transfer",
     "anchor": "the-calibration-did-not-transfer",
-    "text": "The calibration did not transfer Pre-scale, the floor sat 0.58 logits ABOVE the worst answerable question and blocked 1 of 59. It now sits well BELOW it and blocks 0.0% (0 of 241 answerable questions, 95% CI 0.00\u20131.57%). The constant is identical and the policy is not. Anyone reading POOL FLOOR = -3 and assuming it means what it meant at 24 documents would be wrong, and nothing in the number says so."
+    "text": "The calibration did not transfer Before the corpus grew, the floor sat ABOVE the worst answerable question and blocked almost nothing. At 85,328 chunks it sits well BELOW it; the measured rate is 0.0% (0 of 241 answerable questions, 95% CI 0.00\u20131.57%). The constant is identical and the policy is not. Anyone reading POOL FLOOR = -3 and assuming it means what it meant on the small corpus would be wrong, and nothing in the number says so. Earlier gate figures were measured on a much smaller corpus and describe that corpus only."
   },
   {
     "kind": "page",
@@ -2211,7 +2346,7 @@
     "title": "The relevance gates",
     "heading": "A strictly better floor, not adopted",
     "anchor": "a-strictly-better-floor-not-adopted",
-    "text": "A strictly better floor, not adopted A sweep found floors catching more unanswerable questions with no additional measured false block. Applying the project's own margin rule - at least four times the 0.36-logit sensitivity that a formatting change was once observed to cause - leaves one candidate at -2.0, catching 14 of 19 instead of 11 of 19. It was not adopted, and the reason is a measurement the sweep cannot see: the end-to-end review refused 9 of 9 (end to end) while the gate caught 3 of 9 (gate only). Nothing unanswerable was answered at the current floor, so moving it would have prevented about three model calls rather than one wrong answer - a cost argument, paid for with a measurable increase in false-block exposure. Full history in evaluation/results/relevance gate history.md ."
+    "text": "A strictly better floor, not adopted A sweep found floors catching more unanswerable questions with no additional measured false block. Applying the project's own margin rule - a multiple of the score sensitivity that a formatting change was once observed to cause - leaves one candidate that catches more of the unanswerable questions. Figures are in evaluation/results/gate recalibration.json . It was not adopted, and the reason is a measurement the sweep cannot see: the end-to-end review refused 9 of 9 (end to end) while the gate caught 3 of 9 (gate only). Nothing unanswerable was answered at the current floor, so moving it would have prevented about three model calls rather than one wrong answer - a cost argument, paid for with a measurable increase in false-block exposure. Full history in evaluation/results/relevance gate history.md ."
   },
   {
     "kind": "page",

@@ -83,6 +83,7 @@ CORE_TOPICS = (
     "corpus-and-sources",
     "evaluation",
     "limitations",
+    "explain-more",
     "glossary",
     "faq",
 )
@@ -262,6 +263,50 @@ def render(text: str, where: str, problems: list[str]) -> tuple[str, list[str], 
         return value.text
 
     return PLACEHOLDER_RE.sub(replace, text), used, resolved_values
+
+
+# ---------------------------------------------------------------- rule 2b
+# v1.1: a FIGURE typed into prose, not only a decimal beside a metric word.
+# "199 questions", "4 of 10", "37%", "0.58 logits", "115 of 197" are all
+# figures that go stale or were never traced. Structural numbers are not:
+# list numbering, "-1 to 1" score ranges, "p95" and the word forms ("three
+# tiers") are definitional and pass.
+FIGURE_RES = (
+    re.compile(r"(?<![\w.])\d[\d,]*\s+of\s+\d[\d,]*\b"),            # 4 of 10
+    re.compile(r"(?<![\w.])(?!95%)\d[\d,]*(?:\.\d+)?%"),                     # 37%
+    re.compile(r"(?<![\w.])\d[\d,]*(?:\.\d+)?[- ](?:questions?|documents?|answers?|"
+               r"queries|chunks?|citations?|logits?|passages?|labels?|vectors?|"
+               r"concurrent|seconds?|ms|minutes?)\b", re.IGNORECASE),    # 199 questions
+    re.compile(r"(?<![\w.])\d{2,}(?:,\d{3})*\b(?![.\-\w])\s+(?:fixed|verified|"
+               r"multi-factor|unanswerable|model-written|hand-written)", re.IGNORECASE),
+)
+# History is a dated record of what was true then, with its evidence file
+# named; it is the one page where past figures are the content.
+FIGURE_EXEMPT_PAGES = ("changelog.large.md",)
+
+
+def check_hand_typed_figures(body: str, where: str, problems: list[str]) -> None:
+    if where in FIGURE_EXEMPT_PAGES:
+        return
+    in_code = False
+    for line_number, line in enumerate(body.splitlines(), start=1):
+        if line.lstrip().startswith("```"):
+            in_code = not in_code
+            continue
+        if in_code or line.lstrip().startswith(("<!--", "#", "|")) and False:
+            continue
+        stripped = PLACEHOLDER_RE.sub("", line)
+        stripped = re.sub(r"`[^`]*`", "", stripped)
+        for pattern in FIGURE_RES:
+            match = pattern.search(stripped)
+            if match:
+                problems.append(
+                    f"{where}:{line_number}: hand-typed figure {match.group(0)!r}. "
+                    "Figures come from placeholders (release.*, eval.*, corpus.*); "
+                    "reword without the figure if none exists."
+                    + "\n    " + line.strip()[:120]
+                )
+                break
 
 
 def check_hand_typed_numbers(body: str, where: str, problems: list[str]) -> None:
@@ -619,6 +664,7 @@ def build_pages(glossary: list[dict[str, Any]], problems: list[str]) -> list[Pag
             # contains measured figures by construction, and flagging those as
             # hand-typed would make the rule fire on its own success.
             check_hand_typed_numbers(body, where, problems)
+            check_hand_typed_figures(body, where, problems)
 
             if is_generated:
                 if topic == "configuration":

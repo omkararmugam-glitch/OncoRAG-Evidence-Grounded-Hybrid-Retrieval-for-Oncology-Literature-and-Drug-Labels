@@ -1,6 +1,7 @@
 import Markdown from "react-markdown";
 import type { ContextBlockRef } from "../api/client";
 import { HelpButton } from "../reference/HelpPanel";
+import { markTerms, useOptionalTerms } from "../explain/TermPanel";
 
 /**
  * Renders a generated answer.
@@ -34,6 +35,11 @@ export function AnswerMarkdown({
   onCitationClick?: (blockNumber: number) => void;
 }) {
   const byNumber = new Map((blocks ?? []).map((block) => [block.number, block]));
+  // Marked glossary terms. Optional: with no provider the text renders
+  // exactly as before. A marked term keeps its visible text unchanged.
+  const termContext = useOptionalTerms();
+  const mark = (node: React.ReactNode) =>
+    termContext ? markTerms(node, termContext.terms, termContext.open) : node;
 
   return (
     <div className="answer-markdown">
@@ -43,10 +49,10 @@ export function AnswerMarkdown({
           // appear, so the chip augmentation is scoped to them. Everything
           // else renders with the default component.
           p: ({ children }) => (
-            <p>{augmentCitations(children, byNumber, onCitationClick)}</p>
+            <p>{mark(augmentCitations(children, byNumber, onCitationClick))}</p>
           ),
           li: ({ children }) => (
-            <li>{augmentCitations(children, byNumber, onCitationClick)}</li>
+            <li>{mark(augmentCitations(children, byNumber, onCitationClick))}</li>
           ),
         }}
       >

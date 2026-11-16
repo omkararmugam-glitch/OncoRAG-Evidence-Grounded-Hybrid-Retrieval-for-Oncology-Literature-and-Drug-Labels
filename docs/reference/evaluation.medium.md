@@ -12,7 +12,7 @@ depends_on: [evaluation]
 
 - **Hand-written** - one question per pre-scale document, written by a person.
   Small, so its intervals are wide.
-- **Synthetic** - 199 questions, each written by a language model from one
+- **Synthetic** - {{eval.set_size.chunk_grounded}} questions, each written by a language model from one
   passage, with that passage treated as the only correct answer. Always
   labelled, and never pooled with the hand-written set.
 - **Unanswerable** - questions verified absent from the corpus by searching

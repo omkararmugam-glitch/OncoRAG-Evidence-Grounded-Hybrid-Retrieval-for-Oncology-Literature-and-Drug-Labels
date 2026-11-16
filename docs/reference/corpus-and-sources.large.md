@@ -32,7 +32,7 @@ records per-document provenance.
 ## Two integrity failures, and what they taught
 
 **Tier contamination.** The PDQ fetcher keyed its HTTP cache on a path with
-`/patient/` and `/hp/` stripped, so both versions collided and 115 of 197
+`/patient/` and `/hp/` stripped, so both versions collided and many
 patient-facing documents held health-professional text. Nothing automated
 caught it: HTTP returned 200, the cleaner received valid markup, and
 content-hash dedup structurally could not see it because the two tiers trim to
@@ -41,7 +41,7 @@ generated answer whose source list showed the wrong version under a
 patient heading.
 
 **Manifest loss.** The partial re-fetch that fixed it then overwrote the PDQ
-manifests, leaving 185 documents with no provenance row. `save_manifest` now
+manifests, leaving documents with no provenance row. `save_manifest` now
 merges, keeping rows for documents still on disk and marking them
 `carried_over`.
 

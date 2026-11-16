@@ -29,6 +29,7 @@ Generated from `service/core/config.py::Settings` (pydantic-settings). Every var
 | `CONSOLE_DB_POOL_SIZE` | int | `5` | SQLAlchemy connection pool size for the telemetry and corpus-projection database. |
 | `CONSOLE_DOCS_ENABLED` | bool | `True` | Serve /docs and /openapi.json. Kept available in production by default because the generated client is built from the schema, and a schema nobody can fetch is a schema that drifts. |
 | `CONSOLE_ENVIRONMENT` | one of | `development` | Deployment environment. `production` additionally requires bearer token hashes and disables the interactive docs unless re-enabled. |
+| `CONSOLE_EXPLAIN_SUMMARY_SESSION_BUDGET` | int | `6` | Language-model summaries one browser session may request per hour. A cache hit does not count. |
 | `CONSOLE_HOST` | str | `0.0.0.0` | Interface to bind. Binds all interfaces because the process runs in a container; exposure is limited by the compose topology, not by this value. |
 | `CONSOLE_LOG_FORMAT` | one of | `json` | `json` for a log aggregator, `console` for a readable local terminal. |
 | `CONSOLE_LOG_LEVEL` | one of | `INFO` | Minimum level for application logs. |
@@ -41,6 +42,8 @@ Generated from `service/core/config.py::Settings` (pydantic-settings). Every var
 | `CONSOLE_QUEUE_MAX` | int | `8` | Admission queue depth. Capacity is max_concurrency + queue_max; past that a request is shed with 503 and Retry-After rather than joining an unbounded queue. Keep small: the executor caps queue depth, not latency. |
 | `CONSOLE_QUEUE_TIMEOUT_SECONDS` | float | `10.0` | How long a request waits for a worker before being shed. Governs waiting for admission, not time spent inside the pool. |
 | `CONSOLE_RATE_LIMIT_ENABLED` | bool | `True` | Whether per-IP rate limiting is applied. Health and readiness endpoints are never rate limited. |
+| `CONSOLE_RATE_LIMIT_EXPLAIN_PER_MINUTE` | int | `30` | Per-IP limit for /explain without a summary. Retrieval only, so it costs local CPU, but each call runs a reranked retrieval. |
+| `CONSOLE_RATE_LIMIT_EXPLAIN_SUMMARY_PER_MINUTE` | int | `3` | Per-IP limit for /explain with summary=true, which can cost up to two language-model calls. Stricter than /query. |
 | `CONSOLE_RATE_LIMIT_QUERY_PER_MINUTE` | int | `10` | Per-IP limit for /query, which costs a language-model call against a shared quota. Deliberately much lower than the read limit. |
 | `CONSOLE_RATE_LIMIT_READ_PER_MINUTE` | int | `120` | Per-IP limit for /retrieve and the corpus browse endpoints, which cost local CPU only. |
 | `CONSOLE_REDIS_URL` | str | None | `None` | Redis connection for the answer cache and rate-limit counters. Absent or unreachable disables the cache and falls back to a per-process limiter. |

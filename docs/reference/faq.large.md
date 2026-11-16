@@ -23,9 +23,9 @@ Exhaustive search has no recall to trade away, and at {{corpus.chunks}} chunks
 it costs {{eval.latency.stage.dense}} - a small fraction of the budget, which
 is dominated by reranking. A pluggable backend exists and Qdrant was measured
 against it: under exact search the two agreed on every determined ranking
-decision across 300 queries, and under Qdrant's default HNSW graph 63 of 300
-queries returned a genuinely lower-scoring chunk. Flat search crosses a 100 ms
-p95 budget at {{eval.vector_backend.crossover}}. Full numbers in
+decision across the measured queries, and under Qdrant's default HNSW graph some
+queries returned a genuinely lower-scoring chunk. Flat search crosses its
+latency budget at {{eval.vector_backend.crossover}}. Full numbers in
 `evaluation/results/vector_backend.md`.
 
 ## Why is the cross-encoder the bottleneck, and why not cache it?

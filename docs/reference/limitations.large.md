@@ -22,16 +22,16 @@ substitutes for that.
 | Questions that regressed when the corpus grew | {{eval.regression.rate}} |
 | Retrieval latency against its target | {{eval.latency.p95}} |
 | Gate false-block rate | {{eval.gate.false_block_rate}} |
-| Factor-value misfiles | 5 citations across 4 of 10 multi-factor answers |
+| Factor-value misfiles | present in multi-factor answers; counts in `factor_value_ab.json` |
 
 ## Evaluation limits
 
-- One set is **synthetic** (199 model-written questions) and easier than real
+- One set is **synthetic** ({{eval.set_size.chunk_grounded}} model-written questions) and easier than real
   ones. Always labelled; never pooled.
-- The **multi-factor set is small** (11 questions) and contains both
+- The **multi-factor set is small** and contains both
   regressions.
-- The **unanswerable set has 19 questions**, one short of the 20 intended, so
-  rates measured on it have wide intervals.
+- The **unanswerable set has {{eval.set_size.unanswerable}} questions**, one short of its
+  target, so rates measured on it have wide intervals.
 - No independent expert review of the question sets.
 
 ## Corpus limits
@@ -66,3 +66,19 @@ recorded there too, with the measurement that argued against moving it.
 
 > Educational and research tool. Not medical advice, not for diagnosis or
 > treatment planning, and not clinically validated.
+
+## Limits of the checks
+
+- **No independent expert review.** The question sets, the glossary and the
+  summaries were read by the people who built them, not by a clinician.
+- **Numbers are checked for presence, not context.** The verifier confirms a
+  figure appears in a cited passage. It does not confirm the passage is about
+  the same drug, condition or population.
+- **The relevance gate is nearly inert at this size.** The index holds
+  {{release.vectors}} vectors. At {{eval.gate.measured_at}} the gate's floor
+  separates answerable from unanswerable questions poorly: on a calibration
+  set it stopped {{eval.gate_calibration.gate_only_absent}} absent questions
+  and {{eval.gate_calibration.gate_only_answerable}}. Most refusals come from
+  the writing step: {{eval.gate_calibration.end_to_end_absent}}.
+- **Older gate figures describe a much smaller collection** of five hundred
+  and sixteen chunks and are not evidence about this index.

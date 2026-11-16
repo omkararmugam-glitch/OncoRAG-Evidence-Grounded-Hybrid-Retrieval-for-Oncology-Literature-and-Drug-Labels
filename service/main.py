@@ -32,6 +32,7 @@ from fastapi.responses import ORJSONResponse
 from . import __version__
 from .api.v1 import admin as admin_router
 from .api.v1 import corpus as corpus_router
+from .api.v1 import explain as explain_router
 from .api.v1 import health as health_router
 from .api.v1 import query as query_router
 from .core.config import get_settings
@@ -251,6 +252,7 @@ def create_app() -> FastAPI:
 
     app.include_router(query_router.router, prefix=settings.api_prefix)
     app.include_router(corpus_router.router, prefix=settings.api_prefix)
+    app.include_router(explain_router.router, prefix=settings.api_prefix)
     app.include_router(admin_router.router, prefix=settings.api_prefix)
     # Unversioned and outside the executor - see api/v1/health.py.
     app.include_router(health_router.router)

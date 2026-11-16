@@ -188,6 +188,70 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/api/v1/explain": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        /**
+         * Extend a section or term to Medium or Large depth
+         * @description Retrieves more passages for the section's topic through the existing retrieval pipeline and returns them VERBATIM with their source links and licences. The original answer is never replaced.
+         *
+         *     `summary=true` adds ONE verified plain-language summary of only the returned passages (a second call only if the first fails verification). It is stricter-limited than /query and counted against a per-session budget; a cache hit costs nothing.
+         *
+         *     When no model is available, or the budget is spent, the passages are still returned: `mode` is `retrieval_only` or `summary_status` says why there is no summary. When the documentation holds nothing more above the gate, `no_more_detail` is true and no prose is generated.
+         */
+        post: operations["post_explain_api_v1_explain_post"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/glossary": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /**
+         * Clinical glossary: defined only by corpus chunks
+         * @description Every term with its status. A term is `defined` only when a chunk of the corpus says what it is; the definition is that chunk's wording, verbatim, with the chunk cited. Other terms are `no_definition_available`. No language model is involved.
+         */
+        get: operations["get_glossary_api_v1_glossary_get"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/glossary/{term}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /**
+         * One glossary term
+         * @description A single term by name or id. A term that exists in the glossary but has no defining passage in the corpus returns **200** with `status: no_definition_available` and a null definition, so a client can say so; a name that is not in the glossary at all returns 404. No language model is involved.
+         */
+        get: operations["get_glossary_term_api_v1_glossary__term__get"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
     "/api/v1/eval/runs": {
         parameters: {
             query?: never;
@@ -1045,6 +1109,157 @@ export interface components {
              */
             note: string;
         };
+        /** ExplainPassage */
+        ExplainPassage: {
+            /** Number */
+            number: number;
+            /** Chunk Id */
+            chunk_id: string;
+            /** Document Id */
+            document_id: string;
+            /** Title */
+            title: string;
+            /** Section */
+            section: string;
+            /**
+             * Text
+             * @description The chunk body, exactly as indexed. Never edited.
+             */
+            text: string;
+            /**
+             * Tier
+             * @description Reader-facing source type, e.g. 'clinical reference'.
+             */
+            tier: string;
+            /**
+             * Url
+             * @description Source link, or null when the document has none.
+             */
+            url?: string | null;
+            /**
+             * License
+             * @description Licence, or null when not recorded.
+             */
+            license?: string | null;
+            /** Reading Seconds */
+            reading_seconds: number;
+        };
+        /**
+         * ExplainRequest
+         * @description Extend one answer section, or one glossary term, to Medium or Large.
+         */
+        ExplainRequest: {
+            /**
+             * Section Id
+             * @description Heading of the answer section being extended. Requires section_text.
+             */
+            section_id?: string | null;
+            /**
+             * Section Text
+             * @description The section's Small text exactly as shown. Used to build a topic query and the cache key; never altered.
+             */
+            section_text?: string | null;
+            /**
+             * Question
+             * @description The question that produced the answer.
+             */
+            question?: string | null;
+            /**
+             * Term
+             * @description A glossary term, instead of a section.
+             */
+            term?: string | null;
+            /**
+             * Depth
+             * @enum {string}
+             */
+            depth: "medium" | "large";
+            /**
+             * Summary
+             * @description Also return a verified plain-language summary of ONLY the shown passages.
+             * @default false
+             */
+            summary: boolean;
+            /**
+             * Exclude Chunk Ids
+             * @description Chunks the original answer already cited; not repeated.
+             */
+            exclude_chunk_ids?: string[];
+        };
+        /** ExplainResponse */
+        ExplainResponse: {
+            /**
+             * Depth
+             * @enum {string}
+             */
+            depth: "medium" | "large";
+            /** Passages */
+            passages: components["schemas"]["ExplainPassage"][];
+            /** Summary */
+            summary?: string | null;
+            /**
+             * Summary Status
+             * @default not_requested
+             * @enum {string}
+             */
+            summary_status: "not_requested" | "verified" | "failed" | "unavailable" | "budget_exhausted";
+            /**
+             * Summary Message
+             * @description Shown when summary was requested and not returned.
+             */
+            summary_message?: string | null;
+            verifier: components["schemas"]["ExplainVerifier"];
+            /** Withheld Passages */
+            withheld_passages?: components["schemas"]["WithheldPassage"][];
+            /** Withheld Note */
+            withheld_note?: string | null;
+            /**
+             * No More Detail
+             * @description True when nothing above the gate adds to the original; passages are then the closest ones, with no generated prose.
+             * @default false
+             */
+            no_more_detail: boolean;
+            /** Message */
+            message?: string | null;
+            /**
+             * Mode
+             * @enum {string}
+             */
+            mode: "full" | "retrieval_only";
+            /** Index Version */
+            index_version: string;
+            /** Reading Seconds */
+            reading_seconds: number;
+            /**
+             * Llm Calls
+             * @default 0
+             */
+            llm_calls: number;
+            /**
+             * Cached
+             * @default false
+             */
+            cached: boolean;
+            /** Summaries Remaining */
+            summaries_remaining?: number | null;
+            /** Request Id */
+            request_id: string;
+            /**
+             * Generated At
+             * Format: date-time
+             */
+            generated_at: string;
+        };
+        /** ExplainVerifier */
+        ExplainVerifier: {
+            /**
+             * Outcome
+             * @enum {string}
+             */
+            outcome: "not_run" | "passed" | "regenerated" | "failed" | "unavailable";
+            /** Failed Checks */
+            failed_checks?: string[];
+        };
         /**
          * FactorCoverageRef
          * @description Part 3's pre-generation guard: factors named against factors supported.
@@ -1147,6 +1362,50 @@ export interface components {
              * @description Safe to display. No provider internals.
              */
             detail: string;
+        };
+        /** GlossaryList */
+        GlossaryList: {
+            /** Terms */
+            terms: components["schemas"]["GlossaryTerm"][];
+            /** Defined */
+            defined: number;
+            /** No Definition Available */
+            no_definition_available: number;
+        };
+        /** GlossarySource */
+        GlossarySource: {
+            /** Chunk Id */
+            chunk_id: string;
+            /** Title */
+            title: string;
+            /** Tier */
+            tier: string;
+            /** Url */
+            url?: string | null;
+            /** License */
+            license?: string | null;
+        };
+        /** GlossaryTerm */
+        GlossaryTerm: {
+            /** Id */
+            id: string;
+            /** Term */
+            term: string;
+            /** Kind */
+            kind: string;
+            /**
+             * Status
+             * @enum {string}
+             */
+            status: "defined" | "no_definition_available";
+            /**
+             * Definition
+             * @description Verbatim from the source chunk; null when none defines the term.
+             */
+            definition?: string | null;
+            source?: components["schemas"]["GlossarySource"] | null;
+            /** Note */
+            note?: string | null;
         };
         /** HTTPValidationError */
         HTTPValidationError: {
@@ -1895,6 +2154,20 @@ export interface components {
             /** Corrections */
             corrections?: components["schemas"]["CorrectionRecord"][];
         };
+        /** WithheldPassage */
+        WithheldPassage: {
+            /** Chunk Id */
+            chunk_id: string;
+            /** Title */
+            title: string;
+            /** Section */
+            section: string;
+            /**
+             * Reason
+             * @description Plain wording: what the passage is about instead.
+             */
+            reason: string;
+        };
     };
     responses: never;
     parameters: never;
@@ -2405,6 +2678,191 @@ export interface operations {
             };
             /** @description Rate limit exceeded */
             429: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorEnvelope"];
+                };
+            };
+        };
+    };
+    post_explain_api_v1_explain_post: {
+        parameters: {
+            query?: never;
+            header?: {
+                "x-session-id"?: string | null;
+            };
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["ExplainRequest"];
+            };
+        };
+        responses: {
+            /** @description Successful Response */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ExplainResponse"];
+                };
+            };
+            /** @description Authentication required */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorEnvelope"];
+                };
+            };
+            /** @description Request validation failed */
+            422: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorEnvelope"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorEnvelope"];
+                };
+            };
+            /** @description Internal error */
+            500: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorEnvelope"];
+                };
+            };
+            /** @description Service unavailable or at capacity */
+            503: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorEnvelope"];
+                };
+            };
+        };
+    };
+    get_glossary_api_v1_glossary_get: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Successful Response */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["GlossaryList"];
+                };
+            };
+            /** @description Authentication required */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorEnvelope"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorEnvelope"];
+                };
+            };
+            /** @description Internal error */
+            500: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorEnvelope"];
+                };
+            };
+        };
+    };
+    get_glossary_term_api_v1_glossary__term__get: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                term: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Successful Response */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["GlossaryTerm"];
+                };
+            };
+            /** @description Authentication required */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorEnvelope"];
+                };
+            };
+            /** @description Not found */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorEnvelope"];
+                };
+            };
+            /** @description Validation Error */
+            422: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HTTPValidationError"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorEnvelope"];
+                };
+            };
+            /** @description Internal error */
+            500: {
                 headers: {
                     [name: string]: unknown;
                 };

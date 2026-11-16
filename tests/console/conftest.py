@@ -63,6 +63,9 @@ class FakeChunk:
     indexed_text: str = "Fake Document. Indications and Usage. The documentation states..."
     section_role: str = "medical:indications"
 
+    def for_indexing(self) -> str:
+        return self.indexed_text or self.text
+
 
 @dataclass
 class FakeRetrieved:

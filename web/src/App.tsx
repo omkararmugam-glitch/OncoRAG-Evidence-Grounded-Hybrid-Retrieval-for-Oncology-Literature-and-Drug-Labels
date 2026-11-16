@@ -23,6 +23,7 @@ import EvaluationPage from "./pages/EvaluationPage";
 import OperationsPage from "./pages/OperationsPage";
 import ReferencePage from "./pages/ReferencePage";
 import { HelpProvider } from "./reference/HelpPanel";
+import { TermProvider } from "./explain/TermPanel";
 
 const NAV = [
   { to: "/ask", label: "Ask", icon: MessageSquare },
@@ -64,6 +65,7 @@ export default function App() {
 
   return (
     <HelpProvider>
+      <TermProvider>
     <div className="min-h-screen flex flex-col bg-bg text-fg">
       {/* Keyboard users land here first and can jump past the nav. */}
       <a
@@ -161,6 +163,7 @@ export default function App() {
 
       <SafetyFooter />
     </div>
+      </TermProvider>
     </HelpProvider>
   );
 }

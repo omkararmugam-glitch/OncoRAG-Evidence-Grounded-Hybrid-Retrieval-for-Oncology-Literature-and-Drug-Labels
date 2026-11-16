@@ -29,7 +29,7 @@ Constraining the model to emit only valid numbers would make an invalid
 citation impossible and would also make it unmeasurable. The project needs the
 measurement: an invalid citation means the model referred to something that
 was not in front of it, which is the failure mode grounding exists to prevent.
-Measured count across the 40-question safety review: zero.
+Measured count across the {{eval.safety_review.n}} questions of the safety review: zero.
 
 ## Cache interaction
 

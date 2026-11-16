@@ -17,7 +17,7 @@ measurement on these pages substitutes for it.
 
 ## Evaluation limits
 
-- One evaluation set is **synthetic**: 199 questions written by a language
+- One evaluation set is **synthetic**: {{eval.set_size.chunk_grounded}} questions written by a language
   model from single passages. Easier than real questions, always labelled,
   never pooled with the hand-written set.
 - The generating model rated its own confidence at the top of the scale for
@@ -25,7 +25,7 @@ measurement on these pages substitutes for it.
   sample had to be chosen on retrieval failures plus random controls instead.
 - The **multi-factor set is small**, and both of the two measured regressions
   are in it.
-- The unanswerable set has 19 verified questions, one short of the 20 intended,
+- The unanswerable set has {{eval.set_size.unanswerable}} verified questions, one short of its target,
   so every rate measured on it has a wide interval.
 
 ## Corpus limits
@@ -51,8 +51,24 @@ measurement on these pages substitutes for it.
 no longer retrieve their expected document. Both failures are multi-factor
 questions where a general summary was displaced by a drug label for the exact
 drug the question's marker implies - arguably better retrieval against a label
-written when the corpus was 24 documents.
+written when the corpus was much smaller.
 
 
 > Educational and research tool. Not medical advice, not for diagnosis or
 > treatment planning, and not reviewed by a clinician.
+
+## Limits of the checks
+
+- **No independent expert review.** The question sets, the glossary and the
+  summaries were read by the people who built them, not by a clinician.
+- **Numbers are checked for presence, not context.** The verifier confirms a
+  figure appears in a cited passage. It does not confirm the passage is about
+  the same drug, condition or population.
+- **The relevance gate is nearly inert at this size.** The index holds
+  {{release.vectors}} vectors. At {{eval.gate.measured_at}} the gate's floor
+  separates answerable from unanswerable questions poorly: on a calibration
+  set it stopped {{eval.gate_calibration.gate_only_absent}} absent questions
+  and {{eval.gate_calibration.gate_only_answerable}}. Most refusals come from
+  the writing step: {{eval.gate_calibration.end_to_end_absent}}.
+- **Older gate figures describe a much smaller collection** of five hundred
+  and sixteen chunks and are not evidence about this index.

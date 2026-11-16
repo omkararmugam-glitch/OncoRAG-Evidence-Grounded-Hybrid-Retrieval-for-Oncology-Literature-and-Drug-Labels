@@ -750,6 +750,241 @@
         }
       }
     },
+    "/api/v1/explain": {
+      "post": {
+        "tags": [
+          "explain"
+        ],
+        "summary": "Extend a section or term to Medium or Large depth",
+        "description": "Retrieves more passages for the section's topic through the existing retrieval pipeline and returns them VERBATIM with their source links and licences. The original answer is never replaced.\n\n`summary=true` adds ONE verified plain-language summary of only the returned passages (a second call only if the first fails verification). It is stricter-limited than /query and counted against a per-session budget; a cache hit costs nothing.\n\nWhen no model is available, or the budget is spent, the passages are still returned: `mode` is `retrieval_only` or `summary_status` says why there is no summary. When the documentation holds nothing more above the gate, `no_more_detail` is true and no prose is generated.",
+        "operationId": "post_explain_api_v1_explain_post",
+        "parameters": [
+          {
+            "name": "x-session-id",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "X-Session-Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ExplainRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ExplainResponse"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Authentication required",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Request validation failed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Rate limit exceeded",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Service unavailable or at capacity",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "Internal error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/glossary": {
+      "get": {
+        "tags": [
+          "explain"
+        ],
+        "summary": "Clinical glossary: defined only by corpus chunks",
+        "description": "Every term with its status. A term is `defined` only when a chunk of the corpus says what it is; the definition is that chunk's wording, verbatim, with the chunk cited. Other terms are `no_definition_available`. No language model is involved.",
+        "operationId": "get_glossary_api_v1_glossary_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GlossaryList"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Authentication required",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Rate limit exceeded",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "Internal error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/glossary/{term}": {
+      "get": {
+        "tags": [
+          "explain"
+        ],
+        "summary": "One glossary term",
+        "description": "A single term by name or id. A term that exists in the glossary but has no defining passage in the corpus returns **200** with `status: no_definition_available` and a null definition, so a client can say so; a name that is not in the glossary at all returns 404. No language model is involved.",
+        "operationId": "get_glossary_term_api_v1_glossary__term__get",
+        "parameters": [
+          {
+            "name": "term",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Term"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GlossaryTerm"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Authentication required",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Rate limit exceeded",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "Internal error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
     "/api/v1/eval/runs": {
       "get": {
         "tags": [
@@ -2714,6 +2949,343 @@
         "title": "EvalSetInfo",
         "description": "One evaluation set, and how much weight it carries.\n\n`synthetic` is surfaced in the API rather than left to the UI, because the\ndistinction between hand-written and LLM-generated questions is the single\nmost important caveat on these numbers, and a frontend should not have to\ninfer it from a set name."
       },
+      "ExplainPassage": {
+        "properties": {
+          "number": {
+            "type": "integer",
+            "title": "Number"
+          },
+          "chunk_id": {
+            "type": "string",
+            "title": "Chunk Id"
+          },
+          "document_id": {
+            "type": "string",
+            "title": "Document Id"
+          },
+          "title": {
+            "type": "string",
+            "title": "Title"
+          },
+          "section": {
+            "type": "string",
+            "title": "Section"
+          },
+          "text": {
+            "type": "string",
+            "title": "Text",
+            "description": "The chunk body, exactly as indexed. Never edited."
+          },
+          "tier": {
+            "type": "string",
+            "title": "Tier",
+            "description": "Reader-facing source type, e.g. 'clinical reference'."
+          },
+          "url": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Url",
+            "description": "Source link, or null when the document has none."
+          },
+          "license": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "License",
+            "description": "Licence, or null when not recorded."
+          },
+          "reading_seconds": {
+            "type": "integer",
+            "title": "Reading Seconds"
+          }
+        },
+        "type": "object",
+        "required": [
+          "number",
+          "chunk_id",
+          "document_id",
+          "title",
+          "section",
+          "text",
+          "tier",
+          "reading_seconds"
+        ],
+        "title": "ExplainPassage"
+      },
+      "ExplainRequest": {
+        "properties": {
+          "section_id": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 200
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Section Id",
+            "description": "Heading of the answer section being extended. Requires section_text."
+          },
+          "section_text": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 8000
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Section Text",
+            "description": "The section's Small text exactly as shown. Used to build a topic query and the cache key; never altered."
+          },
+          "question": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 2000
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Question",
+            "description": "The question that produced the answer."
+          },
+          "term": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 120
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Term",
+            "description": "A glossary term, instead of a section."
+          },
+          "depth": {
+            "type": "string",
+            "enum": [
+              "medium",
+              "large"
+            ],
+            "title": "Depth"
+          },
+          "summary": {
+            "type": "boolean",
+            "title": "Summary",
+            "description": "Also return a verified plain-language summary of ONLY the shown passages.",
+            "default": false
+          },
+          "exclude_chunk_ids": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "maxItems": 60,
+            "title": "Exclude Chunk Ids",
+            "description": "Chunks the original answer already cited; not repeated."
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "depth"
+        ],
+        "title": "ExplainRequest",
+        "description": "Extend one answer section, or one glossary term, to Medium or Large."
+      },
+      "ExplainResponse": {
+        "properties": {
+          "depth": {
+            "type": "string",
+            "enum": [
+              "medium",
+              "large"
+            ],
+            "title": "Depth"
+          },
+          "passages": {
+            "items": {
+              "$ref": "#/components/schemas/ExplainPassage"
+            },
+            "type": "array",
+            "title": "Passages"
+          },
+          "summary": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Summary"
+          },
+          "summary_status": {
+            "type": "string",
+            "enum": [
+              "not_requested",
+              "verified",
+              "failed",
+              "unavailable",
+              "budget_exhausted"
+            ],
+            "title": "Summary Status",
+            "default": "not_requested"
+          },
+          "summary_message": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Summary Message",
+            "description": "Shown when summary was requested and not returned."
+          },
+          "verifier": {
+            "$ref": "#/components/schemas/ExplainVerifier"
+          },
+          "withheld_passages": {
+            "items": {
+              "$ref": "#/components/schemas/WithheldPassage"
+            },
+            "type": "array",
+            "title": "Withheld Passages"
+          },
+          "withheld_note": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Withheld Note"
+          },
+          "no_more_detail": {
+            "type": "boolean",
+            "title": "No More Detail",
+            "description": "True when nothing above the gate adds to the original; passages are then the closest ones, with no generated prose.",
+            "default": false
+          },
+          "message": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Message"
+          },
+          "mode": {
+            "type": "string",
+            "enum": [
+              "full",
+              "retrieval_only"
+            ],
+            "title": "Mode"
+          },
+          "index_version": {
+            "type": "string",
+            "title": "Index Version"
+          },
+          "reading_seconds": {
+            "type": "integer",
+            "title": "Reading Seconds"
+          },
+          "llm_calls": {
+            "type": "integer",
+            "title": "Llm Calls",
+            "default": 0
+          },
+          "cached": {
+            "type": "boolean",
+            "title": "Cached",
+            "default": false
+          },
+          "summaries_remaining": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Summaries Remaining"
+          },
+          "request_id": {
+            "type": "string",
+            "title": "Request Id"
+          },
+          "generated_at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Generated At"
+          }
+        },
+        "type": "object",
+        "required": [
+          "depth",
+          "passages",
+          "verifier",
+          "mode",
+          "index_version",
+          "reading_seconds",
+          "request_id",
+          "generated_at"
+        ],
+        "title": "ExplainResponse"
+      },
+      "ExplainVerifier": {
+        "properties": {
+          "outcome": {
+            "type": "string",
+            "enum": [
+              "not_run",
+              "passed",
+              "regenerated",
+              "failed",
+              "unavailable"
+            ],
+            "title": "Outcome"
+          },
+          "failed_checks": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Failed Checks"
+          }
+        },
+        "type": "object",
+        "required": [
+          "outcome"
+        ],
+        "title": "ExplainVerifier"
+      },
       "FactorCoverageRef": {
         "properties": {
           "named": {
@@ -2887,6 +3459,142 @@
         ],
         "title": "GenerationUnavailable",
         "description": "Why there is no generated prose.\n\nInvariant 6: a missing or failing LLM is a MODE, not an error. The\nresponse is 200 with retrieval results and this object populated, and the\nUI shows a notice. It never produces an error page, because the retrieval\nhalf of this system works and is the half with measured results."
+      },
+      "GlossaryList": {
+        "properties": {
+          "terms": {
+            "items": {
+              "$ref": "#/components/schemas/GlossaryTerm"
+            },
+            "type": "array",
+            "title": "Terms"
+          },
+          "defined": {
+            "type": "integer",
+            "title": "Defined"
+          },
+          "no_definition_available": {
+            "type": "integer",
+            "title": "No Definition Available"
+          }
+        },
+        "type": "object",
+        "required": [
+          "terms",
+          "defined",
+          "no_definition_available"
+        ],
+        "title": "GlossaryList"
+      },
+      "GlossarySource": {
+        "properties": {
+          "chunk_id": {
+            "type": "string",
+            "title": "Chunk Id"
+          },
+          "title": {
+            "type": "string",
+            "title": "Title"
+          },
+          "tier": {
+            "type": "string",
+            "title": "Tier"
+          },
+          "url": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Url"
+          },
+          "license": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "License"
+          }
+        },
+        "type": "object",
+        "required": [
+          "chunk_id",
+          "title",
+          "tier"
+        ],
+        "title": "GlossarySource"
+      },
+      "GlossaryTerm": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "title": "Id"
+          },
+          "term": {
+            "type": "string",
+            "title": "Term"
+          },
+          "kind": {
+            "type": "string",
+            "title": "Kind"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "defined",
+              "no_definition_available"
+            ],
+            "title": "Status"
+          },
+          "definition": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Definition",
+            "description": "Verbatim from the source chunk; null when none defines the term."
+          },
+          "source": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/GlossarySource"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "note": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Note"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "term",
+          "kind",
+          "status"
+        ],
+        "title": "GlossaryTerm"
       },
       "HTTPValidationError": {
         "properties": {
@@ -4499,6 +5207,35 @@
         ],
         "title": "Verification",
         "description": "What the verifier found and what the correction loop did about it.\n\n`outcome` is what a badge renders. The three that matter to a reader are\n`passed`, `corrected` and `partially_withheld`: the middle one says the\nfirst draft was wrong and the second was right, which a single\nverified-true/false would hide."
+      },
+      "WithheldPassage": {
+        "properties": {
+          "chunk_id": {
+            "type": "string",
+            "title": "Chunk Id"
+          },
+          "title": {
+            "type": "string",
+            "title": "Title"
+          },
+          "section": {
+            "type": "string",
+            "title": "Section"
+          },
+          "reason": {
+            "type": "string",
+            "title": "Reason",
+            "description": "Plain wording: what the passage is about instead."
+          }
+        },
+        "type": "object",
+        "required": [
+          "chunk_id",
+          "title",
+          "section",
+          "reason"
+        ],
+        "title": "WithheldPassage"
       }
     }
   }

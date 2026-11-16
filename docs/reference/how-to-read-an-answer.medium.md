@@ -17,7 +17,7 @@ drew on four, and the parts are kept separate on purpose.
 **Then check the citation panel.** It lists the numbers the answer used, the
 numbers that matched no passage, and the passages that went unused. A number
 with no matching passage is a defect and is reported as one. Across the
-40-question safety review, that count was zero.
+{{eval.safety_review.n}} questions of the safety review, that count was zero.
 
 **Then read a passage or two.** Click a citation chip to open the exact text
 behind the claim. This is the step that makes the answer checkable, and it is

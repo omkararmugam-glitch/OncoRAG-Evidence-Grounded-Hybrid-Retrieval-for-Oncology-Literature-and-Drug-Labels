@@ -198,6 +198,30 @@ class Settings(BaseSettings):
         default=120,
         ge=1,
     )
+    rate_limit_explain_per_minute: int = Field(
+        description=(
+            "Per-IP limit for /explain without a summary. Retrieval only, so "
+            "it costs local CPU, but each call runs a reranked retrieval."
+        ),
+        default=30,
+        ge=1,
+    )
+    rate_limit_explain_summary_per_minute: int = Field(
+        description=(
+            "Per-IP limit for /explain with summary=true, which can cost up "
+            "to two language-model calls. Stricter than /query."
+        ),
+        default=3,
+        ge=1,
+    )
+    explain_summary_session_budget: int = Field(
+        description=(
+            "Language-model summaries one browser session may request per "
+            "hour. A cache hit does not count."
+        ),
+        default=6,
+        ge=0,
+    )
 
     # ------------------------------------------------------------ privacy
     log_question_text: bool = Field(

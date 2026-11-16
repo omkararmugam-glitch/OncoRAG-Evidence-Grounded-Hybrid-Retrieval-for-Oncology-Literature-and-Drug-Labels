@@ -1,11 +1,11 @@
 {
   "run_id": "scale-metrics",
   "kind": "metrics",
-  "generated_at": "2026-11-08T00:32:03Z",
+  "generated_at": "2026-11-15T22:47:17Z",
   "corpus_documents": null,
-  "corpus_chunks": 85153,
+  "corpus_chunks": 85328,
   "measured_index_version": null,
-  "git_commit": "057f9fa90add613a187f074b0ce7825876a3e789",
+  "git_commit": "eef627aaf852f02a70967212f78a47a1362352df",
   "headline": "regression n=24 best hybrid_rerank hit 0.917; chunk_grounded n=199 best hybrid_rerank hit 0.904",
   "config_snapshot": {},
   "corpus_hash": null,
@@ -41,20 +41,20 @@
         },
         {
           "name": "precision",
-          "value": 0.1583,
+          "value": 0.15,
           "interval": {
-            "low": 0.0767,
-            "high": 0.24,
+            "low": 0.0709,
+            "high": 0.2291,
             "kind": "mean"
           },
           "sample_size": 24
         },
         {
           "name": "mrr",
-          "value": 0.2847,
+          "value": 0.2812,
           "interval": {
-            "low": 0.1363,
-            "high": 0.4331,
+            "low": 0.1329,
+            "high": 0.4296,
             "kind": "mean"
           },
           "sample_size": 24
@@ -70,7 +70,7 @@
           "sample_size": 24
         }
       ],
-      "p95_latency_ms": 227.7
+      "p95_latency_ms": 244.2
     },
     {
       "method": "regression:vector",
@@ -118,7 +118,7 @@
           "sample_size": 24
         }
       ],
-      "p95_latency_ms": 18.4
+      "p95_latency_ms": 21.4
     },
     {
       "method": "regression:hybrid",
@@ -127,46 +127,46 @@
       "metrics": [
         {
           "name": "recall",
-          "value": 0.875,
+          "value": 0.8333,
           "interval": {
-            "low": 0.7398,
-            "high": 1.0,
+            "low": 0.681,
+            "high": 0.9856,
             "kind": "mean"
           },
           "sample_size": 24
         },
         {
           "name": "precision",
-          "value": 0.275,
+          "value": 0.2667,
           "interval": {
-            "low": 0.1974,
-            "high": 0.3526,
+            "low": 0.1861,
+            "high": 0.3473,
             "kind": "mean"
           },
           "sample_size": 24
         },
         {
           "name": "mrr",
-          "value": 0.4868,
+          "value": 0.4785,
           "interval": {
-            "low": 0.35,
-            "high": 0.6236,
+            "low": 0.3378,
+            "high": 0.6191,
             "kind": "mean"
           },
           "sample_size": 24
         },
         {
           "name": "hit_rate",
-          "value": 0.875,
+          "value": 0.8333,
           "interval": {
-            "low": 0.69,
-            "high": 0.9566,
+            "low": 0.6415,
+            "high": 0.9332,
             "kind": "wilson"
           },
           "sample_size": 24
         }
       ],
-      "p95_latency_ms": 299.7
+      "p95_latency_ms": 308.5
     },
     {
       "method": "regression:hybrid_rerank",
@@ -195,10 +195,10 @@
         },
         {
           "name": "mrr",
-          "value": 0.566,
+          "value": 0.5729,
           "interval": {
-            "low": 0.4301,
-            "high": 0.7018,
+            "low": 0.4384,
+            "high": 0.7075,
             "kind": "mean"
           },
           "sample_size": 24
@@ -214,7 +214,7 @@
           "sample_size": 24
         }
       ],
-      "p95_latency_ms": 961.3
+      "p95_latency_ms": 1045.2
     },
     {
       "method": "chunk_grounded:bm25",
@@ -223,46 +223,46 @@
       "metrics": [
         {
           "name": "recall",
-          "value": 0.8844,
+          "value": 0.8794,
           "interval": {
-            "low": 0.8399,
-            "high": 0.929,
+            "low": 0.834,
+            "high": 0.9248,
             "kind": "mean"
           },
           "sample_size": 199
         },
         {
           "name": "precision",
-          "value": 0.4824,
+          "value": 0.4804,
           "interval": {
-            "low": 0.4351,
-            "high": 0.5297,
+            "low": 0.4328,
+            "high": 0.528,
             "kind": "mean"
           },
           "sample_size": 199
         },
         {
           "name": "mrr",
-          "value": 0.8001,
+          "value": 0.7988,
           "interval": {
-            "low": 0.7502,
-            "high": 0.85,
+            "low": 0.7486,
+            "high": 0.849,
             "kind": "mean"
           },
           "sample_size": 199
         },
         {
           "name": "hit_rate",
-          "value": 0.8844,
+          "value": 0.8794,
           "interval": {
-            "low": 0.8325,
-            "high": 0.9217,
+            "low": 0.8268,
+            "high": 0.9176,
             "kind": "wilson"
           },
           "sample_size": 199
         }
       ],
-      "p95_latency_ms": 443.6
+      "p95_latency_ms": 446.5
     },
     {
       "method": "chunk_grounded:vector",
@@ -281,20 +281,20 @@
         },
         {
           "name": "precision",
-          "value": 0.4432,
+          "value": 0.4412,
           "interval": {
-            "low": 0.3925,
-            "high": 0.4939,
+            "low": 0.3905,
+            "high": 0.492,
             "kind": "mean"
           },
           "sample_size": 199
         },
         {
           "name": "mrr",
-          "value": 0.6595,
+          "value": 0.6587,
           "interval": {
-            "low": 0.6,
-            "high": 0.7191,
+            "low": 0.5991,
+            "high": 0.7183,
             "kind": "mean"
           },
           "sample_size": 199
@@ -310,7 +310,7 @@
           "sample_size": 199
         }
       ],
-      "p95_latency_ms": 19.3
+      "p95_latency_ms": 21.9
     },
     {
       "method": "chunk_grounded:hybrid",
@@ -319,46 +319,46 @@
       "metrics": [
         {
           "name": "recall",
-          "value": 0.8844,
+          "value": 0.8794,
           "interval": {
-            "low": 0.8399,
-            "high": 0.929,
+            "low": 0.834,
+            "high": 0.9248,
             "kind": "mean"
           },
           "sample_size": 199
         },
         {
           "name": "precision",
-          "value": 0.5116,
+          "value": 0.5095,
           "interval": {
-            "low": 0.4635,
-            "high": 0.5596,
+            "low": 0.4612,
+            "high": 0.5579,
             "kind": "mean"
           },
           "sample_size": 199
         },
         {
           "name": "mrr",
-          "value": 0.7561,
+          "value": 0.7549,
           "interval": {
-            "low": 0.7039,
-            "high": 0.8083,
+            "low": 0.7024,
+            "high": 0.8073,
             "kind": "mean"
           },
           "sample_size": 199
         },
         {
           "name": "hit_rate",
-          "value": 0.8844,
+          "value": 0.8794,
           "interval": {
-            "low": 0.8325,
-            "high": 0.9217,
+            "low": 0.8268,
+            "high": 0.9176,
             "kind": "wilson"
           },
           "sample_size": 199
         }
       ],
-      "p95_latency_ms": 513.2
+      "p95_latency_ms": 519.3
     },
     {
       "method": "chunk_grounded:hybrid_rerank",
@@ -377,10 +377,10 @@
         },
         {
           "name": "precision",
-          "value": 0.5025,
+          "value": 0.5005,
           "interval": {
-            "low": 0.4547,
-            "high": 0.5503,
+            "low": 0.4531,
+            "high": 0.5479,
             "kind": "mean"
           },
           "sample_size": 199
@@ -406,7 +406,7 @@
           "sample_size": 199
         }
       ],
-      "p95_latency_ms": 1048.9
+      "p95_latency_ms": 1702.4
     }
   ],
   "breakdowns": [
@@ -434,7 +434,7 @@
         "kind": "wilson"
       },
       "recall": 0.75,
-      "mrr": 0.3854
+      "mrr": 0.4062
     },
     {
       "dimension": "tier",
@@ -743,8 +743,8 @@
     "On set chunk_grounded these methods are NOT distinguishable from the best at n=199 (overlapping 95% intervals): BM25 only, Hybrid (RRF)"
   ],
   "raw": {
-    "generated_at": "2026-11-08T00:32:03",
-    "chunks_in_index": 85153,
+    "generated_at": "2026-11-15T22:47:17",
+    "chunks_in_index": 85328,
     "k": 5,
     "relevance_level": "document",
     "set_notes": {
@@ -766,15 +766,15 @@
               0.2957,
               0.7043
             ],
-            "precision": 0.1583,
+            "precision": 0.15,
             "precision_ci": [
-              0.0767,
-              0.24
+              0.0709,
+              0.2291
             ],
-            "mrr": 0.2847,
+            "mrr": 0.2812,
             "mrr_ci": [
-              0.1363,
-              0.4331
+              0.1329,
+              0.4296
             ],
             "hit_rate": 0.5,
             "hit_rate_ci": [
@@ -789,11 +789,11 @@
             ],
             "latency": {
               "n": 24,
-              "mean_ms": 142.5,
-              "p50_ms": 135.5,
-              "p95_ms": 227.7,
-              "p99_ms": 253.5,
-              "max_ms": 261.0
+              "mean_ms": 158.0,
+              "p50_ms": 150.0,
+              "p95_ms": 244.2,
+              "p99_ms": 287.4,
+              "max_ms": 300.3
             }
           },
           {
@@ -828,38 +828,38 @@
             ],
             "latency": {
               "n": 24,
-              "mean_ms": 611.0,
-              "p50_ms": 14.8,
-              "p95_ms": 18.4,
-              "p99_ms": 11031.6,
-              "max_ms": 14321.1
+              "mean_ms": 447.9,
+              "p50_ms": 18.2,
+              "p95_ms": 21.4,
+              "p99_ms": 7955.0,
+              "max_ms": 10324.8
             }
           },
           {
             "method": "hybrid",
             "label": "Hybrid (RRF)",
             "n": 24,
-            "recall": 0.875,
+            "recall": 0.8333,
             "recall_ci": [
-              0.7398,
-              1.0
+              0.681,
+              0.9856
             ],
-            "precision": 0.275,
+            "precision": 0.2667,
             "precision_ci": [
-              0.1974,
-              0.3526
+              0.1861,
+              0.3473
             ],
-            "mrr": 0.4868,
+            "mrr": 0.4785,
             "mrr_ci": [
-              0.35,
-              0.6236
+              0.3378,
+              0.6191
             ],
-            "hit_rate": 0.875,
+            "hit_rate": 0.8333,
             "hit_rate_ci": [
-              0.69,
-              0.9566
+              0.6415,
+              0.9332
             ],
-            "hit_count": 21,
+            "hit_count": 20,
             "rank1_rate": 0.25,
             "rank1_ci": [
               0.12,
@@ -867,11 +867,11 @@
             ],
             "latency": {
               "n": 24,
-              "mean_ms": 215.0,
-              "p50_ms": 211.9,
-              "p95_ms": 299.7,
-              "p99_ms": 324.5,
-              "max_ms": 331.4
+              "mean_ms": 226.8,
+              "p50_ms": 220.2,
+              "p95_ms": 308.5,
+              "p99_ms": 382.3,
+              "max_ms": 404.3
             }
           },
           {
@@ -888,10 +888,10 @@
               0.2679,
               0.4987
             ],
-            "mrr": 0.566,
+            "mrr": 0.5729,
             "mrr_ci": [
-              0.4301,
-              0.7018
+              0.4384,
+              0.7075
             ],
             "hit_rate": 0.9167,
             "hit_rate_ci": [
@@ -906,11 +906,11 @@
             ],
             "latency": {
               "n": 24,
-              "mean_ms": 973.5,
-              "p50_ms": 675.1,
-              "p95_ms": 961.3,
-              "p99_ms": 5749.8,
-              "max_ms": 7177.5
+              "mean_ms": 1013.9,
+              "p50_ms": 699.8,
+              "p95_ms": 1045.2,
+              "p99_ms": 6039.5,
+              "max_ms": 7528.6
             }
           }
         ],
@@ -943,7 +943,7 @@
               0.4292,
               1.0
             ],
-            "mrr": 0.3854
+            "mrr": 0.4062
           },
           {
             "tier": "wikipedia_general",
@@ -977,27 +977,27 @@
             "method": "bm25",
             "label": "BM25 only",
             "n": 199,
-            "recall": 0.8844,
+            "recall": 0.8794,
             "recall_ci": [
-              0.8399,
-              0.929
+              0.834,
+              0.9248
             ],
-            "precision": 0.4824,
+            "precision": 0.4804,
             "precision_ci": [
-              0.4351,
-              0.5297
+              0.4328,
+              0.528
             ],
-            "mrr": 0.8001,
+            "mrr": 0.7988,
             "mrr_ci": [
-              0.7502,
-              0.85
+              0.7486,
+              0.849
             ],
-            "hit_rate": 0.8844,
+            "hit_rate": 0.8794,
             "hit_rate_ci": [
-              0.8325,
-              0.9217
+              0.8268,
+              0.9176
             ],
-            "hit_count": 176,
+            "hit_count": 175,
             "rank1_rate": 0.7437,
             "rank1_ci": [
               0.6788,
@@ -1005,10 +1005,10 @@
             ],
             "latency": {
               "n": 199,
-              "mean_ms": 327.8,
-              "p50_ms": 320.6,
-              "p95_ms": 443.6,
-              "p99_ms": 488.7,
+              "mean_ms": 328.2,
+              "p50_ms": 325.4,
+              "p95_ms": 446.5,
+              "p99_ms": 480.4,
               "max_ms": 493.0
             }
           },
@@ -1021,15 +1021,15 @@
               0.7211,
               0.8367
             ],
-            "precision": 0.4432,
+            "precision": 0.4412,
             "precision_ci": [
-              0.3925,
-              0.4939
+              0.3905,
+              0.492
             ],
-            "mrr": 0.6595,
+            "mrr": 0.6587,
             "mrr_ci": [
-              0.6,
-              0.7191
+              0.5991,
+              0.7183
             ],
             "hit_rate": 0.7789,
             "hit_rate_ci": [
@@ -1044,38 +1044,38 @@
             ],
             "latency": {
               "n": 199,
-              "mean_ms": 16.2,
-              "p50_ms": 15.8,
-              "p95_ms": 19.3,
-              "p99_ms": 22.4,
-              "max_ms": 31.3
+              "mean_ms": 18.9,
+              "p50_ms": 18.4,
+              "p95_ms": 21.9,
+              "p99_ms": 24.0,
+              "max_ms": 63.7
             }
           },
           {
             "method": "hybrid",
             "label": "Hybrid (RRF)",
             "n": 199,
-            "recall": 0.8844,
+            "recall": 0.8794,
             "recall_ci": [
-              0.8399,
-              0.929
+              0.834,
+              0.9248
             ],
-            "precision": 0.5116,
+            "precision": 0.5095,
             "precision_ci": [
-              0.4635,
-              0.5596
+              0.4612,
+              0.5579
             ],
-            "mrr": 0.7561,
+            "mrr": 0.7549,
             "mrr_ci": [
-              0.7039,
-              0.8083
+              0.7024,
+              0.8073
             ],
-            "hit_rate": 0.8844,
+            "hit_rate": 0.8794,
             "hit_rate_ci": [
-              0.8325,
-              0.9217
+              0.8268,
+              0.9176
             ],
-            "hit_count": 176,
+            "hit_count": 175,
             "rank1_rate": 0.6834,
             "rank1_ci": [
               0.6158,
@@ -1083,11 +1083,11 @@
             ],
             "latency": {
               "n": 199,
-              "mean_ms": 388.1,
-              "p50_ms": 383.2,
-              "p95_ms": 513.2,
-              "p99_ms": 545.2,
-              "max_ms": 568.1
+              "mean_ms": 408.1,
+              "p50_ms": 398.1,
+              "p95_ms": 519.3,
+              "p99_ms": 569.7,
+              "max_ms": 584.3
             }
           },
           {
@@ -1099,10 +1099,10 @@
               0.8636,
               0.9455
             ],
-            "precision": 0.5025,
+            "precision": 0.5005,
             "precision_ci": [
-              0.4547,
-              0.5503
+              0.4531,
+              0.5479
             ],
             "mrr": 0.8072,
             "mrr_ci": [
@@ -1122,11 +1122,11 @@
             ],
             "latency": {
               "n": 199,
-              "mean_ms": 859.3,
-              "p50_ms": 863.2,
-              "p95_ms": 1048.9,
-              "p99_ms": 1180.1,
-              "max_ms": 1241.1
+              "mean_ms": 1164.0,
+              "p50_ms": 1096.8,
+              "p95_ms": 1702.4,
+              "p99_ms": 1813.8,
+              "max_ms": 2020.0
             }
           }
         ],
@@ -1479,6 +1479,6 @@
       "why": "Per-item arrays are omitted from this response to keep it small; they are in the result file under evaluation/results/. The normalised sets, methods and breakdowns above are derived from them."
     }
   },
-  "request_id": "243552d68ab1418c",
+  "request_id": "2b65bf088dc345b5",
   "index_version": "5ebca85c362e1f9a"
 }

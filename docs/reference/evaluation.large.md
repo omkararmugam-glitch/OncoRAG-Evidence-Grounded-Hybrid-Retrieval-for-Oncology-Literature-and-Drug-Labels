@@ -39,10 +39,10 @@ of this reference fails if an evaluation placeholder renders without one.
 
 | Set | n | Written by | Notes |
 |---|---|---|---|
-| Regression | 24 | a person | one question per pre-scale document; wide intervals |
-| Chunk-grounded | 199 | a language model | **synthetic**; always labelled; never pooled |
-| Unanswerable | 19 | a person | absence verified by search, not assumption |
-| Multi-factor | 11 | a person | small; both measured regressions are here |
+| Regression | {{eval.set_size.regression}} | a person | one question per pre-scale document; wide intervals |
+| Chunk-grounded | {{eval.set_size.chunk_grounded}} | a language model | **synthetic**; always labelled; never pooled |
+| Unanswerable | {{eval.set_size.unanswerable}} | a person | absence verified by search, not assumption |
+| Multi-factor | small | a person | the sample size is in the evaluation report; both measured regressions are here |
 
 ## What the synthetic set is, precisely
 
@@ -60,12 +60,12 @@ as the only ground truth. Three consequences, all of which bound its use:
 
 ## Verifying absence
 
-The unanswerable set's first absence test was wrong: it rejected 20 of 22
+The unanswerable set's first absence test was wrong: it rejected most
 candidates because a phrase appeared anywhere in {{corpus.chunks}} chunks -
 methotrexate labels list rheumatoid arthritis, "canine" is head-and-neck
 anatomy, "1929" is a reference year. Absence was redefined as "no chunk title
 or section names it, and at most two chunk bodies mention it", which yielded
-19 verified from a 47-candidate pool.
+{{eval.set_size.unanswerable}} verified questions.
 
 ## What is not measured
 

@@ -32,7 +32,7 @@ sections for the UI to reassemble.
 
 ## The parity guarantee
 
-`tests/console/test_parity.py` runs 20 fixed questions through the real
+`tests/console/test_parity.py` runs a fixed set of questions through the real
 pipeline inside a real HTTP request and asserts the API's answer text is
 byte-identical, with sections, citations, refusal decision, disclaimers,
 context-block numbering and the whole reranked pool equal. It generates once

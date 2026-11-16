@@ -20,6 +20,11 @@ easier than real ones. The set of complex multi-part questions is small. The
 search misses the right document some of the time, and the measured rates are
 on these pages rather than hidden.
 
+Two checks have limits worth knowing. A number is checked for appearing in a
+passage that was cited, not for whether that passage is about the same thing.
+And the score check that can stop an answer does very little on a collection
+this large.
+
 > **What this is not**
 >
 > Not medical advice. Not a tool for diagnosis or treatment planning. Not a

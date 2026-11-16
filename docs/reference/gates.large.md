@@ -37,19 +37,21 @@ structural decision about the answer.
 
 ## The calibration did not transfer
 
-Pre-scale, the floor sat 0.58 logits ABOVE the worst answerable question and
-blocked 1 of 59. It now sits well BELOW it and blocks
-{{eval.gate.false_block_rate}}. The constant is identical and the policy is
-not. Anyone reading `POOL_FLOOR = {{config.POOL_FLOOR}}` and assuming it means
-what it meant at 24 documents would be wrong, and nothing in the number says
-so.
+Before the corpus grew, the floor sat ABOVE the worst answerable question and
+blocked almost nothing. At {{eval.gate.measured_at}} it sits well BELOW it; the
+measured rate is {{eval.gate.false_block_rate}}. The constant is identical and
+the policy is not. Anyone reading `POOL_FLOOR = {{config.POOL_FLOOR}}` and
+assuming it means what it meant on the small corpus would be wrong, and
+nothing in the number says so. Earlier gate figures were measured on a much
+smaller corpus and describe that corpus only.
 
 ## A strictly better floor, not adopted
 
 A sweep found floors catching more unanswerable questions with no additional
-measured false block. Applying the project's own margin rule - at least four
-times the 0.36-logit sensitivity that a formatting change was once observed to
-cause - leaves one candidate at -2.0, catching 14 of 19 instead of 11 of 19.
+measured false block. Applying the project's own margin rule - a multiple of the score sensitivity
+that a formatting change was once observed to cause - leaves one candidate that
+catches more of the unanswerable questions. Figures are in
+`evaluation/results/gate_recalibration.json`.
 
 It was not adopted, and the reason is a measurement the sweep cannot see: the
 end-to-end review refused {{eval.refusal.end_to_end}} while the gate caught

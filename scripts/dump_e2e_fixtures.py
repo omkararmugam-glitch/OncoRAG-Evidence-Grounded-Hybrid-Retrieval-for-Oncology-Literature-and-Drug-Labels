@@ -315,6 +315,35 @@ Try rephrasing using the vocabulary the documents use, or ask about a topic that
     get("/api/v1/admin/runtime", "admin_runtime")
     get("/api/v1/admin/queries", "admin_queries")
 
+    # --- depth control: the real /explain and /glossary handlers -------------
+    from src.llm_provider import LLMResponse
+
+    class _SummaryProvider:
+        def generate(self, system_prompt: str, user_prompt: str) -> LLMResponse:
+            return LLMResponse(
+                text="Different types of treatment are available for people with breast cancer [1].",
+                provider="fake", model="fake", ok=True,
+            )
+
+    pipeline.provider = _SummaryProvider()
+    section = "## Patient Information\nTreatment options for breast cancer are described [1]."
+    explain_body = {"section_id": "Patient Information", "section_text": section,
+                    "question": "What treatment options exist for stage II breast cancer?"}
+    for name, extra in (
+        ("explain_medium", {"depth": "medium"}),
+        ("explain_large", {"depth": "large"}),
+        ("explain_medium_summary", {"depth": "medium", "summary": True}),
+    ):
+        response = client.post("/api/v1/explain", json={**explain_body, **extra})
+        if response.status_code != 200:
+            raise SystemExit(f"POST /explain -> {response.status_code}: {response.text[:300]}")
+        dump(name, response.json())
+    response = client.post("/api/v1/explain", json={"term": "PD-1", "depth": "medium"})
+    dump("explain_term_medium", response.json())
+    get("/api/v1/glossary", "glossary")
+    get("/api/v1/glossary/PD-1", "glossary_term_defined")
+    get("/api/v1/glossary/ECOG%20performance%20status", "glossary_term_undefined")
+
     response = client.post(
         "/api/v1/feedback",
         json={"request_id": "e2e0000000000001", "rating": 4, "category": "helpful"},

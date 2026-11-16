@@ -160,11 +160,18 @@ test.describe("Ask", () => {
     // sentence ("...surgery [1]clinical reference."). They are stripped here
     // before comparing, because what is under test is whether the GENERATED
     // text survived - not how the affordance around it reads.
-    const rendered = await page.locator(".answer-markdown").evaluate((node) => {
-      const clone = node.cloneNode(true) as HTMLElement;
-      clone.querySelectorAll("button").forEach((b) => b.remove());
-      return (clone.textContent ?? "").replace(/\s+/g, " ");
-    });
+    // The answer is rendered section by section (a depth control sits under
+    // each), so there is one `.answer-markdown` per section; their text is
+    // joined in order, which is the whole answer.
+    const rendered = await page.locator(".answer-markdown").evaluateAll((nodes) =>
+      nodes
+        .map((node) => {
+          const clone = node.cloneNode(true) as HTMLElement;
+          clone.querySelectorAll("button").forEach((b) => b.remove());
+          return (clone.textContent ?? "").replace(/\s+/g, " ");
+        })
+        .join(" "),
+    );
 
     for (const line of ANSWER_RESPONSE.answer_markdown.split("\n\n")) {
       const normalised = line.replace(/^#+\s*/, "").replace(/\s+/g, " ").trim();

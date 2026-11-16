@@ -49,6 +49,7 @@ from typing import Any
 from .config import CONFIG, Config
 
 RESULTS = CONFIG.project_root / "evaluation" / "results"
+REFERENCE_DIR = CONFIG.project_root / "docs" / "reference"
 
 
 class PlaceholderError(KeyError):
@@ -311,8 +312,106 @@ _SET_LABELS = {
 }
 
 
+def _release(key: str) -> Resolved:
+    """release.* - from evaluation/results/release_manifest.json (the v1.0-rc
+    manifest: corpus hash, index version, models, prompt version)."""
+    manifest = _load("release_manifest.json")
+    source = "evaluation/results/release_manifest.json"
+    lookup = {
+        "name": manifest["release"],
+        "index_version": manifest["index"]["index_version"],
+        "vectors": manifest["index"]["vectors"],
+        "dimension": manifest["index"]["dimension"],
+        "documents": manifest["corpus"]["documents"],
+        "corpus_sha256": manifest["corpus"]["sha256"][:16],
+        "embedding_model": manifest["models"]["embedding"],
+        "reranker_model": manifest["models"]["reranker"],
+        "generation_model": manifest["models"]["generation_model"],
+        "prompt_version": manifest["prompts"]["prompt_version"],
+    }
+    if key not in lookup:
+        raise PlaceholderError(
+            f"release.{key} is not known. Available: {sorted(lookup)}"
+        )
+    value = lookup[key]
+    return Resolved(_format_number(value), value, source)
+
+
+def _glossary(key: str) -> Resolved:
+    """glossary.* - counts from docs/reference/glossary_clinical.json."""
+    path = REFERENCE_DIR / "glossary_clinical.json"
+    if not path.exists():
+        raise PlaceholderError(f"{path} is missing; run scripts/build_clinical_glossary.py")
+    terms = json.loads(path.read_text(encoding="utf-8"))["terms"]
+    defined = sum(1 for t in terms if t["status"] == "defined")
+    lookup = {"terms": len(terms), "defined": defined, "undefined": len(terms) - defined}
+    if key not in lookup:
+        raise PlaceholderError(f"glossary.{key} is not known. Available: {sorted(lookup)}")
+    return Resolved(_format_number(lookup[key]), lookup[key],
+                    "docs/reference/glossary_clinical.json")
+
+
+def _eval_v11(parts: list[str]) -> Resolved | None:
+    """v1.1 eval placeholders. Every value that is a rate carries its n."""
+    head = parts[0]
+    if head == "set_size" and len(parts) == 2:
+        name = parts[1]
+        if name in ("regression", "chunk_grounded"):
+            n = _load("scale_metrics.json")["sets"][name]["n"]
+            return Resolved(_format_number(n), n, "evaluation/results/scale_metrics.json")
+        gate = _load("gate_recalibration.json")["at_current_floor"]
+        if name == "unanswerable":
+            return Resolved(_format_number(gate["unanswerable_total"]), gate["unanswerable_total"],
+                            "evaluation/results/gate_recalibration.json")
+        if name == "answerable":
+            return Resolved(_format_number(gate["answerable_total"]), gate["answerable_total"],
+                            "evaluation/results/gate_recalibration.json")
+        raise PlaceholderError(
+            "eval.set_size.<regression|chunk_grounded|unanswerable|answerable>")
+    if head == "safety_review" and parts[1:] == ["n"]:
+        n = _load("scale_safety_review.json")["questions"]
+        return Resolved(_format_number(n), n, "evaluation/results/scale_safety_review.json")
+    if head == "battery":
+        b = _load("final_battery_scores.json")
+        source = "evaluation/results/final_battery_scores.json"
+        if parts[1:] == ["pass"]:
+            return Resolved(f"{b['overall']['pass']} of {b['judged']} questions passed "
+                            f"({b['overall_pass_rate'].split(' (')[1].replace(') ', ', 95% interval ')})",
+                            b["overall"]["pass"], source, requires_sample_size=True)
+        if parts[1:] == ["refusal", "gate_only"]:
+            r = b["refusal"]["gate_only_verified_absent"]
+            return Resolved(f"{r} verified-absent questions (gate only)", r, source,
+                            requires_sample_size=True)
+        if parts[1:] == ["refusal", "end_to_end"]:
+            r = b["refusal"]["end_to_end_verified_absent"]
+            return Resolved(f"{r} verified-absent questions (end to end)", r, source,
+                            requires_sample_size=True)
+        raise PlaceholderError("eval.battery.pass | eval.battery.refusal.gate_only | .end_to_end")
+    if head == "gate_calibration":
+        g = _load("gate_calibration_result.json")
+        source = "evaluation/results/gate_calibration_result.json"
+        a, w = g["refusal"]["absent"], g["refusal"]["answerable"]
+        if parts[1:] == ["gate_only_absent"]:
+            return Resolved(f"{a['gate_only']} of {a['n']} (gate only)", a["gate_only"], source,
+                            requires_sample_size=True)
+        if parts[1:] == ["end_to_end_absent"]:
+            return Resolved(f"{a['end_to_end']} of {a['n']} (end to end)", a["end_to_end"], source,
+                            requires_sample_size=True)
+        if parts[1:] == ["gate_only_answerable"]:
+            return Resolved(f"{w['gate_only']} of {w['n']} answerable (gate only)", w["gate_only"],
+                            source, requires_sample_size=True)
+        raise PlaceholderError("eval.gate_calibration.gate_only_absent | end_to_end_absent | gate_only_answerable")
+    if head == "gate" and parts[1:] == ["measured_at"]:
+        n = _load("gate_recalibration.json")["chunks_in_index"]
+        return Resolved(f"{_format_number(n)} chunks", n, "evaluation/results/gate_recalibration.json")
+    return None
+
+
 def _eval(key: str) -> Resolved:
     parts = key.split(".")
+    extra = _eval_v11(parts)
+    if extra is not None:
+        return extra
 
     # ---- refusal: two values, never one -----------------------------------
     if parts[0] == "refusal":
@@ -638,6 +737,8 @@ NAMESPACES = {
     "config": _config,
     "index": _index,
     "eval": _eval,
+    "release": _release,
+    "glossary": _glossary,
     "tests": _tests,
     "example": _example,
 }

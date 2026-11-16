@@ -13,7 +13,7 @@ import {
   ThumbsUp,
 } from "lucide-react";
 import { api, type QueryResponse } from "../api/client";
-import { AnswerMarkdown } from "../components/AnswerMarkdown";
+import { AnswerSections } from "../explain/AnswerSections";
 import { Badge, Button, Card, Stat, Table, Td, Th } from "../components/Primitives";
 import { ErrorState, Loading, NotAvailable } from "../components/States";
 import { PrivacyFirstUseNotice } from "../components/SafetyNotice";
@@ -302,8 +302,9 @@ function AnswerView({
         <FactorCoverageNotice coverage={response.factor_coverage} />
 
         {response.answer_markdown.trim() ? (
-          <AnswerMarkdown
+          <AnswerSections
             markdown={response.answer_markdown}
+            question={response.question}
             blocks={response.context_blocks}
             onCitationClick={(n) => onOpenBlock(n === openBlock ? null : n)}
           />
