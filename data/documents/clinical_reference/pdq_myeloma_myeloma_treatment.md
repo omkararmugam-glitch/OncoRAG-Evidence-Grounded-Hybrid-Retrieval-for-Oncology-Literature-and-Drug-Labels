@@ -6,10 +6,7 @@
 > PDQ last updated: April 25, 2025.
 > Curated excerpt: water-filled to ~7000 words across 11 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Plasma Cell Neoplasms
-
-Go to Patient Version
 
 There are several types of plasma cell neoplasms. These diseases are all associated with a monoclonal (or myeloma) protein (M protein). They include monoclonal gammopathy of undetermined significance (MGUS), isolated plasmacytoma of the bone, extramedullary plasmacytoma, and multiple myeloma.
 

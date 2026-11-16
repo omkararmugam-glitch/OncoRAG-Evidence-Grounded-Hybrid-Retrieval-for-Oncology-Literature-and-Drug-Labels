@@ -5,10 +5,7 @@
 > PDQ last updated: February 12, 2025.
 > Curated excerpt: all 3 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## What Is Prevention?
-
-Go to Health Professional Version
 
 Cancer prevention is action taken to lower the chance of getting cancer. By preventing cancer, the number of new cases of cancer in a group or population is lowered. Hopefully, this will lower the number of deaths caused by cancer.
 
@@ -39,12 +36,6 @@ Ovarian cancer is most common in postmenopausal women. From 2012 to 2021, the nu
 Women who have a family history of ovarian cancer and/or have inherited certain changes in genes, such as the BRCA1 or BRCA2 gene, have a higher risk than those who do not have a family history or who have not inherited these gene changes. For women with inherited risk, genetic counseling and genetic testing can be used to find out more about their likelihood of developing ovarian cancer.
 
 It is hard to find ovarian cancer early. Early ovarian cancer may not cause any symptoms. When symptoms do appear, ovarian cancer is often advanced.
-
-Other PDQ summaries containing information related to ovarian, fallopian tube, and primary peritoneal cancers include:
-
-- Genetics of Breast and Gynecologic Cancers (written for health professionals)
-- Ovarian, Fallopian Tube, and Primary Peritoneal Cancers Screening
-- Ovarian Epithelial, Fallopian Tube, and Primary Peritoneal Cancers Treatment
 
 ## Ovarian, Fallopian Tube, and Primary Peritoneal Cancers Prevention
 

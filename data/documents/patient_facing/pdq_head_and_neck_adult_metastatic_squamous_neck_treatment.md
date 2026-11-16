@@ -5,10 +5,7 @@
 > PDQ last updated: March 14, 2025.
 > Curated excerpt: all 5 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Metastatic Squamous Neck Cancer with Occult Primary
-
-Go to Health Professional Version
 
 ### Metastatic squamous neck cancer with occult primary is a disease in which squamous cell cancer spreads to lymph nodes in the neck and it is not known where the cancer first formed in the body.
 

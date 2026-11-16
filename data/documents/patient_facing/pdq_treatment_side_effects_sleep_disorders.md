@@ -1,14 +1,11 @@
 # Sleep Disorders (PDQ®) - Patient Version
 
 > Source: https://www.cancer.gov/about-cancer/treatment/side-effects/sleep-disorders-pdq
-> NCI PDQ(R) cancer information summary, health professional version. Public domain (U.S. Government work); PDQ is a registered trademark of NCI.
+> NCI PDQ(R) cancer information summary, patient version. Public domain (U.S. Government work); PDQ is a registered trademark of NCI.
 > PDQ last updated: September 17, 2024.
 > Curated excerpt: all 5 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Sleep Disorders
-
-Go to Health Professional Version
 
 ### Getting enough sleep is needed for both physical and mental health.
 

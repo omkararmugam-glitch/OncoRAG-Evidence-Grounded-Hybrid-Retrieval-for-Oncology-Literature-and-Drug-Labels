@@ -1,14 +1,11 @@
 # Cancer Prevention Overview (PDQ®) - Patient Version
 
 > Source: https://www.cancer.gov/about-cancer/causes-prevention/patient-prevention-overview-pdq
-> NCI PDQ(R) cancer information summary, health professional version. Public domain (U.S. Government work); PDQ is a registered trademark of NCI.
+> NCI PDQ(R) cancer information summary, patient version. Public domain (U.S. Government work); PDQ is a registered trademark of NCI.
 > PDQ last updated: May 2, 2025.
 > Curated excerpt: water-filled to ~2500 words across 5 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## What Is Prevention?
-
-Go to Health Professional Version
 
 Cancer prevention is action taken to lower the chance of getting cancer. In 2025, about 2 million people will be diagnosed with cancer in the United States. In addition to the physical problems and emotional distress caused by cancer, the high costs of care are also a burden to patients, their families, and to the public. By preventing cancer, the number of new cases of cancer is lowered. Hopefully, this will reduce the burden of cancer and lower the number of deaths caused by cancer.
 

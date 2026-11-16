@@ -45,6 +45,7 @@ class ExplainRequest(ApiModel):
 
 class ExplainPassage(ApiModel):
     number: int
+    label: str = Field(description="Namespaced citation label: M1, M2 for Medium, L1, L2 for Large. Never collides with the answer's [1], [2].")
     chunk_id: str
     document_id: str
     title: str

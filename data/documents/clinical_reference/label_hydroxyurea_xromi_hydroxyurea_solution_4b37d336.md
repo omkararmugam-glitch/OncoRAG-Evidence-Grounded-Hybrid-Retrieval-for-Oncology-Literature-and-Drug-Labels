@@ -76,7 +76,7 @@ Myelosuppression
 Hemolytic anemia
 Malignancies
 Vasculitic toxicities
-Live vaccinations [see
+Live vaccinations
 Risks with concomitant use of antiretroviral drugs
 Macrocytosis
 Pulmonary toxicity
@@ -95,12 +95,12 @@ If a patient using a CGM is to be prescribed hydroxyurea, consult with the CGM p
 
 ## Use in Specific Populations > Pregnancy
 
-Risk Summary XROMI can cause fetal harm based on findings from animal studies and the drug’s mechanism of action [see]. There are no data with XROMI use in pregnant women to inform a drug-associated risk. In animal reproduction studies, administration of hydroxyurea to pregnant rats and rabbits during organogenesis produced embryotoxic and teratogenic effects at doses 0.8 times and 0.3 times, respectively, the maximum recommended human daily dose on a mg/m2 basis (see). Advise women of the potential risk to a fetus and to avoid becoming pregnant while being treated with XROMI. In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2%–4% and 15%–20%, respectively.
+Risk Summary XROMI can cause fetal harm based on findings from animal studies and the drug’s mechanism of action. There are no data with XROMI use in pregnant women to inform a drug-associated risk. In animal reproduction studies, administration of hydroxyurea to pregnant rats and rabbits during organogenesis produced embryotoxic and teratogenic effects at doses 0.8 times and 0.3 times, respectively, the maximum recommended human daily dose on a mg/m2 basis. Advise women of the potential risk to a fetus and to avoid becoming pregnant while being treated with XROMI. In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2%–4% and 15%–20%, respectively.
 Data Animal Data Hydroxyurea has been demonstrated to be a potent teratogen in a wide variety of animal models, including mice, hamsters, cats, miniature swine, dogs, and monkeys at doses within 1-fold of the human dose given on a mg/m2 basis. Hydroxyurea is embryotoxic and causes fetal malformations (partially ossified cranial bones, absence of eye sockets, hydrocephaly, bipartite sternebrae, missing lumbar vertebrae) at 180 mg/kg/day (about 0.8 times the maximum recommended human daily dose on a mg/m2 basis) in rats and at 30 mg/kg/day (about 0.3 times the maximum recommended human daily dose on a mg/m2 basis) in rabbits. Embryotoxicity was characterized by decreased fetal viability, reduced live litter sizes, and developmental delays. Hydroxyurea crosses the placenta. Single doses of ≥375 mg/kg (about 1.7 times the maximum recommended human daily dose on a mg/m2 basis) to rats caused growth retardation and impaired learning ability.
 
 ## Use in Specific Populations > Pediatric Use
 
-The safety and effectiveness of XROMI have been established in pediatric patients aged 6 months and older with sickle cell anemia with recurrent moderate to severe painful crises. Use of XROMI in these age groups is supported by evidence from a pharmacokinetic, efficacy and safety study, in which 32 pediatric patients ages 6 months to <18 years were enrolled. Among the 32 pediatric patients treated with XROMI, 6 were infants (6 months – 2 years), 16 children (2-6 years) and 10 were adolescents (6-18 years) [see]. Continuous follow-up of the growth of treated children is recommended.
+The safety and effectiveness of XROMI have been established in pediatric patients aged 6 months and older with sickle cell anemia with recurrent moderate to severe painful crises. Use of XROMI in these age groups is supported by evidence from a pharmacokinetic, efficacy and safety study, in which 32 pediatric patients ages 6 months to <18 years were enrolled. Among the 32 pediatric patients treated with XROMI, 6 were infants (6 months – 2 years), 16 children (2-6 years) and 10 were adolescents (6-18 years). Continuous follow-up of the growth of treated children is recommended.
 
 ## Overdosage
 
@@ -146,7 +146,7 @@ There is a risk of myelosuppression. Emphasize the importance of monitoring bloo
 Advise caregivers of the risk of hemolytic anemia. Advise caregivers that the patient will have blood tests to evaluate for this if they develop persistent anemia..
 Advise caregivers that there is a risk of cutaneous vasculitic toxicities and secondary malignancies including leukemia. Advise use of sun protection.
 Advise caregivers to inform the patient's healthcare provider if they have received or are planning to receive vaccinations while taking XROMI as this may result in a severe infection.
-Advise females of reproductive potential of the potential risk to a fetus should they become pregnant while taking XROMI. Advise patients to inform their healthcare provider of a known or suspected pregnancy. Advise females and males of reproductive potential to use contraception during and after treatment with XROMI [see and,].
+Advise females of reproductive potential of the potential risk to a fetus should they become pregnant while taking XROMI. Advise patients to inform their healthcare provider of a known or suspected pregnancy. Advise females and males of reproductive potential to use contraception during and after treatment with XROMI.
 Advise females to discontinue breastfeeding during treatment with XROMI.
 Advise male patients of potential risk to fertility.
 Advise caregivers of patients with HIV infection to contact their healthcare provider for signs and symptoms of pancreatitis, hepatic events, and peripheral neuropathy.

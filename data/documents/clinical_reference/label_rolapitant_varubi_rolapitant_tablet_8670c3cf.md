@@ -68,7 +68,7 @@ In animal fertility studies, rolapitant impaired the fertility in females in a r
 ## Use in Specific Populations > Pregnancy
 
 Risk Summary
-The limited data with VARUBI use in pregnant women are insufficient to inform a drug associated risk of adverse developmental outcomes. In animal reproduction studies, there were no adverse developmental effects observed with oral administration of rolapitant in rats and rabbits during the period of organogenesis at doses up to 1.2 times and 2.9-times, respectively, the maximum recommended human dose (MRHD) (see).
+The limited data with VARUBI use in pregnant women are insufficient to inform a drug associated risk of adverse developmental outcomes. In animal reproduction studies, there were no adverse developmental effects observed with oral administration of rolapitant in rats and rabbits during the period of organogenesis at doses up to 1.2 times and 2.9-times, respectively, the maximum recommended human dose (MRHD).
 The estimated background risk of major birth defects and miscarriage for the indicated population is unknown. All pregnancies have a background risk of birth defect, loss, or other adverse outcomes. In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2 to 4% and 15 to 20%, respectively.
 
 Data

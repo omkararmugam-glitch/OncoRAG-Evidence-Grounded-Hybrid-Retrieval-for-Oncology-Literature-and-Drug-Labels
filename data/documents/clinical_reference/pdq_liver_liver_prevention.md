@@ -5,17 +5,9 @@
 > PDQ last updated: April 30, 2025.
 > Curated excerpt: water-filled to ~7000 words across 6 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## Overview
 
 Note: The Overview section summarizes the published evidence on this topic. The rest of the summary describes the evidence in more detail.
-
-Other PDQ summaries containing information related to liver (hepatocellular) cancer prevention include the following:
-
-- Liver (Hepatocellular) Cancer Screening
-- Primary Liver Cancer Treatment
-- Childhood Liver Cancer Treatment
-- Levels of Evidence for Cancer Screening and Prevention Studies
 
 ### Who Is at Risk?
 

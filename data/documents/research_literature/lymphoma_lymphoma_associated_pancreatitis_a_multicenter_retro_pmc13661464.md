@@ -88,7 +88,3 @@ Future directions include prospective registries with standardized etiological w
 ## Conclusions
 
 Lymphoma-associated pancreatitis is rare (1.8% of hematologic malignancies). Treatment-related causes slightly outnumber direct infiltration. EUS-guided tissue acquisition and PET-CT are valuable for differential diagnosis. The nomogram shows preliminary promise in distinguishing treatment-related from non-treatment-related etiology and predicting 1-year mortality. PTCL subtype is the strongest predictor of poor prognosis. However, given the exploratory nature of the model, external validation is required before clinical implementation.
-
-## Generative AI statement
-
-The author(s) declared that generative AI was not used in the creation of this manuscript.

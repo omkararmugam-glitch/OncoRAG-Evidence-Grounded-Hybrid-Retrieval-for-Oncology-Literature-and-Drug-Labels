@@ -5,10 +5,7 @@
 > PDQ last updated: May 14, 2025.
 > Curated excerpt: water-filled to ~7000 words across 9 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Laryngeal Cancer
-
-Go to Patient Version
 
 ### Incidence and Mortality
 

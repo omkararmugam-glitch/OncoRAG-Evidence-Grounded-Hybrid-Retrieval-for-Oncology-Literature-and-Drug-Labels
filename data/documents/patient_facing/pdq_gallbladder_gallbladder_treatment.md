@@ -5,10 +5,7 @@
 > PDQ last updated: April 10, 2025.
 > Curated excerpt: water-filled to ~2500 words across 5 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Gallbladder Cancer
-
-Go to Health Professional Version
 
 ### Gallbladder cancer is a rare type of cancer that starts in the tissues of the gallbladder.
 
@@ -71,10 +68,6 @@ Treatment may also depend on the age and general health of the patient and wheth
 Gallbladder cancer can be cured only if it is found before it has spread, when it can be removed by surgery. If the cancer has spread, palliative treatment can improve the patient's quality of life by controlling the symptoms and complications of this disease.
 
 ## Stages of Gallbladder Cancer
-
-### Tests and procedures to stage gallbladder cancer are usually done at the same time as diagnosis.
-
-Learn more about tests and procedures used to detect, diagnose, and stage gallbladder cancer in the General Information section.
 
 ### There are three ways that cancer spreads in the body.
 

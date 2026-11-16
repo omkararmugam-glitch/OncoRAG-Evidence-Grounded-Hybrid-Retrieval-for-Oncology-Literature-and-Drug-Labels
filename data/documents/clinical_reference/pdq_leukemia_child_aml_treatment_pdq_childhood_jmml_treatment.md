@@ -5,7 +5,6 @@
 > PDQ last updated: December 10, 2024.
 > Curated excerpt: all 10 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## Incidence
 
 Juvenile myelomonocytic leukemia (JMML) is a rare leukemia that occurs approximately ten times less frequently than acute myeloid leukemia in children. The annual incidence is about 1 to 2 cases per 1 million people. JMML is the most common myeloproliferative neoplasm observed in young children, presenting at a median age of approximately 1.8 years. It occurs more commonly in boys (male-to-female ratio, approximately 2.5:1).

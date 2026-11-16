@@ -127,5 +127,3 @@ Fosaprepitant is a prodrug of aprepitant and accordingly, its antiemetic effects
 ## Clinical Pharmacology > Pharmacodynamics
 
 Cardiac Electrophysiology In a randomized, double-blind, positive-controlled, thorough QTc study, a single 200 mg dose of fosaprepitant (approximately 1.3 times the recommended dose) had no effect on the QTc interval.
-
-## Clinical Pharmacology > Pharmacokinetics

@@ -80,5 +80,3 @@ Subsequently, we confirmed that the functional interaction between, miR-4732-3p,
 Functionally, LIPT1 knockdown markedly impaired clonogenic growth, migration, and invasion, with Cu(II)-Elesclomol further reinforcing these inhibitory effects. Conversely, LIPT1 overexpression enhanced colony formation and metastatic behavior and partially rescued the suppression induced by miR-4732-3p. However, copper overload abrogated the pro-growth and pro-migratory effects of LIPT1.
 
 The results indicate that miR-4732-3p suppresses LIPT1 expression,–resulting in elevated intracellular copper levels and triggering stress responses in HCC cells. This stress response consequently impairs cell proliferation and metastatic capacity by interfering with major oncogenic signaling pathways. Furthermore, copper-induced stress acts as a strong enhancer of this regulatory cascade, consequently enhancing miR-4732-3p’s tumor-suppressive effect on the development of HCC.
-
-## Discussion

@@ -1,10 +1,9 @@
 # Childhood NUT Carcinoma (PDQ®) - Patient Version
 
 > Source: https://www.cancer.gov/types/midline/patient-child-midline-tract-carcinoma-treatment-pdq
-> NCI PDQ(R) cancer information summary, health professional version. Public domain (U.S. Government work); PDQ is a registered trademark of NCI.
+> NCI PDQ(R) cancer information summary, patient version. Public domain (U.S. Government work); PDQ is a registered trademark of NCI.
 > PDQ last updated: December 9, 2024.
 > Curated excerpt: all 10 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
-
 
 ## What is childhood NUT carcinoma?
 

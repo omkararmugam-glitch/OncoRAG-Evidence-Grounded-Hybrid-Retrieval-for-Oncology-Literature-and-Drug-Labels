@@ -5,10 +5,7 @@
 > PDQ last updated: July 25, 2024.
 > Curated excerpt: water-filled to ~7000 words across 6 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## Overview
-
-Go to Patient Version
 
 Depression is a comorbid, disabling syndrome that affects up to approximately 25% of cancer patients. This prevalence significantly exceeds the prevalence in the general population. However, most patients do not receive potentially effective treatments, and only 5% see a mental health professional.
 

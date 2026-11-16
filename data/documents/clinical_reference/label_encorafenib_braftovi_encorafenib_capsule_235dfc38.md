@@ -18,7 +18,7 @@ BRAFTOVI is indicated, in combination with cetuximab, for the treatment of adult
 
 **1.3 BRAF V600E Mutation-Positive Metastatic Non-Small Cell Lung Cancer (NSCLC).** BRAFTOVI is indicated, in combination with binimetinib, for the treatment of adult patients with metastatic non-small cell lung cancer (NSCLC) with a BRAF V600E mutation, as detected by an FDA-authorized test.
 
-**1.4 Limitations of Use.** BRAFTOVI is not indicated for treatment of patients with wild-type BRAF melanoma, wild-type BRAF CRC, or wild-type BRAF NSCLC [see.
+**1.4 Limitations of Use.** BRAFTOVI is not indicated for treatment of patients with wild-type BRAF melanoma, wild-type BRAF CRC, or wild-type BRAF NSCLC.
 
 ## Dosage and Administration
 
@@ -26,21 +26,21 @@ BRAF V600E or V600K Mutation-Positive Unresectable or Metastatic Melanoma
 Confirm the presence of a BRAF V600E or V600K mutation in tumor specimens prior to initiating BRAFTOVI. Information on FDA-authorized tests for the detection of BRAF V600E and V600K mutations in melanoma is available at:.
 
 BRAF V600E Mutation-Positive Metastatic Colorectal Cancer (CRC)
-Confirm the presence of a BRAF V600E mutation in plasma or tumor tissue prior to initiating BRAFTOVI [see,]. If no mutation is detected in a plasma specimen, test tumor tissue. Information on FDA-authorized tests for the detection of BRAF V600E mutations in CRC is available at:.
+Confirm the presence of a BRAF V600E mutation in plasma or tumor tissue prior to initiating BRAFTOVI. If no mutation is detected in a plasma specimen, test tumor tissue. Information on FDA-authorized tests for the detection of BRAF V600E mutations in CRC is available at:.
 BRAF V600E Mutation-Positive Metastatic Non‑Small Cell Lung Cancer (NSCLC)
-Confirm the presence of a BRAF V600E mutation in tumor or plasma specimens prior to initiating BRAFTOVI [see,]. If no mutation is detected in a plasma specimen, test tumor tissue. Information on FDA-authorized tests for the detection of BRAF V600E mutations in NSCLC is available at:.
+Confirm the presence of a BRAF V600E mutation in tumor or plasma specimens prior to initiating BRAFTOVI. If no mutation is detected in a plasma specimen, test tumor tissue. Information on FDA-authorized tests for the detection of BRAF V600E mutations in NSCLC is available at:.
 
 **2.2 Recommended Dosage for BRAF V600E or V600K Mutation-Positive Unresectable or Metastatic Melanoma and for BRAF V600E Mutation-Positive Metastatic Non-Small Cell Lung Cancer (NSCLC).** The recommended dosage of BRAFTOVI is 450 mg (six 75 mg capsules) orally once daily in combination with binimetinib until disease progression or unacceptable toxicity. Refer to the binimetinib prescribing information for recommended binimetinib dosing information.
 
 **2.3 Recommended Dosage for BRAF V600E Mutation-Positive Metastatic Colorectal Cancer (CRC).** The recommended dosage of BRAFTOVI is 300 mg (four 75 mg capsules) orally once daily until disease progression or unacceptable toxicity in combination with:
 biweekly cetuximab and mFOLFOX6 (fluorouracil, leucovorin and oxaliplatin) or biweekly cetuximab and FOLFIRI (fluorouracil, leucovorin and irinotecan)
-weekly cetuximab [see].
+weekly cetuximab.
 
 **2.4 Administration.** BRAFTOVI may be taken with or without food. Do not take a missed dose of BRAFTOVI within 12 hours of the next dose of BRAFTOVI.
 Do not take an additional dose if vomiting occurs after BRAFTOVI administration but continue with the next scheduled dose.
 
 BRAF V600E or V600K Mutation-Positive Unresectable or Metastatic Melanoma or BRAF V600E Mutation-Positive Metastatic NSCLC
-If binimetinib is withheld, reduce BRAFTOVI to a maximum dose of 300 mg (four 75 mg capsules) once daily until binimetinib is resumed [see].
+If binimetinib is withheld, reduce BRAFTOVI to a maximum dose of 300 mg (four 75 mg capsules) once daily until binimetinib is resumed.
 Dose reductions for adverse reactions associated with BRAFTOVI are presented in Table 1.
 Table 1: Recommended Dose Reductions for BRAFTOVI for Adverse Reactions – Melanoma or NSCLC
 
@@ -146,7 +146,7 @@ Coadministration of BRAFTOVI with OATP1B1, OATP1B3, or BCRP substrates can resul
 ## Use in Specific Populations > Pregnancy
 
 Risk Summary
-Based on its mechanism of action, BRAFTOVI can cause fetal harm when administered to a pregnant woman. There are no available clinical data on the use of BRAFTOVI during pregnancy. In animal reproduction studies, encorafenib produced embryo-fetal developmental changes in rats and rabbits and was an abortifacient in rabbits at doses greater than or equal to those resulting in exposures approximately 26 (in the rat) and 178 (in the rabbit) times the human exposure at the clinical dose of 450 mg, with no clear findings at lower doses (see). Advise pregnant women and females of reproductive potential of the potential risk to a fetus.
+Based on its mechanism of action, BRAFTOVI can cause fetal harm when administered to a pregnant woman. There are no available clinical data on the use of BRAFTOVI during pregnancy. In animal reproduction studies, encorafenib produced embryo-fetal developmental changes in rats and rabbits and was an abortifacient in rabbits at doses greater than or equal to those resulting in exposures approximately 26 (in the rat) and 178 (in the rabbit) times the human exposure at the clinical dose of 450 mg, with no clear findings at lower doses. Advise pregnant women and females of reproductive potential of the potential risk to a fetus.
 In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2% to 4% and 15% to 20%, respectively.
 
 Data
@@ -187,7 +187,7 @@ In the setting of BRAF-mutant CRC, induction of EGFR-mediated MAPK pathway activ
 ## Clinical Pharmacology > Pharmacodynamics
 
 Cardiac Electrophysiology
-A dedicated study to evaluate the QT prolongation potential of BRAFTOVI has not been conducted. BRAFTOVI is associated with dose-dependent QTc interval prolongation. Based on a central tendency analysis of QTc in a study of adult patients with melanoma who received the recommended dose of BRAFTOVI in combination with binimetinib, the largest mean (90% CI) QTcF change from baseline (ΔQTcF) was 18 (14 to 22) ms [see].
+A dedicated study to evaluate the QT prolongation potential of BRAFTOVI has not been conducted. BRAFTOVI is associated with dose-dependent QTc interval prolongation. Based on a central tendency analysis of QTc in a study of adult patients with melanoma who received the recommended dose of BRAFTOVI in combination with binimetinib, the largest mean (90% CI) QTcF change from baseline (ΔQTcF) was 18 (14 to 22) ms.
 
 ## Clinical Pharmacology > Pharmacokinetics
 

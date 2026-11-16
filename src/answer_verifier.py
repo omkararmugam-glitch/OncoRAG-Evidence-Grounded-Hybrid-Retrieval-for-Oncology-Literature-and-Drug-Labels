@@ -642,6 +642,18 @@ def _quantity_pattern(token: str) -> str:
     return "".join(parts)
 
 
+_DASH_VARIANTS = str.maketrans({c: "-" for c in "‐‑‒–—−"})
+
+
+def fold_dashes(text: str) -> str:
+    """Hyphen, en dash, em dash, figure dash, non-breaking hyphen and the minus
+    sign compare as one character. COMPARISON ONLY: the stored text and the
+    answer keep the characters their source used. `18–75` and `18-75` are the
+    same range; `18-57` is not (the digits are untouched), and a minus sign stays
+    a sign (`−5` becomes `-5`, which still does not match a bare `5`)."""
+    return text.translate(_DASH_VARIANTS)
+
+
 def _token_present(token: str, haystack: str) -> bool:
     """Is this quantity in the text, in the same form?
 
@@ -656,6 +668,7 @@ def _token_present(token: str, haystack: str) -> bool:
     """
     if not haystack:
         return False
+    token, haystack = fold_dashes(token), fold_dashes(haystack)
     pattern = _quantity_pattern(token)
     # Word units ("18 Years") and the letter of a p-value ("P = 0.916") are
     # capitalised either way in sources. Symbols (mg, Gy) stay case-sensitive.

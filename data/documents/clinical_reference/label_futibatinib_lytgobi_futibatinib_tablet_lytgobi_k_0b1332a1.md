@@ -69,7 +69,7 @@ Futibatinib is a CYP3A substrate. Concomitant use of a strong CYP3A inducer decr
 ## Use in Specific Populations > Pregnancy
 
 Risk Summary
-Based on findings in an animal study and its mechanism of action, LYTGOBI can cause fetal harm or loss of pregnancy when administered to a pregnant woman. There are no available data on the use of LYTGOBI in pregnant women. Oral administration of futibatinib to pregnant rats during the period of organogenesis at maternal plasma exposures below the human exposure at the clinical dose of 20 mg resulted in fetal malformations, fetal growth retardation, and embryo-fetal death (see). Advise pregnant women of the potential risk to a fetus.
+Based on findings in an animal study and its mechanism of action, LYTGOBI can cause fetal harm or loss of pregnancy when administered to a pregnant woman. There are no available data on the use of LYTGOBI in pregnant women. Oral administration of futibatinib to pregnant rats during the period of organogenesis at maternal plasma exposures below the human exposure at the clinical dose of 20 mg resulted in fetal malformations, fetal growth retardation, and embryo-fetal death. Advise pregnant women of the potential risk to a fetus.
 In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2% to 4% and 15% to 20%, respectively.
 Data
 Animal Data

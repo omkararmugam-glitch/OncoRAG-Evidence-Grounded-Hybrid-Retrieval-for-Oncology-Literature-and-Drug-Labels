@@ -20,5 +20,3 @@ Risk factors for primary liver cancer include:
 - Obesity and diabetes
 
 Symptoms can include a lump or pain on the right side of your abdomen and yellowing of the skin. However, you may not have symptoms until the cancer is advanced. This makes it harder to treat. Doctors use tests that examine the liver and the blood to diagnose liver cancer. Treatment options include surgery, radiation, chemotherapy, or liver transplantation.
-
-NIH: National Cancer Institute

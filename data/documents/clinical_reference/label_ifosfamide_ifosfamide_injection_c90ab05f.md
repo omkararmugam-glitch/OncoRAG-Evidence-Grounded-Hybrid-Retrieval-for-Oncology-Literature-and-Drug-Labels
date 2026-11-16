@@ -55,7 +55,7 @@ Tubular damage may become apparent during therapy, months or even years after ce
 The risk and expected benefits of ifosfamide therapy should be carefully weighed when considering the use of ifosfamide in patients with preexisting renal impairment or reduced nephron reserve.
 Urotoxic side effects, especially hemorrhagic cystitis, have been very commonly associated with the use of ifosfamide. These urotoxic effects can be reduced by prophylactic use of mesna.
 Hemorrhagic cystitis requiring blood transfusion has been reported with ifosfamide. The risk of hemorrhagic cystitis is dose-dependent and increased with administration of single high doses compared to fractionated administration. Hemorrhagic cystitis after a single dose of ifosfamide has been reported. Past or concomitant radiation of the bladder or busulfan treatment may increase the risk for hemorrhagic cystitis.
-Before starting treatment, it is necessary to exclude or correct any urinary tract obstructions [see
+Before starting treatment, it is necessary to exclude or correct any urinary tract obstructions
 During or immediately after administration, adequate amounts of fluid should be ingested or infused to force dieresis in order to reduce the risk of urinary tract toxicity. Obtain a urinalysis prior to each dose of ifosfamide. If microscopic hematuria (greater than 10 RBCs per high power field) is present, then subsequent administration should be withheld until complete resolution. Further administration of ifosfamide should be given with vigorous oral or parenteral hydration.
 Ifosfamide should be used with caution, if at all, in patients with active urinary tract infections.
 
@@ -88,7 +88,7 @@ Anaphylactic/anaphylactoid reactions have been reported in association with ifos
 
 Ifosfamide may interfere with normal wound healing.
 
-Ifosfamide is excreted in breast milk. Women must not breastfeed during treatment with ifosfamide [see].
+Ifosfamide is excreted in breast milk. Women must not breastfeed during treatment with ifosfamide.
 
 ## Adverse Reactions
 
@@ -191,7 +191,7 @@ Ifosfamide and its metabolites are known to be substantially excreted by the kid
 ## Overdosage
 
 No specific antidote for ifosfamide is known.
-Patients who receive an overdose should be closely monitored for the development of toxicities. Serious consequences of overdosage include manifestations of dose-dependent toxicities such as CNS toxicity, nephrotoxicity, myelosuppression, and mucositis [see
+Patients who receive an overdose should be closely monitored for the development of toxicities. Serious consequences of overdosage include manifestations of dose-dependent toxicities such as CNS toxicity, nephrotoxicity, myelosuppression, and mucositis
 Management of overdosage would include general supportive measures to sustain the patient through any period of toxicity that might occur, including appropriate state-of-the-art treatment for any concurrent infection, myelosuppression, or other toxicity. Ifosfamide as well as ifosfamide metabolites are dialyzable.
 Cystitis prophylaxis with mesna may be helpful in preventing or limiting urotoxic effects with overdose.
 
@@ -206,5 +206,3 @@ Ifosfamide is a white crystalline powder that is soluble in water.
 ## Clinical Pharmacology > Mechanism of Action
 
 Ifosfamide is a prodrug that requires metabolic activation by hepatic cytochrome P450 isoenzymes to exert its cytotoxic activity. Activation occurs by hydroxylation at the ring carbon atom forming the unstable intermediate 4-hydroxyifosfamide and its ring-opened aldo tautomer, which decomposes to yield the cytotoxic and urotoxic compound acrolein and an alkylating isophosphoramide mustard as well as multiple other nontoxic products. The exact mechanism of action of ifosfamide has not been determined, but its cytotoxic action is primarily through DNA crosslinks caused by alkylation by the isophosphoramide mustard at guanine N-7 positions. The formation of inter- and intra-strand cross-links in the DNA results in cell death.
-
-## Clinical Pharmacology > Pharmacokinetics

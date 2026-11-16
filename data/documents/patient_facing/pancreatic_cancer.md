@@ -6,10 +6,7 @@
 > PDQ last updated: July 8, 2026.
 > Curated excerpt: water-filled to ~2500 words across 7 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Pancreatic Cancer
-
-Go to Health Professional Version
 
 ### Pancreatic cancer is a type of cancer that forms in the tissues of the pancreas.
 
@@ -155,8 +152,6 @@ One of the following types of surgery may be used to take out the tumor:
 **Radiation therapy.**
 
 Radiation therapy uses high-energy x-rays or other types of radiation to kill cancer cells or keep them from growing. Pancreatic cancer is sometimes treated with external beam radiation therapy. This type of radiation therapy uses a machine outside the body to send radiation toward the area of the body with cancer.
-
-Learn more about External Beam Radiation Therapy for Cancer and Radiation Therapy Side Effects.
 
 **Chemotherapy.**
 

@@ -171,5 +171,3 @@ Among the 197 patients who were dependent on red blood cell (RBC) and/or platele
 Carcinogenicity studies have not been performed with gilteritinib.
 Gilteritinib was not mutagenic in a bacterial mutagenesis (Ames) assay and was not clastogenic in a chromosome aberration test assay in Chinese hamster lung cells. Gilteritinib was positive for the induction of micronuclei in mouse bone marrow cells from 65 mg/kg (195 mg/m2) the mid dose tested (approximately 2.6 times the recommended human dose of 120 mg).
 The effect of XOSPATA on human fertility is unknown. Administration of 10 mg/kg/day gilteritinib in the 4-week study in dogs (12 days of dosing) resulted in degeneration and necrosis of germ cells and spermatid giant cell formation in the testis as well as single cell necrosis of the epididymal duct epithelia of the epididymal head.
-
-## Patient Counseling Information

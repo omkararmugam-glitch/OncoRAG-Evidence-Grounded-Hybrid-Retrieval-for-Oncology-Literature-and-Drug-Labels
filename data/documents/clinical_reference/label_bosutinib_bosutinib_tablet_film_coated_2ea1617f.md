@@ -115,5 +115,3 @@ Pediatric use information is approved for PF PRISM CV’s BOSULIF® (bosutinib) 
 **8.6 Renal Impairment.** Reduce the bosutinib tablets starting dose in patients with moderate (creatinine clearance [CLcr] 30 to 50 mL/min, estimated by Cockcroft-Gault (C-G)) and severe (CLcr less than 30 mL/min, C-G) renal impairment at baseline. For patients who have declining renal function while on bosutinib tablets who cannot tolerate the starting dose, follow dose adjustment recommendations for toxicity. Bosutinib tablet has not been studied in patients undergoing hemodialysis.
 
 **8.7 Hepatic Impairment.** Reduce the bosutinib tablets dosage in patients with hepatic impairment (Child-Pugh A, B, or C).
-
-## Use in Specific Populations > Pregnancy

@@ -5,12 +5,9 @@
 > PDQ last updated: April 7, 2025.
 > Curated excerpt: all 5 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## Overview
 
 Note: The Overview section summarizes the published evidence on this topic. The rest of the summary describes the evidence in more detail.
-
-Other PDQ summaries on Stomach (Gastric) Cancer Screening; Gastric Cancer Treatment; and Levels of Evidence for Cancer Screening and Prevention Studies are also available.
 
 ### Who Is at Risk?
 

@@ -5,10 +5,7 @@
 > PDQ last updated: February 12, 2025.
 > Curated excerpt: water-filled to ~2500 words across 6 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Mycosis Fungoides (Including Sézary Syndrome)
-
-Go to Health Professional Version
 
 ### Mycosis fungoides and Sézary syndrome are diseases in which lymphocytes (a type of white blood cell) become malignant (cancerous) and affect the skin.
 

@@ -5,10 +5,7 @@
 > PDQ last updated: February 21, 2025.
 > Curated excerpt: water-filled to ~7000 words across 2 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## Overview
-
-Go to Patient Version
 
 Note: The Overview section summarizes the published evidence on this topic. The rest of the summary describes the evidence in more detail.
 

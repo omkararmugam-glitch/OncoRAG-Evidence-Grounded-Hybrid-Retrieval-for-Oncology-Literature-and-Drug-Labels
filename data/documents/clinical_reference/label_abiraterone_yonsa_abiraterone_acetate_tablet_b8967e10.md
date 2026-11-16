@@ -125,7 +125,7 @@ For patients who develop hepatotoxicity during treatment, interruption of treatm
 
 Risk Summary
 The safety and efficacy of YONSA have not been established in females. Based on findings from animal studies and the mechanism of action, YONSA can cause fetal harm and potential loss of pregnancy.
-There are no human data on the use of YONSA in pregnant women. In animal reproduction studies, oral administration of abiraterone acetate to pregnant rats during organogenesis, caused adverse developmental effects at maternal exposures of approximately ≥ 0.03 times the human exposure (AUC) at the recommended dose (see).
+There are no human data on the use of YONSA in pregnant women. In animal reproduction studies, oral administration of abiraterone acetate to pregnant rats during organogenesis, caused adverse developmental effects at maternal exposures of approximately ≥ 0.03 times the human exposure (AUC) at the recommended dose.
 Data
 Animal Data
 In an embryo-fetal developmental toxicity study in rats, abiraterone acetate caused developmental toxicity when administered at oral doses of 10, 30 or 100 mg/kg/day throughout the period of organogenesis (gestational days 6-17). Findings included embryo-fetal lethality (increased post implantation loss and resorptions and decreased number of live fetuses), fetal developmental delay (skeletal effects) and urogenital effects (bilateral ureter dilation) at doses >10 mg/kg/day, decreased fetal ano-genital distance at >30 mg/kg/day, and decreased fetal body weight at 100 mg/kg/day. Doses >10 mg/kg/day caused maternal toxicity. The doses tested in rats resulted in systemic exposures (AUC) approximately 0.03, 0.1 and 0.3 times, respectively, the AUC in patients.
@@ -158,5 +158,3 @@ Changes in serum prostate specific antigen (PSA) levels may be observed but have
 In a clinical study in patients with metastatic CRPC who were treated with YONSA 500 mg once daily and methylprednisolone 4 mg twice daily for 84 days, the average serum testosterone level ± standard deviation (SD) on days 9 and 10 of treatment was 0.33 ± 0.09 ng/dL.
 Cardiac Electrophysiology
 In a multi-center, open-label, single-arm trial, 33 patients with metastatic CRPC received a dose of 1,000 mg once daily orally of another abiraterone acetate product at least 1 hour before or 2 hours after a meal in combination with a different corticosteroid orally twice daily. Assessments up to Cycle 2 Day 2 showed no large changes in the QTc interval (i.e., >20 ms) from baseline. However, small increases in the QTc interval (i.e., <10 ms) due to abiraterone acetate cannot be excluded due to study design limitations.
-
-## Clinical Pharmacology > Pharmacokinetics

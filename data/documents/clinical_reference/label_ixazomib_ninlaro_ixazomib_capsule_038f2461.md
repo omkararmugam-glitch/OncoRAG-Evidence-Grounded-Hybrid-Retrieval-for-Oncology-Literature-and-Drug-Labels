@@ -96,7 +96,7 @@ Hepatotoxicity
 ## Use in Specific Populations > Pregnancy
 
 Risk Summary
-Based on its mechanism of action and data from animal reproduction studies, NINLARO can cause fetal harm when administered to a pregnant woman. There are no available data on NINLARO use in pregnant women to evaluate drug-associated risk. Ixazomib caused embryo-fetal toxicity in pregnant rats and rabbits at doses resulting in exposures that were slightly higher than those observed in patients receiving the recommended dose (see). Advise pregnant women of the potential risk to a fetus.
+Based on its mechanism of action and data from animal reproduction studies, NINLARO can cause fetal harm when administered to a pregnant woman. There are no available data on NINLARO use in pregnant women to evaluate drug-associated risk. Ixazomib caused embryo-fetal toxicity in pregnant rats and rabbits at doses resulting in exposures that were slightly higher than those observed in patients receiving the recommended dose. Advise pregnant women of the potential risk to a fetus.
 In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2 to 4% and 15 to 20%, respectively.
 
 Data

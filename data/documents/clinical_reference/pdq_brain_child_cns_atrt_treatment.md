@@ -5,10 +5,7 @@
 > PDQ last updated: March 3, 2025.
 > Curated excerpt: all 5 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Childhood Central Nervous System (CNS) Atypical Teratoid/Rhabdoid Tumor
-
-Go to Patient Version
 
 Primary brain tumors, including atypical teratoid/rhabdoid tumors (AT/RTs), are a diverse group of diseases that together constitute the most common solid tumors of childhood. The PDQ childhood brain tumor treatment summaries are primarily organized according to the World Health Organization classification of nervous system tumors. Brain tumors are classified according to histology, but immunohistochemical analysis, cytogenetic and molecular genetic findings, and measures of mitotic activity are increasingly used in tumor diagnosis and classification. Tumor location, extent of spread, and age at diagnosis are important factors that affect treatment and prognosis. For a description of the classification of nervous system tumors and a link to the corresponding treatment summary for each type of brain tumor, see Childhood Brain and Spinal Cord Tumors Summary Index.
 

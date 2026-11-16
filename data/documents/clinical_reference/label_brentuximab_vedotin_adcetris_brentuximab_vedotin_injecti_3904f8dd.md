@@ -147,7 +147,7 @@ Hyperglycemia
 ## Use in Specific Populations > Pregnancy
 
 Risk Summary
-ADCETRIS can cause fetal harm based on the findings from animal studies and the drug’s mechanism of action. In animal reproduction studies, administration of brentuximab vedotin to pregnant rats during organogenesis at doses similar to the clinical dose of 1.8 mg/kg every three weeks caused embryo-fetal toxicities, including congenital malformations (see). The available data from case reports on ADCETRIS use in pregnant women are insufficient to inform a drug-associated risk of adverse developmental outcomes. Advise a pregnant woman of the potential risk to a fetus.
+ADCETRIS can cause fetal harm based on the findings from animal studies and the drug’s mechanism of action. In animal reproduction studies, administration of brentuximab vedotin to pregnant rats during organogenesis at doses similar to the clinical dose of 1.8 mg/kg every three weeks caused embryo-fetal toxicities, including congenital malformations. The available data from case reports on ADCETRIS use in pregnant women are insufficient to inform a drug-associated risk of adverse developmental outcomes. Advise a pregnant woman of the potential risk to a fetus.
 The estimated background risk of major birth defects and miscarriage for the indicated population is unknown. All pregnancies have a background risk of birth defect, loss, or other adverse outcomes. In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2–4% and 15–20%, respectively.
 Data
 Animal Data
@@ -184,5 +184,3 @@ In the clinical trial of ADCETRIS in relapsed or refractory LBCL (Study 8: ECHEL
 ## Overdosage
 
 There is no known antidote for overdosage of ADCETRIS. In case of overdosage, the patient should be closely monitored for adverse reactions, particularly neutropenia, and supportive treatment should be administered.
-
-## Description

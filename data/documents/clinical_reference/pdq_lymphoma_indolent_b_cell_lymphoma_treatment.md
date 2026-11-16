@@ -5,7 +5,6 @@
 > PDQ last updated: May 14, 2025.
 > Curated excerpt: water-filled to ~7000 words across 9 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About B-Cell Non-Hodgkin Lymphoma
 
 The non-Hodgkin lymphomas (NHL) are a heterogeneous group of lymphoproliferative malignancies with differing patterns of behavior and responses to treatment. This summary focuses primarily on indolent B-cell NHL. For information about B-cell and T-cell lymphomas, see Aggressive B-Cell Non-Hodgkin Lymphoma Treatment, Peripheral T-Cell Non-Hodgkin Lymphoma Treatment and Mycosis Fungoides and Other Cutaneous T-Cell Lymphomas Treatment.

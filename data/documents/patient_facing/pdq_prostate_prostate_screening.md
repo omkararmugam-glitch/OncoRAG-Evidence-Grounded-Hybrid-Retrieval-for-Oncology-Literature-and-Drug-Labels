@@ -5,10 +5,7 @@
 > PDQ last updated: December 10, 2024.
 > Curated excerpt: all 4 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## What Is Screening?
-
-Go to Health Professional Version
 
 Screening is looking for cancer before a person has any symptoms. This can help find cancer at an early stage. When abnormal tissue or cancer is found early, it may be easier to treat. By the time symptoms appear, cancer may have begun to spread.
 
@@ -25,11 +22,6 @@ If a screening test result is abnormal, you may need to have more tests done to 
 The prostate is a gland in the male reproductive system. It lies just below the bladder (the organ that collects and empties urine) and in front of the rectum (the lower part of the intestine). It is about the size of a walnut and surrounds part of the urethra (the tube that empties urine from the bladder). The prostate gland makes fluid that is part of the semen.
 
 As men age, the prostate may get bigger. A bigger prostate may block the flow of urine from the bladder and cause problems with sexual function. This condition is called benign prostatic hyperplasia (BPH). BPH is not cancer, but surgery may be needed to correct it. The symptoms of BPH or of other problems in the prostate may be similar to symptoms of prostate cancer.
-
-Other PDQ summaries containing information related to prostate cancer include:
-
-- Prostate Cancer Prevention
-- Prostate Cancer Treatment
 
 ### Prostate cancer is the most common nonskin cancer among men in the United States.
 

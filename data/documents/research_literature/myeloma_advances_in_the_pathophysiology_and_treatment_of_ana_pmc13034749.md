@@ -96,5 +96,3 @@ Because the high incidence of anaemia during the new immunotherapies as CAR-T ce
 In MM patients, the effect of sotatercept has been recently investigated (ACE-011), in combination with melphalan, prednisone and thalidomide (MPT) showing a significant bone anabolic and erythropoietic effect. In the clinical trial, MM patients received subcutaneous injections of 0.1, 0.3, 0.5 mg/kg sotatercept or placebo every 28 days for a total of four cycles, in combination with MPT. The results suggest that sotatercept at medium and high doses can effectively improve Hb levels in multiple myeloma patients, with a dose--response effect. Currently, clinical studies of sotatercept in combination with lenalidomide/pomalidomide and dexamethasone for the treatment of multiple myeloma patients are ongoing (NCT01562405) waiting for the results.
 
 Finally, a novel ALK-2 inhibitor, INCB000928, is currently assessed in a phase 1/2 trial in patients with myelodysplastic syndrome or MM who are transfusion-dependent or have symptomatic anaemia (NCT04582539).
-
-## Conclusions

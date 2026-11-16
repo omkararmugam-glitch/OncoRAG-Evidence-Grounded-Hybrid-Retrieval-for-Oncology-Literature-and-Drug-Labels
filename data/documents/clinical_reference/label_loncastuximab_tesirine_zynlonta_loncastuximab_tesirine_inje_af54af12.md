@@ -176,7 +176,7 @@ Fertility studies have not been conducted with loncastuximab tesirine-lpyl. Resu
 ## Patient Counseling Information
 
 Advise the patient to read the FDA-approved patient labeling (Patient Information).
-Effusion and Edema, Including Capillary Leak Syndrome: Advise patients to contact their healthcare provider if they experience swelling, rapid weight gain, shortness of breath, worsening malaise, dizziness, or difficult, labored breathing. [see.
+Effusion and Edema, Including Capillary Leak Syndrome: Advise patients to contact their healthcare provider if they experience swelling, rapid weight gain, shortness of breath, worsening malaise, dizziness, or difficult, labored breathing..
 Myelosuppression: Advise patients to immediately contact their healthcare provider for a fever of 100.4°F (38°C) or greater, or signs or symptoms of bruising or bleeding. Advise patients of the need for periodic monitoring of blood counts.
 Infections: Advise patients to immediately contact their healthcare provider for signs or symptoms of infection, including fever, chills, weakness and/or difficulty breathing.
 Hepatotoxicity, Including Drug-Induced Liver Injury: Inform patients that liver problems, including drug-induced liver injury and abnormalities in liver tests, may develop during ZYNLONTA treatment. Advise patients that they will need monitoring of their liver through regular blood testing throughout their treatment. Advise patients to contact their healthcare provider immediately if they experience abdominal discomfort, pruritus, dark urine, or jaundice..

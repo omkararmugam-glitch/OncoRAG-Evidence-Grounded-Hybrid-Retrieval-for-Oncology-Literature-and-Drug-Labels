@@ -160,5 +160,3 @@ Cardiac Electrophysiology
 A concentration-QT analysis of the data in patients with breast cancer treated with KISQALI at doses ranging from 50 to 1200 mg (0.083 to 2 times of the approved recommended high dose) suggested that ribociclib causes concentration-dependent increases in QTcF interval.
 In patients with early breast cancer, the estimated mean QTcF interval change from baseline for the KISQALI 400 mg in combination with non-steroidal aromatase inhibitor (NSAI) was 10.0 ms (90% CI: 8.0, 11.9) at the mean steady-state Cmax.
 In patients with advanced or metastatic breast cancer the estimated mean QTcF interval change from baseline for the KISQALI 600 mg in combination with aromatase inhibitors or fulvestrant was 22.0 ms (90% CI: 20.6, 23.4) and 23.7 ms (90% CI: 22.3, 25.1), respectively, and was 34.7 ms (90% CI: 31.6, 37.8) in combination with tamoxifen at the mean steady-state Cmax.
-
-## Clinical Pharmacology > Pharmacokinetics

@@ -66,5 +66,3 @@ Surgery can include laser excision of small vocal cord lesions, partial laryngec
 Cancer of the trachea is a rare cancer usually classified as a lung cancer.
 
 Most tumors of the salivary glands differ from the common head and neck cancers in cause, histopathology, clinical presentation, and therapy. Other uncommon tumors arising in the head and neck include teratomas, adenocarcinomas, adenoid cystic carcinomas, and mucoepidermoid carcinomas. Rarer still are melanomas and lymphomas of the upper aerodigestive tract.
-
-## Causes

@@ -5,10 +5,7 @@
 > PDQ last updated: June 26, 2024.
 > Curated excerpt: water-filled to ~7000 words across 8 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## Overview
-
-Go to Patient Version
 
 Health care providers will encounter bereaved individuals throughout their personal and professional lives. Individual diversity, family and social networks, and micro- and macrocultural influences contribute to the way one experiences and expresses grief. The progression from advanced cancer to death is experienced in different ways by different people. Most people will experience common or normal grief and will, with time, adjust to the loss; others will experience more severe grief reactions such as prolonged or complicated grief and will benefit from treatment. Some may even find that the cancer experience, although it is difficult and trying, may lead to significant personal growth for the patient and others in the patient’s family and social network.
 

@@ -197,5 +197,3 @@ Response assessment results using independent radiology review were consistent w
 Carcinogenicity studies have not been conducted with mirvetuximab soravtansine-gynx or DM4.
 DM4 and the metabolite, S-methyl DM4, were clastogenic in the in vivo rat bone marrow micronucleus study. DM4 and S-methyl DM4 were not mutagenic in the bacterial reverse mutation (Ames) assay.
 Fertility studies have not been conducted with mirvetuximab soravtansine-gynx or DM4.
-
-## Patient Counseling Information

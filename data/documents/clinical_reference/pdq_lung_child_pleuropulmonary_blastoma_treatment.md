@@ -5,7 +5,6 @@
 > PDQ last updated: April 3, 2025.
 > Curated excerpt: all 8 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## Types of Pleuropulmonary Blastoma
 
 Pleuropulmonary blastoma is a rare and highly aggressive pulmonary malignancy that can present as a pulmonary or pleural mass. In most cases, pleuropulmonary blastoma is associated with germline pathogenic variants of the DICER1 gene. The International Pleuropulmonary Blastoma/DICER1 Registry is a valuable resource for information about this rare malignancy.

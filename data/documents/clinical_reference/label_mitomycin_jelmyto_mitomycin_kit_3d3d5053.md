@@ -59,7 +59,7 @@ Bone Marrow Suppression
 ## Use in Specific Populations > Pregnancy
 
 Risk Summary
-Based on findings in animals and mechanism of action, JELMYTO can cause fetal harm when administered to a pregnant woman. There are no available data on JELMYTO use in pregnant women to inform the drug-associated risk. In animal reproduction studies, administration of mitomycin resulted in teratogenicity (see). Advise pregnant women of the potential risk to a fetus.
+Based on findings in animals and mechanism of action, JELMYTO can cause fetal harm when administered to a pregnant woman. There are no available data on JELMYTO use in pregnant women to inform the drug-associated risk. In animal reproduction studies, administration of mitomycin resulted in teratogenicity. Advise pregnant women of the potential risk to a fetus.
 The estimated background risk of major birth defects and miscarriage for the indicated population is unknown. In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2% - 4% and 15% - 20%, respectively.
 
 Data

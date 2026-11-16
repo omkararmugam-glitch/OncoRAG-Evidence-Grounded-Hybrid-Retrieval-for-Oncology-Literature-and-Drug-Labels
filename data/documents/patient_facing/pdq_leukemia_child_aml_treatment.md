@@ -5,10 +5,7 @@
 > PDQ last updated: June 5, 2024.
 > Curated excerpt: water-filled to ~2500 words across 9 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Childhood Acute Myeloid Leukemia and Other Myeloid Malignancies
-
-Go to Health Professional Version
 
 ### Childhood acute myeloid leukemia (AML) is a type of cancer in which the bone marrow makes a large number of abnormal blood cells.
 

@@ -5,10 +5,7 @@
 > PDQ last updated: May 13, 2025.
 > Curated excerpt: all 4 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## What Is Screening?
-
-Go to Health Professional Version
 
 Screening is looking for cancer before a person has any symptoms. This can help find cancer at an early stage. When abnormal tissue or cancer is found early, it may be easier to treat. By the time symptoms appear, cancer may have begun to spread.
 
@@ -28,8 +25,6 @@ The thyroid uses iodine, a mineral found in some foods and in iodized salt, to h
 
 - control heart rate, body temperature, and how quickly food is changed into energy (metabolism)
 - control the amount of calcium in the blood
-
-Learn more about thyroid cancer at Thyroid Cancer Treatment.
 
 ### Thyroid cancer is found more often in women.
 

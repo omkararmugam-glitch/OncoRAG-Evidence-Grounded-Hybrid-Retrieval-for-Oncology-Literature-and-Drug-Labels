@@ -21,7 +21,6 @@ The list of inciting agents is vast and involves various classes of medication a
 
 ### Chemotherapy drugs
 
-Source:
 - Anthracyclines, such as doxorubicin
 - Alkylating agents, such as cyclophosphamide
 - HER2 inhibitors
@@ -40,8 +39,6 @@ Source:
 - Pesticides such as organophosphates
 
 ### Abused substances
-
-Source:
 
 - Alcohol: chronic heavy consumption leading to alcoholic cardiomyopathy
 - Recreational drugs: cocaine, methamphetamine

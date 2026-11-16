@@ -5,10 +5,7 @@
 > PDQ last updated: February 12, 2025.
 > Curated excerpt: all 4 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Ovarian Borderline Tumors
-
-Go to Patient Version
 
 ### Incidence and Mortality
 

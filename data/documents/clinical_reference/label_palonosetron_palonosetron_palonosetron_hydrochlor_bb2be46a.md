@@ -103,7 +103,7 @@ Injection site reactions: including burning, induration, discomfort and pain
 
 Risk Summary
 There are no available data on palonosetron HCl use in pregnant women to inform a drug-associated risk.
-In animal reproduction studies, no effects on embryo-fetal development were observed with the administration of oral palonosetron HCl during the period of organogenesis at doses up to 1,894 and 3,789 times the recommended human intravenous dose in rats and rabbits, respectively (see).
+In animal reproduction studies, no effects on embryo-fetal development were observed with the administration of oral palonosetron HCl during the period of organogenesis at doses up to 1,894 and 3,789 times the recommended human intravenous dose in rats and rabbits, respectively.
 The estimated background risk of major birth defects and miscarriage for the indicated population is unknown. All pregnancies have a background risk of birth defect, loss, or other adverse outcomes. In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2 to 4% and 15 to 20%, respectively.
 
 Data

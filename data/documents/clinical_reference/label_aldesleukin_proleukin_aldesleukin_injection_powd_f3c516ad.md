@@ -131,8 +131,8 @@ Aldesleukin causes release of cytokines that may suppress activity of CYP enzyme
 ## Use in Specific Populations > Pregnancy
 
 Risk Summary
-Based on findings in an animal study and its mechanism of action, Proleukin may cause fetal harm or loss of pregnancy when administered to a pregnant woman. Data on the use of Proleukin in pregnant women are limited and insufficient to assess the drug-associated risk of major birth defects, miscarriage, or other adverse maternal or fetal outcomes; however, development of capillary leak syndrome during pregnancy can lead to adverse fetal outcomes (see).
-Intravenous administration of aldesleukin to pregnant rats during the period of organogenesis resulted in embryo lethality at doses 27 times and maternal toxicities at doses 2.1 times the human exposure at the recommended clinical dose (see). Advise pregnant women of the potential risk to a fetus.
+Based on findings in an animal study and its mechanism of action, Proleukin may cause fetal harm or loss of pregnancy when administered to a pregnant woman. Data on the use of Proleukin in pregnant women are limited and insufficient to assess the drug-associated risk of major birth defects, miscarriage, or other adverse maternal or fetal outcomes; however, development of capillary leak syndrome during pregnancy can lead to adverse fetal outcomes.
+Intravenous administration of aldesleukin to pregnant rats during the period of organogenesis resulted in embryo lethality at doses 27 times and maternal toxicities at doses 2.1 times the human exposure at the recommended clinical dose. Advise pregnant women of the potential risk to a fetus.
 In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2%–4% and 15–20%, respectively.
 
 Clinical Considerations

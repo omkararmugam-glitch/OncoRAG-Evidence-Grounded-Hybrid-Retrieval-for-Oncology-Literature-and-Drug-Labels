@@ -24,5 +24,3 @@ You may have no symptoms at first. They may appear as the cancer grows. See your
 Tests to diagnose kidney cancer include blood, urine, and imaging tests. You may also have a biopsy.
 
 Treatment depends on your age, your overall health and how advanced the cancer is. It might include surgery, chemotherapy, or radiation, biologic, or targeted therapies. Biologic therapy boosts your body's own ability to fight cancer. Targeted therapy uses drugs or other substances that attack specific cancer cells with less harm to normal cells.
-
-NIH: National Cancer Institute

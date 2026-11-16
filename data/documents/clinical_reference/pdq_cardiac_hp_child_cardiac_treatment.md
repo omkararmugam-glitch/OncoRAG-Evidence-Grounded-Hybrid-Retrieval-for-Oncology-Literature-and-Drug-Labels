@@ -5,10 +5,7 @@
 > PDQ last updated: April 3, 2025.
 > Curated excerpt: all 6 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## Incidence and Types of Childhood Cardiac Tumors
-
-Go to Patient Version
 
 Cardiac tumors are rare in children, with an autopsy frequency of 0.001% to 0.30%. In one report, the percentage of cardiac surgeries performed as a result of cardiac tumors was 0.093%.
 

@@ -85,7 +85,7 @@ Hepatotoxicity, including VOD
 ## Use in Specific Populations > Pregnancy
 
 Risk summary
-Based on published literature studies with L-asparaginase in pregnant animals, ONCASPAR can cause fetal harm when administered to a pregnant woman. There are no available data on ONCASPAR use in pregnant women to evaluate for a drug-associated risk of major birth defects, miscarriage, or adverse maternal or fetal outcomes. Published literature studies in pregnant animals suggest asparagine depletion may cause harm to the animal offspring (see). Advise pregnant women of the potential risk to a fetus. In the U.S. general population, the estimated background risks of major birth defects and miscarriage in clinically recognized pregnancies are 2 to 4% and 15 to 20%, respectively.
+Based on published literature studies with L-asparaginase in pregnant animals, ONCASPAR can cause fetal harm when administered to a pregnant woman. There are no available data on ONCASPAR use in pregnant women to evaluate for a drug-associated risk of major birth defects, miscarriage, or adverse maternal or fetal outcomes. Published literature studies in pregnant animals suggest asparagine depletion may cause harm to the animal offspring. Advise pregnant women of the potential risk to a fetus. In the U.S. general population, the estimated background risks of major birth defects and miscarriage in clinically recognized pregnancies are 2 to 4% and 15 to 20%, respectively.
 
 Data
 

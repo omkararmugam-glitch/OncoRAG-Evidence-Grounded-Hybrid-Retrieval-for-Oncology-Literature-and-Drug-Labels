@@ -203,5 +203,3 @@ Males
 Pomalidomide is present in the semen of males who take pomalidomide capsules. Therefore, males must always use a latex or synthetic condom during any sexual contact with females of reproductive potential while taking pomalidomide capsules and for up to 4 weeks after discontinuing pomalidomide capsules, even if they have undergone a successful vasectomy. Male patients taking pomalidomide capsules must not donate sperm.
 Infertility
 Based on findings in animals, female fertility may be compromised by treatment with pomalidomide capsules.
-
-## Use in Specific Populations > Pediatric Use

@@ -164,5 +164,3 @@ Erlotinib tablets for oral administration are available in three dosage strength
 ## Clinical Pharmacology > Mechanism of Action
 
 Epidermal growth factor receptor (EGFR) is expressed on the cell surface of both normal and cancer cells. In some tumor cells signaling through this receptor plays a role in tumor cell survival and proliferation irrespective of EGFR mutation status. Erlotinib reversibly inhibits the kinase activity of EGFR, preventing autophosphorylation of tyrosine residues associated with the receptor and thereby inhibiting further downstream signaling. Erlotinib binding affinity for EGFR exon 19 deletion or exon 21 (L858R) mutations is higher than its affinity for the wild type receptor. Erlotinib inhibition of other tyrosine kinase receptors has not been fully characterized.
-
-## Clinical Pharmacology > Pharmacokinetics

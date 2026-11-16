@@ -106,7 +106,7 @@ Severe Cutaneous Adverse Reactions
 ## Use in Specific Populations > Pregnancy
 
 Risk Summary
-Based on the mechanism of action and findings in animals, TIVDAK can cause fetal harm when administered to a pregnant woman. There are no available human data on TIVDAK use in pregnant women to inform a drug-associated risk. In an animal reproduction study, administration of the small molecule component of TIVDAK, MMAE, to pregnant rats during organogenesis caused embryo-fetal mortality and structural abnormalities at exposures below the clinical exposure at the recommended dose (see). Advise patients of the potential risk to a fetus.
+Based on the mechanism of action and findings in animals, TIVDAK can cause fetal harm when administered to a pregnant woman. There are no available human data on TIVDAK use in pregnant women to inform a drug-associated risk. In an animal reproduction study, administration of the small molecule component of TIVDAK, MMAE, to pregnant rats during organogenesis caused embryo-fetal mortality and structural abnormalities at exposures below the clinical exposure at the recommended dose. Advise patients of the potential risk to a fetus.
 The background risk of major birth defects and miscarriage for the indicated population is unknown. In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2%-4% and 15%-20%, respectively.
 Data Animal Data
 No embryo-fetal development studies in animals have been performed with tisotumab vedotin-tftv. In an embryo-fetal development study in pregnant rats, administration of two intravenous doses of MMAE, the small molecule component of TIVDAK, on gestational days 6 and 13 caused embryo-fetal mortality and structural abnormalities, including protruding tongue, malrotated limbs, gastroschisis, and agnathia compared to controls at a dose of 0.2 mg/kg (approximately 0.5-fold the human area under the curve [AUC] at the recommended dose).
@@ -160,5 +160,3 @@ Strong CYP3A4 Inducers: Rifampin (strong CYP3A4 inducer) used concomitantly with
 In Vitro Studies
 Cytochrome P450 (CYP) Enzymes: MMAE does not inhibit CYP1A2, CYP2B6, CYP2C8, CYP2C9, CYP2C19, or CYP2D6. MMAE did not induce any major CYP450 enzymes in human hepatocytes.
 Transporter Systems: MMAE is a substrate of P-glycoprotein (P-gp), but not an inhibitor of P-gp.
-
-## Clinical Studies

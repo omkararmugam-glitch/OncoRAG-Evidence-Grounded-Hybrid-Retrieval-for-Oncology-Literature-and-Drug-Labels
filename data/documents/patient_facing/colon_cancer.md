@@ -6,10 +6,7 @@
 > PDQ last updated: May 16, 2025.
 > Curated excerpt: water-filled to ~2500 words across 7 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Colon Cancer
-
-Go to Health Professional Version
 
 ### Colon cancer is a type of cancer that forms in the tissues of the colon.
 
@@ -46,8 +43,6 @@ The process used to find out whether cancer has spread within the colon or to ot
 ### Some people decide to get a second opinion.
 
 You may want to get a second opinion to confirm your colon cancer diagnosis and treatment plan. If you seek a second opinion, you will need to get medical test results and reports from the first doctor to share with the second doctor. The second doctor will review the pathology report, slides, and scans. They may agree with the first doctor, suggest changes or another treatment approach, or provide more information about your cancer.
-
-Learn more about choosing a doctor and getting a second opinion at Finding Cancer Care. You can contact NCI’s Cancer Information Service via chat, email, or phone (both in English and Spanish) for help finding a doctor, hospital, or getting a second opinion.
 
 ### Certain factors affect prognosis (chance of recovery) and treatment options.
 
@@ -164,8 +159,6 @@ Radiation therapy uses high-energy x-rays or other types of radiation to kill ca
 - External radiation therapy uses a machine outside the body to send radiation toward the area of the body with cancer.
 - Internal radiation therapy uses a radioactive substance sealed in needles, seeds, wires, or catheters that are placed directly into or near the cancer. Internal radiation therapy may be used to treat colon cancer that has spread to the liver.
 
-Learn more about Radiation Therapy to Treat Cancer and Radiation Therapy Side Effects.
-
 **Targeted therapy.**
 
 Targeted therapy uses drugs or other substances to identify and attack specific cancer cells. Your doctor may suggest biomarker tests to help predict your response to certain targeted therapy drugs. Learn more about Biomarker Testing for Cancer Treatment.
@@ -181,8 +174,6 @@ Targeted therapies used to treat colon cancer include:
 - regorafenib
 - ziv-aflibercept
 
-Learn more about Targeted Therapy to Treat Cancer.
-
 **Immunotherapy.**
 
 Immunotherapy helps a person’s immune system fight cancer. Your doctor may suggest biomarker tests to help predict your response to certain immunotherapy drugs. Learn more about Biomarker Testing for Cancer Treatment.
@@ -192,8 +183,6 @@ Immunotherapy drugs used to treat colon cancer include:
 - ipilimumab
 - nivolumab
 - pembrolizumab
-
-Learn more about Immunotherapy to Treat Cancer.
 
 ## Treatment of Stage 0 (carcinoma in situ)
 

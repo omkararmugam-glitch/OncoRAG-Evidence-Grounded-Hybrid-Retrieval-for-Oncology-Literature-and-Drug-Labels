@@ -6,10 +6,7 @@
 > PDQ last updated: May 14, 2025.
 > Curated excerpt: water-filled to ~7000 words across 9 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Prostate Cancer
-
-Go to Patient Version
 
 The median age at diagnosis of prostate cancer is 67 years. Prostate cancer may be cured when localized, and it frequently responds to treatment when widespread. The rate of tumor growth varies from very slow to moderately rapid, and some patients may have prolonged survival even after the cancer has metastasized to distant sites, such as bone. The 5-year relative survival rate for men diagnosed in the United States from 2014 to 2020 with local or regional disease was greater than 99%, and the rate for distant disease was 37%; a 97% survival rate was observed for all stages combined. The approach to treatment is influenced by age and coexisting medical problems. Side effects of various forms of treatment should be considered in selecting appropriate management.
 

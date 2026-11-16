@@ -157,5 +157,3 @@ There is no need for any dosage adjustment when administering ZOLADEX to male ge
 ## Overdosage
 
 The pharmacologic properties of ZOLADEX and its mode of administration make accidental or intentional overdosage unlikely. There is no experience of overdosage from clinical trials. Animal studies indicate that no increased pharmacologic effect occurred at higher doses or more frequent administration. Subcutaneous doses of the drug as high as 1 mg/kg/day in rats and dogs did not produce any nonendocrine related sequelae; this dose is up to 250 times the estimated human daily dose based on the body surface area. If overdosage occurs, it should be managed symptomatically.
-
-## Description

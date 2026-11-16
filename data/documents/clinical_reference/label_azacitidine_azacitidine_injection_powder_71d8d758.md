@@ -25,8 +25,8 @@ Obtain complete blood counts, liver chemistries and serum creatinine prior to th
 Monitor patients for hematologic response and renal toxicities, and delay or reduce dosage if necessary.
 Pediatric use information is approved for Celgene Corporation's Vidaza (azacitidine for injection). However, due to Celgene Corporation's marketing exclusivity rights, this drug product is not labeled with that information.
 
-**2.5 Dosage Adjustment Based on Hematology Laboratory Values.** For adult patients with baseline (start of treatment) WBC greater than or equal to 3 x109/L, ANC greater than or equal to 1.5 x109/L, and platelets greater than or equal to 75 x109/L, adjust the dose as follows, based on nadir counts for any given cycle:
-For adult patients whose baseline counts are WBC less than 3 x109/L, ANC less than 1.5 x109/L, or platelets less than 75 x109/L, base dose adjustments on nadir counts and bone marrow biopsy cellularity at the time of the nadir as noted below, unless there is clear improvement in differentiation (percentage of mature granulocytes is higher and ANC is higher than at onset of that course) at the time of the next cycle, in which case continue the current dose.
+**2.5 Dosage Adjustment Based on Hematology Laboratory Values.** For adult patients with baseline (start of treatment) WBC greater than or equal to 3 x10^9/L, ANC greater than or equal to 1.5 x10^9/L, and platelets greater than or equal to 75 x10^9/L, adjust the dose as follows, based on nadir counts for any given cycle:
+For adult patients whose baseline counts are WBC less than 3 x10^9/L, ANC less than 1.5 x10^9/L, or platelets less than 75 x10^9/L, base dose adjustments on nadir counts and bone marrow biopsy cellularity at the time of the nadir as noted below, unless there is clear improvement in differentiation (percentage of mature granulocytes is higher and ANC is higher than at onset of that course) at the time of the next cycle, in which case continue the current dose.
 If a nadir as defined in the table above has occurred, give the next course 28 days after the start of the preceding course, provided that both the WBC and the platelet counts are greater than 25% above the nadir and rising. If a greater than 25% increase above the nadir is not seen by day 28, reassess counts every 7 days. If a 25% increase is not seen by day 42, reduce the scheduled dose by 50%.
 Pediatric use information is approved for Celgene Corporation's Vidaza (azacitidine for injection). However, due to Celgene Corporation's marketing exclusivity rights, this drug product is not labeled with that information.
 
@@ -190,5 +190,3 @@ Elderly patients are more likely to have decreased renal function. Monitor renal
 ## Overdosage
 
 One case of overdose with azacitidine for injection was reported during clinical trials. A patient experienced diarrhea, nausea, and vomiting after receiving a single intravenous dose of approximately 290 mg/m2, almost 4 times the recommended starting dose. The events resolved without sequelae, and the correct dose was resumed the following day. In the event of overdosage, the patient should be monitored with appropriate blood counts and should receive supportive treatment, as necessary. There is no known specific antidote for azacitidine for injection overdosage.
-
-## Description

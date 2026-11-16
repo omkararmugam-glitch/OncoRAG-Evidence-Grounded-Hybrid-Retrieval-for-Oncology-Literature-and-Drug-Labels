@@ -118,5 +118,3 @@ Typical MRI findings consist of multiple small enhancing nodules in subependymal
 FDG-PET typically demonstrates low metabolic activity, whereas methionine PET shows high uptake. This mismatch has been proposed as a characteristic metabolic pattern, though necrotic or inflammatory lesions remain differential considerations. MRS may reveal decreased NAA, indicating neuronal loss, and increased metabolites suggestive of proliferative activity.
 
 Because LYG shares imaging and clinical features with a wide range of other disorders, its diagnosis can be particularly difficult. Both focal and diffuse intracranial processes must be considered in the differential, including IP-CNSL, primary CNS vasculitis, malignant glioma, metastatic neoplasms, and multiple sclerosis, among others.
-
-## Lymphomatosis Cerebri

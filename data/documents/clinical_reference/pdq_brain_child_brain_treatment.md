@@ -5,7 +5,6 @@
 > PDQ last updated: December 19, 2023.
 > Curated excerpt: all 2 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Childhood Brain and Spinal Cord Tumors
 
 Primary brain tumors are a diverse group of diseases that together constitute the most common solid tumor of childhood. The Central Brain Tumor Registry of the United States (CBTRUS) estimates that approximately 4,300 U.S. children are diagnosed each year.

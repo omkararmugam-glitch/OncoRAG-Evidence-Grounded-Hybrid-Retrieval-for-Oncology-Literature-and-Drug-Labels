@@ -143,5 +143,3 @@ Study arms:
 
 - Control cohort (No intervention)
 - Infected cohort (Experimental)
-
-## Eligibility Criteria

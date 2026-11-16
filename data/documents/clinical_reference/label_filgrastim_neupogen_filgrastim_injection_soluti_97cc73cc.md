@@ -29,7 +29,7 @@
 Administer NEUPOGEN at least 24 hours after chemotherapy. Do not administer NEUPOGEN within the 24-hour period prior to chemotherapy. A transient increase in neutrophil count is typically seen 1 to 2 days after initiation of NEUPOGEN therapy. Therefore, to ensure a sustained therapeutic response, administer NEUPOGEN daily for up to 2 weeks or until the ANC has reached 10,000/mm3 following the expected chemotherapy-induced neutrophil nadir. The duration of NEUPOGEN therapy needed to attenuate chemotherapy-induced neutropenia may be dependent on the myelosuppressive potential of the chemotherapy regimen employed.
 
 **2.2 Dosage in Patients with Cancer Undergoing Bone Marrow Transplantation.** The recommended dosage of NEUPOGEN following bone marrow transplantation (BMT) is 10 mcg/kg/day given as an intravenous infusion no longer than 24 hours. Administer the first dose of NEUPOGEN at least 24 hours after chemotherapy and at least 24 hours after bone marrow infusion. Monitor CBCs and platelet counts frequently following marrow transplantation.
-During the period of neutrophil recovery, titrate the daily dosage of NEUPOGEN against the neutrophil response (see).
+During the period of neutrophil recovery, titrate the daily dosage of NEUPOGEN against the neutrophil response.
 
 **2.3 Dosage in Patients Undergoing Autologous Peripheral Blood Progenitor Cell Collection and Therapy.** The recommended dosage of NEUPOGEN for the mobilization of autologous peripheral blood progenitor cells (PBPC) is 10 mcg/kg/day given by subcutaneous injection. Administer NEUPOGEN for at least 4 days before the first leukapheresis procedure and continue until the last leukapheresis. Although the optimal duration of NEUPOGEN administration and leukapheresis schedule have not been established, administration of NEUPOGEN for 6 to 7 days with leukaphereses on days 5, 6, and 7 was found to be safe and effective. Monitor neutrophil counts after 4 days of NEUPOGEN, and discontinue NEUPOGEN if the white blood cell (WBC) count rises to greater than 100,000/mm3.
 
@@ -171,5 +171,3 @@ Clinical studies of NEUPOGEN in other approved indications (i.e., BMT recipients
 
 The maximum tolerated dose of NEUPOGEN has not been determined. In NEUPOGEN clinical trials of patients with cancer receiving myelosuppressive chemotherapy, WBC counts > 100,000/mm3 have been reported in less than 5% of patients, but were not associated with any reported adverse clinical effects. Patients in the BMT studies received up to 138 mcg/kg/day without toxic effects, although there was a flattening of the dose response curve above daily doses of greater than 10 mcg/kg/day.
 Consider contacting the Poison Help line (1-800-222-1222) or a medical toxicologist for additional overdose management recommendations.
-
-## Description

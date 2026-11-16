@@ -5,10 +5,7 @@
 > PDQ last updated: May 9, 2025.
 > Curated excerpt: all 8 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Merkel Cell Carcinoma
-
-Go to Patient Version
 
 Merkel cell carcinoma (MCC) was originally described by Toker in 1972 as trabecular carcinoma of the skin. Other names for MCC include Toker tumor, primary small cell carcinoma of the skin, primary cutaneous neuroendocrine tumor, and malignant trichodiscoma.
 

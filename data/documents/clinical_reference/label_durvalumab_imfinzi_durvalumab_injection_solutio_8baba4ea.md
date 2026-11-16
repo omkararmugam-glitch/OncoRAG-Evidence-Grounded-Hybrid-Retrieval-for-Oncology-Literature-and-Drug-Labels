@@ -95,5 +95,3 @@ Injection: 120 mg/2.4 mL (50 mg/mL) and 500 mg/10 mL (50 mg/mL) clear to opalesc
 ## Contraindications
 
 None.
-
-## Warnings and Precautions

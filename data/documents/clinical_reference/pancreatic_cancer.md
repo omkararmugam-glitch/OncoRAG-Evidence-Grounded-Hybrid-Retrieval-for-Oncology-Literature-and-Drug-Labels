@@ -6,10 +6,7 @@
 > PDQ last updated: February 12, 2025.
 > Curated excerpt: water-filled to ~7000 words across 8 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Pancreatic Cancer
-
-Go to Patient Version
 
 This summary provides information about the treatment of exocrine pancreatic cancer.
 

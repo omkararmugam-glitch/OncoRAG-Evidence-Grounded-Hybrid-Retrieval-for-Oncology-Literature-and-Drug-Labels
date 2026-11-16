@@ -1,14 +1,11 @@
 # Cancer-Related Post-Traumatic Stress (PDQ®) - Patient Version
 
 > Source: https://www.cancer.gov/about-cancer/coping/survivorship/new-normal/ptsd-pdq
-> NCI PDQ(R) cancer information summary, health professional version. Public domain (U.S. Government work); PDQ is a registered trademark of NCI.
+> NCI PDQ(R) cancer information summary, patient version. Public domain (U.S. Government work); PDQ is a registered trademark of NCI.
 > PDQ last updated: May 14, 2025.
 > Curated excerpt: all 5 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## Overview
-
-Go to Health Professional Version
 
 ### People react in different ways when they hear they have cancer.
 

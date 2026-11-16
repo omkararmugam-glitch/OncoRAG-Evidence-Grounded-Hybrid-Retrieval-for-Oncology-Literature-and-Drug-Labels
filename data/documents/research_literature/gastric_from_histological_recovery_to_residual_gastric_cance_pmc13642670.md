@@ -112,5 +112,3 @@ Research on chronic atrophic gastritis after Helicobacter pylori eradication has
 ## Generative AI statement
 
 The author(s) declared that generative AI was used in the creation of this manuscript. The authors declare that OpenAI ChatGPT (web application; GPT-5-series models; OpenAI, San Francisco, CA, United States; accessed July–August 2026) was used for high-sensitivity prescreen prioritization, drafting R code, language editing, and manuscript organization. It was not used to make final eligibility decisions, assign clinical decision domains, or determine final analyses or interpretations. All AI-assisted outputs were checked and approved by the authors, who take full responsibility for the manuscript.
-
-## Publisher's note

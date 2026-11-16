@@ -11,8 +11,8 @@
 
 ## Boxed Warning
 
-Increased risk of deep vein thrombosis and pulmonary embolism have been reported with raloxifene hydrochloride [see]. Women with active or past history of venous thromboembolism should not take raloxifene hydrochloride [see].
-Increased risk of death due to stroke occurred in a trial in postmenopausal women with documented coronary heart disease or at increased risk for major coronary events. Consider risk-benefit balance in women at risk for stroke [see and].
+Increased risk of deep vein thrombosis and pulmonary embolism have been reported with raloxifene hydrochloride. Women with active or past history of venous thromboembolism should not take raloxifene hydrochloride.
+Increased risk of death due to stroke occurred in a trial in postmenopausal women with documented coronary heart disease or at increased risk for major coronary events. Consider risk-benefit balance in women at risk for stroke.
 
 ## Indications and Usage
 
@@ -161,5 +161,3 @@ Decreases in estrogen levels after oophorectomy or menopause lead to increases i
 In both the osteoporosis treatment and prevention trials, raloxifene hydrochloride therapy resulted in consistent, statistically significant suppression of bone resorption and bone formation, as reflected by changes in serum and urine markers of bone turnover (e.g., bone-specific alkaline phosphatase, osteocalcin, and collagen breakdown products). The suppression of bone turnover markers was evident by 3 months and persisted throughout the 36-month and 24-month observation periods.
 In a 31-week, open-label, radiocalcium kinetics study, 33 early postmenopausal women were randomized to treatment with once-daily raloxifene hydrochloride 60 mg, cyclic estrogen/progestin (0.625 mg conjugated estrogens daily with 5 mg medroxyprogesterone acetate daily for the first 2 weeks of each month [hormone therapy]), or no treatment. Treatment with either raloxifene hydrochloride or hormone therapy was associated with reduced bone resorption and a positive shift in calcium balance (-82 mg Ca/day and +60 mg Ca/day, respectively, for raloxifene hydrochloride and -162 mg Ca/day and +91 mg Ca/day, respectively, for hormone therapy).
 There were small decreases in serum total calcium, inorganic phosphate, total protein, and albumin, which were generally of lesser magnitude than decreases observed during estrogen or hormone therapy. Platelet count was also decreased slightly and was not different from estrogen therapy.
-
-## Clinical Pharmacology > Pharmacokinetics

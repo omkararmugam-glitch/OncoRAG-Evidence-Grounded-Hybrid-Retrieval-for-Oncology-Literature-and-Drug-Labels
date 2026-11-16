@@ -173,7 +173,5 @@ Ibritumomab tiuxetan is a clear, colorless, sterile, pyrogen-free, preservative-
 Physical/Radiochemical Characteristics of Y-90
 Yttrium-90 decays by emission of beta particles, with a physical half-life of 64.1 hours (2.67 days). The product of radioactive decay is non-radioactive Zirconium-90. The range of beta particles in soft tissue (χ90) is 5 mm. Radiation emission data for Y-90 are summarized in.
 External Radiation
-The exposure rate for 1 mCi (37 MBq) of Y-90 is 8.3 x 10-3 C/kg/hr (32 R/hr) at the mouth of an open Y-90 vial.
+The exposure rate for 1 mCi (37 MBq) of Y-90 is 8.3 x 10^-3 C/kg/hr (32 R/hr) at the mouth of an open Y-90 vial.
 To allow correction for physical decay of Y-90, the fractions that remain at selected intervals before and after the time of calibration are shown in.
-
-## Clinical Pharmacology > Mechanism of Action

@@ -49,5 +49,3 @@ Osteochondromas form cartilage-capped projections of bone. Structures such as th
 #### Enchondroma
 
 Enchondromas are benign tumors of hyaline cartilage. Within a bone, enchondromas are often found in metaphyses. They can be found in many types of bone, including small bones, long bones, and the axial skeleton. X-ray of enchondromas shows well-defined borders and a stippled appearance. Presentation of multiple enchondromas is consistent with multiple enchondromatosis (Ollier Disease). Treatment of enchondromas involves surgical curettage and grafting.
-
-### Benign soft tissue tumors

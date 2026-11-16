@@ -5,10 +5,7 @@
 > PDQ last updated: July 5, 2024.
 > Curated excerpt: all 9 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Paranasal Sinus and Nasal Cavity Cancer
-
-Go to Patient Version
 
 ### Incidence and Mortality
 

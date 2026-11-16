@@ -1,14 +1,11 @@
 # Oral Complications of Cancer Therapies (PDQ®) - Patient Version
 
 > Source: https://www.cancer.gov/about-cancer/treatment/side-effects/mouth-throat/oral-complications-pdq
-> NCI PDQ(R) cancer information summary, health professional version. Public domain (U.S. Government work); PDQ is a registered trademark of NCI.
+> NCI PDQ(R) cancer information summary, patient version. Public domain (U.S. Government work); PDQ is a registered trademark of NCI.
 > PDQ last updated: October 15, 2024.
 > Curated excerpt: water-filled to ~2500 words across 9 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Oral Complications
-
-Go to Health Professional Version
 
 ### Oral complications are common in cancer patients, especially those with head and neck cancer.
 

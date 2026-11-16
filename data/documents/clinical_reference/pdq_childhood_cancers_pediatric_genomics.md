@@ -5,7 +5,6 @@
 > PDQ last updated: April 30, 2025.
 > Curated excerpt: water-filled to ~7000 words across 14 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Childhood Cancer Genomics
 
 Research teams from around the world have made remarkable progress in the past decade in elucidating the genomic landscape of most types of childhood cancer. A decade ago it was possible to hope that targetable oncogenes, such as activated tyrosine kinases, might be identified in a high percentage of childhood cancers. However, it is now clear that the genomic landscape of childhood cancer is highly varied, and in many cases is quite distinctive from that of the common adult cancers.

@@ -5,7 +5,6 @@
 > PDQ last updated: May 12, 2025.
 > Curated excerpt: all 7 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Malignant Mesothelioma Treatment
 
 ### Diagnosis and Prognostic Factors

@@ -5,10 +5,7 @@
 > PDQ last updated: October 23, 2024.
 > Curated excerpt: water-filled to ~2500 words across 8 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Neuroblastoma
-
-Go to Health Professional Version
 
 ### Neuroblastoma is a type of cancer that forms in neuroblasts (immature nerve tissue) in the adrenal glands, neck, chest, or spinal cord.
 
@@ -157,8 +154,6 @@ Observation is closely monitoring a patient's condition without giving any treat
 Surgery is used to treat neuroblastoma that has not spread to other parts of the body. As much of the tumor as is safely possible is removed. Lymph nodes are also removed and checked for signs of cancer.
 
 If the tumor cannot be removed, a biopsy may be done instead.
-
-Learn more about Surgery to Treat Cancer.
 
 **Chemotherapy.**
 

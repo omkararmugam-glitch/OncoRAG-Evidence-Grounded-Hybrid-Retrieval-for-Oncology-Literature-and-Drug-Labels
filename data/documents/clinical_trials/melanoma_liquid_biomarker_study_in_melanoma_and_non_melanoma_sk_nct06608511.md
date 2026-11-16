@@ -48,7 +48,7 @@ The record lists the following eligibility criteria for this study (eligible sex
 
 **Exclusion Criteria:**
 
-- Vulnerable populations, including pregnant women, those who lack consent capacity, the mentally ill, prisoners, cognitively impaired persons, children (age \&amp;lt;18), and UW employees that report to the investigator(s) or to study team members.
+- Vulnerable populations, including pregnant women, those who lack consent capacity, the mentally ill, prisoners, cognitively impaired persons, children (age <18), and UW employees that report to the investigator(s) or to study team members.
 - Not suitable for study participation due to other reasons at the discretion of the investigators.
 
 ## Outcome Measures

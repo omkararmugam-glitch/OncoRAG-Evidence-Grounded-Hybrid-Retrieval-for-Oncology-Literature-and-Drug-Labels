@@ -5,7 +5,6 @@
 > PDQ last updated: January 6, 2025.
 > Curated excerpt: all 7 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## Types of Childhood Tracheobronchial Tumors
 
 Primary lung tumors are rare in children and histologically quite diverse. A review of primary malignant epithelial lung tumors using the National Cancer Database found that the most common primary malignant pediatric lung neoplasms were carcinoid tumors (63%), followed by mucoepidermoid carcinoma of the lung (18%).

@@ -89,7 +89,7 @@ Diarrhea
 
 Risk Summary
 TUKYSA is used in combination with other agents. Refer to the Prescribing Information of combination agents for pregnancy information.
-Based on findings in animals and its mechanism of action, TUKYSA can cause fetal harm when administered to a pregnant woman. There are no available human data on TUKYSA use in pregnant women to inform a drug-associated risk. In animal reproduction studies, administration of tucatinib to pregnant rats and rabbits during organogenesis resulted in embryo-fetal mortality, reduced fetal weight and fetal abnormalities at maternal exposures ≥1.3 times the human exposure (AUC) at the recommended dose (see). Advise pregnant women and females of reproductive potential of the potential risk to the fetus.
+Based on findings in animals and its mechanism of action, TUKYSA can cause fetal harm when administered to a pregnant woman. There are no available human data on TUKYSA use in pregnant women to inform a drug-associated risk. In animal reproduction studies, administration of tucatinib to pregnant rats and rabbits during organogenesis resulted in embryo-fetal mortality, reduced fetal weight and fetal abnormalities at maternal exposures ≥1.3 times the human exposure (AUC) at the recommended dose. Advise pregnant women and females of reproductive potential of the potential risk to the fetus.
 The background risk of major birth defects and miscarriage for the indicated population is unknown. In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2%-4% and 15%-20%, respectively.
 Data
 Animal Data

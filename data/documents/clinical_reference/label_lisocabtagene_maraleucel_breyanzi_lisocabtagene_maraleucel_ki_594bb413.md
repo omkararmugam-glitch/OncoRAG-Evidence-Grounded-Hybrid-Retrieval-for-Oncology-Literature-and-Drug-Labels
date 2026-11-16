@@ -131,7 +131,7 @@ Antiseizure medication according to the neurologic toxicity in Table 3
 BREYANZI is a cell suspension for infusion.
 A single dose of BREYANZI contains CAR-positive viable T cells that consist of CD8 and CD4 components, with each component supplied separately in single-dose vials.
 More than one vial of each of the CD8 component and/or CD4 component may be needed to achieve the dose of BREYANZI.
-Each vial contains between 6.9 × 106 and 322 × 106 CAR-positive viable T cells in 4.6 mL cell suspension (between 1.5 × 106 and 70 x 106 CAR-positive viable T cells/mL).
+Each vial contains between 6.9 × 10^6 and 322 × 10^6 CAR-positive viable T cells in 4.6 mL cell suspension (between 1.5 × 10^6 and 70 x 10^6 CAR-positive viable T cells/mL).
 The infusion volume is calculated based on the concentration of cryopreserved drug product CAR-positive viable T cells. The volume may differ for each component infused. See the RFI Certificate for details.
 
 ## Contraindications
@@ -179,5 +179,3 @@ The safety of immunization with live viral vaccines during or following BREYANZI
 
 **5.8 Immune Effector Cell-Associated Hemophagocytic Lymphohistiocytosis-Like Syndrome (IEC-HS).** Immune Effector Cell-Associated Hemophagocytic Lymphohistiocytosis-Like Syndrome (IEC-HS), including fatal or life-threatening reactions, occurred following treatment with BREYANZI. Seven out of 769 (0.9%) patients with R/R NHL exposed to BREYANZI developed IEC-HS (1 LBCL; 3 CLL/SLL; 3 MZL). Time to onset of IEC-HS ranged from 7 to 32 days. Of the 7 patients, 3 patients developed IEC-HS with overlapping occurrence of CRS and neurotoxicity, 2 patients developed IEC-HS with overlapping occurrence of neurotoxicity, and 1 patient developed IEC-HS with overlapping occurrence of CRS. IEC-HS was fatal in 2 of 7 patients. One patient had fatal IEC-HS and one had ongoing IEC-HS at time of death.
 IEC-HS is a life-threatening condition with a high mortality rate if not recognized and treated early. Treatment of IEC-HS should be administered per current practice guidelines.
-
-## Adverse Reactions

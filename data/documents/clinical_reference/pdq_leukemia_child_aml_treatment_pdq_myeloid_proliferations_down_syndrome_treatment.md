@@ -5,7 +5,6 @@
 > PDQ last updated: September 16, 2024.
 > Curated excerpt: all 4 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Childhood Myeloid Proliferations Associated With Down Syndrome
 
 Myeloid leukemias that arise in children with Down syndrome, particularly in patients younger than 4 years, are a distinct subset of acute myeloid leukemia (AML) characterized by the co-existence of trisomy 21 and GATA1 variants within the leukemic blasts that are often, but not always, megakaryoblastic.

@@ -77,7 +77,7 @@ Based on findings in animals and mechanism of action, ORGOVYX may impair fertili
 ## Use in Specific Populations > Pregnancy
 
 Risk Summary
-The safety and efficacy of ORGOVYX have not been established in females. Based on findings in animals and mechanism of action, ORGOVYX can cause fetal harm and loss of pregnancy when administered to a pregnant female. There are no human data on the use of ORGOVYX in pregnant females to inform the drug-associated risk. In an animal reproduction study, oral administration of relugolix to pregnant rabbits during organogenesis caused embryo-fetal lethality at maternal exposures that were 0.3 times the human exposure at the recommended dose of 120 mg daily based on AUC (see). Advise patients of the potential risk to the fetus.
+The safety and efficacy of ORGOVYX have not been established in females. Based on findings in animals and mechanism of action, ORGOVYX can cause fetal harm and loss of pregnancy when administered to a pregnant female. There are no human data on the use of ORGOVYX in pregnant females to inform the drug-associated risk. In an animal reproduction study, oral administration of relugolix to pregnant rabbits during organogenesis caused embryo-fetal lethality at maternal exposures that were 0.3 times the human exposure at the recommended dose of 120 mg daily based on AUC. Advise patients of the potential risk to the fetus.
 
 Data
 

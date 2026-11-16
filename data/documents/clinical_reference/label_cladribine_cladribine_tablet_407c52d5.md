@@ -187,5 +187,3 @@ Table 3 Drug Interactions with cladribine tablets
 **8.6 Patients with Renal Impairment.** The concentration of cladribine is predicted to increase in patients with renal impairment. No dosage adjustment is recommended in patients with mild renal impairment (creatinine clearance 60 to 89 mL per minute). Cladribine tablets are not recommended in patients with moderate to severe renal impairment (creatinine clearance below 60 mL per minute).
 
 **8.7 Patients with Hepatic Impairment.** The effect of hepatic impairment on the pharmacokinetics of cladribine is unknown. No dosage adjustment is recommended in patients with mild hepatic impairment. Cladribine tablets are not recommended in patients with moderate to severe hepatic impairment (Child-Pugh score greater than 6).
-
-## Use in Specific Populations > Pregnancy

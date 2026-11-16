@@ -5,7 +5,6 @@
 > PDQ last updated: September 5, 2024.
 > Curated excerpt: all 5 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## Clinical Presentation and Risk Factors
 
 Urothelial bladder neoplasms are extremely rare in children. The most common presenting symptom of bladder cancer in children is hematuria. Bladder tumors can present throughout the pediatric age range. In one small series, the mean age was 11.9 years (range, 4–19 years). In another study, patients were aged between 16 months and 19 years. Most of the bladder tumors occurred in males.

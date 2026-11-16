@@ -5,10 +5,7 @@
 > PDQ last updated: May 12, 2025.
 > Curated excerpt: water-filled to ~2500 words across 6 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Nasopharyngeal Cancer
-
-Go to Health Professional Version
 
 ### Nasopharyngeal cancer is a type of head and neck cancer that starts in the tissues of the nasopharynx.
 
@@ -61,8 +58,6 @@ If you have symptoms that suggest nasopharyngeal cancer, your doctor will need t
 
 You may want to get a second opinion to confirm your nasopharyngeal cancer diagnosis and treatment plan. If you seek a second opinion, you will need to get medical test results and reports from the first doctor to share with the second doctor. The second doctor will review the pathology report, slides, and scans. They may agree with the first doctor, suggest changes or another treatment approach, or provide more information about your cancer.
 
-Learn more about choosing a doctor and getting a second opinion at Finding Cancer Care. You can contact NCI's Cancer Information Service via chat, email, or phone (both in English and Spanish) for help finding a doctor, hospital, or getting a second opinion. For questions you might want to ask at your appointments, visit Questions to Ask Your Doctor About Cancer.
-
 ### Certain factors affect prognosis (chance of recovery) and treatment options.
 
 The prognosis and treatment options depend on:
@@ -78,8 +73,6 @@ The prognosis and treatment options depend on:
 Cancer stage describes the extent of cancer in the body, such as the size of the tumor, whether it has spread, and how far it has spread from where it first formed. Knowing the cancer stage helps plan treatment.
 
 There are several staging systems for cancer that describe the extent of the cancer. Nasopharyngeal cancer staging usually uses the TNM staging system. The cancer may be described by this staging system in your pathology report. Based on the TNM results, a stage (I, II, III, or IV, also written as 1, 2, 3, or 4) is assigned to the cancer. When talking to you about your diagnosis, your doctor may describe the cancer as one of these stages.
-
-Learn more about Cancer Staging.
 
 ### The following stages are used for nasopharyngeal cancer:
 
@@ -181,15 +174,11 @@ To learn more about how chemotherapy works, how it is given, common side effects
 
 Surgery to remove the tumor is sometimes used for nasopharyngeal cancer that does not respond to radiation therapy. If cancer has spread to the lymph nodes, the doctor may remove lymph nodes and other tissues in the neck.
 
-Learn more about Surgery to Treat Cancer.
-
 **Immunotherapy.**
 
 Immunotherapy is a treatment that uses the patient's immune system to fight cancer. Substances made by the body or made in a laboratory are used to boost, direct, or restore the body's natural defenses against cancer.
 
 - PD-1 and PD-L1 inhibitor therapy: PD-1 is a protein on the surface of T cells that helps keep the body’s immune responses in check. PD-L1 is a protein found on some types of cancer cells. When PD-1 attaches to PD-L1, it stops the T cell from killing the cancer cell. PD-1 and PD-L1 inhibitors keep PD-1 and PD-L1 proteins from attaching to each other. This allows the T cells to kill cancer cells. Toripalimab is a type of PD-1 inhibitor used to treat metastatic or recurrent nasopharyngeal cancer.
-
-Learn more about Immunotherapy to Treat Cancer.
 
 ## Treatment of Stage I Nasopharyngeal Cancer
 

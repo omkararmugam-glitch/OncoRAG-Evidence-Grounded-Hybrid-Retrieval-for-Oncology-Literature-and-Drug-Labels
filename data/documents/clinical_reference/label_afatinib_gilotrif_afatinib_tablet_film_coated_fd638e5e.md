@@ -132,7 +132,7 @@ Concomitant taking of P-gp inducers (including but not limited to rifampicin, ca
 ## Use in Specific Populations > Pregnancy
 
 Risk Summary
-Based on findings from animal studies and its mechanism of action, GILOTRIF can cause fetal harm when administered to a pregnant woman. There are no available data on the use of GILOTRIF in pregnant women. Administration of afatinib to pregnant rabbits during organogenesis at exposures approximately 0.2 times the exposure in humans at the recommended dose of 40 mg daily resulted in embryotoxicity and, in rabbits showing maternal toxicity, increased abortions at late gestational stages (see). Advise a pregnant woman of the potential risk to a fetus.
+Based on findings from animal studies and its mechanism of action, GILOTRIF can cause fetal harm when administered to a pregnant woman. There are no available data on the use of GILOTRIF in pregnant women. Administration of afatinib to pregnant rabbits during organogenesis at exposures approximately 0.2 times the exposure in humans at the recommended dose of 40 mg daily resulted in embryotoxicity and, in rabbits showing maternal toxicity, increased abortions at late gestational stages. Advise a pregnant woman of the potential risk to a fetus.
 The background risk of major birth defects and miscarriage for the indicated population is unknown. In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2% to 4% and 15% to 20%, respectively.
 
 Data

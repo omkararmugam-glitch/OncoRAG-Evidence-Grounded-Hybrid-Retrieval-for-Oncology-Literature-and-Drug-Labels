@@ -5,10 +5,7 @@
 > PDQ last updated: February 12, 2025.
 > Curated excerpt: water-filled to ~7000 words across 9 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## Overview
-
-Go to Patient Version
 
 Despite progress in developing treatments that have improved life expectancies for patients with advanced-stage cancer, the American Cancer Society estimates that 618,120 Americans will die of cancer in 2025. People with cancer die under various circumstances. A report of the Dartmouth Atlas Project analyzed Medicare data from 2007 to 2010 for cancer patients older than 65 years who died within 1 year of diagnosis. Across the United States, 25% of patients died in a hospital, with 62% hospitalized at least once in the last month of life. In addition, 29% of patients were admitted to an intensive care unit in the last month of life. Approximately 6% of patients nationwide received chemotherapy in the last month of life. Conversely, about 61% of patients who died used hospice service. However, the average length of stay in hospice was only 9.1 days, and 11% of patients were enrolled in the last 3 days of life. Significant regional variations in the descriptors of end-of-life (EOL) care remain unexplained.
 

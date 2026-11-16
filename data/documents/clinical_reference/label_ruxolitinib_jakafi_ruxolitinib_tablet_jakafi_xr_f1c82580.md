@@ -30,31 +30,31 @@ Assess lipid parameters approximately 8 to 12 weeks following initiation of JAKA
 
 **2.2 Recommended Dosage for Myelofibrosis.** The recommended starting dose of JAKAFI/JAKAFI XR is based on platelet count (Table 1). Doses may be titrated based on safety and efficacy.
 
-**Dose Modification Guidelines for Hematologic Toxicity for Patients With Myelofibrosis Starting Treatment With a Platelet Count of 100 × 109/L or Greater.** Dose Reductions JAKAFI dose reductions should be considered if the platelet counts decrease as outlined in Table 2 with the goal of avoiding dose interruptions for thrombocytopenia.
+**Dose Modification Guidelines for Hematologic Toxicity for Patients With Myelofibrosis Starting Treatment With a Platelet Count of 100 × 10^9/L or Greater.** Dose Reductions JAKAFI dose reductions should be considered if the platelet counts decrease as outlined in Table 2 with the goal of avoiding dose interruptions for thrombocytopenia.
 JAKAFI XR dose reductions should be considered if the platelet counts decrease as outlined in Table 3, with the goal of avoiding dose interruptions for thrombocytopenia.
 Treatment Interruption and Restarting Dosing
-Interrupt treatment for platelet counts less than 50 x 109/L or absolute neutrophil count (ANC) less than 0.5 x 109/L.
-After recovery of platelet counts above 50 × 109/L and ANC above 0.75 × 109/L, dosing may be restarted. When restarting JAKAFI, begin with a dose that is at least 5 mg twice daily below the dose at interruption. When restarting JAKAFI XR, begin with a dose that is at least 11 mg once daily below the dose at interruption. The maximum allowable dose that may be used in restarting JAKAFI/JAKAFI XR after a previous interruption is outlined in Table 4 for thrombocytopenia and in Table 5 for neutropenia.
+Interrupt treatment for platelet counts less than 50 x 10^9/L or absolute neutrophil count (ANC) less than 0.5 x 10^9/L.
+After recovery of platelet counts above 50 × 10^9/L and ANC above 0.75 × 10^9/L, dosing may be restarted. When restarting JAKAFI, begin with a dose that is at least 5 mg twice daily below the dose at interruption. When restarting JAKAFI XR, begin with a dose that is at least 11 mg once daily below the dose at interruption. The maximum allowable dose that may be used in restarting JAKAFI/JAKAFI XR after a previous interruption is outlined in Table 4 for thrombocytopenia and in Table 5 for neutropenia.
 
-**Dose Modification Based on Insufficient Response for Patients With Myelofibrosis Starting Treatment With a Platelet Count of 100 × 109/L or Greater.** If the response is insufficient and platelet and neutrophil counts are adequate, JAKAFI doses may be increased in 5 mg twice daily increments to a maximum of 25 mg twice daily. JAKAFI XR doses may be increased in 11 mg once daily increments to a maximum of 55 mg once daily. Doses should not be increased during the first 4 weeks of therapy and not more frequently than every 2 weeks.
+**Dose Modification Based on Insufficient Response for Patients With Myelofibrosis Starting Treatment With a Platelet Count of 100 × 10^9/L or Greater.** If the response is insufficient and platelet and neutrophil counts are adequate, JAKAFI doses may be increased in 5 mg twice daily increments to a maximum of 25 mg twice daily. JAKAFI XR doses may be increased in 11 mg once daily increments to a maximum of 55 mg once daily. Doses should not be increased during the first 4 weeks of therapy and not more frequently than every 2 weeks.
 Consider dose increases in patients who meet all of the following conditions:
 Failure to achieve a reduction from pretreatment baseline in either palpable spleen length of 50% or a 35% reduction in spleen volume as measured by computed tomography (CT) or magnetic resonance imaging (MRI);
-Platelet count greater than 125 x 109/L at 4 weeks and platelet count never below 100 x 109/L;
-ANC levels greater than 0.75 x 109/L.
+Platelet count greater than 125 x 10^9/L at 4 weeks and platelet count never below 100 x 10^9/L;
+ANC levels greater than 0.75 x 10^9/L.
 Based on limited clinical data, long-term maintenance at a JAKAFI 5 mg twice daily dose has not shown responses and continued use at this dose should be limited to patients in whom the benefits outweigh the potential risks. Discontinue JAKAFI/JAKAFI XR if there is no spleen size reduction or symptom improvement after 6 months of therapy.
 
-**Dose Modifications for Hematologic Toxicity for Patients With Myelofibrosis Starting Treatment With Platelet Counts of 50 × 109/L to Less Than 100 × 109/L.** This section applies only to patients with platelet counts of 50 × 109/L to less than 100 × 109/L prior to any treatment with JAKAFI/JAKAFI XR. See dose modifications in Section ( Dose Modification Guidelines for Hematologic Toxicity for Patients With Myelofibrosis Starting Treatment With a Platelet Count of 100 × 109/L or Greater) for hematological toxicity in patients whose platelet counts were 100 × 109/L or more prior to starting treatment with JAKAFI/JAKAFI XR.
+**Dose Modifications for Hematologic Toxicity for Patients With Myelofibrosis Starting Treatment With Platelet Counts of 50 × 10^9/L to Less Than 100 × 10^9/L.** This section applies only to patients with platelet counts of 50 × 10^9/L to less than 100 × 10^9/L prior to any treatment with JAKAFI/JAKAFI XR. See dose modifications in Section ( Dose Modification Guidelines for Hematologic Toxicity for Patients With Myelofibrosis Starting Treatment With a Platelet Count of 100 × 10^9/L or Greater) for hematological toxicity in patients whose platelet counts were 100 × 10^9/L or more prior to starting treatment with JAKAFI/JAKAFI XR.
 Dose Reductions
-Reduce the dose of JAKAFI/JAKAFI XR for platelet counts less than 35 x 109/L as described in Table 6.
+Reduce the dose of JAKAFI/JAKAFI XR for platelet counts less than 35 x 10^9/L as described in Table 6.
 Treatment Interruption and Restarting Dosing
-Interrupt treatment for platelet counts less than 25 x 109/L or ANC less than 0.5 x 109/L.
-After recovery of platelet counts above 35 × 109/L and ANC above 0.75 × 109/L, dosing may be restarted. For patients on a dose higher than 5 mg twice daily, when restarting JAKAFI, begin with a dose that is at least 5 mg twice daily below the largest dose in the week prior to interruption. For patients on JAKAFI 5 mg twice daily in the week prior to interruption, when restarting, reduce the dose to 5 mg once daily. When restarting JAKAFI XR, begin with a dose that is at least 11 mg once daily below the largest dose in the week prior to the treatment interruption. For patients on JAKAFI XR 11 mg once daily prior to the first interruption, continue JAKAFI XR 11 mg once daily. Discontinue JAKAFI XR for a second interruption.
+Interrupt treatment for platelet counts less than 25 x 10^9/L or ANC less than 0.5 x 10^9/L.
+After recovery of platelet counts above 35 × 10^9/L and ANC above 0.75 × 10^9/L, dosing may be restarted. For patients on a dose higher than 5 mg twice daily, when restarting JAKAFI, begin with a dose that is at least 5 mg twice daily below the largest dose in the week prior to interruption. For patients on JAKAFI 5 mg twice daily in the week prior to interruption, when restarting, reduce the dose to 5 mg once daily. When restarting JAKAFI XR, begin with a dose that is at least 11 mg once daily below the largest dose in the week prior to the treatment interruption. For patients on JAKAFI XR 11 mg once daily prior to the first interruption, continue JAKAFI XR 11 mg once daily. Discontinue JAKAFI XR for a second interruption.
 
-**Dose Modifications Based on Insufficient Response for Patients With Myelofibrosis and Starting Platelet Count of 50 x 109/L to Less Than 100 x 109/L.** Do not increase doses during the first 4 weeks of therapy, and do not increase the dose more frequently than every 2 weeks.
-If the response is insufficient as defined in Section (see Dose Modification Based on Insufficient Response for Patients With Myelofibrosis Starting Treatment With a Platelet Count of 100 × 109/L or Greater), doses may be increased from JAKAFI 5 mg once daily to JAKAFI 5 mg twice daily, or from JAKAFI 5 mg twice daily to a maximum of 10 mg twice daily, if the following conditions are met. For patients on JAKAFI XR 11 mg once daily, dose may be increased to a maximum of 22 mg once daily if:
-the platelet count has remained at least 40 x 109/L, and
+**Dose Modifications Based on Insufficient Response for Patients With Myelofibrosis and Starting Platelet Count of 50 x 10^9/L to Less Than 100 x 10^9/L.** Do not increase doses during the first 4 weeks of therapy, and do not increase the dose more frequently than every 2 weeks.
+If the response is insufficient as defined in Section (see Dose Modification Based on Insufficient Response for Patients With Myelofibrosis Starting Treatment With a Platelet Count of 100 × 10^9/L or Greater), doses may be increased from JAKAFI 5 mg once daily to JAKAFI 5 mg twice daily, or from JAKAFI 5 mg twice daily to a maximum of 10 mg twice daily, if the following conditions are met. For patients on JAKAFI XR 11 mg once daily, dose may be increased to a maximum of 22 mg once daily if:
+the platelet count has remained at least 40 x 10^9/L, and
 the platelet count has not fallen by more than 20% in the prior 4 weeks, and
-the ANC is more than 1 x 109/L, and
+the ANC is more than 1 x 10^9/L, and
 the dose has not been reduced or interrupted for an adverse event or hematological toxicity in the prior 4 weeks.
 Continuation of treatment for more than 6 months should be limited to patients in whom the benefits outweigh the potential risks. Discontinue JAKAFI/JAKAFI XR if there is no spleen size reduction or symptom improvement after 6 months of therapy.
 
@@ -67,15 +67,15 @@ Doses may be titrated based on safety and efficacy.
 **Dose Modification Guidelines for Patients With Polycythemia Vera.** Dose Reductions
 Dose reductions should be considered for hemoglobin and platelet count decreases as described in Table 7.
 Treatment Interruption and Restarting Dosing
-Interrupt treatment for hemoglobin less than 8 g/dL, platelet counts less than 50 x 109/L or ANC less than 1 x 109/L.
+Interrupt treatment for hemoglobin less than 8 g/dL, platelet counts less than 50 x 10^9/L or ANC less than 1 x 10^9/L.
 After recovery of the hematologic parameter(s) to acceptable levels, dosing may be restarted.
 Table 8 illustrates the dose that may be used in restarting JAKAFI/JAKAFI XR after a previous interruption.
 Table 8: Polycythemia Vera: Restarting Doses for JAKAFI/JAKAFI XR After Safety Interruption for Hematologic Parameter(s)
 Use the most severe category of a patient’s hemoglobin, platelet count, or ANC abnormality to determine the corresponding maximum restarting dose.
 JAKAFI
-Patients who had required dose interruption while receiving a dose of 5 mg twice daily, may restart JAKAFI at a dose of 5 mg twice daily or 5 mg once daily, but not higher, once hemoglobin is greater than or equal to 10 g/dL, platelet count is greater than or equal to 75 × 109/L, and ANC is greater than or equal to 1.5 × 109/L.
+Patients who had required dose interruption while receiving a dose of 5 mg twice daily, may restart JAKAFI at a dose of 5 mg twice daily or 5 mg once daily, but not higher, once hemoglobin is greater than or equal to 10 g/dL, platelet count is greater than or equal to 75 × 10^9/L, and ANC is greater than or equal to 1.5 × 10^9/L.
 JAKAFI XR
-Patients who had required dose interruption while receiving a dose of 11 mg once daily, may restart JAKAFI XR at a dose of 11 mg once daily, but not higher, once hemoglobin is greater than or equal to 10 g/dL, platelet count is greater than or equal to 75 × 109/L, and ANC is greater than or equal to 1.5 × 109/L.
+Patients who had required dose interruption while receiving a dose of 11 mg once daily, may restart JAKAFI XR at a dose of 11 mg once daily, but not higher, once hemoglobin is greater than or equal to 10 g/dL, platelet count is greater than or equal to 75 × 10^9/L, and ANC is greater than or equal to 1.5 × 10^9/L.
 Dose Management After Restarting Treatment
 After restarting JAKAFI/JAKAFI XR following treatment interruption, doses may be titrated, but the maximum total daily dose should not exceed 5 mg twice daily (JAKAFI) or 11 mg once daily (JAKAFI XR) less than the dose that resulted in the dose interruption. An exception to this is dose interruption following phlebotomy-associated anemia, in which case the maximal total daily dose allowed after restarting JAKAFI/JAKAFI XR would not be limited.
 
@@ -89,9 +89,9 @@ Continued need for phlebotomy
 WBC greater than the upper limit of normal range
 Platelet count greater than the upper limit of normal range
 Palpable spleen that is reduced by less than 25% from baseline
-Platelet count greater than or equal to 140 x 109/L
+Platelet count greater than or equal to 140 x 10^9/L
 Hemoglobin greater than or equal to 12 g/dL
-ANC greater than or equal to 1.5 x 109/L
+ANC greater than or equal to 1.5 x 10^9/L
 
 **2.4 Recommended Dosage for Acute Graft-Versus-Host Disease.** JAKAFI
 The recommended starting dose of JAKAFI is 5 mg given orally twice daily. Consider increasing the dose to 10 mg twice daily after at least 3 days of treatment if the ANC and platelet counts are not decreased by 50% or more relative to the first day of dosing with JAKAFI.
@@ -158,7 +158,7 @@ None.
 **5.1 Thrombocytopenia, Anemia, and Neutropenia.** Treatment with JAKAFI/JAKAFI XR can cause thrombocytopenia, anemia, and neutropenia [ see Adverse Reactions].
 Manage thrombocytopenia by reducing the dose or temporarily interrupting JAKAFI/JAKAFI XR. Platelet transfusions may be necessary [ see Dosage and Administration].
 Patients developing anemia may require blood transfusions and/or dose modifications of JAKAFI/JAKAFI XR.
-Severe neutropenia (ANC less than 0.5 × 109/L) was generally reversible by withholding JAKAFI/JAKAFI XR until recovery.
+Severe neutropenia (ANC less than 0.5 × 10^9/L) was generally reversible by withholding JAKAFI/JAKAFI XR until recovery.
 Perform a pre-treatment CBC and monitor CBCs every 2 to 4 weeks until doses are stabilized, and then as clinically indicated [ see Dosage and Administration].
 
 **5.2 Risk of Infection.** Serious bacterial, mycobacterial, fungal, and viral infections have occurred [ see Adverse Reactions]. Delay starting therapy with JAKAFI/JAKAFI XR until active serious infections have resolved. Observe patients receiving JAKAFI/JAKAFI XR for signs and symptoms of infection and manage promptly. Use active surveillance and prophylactic antibiotics according to clinical guidelines.

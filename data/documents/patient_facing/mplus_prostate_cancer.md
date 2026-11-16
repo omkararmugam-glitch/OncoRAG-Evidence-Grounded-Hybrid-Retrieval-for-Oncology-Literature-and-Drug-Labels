@@ -84,5 +84,3 @@ Making healthy lifestyle changes may help to prevent some prostate cancers. Thes
 - Quitting smoking
 - Getting enough exercise
 - Eating healthy foods
-
-NIH: National Cancer Institute

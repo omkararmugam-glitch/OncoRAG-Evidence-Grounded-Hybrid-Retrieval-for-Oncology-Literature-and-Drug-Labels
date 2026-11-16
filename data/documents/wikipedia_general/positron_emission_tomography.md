@@ -33,5 +33,3 @@ Because the hydroxy group that is replaced by fluorine-18 to generate FDG is req
 A 2020 review of research on the use of PET for Hodgkin lymphoma found evidence that negative findings in interim PET scans are linked to higher overall survival and progression-free survival; however, the certainty of the available evidence was moderate for survival, and very low for progression-free survival.
 
 A few other isotopes and radiotracers are slowly being introduced into oncology for specific purposes. For example, 11C-labelled metomidate (11C-metomidate) has been used to detect tumors of adrenocortical origin. Also, fluorodopa (FDOPA) PET/CT (also called F-18-DOPA PET/CT) has proven to be a more sensitive alternative to finding and also localizing pheochromocytoma than the iobenguane (MIBG) scan. For prostate cancer, there is growing interest in using a PET scan with radionuclides delivered via prostate-specific membrane antigen (PSMA) targeting ligand, a strategy which allows imaging the primary tumor and surrounding metastases in one scan. The combination is referred to as a PSMA scan.
-
-### Neuroimaging

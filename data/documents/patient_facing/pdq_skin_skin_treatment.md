@@ -5,10 +5,7 @@
 > PDQ last updated: May 1, 2025.
 > Curated excerpt: water-filled to ~2500 words across 6 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Skin Cancer
-
-Go to Health Professional Version
 
 ### Skin cancer is a disease in which malignant (cancer) cells form in the tissues of the skin.
 

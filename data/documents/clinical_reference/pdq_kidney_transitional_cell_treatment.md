@@ -5,10 +5,7 @@
 > PDQ last updated: January 5, 2024.
 > Curated excerpt: all 7 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Transitional Cell Cancer of the Renal Pelvis and Ureter
-
-Go to Patient Version
 
 ### Incidence and Mortality
 

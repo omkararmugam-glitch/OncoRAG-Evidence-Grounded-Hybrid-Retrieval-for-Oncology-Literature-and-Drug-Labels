@@ -43,12 +43,12 @@ Imkeldi is a hazardous drug. Follow applicable special handling and disposal pro
 **2.2 Adult Patients With Ph+ CML CP, AP, or BC.** The recommended dosage of Imkeldi is 400 mg/day for adult patients in chronic phase CML and 600 mg/day for adult patients in accelerated phase or blast crisis.
 In CML, a dose increase from 400 mg to 600 mg in adult patients with chronic phase disease, or from 600 mg to 800 mg (given as 400 mg twice daily) in adult patients in accelerated phase or blast crisis may be considered in the absence of severe adverse drug reaction and severe non-leukemia related neutropenia or thrombocytopenia in the following circumstances: disease progression (at any time), failure to achieve a satisfactory hematologic response after at least 3 months of treatment, failure to achieve a cytogenetic response after 6 to 12 months of treatment, or loss of a previously achieved hematologic or cytogenetic response.
 
-**2.3 Pediatric Patients With Ph+ CML CP.** The recommended dosage of Imkeldi for pediatric patients with newly diagnosed Ph+ CML is 340 mg/m 2/day (not to exceed 600 mg). Imkeldi treatment can be given as a once daily dose or the daily dose may be split into two–one portion doses in the morning and one portion in the evening. There is no experience with Imkeldi treatment in children under 1 year of age.
+**2.3 Pediatric Patients With Ph+ CML CP.** The recommended dosage of Imkeldi for pediatric patients with newly diagnosed Ph+ CML is 340 mg/m2/day (not to exceed 600 mg). Imkeldi treatment can be given as a once daily dose or the daily dose may be split into two–one portion doses in the morning and one portion in the evening. There is no experience with Imkeldi treatment in children under 1 year of age.
 Follow recommendations for dose rounding.
 
 **2.4 Adult Patients With Ph+ ALL.** The recommended dosage of Imkeldi is 600 mg/day for adult patients with relapsed/refractory Ph+ ALL.
 
-**2.5 Pediatric Patients With Ph+ ALL.** The recommended dosage of Imkeldi to be given in combination with chemotherapy to pediatric patients with newly diagnosed Ph+ ALL is 340 mg/m 2/day (not to exceed 600 mg). Imkeldi treatment can be given as a once daily dose.
+**2.5 Pediatric Patients With Ph+ ALL.** The recommended dosage of Imkeldi to be given in combination with chemotherapy to pediatric patients with newly diagnosed Ph+ ALL is 340 mg/m2/day (not to exceed 600 mg). Imkeldi treatment can be given as a once daily dose.
 Follow recommendations for dose rounding.
 
 **2.6 Adult Patients With MDS/MPD.** Determine PDGFRb gene rearrangements status prior to initiating treatment.
@@ -75,7 +75,7 @@ Renal Impairment
 Imkeldi should be used with caution in patients with severe renal impairment.
 Patients with moderate renal impairment (creatinine clearance [CLcr] = 20-39 mL/min) should receive a 50% decrease in the recommended starting dose and future doses can be increased as tolerated. Doses greater than 600 mg are not recommended in patients with mild renal impairment (CLcr = 40-59 mL/min). Doses greater than 400 mg are not recommended for patients with moderate renal impairment.
 
-**2.13 Dosage Modifications for Hepatotoxicity and Non-Hematologic Adverse Reactions.** If elevations in bilirubin greater than 3 times the institutional upper limit of normal (IULN) or in liver transaminases greater than 5 times the IULN occur, Imkeldi should be withheld until bilirubin levels have returned to a less than 1.5 times the IULN and transaminase levels to less than 2.5 times the IULN. In adults, treatment with Imkeldi may then be continued at a reduced daily dose (i.e., 400 mg to 300 mg, 600 mg to 400 mg, or 800 mg to 600 mg). In children, daily doses can be reduced under the same circumstances from 340 mg/m 2/day to 260 mg/m 2/day.
+**2.13 Dosage Modifications for Hepatotoxicity and Non-Hematologic Adverse Reactions.** If elevations in bilirubin greater than 3 times the institutional upper limit of normal (IULN) or in liver transaminases greater than 5 times the IULN occur, Imkeldi should be withheld until bilirubin levels have returned to a less than 1.5 times the IULN and transaminase levels to less than 2.5 times the IULN. In adults, treatment with Imkeldi may then be continued at a reduced daily dose (i.e., 400 mg to 300 mg, 600 mg to 400 mg, or 800 mg to 600 mg). In children, daily doses can be reduced under the same circumstances from 340 mg/m2/day to 260 mg/m2/day.
 If a severe non-hematologic adverse reaction develops (such as severe hepatotoxicity or severe fluid retention), Imkeldi should be withheld until the event has resolved. Thereafter, treatment can be resumed as appropriate depending on the initial severity of the reaction.
 
 **2.14 Dosage Modifications for Hematologic Adverse Reactions.** Dose reduction or treatment interruptions for severe neutropenia and thrombocytopenia are recommended as indicated in Table 1.
@@ -118,7 +118,7 @@ Myelodysplastic/myeloproliferative disease and systemic mastocytosis may be asso
 
 **5.13 Impairments Related to Driving and Using Machinery.** Motor vehicle accidents have been reported in patients receiving imatinib. Advise patients that they may experience side effects, such as dizziness, blurred vision, or somnolence during treatment with Imkeldi. Recommend caution when driving a car or operating machinery.
 
-**5.14 Renal Toxicity.** A decline in renal function may occur in patients receiving Imkeldi. Median estimated glomerular filtration rate (eGFR) values in patients on imatinib 400 mg daily for newly-diagnosed CML (four randomized trials) and malignant GIST (one single-arm trial) declined from a baseline value of 85 mL/min/1.73 m 2(N = 1190) to 75 mL/min/1.73 m 2at 12 months (N = 1082) and 69 mL/min/1.73 m 2at 60 months (N = 549). Evaluate renal function prior to initiating Imkeldi and monitor during therapy, with attention to risk factors for renal dysfunction, such as preexisting renal impairment, diabetes mellitus, hypertension, and congestive heart failure.
+**5.14 Renal Toxicity.** A decline in renal function may occur in patients receiving Imkeldi. Median estimated glomerular filtration rate (eGFR) values in patients on imatinib 400 mg daily for newly-diagnosed CML (four randomized trials) and malignant GIST (one single-arm trial) declined from a baseline value of 85 mL/min/1.73 m2(N = 1190) to 75 mL/min/1.73 m2 at 12 months (N = 1082) and 69 mL/min/1.73 m2 at 60 months (N = 549). Evaluate renal function prior to initiating Imkeldi and monitor during therapy, with attention to risk factors for renal dysfunction, such as preexisting renal impairment, diabetes mellitus, hypertension, and congestive heart failure.
 
 **5.15 Measuring Device.** Advise patients to measure Imkeldi with an accurate milliliter measuring device. Inform patients that a household teaspoon is not an accurate measuring device and could lead to overdosage, which can result in serious adverse reactions. Advise patients to ask their pharmacist to recommend an appropriate press-in bottle adapter and oral dispensing syringe and for instructions for measuring the correct dose.
 
@@ -153,7 +153,7 @@ Imatinib is a CYP3A inhibitor. Imatinib increases exposure of CYP3A substrates, 
 **7.4 Interactions With Drugs Metabolized by CYP2D6.** Use caution when administering Imkeldi with CYP2D6 substrates where minimal concentration changes may lead to serious adverse reactions.
 Imatinib is a CYP2D6 inhibitor. Imatinib increases exposure of CYP2D6 substrates, which may increase the risk of adverse reactions related to these substrates.
 
-**7.5 Interactions With Methotrexate.** Imkeldi may delay the clearance of methotrexate and result in sustained methotrexate concentrations when methotrexate is used at high doses (≥500 mg/m 2). Refer to the prescribing information for methotrexate injection for recommendations on management of methotrexate concentrations.
+**7.5 Interactions With Methotrexate.** Imkeldi may delay the clearance of methotrexate and result in sustained methotrexate concentrations when methotrexate is used at high doses (≥500 mg/m2). Refer to the prescribing information for methotrexate injection for recommendations on management of methotrexate concentrations.
 
 ## Use in Specific Populations > Pregnancy
 
@@ -171,5 +171,3 @@ In a pre- and postnatal development study in rats, pregnant rats received oral d
 
 The safety and effectiveness of Imkeldi have been established in pediatric patients with newly diagnosed Ph+ chronic phase CML and Ph+ ALL. There are no data in pediatric patients under 1 year of age.
 The safety and efficacy of Imkeldi have not been established in pediatric patients for all other indications.
-
-## Use in Specific Populations > Geriatric Use

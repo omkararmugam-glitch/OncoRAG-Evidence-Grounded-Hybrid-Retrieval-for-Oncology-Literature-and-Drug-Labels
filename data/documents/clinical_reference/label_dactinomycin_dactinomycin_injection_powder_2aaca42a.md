@@ -134,7 +134,7 @@ Because of the potential for genotoxicity, advise males with female partners of 
 ## Use in Specific Populations > Pregnancy
 
 Risk Summary
-Based on findings from animal studies and its mechanism of action, dactinomycin can cause fetal harm when administered to a pregnant woman. In animal reproduction studies, administration of dactinomycin to pregnant animals during the period of organogenesis was teratogenic, resulting in malformations at doses lower than the recommended human dose (see). Advise pregnant women of the potential risk to a fetus.
+Based on findings from animal studies and its mechanism of action, dactinomycin can cause fetal harm when administered to a pregnant woman. In animal reproduction studies, administration of dactinomycin to pregnant animals during the period of organogenesis was teratogenic, resulting in malformations at doses lower than the recommended human dose. Advise pregnant women of the potential risk to a fetus.
 In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2% to 4% and 15% to 20%, respectively.
 
 Data

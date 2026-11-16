@@ -128,7 +128,7 @@ Table 8 Effects of Other Drugs on Pharmacokinetics of Fosaprepitant / Aprepitant
 
 ## Use in Specific Populations
 
-**8.1 Pregnancy.** Risk Summary There are insufficient data on use of fosaprepitant in pregnant women to identify a drug associated risk of major birth defects, miscarriage or other adverse maternal or fetal outcomes. In animal reproduction studies, no adverse developmental effects were observed in rats or rabbits exposed during the period of organogenesis to systemic drug levels (AUC) approximately equivalent to the exposure at the recommended human dose (RHD) of 150 mg (see).
+**8.1 Pregnancy.** Risk Summary There are insufficient data on use of fosaprepitant in pregnant women to identify a drug associated risk of major birth defects, miscarriage or other adverse maternal or fetal outcomes. In animal reproduction studies, no adverse developmental effects were observed in rats or rabbits exposed during the period of organogenesis to systemic drug levels (AUC) approximately equivalent to the exposure at the recommended human dose (RHD) of 150 mg.
 The background risk of major birth defects and miscarriage for the indicated populations is unknown. All pregnancies have a background risk of birth defect, loss, or other adverse outcomes. In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2 to 4% and 15 to 20%, respectively.
 Data
 Animal Data
@@ -170,5 +170,3 @@ Aprepitant is a selective high-affinity antagonist of human substance P/neurokin
 ## Clinical Pharmacology > Pharmacodynamics
 
 Cardiac Electrophysiology In a randomized, double-blind, positive-controlled, thorough QTc study, a single 200-mg dose of fosaprepitant (approximately 1.3 times the recommended dose) had no effect on the QTc interval.
-
-## Clinical Pharmacology > Pharmacokinetics

@@ -1,0 +1,41 @@
+{
+  "_note": "Reviewed exceptions to the ingestion quality gate. An entry exists only where the defect is in the SOURCE text or in a cleaner path judged not worth rewriting, and every entry says which. A document not listed here fails the gate. Adding an entry is a code-review decision, not a way round the gate.",
+  "accepted": [
+    {
+      "doc_id": "clinical_reference/label_futibatinib_lytgobi_futibatinib_tablet_lytgobi_k_0b1332a1",
+      "kind": "replacement_char",
+      "origin": "source",
+      "reason": "Four U+FFFD characters in 'total bilirubin >1 to 1.5???? ULN'. The raw DailyMed XML for this label contains the same four characters (checked in the Task 39 mojibake audit), so the stored text is faithful to a defect in the publisher's file."
+    },
+    {
+      "doc_id": "clinical_trials/prostate_shorter_duration_radiotherapy_to_treat_prostate_cancer_nct01868386",
+      "kind": "mojibake",
+      "origin": "source",
+      "reason": "'grade ¡Ã 3 GU/GI toxicity' is garbled in the registry record itself; the raw ClinicalTrials.gov JSON contains the same characters. Not repairable without guessing what the registrant typed."
+    },
+    {
+      "doc_id": "clinical_reference/pdq_thyroid_child_thyroid_treatment",
+      "kind": "suspect_inserted_words",
+      "origin": "cleaner",
+      "reason": "'cytopathologybethesda': a header-only table (the raw table has a <thead> and a <tfoot> but no body rows) is written by the PDQ cleaner as one run-on line with its header cells fused. One document. Backlog item: render header-only tables with separators."
+    },
+    {
+      "doc_id": "research_literature/colorectal_association_between_red_and_processed_meat_consumpti_pmc12181564",
+      "kind": "suspect_inserted_words",
+      "origin": "cleaner",
+      "reason": "'fg': the raw writes the figure reference as F<xref>i</xref>g. and the cleaner drops figure-reference markup, taking the inner 'i' with it, so the text reads 'Fg. I'. One document; a figure-reference label, not a claim."
+    },
+    {
+      "doc_id": "wikipedia_general/kaplanmeier_estimator",
+      "kind": "suspect_inserted_words",
+      "origin": "cleaner",
+      "reason": "'di': inline mathematics (a subscripted d_i) is flattened to 'di' by the Wikipedia cleaner. One document."
+    },
+    {
+      "doc_id": "wikipedia_general/odds_ratio",
+      "kind": "suspect_inserted_words",
+      "origin": "cleaner",
+      "reason": "'px': inline mathematics (a subscripted p_x) is flattened to 'px' by the Wikipedia cleaner. One document."
+    }
+  ]
+}

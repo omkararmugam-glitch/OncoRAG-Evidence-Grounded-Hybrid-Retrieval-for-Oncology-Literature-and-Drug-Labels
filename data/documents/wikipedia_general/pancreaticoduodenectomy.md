@@ -55,5 +55,3 @@ In order to be considered for surgical removal, the tumor cannot encase more tha
 Metastatic disease is another contraindication to surgery. It most often occurs in the peritoneum, in the liver, and in the omentum. In order to determine if there are metastases, surgeons will inspect the abdomen at the beginning of the procedure after gaining access. Alternatively, they may perform a separate procedure called a diagnostic laparoscopy which involves insertion of a small camera through a small incision to look inside the abdomen. This may spare the patient the large abdominal incision that would occur if they were to undergo the initial part of a pancreaticoduodenectomy that was cancelled due to metastatic disease.
 
 Further contraindications include encasement of major vessels (such as celiac artery, inferior vena cava, or superior mesenteric artery) as mentioned above.
-
-## Surgical considerations

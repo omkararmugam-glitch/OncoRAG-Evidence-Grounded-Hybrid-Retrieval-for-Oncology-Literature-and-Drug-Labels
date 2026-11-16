@@ -32,8 +32,6 @@ SERMs have also been used in hormone replacement therapy by some transgender peo
 
 DHED is a centrally selective, orally active prodrug of estradiol.
 
-### Available forms
-
 ## Pharmacology
 
 ### Pharmacodynamics

@@ -5,7 +5,6 @@
 > PDQ last updated: February 12, 2025.
 > Curated excerpt: all 10 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## What is childhood chordoma?
 
 Childhood chordoma is a very rare type of bone cancer that begins in cells left over from early development that helped form disks of the spine. These cells usually go away before birth, but sometimes they stay in the body and may become cancer in rare cases. Chordoma can form in a bone at the base of the skull called the clivus, the spine, and the tailbone. In children and adolescents, the most common location is the clivus, making them hard to remove completely with surgery. Only about 20 out of the 300 cases of chordoma diagnosed in the United States each year occur in people younger than 20 years.
@@ -88,8 +87,6 @@ Surgery may be used to remove as much of the tumor as possible. If the chordoma 
 ### Radiation therapy
 
 Radiation therapy uses high-energy x-rays or other types of radiation to kill cancer cells or keep them from growing. Childhood chordoma may be treated with external beam radiation therapy. External beam radiation therapy uses a machine outside the body to send radiation toward the area of the body with cancer. Proton beam radiation therapy is a type of high-energy, external radiation therapy that aims streams of protons (tiny, invisible, positively charged particles) at the cancer cells to kill them. This type of radiation therapy may be used for tumors near the base of the skull.
-
-Learn more about External Beam Radiation Therapy for Cancer and Radiation Therapy Side Effects.
 
 If the cancer comes back after treatment, your child's doctor will talk with you about what to expect and possible next steps. There might be treatment options that may shrink the cancer or control its growth. If there are no treatments, your child can receive care to control symptoms from cancer so they can be as comfortable as possible.
 

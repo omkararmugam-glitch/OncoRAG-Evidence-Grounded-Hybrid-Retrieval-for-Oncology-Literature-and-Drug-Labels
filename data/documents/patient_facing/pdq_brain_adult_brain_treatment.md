@@ -5,10 +5,7 @@
 > PDQ last updated: October 14, 2026.
 > Curated excerpt: water-filled to ~2500 words across 7 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Adult Central Nervous System Tumors
-
-Go to Health Professional Version
 
 ### An adult central nervous system (CNS) tumor is a disease in which abnormal cells form in the tissues of the brain and/or spinal cord.
 

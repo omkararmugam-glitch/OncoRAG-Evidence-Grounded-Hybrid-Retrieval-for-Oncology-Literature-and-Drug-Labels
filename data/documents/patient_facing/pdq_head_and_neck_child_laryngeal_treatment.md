@@ -5,7 +5,6 @@
 > PDQ last updated: May 8, 2025.
 > Curated excerpt: all 8 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## What are childhood laryngeal tumors?
 
 Childhood laryngeal tumors form in the voice box, also called the larynx. These tumors may be benign (which means they are not cancer) or cancer. Most laryngeal tumors in children are not cancer and do not spread to other tissues. Both types of tumors need treatment.

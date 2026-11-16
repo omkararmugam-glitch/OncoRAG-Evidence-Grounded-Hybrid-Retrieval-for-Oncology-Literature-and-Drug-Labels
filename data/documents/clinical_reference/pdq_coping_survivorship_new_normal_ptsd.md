@@ -5,10 +5,7 @@
 > PDQ last updated: February 25, 2025.
 > Curated excerpt: all 5 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## Overview
-
-Go to Patient Version
 
 Stress- or trauma-related symptoms such as avoidant behaviors, intrusive thoughts, and heightened arousal are often seen in survivors of cancer. These symptoms resemble those seen in individuals who have experienced traumatic events such as:
 

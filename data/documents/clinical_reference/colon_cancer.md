@@ -6,10 +6,7 @@
 > PDQ last updated: February 12, 2025.
 > Curated excerpt: water-filled to ~7000 words across 9 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Colon Cancer
-
-Go to Patient Version
 
 Cancer of the colon is a highly treatable and often curable disease when localized to the bowel. Surgery is the primary form of treatment and results in cure in approximately 50% of patients. However, recurrence following surgery is a major problem and is often the ultimate cause of death.
 

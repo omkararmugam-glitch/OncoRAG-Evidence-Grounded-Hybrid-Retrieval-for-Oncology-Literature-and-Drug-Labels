@@ -5,10 +5,7 @@
 > PDQ last updated: November 2, 2020.
 > Curated excerpt: all 2 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Childhood Basal Cell Carcinoma and Squamous Cell Carcinoma of the Skin
-
-Go to Health Professional Version
 
 ### Skin cancer is a disease in which malignant (cancer) cells form in the tissues of the skin.
 

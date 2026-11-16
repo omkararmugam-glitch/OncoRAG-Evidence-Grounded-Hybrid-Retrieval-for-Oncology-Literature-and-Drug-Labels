@@ -5,10 +5,7 @@
 > PDQ last updated: August 7, 2024.
 > Curated excerpt: all 9 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## Incidence
-
-Go to Patient Version
 
 Esthesioneuroblastoma (also called olfactory neuroblastoma) is a very rare small round cell tumor arising from the nasal neuroepithelium. Less than 10% of cases occur in children and adolescents. The estimated incidence of esthesioneuroblastoma is 0.1 cases per 100,000 people per year in children younger than 15 years. In the pediatric population, the median age is 10 years, and there are no gender or racial predilections.
 

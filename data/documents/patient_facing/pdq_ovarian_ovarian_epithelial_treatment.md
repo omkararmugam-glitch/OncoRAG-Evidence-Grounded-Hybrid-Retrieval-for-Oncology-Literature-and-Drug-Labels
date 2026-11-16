@@ -5,10 +5,7 @@
 > PDQ last updated: November 22, 2024.
 > Curated excerpt: water-filled to ~2500 words across 6 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Ovarian Epithelial, Fallopian Tube, and Primary Peritoneal Cancers
-
-Go to Health Professional Version
 
 ### Ovarian epithelial cancer, fallopian tube cancer, and primary peritoneal cancer are diseases in which malignant (cancer) cells form in the tissue covering the ovary or lining the fallopian tube or peritoneum.
 

@@ -79,7 +79,7 @@ Hepatotoxicity.
 ## Use in Specific Populations > Pregnancy
 
 Risk Summary
-Based on findings from animal studies and its mechanism of action, TURALIO may cause embryo-fetal harm when administered to a pregnant woman. The available human data do not establish the presence or absence of major birth defects or miscarriage related to the use of TURALIO. Oral administration of pexidartinib to pregnant animals during the period of organogenesis resulted in malformations, post-implantation loss, and abortion at maternal exposures that were approximately equal to the human exposure at the recommended dose (see). Advise pregnant women of the potential risk to a fetus.
+Based on findings from animal studies and its mechanism of action, TURALIO may cause embryo-fetal harm when administered to a pregnant woman. The available human data do not establish the presence or absence of major birth defects or miscarriage related to the use of TURALIO. Oral administration of pexidartinib to pregnant animals during the period of organogenesis resulted in malformations, post-implantation loss, and abortion at maternal exposures that were approximately equal to the human exposure at the recommended dose. Advise pregnant women of the potential risk to a fetus.
 In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2 to 4% and 15 to 20%, respectively.
 
 Data

@@ -51,11 +51,11 @@ Remove glass syringe barrel from tray and check that it is not damaged.
 Remove perforated patient record label from syringe.
 Inspect drug product in glass syringe for any visible particulate matter or discoloration prior to use. Discard if particulate matter or discoloration is present.
 Peel open the safety needle (SafetyGlide) outer packaging.
-Hold the syringe upright on the ribbed part (C). With the other hand, take hold of the cap (A) and carefully twist the cap counter-clockwise until the cap disconnects for removal (see).
+Hold the syringe upright on the ribbed part (C). With the other hand, take hold of the cap (A) and carefully twist the cap counter-clockwise until the cap disconnects for removal.
 Figure 1
-Pull the cap (A) off in a straight upward direction. DO NOT TOUCH THE STERILE SYRINGE TIP (Luer-Lok) (B) (see).
+Pull the cap (A) off in a straight upward direction. DO NOT TOUCH THE STERILE SYRINGE TIP (Luer-Lok) (B).
 Figure 2
-Attach the safety needle to the syringe tip (Luer-Lok). Twist needle until firmly seated (see). Confirm that the needle is locked to the Luer connector before moving or tilting the syringe out of the vertical plane to avoid spillage of syringe contents.
+Attach the safety needle to the syringe tip (Luer-Lok). Twist needle until firmly seated. Confirm that the needle is locked to the Luer connector before moving or tilting the syringe out of the vertical plane to avoid spillage of syringe contents.
 Figure 3
 For Administration:
 Pull shield straight off needle to avoid damaging needle point.
@@ -63,7 +63,7 @@ Remove needle sheath.
 Expel excess gas from the syringe (a small gas bubble may remain).
 Administer intramuscularly slowly (1 to 2 minutes per injection) into the buttock (gluteal area). For user convenience, the needle ‘bevel up' position is orientated to the lever arm, as shown in.
 Figure 4
-After injection, immediately activate the lever arm to deploy the needle shielding by applying a single-finger stroke to the activation assisted lever arm to push the lever arm completely forward. Listen for a click. Confirm that the needle shielding has completely covered the needle (see). NOTE: Activate away from self and others.
+After injection, immediately activate the lever arm to deploy the needle shielding by applying a single-finger stroke to the activation assisted lever arm to push the lever arm completely forward. Listen for a click. Confirm that the needle shielding has completely covered the needle. NOTE: Activate away from self and others.
 Figure 5
 Discard the empty syringe into an approved sharps collector in accordance with applicable regulations and institutional policy.
 Repeat steps 1 through 13 for second syringe.

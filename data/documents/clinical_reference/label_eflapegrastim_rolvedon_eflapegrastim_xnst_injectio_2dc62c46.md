@@ -46,7 +46,7 @@ Rolvedon is contraindicated in patients with a history of serious allergic react
 
 **5.5 Glomerulonephritis.** Glomerulonephritis has occurred in patients receiving rhG-CSF products. The diagnoses were based upon azotemia, hematuria (microscopic and macroscopic), proteinuria, and renal biopsy. Generally, events of glomerulonephritis resolved after dose-reduction or discontinuation of rhG-CSF. If glomerulonephritis is suspected, evaluate for cause. If causality is likely, consider dose-reduction or interruption of Rolvedon.
 
-**5.6 Leukocytosis.** White blood cell (WBC) counts of 100 x 109/L or greater have been observed in patients receiving rhG-CSF products. Monitor complete blood count (CBC) during Rolvedon therapy. Discontinue Rolvedon treatment if WBC count of 100 x 109/L or greater occurs.
+**5.6 Leukocytosis.** White blood cell (WBC) counts of 100 x 10^9/L or greater have been observed in patients receiving rhG-CSF products. Monitor complete blood count (CBC) during Rolvedon therapy. Discontinue Rolvedon treatment if WBC count of 100 x 10^9/L or greater occurs.
 
 **5.7 Thrombocytopenia.** Thrombocytopenia has been reported in patients receiving rhG-CSF products. Monitor platelet counts.
 

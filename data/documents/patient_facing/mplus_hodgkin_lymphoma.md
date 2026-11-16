@@ -70,5 +70,3 @@ Treatments for Hodgkin lymphoma include:
 - Cancer immunotherapy
 
 Hodgkin lymphoma can usually be cured if it is found and treated early.
-
-NIH: National Cancer Institute

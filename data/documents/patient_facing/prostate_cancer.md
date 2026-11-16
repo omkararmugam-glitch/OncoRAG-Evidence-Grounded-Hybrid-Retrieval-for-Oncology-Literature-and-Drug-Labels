@@ -6,10 +6,7 @@
 > PDQ last updated: December 20, 2024.
 > Curated excerpt: water-filled to ~2500 words across 8 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Prostate Cancer
-
-Go to Health Professional Version
 
 ### Prostate cancer is a type of cancer that forms in the tissues of the prostate.
 

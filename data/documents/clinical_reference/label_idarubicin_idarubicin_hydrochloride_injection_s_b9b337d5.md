@@ -23,7 +23,6 @@ Idarubicin Hydrochloride injection, USP in combination with other approved antil
 
 ## Dosage and Administration
 
-(See)
 For induction therapy in adult patients with AML the following dose schedule is recommended:
 Idarubicin hydrochloride injection 12 mg/m2 daily for 3 days by slow (10 to 15 min) intravenous injection in combination with cytarabine. The cytarabine may be given as 100 mg/m2 daily by continuous infusion for 7 days or as cytarabine 25 mg/m2 intravenous bolus followed by cytarabine 200 mg/m2 daily for 5 days continuous infusion. In patients with unequivocal evidence of leukemia after the first induction course, a second course may be administered. Administration of the second course should be delayed in patients who experience severe mucositis, until recovery from this toxicity has occurred, and a dose reduction of 25% is recommended. In patients with hepatic and/or renal impairment, a dose reduction of idarubicin hydrochloride should be considered. Idarubicin hydrochloride should not be administered if the bilirubin level exceeds 5 mg%. (See.)
 The benefit of consolidation in prolonging the duration of remissions and survival is not proven. There is no consensus regarding optional regimens to be used for consolidation. (See for doses used in U.S. clinical studies.)
@@ -50,8 +49,8 @@ There are no adequate and well-controlled studies in pregnant women. If idarubic
 
 ## Adverse Reactions
 
-Approximately 550 patients with AML have received idarubicin in combination with cytarabine in controlled clinical trials worldwide. In addition, over 550 patients with acute leukemia have been treated in uncontrolled trials utilizing idarubicin as a single agent or in combination. The table below lists the adverse experiences reported in U.S. Study 2 (see) and is representative of the experiences in other studies. These adverse experiences constitute all reported or observed experiences, including those not considered to be drug related. Patients undergoing induction therapy for AML are seriously ill due to their disease, are receiving multiple transfusions, and concomitant medications including potentially toxic antibiotics and antifungal agents. The contribution of the study drug to the adverse experience profile is difficult to establish.
-The duration of aplasia and incidence of mucositis were greater on the IDR arm than the DNR arm, especially during consolidation in some U.S. controlled trials (see).
+Approximately 550 patients with AML have received idarubicin in combination with cytarabine in controlled clinical trials worldwide. In addition, over 550 patients with acute leukemia have been treated in uncontrolled trials utilizing idarubicin as a single agent or in combination. The table below lists the adverse experiences reported in U.S. Study 2 and is representative of the experiences in other studies. These adverse experiences constitute all reported or observed experiences, including those not considered to be drug related. Patients undergoing induction therapy for AML are seriously ill due to their disease, are receiving multiple transfusions, and concomitant medications including potentially toxic antibiotics and antifungal agents. The contribution of the study drug to the adverse experience profile is difficult to establish.
+The duration of aplasia and incidence of mucositis were greater on the IDR arm than the DNR arm, especially during consolidation in some U.S. controlled trials.
 The following information reflects experience based on U.S. controlled clinical trials.
 
 **Myelosuppression.** Severe myelosuppression is the major toxicity associated with idarubicin therapy, but this effect of the drug is required in order to eradicate the leukemic clone. During the period of myelosuppression, patients are at risk of developing infection and bleeding which may be life-threatening or fatal.
@@ -78,11 +77,11 @@ Safety and effectiveness in pediatric patients have not been established.
 
 ## Use in Specific Populations > Geriatric Use
 
-Patients over 60 years of age who were undergoing induction therapy experienced congestive heart failure, serious arrhythmias, chest pain, myocardial infarction, and asymptomatic declines in LVEF more frequently than younger patients (see).
+Patients over 60 years of age who were undergoing induction therapy experienced congestive heart failure, serious arrhythmias, chest pain, myocardial infarction, and asymptomatic declines in LVEF more frequently than younger patients.
 
 ## Overdosage
 
-There is no known antidote to idarubicin. Two cases of fatal overdosage in patients receiving therapy for AML have been reported. The doses were 135 mg/m2over 3 days and 45 mg/m2 of idarubicin and 90 mg/m2 of daunorubicin over a three day period.
+There is no known antidote to idarubicin. Two cases of fatal overdosage in patients receiving therapy for AML have been reported. The doses were 135 mg/m2 over 3 days and 45 mg/m2 of idarubicin and 90 mg/m2 of daunorubicin over a three day period.
 It is anticipated that overdosage with idarubicin will result in severe and prolonged myelosuppression and possibly in increased severity of gastrointestinal toxicity. Adequate supportive care including platelet transfusions, antibiotics and symptomatic treatment of mucositis is required. The effect of acute overdose on cardiac function is not fully known, but severe arrhythmia occurred in 1 of the 2 patients exposed. It is anticipated that very high doses of idarubicin may cause acute cardiac toxicity and may be associated with a higher incidence of delayed cardiac failure.
 Disposition studies with idarubicin in patients undergoing dialysis have not been carried out. The profound multicompartment behavior, extensive extravascular distribution and tissue binding, coupled with the low unbound fraction available in the plasma pool make it unlikely that therapeutic efficacy or toxicity would be altered by conventional peritoneal or hemodialysis.
 
@@ -97,7 +96,7 @@ Each mL contains idarubicin hydrochloride 1 mg and the following inactive ingred
 ## Clinical Pharmacology
 
 **Pharmacokinetics in Special Populations.** Pediatric Patients: Idarubicin studies in pediatric leukemia patients, at doses of 4.2 to 13.3 mg/m2/day x 3, suggest dose independent kinetics. There is no difference between the half-lives of the drug following daily x 3 or weekly x 3 administration. Cerebrospinal fluid (CSF) levels of idarubicin and idarubicinol were measured in pediatric leukemia patients treated intravenously. Idarubicin was detected in 2 of 21 CSF samples (0.14 and 1.57 ng/mL), while idarubicinol was detected in 20 of these 21 CSF samples obtained 18 to 30 hours after dosing (mean = 0.51 ng/mL; range, 0.22 to 1.05 ng/mL). The clinical relevance of these findings is unknown.
-Hepatic and Renal Impairment: The pharmacokinetics of idarubicin have not been evaluated in leukemia patients with hepatic impairment. It is expected that in patients with moderate or severe hepatic dysfunction, the metabolism of idarubicin may be impaired and lead to higher systemic drug levels. The disposition of idarubicin may be also affected by renal impairment. Therefore, a dose reduction should be considered in patients with hepatic and/or renal impairment (see).
+Hepatic and Renal Impairment: The pharmacokinetics of idarubicin have not been evaluated in leukemia patients with hepatic impairment. It is expected that in patients with moderate or severe hepatic dysfunction, the metabolism of idarubicin may be impaired and lead to higher systemic drug levels. The disposition of idarubicin may be also affected by renal impairment. Therefore, a dose reduction should be considered in patients with hepatic and/or renal impairment.
 
 **Drug-Drug Interactions.** No formal drug interaction studies have been performed.
 

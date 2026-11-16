@@ -5,10 +5,7 @@
 > PDQ last updated: July 17, 2024.
 > Curated excerpt: water-filled to ~7000 words across 5 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## Overview
-
-Go to Patient Version
 
 Insomnia symptoms occur in about 33% to 50% of the adult population and are often associated with situational stress, illness, aging, and drug treatment. It is estimated that one-third to one-half of people with cancer experience sleep disturbances. Physical illness, pain, hospitalization, drugs and other treatments for cancer, and the psychological impact of a malignant disease may disrupt the sleeping patterns of people with cancer. Adequate sleep may increase the cancer patient's pain tolerance. Poor sleep adversely affects daytime mood and performance. In the general population, persistent insomnia has been associated with a higher risk of developing clinical anxiety or depression. Sleep disturbances and, ultimately, sleep-wake cycle reversals can be early signs of a developing delirium.
 

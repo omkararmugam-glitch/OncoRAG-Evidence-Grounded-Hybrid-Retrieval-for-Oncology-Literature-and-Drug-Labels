@@ -34,7 +34,7 @@ Cyclophosphamide capsules are a cytotoxic drug. Follow applicable special handli
 
 **2.2 Recommended Dosage for Malignant Diseases.** Adults and Pediatric Patients
 The recommended dosage of cyclophosphamide capsules is in the range of 1 mg per kg to 5 mg per kg orally once daily for both initial and maintenance dosing.
-Other regimens of intravenous and oral cyclophosphamide have been reported. Dosages should be adjusted based on evidence of antitumor activity, myelosuppression, or other severe adverse reactions [see].
+Other regimens of intravenous and oral cyclophosphamide have been reported. Dosages should be adjusted based on evidence of antitumor activity, myelosuppression, or other severe adverse reactions.
 When cyclophosphamide is included in combined cytotoxic regimens, it may be necessary to reduce the dose of cyclophosphamide, as well as that of the other drugs.
 
 **2.3 Recommended Dosage for Minimal Change Nephrotic Syndrome in Pediatric Patients.** The recommended dosage of cyclophosphamide capsules is 2 mg per kg orally once daily for 8 to 12 weeks (maximum cumulative dose 168 mg per kg). Treatment beyond 90 days increases the probability of sterility in males.
@@ -237,5 +237,3 @@ The mechanism of action is thought to involve cross-linking of tumor cell DNA.
 ## Clinical Pharmacology > Pharmacodynamics
 
 Cyclophosphamide is biotransformed principally in the liver to active alkylating metabolites by a mixed function microsomal oxidase system. These metabolites interfere with the growth of susceptible rapidly proliferating malignant cells.
-
-## Clinical Pharmacology > Pharmacokinetics

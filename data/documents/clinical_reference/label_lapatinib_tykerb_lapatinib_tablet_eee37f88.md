@@ -131,5 +131,3 @@ Metabolism: Lapatinib undergoes extensive metabolism, primarily by CYP3A4 and CY
 Elimination: At clinical doses, the terminal phase half-life following a single dose was 14.2 hours; accumulation with repeated dosing indicates an effective half-life of 24 hours.
 Elimination of lapatinib is predominantly through metabolism by CYP3A4/5 with negligible (less than 2%) renal excretion. Recovery of parent lapatinib in feces accounts for a median of 27% (range 3% to 67%) of an oral dose.
 Effects of Age, Gender, or Race: Studies of the effects of age, gender, or race on the pharmacokinetics of lapatinib have not been performed.
-
-## Clinical Studies

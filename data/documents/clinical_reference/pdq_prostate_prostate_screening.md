@@ -5,14 +5,9 @@
 > PDQ last updated: April 8, 2025.
 > Curated excerpt: water-filled to ~7000 words across 16 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## Overview
 
-Go to Patient Version
-
 Note: The Overview section summarizes the published evidence on this topic. The rest of the summary describes the evidence in more detail.
-
-Other PDQ summaries on Prostate Cancer Prevention; Prostate Cancer Treatment; and Levels of Evidence for Cancer Screening and Prevention Studies are also available.
 
 ### Inadequate Evidence of Benefit Associated With Screening for Prostate Cancer Using Prostate-Specific Antigen (PSA) or Digital Rectal Exam (DRE)
 

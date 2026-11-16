@@ -5,7 +5,6 @@
 > PDQ last updated: September 11, 2024.
 > Curated excerpt: all 3 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## Childhood Benign Breast Tumors (Fibroadenoma and Phyllodes)
 
 ### Incidence and Risk Factors

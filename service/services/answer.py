@@ -35,6 +35,7 @@ from ..schemas.query import (
     Decomposition,
     Disclaimers,
     GenerationUnavailable,
+    NoticePlacement,
     QueryResponse,
     Refusal,
     RejectedTier,
@@ -313,6 +314,36 @@ def _decomposition(answer: Any) -> Decomposition | None:
     )
 
 
+def _display(answer: Any, blocks: list[Any]) -> Any:
+    """The display text and notice placement. Never raises: a failure here must
+    not cost the reader their answer, so on any error the verbatim text is used."""
+    from src.answer_display import restructure
+
+    text = answer.answer or ""
+    if not text.strip() or answer.error == "relevance_gate":
+        return None
+    source_types: dict[str, str | None] = {}
+    try:
+        from ..state import get_corpus
+
+        corpus = get_corpus()
+        for block in blocks:
+            if block.document_id not in source_types:
+                doc = corpus.get_document(block.document_id)
+                source_types[block.document_id] = getattr(doc, "source_type", None) if doc else None
+    except Exception:  # noqa: BLE001
+        source_types = {}
+    try:
+        return restructure(
+            text,
+            [{"source_tier": b.source_tier, "document_id": b.document_id, "section": b.section} for b in blocks],
+            list(answer.sections_included or []),
+            source_types,
+        )
+    except Exception:  # noqa: BLE001
+        return None
+
+
 def build_query_response(
     answer: Any,
     *,
@@ -387,6 +418,7 @@ def build_query_response(
         for sub in (answer.sub_retrievals or [])
     ]
 
+    display = _display(answer, blocks)
     unavailable = _generation_unavailable(answer)
     return QueryResponse(
         question=answer.question,
@@ -408,6 +440,13 @@ def build_query_response(
         provider=answer.provider,
         verification=_verification(answer),
         factor_coverage=_factor_coverage(answer),
+        answer_display_markdown=display.markdown if display else None,
+        notices=[
+            NoticePlacement(kind=n.kind, text=n.text, attached_to=n.attached_to,  # type: ignore[arg-type]
+                            placement=n.placement, reason=n.reason)  # type: ignore[arg-type]
+            for n in (display.notices if display else [])
+        ],
+        heading_labels=display.heading_labels if display else {},
         index_version=state.index_version,
         prompt_version=state.prompt_hash,
         request_id=request_id,

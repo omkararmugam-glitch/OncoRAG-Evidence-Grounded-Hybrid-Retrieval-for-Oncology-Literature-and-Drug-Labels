@@ -5,10 +5,7 @@
 > PDQ last updated: May 8, 2025.
 > Curated excerpt: all 4 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## What Is Screening?
-
-Go to Health Professional Version
 
 Screening is looking for cancer before a person has any symptoms. This can help find cancer at an early stage. When abnormal tissue or cancer is found early, it may be easier to treat. By the time symptoms appear, cancer may have begun to spread.
 
@@ -29,12 +26,6 @@ The fallopian tubes are a pair of long, slender tubes, one on each side of the u
 The peritoneum is the tissue that lines the abdominal wall and covers organs in the abdomen. Primary peritoneal cancer is cancer that forms in the peritoneum and has not spread there from another part of the body. Cancer sometimes begins in the peritoneum and spreads to the ovary.
 
 Ovarian epithelial cancer, fallopian tube cancer, and primary peritoneal cancer form in the same type of tissue. Studies of screening tests look at these cancers together.
-
-Other PDQ summaries containing information related to ovarian, fallopian tube, and primary peritoneal cancers include:
-
-- Ovarian, Fallopian Tube, and Primary Peritoneal Cancers Prevention
-- Genetics of Breast and Gynecologic Cancers (written for health professionals)
-- Ovarian Epithelial, Fallopian Tube, and Primary Peritoneal Cancers Treatment
 
 ### In the United States, ovarian cancer is the sixth-leading cause of death from cancer in women.
 

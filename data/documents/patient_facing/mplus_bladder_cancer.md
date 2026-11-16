@@ -21,5 +21,3 @@ Symptoms include:
 Risk factors for developing bladder cancer include smoking and exposure to certain chemicals in the workplace. People with a family history of bladder cancer or who are older, White, or male have a higher risk.
 
 Treatments for bladder cancer include surgery, radiation therapy, chemotherapy, and biologic therapy. Biologic therapy boosts your body's own ability to fight cancer.
-
-NIH: National Cancer Institute

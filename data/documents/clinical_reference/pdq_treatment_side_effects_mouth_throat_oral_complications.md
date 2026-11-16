@@ -5,10 +5,7 @@
 > PDQ last updated: February 16, 2024.
 > Curated excerpt: water-filled to ~7000 words across 12 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## Overview
-
-Go to Patient Version
 
 The field of oral complications caused by cancer therapies continues to evolve for a number of reasons, including:
 

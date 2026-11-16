@@ -5,7 +5,6 @@
 > PDQ last updated: April 3, 2025.
 > Curated excerpt: water-filled to ~7000 words across 4 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Childhood Thyroid Cancer
 
 ### Incidence

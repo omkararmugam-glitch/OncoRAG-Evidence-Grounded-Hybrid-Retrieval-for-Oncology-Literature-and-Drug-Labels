@@ -76,7 +76,3 @@ Overall, the findings of this case suggest that bleomycin-based electrochemother
 ## Conclusions
 
 In conclusion, repeated BLM-ECT was associated with prolonged local disease control in a dog with recurrent multifocal oral CD8-positive epitheliotropic T-cell lymphoma that had progressed despite oclacitinib treatment. At the latest evaluation on day 608, no grossly visible oral lesions were detected, and there was no clinical evidence of systemic dissemination. However, the contribution of BLM-ECT cannot be separated from the potentially indolent biological behavior of the disease in this single case, and the absence of independent molecular confirmation warrants caution in attributing the prolonged clinical course primarily to treatment efficacy. Although local recurrence required a third ECT session, the overall clinical course suggests that BLM-ECT may represent a feasible repeatable local treatment option for selected dogs with this uncommon lymphoma subtype. Unusual necrotic changes were also observed in regional lymph nodes; however, their etiology remained undetermined, and a causal relationship with ECT could not be established. Further studies are required to define the indications, efficacy, safety, and optimal retreatment protocols for ECT in canine oral ETCL.
-
-## Generative AI statement
-
-The author(s) declared that Generative AI was not used in the creation of this manuscript.

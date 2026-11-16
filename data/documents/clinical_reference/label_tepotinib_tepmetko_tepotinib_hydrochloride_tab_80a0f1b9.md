@@ -63,7 +63,7 @@ Tepotinib is a P-gp inhibitor. Concomitant use of TEPMETKO increases the concent
 ## Use in Specific Populations > Pregnancy
 
 Risk Summary
-Based on findings in animal studies and the mechanism of action, TEPMETKO can cause fetal harm when administered to a pregnant woman. There are no available data on the use of TEPMETKO in pregnant women. Oral administration of tepotinib to pregnant rabbits during the period of organogenesis resulted in malformations (teratogenicity) and anomalies at maternal exposures less than the human exposure based on area under the curve (AUC) at the 450 mg daily clinical dose (see). Advise pregnant women of the potential risk to a fetus.
+Based on findings in animal studies and the mechanism of action, TEPMETKO can cause fetal harm when administered to a pregnant woman. There are no available data on the use of TEPMETKO in pregnant women. Oral administration of tepotinib to pregnant rabbits during the period of organogenesis resulted in malformations (teratogenicity) and anomalies at maternal exposures less than the human exposure based on area under the curve (AUC) at the 450 mg daily clinical dose. Advise pregnant women of the potential risk to a fetus.
 In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2% to 4% and 15% to 20%, respectively.
 
 Data

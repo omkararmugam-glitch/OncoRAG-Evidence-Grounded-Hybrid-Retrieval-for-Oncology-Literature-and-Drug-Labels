@@ -88,7 +88,7 @@ Pregnancy Exposure Registry
 There is a pregnancy exposure registry that monitors pregnancy outcomes in women exposed to ERIVEDGE during pregnancy. Report pregnancies to Genentech at 1-888-835-2555.
 
 Risk Summary
-Based on its mechanism of action and findings from animal reproduction studies, ERIVEDGE can cause fetal harm when administered to a pregnant woman. In animal reproduction studies, oral administration of vismodegib during organogenesis at doses below the 150 mg clinical dose resulted in embryotoxicity, fetotoxicity, and teratogenicity in rats (see). There are no human data on the use of ERIVEDGE in pregnant women. Advise pregnant women of the potential risk to a fetus.
+Based on its mechanism of action and findings from animal reproduction studies, ERIVEDGE can cause fetal harm when administered to a pregnant woman. In animal reproduction studies, oral administration of vismodegib during organogenesis at doses below the 150 mg clinical dose resulted in embryotoxicity, fetotoxicity, and teratogenicity in rats. There are no human data on the use of ERIVEDGE in pregnant women. Advise pregnant women of the potential risk to a fetus.
 In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2-4% and 15-20%, respectively.
 
 Data
@@ -175,7 +175,7 @@ In a female fertility study, treatment of rats with vismodegib at 100 mg/kg/day 
 
 Advise the patient to read the FDA-approved patient labeling.
 
-Embryo-Fetal Toxicity [see,]
+Embryo-Fetal Toxicity
 
 Females of Reproductive Potential
 Advise women of the potential risk to a fetus. Advise female patients and female partners of male patients to contact their healthcare provider with a known or suspected pregnancy.

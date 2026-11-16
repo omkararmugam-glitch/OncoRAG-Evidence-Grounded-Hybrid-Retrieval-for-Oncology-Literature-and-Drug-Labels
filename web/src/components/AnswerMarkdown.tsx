@@ -29,10 +29,14 @@ export function AnswerMarkdown({
   markdown,
   blocks,
   onCitationClick,
+  chipStyle = "tier",
 }: {
   markdown: string;
   blocks?: ContextBlockRef[];
   onCitationClick?: (blockNumber: number) => void;
+  /** "tier" names the source type on every chip; "compact" shows a short mark
+   *  because the section already carries one tier badge. */
+  chipStyle?: "tier" | "compact";
 }) {
   const byNumber = new Map((blocks ?? []).map((block) => [block.number, block]));
   // Marked glossary terms. Optional: with no provider the text renders
@@ -49,10 +53,10 @@ export function AnswerMarkdown({
           // appear, so the chip augmentation is scoped to them. Everything
           // else renders with the default component.
           p: ({ children }) => (
-            <p>{mark(augmentCitations(children, byNumber, onCitationClick))}</p>
+            <p>{mark(augmentCitations(children, byNumber, onCitationClick, chipStyle))}</p>
           ),
           li: ({ children }) => (
-            <li>{mark(augmentCitations(children, byNumber, onCitationClick))}</li>
+            <li>{mark(augmentCitations(children, byNumber, onCitationClick, chipStyle))}</li>
           ),
         }}
       >
@@ -75,6 +79,7 @@ function augmentCitations(
   children: React.ReactNode,
   byNumber: Map<number, ContextBlockRef>,
   onCitationClick?: (blockNumber: number) => void,
+  chipStyle: "tier" | "compact" = "tier",
 ): React.ReactNode {
   if (!onCitationClick || byNumber.size === 0) return children;
 
@@ -110,7 +115,7 @@ function augmentCitations(
             aria-label={`Open cited source ${number}: ${block.title}, section ${block.section}`}
             className="mx-0.5 inline-flex items-center rounded border border-accent/40 bg-accent/10 px-1 text-[0.7rem] font-medium text-accent align-baseline hover:bg-accent/20"
           >
-            {block.source_tier.replace(/_/g, " ")}
+            {chipStyle === "compact" ? "↗" : block.source_tier.replace(/_/g, " ")}
           </button>,
         );
         // A "?" beside the first chip of each marker, explaining what a

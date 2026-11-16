@@ -29,5 +29,3 @@ How often and how long you get immunotherapy also varies. It depends on your typ
 ## What are the side effects of immunotherapy?
 
 You may have side effects. The most common side effects are skin reactions at the needle site if you get it by IV. Other side effects may include flu-like symptoms or, rarely, severe reactions.
-
-NIH: National Cancer Institute

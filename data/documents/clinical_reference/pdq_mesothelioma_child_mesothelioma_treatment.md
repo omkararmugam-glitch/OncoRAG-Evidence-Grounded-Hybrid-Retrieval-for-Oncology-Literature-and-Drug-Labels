@@ -5,7 +5,6 @@
 > PDQ last updated: September 16, 2024.
 > Curated excerpt: all 6 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## Incidence, Risk Factors, and Clinical Presentation
 
 Mesothelioma is extremely rare in children and adolescents, with only 2% to 5% of patients presenting during the first two decades of life. Fewer than 300 cases in children have been reported. An analysis from the National Cancer Database identified 46 pediatric patients (aged 0–21 years) and 524 young adult patients (aged 22–39 years) with mesothelioma (363 peritoneal and 207 pleural). Patients with peritoneal mesothelioma were more frequently female (63.1%). The mean overall survival was higher in patients with peritoneal mesothelioma (125 months) than in those with pleural mesothelioma (69 months), which remained significant after stratification of pediatric and young adult patients.

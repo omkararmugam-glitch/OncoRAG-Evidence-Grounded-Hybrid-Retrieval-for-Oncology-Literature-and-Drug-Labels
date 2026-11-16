@@ -69,7 +69,7 @@ ROZLYTREK Capsules
 Swallow capsules whole. Do not crush or chew the capsules.
 
 ROZLYTREK Capsules Prepared as a Suspension for Oral or Enteral Tube Administration
-It is recommended that a healthcare provider discuss with the patient or caregiver, the volume of water or milk to be added and oral suspension to withdraw, prior to administration of the first dose (see).
+It is recommended that a healthcare provider discuss with the patient or caregiver, the volume of water or milk to be added and oral suspension to withdraw, prior to administration of the first dose.
 provides the ROZLYTREK dose and volume of room temperature drinking water or milk required to prepare an oral suspension. Instruct patients or caregivers to carefully open capsule(s) and pour the contents into room temperature drinking water or milk to prepare an oral suspension. Let sit for 15 minutes.
 Administer ROZLYTREK oral suspension immediately after preparation.
 Discard any unused suspension if not used within 2 hours.
@@ -162,7 +162,7 @@ Coadministration of ROZLYTREK with a strong or moderate CYP3A inducer decreases 
 ## Use in Specific Populations > Pregnancy
 
 Risk Summary
-Based on literature reports in humans with congenital mutations leading to changes in TRK signaling, findings from animal studies, and its mechanism of action, ROZLYTREK can cause fetal harm when administered to a pregnant woman. There are no available data on ROZLYTREK use in pregnant women. Administration of entrectinib to pregnant rats during the period of organogenesis resulted in malformations at maternal exposures approximately 2.7 times the human exposure at the 600 mg dose (see). Advise pregnant women of the potential risk to a fetus.
+Based on literature reports in humans with congenital mutations leading to changes in TRK signaling, findings from animal studies, and its mechanism of action, ROZLYTREK can cause fetal harm when administered to a pregnant woman. There are no available data on ROZLYTREK use in pregnant women. Administration of entrectinib to pregnant rats during the period of organogenesis resulted in malformations at maternal exposures approximately 2.7 times the human exposure at the 600 mg dose. Advise pregnant women of the potential risk to a fetus.
 In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2% to 4% and 15% to 20%, respectively.
 
 Data

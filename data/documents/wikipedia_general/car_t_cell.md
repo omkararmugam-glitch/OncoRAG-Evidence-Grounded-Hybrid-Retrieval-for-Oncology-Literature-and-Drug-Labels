@@ -36,8 +36,6 @@ The expanded T cells are purified and then transduced with a gene encoding the e
 
 The patient undergoes lymphodepletion chemotherapy prior to the introduction of the engineered CbAR T-cells. The depletion of the number of circulating leukocytes in the patient upregulates the number of cytokines that are produced and reduces competition for resources, which helps to promote the expansion of the engineered CAR T-cells.
 
-## Delivery
-
 ## Clinical applications
 
 , there were around 364 ongoing clinical trials happening globally involving CAR T cells. The majority of those trials target blood cancers: CAR T therapies account for more than half of all trials for hematological malignancies. CD19 continues to be the most popular antigen target, followed by BCMA (commonly expressed in multiple myeloma). In 2016, studies began to explore the viability of other antigens, such as CD20. Trials for solid tumors are less dominated by CAR T, with about half of cell therapy-based trials involving other platforms such as NK cells.

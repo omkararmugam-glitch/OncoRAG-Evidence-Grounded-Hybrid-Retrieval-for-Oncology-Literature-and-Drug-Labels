@@ -5,10 +5,7 @@
 > PDQ last updated: October 7, 2022.
 > Curated excerpt: water-filled to ~2500 words across 7 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Urethral Cancer
-
-Go to Health Professional Version
 
 ### Urethral cancer is a disease in which malignant (cancer) cells form in the tissues of the urethra.
 

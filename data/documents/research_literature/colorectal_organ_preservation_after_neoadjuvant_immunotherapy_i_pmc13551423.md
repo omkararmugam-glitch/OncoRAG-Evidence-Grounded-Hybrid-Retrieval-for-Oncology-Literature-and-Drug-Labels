@@ -100,5 +100,3 @@ Surveillance is the active treatment component of organ preservation. During the
 Intervals may lengthen after the highest-risk early period, but structured follow-up should continue for at least five years and be individualized by baseline stage, initial nodal risk, treatment duration, response kinetics, hereditary risk, and adherence. New bleeding, pain, altered bowel habit, weight loss, or obstructive symptoms require assessment outside the routine schedule.
 
 ctDNA is an investigational adjunct whose sensitivity varies with burden, site, biological shedding, assay design, and sampling time. A negative result cannot exclude small-volume disease confined to the rectal wall or mesorectal nodes; a positive result does not localize disease. No threshold or ctDNA-guided rule is validated for omitting rectal or colon surgery after immunotherapy. It should therefore complement, not replace, anatomical and clinical assessment, with prospective trials reporting assay, time points, false-negative local failures, and management consequences.
-
-## Toxicity, quality of life, and patient-centered outcomes

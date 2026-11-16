@@ -169,5 +169,3 @@ The mechanism of action of arsenic trioxide injection is not completely understo
 
 Cardiac Electrophysiology
 In a single-arm trial of Arsenic trioxide injection (0.15 mg/kg daily), 16 of 40 patients (40%) had a QTc interval greater than 500 msec. Prolongation of the QTc was observed between 1 and 5 weeks after arsenic trioxide injection infusion, and then returned towards baseline by the end of 8 weeks after arsenic trioxide injection infusion.
-
-## Clinical Pharmacology > Pharmacokinetics

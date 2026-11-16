@@ -5,7 +5,6 @@
 > PDQ last updated: March 21, 2025.
 > Curated excerpt: water-filled to ~7000 words across 10 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Esophageal Cancer
 
 Two histological types account for most malignant esophageal neoplasms: adenocarcinoma and squamous cell carcinoma. Adenocarcinomas typically start in the lower esophagus, and squamous cell carcinoma can develop throughout the esophagus. The epidemiology of these types varies markedly.

@@ -5,10 +5,7 @@
 > PDQ last updated: April 14, 2025.
 > Curated excerpt: water-filled to ~7000 words across 12 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Late Effects of Treatment for Childhood Cancer
-
-Go to Patient Version
 
 During the past five decades, dramatic progress has been made in the development of curative therapies for pediatric malignancies. More than 80% of children with cancer who have access to contemporary therapies are expected to survive into adulthood. The therapies responsible for this survival can also produce adverse, long-term, health-related outcomes, referred to as late effects, which appear months to years after completion of cancer treatment.
 

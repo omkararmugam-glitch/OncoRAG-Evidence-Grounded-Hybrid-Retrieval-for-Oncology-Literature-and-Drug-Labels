@@ -1,14 +1,11 @@
 # Cardiopulmonary Syndromes (PDQ®) - Patient Version
 
 > Source: https://www.cancer.gov/about-cancer/treatment/side-effects/cardiopulmonary-pdq
-> NCI PDQ(R) cancer information summary, health professional version. Public domain (U.S. Government work); PDQ is a registered trademark of NCI.
+> NCI PDQ(R) cancer information summary, patient version. Public domain (U.S. Government work); PDQ is a registered trademark of NCI.
 > PDQ last updated: May 15, 2025.
 > Curated excerpt: water-filled to ~2500 words across 7 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## Cardiopulmonary Syndromes Overview
-
-Go to Health Professional Version
 
 Cardiopulmonary syndromes are conditions of the heart and lung that may be caused by cancer or by other health problems. Five cardiopulmonary syndromes that may be caused by cancer are covered in this summary:
 

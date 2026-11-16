@@ -26,20 +26,20 @@ Do not take a missed dose within 12 hours of the next dose.
 
 **2.4 Dose Modification.** Dose Modifications for Adverse Drug Reactions
 Withhold gefitinib tablets (for up to 14 days) for any of the following:
-Acute onset or worsening of pulmonary symptoms (dyspnea, cough, fever) [see]
+Acute onset or worsening of pulmonary symptoms (dyspnea, cough, fever)
 NCI CTCAE Grade 2 or higher in ALT and/or AST elevations
-NCI CTCAE Grade 3 or higher diarrhea [see]
-Signs and symptoms of severe or worsening ocular disorders including keratitis [see]
-NCI CTCAE Grade 3 or higher skin reactions [see]
+NCI CTCAE Grade 3 or higher diarrhea
+Signs and symptoms of severe or worsening ocular disorders including keratitis
+NCI CTCAE Grade 3 or higher skin reactions
 Resume treatment with gefitinib tablets when the adverse reaction fully resolves or improves to NCI CTCAE Grade 1.
 Permanently discontinue gefitinib tablets for:
-Confirmed interstitial lung disease (ILD) [see)]
-Severe hepatic impairment [see]
-Gastrointestinal perforation [see]
-Persistent ulcerative keratitis [see]
+Confirmed interstitial lung disease (ILD)
+Severe hepatic impairment
+Gastrointestinal perforation
+Persistent ulcerative keratitis
 Dose Modifications for Drug Interactions
 Strong CYP3A4 Inducers
-Increase gefitinib tablets to 500 mg daily in the absence of severe adverse drug reaction, and resume gefitinib tablets at 250 mg seven days after discontinuation of the strong CYP3A4 inducer [see,].
+Increase gefitinib tablets to 500 mg daily in the absence of severe adverse drug reaction, and resume gefitinib tablets at 250 mg seven days after discontinuation of the strong CYP3A4 inducer.
 
 ## Dosage Forms and Strengths
 
@@ -52,20 +52,20 @@ None.
 ## Warnings and Precautions
 
 **5.1 Interstitial Lung Disease (ILD).** ILD or ILD-like adverse drug reactions (e.g., lung infiltration, pneumonitis, acute respiratory distress syndrome, or pulmonary fibrosis) occurred in 1.3% of the 2462 patients who received gefitinib tablets across clinical trials; of these, 0.7% were Grade 3 or higher and 3 cases were fatal.
-Withhold gefitinib tablets and promptly investigate for ILD in any patient who presents with worsening of respiratory symptoms such as dyspnea, cough and fever. Permanently discontinue gefitinib tablets if ILD is confirmed [see,].
+Withhold gefitinib tablets and promptly investigate for ILD in any patient who presents with worsening of respiratory symptoms such as dyspnea, cough and fever. Permanently discontinue gefitinib tablets if ILD is confirmed.
 
 **5.2 Hepatotoxicity.** In patients who received gefitinib tablets across clinical trials, 11.4% of patients had increased alanine aminotransferase (ALT), 7.9% of patients had increased aspartate aminotransferase (AST), and 2.7% of patients had increased bilirubin. Grade 3 or higher liver test abnormalities occurred in 5.1% (ALT), 3.0% (AST), and 0.7% (bilirubin) of patients. The incidence of fatal hepatotoxicity was 0.04%.
-Obtain periodic liver function testing. Withhold gefitinib tablets in patients with worsening liver function and discontinue in patients with severe hepatic impairment [see,].
+Obtain periodic liver function testing. Withhold gefitinib tablets in patients with worsening liver function and discontinue in patients with severe hepatic impairment.
 
 **5.3 Gastrointestinal Perforation.** Gastrointestinal perforation occurred in three (0.1%) of the 2462 gefitinib tablets-treated patients across clinical trials. Permanently discontinue gefitinib tablets in patients who develop gastrointestinal perforation.
 
-**5.4 Severe or Persistent Diarrhea.** Grade 3 or 4 diarrhea occurred in 3% of 2462 gefitinib tablets-treated patients across clinical trials. Withhold gefitinib tablets for severe or persistent (up to 14 days) diarrhea [see,].
+**5.4 Severe or Persistent Diarrhea.** Grade 3 or 4 diarrhea occurred in 3% of 2462 gefitinib tablets-treated patients across clinical trials. Withhold gefitinib tablets for severe or persistent (up to 14 days) diarrhea.
 
 **5.5 Ocular Disorders including Keratitis.** Ocular disorders [keratitis (0.1%), corneal erosion and aberrant eyelash growth (0.2%), conjunctivitis, blephritis and dry eye (6.7%)] occurred in the 2462 gefitinib tablets-treated patients across clinical trials. The incidence of Grade 3 ocular disorders was 0.1%. Interrupt or discontinue gefitinib tablets for severe, or worsening ocular disorders.
 
 **5.6 Bullous and Exfoliative Skin Disorders.** Bullous conditions including toxic epidermal necrolysis, Stevens Johnson syndrome and erythema multiforme have been reported from treatment with gefitinib tablets. Erythema multiforme and dermatitis bullous have been reported in two patients (0.08%) across NSCLC trials (Study 2, Study 3 and Study 4). Gefitinib tablets treatment should be interrupted or discontinued if the patient develops severe bullous, blistering or exfoliating conditions.
 
-**5.7 Embryo-fetal Toxicity.** Based on its mechanism of action and data from animal reproduction studies gefitinib tablets can cause fetal harm when administered to a pregnant woman. In animal reproductive studies, oral administration of gefitinib from organogenesis through weaning resulted in fetotoxicity and neonatal death at doses below the recommended human dose. Advise pregnant women of the potential risk to a fetus. Advise females of reproductive potential to use effective contraception during treatment with gefitinib tablets and for at least two weeks following completion of therapy [see,].
+**5.7 Embryo-fetal Toxicity.** Based on its mechanism of action and data from animal reproduction studies gefitinib tablets can cause fetal harm when administered to a pregnant woman. In animal reproductive studies, oral administration of gefitinib from organogenesis through weaning resulted in fetotoxicity and neonatal death at doses below the recommended human dose. Advise pregnant women of the potential risk to a fetus. Advise females of reproductive potential to use effective contraception during treatment with gefitinib tablets and for at least two weeks following completion of therapy.
 
 ## Adverse Reactions
 
@@ -84,7 +84,7 @@ Skin and subcutaneous tissue disorders: cutaneous vasculitis
 ## Drug Interactions
 
 **7.1 Drugs Affecting Gefitinib Exposure.** CYP3A4 Inducer
-Drugs that are strong inducers of CYP3A4 increase the metabolism of gefitinib and decrease gefitinib plasma concentrations. Increase gefitinib tablets to 500 mg daily in patients receiving a strong CYP3A4 inducer (e.g., rifampicin, phenytoin, or tricyclic antidepressant) and resume gefitinib tablets at 250 mg 7 days after discontinuation of the strong inducer [see,].
+Drugs that are strong inducers of CYP3A4 increase the metabolism of gefitinib and decrease gefitinib plasma concentrations. Increase gefitinib tablets to 500 mg daily in patients receiving a strong CYP3A4 inducer (e.g., rifampicin, phenytoin, or tricyclic antidepressant) and resume gefitinib tablets at 250 mg 7 days after discontinuation of the strong inducer.
 CYP3A4 Inhibitor
 Drugs that are strong inhibitors of CYP3A4 (e.g., ketoconazole and itraconazole) decrease gefitinib metabolism and increase gefitinib plasma concentrations. Monitor adverse reactions when administering strong CYP3A4 inhibitors with gefitinib tablets.
 Drugs Affecting Gastric pH
@@ -143,12 +143,12 @@ Eight metabolites were identified in human plasma. Only O-desmethyl gefitinib ha
 Gefitinib is cleared primarily by the liver, with total plasma clearance and elimination half-life of 48 hours after intravenous administration. The inter-subject variability (coefficient of variation) for AUC in healthy subjects was 67%. Daily oral administration of gefitinib to cancer patients resulted in a two-fold accumulation compared to single dose administration. Steady state plasma concentrations are achieved within 10 days after daily dosing. Excretion of gefitinib and its metabolites is predominantly via the feces (86%), with renal elimination accounting for less than 4% of the administered dose.
 Specific Populations
 Age, gender, body weight, ethnicity or renal function: Population pharmacokinetic analyses suggest that patient age, body weight, ethnicity (populations included) or creatinine clearance (above 20 mL/min) has no clinically meaningful effect on predicted steady state trough concentration of gefitinib. Population pharmacokinetic analyses of Study 1 showed that women had 27% higher exposure than men; however, this difference was not identified in the analyses of other gefitinib clinical studies. No dose adjustment based on patient gender is recommended.
-Hepatic Impairment: The systemic exposure of gefitinib was compared between patients with mild, moderate, or severe hepatic impairment due to cirrhosis (according to Child-Pugh classification) and healthy subjects with normal hepatic function (N=10/group). The mean systemic exposure (AUC0-∞) was increased by 40% in patients with mild impairment, 263% in patients with moderate impairment, and 166% in patients with severe hepatic impairment. In a study comparing 13 patients with liver metastases and moderate hepatic impairment to 14 patients with liver metastases and normal hepatic function, the systemic exposure of gefitinib was similar [see,].
+Hepatic Impairment: The systemic exposure of gefitinib was compared between patients with mild, moderate, or severe hepatic impairment due to cirrhosis (according to Child-Pugh classification) and healthy subjects with normal hepatic function (N=10/group). The mean systemic exposure (AUC0-∞) was increased by 40% in patients with mild impairment, 263% in patients with moderate impairment, and 166% in patients with severe hepatic impairment. In a study comparing 13 patients with liver metastases and moderate hepatic impairment to 14 patients with liver metastases and normal hepatic function, the systemic exposure of gefitinib was similar.
 CYP2D6 Poor metabolizer: CYP2D6 metabolizes gefitinib to O-desmethyl gefitinib in vitro. In healthy CYP2D6 poor metabolizers, O-desmethyl gefitinib concentration was not measurable and the mean exposure to gefitinib was 2-fold higher as compared to the extensive metabolizers. This increase in exposure in CYP2D6 poor metabolizers may be clinically important because some adverse drug reactions are related to higher exposure of gefitinib. No dose adjustment is recommended in patients with a known CYP2D6 poor metabolizer genotype, but these patients should be closely monitored for adverse reactions. The impact of CYP2D6 inhibiting drugs on gefitinib pharmacokinetics has not been evaluated. However, similar precautions should be used when administering CYP2D6 inhibitors with gefitinib tablets because of the possibility of increased exposure in these patients.
 An exploratory exposure response analysis showed an increase in the incidence of interstitial lung disease (ILD) with a greater than 2-fold increase in the gefitinib exposure.
 Drug-Drug Interactions
 Strong CYP3A4 Inducer:
-Concomitant administration of rifampicin (600 mg QD for 16 days), a strong inducer of CYP3A4, with gefitinib (500 mg single dose on Day 10 of gefitinib administration) reduced mean AUC of gefitinib by 83% [see,].
+Concomitant administration of rifampicin (600 mg QD for 16 days), a strong inducer of CYP3A4, with gefitinib (500 mg single dose on Day 10 of gefitinib administration) reduced mean AUC of gefitinib by 83%.
 CYP3A4 Inhibitor:
 Concomitant administration of itraconazole (200 mg QD for 12 days), an inhibitor of CYP3A4, with gefitinib (250 mg single dose on Day 4 of itraconazole administration) to healthy male subjects, increased mean gefitinib AUC by 80%.
 Drugs Affecting Gastric pH:

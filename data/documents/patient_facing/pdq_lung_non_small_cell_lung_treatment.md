@@ -5,10 +5,7 @@
 > PDQ last updated: October 15, 2026.
 > Curated excerpt: water-filled to ~2500 words across 11 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Non-Small Cell Lung Cancer
-
-Go to Health Professional Version
 
 ### Non-small cell lung cancer is a type of cancer that forms in the tissues of the lung.
 
@@ -173,8 +170,6 @@ Immunotherapy drugs used to treat non-small cell lung cancer include:
 
 Laser therapy is a cancer treatment that uses a laser beam (a narrow beam of intense light) to kill cancer cells.
 
-Learn more about Lasers to Treat Cancer.
-
 **Photodynamic therapy (PDT).**
 
 Photodynamic therapy (PDT) is a cancer treatment that uses a drug and a certain type of laser light to kill cancer cells. A drug that is not active until it is exposed to light is injected into a vein. The drug collects more in cancer cells than in normal cells.
@@ -182,8 +177,6 @@ Photodynamic therapy (PDT) is a cancer treatment that uses a drug and a certain 
 **Cryosurgery.**
 
 Cryosurgery is a treatment that uses an instrument to freeze and destroy abnormal tissue, such as carcinoma in situ. This type of treatment is also called cryotherapy. For tumors in the airways, cryosurgery is done through an endoscope.
-
-Learn more about Cryosurgery to Treat Cancer.
 
 **Electrocautery.**
 
@@ -246,8 +239,6 @@ Treatment of stage IIIA non-small cell lung cancer that cannot be removed with s
 - external radiation therapy alone
 - internal radiation therapy or laser surgery as palliative treatment to relieve symptoms and improve quality of life
 
-Learn more about supportive care for signs and symptoms including cough, shortness of breath, and chest pain at Cardiopulmonary Syndromes and Cancer Pain.
-
 Non-small cell lung cancer of the superior sulcus, often called Pancoast tumor, begins in the upper part of the lung and spreads to nearby tissues such as the chest wall, large blood vessels, and spine. Treatment of Pancoast tumors may include:
 
 - surgery
@@ -273,8 +264,6 @@ Treatment of stage IIIB non-small cell lung cancer and stage IIIC non-small cell
 - external radiation therapy alone for people who cannot have chemotherapy
 - external radiation therapy as palliative therapy to relieve symptoms and improve quality of life
 - laser therapy and/or internal radiation therapy to relieve symptoms and improve quality of life
-
-Learn more about supportive care for signs and symptoms such as cough, shortness of breath, and chest pain at Cardiopulmonary Syndromes and Cancer Pain.
 
 ## Treatment of Newly Diagnosed Stage IV, Relapsed, and Recurrent Non-Small Cell Lung Cancer
 

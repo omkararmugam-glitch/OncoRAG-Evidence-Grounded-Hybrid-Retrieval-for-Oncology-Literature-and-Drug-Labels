@@ -5,10 +5,7 @@
 > PDQ last updated: November 1, 2024.
 > Curated excerpt: all 9 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Pheochromocytoma and Paraganglioma
-
-Go to Patient Version
 
 Pheochromocytomas and extra-adrenal paragangliomas are rare tumors arising from neural crest tissue that develops into sympathetic and parasympathetic paraganglia throughout the body.
 

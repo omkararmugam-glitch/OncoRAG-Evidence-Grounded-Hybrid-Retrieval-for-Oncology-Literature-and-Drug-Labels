@@ -50,5 +50,3 @@ The treatments for neuroblastoma include:
 - High-dose chemotherapy and radiation therapy with stem cell rescue. Your child will get high doses of chemotherapy and radiation. This kills the cancer cells, but it also kills healthy cells. So your child will get a stem cell transplant, usually of his or her own cells collected earlier. This helps to replace the healthy cells that were lost.
 - Iodine 131-MIBG therapy, a treatment with radioactive iodine. The radioactive iodine collects in neuroblastoma cells and kills them with the radiation that is given off.
 - Targeted therapy, which uses drugs or other substances that attack specific cancer cells with less harm to normal cells.
-
-NIH: National Cancer Institute

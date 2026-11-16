@@ -5,7 +5,6 @@
 > PDQ last updated: March 21, 2025.
 > Curated excerpt: all 5 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Cervical Cancer Treatment During Pregnancy
 
 Cervical cancer is relatively rare but is diagnosed most frequently in women aged 35 to 44 years. The incidence of cervical cancer during pregnancy is 1 to 12 cases per 10,000 pregnancies.

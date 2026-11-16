@@ -171,7 +171,7 @@ Daratumumab may be detected on serum protein electrophoresis (SPE) and immunofix
 ## Use in Specific Populations > Pregnancy
 
 Risk Summary
-DARZALEX FASPRO can cause fetal harm when administered to a pregnant woman. The assessment of associated risks with daratumumab products is based on the mechanism of action and data from target antigen CD38 knockout animal models (see). There are no available data on the use of DARZALEX FASPRO in pregnant women to evaluate drug-associated risk of major birth defects, miscarriage or adverse maternal or fetal outcomes. Animal reproduction studies have not been conducted.
+DARZALEX FASPRO can cause fetal harm when administered to a pregnant woman. The assessment of associated risks with daratumumab products is based on the mechanism of action and data from target antigen CD38 knockout animal models. There are no available data on the use of DARZALEX FASPRO in pregnant women to evaluate drug-associated risk of major birth defects, miscarriage or adverse maternal or fetal outcomes. Animal reproduction studies have not been conducted.
 In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2% to 4% and 15% to 20%, respectively.
 The combination of DARZALEX FASPRO and lenalidomide, thalidomide or pomalidomide is contraindicated in pregnant women, because lenalidomide, thalidomide and pomalidomide may cause birth defects and death of the unborn child. Lenalidomide, thalidomide and pomalidomide are only available through a REMS program. Refer to the lenalidomide, thalidomide or pomalidomide prescribing information on use during pregnancy.
 Clinical Considerations
@@ -186,5 +186,3 @@ There were no effects on pre- and post-natal development through sexual maturity
 ## Use in Specific Populations > Pediatric Use
 
 Safety and effectiveness of DARZALEX FASPRO in pediatric patients have not been established.
-
-## Use in Specific Populations > Geriatric Use

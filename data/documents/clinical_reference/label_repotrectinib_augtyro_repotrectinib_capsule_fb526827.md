@@ -200,5 +200,3 @@ In vitro Studies
 CYP Enzymes: Repotrectinib induces CYP3A4, CYP2B6, CYP2C8, CYP2C19, CYP2C9 and inhibits CYP3A4/5 (GI tract). Repotrectinib does not induce CYP1A2.
 Other Metabolic Pathways: Repotrectinib inhibits UGT1A1.
 Transporter Systems: Repotrectinib inhibits P-gp, BCRP, OATP1B1, and MATE2-K. Repotrectinib is a substrate for P-gp.
-
-## Clinical Studies

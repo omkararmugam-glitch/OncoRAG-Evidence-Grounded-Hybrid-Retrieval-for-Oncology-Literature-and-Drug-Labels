@@ -61,5 +61,3 @@ There are steps you can take to help prevent oral cancer:
 - Not smoking
 - Limiting alcohol use or not drinking at all
 - Getting regular dental exams
-
-NIH: National Cancer Institute

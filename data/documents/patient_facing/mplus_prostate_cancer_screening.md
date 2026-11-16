@@ -64,5 +64,3 @@ Since there are benefits and risks to prostate screening, you should talk with y
 - Your race. Prostate cancer is more common in African Americans. They also have a higher risk of developing prostate cancer at a younger age and having more serious disease.
 - Your general health. Are you well enough to have treatment for prostate cancer if it's found?
 - What you prefer. How do you feel about the possible benefits and harms of screening, diagnosis, and treatment?
-
-NIH: National Cancer Institute

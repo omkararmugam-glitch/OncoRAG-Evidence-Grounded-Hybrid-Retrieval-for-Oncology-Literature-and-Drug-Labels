@@ -171,5 +171,3 @@ Thiotepa, USP has the molecular formula C6H12N3PS, and a molecular weight of 189
 ## Clinical Pharmacology > Mechanism of Action
 
 Thiotepa is a cytotoxic agent of the polyfunctional type, related chemically and pharmacologically to the nitrogen mustard. The radiomimetic action of thiotepa is believed to occur through the release of ethyleneimine radicals which, like irradiation, disrupt the bonds of DNA. One of the principle bond disruptions is initiated by alkylation of guanine at the N-7 position, which severs the linkage between the purine base and the sugar and liberates alkylated guanines.
-
-## Clinical Pharmacology > Pharmacokinetics

@@ -5,10 +5,7 @@
 > PDQ last updated: April 10, 2025.
 > Curated excerpt: all 6 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Ovarian Borderline Tumors
-
-Go to Health Professional Version
 
 ### Ovarian borderline tumor is a disease in which abnormal cells form in the tissue covering the ovary.
 
@@ -41,8 +38,6 @@ In addition to asking about your personal and family health history and doing a 
 ### Some people decide to get a second opinion.
 
 You may want to get a second opinion to confirm your diagnosis and treatment plan. If you seek a second opinion, you will need to get medical test results and reports from the first doctor to share with the second doctor. The second doctor will review the pathology report, slides, and scans. They may agree with the first doctor, suggest changes or another treatment approach, or provide more information about your tumor.
-
-Learn more about choosing a doctor and getting a second opinion at Finding Cancer Care. You can contact NCI's Cancer Information Service via chat, email, or phone (both in English and Spanish) for help finding a doctor, hospital, or getting a second opinion. For questions you might want to ask at your appointments, visit Questions to Ask Your Doctor About Cancer.
 
 ### Certain factors affect prognosis (chance of recovery) and treatment options.
 
@@ -129,8 +124,6 @@ After the doctor removes all disease that can be seen at the time of the surgery
 **Chemotherapy.**
 
 Chemotherapy uses drugs to stop the growth of cancer cells, either by killing the cells or by stopping them from dividing. Chemotherapy for ovarian borderline tumors is usually systemic, meaning it is injected into a vein or given by mouth. When given this way, the drugs enter the bloodstream to reach cancer cells throughout the body.
-
-Learn more about how chemotherapy works, how it is given, common side effects, and more at Chemotherapy to Treat Cancer and Chemotherapy and You: Support for People With Cancer.
 
 ## Treatment of Early Stage Ovarian Borderline Tumors (Stages I and II)
 

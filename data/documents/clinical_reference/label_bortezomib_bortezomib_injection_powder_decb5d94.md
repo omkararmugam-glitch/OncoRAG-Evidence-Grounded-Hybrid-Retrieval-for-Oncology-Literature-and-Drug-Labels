@@ -26,7 +26,7 @@ When administered intravenously, administer Bortezomib for Injection as a 3 to 5
 **2.2 Dosage in Previously Untreated Multiple Myeloma.** Bortezomib for Injection is administered in combination with oral melphalan and oral prednisone for 9, six-week treatment cycles as shown in. In Cycles 1 to 4, Bortezomib for Injection is administered twice weekly (Days 1, 4, 8, 11, 22, 25, 29 and 32). In Cycles 5 to 9, Bortezomib for Injection is administered once weekly (Days 1, 8, 22 and 29). At least 72 hours should elapse between consecutive doses of Bortezomib for Injection.
 
 **2.3 Dose Modification Guidelines for Bortezomib for Injection When Given in Combination with Melphalan and Prednisone.** Prior to initiating any cycle of therapy with Bortezomib for Injection in combination with melphalan and prednisone:
-Platelet count should be at least 70 x 109/L and the absolute neutrophil count (ANC) should be at least 1 x 109/L
+Platelet count should be at least 70 x 10^9/L and the absolute neutrophil count (ANC) should be at least 1 x 10^9/L
 Nonhematological toxicities should have resolved to Grade 1 or baseline
 For information concerning melphalan and prednisone, see manufacturer's prescribing information.
 Dose modifications guidelines for peripheral neuropathy are provided.
@@ -34,7 +34,7 @@ Dose modifications guidelines for peripheral neuropathy are provided.
 **2.4 Dosage in Previously Untreated Mantle Cell Lymphoma.** Bortezomib for Injection (1.3 mg/m2) is administered intravenously in combination with intravenous rituximab, cyclophosphamide, doxorubicin and oral prednisone (VcR-CAP) for 6, three week treatment cycles as shown in. Bortezomib for Injection is administered first followed by rituximab. Bortezomib for Injection is administered twice weekly for two weeks (Days 1, 4, 8, and 11) followed by a ten day rest period on Days 12 to 21. For patients with a response first documented at Cycle 6, two additional VcR-CAP cycles are recommended. At least 72 hours should elapse between consecutive doses of Bortezomib for Injection.
 
 **2.5 Dose Modification Guidelines for Bortezomib for Injection When Given in Combination with Rituximab, Cyclophosphamide, Doxorubicin and Prednisone.** Prior to the first day of each cycle (other than Cycle 1):
-Platelet count should be at least 100 x 109/L and absolute neutrophil count (ANC) should be at least 1.5 x 109/L
+Platelet count should be at least 100 x 10^9/L and absolute neutrophil count (ANC) should be at least 1.5 x 10^9/L
 Hemoglobin should be at least 8 g/dL (at least 4.96 mmol/L)
 Nonhematologic toxicity should have recovered to Grade 1 or baseline
 Interrupt Bortezomib for Injection treatment at the onset of any Grade 3 hematologic or nonhematological toxicities, excluding neuropathy. For dose adjustments, see below.
@@ -50,7 +50,7 @@ Patients experiencing new or worsening peripheral neuropathy during Bortezomib f
 For dose or schedule modification guidelines for patients who experience Bortezomib for Injection-related neuropathic pain and/or peripheral neuropathy, see.
 
 **2.8 Dosage in Patients with Hepatic Impairment.** Do not adjust the starting dose for patients with mild hepatic impairment.
-Start patients with moderate or severe hepatic impairment at a reduced dose of 0.7 mg/m2 per injection during the first cycle, and consider subsequent dose escalation to 1 mg/m2 or further dose reduction to 0.5 mg/m2 based on patient tolerance (see).
+Start patients with moderate or severe hepatic impairment at a reduced dose of 0.7 mg/m2 per injection during the first cycle, and consider subsequent dose escalation to 1 mg/m2 or further dose reduction to 0.5 mg/m2 based on patient tolerance.
 
 **2.9 Administration Precautions.** The drug quantity contained in one vial (3.5 mg) may exceed the usual dose required. Caution should be used in calculating the dose to prevent overdose.
 When administered subcutaneously, sites for each injection (thigh or abdomen) should be rotated. New injections should be given at least one inch from an old site and never into areas where the site is tender, bruised, erythematous, or indurated.
@@ -144,7 +144,7 @@ Coadministration with a strong CYP3A4 inhibitor increases the exposure of bortez
 ## Use in Specific Populations > Pregnancy
 
 Risk Summary
-Based on its mechanism of action and findings in animals, Bortezomib for Injection can cause fetal harm when administered to a pregnant woman. There are no studies with the use of Bortezomib for Injection in pregnant women to inform drug-associated risks. Bortezomib caused embryo-fetal lethality in rabbits at doses lower than the clinical dose (see). Advise pregnant women of the potential risk to the fetus.
+Based on its mechanism of action and findings in animals, Bortezomib for Injection can cause fetal harm when administered to a pregnant woman. There are no studies with the use of Bortezomib for Injection in pregnant women to inform drug-associated risks. Bortezomib caused embryo-fetal lethality in rabbits at doses lower than the clinical dose. Advise pregnant women of the potential risk to the fetus.
 Adverse outcomes in pregnancy occur regardless of the health of the mother or the use of medications. The estimated background risk of major birth defects and miscarriage for the indicated population is unknown. In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2 to 4% and 15 to 20%, respectively.
 
 Data
@@ -170,5 +170,3 @@ No overall differences in safety or effectiveness were observed between patients
 
 There is no known specific antidote for Bortezomib for Injection overdosage. In humans, fatal outcomes following the administration of more than twice the recommended therapeutic dose have been reported, which were associated with the acute onset of symptomatic hypotension and thrombocytopenia. In the event of an overdosage, the patient's vital signs should be monitored and appropriate supportive care given.
 Studies in monkeys and dogs showed that intravenous bortezomib doses as low as two times the recommended clinical dose on a mg/m2 basis were associated with increases in heart rate, decreases in contractility, hypotension, and death. In dog studies, a slight increase in the corrected QT interval was observed at doses resulting in death. In monkeys, doses of 3.0 mg/m2 and greater (approximately twice the recommended clinical dose) resulted in hypotension starting at one hour postadministration, with progression to death in 12 to 14 hours following drug administration.
-
-## Description

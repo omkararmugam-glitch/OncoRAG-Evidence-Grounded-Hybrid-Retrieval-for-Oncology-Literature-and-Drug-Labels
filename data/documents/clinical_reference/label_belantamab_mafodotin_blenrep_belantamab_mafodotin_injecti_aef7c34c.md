@@ -173,5 +173,3 @@ The effects of moderate (total bilirubin >1.5 × ULN to ≤3 × ULN and any AST)
 In Vitro Studies:
 Cytochrome P450 (CYP) Enzymes: Cys-mcMMAF is not an inhibitor, an inducer, or a sensitive substrate of cytochrome P450 enzymes.
 Transporter Systems: Cys‑mcMMAF is a substrate of organic anion transporting polypeptide (OATP)1B1 and OATP1B3, multidrug resistance‑associated protein (MRP)1, MRP2, and MRP3, bile salt export pump (BSEP), and a possible substrate of P‑glycoprotein (P‑gp).
-
-## Clinical Studies

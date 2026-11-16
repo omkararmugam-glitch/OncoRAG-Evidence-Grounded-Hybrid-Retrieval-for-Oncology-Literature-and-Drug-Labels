@@ -139,7 +139,7 @@ LORBRENA is a moderate P-gp inducer. Concomitant use of LORBRENA decreases the c
 ## Use in Specific Populations > Pregnancy
 
 Risk Summary
-Based on findings from animal studies and its mechanism of action, LORBRENA can cause embryo-fetal harm when administered to a pregnant woman. There are no available data on LORBRENA use in pregnant women. Administration of lorlatinib to pregnant rats and rabbits by oral gavage during the period of organogenesis resulted in malformations, increased post-implantation loss, and abortion at maternal exposures that were equal to or less than the human exposure at the recommended dose of 100 mg once daily based on AUC (see). Advise a pregnant woman of the potential risk to a fetus.
+Based on findings from animal studies and its mechanism of action, LORBRENA can cause embryo-fetal harm when administered to a pregnant woman. There are no available data on LORBRENA use in pregnant women. Administration of lorlatinib to pregnant rats and rabbits by oral gavage during the period of organogenesis resulted in malformations, increased post-implantation loss, and abortion at maternal exposures that were equal to or less than the human exposure at the recommended dose of 100 mg once daily based on AUC. Advise a pregnant woman of the potential risk to a fetus.
 In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies are 2 to 4% and 15 to 20%, respectively.
 
 Data

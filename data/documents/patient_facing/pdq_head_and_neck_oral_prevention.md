@@ -5,10 +5,7 @@
 > PDQ last updated: November 8, 2024.
 > Curated excerpt: all 2 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## What is prevention?
-
-Go to Health Professional Version
 
 Cancer prevention is action taken to lower the chance of getting cancer. By preventing cancer, the number of new cases of cancer in a group or population is lowered. Hopefully, this will lower the number of deaths caused by cancer.
 

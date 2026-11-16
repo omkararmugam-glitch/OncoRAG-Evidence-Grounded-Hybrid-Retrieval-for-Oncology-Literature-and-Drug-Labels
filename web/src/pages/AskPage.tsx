@@ -303,7 +303,7 @@ function AnswerView({
 
         {response.answer_markdown.trim() ? (
           <AnswerSections
-            markdown={response.answer_markdown}
+            markdown={response.answer_display_markdown ?? response.answer_markdown}
             question={response.question}
             blocks={response.context_blocks}
             onCitationClick={(n) => onOpenBlock(n === openBlock ? null : n)}

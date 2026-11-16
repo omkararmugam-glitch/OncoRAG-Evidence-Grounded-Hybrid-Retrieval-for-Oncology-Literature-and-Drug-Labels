@@ -5,10 +5,7 @@
 > PDQ last updated: January 12, 2024.
 > Curated excerpt: all 4 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Carcinoma of Unknown Primary
-
-Go to Health Professional Version
 
 ### Carcinoma of unknown primary is a disease in which malignant (cancer) cells are found in the body but the place the cancer began is not known.
 

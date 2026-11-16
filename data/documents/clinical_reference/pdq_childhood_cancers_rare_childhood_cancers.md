@@ -5,10 +5,7 @@
 > PDQ last updated: September 27, 2024.
 > Curated excerpt: all 6 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Rare Cancers of Childhood
-
-Go to Patient Version
 
 ### Introduction
 

@@ -81,7 +81,7 @@ Do not dilute RYBREVANT FASPRO.
 RYBREVANT FASPRO does not contain an antimicrobial preservative. Administer RYBREVANT FASPRO dose in prepared syringes immediately. If the RYBREVANT FASPRO dose is not administered immediately, refer to "Storage".
 RYBREVANT FASPRO is a clear to opalescent and colorless to pale yellow solution. Parenteral drug products should be inspected visually for particulate matter and discoloration prior to administration, whenever solution and container permit. Do not use if the solution is discolored, or cloudy, or if foreign particles are present.
 Remove the appropriate number of RYBREVANT FASPRO vial(s) from refrigeration and equilibrate RYBREVANT FASPRO to room temperature [15 °C to 30 °C (59 °F to 86 °F)] for at least 15 minutes. Do not warm RYBREVANT FASPRO in any other way. Do not shake.
-Withdraw the required injection volume of RYBREVANT FASPRO (see) from the vial(s) into a syringe(s) using a transfer needle. Discard unused portion.
+Withdraw the required injection volume of RYBREVANT FASPRO from the vial(s) into a syringe(s) using a transfer needle. Discard unused portion.
 RYBREVANT FASPRO is compatible with stainless steel injection needles, polypropylene and polycarbonate syringes, and polyethylene, polyurethane, and polyvinylchloride subcutaneous infusion sets. Use 0.9% Sodium Chloride Injection to flush an infusion set, if needed.
 Administer using a 21G to 23G needle or infusion set to ensure ease of administration. If immediate administration is not possible, replace the transfer needle with a syringe closing cap for transport.
 Divide doses requiring greater than 15 mL into approximately equal volumes in two syringes and administer at separate injection sites. Do NOT exceed 15 mL in each syringe.
@@ -166,7 +166,7 @@ Ocular Toxicity
 ## Use in Specific Populations > Pregnancy
 
 Risk Summary
-Based on the mechanism of action and findings in animal models, RYBREVANT FASPRO can cause fetal harm when administered to a pregnant woman. There are no available data on the use of RYBREVANT FASPRO in pregnant women or animal data to assess the risk of RYBREVANT FASPRO in pregnancy. Disruption or depletion of EGFR in animal models resulted in impairment of embryo-fetal development including effects on placental, lung, cardiac, skin, and neural development. The absence of EGFR or MET signaling has resulted in embryo lethality, malformations, and post-natal death in animals (see). Advise pregnant women and females of reproductive potential of the potential risk to a fetus.
+Based on the mechanism of action and findings in animal models, RYBREVANT FASPRO can cause fetal harm when administered to a pregnant woman. There are no available data on the use of RYBREVANT FASPRO in pregnant women or animal data to assess the risk of RYBREVANT FASPRO in pregnancy. Disruption or depletion of EGFR in animal models resulted in impairment of embryo-fetal development including effects on placental, lung, cardiac, skin, and neural development. The absence of EGFR or MET signaling has resulted in embryo lethality, malformations, and post-natal death in animals. Advise pregnant women and females of reproductive potential of the potential risk to a fetus.
 In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2% to 4% and 15% to 20%, respectively.
 Data
 Animal Data
@@ -177,5 +177,3 @@ Hyaluronidase: In an embryo-fetal study, mice were dosed daily by subcutaneous i
 ## Use in Specific Populations > Pediatric Use
 
 The safety and efficacy of RYBREVANT FASPRO have not been established in pediatric patients.
-
-## Use in Specific Populations > Geriatric Use

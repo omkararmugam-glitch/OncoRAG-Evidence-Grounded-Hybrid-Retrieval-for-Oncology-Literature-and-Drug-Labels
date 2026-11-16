@@ -5,10 +5,7 @@
 > PDQ last updated: April 5, 2023.
 > Curated excerpt: water-filled to ~2500 words across 8 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Vaginal Cancer
-
-Go to Health Professional Version
 
 ### Vaginal cancer is a disease in which malignant (cancer) cells form in the vagina.
 

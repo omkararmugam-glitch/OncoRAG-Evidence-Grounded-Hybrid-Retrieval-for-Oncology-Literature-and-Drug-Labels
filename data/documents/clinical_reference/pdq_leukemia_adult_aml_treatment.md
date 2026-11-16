@@ -5,10 +5,7 @@
 > PDQ last updated: March 14, 2025.
 > Curated excerpt: water-filled to ~7000 words across 7 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Acute Myeloid Leukemia (AML)
-
-Go to Patient Version
 
 AML is also called acute myelogenous leukemia and acute nonlymphocytic leukemia.
 

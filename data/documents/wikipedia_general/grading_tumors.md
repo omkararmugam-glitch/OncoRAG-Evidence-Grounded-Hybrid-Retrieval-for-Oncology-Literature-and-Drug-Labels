@@ -30,5 +30,3 @@ Of the many cancer-specific schemes, the Gleason system, named after Donald Floy
 Other systems include the Bloom-Richardson grading system for breast cancer and the Fuhrman system for kidney cancer. Invasive-front grading is useful as well in oral squamous cell carcinoma.
 
 For soft-tissue sarcoma two histological grading systems are used : the National Cancer Institute (NCI) system and the French Federation of Cancer Centers Sarcoma Group (FNCLCC) system.
-
-## Examples of grading schemes

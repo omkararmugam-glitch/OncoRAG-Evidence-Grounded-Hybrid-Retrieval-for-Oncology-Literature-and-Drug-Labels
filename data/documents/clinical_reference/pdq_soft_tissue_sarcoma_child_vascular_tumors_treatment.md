@@ -5,10 +5,7 @@
 > PDQ last updated: April 17, 2025.
 > Curated excerpt: water-filled to ~7000 words across 8 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## Vascular Anomalies
-
-Go to Patient Version
 
 Vascular anomalies are a spectrum of rare diseases classified as either vascular tumors or vascular malformations. Generally, vascular tumors are proliferative, while vascular malformations enlarge through expansion of a developmental anomaly without underlying proliferation.
 

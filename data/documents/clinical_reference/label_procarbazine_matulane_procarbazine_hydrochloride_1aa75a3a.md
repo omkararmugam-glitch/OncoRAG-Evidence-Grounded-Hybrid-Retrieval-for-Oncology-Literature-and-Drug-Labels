@@ -102,7 +102,7 @@ Neoplasms: Secondary lung cancer, acute myelocytic leukemia, myelodysplastic syn
 ## Use in Specific Populations > Pregnancy
 
 Risk Summary
-Based on findings from human case reports and animal studies, MATULANE can cause fetal harm when administered to a pregnant woman (see). In reproductive studies in rats, procarbazine hydrochloride caused adverse developmental outcomes including embryo-fetal mortality, structural abnormalities, and neurogenic tumors.
+Based on findings from human case reports and animal studies, MATULANE can cause fetal harm when administered to a pregnant woman. In reproductive studies in rats, procarbazine hydrochloride caused adverse developmental outcomes including embryo-fetal mortality, structural abnormalities, and neurogenic tumors.
 Advise pregnant women and females of reproductive potential of the potential risk to the fetus. Advise females of reproductive potential to use effective contraception during treatment with MATULANE.
 In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2 to 4% and 15 to 20% respectively.
 Data

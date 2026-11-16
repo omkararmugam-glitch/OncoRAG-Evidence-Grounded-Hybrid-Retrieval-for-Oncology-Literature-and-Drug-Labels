@@ -151,8 +151,8 @@ Left Ventricular Dysfunction
 ## Use in Specific Populations > Pregnancy
 
 Risk Summary
-Based on its mechanism of action, ENHERTU can cause fetal harm when administered to a pregnant woman. There are no available data on the use of ENHERTU in pregnant women. In postmarketing reports, use of a HER2-directed antibody during pregnancy resulted in cases of oligohydramnios manifesting as fatal pulmonary hypoplasia, skeletal abnormalities, and neonatal death (see). Based on its mechanism of action, the topoisomerase inhibitor component of ENHERTU, DXd, can also cause embryo-fetal harm when administered to a pregnant woman because it is genotoxic and targets actively dividing cells. Advise patients of the potential risks to a fetus.
-There are clinical considerations if ENHERTU is used in pregnant women, or if a patient becomes pregnant within 7 months after the last dose of ENHERTU (see).
+Based on its mechanism of action, ENHERTU can cause fetal harm when administered to a pregnant woman. There are no available data on the use of ENHERTU in pregnant women. In postmarketing reports, use of a HER2-directed antibody during pregnancy resulted in cases of oligohydramnios manifesting as fatal pulmonary hypoplasia, skeletal abnormalities, and neonatal death. Based on its mechanism of action, the topoisomerase inhibitor component of ENHERTU, DXd, can also cause embryo-fetal harm when administered to a pregnant woman because it is genotoxic and targets actively dividing cells. Advise patients of the potential risks to a fetus.
+There are clinical considerations if ENHERTU is used in pregnant women, or if a patient becomes pregnant within 7 months after the last dose of ENHERTU.
 The estimated background risk of major birth defects and miscarriage for the indicated population is unknown. All pregnancies have a background risk of birth defect, loss, or other adverse outcomes. In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2 to 4% and 15 to 20%, respectively.
 Clinical Considerations
 Fetal/Neonatal Adverse Reactions
@@ -195,5 +195,3 @@ Exposure-Response Relationships
 Exposure-response relationship for efficacy has not been fully characterized. Higher systemic exposure to fam-trastuzumab deruxtecan-nxki was associated with a higher incidence rate of any grade ILD.
 Cardiac Electrophysiology
 At the dosage of ENHERTU 6.4 mg/kg every 3 weeks, a mean increase in the QTc interval >20 ms was not observed.
-
-## Clinical Pharmacology > Pharmacokinetics

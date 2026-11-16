@@ -5,7 +5,6 @@
 > PDQ last updated: November 6, 2024.
 > Curated excerpt: water-filled to ~7000 words across 5 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## Overview
 
 Cancer-related fatigue (CRF) is a distressing, persistent, subjective sense of physical, emotional, and/or cognitive tiredness or exhaustion related to cancer or cancer treatment that is not proportional to recent activity and interferes with usual functioning. Fatigue is the most common side effect of cancer treatment with chemotherapy, radiation therapy, bone marrow transplantation, or selected biologic response modifiers. Clinically significant levels of fatigue may also negatively impact survival.(Level of evidence: III) The specific mechanisms underlying a common pathophysiology for CRF are unknown.

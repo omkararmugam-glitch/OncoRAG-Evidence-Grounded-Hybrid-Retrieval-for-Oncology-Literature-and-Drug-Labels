@@ -5,10 +5,7 @@
 > PDQ last updated: April 15, 2025.
 > Curated excerpt: water-filled to ~2500 words across 13 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## What is childhood acute lymphoblastic leukemia?
-
-Go to Health Professional Version
 
 Childhood acute lymphoblastic leukemia (also called ALL or acute lymphocytic leukemia) is a cancer of the blood and bone marrow. This is the most common type of cancer in children. It accounts for about 25% of all childhood cancers in the United States and occurs most often in children aged 1 to 4 years.
 
@@ -65,8 +62,6 @@ It is not always clear from the family medical history whether a child with ALL 
 - the risks and benefits of learning genetic information
 
 Genetic counselors can also help you cope with your child's genetic test results, including how to discuss the results with family members. They can advise you about whether other members of your family should receive genetic testing.
-
-Learn more about Genetic Testing for Inherited Cancer Risk.
 
 ## Symptoms of childhood acute lymphoblastic leukemia
 

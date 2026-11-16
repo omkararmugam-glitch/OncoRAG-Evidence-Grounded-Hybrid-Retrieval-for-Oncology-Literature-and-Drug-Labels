@@ -100,7 +100,7 @@ In patients recovering from bowel surgery and treated perioperatively with ZOLIN
 
 Risk Summary
 Based on its mechanism of action and findings from animal studies, ZOLINZA can cause fetal harm when administered to a pregnant woman.
-There are insufficient data on ZOLINZA use in pregnant women to inform a drug-associated risk of major birth defects and miscarriage. In animal reproduction studies, administration of vorinostat to pregnant rats and rabbits during the period of organogenesis caused adverse developmental outcomes at maternal exposures approximately 0.5 times the human exposure based on AUC0-24 hours (see). Advise pregnant women of the potential risk to a fetus.
+There are insufficient data on ZOLINZA use in pregnant women to inform a drug-associated risk of major birth defects and miscarriage. In animal reproduction studies, administration of vorinostat to pregnant rats and rabbits during the period of organogenesis caused adverse developmental outcomes at maternal exposures approximately 0.5 times the human exposure based on AUC0-24 hours. Advise pregnant women of the potential risk to a fetus.
 The estimated background risk of major birth defects and miscarriage for the indicated population is unknown. All pregnancies have a background risk of birth defect, loss, or other adverse outcomes. In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2-4% and 15-20%, respectively.
 
 Data

@@ -166,5 +166,3 @@ In two single-blind, multiple-dose, randomized, and placebo-controlled studies, 
 Cardiac Electrophysiology
 In a randomized, double-blind, positive-controlled, thorough QTc study, a single 200 mg dose of fosaprepitant had no effect on the QTc interval. Maximum aprepitant concentrations after a single 200 mg dose of fosaprepitant were 4- and 9-fold higher than that achieved with oral aprepitant 125 mg and 40 mg, respectively.
 QT prolongation with the recommended oral aprepitant dosing regimens for CINV and PONV is not expected.
-
-## Clinical Pharmacology > Pharmacokinetics

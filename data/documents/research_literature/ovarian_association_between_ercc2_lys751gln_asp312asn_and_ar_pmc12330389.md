@@ -71,7 +71,3 @@ In summary, the ERCC2 Lys751Gln polymorphism is associated with an increased ris
 ## Correction note
 
 A correction has been made to this article. Details can be found at:
-
-## Publisher’s note
-
-All claims expressed in this article are solely those of the authors and do not necessarily represent those of their affiliated organizations, or those of the publisher, the editors and the reviewers. Any product that may be evaluated in this article, or claim that may be made by its manufacturer, is not guaranteed or endorsed by the publisher.

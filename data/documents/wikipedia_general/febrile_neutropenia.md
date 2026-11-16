@@ -12,8 +12,6 @@ Febrile neutropenia is the development of fever, often with other signs of infec
 
 Febrile neutropenia or neutropenic fever is a defined as a single oral temperature value of ≥ 38.3 C (101 F) or a temperature ≥ 38 C (100.4 F) for ≥ 1 hour, with an absolute neutrophil count (ANC) 7 days). Candida albicans accounts for the majority of candidemia cases, though infections due to fluconazole-resistant species such as Candida krusei and Candida glabrata have become more frequent. Seasonal respiratory viruses are common in exposed contacts, but reactivation of latent viruses or those typically associated with acute leukemia or hematopoietic stem cell transplantation is rare among patients with solid tumors.
 
-## Diagnosis
-
 ## Initial evaluation and risk stratification
 
 The main goals of the initial clinical assessment in febrile neutropenia (FN) are to determine the severity of illness, identify a potential infectious focus, and clarify the epidemiological context (for instance, recent antibiotic use or previous microbiological isolates). A thorough and systematic physical examination should be performed, focusing on likely sites of infection such as central venous catheters (CVC), skin and soft tissues, the perineal area, respiratory tract, oral cavity, pharynx, sinuses, and abdomen, as well as a neurological assessment and fundoscopy in patients with visual symptoms.

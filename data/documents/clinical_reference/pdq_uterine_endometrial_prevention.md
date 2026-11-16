@@ -5,7 +5,6 @@
 > PDQ last updated: April 10, 2025.
 > Curated excerpt: all 6 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## Who Is at Risk?
 
 Endometrial cancer occurs in postmenopausal women, with an average age at diagnosis of 60 years. Estrogen, both endogenous and exogenous, is associated with endometrial proliferation, hyperplasia, and cancer. Thus, risk factors include endometrial hyperplasia, reproductive factors (nulliparity, early menarche and late menopause), polycystic ovary syndrome, postmenopausal estrogen therapy, obesity with adult weight gain, and tamoxifen use. Women with Lynch syndrome have an increased risk of endometrial cancer, as do women who have a first-degree relative with endometrial cancer.

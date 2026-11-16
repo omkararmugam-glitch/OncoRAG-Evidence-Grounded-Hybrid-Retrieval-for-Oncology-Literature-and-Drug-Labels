@@ -5,7 +5,6 @@
 > PDQ last updated: August 13, 2024.
 > Curated excerpt: all 4 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## Histology, Risk Factors, Symptoms, and Diagnosis
 
 Esophageal cancer is rare in children and adolescents, although it is relatively common in older adults.

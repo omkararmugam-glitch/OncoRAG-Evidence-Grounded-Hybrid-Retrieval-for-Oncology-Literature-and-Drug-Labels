@@ -5,10 +5,7 @@
 > PDQ last updated: July 19, 2024.
 > Curated excerpt: all 8 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Urethral Cancer
-
-Go to Patient Version
 
 ### Incidence and Mortality
 

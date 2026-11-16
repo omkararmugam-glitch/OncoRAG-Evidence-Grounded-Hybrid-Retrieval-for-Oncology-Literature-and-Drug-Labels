@@ -82,7 +82,7 @@ Olutasidenib induces CYP3A. Concomitant use of REZLIDHIA may decrease plasma con
 
 Risk Summary
 Based on animal embryo-fetal toxicity studies, REZLIDHIA may cause fetal harm when administered to a pregnant woman. There are no available data on REZLIDHIA use in pregnant women to evaluate for a drug-associated risk.
-In embryo-fetal development studies, oral olutasidenib resulted in embryo-fetal death and altered fetal growth when administered to pregnant rats and rabbits during the period of organogenesis at exposures up to 10 times and 0.7 times, respectively, the human exposure at the recommended daily dose (see). Advise pregnant women of the potential risk to a fetus.
+In embryo-fetal development studies, oral olutasidenib resulted in embryo-fetal death and altered fetal growth when administered to pregnant rats and rabbits during the period of organogenesis at exposures up to 10 times and 0.7 times, respectively, the human exposure at the recommended daily dose. Advise pregnant women of the potential risk to a fetus.
 In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2%-4% and 15%-20%, respectively.
 Data
 Animal Data

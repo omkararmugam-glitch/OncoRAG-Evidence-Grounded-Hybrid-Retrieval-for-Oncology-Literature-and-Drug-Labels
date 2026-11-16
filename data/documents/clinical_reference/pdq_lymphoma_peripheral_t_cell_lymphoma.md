@@ -5,7 +5,6 @@
 > PDQ last updated: May 13, 2025.
 > Curated excerpt: all 13 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Peripheral T-Cell Non-Hodgkin Lymphoma
 
 The non-Hodgkin lymphoma (NHL) T-cell lymphomas are a heterogeneous group of T-cell lymphoproliferative malignancies, which account for less than 15% of NHLs. About 85% of NHL cases are B-cell lymphomas. For more information, see Indolent B-Cell Non-Hodgkin Lymphoma Treatment and Aggressive B-Cell Non-Hodgkin Lymphoma Treatment.

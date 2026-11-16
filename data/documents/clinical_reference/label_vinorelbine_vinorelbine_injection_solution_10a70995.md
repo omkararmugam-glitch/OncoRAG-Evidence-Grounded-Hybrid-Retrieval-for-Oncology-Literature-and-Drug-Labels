@@ -22,10 +22,10 @@ As a single agent for the treatment of patients with metastatic NSCLC
 
 ## Dosage and Administration
 
-In Combination with Cisplatin 100 mg/m 2
+In Combination with Cisplatin 100 mg/m2
 The recommended dosage of Vinorelbine Injection is 25 mg/m2 administered as an intravenous injection or infusion over 6 to 10 minutes on Days 1, 8, 15 and 22 of a 28-day cycle in combination with cisplatin 100 mg/m2 on Day 1 only of each 28-day cycle.
 
-In Combination with Cisplatin 120 mg/m 2
+In Combination with Cisplatin 120 mg/m2
 The recommended dosage of Vinorelbine Injection is 30 mg/m2 administered as an intravenous injection or infusion over 6 to 10 minutes once a week in combination with cisplatin 120 mg/m2 on Days 1 and 29, then every 6 weeks.
 
 Single Agent
@@ -170,7 +170,7 @@ Based on animal findings, vinorelbine may impair fertility in males.
 ## Use in Specific Populations > Pregnancy
 
 Risk Summary
-Based on findings from animal studies and its mechanism of action, vinorelbine can cause fetal harm when administered to a pregnant woman. Available human data are insufficient to inform the drug-associated risk of major birth defects, miscarriage, or adverse maternal or fetal outcomes. In animal reproduction studies in mice and rabbits, embryo and fetal toxicity were observed with administration of vinorelbine at doses approximately 0.33 and 0.18 times the human therapeutic dose, respectively (see). Advise pregnant women of the potential risk to a fetus.
+Based on findings from animal studies and its mechanism of action, vinorelbine can cause fetal harm when administered to a pregnant woman. Available human data are insufficient to inform the drug-associated risk of major birth defects, miscarriage, or adverse maternal or fetal outcomes. In animal reproduction studies in mice and rabbits, embryo and fetal toxicity were observed with administration of vinorelbine at doses approximately 0.33 and 0.18 times the human therapeutic dose, respectively. Advise pregnant women of the potential risk to a fetus.
 In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies are 2 to 4% and 15 to 20%, respectively.
 
 Data
@@ -227,12 +227,12 @@ The pharmacokinetics of vinorelbine are not influenced by the concurrent adminis
 
 **14.1 Combination Use with Cisplatin.** The safety and efficacy of vinorelbine in combination with cisplatin was evaluated in two randomized, multicenter trials.
 
-Cisplatin 100mg/m 2
+Cisplatin 100mg/m2
 Study 1 was a randomized, multicenter, open-label trial of vinorelbine plus cisplatin and cisplatin alone for the treatment of stage IV or stage IIIb NSCLC in patients with malignant pleural effusion or multiple lesions in more than one lobe of the ipsilateral lung who had not received prior chemotherapy. A total of 432 patients were randomized 1:1 to receive either vinorelbine 25 mg/m2 on Day 1 then every week of each 28-day cycle plus cisplatin 100 mg/m2 administered on Day 1 of each 28-day cycle (N=214) or single agent cisplatin 100 mg/m2 on Day 1 of each 28-day cycle (N=218).
 Patient demographics and disease characteristics were similar between arms. Of the overall study population, the median age was 64 (range 33 to 84), 66% were male, 80% were White, 92% had stage IV disease and 8% stage IIIB, 53% had adenocarcinoma, 21% squamous cell, 14% large cell histology. The major efficacy outcome measure was overall survival. The efficacy results are presented in and.
 Figure 1: Overall Survival Vinorelbine / Cisplatin versus Single Agent Cisplatin
 
-Cisplatin 120mg/m 2
+Cisplatin 120mg/m2
 Study 2 was a randomized, 3-arm, open-label, multicenter trial of vinorelbine plus cisplatin, vindesine plus cisplatin and vinorelbine as a single agent for the treatment of patients with stage III or IV NSCLC who had not received prior chemotherapy. The study was conducted in Europe. A total of 612 patients were randomized 1:1:1 to receive vinorelbine 30 mg/m2 every week of a 6-week cycle plus cisplatin 120 mg/m2 on Day 1 and Day 29, then every 6 weeks thereafter (N=206); and vindesine 3 mg/m2 for 6 weeks, then every other week thereafter plus cisplatin 120 mg/m2 on Days 1 and Day 29, then every 6 weeks thereafter (N=200) or vinorelbine 30mg/m2 every week of a 6-week cycle (N=206). The main efficacy outcome measure was to compare overall survival between vinorelbine plus cisplatin and vindesine plus cisplatin. The other efficacy outcome measure was to compare overall survival in the better of the two combination regimens to that of vinorelbine as a single agent.
 Patient demographics were in general similar between arms: the median age of the overall population was 60 years (range 30 to 75), 90% were male, 78% had WHO performance status of 0 or 1. Tumor characteristics were in general similar with the exception of histologic subtype of NSCLC. Adenocarcinoma was the histologic subtype in 32% of patients in the vinorelbine plus cisplatin arm, 40% of patients in vindesine plus cisplatin arm and 28% of patients on the vinorelbine arm. Ten percent of the patients had stage IIIA disease, 28% stage IIIB and 50% stage IV. Twelve percent of the patients had received prior surgery or radiotherapy.
 The efficacy results of Study 2 are presented in.

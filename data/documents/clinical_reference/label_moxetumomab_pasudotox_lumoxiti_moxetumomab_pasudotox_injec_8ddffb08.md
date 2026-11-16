@@ -46,7 +46,7 @@ An oral corticosteroid (e.g., 4 mg dexamethasone) is recommended to decrease nau
 Maintain adequate oral fluid intake.
 
 **2.3 Monitoring to Assess Safety.** Manage adverse reactions by withholding and/or discontinuing LUMOXITI as described below.
-Identify Capillary Leak Syndrome (CLS) and Hemolytic Uremic Syndrome (HUS) based on clinical presentation (see).
+Identify Capillary Leak Syndrome (CLS) and Hemolytic Uremic Syndrome (HUS) based on clinical presentation.
 
 Capillary Leak Syndrome (CLS)
 Patients who experience Grade 2 or higher CLS should receive appropriate supportive measures, including treatment with oral or intravenous corticosteroids, with monitoring of weight, albumin levels, and blood pressure until resolution.
@@ -189,7 +189,7 @@ The efficacy of LUMOXITI was based upon Study 1053 titled "A Pivotal Multicenter
 A total of 80 patients were enrolled; 77 with classic HCL and 3 with HCL variant. The median age was 60 years (range: 34 to 84) years, 79% were male, and 94% were Caucasian. At baseline, 98% of patients had an ECOG performance status of 0 or 1. The median number of prior treatments was 3 (range: 2 to 11); all patients received prior PNA therapy, including 29% in combination with rituximab. The most common other prior treatment regimens were rituximab monotherapy (51%), interferon-alpha (25%), and a BRAF inhibitor (18%). At baseline, 33% (26/80) of patients had low hemoglobin (< 10 g/dL), 68% (54/80) of patients had neutropenia (< 1000/mm3), and 84% (67/80) patients had baseline platelet counts < 100,000/mm3. About 35% of patients had enlarged spleens (≥ 14 cm, assessed by BICR) at baseline.
 Patients received LUMOXITI 0.04 mg/kg as an intravenous infusion over 30 minutes on Days 1, 3, and 5 of each 28-day cycle for a maximum of 6 cycles or until documentation of complete response (CR), disease progression, or unacceptable toxicity. The median duration of follow-up was 16.7 months (range: 2 to 49). An independent review committee (IRC) performed efficacy evaluations using blood, bone marrow, and imaging criteria adapted from previous HCL studies and consensus guidelines.
 Efficacy of LUMOXITI in HCL was evaluated by the IRC-assessed rate of durable CR, as confirmed by maintenance of hematologic remission (hemoglobin ≥ 11 g/dL, neutrophils ≥ 1500/mm3, and platelets ≥ 100,000/mm3 without transfusions or growth factor for at least 4 weeks) more than 180 days after IRC-assessed CR. The IRC-assessed durable CR rate was 30% (24/80 patients; 95% CI: 20, 41).
-Additional efficacy outcome measures included overall response rate (ORR), CR, and duration of response (see).
+Additional efficacy outcome measures included overall response rate (ORR), CR, and duration of response.
 The median time to ORR and CR was 5.7 months (range: 1.8 to 12.9) and 5.9 months (range 1.8 to 13.2), respectively. Sixty-four patients (80%) had normalization of hematologic parameters and achieved hematologic remission, with a median time to hematologic remission of 1.1 months (range: 0.2 to 13) and with a median duration of hematologic remission not reached (range: 0.3 to 48.2+).
 
 ## Nonclinical Toxicology > Carcinogenesis, Mutagenesis, Impairment of Fertility

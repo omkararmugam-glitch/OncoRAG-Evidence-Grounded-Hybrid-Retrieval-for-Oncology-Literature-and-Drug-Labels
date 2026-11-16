@@ -24,43 +24,43 @@ Administer DOPTELET tablets and DOPTELET SPRINKLE with food.
 DOPTELET tablets and DOPTELET SPRINKLE are not substitutable on a mg-to-mg basis.
 The mixture prepared from the granules in DOPTELET SPRINKLE capsules is more bioavailable than DOPTELET tablets. There is no experience from clinical trials in switching between dosing with the granules and the tablet. If the formulation is switched, monitor platelet counts weekly until stable platelet counts are obtained and adjust dosing as needed before resuming monthly monitoring.
 
-**2.2 Recommended Dosage of DOPTELET Tablets for Patients with Chronic Liver Disease.** Begin DOPTELET tablets dosing 10 days to 13 days prior to the scheduled procedure. The recommended daily dose of DOPTELET is based on the patient’s platelet count prior to the scheduled procedure (see). Patients should undergo their procedure 5 days to 8 days after the last dose of DOPTELET.
+**2.2 Recommended Dosage of DOPTELET Tablets for Patients with Chronic Liver Disease.** Begin DOPTELET tablets dosing 10 days to 13 days prior to the scheduled procedure. The recommended daily dose of DOPTELET is based on the patient’s platelet count prior to the scheduled procedure. Patients should undergo their procedure 5 days to 8 days after the last dose of DOPTELET.
 DOPTELET tablets should be taken orally once daily for 5 consecutive days with food. All 5 days of dosing should be completed.
 Table 1: Recommended DOPTELET Tablets Dosage and Duration in Patients with Chronic Liver Disease Scheduled to Undergo a Procedure
 DOPTELET tablets have been investigated only as a single 5-day once daily dosing regimen in clinical trials in patients with chronic liver disease. DOPTELET should not be administered to patients with chronic liver disease in an attempt to normalize platelet counts.
 Monitoring: Obtain a platelet count prior to administration of DOPTELET therapy and on the day of a procedure to ensure an adequate increase in platelet count.
 
-**2.3 Recommended Dosage of DOPTELET Tablets for Adult Patients with Chronic Immune Thrombocytopenia and Pediatric Patients 6 Years and Older with Persistent or Chronic Immune Thrombocytopenia.** Use the lowest dose of DOPTELET needed to achieve and maintain a platelet count greater than or equal to 50×109/L as necessary to reduce the risk for bleeding. Dose adjustments are based on platelet count response. Do not use DOPTELET to normalize platelet counts.
+**2.3 Recommended Dosage of DOPTELET Tablets for Adult Patients with Chronic Immune Thrombocytopenia and Pediatric Patients 6 Years and Older with Persistent or Chronic Immune Thrombocytopenia.** Use the lowest dose of DOPTELET needed to achieve and maintain a platelet count greater than or equal to 50×10^9/L as necessary to reduce the risk for bleeding. Dose adjustments are based on platelet count response. Do not use DOPTELET to normalize platelet counts.
 Initial Dosage:
-Begin DOPTELET tablets at an initial dosage of 20 mg (1 tablet) orally once daily with food (see).
-The recommended initial dosages of DOPTELET tablets are different for patients receiving certain concomitant medications (see).
-Monitoring: After initiating therapy with DOPTELET, assess platelet counts weekly until a stable platelet count greater than or equal to 50×109/L has been achieved, and then obtain platelet counts monthly thereafter. Obtain platelet counts weekly for at least 4 weeks following discontinuation of DOPTELET.
+Begin DOPTELET tablets at an initial dosage of 20 mg (1 tablet) orally once daily with food.
+The recommended initial dosages of DOPTELET tablets are different for patients receiving certain concomitant medications.
+Monitoring: After initiating therapy with DOPTELET, assess platelet counts weekly until a stable platelet count greater than or equal to 50×10^9/L has been achieved, and then obtain platelet counts monthly thereafter. Obtain platelet counts weekly for at least 4 weeks following discontinuation of DOPTELET.
 Dose Adjustments:
 DOPTELET tablet dose adjustments (see and) are based on the platelet count response. Do not exceed a DOPTELET daily dose of 40 mg (2 tablets).
 Table 2: DOPTELET Tablets Recommended Dose Adjustments for Adult Patients with Chronic Immune Thrombocytopenia and Pediatric Patients 6 Years and Older with Persistent or Chronic Immune Thrombocytopenia
 Table 3: DOPTELET Tablet Dose Levels for Titration in Adult Patients with Chronic Immune Thrombocytopenia and Pediatric Patients 6 Years and Older with Persistent or Chronic Immune Thrombocytopenia
 *Initial dosage regimen for all patients except those taking Moderate or Strong Dual Inducers or Moderate or Strong Dual Inhibitors of CYP2C9 and CYP3A4.
 Discontinuation:
-Discontinue DOPTELET tablets if the platelet count does not increase to greater than or equal to 50×109/L after 4 weeks of dosing at the maximum dose of 40 mg (2 tablets) once daily.
-Discontinue DOPTELET tablets if the platelet count is greater than 400×109/L after 2 weeks of dosing at 20 mg (1 tablet) once weekly.
+Discontinue DOPTELET tablets if the platelet count does not increase to greater than or equal to 50×10^9/L after 4 weeks of dosing at the maximum dose of 40 mg (2 tablets) once daily.
+Discontinue DOPTELET tablets if the platelet count is greater than 400×10^9/L after 2 weeks of dosing at 20 mg (1 tablet) once weekly.
 
 **2.4 Recommended Initial Dosage of DOPTELET Tablets with Concomitant Moderate or Strong Dual Inducers or Inhibitors of CYP2C9 and CYP3A4.** The recommended initial dosages of DOPTELET tablets with concomitant moderate or strong dual inducers or inhibitors of CYP2C9 and CYP3A4 in adult patients with chronic immune thrombocytopenia and pediatric patients 6 years and older with persistent or chronic immune thrombocytopenia are summarized in.
 Table 4: DOPTELET Tablets Recommended Initial Dosage with Concomitant Moderate or Strong Dual Inducers or Inhibitors of CYP2C9 and CYP3A4 for Adult Patients with Chronic Immune Thrombocytopenia and Pediatric Patients 6 Years and Older with Persistent or Chronic Immune Thrombocytopenia
 
-**2.5 Recommended Dosage of DOPTELET SPRINKLE for Patients 1 Year to Less than 6 Years with Persistent or Chronic Immune Thrombocytopenia.** Use the lowest dose of DOPTELET SPRINKLE needed to achieve and maintain a platelet count greater than or equal to 50×109/L as necessary to reduce the risk for bleeding. Dose adjustments are based on platelet count response. Do not use DOPTELET SPRINKLE to normalize platelet counts.
+**2.5 Recommended Dosage of DOPTELET SPRINKLE for Patients 1 Year to Less than 6 Years with Persistent or Chronic Immune Thrombocytopenia.** Use the lowest dose of DOPTELET SPRINKLE needed to achieve and maintain a platelet count greater than or equal to 50×10^9/L as necessary to reduce the risk for bleeding. Dose adjustments are based on platelet count response. Do not use DOPTELET SPRINKLE to normalize platelet counts.
 Initial Dosage:
-Begin DOPTELET SPRINKLE at an initial dosage of 10 mg (content of 1 capsule) orally once daily with food (see).
-The recommended initial dosages of DOPTELET SPRINKLE are different for patients receiving certain concomitant medications (see).
+Begin DOPTELET SPRINKLE at an initial dosage of 10 mg (content of 1 capsule) orally once daily with food.
+The recommended initial dosages of DOPTELET SPRINKLE are different for patients receiving certain concomitant medications.
 Monitoring:
-After initiating therapy with DOPTELET SPRINKLE, assess platelet counts weekly until a stable platelet count greater than or equal to 50×109/L has been achieved, and then obtain platelet counts monthly thereafter. Obtain platelet counts weekly for at least 4 weeks following discontinuation of DOPTELET SPRINKLE.
+After initiating therapy with DOPTELET SPRINKLE, assess platelet counts weekly until a stable platelet count greater than or equal to 50×10^9/L has been achieved, and then obtain platelet counts monthly thereafter. Obtain platelet counts weekly for at least 4 weeks following discontinuation of DOPTELET SPRINKLE.
 Dose Adjustments:
 DOPTELET SPRINKLE dose adjustments (see and) are based on the platelet count response. Do not exceed a DOPTELET SPRINKLE daily dose of 20 mg (content of 2 capsules).
 Table 5: DOPTELET SPRINKLE Dose Adjustments for Patients 1 Year to Less than 6 Years with Persistent or Chronic Immune Thrombocytopenia
 Table 6: DOPTELET SPRINKLE Dose Levels for Titration in Pediatric Patients 1 Year to Less than 6 Years with Persistent or Chronic Immune Thrombocytopenia
 *Initial dose regimen for all patients except those taking Moderate or Strong Dual Inducers or Moderate or Strong Dual Inhibitors of CYP2C9 and CYP3A4.
 Discontinuation:
-Discontinue DOPTELET SPRINKLE if the platelet count does not increase to greater than or equal to 50×109/L after 4 weeks of dosing at the maximum dose of 20 mg (content of 2 capsules) once daily.
-Discontinue DOPTELET SPRINKLE if the platelet count is greater than 400×109/L after 2 weeks of dosing at 10 mg (content of 1 capsule) once weekly.
+Discontinue DOPTELET SPRINKLE if the platelet count does not increase to greater than or equal to 50×10^9/L after 4 weeks of dosing at the maximum dose of 20 mg (content of 2 capsules) once daily.
+Discontinue DOPTELET SPRINKLE if the platelet count is greater than 400×10^9/L after 2 weeks of dosing at 10 mg (content of 1 capsule) once weekly.
 
 **2.6 Recommended Initial Dosage of DOPTELET SPRINKLE with Concomitant Moderate or Strong Dual Inducers or Inhibitors of CYP2C9 and CYP3A4.** The recommended initial dosages of DOPTELET SPRINKLE with concomitant moderate or strong dual inducers or inhibitors of CYP2C9 and CYP3A4 in pediatric patients 1 year to less than 6 years with persistent or chronic immune thrombocytopenia are summarized in.
 Table 7: DOPTELET SPRINKLE Recommended Initial Dosage with Concomitant Moderate or Strong Dual Inducers or Inhibitors of CYP2C9 and CYP3A4 for Pediatric Patients 1 Year to Less than 6 Years with Persistent or Chronic Immune Thrombocytopenia
@@ -190,5 +190,3 @@ In Vitro Studies Where Drug Interaction Potential Was Not Further Evaluated Clin
 CYP enzymes: Avatrombopag does not inhibit CYP1A, CYP2B6, CYP2C8, CYP2C9, CYP2C19, CYP2D6, CYP2E1 or CYP3A, does not induce CYP1A, CYP2B6, CYP2C or CYP3A, and weakly induces CYP2C8 and CYP2C9.
 Transporter systems: Avatrombopag inhibits organic anion transporter (OAT) 3 and breast cancer resistance protein (BCRP), but not organic anion transporter polypeptide (OATP) 1B1 or 1B3, organic cation transporter (OCT) 2 or OAT1.
 Avatrombopag is not a substrate for OATP1B1, OATP1B3, OCT2, OAT1 or OAT3.
-
-## Clinical Studies

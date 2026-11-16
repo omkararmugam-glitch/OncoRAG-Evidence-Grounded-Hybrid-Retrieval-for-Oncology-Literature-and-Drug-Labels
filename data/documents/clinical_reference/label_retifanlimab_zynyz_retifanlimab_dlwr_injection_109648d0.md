@@ -168,5 +168,3 @@ As a Single Agent
 Of the 94 patients with locally recurrent or with metastatic SCAC treated with ZYNYZ in POD1UM‑202, 49% were 65 years or older, and 11% were 75 years or older.
 Of the 101 patients with metastatic or recurrent locally advanced MCC treated with ZYNYZ in POD1UM-201, 76% were 65 years or older, and 39% were 75 years or older.
 Clinical studies of ZYNYZ as a single agent did not include sufficient numbers of younger adult patients to determine if patients 65 years of age and older respond differently than younger adult patients.
-
-## Description

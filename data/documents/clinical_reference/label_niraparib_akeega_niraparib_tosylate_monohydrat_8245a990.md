@@ -30,7 +30,7 @@ Take AKEEGA on an empty stomach at least one hour before or two hours after food
 If a patient misses a dose, instruct patients to take the dose as soon as possible on the same day and resume their next dose at the normal schedule the following day.
 
 **2.3 Dosage Modification for Adverse Reactions.** The recommended dosage modifications for AKEEGA are provided in Table 1.
-Treatment with AKEEGA should not be reinitiated until the toxicity has resolved to Grade 1 or baseline. If the toxicity is attributed to one component of AKEEGA, the other component of AKEEGA may be continued as a single agent at the current dose until the adverse reaction resolves and AKEEGA can be resumed (see).
+Treatment with AKEEGA should not be reinitiated until the toxicity has resolved to Grade 1 or baseline. If the toxicity is attributed to one component of AKEEGA, the other component of AKEEGA may be continued as a single agent at the current dose until the adverse reaction resolves and AKEEGA can be resumed.
 
 ## Dosage Forms and Strengths
 
@@ -121,7 +121,7 @@ Risk Summary
 The safety and efficacy of AKEEGA have not been established in females. Based on findings from animal studies and mechanism of action, AKEEGA can cause fetal harm and potential loss of pregnancy.
 There are no human data on the use of AKEEGA in pregnant women.
 Niraparib has the potential to cause teratogenicity and/or embryo-fetal death since niraparib is genotoxic and targets actively dividing cells in animals and patients (e.g., bone marrow). Due to the potential risk to a fetus based on its mechanism of action, animal developmental and reproductive toxicology studies were not conducted with niraparib.
-In animal reproduction studies, oral administration of abiraterone acetate to pregnant rats during organogenesis caused adverse developmental effects at maternal exposures approximately ≥ 0.03 times the human exposure (AUC) at the recommended dose (see).
+In animal reproduction studies, oral administration of abiraterone acetate to pregnant rats during organogenesis caused adverse developmental effects at maternal exposures approximately ≥ 0.03 times the human exposure (AUC) at the recommended dose.
 
 Data
 

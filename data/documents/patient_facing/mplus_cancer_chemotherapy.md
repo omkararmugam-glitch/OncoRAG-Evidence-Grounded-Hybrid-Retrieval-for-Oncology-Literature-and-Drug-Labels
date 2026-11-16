@@ -41,5 +41,3 @@ You may get chemotherapy in a hospital, at home, at your provider's office, or a
 Your treatment plan will depend on the type of cancer you have, which chemotherapy medicines are used, the treatment goals, and how your body responds to the medicines.
 
 Chemotherapy may be given alone or with other treatments. You may get treatment every day, every week, or every month. You may have breaks between treatments so that your body has a chance to build new healthy cells.
-
-NIH: National Cancer Institute

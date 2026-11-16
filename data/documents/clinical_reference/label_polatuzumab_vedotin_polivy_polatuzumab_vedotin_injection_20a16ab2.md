@@ -143,7 +143,7 @@ Concomitant use with a strong CYP3A4 inducer may decrease unconjugated MMAE AUC.
 ## Use in Specific Populations > Pregnancy
 
 Risk Summary
-Based on findings from animal studies and its mechanism of action, POLIVY can cause fetal harm. There are no available data in pregnant women to inform the drug-associated risk. In animal reproduction studies, administration of the small molecule component of POLIVY, MMAE, to pregnant rats during organogenesis at exposures below the clinical exposure at the recommended dose of 1.8 mg/kg POLIVY every 21 days resulted in embryo-fetal mortality and structural abnormalities (see). Advise a pregnant woman of the potential risks to a fetus.
+Based on findings from animal studies and its mechanism of action, POLIVY can cause fetal harm. There are no available data in pregnant women to inform the drug-associated risk. In animal reproduction studies, administration of the small molecule component of POLIVY, MMAE, to pregnant rats during organogenesis at exposures below the clinical exposure at the recommended dose of 1.8 mg/kg POLIVY every 21 days resulted in embryo-fetal mortality and structural abnormalities. Advise a pregnant woman of the potential risks to a fetus.
 The estimated background risk of major birth defects and miscarriage for the indicated population is unknown. All pregnancies have a background risk of birth defect, loss, or other adverse outcomes. In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2–4% and 15–20%, respectively.
 
 Data
@@ -222,5 +222,3 @@ In Vitro Studies Where Drug Interaction Potential Was Not Further Evaluated Clin
 Cytochrome P450 (CYP) Enzymes: MMAE does not inhibit CYP1A2, CYP2B6, CYP2C8, CYP2C9, CYP2C19, or CYP2D6. MMAE does not induce major CYP enzymes.
 
 Transporter Systems: MMAE does not inhibit P-gp. MMAE is a P-gp substrate.
-
-## Clinical Studies

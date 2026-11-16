@@ -5,10 +5,7 @@
 > PDQ last updated: April 11, 2025.
 > Curated excerpt: water-filled to ~7000 words across 5 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Medulloblastoma and Other Central Nervous System (CNS) Embryonal Tumors
-
-Go to Patient Version
 
 ### World Health Organization (WHO) Classification for CNS Embryonal Tumors and Pineoblastoma
 

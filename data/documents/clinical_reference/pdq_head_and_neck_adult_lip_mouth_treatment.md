@@ -5,10 +5,7 @@
 > PDQ last updated: May 14, 2025.
 > Curated excerpt: all 10 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Lip and Oral Cavity Cancer
-
-Go to Patient Version
 
 ### Anatomy
 

@@ -5,7 +5,6 @@
 > PDQ last updated: December 13, 2024.
 > Curated excerpt: all 8 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Adrenocortical Carcinoma
 
 ### Incidence and Mortality

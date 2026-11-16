@@ -22,14 +22,14 @@
 **2.2 Dosage in Previously Untreated Multiple Myeloma.** Bortezomib for injection is administered in combination with oral melphalan and oral prednisone for 9, six week treatment cycles as shown in Table 1. In Cycles 1 to 4, bortezomib for injection is administered twice weekly (Days 1, 4, 8, 11, 22, 25, 29 and 32). In Cycles 5 to 9, bortezomib for injection is administered once weekly (Days 1, 8, 22 and 29). At least 72 hours should elapse between consecutive doses of bortezomib for injection.
 
 **2.3 Dose Modification Guidelines for Bortezomib for Injection When Given in Combination with Melphalan and Prednisone.** Prior to initiating any cycle of therapy with bortezomib for injection in combination with melphalan and prednisone:
-Platelet count should be at least 70 x 109/L and the absolute neutrophil count (ANC) should be at least 1 x 109/L
+Platelet count should be at least 70 x 10^9/L and the absolute neutrophil count (ANC) should be at least 1 x 10^9/L
 Nonhematological toxicities should have resolved to Grade 1 or baseline
 For information concerning melphalan and prednisone, see manufacturer's prescribing information. Dose modifications guidelines for peripheral neuropathy are provided.
 
 **2.4 Dosage in Previously Untreated Mantle Cell Lymphoma.** Bortezomib for injection (1.3 mg/m2) is administered intravenously in combination with intravenous rituximab, cyclophosphamide, doxorubicin and oral prednisone (VcR-CAP) for 6, three week treatment cycles as shown in Table 3. Bortezomib for injection is administered first followed by rituximab. Bortezomib for injection is administered twice weekly for two weeks (Days 1, 4, 8, and 11) followed by a ten day rest period on Days 12 to 21. For patients with a response first documented at Cycle 6, two additional VcR-CAP cycles are recommended. At least 72 hours should elapse between consecutive doses of bortezomib for injection.
 
 **2.5 Dose Modification Guidelines for Bortezomib for Injection When Given in Combination with Rituximab, Cyclophosphamide, Doxorubicin and Prednisone.** Prior to the first day of each cycle (other than Cycle 1):
-Platelet count should be at least 100 x 109/L and absolute neutrophil count (ANC) should be at least 1.5 x 109/L
+Platelet count should be at least 100 x 10^9/L and absolute neutrophil count (ANC) should be at least 1.5 x 10^9/L
 Hemoglobin should be at least 8 g/dL (at least 4.96 mmol/L)
 Nonhematologic toxicity should have recovered to Grade 1 or baseline
 Interrupt bortezomib for injection treatment at the onset of any Grade 3 hematologic or nonhematological toxicities, excluding neuropathy. For dose adjustments, see Table 4 below.
@@ -80,7 +80,7 @@ In the combination study of bortezomib with rituximab, cyclophosphamide, doxorub
 
 **5.10 Thrombotic Microangiopathy.** Cases, sometimes fatal, of thrombotic microangiopathy, including thrombotic thrombocytopenic purpura/hemolytic uremic syndrome (TTP/HUS), have been reported in the postmarketing setting in patients who received bortezomib. Monitor for signs and symptoms of TTP/HUS. If the diagnosis is suspected, stop bortezomib and evaluate. If the diagnosis of TTP/HUS is excluded, consider restarting bortezomib. The safety of reinitiating bortezomib therapy in patients previously experiencing TTP/HUS is not known.
 
-**5.11 Embryo-Fetal Toxicity.** Based on the mechanism of action and findings in animals, bortezomib can cause fetal harm when administered to a pregnant woman. Bortezomib administered to rabbits during organogenesis at a dose approximately 0.5 times the clinical dose of 1.3 mg/m2 based on body surface area caused postimplantation loss and a decreased number of live fetuses. Advise females of reproductive potential to use effective contraception during treatment with bortezomib and for seven months following treatment. Advise males with female partners of reproductive potential to use effective contraception during treatment with bortezomib and for four months following treatment. If bortezomib is used during pregnancy or if the patient becomes pregnant during bortezomib treatment, the patient should be apprised of the potential risk to the fetus [see,].
+**5.11 Embryo-Fetal Toxicity.** Based on the mechanism of action and findings in animals, bortezomib can cause fetal harm when administered to a pregnant woman. Bortezomib administered to rabbits during organogenesis at a dose approximately 0.5 times the clinical dose of 1.3 mg/m2 based on body surface area caused postimplantation loss and a decreased number of live fetuses. Advise females of reproductive potential to use effective contraception during treatment with bortezomib and for seven months following treatment. Advise males with female partners of reproductive potential to use effective contraception during treatment with bortezomib and for four months following treatment. If bortezomib is used during pregnancy or if the patient becomes pregnant during bortezomib treatment, the patient should be apprised of the potential risk to the fetus.
 
 ## Adverse Reactions
 

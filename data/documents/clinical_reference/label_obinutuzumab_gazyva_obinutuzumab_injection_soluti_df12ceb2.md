@@ -44,11 +44,11 @@ Six 28-day cycles in combination with bendamustine
 Six 21-day cycles in combination with CHOP, followed by 2 additional 21-day cycles of GAZYVA alone
 Eight 21-day cycles in combination with CVP
 Patients with previously untreated FL who achieve a complete response or partial response to the initial 6 or 8 cycles should continue on GAZYVA 1,000 mg as monotherapy for up to two years.
-GAZYVA should be administered at the standard infusion rate in Cycle 1 (see). In patients with FL who do not experience a Grade 3 or higher IRR during Cycle 1, GAZYVA may be administered as a shorter, approximately 90-minute infusion from Cycle 2 onwards (see) with continued premedication.
+GAZYVA should be administered at the standard infusion rate in Cycle 1. In patients with FL who do not experience a Grade 3 or higher IRR during Cycle 1, GAZYVA may be administered as a shorter, approximately 90-minute infusion from Cycle 2 onwards with continued premedication.
 If a planned dose of GAZYVA is missed, administer the missed dose as soon as possible. During GAZYVA and chemotherapy treatment, adjust the dosing schedule accordingly to maintain the time interval between chemotherapy cycles. During monotherapy, maintain the original dosing schedule for subsequent doses. Initiate monotherapy approximately two months after the last dose of GAZYVA administered during the induction phase.
 
 **2.4 Recommended Dosage for Active Lupus Nephritis.** Each recommended dose of GAZYVA is 1,000 mg administered intravenously according to.
-Patients who do not experience Grade 3 or higher infusion related reactions during the previous infusion may receive GAZYVA over approximately 90 minutes from Dose 2 onwards (see), with continued premedication.
+Patients who do not experience Grade 3 or higher infusion related reactions during the previous infusion may receive GAZYVA over approximately 90 minutes from Dose 2 onwards, with continued premedication.
 If a planned dose of GAZYVA is missed, it should be administered as soon as possible – do not wait until the next planned dose. The schedule of administration should be adjusted to maintain the appropriate interval between doses.
 
 **2.5 Recommended Dosage for Childhood-Onset Idiopathic Nephrotic Syndrome.** The recommended dose of GAZYVA in patients weighing 45 kg or more who are in complete remission is 1,000 mg administered intravenously according to. For patients weighing less than 45 kg, the recommended dose is 20 mg/kg administered intravenously according to.
@@ -61,7 +61,7 @@ Premedication to reduce the risk of IRRs is outlined in.
 Hypotension may occur during GAZYVA intravenous infusions. Consider withholding antihypertensive treatments for 12 hours prior to and throughout each GAZYVA infusion and for the first hour after administration.
 
 Tumor Lysis Syndrome Prophylaxis
-Patients with high tumor burden, high circulating absolute lymphocyte counts (greater than 25 × 109/L) or renal impairment are considered at risk of tumor lysis syndrome and should receive prophylaxis. Premedicate with anti-hyperuricemics (e.g., allopurinol or rasburicase) and ensure adequate hydration prior to start of GAZYVA therapy. Continue prophylaxis prior to each subsequent GAZYVA infusion, as needed.
+Patients with high tumor burden, high circulating absolute lymphocyte counts (greater than 25 × 10^9/L) or renal impairment are considered at risk of tumor lysis syndrome and should receive prophylaxis. Premedicate with anti-hyperuricemics (e.g., allopurinol or rasburicase) and ensure adequate hydration prior to start of GAZYVA therapy. Continue prophylaxis prior to each subsequent GAZYVA infusion, as needed.
 
 Antimicrobial Prophylaxis
 Patients with Grade 3 to 4 neutropenia lasting more than one week are strongly recommended to receive antimicrobial prophylaxis until resolution of neutropenia to Grade 1 or 2. Consider antiviral and antifungal prophylaxis for patients with severe and long lasting (> 1 week) neutropenia.
@@ -143,7 +143,7 @@ For patients with preexisting cardiac or pulmonary conditions, monitor more freq
 **5.4 Hypersensitivity Reactions Including Serum Sickness.** Hypersensitivity reactions have been reported in patients treated with GAZYVA. Signs of immediate-onset hypersensitivity included dyspnea, bronchospasm, hypotension, urticaria and tachycardia. Late-onset hypersensitivity diagnosed as serum sickness has also been reported, with symptoms that include chest pain, diffuse arthralgia and fever. Hypersensitivity reactions may be difficult to clinically distinguish from IRRs. However, hypersensitivity very rarely occurs with the first infusion and, when observed, often occurs after previous exposure.
 If a hypersensitivity reaction is suspected during or after an infusion, stop the infusion and permanently discontinue treatment. GAZYVA is contraindicated in patients with known hypersensitivity reactions to GAZYVA, including serum sickness with prior GAZYVA use.
 
-**5.5 Tumor Lysis Syndrome.** Tumor lysis syndrome (TLS), including fatal cases, has been reported in patients with CLL and NHL receiving GAZYVA. Patients with high tumor burden, high circulating lymphocyte count (> 25 × 109/L) or renal impairment are at greater risk for TLS.
+**5.5 Tumor Lysis Syndrome.** Tumor lysis syndrome (TLS), including fatal cases, has been reported in patients with CLL and NHL receiving GAZYVA. Patients with high tumor burden, high circulating lymphocyte count (> 25 × 10^9/L) or renal impairment are at greater risk for TLS.
 In patients with CLL and NHL at risk for TLS, administer appropriate tumor lysis prophylaxis with anti-hyperuricemics (e.g., allopurinol or rasburicase) and hydration prior to the infusion of GAZYVA. During the initial days of GAZYVA treatment, monitor the laboratory parameters of patients considered at risk for TLS. For treatment of TLS, correct electrolyte abnormalities, monitor renal function and fluid balance, and administer supportive care, including dialysis as indicated. TLS is not identified as a risk in LN or childhood-onset INS.
 
 **5.6 Serious, Including Fatal, Infections.** Fatal and serious bacterial, fungal, and new or reactivated viral infections can occur during and following GAZYVA therapy. When GAZYVA is administered with chemotherapy followed by GAZYVA monotherapy as in the GALLIUM study, Grade 3 to 5 infections have been reported in up to 8% of patients during combination therapy, up to 13% of patients during monotherapy, and up to 8% of patients after treatment.
@@ -185,5 +185,3 @@ Infections
 Neutropenia
 Thrombocytopenia
 Disseminated intravascular coagulation
-
-## Use in Specific Populations > Pregnancy

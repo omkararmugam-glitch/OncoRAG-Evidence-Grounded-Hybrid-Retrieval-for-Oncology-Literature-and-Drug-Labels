@@ -184,6 +184,26 @@ def main() -> int:
         print("\n  ERROR: chunking produced 0 chunks. Are the documents empty?")
         return 1
 
+    # ------------------------------------------------------------ quality gate
+    # Run BEFORE the embedding step: a corpus with mojibake, boilerplate above
+    # its limit, a lost superscript or a word the raw text does not contain must
+    # not cost a 25-minute index build to find out. There is no bypass flag:
+    # fix the cleaner or, for a defect that comes from the source, add a reviewed
+    # entry with its reason to docs/quality/accepted_source_defects.json.
+    from src.corpus_lint import Corpus as _LintCorpus
+    from src.quality_gate import run_gate
+
+    print()
+    print(rule("-"))
+    print("  QUALITY GATE  (corpus_lint over every indexed document)")
+    print(rule("-"))
+    gate = run_gate(_LintCorpus.load(with_chunks=False))
+    gate_summary = gate.summary()
+    print(gate_summary)
+    if not gate.passed:
+        print("\n  BUILD STOPPED: the corpus failed the quality gate. Nothing was embedded or saved.")
+        return 3
+
     per_doc = Counter(chunk.document_id for chunk in chunks)
     token_counts = [chunk.token_count for chunk in chunks]
 
@@ -291,6 +311,8 @@ def main() -> int:
     print(f"  Chunks created     : {len(chunks)}")
     print(f"  Vector dimension   : {vector_index.dimension}")
     print(f"  Total time         : {time.perf_counter() - overall_start:.2f}s")
+    print()
+    print(gate_summary)       # the one-page quality summary, last thing on screen
 
     # ------------------------------------------------------ scale measurement
     def size_mb(path) -> float:

@@ -22,5 +22,3 @@ Symptoms of throat cancer may include:
 - Ear pain
 
 To diagnose throat cancers, doctors may do a physical exam and history, imaging tests, and a biopsy. You may also need other tests, depending on the type of cancer. Treatments include surgery, radiation therapy, and chemotherapy. Treatment for some types of throat cancer may also include targeted therapy. Targeted therapy uses drugs or other substances that attack specific cancer cells with less harm to normal cells.
-
-NIH: National Cancer Institute

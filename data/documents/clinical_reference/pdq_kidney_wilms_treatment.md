@@ -5,10 +5,7 @@
 > PDQ last updated: April 15, 2025.
 > Curated excerpt: water-filled to ~7000 words across 14 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Childhood Kidney Tumors
-
-Go to Patient Version
 
 Dramatic improvements in survival have been achieved for children and adolescents with cancer. Between 1975 and 2020, childhood cancer mortality decreased by more than 50%. For children younger than 20 years with Wilms tumor (also known as nephroblastoma), the 5-year relative survival rate is 93%. Childhood and adolescent cancer survivors require close monitoring because cancer therapy side effects may persist or develop months or years after treatment. For information about the incidence, type, and monitoring of late effects in childhood and adolescent cancer survivors, see Late Effects of Treatment for Childhood Cancer.
 

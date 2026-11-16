@@ -365,4 +365,8 @@ def to_markdown_document(record: TrialRecord, max_words: int = 1800) -> str:
     if record.nct_id not in title:
         title = f"{title} ({record.nct_id})"
     markdown = provenance_header(title, url, header_lines) + "\n" + body
-    return re.sub(r"\n{3,}", "\n\n", markdown).rstrip() + "\n"
+    markdown = re.sub(r"\n{3,}", "\n\n", markdown).rstrip() + "\n"
+    # Registry text arrives with HTML entities left encoded (`\&gt;18`, `&#34;`).
+    from .corpus_repair import repair_markdown
+
+    return repair_markdown(markdown)

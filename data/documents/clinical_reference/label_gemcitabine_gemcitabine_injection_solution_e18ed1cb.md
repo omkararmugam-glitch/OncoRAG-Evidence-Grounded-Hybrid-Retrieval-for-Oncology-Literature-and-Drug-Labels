@@ -55,12 +55,12 @@ Dosage Modifications
 Recommended dosage modifications for Gemcitabine Injection for myelosuppression are described in Table 4. Refer to the recommended dosage modifications for non-hematologic adverse reactions.
 
 **2.5 Dosage Modifications for Non-Hematologic Adverse Reactions.** Permanently discontinue Gemcitabine Injection for any of the following:
-Severe Cutaneous Adverse Reactions (SCARs) [see]
-Unexplained dyspnea or evidence of severe pulmonary toxicity [see]
-Hemolytic uremic syndrome (HUS) or severe renal impairment [see]
-Severe hepatic toxicity [see]
-Capillary leak syndrome (CLS) [see]
-Posterior reversible encephalopathy syndrome (PRES) [see]
+Severe Cutaneous Adverse Reactions (SCARs)
+Unexplained dyspnea or evidence of severe pulmonary toxicity
+Hemolytic uremic syndrome (HUS) or severe renal impairment
+Severe hepatic toxicity
+Capillary leak syndrome (CLS)
+Posterior reversible encephalopathy syndrome (PRES)
 Withhold Gemcitabine Injection or reduce dose by 50% for other Grade 3 or 4 non-hematological adverse reactions until resolved. No dose modifications are recommended for alopecia, nausea, or vomiting.
 
 **2.6 Preparation.** Gemcitabine Injection is a cytotoxic drug. Follow applicable special handling and disposal procedures.1
@@ -175,7 +175,7 @@ Nervous System: Posterior reversible encephalopathy syndrome (PRES)
 ## Use in Specific Populations > Pregnancy
 
 Risk Summary
-Based on animal data and its mechanism of action, Gemcitabine Injection can cause fetal harm when administered to a pregnant woman. There are no available data on the use of gemcitabine in pregnant women. In animal reproduction studies, gemcitabine was teratogenic, embryotoxic, and fetotoxic in mice and rabbits (see). Advise pregnant women of the potential risk to a fetus.
+Based on animal data and its mechanism of action, Gemcitabine Injection can cause fetal harm when administered to a pregnant woman. There are no available data on the use of gemcitabine in pregnant women. In animal reproduction studies, gemcitabine was teratogenic, embryotoxic, and fetotoxic in mice and rabbits. Advise pregnant women of the potential risk to a fetus.
 In the U.S. general population, the estimated background risk of major birth defects and miscarriages in clinically recognized pregnancies is 2–4% and 15–20%, respectively.
 
 Data

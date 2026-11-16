@@ -5,10 +5,7 @@
 > PDQ last updated: May 12, 2025.
 > Curated excerpt: water-filled to ~2500 words across 16 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## What is Wilms tumor?
-
-Go to Health Professional Version
 
 Wilms tumor (also called nephroblastoma) is the most common type of kidney cancer in children younger than 15 years. In the United States, about 650 children are diagnosed with it each year, and most are between the ages of 2 and 5 years. Wilms tumor can occur in older adolescents and adults, but this is rare.
 

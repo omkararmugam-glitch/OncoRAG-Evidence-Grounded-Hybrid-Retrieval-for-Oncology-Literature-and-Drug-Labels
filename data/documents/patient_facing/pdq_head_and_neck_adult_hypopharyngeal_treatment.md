@@ -5,10 +5,7 @@
 > PDQ last updated: February 12, 2025.
 > Curated excerpt: water-filled to ~2500 words across 8 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Hypopharyngeal Cancer
-
-Go to Health Professional Version
 
 ### Hypopharyngeal cancer is a disease in which malignant (cancer) cells form in the tissues of the hypopharynx.
 
@@ -168,8 +165,6 @@ For more information, see Drugs Approved for Head and Neck Cancer. (Hypopharynge
 Immunotherapy is a treatment that uses a person's immune system to fight cancer. Your doctor may suggest biomarker tests to help predict your response to certain immunotherapy drugs. Learn more about Biomarker Testing for Cancer Treatment.
 
 Pembrolizumab and nivolumab are types of immunotherapy used to treat metastatic or recurrent hypopharyngeal cancer.
-
-Learn more about Immunotherapy to Treat Cancer.
 
 ## Treatment of Stage I Hypopharyngeal Cancer
 

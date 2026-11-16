@@ -5,10 +5,7 @@
 > PDQ last updated: May 17, 2023.
 > Curated excerpt: all 6 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Kaposi Sarcoma
-
-Go to Health Professional Version
 
 ### Kaposi sarcoma is a disease in which malignant lesions (cancer) can form in the skin, mucous membranes, lymph nodes, and other organs.
 

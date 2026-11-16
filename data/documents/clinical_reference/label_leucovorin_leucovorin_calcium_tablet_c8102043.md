@@ -22,16 +22,16 @@ Leucovorin is not indicated for the treatment of pernicious anemia or other mega
 
 ## Dosage and Administration
 
-Each indication has a different method for calculating the dosage (i.e., fixed dosage, body surface area-based dosage, or body weight-based dosage). Ensure that the correct method for calculating the dosage is used [see].
+Each indication has a different method for calculating the dosage (i.e., fixed dosage, body surface area-based dosage, or body weight-based dosage). Ensure that the correct method for calculating the dosage is used.
 Leucovorin is for oral administration only and can be taken with or without food. Crushing of leucovorin tablets and mixing with food or liquid (e.g., water, breastmilk, infant formula) has been reported in literature. If administering via this method, administer immediately after mixing.
 
 Administer leucovorin as soon as possible after a folic acid antagonist or DHFR inhibitor overdose and within 24 hours of methotrexate administration when there is impaired methotrexate elimination. The effectiveness of leucovorin decreases as the time interval between leucovorin administration and the folic acid antagonist or DHFR inhibitor increases.
 For patients with impaired methotrexate elimination, monitor serum methotrexate concentrations and serum creatinine to determine the recommended dosage and duration of leucovorin.
 For patients with impaired methotrexate elimination and in patients following a methotrexate overdose, administer intravenous fluids (3 Liters per day) and alkalinize the urine to maintain a urine pH of 7.0 or greater.
 The recommended leucovorin dosage to reduce methotrexate toxicity in patients with impaired methotrexate elimination:
-10 mg/m2 (up to 25 mg) orally every 6 hours until the serum methotrexate levels are less than 10-8M (0.01 micromolar).
+10 mg/m2(up to 25 mg) orally every 6 hours until the serum methotrexate levels are less than 10^-8 M (0.01 micromolar).
 When a dosage greater than 25 mg every 6 hours is needed for this use, leucovorin is not recommended because this dosage and the formulation may be inadequate to treat significant methotrexate toxicity, resulting in possible methotrexate toxicity fatalities. Refer to the prescribing information for leucovorin injection for dosage recommendations.
-If the 24-hour serum creatinine has increased 50% over baseline or if the 24-hour methotrexate level is greater than 5 x 10-6 M or the 48-hour level is greater than 9 x 10-7 M, higher doses of leucovorin are needed; discontinue oral administration of leucovorin and administer leucovorin intravenously or intramuscularly. Refer to the prescribing information for leucovorin injection for the appropriate dosage and duration.
+If the 24-hour serum creatinine has increased 50% over baseline or if the 24-hour methotrexate level is greater than 5 x 10^-6 M or the 48-hour level is greater than 9 x 10^-7 M, higher doses of leucovorin are needed; discontinue oral administration of leucovorin and administer leucovorin intravenously or intramuscularly. Refer to the prescribing information for leucovorin injection for the appropriate dosage and duration.
 In patients who experience non-oliguric renal failure, continue leucovorin, hydration and alkalinization of the urine (pH of 7.0 or greater) until the methotrexate level is 0.05 micromolar.
 Extend the duration of leucovorin administration for an additional 24 hours in subsequent courses of methotrexate in patients who experience significant methotrexate toxicities, impaired methotrexate elimination including third-space fluid accumulation and inadequate hydration, or renal impairment.
 The recommended leucovorin dosage to reduce the toxicity of folic acid antagonists or DHFR inhibitors (trimethoprim or pyrimethamine) following an overdose:

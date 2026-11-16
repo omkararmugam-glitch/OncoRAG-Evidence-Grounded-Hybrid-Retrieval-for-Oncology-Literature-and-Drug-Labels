@@ -5,10 +5,7 @@
 > PDQ last updated: May 16, 2025.
 > Curated excerpt: all 3 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## What Is Prevention?
-
-Go to Health Professional Version
 
 Cancer prevention is action taken to lower the chance of getting cancer. By preventing cancer, the number of new cases of cancer in a group or population is lowered. Hopefully, this will lower the number of deaths caused by cancer.
 
@@ -31,13 +28,6 @@ The epidermis is made up of three kinds of cells:
 - Melanocytes are found throughout the lower part of the epidermis. They make melanin, the pigment that gives skin its natural color. When skin is exposed to the sun, melanocytes make more pigment, causing the skin to tan, or darken.
 
 The dermis contains blood and lymph vessels, hair follicles, and glands.
-
-Other PDQ summaries containing information related to skin cancer include:
-
-- Skin Cancer Screening
-- Skin Cancer Treatment
-- Melanoma Treatment
-- Genetics of Skin Cancer
 
 ### There are several types of skin cancer.
 

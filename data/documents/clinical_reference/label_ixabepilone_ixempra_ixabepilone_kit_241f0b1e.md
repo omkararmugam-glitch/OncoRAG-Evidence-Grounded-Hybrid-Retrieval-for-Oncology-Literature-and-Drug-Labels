@@ -25,14 +25,14 @@ An H 1 antagonist (eg, diphenhydramine 50 mg orally or equivalent) and
 An H 2 antagonist (eg, ranitidine 150 - 300 mg orally or equivalent).
 Patients who experienced a hypersensitivity reaction to IXEMPRA require premedication with corticosteroids (eg, dexamethasone 20 mg intravenously, 30 minutes before infusion or orally, 60 minutes before infusion) in addition to pretreatment with H 1 and H 2 antagonists.
 
-**2.2 Recommended Dosage.** The recommended dosage of IXEMPRA is 40 mg/m 2 administered intravenously over 3 hours every 3 weeks. Calculate doses for patients with body surface area (BSA) greater than 2.2 m 2 should be calculated based on 2.2 m 2.
+**2.2 Recommended Dosage.** The recommended dosage of IXEMPRA is 40 mg/m2 administered intravenously over 3 hours every 3 weeks. Calculate doses for patients with body surface area (BSA) greater than 2.2 m2 should be calculated based on 2.2 m2.
 
 **2.3 Dosage Modification for Adverse Reactions.** Evaluate patients during treatment by periodic clinical observation and laboratory tests including complete blood cell counts.
 Dosage modifications for IXEMPRA for adverse reactions are shown in Table 1.
 If adverse reactions recur, reduce dose by an additional 20%.
 
 Re-treatment Criteria:
-Determine dosage modifications at the start of each cycle based on nonhematologic toxicity or blood counts from the preceding cycle following the guidelines in. Do not begin a new cycle of treatment unless the neutrophil count is at least 1500 cells/mm 3, the platelet count is at least 100,000 cells/mm 3. Withhold IXEMPRA until nonhematologic toxicities have improved to grade 1 (mild) or resolved prior to beginning a new cycle of treatment.
+Determine dosage modifications at the start of each cycle based on nonhematologic toxicity or blood counts from the preceding cycle following the guidelines in. Do not begin a new cycle of treatment unless the neutrophil count is at least 1500 cells/mm3, the platelet count is at least 100,000 cells/mm3. Withhold IXEMPRA until nonhematologic toxicities have improved to grade 1 (mild) or resolved prior to beginning a new cycle of treatment.
 
 Evaluate patients during treatment by periodic clinical observation and laboratory tests including complete blood cell counts. Dosage modifications for IXEMPRA for adverse reactions are shown in. If adverse reactions recur, reduce dose by an additional 20%.
 
@@ -47,10 +47,10 @@ Single Agent
 Reduce the dose of IXEMPRA for patients with hepaptic impairment as recommended in..
 
 **2.5 Dosage Modification for Drug Interactions.** Strong CYP3A4 Inhibitors
-Avoid the use of concomitant use of strong CYP3A4 inhibitors. If coadministration of a strong CYP3A4 inhibitor with IXEMPRA cannot be avoided, reduce the dose of IXEMPRA to 20 mg/m 2. If the strong inhibitor is discontinued, increase the IXEMPRA dose (at 1 week after discontinuing the inhibitor) to that was used before starting the strong inhibitor.
+Avoid the use of concomitant use of strong CYP3A4 inhibitors. If coadministration of a strong CYP3A4 inhibitor with IXEMPRA cannot be avoided, reduce the dose of IXEMPRA to 20 mg/m2. If the strong inhibitor is discontinued, increase the IXEMPRA dose (at 1 week after discontinuing the inhibitor) to that was used before starting the strong inhibitor.
 
 Strong CYP3A4 Inducers
-Avoid the concomitant use of strong CYP3A4 inducers. If coadministration of a strong CYP3A4 inducer with IXEMPRA cannot be avoided, gradually increase the dose from 40 mg/m2 to 60 mg/m 2 as tolerated once a patient has been maintained on a strong CYP3A4 inducer. Administer IXEMPRA as a 4-hour intravenous infusion and monitor patients carefully for adverse reactions.
+Avoid the concomitant use of strong CYP3A4 inducers. If coadministration of a strong CYP3A4 inducer with IXEMPRA cannot be avoided, gradually increase the dose from 40 mg/m2 to 60 mg/m2 as tolerated once a patient has been maintained on a strong CYP3A4 inducer. Administer IXEMPRA as a 4-hour intravenous infusion and monitor patients carefully for adverse reactions.
 If the strong inducer is discontinued, reduce the IXEMPRA dose to that before that before starting the strong CYP3A4 inducer.
 
 **2.6 Preparation and Administration.** IXEMPRA is a hazardous drug. Follow aplicable special handling and disposal procedures. 1
@@ -90,22 +90,22 @@ IXEMPRA for injection, 45 mg single-dose vial supplied with DILUENT for IXEMPRA,
 ## Contraindications
 
 IXEMPRA is contraindicated in patients who have:
-a neutrophil count <1500 cells/mm 3 or a platelet count <100,000 cells/mm 3.
+a neutrophil count <1500 cells/mm3 or a platelet count <100,000 cells/mm3.
 a history of severe hypersensitivity to agents containing Cremophor EL or its derivatives (e.g., polyoxyethylated castor oil).
 IXEMPRA in combination with capecitabine is contraindicated in patients with AST or ALT >2.5 x ULN or bilirubin >1 x ULN.
 
 ## Warnings and Precautions
 
-**5.2 Myelosuppression.** Severe, life-threatening, or fatal myelosuppression can occur in patients treated with IXEMPRA. Myelosuppression is dose-dependent and primarily manifests as neutropenia. In clinical studies, grade 4 neutropenia (<500 cells/mm 3) occurred in 36% of patients treated with IXEMPRA in combination with capecitabine and 23% of patients treated with single agent IXEMPRA monotherapy. Febrile neutropenia and infection with neutropenia were reported in 5% and 6% of patients treated with IXEMPRA in combination with capecitabine, respectively, and 3% and 5% of patients treated with IXEMPRA as a single agent, respectively. Neutropenia-related death occurred in 1.9% of 414 patients with normal hepatic function or mild hepatic impairment treated with IXEMPRA in combination with capecitabine. The rate of neutropenia-related deaths was higher (29%, 5 out of 17) in patients with AST or ALT >2.5 x ULN or bilirubin >1.5 x ULN [see Boxed Warning, Contraindications, and Warnings and Precautions]. Neutropenia-related death occurred in 0.4% of 240 patients treated with IXEMPRA as a single agent. No neutropenia-related deaths were reported in 24 patients with AST or ALT >2.5 x ULN or bilirubin >1.5 x ULN treated with IXEMPRA as a single agent.
-IXEMPRA is contraindicated for use in patients with a neutrophil count of <1500 cells/mm 3..
+**5.2 Myelosuppression.** Severe, life-threatening, or fatal myelosuppression can occur in patients treated with IXEMPRA. Myelosuppression is dose-dependent and primarily manifests as neutropenia. In clinical studies, grade 4 neutropenia (<500 cells/mm3) occurred in 36% of patients treated with IXEMPRA in combination with capecitabine and 23% of patients treated with single agent IXEMPRA monotherapy. Febrile neutropenia and infection with neutropenia were reported in 5% and 6% of patients treated with IXEMPRA in combination with capecitabine, respectively, and 3% and 5% of patients treated with IXEMPRA as a single agent, respectively. Neutropenia-related death occurred in 1.9% of 414 patients with normal hepatic function or mild hepatic impairment treated with IXEMPRA in combination with capecitabine. The rate of neutropenia-related deaths was higher (29%, 5 out of 17) in patients with AST or ALT >2.5 x ULN or bilirubin >1.5 x ULN [see Boxed Warning, Contraindications, and Warnings and Precautions]. Neutropenia-related death occurred in 0.4% of 240 patients treated with IXEMPRA as a single agent. No neutropenia-related deaths were reported in 24 patients with AST or ALT >2.5 x ULN or bilirubin >1.5 x ULN treated with IXEMPRA as a single agent.
+IXEMPRA is contraindicated for use in patients with a neutrophil count of <1500 cells/mm3..
 Monitor patients receiving IXEMPRA for myelosuppression with frequent peripheral blood cell counts. Withhold, reduce, or discontinue IXEMPRA depending on the severity and persistence of myelosuppression.
 
-**5.1 Peripheral Neuropathy.** Peripheral neuropathy (sensory and motor neuropathy) occurred in patients treated with IXEMPRA in combination with capecitabine and in patients treated with single agent IXEMPRA as shown in Table (see).
+**5.1 Peripheral Neuropathy.** Peripheral neuropathy (sensory and motor neuropathy) occurred in patients treated with IXEMPRA in combination with capecitabine and in patients treated with single agent IXEMPRA as shown in Table.
 In Studies 046 and 081, 80% and 87%, respectively, of patients with peripheral neuropathy who received IXEMPRA had improvement or no worsening of their neuropathy following dose reduction. For patients with grade 3 or 4 neuropathy in Studies 046 and 081, 76% and 79%, respectively, had documented improvement to baseline or grade 1, twelve weeks after onset.
 A pooled analysis of 1540 cancer patients treated with IXEMPRA indicated that patients with diabetes mellitus or preexisting peripheral neuropathy may be at increased risk of severe neuropathy. Patients with moderate to severe neuropathy (grade 2 or greater) were excluded from studies with IXEMPRA.
 Monitor patients for symptoms of neuropathy, such as burning sensation, hyperesthesia, hypoesthesia, paresthesia, discomfort, or neuropathic pain. Withhold, reduce, or discontinue IXEMPRA depending on the severity and persistence of peripheral neuropathy.
 
-**5.3 Increased Toxicities in Patients with Hepatic Impairment.** Patients with baseline AST or ALT >2.5 x ULN or bilirubin >1.5 x ULN experienced greater toxicity than patients with baseline AST or ALT ≤2.5 x ULN or bilirubin ≤1.5 x ULN when treated with IXEMPRA at 40 mg/m 2 in combination with capecitabine or as single agent in breast cancer studies.
+**5.3 Increased Toxicities in Patients with Hepatic Impairment.** Patients with baseline AST or ALT >2.5 x ULN or bilirubin >1.5 x ULN experienced greater toxicity than patients with baseline AST or ALT ≤2.5 x ULN or bilirubin ≤1.5 x ULN when treated with IXEMPRA at 40 mg/m2 in combination with capecitabine or as single agent in breast cancer studies.
 In combination with capecitabine, the overall frequency of grade 3/4 adverse reactions, febrile neutropenia, serious adverse reactions, and toxicity-related deaths was increased oin patients with hepatic impairment. IXEMPRA in combination with capecitabine is contraindicated in patients with AST or ALT >2.5 x ULN or bilirubin >1 x ULN due to increased risk of toxicity- and neutropenia-related death.
 With IXEMPRA single agent therapy, grade 4 neutropenia, febrile neutropenia, and serious adverse reatcitons were increased in patients with hepatic impairment [see Warnings and Precautions and Adverse Reactions. Reduce the dose IXEMPRA based in the degree of hepatic impairment. Avoid use in patients with AST or ALT >10 x ULN or bilirubin >3 x ULN
 
@@ -118,7 +118,7 @@ Closely monitor patients with a history of cardiac disease during treatment with
 
 **5.6 Embryo-Fetal Toxicity.** Based on findings in animals and its mechanism of action, IXEMPRA can cause fetal harm when administered to a pregnant woman. In animal reproduction studies, intravenous administration of ixabepilone to pregnant rats and rabbits during the period of organogenesis caused maternal toxicity, embryo-fetal lethality, and fetal abnormalities at maternal exposures below the human clinical exposure based on AUC. Advise females of reproductive potential and pregnant women of the potential risk to a fetus. Advise females of reproductive potential to use effective contraception during treatment with IXEMPRA and for 7 months after the last dose. Advise male patients with female partners of reproductive potential to use effective contraception during treatment with IXEMPRA and for 4 months after the last dose [see Use in Specific Populations and Clinical Pharmacology].
 
-**5.7 Alcohol Content.** The alcohol content in a dose of IXEMPRA may affect the central nervous system and should be taken into account for patients in whom alcohol intake should be avoided or minimized. Consideration should be given to the alcohol content in IXEMPRA on the ability to drive or use machines immediately after the infusion. Each administration of IXEMPRA at the recommended dosage of 40 mg/m 2 delivers approximately 8.4 g/m 2 of ethanol. For a patient with a BSA of 2.0 m 2, this would deliver approximately 16.8 grams of ethanol.
+**5.7 Alcohol Content.** The alcohol content in a dose of IXEMPRA may affect the central nervous system and should be taken into account for patients in whom alcohol intake should be avoided or minimized. Consideration should be given to the alcohol content in IXEMPRA on the ability to drive or use machines immediately after the infusion. Each administration of IXEMPRA at the recommended dosage of 40 mg/m2 delivers approximately 8.4 g/m2 of ethanol. For a patient with a BSA of 2.0 m2, this would deliver approximately 16.8 grams of ethanol.
 
 ## Adverse Reactions
 
@@ -129,7 +129,7 @@ Hypersensitivity reactions
 Cardiac Adverse reactions
 
 **6.1 Clinical Trials Experience.** Because clinical trials are conducted under widely varying conditions, the adverse reaction rates observed in the clinical trials of a drug cannot be directly compared to rates in other clinical trials and may not reflect the rates observed in clinical practice.
-Unless otherwise specified, assessment of adverse reactions is based on one randomized study (Study 046) and one single-arm study (Study 081). In Study 046, 369 patients with metastatic breast cancer were treated with IXEMPRA 40 mg/m 2 administered intravenously over 3 hours every 21 days, combined with capecitabine 1000 mg/m 2 twice daily for 2 weeks followed by a 1-week rest period. Patients treated with capecitabine as a single agent (n=368) in this study received 1250 mg/m twice daily for 2 weeks every 21 days. In Study 081, 126 patients with metastatic or locally advanced breast cancer were treated with IXEMPRA 40 mg/m 2 administered intravenously over 3 hours every 3 weeks.
+Unless otherwise specified, assessment of adverse reactions is based on one randomized study (Study 046) and one single-arm study (Study 081). In Study 046, 369 patients with metastatic breast cancer were treated with IXEMPRA 40 mg/m2 administered intravenously over 3 hours every 21 days, combined with capecitabine 1000 mg/m2 twice daily for 2 weeks followed by a 1-week rest period. Patients treated with capecitabine as a single agent (n=368) in this study received 1250 mg/m twice daily for 2 weeks every 21 days. In Study 081, 126 patients with metastatic or locally advanced breast cancer were treated with IXEMPRA 40 mg/m2 administered intravenously over 3 hours every 3 weeks.
 The most common adverse reactions (≥20%) reported by patients receiving IXEMPRA were peripheral sensory neuropathy, fatigue/asthenia, myalgia/arthralgia, alopecia, nausea, vomiting, stomatitis/mucositis, diarrhea, and musculo­skeletal pain. The following additional reactions occurred in ≥20% in combination treatment: palmar-plantar erythrodysesthesia (hand-foot) syndrome, anorexia, abdominal pain, nail disorder, and constipation. The most common hematologic abnormalities (>40%) include neutropenia, leukopenia, anemia, and thrombocytopenia.
 Table 4 presents nonhematologic adverse reactions reported in 5% or more of patients. Hematologic abnormalities are presented separately in Table 5.
 
@@ -166,11 +166,11 @@ Strong CYP3A4 Inducers
 The coadministration of IXEMPRA with a strong CYP3A4 inducer, decreased plasma concentrations of ixabepilone, which may decrease the efficacy of IXEMPRA. Avoid the coadministration IXEMPRA with strong CYP3A4 inducers. If the coadministration of IXEMPRA with a strong CYP3A4 inducer cannot be avoided, increase the dose of IXEMPRA.
 
 Concomitant Use of IXEMPRA and Capecitabine
-No clinically meaningful differences in the pharmacokinetics of ixabepilone and capecitabine were observed when IXEMPRA was administered in combination with capecitabine (1000 mg/m 2).
+No clinically meaningful differences in the pharmacokinetics of ixabepilone and capecitabine were observed when IXEMPRA was administered in combination with capecitabine (1000 mg/m2).
 
 **7.2 Effect of Ixabepilone on Other Drugs.** Ixabepilone does not inhibit CYP enzymes at relevant clinical concentrations and is not expected to alter the plasma concentrations of other drugs.
 
-**7.3 Capecitabine.** In patients with cancer who received ixabepilone (40 mg/m 2) in combination with capecitabine (1000 mg/m 2), ixabepilone Cmax decreased by 19%, capecitabine Cmax decreased by 27%, and 5-fluorouracil AUC increased by 14%, as compared to ixabepilone or capecitabine administered separately. The interaction is not clinically significant given that the combination treatment is supported by efficacy data.
+**7.3 Capecitabine.** In patients with cancer who received ixabepilone (40 mg/m2) in combination with capecitabine (1000 mg/m2), ixabepilone Cmax decreased by 19%, capecitabine Cmax decreased by 27%, and 5-fluorouracil AUC increased by 14%, as compared to ixabepilone or capecitabine administered separately. The interaction is not clinically significant given that the combination treatment is supported by efficacy data.
 
 ## Use in Specific Populations
 
@@ -213,12 +213,10 @@ Following intravenous administration of radiolabeled ixabepilone to rats on days
 ## Use in Specific Populations > Pediatric Use
 
 The alcohol content of IXEMPRA should be taken into account when given to pediatric patients.
-The safety and effectiveness of IXEMPRA in pediatric patients have not been established. Safety and efficacy were assessed, but not established for IXEMPRA across two studies: an open-label, dose-finding trial in 21 patients aged 2 to 18 years with advanced or refractory solid tumors and hematologic malignancies [NCT00030108] and a trial with 28 patients aged 3 to 18 years with advanced or refractory solid tumors [NCT00331643] that was terminated early due to lack of efficacy. No new safety signals were identified. The median BSA normalized clearance of ixabepilone in 16 patients aged 2 to 18 years (17 L/h/m 2) was within range of that of patients greater than 18 years (20 L/h/m 2).
+The safety and effectiveness of IXEMPRA in pediatric patients have not been established. Safety and efficacy were assessed, but not established for IXEMPRA across two studies: an open-label, dose-finding trial in 21 patients aged 2 to 18 years with advanced or refractory solid tumors and hematologic malignancies [NCT00030108] and a trial with 28 patients aged 3 to 18 years with advanced or refractory solid tumors [NCT00331643] that was terminated early due to lack of efficacy. No new safety signals were identified. The median BSA normalized clearance of ixabepilone in 16 patients aged 2 to 18 years (17 L/h/m2) was within range of that of patients greater than 18 years (20 L/h/m2).
 
 ## Use in Specific Populations > Geriatric Use
 
 Clinical studies of IXEMPRA did not include sufficient numbers of patients aged sixty-five and over to determine whether they respond differently from younger patients.
 Of the 431 patients treated with IXEMPRA in combination with capecitabine, 10% were 65 years of age and over, and 0.1% were 75 years of age and over. The incidence of grade 3/4 adverse reactions was higher in patients ³65 years of age versus those <65 years of age (82% versus 68%) including grade 3/4 stomatitis (9% versus 1%), diarrhea (9% versus 6%), palmar-plantar erythrodysesthesia syndrome (27% versus 20%), peripheral neuropathy (24% versus 22%), febrile neutropenia (9% versus 3%), fatigue (16% versus 12%), and asthenia (11% versus 6%). Deaths due to adverse reactions occurred in 2 (4.7%) of 43 patients ³65 years with normal baseline hepatic function or mild impairment.
 Of the 240 patients with breast cancer treated with IXEMPRA as a single agent, 13% were 65 years of age and over, and 0.2% were 75 years of age and over.
-
-## Overdosage

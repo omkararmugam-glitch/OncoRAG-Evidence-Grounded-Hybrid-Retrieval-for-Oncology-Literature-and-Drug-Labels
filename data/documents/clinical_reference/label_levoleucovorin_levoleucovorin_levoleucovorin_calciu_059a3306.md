@@ -24,7 +24,7 @@ Levoleucovorin Injection is not indicated for pernicious anemia and megaloblasti
 **2.2 Co-administration of Levoleucovorin Injection with Other Agents.** Due to the risk of precipitation, do not co-administer levoleucovorin injection with other agents in the same admixture.
 
 **2.3 Recommended Dosage for Rescue After High-Dose Methotrexate Therapy.** The recommended dosage for levoleucovorin injection is based on a methotrexate dose of 12 grams/m2 administered by intravenous infusion over 4 hours. Twenty-four hours after starting the methotrexate infusion, initiate levoleucovorin injection at a dose of 7.5 mg (approximately 5 mg/m2) as an intravenous infusion every 6 hours.
-Monitor serum creatinine and methotrexate levels at least once daily. Continue levoleucovorin injection administration, hydration, and urinary alkalinization (pH of 7 or greater) until the methotrexate level is below 5 x 10-8 M (0.05 micromolar). Adjust the levoleucovorin injection dose or extend the duration as recommended in.
+Monitor serum creatinine and methotrexate levels at least once daily. Continue levoleucovorin injection administration, hydration, and urinary alkalinization (pH of 7 or greater) until the methotrexate level is below 5 x 10^-8 M (0.05 micromolar). Adjust the levoleucovorin injection dose or extend the duration as recommended in.
 
 Impaired Methotrexate Elimination or Renal Impairment
 Decreased methotrexate elimination or renal impairment which are clinically important but less severe than the abnormalities described in can occur following methotrexate administration. If toxicity associated with methotrexate is observed, in subsequent courses extend levoleucovorin injection rescue for an additional 24 hours (total of 14 doses over 84 hours).
@@ -111,11 +111,11 @@ In the NCCTG clinical trial of levoleucovorin in combination with fluorouracil f
 
 ## Overdosage
 
-Start levoleucovorin injection as soon as possible after an overdosage of methotrexate or within 24 hours of methotrexate administration when methotrexate elimination is impaired. As the time interval between methotrexate administration and levoleucovorin injection increases, the effectiveness of levoleucovorin injection to diminish methotrexate toxicity may decrease. Administer levoleucovorin injection 7.5 mg (approximately 5 mg/m2) by intravenous infusion every 6 hours until the serum methotrexate level is less than 5 x 10-8 M (0.05 micromolar).
-Monitor serum creatinine and methotrexate levels at least every 24 hours. Increase the dosage of levoleucovorin injection to 50 mg/m2 intravenously every 3 hours and continue levoleucovorin injection at this dosage until the methotrexate level is less than 5 x 10-8 M for the following:
+Start levoleucovorin injection as soon as possible after an overdosage of methotrexate or within 24 hours of methotrexate administration when methotrexate elimination is impaired. As the time interval between methotrexate administration and levoleucovorin injection increases, the effectiveness of levoleucovorin injection to diminish methotrexate toxicity may decrease. Administer levoleucovorin injection 7.5 mg (approximately 5 mg/m2) by intravenous infusion every 6 hours until the serum methotrexate level is less than 5 x 10^-8 M (0.05 micromolar).
+Monitor serum creatinine and methotrexate levels at least every 24 hours. Increase the dosage of levoleucovorin injection to 50 mg/m2 intravenously every 3 hours and continue levoleucovorin injection at this dosage until the methotrexate level is less than 5 x 10^-8 M for the following:
 if serum creatinine at 24-hours increases 50% or more compared to baseline
-if the methotrexate level at 24-hours is greater than 5 x 10-6 M
-if the methotrexate level at 48-hours is greater than 9 x 10-7 M,
+if the methotrexate level at 24-hours is greater than 5 x 10^-6 M
+if the methotrexate level at 48-hours is greater than 9 x 10^-7 M,
 Continue concomitant hydration (3 L per day) and urinary alkalinization with sodium bicarbonate. Adjust the sodium bicarbonate dose to maintain urine pH at 7 or greater.
 
 ## Description

@@ -5,7 +5,6 @@
 > PDQ last updated: March 3, 2025.
 > Curated excerpt: all 7 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Childhood Ovarian Cancer
 
 Most ovarian masses in children are not malignant. The most common malignant neoplasms are germ cell tumors, followed by epithelial tumors, stromal tumors, and then other tumors such as Burkitt lymphoma.

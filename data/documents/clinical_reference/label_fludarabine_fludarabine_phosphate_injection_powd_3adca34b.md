@@ -43,8 +43,6 @@ Fludarabine Phosphate for Injection is contraindicated in those patients who are
 
 ## Warnings
 
-(See)
-
 **Dose Dependent Neurologic Toxicities.** There are clear dose-dependent toxic effects seen with Fludarabine Phosphate for Injection. Dose levels approximately 4 times greater (96 mg/m2/day for 5 to 7 days) than that recommended for CLL (25 mg/m2/day for 5 days) were associated with a syndrome characterized by delayed blindness, coma and death. Symptoms appeared from 21 to 60 days following the last dose. Thirteen of 36 patients (36%) who received Fludarabine Phosphate for Injection at high doses (96 mg/m2/day for 5 to 7 days) developed this severe neurotoxicity. Similar severe central nervous system toxicity, including coma, seizures, agitation and confusion, has been reported in patients treated at doses in the range of the dose recommended for chronic lymphocytic leukemia.
 In post-marketing experience neurotoxicity has been reported to occur either earlier or later than in clinical trials (range 7 to 225 days).
 The effect of chronic administration of Fludarabine Phosphate for Injection on the central nervous system is unknown; however, patients have received the recommended dose for up to 15 courses of therapy.
@@ -60,7 +58,7 @@ Several instances of trilineage bone marrow hypoplasia or aplasia resulting in p
 
 **Pregnancy Category D.** Based on its mechanism of action, fludarabine phosphate can cause fetal harm when administered to a pregnant woman. There are no adequate and well-controlled studies of Fludarabine Phosphate for Injection in pregnant women. Fludarabine administered to rats and rabbits during organogenesis caused an increase in resorptions, skeletal and visceral malformations and decreased fetal body weights. If Fludarabine Phosphate for Injection is used during pregnancy, or if the patient becomes pregnant while taking this drug, the patient should be apprised of the potential hazard to the fetus. Women of childbearing potential should be advised to avoid becoming pregnant.
 
-**Male Fertility and Reproductive Outcomes.** Males with female sexual partners of childbearing potential should use contraception during and after cessation of Fludarabine Phosphate for Injection therapy. Fludarabine may damage testicular tissue and spermatozoa. Possible sperm DNA damage raises concerns about loss of fertility and genetic abnormalities in fetuses. The duration of this effect is uncertain. (See)
+**Male Fertility and Reproductive Outcomes.** Males with female sexual partners of childbearing potential should use contraception during and after cessation of Fludarabine Phosphate for Injection therapy. Fludarabine may damage testicular tissue and spermatozoa. Possible sperm DNA damage raises concerns about loss of fertility and genetic abnormalities in fetuses. The duration of this effect is uncertain.
 
 ## Precautions
 
@@ -152,5 +150,3 @@ A correlation was noted between the degree of absolute granulocyte count nadir a
 Limited pharmacokinetic data for Fludarabine Phosphate for Injection are available from a published study of children (ages 1 to 21 years) with refractory acute leukemias or solid tumors (Children's Cancer Group Study 0971). When Fludarabine Phosphate for Injection was administered as a loading dose over 10 minutes immediately followed by a 5-day continuous infusion, steady-state conditions were reached early.
 Patients with Renal Impairment
 The total body clearance of the principal metabolite 2-fluoro-ara-A correlated with the creatinine clearance, indicating the importance of the renal excretion pathway for the elimination of the drug. Renal clearance represents approximately 40% of the total body clearance. Patients with creatinine clearance 30 to 79 mL/min should have their Fludarabine Phosphate for Injection dose reduced and be monitored closely for excessive toxicity. Due to insufficient data, Fludarabine Phosphate for Injection should not be administered to patients with creatinine clearance less than 30 mL/min (see section).
-
-## Clinical Studies

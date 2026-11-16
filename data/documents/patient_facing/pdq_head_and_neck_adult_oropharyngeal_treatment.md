@@ -5,10 +5,7 @@
 > PDQ last updated: May 16, 2025.
 > Curated excerpt: water-filled to ~2500 words across 6 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Oropharyngeal Cancer
-
-Go to Health Professional Version
 
 ### Oropharyngeal cancer is a type of head and neck cancer that starts in the tissues of the oropharynx.
 
@@ -49,8 +46,6 @@ If you have symptoms that suggest oropharyngeal cancer, your doctor will need to
 ### Some people may decide to get a second opinion.
 
 You may want to get a second opinion to confirm your oropharyngeal cancer diagnosis and treatment plan. If you seek a second opinion, you will need to get medical test results and reports from the first doctor to share with the second doctor. The second doctor will review the pathology report, slides, and scans. They may agree with the first doctor, suggest changes or another treatment approach, or provide more information about your cancer.
-
-Learn more about choosing a doctor and getting a second opinion at Finding Cancer Care. You can contact NCI's Cancer Information Service via chat, email, or phone (both in English and Spanish) for help finding a doctor, hospital, or getting a second opinion.
 
 ### Certain factors affect prognosis (chance of recovery) and treatment options.
 
@@ -196,15 +191,11 @@ Chemotherapy may be combined with other types of treatment, such as radiation th
 
 Targeted therapy uses drugs or other substances to identify and attack specific cancer cells. Cetuximab is a type of targeted therapy used to treat recurrent and metastatic oropharyngeal cancer.
 
-Learn more about Targeted Therapy to Treat Cancer.
-
 **Immunotherapy.**
 
 Immunotherapy is a treatment that uses a person's immune system to fight cancer. Your doctor may suggest biomarker tests to help predict your response to certain immunotherapy drugs. Learn more about Biomarker Testing for Cancer Treatment.
 
 Pembrolizumab and nivolumab are types of immunotherapy used to treat metastatic or recurrent oropharyngeal cancer.
-
-Learn more about Immunotherapy to Treat Cancer.
 
 After treatment is complete, it is important to have head and neck exams to look for signs that the cancer has come back. Check-ups will be done every 6 to 12 weeks in the first year, every 3 months in the second year, every 3 to 4 months in the third year, and every 6 months thereafter.
 

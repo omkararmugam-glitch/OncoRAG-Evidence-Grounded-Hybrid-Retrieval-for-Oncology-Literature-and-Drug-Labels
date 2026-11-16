@@ -21,5 +21,3 @@ Possible signs of small intestine cancer include:
 Imaging tests that create pictures of the small intestine and the area around it can help diagnose intestinal cancer and show whether it has spread.
 
 Surgery is the most common treatment. Additional options include chemotherapy, radiation therapy, or a combination.
-
-NIH: National Cancer Institute

@@ -5,10 +5,7 @@
 > PDQ last updated: July 19, 2024.
 > Curated excerpt: water-filled to ~2500 words across 8 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Childhood Extracranial Germ Cell Tumors
-
-Go to Health Professional Version
 
 ### Childhood extracranial germ cell tumors start in germ cells in parts of the body other than the brain.
 

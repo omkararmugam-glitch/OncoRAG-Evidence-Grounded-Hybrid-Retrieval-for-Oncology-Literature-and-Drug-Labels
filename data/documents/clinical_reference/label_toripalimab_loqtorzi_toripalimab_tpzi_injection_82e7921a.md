@@ -165,7 +165,7 @@ Complications of Allogeneic HSCT
 ## Use in Specific Populations > Pregnancy
 
 Risk Summary
-Based on its mechanism of action, LOQTORZI can cause fetal harm when administered to a pregnant woman. There are no available data on the use of LOQTORZI in pregnant women. Animal studies have demonstrated that inhibition of the PD-1/PD-L1 pathway can lead to increased risk of immune-mediated rejection of the developing fetus and result in fetal death (see). Human IgG4 immunoglobulins (IgG4) are known to cross the placenta; therefore, LOQTORZI can potentially be transmitted from the mother to the developing fetus. Advise women of the potential risk to a fetus.
+Based on its mechanism of action, LOQTORZI can cause fetal harm when administered to a pregnant woman. There are no available data on the use of LOQTORZI in pregnant women. Animal studies have demonstrated that inhibition of the PD-1/PD-L1 pathway can lead to increased risk of immune-mediated rejection of the developing fetus and result in fetal death. Human IgG4 immunoglobulins (IgG4) are known to cross the placenta; therefore, LOQTORZI can potentially be transmitted from the mother to the developing fetus. Advise women of the potential risk to a fetus.
 In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2% to 4% and 15% to 20%, respectively.
 
 Data

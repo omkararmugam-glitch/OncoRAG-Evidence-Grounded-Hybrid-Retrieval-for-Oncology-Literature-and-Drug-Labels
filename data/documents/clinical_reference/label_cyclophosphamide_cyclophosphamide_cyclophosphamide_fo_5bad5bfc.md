@@ -237,5 +237,3 @@ The active alkylating metabolites of cyclophosphamide interfere with the growth 
 ## Clinical Pharmacology > Pharmacodynamics
 
 Cyclophosphamide exposure-response relationships and the time course of pharmacodynamic response have not been fully characterized.
-
-## Clinical Pharmacology > Pharmacokinetics

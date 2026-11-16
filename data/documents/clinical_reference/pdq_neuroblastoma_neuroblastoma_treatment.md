@@ -5,10 +5,7 @@
 > PDQ last updated: April 28, 2025.
 > Curated excerpt: water-filled to ~7000 words across 10 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Neuroblastoma
-
-Go to Patient Version
 
 Dramatic improvements in survival have been achieved for children and adolescents with cancer. Between 1975 and 2020, childhood cancer mortality decreased by more than 50%. Between 1975 and 2020, the 5-year survival rate for patients with neuroblastoma increased, from 86% to 93% for children younger than 1 year and from 34% to 83% for children aged 1 to 14 years.
 

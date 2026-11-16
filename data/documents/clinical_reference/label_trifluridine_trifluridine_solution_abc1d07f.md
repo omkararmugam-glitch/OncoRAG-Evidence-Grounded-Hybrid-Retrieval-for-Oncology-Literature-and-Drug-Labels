@@ -23,7 +23,7 @@ CONTRAINDICATIONS: Trifluridine Ophthalmic Solution is contraindicated for patie
 
 ## Warnings
 
-WARNINGS: The recommended dosage and frequency of administration should not be exceeded (See).
+WARNINGS: The recommended dosage and frequency of administration should not be exceeded.
 
 ## Precautions
 

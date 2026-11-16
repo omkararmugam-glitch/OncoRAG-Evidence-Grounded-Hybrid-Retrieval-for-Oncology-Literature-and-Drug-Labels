@@ -19,7 +19,7 @@ The record lists these conditions: Breast Cancer; Triple Negative Breast Cancer;
 
 This single arm study aims to evaluate the efficacy and safety of a non-surgical approach, consisting of radiotherapy (RT) alone, for patients who have achieved a complete pathological response (pCR) following neoadjuvant chemotherapy (NACT). The study design involves the histological confirmation of pCR using vacuum-assisted biopsy (VABB) or vacuum-assisted excision (VAE) guided by ultrasound. The primary objective is to demonstrate that the non-surgical, RT-only treatment and follow-up approach is not inferior to the traditional surgical approach in patients with pCR after NACT.
 
-Neoadjuvant chemotherapy (NACT) in breast cancer is considered the \&#34;gold standard\&#34; for the treatment of locally advanced and inoperable malignancies.
+Neoadjuvant chemotherapy (NACT) in breast cancer is considered the "gold standard" for the treatment of locally advanced and inoperable malignancies.
 
 In recent years, in view of the evidence gathered, it has also become a conventional treatment alternative for patients with operable disease who are possible candidates for adjuvant chemotherapy. NACT thus aims to reduce mortality and increase surgical options, while at the same time allowing in vivo chemosensitivity testing. In view of this, NACT represents the ideal setting for clinical and translational research, which nowadays also has to address the question of future treatment options.
 

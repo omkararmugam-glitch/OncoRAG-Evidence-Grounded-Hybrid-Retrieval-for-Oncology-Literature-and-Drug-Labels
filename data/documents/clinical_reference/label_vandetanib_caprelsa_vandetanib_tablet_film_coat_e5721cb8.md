@@ -80,7 +80,7 @@ Interrupt CAPRELSA for acute or worsening pulmonary symptoms. Discontinue CAPREL
 **5.11 Drug Interactions.** Avoid administration of CAPRELSA with anti-arrhythmic drugs (including but not limited to amiodarone, disopyramide, procainamide, sotalol, dofetilide) and other drugs that may prolong the QT interval (including but not limited to chloroquine, clarithromycin, dolasetron, granisetron, haloperidol, methadone, moxifloxacin, and pimozide).
 
 **5.12 Renal Failure.** Renal failure occurred in patients treated with CAPRELSA. Withhold, reduce the dose or permanently discontinue based on severity.
-Vandetanib exposure is increased in patients with impaired renal function. Reduce the starting dose to 200 mg in patients with moderate renal impairment and monitor the QT interval closely. Vandetanib is not recommended for use in patients with severe renal impairment (clearance below 30 mL/min). There is no information available for patients with end-stage renal disease requiring dialysis [see, and].
+Vandetanib exposure is increased in patients with impaired renal function. Reduce the starting dose to 200 mg in patients with moderate renal impairment and monitor the QT interval closely. Vandetanib is not recommended for use in patients with severe renal impairment (clearance below 30 mL/min). There is no information available for patients with end-stage renal disease requiring dialysis.
 
 **5.13 Hepatic Impairment.** CAPRELSA is not recommended for use in patients with moderate and severe hepatic impairment, as safety and efficacy have not been established.
 

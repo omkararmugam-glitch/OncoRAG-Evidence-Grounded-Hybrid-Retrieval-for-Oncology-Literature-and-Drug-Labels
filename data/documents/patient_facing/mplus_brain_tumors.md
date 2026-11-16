@@ -23,5 +23,3 @@ Brain tumors can cause many symptoms. Some of the most common are:
 - Seizures
 
 Doctors diagnose brain tumors by doing a neurologic exam and tests including an MRI, CT scan, and biopsy. Treatment options include watchful waiting, surgery, radiation therapy, chemotherapy, and targeted therapy. Targeted therapy uses drugs or other substances that attack cancer cells with less harm to normal cells. Many people get a combination of treatments.
-
-NIH: National Cancer Institute

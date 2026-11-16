@@ -5,7 +5,6 @@
 > PDQ last updated: August 23, 2024.
 > Curated excerpt: all 11 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## Incidence
 
 Nasopharyngeal carcinoma arises in the lining of the nasal cavity and pharynx, and it accounts for about one-third of all cancers of the upper airways in children.

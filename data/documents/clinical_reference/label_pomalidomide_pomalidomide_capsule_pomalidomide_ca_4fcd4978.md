@@ -109,7 +109,7 @@ The following clinically significant adverse reactions are described in detail i
 Embryo-Fetal Toxicity
 Venous and Arterial Thromboembolism
 Increased Mortality in Patients with Multiple Myeloma When Pembrolizumab Is Added to a Thalidomide Analogue and Dexamethasone
-Hematologic Toxicity [see
+Hematologic Toxicity
 Hepatotoxicity
 Severe Cutaneous Reactions
 Dizziness and Confusional State
@@ -208,5 +208,3 @@ Pomalidomide is an analogue of thalidomide with immunomodulatory, antiangiogenic
 Pomalidomide exposure-response analyses showed that there was no relationship between systemic pomalidomide exposure level and efficacy or safety following pomalidomide dose of 4 mg.
 Cardiac Electrophysiology
 The QTc prolongation potential of pomalidomide was evaluated in a single center, randomized, double-blind crossover study (N=72) using 4 mg pomalidomide, 20 mg pomalidomide, placebo, and 400 mg moxifloxacin (positive control). No significant QTc prolongation effect of pomalidomide was observed following pomalidomide doses of 4 and 20 mg.
-
-## Clinical Pharmacology > Pharmacokinetics

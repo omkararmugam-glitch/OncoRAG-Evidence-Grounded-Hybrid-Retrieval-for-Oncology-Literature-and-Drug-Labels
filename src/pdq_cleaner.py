@@ -481,7 +481,11 @@ def parse_pdq_page(page: str, url: str) -> PDQDocument:
     if match:
         board = re.sub(r"\s+", " ", match.group(0)).strip()
 
-    version = "patient" if "/patient/" in url else "health professional"
+    # The URL carries `/patient/` for the cancer-type summaries but NOT for the
+    # supportive-care and coping pages, whose own title says "- Patient Version".
+    # Reading the URL alone labelled 22 patient pages "health professional".
+    version = ("patient" if ("/patient/" in url or re.search(r"-\s*Patient Version\s*$", title))
+               else "health professional")
     sections = [s for s in (build_section(n) for n in _top_level_sections(root)) if s]
     return PDQDocument(title=title, url=url, version=version, updated=updated,
                        board=board, sections=sections)
@@ -764,7 +768,12 @@ def to_markdown_document(doc: PDQDocument, max_words: int) -> str:
         + ". Citations, reference lists, figures and trial listings removed."
         " Not medical advice."
     )
-    return "\n".join(header + ["", ""] + body).rstrip() + "\n"
+    markdown = "\n".join(header + ["", ""] + body).rstrip() + "\n"
+    # Navigation lines (`Go to Patient Version`, `Other PDQ summaries ...`,
+    # `Learn more about ...`) and headings left with no body.
+    from .corpus_repair import repair_markdown
+
+    return repair_markdown(markdown)
 
 
 # --------------------------------------------------------------------------

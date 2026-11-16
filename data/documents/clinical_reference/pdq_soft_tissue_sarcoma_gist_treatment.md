@@ -6,10 +6,7 @@
 > PDQ last updated: December 13, 2024.
 > Curated excerpt: water-filled to ~7000 words across 9 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Gastrointestinal Stromal Tumors (GISTs)
-
-Go to Patient Version
 
 ### Incidence
 

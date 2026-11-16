@@ -126,5 +126,3 @@ The reported median OS after diagnosis of BrMs in patients with metastatic PC is
 In Case 1, brain metastases developed in the absence of extracranial progression. This pattern has been reported previously.
 
 The optimal systemic treatment for patients with PC and BrMs has not been established, as these patients are usually excluded from clinical trials. Taxanes differ in their ability to cross the blood–brain barrier (BBB). Docetaxel penetration across the BBB is limited by drug efflux pumps, whereas cabazitaxel shows greater permeability in rodent models, although the clinical relevance of its intracranial antitumor activity in PC remains uncertain. ARPIs achieve varying intracranial concentrations. Apalutamide and enzalutamide reach concentrations associated with a small risk of seizures. Abiraterone can cross the BBB, but evidence of clinically meaningful intracranial antitumor activity is lacking. With a few exceptions, such as niraparib, PARPis, including olaparib, rucaparib, and talazoparib, generally have limited ability to cross the BBB.
-
-## Conclusions

@@ -26,5 +26,3 @@ A few reasons that people with cancer may use CAM include to:
 - Feel that they are doing something more to help their care
 
 CAM treatments don't work for everyone. Some products might interact with your other medicines. Talk to your health care provider about all the different types of treatment you use. Your provider can help you make sure that everything you're using for your cancer care works well together.
-
-NIH: National Cancer Institute

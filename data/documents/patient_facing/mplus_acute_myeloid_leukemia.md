@@ -75,5 +75,3 @@ Which treatment you get often depends on which subtype of AML you have. Treatmen
 
 - The goal of the first phase is to kill the leukemia cells in the blood and bone marrow. This puts the leukemia into remission. Remission means that the signs and symptoms of cancer are reduced or have disappeared.
 - The second phase is known as post-remission therapy. Its goal is to prevent a relapse (return) of the cancer. It involves killing any remaining leukemia cells that may not be active but could begin to regrow.
-
-NIH: National Cancer Institute

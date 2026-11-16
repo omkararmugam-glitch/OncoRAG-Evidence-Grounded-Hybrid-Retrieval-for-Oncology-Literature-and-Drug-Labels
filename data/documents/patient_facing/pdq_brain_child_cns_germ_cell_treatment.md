@@ -5,10 +5,7 @@
 > PDQ last updated: November 6, 2024.
 > Curated excerpt: water-filled to ~2500 words across 7 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Childhood Central Nervous System (CNS) Germ Cell Tumors
-
-Go to Health Professional Version
 
 ### Childhood central nervous system (CNS) germ cell tumors form from germ cells.
 

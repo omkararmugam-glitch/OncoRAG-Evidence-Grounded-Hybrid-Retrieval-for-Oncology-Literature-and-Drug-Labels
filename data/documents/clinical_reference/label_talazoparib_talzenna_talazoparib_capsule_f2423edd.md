@@ -14,7 +14,7 @@
 **1.1 BRCA-mutated (gBRCAm) HER2-negative Locally Advanced or Metastatic Breast Cancer.** TALZENNA is indicated as a single agent for the treatment of adult patients with deleterious or suspected deleterious germline breast cancer susceptibility gene (BRCA)-mutated (gBRCAm) human epidermal growth factor receptor 2 (HER2)-negative locally advanced or metastatic breast cancer. Select patients for therapy based on an FDA-authorized companion diagnostic for TALZENNA.
 
 **1.2 HRR Gene-Mutated Metastatic Prostate Cancer.** TALZENNA is indicated in combination with enzalutamide for the treatment of adult patients with:
-metastatic androgen pathway modulation-resistant (mAPMR) prostate cancer with homologous recombination repair (HRR) gene mutations, as detected by an FDA-authorized test [see].
+metastatic androgen pathway modulation-resistant (mAPMR) prostate cancer with homologous recombination repair (HRR) gene mutations, as detected by an FDA-authorized test.
 metastatic androgen pathway modulation-naïve or -sensitive (mAPMN/S) prostate cancer with HRR gene mutations, as detected by an FDA-authorized test.
 
 ## Dosage and Administration
@@ -89,7 +89,7 @@ Coadministration of TALZENNA with BCRP inhibitors may increase talazoparib expos
 
 ## Use in Specific Populations > Pregnancy
 
-Risk Summary Based on findings from animal studies and its mechanism of action, TALZENNA can cause embryo-fetal harm when administered to a pregnant woman. There are no available data on TALZENNA use in pregnant women to inform a drug-associated risk. In an animal reproduction study, the administration of talazoparib to pregnant rats during the period of organogenesis caused fetal malformations and structural skeletal variations and embryo-fetal death at maternal exposures that were 0.24 times the AUC in patients receiving the recommended dose of 1 mg daily (see). Apprise pregnant women and females of reproductive potential of the potential risk to a fetus.
+Risk Summary Based on findings from animal studies and its mechanism of action, TALZENNA can cause embryo-fetal harm when administered to a pregnant woman. There are no available data on TALZENNA use in pregnant women to inform a drug-associated risk. In an animal reproduction study, the administration of talazoparib to pregnant rats during the period of organogenesis caused fetal malformations and structural skeletal variations and embryo-fetal death at maternal exposures that were 0.24 times the AUC in patients receiving the recommended dose of 1 mg daily. Apprise pregnant women and females of reproductive potential of the potential risk to a fetus.
 The background risk of major birth defects and miscarriage for the indicated population is unknown. In the general U.S. population, the estimated background risks of major birth defects and miscarriage in clinically recognized pregnancies are 2% to 4% and 15% to 20%, respectively.
 Data Animal Data In an embryo-fetal development toxicity study, pregnant rats received oral doses of 0.015, 0.05, and 0.15 mg/kg/day talazoparib during the period of organogenesis. Talazoparib caused embryo-fetal death at doses ≥0.015 mg/kg/day (approximately 0.24 times the AUC in patients at the recommended dose of 1 mg daily). A dose of 0.015 mg/kg/day caused decreased fetal body weights and an increased incidence of fetal malformations (depressed eye bulge, small eye, split sternebra, and fused cervical vertebral arch) and structural variations including misshapen or incomplete ossification of the sternebra, skull, rib, and vertebra.
 

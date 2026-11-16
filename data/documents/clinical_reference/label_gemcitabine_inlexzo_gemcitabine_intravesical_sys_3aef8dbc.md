@@ -61,7 +61,7 @@ Advise pregnant women and females of reproductive potential of the potential ris
 ## Use in Specific Populations > Pregnancy
 
 Risk Summary
-Based on animal data and its mechanism of action, INLEXZO can cause fetal harm when administered to a pregnant woman if systemic exposure occurs. There are no available data on the use of INLEXZO in pregnant women to inform a drug-associated risk. In animal reproduction studies, systemic administration of gemcitabine was teratogenic, embryotoxic, and fetotoxic in mice and rabbits (see). Advise pregnant women and females of reproductive potential of the potential risk to a fetus.
+Based on animal data and its mechanism of action, INLEXZO can cause fetal harm when administered to a pregnant woman if systemic exposure occurs. There are no available data on the use of INLEXZO in pregnant women to inform a drug-associated risk. In animal reproduction studies, systemic administration of gemcitabine was teratogenic, embryotoxic, and fetotoxic in mice and rabbits. Advise pregnant women and females of reproductive potential of the potential risk to a fetus.
 In the U.S. general population, the estimated background risk of major birth defects and miscarriages in clinically recognized pregnancies is 2 to 4% and 15 to 20%, respectively.
 Data
 Animal Data

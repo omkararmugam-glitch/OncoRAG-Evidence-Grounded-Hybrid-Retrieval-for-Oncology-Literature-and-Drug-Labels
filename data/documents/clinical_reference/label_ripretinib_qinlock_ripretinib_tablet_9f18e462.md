@@ -99,7 +99,7 @@ Based on findings from animal studies, QINLOCK may impair fertility in males of 
 ## Use in Specific Populations > Pregnancy
 
 Risk Summary
-Based on findings from animal studies and its mechanism of action, QINLOCK can cause fetal harm when administered to a pregnant woman. There are no available data on the use of QINLOCK in pregnant women to inform a drug-associated risk. Administration of ripretinib to pregnant rats and rabbits during the period of organogenesis resulted in malformations primarily associated with the cardiovascular and skeletal systems, anatomic variations, reduced fetal body weight, and increased post-implantation loss at maternal exposures that were approximately equal to the human exposure at the recommended dose of 150 mg (see). Advise pregnant women of the potential risk to a fetus.
+Based on findings from animal studies and its mechanism of action, QINLOCK can cause fetal harm when administered to a pregnant woman. There are no available data on the use of QINLOCK in pregnant women to inform a drug-associated risk. Administration of ripretinib to pregnant rats and rabbits during the period of organogenesis resulted in malformations primarily associated with the cardiovascular and skeletal systems, anatomic variations, reduced fetal body weight, and increased post-implantation loss at maternal exposures that were approximately equal to the human exposure at the recommended dose of 150 mg. Advise pregnant women of the potential risk to a fetus.
 In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2 to 4% and 15 to 20%, respectively.
 
 Data

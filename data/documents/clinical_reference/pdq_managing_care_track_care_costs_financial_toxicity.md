@@ -5,10 +5,7 @@
 > PDQ last updated: May 29, 2024.
 > Curated excerpt: water-filled to ~7000 words across 4 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## Financial Toxicity Associated With Cancer Care—Background and Prevalence
-
-Go to Patient Version
 
 ### Introduction
 

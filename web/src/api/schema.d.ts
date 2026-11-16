@@ -1113,6 +1113,11 @@ export interface components {
         ExplainPassage: {
             /** Number */
             number: number;
+            /**
+             * Label
+             * @description Namespaced citation label: M1, M2 for Medium, L1, L2 for Large. Never collides with the answer's [1], [2].
+             */
+            label: string;
             /** Chunk Id */
             chunk_id: string;
             /** Document Id */
@@ -1484,6 +1489,37 @@ export interface components {
             sample_size: number;
         };
         /**
+         * NoticePlacement
+         * @description One closing notice and where the DISPLAY text puts it.
+         */
+        NoticePlacement: {
+            /**
+             * Kind
+             * @enum {string}
+             */
+            kind: "treatment" | "research" | "trial_records" | "legal";
+            /**
+             * Text
+             * @description The notice, exactly as enforced. Never edited.
+             */
+            text: string;
+            /**
+             * Attached To
+             * @description Heading of the section it follows, if any.
+             */
+            attached_to?: string | null;
+            /**
+             * Placement
+             * @enum {string}
+             */
+            placement: "end_of_section" | "before_sources" | "omitted";
+            /**
+             * Reason
+             * @default
+             */
+            reason: string;
+        };
+        /**
          * PageMeta
          * @description Pagination state. Server-side only.
          *
@@ -1692,6 +1728,20 @@ export interface components {
             verification?: components["schemas"]["Verification"] | null;
             /** @description Part 3's guard: which factors the question named, which the context could support, and the note added when the corpus had nothing on one. */
             factor_coverage?: components["schemas"]["FactorCoverageRef"] | null;
+            /**
+             * Answer Display Markdown
+             * @description The text the console shows. `answer_markdown` is the model's text VERBATIM and is never changed; this is the same text with each closing notice moved to the section that needs it (before Sources) and tier headings labelled from the cited documents' source types. No word is added; `notices` and `heading_labels` record every change.
+             */
+            answer_display_markdown?: string | null;
+            /** Notices */
+            notices?: components["schemas"]["NoticePlacement"][];
+            /**
+             * Heading Labels
+             * @description Heading as generated -> heading as displayed.
+             */
+            heading_labels?: {
+                [key: string]: string;
+            };
         };
         /**
          * RankMovement

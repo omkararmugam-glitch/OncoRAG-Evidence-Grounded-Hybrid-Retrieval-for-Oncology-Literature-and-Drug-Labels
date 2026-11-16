@@ -62,5 +62,3 @@ Simultaneously, tumor cells need to upregulate oncogenes, which promote or cause
 ### Progression
 
 Tumor progression, the third and last phase in tumor development, is characterised by increased growth speed and invasiveness of the tumor cells. Consequently, phenotypical changes occur, and the tumor becomes more aggressive and acquires greater malignant potential. Together with the progression, more and more aneuploidy occurs. This may be evident as nuclear polymorphism.
-
-## Malignant neoplasms

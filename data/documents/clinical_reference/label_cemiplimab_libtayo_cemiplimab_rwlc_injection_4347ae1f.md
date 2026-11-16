@@ -133,7 +133,7 @@ Complications of Allogeneic HSCT
 ## Use in Specific Populations > Pregnancy
 
 Risk Summary
-Based on its mechanism of action, LIBTAYO can cause fetal harm when administered to a pregnant woman. There are no available data on the use of LIBTAYO in pregnant women. Animal studies have demonstrated that inhibition of the PD-1/PD-L1 pathway can lead to increased risk of immune-mediated rejection of the developing fetus resulting in fetal death (see). Human IgG4 immunoglobulins (IgG4) are known to cross the placenta; therefore, LIBTAYO has the potential to be transmitted from the mother to the developing fetus. Advise women of the potential risk to a fetus.
+Based on its mechanism of action, LIBTAYO can cause fetal harm when administered to a pregnant woman. There are no available data on the use of LIBTAYO in pregnant women. Animal studies have demonstrated that inhibition of the PD-1/PD-L1 pathway can lead to increased risk of immune-mediated rejection of the developing fetus resulting in fetal death. Human IgG4 immunoglobulins (IgG4) are known to cross the placenta; therefore, LIBTAYO has the potential to be transmitted from the mother to the developing fetus. Advise women of the potential risk to a fetus.
 In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2% to 4% and 15% to 20%, respectively.
 Data
 Animal Data
@@ -181,5 +181,3 @@ Elimination
 Cemiplimab-rwlc clearance after the first dose is 0.25 L/day (41%) and decreases over time by 11%, resulting in a steady-state clearance of 0.22 L/day (44%). The elimination half-life is 22 days (42%).
 Specific Populations
 No clinically significant differences in the pharmacokinetics of cemiplimab-rwlc were observed based on age (27 to 96 years), race [White (N=932), Asian (N=47), Black (N=21)], sex, body weight (31 to 172 kg), cancer type, albumin level (20 to 93 g/L), renal function (creatinine clearance determined by Cockcroft-Gault) and hepatic function (total bilirubin ≥1 to 3× ULN). The effect of severe hepatic impairment (total bilirubin 3× ULN) on the pharmacokinetics of cemiplimab-rwlc is unknown.
-
-## Clinical Studies

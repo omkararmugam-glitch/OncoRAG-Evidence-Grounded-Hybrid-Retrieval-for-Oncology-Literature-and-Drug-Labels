@@ -5,10 +5,7 @@
 > PDQ last updated: May 12, 2025.
 > Curated excerpt: water-filled to ~2500 words across 6 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Acute Lymphoblastic Leukemia
-
-Go to Health Professional Version
 
 ### Acute lymphoblastic leukemia (ALL) is a type of cancer in which the bone marrow makes too many lymphocytes (a type of white blood cell).
 
@@ -154,23 +151,15 @@ Systemic chemotherapy is when chemotherapy drugs are taken by mouth or injected 
 
 Intrathecal chemotherapy may be used to treat ALL that has spread, or may spread, to the brain and spinal cord. Intrathecal chemotherapy is a method of placing chemotherapy directly into the cerebrospinal fluid, which is the fluid that surrounds the brain and spinal cord. When used to lessen the chance leukemia cells will spread to the brain and spinal cord, it is called CNS prophylaxis.
 
-Learn more about Drugs Approved for Acute Lymphoblastic Leukemia.
-
-Learn more about how chemotherapy works, how it is given, common side effects, and more at Chemotherapy to Treat Cancer and Chemotherapy and You: Support for People with Cancer.
-
 **Radiation therapy.**
 
 Radiation therapy uses high-energy x-rays or other types of radiation to kill cancer cells or keep them from growing. External radiation therapy uses a machine outside the body to send radiation toward the area of the body with cancer.
 
 External radiation therapy may be used to treat ALL that has spread, or may spread, to the brain and spinal cord. When used this way, it is called central nervous system (CNS) sanctuary therapy or CNS prophylaxis. Total-body irradiation may be used to send radiation toward the whole body when preparing for a stem cell transplant. External radiation therapy may also be used as palliative therapy to relieve symptoms and improve quality of life.
 
-Learn more about External Beam Radiation Therapy for Cancer and Radiation Therapy Side Effects.
-
 **Chemotherapy with stem cell transplant.**
 
 Chemotherapy is given to kill cancer cells. Healthy cells, including blood-forming cells, are also destroyed by the cancer treatment. Stem cell transplant is a treatment to replace the blood-forming cells. Stem cells (immature blood cells) are removed from the blood or bone marrow of the patient or a donor and are frozen and stored. After the patient completes chemotherapy or total-body radiation therapy, the stored stem cells are thawed and given back to the patient through an infusion. These reinfused stem cells grow into (and restore) the body's blood cells.
-
-Learn more about Stem Cell Transplants in Cancer Treatment.
 
 **Targeted therapy.**
 
@@ -184,8 +173,6 @@ Targeted therapies used to treat ALL include:
 - nilotinib
 - revumenib
 
-Learn more about Targeted Therapy to Treat Cancer.
-
 **Immunotherapy.**
 
 Immunotherapy helps a person's immune system fight cancer. Your doctor may suggest biomarker tests to help predict your response to certain immunotherapy drugs. Learn more about Biomarker Testing for Cancer Treatment.
@@ -195,8 +182,6 @@ Immunotherapies used to treat ALL include:
 - blinatumomab
 - inotuzumab ozogamicin
 - CAR T-cell therapy with brexucabtagene autoleucel or tisagenlecleucel
-
-Learn more about Immunotherapy to Treat Cancer.
 
 ## Treatment of Untreated Acute Lymphoblastic Leukemia
 

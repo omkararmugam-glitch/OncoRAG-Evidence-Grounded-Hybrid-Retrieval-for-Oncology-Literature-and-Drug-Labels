@@ -80,7 +80,7 @@ There is no clinical experience to date on the use of letrozole tablets in combi
 
 Risk Summary
 Based on post-marketing reports, findings from animal studies and the mechanism of action, letrozole tablets can cause fetal harm and are contraindicated for use in pregnant women. In post-marketing reports, use of letrozole during pregnancy resulted in cases of spontaneous abortions and congenital birth defects; however, the data are insufficient to inform a drug-associated risk.
-In animal reproduction studies, administration of letrozole to pregnant animals during organogenesis resulted in increased post-implantation pregnancy loss and resorption, fewer live fetuses, and fetal malformation affecting the renal and skeletal systems in rats and rabbits at doses approximately 0.1 times the daily maximum recommended human dose (MRHD) on a mg/m2 basis (see).
+In animal reproduction studies, administration of letrozole to pregnant animals during organogenesis resulted in increased post-implantation pregnancy loss and resorption, fewer live fetuses, and fetal malformation affecting the renal and skeletal systems in rats and rabbits at doses approximately 0.1 times the daily maximum recommended human dose (MRHD) on a mg/m2 basis.
 The background risk of major birth defects and miscarriage for the indicated population is unknown. However, the background risk in the U.S. general population of major birth defects is 2% to 4% and of miscarriage is 15% to 20% of clinically recognized pregnancies.
 
 Data
@@ -145,5 +145,3 @@ Renal Impairment: In a study of volunteers with varying renal function (24-hour 
 
 Hepatic Impairment: In a study of subjects with mild to moderate non-metastatic hepatic dysfunction (e.g., cirrhosis, Child-Pugh classification A and B), the mean area under curve (AUC) values of the volunteers with moderate hepatic impairment were 37% higher than in normal subjects, but still within the range seen in subjects without impaired function.
 In a pharmacokinetic study, subjects with liver cirrhosis and severe hepatic impairment (Child-Pugh classification C, which included bilirubins about 2-11 times ULN with minimal to severe ascites) had two-fold increase in exposure (AUC) and 47% reduction in systemic clearance. Breast cancer patients with severe hepatic impairment are thus expected to be exposed to higher levels of letrozole than patients with normal liver function receiving similar doses of this drug.
-
-## Clinical Studies

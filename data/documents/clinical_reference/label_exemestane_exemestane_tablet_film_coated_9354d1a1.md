@@ -88,7 +88,7 @@ Co-medications that induce CYP 3A4 (e.g., rifampicin, phenytoin, carbamazepine, 
 
 **8.6 Hepatic Impairment.** The AUC of exemestane was increased in subjects with moderate or severe hepatic impairment (Childs-Pugh B or C). However, based on experience with exemestane at repeated doses up to 200 mg daily that demonstrated a moderate increase in non life-threatening adverse reactions, dosage adjustment does not appear to be necessary.
 
-**8.7 Renal Impairment.** The AUC of exemestane was increased in subjects with moderate or severe renal impairment (creatinine clearance < 35 mL/min/1.73 m 2). However, based on experience with exemestane at repeated doses up to 200 mg daily that demonstrated a moderate increase in non life-threatening adverse reactions, dosage adjustment does not appear to be necessary.
+**8.7 Renal Impairment.** The AUC of exemestane was increased in subjects with moderate or severe renal impairment (creatinine clearance < 35 mL/min/1.73 m2). However, based on experience with exemestane at repeated doses up to 200 mg daily that demonstrated a moderate increase in non life-threatening adverse reactions, dosage adjustment does not appear to be necessary.
 
 ## Use in Specific Populations > Pregnancy
 
@@ -99,7 +99,7 @@ The estimated background risk of major birth defects and miscarriage for the ind
 Data
 
 Animal Data
-In animal reproduction studies in rats and rabbits, exemestane caused embryo-fetal toxicity, and was abortifacient. Radioactivity related to 14C-exemestane crossed the placenta of rats following oral administration of 1 mg/kg exemestane. The concentration of exemestane and its metabolites was approximately equivalent in maternal and fetal blood. When rats were administered exemestane from 14 days prior to mating until either days 15 or 20 of gestation, and resuming for the 21 days of lactation, an increase in placental weight was seen at 4 mg/kg/day (approximately 1.5 times the recommended human daily dose on a mg/m 2basis). Increased resorptions, reduced number of live fetuses, decreased fetal weight, retarded ossification, prolonged gestation and abnormal or difficult labor was observed at doses equal to or greater than 20 mg/kg/day (approximately 7.5 times the recommended human daily dose on a mg/m 2basis). Daily doses of exemestane, given to rabbits during organogenesis, caused a decrease in placental weight at 90 mg/kg/day (approximately 70 times the recommended human daily dose on a mg/m 2basis) and in the presence of maternal toxicity, abortions, an increase in resorptions, and a reduction in fetal body weight were seen at 270 mg/kg/day. No malformations were noted when exemestane was administered to pregnant rats or rabbits during the organogenesis period at doses up to 810 and 270 mg/kg/day, respectively (approximately 320 and 210 times the recommended human dose on a mg/m 2basis, respectively).
+In animal reproduction studies in rats and rabbits, exemestane caused embryo-fetal toxicity, and was abortifacient. Radioactivity related to 14C-exemestane crossed the placenta of rats following oral administration of 1 mg/kg exemestane. The concentration of exemestane and its metabolites was approximately equivalent in maternal and fetal blood. When rats were administered exemestane from 14 days prior to mating until either days 15 or 20 of gestation, and resuming for the 21 days of lactation, an increase in placental weight was seen at 4 mg/kg/day (approximately 1.5 times the recommended human daily dose on a mg/m2 basis). Increased resorptions, reduced number of live fetuses, decreased fetal weight, retarded ossification, prolonged gestation and abnormal or difficult labor was observed at doses equal to or greater than 20 mg/kg/day (approximately 7.5 times the recommended human daily dose on a mg/m2 basis). Daily doses of exemestane, given to rabbits during organogenesis, caused a decrease in placental weight at 90 mg/kg/day (approximately 70 times the recommended human daily dose on a mg/m2 basis) and in the presence of maternal toxicity, abortions, an increase in resorptions, and a reduction in fetal body weight were seen at 270 mg/kg/day. No malformations were noted when exemestane was administered to pregnant rats or rabbits during the organogenesis period at doses up to 810 and 270 mg/kg/day, respectively (approximately 320 and 210 times the recommended human dose on a mg/m2 basis, respectively).
 
 ## Use in Specific Populations > Pediatric Use
 
@@ -108,9 +108,9 @@ Safety and effectiveness in pediatric patients have not been established.
 ## Overdosage
 
 Clinical trials have been conducted with exemestane given as a single dose to healthy female volunteers at doses as high as 800 mg and daily for 12 weeks to postmenopausal women with advanced breast cancer at doses as high as 600 mg. These dosages were well tolerated. There is no specific antidote to overdosage and treatment must be symptomatic. General supportive care, including frequent monitoring of vital signs and close observation of the patient, is indicated.
-A male child (age unknown) accidentally ingested a 25-mg tablet of exemestane. The initial physical examination was normal, but blood tests performed 1 hour after ingestion indicated leucocytosis (WBC 25000/mm 3with 90% neutrophils). Blood tests were repeated 4 days after the incident and were normal. No treatment was given.
-In mice, mortality was observed after a single oral dose of exemestane of 3200 mg/kg, the lowest dose tested (about 640 times the recommended human dose on a mg/m 2basis). In rats and dogs, mortality was observed after single oral doses of exemestane of 5000 mg/kg (about 2000 times the recommended human dose on a mg/m 2basis) and of 3000 mg/kg (about 4000 times the recommended human dose on a mg/m 2basis), respectively.
-Convulsions were observed after single doses of exemestane of 400 mg/kg and 3000 mg/kg in mice and dogs (approximately 80 and 4000 times the recommended human dose on a mg/m 2basis), respectively.
+A male child (age unknown) accidentally ingested a 25-mg tablet of exemestane. The initial physical examination was normal, but blood tests performed 1 hour after ingestion indicated leucocytosis (WBC 25000/mm3 with 90% neutrophils). Blood tests were repeated 4 days after the incident and were normal. No treatment was given.
+In mice, mortality was observed after a single oral dose of exemestane of 3200 mg/kg, the lowest dose tested (about 640 times the recommended human dose on a mg/m2 basis). In rats and dogs, mortality was observed after single oral doses of exemestane of 5000 mg/kg (about 2000 times the recommended human dose on a mg/m2 basis) and of 3000 mg/kg (about 4000 times the recommended human dose on a mg/m2 basis), respectively.
+Convulsions were observed after single doses of exemestane of 400 mg/kg and 3000 mg/kg in mice and dogs (approximately 80 and 4000 times the recommended human dose on a mg/m2 basis), respectively.
 
 ## Description
 
@@ -164,7 +164,7 @@ Race:The influence of race on exemestane pharmacokinetics has not been evaluated
 
 Hepatic Impairment: The pharmacokinetics of exemestane have been investigated in subjects with moderate or severe hepatic impairment (Childs-Pugh B or C). Following a single 25-mg oral dose, the AUC of exemestane was approximately 3 times higher than that observed in healthy volunteers.
 
-Renal Impairment:The AUC of exemestane after a single 25-mg dose was approximately 3 times higher in subjects with moderate or severe renal insufficiency (creatinine clearance < 35 mL/min/1.73 m 2) compared with the AUC in healthy volunteers.
+Renal Impairment:The AUC of exemestane after a single 25-mg dose was approximately 3 times higher in subjects with moderate or severe renal insufficiency (creatinine clearance < 35 mL/min/1.73 m2) compared with the AUC in healthy volunteers.
 
 Pediatric: The pharmacokinetics of exemestane have not been studied in pediatric patients.
 
@@ -172,5 +172,3 @@ Drug Interaction Studies
 Exemestane does not inhibit any of the major CYP isoenzymes, including CYP 1A2, 2C9, 2D6, 2E1, and 3A4.
 In a pharmacokinetic interaction study of 10 healthy postmenopausal volunteers pretreated with potent CYP 3A4 inducer rifampicin 600 mg daily for 14 days followed by a single dose of exemestane 25 mg, the mean plasma C maxand AUC 0– ∞of exemestane were decreased by 41% and 54%, respectively.
 In a clinical pharmacokinetic study, coadministration of ketoconazole, a potent inhibitor of CYP 3A4, has no significant effect on exemestane pharmacokinetics. Although no other formal drug-drug interaction studies with inhibitors have been conducted, significant effects on exemestane clearance by CYP isoenzyme inhibitors appear unlikely.
-
-## Clinical Studies

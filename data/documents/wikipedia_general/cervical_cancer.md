@@ -51,5 +51,3 @@ Long-term use of oral contraceptives is associated with increased risk of cervic
 ### Multiple pregnancies
 
 Having many pregnancies is associated with an increased risk of cervical cancer. Among HPV-infected women, those who have had seven or more full-term pregnancies have around four times the risk of cancer compared with women with no pregnancies, and two to three times the risk of women who have had one or two full-term pregnancies.
-
-## Prevention

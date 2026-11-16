@@ -38,8 +38,6 @@ Mechanical stimulation of angiogenesis is not well characterized. There is a sig
 
 Chemical stimulation of angiogenesis is performed by various angiogenic proteins e.g. integrins and prostaglandins, including several growth factors e.g. VEGF, FGF.
 
-#### Overview
-
 #### FGF
 
 The fibroblast growth factor (FGF) family with its prototype members FGF-1 (acidic FGF) and FGF-2 (basic FGF) consists to date of at least 22 known members. Most are single-chain peptides of 16-18 kDa and display high affinity to heparin and heparan sulfate. In general, FGFs stimulate a variety of cellular functions by binding to cell surface FGF-receptors in the presence of heparin proteoglycans. The FGF-receptor family is composed of seven members, and all the receptor proteins are single-chain receptor tyrosine kinases that become activated through autophosphorylation induced by a mechanism of FGF-mediated receptor dimerization. Receptor activation gives rise to a signal transduction cascade that leads to gene activation and diverse biological responses, including cell differentiation, proliferation, and matrix dissolution, thus initiating a process of mitogenic activity critical for the growth of endothelial cells, fibroblasts, and smooth muscle cells.

@@ -190,5 +190,3 @@ AVGEMSI is a sterile solution in multiple-dose vials for intravenous use. Each v
 ## Clinical Pharmacology > Mechanism of Action
 
 Gemcitabine kills cells undergoing DNA synthesis and blocks the progression of cells through the G1/S-phase boundary. Gemcitabine is metabolized by nucleoside kinases to diphosphate (dFdCDP) and triphosphate (dFdCTP) nucleosides. Gemcitabine diphosphate inhibits ribonucleotide reductase, an enzyme responsible for catalyzing the reactions that generate deoxynucleoside triphosphates for DNA synthesis, resulting in reductions in deoxynucleotide concentrations, including dCTP. Gemcitabine triphosphate competes with dCTP for incorporation into DNA. The reduction in the intracellular concentration of dCTP by the action of the diphosphate enhances the incorporation of gemcitabine triphosphate into DNA (selfpotentiation). After the gemcitabine nucleotide is incorporated into DNA, only one additional nucleotide is added to the growing DNA strands which eventually results in the initiation of apoptotic cell death.
-
-## Clinical Pharmacology > Pharmacokinetics

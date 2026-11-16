@@ -60,5 +60,3 @@ In abstracts, we found that William M and colleagues (UK) initiated two parallel
 The cumulative clinical evidence points to the viability, general safety, and biological activity of ketogenic dietary interventions for glioma patients. Firm conclusions regarding efficacy are limited by significant heterogeneity in dietary protocols, study designs, and outcome reporting, even though sporadic reports describe remarkably prolonged survival, particularly in selected patients with favorable molecular profiles. These results highlight the critical need for carefully planned, sufficiently powered randomized controlled trials to validate the actual therapeutic role of ketogenic approaches in the treatment of gliomas.
 
 **Joanna Briggs Institute (JBI) assessment.** All included studies were rated as high methodological quality using JBI appraisal tools, with scores ranging from 77 to 100%, and were of high quality. Minor limitations included lack of blinding in non-randomized studies and unclear consecutive inclusion in some case series. No studies were excluded based on quality. The complete detail is given in (Supplementary Table).
-
-## Discussion

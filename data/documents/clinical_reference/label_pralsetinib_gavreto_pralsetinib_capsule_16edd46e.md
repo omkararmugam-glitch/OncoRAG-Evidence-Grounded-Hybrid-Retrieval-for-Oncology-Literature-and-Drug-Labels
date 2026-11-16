@@ -102,7 +102,7 @@ Concomitant use with a strong CYP3A inducer decreases pralsetinib exposure, whic
 ## Use in Specific Populations > Pregnancy
 
 Risk Summary
-Based on findings from animal studies and its mechanism of action, GAVRETO can cause fetal harm when administered to a pregnant woman. There are no available data on GAVRETO use in pregnant women to inform drug-associated risk. Oral administration of pralsetinib to pregnant rats during the period of organogenesis resulted in malformations and embryolethality at maternal exposures below the human exposure at the clinical dose of 400 mg once daily (see). Advise pregnant women of the potential risk to a fetus.
+Based on findings from animal studies and its mechanism of action, GAVRETO can cause fetal harm when administered to a pregnant woman. There are no available data on GAVRETO use in pregnant women to inform drug-associated risk. Oral administration of pralsetinib to pregnant rats during the period of organogenesis resulted in malformations and embryolethality at maternal exposures below the human exposure at the clinical dose of 400 mg once daily. Advise pregnant women of the potential risk to a fetus.
 In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2-4% and 15-20%, respectively.
 
 Data
@@ -212,5 +212,3 @@ Efficacy results for treatment-naïve RET fusion-positive NSCLC are summarized i
 **14.2 RET Fusion-Positive Thyroid Cancer.** The efficacy of GAVRETO was evaluated in RET fusion-positive metastatic thyroid cancer patients in a multicenter, open-label, multi-cohort clinical trial (ARROW, NCT03037385). All patients with RET fusion-positive thyroid cancer were required to have disease progression following standard therapy, measurable disease by RECIST version 1.1, and have RET fusion status as detected by local testing (89% NGS tumor samples and 11% using FISH).
 The median age was 61 years (range: 46 to 74); 67% were male, 78% were White, 22% were Asian, 11% were Hispanic/Latino. All patients (100%) had papillary thyroid cancer. ECOG performance status was 0-1 (100%), all patients (100%) had metastatic disease, and 56% had a history of CNS metastases. Patients had received a median of 2 prior therapies (range 1-8). Prior systemic treatments included prior radioactive iodine (100%) and prior sorafenib and/or lenvatinib (56%).
 Efficacy results are summarized in.
-
-## Nonclinical Toxicology > Carcinogenesis, Mutagenesis, Impairment of Fertility

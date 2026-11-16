@@ -5,10 +5,7 @@
 > PDQ last updated: November 17, 2023.
 > Curated excerpt: water-filled to ~2500 words across 8 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Plasma Cell Neoplasms
-
-Go to Health Professional Version
 
 ### Plasma cell neoplasms are diseases in which the body makes too many plasma cells.
 

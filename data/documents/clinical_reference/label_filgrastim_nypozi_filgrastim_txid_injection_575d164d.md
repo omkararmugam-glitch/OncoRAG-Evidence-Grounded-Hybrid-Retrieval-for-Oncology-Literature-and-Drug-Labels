@@ -166,5 +166,3 @@ decreased bone density and osteoporosis in pediatric patients receiving chronic 
 myelodysplastic syndrome (MDS) and acute myeloid leukemia (AML) in patients with breast and lung cancer receiving chemotherapy and/or radiotherapy
 aortitis
 extramedullary hematopoiesis
-
-## Use in Specific Populations

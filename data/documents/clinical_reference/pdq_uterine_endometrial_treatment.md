@@ -5,7 +5,6 @@
 > PDQ last updated: May 14, 2025.
 > Curated excerpt: water-filled to ~7000 words across 6 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Endometrial Cancer
 
 Cancer of the endometrium is the most common gynecologic malignancy in the United States and accounts for 7% of all cancers in women. Most cases are diagnosed at an early stage and are amenable to treatment with surgery alone. However, patients with pathological features predictive of a high rate of relapse and patients with extrauterine spread at diagnosis have a high rate of relapse despite adjuvant therapy. The most common cause of death in patients with endometrial cancer is cardiovascular disease because of related metabolic risk factors.

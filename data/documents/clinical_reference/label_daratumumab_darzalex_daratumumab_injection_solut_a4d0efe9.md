@@ -162,7 +162,7 @@ Daratumumab may be detected on serum protein electrophoresis (SPE) and immunofix
 ## Use in Specific Populations > Pregnancy
 
 Risk Summary
-DARZALEX can cause fetal harm when administered to a pregnant woman. The assessment of associated risks with daratumumab products is based on the mechanism of action and data from target antigen CD38 knockout animal models (see). There are no available data on the use of DARZALEX in pregnant women to evaluate drug-associated risk of major birth defects, miscarriage or adverse maternal or fetal outcomes. Animal reproduction studies have not been conducted.
+DARZALEX can cause fetal harm when administered to a pregnant woman. The assessment of associated risks with daratumumab products is based on the mechanism of action and data from target antigen CD38 knockout animal models. There are no available data on the use of DARZALEX in pregnant women to evaluate drug-associated risk of major birth defects, miscarriage or adverse maternal or fetal outcomes. Animal reproduction studies have not been conducted.
 The estimated background risk of major birth defects and miscarriage for the indicated population is unknown. All pregnancies have a background risk of birth defect, loss, or other adverse outcomes. In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2% to 4% and 15% to 20%, respectively.
 The combination of DARZALEX and lenalidomide, pomalidomide, or thalidomide is contraindicated in pregnant women, because lenalidomide, pomalidomide, and thalidomide may cause birth defects and death of the unborn child. Lenalidomide, pomalidomide, and thalidomide are only available through a REMS program. Refer to the lenalidomide, pomalidomide, or thalidomide prescribing information on use during pregnancy.
 
@@ -207,5 +207,3 @@ The exposure-response relationship and time course of pharmacodynamics of DARZAL
 
 Cardiac Electrophysiology
 DARZALEX as a large protein has a low likelihood of direct ion channel interactions. There is no evidence from non-clinical or clinical data to suggest that DARZALEX has the potential to delay ventricular repolarization.
-
-## Clinical Pharmacology > Pharmacokinetics

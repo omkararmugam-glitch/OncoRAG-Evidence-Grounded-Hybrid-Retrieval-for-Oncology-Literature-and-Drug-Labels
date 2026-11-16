@@ -36,8 +36,6 @@ In July 2018, Daiichi Sankyo Company, Limited and Glycotope GmbH have inked a pa
 
 In 2019 AstraZeneca agreed to pay up to US$6.9 billion to jointly develop DS-8201 with Japan's Daiichi Sankyo. It is intended to replace Herceptin for treating breast cancer. DS8201 carries eight payloads, compared to the usual four.
 
-## Commercial products
-
 ## Components of an ADC
 
 An antibody–drug conjugate consists of three components:
@@ -62,5 +60,3 @@ Another type of cleavable linker, currently in development, adds an extra molecu
 ## Anything Drug Conjugates
 
 As the antibody–drug conjugate field has matured, a more accurate definition of ADC is now Anything-Drug Conjugate. Alternatives for the antibody targeting component now include multiple smaller antibody fragments like diabodies, Fab, scFv, and bicyclic peptides.
-
-## Research

@@ -22,5 +22,3 @@ No one knows the exact causes of multiple myeloma, but it is more common in olde
 - Frequent urination
 
 Doctors diagnose multiple myeloma using lab tests, imaging tests, and a bone marrow biopsy. Your treatment depends on how advanced the disease is and whether you have symptoms. If you have no symptoms, you may not need treatment right away. If you have symptoms, you may have chemotherapy, stem cell transplantation, radiation, or targeted therapy. Targeted therapy uses drugs or other substances that attack specific cancer cells with less harm to normal cells.
-
-NIH: National Cancer Institute

@@ -5,10 +5,7 @@
 > PDQ last updated: April 3, 2025.
 > Curated excerpt: water-filled to ~2500 words across 10 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## What is childhood craniopharyngioma?
-
-Go to Health Professional Version
 
 Childhood craniopharyngioma is a rare tumor usually found near the pituitary gland (a pea-sized organ at the bottom of the brain that controls other glands) and the hypothalamus (a small cone-shaped organ connected to the pituitary gland by nerves). Craniopharyngiomas can occur at any age but are most often diagnosed in children aged 5 to 14 years and older adults. They are rare in children younger than 2.
 
@@ -144,8 +141,6 @@ Both external radiation therapy and internal radiation therapy (also called brac
 Chemotherapy (also called chemo) uses drugs to stop the growth of tumor cells. Chemotherapy either kills the tumor cells or stops them from dividing.
 
 Chemotherapy can be placed directly into a cavity, such as a cyst. This way of giving chemotherapy is intracavitary chemotherapy. Bleomycin is a type of chemotherapy that can be placed directly into a cystic craniopharyngioma.
-
-Learn more about Chemotherapy to Treat Cancer.
 
 ### Observation
 

@@ -183,5 +183,3 @@ When pregnant rats were dosed with nilotinib during organogenesis and through la
 CAVHANZA is not approved for use in pediatric patients. Laboratory abnormalities of hyperbilirubinemia and transaminase elevation were reported at a higher frequency in pediatric patients than in adults. For pediatric growth and development, growth retardation has been reported in pediatric patients treated with nilotinib.
 The safety and effectiveness of nilotinib in pediatric patients below the age of 1 year with newly diagnosed, or resistant or intolerant Ph+ CML in chronic phase and accelerated phase, have not been established.
 Additional pediatric use information is approved for Novartis Pharmaceuticals Corporation’s TASIGNA (nilotinib) capsules. However, due to Novartis Pharmaceuticals Corporation’s marketing exclusivity rights, this drug product is not labeled with that pediatric information.
-
-## Use in Specific Populations > Geriatric Use

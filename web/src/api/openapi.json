@@ -2955,6 +2955,11 @@
             "type": "integer",
             "title": "Number"
           },
+          "label": {
+            "type": "string",
+            "title": "Label",
+            "description": "Namespaced citation label: M1, M2 for Medium, L1, L2 for Large. Never collides with the answer's [1], [2]."
+          },
           "chunk_id": {
             "type": "string",
             "title": "Chunk Id"
@@ -3013,6 +3018,7 @@
         "type": "object",
         "required": [
           "number",
+          "label",
           "chunk_id",
           "document_id",
           "title",
@@ -3790,6 +3796,59 @@
         ],
         "title": "MetricValue"
       },
+      "NoticePlacement": {
+        "properties": {
+          "kind": {
+            "type": "string",
+            "enum": [
+              "treatment",
+              "research",
+              "trial_records",
+              "legal"
+            ],
+            "title": "Kind"
+          },
+          "text": {
+            "type": "string",
+            "title": "Text",
+            "description": "The notice, exactly as enforced. Never edited."
+          },
+          "attached_to": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Attached To",
+            "description": "Heading of the section it follows, if any."
+          },
+          "placement": {
+            "type": "string",
+            "enum": [
+              "end_of_section",
+              "before_sources",
+              "omitted"
+            ],
+            "title": "Placement"
+          },
+          "reason": {
+            "type": "string",
+            "title": "Reason",
+            "default": ""
+          }
+        },
+        "type": "object",
+        "required": [
+          "kind",
+          "text",
+          "placement"
+        ],
+        "title": "NoticePlacement",
+        "description": "One closing notice and where the DISPLAY text puts it."
+      },
       "PageMeta": {
         "properties": {
           "page": {
@@ -4242,6 +4301,33 @@
               }
             ],
             "description": "Part 3's guard: which factors the question named, which the context could support, and the note added when the corpus had nothing on one."
+          },
+          "answer_display_markdown": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Answer Display Markdown",
+            "description": "The text the console shows. `answer_markdown` is the model's text VERBATIM and is never changed; this is the same text with each closing notice moved to the section that needs it (before Sources) and tier headings labelled from the cited documents' source types. No word is added; `notices` and `heading_labels` record every change."
+          },
+          "notices": {
+            "items": {
+              "$ref": "#/components/schemas/NoticePlacement"
+            },
+            "type": "array",
+            "title": "Notices"
+          },
+          "heading_labels": {
+            "additionalProperties": {
+              "type": "string"
+            },
+            "type": "object",
+            "title": "Heading Labels",
+            "description": "Heading as generated -> heading as displayed."
           }
         },
         "type": "object",

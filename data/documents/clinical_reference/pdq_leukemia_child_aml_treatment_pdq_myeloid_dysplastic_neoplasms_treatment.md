@@ -5,7 +5,6 @@
 > PDQ last updated: December 5, 2024.
 > Curated excerpt: all 8 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Childhood Myelodysplastic Neoplasms (MDS)
 
 The myelodysplastic neoplasms (MDS) and myeloproliferative neoplasms (MPN) represent between 5% and 10% of all myeloid malignancies in children. They are a heterogeneous group of disorders. MDS usually presents with cytopenias and is characterized by ineffective hematopoiesis and increased cell death. MPN presents with increased peripheral white blood cell, red blood cell, or platelet counts, and it is associated with increased progenitor cell proliferation and survival. Because both types of syndromes represent disorders of very primitive, multipotential hematopoietic stem cells, curative therapeutic approaches nearly always require allogeneic hematopoietic stem cell transplant.

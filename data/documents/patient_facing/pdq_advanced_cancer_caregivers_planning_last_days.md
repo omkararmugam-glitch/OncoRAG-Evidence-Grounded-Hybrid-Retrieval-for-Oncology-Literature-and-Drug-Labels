@@ -1,14 +1,11 @@
 # Last Days of Life (PDQ®) - Patient Version
 
 > Source: https://www.cancer.gov/about-cancer/advanced-cancer/caregivers/planning/last-days-pdq
-> NCI PDQ(R) cancer information summary, health professional version. Public domain (U.S. Government work); PDQ is a registered trademark of NCI.
+> NCI PDQ(R) cancer information summary, patient version. Public domain (U.S. Government work); PDQ is a registered trademark of NCI.
 > PDQ last updated: October 15, 2024.
 > Curated excerpt: water-filled to ~2500 words across 8 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## Overview
-
-Go to Health Professional Version
 
 The end of life may be months, weeks, days, or hours. It is a time when many decisions about treatment and care are made for people with cancer. It is important for families and health care providers to talk openly with the person about their end-of-life plans and know their wishes ahead of time. This will make it easier for family members to make major decisions for the person at the end of life.
 

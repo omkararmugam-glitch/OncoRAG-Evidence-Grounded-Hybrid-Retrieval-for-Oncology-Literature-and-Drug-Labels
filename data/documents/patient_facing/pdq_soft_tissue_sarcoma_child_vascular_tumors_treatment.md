@@ -5,10 +5,7 @@
 > PDQ last updated: March 6, 2025.
 > Curated excerpt: water-filled to ~2500 words across 8 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## What are childhood vascular tumors?
-
-Go to Health Professional Version
 
 Childhood vascular tumors are abnormal growths of blood vessels or lymph vessels that can occur anywhere in the body. These tumors may be benign (which means they are not cancer) or cancer. There are many types of vascular tumors. The most common type is infantile hemangioma, which is a benign tumor that usually goes away on its own.
 
@@ -170,8 +167,6 @@ Photocoagulation is the use of an intense beam of light, such as a laser, to sea
 
 Cryotherapy uses an instrument to freeze and destroy abnormal tissue, such as abnormal blood vessels in pyogenic granuloma. This type of treatment is also called cryosurgery.
 
-Learn more about Cryosurgery to Treat Cancer.
-
 **Embolization.**
 
 Embolization uses particles, such as tiny gelatin sponges or beads, to block blood vessels in the liver. It may be used to block blood flow to some benign vascular tumors of the liver and kaposiform hemangioendothelioma.
@@ -194,8 +189,6 @@ Chemotherapy drugs that may be used alone or in combination to treat childhood v
 
 Other chemotherapy drugs not listed here may also be used.
 
-Learn more about how chemotherapy works, how it is given, common side effects, and more at Chemotherapy to Treat Cancer.
-
 **Sclerotherapy.**
 
 Sclerotherapy destroys the tumor and the blood vessels that lead to it. A liquid is injected into the blood vessels, causing them to scar and break down. Over time, the destroyed blood vessels are absorbed into normal tissue. The blood flows through nearby healthy veins instead. Sclerotherapy is used to treat epithelioid hemangioma.
@@ -204,8 +197,6 @@ Sclerotherapy destroys the tumor and the blood vessels that lead to it. A liquid
 
 Radiation therapy uses high-energy x-rays or other types of radiation to kill tumor cells or keep them from growing. External radiation therapy uses a machine outside the body to send radiation toward the area of the body with the tumor. It is used to treat some vascular tumors.
 
-Learn more about External Beam Radiation Therapy for Cancer and Radiation Therapy Side Effects.
-
 **Targeted therapy.**
 
 Targeted therapy uses drugs or other substances to block the action of specific enzymes, proteins, or other molecules involved in the growth and spread of cancer cells. Different types of targeted therapy are being used or studied to treat childhood vascular tumors:
@@ -213,13 +204,9 @@ Targeted therapy uses drugs or other substances to block the action of specific 
 - pazopanib
 - sirolimus
 
-Learn more about Targeted Therapy to Treat Cancer.
-
 **Immunotherapy.**
 
 Immunotherapy helps a person's immune system fight cancer. Interferon is a type of immunotherapy used to treat vascular tumors.
-
-Learn more about Immunotherapy to Treat Cancer.
 
 **Other drug therapy.**
 

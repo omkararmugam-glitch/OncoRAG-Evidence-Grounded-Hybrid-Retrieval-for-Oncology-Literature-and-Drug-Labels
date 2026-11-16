@@ -5,7 +5,6 @@
 > PDQ last updated: February 18, 2025.
 > Curated excerpt: all 5 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Non-Hodgkin Lymphoma Treatment During Pregnancy
 
 Non-Hodgkin lymphoma (NHL) is more common in older patients, with a median age at diagnosis of 68 years. Hodgkin lymphoma is most common in early adulthood and in patients older than 65 years. This age distribution may explain why there are fewer reports of NHL in pregnant patients.

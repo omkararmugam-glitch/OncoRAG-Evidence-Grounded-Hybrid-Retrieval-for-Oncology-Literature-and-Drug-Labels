@@ -5,10 +5,7 @@
 > PDQ last updated: October 8, 2024.
 > Curated excerpt: all 8 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Childhood Central Nervous System (CNS) Germ Cell Tumors
-
-Go to Patient Version
 
 Primary brain tumors, including germ cell tumors (GCTs), are a diverse group of diseases that together constitute the most common solid tumors of childhood. The most recent World Health Organization (WHO) Classification of Central Nervous System Tumours implements some molecular parameters, in addition to histology, to define brain tumor entities. Some CNS tumor types, such as embryonal tumors and gliomas, are organized according to molecular characterization. However, this updated classification schema does not yet categorize intracranial GCTs using molecular parameters. Tumor location, extent of disease (brain invasion and tumor spread), and type of CNS GCT histology remain important factors that affect treatment and prognosis.
 

@@ -5,10 +5,7 @@
 > PDQ last updated: May 16, 2025.
 > Curated excerpt: water-filled to ~2500 words across 8 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Acute Myeloid Leukemia
-
-Go to Health Professional Version
 
 ### Adult acute myeloid leukemia (AML) is a type of cancer in which the bone marrow makes a large number of abnormal blood cells.
 
@@ -166,19 +163,13 @@ Intrathecal chemotherapy may be used to treat AML that has spread to the CNS (br
 
 Cytarabine and methotrexate are two chemotherapy drugs given as intrathecal chemotherapy to treat AML. These drugs can also be given systemically.
 
-Learn more about how chemotherapy works, how it is given, common side effects, and more at Chemotherapy to Treat Cancer and Chemotherapy and You: Support for People With Cancer.
-
 **Radiation therapy.**
 
 Radiation therapy uses high-energy x-rays or other types of radiation to kill cancer cells or keep them from growing. AML is sometimes treated with external radiation therapy. This type of radiation therapy uses a machine outside the body to send radiation toward the area of the body with cancer. Total-body irradiation sends radiation toward the whole body. It is a type of external radiation that may be used to prepare the body for a stem cell transplant when the leukemia has recurred.
 
-Learn more about External Beam Radiation Therapy for Cancer and Radiation Therapy Side Effects.
-
 **Chemotherapy with stem cell transplant.**
 
 High doses of chemotherapy are given to kill cancer cells. Healthy cells, including blood-forming cells, are also destroyed by the cancer treatment. Stem cell transplant is a treatment to replace the blood-forming cells. Stem cells (immature blood cells) are removed from the blood or bone marrow of the patient or a donor and are frozen and stored. After the patient completes chemotherapy and/or total-body irradiation, the stored stem cells are thawed and given back to the patient through an infusion. These reinfused stem cells grow into (and restore) the body's blood cells.
-
-Learn more about Stem Cell Transplants in Cancer Treatment.
 
 **Targeted therapy.**
 
@@ -198,8 +189,6 @@ Less-intensive targeted therapies in people who are unable or unwilling to recei
 - glasdegib
 - ivosidenib
 - venetoclax
-
-Learn more about Targeted Therapy to Treat Cancer.
 
 **Other drug therapy.**
 

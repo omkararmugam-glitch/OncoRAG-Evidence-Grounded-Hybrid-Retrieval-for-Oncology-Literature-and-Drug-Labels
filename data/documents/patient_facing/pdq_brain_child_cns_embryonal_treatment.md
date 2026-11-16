@@ -5,10 +5,7 @@
 > PDQ last updated: December 2, 2024.
 > Curated excerpt: water-filled to ~2500 words across 10 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Childhood Medulloblastoma and Other Central Nervous System Embryonal Tumors
-
-Go to Health Professional Version
 
 ### Pineoblastoma forms in cells of the pineal gland.
 

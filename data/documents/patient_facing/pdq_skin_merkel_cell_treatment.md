@@ -5,10 +5,7 @@
 > PDQ last updated: May 16, 2025.
 > Curated excerpt: water-filled to ~2500 words across 7 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Merkel Cell Carcinoma
-
-Go to Health Professional Version
 
 ### Merkel cell carcinoma is a very rare type of cancer that forms in the skin.
 
@@ -63,8 +60,6 @@ The following tests and procedures may be used in the staging process:
 ### Some people decide to get a second opinion.
 
 You may want to get a second opinion to confirm your Merkel cell carcinoma diagnosis and treatment plan. If you seek a second opinion, you will need to get medical test results and reports from the first doctor to share with the second doctor. The second doctor will review the pathology report, slides, and scans. They may agree with the first doctor, suggest changes or another treatment approach, or provide more information about your cancer.
-
-Learn more about choosing a doctor and getting a second opinion at Finding Cancer Care. You can contact NCI’s Cancer Information Service via chat, email, or phone (both in English and Spanish) for help finding a doctor, hospital, or getting a second opinion. For questions you might want to ask at your appointments, visit Questions to Ask Your Doctor About Cancer.
 
 ### Certain factors affect prognosis (chance of recovery) and treatment options.
 
@@ -151,13 +146,9 @@ After the doctor removes all the cancer that can be seen at the time of the surg
 
 Radiation therapy uses high-energy x-rays or other types of radiation to kill cancer cells or keep them from growing. External radiation therapy uses a machine outside the body to send radiation toward the area of the body with cancer. It is used to treat Merkel cell carcinoma and may also be used as palliative therapy to relieve symptoms and improve quality of life.
 
-Learn more about Radiation Therapy to Treat Cancer and Radiation Therapy Side Effects.
-
 **Chemotherapy.**
 
 Chemotherapy (also called chemo) uses drugs to stop the growth of cancer cells, either by killing the cells or by stopping the cells from dividing. When chemotherapy is taken by mouth or injected into a vein or muscle, the drugs enter the bloodstream and can reach cancer cells throughout the body (systemic chemotherapy).
-
-Learn more about how chemotherapy works, how it is given, common side effects, and more at Chemotherapy to Treat Cancer and Chemotherapy and You: Support for People With Cancer.
 
 **Immunotherapy.**
 
@@ -168,8 +159,6 @@ Immunotherapy drugs used to treat Merkel cell carcinoma include:
 - avelumab
 - pembrolizumab
 - retifanlimab
-
-Learn more about Immunotherapy to Treat Cancer.
 
 ## Treatment of Stage I and Stage II Merkel Cell Carcinoma
 

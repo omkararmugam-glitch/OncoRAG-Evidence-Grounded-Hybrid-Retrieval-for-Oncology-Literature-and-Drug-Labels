@@ -18,5 +18,3 @@ Cancer of the thymus is rare. You are more likely to get it if you have other di
 - Trouble breathing
 
 Doctors use a physical exam, imaging tests, and a biopsy to diagnose thymus cancer. The most common treatment is surgery to remove the tumor. Other options include radiation therapy, chemotherapy, and hormone therapy.
-
-NIH: National Cancer Institute

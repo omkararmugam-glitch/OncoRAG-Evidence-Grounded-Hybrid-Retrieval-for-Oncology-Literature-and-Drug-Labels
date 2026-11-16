@@ -5,10 +5,7 @@
 > PDQ last updated: February 21, 2025.
 > Curated excerpt: all 3 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Hairy Cell Leukemia
-
-Go to Patient Version
 
 ### Incidence and Mortality
 

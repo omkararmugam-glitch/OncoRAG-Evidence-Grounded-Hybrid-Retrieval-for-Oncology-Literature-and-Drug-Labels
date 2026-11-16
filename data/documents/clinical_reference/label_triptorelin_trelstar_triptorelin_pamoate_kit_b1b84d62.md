@@ -91,7 +91,7 @@ The safety and effectiveness of TRELSTAR in pediatric patients have not been est
 
 ## Use in Specific Populations > Geriatric Use
 
-Prostate cancer occurs primarily in an older population. Clinical studies with TRELSTAR have been conducted primarily in patients ≥ 65 years [see and].
+Prostate cancer occurs primarily in an older population. Clinical studies with TRELSTAR have been conducted primarily in patients ≥ 65 years.
 
 ## Description
 

@@ -119,7 +119,7 @@ Cataract.
 ## Use in Specific Populations > Pregnancy
 
 Risk Summary
-Based on findings in animal studies and its mechanism of action, XPOVIO can cause fetal harm when administered to a pregnant woman. There are no available data in pregnant women to inform the drug-associated risk. In animal reproduction studies, administration of selinexor to pregnant rats during organogenesis resulted in structural abnormalities and alterations to growth at exposures that were below those occurring clinically at the recommended dose (see). Advise pregnant women of the risks to a fetus.
+Based on findings in animal studies and its mechanism of action, XPOVIO can cause fetal harm when administered to a pregnant woman. There are no available data in pregnant women to inform the drug-associated risk. In animal reproduction studies, administration of selinexor to pregnant rats during organogenesis resulted in structural abnormalities and alterations to growth at exposures that were below those occurring clinically at the recommended dose. Advise pregnant women of the risks to a fetus.
 The estimated background risk of major birth defects and miscarriage for the indicated population is unknown. All pregnancies have a background risk of birth defect, loss, or other adverse outcomes. In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2% to 4% and 15% to 20%, respectively.
 
 Data
@@ -195,5 +195,3 @@ CYP Enzymes: Selinexor does not inhibit CYP1A2, CYP2B6, CYP2C8, CYP2C9, CYP2C19,
 Non-CYP Enzyme Systems: Selinexor is a substrate of UGTs and GSTs.
 
 Transporter Systems: Selinexor inhibits OATP1B3 but does not inhibit other solute carrier (SLC) transporters. Selinexor is not a substrate of P-gp, BCRP, OATP1B1, OATP1B3, OAT1, OAT3, OCT1, OCT2, MATE1, or MATE2-K.
-
-## Clinical Studies

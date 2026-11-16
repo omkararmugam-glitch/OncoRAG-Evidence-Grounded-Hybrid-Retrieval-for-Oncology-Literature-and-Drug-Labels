@@ -124,5 +124,3 @@ Each scored peach, flat cylindrical tablet contains 300 mg allopurinol and the i
 ## Clinical Pharmacology > Mechanism of Action
 
 Allopurinol is a structural analogue of the natural purine base, hypoxanthine. Allopurinol acts on purine catabolism, without disrupting the biosynthesis of purines. It reduces the production of uric acid by inhibiting the biochemical reactions immediately preceding its formation. It is an inhibitor of xanthine oxidase, the enzyme responsible for the conversion of hypoxanthine to xanthine and of xanthine to uric acid, the end product of purine metabolism in humans. Allopurinol is metabolized to the corresponding xanthine analogue, oxypurinol (alloxanthine), which also is an inhibitor of xanthine oxidase.
-
-## Clinical Pharmacology > Pharmacodynamics

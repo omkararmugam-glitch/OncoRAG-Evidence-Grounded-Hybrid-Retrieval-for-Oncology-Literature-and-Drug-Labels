@@ -59,5 +59,3 @@ Patients who have undergone thymectomy for thymoma should be warned of possible 
 ## Epidemiology
 
 The incidence of thymomas is around 0.13-0.26 per 100,000 people per year. Males are affected slightly less frequently than females. The typical age at diagnosis is in the 40s and 50s, though the age may range from six years to 83 years.
-
-## Gallery

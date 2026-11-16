@@ -5,7 +5,6 @@
 > PDQ last updated: September 5, 2024.
 > Curated excerpt: all 5 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## Incidence, Risk Factors, and Clinical Presentation
 
 Testicular tumors are very rare in young boys and account for 1% to 2% of all childhood tumors. The most common testicular tumors are benign teratomas, followed by malignant nonseminomatous germ cell tumors. For more information, see Childhood Extracranial Germ Cell Tumors Treatment.

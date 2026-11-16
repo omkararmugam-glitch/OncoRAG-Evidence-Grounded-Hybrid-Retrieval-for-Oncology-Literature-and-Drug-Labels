@@ -66,5 +66,3 @@ The treatment options for Kaposi sarcoma may include:
 - Cryosurgery, a treatment that uses an instrument to freeze and destroy abnormal tissue
 - Chemotherapy
 - Immunotherapy
-
-NIH: National Cancer Institute

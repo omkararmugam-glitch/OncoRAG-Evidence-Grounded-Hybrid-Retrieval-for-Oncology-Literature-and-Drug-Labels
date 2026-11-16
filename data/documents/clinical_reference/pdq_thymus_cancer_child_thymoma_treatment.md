@@ -5,7 +5,6 @@
 > PDQ last updated: September 12, 2024.
 > Curated excerpt: all 4 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Childhood Thymoma and Thymic Carcinoma
 
 Thymoma and thymic carcinoma originate within the epithelial cells of the thymus, resulting in an anterior mediastinal mass. The term thymoma is customarily used to describe neoplasms that show no overt atypia of the epithelial component.

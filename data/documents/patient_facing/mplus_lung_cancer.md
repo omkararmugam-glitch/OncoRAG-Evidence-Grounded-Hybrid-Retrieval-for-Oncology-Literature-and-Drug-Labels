@@ -95,5 +95,3 @@ Avoiding the risk factors may help prevent lung cancer. For example, you can:
 - Quit smoking. And if you don't smoke, don't start.
 - Lower your exposure to hazardous substances at work.
 - Lower your exposure to radon. Radon tests can show whether your home has high levels of radon. You can buy a test kit yourself or hire a professional to do the test.
-
-NIH: National Cancer Institute

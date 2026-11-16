@@ -47,14 +47,14 @@ ETOPOPHOS is contraindicated in patients with a history of a severe hypersensiti
 
 ## Warnings and Precautions
 
-**5.1 Myelosuppression.** ETOPOPHOS causes myelosuppression that results in thrombocytopenia and neutropenia. Fatal infections (including opportunistic infections like Pneumocystis jirovecii pneumonia) and bleeding have occurred. Obtain complete blood counts prior to each cycle of ETOPOPHOS and more frequently as clinically indicated [see.
+**5.1 Myelosuppression.** ETOPOPHOS causes myelosuppression that results in thrombocytopenia and neutropenia. Fatal infections (including opportunistic infections like Pneumocystis jirovecii pneumonia) and bleeding have occurred. Obtain complete blood counts prior to each cycle of ETOPOPHOS and more frequently as clinically indicated.
 
 **5.2 Secondary Leukemias.** Secondary leukemias have occurred with long term use of ETOPOPHOS.
 
-**5.3 Hypersensitivity Reactions.** ETOPOPHOS can cause hypersensitivity reactions, including rash, urticaria, pruritus, and anaphylaxis [see. If hypersensitivity reactions occur, immediately interrupt ETOPOPHOS and institute supportive management. Permanently discontinue ETOPOPHOS in patients who experience a severe hypersensitivity reaction.
+**5.3 Hypersensitivity Reactions.** ETOPOPHOS can cause hypersensitivity reactions, including rash, urticaria, pruritus, and anaphylaxis. If hypersensitivity reactions occur, immediately interrupt ETOPOPHOS and institute supportive management. Permanently discontinue ETOPOPHOS in patients who experience a severe hypersensitivity reaction.
 
-**5.4 Embryo-Fetal Toxicity.** Based on animal studies and its mechanism of action, ETOPOPHOS can cause fetal harm when administered to a pregnant woman. Advise pregnant women of the potential hazard to the fetus [see.
-Advise females of reproductive potential to use effective contraception during treatment with ETOPOPHOS and for at least 6 months after the final dose. Advise males with female partners of reproductive potential to use effective contraception for 4 months after the final dose [see.
+**5.4 Embryo-Fetal Toxicity.** Based on animal studies and its mechanism of action, ETOPOPHOS can cause fetal harm when administered to a pregnant woman. Advise pregnant women of the potential hazard to the fetus.
+Advise females of reproductive potential to use effective contraception during treatment with ETOPOPHOS and for at least 6 months after the final dose. Advise males with female partners of reproductive potential to use effective contraception for 4 months after the final dose.
 
 ## Adverse Reactions
 
@@ -126,7 +126,7 @@ In rats, oral dosing of ETOPOPHOS for 5 consecutive days at doses greater than o
 ## Patient Counseling Information
 
 Myelosuppression
-Advise patients that periodic monitoring of their blood counts is required. Advise patients to contact their healthcare provider for new onset of bleeding, fever, or symptoms of infection [see.
+Advise patients that periodic monitoring of their blood counts is required. Advise patients to contact their healthcare provider for new onset of bleeding, fever, or symptoms of infection.
 Embryo-Fetal Toxicity
 Advise females of reproductive potential of the potential risk to a fetus and to inform their healthcare provider of a known or suspected pregnancy.
 Advise females of reproductive potential to use effective contraception during and 6 months after treatment with ETOPOPHOS.

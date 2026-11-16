@@ -5,10 +5,7 @@
 > PDQ last updated: December 17, 2021.
 > Curated excerpt: water-filled to ~2500 words across 5 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Carcinoma of Unknown Primary
-
-Go to Health Professional Version
 
 ### Carcinoma of unknown primary (CUP) is a rare disease in which malignant (cancer) cells are found in the body but the place the cancer began is not known.
 

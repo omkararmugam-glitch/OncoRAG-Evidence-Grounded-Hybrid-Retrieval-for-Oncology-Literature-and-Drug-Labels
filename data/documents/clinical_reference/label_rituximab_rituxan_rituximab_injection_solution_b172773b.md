@@ -179,7 +179,7 @@ Formal drug interaction studies have not been performed with RITUXAN. In patient
 ## Use in Specific Populations > Pregnancy
 
 Risk Summary
-Based on human data, RITUXAN can cause adverse developmental outcomes including B-cell lymphocytopenia in infants exposed to RITUXAN in-utero (see). In animal reproduction studies, intravenous administration of rituximab to pregnant cynomolgus monkeys during the period of organogenesis caused lymphoid B-cell depletion in the newborn offspring at doses resulting in 80% of the exposure (based on AUC) of those achieved following a dose of 2 grams in humans. Advise pregnant women of the risk to a fetus.
+Based on human data, RITUXAN can cause adverse developmental outcomes including B-cell lymphocytopenia in infants exposed to RITUXAN in-utero. In animal reproduction studies, intravenous administration of rituximab to pregnant cynomolgus monkeys during the period of organogenesis caused lymphoid B-cell depletion in the newborn offspring at doses resulting in 80% of the exposure (based on AUC) of those achieved following a dose of 2 grams in humans. Advise pregnant women of the risk to a fetus.
 Adverse outcomes in pregnancy occur regardless of the health of the mother or the use of medications. The background risk of major birth defects and miscarriage for the indicated populations is unknown. The estimated background risk in the U.S. general population of major birth defects is 2%-4% and of miscarriage is 15%-20% of clinically recognized pregnancies.
 
 Clinical Considerations

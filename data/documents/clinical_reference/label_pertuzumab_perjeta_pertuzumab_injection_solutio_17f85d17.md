@@ -84,8 +84,7 @@ Injection: 420 mg/14 mL (30 mg/mL) clear to slightly opalescent and colorless to
 
 ## Contraindications
 
-PERJETA is contraindicated in patients with known hypersensitivity to pertuzumab or to any of its excipients [see
-
+PERJETA is contraindicated in patients with known hypersensitivity to pertuzumab or to any of its excipients
 ## Warnings and Precautions
 
 **5.1 Left Ventricular Dysfunction.** PERJETA can cause left ventricular dysfunction, including symptomatic heart failure. Decreases in LVEF have been reported with drugs that block HER2 activity, including PERJETA.

@@ -155,5 +155,3 @@ Injection: 790 mg pembrolizumab and 9,600 units berahyaluronidase alfa per 4.8 m
 ## Contraindications
 
 KEYTRUDA QLEX is contraindicated in patients with known hypersensitivity to berahyaluronidase alfa, hyaluronidase or to any of its excipients.
-
-## Warnings and Precautions

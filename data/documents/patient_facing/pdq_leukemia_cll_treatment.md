@@ -5,10 +5,7 @@
 > PDQ last updated: October 15, 2024.
 > Curated excerpt: water-filled to ~2500 words across 6 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Chronic Lymphocytic Leukemia
-
-Go to Health Professional Version
 
 ### Chronic lymphocytic leukemia (CLL) is a type of cancer in which the bone marrow makes too many lymphocytes (a type of white blood cell).
 

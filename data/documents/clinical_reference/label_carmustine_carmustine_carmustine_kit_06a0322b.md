@@ -13,7 +13,7 @@
 Myelosuppression
 Carmustine for injection, USP causes suppression of marrow function (including thrombocytopenia and leukopenia), which may contribute to bleeding and overwhelming infections. [see Warnings and Precautions and Adverse Reactions]. Monitor blood counts weekly for at least 6 weeks after each dose. Adjust dosage based on nadir blood counts from the prior dose. Do not administer a repeat course of carmustine for injection, USP until blood counts recover.
 Pulmonary Toxicity
-Carmustine for injection, USP causes dose-related pulmonary toxicity. Patients receiving greater than 1400 mg/m2cumulative dose are at significantly higher risk than those receiving less. Delayed pulmonary toxicity can occur years after treatment, and can result in death, particularly in patients treated in childhood.
+Carmustine for injection, USP causes dose-related pulmonary toxicity. Patients receiving greater than 1400 mg/m2 cumulative dose are at significantly higher risk than those receiving less. Delayed pulmonary toxicity can occur years after treatment, and can result in death, particularly in patients treated in childhood.
 
 ## Indications and Usage
 
@@ -25,7 +25,7 @@ Relapsed or refractory Non-Hodgkin's lymphomas in combination with other approve
 
 ## Dosage and Administration
 
-**2.1 Dosage.** The recommended dose of carmustine for injection, USP as a single agent in previously untreated patients is 150 to 200 mg/m2 intravenously every 6 weeks. Administer as a single dose or divided into daily injections such as 75 to 100 mg/m2on two successive days. Lower the dose when carmustine for injection, USP is used with other myelosuppressive drugs or in patients in whom bone marrow reserve is depleted. Administer carmustine for injection, USP for the duration according to the established regimen. Premedicate each dose with anti-emetics.
+**2.1 Dosage.** The recommended dose of carmustine for injection, USP as a single agent in previously untreated patients is 150 to 200 mg/m2 intravenously every 6 weeks. Administer as a single dose or divided into daily injections such as 75 to 100 mg/m2 on two successive days. Lower the dose when carmustine for injection, USP is used with other myelosuppressive drugs or in patients in whom bone marrow reserve is depleted. Administer carmustine for injection, USP for the duration according to the established regimen. Premedicate each dose with anti-emetics.
 Adjust doses subsequent to the initial dose according to the hematologic response of the patient to the preceding dose. The following schedule is suggested as a guide to dosage adjustment:
 The hematologic toxicity can be delayed and cumulative. Monitor blood counts weekly. Do not administer a repeat course of carmustine for injection, USP until circulating blood elements have returned to acceptable levels (platelets above 100 Gi/L, leukocytes above 4 Gi/L and absolute neutrophil count above 1 Gi/L). The usual interval between courses is 6 weeks.
 Evaluate renal function prior to administration and periodically during treatment. For patients with compromised renal function, monitor for toxicity more frequently. Discontinue carmustine for injection, USP if the creatinine clearance is less than 10 mL/min. Do not administer carmustine for injection, USP to patients with compromised renal function. Monitor transaminases and bilirubin periodically during treatment..
@@ -171,7 +171,7 @@ Approximately 60% to 70% of a total dose is excreted in the urine within 96 hour
 
 Carmustine is carcinogenic in rats and mice, producing a marked increase in tumor incidence in doses approximating those employed clinically. Nitrosourea therapy does have carcinogenic potential in humans.
 Carmustine was mutagenic and clastogenic in multiple in vitro and in vivo genetic toxicology studies.
-Male rats treated with carmustine at cumulative doses ≥ 36 mg/kg (216 mg/m2), approximately 0.15 times the maximum cumulative human dose on a mg/m2basis, showed decreases in reproductive potential when mated with untreated female rats (e.g., decreased implantations, increased resorption rate, and a decrease in viable fetuses).
+Male rats treated with carmustine at cumulative doses ≥ 36 mg/kg (216 mg/m2), approximately 0.15 times the maximum cumulative human dose on a mg/m2 basis, showed decreases in reproductive potential when mated with untreated female rats (e.g., decreased implantations, increased resorption rate, and a decrease in viable fetuses).
 
 ## Patient Counseling Information
 

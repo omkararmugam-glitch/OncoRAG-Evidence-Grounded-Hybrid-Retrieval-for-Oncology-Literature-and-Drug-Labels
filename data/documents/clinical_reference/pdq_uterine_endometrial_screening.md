@@ -5,12 +5,9 @@
 > PDQ last updated: April 10, 2025.
 > Curated excerpt: all 5 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## Summary of Evidence
 
 Note: The Summary of Evidence section summarizes the published evidence on this topic. The rest of the summary describes the evidence in more detail.
-
-Other PDQ summaries on Endometrial Cancer Prevention; Endometrial Cancer Treatment; and Uterine Sarcoma Treatment are also available.
 
 ### Transvaginal Ultrasound: Benefits
 

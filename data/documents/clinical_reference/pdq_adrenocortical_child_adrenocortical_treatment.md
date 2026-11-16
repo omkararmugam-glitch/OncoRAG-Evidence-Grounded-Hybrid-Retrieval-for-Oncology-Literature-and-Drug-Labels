@@ -5,7 +5,6 @@
 > PDQ last updated: April 3, 2025.
 > Curated excerpt: all 11 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## Incidence
 
 Adrenocortical tumors encompass a spectrum of diseases with an often-seamless transition from benign (adenoma) to malignant (carcinoma) characteristics.

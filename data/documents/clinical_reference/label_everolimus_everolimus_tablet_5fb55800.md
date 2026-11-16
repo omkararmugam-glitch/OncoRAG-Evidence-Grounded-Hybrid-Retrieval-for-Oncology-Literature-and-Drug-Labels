@@ -115,11 +115,11 @@ Monitor patients closely when everolimus is administered during or sequentially 
 The following serious adverse reactions are described elsewhere in the labeling:
 Non-Infectious Pneumonitis
 Infections
-Severe Hypersensitivity Reactions [see
+Severe Hypersensitivity Reactions
 Angioedema with Concomitant Use of ACE inhibitors
 Stomatitis
 Renal Failure.
-Impaired Wound Healing [see
+Impaired Wound Healing
 Metabolic Disorders
 Myelosuppression
 Radiation Sensitization and Radiation Recall
@@ -184,5 +184,3 @@ Infections: Sepsis and septic shock
 Nervous system: Reflex sympathetic dystrophy
 Vascular: Arterial thrombotic events, lymphedema
 Injury, poisoning and procedural complications: Radiation Sensitization and Radiation Recall
-
-## Drug Interactions

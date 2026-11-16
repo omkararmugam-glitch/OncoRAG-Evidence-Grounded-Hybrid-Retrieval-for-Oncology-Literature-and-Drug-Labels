@@ -5,10 +5,7 @@
 > PDQ last updated: August 13, 2024.
 > Curated excerpt: all 5 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## Incidence and Clinical Presentation
-
-Go to Patient Version
 
 Cancers of unknown primary sites present as metastatic cancers for which precise primary tumor sites cannot be determined. As an example, lymph nodes at the base of the skull may enlarge in relationship to a tumor on the face or scalp that is not evident by physical examination or radiographic imaging. Thus, modern imaging techniques may indicate the extent of the disease but not a primary site. Tumors such as adenocarcinomas, melanomas, and embryonal tumors, like rhabdomyosarcomas and neuroblastomas, may present in this way.
 

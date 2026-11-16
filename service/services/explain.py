@@ -76,6 +76,7 @@ def to_response(
     passages = [
         ExplainPassage(
             number=p.number,
+            label=("M" if outcome.depth == "medium" else "L") + str(p.number),
             chunk_id=p.chunk_id,
             document_id=p.document_id,
             title=p.title,

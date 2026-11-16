@@ -60,5 +60,3 @@ Treatment for thyroid cancer depends on the type of cancer you have and whether 
 - Thyroid hormone therapy.
 - Targeted therapy, which uses drugs or other substances that attack specific cancer cells with less harm to normal cells.
 - Watchful waiting, which means that you don't get treatment right away. Your regularly checks to see if your signs or symptoms appear or change.
-
-NIH: National Cancer Institute

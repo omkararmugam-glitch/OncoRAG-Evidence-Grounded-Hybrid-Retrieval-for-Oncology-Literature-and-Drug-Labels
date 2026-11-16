@@ -172,7 +172,7 @@ Advise the patient to drink 1 to 2 liters of fluid each day during mesna therapy
 Dermatologic Toxicity
 Advise the patient that Stevens-Johnson syndrome, toxic epidermal necrolysis, and drug rash with eosinophilia and systemic symptoms and bullous and ulcerative skin and mucosal reactions have occurred with mesna. Advise the patient to report to their healthcare provider if signs and symptoms of these syndromes occur.
 Benzyl Alcohol Toxicity
-Advise patients that serious adverse reactions are associated with the benzyl alcohol found in mesna and other medications in premature neonates and low-birth weight infants [see and
+Advise patients that serious adverse reactions are associated with the benzyl alcohol found in mesna and other medications in premature neonates and low-birth weight infants
 Embryo-Fetal Toxicity
 Mesna is used in combination with ifosfamide. Ifosfamide or other cytotoxic agents can cause fetal harm when administered to a pregnant woman. Inform female patients of the risk to a fetus and potential loss of the pregnancy. Advise females to inform their healthcare provider if they are pregnant or become pregnant.
 Contraception

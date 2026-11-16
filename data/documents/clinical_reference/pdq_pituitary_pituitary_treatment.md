@@ -5,7 +5,6 @@
 > PDQ last updated: December 17, 2024.
 > Curated excerpt: all 11 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Pituitary Tumors
 
 Pituitary tumors account for 10% to 25% of all intracranial neoplasms. Depending on the study cited, pituitary tumors can be classified into one of the following three groups according to their biological behavior:

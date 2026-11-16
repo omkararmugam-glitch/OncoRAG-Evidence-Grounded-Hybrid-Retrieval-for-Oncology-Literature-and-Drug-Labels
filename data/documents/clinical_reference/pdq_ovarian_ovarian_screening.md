@@ -5,19 +5,9 @@
 > PDQ last updated: April 9, 2025.
 > Curated excerpt: all 5 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## Overview
 
-Go to Patient Version
-
 Note: The Overview section summarizes the published evidence on this topic. The rest of the summary describes the evidence in more detail.
-
-Other PDQ summaries containing information related to ovarian, fallopian tube, and primary peritoneal cancers screening include the following:
-
-- Ovarian, Fallopian Tube, and Primary Peritoneal Cancers Prevention
-- Ovarian Epithelial, Fallopian Tube, and Primary Peritoneal Cancer Treatment
-- Ovarian Germ Cell Tumors Treatment
-- Ovarian Borderline Tumors Treatment
 
 ### Evidence of Lack of Mortality Benefit Associated With Screening
 

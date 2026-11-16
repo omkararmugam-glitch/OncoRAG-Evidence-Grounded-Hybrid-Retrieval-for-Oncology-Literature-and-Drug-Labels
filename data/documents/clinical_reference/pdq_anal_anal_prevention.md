@@ -5,7 +5,6 @@
 > PDQ last updated: April 8, 2025.
 > Curated excerpt: all 6 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## Overview
 
 Note: The Overview section summarizes the published evidence on this topic. The rest of the summary describes the evidence in more detail.

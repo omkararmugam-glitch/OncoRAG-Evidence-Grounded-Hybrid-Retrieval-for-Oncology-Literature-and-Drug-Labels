@@ -5,10 +5,7 @@
 > PDQ last updated: March 28, 2025.
 > Curated excerpt: water-filled to ~7000 words across 7 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Central Nervous System (CNS) Tumors
-
-Go to Patient Version
 
 ### Incidence and Mortality
 

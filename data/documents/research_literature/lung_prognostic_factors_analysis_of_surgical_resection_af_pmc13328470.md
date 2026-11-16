@@ -36,13 +36,13 @@ In this retrospective study, we reviewed the clinical data of patients diagnosed
 
 **Surgical conditions.** The surgical rate was 82.26% (167/203), with 23 patients not undergoing surgery due to disease progression, 13 patient abandoning surgical treatment, and the remaining 167 patients all receiving surgery. Surgical methods: Lobectomy (Pulmonary lobectomy) in 105 cases (62.87%), Lung segmental resection in 33 cases (19.76%), and wedge resection in 9 cases (5.38%). Combined resection of pleural metastatic lesions in 70 cases (41.91%), pleural decortication in 52 cases (31.13%), and hyperthermic intrathoracic chemotherapy (HITHOC) in 18 cases (10.77%). Surgical radicality: R0 resection in 144 cases (86.22%), R1 resection in 23 cases (13.77%). The median Operative time was 165 min (range: 90–280 min), and the median blood loss was 200 mL (range: 50–800 mL). Details are shown in.
 
-**Postoperative complications.** The incidence of postoperative complications was 12.57% (21/167), including 9 cases of lung infection (5.38%), 5 cases of arrhythmias (2.99%), 5 cases of pleural effusion requiring continuous drainage of >100 mL for >7 days (2.99%), 1 case of incision infection (0.59%), and 1 case of bronchopleural fistula (0.59%). A total of 6 cases (28.57%) developed Clavien-Dindo grade ≥3 complications of these, 2 required reoperation (9.52%) and 3 required transfer to the intensive care unit (14.28%). One perioperative death occurred (4.76%) (see).
+**Postoperative complications.** The incidence of postoperative complications was 12.57% (21/167), including 9 cases of lung infection (5.38%), 5 cases of arrhythmias (2.99%), 5 cases of pleural effusion requiring continuous drainage of >100 mL for >7 days (2.99%), 1 case of incision infection (0.59%), and 1 case of bronchopleural fistula (0.59%). A total of 6 cases (28.57%) developed Clavien-Dindo grade ≥3 complications of these, 2 required reoperation (9.52%) and 3 required transfer to the intensive care unit (14.28%). One perioperative death occurred (4.76%).
 
 **Survival analysis.** The median follow-up time was 28.5 months (range: 6.2–44.4 months). The median overall survival (OS) for the entire group was 22.6 months (95% CI: 18.4–26.8), and the median progression-free survival (PFS) was 12.4 months (95% CI: 9.2–15.6). The 1-year and 2-year survival rates were 89.7 and 42.1% in, respectively. The median OS in the R0 resection group was significantly better than that in the R1 resection group (35.2 months vs. 15.8 months, p < 0.001).
 
 **Univariate analysis.** Univariate analysis showed that pathologic type, driver gene status, conversion therapy efficacy, lymph node involvement status, surgical radicality, and number of pleural metastases were significantly associated with OS (p < 0.05), as detailed in.
 
-**Multivariate analysis.** Multivariate Cox regression analysis revealed that pathologic type (squamous cell carcinoma reference: adenocarcinoma, HR = 1.68, 95% CI: 1.12–2.52, p = 0.012), driver gene status (positive reference: negative, HR = 0.62, 95% CI: 0.41–0.94, p = 0.024), conversion therapy efficacy (PR/CR reference: SD, HR = 0.55, 95% CI: 0.36–0.84, p = 0.006), lymph node involvement status (N2 reference: N0/N1, HR = 1.85, 95%CI: 1.23–2.78, p = 0.003), and surgical radicality (R0 reference: R1, HR = 0.48, 95%CI: 0.31–0.74, p = 0.001) were independent prognostic factors affecting OS (see).
+**Multivariate analysis.** Multivariate Cox regression analysis revealed that pathologic type (squamous cell carcinoma reference: adenocarcinoma, HR = 1.68, 95% CI: 1.12–2.52, p = 0.012), driver gene status (positive reference: negative, HR = 0.62, 95% CI: 0.41–0.94, p = 0.024), conversion therapy efficacy (PR/CR reference: SD, HR = 0.55, 95% CI: 0.36–0.84, p = 0.006), lymph node involvement status (N2 reference: N0/N1, HR = 1.85, 95%CI: 1.23–2.78, p = 0.003), and surgical radicality (R0 reference: R1, HR = 0.48, 95%CI: 0.31–0.74, p = 0.001) were independent prognostic factors affecting OS.
 
 **Recurrence pattern.** At the end of follow-up, a total of 7 patients died, and 35 patients (20.95%) experienced disease recurrence or progression. The recurrence patterns comprised 22 cases (13.17%) of locoregional recurrence and 13 cases (7.78%) of distant metastasis. Sites of distant metastasis: 5 cases in the contralateral lung, 3 in the bone, 2 in the brain, 2 in the liver, and 1 in the adrenal gland.
 
@@ -63,13 +63,3 @@ Although this study suggests significant survival advantages of conversion surge
 ## Conclusions
 
 We retrospectively analyzed 167 patients with isolated pleural metastatic lung cancer who underwent surgical resection after effective conversion therapy; our analysis identified pathological type, molecular characteristics, and completeness of resection as key prognostic indicators. From a clinical perspective, patients who demonstrate a favorable response to conversion therapy, are candidates for R0 resection, and harbor driver gene mutations should be prioritized for surgical intervention.
-
-## Generative AI statement
-
-The author(s) declared that Generative AI was not used in the creation of this manuscript.
-
-Any alternative text (alt text) provided alongside figures in this article has been generated by Frontiers with the support of artificial intelligence and reasonable efforts have been made to ensure accuracy, including review by the authors wherever possible. If you identify any issues, please contact us.
-
-## Publisher’s note
-
-All claims expressed in this article are solely those of the authors and do not necessarily represent those of their affiliated organizations, or those of the publisher, the editors and the reviewers. Any product that may be evaluated in this article, or claim that may be made by its manufacturer, is not guaranteed or endorsed by the publisher.

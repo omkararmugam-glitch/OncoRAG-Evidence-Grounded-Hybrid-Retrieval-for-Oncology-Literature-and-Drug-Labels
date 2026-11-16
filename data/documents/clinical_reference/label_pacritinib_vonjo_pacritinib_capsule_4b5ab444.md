@@ -11,7 +11,7 @@
 
 ## Indications and Usage
 
-VONJO is indicated for the treatment of adults with intermediate or high-risk primary or secondary (post-polycythemia vera or post-essential thrombocythemia) myelofibrosis (MF) with a platelet count below 50 × 10 9/L.
+VONJO is indicated for the treatment of adults with intermediate or high-risk primary or secondary (post-polycythemia vera or post-essential thrombocythemia) myelofibrosis (MF) with a platelet count below 50 × 10^9/L.
 This indication is approved under accelerated approval based on spleen volume reduction. Continued approval for this indication may be contingent upon verification and description of clinical benefit in a confirmatory trial(s).
 
 ## Dosage and Administration
@@ -45,14 +45,14 @@ VONJO is contraindicated in patients concomitantly using strong CYP3A4 inhibitor
 
 ## Warnings and Precautions
 
-**5.1 Hemorrhage.** Serious (11%) and fatal (2%) hemorrhages have occurred in VONJO-treated patients with platelet counts <100 x 10 9/L. Serious (13%) and fatal (2%) hemorrhages have occurred in VONJO-treated patients with platelet counts <50 x 10 9/L. Grade ≥3 bleeding events (defined as requiring transfusion or invasive intervention) occurred in 15% of patients treated with VONJO compared to 7% of patients treated on the control arm. Due to hemorrhage, VONJO dose-reductions, dose interruptions, or permanent discontinuations occurred in 3%, 3%, and 5% of patients, respectively.
+**5.1 Hemorrhage.** Serious (11%) and fatal (2%) hemorrhages have occurred in VONJO-treated patients with platelet counts <100 x 10^9/L. Serious (13%) and fatal (2%) hemorrhages have occurred in VONJO-treated patients with platelet counts <50 x 10^9/L. Grade ≥3 bleeding events (defined as requiring transfusion or invasive intervention) occurred in 15% of patients treated with VONJO compared to 7% of patients treated on the control arm. Due to hemorrhage, VONJO dose-reductions, dose interruptions, or permanent discontinuations occurred in 3%, 3%, and 5% of patients, respectively.
 Avoid use of VONJO in patients with active bleeding and hold VONJO 7 days prior to any planned surgical or invasive procedures.
 Assess platelet counts periodically, as clinically indicated. Manage hemorrhage using treatment interruption and medical intervention.
 
 **5.2 Diarrhea.** VONJO caused diarrhea in approximately 48% of patients compared to 15% of patients treated on the control arm in a clinical trial. The median time to resolution in VONJO-treated patients was 2 weeks. The incidence of reported diarrhea decreased over time with 41% of patients reporting diarrhea in the first 8 weeks of treatment, 15% in Weeks 8 through 16, and 8% in Weeks 16 through 24. Diarrhea resulted in treatment interruption in 3% of VONJO-treated patients. Serious diarrhea adverse reactions occurred in 2% of patients treated with VONJO compared to no such adverse reactions in patients in the control arm. In postmarketing reports, severe diarrhea leading to acute kidney injury and treatment discontinuation has been reported with VONJO.
 Control pre-existing diarrhea before starting VONJO treatment. Manage diarrhea with antidiarrheal medications, fluid replacement, and dose-modification. Upon initiation of therapy, prescribe an anti-diarrheal medication (e.g., loperamide), and instruct patients to treat diarrhea promptly at the first onset of symptoms (change in frequency or consistency of bowel movements) after starting VONJO. Interrupt or reduce VONJO dose in patients with significant diarrhea despite optimal supportive care.
 
-**5.3 Thrombocytopenia.** VONJO can cause worsening thrombocytopenia. VONJO dosing was reduced due to worsening thrombocytopenia in 2% of patients with pre-existing moderate to severe thrombocytopenia (platelet count <100 x 10 9/L). VONJO dosing was reduced due to worsening thrombocytopenia in 2% of patients with pre-existing severe thrombocytopenia (platelet count <50 x 10 9/L).
+**5.3 Thrombocytopenia.** VONJO can cause worsening thrombocytopenia. VONJO dosing was reduced due to worsening thrombocytopenia in 2% of patients with pre-existing moderate to severe thrombocytopenia (platelet count <100 x 10^9/L). VONJO dosing was reduced due to worsening thrombocytopenia in 2% of patients with pre-existing severe thrombocytopenia (platelet count <50 x 10^9/L).
 Monitor platelet count prior to VONJO treatment and as clinically indicated during treatment. Interrupt VONJO in patients with clinically significant worsening of thrombocytopenia that lasts for more than 7 days. Restart VONJO at 50% of the last given dose once the toxicity has resolved. If toxicity recurs hold VONJO. Restart VONJO at 50% of the last given dose once the toxicity has resolved.
 
 **5.4 Prolonged QT Interval.** VONJO can cause prolongation of the QTc interval. QTc prolongation of >500 msec was higher in VONJO-treated patients than in patients in the control arm (1.4% vs 1%). QTc increase from baseline by 60 msec or higher was greater in VONJO-treated patients than in control arm patients (1.9% vs 1%). Adverse reactions of QTc prolongation were reported for 3.8% of VONJO-treated patients and 2% of control arm patients. No cases of torsades de pointes were reported.
@@ -135,7 +135,7 @@ Pacritinib reduced male mating and fertility indices in BALB/c mice. Pacritinib 
 ## Use in Specific Populations > Pregnancy
 
 Risk Summary
-There are no available data on VONJO use in pregnant women to evaluate for a drug-associated risk of major birth defects, miscarriage, or adverse maternal or fetal outcomes. In animal reproduction studies, administration of pacritinib to pregnant mice or rabbits at exposures that were considerably lower than those observed at the recommended human dose were associated with maternal toxicity and embryonic and fetal loss (see). Advise pregnant women of the potential risk to a fetus. Consider the benefits and risks of VONJO for the mother and possible risks to the fetus when prescribing VONJO to a pregnant woman.
+There are no available data on VONJO use in pregnant women to evaluate for a drug-associated risk of major birth defects, miscarriage, or adverse maternal or fetal outcomes. In animal reproduction studies, administration of pacritinib to pregnant mice or rabbits at exposures that were considerably lower than those observed at the recommended human dose were associated with maternal toxicity and embryonic and fetal loss. Advise pregnant women of the potential risk to a fetus. Consider the benefits and risks of VONJO for the mother and possible risks to the fetus when prescribing VONJO to a pregnant woman.
 The estimated background risk of major birth defects and miscarriage for the indicated population(s) is unknown. All pregnancies have a background risk of birth defect, loss, or other adverse outcomes. In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2% to 4% and 15% to 20%, respectively.
 
 Data
@@ -229,5 +229,3 @@ Notes: AUC = Area under the curve from zero to the last quantifiable concentrati
 1 Ratios for Cmax and AUC compare a single dose of co-administered drug with 200 mg VONJO BID at steady state vs. administration of a single dose of the co-administered drug alone.
 In Vitro Studies
 Transporter Systems: Pacritinib is not a substrate of BCRP, MRP2, OAT1, OAT3, OATP1B1, OATP1B3, OCT1, OCT2, or P-gp. Pacritinib is an inhibitor of BCRP, OCT1, OCT2, and P-gp. Pacritinib is not an inhibitor of BSEP, MRP2, OAT1, or OAT3.
-
-## Clinical Studies

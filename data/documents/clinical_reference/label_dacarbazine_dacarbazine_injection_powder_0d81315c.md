@@ -12,8 +12,8 @@
 
 WARNING
 It is recommended that dacarbazine be administered under the supervision of a qualified physician experienced in the use of cancer chemotherapeutic agents.
-1.Hemopoietic depression is the most common toxicity with dacarbazine (see).
-2.Hepatic necrosis has been reported (see).
+1.Hemopoietic depression is the most common toxicity with dacarbazine.
+2.Hepatic necrosis has been reported.
 3.Studies have demonstrated this agent to have a carcinogenic and teratogenic effect when used in animals.
 4.In treatment of each patient, the physician must weigh carefully the possibility of achieving therapeutic benefit against the risk of toxicity.
 

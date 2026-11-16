@@ -143,5 +143,3 @@ Injection: 100 mg/4 mL (25 mg/mL) clear to slightly opalescent, colorless to sli
 ## Contraindications
 
 None.
-
-## Warnings and Precautions

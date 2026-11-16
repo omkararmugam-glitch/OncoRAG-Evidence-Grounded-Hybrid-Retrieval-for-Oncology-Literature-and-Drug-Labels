@@ -80,5 +80,3 @@ Investigations and research has been undertaken to study the use of aromatase in
 Research suggests the common table mushroom has anti-aromatase properties and therefore possible anti-estrogen activity. In 2009, a case-control study of the eating habits of 2,018 women in southeast China revealed that women who consumed greater than 10 grams of fresh mushrooms or greater than 4 grams of dried mushrooms per day had an approximately 50% lower incidence of breast cancer. Chinese women who consumed mushrooms and green tea had a 90% lower incidence of breast cancer. However the study was relatively small (2,018 patients participating) and limited to Chinese women of southeast China.
 
 The extract from the herb damiana (Turnera diffusa) has been found to suppress aromatase activity, including the isolated compounds pinocembrin and acacetin.
-
-## Natural aromatase inhibitors

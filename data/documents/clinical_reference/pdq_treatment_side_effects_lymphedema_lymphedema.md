@@ -5,7 +5,6 @@
 > PDQ last updated: December 18, 2024.
 > Curated excerpt: all 5 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## Overview
 
 ### Anatomy of the Lymphatic System

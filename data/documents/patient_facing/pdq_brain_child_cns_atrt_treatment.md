@@ -5,10 +5,7 @@
 > PDQ last updated: December 19, 2024.
 > Curated excerpt: all 5 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Childhood Central Nervous System Atypical Teratoid/Rhabdoid Tumor
-
-Go to Health Professional Version
 
 ### Central nervous system (CNS) atypical teratoid/rhabdoid tumor (AT/RT) is a cancer that forms in the tissues of the brain.
 
@@ -144,15 +141,11 @@ Chemotherapy drugs used alone or in combination to treat AT/RT in children inclu
 
 Other chemotherapy drugs not listed here may also be used.
 
-Learn more about how chemotherapy works, how it is given, and common side effects at Chemotherapy to Treat Cancer.
-
 **Radiation therapy.**
 
 Radiation therapy uses high-energy x-rays or other types of radiation to kill cancer cells or keep them from growing. External radiation therapy uses a machine outside the body to send radiation toward the area of the body with cancer.
 
 Because radiation therapy can affect growth and brain development in young children, especially children who are 3 years old or younger, the dose of radiation therapy may be lower than in older children.
-
-Learn more about External Beam Radiation Therapy for Cancer and Radiation Therapy Side Effects.
 
 **Stem cell transplant.**
 

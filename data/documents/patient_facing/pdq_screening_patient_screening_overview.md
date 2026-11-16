@@ -1,14 +1,11 @@
 # Cancer Screening Overview (PDQ®) - Patient Version
 
 > Source: https://www.cancer.gov/about-cancer/screening/patient-screening-overview-pdq
-> NCI PDQ(R) cancer information summary, health professional version. Public domain (U.S. Government work); PDQ is a registered trademark of NCI.
+> NCI PDQ(R) cancer information summary, patient version. Public domain (U.S. Government work); PDQ is a registered trademark of NCI.
 > PDQ last updated: October 20, 2023.
 > Curated excerpt: water-filled to ~2500 words across 7 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## What Is Cancer Screening?
-
-Go to Health Professional Version
 
 ### Cancer screening is looking for cancer before a person has any symptoms.
 

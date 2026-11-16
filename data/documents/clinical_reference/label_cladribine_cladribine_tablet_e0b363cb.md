@@ -51,7 +51,7 @@ Obtain a baseline (within 3 months) magnetic resonance imaging prior to the firs
 Liver Injury
 Obtain serum aminotransferase, alkaline phosphatase, and total bilirubin levels prior to each treatment cycle and course.
 
-**2.2 Recommended Dosage.** The recommended cumulative dosage of cladribine is 3.5 mg per kg body weight administered orally and divided into 2 yearly treatment courses (1.75 mg per kg per treatment course) (see). Each treatment course is divided into 2 treatment cycles:
+**2.2 Recommended Dosage.** The recommended cumulative dosage of cladribine is 3.5 mg per kg body weight administered orally and divided into 2 yearly treatment courses (1.75 mg per kg per treatment course). Each treatment course is divided into 2 treatment cycles:
 
 Administration of First Treatment Course
 First Course/First Cycle: start any time.
@@ -113,7 +113,7 @@ Additive hematological adverse reactions may be expected if cladribine is admini
 Obtain complete blood count (CBC) with differential including lymphocyte count prior to, during, and after treatment with cladribine. See, and for timing of CBC measurements and additional instructions based on the patient's lymphocyte counts and clinical status (e.g., infections).
 
 **5.4 Infections.** Serious, including life-threatening or fatal, bacterial, viral, parasitic, and fungal infections have been reported in patients receiving cladribine. Cladribine reduces the body's immune defense, and an increased risk of infections has been observed in patients receiving cladribine.
-Infections occurred in 49% of cladribine-treated patients compared to 44% of placebo patients in clinical studies; serious or severe infections occurred in 2.4% of cladribine treated patients and 2.0% of placebo-treated patients. The most frequent serious infections in cladribine-treated patients included herpes zoster and pyelonephritis (see). Fungal infections were observed, including cases of coccidioidomycosis.
+Infections occurred in 49% of cladribine-treated patients compared to 44% of placebo patients in clinical studies; serious or severe infections occurred in 2.4% of cladribine treated patients and 2.0% of placebo-treated patients. The most frequent serious infections in cladribine-treated patients included herpes zoster and pyelonephritis. Fungal infections were observed, including cases of coccidioidomycosis.
 In the postmarketing setting, serious infections have been reported, including nocardiosis, varicella zoster, histoplasmosis, cryptococcosis, and toxoplasmosis. The majority of patients with these infections who had an available absolute lymphocyte count at the time of the event had concurrent lymphopenia, consistent with the mechanism of action of cladribine.
 HIV infection, active tuberculosis, and active hepatitis must be excluded before initiation of each treatment course of cladribine.
 Delay initiation of cladribine in patients with an acute infection until the infection is fully resolved or controlled.
@@ -138,7 +138,7 @@ No case of PML has been reported in clinical studies of cladribine in patients w
 Obtain a baseline (within 3 months) magnetic resonance imaging (MRI) before initiating the first treatment course of cladribine. At the first sign or symptom suggestive of PML, withhold cladribine and perform an appropriate diagnostic evaluation. MRI findings may be apparent before clinical signs or symptoms.
 
 Vaccinations
-Administer all immunizations (except as noted for VZV) according to immunization guidelines prior to starting cladribine. Administer live-attenuated or live vaccines at least 4 to 6 weeks prior to starting cladribine, because of a risk of active vaccine infection (see).
+Administer all immunizations (except as noted for VZV) according to immunization guidelines prior to starting cladribine. Administer live-attenuated or live vaccines at least 4 to 6 weeks prior to starting cladribine, because of a risk of active vaccine infection.
 Avoid vaccination with live-attenuated or live vaccines during and after cladribine treatment while the patient's white blood cell counts are not within normal limits.
 
 **5.5 Hematologic Toxicity.** In addition to lymphopenia, decreases in other blood cells and hematological parameters have been reported with cladribine in clinical studies. Mild to moderate decreases in neutrophil counts (cell count between 1,000 cells per microliter and < lower limit of normal (LLN)) were observed in 27% of cladribine-treated patients, compared to 13% of placebo patients whereas severe decreases in neutrophil counts (cell count below 1,000 cells per microliter) were observed in 3.6% of cladribine-treated patients, compared to 2.8% of placebo patients. Decreases in hemoglobin levels, in general mild to moderate (hemoglobin 8.0 g per dL to < LLN), were observed in 26% of cladribine-treated patients, compared to 19% of placebo patients. Decreases in platelet counts were generally mild (cell count 75,000 cells per microliter to < LLN) and were observed in 11% of cladribine-treated patients, compared to 4% of placebo patients.
@@ -218,5 +218,3 @@ The safety and effectiveness in pediatric patients (below 18 years of age) have 
 ## Use in Specific Populations > Geriatric Use
 
 Clinical studies with cladribine did not include sufficient numbers of patients aged 65 and over to determine whether they respond differently from younger patients. Other reported clinical experience has not identified differences in responses between the elderly and younger patients. Caution is recommended when cladribine is used in elderly patients, taking into account the potential greater frequency of decreased hepatic, renal, or cardiac function, concomitant diseases, and other drug therapy.
-
-## Overdosage

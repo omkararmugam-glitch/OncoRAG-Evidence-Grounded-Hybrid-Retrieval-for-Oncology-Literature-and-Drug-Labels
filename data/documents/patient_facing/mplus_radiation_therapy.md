@@ -37,5 +37,3 @@ The type of radiation therapy you get depends on many factors, including:
 Your treatment must be carefully planned to reduce side effects. Radiation therapy can damage normal cells as well as cancer cells. Healthy cells usually repair themselves but damaging them can cause side effects.
 
 Side effects can vary from person to person. Common side effects include skin changes and fatigue. Other side effects depend on the part of your body being treated. Most side effects go away a few months after you are done with treatment.
-
-NIH: National Cancer Institute

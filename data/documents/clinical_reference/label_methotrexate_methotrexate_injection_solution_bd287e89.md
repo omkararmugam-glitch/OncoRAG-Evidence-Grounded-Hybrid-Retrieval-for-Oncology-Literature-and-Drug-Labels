@@ -199,8 +199,7 @@ Neoplastic Diseases
 Products containing folic acid or its derivatives may decrease the clinical effectiveness of methotrexate. Avoid use of products containing folic acid or folinic acid unless clinically indicated.
 
 Non-neoplastic Diseases
-Folate deficiency may increase methotrexate adverse reactions. Administer folic acid or folinic acid to patients with rheumatoid arthritis, pJIA, and psoriasis [see,
-
+Folate deficiency may increase methotrexate adverse reactions. Administer folic acid or folinic acid to patients with rheumatoid arthritis, pJIA, and psoriasis
 **5.13 Secondary Malignancies.** Secondary malignancies can occur at all dose levels of methotrexate. In some cases, lymphoproliferative disease that occurred during therapy with low-dose methotrexate regressed completely following withdrawal of methotrexate. If lymphoproliferative disease occurs, discontinue Methotrexate Injection and institute appropriate treatment if lymphoma does not regress.
 
 **5.14 Tumor Lysis Syndrome.** Methotrexate can induce tumor lysis syndrome in patients with rapidly growing tumors. Institute appropriate treatment for prevention and management of tumor lysis syndrome.
@@ -272,5 +271,3 @@ Data
 Human Data
 Published data from case reports, literature reviews, and observational studies report that methotrexate exposure during pregnancy is associated with an increased risk of embryo-fetal toxicity and fetal death. Methotrexate exposure during the first trimester of pregnancy is associated with an increased incidence of spontaneous abortions and multiple adverse developmental outcomes, including skull anomalies, facial dysmorphism, CNS abnormalities, limb abnormalities, and sometimes cardiac anomalies and intellectual impairment. Adverse outcomes associated with exposure during second and third trimesters of pregnancy include intrauterine growth restriction and functional abnormalities. Because methotrexate is widely distributed and persists in the body for a prolonged period, there is a potential risk to the fetus from preconception methotrexate exposure.
 A prospective multicenter study evaluated pregnancy outcomes in women taking methotrexate less than or equal to 30 mg per week after conception. The rate of spontaneous abortion/miscarriage in pregnant women exposed to methotrexate was 42.5% (95% confidence interval [95% CI] 29.2–58.7), which was higher than in unexposed patients with autoimmune disease (22.5%, 95% CI 16.8–29.7) and unexposed patients with non-autoimmune disease (17.3%, 95% CI 13–22.8). Of the live births, the rate of major birth defects in pregnant women exposed to methotrexate after conception was higher than in unexposed patients with autoimmune disease (adjusted odds ratio (OR) 1.8 [95% CI 0.6–5.7]) and unexposed patients with non-autoimmune disease (adjusted OR 3.1 [95% CI 1.03–9.5]) (2.9%). Major birth defects associated with pregnancies exposed to methotrexate after conception were not always consistent with methotrexate-associated adverse developmental outcomes.
-
-## Use in Specific Populations > Pediatric Use

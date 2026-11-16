@@ -162,5 +162,3 @@ Effect of Granisetron on Other Drugs
 Granisetron does not induce or inhibit the cytochrome P-450 drug-metabolizing enzyme system in vitro. In addition, the in vitro activity of the cytochrome P-450 subfamily 3A4, which is involved in the metabolism of some narcotic analgesics, is not modified by granisetron.
 Polymer Breakdown Products
 In a metabolic fate study conducted in healthy subjects, breakdown products of the triethylene glycol poly(orthoester) polymer vehicle of the SUSTOL formulation including triethylene glycol (TEG), pentaerythritol (PE), and the oxidative metabolite of TEG, triethylene glycol monocarboxylic acid (TEG acid) were detected in urine with incomplete recovery by the end of study period (10 days). Accumulation of these metabolites in plasma was not noted. The recovery of the polymer load was incomplete in this study and could be due to insufficient sampling and assay sensitivity issues preventing detection of additional metabolites.
-
-## Clinical Studies

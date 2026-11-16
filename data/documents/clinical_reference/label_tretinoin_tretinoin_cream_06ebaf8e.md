@@ -20,7 +20,7 @@ Alteration of vehicle, drug concentration, or dose frequency should be closely m
 During the early weeks of therapy, an apparentexacerbation of inflammatory lesions may occur. This is due to the action of the medication on deep, previously unseen lesions and should not be considered a reason to discontinue therapy.
 Therapeutic results should be noticed after two to three weeks but more than six weeks of therapy may be required before definite beneficial effects are seen.
 Once the acne lesions have responded satisfactorily, it may be possible to maintain the improvement with less frequent applications, or other dosage forms.
-Patients treated with tretinoin acne treatment may use cosmetics, but the area to be treated should be cleansed thoroughly before the medication is applied. (See)
+Patients treated with tretinoin acne treatment may use cosmetics, but the area to be treated should be cleansed thoroughly before the medication is applied.
 
 ## Contraindications
 

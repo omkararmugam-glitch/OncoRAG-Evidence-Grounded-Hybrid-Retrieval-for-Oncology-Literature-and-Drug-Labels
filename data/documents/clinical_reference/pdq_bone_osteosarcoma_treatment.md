@@ -5,10 +5,7 @@
 > PDQ last updated: December 2, 2024.
 > Curated excerpt: water-filled to ~7000 words across 9 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Osteosarcoma and Undifferentiated Pleomorphic Sarcoma (UPS) (Formerly Called Malignant Fibrous Histiocytoma [MFH]) of Bone
-
-Go to Patient Version
 
 ### Disease Overview
 

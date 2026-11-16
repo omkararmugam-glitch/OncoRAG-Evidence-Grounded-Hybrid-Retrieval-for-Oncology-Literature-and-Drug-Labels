@@ -1,14 +1,11 @@
 # Informal Caregivers in Cancer (PDQ®) - Patient Version
 
 > Source: https://www.cancer.gov/about-cancer/coping/family-friends/family-caregivers-pdq
-> NCI PDQ(R) cancer information summary, health professional version. Public domain (U.S. Government work); PDQ is a registered trademark of NCI.
+> NCI PDQ(R) cancer information summary, patient version. Public domain (U.S. Government work); PDQ is a registered trademark of NCI.
 > PDQ last updated: February 12, 2025.
 > Curated excerpt: all 5 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## Roles of Informal Caregivers
-
-Go to Health Professional Version
 
 ### Caregivers help people with cancer during and after treatment.
 

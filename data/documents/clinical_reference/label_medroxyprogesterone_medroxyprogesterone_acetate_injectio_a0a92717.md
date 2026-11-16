@@ -13,7 +13,7 @@
 
 Women who use medroxyprogesterone acetate injectable suspension may lose significant bone mineral density. Bone loss is greater with increasing duration of use and may not be completely reversible.
 It is unknown if use of medroxyprogesterone acetate injectable suspension during adolescence or early adulthood, a critical period of bone accretion, will reduce peak bone mass and increase the risk for osteoporotic fracture in later life.
-Medroxyprogesterone acetate injectable suspension is not recommended as a long-term (i.e. longer than 2 years) birth control method unless other options are considered inadequate [see and].
+Medroxyprogesterone acetate injectable suspension is not recommended as a long-term (i.e. longer than 2 years) birth control method unless other options are considered inadequate.
 
 ## Indications and Usage
 
@@ -40,9 +40,9 @@ Prefilled syringes are available packaged with 22-gauge x 1 1/2 inch Needles.
 The use of medroxyprogesterone acetate injectable suspension is contraindicated in the following conditions:
 Active thrombophlebitis, or current or history of thromboembolic disorders, or cerebral vascular disease.
 Known or suspected malignancy of breast.
-Known hypersensitivity to medroxyprogesterone acetate injectable suspension (medroxyprogesterone acetate) or any of its other ingredients [see].
+Known hypersensitivity to medroxyprogesterone acetate injectable suspension (medroxyprogesterone acetate) or any of its other ingredients.
 Significant liver disease.
-Undiagnosed vaginal bleeding [see].
+Undiagnosed vaginal bleeding.
 
 ## Warnings and Precautions
 
@@ -107,9 +107,9 @@ The following important adverse reactions observed with the use of medroxyproges
 Loss of Bone Mineral Density
 Thromboembolic disease
 Breast Cancer
-Anaphylaxis and Anaphylactoid Reactions [see]
-Bleeding Irregularities [see]
-Weight Gain [see]
+Anaphylaxis and Anaphylactoid Reactions
+Bleeding Irregularities
+Weight Gain
 
 **6.1 Clinical Trials Experience.** Clinical trials are conducted under widely varying conditions, therefore, adverse reaction rates observed in the clinical studies of a drug cannot be directly compared to rates in the clinical trials of another drug and may not reflect the rates observed in practice.
 In the two clinical trials with medroxyprogesterone acetate, over 3,900 women, who were treated for up to 7 years, reported the following adverse reactions, which may or may not be related to the use of medroxyprogesterone acetate. The population studied ranges in age from 15 to 51 years, of which 46% were White, 50% Non-White, and 4.9% Unknown race. The patients received 150 mg medroxyprogesterone acetate every 3-months (90 days). The median study duration was 13 months with a range of 1 to 84 months. Fifty-eight percent of patients remained in the study after 13 months and 34% after 24 months.
@@ -164,7 +164,7 @@ All pregnancies have a background risk of birth defect, loss, or other adverse o
 
 ## Use in Specific Populations > Lactation
 
-Medroxyprogesterone acetate is indicated for the prevention of pregnancy and would therefore be expected to impair female fertility until cessation of treatment. Women may experience a delay in return to ovulation and fertility (conception) following discontinuation of medroxyprogesterone acetate [see].
+Medroxyprogesterone acetate is indicated for the prevention of pregnancy and would therefore be expected to impair female fertility until cessation of treatment. Women may experience a delay in return to ovulation and fertility (conception) following discontinuation of medroxyprogesterone acetate.
 
 ## Use in Specific Populations > Pediatric Use
 

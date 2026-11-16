@@ -139,7 +139,7 @@ Males: Effects on spermatogenesis occurred in animals administered topotecan hyd
 ## Use in Specific Populations > Pregnancy
 
 Risk Summary
-Based on animal data and its mechanism of action, topotecan hydrochloride can cause fetal harm when administered to a pregnant woman. There are no available clinical data on the use of topotecan hydrochloride in pregnancy. Topotecan caused embryolethality, fetotoxicity, and teratogenicity in rats and rabbits when administered during organogenesis at doses similar to the clinical dose (see). Advise pregnant women of the potential risk to a fetus.
+Based on animal data and its mechanism of action, topotecan hydrochloride can cause fetal harm when administered to a pregnant woman. There are no available clinical data on the use of topotecan hydrochloride in pregnancy. Topotecan caused embryolethality, fetotoxicity, and teratogenicity in rats and rabbits when administered during organogenesis at doses similar to the clinical dose. Advise pregnant women of the potential risk to a fetus.
 In the U.S. general population, the background risk of major birth defects is 2% to 4% and of miscarriage is 15% to 20% of clinically recognized pregnancies.
 
 Data

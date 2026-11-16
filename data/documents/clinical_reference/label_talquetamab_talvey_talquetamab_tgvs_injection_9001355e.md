@@ -35,7 +35,7 @@ Administer TALVEY subcutaneously on a weekly or biweekly (every 2 weeks) dosing 
 Corticosteroid (oral or intravenous dexamethasone, 16 mg or equivalent)
 Antihistamines (oral or intravenous diphenhydramine, 50 mg or equivalent)
 Antipyretics (oral or intravenous acetaminophen, 650 mg to 1,000 mg or equivalent)
-Administration of pretreatment medications may be required for subsequent doses for patients who repeat doses within the TALVEY step-up dosing schedule due to dose delays (see or) or for patients who experienced CRS (see).
+Administration of pretreatment medications may be required for subsequent doses for patients who repeat doses within the TALVEY step-up dosing schedule due to dose delays (see or) or for patients who experienced CRS.
 
 **2.4 Dosage Delays.** If a dose of TALVEY is delayed, restart therapy based on the recommendations in Table 3 and Table 4 and resume weekly or biweekly (every 2 weeks) dosing schedule accordingly; if a dose is delayed by more than 28 days for an adverse reaction, evaluate the benefit-risk of restarting TALVEY. Administer pretreatment medications prior to restarting TALVEY and monitor patients following administration of TALVEY.
 
@@ -202,5 +202,3 @@ Talquetamab-tgvs is expected to be metabolized into small peptides by catabolic 
 Specific Populations
 The volume of distribution and clearance of talquetamab-tgvs increased with increasing bodyweight (40 kg to 143 kg).
 There were no clinically significant differences in the pharmacokinetics of talquetamab-tgvs based on age (33 to 86 years), sex, race (White, Black or African American), ethnicity (Not Hispanic/Latino, Hispanic/Latino), mild or moderate renal impairment (creatinine clearance [CLcr] by Cockcroft-Gault equation: 30 to 89 mL/min) or mild (total bilirubin less than or equal to upper limit of normal [ULN] with AST greater than ULN or total bilirubin greater than 1 to 1.5 times ULN with any AST) or moderate (total bilirubin greater than 1.5 to less than 3 times ULN with any AST) hepatic impairment. The effects of severe renal impairment (CLcr less than 30 mL/min) or severe hepatic impairment (total bilirubin greater than 3 times ULN with any AST) on the pharmacokinetics of talquetamab-tgvs are unknown.
-
-## Clinical Studies

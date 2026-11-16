@@ -5,10 +5,7 @@
 > PDQ last updated: April 11, 2025.
 > Curated excerpt: water-filled to ~7000 words across 7 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Childhood Rhabdomyosarcoma
-
-Go to Patient Version
 
 Continual improvements in survival have been achieved for children and adolescents with cancer. Between 1975 and 2020, childhood cancer mortality decreased by more than 50%. Between 1975 and 2017, the 5-year relative survival rate for patients with rhabdomyosarcoma increased from 53% to 71% for children younger than 15 years and from 30% to 52% for adolescents aged 15 to 19 years. In more recent years, improvements in outcome have plateaued.
 

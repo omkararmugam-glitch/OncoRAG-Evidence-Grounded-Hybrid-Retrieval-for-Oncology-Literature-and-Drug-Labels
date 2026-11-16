@@ -1,14 +1,11 @@
 # Communication in Cancer Care (PDQ®) - Patient Version
 
 > Source: https://www.cancer.gov/about-cancer/coping/adjusting-to-cancer/communication-pdq
-> NCI PDQ(R) cancer information summary, health professional version. Public domain (U.S. Government work); PDQ is a registered trademark of NCI.
+> NCI PDQ(R) cancer information summary, patient version. Public domain (U.S. Government work); PDQ is a registered trademark of NCI.
 > PDQ last updated: April 7, 2025.
 > Curated excerpt: all 6 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## Overview
-
-Go to Health Professional Version
 
 ### Good communication between people with cancer, their family, and the health care team is important in cancer care.
 

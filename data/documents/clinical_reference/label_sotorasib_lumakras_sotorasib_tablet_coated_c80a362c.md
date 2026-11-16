@@ -94,7 +94,7 @@ Sotorasib is a BCRP-inhibitor. Coadministration of LUMAKRAS with a BCRP substrat
 ## Use in Specific Populations > Pregnancy
 
 Risk Summary
-There are no available data on LUMAKRAS use in pregnant women. In rat and rabbit embryo-fetal development studies, oral sotorasib did not cause adverse developmental effects or embryo-lethality at exposures up to 4.6 times the human exposure at the 960 mg clinical dose (see).
+There are no available data on LUMAKRAS use in pregnant women. In rat and rabbit embryo-fetal development studies, oral sotorasib did not cause adverse developmental effects or embryo-lethality at exposures up to 4.6 times the human exposure at the 960 mg clinical dose.
 Refer to the Full Prescribing Information of panitumumab for pregnancy risk information and contraception recommendations when LUMAKRAS is administered in combination with panitumumab.
 In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2% to 4% and 15% to 20%, respectively.
 
@@ -196,5 +196,3 @@ Of the 107 patients randomized to either LUMAKRAS 960 mg once daily in combinati
 The trial demonstrated a statistically significant improvement in PFS for patients randomized to LUMAKRAS 960 mg in combination with panitumumab compared to the investigator's choice SOC. The final analysis of OS was not statistically significant.
 The final analysis of PFS for patients randomized to LUMAKRAS 240 mg in combination with panitumumab compared to investigator's choice of SOC was not statistically significant.
 The efficacy results from CodeBreaK 300 are summarized in Table 8 and Figure 1.
-
-## Nonclinical Toxicology > Carcinogenesis, Mutagenesis, Impairment of Fertility

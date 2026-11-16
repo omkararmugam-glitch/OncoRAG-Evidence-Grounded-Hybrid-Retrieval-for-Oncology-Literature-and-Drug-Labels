@@ -20,7 +20,7 @@ Alterations of vehicle, drug concentration, or dose frequency should be closely 
 During the early weeks of therapy, an apparent exacerbation of inflammatory lesions may occur. This is due to the action of the medication on deep, previously unseen lesions and should not be considered a reason to discontinue therapy.
 Therapeutic results should be noticed after two to three weeks but more than six weeks of therapy may be required before definite beneficial effects are seen.
 Once the acne lesions have responded satisfactorily, it may be possible to maintain the improvement with less frequent applications, or other dosage forms.
-Patients treated with tretinoin preparations may use cosmetics, but the areas to be treated should be cleansed thoroughly before the medication is applied (see).
+Patients treated with tretinoin preparations may use cosmetics, but the areas to be treated should be cleansed thoroughly before the medication is applied.
 
 ## Contraindications
 
@@ -32,7 +32,7 @@ GELS ARE FLAMMABLE. AVOID FIRE, FLAME OR SMOKING DURING USE. Keep out of reach o
 
 ## Adverse Reactions
 
-The skin of certain sensitive individuals may become excessively red, edematous, blistered, or crusted. If these effects occur, the medication should either be discontinued until the integrity of the skin is restored, or the medication should be adjusted to a level the patient can tolerate. True contact allergy to topical tretinoin is rarely encountered. Temporary hyper- or hypopigmentation has been reported with repeated application of a tretinoin preparation. Some individuals have been reported to have heightened susceptibility to sunlight while under treatment with tretinoin. To date, all adverse effects of tretinoin have been reversible upon discontinuance of therapy (see).
+The skin of certain sensitive individuals may become excessively red, edematous, blistered, or crusted. If these effects occur, the medication should either be discontinued until the integrity of the skin is restored, or the medication should be adjusted to a level the patient can tolerate. True contact allergy to topical tretinoin is rarely encountered. Temporary hyper- or hypopigmentation has been reported with repeated application of a tretinoin preparation. Some individuals have been reported to have heightened susceptibility to sunlight while under treatment with tretinoin. To date, all adverse effects of tretinoin have been reversible upon discontinuance of therapy.
 
 ## Drug Interactions
 

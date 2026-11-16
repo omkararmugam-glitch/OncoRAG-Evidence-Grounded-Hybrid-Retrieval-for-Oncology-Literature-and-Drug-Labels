@@ -62,5 +62,3 @@ The diagnostic sequence was clear in 25 patients. In 14/25 (56.0%), tissue exami
 Specific imaging findings were reported in three patients: concentric thickening of the gastric antrum and pylorus, marked gastric dilatation with collapse of the proximal duodenum, and a heterogeneously dense, intensely enhancing mass-like lesion within the antrum. In addition, autopsy findings reported by Yamane et al. showed extensive gastrointestinal involvement with mural thickening or stenosis; amyloid was deposited in the muscularis mucosae, submucosal vascular walls, and muscularis propria. Reithmeier et al. documented involvement of the entire gastrointestinal tract by deep biopsy.
 
 Outcomes were clearly reported in 15 patients. Death occurred in 8/15 (53.3%); improvement in symptoms, cessation of bleeding, regression of gastric lesions, or short-term postoperative stability was reported in 6/15 (40.0%); and 1/15 (6.7%) transitioned to palliative care because anti-multiple myeloma treatment was not tolerated. Outcomes were not clearly reported for the remaining 15 patients.
-
-## Discussion

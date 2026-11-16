@@ -5,10 +5,7 @@
 > PDQ last updated: May 15, 2025.
 > Curated excerpt: all 4 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## What Is Screening?
-
-Go to Health Professional Version
 
 Screening is looking for cancer before a person has any symptoms. This can help find cancer at an early stage. When abnormal tissue or cancer is found early, it may be easier to treat. By the time symptoms appear, cancer may have begun to spread.
 
@@ -46,15 +43,6 @@ In the United States, about 3 million people are diagnosed with nonmelanoma skin
 Since the early 2000s, the rate of melanoma cases in adults younger than 50 years has held steady in women, but decreased by about 1% per year in men. In adults aged 50 years and older, the rate of melanoma cases has held steady in men, but increased by about 3% per year in women in recent years. From 2013 to 2022, the number of deaths from melanoma decreased by about 3% per year in men and 4% per year in women.
 
 The rate of melanoma cases in children and adolescents increased until 2001. However, between 2001 and 2022, the yearly rates of melanoma in these age groups decreased slightly.
-
-Other PDQ summaries containing information related to skin cancer include:
-
-- Skin Cancer Prevention
-- Skin Cancer Treatment
-- Melanoma Treatment
-- Genetics of Skin Cancer
-- Childhood Melanoma
-- Childhood Basal Cell Carcinoma and Squamous Cell Carcinoma of the Skin
 
 ### Different factors increase or decrease the risk of skin cancer.
 

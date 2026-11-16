@@ -5,7 +5,6 @@
 > PDQ last updated: January 6, 2025.
 > Curated excerpt: water-filled to ~7000 words across 12 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Childhood Liver Cancer
 
 Liver cancer is a rare malignancy in children and adolescents and is divided into the following two major histological subgroups:

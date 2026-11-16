@@ -79,5 +79,3 @@ There are several different treatments for CML:
 - Surgery to remove the spleen (splenectomy)
 
 Which treatments you get will depend on which phase you are in, your age, your overall health, and other factors. When the signs and symptoms of CML are reduced or have disappeared, it is called remission. The CML may come back after remission, and you may need more treatment.
-
-NIH: National Cancer Institute

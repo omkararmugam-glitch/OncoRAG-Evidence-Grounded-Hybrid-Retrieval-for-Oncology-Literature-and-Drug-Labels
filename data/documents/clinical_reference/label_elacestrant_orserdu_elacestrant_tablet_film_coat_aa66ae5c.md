@@ -90,7 +90,7 @@ Elacestrant is a BCRP inhibitor. Concomitant use of ORSERDU with a BCRP substrat
 ## Use in Specific Populations > Pregnancy
 
 Risk Summary
-Based on findings in animals and its mechanism of action, ORSERDU can cause fetal harm when administered to a pregnant woman. There are no available human data on ORSERDU use in pregnant women to inform the drug-associated risk. In an animal reproduction study, oral administration of elacestrant to pregnant rats during organogenesis caused embryo-fetal mortality and structural abnormalities at maternal exposures below the recommended dose based on AUC (see). Advise pregnant women and females of reproductive potential of the potential risk to a fetus.
+Based on findings in animals and its mechanism of action, ORSERDU can cause fetal harm when administered to a pregnant woman. There are no available human data on ORSERDU use in pregnant women to inform the drug-associated risk. In an animal reproduction study, oral administration of elacestrant to pregnant rats during organogenesis caused embryo-fetal mortality and structural abnormalities at maternal exposures below the recommended dose based on AUC. Advise pregnant women and females of reproductive potential of the potential risk to a fetus.
 The background risk of major birth defects and miscarriage for the indicated population is unknown. In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2%-4% and 15%-20%, respectively.
 Data
 Animal Data

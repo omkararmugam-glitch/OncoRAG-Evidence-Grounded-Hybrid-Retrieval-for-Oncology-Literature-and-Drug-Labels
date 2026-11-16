@@ -71,5 +71,3 @@ Treatments for CLL include:
 - Chemotherapy with bone marrow or stem cell transplant
 
 The goals of treatment are to slow the growth of the leukemia cells and to give you long periods of remission. Remission means that the signs and symptoms of cancer are reduced or have disappeared. The CLL may come back after remission, and you may need more treatment.
-
-NIH: National Cancer Institute

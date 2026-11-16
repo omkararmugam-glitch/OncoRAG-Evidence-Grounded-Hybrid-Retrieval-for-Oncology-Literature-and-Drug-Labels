@@ -137,7 +137,7 @@ Based on testicular findings in animals, male fertility may be impaired by treat
 
 Risk Summary
 Based on findings from animal studies and the mechanism of action, COPIKTRA can cause fetal harm when administered to a pregnant woman.
-There are no available data in pregnant women to inform the drug-associated risk. In animal reproduction studies, administration of duvelisib to pregnant rats and rabbits during organogenesis caused adverse developmental outcomes including embryo-fetal mortality (resorptions, post-implantation loss, and decreased viable fetuses), alterations to growth (lower fetal weights) and structural abnormalities (malformations) at maternal doses 10 times and 39 times the MRHD of 25 mg BID in rats and rabbits, respectively (see).
+There are no available data in pregnant women to inform the drug-associated risk. In animal reproduction studies, administration of duvelisib to pregnant rats and rabbits during organogenesis caused adverse developmental outcomes including embryo-fetal mortality (resorptions, post-implantation loss, and decreased viable fetuses), alterations to growth (lower fetal weights) and structural abnormalities (malformations) at maternal doses 10 times and 39 times the MRHD of 25 mg BID in rats and rabbits, respectively.
 The estimated background risk of major birth defects and miscarriage for the indicated population is unknown. All pregnancies have a background risk of birth defect, loss, or other adverse outcomes. In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2 to 4% and 15 to 20%, respectively.
 Data
 Animal Data
@@ -167,5 +167,3 @@ Duvelisib is an inhibitor of PI3K with inhibitory activity predominantly against
 At the recommended dose of 25 mg BID, reductions in levels of phosphorylated AKT (a downstream marker for PI3K inhibition) were observed in patients treated with COPIKTRA.
 Cardiac Electrophysiology
 The effect of multiple doses of COPIKTRA 25 and 75 mg BID on the QTc interval was evaluated in patients with previously treated hematologic malignancies. Increases of > 20 ms in the QTc interval were not observed.
-
-## Clinical Pharmacology > Pharmacokinetics

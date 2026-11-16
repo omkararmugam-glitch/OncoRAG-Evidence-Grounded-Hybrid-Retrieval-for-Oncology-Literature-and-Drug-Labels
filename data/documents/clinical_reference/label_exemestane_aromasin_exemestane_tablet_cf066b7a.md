@@ -160,5 +160,3 @@ The primary purpose of the three studies was evaluation of objective response ra
 The efficacy results from the comparative study are shown in Table 10. The objective response rates observed in the two treatment arms showed that AROMASIN was not different from megestrol acetate. Response rates for AROMASIN from the two single-arm trials were 23.4% and 28.1%.
 There were too few deaths occurring across treatment groups to draw conclusions on overall survival differences. The Kaplan-Meier curve for time to tumor progression in the comparative study is shown in Figure 2.
 Figure 2. Time to Tumor Progression in the Comparative Study of Postmenopausal Women With Advanced Breast Cancer Whose Disease Had Progressed After Tamoxifen Therapy
-
-## Nonclinical Toxicology > Carcinogenesis, Mutagenesis, Impairment of Fertility

@@ -163,5 +163,3 @@ Nilotinib is associated with a clinically significant concentration-dependent QT
 ## Use in Specific Populations
 
 **8.6 Cardiac Disorders.** In the clinical trials, patients with a history of uncontrolled or significant cardiovascular disease, including recent myocardial infarction, congestive heart failure, unstable angina or clinically significant bradycardia, were excluded. Caution should be exercised in patients with relevant cardiac disorders [see Boxed Warning, Warnings and Precautions].
-
-## Use in Specific Populations > Pregnancy

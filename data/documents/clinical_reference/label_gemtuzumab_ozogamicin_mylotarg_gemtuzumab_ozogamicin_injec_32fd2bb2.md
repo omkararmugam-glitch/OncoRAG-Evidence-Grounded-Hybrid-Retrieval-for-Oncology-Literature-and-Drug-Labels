@@ -119,7 +119,7 @@ Hemorrhage
 ## Use in Specific Populations > Pregnancy
 
 Risk Summary
-Based on its mechanism of action and findings from animal studies, MYLOTARG can cause embryo-fetal harm when administered to a pregnant woman. There are no available data on MYLOTARG use in pregnant women to evaluate for a drug-associated risk. In animal reproduction studies, gemtuzumab ozogamicin caused embryo-fetal toxicity, including structural abnormalities and alterations to growth, at maternal systemic exposures that were greater than or equal to 0.4 times the exposure in patients at the maximum recommended dose based on AUC (see). Advise pregnant women of the potential risk to a fetus.
+Based on its mechanism of action and findings from animal studies, MYLOTARG can cause embryo-fetal harm when administered to a pregnant woman. There are no available data on MYLOTARG use in pregnant women to evaluate for a drug-associated risk. In animal reproduction studies, gemtuzumab ozogamicin caused embryo-fetal toxicity, including structural abnormalities and alterations to growth, at maternal systemic exposures that were greater than or equal to 0.4 times the exposure in patients at the maximum recommended dose based on AUC. Advise pregnant women of the potential risk to a fetus.
 The estimated background risk of major birth defects and miscarriage for the indicated population is unknown. All pregnancies have a background risk of birth defect, loss, or other adverse outcomes. In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2–4% and 15–20%, respectively.
 
 Data
@@ -179,5 +179,3 @@ Inhibit CYP450 Enzymes: CYP1A2, CYP2B6, CYP2C8, CYP2C9, CYP2C19, CYP2D6, and CYP
 Induce CYP450 Enzymes: CYP1A2, CYP2B6, and CYP3A4.
 Inhibit UGT Enzymes: UGT1A1, UGT1A4, UGT1A6, UGT1A9, and UGT2B7.
 Inhibit Drug Transporters: P-gp (P-glycoprotein), breast cancer resistance protein (BCRP), organic anion transporter (OAT)1 and OAT3, organic cation transporter (OCT)2, and organic anion transporting polypeptide (OATP)1B1 and OATP1B3.
-
-## Clinical Studies

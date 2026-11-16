@@ -5,7 +5,6 @@
 > PDQ last updated: October 11, 2024.
 > Curated excerpt: all 11 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## What are childhood tracheobronchial tumors?
 
 Tracheobronchial tumors are rare, abnormal growths that form in the windpipe (trachea) or the large airways in the lungs called the bronchi. They can be benign (not cancerous) or malignant (cancerous). Benign tumors are more common in children. If a child has a benign tumor, they may need treatment to prevent the tumor from growing and putting pressure on nearby tissue in the airway. If the tumor is cancerous, the treatment is aimed at killing the cancer cells and keeping them from spreading to other parts of the body.
@@ -97,8 +96,6 @@ For rhabdomyosarcoma in the trachea or bronchi, treatment might include:
 
 - Chemotherapy (also called chemo) uses drugs to stop the growth of cancer cells. Chemotherapy either kills the cancer cells or stops them from dividing. Chemotherapy may be given alone or with other types of treatment.
 - Radiation therapy uses high-energy x-rays or other types of radiation to kill cancer cells or keep them from growing. External beam radiation therapy uses a machine outside the body to send radiation toward the area of the body with cancer.
-
-Learn more about Childhood Rhabdomyosarcoma Treatment.
 
 For inflammatory myofibroblastic tumors in the trachea or bronchi, in addition to surgery, treatment may include targeted therapy. Targeted therapy uses drugs or other substances to identify and attack specific cancer cells. Crizotinib may be used if the tumor has a certain change in the ALK gene. Learn more about Targeted Therapy to Treat Cancer.
 

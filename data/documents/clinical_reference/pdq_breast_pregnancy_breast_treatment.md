@@ -5,7 +5,6 @@
 > PDQ last updated: December 4, 2024.
 > Curated excerpt: all 5 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Breast Cancer Treatment During Pregnancy
 
 ### Incidence

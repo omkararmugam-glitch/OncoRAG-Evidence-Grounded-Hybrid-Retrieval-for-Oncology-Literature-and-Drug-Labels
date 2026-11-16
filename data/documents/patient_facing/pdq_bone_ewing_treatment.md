@@ -5,10 +5,7 @@
 > PDQ last updated: February 28, 2025.
 > Curated excerpt: water-filled to ~2500 words across 7 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Ewing Sarcoma
-
-Go to Health Professional Version
 
 ### Ewing sarcoma is a type of cancer that forms from a certain kind of cell in bone or soft tissue.
 
@@ -154,8 +151,6 @@ Chemotherapy drugs used alone or in combination to treat Ewing sarcoma include:
 
 Other chemotherapy drugs not listed here may also be used.
 
-Learn more about how chemotherapy works, how it is given, common side effects, and more at Chemotherapy to Treat Cancer.
-
 **Radiation therapy.**
 
 Radiation therapy uses high-energy x-rays or other types of radiation to kill cancer cells or keep them from growing. Ewing sarcoma is treated with external beam radiation therapy. This type of therapy uses a machine outside the body to send radiation toward the area of the body with cancer.
@@ -163,8 +158,6 @@ Radiation therapy uses high-energy x-rays or other types of radiation to kill ca
 Radiation therapy is used when the tumor cannot be removed by surgery or when surgery to remove the tumor will affect important body functions or the way the child will look. It may be used to make the tumor smaller and decrease the amount of tissue that needs to be removed during surgery. It may also be used to treat any tumor that remains after surgery and tumors that have spread to other parts of the body.
 
 Radiation therapy may also be used as palliative therapy to relieve symptoms caused by the tumor in the bone.
-
-Learn more about External Beam Radiation Therapy for Cancer and Radiation Therapy Side Effects.
 
 **Surgery.**
 

@@ -26,7 +26,7 @@ When administered intravenously, administer bortezomib for injection as a 3 to 5
 **2.2 Dosage in Previously Untreated Multiple Myeloma.** Bortezomib for injection is administered in combination with oral melphalan and oral prednisone for 9, six week treatment cycles as shown in Table 1. In Cycles 1 to 4, bortezomib for injection is administered twice weekly (Days 1, 4, 8, 11, 22, 25, 29 and 32). In Cycles 5 to 9, bortezomib for injection is administered once weekly (Days 1, 8, 22 and 29). At least 72 hours should elapse between consecutive doses of bortezomib for injection.
 
 **2.3 Dose Modification Guidelines for Bortezomib for Injection When Given in Combination with Melphalan and Prednisone.** Prior to initiating any cycle of therapy with bortezomib for injection in combination with melphalan and prednisone:
-Platelet count should be at least 70 × 109/L and the absolute neutrophil count (ANC) should be at least 1 × 109/L
+Platelet count should be at least 70 × 10^9/L and the absolute neutrophil count (ANC) should be at least 1 × 10^9/L
 Nonhematological toxicities should have resolved to Grade 1 or baseline
 Dose modifications guidelines for peripheral neuropathy are provided.
 
@@ -35,7 +35,7 @@ Table 3: Dosage Regimen for Patients with Previously Untreated Mantle Cell Lymph
 * Dosing may continue for two more cycles (for a total of eight cycles) if response is first seen at Cycle 6.
 
 **2.5 Dose Modification Guidelines for Bortezomib for Injection When Given in Combination with Rituximab, Cyclophosphamide, Doxorubicin and Prednisone.** Prior to the first day of each cycle (other than Cycle 1):
-Platelet count should be at least 100 x 109/L and absolute neutrophil count (ANC) should be at least 1.5 x 109/L
+Platelet count should be at least 100 x 10^9/L and absolute neutrophil count (ANC) should be at least 1.5 x 10^9/L
 Hemoglobin should be at least 8 g/dL (at least 4.96 mmol/L)
 Nonhematologic toxicity should have recovered to Grade 1 or baseline
 Interrupt bortezomib for injection treatment at the onset of any Grade 3 hematologic or nonhematological toxicities, excluding neuropathy. For dose adjustments, see Table 4 below.

@@ -112,7 +112,7 @@ In a study comparing 13 patients with liver metastases and moderate hepatic impa
 ## Use in Specific Populations > Pregnancy
 
 Risk Summary
-Based on its mechanism of action and animal data, gefitinib tablets can cause fetal harm when administered to a pregnant woman. In animal reproductive studies, oral administration of gefitinib from organogenesis through weaning resulted in fetotoxicity and neonatal death at doses below the recommended human dose (see). Advise pregnant women of the potential hazard to a fetus or potential risk for loss of the pregnancy.
+Based on its mechanism of action and animal data, gefitinib tablets can cause fetal harm when administered to a pregnant woman. In animal reproductive studies, oral administration of gefitinib from organogenesis through weaning resulted in fetotoxicity and neonatal death at doses below the recommended human dose. Advise pregnant women of the potential hazard to a fetus or potential risk for loss of the pregnancy.
 The background risk of major birth defects and miscarriage for the indicated population is unknown; however, the background risk in the U.S. general population of major birth defects is 2-4% and miscarriage is 15-20% of clinically recognized pregnancies.
 Data
 Animal Data
@@ -179,5 +179,3 @@ The results of Study 1 were supported by an exploratory analysis of a subset of 
 The subset population consisted of 186 of 1217 patients (15%) determined to be EGFR positive by the same clinical trial assay as used in Study 1 and had radiographic scans available for a retrospective assessment by BICR. In this subset, there were 88 gefitinib tablets-treated patients and 98 carboplatin/paclitaxel-treated patients.
 Demographic and baseline characteristics of this subset were a median age of 59 years, age 75 years or older (7%), age less than 65 (70%), Asian (100%), female (83%), never smokers (96%), adenocarcinoma histology (100%), and PS 0-1 (94%).
 The median duration of treatment for gefitinib tablets-treated patients was 9.8 months. The hazard ratio for PFS favored the gefitinib tablets-treated patients [HR of 0.54 (95% CI: 0.38, 0.79)] with a median PFS of 10.9 months for the gefitinib tablets-treated patients and 7.4 months for the carboplatin/paclitaxel-treated patients as assessed by BICR. In addition, the objective response rate was 67% (95% CI: 56, 77) for gefitinib tablets-treated patients and 41% (95% CI: 31, 51) for carboplatin/paclitaxel-treated patients based on BICR assessment. The median duration of response was 9.6 months for gefitinib tablets-treated patients and 5.5 months for carboplatin/paclitaxel-treated patients.
-
-## Nonclinical Toxicology > Carcinogenesis, Mutagenesis, Impairment of Fertility

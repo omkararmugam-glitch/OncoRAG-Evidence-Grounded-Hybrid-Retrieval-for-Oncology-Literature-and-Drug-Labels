@@ -5,10 +5,7 @@
 > PDQ last updated: October 4, 2024.
 > Curated excerpt: all 4 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Myelodysplastic Syndromes
-
-Go to Health Professional Version
 
 ### Myelodysplastic syndromes are a group of cancers in which immature blood cells in the bone marrow do not mature or become healthy blood cells.
 

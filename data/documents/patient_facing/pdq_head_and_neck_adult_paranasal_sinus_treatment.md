@@ -5,10 +5,7 @@
 > PDQ last updated: November 8, 2024.
 > Curated excerpt: water-filled to ~2500 words across 8 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Paranasal Sinus and Nasal Cavity Cancer
-
-Go to Health Professional Version
 
 ### Paranasal sinus and nasal cavity cancer is a disease in which malignant (cancer) cells form in the tissues of the paranasal sinuses and nasal cavity.
 

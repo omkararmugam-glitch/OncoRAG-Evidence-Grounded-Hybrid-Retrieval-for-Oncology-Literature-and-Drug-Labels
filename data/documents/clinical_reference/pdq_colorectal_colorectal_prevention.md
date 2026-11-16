@@ -5,18 +5,13 @@
 > PDQ last updated: April 11, 2025.
 > Curated excerpt: water-filled to ~7000 words across 10 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## Who Is at Risk?
-
-Go to Patient Version
 
 For most people, the major factor that increases a person’s risk for colorectal cancer (CRC) is advancing age. Risk increases dramatically after age 50 years; 90% of all CRCs are diagnosed after this age. Incidence and mortality rates are higher in African American individuals compared with other races. However, a meta-analysis found no evidence that African American individuals have higher rates of precancerous lesions. The history of CRC in a first-degree relative, especially if diagnosed before the age of 55 years, roughly doubles the risk. A personal history of CRC, high-risk adenomas, or ovarian cancer also increase the risk. Other risk factors for CRC have weaker associations than age and family history. People with inflammatory bowel disease, such as ulcerative colitis or Crohn disease, have a much higher risk of CRC starting about 8 years after disease onset and are recommended to have frequent colonoscopic surveillance. A small percentage (<5%) of CRCs occur in people with a genetic predisposition, including familial adenomatous polyposis and Lynch syndrome (hereditary nonpolyposis CRC).
 
 ## Overview
 
 Note: The Overview section summarizes the published evidence on this topic. The rest of the summary describes the evidence in more detail.
-
-Other PDQ summaries on Colorectal Cancer Screening; Colon Cancer Treatment; and Rectal Cancer Treatment are also available.
 
 ### Factors With Adequate Evidence of Increased Risk of Colorectal Cancer
 

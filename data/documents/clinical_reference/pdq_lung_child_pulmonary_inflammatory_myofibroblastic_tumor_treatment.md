@@ -5,7 +5,6 @@
 > PDQ last updated: December 3, 2024.
 > Curated excerpt: all 5 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## Incidence and Histology
 
 Inflammatory myofibroblastic tumors (IMTs) occur throughout the body, but the lungs are the most commonly involved organs. IMTs are one of the most frequent lung tumors in children, accounting for between 16% and 38% of cases in various series.

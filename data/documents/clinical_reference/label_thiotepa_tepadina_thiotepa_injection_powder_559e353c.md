@@ -16,7 +16,7 @@ TEPADINA should be considered potentially carcinogenic in humans
 
 ## Indications and Usage
 
-TEPADINA is indicated to reduce the risk of graft rejection when used in conjunction with high-dose busulfan and cyclophosphamide as a preparative regimen for allogeneic hematopoietic progenitor (stem) cell transplantation (HSCT) for pediatric patients with class 3 beta-thalassemia [see].
+TEPADINA is indicated to reduce the risk of graft rejection when used in conjunction with high-dose busulfan and cyclophosphamide as a preparative regimen for allogeneic hematopoietic progenitor (stem) cell transplantation (HSCT) for pediatric patients with class 3 beta-thalassemia.
 
 TEPADINA is indicated for treatment of adenocarcinoma of the breast or ovary.
 
@@ -31,7 +31,7 @@ The recommended dosage of TEPADINA in pediatric patients is two administrations 
 Table 1: Dosage Regimen For Allogeneic HSCT In Pediatric Patients With Class 3 Beta-Thalassemia
 *Busulfan intravenous weight-based dose: 1 mg/kg every 6 hours for patients less than 9 kg; 1.2 mg/kg every 6 hours for patients 9 kg to 16 kg; 1.1 mg/kg every 6 hours for patients 16.1 kg to 23 kg; 0.95 mg/kg every 6 hours for patients 23.1 kg to 34 kg; 0.8 mg/kg every 6 hours for patients more than 34 kg.
 Infuse TEPADINA via a central venous catheter over 3 hours using an infusion set equipped with a 0.2 micron in-line filter. Prior to and following each infusion, flush the catheter with approximately 5 mL of 0.9% Sodium Chloride Injection.
-TEPADINA is excreted through the skin of patients receiving high-dose therapy. Take precautions to prevent skin toxicity [ see].
+TEPADINA is excreted through the skin of patients receiving high-dose therapy. Take precautions to prevent skin toxicity.
 Adenocarcinoma of the Breast or Ovary
 The recommended dosage of TEPADINA for treatment of adenocarcinoma of the breast or ovary is 0.3 mg/kg to 0.4 mg/kg by intravenous infusion. Doses should be given at 1 to 4 week intervals. Initially the higher dose in the given range is commonly administered. The maintenance dose should be adjusted weekly on the basis of pre-treatment control blood counts and subsequent blood counts. Maintenance dosages should not be administered more frequently than weekly.
 Malignant Effusions
@@ -87,7 +87,7 @@ Concomitant use with live or attenuated vaccines
 The consequence of treatment with high doses of TEPADINA together with other chemotherapy at the recommended dose and schedule in the preparative regimen for class 3 beta- thalassemia is profound myelosuppression occurring in all patients. Do not begin the preparative regimen if a stem cell donor is not available. Monitor complete blood counts, and provide supportive care for infections, anemia and thrombocytopenia until there is adequate hematopoietic recovery.
 For patients receiving TEPADINA for treatment of adenocarcinoma of the breast, adenocarcinoma of the ovary, malignant effusions and superficial papillary carcinoma of the urinary bladder, if the bone marrow has been compromised by prior irradiation or chemotherapy, or is recovering from chemotherapy, the risk of severe myelosuppression with TEPADINA may be increased. Perform periodic complete blood counts during the course of treatment with TEPADINA. Provide supportive care for infections, bleeding, and symptomatic anemia.
 
-Clinically significant hypersensitivity reactions, including anaphylaxis, have occurred following administration of TEPADINA. If anaphylactic or other clinically significant allergic reaction occurs, discontinue treatment with TEPADINA, initiate appropriate therapy, and monitor until signs and symptoms resolve [see,].
+Clinically significant hypersensitivity reactions, including anaphylaxis, have occurred following administration of TEPADINA. If anaphylactic or other clinically significant allergic reaction occurs, discontinue treatment with TEPADINA, initiate appropriate therapy, and monitor until signs and symptoms resolve.
 
 TEPADINA and/or its active metabolites may be excreted in part via skin patients receiving high-dose therapy. Treatment with TEPADINA may cause skin discoloration, pruritus, blistering, desquamation, and peeling that may be more severe in the groin, axillae, skin folds, in the neck area, and under dressings. Instruct patients to shower or bathe with water at least twice daily through 48 hours after administration of TEPADINA. Change occlusive dressing and clean the covered skin at least twice daily through 48 hours after administration of TEPADINA. Change bed sheets daily during treatment.
 Skin reactions associated with accidental exposure to TEPADINA may also occur. Wash the skin thoroughly with soap and water in case TEPADINA solution contacts the skin. Flush mucous membranes in case of TEPADINA contact with mucous membranes.
@@ -98,25 +98,25 @@ Hepatic veno-occlusive disease may occur in patients who have received high-dose
 
 Fatal encephalopathy has occurred in patients treated with high doses of thiotepa. Other central nervous system toxicities, such as headache, apathy, psychomotor retardation, disorientation, confusion, amnesia, hallucinations, drowsiness, somnolence, seizures, coma, inappropriate behaviour and forgetfulness have been reported to occur in a dose-dependent manner during or shortly after administration of high-dose thiotepa. In pediatric patients treated with TEPADINA at the recommended dose in combination with busulfan and cyclophosphamide, 8% developed central nervous system toxicity (seizures and intracranial hemorrhage). Do not exceed the recommended dose of TEPADINA. If severe or life-threatening central nervous system toxicity occurs, discontinue administration of TEPADINA and provide supportive care.
 
-Like many alkylating agents, thiotepa has been reported to be carcinogenic when administered to laboratory animals [see]. Carcinogenicity is shown most clearly in studies using mice, but there is some evidence of carcinogenicity in man. There is an increased risk of a secondary malignancy with use of TEPADINA.
+Like many alkylating agents, thiotepa has been reported to be carcinogenic when administered to laboratory animals. Carcinogenicity is shown most clearly in studies using mice, but there is some evidence of carcinogenicity in man. There is an increased risk of a secondary malignancy with use of TEPADINA.
 
 Based on the mechanism of action and findings in animals, TEPADINA can cause fetal harm when administered to a pregnant woman. There are no adequate and well-controlled studies of TEPADINA in pregnant women. Thiotepa given by the intraperitoneal (IP) route was teratogenic in mice at doses ≥ 1 mg/kg (3.2 mg/m2), approximately 8-fold less than the maximum recommended human therapeutic dose (0.8 mg/kg, 27 mg/m2), based on body-surface area. Thiotepa given by the IP route was teratogenic in rats at doses ≥ 3 mg/kg (21 mg/m2), approximately equal to the maximum recommended human therapeutic dose, based on body-surface area. Thiotepa was lethal to rabbit fetuses at a dose of 3 mg/kg (41 mg/m2), approximately two times the maximum recommended human therapeutic dose based on body-surface area.
-Advise pregnant women of the potential risk to the fetus [ see,]. Advise females of reproductive potential to use highly effective contraception during and after treatment with TEPADINA for 6 months after therapy. Advise males of reproductive potential to use effective contraception during and after treatment with TEPADINA for 1 year after therapy [ see,].
+Advise pregnant women of the potential risk to the fetus. Advise females of reproductive potential to use highly effective contraception during and after treatment with TEPADINA for 6 months after therapy. Advise males of reproductive potential to use effective contraception during and after treatment with TEPADINA for 1 year after therapy.
 
 ## Adverse Reactions
 
 The following clinically significant adverse reactions are described elsewhere in the labeling:
-Myelosuppression [ see]
-Infection [ see]
-Hypersensitivity [ see]
-Cutaneous Toxicity [ see]
-Hepatic Veno-Occlusive Disease [ see]
+Myelosuppression
+Infection
+Hypersensitivity
+Cutaneous Toxicity
+Hepatic Veno-Occlusive Disease
 Central Nervous System Toxicity
 Carcinogenicity
 
 Because clinical trials are conducted under widely varying conditions, adverse reaction rates observed in the clinical trials of a drug cannot be directly compared to rates in the clinical trials of another drug and may not reflect the rates observed in practice.
 Adverse Reactions With the Preparative Regimen for Class 3 Beta-Thalassemia
-The safety of TEPADINA was evaluated by retrospective analysis of 76 pediatric patients with class 3 beta-thalassemia who underwent allogeneic hematopoietic progenitor (stem) cell transplantation (HSCT) using busulfan and cyclophosphamide with TEPADINA (n=25) or without TEPADINA (n=51) [ see]. Adverse reactions were abstracted retrospectively from the medical records.
+The safety of TEPADINA was evaluated by retrospective analysis of 76 pediatric patients with class 3 beta-thalassemia who underwent allogeneic hematopoietic progenitor (stem) cell transplantation (HSCT) using busulfan and cyclophosphamide with TEPADINA (n=25) or without TEPADINA (n=51). Adverse reactions were abstracted retrospectively from the medical records.
 Serious adverse events that occurred in the TEPADINA-treated and control cohort were, respectively: gastrointestinal hemorrhage (4% vs 2%), pneumonia (4% vs 0), seizure (4% vs 2%), subarachnoid hemorrhage (4% vs 0) and veno-occlusive disease (4% vs 2%). By 90 days after HSCT, grades 2 to 4 acute graft-versus-host disease was observed in 7 (28%) patients in the TEPADINA cohort and in 13 (26%) patients in the control cohort. By 1-year after transplantation, chronic graft-versus-host disease was observed in 8 (35%) of 23 evaluable patients in the TEPADINA cohort, and 7 (14%) of 49 evaluable patients in the control cohort.
 Adverse reactions occurring in at least 5% of patients treated with TEPADINA from start of the preparative regimen through 30 days after transplantation are shown in Table 3.
 Ta ble 3: Common Adverse Reactions (>5%) Occurring Through 30 Days After Transplantation In Patients With Class 3 Beta- Thalassemia Using Busulfan And Cyclophosphamide With Or Without TEPADINA in the Preparative Regimen
@@ -164,15 +164,15 @@ Vascular disorders: Capillary leak syndrome.
 
 ## Drug Interactions
 
-In vitro studies suggest that thiotepa is metabolized by CYP3A4 and CYP2B6 to its active metabolite TEPA. Avoid co-administration of strong CYP3A4 inhibitors (e.g., itraconazole, clarithromycin, ritonavir) and strong CYP3A4 inducers (e.g., rifampin, phenytoin) with TEPADINA due to the potential effects on efficacy and toxicity [see]. Consider alternative medications with no or minimal potential to inhibit or induce CYP3A4. If concomitant use of strong CYP3A4 modulators cannot be avoided, closely monitor for adverse drug reactions.
+In vitro studies suggest that thiotepa is metabolized by CYP3A4 and CYP2B6 to its active metabolite TEPA. Avoid co-administration of strong CYP3A4 inhibitors (e.g., itraconazole, clarithromycin, ritonavir) and strong CYP3A4 inducers (e.g., rifampin, phenytoin) with TEPADINA due to the potential effects on efficacy and toxicity. Consider alternative medications with no or minimal potential to inhibit or induce CYP3A4. If concomitant use of strong CYP3A4 modulators cannot be avoided, closely monitor for adverse drug reactions.
 
-In vitro studies suggest that thiotepa inhibits CYP2B6. TEPADINA may increase the exposure of drugs that are substrates of CYP2B6 in patients; however, the clinical relevance of this in vitro interaction is unknown [see].
-The administration of thiotepa with cyclophosphamide in patients reduces the conversion of cyclophosphamide to the active metabolite, 4-hydroxycyclophosphamide; the effect appears sequence dependent with a greater reduction in the conversion to 4-hydroxycyclophosphamide when thiotepa is administered 1.5 hours prior to the intravenous administration of cyclophosphamide compared to administration of thiotepa after intravenous cyclophosphamide [see]. The reduction in 4-hydroxycyclophosphamide levels may potentially reduce efficacy of cyclophosphamide treatment.
+In vitro studies suggest that thiotepa inhibits CYP2B6. TEPADINA may increase the exposure of drugs that are substrates of CYP2B6 in patients; however, the clinical relevance of this in vitro interaction is unknown.
+The administration of thiotepa with cyclophosphamide in patients reduces the conversion of cyclophosphamide to the active metabolite, 4-hydroxycyclophosphamide; the effect appears sequence dependent with a greater reduction in the conversion to 4-hydroxycyclophosphamide when thiotepa is administered 1.5 hours prior to the intravenous administration of cyclophosphamide compared to administration of thiotepa after intravenous cyclophosphamide. The reduction in 4-hydroxycyclophosphamide levels may potentially reduce efficacy of cyclophosphamide treatment.
 
 ## Use in Specific Populations
 
 Risk Summary
-TEPADINA can cause fetal harm when administered to a pregnant woman based on findings from animals and the drug’s mechanism of action [ see]. Limited available data with TEPADINA use in pregnant women are insufficient to inform a drug-associated risk of major birth defects and miscarriage. In animal reproduction studies, administration of thiotepa to pregnant mice and rats during organogenesis produced teratogenic effects (neural tube defects and malformations of the skeletal system of the fetus) at doses approximately 0.125 and 1 times, respectively, the maximum recommended human daily dose on a mg/m2 basis. Thiotepa was lethal to rabbit fetuses at approximately 2 times the maximum recommended human therapeutic dose based on body-surface area. Consider the benefits and risks of TEPADINA for the mother and possible risks to the fetus when prescribing TEPADINA to a pregnant woman.
+TEPADINA can cause fetal harm when administered to a pregnant woman based on findings from animals and the drug’s mechanism of action. Limited available data with TEPADINA use in pregnant women are insufficient to inform a drug-associated risk of major birth defects and miscarriage. In animal reproduction studies, administration of thiotepa to pregnant mice and rats during organogenesis produced teratogenic effects (neural tube defects and malformations of the skeletal system of the fetus) at doses approximately 0.125 and 1 times, respectively, the maximum recommended human daily dose on a mg/m2 basis. Thiotepa was lethal to rabbit fetuses at approximately 2 times the maximum recommended human therapeutic dose based on body-surface area. Consider the benefits and risks of TEPADINA for the mother and possible risks to the fetus when prescribing TEPADINA to a pregnant woman.
 The estimated background risk of major birth defects and miscarriage for the indicated population is unknown. In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2-4% and 15-20%, respectively.
 Data
 Animal Data
@@ -189,7 +189,7 @@ Contraception
 Females
 Advise females of reproductive potential to avoid pregnancy during TEPADINA treatment and for 6 months after the final dose of TEPADINA. Advise females to immediately report pregnancy.
 Males
-TEPADINA may damage spermatozoa and testicular tissue, resulting in possible genetic abnormalities. Males with female sexual partners of reproductive potential should use effective contraception during TEPADINA treatment and for 1 year after the final dose of TEPADINA [ see].
+TEPADINA may damage spermatozoa and testicular tissue, resulting in possible genetic abnormalities. Males with female sexual partners of reproductive potential should use effective contraception during TEPADINA treatment and for 1 year after the final dose of TEPADINA.
 Infertility
 Based on nonclinical findings, male and female fertility may be compromised by treatment with TEPADINA. Inform male patients about the possibility of sperm conservation before the start of therapy.
 
@@ -199,12 +199,10 @@ Safety and effectiveness of TEPADINA for treatment of adenocarcinoma of the brea
 The safety and effectiveness of TEPADINA as a preparative regimen prior to allogeneic hematopoietic progenitor (stem) cell transplantation (HSCT) for patients with class 3 beta-thalassemia have not been established in geriatric patients. Clinical studies of TEPADINA for this indication did not include subjects aged 65 and over.
 Clinical studies of TEPADINA for treatment of adenocarcinoma of the breast, adenocarcinoma of the ovary, malignant effusions and superficial papillary carcinoma of the urinary bladder did not include sufficient numbers of subjects aged 65 and over to determine whether elderly subjects respond differently from younger subjects, and other reported clinical experience has not identified differences in responses between the elderly and younger patients. In general, dose selection for an elderly patient should be cautious, usually starting at the low end of the dosing range, reflecting the greater frequency of decreasing hepatic, renal or cardiac function, and of concomitant disease or other drug therapy.
 
-In patients with moderate (creatinine clearance (CLcr) of 30 mL/min to 59 mL/min) renal impairment, decreased renal excretion may result in increased plasma levels of thiotepa and TEPA [see]. This may result in increased toxicity. Monitor patients with moderate to severe (CLcr < 30 mL/min) renal impairment for signs and symptoms of toxicity following treatment with TEPADINA for an extended period of time.
+In patients with moderate (creatinine clearance (CLcr) of 30 mL/min to 59 mL/min) renal impairment, decreased renal excretion may result in increased plasma levels of thiotepa and TEPA. This may result in increased toxicity. Monitor patients with moderate to severe (CLcr < 30 mL/min) renal impairment for signs and symptoms of toxicity following treatment with TEPADINA for an extended period of time.
 
-Thiotepa is extensively metabolized in the liver. Patients with moderate (bilirubin levels greater than 1.5 times to 3 times the upper limit of normal and any AST) hepatic impairment may have increased plasma levels of thiotepa [ see]. This may result in toxicity. Monitor patients with moderate to severe (bilirubin levels greater than 3 times upper limit of normal and any AST) hepatic impairment for signs and symptoms of toxicity following treatment with TEPADINA for an extended period of time.
+Thiotepa is extensively metabolized in the liver. Patients with moderate (bilirubin levels greater than 1.5 times to 3 times the upper limit of normal and any AST) hepatic impairment may have increased plasma levels of thiotepa. This may result in toxicity. Monitor patients with moderate to severe (bilirubin levels greater than 3 times upper limit of normal and any AST) hepatic impairment for signs and symptoms of toxicity following treatment with TEPADINA for an extended period of time.
 
 ## Overdosage
 
 There is no experience with overdoses of thiotepa. The most important adverse reactions expected in case of overdose are myeloablation and pancytopenia. There is no known antidote for thiotepa. Monitor the hematological status closely and provide vigorous supportive measures as medically indicated.
-
-## Description

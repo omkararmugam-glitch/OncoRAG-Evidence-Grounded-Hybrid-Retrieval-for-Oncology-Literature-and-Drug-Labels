@@ -5,7 +5,6 @@
 > PDQ last updated: March 28, 2025.
 > Curated excerpt: water-filled to ~7000 words across 6 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Bile Duct Cancer
 
 Cancer of the bile duct (also called cholangiocarcinoma) is extremely rare. The true incidence of bile duct cancer is unknown because establishing an accurate diagnosis is difficult.

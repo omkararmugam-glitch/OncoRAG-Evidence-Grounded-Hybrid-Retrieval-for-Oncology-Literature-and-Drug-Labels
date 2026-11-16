@@ -54,5 +54,3 @@ In statistical modelling, approaches like Poisson regression (for counts of even
 We could assume a disease noted by , and no disease noted by , exposure noted by , and no exposure noted by . The relative risk can be written as
 
 This way the relative risk can be interpreted in Bayesian terms as the posterior ratio of the exposure (i.e. after seeing the disease) normalized by the prior ratio of exposure. If the posterior ratio of exposure is similar to that of the prior, the effect is approximately 1, indicating no association with the disease, since it didn't change beliefs of the exposure. If on the other hand, the posterior ratio of exposure is smaller or higher than that of the prior ratio, then the disease has changed the view of the exposure danger, and the magnitude of this change is the relative risk.
-
-## Numerical example

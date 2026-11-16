@@ -75,7 +75,7 @@ Neulasta is contraindicated in patients with a history of a serious hypersensiti
 
 **5.6 Glomerulonephritis.** Glomerulonephritis has occurred in patients receiving Neulasta. The diagnoses were based upon azotemia, hematuria (microscopic and macroscopic), proteinuria, and renal biopsy. Generally, events of glomerulonephritis resolved after dose-reduction or discontinuation of Neulasta. If glomerulonephritis is suspected, evaluate for cause. If causality is likely, consider dose-reduction or interruption of Neulasta.
 
-**5.7 Leukocytosis.** White blood cell (WBC) counts of 100 × 109/L or greater have been observed in patients receiving Neulasta. Monitoring of complete blood count (CBC) during Neulasta therapy is recommended.
+**5.7 Leukocytosis.** White blood cell (WBC) counts of 100 × 10^9/L or greater have been observed in patients receiving Neulasta. Monitoring of complete blood count (CBC) during Neulasta therapy is recommended.
 
 **5.8 Thrombocytopenia.** Neulasta can cause thrombocytopenia. Monitor platelet counts during Neulasta therapy.
 
@@ -112,7 +112,7 @@ Large and Medium Vessel Arteritis
 
 Risk Summary
 Although available data with Neulasta use in pregnant women are insufficient to establish whether there is a drug associated risk of major birth defects, miscarriage, or adverse maternal or fetal outcomes, there are available data from published studies in pregnant women exposed to filgrastim products. These studies have not established an association of filgrastim product use during pregnancy with major birth defects, miscarriage, or adverse maternal or fetal outcomes.
-In animal studies, no evidence of reproductive/developmental toxicity occurred in the offspring of pregnant rats that received cumulative doses of pegfilgrastim approximately 10 times the recommended human dose (based on body surface area). In pregnant rabbits, increased embryolethality and spontaneous abortions occurred at 4 times the maximum recommended human dose simultaneously with signs of maternal toxicity (see).
+In animal studies, no evidence of reproductive/developmental toxicity occurred in the offspring of pregnant rats that received cumulative doses of pegfilgrastim approximately 10 times the recommended human dose (based on body surface area). In pregnant rabbits, increased embryolethality and spontaneous abortions occurred at 4 times the maximum recommended human dose simultaneously with signs of maternal toxicity.
 The estimated background risk of major birth defects and miscarriage for the indicated population is unknown. All pregnancies have a background risk of birth defect, loss, or other adverse outcomes. In the U.S. general population, the estimated background risks of major birth defects and miscarriage in clinically recognized pregnancies is 2-4% and 15-20%, respectively.
 Data
 Animal Data
@@ -163,5 +163,3 @@ Pediatric Patients with Cancer Receiving Myelosuppressive Chemotherapy
 The pharmacokinetics and safety of pegfilgrastim were studied in 37 pediatric patients with sarcoma in Study 4. The mean (± standard deviation [SD]) systemic exposure (AUC0-inf) of Neulasta after subcutaneous administration at 100 mcg/kg was 47.9 (± 22.5) mcg∙hr/mL in the youngest age group (0 to 5 years, n = 11), 22.0 (± 13.1) mcg∙hr/mL in the 6 to 11 years age group (n = 10), and 29.3 (± 23.2) mcg∙hr/mL in the 12 to 21 years age group (n = 13). The terminal elimination half-lives of the corresponding age groups were 30.1 (± 38.2) hours, 20.2 (± 11.3) hours, and 21.2 (± 16.0) hours, respectively.
 Patients Acutely Exposed to Myelosuppressive Doses of Radiation
 The pharmacokinetics of pegfilgrastim is not available in patients acutely exposed to myelosuppressive doses of radiation. Based on limited pharmacokinetic data in irradiated non-human primates, the area under the concentration-time curve (AUC), reflecting the exposure to pegfilgrastim in non-human primates following a 300 mcg/kg dose of Neulasta, appears to be greater than in humans receiving a 6 mg dose. Results from population modeling and simulation indicate that two 6 mg doses of Neulasta administered one week apart in adults result in clinically relevant effects on duration of grade 3 and 4 neutropenia. In addition, weight-based dosing in pediatric patients weighing less than 45 kg provides exposures comparable to those in adults receiving two 6 mg doses one week apart.
-
-## Clinical Studies

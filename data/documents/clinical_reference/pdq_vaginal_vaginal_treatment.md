@@ -5,10 +5,7 @@
 > PDQ last updated: April 3, 2025.
 > Curated excerpt: all 8 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Vaginal Cancer
-
-Go to Patient Version
 
 Carcinomas of the vagina are uncommon tumors comprising about 2% of the cancers that arise in the female genital system. Squamous cell carcinoma (SCC) accounts for approximately 80% to 90% of vaginal cancer cases and adenocarcinoma accounts for 5% to 10% of vaginal cancer cases.
 

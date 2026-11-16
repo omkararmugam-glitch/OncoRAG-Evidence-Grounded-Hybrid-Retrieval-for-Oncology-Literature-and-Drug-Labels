@@ -5,10 +5,7 @@
 > PDQ last updated: November 7, 2024.
 > Curated excerpt: all 6 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Cognitive Impairment in Cancer Survivors
-
-Go to Patient Version
 
 Cancer survivors report more symptoms of cognitive impairment than people without a history of cancer. Formal neuropsychological testing demonstrates a range of objective cognitive deficits in some but not all survivors who report symptoms, compared with healthy controls. These deficits include the following:
 

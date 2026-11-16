@@ -5,10 +5,7 @@
 > PDQ last updated: September 18, 2024.
 > Curated excerpt: all 6 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About AIDS-Related Lymphoma
-
-Go to Patient Version
 
 ### Background and Definitions
 

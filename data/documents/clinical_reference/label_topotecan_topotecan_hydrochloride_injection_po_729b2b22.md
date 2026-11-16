@@ -11,7 +11,7 @@
 
 ## Boxed Warning
 
-Topotecan hydrochloride for injection can cause severe myelosuppression. Administer first cycle only to patients with baseline neutrophil counts of greater than or equal to 1,500/mm 3and platelet counts greater than or equal to 100,000/mm 3. Monitor blood cell counts.
+Topotecan hydrochloride for injection can cause severe myelosuppression. Administer first cycle only to patients with baseline neutrophil counts of greater than or equal to 1,500/mm3 and platelet counts greater than or equal to 100,000/mm3. Monitor blood cell counts.
 
 ## Indications and Usage
 
@@ -25,20 +25,20 @@ Topotecan hydrochloride for injection can cause severe myelosuppression. Adminis
 
 **2.1 Important Safety Information.** Verify dosage using body surface area. Do not exceed a single dose of 4 mg intravenously.
 
-**2.2 Recommended Dosage for Ovarian Cancer.** The recommended dosage of topotecan hydrochloride for injection is 1.5 mg/m 2by intravenous infusion over 30 minutes daily for 5 consecutive days, starting on Day 1 of a 21-day cycle until disease progression or unacceptable toxicity.
+**2.2 Recommended Dosage for Ovarian Cancer.** The recommended dosage of topotecan hydrochloride for injection is 1.5 mg/m2 by intravenous infusion over 30 minutes daily for 5 consecutive days, starting on Day 1 of a 21-day cycle until disease progression or unacceptable toxicity.
 
-**2.3 Recommended Dosage for Small Cell Lung Cancer (SCLC).** The recommended dosage of topotecan hydrochloride for injection is 1.5 mg/m 2by intravenous infusion over 30 minutes daily for 5 consecutive days, starting on Day 1 of a 21-day cycle.
+**2.3 Recommended Dosage for Small Cell Lung Cancer (SCLC).** The recommended dosage of topotecan hydrochloride for injection is 1.5 mg/m2 by intravenous infusion over 30 minutes daily for 5 consecutive days, starting on Day 1 of a 21-day cycle.
 
-**2.4 Recommended Dosage for Cervical Cancer.** The recommended dosage of topotecan hydrochloride for injection is 0.75 mg/m 2by intravenous infusion over 30 minutes daily on Days 1, 2, and 3, in combination with cisplatin 50 mg/m 2on Day 1, of a 21-day cycle.
+**2.4 Recommended Dosage for Cervical Cancer.** The recommended dosage of topotecan hydrochloride for injection is 0.75 mg/m2 by intravenous infusion over 30 minutes daily on Days 1, 2, and 3, in combination with cisplatin 50 mg/m2 on Day 1, of a 21-day cycle.
 
 **2.5 Dosage Modifications for Adverse Reactions.** Hematologic
-Do not administer subsequent cycles of topotecan hydrochloride for injection until neutrophils recover to greater than 1,000/mm 3, platelets recover to greater than 100,000/mm 3, and hemoglobin levels recover to greater than or equal to 9 g/dL (with transfusion if necessary).
-For topotecan hydrochloride for injection as a single agent, reduce the dose to 1.25 mg/m 2/day for:
-neutrophil counts of less than 500/mm 3or administer granulocyte-colony stimulating factor (G-CSF) starting no sooner than 24 hours following the last dose
-platelet counts less than 25,000/mm 3during previous cycle
-For topotecan hydrochloride for injection in combination with cisplatin, reduce the dose to 0.6 mg/m 2/day (and further to 0.45 mg/m 2if necessary) for:
-febrile neutropenia (defined as neutrophil counts less than 1,000/mm 3with temperature of greater than or equal to 38.0°C (100.4°F) or administer G-CSF starting no sooner than 24 hours following the last dose
-platelet counts less than 25,000/mm 3during previous cycle
+Do not administer subsequent cycles of topotecan hydrochloride for injection until neutrophils recover to greater than 1,000/mm3, platelets recover to greater than 100,000/mm3, and hemoglobin levels recover to greater than or equal to 9 g/dL (with transfusion if necessary).
+For topotecan hydrochloride for injection as a single agent, reduce the dose to 1.25 mg/m2/day for:
+neutrophil counts of less than 500/mm3 or administer granulocyte-colony stimulating factor (G-CSF) starting no sooner than 24 hours following the last dose
+platelet counts less than 25,000/mm3 during previous cycle
+For topotecan hydrochloride for injection in combination with cisplatin, reduce the dose to 0.6 mg/m2/day (and further to 0.45 mg/m2 if necessary) for:
+febrile neutropenia (defined as neutrophil counts less than 1,000/mm3 with temperature of greater than or equal to 38.0°C (100.4°F) or administer G-CSF starting no sooner than 24 hours following the last dose
+platelet counts less than 25,000/mm3 during previous cycle
 
 **2.6 Dosage Modification for Renal Impairment.** For topotecan hydrochloride for injection as a single agent, reduce the dose to 0.75 mg/m2/day for patients with creatinine clearance (CLcr) of 20 to 39 mL/min (calculated with the Cockcroft-Gault method using ideal body weight).
 
@@ -67,7 +67,7 @@ Grade 4 neutropenia occurred in 78% of 879 patients, with a median duration of 7
 Combination with Cisplatin
 Grade 4 neutropenia occurred in 48% and Grade 4 thrombocytopenia occurred in 7% of 147 patients. Grade 3 or 4 anemia occurred in 40% of patients.
 Topotecan can cause fatal typhlitis (neutropenic enterocolitis). Consider the possibility of typhlitis in patients presenting with fever, neutropenia, and abdominal pain.
-Administer the first cycle of topotecan hydrochloride for injection only to patients with a baseline neutrophil count of greater than or equal to 1,500/mm 3and a platelet count greater than or equal to 100,000/mm 3. Monitor blood counts frequently during treatment. Withhold and reduce dose of topotecan hydrochloride for injection based on neutrophil counts, platelet counts and hemoglobin levels.
+Administer the first cycle of topotecan hydrochloride for injection only to patients with a baseline neutrophil count of greater than or equal to 1,500/mm3 and a platelet count greater than or equal to 100,000/mm3. Monitor blood counts frequently during treatment. Withhold and reduce dose of topotecan hydrochloride for injection based on neutrophil counts, platelet counts and hemoglobin levels.
 
 **5.2 Interstitial Lung Disease.** Interstitial lung disease (ILD), including fatalities, can occur with topotecan hydrochloride for injection. Underlying risk factors include history of ILD, pulmonary fibrosis, lung cancer, thoracic radiation, and use of pneumotoxic drugs or colony stimulating factors. Monitor for pulmonary symptoms indicative of ILD. Permanently discontinue topotecan hydrochloride for injection if ILD is confirmed.
 
@@ -83,7 +83,7 @@ Interstitial Lung Disease (ILD)
 Extravasation and Tissue Injury
 
 **6.1 Clinical Trials Experience.** Because clinical trials are conducted under widely varying conditions, adverse reaction rates observed in the clinical trials of a drug cannot be directly compared with rates in the clinical trials of another drug and may not reflect the rates observed in practice.
-The data in Warnings and Precautions reflect exposure to topotecan hydrochloride for injection from eight trials in which 879 patients with ovarian cancer or small cell lung cancer (SCLC) received topotecan hydrochloride for injection 1.5 mg/m 2by intravenous infusion daily for 5 consecutive days, starting on Day 1 of a 21 day cycle and from one trial (Study GOG 0179) in which 147 patients with cervical cancer received topotecan hydrochloride for injection 0.75 mg/m 2by intravenous infusion daily on Days 1, 2, and 3, with cisplatin 50 mg/m2 by intravenous infusion on Day 1, of a 21-day cycle.
+The data in Warnings and Precautions reflect exposure to topotecan hydrochloride for injection from eight trials in which 879 patients with ovarian cancer or small cell lung cancer (SCLC) received topotecan hydrochloride for injection 1.5 mg/m2 by intravenous infusion daily for 5 consecutive days, starting on Day 1 of a 21 day cycle and from one trial (Study GOG 0179) in which 147 patients with cervical cancer received topotecan hydrochloride for injection 0.75 mg/m2 by intravenous infusion daily on Days 1, 2, and 3, with cisplatin 50 mg/m2 by intravenous infusion on Day 1, of a 21-day cycle.
 Ovarian Cancer
 The safety of topotecan hydrochloride for injection was evaluated in a randomized trial conducted in 226 patients with metastatic ovarian cancer (Study 039). Table 1 shows the incidence of Grade 3 and 4 hematologic and non-hematologic adverse reactions that occurred in patients receiving topotecan hydrochloride for injection.
 Small Cell Lung Cancer (SCLC)
@@ -104,9 +104,9 @@ General and Administration Site Conditions:extravasation, mucosal inflammation
 ## Use in Specific Populations
 
 **8.2 Lactation.** Risk Summary
-There are no data on the presence of topotecan or its metabolites in human milk or their effects on the breastfed infant or on milk production. Lactating rats excrete high concentrations of topotecan in milk (see). Because of the potential for serious adverse reactions in breastfed infants, advise women not to breastfeed during treatment with topotecan hydrochloride for injection and for 1 week after the last dose.
+There are no data on the presence of topotecan or its metabolites in human milk or their effects on the breastfed infant or on milk production. Lactating rats excrete high concentrations of topotecan in milk. Because of the potential for serious adverse reactions in breastfed infants, advise women not to breastfeed during treatment with topotecan hydrochloride for injection and for 1 week after the last dose.
 Data
-Following intravenous administration of topotecan to lactating rats at a dose of 4.72 mg/m 2(about twice the 1.5 mg/m 2clinical dose based on BSA) to lactating rats, topotecan was excreted into milk at concentrations up to 48-fold higher than those in plasma.
+Following intravenous administration of topotecan to lactating rats at a dose of 4.72 mg/m2(about twice the 1.5 mg/m2 clinical dose based on BSA) to lactating rats, topotecan was excreted into milk at concentrations up to 48-fold higher than those in plasma.
 
 **8.3 Females and Males of Reproductive Potential.** Pregnancy Testing
 Verify pregnancy status of females of reproductive potential prior to initiating topotecan hydrochloride for injection.
@@ -128,10 +128,10 @@ Insufficient data are available in patients with CLcr less than 20 mL/min to pro
 ## Use in Specific Populations > Pregnancy
 
 Risk Summary
-Based on animal data and its mechanism of action, topotecan hydrochloride for injection can cause fetal harm when administered to a pregnant woman. There are no available clinical data on the use of topotecan hydrochloride for injection in pregnancy. Topotecan caused embryolethality, fetotoxicity, and teratogenicity in rats and rabbits when administered during organogenesis at doses similar to the clinical dose (see). Advise pregnant women of the potential risk to a fetus.
+Based on animal data and its mechanism of action, topotecan hydrochloride for injection can cause fetal harm when administered to a pregnant woman. There are no available clinical data on the use of topotecan hydrochloride for injection in pregnancy. Topotecan caused embryolethality, fetotoxicity, and teratogenicity in rats and rabbits when administered during organogenesis at doses similar to the clinical dose. Advise pregnant women of the potential risk to a fetus.
 In the U.S. general population, the background risk of major birth defects is 2% to 4% and of miscarriage is 15% to 20% of clinically recognized pregnancies.
 Data
-Animal Data: In rabbits, an intravenous dose of 0.10 mg/kg/day [about equal to the 1.5 mg/m 2clinical dose based on body surface area (BSA)] given on Days 6 through 20 of gestation caused maternal toxicity, embryolethality and reduced fetal body weight. In the rat, an intravenous dose of 0.23 mg/kg/day (about equal to the 1.5 mg/m 2clinical dose based on BSA) given for 14 days before mating through gestation Day 6 caused fetal resorption, microphthalmia, pre-implant loss, and mild maternal toxicity. Administration of an intravenous dose of 0.10 mg/kg/day (about half the 1.5 mg/m 2clinical dose based on BSA) given to rats on Days 6 through 17 of gestation caused an increase in post-implantation mortality. This dose also caused an increase in total fetal malformations. The most frequent malformations were of the eye (microphthalmia, anophthalmia, rosette formation of the retina, coloboma of the retina, ectopic orbit), brain (dilated lateral and third ventricles), skull, and vertebrae.
+Animal Data: In rabbits, an intravenous dose of 0.10 mg/kg/day [about equal to the 1.5 mg/m2 clinical dose based on body surface area (BSA)] given on Days 6 through 20 of gestation caused maternal toxicity, embryolethality and reduced fetal body weight. In the rat, an intravenous dose of 0.23 mg/kg/day (about equal to the 1.5 mg/m2 clinical dose based on BSA) given for 14 days before mating through gestation Day 6 caused fetal resorption, microphthalmia, pre-implant loss, and mild maternal toxicity. Administration of an intravenous dose of 0.10 mg/kg/day (about half the 1.5 mg/m2 clinical dose based on BSA) given to rats on Days 6 through 17 of gestation caused an increase in post-implantation mortality. This dose also caused an increase in total fetal malformations. The most frequent malformations were of the eye (microphthalmia, anophthalmia, rosette formation of the retina, coloboma of the retina, ectopic orbit), brain (dilated lateral and third ventricles), skull, and vertebrae.
 
 ## Use in Specific Populations > Pediatric Use
 
@@ -159,7 +159,7 @@ Topoisomerase I relieves torsional strain in DNA by inducing reversible single-s
 
 ## Clinical Pharmacology > Pharmacokinetics
 
-Following administration of topotecan hydrochloride for injection at doses of 0.5 to 1.5 mg/m 2(0.1 to 0.3 times the recommended single agent dose) administered as a 30-minute infusion, area under the curve (AUC) increases proportionally with dose.
+Following administration of topotecan hydrochloride for injection at doses of 0.5 to 1.5 mg/m2(0.1 to 0.3 times the recommended single agent dose) administered as a 30-minute infusion, area under the curve (AUC) increases proportionally with dose.
 Distribution
 Protein binding of topotecan is approximately 35%.
 Elimination
@@ -181,8 +181,8 @@ Topotecan does not inhibit CYP1A2, CYP2A6, CYP2C8/9, CYP2C19, CYP2D6, CYP2E, CYP
 
 ## Clinical Studies
 
-**14.1 Ovarian Cancer.** The efficacy of Topotecan hydrochloride for injection was evaluated in two clinical trials of 223 patients with metastatic ovarian cancer. All patients had disease that had recurred on, or was unresponsive to, a platinum-containing regimen. Patients in these trials received an initial dose of 1.5 mg/m 2as an intravenous infusion for 5 consecutive days, starting on Day 1 of a 21-day cycle.
-One trial (Study 039) was a randomized trial of 112 patients who received topotecan hydrochloride for injection and of 114 patients who received paclitaxel (175 mg/m 2intravenously over 3 hours on Day 1 of a 21-day cycle). All patients had recurrent ovarian cancer after a platinum-containing regimen or had not responded to at least 1 prior platinum-containing regimen. Patients who did not respond to the trial therapy, or who progressed, could be given the alternative treatment. The efficacy outcome measures were overall response rate, response duration, time to progression, and overall survival (OS).
+**14.1 Ovarian Cancer.** The efficacy of Topotecan hydrochloride for injection was evaluated in two clinical trials of 223 patients with metastatic ovarian cancer. All patients had disease that had recurred on, or was unresponsive to, a platinum-containing regimen. Patients in these trials received an initial dose of 1.5 mg/m2 as an intravenous infusion for 5 consecutive days, starting on Day 1 of a 21-day cycle.
+One trial (Study 039) was a randomized trial of 112 patients who received topotecan hydrochloride for injection and of 114 patients who received paclitaxel (175 mg/m2 intravenously over 3 hours on Day 1 of a 21-day cycle). All patients had recurrent ovarian cancer after a platinum-containing regimen or had not responded to at least 1 prior platinum-containing regimen. Patients who did not respond to the trial therapy, or who progressed, could be given the alternative treatment. The efficacy outcome measures were overall response rate, response duration, time to progression, and overall survival (OS).
 The results of the trial did not show statistically significant improvements in response rates, response duration, time to progression, and OS as shown in Table 4.
 The median time to response was 7.6 weeks (3.1 weeks to 5 months) with topotecan hydrochloride for injection compared with 6 weeks (2.4 weeks to 4.1 months) with paclitaxel. In the cross-over phase, 13% of 61 patients who received topotecan hydrochloride for injection after paclitaxel had a partial response and 10% of 49 patients who received paclitaxel after topotecan hydrochloride for injection had a response (2 complete responses).
 Topotecan hydrochloride for injection was active in ovarian cancer patients who had developed resistance to platinum-containing therapy, defined as tumor progression while on, or tumor relapse within 6 months after completion of, a platinum-containing regimen. One complete and 6 partial responses were seen in 60 patients, for a response rate of 12%. In the same trial, there were no complete responders and 4 partial responders on the paclitaxel arm, for a response rate of 7%.
@@ -190,18 +190,18 @@ Topotecan hydrochloride for injection was also studied in an open-label, non-com
 
 **14.2 Small Cell Lung Cancer (SCLC).** The efficacy of Topotecan hydrochloride for injection was evaluated in 426 patients with recurrent or progressive small cell lung cancer (SCLC) in a randomized, comparative trial and in 3 single-arm trials.
 Randomized Comparative Trial
-In a randomized, comparative trial, 211 patients were randomized 1:1 to receive topotecan hydrochloride for injection (1.5 mg/m 2once daily intravenously for 5 days starting on Day 1 of a 21-day cycle) or CAV (cyclophosphamide 1,000 mg/m 2, doxorubicin 45 mg/m 2, vincristine 2 mg administered sequentially on Day 1 of a 21-day cycle). All patients were considered sensitive to first-line chemotherapy (responders who then subsequently progressed greater than or equal to 60 days after completion of first-line therapy). A total of 77% of patients treated with topotecan hydrochloride for injection and 79% of patients treated with CAV received platinum/etoposide with or without other agents as first-line chemotherapy. The efficacy outcome measures were overall response rate, response duration, time to progression or OS.
+In a randomized, comparative trial, 211 patients were randomized 1:1 to receive topotecan hydrochloride for injection (1.5 mg/m2 once daily intravenously for 5 days starting on Day 1 of a 21-day cycle) or CAV (cyclophosphamide 1,000 mg/m2, doxorubicin 45 mg/m2, vincristine 2 mg administered sequentially on Day 1 of a 21-day cycle). All patients were considered sensitive to first-line chemotherapy (responders who then subsequently progressed greater than or equal to 60 days after completion of first-line therapy). A total of 77% of patients treated with topotecan hydrochloride for injection and 79% of patients treated with CAV received platinum/etoposide with or without other agents as first-line chemotherapy. The efficacy outcome measures were overall response rate, response duration, time to progression or OS.
 The results of the trial did not show statistically significant improvements in response rate, response duration, time to progression, or OS as shown in Table 5.
 The median time to response was similar in both arms: Topotecan hydrochloride for injection, 6 weeks (2.4 weeks to 3.6 months) versus CAV, 6 weeks (5.1 weeks to 4.2 months).
 Changes on a disease-related symptom scale are presented in Table 6. It should be noted that not all patients had all symptoms, nor did all patients respond to all questions. Each symptom was rated on a 4-category scale with an improvement defined as a change in 1 category from baseline sustained over 2 courses. Limitations in interpretation of the rating scale and responses preclude formal statistical analysis.
 Single-Arm Trials
 Topotecan hydrochloride for injection was also studied in three open-label, non-comparative trials (Studies 014, 092 and 053) in a total of 319 patients with recurrent or progressive SCLC after treatment with first-line chemotherapy. In all three trials, patients were stratified as either sensitive (responders who then subsequently progressed greater than or equal to 90 days after completion of first-line therapy) or refractory (no response to first-line chemotherapy or who responded to first-line therapy and then progressed within 90 days of completing first-line therapy). Response rates ranged from 11% to 31% for sensitive patients and 2% to 7% for refractory patients. Median time to progression and median survival were similar in all three trials and the comparative trial.
 
-**14.3 Cervical Cancer.** The efficacy of topotecan hydrochloride for injection was evaluated in a multi-center, randomized (1:1), open-label study (Study GOG 0179) conducted in 147 patients with histologically confirmed Stage IV-B, recurrent, or persistent cervical cancer considered not amenable to curative treatment with surgery and/or radiation. Patients were randomized to topotecan hydrochloride for injection (0.75 mg/m 2once daily intravenously for 3 consecutive days starting on Day 1 of a 21-day cycle) with cisplatin (50 mg/m 2intravenously on Day 1) or cisplatin as a single agent. Fifty-six percent of patients treated with topotecan hydrochloride for injection with cisplatin and 56% of patients treated with cisplatin had received prior cisplatin with or without other agents as first-line chemotherapy. The efficacy outcome measure was OS.
+**14.3 Cervical Cancer.** The efficacy of topotecan hydrochloride for injection was evaluated in a multi-center, randomized (1:1), open-label study (Study GOG 0179) conducted in 147 patients with histologically confirmed Stage IV-B, recurrent, or persistent cervical cancer considered not amenable to curative treatment with surgery and/or radiation. Patients were randomized to topotecan hydrochloride for injection (0.75 mg/m2 once daily intravenously for 3 consecutive days starting on Day 1 of a 21-day cycle) with cisplatin (50 mg/m2 intravenously on Day 1) or cisplatin as a single agent. Fifty-six percent of patients treated with topotecan hydrochloride for injection with cisplatin and 56% of patients treated with cisplatin had received prior cisplatin with or without other agents as first-line chemotherapy. The efficacy outcome measure was OS.
 Median OS of eligible patients receiving topotecan hydrochloride for injection with cisplatin was 9.4 months (95% CI: 7.9, 11.9) compared with 6.5 months (95% CI: 5.8, 8.8) among patients randomized to cisplatin alone with a log rank P-value of 0.033 (significance level was 0.044 after adjusting for the interim analysis). The unadjusted hazard ratio for OS was 0.76 (95% CI: 0.59, 0.98).
 Figure 1. Kaplan-Meier Curves for Overall Survival in Cervical Cancer in Study GOG 0179
 
 ## Nonclinical Toxicology > Carcinogenesis, Mutagenesis, Impairment of Fertility
 
 Carcinogenicity testing of topotecan has not been performed. Topotecan is known to be genotoxic to mammalian cells and is a probable carcinogen. Topotecan was mutagenic to L5178Y mouse lymphoma cells and clastogenic to cultured human lymphocytes with and without metabolic activation. It was also clastogenic to mouse bone marrow. Topotecan did not cause mutations in bacterial cells.
-Topotecan given to female rats prior to mating at an intravenous dose of 1.4 mg/m 2[about equal to the clinical dose based on body surface area (BSA)] caused superovulation possibly related to inhibition of follicular atresia. This dose given to pregnant female rats also caused increased pre-implantation loss. Studies in dogs given at an intravenous dose of 0.4 mg/m 2(about 0.25 times the clinical dose based on BSA) of topotecan daily for a month suggest that treatment may cause an increase in the incidence of multinucleated spermatogonial giant cells in the testes.
+Topotecan given to female rats prior to mating at an intravenous dose of 1.4 mg/m2[about equal to the clinical dose based on body surface area (BSA)] caused superovulation possibly related to inhibition of follicular atresia. This dose given to pregnant female rats also caused increased pre-implantation loss. Studies in dogs given at an intravenous dose of 0.4 mg/m2(about 0.25 times the clinical dose based on BSA) of topotecan daily for a month suggest that treatment may cause an increase in the incidence of multinucleated spermatogonial giant cells in the testes.

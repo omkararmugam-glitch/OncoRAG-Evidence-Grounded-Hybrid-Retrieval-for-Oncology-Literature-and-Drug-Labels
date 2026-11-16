@@ -1,5 +1,6 @@
 import { AnswerMarkdown } from "../components/AnswerMarkdown";
 import type { ContextBlockRef } from "../api/client";
+import { tierLabel } from "../lib/format";
 import { DepthControl } from "./DepthControl";
 import { splitSections } from "./sections";
 
@@ -24,6 +25,11 @@ export function AnswerSections({
 }) {
   const excludeChunkIds = (blocks ?? []).map((block) => block.chunk_id);
   const segments = splitSections(markdown);
+  // One tier badge per section when the whole answer rests on one tier; when
+  // the answer spans tiers, each citation chip names its own tier instead.
+  const tiers = new Set((blocks ?? []).map((block) => block.source_tier));
+  const spansTiers = tiers.size > 1;
+  const onlyTier = tiers.size === 1 ? [...tiers][0]! : null;
 
   return (
     <div>
@@ -33,7 +39,13 @@ export function AnswerSections({
             markdown={segment.markdown}
             blocks={blocks}
             onCitationClick={onCitationClick}
+            chipStyle={spansTiers ? "tier" : "compact"}
           />
+          {!spansTiers && onlyTier && segment.heading && /\[\d+\]/.test(segment.markdown) ? (
+            <p className="mt-1 text-xs text-muted" data-testid="tier-badge">
+              Source type for this section: <span className="font-medium">{tierLabel(onlyTier)}</span>
+            </p>
+          ) : null}
           {segment.expandable && segment.heading ? (
             <DepthControl
               subject={{

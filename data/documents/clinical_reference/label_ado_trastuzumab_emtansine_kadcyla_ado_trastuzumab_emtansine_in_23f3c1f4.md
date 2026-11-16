@@ -170,5 +170,3 @@ KADCYLA (ado-trastuzumab emtansine) is a HER2-targeted antibody-drug conjugate (
 The antibody trastuzumab, is a well characterized recombinant monoclonal antibody product produced by mammalian (Chinese hamster ovary) cells, and the small molecule components (DM1 and MCC) are produced by chemical synthesis. Ado-trastuzumab emtansine contains an average of 3.5 DM1 molecules per antibody. Ado-trastuzumab emtansine has the following chemical structure:
 Note: The bracketed structure is DM1 plus MCC which represents the emtansine component. The n is, on average, 3.5 DM1 molecules per trastuzumab (Mab) molecule.
 KADCYLA (ado-trastuzumab emtansine) is a sterile, white to off-white preservative free lyophilized powder in single-dose vials. Each vial contains 100 mg or 160 mg ado-trastuzumab emtansine. Following reconstitution, each single-dose vial contains ado-trastuzumab emtansine (20 mg/mL), polysorbate 20 [0.02% (w/v)], sodium succinate (10 mM), and sucrose [6% (w/v)] with a pH of 5.0. The resulting solution containing 20 mg/mL ado-trastuzumab emtansine is administered by intravenous infusion following dilution.
-
-## Clinical Pharmacology > Mechanism of Action

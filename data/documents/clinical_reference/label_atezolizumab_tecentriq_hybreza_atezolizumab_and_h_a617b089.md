@@ -191,7 +191,7 @@ Complications of Allogeneic HSCT after PD-1/PD-L1 Inhibitors
 
 Risk Summary
 Based on its mechanism of action, TECENTRIQ HYBREZA can cause fetal harm when administered to a pregnant woman. There are no available data on the use of TECENTRIQ HYBREZA in pregnant women.
-Animal studies have demonstrated that inhibition of the PD-L1/PD-1 pathway can lead to increased risk of immune-related rejection of the developing fetus resulting in fetal death (see). Advise females of reproductive potential of the potential risk to a fetus.
+Animal studies have demonstrated that inhibition of the PD-L1/PD-1 pathway can lead to increased risk of immune-related rejection of the developing fetus resulting in fetal death. Advise females of reproductive potential of the potential risk to a fetus.
 In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2% to 4% and 15% to 20%, respectively.
 
 Data

@@ -5,10 +5,7 @@
 > PDQ last updated: May 16, 2025.
 > Curated excerpt: all 6 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Transitional Cell Cancer of the Renal Pelvis and Ureter
-
-Go to Health Professional Version
 
 ### Transitional cell cancer of the renal pelvis and ureter is a type of cancer that forms in the transitional cells of the renal pelvis and ureter.
 

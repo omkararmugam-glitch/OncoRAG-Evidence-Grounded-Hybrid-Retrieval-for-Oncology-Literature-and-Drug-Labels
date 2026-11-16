@@ -106,5 +106,3 @@ The heterogeneous and real-world demographics within our cohort included subgrou
 The design of this multicentre cohort enhances its relevance to everyday oncology practice, where rigid trial eligibility thresholds may not reflect clinical reality. Despite the modest sample size, our findings yield valuable hypothesis-generating evidence supporting the need for individualised treatment strategies in this high-risk group. Specifically, diffusion capacity, ILD subtype, and performance status should be considered in future stratification models. Validation in larger, multicentre cohorts will be essential to confirm these observations and guide risk-adapted SABR protocols in ILD-associated NSCLC.
 
 This study received no external funding. The authors declare that no commercial or financial relationships influenced the study design, data collection, analysis, interpretation, or manuscript preparation. The research was conducted independently as part of an institutional clinical service evaluation.
-
-## Conclusions

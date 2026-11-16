@@ -5,10 +5,7 @@
 > PDQ last updated: November 26, 2024.
 > Curated excerpt: all 7 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Childhood Craniopharyngioma
-
-Go to Patient Version
 
 Primary brain tumors, including craniopharyngiomas, are a diverse group of diseases that together constitute the most common solid tumors of childhood. Brain tumors are classified according to an integrated assessment of histology and molecular characteristics, with tumor location and extent of spread as important factors that affect treatment and prognosis.
 

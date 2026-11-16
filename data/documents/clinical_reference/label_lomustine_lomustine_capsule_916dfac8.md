@@ -11,9 +11,9 @@
 ## Boxed Warning
 
 DELAYED MYELOSUPPRESSION
-Lomustine Capsules cause myelosuppression including fatal myelosuppression. Myelosuppression is delayed, dose-related, and cumulative; occurring 4 to 6 weeks after drug administration and persisting for 1 to 2 weeks. Thrombocytopenia is generally more severe than leukopenia. Cumulative myelosuppression from Lomustine Capsules is manifested by greater severity and longer duration of cytopenias. Monitor blood counts for at least 6 weeks after each dose. Do not give Lomustine Capsules more frequently than every 6 weeks [see,].
+Lomustine Capsules cause myelosuppression including fatal myelosuppression. Myelosuppression is delayed, dose-related, and cumulative; occurring 4 to 6 weeks after drug administration and persisting for 1 to 2 weeks. Thrombocytopenia is generally more severe than leukopenia. Cumulative myelosuppression from Lomustine Capsules is manifested by greater severity and longer duration of cytopenias. Monitor blood counts for at least 6 weeks after each dose. Do not give Lomustine Capsules more frequently than every 6 weeks.
 RISK OF OVERDOSAGE
-PRESCRIBE, DISPENSE, AND ADMINISTER ONLY ENOUGH CAPSULES FOR ONE DOSE. Fatal toxicity occurs with overdosage of Lomustine Capsules. Both physician and pharmacist should emphasize to the patient that only one dose of Lomustine Capsules is taken every 6 weeks [see,].
+PRESCRIBE, DISPENSE, AND ADMINISTER ONLY ENOUGH CAPSULES FOR ONE DOSE. Fatal toxicity occurs with overdosage of Lomustine Capsules. Both physician and pharmacist should emphasize to the patient that only one dose of Lomustine Capsules is taken every 6 weeks.
 
 ## Indications and Usage
 
@@ -27,7 +27,7 @@ PRESCRIBE ONLY ONE DOSE FOR EACH TREATMENT CYCLE. DO NOT DISPENSE ENTIRE CONTAIN
 Confirm the total dose prescribed by the physician and the appropriate combination of capsule strengths.
 Dispense only the appropriate number of Lomustine Capsules required for the administration of a single dose.
 The prescribed dose may consist of two or more different strengths and colors of capsules.
-Instruct patients that Lomustine Capsules are taken as a single oral dose and will not be repeated for at least 6 weeks. Taking more than the recommended dose causes toxicities, including fatal outcomes [see and].
+Instruct patients that Lomustine Capsules are taken as a single oral dose and will not be repeated for at least 6 weeks. Taking more than the recommended dose causes toxicities, including fatal outcomes.
 Lomustine Capsules is a cytotoxic drug. Follow applicable special handling and disposal procedures.1
 To minimize the risk of dermal exposure, always wear impervious gloves when handling bottles containing Lomustine Capsules. Do not break Lomustine Capsules; avoid exposure to broken capsules. If dermal contact occurs, wash areas of skin contact immediately and thoroughly.
 

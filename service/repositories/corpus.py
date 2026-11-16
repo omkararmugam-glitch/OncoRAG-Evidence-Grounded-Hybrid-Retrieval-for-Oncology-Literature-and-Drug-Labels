@@ -56,6 +56,7 @@ class ManifestRow:
     cancer_type: str | None = None
     words: int | None = None
     fetched_at: datetime | None = None
+    source_type: str | None = None
 
 
 @dataclass
@@ -71,6 +72,7 @@ class DocumentRecord:
     source_url: str | None = None
     cancer_type: str | None = None
     source: str | None = None
+    source_type: str | None = None
     license: str | None = None
     words: int | None = None
     fetched_at: datetime | None = None
@@ -132,6 +134,7 @@ class CorpusRepository:
                     cancer_type=row.get("cancer_type"),
                     words=row.get("words"),
                     fetched_at=_parse_datetime(row.get("fetched_at")),
+                    source_type=row.get("source_type"),
                 )
 
     def _load_ingestion_manifest(self, index_dir: Path) -> None:
@@ -172,6 +175,7 @@ class CorpusRepository:
                 or (manifest.url if manifest else None),
                 cancer_type=manifest.cancer_type if manifest else None,
                 source=manifest.source if manifest else None,
+                source_type=manifest.source_type if manifest else None,
                 license=manifest.license if manifest else None,
                 words=(manifest.words if manifest else None) or ingestion.get("word_count"),
                 fetched_at=manifest.fetched_at if manifest else None,

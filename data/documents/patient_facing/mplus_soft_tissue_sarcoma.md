@@ -14,5 +14,3 @@ Your soft tissues connect, support, or surround other tissues. Examples include 
 No one knows exactly what causes these cancers. They are not common, but you have a higher risk if you have been exposed to certain chemicals, have had radiation therapy, or have certain genetic diseases.
 
 Doctors diagnose soft tissue sarcomas with a biopsy. Treatments include surgery to remove the tumor, radiation therapy, chemotherapy, or a combination.
-
-NIH: National Cancer Institute

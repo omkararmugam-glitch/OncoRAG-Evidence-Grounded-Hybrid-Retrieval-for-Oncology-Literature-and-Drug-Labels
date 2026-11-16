@@ -5,10 +5,7 @@
 > PDQ last updated: July 19, 2024.
 > Curated excerpt: all 10 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Gestational Trophoblastic Disease
-
-Go to Patient Version
 
 Gestational trophoblastic disease (GTD) is a broad term encompassing both benign and malignant growths arising from products of conception in the uterus.
 

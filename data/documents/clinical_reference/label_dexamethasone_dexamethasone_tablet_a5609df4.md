@@ -41,8 +41,8 @@
 It Should Be Emphasized That Dosage Requirements Are Variable And Must Be Individualized On The Basis Of The Disease Under Treatment And The Response Of The Patient.
 After a favorable response is noted, the proper maintenance dosage should be determined by decreasing the initial drug dosage in small decrements at appropriate time intervals until the lowest dosage that maintains an adequate clinical response is reached.
 Situations which may make dosage adjustments necessary are changes in clinical status secondary to remissions or exacerbations in the disease process, the patient's individual drug responsiveness and the effect of patient exposure to stressful situations not directly related to the disease entity under treatment. In this latter situation it may be necessary to increase the dosage of the corticosteroid for a period of time consistent with the patient's condition. If after long-term therapy the drug is to be stopped, it is recommended that it be withdrawn gradually rather than abruptly.
-In the treatment of acute exacerbations of multiple sclerosis, daily doses of 30 mg of dexamethasone for a week followed by 4 mg to 12 mg every other day for one month have been shown to be effective (see).
-In pediatric patients, the initial dose of dexamethasone may vary depending on the specific disease entity being treated. The range of initial doses is 0.02 mg/kg/day to 0.3 mg/kg/day in three or four divided doses (0.6 mg/m 2bsa/day to 9 mg/m 2bsa/day).
+In the treatment of acute exacerbations of multiple sclerosis, daily doses of 30 mg of dexamethasone for a week followed by 4 mg to 12 mg every other day for one month have been shown to be effective.
+In pediatric patients, the initial dose of dexamethasone may vary depending on the specific disease entity being treated. The range of initial doses is 0.02 mg/kg/day to 0.3 mg/kg/day in three or four divided doses (0.6 mg/m2 bsa/day to 9 mg/m2 bsa/day).
 For the purpose of comparison, the following is the equivalent milligram dosage of the various corticosteroids:
 These dose relationships apply only to oral or intravenous administration of these compounds. When these substances or their derivatives are injected intramuscularly or into joint spaces, their relative properties may be greatly altered.
 In acute, self-limited allergic disorders or acute exacerbations of chronic allergic disorders,the following dosage schedule combining parenteral and oral therapy is suggested:
@@ -75,11 +75,11 @@ Give 2 mg of dexamethasone orally every 6 hours for 48 hours. Twenty-four hour u
 
 ## Contraindications
 
-Systemic fungal infections (see) and in patients who are hypersensitive to any components of these products.
+Systemic fungal infections and in patients who are hypersensitive to any components of these products.
 
 ## Warnings
 
-**General.** Rare instances of anaphylactoid reactions have occurred in patients receiving corticosteroid therapy (see).
+**General.** Rare instances of anaphylactoid reactions have occurred in patients receiving corticosteroid therapy.
 Increased dosage of rapidly acting corticosteroids is indicated in patients on corticosteroid therapy subjected to any unusual stress before, during and after the stressful situation.
 
 **Cardio-Renal.** Average and large doses of corticosteroids can cause elevation of blood pressure, sodium and water retention and increased excretion of potassium. These effects are less likely to occur with the synthetic derivatives except when used in large doses. Dietary salt restriction and potassium supplementation may be necessary. All corticosteroids increase calcium excretion.
@@ -91,7 +91,7 @@ Metabolic clearance of corticosteroids is decreased in hypothyroid patients and 
 **Infections.** General
 Patients who are on corticosteroids are more susceptible to infections than are healthy individuals. There may be decreased resistance and inability to localize infection when corticosteroids are used. Infection with any pathogen (viral, bacterial, fungal, protozoan or helminthic) in any location of the body may be associated with the use of corticosteroids alone or in combination with other immunosuppressive agents. These infections may be mild to severe. With increasing doses of corticosteroids, the rate of occurrence of infectious complications increases. Corticosteroids may also mask some signs of current infection.
 Fungal Infections
-Corticosteroids may exacerbate systemic fungal infections and therefore should not be used in the presence of such infections unless they are needed to control life-threatening drug reactions. There have been cases reported in which concomitant use of amphotericin B and hydrocortisone was followed by cardiac enlargement and congestive heart failure (see).
+Corticosteroids may exacerbate systemic fungal infections and therefore should not be used in the presence of such infections unless they are needed to control life-threatening drug reactions. There have been cases reported in which concomitant use of amphotericin B and hydrocortisone was followed by cardiac enlargement and congestive heart failure.
 Special Pathogens
 Latent disease may be activated or there may be an exacerbation of intercurrent infections due to pathogens, including those caused by Amoeba, Candida, Cryptococcus, Mycobacterium, Nocardia, Pneumocystis, Toxoplasma.
 It is recommended that latent amebiasis or active amebiasis be ruled out before initiating corticosteroid therapy in any patient who has spent time in the tropics or any patient with unexplained diarrhea.
@@ -123,7 +123,7 @@ There is an enhanced effect due to decreased metabolism of corticosteroids in pa
 
 **Musculoskeletal.** Corticosteroids decrease bone formation and increase bone resorption both through their effect on calcium regulation (i.e., decreasing absorption and increasing excretion) and inhibition of osteoblast function. This, together with a decrease in the protein matrix of the bone secondary to an increase in protein catabolism and reduced sex hormone production, may lead to inhibition of bone growth in pediatric patients and the development of osteoporosis at any age. Special consideration should be given to patients at increased risk of osteoporosis (e.g., postmenopausal women) before initiating corticosteroid therapy.
 
-**Neuro-Psychiatric.** Although controlled clinical trials have shown corticosteroids to be effective in speeding the resolution of acute exacerbations of multiple sclerosis, they do not show that they affect the ultimate outcome or natural history of the disease. The studies do show that relatively high doses of corticosteroids are necessary to demonstrate a significant effect (see).
+**Neuro-Psychiatric.** Although controlled clinical trials have shown corticosteroids to be effective in speeding the resolution of acute exacerbations of multiple sclerosis, they do not show that they affect the ultimate outcome or natural history of the disease. The studies do show that relatively high doses of corticosteroids are necessary to demonstrate a significant effect.
 An acute myopathy has been observed with the use of high doses of corticosteroids, most often occurring in patients with disorders of neuromuscular transmission (e.g., myasthenia gravis) or in patients receiving concomitant therapy with neuromuscular blocking drugs (e.g., pancuronium). This acute myopathy is generalized, may involve ocular and respiratory muscles and may result in quadriparesis. Elevation of creatinine kinase may occur. Clinical improvement or recovery after stopping corticosteroids may require weeks to years.
 Psychic derangements may appear when corticosteroids are used, ranging from euphoria, insomnia, mood swings, personality changes and severe depression, to frank psychotic manifestations. Also, existing emotional instability or psychotic tendencies may be aggravated by corticosteroids.
 
@@ -139,7 +139,7 @@ The following adverse reactions have been reported with dexamethasone or other c
 
 **Allergic Reactions.** Anaphylactoid reaction, anaphylaxis, angioedema.
 
-**Cardiovascular.** Bradycardia, cardiac arrest, cardiac arrhythmias, cardiac enlargement, circulatory collapse, congestive heart failure, fat embolism, hypertension, hypertrophic cardiomyopathy in premature infants, myocardial rupture following recent myocardial infarction (see), edema, pulmonary edema, syncope, tachycardia, thromboembolism, thrombophlebitis, vasculitis.
+**Cardiovascular.** Bradycardia, cardiac arrest, cardiac arrhythmias, cardiac enlargement, circulatory collapse, congestive heart failure, fat embolism, hypertension, hypertrophic cardiomyopathy in premature infants, myocardial rupture following recent myocardial infarction, edema, pulmonary edema, syncope, tachycardia, thromboembolism, thrombophlebitis, vasculitis.
 
 **Dermatologic.** Acne, allergic dermatitis, dry scaly skin, ecchymoses and petechiae, erythema, impaired wound healing, increased sweating, rash, striae, suppression of reactions to skin tests, thin fragile skin, thinning scalp hair, urticaria.
 
@@ -167,7 +167,7 @@ Aminoglutethimide may diminish adrenal suppression by corticosteroids.
 Amphotericin B injection and potassium-depleting agents
 When corticosteroids are administered concomitantly with potassium-depleting agents (e.g., amphotericin B, diuretics), patients should be observed closely for development of hypokalemia. In addition, there have been cases reported in which concomitant use of amphotericin B and hydrocortisone was followed by cardiac enlargement and congestive heart failure.
 Antibiotics
-Macrolide antibiotics have been reported to cause a significant decrease in corticosteroid clearance (see).
+Macrolide antibiotics have been reported to cause a significant decrease in corticosteroid clearance.
 Anticholinesterases
 Concomitant use of anticholinesterase agents and corticosteroids may produce severe weakness in patients with myasthenia gravis. If possible, anticholinesterase agents should be withdrawn at least 24 hours before initiating corticosteroid therapy.
 Anticoagulants, oral
@@ -203,7 +203,7 @@ Corticosteroids may suppress reactions to skin tests.
 Thalidomide
 Co-administration with thalidomide should be employed cautiously, as toxic epidermal necrolysis has been reported with concomitant use.
 Vaccines
-Patients on corticosteroid therapy may exhibit a diminished response to toxoids and live or inactivated vaccines due to inhibition of antibody response. Corticosteroids may also potentiate the replication of some organisms contained in live attenuated vaccines. Routine administration of vaccines or toxoids should be deferred until corticosteroid therapy is discontinued if possible (see).
+Patients on corticosteroid therapy may exhibit a diminished response to toxoids and live or inactivated vaccines due to inhibition of antibody response. Corticosteroids may also potentiate the replication of some organisms contained in live attenuated vaccines. Routine administration of vaccines or toxoids should be deferred until corticosteroid therapy is discontinued if possible.
 
 ## Use in Specific Populations > Pregnancy
 
@@ -217,7 +217,7 @@ Systemically administered corticosteroids appear in human milk and could suppres
 ## Use in Specific Populations > Pediatric Use
 
 The efficacy and safety of corticosteroids in the pediatric population are based on the well-established course of effect of corticosteroids, which is similar in pediatric and adult populations. Published studies provide evidence of efficacy and safety in pediatric patients for the treatment of nephrotic syndrome (patients > 2 years of age) and aggressive lymphomas and leukemias (patients > 1 month of age). Other indications for pediatric use of corticosteroids, e.g., severe asthma and wheezing, are based on adequate and well-controlled trials conducted in adults, on the premises that the course of the diseases and their pathophysiology are considered to be substantially similar in both populations.
-The adverse effects of corticosteroids in pediatric patients are similar to those in adults (see). Like adults, pediatric patients should be carefully observed with frequent measurements of blood pressure, weight, height, intraocular pressure and clinical evaluation for the presence of infection, psychosocial disturbances, thromboembolism, peptic ulcers, cataracts and osteoporosis. Pediatric patients who are treated with corticosteroids by any route, including systemically administered corticosteroids, may experience a decrease in their growth velocity. This negative impact of corticosteroids on growth has been observed at low systemic doses and in the absence of laboratory evidence of hypothalamic-pituitary-adrenal (HPA) axis suppression (i.e., cosyntropin stimulation and basal cortisol plasma levels). Growth velocity may therefore be a more sensitive indicator of systemic corticosteroid exposure in pediatric patients than some commonly used tests of HPA axis function. The linear growth of pediatric patients treated with corticosteroids should be monitored and the potential growth effects of prolonged treatment should be weighed against clinical benefits obtained and the availability of treatment alternatives. In order to minimize the potential growth effects of corticosteroids, pediatric patients should be titratedto the lowest effective dose.
+The adverse effects of corticosteroids in pediatric patients are similar to those in adults. Like adults, pediatric patients should be carefully observed with frequent measurements of blood pressure, weight, height, intraocular pressure and clinical evaluation for the presence of infection, psychosocial disturbances, thromboembolism, peptic ulcers, cataracts and osteoporosis. Pediatric patients who are treated with corticosteroids by any route, including systemically administered corticosteroids, may experience a decrease in their growth velocity. This negative impact of corticosteroids on growth has been observed at low systemic doses and in the absence of laboratory evidence of hypothalamic-pituitary-adrenal (HPA) axis suppression (i.e., cosyntropin stimulation and basal cortisol plasma levels). Growth velocity may therefore be a more sensitive indicator of systemic corticosteroid exposure in pediatric patients than some commonly used tests of HPA axis function. The linear growth of pediatric patients treated with corticosteroids should be monitored and the potential growth effects of prolonged treatment should be weighed against clinical benefits obtained and the availability of treatment alternatives. In order to minimize the potential growth effects of corticosteroids, pediatric patients should be titratedto the lowest effective dose.
 
 ## Use in Specific Populations > Geriatric Use
 
@@ -226,5 +226,3 @@ Clinical studies did not include sufficient numbers of subjects aged 65 and over
 ## Overdosage
 
 Treatment of overdosage is by supportive and symptomatic therapy. In the case of acute overdosage, according to the patient's condition, supportive therapy may include gastric lavage or emesis.
-
-## Description

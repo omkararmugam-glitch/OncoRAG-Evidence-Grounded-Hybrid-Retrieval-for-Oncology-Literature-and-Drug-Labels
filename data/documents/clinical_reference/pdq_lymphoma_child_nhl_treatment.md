@@ -5,10 +5,7 @@
 > PDQ last updated: April 17, 2025.
 > Curated excerpt: water-filled to ~7000 words across 10 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Childhood Non-Hodgkin Lymphoma (NHL)
-
-Go to Patient Version
 
 Dramatic improvements in survival have been achieved for children and adolescents with cancer. Between 1975 and 2020, childhood cancer mortality decreased by more than 50%. Between 2013 and 2019, the 5-year relative survival rate was 90% for children and adolescents younger than 20 years with NHL. In 2020, there were an estimated 30,500 survivors of childhood and adolescent NHL in the United States.
 

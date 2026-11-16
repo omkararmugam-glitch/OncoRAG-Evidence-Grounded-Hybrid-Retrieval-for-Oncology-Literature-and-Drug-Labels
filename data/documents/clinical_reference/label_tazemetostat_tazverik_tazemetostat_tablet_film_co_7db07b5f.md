@@ -110,7 +110,7 @@ Advise males with female partners of reproductive potential to use effective con
 ## Use in Specific Populations > Pregnancy
 
 Risk Summary
-Based on findings from animal studies and its mechanism of action, TAZVERIK can cause fetal harm when administered to pregnant women. There are no available data on TAZVERIK use in pregnant women to inform the drug-associated risk. Administration of tazemetostat to pregnant rats and rabbits during organogenesis resulted in dose-dependent increases in skeletal developmental abnormalities in both species beginning at maternal exposures approximately 1.5 times the adult human exposure [AUC0-45h] at the 800 mg twice daily dose (see). Advise pregnant women of the potential risk to a fetus.
+Based on findings from animal studies and its mechanism of action, TAZVERIK can cause fetal harm when administered to pregnant women. There are no available data on TAZVERIK use in pregnant women to inform the drug-associated risk. Administration of tazemetostat to pregnant rats and rabbits during organogenesis resulted in dose-dependent increases in skeletal developmental abnormalities in both species beginning at maternal exposures approximately 1.5 times the adult human exposure [AUC0-45h] at the 800 mg twice daily dose. Advise pregnant women of the potential risk to a fetus.
 In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2% to 4% and 15% to 20%, respectively.
 
 Data

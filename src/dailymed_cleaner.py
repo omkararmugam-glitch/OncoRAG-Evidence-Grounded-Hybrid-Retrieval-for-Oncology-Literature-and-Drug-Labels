@@ -153,6 +153,9 @@ _EMPTY_BRACKETS_RE = re.compile(r"[(\[]\s*[,;:\-\u2013\u2014]*\s*[)\]]")
 # removed: "concentrations,, which".
 _DOUBLED_SEPARATOR_RE = re.compile(r"([,;:])\s*(?:\1\s*)+")
 _SECTION_REF_RE = re.compile(r"\(\s*\d+(?:\.\d+)*\s*\)")
+# What precedes a superscript digit that is an EXPONENT: `mg/m`, `1.73 m`, `mm`,
+# `cm`, `dm`, `km` (area and volume units). See the branch in `_flatten`.
+_UNIT_BEFORE_SCRIPT_RE = re.compile(r"(?:/\s*m|(?<![A-Za-z])m|(?<![A-Za-z])mm|(?<![A-Za-z])cm|(?<![A-Za-z])dm|(?<![A-Za-z])km)$")
 
 
 @dataclass
@@ -207,6 +210,34 @@ def _flatten(element: ET.Element) -> str:
                 if child.tail:
                     parts.append(child.tail)
                 continue
+            # An exponent or subscript digit written `m<sup>2</sup>` or
+            # `10<sup>9</sup>/L`. The SPL source pretty-prints its XML, so there is
+            # often a newline and indentation between the unit and the tag, which
+            # the whitespace collapse below turned into `mg/m 2` and `10 9/L` -
+            # a number that reads as 109, and a unit that no search or check
+            # matches. The whitespace BEFORE the tag is removed when what precedes
+            # it is a unit of length or the base 10, and a space is put AFTER it
+            # when the tail starts with a letter, so `m<sup>2</sup>orally` does not
+            # fuse into `m2orally`. Footnote markers (`procedures.<sup>1</sup>`)
+            # are not touched: nothing before them is a unit.
+            if name in ("sup", "sub") and len(list(child)) == 0 and re.fullmatch(
+                r"\s*[0-9+\-−]{1,3}\s*", child.text or ""
+            ):
+                before = "".join(parts).rstrip()
+                is_ten = re.search(r"(?<![\d.,])10$", before)
+                if is_ten or _UNIT_BEFORE_SCRIPT_RE.search(before):
+                    while parts and parts[-1] != _PARA and not parts[-1].strip():
+                        parts.pop()
+                    if parts and parts[-1] != _PARA:
+                        parts[-1] = parts[-1].rstrip()
+                    digit = (child.text or "").strip()
+                    parts.append(("^" + digit) if is_ten else digit)
+                    tail = child.tail or ""
+                    if tail[:1].isalpha():
+                        parts.append(" ")
+                    if tail:
+                        parts.append(tail)
+                    continue
             # A line break is whitespace. Contributing nothing fused the text
             # either side of it into one token - "laboratory abnormalities" +
             # "Grading is based on" became "abnormalitiesGrading", a word that
@@ -251,6 +282,9 @@ def _strip_empty_brackets(text: str) -> str:
 
 def _clean(text: str) -> str:
     text = _XREF_RE.sub("", text)
+    # `(see <linkHtml>Data</linkHtml>)`: the link subtree is dropped, which left
+    # `(see)` - 500+ times in the corpus. Removed once the link text is gone.
+    text = re.sub(r"[ \t]*\(\s*see\s*[,;]?\s*\)", "", text, flags=re.IGNORECASE)
     text = _SECTION_REF_RE.sub("", text)
     text = _strip_empty_brackets(text)
     text = _DOUBLED_SEPARATOR_RE.sub(r"\1 ", text)
@@ -498,4 +532,9 @@ def to_markdown_document(label: DrugLabel, max_words: int = 4000) -> str:
         header_lines.append(f"Trimmed to ~{max_words} words.")
 
     markdown = provenance_header(label.title, url, header_lines) + "\n" + body_text
-    return re.sub(r"\n{3,}", "\n\n", markdown).rstrip() + "\n"
+    markdown = re.sub(r"\n{3,}", "\n\n", markdown).rstrip() + "\n"
+    # Removes the heading the word budget left with no body (a document that
+    # ended on `## Description`), and any `[see]` the link removal left behind.
+    from .corpus_repair import repair_markdown
+
+    return repair_markdown(markdown)

@@ -25,9 +25,9 @@ treatment of advanced colorectal cancer.
 For adjuvant treatment, continue treatment for up to 12 cycles or unacceptable toxicity.
 For advanced colorectal cancer, continue treatment until disease progression or unacceptable toxicity.
 Day 1
-Administer oxaliplatin injection 85 mg/m 2as an intravenous infusion over 120 minutes and leucovorin 200 mg/m 2as an intravenous infusion over 120 minutes at the same time in separate bags, followed by fluorouracil 400 mg/m 2as intravenous bolus over 2-4 minutes, followed by fluorouracil 600 mg/m 2as a 22-hour continuous infusion.
+Administer oxaliplatin injection 85 mg/m2 as an intravenous infusion over 120 minutes and leucovorin 200 mg/m2 as an intravenous infusion over 120 minutes at the same time in separate bags, followed by fluorouracil 400 mg/m2 as intravenous bolus over 2-4 minutes, followed by fluorouracil 600 mg/m2 as a 22-hour continuous infusion.
 Day 2
-Administer leucovorin 200 mg/m 2as an intravenous infusion over 120 minutes, followed by fluorouracil 400 mg/m 2as intravenous bolus over 2-4 minutes, followed by fluorouracil 600 mg/m 2as a 22-hour continuous infusion.
+Administer leucovorin 200 mg/m2 as an intravenous infusion over 120 minutes, followed by fluorouracil 400 mg/m2 as intravenous bolus over 2-4 minutes, followed by fluorouracil 600 mg/m2 as a 22-hour continuous infusion.
 Refer to the prescribing information for fluorouracil and leucovorin for additional information.
 
 **2.2 Dose Modifications for Adverse Reactions.** Prolongation of infusion time for oxaliplatin injection from 2 hours to 6 hours may mitigate acute toxicities, such as non–life-threatening infusion-related reactions.
@@ -44,7 +44,7 @@ Dosage Modifications for Advanced Colorectal Cancer
 Dosage modifications for adverse reactions for advanced colorectal cancer are presented in Table 2.
 Table 2: Dosage Modifications for Advanced Colorectal Cancer
 
-**2.3 Dose Modifications for Patients with Renal Impairment.** In patients with severe renal impairment (creatinine clearance [CLcr] less than 30 mL/min, calculated by the Cockcroft-Gault equation), reduce the oxaliplatin injection dose to 65 mg/m 2.
+**2.3 Dose Modifications for Patients with Renal Impairment.** In patients with severe renal impairment (creatinine clearance [CLcr] less than 30 mL/min, calculated by the Cockcroft-Gault equation), reduce the oxaliplatin injection dose to 65 mg/m2.
 
 **2.4 Preparation and Administration.** Oxaliplatin injection is a cytotoxic drug. Follow applicable special handling and disposal procedures. 1
 Do not freeze.
@@ -88,7 +88,7 @@ Neuropathy occurred in 82% (all grades) of patients previously untreated for adv
 
 **5.3 Severe Myelosuppression.** Grade 3 or 4 neutropenia occurred in 41% to 44% of patients with colorectal cancer who received oxaliplatin injection with fluorouracil/leucovorin. Sepsis, neutropenic sepsis and septic shock, including fatal outcomes, occurred in patients who received oxaliplatin injection.
 Grade 3 or 4 thrombocytopenia occurred in 2% to 5% of patients with colorectal cancer who received oxaliplatin injection with fluorouracil/leucovorin.
-Monitor complete blood cell count at baseline, before each subsequent cycle and as clinically indicated.Delay oxaliplatin injection until neutrophils are greater than or equal to 1.5 × 10 9/L and platelets are greater than or equal to 75 × 10 9/L. Withhold oxaliplatin injection for sepsis or septic shock. Dose reduce oxaliplatin injection after recovery from grade 4 neutropenia, febrile neutropenia or grade 3-4 thrombocytopenia as recommended.
+Monitor complete blood cell count at baseline, before each subsequent cycle and as clinically indicated.Delay oxaliplatin injection until neutrophils are greater than or equal to 1.5 × 10^9/L and platelets are greater than or equal to 75 × 10^9/L. Withhold oxaliplatin injection for sepsis or septic shock. Dose reduce oxaliplatin injection after recovery from grade 4 neutropenia, febrile neutropenia or grade 3-4 thrombocytopenia as recommended.
 
 **5.4 Posterior Reversible Encephalopathy Syndrome.** PRES occurred in less than 0.1% of patients across clinical trials. Signs and symptoms of PRES can include headache, altered mental functioning, seizures, abnormal vision from blurriness to blindness, associated or not with hypertension. Confirm the diagnosis of PRES with magnetic resonance imaging. Permanently discontinue oxaliplatin injection in patients who develop PRES.
 

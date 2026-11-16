@@ -5,10 +5,7 @@
 > PDQ last updated: August 28, 2020.
 > Curated excerpt: water-filled to ~2500 words across 7 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Gastrointestinal Stromal Tumors
-
-Go to Health Professional Version
 
 ### Gastrointestinal stromal tumor is a disease in which abnormal cells form in the tissues of the gastrointestinal tract.
 

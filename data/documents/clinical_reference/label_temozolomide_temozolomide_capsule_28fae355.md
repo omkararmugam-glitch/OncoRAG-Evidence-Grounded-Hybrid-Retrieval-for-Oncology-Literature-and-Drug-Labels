@@ -196,5 +196,3 @@ The body of the capsules is made of gelatin and is opaque white with the dosage 
 Temozolomide is not directly active but undergoes rapid nonenzymatic conversion at physiologic pH to the reactive compound 5-(3-methyltriazen-1-yl)-imidazole-4-carboxamide (MTIC). The cytotoxicity of MTIC is thought to be primarily due to DNA alkylation, mainly at the O6 and N7 positions of guanine, which causes DNA double strand breaks and results in programmed cell death.
 
 Temozolomide exposure-response relationships and the time course of pharmacodynamic response are unknown.
-
-## Clinical Pharmacology > Pharmacokinetics

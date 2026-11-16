@@ -26,10 +26,10 @@ T cell malignancies have occurred following treatment of hematologic malignancie
 **2.1 Dose.** For autologous use only. For intravenous use only.
 
 Recommended Dosage for MCL
-The target dose is 2 × 106 CAR-positive viable T cells per kg body weight, with a maximum of 2 × 108 CAR-positive viable T cells.
+The target dose is 2 × 10^6 CAR-positive viable T cells per kg body weight, with a maximum of 2 × 10^8 CAR-positive viable T cells.
 
 Recommended Dosage for ALL
-The target dose is 1 × 106 CAR-positive viable T cells per kg body weight, with a maximum of 1 × 108 CAR-positive viable T cells.
+The target dose is 1 × 10^6 CAR-positive viable T cells per kg body weight, with a maximum of 1 × 10^8 CAR-positive viable T cells.
 
 **2.2 Administration.** TECARTUS is for autologous use only. The patient's identity must match the patient identifiers on the TECARTUS cassette and infusion bag. Do not infuse TECARTUS if the information on the patient-specific label does not match the intended patient.
 
@@ -81,8 +81,8 @@ Monitor patients daily for signs and symptoms of neurologic toxicities/immune ef
 ## Dosage Forms and Strengths
 
 TECARTUS is available as a cell suspension for infusion.
-MCL: A single dose of TECARTUS contains 2 × 106 CAR-positive viable T cells per kg of body weight [maximum of 2 × 108 CAR-positive viable T cells (for patients 100 kg and above)] in approximately 68 mL suspension in an infusion bag.
-ALL: A single dose of TECARTUS contains 1 × 106 CAR-positive viable T cells per kg of body weight [maximum of 1 × 108 CAR-positive viable T cells (for patients 100 kg and above)] in approximately 68 mL suspension in an infusion bag.
+MCL: A single dose of TECARTUS contains 2 × 10^6 CAR-positive viable T cells per kg of body weight [maximum of 2 × 10^8 CAR-positive viable T cells (for patients 100 kg and above)] in approximately 68 mL suspension in an infusion bag.
+ALL: A single dose of TECARTUS contains 1 × 10^6 CAR-positive viable T cells per kg of body weight [maximum of 1 × 10^8 CAR-positive viable T cells (for patients 100 kg and above)] in approximately 68 mL suspension in an infusion bag.
 
 ## Contraindications
 
@@ -146,7 +146,7 @@ Due to the on-target effect of TECARTUS, a period of B cell aplasia is expected.
 
 ## Clinical Pharmacology > Pharmacokinetics
 
-Following infusion (target dose of 2 × 106 anti-CD19 CAR T cells/kg) of TECARTUS in Study 1, anti-CD19 CAR T cells exhibited an initial rapid expansion followed by a decline to near baseline levels by 3 months. Peak levels of anti-CD19 CAR T cells occurred within the first 15 days after TECARTUS infusion. Following infusion (target dose of 1 × 106 anti-CD19 CAR T cells/kg) of TECARTUS in Study 2 (Phase 2), anti-CD19 CAR T cells exhibited an initial rapid expansion followed by a decline to near baseline levels by 6 months. Median anti-CD19 CAR T cell time to peak was 15 days after TECARTUS infusion.
+Following infusion (target dose of 2 × 10^6 anti-CD19 CAR T cells/kg) of TECARTUS in Study 1, anti-CD19 CAR T cells exhibited an initial rapid expansion followed by a decline to near baseline levels by 3 months. Peak levels of anti-CD19 CAR T cells occurred within the first 15 days after TECARTUS infusion. Following infusion (target dose of 1 × 10^6 anti-CD19 CAR T cells/kg) of TECARTUS in Study 2 (Phase 2), anti-CD19 CAR T cells exhibited an initial rapid expansion followed by a decline to near baseline levels by 6 months. Median anti-CD19 CAR T cell time to peak was 15 days after TECARTUS infusion.
 
 Description of Pharmacokinetics in Adult r/r MCL
 In Study 1 Cohort 1, the number of anti-CD19 CAR T cells in blood was associated with objective response [complete remission (CR) or partial remission (PR)]. Median peak anti-CD19 CAR T cell level in responders was 102.4 cells/µL (range: 0.2 to 2589.5 cells/µL; n = 51), and in nonresponders was 12.0 cells/µL (range: 0.2 to 1364.0 cells/µL, n = 8). The median AUC0-28 in patients with an objective response was 1487.0 cells/µL•days (range: 3.8 to 2.77E+04 cells/µL•days; n = 51) versus 169.5 cells/µL•days in nonresponders (range: 1.8 to 1.17E+04 cells/µL•days; n = 8). In Study 1 Cohort 3, median peak anti-CD19 CAR T cell level in responders [patients who achieved complete remission (CR) or partial remission (PR)] was 72.9 cells/μL (range: 0.5 to 1874.5 cells/μL; n = 77), and in nonresponders was 288.8 cells/μL (range: 1.32 to 912.6 cells/μL, n = 7). The median AUC0-28 in patients with an objective response was 941.53 cells/μL•days (range: 8.8 to 1.63E+04 cells/μL•days; n = 77) versus 2141.4 cells/μL•days in nonresponders (range: 14.4 to 1.02E+04 cells/μL•days; n = 7).
@@ -158,5 +158,3 @@ Description of Pharmacokinetics in Adult r/r B-cell precursor ALL
 Median peak anti-CD19 CAR T cell levels was 38.4 cells/μL (range: 1.31 to 1533.4 cells/μL; n = 32) in patients who had overall complete remission (CR+CRi), and 0.9 cells/μL (range: 0.00 to 183.5 cells/μL, n = 17) in patients who had non-complete remission. The median AUC0-28 in patients who had overall complete remission (CR+CRi) was 424.0 cells/μL•days (range: 14.12 to 19,390.4 cells/μL•days; n = 32) vs 7.9 cells/μL•days in patients who had non-complete remission (range: 0.00 to 889.0 cells/μL•days; n=17).
 Median peak anti-CD19 CAR T cell and AUC0-28 levels were lowest in patients who received neither corticosteroids nor tocilizumab (peak 5.7 cells/µL; AUC0-28: 60.7 cells/µL•days, n=11). Median peak anti-CD19 CAR T cell and AUC0-28 levels in patients who received tocilizumab alone (peak: 11.2 cells/µL; AUC0-28: 137.4 cells/μL•days, n=8) were lower than in the one patient who received corticosteroids alone (peak: 36.2 cells/ µL; AUC0-28: 423.1 cells/μL•days, n= 1); the highest exposure was observed in evaluable patients who received both corticosteroids and tocilizumab (peak: 49.2 cells/µL; AUC0-28: 454.1 cells/ μL•days, n=30).
 Hepatic and renal impairment studies of TECARTUS were not conducted.
-
-## Clinical Studies

@@ -5,7 +5,6 @@
 > PDQ last updated: June 14, 2024.
 > Curated excerpt: all 9 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Childhood Acute Promyelocytic Leukemia (APL)
 
 APL occurs in about 7% of children with acute myeloid leukemia (AML). APL is a distinct subtype of AML. Several factors that make APL unique include the following:

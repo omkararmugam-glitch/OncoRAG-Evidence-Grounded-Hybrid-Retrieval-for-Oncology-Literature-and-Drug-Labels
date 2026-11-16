@@ -5,10 +5,7 @@
 > PDQ last updated: May 14, 2025.
 > Curated excerpt: water-filled to ~7000 words across 8 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Ovarian Epithelial, Fallopian Tube, and Primary Peritoneal Cancer
-
-Go to Patient Version
 
 This PDQ summary addresses the staging and treatment of ovarian epithelial cancer, fallopian tube cancer (FTC), and primary peritoneal cancer (PPC).
 

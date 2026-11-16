@@ -5,10 +5,7 @@
 > PDQ last updated: November 5, 2024.
 > Curated excerpt: water-filled to ~7000 words across 8 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Childhood Extracranial Germ Cell Tumors (GCTs)
-
-Go to Patient Version
 
 GCTs arise from primordial germ cells, which migrate during embryogenesis from the yolk sac through the mesentery to the gonads (see Figure 1). Childhood extracranial GCTs can generally be divided into gonadal and extragonadal. These tumors can also be broadly classified as teratomas, malignant GCTs, or mixed GCTs.
 

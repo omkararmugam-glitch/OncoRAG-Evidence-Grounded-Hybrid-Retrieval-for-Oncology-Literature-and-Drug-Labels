@@ -173,5 +173,3 @@ In vitro Platelet Aggregation
 Ibrutinib demonstrated inhibition of collagen-induced platelet aggregation, with IC50 values at 4.6 µM (2026 ng/mL), 0.8 µM (352 ng/mL), and 3 µM (1321 ng/mL) in blood samples from healthy donors, donors taking warfarin, and donors with severe renal dysfunction, respectively. Ibrutinib did not show meaningful inhibition of platelet aggregation for ADP, arachidonic acid, ristocetin, and TRAP-6.
 Cardiac Electrophysiology
 At a single dose 4 times the maximum recommended dose (1680 mg), IMBRUVICA did not prolong the QT interval to any clinically relevant extent.
-
-## Clinical Pharmacology > Pharmacokinetics

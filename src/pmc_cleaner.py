@@ -457,4 +457,9 @@ def to_markdown_document(
         header_lines.append(f"Trimmed to ~{max_words} words.")
 
     markdown = provenance_header(article.title, url, header_lines) + "\n" + body_text
-    return _MULTI_NEWLINE_RE.sub("\n\n", markdown).rstrip() + "\n"
+    markdown = _MULTI_NEWLINE_RE.sub("\n\n", markdown).rstrip() + "\n"
+    # Journal footer sections (Publisher's note, Generative AI statement) and any
+    # heading left with no body: see src/corpus_repair.py.
+    from .corpus_repair import repair_markdown
+
+    return repair_markdown(markdown)

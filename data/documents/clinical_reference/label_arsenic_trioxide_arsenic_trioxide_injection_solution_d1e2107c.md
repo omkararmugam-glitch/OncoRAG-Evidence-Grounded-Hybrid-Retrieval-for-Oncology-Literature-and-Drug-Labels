@@ -118,7 +118,7 @@ The use of arsenic trioxide in patients on dialysis has not been studied.
 ## Use in Specific Populations > Pregnancy
 
 Risk Summary
-Based on the mechanism of action and findings in animal studies, arsenic trioxide can cause fetal harm when administered to a pregnant woman. Arsenic trioxide was embryolethal and teratogenic in rats when administered on gestation day 9 at a dose approximately 10 times the recommended human daily dose on a mg/m2 basis (see). A related trivalent arsenic, sodium arsenite, produced teratogenicity when administered during gestation in mice at a dose approximately 5 times the projected human dose on a mg/m2 basis and in hamsters at an intravenous dose approximately equivalent to the projected human daily dose on a mg/m2 basis. There are no studies with the use of arsenic trioxide in pregnant women, and limited published data on arsenic trioxide use during pregnancy are insufficient to inform a drug-associated risk of major birth defects and miscarriage. Advise pregnant women of the potential risk to a fetus.
+Based on the mechanism of action and findings in animal studies, arsenic trioxide can cause fetal harm when administered to a pregnant woman. Arsenic trioxide was embryolethal and teratogenic in rats when administered on gestation day 9 at a dose approximately 10 times the recommended human daily dose on a mg/m2 basis. A related trivalent arsenic, sodium arsenite, produced teratogenicity when administered during gestation in mice at a dose approximately 5 times the projected human dose on a mg/m2 basis and in hamsters at an intravenous dose approximately equivalent to the projected human daily dose on a mg/m2 basis. There are no studies with the use of arsenic trioxide in pregnant women, and limited published data on arsenic trioxide use during pregnancy are insufficient to inform a drug-associated risk of major birth defects and miscarriage. Advise pregnant women of the potential risk to a fetus.
 The estimated background risk of major birth defects and miscarriage for the indicated population is unknown. All pregnancies have a background risk of birth defect, loss, or other adverse outcomes. In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2% to 4% and 15% to 20%, respectively.
 Data
 Human Data
@@ -161,5 +161,3 @@ The mechanism of action of arsenic trioxide is not completely understood. Arseni
 
 Cardiac Electrophysiology
 In a single-arm trial of arsenic trioxide (0.15 mg/kg daily), 16 of 40 patients (40%) had a QTc interval greater than 500 msec. Prolongation of the QTc was observed between 1 and 5 weeks after arsenic trioxide infusion, and then returned towards baseline by the end of 8 weeks after arsenic trioxide infusion.
-
-## Clinical Pharmacology > Pharmacokinetics

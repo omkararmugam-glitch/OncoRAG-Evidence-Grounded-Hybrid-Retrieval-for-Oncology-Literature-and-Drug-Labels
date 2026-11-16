@@ -5,7 +5,6 @@
 > PDQ last updated: April 17, 2025.
 > Curated excerpt: all 7 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Primary Liver Cancer
 
 Liver cancer includes two major types: hepatocellular carcinoma (HCC) and intrahepatic bile duct cancer. For information about bile duct cancer, see Bile Duct Cancer (Cholangiocarcinoma) Treatment. For more information about other, less common types of liver cancer, see the Cellular Classification of Primary Liver Cancer section.

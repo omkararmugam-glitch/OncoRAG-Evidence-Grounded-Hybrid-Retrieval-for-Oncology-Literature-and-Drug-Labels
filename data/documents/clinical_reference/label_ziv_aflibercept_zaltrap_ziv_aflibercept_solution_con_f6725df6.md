@@ -84,7 +84,7 @@ Monitor proteinuria by urine dipstick analysis and/or urinary protein creatinine
 Suspend ZALTRAP administration for proteinuria 2 grams per 24 hours or more, and resume when proteinuria is less than 2 grams per 24 hours. If recurrent, suspend until proteinuria is less than 2 grams per 24 hours and then permanently reduce the ZALTRAP dose to 2 mg per kg. Discontinue ZALTRAP in patients who develop nephrotic syndrome or TMA.
 
 **5.8 Neutropenia and Neutropenic Complications.** A higher incidence of neutropenic complications (febrile neutropenia and neutropenic infection) occurred in patients receiving ZALTRAP. In patients with mCRC, Grade 3–4 neutropenia occurred in 37% of patients treated with ZALTRAP/FOLFIRI compared to 30% patients treated with placebo/FOLFIRI. Grade 3–4 febrile neutropenia occurred in 4% of patients treated with ZALTRAP/FOLFIRI compared to 2% of patients treated with placebo/FOLFIRI. Grade 3–4 neutropenic infection/sepsis occurred in 1.5% of patients treated with ZALTRAP/FOLFIRI and 1.2% of patients treated with placebo/FOLFIRI.
-Monitor CBC with differential count at baseline and prior to initiation of each cycle of ZALTRAP. Delay ZALTRAP/FOLFIRI until neutrophil count is at or above 1.5 × 109/L.
+Monitor CBC with differential count at baseline and prior to initiation of each cycle of ZALTRAP. Delay ZALTRAP/FOLFIRI until neutrophil count is at or above 1.5 × 10^9/L.
 
 **5.9 Diarrhea and Dehydration.** The incidence of severe diarrhea is increased in patients treated with ZALTRAP/FOLFIRI. In patients with mCRC, Grade 3–4 diarrhea was reported in 19% of patients treated with ZALTRAP/FOLFIRI compared to 8% of patients treated with placebo/FOLFIRI. Grade 3–4 dehydration was reported in 4% of patients treated with ZALTRAP/FOLFIRI compared to 1% of patients treated with placebo/FOLFIRI. The incidence of diarrhea is increased in patients who are age 65 years or older as compared to patients younger than 65 years of age. Monitor elderly patients closely for diarrhea.
 
@@ -114,7 +114,7 @@ No dedicated drug-drug interaction studies have been conducted for ZALTRAP. No c
 ## Use in Specific Populations > Pregnancy
 
 Risk Summary
-Based on findings from animal reproduction studies and its mechanism of action, ZALTRAP can cause fetal harm when administered to pregnant women. There is insufficient data in pregnant women exposed to ZALTRAP to assess the risks. Administration of ziv-aflibercept during the period of organogenesis was embryotoxic and teratogenic in rabbits at exposure levels approximately 0.3 times the human exposure at the 4 mg per kg dose (see). Advise pregnant women of the potential risk to a fetus.
+Based on findings from animal reproduction studies and its mechanism of action, ZALTRAP can cause fetal harm when administered to pregnant women. There is insufficient data in pregnant women exposed to ZALTRAP to assess the risks. Administration of ziv-aflibercept during the period of organogenesis was embryotoxic and teratogenic in rabbits at exposure levels approximately 0.3 times the human exposure at the 4 mg per kg dose. Advise pregnant women of the potential risk to a fetus.
 In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2% to 4% and 15% to 20%, respectively.
 
 Data

@@ -5,10 +5,7 @@
 > PDQ last updated: December 26, 2024.
 > Curated excerpt: all 5 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## Gastrointestinal Neuroendocrine (Carcinoid) Tumors of the Appendix
-
-Go to Patient Version
 
 ### Clinical Presentation
 

@@ -5,10 +5,7 @@
 > PDQ last updated: April 23, 2025.
 > Curated excerpt: all 4 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Hairy Cell Leukemia
-
-Go to Health Professional Version
 
 ### Hairy cell leukemia is a type of cancer in which the bone marrow makes too many lymphocytes (a type of white blood cell).
 
@@ -110,8 +107,6 @@ Watchful waiting is closely monitoring a patient's condition, without giving any
 
 Chemotherapy is a cancer treatment that uses drugs to stop the growth of cancer cells, either by killing the cells or by stopping them from dividing. When chemotherapy is taken by mouth or injected into a vein or muscle, the drugs enter the bloodstream and can reach cancer cells throughout the body (systemic chemotherapy). The way the chemotherapy is given depends on the type and stage of the cancer being treated. Cladribine and pentostatin are anticancer drugs commonly used to treat hairy cell leukemia. These drugs may increase the risk of other types of cancer, especially Hodgkin lymphoma and non-Hodgkin lymphoma. Long-term follow-up for second cancers is very important. Bendamustine is another anticancer drug that is being studied to treat hairy cell leukemia.
 
-Learn more about Drugs Approved for Hairy Cell Leukemia.
-
 **Targeted therapy.**
 
 Targeted therapy is a type of treatment that uses drugs or other substances to identify and attack specific cancer cells.
@@ -122,8 +117,6 @@ Other types of targeted therapies are being studied in the treatment of hairy ce
 
 - Vemurafenib, dabrafenib, and trametinib are types of kinase inhibitors that block certain proteins made by the mutated BRAF gene, which may help keep cancer cells from growing.
 - Ibrutinib is a type of targeted therapy that blocks a protein called Bruton's tyrosine kinase (BTK), which may help keep cancer cells from growing.
-
-Learn more about Drugs Approved for Hairy Cell Leukemia.
 
 **Surgery.**
 

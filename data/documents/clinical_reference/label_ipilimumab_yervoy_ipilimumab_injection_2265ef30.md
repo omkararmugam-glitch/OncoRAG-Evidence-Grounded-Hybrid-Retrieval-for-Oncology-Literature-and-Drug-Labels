@@ -71,5 +71,3 @@ Injection: 50 mg/10 mL (5 mg/mL) and 200 mg/40 mL (5 mg/mL) as a clear to slight
 ## Contraindications
 
 None.
-
-## Warnings and Precautions

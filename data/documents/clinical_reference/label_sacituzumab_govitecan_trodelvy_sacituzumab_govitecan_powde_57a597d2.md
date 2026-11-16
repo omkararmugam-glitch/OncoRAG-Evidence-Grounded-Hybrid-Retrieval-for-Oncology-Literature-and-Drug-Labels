@@ -197,5 +197,3 @@ Sacituzumab govitecan-hziy and free SN-38 exposures are unknown in patients with
 
 Drug Interaction Studies
 No drug-drug interaction studies were conducted with sacituzumab govitecan-hziy or its components. Inhibitors or inducers of UGT1A1 may increase or decrease SN-38 exposure, respectively.
-
-## Clinical Studies

@@ -5,7 +5,6 @@
 > PDQ last updated: April 10, 2025.
 > Curated excerpt: water-filled to ~2500 words across 11 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## What is childhood nasopharyngeal cancer?
 
 Childhood nasopharyngeal cancer is a rare type of cancer that forms in the tissue lining the nasopharynx. The nasopharynx is the upper part of the throat behind the nose. The nostrils allow air into the nasopharynx. Air and food pass through the pharynx on the way to the trachea or esophagus.
@@ -165,13 +164,9 @@ Chemotherapy for nasopharyngeal cancer is injected into a vein. When given this 
 
 Other chemotherapy not listed here may also be used.
 
-Learn more about how chemotherapy works, how it is given, common side effects, and more at Chemotherapy to Treat Cancer.
-
 **Radiation therapy.**
 
 Radiation therapy uses high-energy x-rays or other types of radiation to kill cancer cells or keep them from growing. Nasopharyngeal cancer is treated with external beam radiation therapy. This type of radiation therapy uses a machine outside the body to send radiation toward the area of the body with cancer. Radiation therapy may be given alone or with other treatments, such as chemotherapy.
-
-Learn more about External Beam Radiation Therapy for Cancer and Radiation Therapy Side Effects.
 
 **Surgery.**
 
@@ -180,8 +175,6 @@ Surgery to remove the tumor is done if the tumor has not spread throughout the n
 **Immunotherapy.**
 
 Immunotherapy uses a person's immune system to fight cancer. Interferon may be used to treat nasopharyngeal cancer.
-
-Learn more about Immunotherapy to Treat Cancer.
 
 ### Treatment of childhood nasopharyngeal cancer
 

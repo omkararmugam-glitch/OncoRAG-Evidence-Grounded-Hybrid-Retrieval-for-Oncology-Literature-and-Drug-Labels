@@ -28,9 +28,9 @@
 
 **2.2 Recommended Dosage for Rhabdomyosarcoma.** The recommended dose of dactinomycin for injection, as part of a multi-agent combination chemotherapy regimen, is 15 mcg/kg intravenously once daily for 5 days every 3 to 9 weeks for up to 112 weeks.
 
-**2.3 Recommended Dosage for Ewing Sarcoma.** The recommended dose of dactinomycin for injection, as part of a multi-agent combination chemotherapy regimen, is 1250 mcg/m 2 intravenously once every 3 weeks for 51 weeks.
+**2.3 Recommended Dosage for Ewing Sarcoma.** The recommended dose of dactinomycin for injection, as part of a multi-agent combination chemotherapy regimen, is 1250 mcg/m2 intravenously once every 3 weeks for 51 weeks.
 
-**2.4 Recommended Dosage for Metastatic Nonseminomatous Testicular Cancer.** The recommended dose of dactinomycin for injection, as part of a cisplatin-based, multi-agent combination chemotherapy regimen, is 1000 mcg/m 2 intravenously once every 3 weeks for 12 weeks.
+**2.4 Recommended Dosage for Metastatic Nonseminomatous Testicular Cancer.** The recommended dose of dactinomycin for injection, as part of a cisplatin-based, multi-agent combination chemotherapy regimen, is 1000 mcg/m2 intravenously once every 3 weeks for 12 weeks.
 
 **2.5 Recommended Dosage for Gestational Trophoblastic Neoplasia.** The recommended dose of dactinomycin for injection for nonmetastatic and low-risk metastatic disease is 12 mcg/kg intravenously daily for five days as a single agent.
 The recommended dose of dactinomycin for injection, as part of a multi-agent combination chemotherapy regimen, for high-risk metastatic disease is 500 mcg intravenously on Days 1 and 2 every 2 weeks for up to 8 weeks.
@@ -124,7 +124,7 @@ Based on findings from animal studies and its mechanism of action, dactinomycin 
 In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2% to 4% and 15% to 20%, respectively.
 Data
 Animal Data
-Dactinomycin was teratogenic in animals. Administration of dactinomycin to pregnant rats, rabbits, and hamsters during the period of organogenesis, increased the incidence of fetal malformations and caused embryotoxicity at doses (based on body surface area) as low as 0.2 times the clinical dose of 1250 mcg/m 2.
+Dactinomycin was teratogenic in animals. Administration of dactinomycin to pregnant rats, rabbits, and hamsters during the period of organogenesis, increased the incidence of fetal malformations and caused embryotoxicity at doses (based on body surface area) as low as 0.2 times the clinical dose of 1250 mcg/m2.
 
 ## Use in Specific Populations > Pediatric Use
 
@@ -165,7 +165,7 @@ Published in vitro studies report that dactinomycin may be a substrate of the P-
 
 ## Nonclinical Toxicology > Carcinogenesis, Mutagenesis, Impairment of Fertility
 
-Dactinomycin is a carcinogen in animals. Local sarcomas were produced in mice and rats after repeated subcutaneous or intraperitoneal injections. Mesenchymal tumors occurred in male rats given intraperitoneal injections of 50 mcg/kg, 2 to 5 times per week, for 18 weeks, at doses (based on body surface area) 0.5 times the clinical dose of 1250 mcg/m 2.
+Dactinomycin is a carcinogen in animals. Local sarcomas were produced in mice and rats after repeated subcutaneous or intraperitoneal injections. Mesenchymal tumors occurred in male rats given intraperitoneal injections of 50 mcg/kg, 2 to 5 times per week, for 18 weeks, at doses (based on body surface area) 0.5 times the clinical dose of 1250 mcg/m2.
 Dactinomycin was mutagenic in several in vitro and in vivo test systems including human fibroblasts and leukocytes, and HeLa cells. DNA damage and cytogenetic effects have been demonstrated in the mouse and the rat.
 
 ## Patient Counseling Information

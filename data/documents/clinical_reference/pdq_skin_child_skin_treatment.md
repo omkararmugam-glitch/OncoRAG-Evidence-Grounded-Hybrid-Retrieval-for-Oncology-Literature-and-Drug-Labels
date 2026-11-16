@@ -5,10 +5,7 @@
 > PDQ last updated: September 11, 2024.
 > Curated excerpt: all 6 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## Incidence and Risk Factors
-
-Go to Patient Version
 
 Nonmelanoma skin cancers include basal cell carcinoma (BCC) and squamous cell carcinoma (SCC). These skin cancers are very rare in children and adolescents. Based on National Childhood Cancer Registry data from 2016 to 2020, the incidence rate of skin carcinomas in children younger than 20 years was 0.1 cases per 1 million.
 

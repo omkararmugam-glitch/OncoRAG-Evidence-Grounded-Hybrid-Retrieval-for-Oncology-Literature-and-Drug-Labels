@@ -70,5 +70,3 @@ It is worth noting that this study did not directly examine the cellular composi
 A strength of the study is the use of actual surgical specimens processed according to a standardized procedure, as well as the consistent reporting of the final parameters of the cell suspension.
 
 The results indicate that a standardized mechanical–enzymatic procedure for processing ovarian cancer tissue yields final cell suspensions that can be evaluated for cell count and viability. Furthermore, the wide range of values observed for the final cell concentration and the concentration of live cells per milliliter clearly highlights the significant heterogeneity of ovarian cancer tissue. In future studies, it will be appropriate to supplement this assessment with a direct characterization of cellular composition, an analysis of the impact of preanalytical variables, and an evaluation of the relationship between the quality of the input material and the results of subsequent TIL culture or expansion.
-
-## Conclusions

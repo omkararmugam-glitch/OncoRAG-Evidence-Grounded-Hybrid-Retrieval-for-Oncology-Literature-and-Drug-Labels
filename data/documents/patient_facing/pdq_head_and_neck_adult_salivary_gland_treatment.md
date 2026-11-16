@@ -5,10 +5,7 @@
 > PDQ last updated: March 14, 2025.
 > Curated excerpt: water-filled to ~2500 words across 8 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Salivary Gland Cancer
-
-Go to Health Professional Version
 
 ### Salivary gland cancer is a rare disease in which malignant (cancer) cells form in the tissues of the salivary glands.
 
@@ -162,8 +159,6 @@ External radiation therapy is used to treat salivary gland cancer and may also b
 **Chemotherapy.**
 
 Chemotherapy is a cancer treatment that uses drugs to stop the growth of cancer cells, either by killing the cells or by stopping them from dividing. When chemotherapy is taken by mouth or injected into a vein or muscle, the drugs enter the bloodstream and can reach cancer cells throughout the body (systemic chemotherapy).
-
-Learn more about Drugs Approved for Head and Neck Cancer. (Salivary gland cancer is a type of head and neck cancer.)
 
 ## Treatment of Stage I Salivary Gland Cancer
 

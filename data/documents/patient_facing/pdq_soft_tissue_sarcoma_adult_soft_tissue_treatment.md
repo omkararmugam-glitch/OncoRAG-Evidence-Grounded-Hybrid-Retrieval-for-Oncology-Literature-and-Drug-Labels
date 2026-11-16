@@ -5,10 +5,7 @@
 > PDQ last updated: June 2, 2023.
 > Curated excerpt: water-filled to ~2500 words across 8 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Soft Tissue Sarcoma
-
-Go to Health Professional Version
 
 ### Soft tissue sarcoma is a disease in which malignant (cancer) cells form in the soft tissues of the body.
 

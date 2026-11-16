@@ -5,10 +5,7 @@
 > PDQ last updated: October 14, 2026.
 > Curated excerpt: water-filled to ~2500 words across 9 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Childhood Hodgkin Lymphoma
-
-Go to Health Professional Version
 
 ### Childhood Hodgkin lymphoma is a cancer that develops in the lymph system.
 

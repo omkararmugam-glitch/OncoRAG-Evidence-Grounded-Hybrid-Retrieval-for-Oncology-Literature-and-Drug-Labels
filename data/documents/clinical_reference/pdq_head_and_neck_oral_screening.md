@@ -5,16 +5,11 @@
 > PDQ last updated: April 14, 2025.
 > Curated excerpt: all 5 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## Overview
-
-Go to Patient Version
 
 Oral cavity, oropharyngeal, hypopharyngeal, and laryngeal cancers may be referred to as head and neck squamous cell cancers. Oral cavity squamous cell cancers most commonly arise from the mucosal surfaces lining the oral cavity. Pharyngeal squamous cell cancers can be categorized into nasopharyngeal, oropharyngeal, and hypopharyngeal cancers on the basis of anatomical landmarks. Figure 1 shows the anatomy of the pharynx.
 
 Note: The Overview section summarizes the published evidence on this topic. The rest of the summary describes the evidence in more detail.
-
-Other PDQ summaries on Oral Cavity, Oropharyngeal, Hypopharyngeal, and Laryngeal Cancers Prevention and Lip and Oral Cavity Cancer Treatment are also available.
 
 ### Benefits
 

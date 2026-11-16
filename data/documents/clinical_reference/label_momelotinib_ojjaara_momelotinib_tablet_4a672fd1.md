@@ -45,8 +45,8 @@ Hepatitis B Reactivation
 Hepatitis B viral load (HBV‑DNA titer) increases, with or without associated elevations in alanine transaminase (ALT) or aspartate transaminase (AST), have been reported in patients with chronic hepatitis B virus (HBV) infection taking Janus Kinase (JAK) inhibitors, including OJJAARA. The effect of OJJAARA on viral replication in patients with chronic HBV infection is unknown. In patients with HBV infections, check hepatitis B serologies prior to starting OJJAARA. If HBsAg and/or anti‑HBc antibody is positive, consider consultation with a hepatologist regarding monitoring for reactivation versus prophylactic hepatitis B therapy. Patients with chronic HBV infection who receive OJJAARA should have their chronic HBV infection treated and monitored according to clinical HBV guidelines.
 
 **5.2 Thrombocytopenia and Neutropenia.** OJJAARA can cause thrombocytopenia and neutropenia.
-New or worsening thrombocytopenia, with platelet count less than 50 × 109/L, was observed in 20% of patients treated with OJJAARA. Eight percent of patients treated with OJJAARA had baseline platelet counts less than 50 × 109/L.
-Severe neutropenia, absolute neutrophil count (ANC) less than 0.5 × 109/L, was observed in 2% of patients treated with OJJAARA.
+New or worsening thrombocytopenia, with platelet count less than 50 × 10^9/L, was observed in 20% of patients treated with OJJAARA. Eight percent of patients treated with OJJAARA had baseline platelet counts less than 50 × 10^9/L.
+Severe neutropenia, absolute neutrophil count (ANC) less than 0.5 × 10^9/L, was observed in 2% of patients treated with OJJAARA.
 Assess CBCs, including platelet and neutrophil counts, before initiating treatment and periodically during treatment as clinically indicated. Interrupt dosing or reduce the dose for thrombocytopenia or neutropenia.
 
 **5.3 Hepatotoxicity.** Two of the 993 patients with MF who received at least one dose of OJJAARA in clinical trials experienced reversible drug‑induced liver injury. Overall, new or worsening elevations of ALT and AST (all grades) occurred in 23% and 24%, respectively, of patients treated with OJJAARA; Grade 3 and 4 transaminase elevations occurred in 1% and 0.5% of patients, respectively. New or worsening elevations of total bilirubin occurred in 16% of patients treated with OJJAARA. All total bilirubin elevations were Grades 1‑2. The median time to onset of any grade transaminase elevation was 2 months, with 75% of cases occurring within 4 months.
@@ -187,5 +187,3 @@ Cytochrome P450 (CYP) Enzymes: Momelotinib is a weak, reversible, time‑indepen
 Momelotinib and M21 do not induce CYP3A4, CYP2C8, CYP2C9, or P‑glycoprotein (P‑gp).
 Uridine diphosphate‑glucuronosyltransferase (UGT): Momelotinib is an inhibitor of UGT1A1 and UGT1A9. The M21 metabolite is an inducer of UGT1A1.
 Transporter Systems: Momelotinib and M21 are substrates in vitro for efflux transporters, P‑gp and BCRP, and hepatic uptake transporters, OATP1B1/1B3. Momelotinib is an inhibitor of BCRP.
-
-## Clinical Studies

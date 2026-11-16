@@ -199,5 +199,3 @@ In healthy subjects, co-administration of fluvoxamine, a strong CYP1A2 inhibitor
 **8.7 Hepatic Impairment.** Pomalidomide is metabolized primarily by the liver. Following single dose administration, the AUC of pomalidomide increased 51%, 58%, and 72% in subjects with mild (Child-Pugh class A), moderate (Child-Pugh class B), and severe (Child-Pugh class C) hepatic impairment, respectively compared to subjects with normal liver function. Dose adjustment is recommended in patients with hepatic impairment.
 
 **8.8 Smoking Tobacco.** Cigarette smoking reduces pomalidomide AUC due to CYP1A2 induction. Advise patients that smoking may reduce the efficacy of pomalidomide.
-
-## Use in Specific Populations > Pregnancy

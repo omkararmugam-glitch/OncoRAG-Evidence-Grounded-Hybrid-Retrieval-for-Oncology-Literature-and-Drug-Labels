@@ -212,4 +212,8 @@ def to_markdown_document(topic: HealthTopic, max_words: int = 2200) -> str:
         header_lines.append(f"Trimmed to ~{max_words} words.")
 
     markdown = provenance_header(topic.title, topic.url, header_lines) + "\n" + body_text
-    return re.sub(r"\n{3,}", "\n\n", markdown).rstrip() + "\n"
+    markdown = re.sub(r"\n{3,}", "\n\n", markdown).rstrip() + "\n"
+    # The `NIH: National Cancer Institute` attribution line MedlinePlus appends.
+    from .corpus_repair import repair_markdown
+
+    return repair_markdown(markdown)

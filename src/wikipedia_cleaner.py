@@ -225,6 +225,14 @@ def clean_wikitext(wikitext: str) -> str:
     text = re.sub(r"<!--.*?-->", "", wikitext, flags=re.DOTALL)
     text = strip_refs(text)
     text = strip_tables(text)
+    # `46{{nbsp}}million`, `0.2{{nbs}}ng/mL`: a no-break-space TEMPLATE is a
+    # space. Dropped with the other templates it fused the number and its unit
+    # (`46million`, `0.2ng/mL`). `{{nbs}}` is a real typo in the source and means
+    # the same thing.
+    text = re.sub(r"\{\{\s*(?:nbsp|nbs|thinsp)\s*\}\}", " ", text, flags=re.IGNORECASE)
+    # `{{snd}}` / `{{spnd}}` are SPACED en dashes ("cancer{{snd}}more frequently"
+    # means "cancer - more frequently"); dropped, they fused the words either side.
+    text = re.sub(r"\{\{\s*(?:snd|spnd|spaced ndash|spaced en dash)\s*\}\}", " – ", text, flags=re.IGNORECASE)
     text = strip_templates(text)
     text = convert_links(text)
     text = strip_formatting(text)
@@ -330,4 +338,6 @@ def to_markdown_document(
         )
     header.append("")
 
-    return "\n".join(header) + "\n" + body + "\n"
+    from .corpus_repair import repair_markdown
+
+    return repair_markdown("\n".join(header) + "\n" + body + "\n")

@@ -112,5 +112,3 @@ In addition, targeting the FABP5/PPARγ axis represents an emerging strategy lin
 More broadly, adoptive cell therapy (ACT), including tumor-infiltrating lymphocytes (TILs), cytokine-induced killer (CIK) cells, and CAR-T cells, provides personalized and tumor-specific immunity by infusing autologous immune cells expanded or genetically engineered ex vivo. These approaches help overcome immune tolerance and eliminate circulating tumor cells or residual disease, offering sustained therapeutic benefit in HCC.
 
 Overall, the most realistic near-term role of metabolic therapy may be as an adjunct to immunotherapy rather than a standalone treatment. Future success will likely depend on selective targeting, rational combinations, and patient stratification based on dominant metabolic dependencies.
-
-## Combined Therapeutic Strategies

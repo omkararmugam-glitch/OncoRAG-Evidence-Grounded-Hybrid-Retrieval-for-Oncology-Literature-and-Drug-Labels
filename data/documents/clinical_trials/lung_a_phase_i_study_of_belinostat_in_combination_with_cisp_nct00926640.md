@@ -13,7 +13,7 @@ Overall status: Completed. Study type: Interventional. Phase: Phase1. Primary pu
 
 ## Conditions
 
-The record lists these conditions: Carcinoma Neuroendocrine; Small Cell Lung Carcinoma; Malignant Epithelial Neoplasms. Registry keywords: Solid Tumors; Histone deacetylase inhibitors; EP &amp; Belinostat; Phase I; SCLC; Small Cell Lung Cancer.
+The record lists these conditions: Carcinoma Neuroendocrine; Small Cell Lung Carcinoma; Malignant Epithelial Neoplasms. Registry keywords: Solid Tumors; Histone deacetylase inhibitors; EP & Belinostat; Phase I; SCLC; Small Cell Lung Cancer.
 
 ## Study Summary
 

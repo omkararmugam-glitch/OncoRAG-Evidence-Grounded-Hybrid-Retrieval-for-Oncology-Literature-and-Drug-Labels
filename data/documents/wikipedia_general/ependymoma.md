@@ -12,8 +12,6 @@ Ependymomas are also seen with neurofibromatosis type II.
 
 ## Signs and symptoms
 
-Source:
-
 Symptoms are dependent on the location and severity of the tumor.
 
 Intracranial ependymomas:

@@ -68,7 +68,3 @@ This case suggests that furmonertinib may be effective in patients with pancreat
 ## Correction note
 
 This article has been corrected with minor changes. These changes do not impact the scientific content of the article.
-
-## Generative AI statement
-
-The author(s) declared that generative AI was not used in the creation of this manuscript.

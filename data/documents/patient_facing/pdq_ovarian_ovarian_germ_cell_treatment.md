@@ -5,10 +5,7 @@
 > PDQ last updated: March 31, 2025.
 > Curated excerpt: water-filled to ~2500 words across 8 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Ovarian Germ Cell Tumors
-
-Go to Health Professional Version
 
 ### Ovarian germ cell tumor is a disease in which malignant (cancer) cells form in the germ (egg) cells of the ovary.
 

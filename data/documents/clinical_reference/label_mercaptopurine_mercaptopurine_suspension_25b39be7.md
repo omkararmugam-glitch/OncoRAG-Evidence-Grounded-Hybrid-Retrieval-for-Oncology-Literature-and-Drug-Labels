@@ -111,7 +111,7 @@ Drug fever has been reported with mercaptopurine.
 ## Use in Specific Populations > Pregnancy
 
 Risk Summary
-Mercaptopurine can cause fetal harm when administered to a pregnant woman. Pregnant women who receive mercaptopurine have an increased incidence of miscarriage and stillbirth (see). Advise pregnant women of the potential risk to a fetus.
+Mercaptopurine can cause fetal harm when administered to a pregnant woman. Pregnant women who receive mercaptopurine have an increased incidence of miscarriage and stillbirth. Advise pregnant women of the potential risk to a fetus.
 The estimated background risk of major birth defects and miscarriage for the indicated population(s) is unknown. All pregnancies have a background risk of birth defect, loss, or other adverse outcomes. In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2% to 4% and 15% to 20%, respectively.
 Data
 Human Data Women receiving mercaptopurine in the first trimester of pregnancy have an increased incidence of miscarriage; the risk of malformation in offspring surviving first trimester exposure is not known. In a series of 28 women receiving mercaptopurine after the first trimester of pregnancy, 3 mothers died prior to delivery, 1 delivered a stillborn child, and 1 aborted; there were no cases of macroscopically abnormal fetuses.

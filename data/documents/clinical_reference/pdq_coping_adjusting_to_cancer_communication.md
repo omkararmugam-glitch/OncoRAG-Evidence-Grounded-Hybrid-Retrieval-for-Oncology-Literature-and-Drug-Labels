@@ -5,10 +5,7 @@
 > PDQ last updated: May 12, 2025.
 > Curated excerpt: water-filled to ~7000 words across 9 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## Overview
-
-Go to Patient Version
 
 This summary provides oncology clinicians with an overview of key topics in communication in cancer care. The goal is to facilitate more effective communication between cancer clinicians and the patients and families they care for. The summary explores the following topics:
 

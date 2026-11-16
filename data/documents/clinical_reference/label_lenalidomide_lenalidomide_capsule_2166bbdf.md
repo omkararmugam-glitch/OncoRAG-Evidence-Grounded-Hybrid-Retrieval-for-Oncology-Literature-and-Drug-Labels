@@ -126,7 +126,7 @@ Patients must not donate blood during treatment with lenalidomide and for 4 week
 **5.2 Lenalidomide REMS Program.** Because of the embryo-fetal risk, lenalidomide capsules are available only through a restricted program under a Risk Evaluation and Mitigation Strategy (REMS), the Lenalidomide REMSprogram.
 Required components of the Lenalidomide REMSprogram include the following:
 Prescribers must be certified with the Lenalidomide REMSprogram by enrolling and complying with the REMS requirements.
-Patients must sign a Patient-Physician agreement form and comply with the REMS requirements. In particular, female patients of reproductive potential who are not pregnant must comply with the pregnancy testing and contraception requirements [see and males must comply with contraception requirements [see.
+Patients must sign a Patient-Physician agreement form and comply with the REMS requirements. In particular, female patients of reproductive potential who are not pregnant must comply with the pregnancy testing and contraception requirements [see and males must comply with contraception requirements.
 Pharmacies must be certified with the Lenalidomide REMSprogram, must only dispense to patients who are authorized to receive lenalidomide capsules and comply with REMS requirements.
 Further information about the Lenalidomide REMSprogram is available at or by telephone at 1-888-423-5436.
 

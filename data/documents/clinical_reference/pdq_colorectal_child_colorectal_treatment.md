@@ -5,7 +5,6 @@
 > PDQ last updated: August 27, 2024.
 > Curated excerpt: all 11 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## Incidence
 
 Carcinoma of the large bowel is rare in children and adolescents. Colorectal cancer is seen in 0.5 cases per 100,000 people younger than 20 years in the United States annually. Fewer than 100 cases are diagnosed in children each year in the United States. From 1973 to 2006, the Surveillance, Epidemiology, and End Results (SEER) Program database recorded 174 cases of colorectal cancer in patients younger than 19 years.

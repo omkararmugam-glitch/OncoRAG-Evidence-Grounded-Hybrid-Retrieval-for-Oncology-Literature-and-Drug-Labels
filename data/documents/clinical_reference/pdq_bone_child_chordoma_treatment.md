@@ -5,7 +5,6 @@
 > PDQ last updated: April 3, 2025.
 > Curated excerpt: all 6 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## Incidence
 
 Chordoma is a very rare tumor of bone. It arises from remnants of the notochord within the clivus, spinal vertebrae, or sacrum. The most common site in children is the cranium. The incidence in the United States is approximately 1 case per 1 million people per year. Only 5% of all chordomas occur in patients younger than 20 years. Most pediatric patients have the classical or chondroid variant of chordoma, while the dedifferentiated variant is rare in children.

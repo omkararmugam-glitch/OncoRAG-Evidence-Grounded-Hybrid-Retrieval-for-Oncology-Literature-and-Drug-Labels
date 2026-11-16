@@ -1,14 +1,11 @@
 # Cognitive Impairment in Adults with Cancer (PDQ®) - Patient Version
 
 > Source: https://www.cancer.gov/about-cancer/treatment/side-effects/memory/cognitive-impairment-pdq
-> NCI PDQ(R) cancer information summary, health professional version. Public domain (U.S. Government work); PDQ is a registered trademark of NCI.
+> NCI PDQ(R) cancer information summary, patient version. Public domain (U.S. Government work); PDQ is a registered trademark of NCI.
 > PDQ last updated: November 25, 2024.
 > Curated excerpt: all 3 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Cognitive Problems in Cancer Survivors
-
-Go to Health Professional Version
 
 ### Cognition problems can change the way you think and learn.
 

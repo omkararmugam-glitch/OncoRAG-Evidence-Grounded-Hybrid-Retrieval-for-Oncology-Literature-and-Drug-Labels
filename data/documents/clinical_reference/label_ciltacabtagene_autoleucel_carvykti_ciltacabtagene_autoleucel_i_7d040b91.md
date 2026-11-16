@@ -26,7 +26,7 @@ CARVYKTI is indicated for the treatment of adult patients with relapsed or refra
 ## Dosage and Administration
 
 **2.1 Dose.** CARVYKTI is provided as a single dose for infusion containing a suspension of chimeric antigen receptor (CAR)-positive viable T cells in one infusion bag.
-The recommended dose range is 0.5–1.0×10 6CAR-positive viable T cells per kg of body weight, with a maximum dose of 1×10 8CAR-positive viable T cells per single infusion.
+The recommended dose range is 0.5–1.0×10^6 CAR-positive viable T cells per kg of body weight, with a maximum dose of 1×10^8 CAR-positive viable T cells per single infusion.
 
 **2.2 Administration.** CARVYKTI is for autologous use only. For intravenous use only.The patient's identity must match the patient identifiers on the CARVYKTI cassette and infusion bag. Do not infuse CARVYKTI if the information on the patient-specific labels does not match the intended patient.
 
@@ -34,7 +34,7 @@ Preparing the Patient for CARVYKTI Infusion
 Confirm availability of CARVYKTI prior to starting the lymphodepleting chemotherapy regimen.
 
 Pretreatment
-Administer the lymphodepleting chemotherapy regimen: cyclophosphamide 300 mg/m 2intravenously (IV) and fludarabine 30 mg/m 2IV daily for 3 days.
+Administer the lymphodepleting chemotherapy regimen: cyclophosphamide 300 mg/m2 intravenously (IV) and fludarabine 30 mg/m2 IV daily for 3 days.
 See the prescribing information of cyclophosphamide and fludarabine for information on dose adjustment in renal impairment.
 Lymphodepleting regimen must be delayed if a patient has serious adverse reactions from preceding bridging therapies (including clinically significant active infection, cardiac toxicity, and pulmonary toxicity) or active graft versus host disease in patient with prior allogeneic stem cell transplant. Consider repeating lymphodepleting regimen if CARVYKTI dosing is delayed by more than 14 days and patient has recovered from toxicity of the first lymphodepleting regimen.
 Administer CARVYKTI infusion 2 to 4 days after the completion of the lymphodepleting chemotherapy regimen.
@@ -102,7 +102,7 @@ Anti-seizure medication according to neurologic toxicity in Table 2
 ## Dosage Forms and Strengths
 
 CARVYKTI is a cell suspension for intravenous infusion.
-A single dose of CARVYKTI contains a cell suspension of 0.5–1.0×10 6CAR-positive viable T cells per kg body weight in one infusion bag up to a maximum of 1×10 8CAR-positive viable T cells.
+A single dose of CARVYKTI contains a cell suspension of 0.5–1.0×10^6 CAR-positive viable T cells per kg body weight in one infusion bag up to a maximum of 1×10^8 CAR-positive viable T cells.
 
 ## Contraindications
 

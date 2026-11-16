@@ -5,10 +5,7 @@
 > PDQ last updated: May 25, 2023.
 > Curated excerpt: water-filled to ~2500 words across 6 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Primary CNS Lymphoma
-
-Go to Health Professional Version
 
 ### Primary central nervous system (CNS) lymphoma is a disease in which malignant (cancer) cells form in the lymph tissue of the brain and/or spinal cord.
 

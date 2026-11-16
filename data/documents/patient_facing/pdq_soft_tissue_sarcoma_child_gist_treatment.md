@@ -5,7 +5,6 @@
 > PDQ last updated: May 13, 2025.
 > Curated excerpt: all 10 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## What is childhood gastrointestinal stromal tumor?
 
 Childhood gastrointestinal stromal tumor (GIST) is a cancer that forms in the tissues of the wall of the stomach or intestines. Childhood GIST usually occurs in the stomach. It is most common in girls and typically appears in the teen years.

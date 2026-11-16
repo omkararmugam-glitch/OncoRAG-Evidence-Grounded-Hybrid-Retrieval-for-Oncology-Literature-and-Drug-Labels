@@ -187,5 +187,3 @@ In vitro biochemical and/or cellular assays have shown that cabozantinib inhibit
 
 Cardiac Electrophysiology
 The effect of orally administered COMETRIQ 140 mg on QTc interval was evaluated in a randomized, double-blinded, placebo-controlled study in patients with MTC. A mean increase in QTcF of 10 - 15 ms was observed at 4 weeks after initiating COMETRIQ. A concentration-QTc relationship could not be definitively established. Changes in cardiac wave form morphology or new rhythms were not observed. No COMETRIQ-treated patients had a QTcF > 500 ms.
-
-## Clinical Pharmacology > Pharmacokinetics

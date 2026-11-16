@@ -69,5 +69,5 @@ The record lists the following eligibility criteria for this study (eligible sex
 Primary outcome measures the record lists:
 
 - Metabolomics - across multiple LC-MS data files. across multiple LC-MS data files. across multiple LC-MS data files. across multiple LC-MS data files. across multiple LC-MS data files (time frame: 2 years)
-- Determine genotype/phenotype correlations - Collection of blood, tissue \&amp; urine to address further scientific questions related to this protocol. (time frame: 3 years)
+- Determine genotype/phenotype correlations - Collection of blood, tissue \& urine to address further scientific questions related to this protocol. (time frame: 3 years)
 - Discovery of predicting bio-markers for FH-deficient RCC systemic treatments response - Combination prediction model of biologic biomarkers and clinical factors for the response of systemic treatments in FH-RCC. (time frame: 3 years)

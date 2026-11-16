@@ -25,15 +25,15 @@ Administer VENCLEXTA according to the 5-week ramp-up dosing schedule to the reco
 The CLL/SLL Starting Pack provides the first 4 weeks of VENCLEXTA according to the ramp-up schedule [see How Supplied/Storage and Handling].
 In Combination with Acalabrutinib
 Cycle 1 Day 1: Start acalabrutinib 100 mg orally approximately every 12 hours until disease progression, unacceptable toxicity or completion of 14 cycles of treatment. Each cycle is 28 days. Refer to the acalabrutinib prescribing information for additional dosing information.
-Cycle 3 Day 1: start VENCLEXTA according to the 5-week ramp-up dosing schedule (see). After completing the ramp-up phase, continue VENCLEXTA at a dose of 400 mg orally once daily until disease progression, unacceptable toxicity, or until the last day of Cycle 14.
+Cycle 3 Day 1: start VENCLEXTA according to the 5-week ramp-up dosing schedule. After completing the ramp-up phase, continue VENCLEXTA at a dose of 400 mg orally once daily until disease progression, unacceptable toxicity, or until the last day of Cycle 14.
 In Combination with Obinutuzumab
 Start obinutuzumab administration at 100 mg on Cycle 1 Day 1, followed by 900 mg on Cycle 1 Day 2. Administer 1,000 mg on Days 8 and 15 of Cycle 1 and on Day 1 of each subsequent 28-day cycle for a total of 6 cycles. Refer to the obinutuzumab prescribing information for additional dosing information.
-On Cycle 1 Day 22, start VENCLEXTA according to the 5-week ramp-up dosing schedule (see). After completing the ramp-up phase on Cycle 2 Day 28, continue VENCLEXTA at a dose of 400 mg orally once daily from Cycle 3 Day 1 until the last day of Cycle 12.
+On Cycle 1 Day 22, start VENCLEXTA according to the 5-week ramp-up dosing schedule. After completing the ramp-up phase on Cycle 2 Day 28, continue VENCLEXTA at a dose of 400 mg orally once daily from Cycle 3 Day 1 until the last day of Cycle 12.
 In Combination with Rituximab
-Start rituximab administration after the patient has completed the 5-week ramp-up dosing schedule for VENCLEXTA (see) and has received VENCLEXTA at the recommended dosage of 400 mg orally once daily for 7 days. Administer rituximab on Day 1 of each 28-day cycle for 6 cycles, at a dose of 375 mg/m2 intravenously for Cycle 1 and 500 mg/m2 intravenously for Cycles 2-6. Continue VENCLEXTA 400 mg orally once daily for 24 months from Cycle 1 Day 1 of rituximab.
+Start rituximab administration after the patient has completed the 5-week ramp-up dosing schedule for VENCLEXTA and has received VENCLEXTA at the recommended dosage of 400 mg orally once daily for 7 days. Administer rituximab on Day 1 of each 28-day cycle for 6 cycles, at a dose of 375 mg/m2 intravenously for Cycle 1 and 500 mg/m2 intravenously for Cycles 2-6. Continue VENCLEXTA 400 mg orally once daily for 24 months from Cycle 1 Day 1 of rituximab.
 Refer to the rituximab prescribing information for additional dosing information.
 Monotherapy
-The recommended dosage of VENCLEXTA is 400 mg once daily after completion of the 5-week ramp-up dosing schedule (see). Continue VENCLEXTA until disease progression or unacceptable toxicity.
+The recommended dosage of VENCLEXTA is 400 mg once daily after completion of the 5-week ramp-up dosing schedule. Continue VENCLEXTA until disease progression or unacceptable toxicity.
 
 **2.3 Recommended Dosage for Acute Myeloid Leukemia.** The recommended dosage and ramp-up of VENCLEXTA depends upon the combination agent. Follow the dosing schedule, including the 3-day or 4-day dose ramp-up, as shown in Table 2. Start VENCLEXTA administration on Cycle 1 Day 1 in combination with:
 Azacitidine 75 mg/m2 intravenously or subcutaneously once daily on Days 1-7 of each 28-day cycle; OR
@@ -49,7 +49,7 @@ The risk of TLS is a continuum based on multiple factors, particularly reduced r
 Perform tumor burden assessments, including radiographic evaluation (e.g., CT scan), assess blood chemistry (potassium, uric acid, phosphorus, calcium, and creatinine) in all patients and correct pre-existing abnormalities prior to initiation of treatment with VENCLEXTA. The risk may decrease as tumor burden decreases [see Warnings and Precautions and Use in Specific Populations].
 Table 3 below describes the recommended TLS prophylaxis and monitoring during VENCLEXTA treatment based on tumor burden determination from clinical trial data. Consider all patient comorbidities before final determination of prophylaxis and monitoring schedule. Reassess the risk of TLS when reinitiating VENCLEXTA after a dosage interruption lasting more than 1 week during the ramp-up phase, or more than 2 weeks after completion of ramp-up. Institute prophylaxis and monitoring as needed.
 Acute Myeloid Leukemia
-All patients should have white blood cell count less than 25 × 109/L prior to initiation of VENCLEXTA. Cytoreduction prior to treatment may be required.
+All patients should have white blood cell count less than 25 × 10^9/L prior to initiation of VENCLEXTA. Cytoreduction prior to treatment may be required.
 Prior to first VENCLEXTA dose, provide all patients with prophylactic measures including adequate hydration and anti-hyperuricemic agents and continue during ramp-up phase.
 Assess blood chemistry (potassium, uric acid, phosphorus, calcium, and creatinine) and correct pre-existing abnormalities prior to initiation of treatment with VENCLEXTA.
 Monitor blood chemistries for TLS at pre-dose, 6 to 8 hours after each new dose during ramp-up, and 24 hours after reaching final dose.
@@ -172,5 +172,3 @@ VENCLEXTA tablets for oral use are supplied as pale yellow or beige tablets that
 ## Clinical Pharmacology > Mechanism of Action
 
 Venetoclax is a selective and orally bioavailable small-molecule inhibitor of BCL-2, an anti-apoptotic protein. Overexpression of BCL-2 has been demonstrated in CLL and AML cells where it mediates tumor cell survival and has been associated with resistance to chemotherapeutics. Venetoclax helps restore the process of apoptosis by binding directly to the BCL-2 protein, displacing pro-apoptotic proteins like BIM, triggering mitochondrial outer membrane permeabilization and the activation of caspases. In nonclinical studies, venetoclax has demonstrated cytotoxic activity in tumor cells that overexpress BCL-2.
-
-## Clinical Pharmacology > Pharmacodynamics

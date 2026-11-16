@@ -68,5 +68,3 @@ There are steps you can take to help prevent head and neck cancer:
 - Limiting alcohol use or not drinking at all
 - Getting regular dental exams
 - Talking to your provider about HPV vaccination
-
-NIH: National Cancer Institute

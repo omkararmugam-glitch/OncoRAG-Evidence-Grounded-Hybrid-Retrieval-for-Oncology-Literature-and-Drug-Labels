@@ -108,7 +108,7 @@ Apalutamide is a strong inducer of CYP3A4 and CYP2C19, a weak inducer of CYP2C9,
 ## Use in Specific Populations > Pregnancy
 
 Risk Summary
-The safety and efficacy of ERLEADA have not been established in females. Based on findings from animals and its mechanism of action, ERLEADA can cause fetal harm and loss of pregnancy when administered to a pregnant female. There are no available data on ERLEADA use in pregnant women to inform a drug-associated risk. In an animal reproduction study, oral administration of apalutamide to pregnant rats during and after organogenesis resulted in fetal abnormalities and embryo-fetal lethality at maternal exposures ≥ 2 times the human clinical exposure (AUC) at the recommended dose (see).
+The safety and efficacy of ERLEADA have not been established in females. Based on findings from animals and its mechanism of action, ERLEADA can cause fetal harm and loss of pregnancy when administered to a pregnant female. There are no available data on ERLEADA use in pregnant women to inform a drug-associated risk. In an animal reproduction study, oral administration of apalutamide to pregnant rats during and after organogenesis resulted in fetal abnormalities and embryo-fetal lethality at maternal exposures ≥ 2 times the human clinical exposure (AUC) at the recommended dose.
 
 Data
 

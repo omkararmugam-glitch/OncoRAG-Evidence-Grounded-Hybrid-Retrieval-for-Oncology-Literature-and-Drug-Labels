@@ -202,5 +202,3 @@ formula is:
 Sorafenib tosylate is a white to yellowish or brownish solid. Sorafenib tosylate is practically insoluble in aqueous media, slightly soluble in ethanol and soluble in PEG 400.
 Sorafenib Tablets, USP for oral use is supplied as film-coated tablets containing 200 mg sorafenib equivalent to 274 mg sorafenib tosylate and the following inactive ingredients: croscarmellose sodium, ferric oxide red, hypromellose, magnesium stearate, microcrystalline cellulose, polyethylene glycol, sodium lauryl sulphate, and titanium dioxide.
 FDA approved dissolution test specifications differ from USP.
-
-## Clinical Pharmacology

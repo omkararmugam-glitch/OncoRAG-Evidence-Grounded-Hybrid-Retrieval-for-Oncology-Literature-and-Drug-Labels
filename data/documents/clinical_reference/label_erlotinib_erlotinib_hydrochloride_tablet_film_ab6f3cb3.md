@@ -162,5 +162,3 @@ Of the 1297 subjects in clinical studies of erlotinib for the treatment of NSCLC
 ## Overdosage
 
 Withhold erlotinib in patients with an overdose or suspected overdose and institute symptomatic treatment.
-
-## Description

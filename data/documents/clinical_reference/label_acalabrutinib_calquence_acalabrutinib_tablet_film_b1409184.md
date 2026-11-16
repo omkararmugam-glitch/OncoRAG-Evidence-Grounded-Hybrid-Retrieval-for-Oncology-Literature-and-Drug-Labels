@@ -172,5 +172,3 @@ Hepatobiliary disorders: drug induced liver injury
 ## Use in Specific Populations
 
 **8.6 Hepatic Impairment.** Avoid use of CALQUENCE in patients with severe hepatic impairment (Child-Pugh class C). No dosage adjustment of CALQUENCE is recommended in patients with mild (Child-Pugh class A) or moderate (Child-Pugh class B) hepatic impairment. The safety of CALQUENCE has not been evaluated in patients with moderate or severe hepatic impairment.
-
-## Use in Specific Populations > Pregnancy

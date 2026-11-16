@@ -5,7 +5,6 @@
 > PDQ last updated: May 7, 2025.
 > Curated excerpt: all 9 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Penile Cancer
 
 ### Incidence and Mortality

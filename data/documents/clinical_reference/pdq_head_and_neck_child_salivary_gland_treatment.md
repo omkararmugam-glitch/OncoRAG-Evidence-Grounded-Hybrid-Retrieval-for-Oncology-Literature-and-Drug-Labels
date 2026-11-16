@@ -5,7 +5,6 @@
 > PDQ last updated: August 23, 2024.
 > Curated excerpt: all 3 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## Salivary Gland Tumors
 
 ### Incidence

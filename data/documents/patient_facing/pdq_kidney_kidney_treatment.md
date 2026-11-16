@@ -5,10 +5,7 @@
 > PDQ last updated: May 12, 2025.
 > Curated excerpt: water-filled to ~2500 words across 7 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Renal Cell Cancer
-
-Go to Health Professional Version
 
 ### Renal cell cancer is a type of cancer that forms in tubules of the kidney.
 
@@ -138,8 +135,6 @@ When surgery to remove the cancer is not possible, other procedures might be don
 
 Radiation therapy uses high-energy x-rays or other types of radiation to kill cancer cells or keep them from growing. External beam radiation therapy uses a machine outside the body to send radiation toward the area of the body with cancer. External beam radiation therapy is used to treat renal cell cancer, and may also be used as palliative therapy to relieve symptoms and improve quality of life. A specific way to give radiation therapy called stereotactic ablative body radiation therapy, or stereotactic radiosurgery, may be used in some cases.
 
-Learn more about External Beam Radiation Therapy for Cancer and Radiation Therapy Side Effects.
-
 **Immunotherapy.**
 
 Immunotherapy helps a person's immune system fight cancer. Your doctor may suggest biomarker tests to help predict your response to certain immunotherapy drugs. Learn more about Biomarker Testing for Cancer Treatment.
@@ -153,8 +148,6 @@ Immunotherapy drugs used to treat renal cell cancer include:
 - nivolumab
 - nivolumab and hyaluronidase
 - pembrolizumab
-
-Learn more about Immunotherapy to Treat Cancer.
 
 **Targeted therapy.**
 
@@ -172,8 +165,6 @@ Targeted therapies used to treat renal cell cancer include:
 - sunitinib
 - temsirolimus
 - tivozanib
-
-Learn more about Targeted Therapy to Treat Cancer.
 
 ## Treatment of Stage I Renal Cell Cancer
 

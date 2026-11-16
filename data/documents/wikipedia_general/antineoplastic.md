@@ -32,10 +32,6 @@ In the late 1990s, Ciba-Geigy (which merged with Sandoz in 1996 to form Novartis
 
 The variety of antineoplastic drugs used in clinical practice is extensive and rapidly evolving, with classification not yet fully standardized. Generally, they are categorized based on their pharmacological actions and targets.
 
-### General classification
-
-### Specific drug types
-
 ## Mechanism of action
 
 Tumor cell populations include proliferating cells, quiescent cells (G0 phase), and non-proliferative cells. The ratio of proliferating tumor cells to the total tumor cell population is called the growth fraction (GF). The time from the end of one cell division to the end of the next is called the cell cycle, which consists of four phases: pre-DNA synthesis (G1 phase), DNA synthesis (S phase), post-DNA synthesis (G2 phase), and mitosis (M phase).

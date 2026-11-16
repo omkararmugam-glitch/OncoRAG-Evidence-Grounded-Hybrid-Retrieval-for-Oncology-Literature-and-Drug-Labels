@@ -5,10 +5,7 @@
 > PDQ last updated: February 12, 2025.
 > Curated excerpt: water-filled to ~7000 words across 9 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## The Burden of Cancer
-
-Go to Patient Version
 
 In 2025, an estimated 2,041,910 people will be diagnosed with cancer in the United States, and an estimated 618,120 people will die of cancer. Cancer incidence and mortality help to define the scope of the burden that cancer imposes on society, but these indicators do not fully characterize the impact that cancer has on cancer patients and their families. In addition to the physical morbidity caused by cancer, cancer is frequently associated with emotional distress and an overall reduction in quality of life. Cancer has also been observed to be a financial stressor. In a population-based study in western Washington, 197,840 cancer patients were matched with an equal number of controls by age, sex, and zip code. Cancer patients were 2.6 times more likely to file for bankruptcy than the cancer-free controls (P < .05).
 

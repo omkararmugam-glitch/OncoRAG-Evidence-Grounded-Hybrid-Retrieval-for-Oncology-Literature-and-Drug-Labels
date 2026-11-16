@@ -96,7 +96,7 @@ Concomitant use with a moderate CYP3A inducer may decrease fruquintinib Cmax and
 ## Use in Specific Populations > Pregnancy
 
 Risk Summary
-Based on findings in animal studies and its mechanism of action, FRUZAQLA can cause fetal harm when administered to a pregnant woman. In an embryo-fetal developmental study in pregnant rats, oral administration of fruquintinib during the period of organogenesis resulted in teratogenicity and embryo lethality at exposures below the clinical exposure (see). There are no data on the use of FRUZAQLA in pregnant women. Advise pregnant women of the potential risk to a fetus.
+Based on findings in animal studies and its mechanism of action, FRUZAQLA can cause fetal harm when administered to a pregnant woman. In an embryo-fetal developmental study in pregnant rats, oral administration of fruquintinib during the period of organogenesis resulted in teratogenicity and embryo lethality at exposures below the clinical exposure. There are no data on the use of FRUZAQLA in pregnant women. Advise pregnant women of the potential risk to a fetus.
 In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2 to 4% and 15 to 20%, respectively.
 
 Data
@@ -180,13 +180,13 @@ The efficacy of FRUZAQLA was evaluated in FRESCO-2 (NCT04322539), an internation
 Patients were randomized (2:1) to receive FRUZAQLA 5 mg orally once daily (N=461) for the first 21 days of each 28-day cycle plus BSC or placebo (N=230) plus BSC. Patients received either FRUZAQLA or placebo until disease progression or unacceptable toxicity. The major efficacy outcome measure was overall survival (OS) and an additional efficacy outcome measure was progression-free survival (PFS) as determined by investigators according to RECIST v1.1.
 The study population characteristics were median age of 64 years (range: 25 to 86), with 47% ≥65 years of age; 56% male; 81% White, 9% Asian, 2.9% Black or African American, and 0.7% Native Hawaiian/Pacific Islander; 43% had an ECOG PS of 0 and 57% had an ECOG PS of 1, and 63% had RAS-mutant tumors. Eighteen percent of the patients were enrolled in North America, 72% in Europe, and 10% in Asia Pacific (Japan and Australia) region.
 All patients received prior treatment with fluoropyrimidine, oxaliplatin, and irinotecan-based chemotherapy; 96% received prior anti-VEGF therapy, 39% received prior anti-EGFR therapy, 91% received trifluridine/tipiracil, 48% received regorafenib, and 39% received both trifluridine/tipiracil and regorafenib.
-The addition of FRUZAQLA to BSC resulted in a statistically significant improvement in OS and PFS compared to placebo plus BSC (see,).
+The addition of FRUZAQLA to BSC resulted in a statistically significant improvement in OS and PFS compared to placebo plus BSC.
 FRESCO Study
 The efficacy of FRUZAQLA was evaluated in FRESCO (NCT02314819), a multicenter, randomized, double-blind, placebo-controlled study conducted in China that enrolled 416 patients with metastatic colorectal cancer who had disease progression during or after prior treatment with fluoropyrimidine-, oxaliplatin, or irinotecan-based chemotherapy. Patients older than 75 years of age, Eastern Cooperative Oncology Group (ECOG) performance status (PS) ≥2, left ventricular ejection fraction ≤50%, systolic blood pressure >140 mm Hg or diastolic blood pressure >90 mm Hg, urine protein ≥1 g/24h, or brain metastases were ineligible. Randomization was stratified by prior use of VEGF inhibitors (yes vs. no) and K-RAS status (wild type vs. mutant).
 Patients were randomized (2:1) to receive FRUZAQLA 5 mg orally once daily (N=278) for the first 21 days of each 28-day cycle plus BSC or placebo (N=138) plus BSC. Patients received either FRUZAQLA or placebo until disease progression or unacceptable toxicity. The major efficacy outcome measure was OS and an additional efficacy outcome measure was PFS as determined by investigators according to RECIST v1.1.
 The study population characteristics were median age of 56 years (range: 23 to 75), with 19% ≥65 years of age; 61% male; 100% Asian; 27% had an ECOG PS of 0 and 73% had an ECOG PS of 1 (73%), and 44% had K-RAS mutant tumors.
 All patients received prior treatment with fluoropyrimidine-, oxaliplatin- and irinotecan-based chemotherapy; 30% of patients received prior anti-VEGF therapy, and 14% received prior anti-EGFR therapy.
-The addition of FRUZAQLA to BSC resulted in a statistically significant improvement in OS compared to placebo plus BSC (see,).
+The addition of FRUZAQLA to BSC resulted in a statistically significant improvement in OS compared to placebo plus BSC.
 
 ## Nonclinical Toxicology > Carcinogenesis, Mutagenesis, Impairment of Fertility
 

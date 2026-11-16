@@ -192,5 +192,3 @@ In vitro, teclistamab-cqyv activated T-cells, caused the release of various proi
 ## Clinical Pharmacology > Pharmacodynamics
 
 Serum concentrations of cytokines (IL-6, IL-10, TNF-α, and IFN-γ) and IL-2R were measured before and after administration of step-up dose 1, step-up dose 2, and the three weekly doses of 1.5 mg/kg of TECVAYLI. Increased concentrations of IL-6, IL-10, and IL-2R were observed during this period.
-
-## Clinical Pharmacology > Pharmacokinetics

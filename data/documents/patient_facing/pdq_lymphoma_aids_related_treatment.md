@@ -5,10 +5,7 @@
 > PDQ last updated: November 17, 2023.
 > Curated excerpt: water-filled to ~2500 words across 5 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About AIDS-Related Lymphoma
-
-Go to Health Professional Version
 
 ### AIDS-related lymphoma is a disease in which malignant (cancer) cells form in the lymph system of patients who have acquired immunodeficiency syndrome (AIDS).
 

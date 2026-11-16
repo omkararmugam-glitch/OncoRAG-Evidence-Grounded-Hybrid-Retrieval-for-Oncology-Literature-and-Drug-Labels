@@ -5,7 +5,6 @@
 > PDQ last updated: January 13, 2025.
 > Curated excerpt: all 3 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Hodgkin Lymphoma Treatment During Pregnancy
 
 Hodgkin lymphoma (HL) primarily affects young women, some of whom may be pregnant. When treating a pregnant woman, an oncologist will provide therapy that minimizes risk to the fetus. Treatment choice must be individualized, taking the following into consideration:

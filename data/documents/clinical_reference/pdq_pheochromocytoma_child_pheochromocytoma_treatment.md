@@ -5,10 +5,7 @@
 > PDQ last updated: September 9, 2024.
 > Curated excerpt: all 8 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## Incidence
-
-Go to Patient Version
 
 Pheochromocytoma and paraganglioma are rare catecholamine-producing tumors with a combined annual incidence of three cases per 1 million individuals. These tumors are also rare in the pediatric and adolescent population, accounting for approximately 20% of all cases.
 

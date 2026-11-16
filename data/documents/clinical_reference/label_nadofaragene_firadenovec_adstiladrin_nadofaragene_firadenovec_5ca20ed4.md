@@ -18,7 +18,7 @@ Important Administration Instructions
 ADSTILADRIN is for intravesical instillation only.
 ADSTILADRIN is not for intravenous use, topical use, or oral administration.
 
-**2.1 Dose.** The recommended dose of ADSTILADRIN is 75 mL at a concentration of 3 x 1011 viral particles (vp)/mL instilled once every three months into the bladder via a urinary catheter.
+**2.1 Dose.** The recommended dose of ADSTILADRIN is 75 mL at a concentration of 3 x 10^11 viral particles (vp)/mL instilled once every three months into the bladder via a urinary catheter.
 Premedication with an anticholinergic is recommended before each instillation of ADSTILADRIN.
 
 **2.2 Preparation and Handling.** ADSTILADRIN is a non-replicating adenoviral vector-based gene therapy. Follow universal biosafety precautions for handling.
@@ -26,7 +26,7 @@ Individuals who are immunosuppressed or immune-deficient, should not prepare, ad
 ADSTILADRIN is provided as a sterile frozen suspension.
 All four vials of ADSTILADRIN must be thawed and brought to room temperature (20°C to 25°C [68°F to 77°F]) prior to use. Do not expose the vials to higher temperatures (>25°C [77°F]).
 Protect from light. DO NOT refreeze.
-ADSTILADRIN may be moved between refrigerator and room temperature if the total storage time at each condition is not exceeded (24 hours at room temperature and 7 days refrigerated including thawing time). [see]
+ADSTILADRIN may be moved between refrigerator and room temperature if the total storage time at each condition is not exceeded (24 hours at room temperature and 7 days refrigerated including thawing time).
 WHEN THAWING IN WATER BATH
 Frozen ADSTILADRIN vials will thaw in approximately 25 minutes outside the cardboard nest when placed directly in a water bath maintained at 25°C [77ºF]. Place the vials in the water bath, ensuring that the water level is sufficient to cover the product within the vials.
 Following thawing, remove vials from the water bath and dry with a clean paper towel to remove any residual moisture prior to further handling.
@@ -65,7 +65,7 @@ Items required for instillation:
 The volumes in the syringes do not have to be equal.
 3. Discard any remaining volume according to universal precautions.
 If unable to administer the suspension shortly after withdrawal, the solution may be stored in syringes for up to 6 hours at room temperature (20°C to 25°C [68°F to 77°F]) protected from light.
-Treat any ADSTILADRIN spills or unused portion with a virucidal agent (such as sodium hypochlorite with 0.5% active chlorine or 6% hydrogen peroxide solution) for 15 minutes. Disposable materials that have come into contact with ADSTILADRIN should be placed in biohazard containers for destruction. Non-disposable equipment may be decontaminated according to the facility's standard operating procedures. [see].
+Treat any ADSTILADRIN spills or unused portion with a virucidal agent (such as sodium hypochlorite with 0.5% active chlorine or 6% hydrogen peroxide solution) for 15 minutes. Disposable materials that have come into contact with ADSTILADRIN should be placed in biohazard containers for destruction. Non-disposable equipment may be decontaminated according to the facility's standard operating procedures..
 
 **2.3 Bladder instillation of ADSTILADRIN.** Premedication with an anticholinergic before each instillation of ADSTILADRIN is recommended.
 ADSTILADRIN must be brought to room temperature before administration.
@@ -81,7 +81,7 @@ Voided urine should be disinfected for 15 minutes with an equal volume of viruci
 ## Dosage Forms and Strengths
 
 ADSTILADRIN is a sterile, clear to opalescent suspension for intravesical instillation, supplied as single-use vials.
-ADSTILADRIN is provided in a carton containing four vials. All vials have a nominal concentration of 3 × 1011 viral particles (vp)/mL. Each vial of ADSTILADRIN contains an extractable volume of not less than 20 mL.
+ADSTILADRIN is provided in a carton containing four vials. All vials have a nominal concentration of 3 × 10^11 viral particles (vp)/mL. Each vial of ADSTILADRIN contains an extractable volume of not less than 20 mL.
 
 ## Contraindications
 
@@ -98,8 +98,8 @@ If patients with CIS do not have a complete response to treatment after 3 months
 ## Adverse Reactions
 
 **6.1 Clinical Trials Experience.** Because clinical trials are conducted under widely varying conditions, adverse reaction rates observed in the clinical trials of a drug cannot be directly compared to rates in the clinical trials of another drug and may not reflect the rates observed in practice.
-The safety of ADSTILADRIN was evaluated in Study CS-003, a multicenter, single-arm, open-label study in 157 U.S. patients [see] with high-risk BCG‑unresponsive NMIBC, 107 of whom had BCG-unresponsive carcinoma in situ (CIS) with or without papillary tumors.
-Patients received 75 mL (3 x 1011 vp/mL) ADSTILADRIN administered intravesically once every 3 months for up to 12 months [see]. All patients with an absence of high-risk recurrence or progression were offered continued treatment every 3 months beyond 12 months. The median number of instillations of ADSTILADRIN was 2 (range 1 to 5).
+The safety of ADSTILADRIN was evaluated in Study CS-003, a multicenter, single-arm, open-label study in 157 U.S. patients with high-risk BCG‑unresponsive NMIBC, 107 of whom had BCG-unresponsive carcinoma in situ (CIS) with or without papillary tumors.
+Patients received 75 mL (3 x 10^11 vp/mL) ADSTILADRIN administered intravesically once every 3 months for up to 12 months. All patients with an absence of high-risk recurrence or progression were offered continued treatment every 3 months beyond 12 months. The median number of instillations of ADSTILADRIN was 2 (range 1 to 5).
 Serious adverse reactions occurred in 11% of patients who received ADSTILADRIN. Serious adverse reactions occurring in >1% of patients included coronary artery disease and hematuria (blood in urine).
 Permanent discontinuation of ADSTILADRIN due to an adverse reaction occurred in 3 (1.9%) patients. Adverse reactions that resulted in permanent discontinuation of ADSTILADRIN included bladder spasm instillation site discharge, and benign neoplasm of the bladder.
 Dosage interruptions of ADSTILADRIN due to an adverse reaction occurred in 54 (34%) patients. Adverse reactions in >10% of patients that required dosage interruption included instillation site discharge, bladder spasm, and micturition urgency.
@@ -131,7 +131,7 @@ Clinical studies of ADSTILADRIN in BCG-unresponsive high-risk NMIBC with CIS did
 
 ADSTILADRIN (nadofaragene firadenovec-vncg) is a non-replicating adenoviral vector-based gene therapy for intravesical instillation.
 It is a recombinant adenovirus serotype 5 vector containing a transgene encoding the human interferon alfa-2b (IFNα2b).
-ADSTILADRIN has a nominal concentration of 3 x 1011 vp/mL.
+ADSTILADRIN has a nominal concentration of 3 x 10^11 vp/mL.
 A single-use vial of ADSTILADRIN contains an extractable volume of 20 mL and the following excipients: [N-(3-cholamidopropyl)-N-(3-lactobionamidopropyl)]-cholamide (Syn3) (0.95 mg/mL), citric acid monohydrate (0.01 mg/mL), glycerol (84 mg/mL), hydroxypropyl-beta-cyclodextrin (7.9 mg/mL), magnesium chloride hexahydrate (0.34 mg/mL), polysorbate 80 (Tween 80) (0.48 mg/mL), sodium dihydrogen phosphate dihydrate (1.4 mg/mL), sucrose (17 mg/mL), tri-sodium citrate dihydrate (0.04 mg/mL), tromethamine (1.4 mg/mL) and Water for Injection (q.s. 1 mL).
 ADSTILADRIN is a sterile, clear to opalescent suspension, and contains no preservative.
 
@@ -141,7 +141,7 @@ ADSTILADRIN is a non-replicating adenoviral vector-based gene therapy designed t
 
 ## Clinical Pharmacology > Pharmacodynamics
 
-A Phase 1 first-in-human study was performed to determine the safety, tolerability, and maximum tolerated dose (MTD) of ADSTILADRIN in 17 patients with BCG-unresponsive NMIBC. Five dose levels (3 x 109 vp/mL, 1 x 1010 vp/mL, 3 x 1010 vp/mL, 1 x 1011 vp/mL, and 3 x 1011 vp/mL; all in a dose volume of 75 mL) of ADSTILADRIN were tested and quantifiable concentrations of the pharmacodynamic marker IFNα2b protein were detected in the urine of all patients, with the exception of two patients at the lowest dose level. Measurable concentrations of urine IFNα2b protein up to Day 10 post-dose suggested expression of IFNα2b in the bladder. In a Phase 2 study, all patients had quantifiable concentrations of IFNα2b protein in the urine at Day 2 after dosing with ADSTILADRIN at two different dose levels (1 x 1011 vp/mL and 3 x 1011 vp/mL). Measurable concentrations of urine IFNα2b protein was detected up to Day 12 post-dose. This was more common in patients at the high dose level.
+A Phase 1 first-in-human study was performed to determine the safety, tolerability, and maximum tolerated dose (MTD) of ADSTILADRIN in 17 patients with BCG-unresponsive NMIBC. Five dose levels (3 x 10^9 vp/mL, 1 x 10^10 vp/mL, 3 x 10^10 vp/mL, 1 x 10^11 vp/mL, and 3 x 10^11 vp/mL; all in a dose volume of 75 mL) of ADSTILADRIN were tested and quantifiable concentrations of the pharmacodynamic marker IFNα2b protein were detected in the urine of all patients, with the exception of two patients at the lowest dose level. Measurable concentrations of urine IFNα2b protein up to Day 10 post-dose suggested expression of IFNα2b in the bladder. In a Phase 2 study, all patients had quantifiable concentrations of IFNα2b protein in the urine at Day 2 after dosing with ADSTILADRIN at two different dose levels (1 x 10^11 vp/mL and 3 x 10^11 vp/mL). Measurable concentrations of urine IFNα2b protein was detected up to Day 12 post-dose. This was more common in patients at the high dose level.
 Generally, higher IFNα2b concentrations and exposure were observed with increasing doses of ADSTILADRIN.
 
 ## Clinical Pharmacology > Pharmacokinetics
@@ -149,13 +149,13 @@ Generally, higher IFNα2b concentrations and exposure were observed with increas
 Nonclinical data
 Human IFN protein in urine, and vector-specific DNA in blood and tissue samples, were detectable following ADSTILADRIN dosing in monkeys, with higher levels at higher doses. All monkeys had vector-specific DNA in the bladder tissue at necropsy on Days 8 and 98 (i.e., seven days after the first and second dose, respectively). Vector-specific DNA was also detected in a limited number of monkeys in the liver, kidney and gonad. At Day 148, only one animal showed vector-specific DNA in one tissue (kidney).
 Clinical data
-ADSTILADRIN biodistribution and shedding were investigated in two clinical studies. Only a single patient receiving a second dose in one study (Phase 2 study) at dose level of 3 x 1011 vp/mL (2.25 x 1013 vp) had measurable vector DNA in blood; no other patients in either study had measurable vector DNA at one hour post-dosing in blood. In urine, measurable vector DNA was detected in both studies. Generally, a higher frequency of detection of urine samples positive for vector-derived DNA, and persistence of vector-derived DNA, correlated with increasing dose level.
-At the dose level of 3 x 1011 vp/mL (2.25 x 1013 vp), one patient (out of 4 enrolled) had detectable levels of vector DNA at Day 14 in the Phase 1 study and 16 subjects (out of 19 at visit) had detectable levels of vector DNA at Day 12 in the Phase 2 study.
+ADSTILADRIN biodistribution and shedding were investigated in two clinical studies. Only a single patient receiving a second dose in one study (Phase 2 study) at dose level of 3 x 10^11 vp/mL (2.25 x 10^13 vp) had measurable vector DNA in blood; no other patients in either study had measurable vector DNA at one hour post-dosing in blood. In urine, measurable vector DNA was detected in both studies. Generally, a higher frequency of detection of urine samples positive for vector-derived DNA, and persistence of vector-derived DNA, correlated with increasing dose level.
+At the dose level of 3 x 10^11 vp/mL (2.25 x 10^13 vp), one patient (out of 4 enrolled) had detectable levels of vector DNA at Day 14 in the Phase 1 study and 16 subjects (out of 19 at visit) had detectable levels of vector DNA at Day 12 in the Phase 2 study.
 
 ## Clinical Studies
 
 The efficacy of ADSTILADRIN was evaluated in CS-003 (NCT02773849), an open-label, multicenter, single-arm trial in 103 adults with BCG-unresponsive, high-risk, non-muscle invasive bladder cancer with carcinoma in situ (CIS) with or without papillary tumors following transurethral resection, of whom 98 were considered evaluable for response. BCG-unresponsive high-risk NMIBC was defined as persistent disease following adequate BCG therapy, disease recurrence after an initial tumor-free state following adequate BCG therapy, or T1 disease following a single induction course of BCG. Adequate BCG was defined as the administration of at least five of six doses of an initial induction course plus either of: at least two of three doses of maintenance therapy or at least two of six doses of a second induction course. Prior to treatment, all patients had undergone transurethral resection of bladder tumor (TURBT) to remove all resectable disease (Ta and T1 components). Residual CIS (Tis components) not amenable to complete resection was allowed. The trial excluded patients with extra-vesical (i.e., urethra, ureter, or renal pelvis), muscle invasive (T2-T4), or metastatic urothelial carcinoma.
-Patients received ADSTILADRIN 75 mL intravesical instillation (3 x 1011 vp/mL) once every three months for up to 12 months (four doses) or until unacceptable toxicity or recurrent high-grade (HG) NMIBC. Patients without evidence of HG recurrence were allowed to continue ADSTILADRIN treatment every three months.
+Patients received ADSTILADRIN 75 mL intravesical instillation (3 x 10^11 vp/mL) once every three months for up to 12 months (four doses) or until unacceptable toxicity or recurrent high-grade (HG) NMIBC. Patients without evidence of HG recurrence were allowed to continue ADSTILADRIN treatment every three months.
 The major efficacy outcome measures were complete response (CR) at any time (as defined by negative results for cystoscopy [with TURBT/biopsies as applicable] and urine cytology) and duration of response. Low-grade (Ta) papillary disease was not considered a recurrence for the purposes of evaluating CR. CR was assessed at 3, 6, 9, and 12 months by cystoscopy and cytology. Random bladder biopsy of five sites was conducted in patients remaining in CR at Month 12. Assessment of durability of CR subsequent to these evaluations was performed per local standards of care.
 The evaluable CIS study population characteristics were median age of 70 (range 44-89) with 32% >75 years of age; 88% male, 92% White. Tumor pattern at study entry was CIS with T1 (5%), CIS with high-grade Ta (19%), and CIS (76%). The median number of instillations of prior BCG was 12 (range 8 to 18).
 Efficacy results are summarized in Table 3.

@@ -195,5 +195,3 @@ Metoclopramide
 A study in healthy subjects involving a single 0.75 mg intravenous dose of palonosetron hydrochloride injection and steady state oral metoclopramide (10 mg four times daily) demonstrated no significant pharmacokinetic interaction.
 Corticosteroids, Analgesics, Antiemetics/Antinauseants, Antispasmodics and Anticholinergic Agents
 In controlled clinical trials, palonosetron hydrochloride injection has been safely administered with corticosteroids, analgesics, antiemetics/antinauseants, antispasmodics and anticholinergic agents.
-
-## Clinical Studies

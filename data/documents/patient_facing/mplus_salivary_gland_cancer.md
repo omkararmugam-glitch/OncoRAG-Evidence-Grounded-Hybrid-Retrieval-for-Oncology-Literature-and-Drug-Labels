@@ -19,5 +19,3 @@ Salivary gland cancer is a type of head and neck cancer. It is rare. It may not 
 - Numbness, weakness, or pain in your face
 
 Doctors diagnose salivary gland cancer using a physical exam, imaging tests, and a biopsy. Treatment can include surgery, radiation therapy, and/or chemotherapy.
-
-NIH: National Cancer Institute

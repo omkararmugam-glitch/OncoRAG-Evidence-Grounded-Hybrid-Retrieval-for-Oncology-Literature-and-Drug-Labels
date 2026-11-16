@@ -41,7 +41,7 @@ The record lists the following eligibility criteria for this study (eligible sex
 
 **Inclusion Criteria:**
 
-- Adult patients (aged \&gt;18 years) who underwent pancreatic resection after NAT at a single center between January 2009 and December 2023.
+- Adult patients (aged >18 years) who underwent pancreatic resection after NAT at a single center between January 2009 and December 2023.
 - Patients were initiated on NAT after confirming PDAC diagnosis based on pathological examination.
 
 **Exclusion Criteria:**

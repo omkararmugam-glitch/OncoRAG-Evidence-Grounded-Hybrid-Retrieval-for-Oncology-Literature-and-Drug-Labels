@@ -18,5 +18,3 @@ Often, vulvar cancer doesn't cause symptoms at first. However, see your doctor f
 - Changes in the vulvar skin, such as color changes or growths that look like a wart or ulcer
 
 You are at greater risk if you've had a human papillomavirus (HPV) infection or have a history of genital warts. Your health care provider diagnoses vulvar cancer with a physical exam and a biopsy. Treatment varies, depending on your overall health and how advanced the cancer is. It might include surgery, radiation therapy, chemotherapy, or biologic therapy. Biologic therapy boosts your body's own ability to fight cancer.
-
-NIH: National Cancer Institute

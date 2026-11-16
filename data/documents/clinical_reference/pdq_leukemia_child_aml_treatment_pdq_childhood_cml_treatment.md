@@ -5,7 +5,6 @@
 > PDQ last updated: December 10, 2024.
 > Curated excerpt: all 6 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## Incidence and Clinical Presentation
 
 Chronic myeloid leukemia (CML) results from the BCR::ABL1 translocation. CML is primarily an adult disease but represents the most common of the chronic myeloproliferative disorders in children. CML accounts for approximately 13% to 20% of all childhood myeloid leukemias and 2% of all childhood leukemias. Although it has been reported in very young children, most patients are aged 6 years and older. CML most commonly occurs in older adolescents.

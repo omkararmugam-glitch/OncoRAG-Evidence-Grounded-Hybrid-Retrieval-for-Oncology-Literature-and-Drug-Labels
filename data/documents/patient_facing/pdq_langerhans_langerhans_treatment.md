@@ -5,10 +5,7 @@
 > PDQ last updated: June 6, 2024.
 > Curated excerpt: water-filled to ~2500 words across 7 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Langerhans Cell Histiocytosis (LCH)
-
-Go to Health Professional Version
 
 ### Langerhans cell histiocytosis is a rare disorder that can damage tissue or cause lesions to form in one or more places in the body.
 

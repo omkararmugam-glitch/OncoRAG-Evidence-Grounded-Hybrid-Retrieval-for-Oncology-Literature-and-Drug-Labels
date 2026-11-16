@@ -5,10 +5,7 @@
 > PDQ last updated: May 17, 2023.
 > Curated excerpt: all 6 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Small Intestine Cancer
-
-Go to Health Professional Version
 
 ### Small intestine cancer is a rare disease in which malignant (cancer) cells form in the tissues of the small intestine.
 

@@ -5,7 +5,6 @@
 > PDQ last updated: May 14, 2025.
 > Curated excerpt: water-filled to ~2500 words across 12 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## What is childhood colorectal cancer?
 
 Childhood colorectal cancer is a rare cancer that forms in the tissues of the colon or the rectum. In the United States, there are fewer than 100 children diagnosed with colorectal cancer each year.
@@ -47,8 +46,6 @@ It may not be clear from the family medical history whether your child's colorec
 - risks and benefits of learning genetic information
 
 Genetic counselors can also help you cope with your child's genetic testing results, including how to discuss the results with family members. They can also advise about whether other members of your family should receive genetic testing.
-
-Learn more about Genetic Testing for Inherited Cancer Risk.
 
 ## Symptoms of childhood colorectal cancer
 
@@ -156,8 +153,6 @@ Surgery to remove the cancer is done if the cancer has not spread to other parts
 
 Radiation therapy uses high-energy x-rays or other types of radiation to kill cancer cells or keep them from growing. Colorectal cancer may be treated with external beam radiation therapy. This type of radiation therapy uses a machine outside the body to send radiation toward the area of the body with cancer. Radiation therapy may be given alone or with other treatments, such as chemotherapy.
 
-Learn more about External Beam Radiation Therapy for Cancer and Radiation Therapy Side Effects.
-
 ### Chemotherapy
 
 Chemotherapy (also called chemo) uses drugs to stop the growth of cancer cells. Chemotherapy either kills the cancer cells or stops them from dividing. Chemotherapy may be given alone or with other types of treatment, such as radiation therapy.
@@ -179,8 +174,6 @@ Immunotherapy helps a child's immune system fight cancer. Immunotherapy drugs th
 
 - nivolumab
 - pembrolizumab
-
-Learn more about how immunotherapy works against cancer, how it is given, possible side effects, and more at Immunotherapy to Treat Cancer.
 
 ### Treatment of childhood colorectal cancer
 

@@ -5,10 +5,7 @@
 > PDQ last updated: February 27, 2025.
 > Curated excerpt: water-filled to ~7000 words across 9 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## Overview
-
-Go to Patient Version
 
 Studies of the prevalence of mental disorders in patients with cancer show that most patients do not meet the diagnostic criteria for any specific mental disorder. However, many do experience a variety of difficult emotional responses.
 

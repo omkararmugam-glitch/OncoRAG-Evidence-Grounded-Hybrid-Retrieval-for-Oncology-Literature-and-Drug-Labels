@@ -19,5 +19,3 @@ Cancer of the nasal cavity and paranasal sinuses is rare. You are at greater ris
 - A smoker
 
 There may be no symptoms at first, and later symptoms can be like those of infections. Doctors diagnose nasal cancer with imaging tests, lighted tube-like instruments that look inside the nose, and biopsies. Treatment options include surgery, radiation, and chemotherapy.
-
-NIH: National Cancer Institute

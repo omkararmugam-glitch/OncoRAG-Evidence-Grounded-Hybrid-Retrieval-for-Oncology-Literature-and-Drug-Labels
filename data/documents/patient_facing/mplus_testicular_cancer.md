@@ -53,5 +53,3 @@ Testicular cancer can usually be cured.The treatment options include:
 Some of the treatments may also cause infertility. If you may want to have children later on, you should consider sperm banking before treatment.
 
 After you have finished your treatment, you will need regular follow-up testing to make sure that the cancer has not come back. If you have had cancer in one testicle, you have a higher risk of getting cancer in the other testicle. So it's important to check the other testicle regularly and let your provider know if you notice any changes or unusual symptoms.
-
-NIH: National Cancer Institute

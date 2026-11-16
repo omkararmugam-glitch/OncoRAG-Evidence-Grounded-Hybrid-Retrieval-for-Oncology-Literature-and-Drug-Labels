@@ -186,5 +186,3 @@ The mechanism of action of TRISENOX is not completely understood. Arsenic trioxi
 
 Cardiac Electrophysiology
 In a single-arm trial of TRISENOX (0.15 mg/kg daily), 16 of 40 patients (40%) had a QTc interval greater than 500 msec. Prolongation of the QTc was observed between 1 and 5 weeks after TRISENOX infusion, and then returned towards baseline by the end of 8 weeks after TRISENOX infusion.
-
-## Clinical Pharmacology > Pharmacokinetics

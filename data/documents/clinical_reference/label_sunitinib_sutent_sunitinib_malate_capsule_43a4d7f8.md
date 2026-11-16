@@ -141,7 +141,7 @@ Co-administration with strong CYP3A4 inducers may decrease sunitinib plasma conc
 ## Use in Specific Populations > Pregnancy
 
 Risk Summary
-Based on animal reproduction studies and its mechanism of action, SUTENT can cause fetal harm when administered to a pregnant woman. There are no available data in pregnant women to inform a drug-associated risk. In animal developmental and reproductive toxicology studies, oral administration of sunitinib to pregnant rats and rabbits throughout organogenesis resulted in teratogenicity (embryolethality, craniofacial and skeletal malformations) at 5.5 and 0.3 times the combined AUC (the combined systemic exposure of sunitinib plus its active metabolite) in patients administered the recommended daily doses (RDD) of 50 mg, respectively (see). Advise females of reproductive potential of the potential risk to a fetus.
+Based on animal reproduction studies and its mechanism of action, SUTENT can cause fetal harm when administered to a pregnant woman. There are no available data in pregnant women to inform a drug-associated risk. In animal developmental and reproductive toxicology studies, oral administration of sunitinib to pregnant rats and rabbits throughout organogenesis resulted in teratogenicity (embryolethality, craniofacial and skeletal malformations) at 5.5 and 0.3 times the combined AUC (the combined systemic exposure of sunitinib plus its active metabolite) in patients administered the recommended daily doses (RDD) of 50 mg, respectively. Advise females of reproductive potential of the potential risk to a fetus.
 The estimated background risk of major birth defects and miscarriage for the indicated populations are unknown. All pregnancies have a background risk of birth defect, loss, or other adverse outcomes. In the U.S. general population, the estimated background risk of major birth defects and miscarriages in clinically recognized pregnancies is 2 to 4% and 15 to 20%, respectively.
 
 Data
@@ -188,5 +188,3 @@ Based on population pharmacokinetic/pharmacodynamic analyses, there were relatio
 
 Cardiac Electrophysiology
 SUTENT can cause QT interval prolongation in a dose-dependent manner, which may lead to an increased risk for ventricular arrhythmias including Torsade de Pointes.
-
-## Clinical Pharmacology > Pharmacokinetics

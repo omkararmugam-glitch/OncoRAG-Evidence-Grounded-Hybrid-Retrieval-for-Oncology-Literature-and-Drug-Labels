@@ -22,7 +22,7 @@ Select patients for therapy based on an FDA‑authorized companion diagnostic fo
 ## Dosage and Administration
 
 **2.1 Patient Selection.** First-Line Maintenance Treatment of HRD-Positive Advanced Ovarian Cancer
-Select patients for first-line maintenance treatment of advanced ovarian cancer with ZEJULA based on the presence of HRD defined by either a deleterious or suspected deleterious BRCA mutation, and/or genomic instability [see].
+Select patients for first-line maintenance treatment of advanced ovarian cancer with ZEJULA based on the presence of HRD defined by either a deleterious or suspected deleterious BRCA mutation, and/or genomic instability.
 Information on FDA‑authorized tests for the detection of HRD‑positive status for this indication is available at
 Maintenance Treatment of Recurrent Germline BRCA-Mutated Ovarian Cancer
 Select patients for the maintenance treatment of recurrent ovarian cancer with ZEJULA based on the presence of deleterious or suspected deleterious germline BRCA mutations.

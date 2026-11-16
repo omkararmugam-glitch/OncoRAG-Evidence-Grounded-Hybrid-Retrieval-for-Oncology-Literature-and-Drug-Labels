@@ -81,5 +81,3 @@ Treatments for ovarian cancer may include:
 - Targeted therapy, which uses drugs or other substances that attack specific cancer cells with less harm to normal cells
 
 Your provider may suggest that you have genetic testing to look for the gene changes that raise the risk for ovarian cancer. Knowing whether you have the gene change may help your provider decide on your treatment plan.
-
-NIH: National Cancer Institute

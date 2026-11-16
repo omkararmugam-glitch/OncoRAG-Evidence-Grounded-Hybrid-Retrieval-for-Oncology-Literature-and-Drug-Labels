@@ -22,8 +22,8 @@ ZOKINVY is not indicated for other Progeroid Syndromes or processing-proficient 
 
 ## Dosage and Administration
 
-**2.1 Recommended Dosage.** The starting dosage of ZOKINVY for patients with a BSA of 0.39 m2 and above is 115 mg/m2 twice daily with morning and evening meals (see) to reduce the risk of gastrointestinal adverse reactions. An appropriate dosage strength of ZOKINVY is not available for patients with a BSA of less than 0.39 m2.
-After 4 months of treatment, increase the dosage to 150 mg/m2 twice daily with morning and evening meals (see).
+**2.1 Recommended Dosage.** The starting dosage of ZOKINVY for patients with a BSA of 0.39 m2 and above is 115 mg/m2 twice daily with morning and evening meals to reduce the risk of gastrointestinal adverse reactions. An appropriate dosage strength of ZOKINVY is not available for patients with a BSA of less than 0.39 m2.
+After 4 months of treatment, increase the dosage to 150 mg/m2 twice daily with morning and evening meals.
 Round all total daily dosages to the nearest 25 mg increment (see and).
 If a dose is missed, take the dose as soon as possible with food, up to 8 hours prior to the next scheduled dose. If less than 8 hours remain before the next scheduled dose, skip the missed dose, and resume taking ZOKINVY at the next scheduled dose.
 provides the BSA-based dosage recommendations for the starting dosage of 115 mg/m2 twice daily.
@@ -121,7 +121,7 @@ Increases in blood pressure have been documented in patients treated with ZOKINV
 
 Risk Summary
 Based on findings from animal studies, ZOKINVY can cause embryofetal harm when administered to a pregnant woman. There are no human data on ZOKINVY use in pregnant women to evaluate for a drug-associated risk of major birth defects, miscarriage or adverse maternal or fetal outcomes. Advise pregnant women of the risk to a fetus.
-In animal reproduction studies, oral administration of lonafarnib to pregnant rats during organogenesis produced embryo-fetal toxicity at exposures that were 1.2-times the human exposure at the recommended dose of 150 mg/m2 twice daily. In pregnant rabbits, oral administration of lonafarnib during organogenesis produced skeletal malformations and variations at exposures lower than the human exposure at 150 mg/m2 twice daily, and maternal toxicity at 26 times the human exposure at 150 mg/m2 twice daily (see).
+In animal reproduction studies, oral administration of lonafarnib to pregnant rats during organogenesis produced embryo-fetal toxicity at exposures that were 1.2-times the human exposure at the recommended dose of 150 mg/m2 twice daily. In pregnant rabbits, oral administration of lonafarnib during organogenesis produced skeletal malformations and variations at exposures lower than the human exposure at 150 mg/m2 twice daily, and maternal toxicity at 26 times the human exposure at 150 mg/m2 twice daily.
 The estimated background risk of major birth defects and miscarriage for the indicated population is unknown. All pregnancies have a background risk of birth defect, loss, or other adverse outcomes. In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2 to 4% and 15 to 20%, respectively.
 
 Data
@@ -215,5 +215,3 @@ Lonafarnib is a moderate CYP2C19 inhibitor. With coadministration of a single or
 
 P-gp and OATP1B Substrates
 With coadministration of a single oral dose of 180 mg fexofenadine (a P-gp and OATP1B substrate) with multiple oral doses of 100 mg lonafarnib twice daily for 5 days in healthy subjects, the Cmax and AUC of fexofenadine were increased by 21% and 24%, respectively.
-
-## Clinical Studies

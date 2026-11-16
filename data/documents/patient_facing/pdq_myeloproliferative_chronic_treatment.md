@@ -5,10 +5,7 @@
 > PDQ last updated: May 12, 2025.
 > Curated excerpt: water-filled to ~2500 words across 15 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Myeloproliferative Neoplasms
-
-Go to Health Professional Version
 
 ### Myeloproliferative neoplasms are a group of diseases in which the bone marrow makes too many red blood cells, white blood cells, or platelets.
 

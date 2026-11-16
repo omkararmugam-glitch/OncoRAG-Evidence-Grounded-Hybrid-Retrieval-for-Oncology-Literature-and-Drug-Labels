@@ -5,7 +5,6 @@
 > PDQ last updated: March 10, 2025.
 > Curated excerpt: water-filled to ~7000 words across 11 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## Overview
 
 Prevention and control of nausea and vomiting (N&V) are paramount in the treatment of patients with cancer. Chemotherapy-induced N&V is one of the most common and distressing acute side effects of cancer treatment. It occurs in up to 80% of patients and can have a significant impact on a patient’s quality of life. N&V can also result in the following:

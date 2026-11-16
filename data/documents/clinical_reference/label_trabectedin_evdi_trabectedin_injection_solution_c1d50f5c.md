@@ -188,5 +188,3 @@ The following population characteristics are not associated with a clinically si
 
 Hepatic Impairment
 The geometric mean dose normalized trabectedin exposure (AUC) increased by 97% (90% CI: 20%, 222%) in patients with moderate hepatic impairment (bilirubin levels greater than 1.5 times to 3 times the upper limit of normal and AST and ALT less than 8 times the upper limit of normal) following administration of a single EVDI dose of 0.58 mg/m2 or 0.9 mg/m2 compared to patients with normal liver function following administration of a single EVDI dose of 1.3 mg/m2.
-
-## Clinical Studies

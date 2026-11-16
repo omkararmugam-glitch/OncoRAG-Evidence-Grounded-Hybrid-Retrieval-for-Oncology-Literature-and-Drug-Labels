@@ -50,7 +50,7 @@ The record lists these interventions:
 
 Study arms:
 
-- Arm I: decitabine (Experimental): INDUCTION PHASE: Patients receive decitabine subcutaneously (SQ) twice weekly for 4 weeks or thrice weekly until achieving bone marrow blasts \&lt; 5%. MAINTENANCE PHASE: Patients then receive decitabine SQ twice weekly for up to 52 weeks in the absence of disease progression or unacceptable toxicity.
+- Arm I: decitabine (Experimental): INDUCTION PHASE: Patients receive decitabine subcutaneously (SQ) twice weekly for 4 weeks or thrice weekly until achieving bone marrow blasts < 5%. MAINTENANCE PHASE: Patients then receive decitabine SQ twice weekly for up to 52 weeks in the absence of disease progression or unacceptable toxicity.
 
 ## Eligibility Criteria
 

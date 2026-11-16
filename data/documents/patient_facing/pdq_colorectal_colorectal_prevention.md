@@ -5,10 +5,7 @@
 > PDQ last updated: May 2, 2025.
 > Curated excerpt: all 3 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## What Is Prevention?
-
-Go to Health Professional Version
 
 Cancer prevention is action taken to lower the chance of getting cancer. By preventing cancer, the number of new cases of cancer in a group or population is lowered. Hopefully, this will lower the number of deaths caused by cancer.
 
@@ -29,13 +26,6 @@ Different ways to prevent cancer are being studied, including:
 The colon is part of the body's digestive system. The digestive system removes and processes nutrients (vitamins, minerals, carbohydrates, fats, proteins, and water) from foods and helps pass waste material out of the body. The digestive system is made up of the mouth, throat, esophagus, stomach, and the small and large intestines. The colon (large bowel) is the first part of the large intestine and is about 5 feet long. Together, the rectum and anal canal make up the last part of the large intestine and are 6 to 8 inches long. The anal canal ends at the anus (the opening of the large intestine to the outside of the body).
 
 Cancer that begins in the colon is called colon cancer, and cancer that begins in the rectum is called rectal cancer. Cancer that affects either of these organs may also be called colorectal cancer.
-
-Other PDQ summaries containing information related to colorectal cancer include:
-
-- Colorectal Cancer Screening
-- Colon Cancer Treatment
-- Rectal Cancer Treatment
-- Genetics of Colorectal Cancer (written for health professionals)
 
 ### Colorectal cancer is the second leading cause of death from cancer in the United States.
 

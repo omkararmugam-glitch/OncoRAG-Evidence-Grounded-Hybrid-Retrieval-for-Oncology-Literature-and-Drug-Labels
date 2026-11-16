@@ -100,7 +100,7 @@ Interstitial lung disease was reported in 15 (0.2%) patients, 3 of which were fa
 ## Use in Specific Populations > Pregnancy
 
 Risk Summary
-Based on animal data and its mechanism of action, LONSURF can cause fetal harm. LONSURF caused embryo-fetal lethality and embryo-fetal toxicity in pregnant rats when given during gestation at doses resulting in exposures lower than or similar to human exposures at the recommended clinical dose (see). There are no available data on LONSURF use in pregnant women. Advise pregnant women of the potential risk to a fetus.
+Based on animal data and its mechanism of action, LONSURF can cause fetal harm. LONSURF caused embryo-fetal lethality and embryo-fetal toxicity in pregnant rats when given during gestation at doses resulting in exposures lower than or similar to human exposures at the recommended clinical dose. There are no available data on LONSURF use in pregnant women. Advise pregnant women of the potential risk to a fetus.
 In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2-4% and 15-20%, respectively.
 Data
 Animal Data
@@ -166,5 +166,3 @@ No clinically important differences in the mean exposures of trifluridine and ti
 Drug Interaction Studies
 In vitro studies indicated that trifluridine, tipiracil, and FTY did not inhibit the CYP enzymes and had no inductive effect on CYP1A2, CYP2B6, or CYP3A4/5.
 In vitro studies indicated that trifluridine was not an inhibitor of or substrate for human uptake and efflux transporters.
-
-## Clinical Studies

@@ -92,7 +92,7 @@ Neuropathy occurred in 82% (all grades) of patients previously untreated for adv
 
 **5.3 Severe Myelosuppression.** Grade 3 or 4 neutropenia occurred in 41% to 44% of patients with colorectal cancer who received Oxaliplatin with fluorouracil/leucovorin. Sepsis, neutropenic sepsis and septic shock, including fatal outcomes, occurred in patients who received Oxaliplatin.
 Grade 3 or 4 thrombocytopenia occurred in 2% to 5% of patients with colorectal cancer who received Oxaliplatin with fluorouracil/leucovorin.
-Monitor complete blood cell count at baseline, before each subsequent cycle and as clinically indicated. Delay Oxaliplatin until neutrophils are greater than or equal to 1.5 × 109/L and platelets are greater than or equal to 75 × 109/L. Withhold Oxaliplatin for sepsis or septic shock. Dose reduce Oxaliplatin after recovery from grade 4 neutropenia, febrile neutropenia or grade 3–4 thrombocytopenia as recommended.
+Monitor complete blood cell count at baseline, before each subsequent cycle and as clinically indicated. Delay Oxaliplatin until neutrophils are greater than or equal to 1.5 × 10^9/L and platelets are greater than or equal to 75 × 10^9/L. Withhold Oxaliplatin for sepsis or septic shock. Dose reduce Oxaliplatin after recovery from grade 4 neutropenia, febrile neutropenia or grade 3–4 thrombocytopenia as recommended.
 
 **5.4 Posterior Reversible Encephalopathy Syndrome.** PRES occurred in less than 0.1% of patients across clinical trials. Signs and symptoms of PRES can include headache, altered mental functioning, seizures, abnormal vision from blurriness to blindness, associated or not with hypertension. Confirm the diagnosis of PRES with magnetic resonance imaging. Permanently discontinue Oxaliplatin in patients who develop PRES.
 
@@ -139,7 +139,7 @@ Hemorrhage
 ## Use in Specific Populations > Pregnancy
 
 Risk Summary
-Based on its direct interaction with DNA, Oxaliplatin can cause fetal harm when administered to a pregnant woman. The available human data do not establish the presence or absence of major birth defects or miscarriage related to the use of Oxaliplatin. Reproductive toxicity studies demonstrated adverse effects on embryo-fetal development in rats at maternal doses that were below the recommended human dose based on body surface area (see). Advise a pregnant woman of the potential risk to a fetus.
+Based on its direct interaction with DNA, Oxaliplatin can cause fetal harm when administered to a pregnant woman. The available human data do not establish the presence or absence of major birth defects or miscarriage related to the use of Oxaliplatin. Reproductive toxicity studies demonstrated adverse effects on embryo-fetal development in rats at maternal doses that were below the recommended human dose based on body surface area. Advise a pregnant woman of the potential risk to a fetus.
 In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2% to 4% and 15% to 20%, respectively.
 
 Data
@@ -215,5 +215,3 @@ Drug Interaction Studies
 No pharmacokinetic interaction between Oxaliplatin 85 mg/m2 and infusional fluorouracil has been observed in patients treated every 2 weeks, but increases of fluorouracil plasma concentrations by approximately 20% have been observed with doses of 130 mg/m2 of Oxaliplatin administered every 3 weeks.
 In vitro platinum was not displaced from plasma proteins by the following medications: erythromycin, salicylate, sodium valproate, granisetron, and paclitaxel.
 In vitro oxaliplatin does not inhibit human cytochrome P450 isoenzymes.
-
-## Clinical Studies

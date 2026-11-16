@@ -78,5 +78,3 @@ The treatments for leukemia depend on which type you have, how severe the leukem
 - Radiation therapy
 - Chemotherapy with stem cell transplant
 - Targeted therapy, which uses drugs or other substances that attack specific cancer cells with less harm to normal cells
-
-NIH: National Cancer Institute

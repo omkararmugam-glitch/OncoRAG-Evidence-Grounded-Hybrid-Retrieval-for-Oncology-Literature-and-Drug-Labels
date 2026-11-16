@@ -210,5 +210,3 @@ Pediatric Patients
 Population PK analysis was performed on plasma data from 32 pediatric patients various malignant diseases aged between 1 and 18 years. Patients received a total of 45 courses of ifosfamide at doses of 1.2, 2.0 and 3.0 g/m2 given intravenously over 1 or 3 hours on 1, 2, or 3 days. The mean±standard error population estimates for the initial clearance and volume of distribution of ifosfamide were 2.4±0.33 L/h/m2 and 21±1.6 L/m2 with an interindividual variability of 43% and 32%, respectively.
 Effect of Age
 A study of 20 patients between 40 to 71 years of age receiving 1.5 g/m2 of ifosfamide daily for 3 or 5 days indicated that elimination half‑life appears to increase with age. The elimination half‑life increase appeared to be related to the increase in ifosfamide volume of distribution with age. No significant changes in total plasma clearance or renal clearance with age were reported.
-
-## Clinical Studies

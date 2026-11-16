@@ -95,7 +95,7 @@ function response(over: Partial<ExplainResponse>): ExplainResponse {
   } as ExplainResponse;
 }
 const passage = {
-  number: 1, chunk_id: "a::1", document_id: "a", title: "Doc A", section: "Dosage",
+  number: 1, label: "M1", chunk_id: "a::1", document_id: "a", title: "Doc A", section: "Dosage",
   text: "Take 125 mg once daily.", tier: "clinical reference", url: null, license: null, reading_seconds: 5,
 };
 function view(data: ExplainResponse | undefined, extra: Partial<Parameters<typeof ExplainView>[0]> = {}) {

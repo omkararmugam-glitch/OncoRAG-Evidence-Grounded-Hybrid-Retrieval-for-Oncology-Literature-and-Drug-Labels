@@ -81,7 +81,7 @@ hypophosphatemia (8 in 38 patients), creatinine increased (2 in 39 patients), an
 
 Risk Summary
 Based on its mechanism of action and findings in animal embryo-fetal developmental toxicity studies, DAURISMO can cause fetal harm when administered to a pregnant woman. There are no clinical data on the use of DAURISMO in pregnant women to inform of a drug-associated risk of major birth defects and miscarriage. DAURISMO is not recommended for use during pregnancy. Conduct pregnancy testing in female patients of reproductive potential prior to initiating treatment with DAURISMO. Report pregnancy exposures to Pfizer at 1-800-438-1985.
-In animal embryo-fetal developmental toxicity studies, repeat-dose oral administration of DAURISMO during organogenesis at maternal exposures that were less than the human exposure at the recommended dose resulted in embryotoxicity, fetotoxicity and teratogenicity in rats and rabbits (see). Advise pregnant women of the potential risk to a fetus.
+In animal embryo-fetal developmental toxicity studies, repeat-dose oral administration of DAURISMO during organogenesis at maternal exposures that were less than the human exposure at the recommended dose resulted in embryotoxicity, fetotoxicity and teratogenicity in rats and rabbits. Advise pregnant women of the potential risk to a fetus.
 The estimated background risk of major birth defects and miscarriage for the indicated population are unknown. Adverse outcomes in pregnancy occur regardless of the health of the mother or the use of medications. In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2% to 4% and 15% to 20%, respectively.
 
 Data

@@ -81,7 +81,7 @@ Coadministration of a strong CYP3A inducer (rifampin) decreased the plasma expos
 ## Use in Specific Populations > Pregnancy
 
 Risk Summary
-Based on findings from animal studies and its mechanism of action, IBRANCE can cause fetal harm when administered to a pregnant woman. There are no available data in pregnant women to inform the drug-associated risk. In animal reproduction studies, administration of palbociclib to pregnant rats and rabbits during organogenesis resulted in embryo-fetal toxicity at maternal exposures that were ≥4 times the human clinical exposure based on AUC (see). Advise pregnant women of the potential risk to a fetus.
+Based on findings from animal studies and its mechanism of action, IBRANCE can cause fetal harm when administered to a pregnant woman. There are no available data in pregnant women to inform the drug-associated risk. In animal reproduction studies, administration of palbociclib to pregnant rats and rabbits during organogenesis resulted in embryo-fetal toxicity at maternal exposures that were ≥4 times the human clinical exposure based on AUC. Advise pregnant women of the potential risk to a fetus.
 The estimated background risk of major birth defects and miscarriage for the indicated population is unknown. In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2%–4% and 15%–20%, respectively.
 
 Data

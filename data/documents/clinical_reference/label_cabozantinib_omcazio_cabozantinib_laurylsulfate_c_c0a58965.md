@@ -136,7 +136,7 @@ The following clinically significant adverse reactions are discussed elsewhere i
 Hemorrhage
 Perforations and Fistulas
 Thromboembolic Events
-Hypertension and Hypertensive Crisis [see
+Hypertension and Hypertensive Crisis
 Cardiac Failure
 Diarrhea
 Palmar-Plantar Erythrodysesthesia
@@ -160,7 +160,7 @@ Cabozantinib is a CYP3A substrate. Coadministration with a strong CYP3A inducer 
 ## Use in Specific Populations > Pregnancy
 
 Risk Summary
-Based on findings from animal studies and its mechanism of action, OMCAZIO can cause fetal harm when administered to a pregnant woman. There are no available data in pregnant women to inform the drug-associated risk. In animal developmental and reproductive toxicology studies, administration of cabozantinib to pregnant rats and rabbits during organogenesis resulted in embryofetal lethality and structural anomalies at exposures that were below those occurring clinically at the recommended dose (see). Advise pregnant women of the potential risk to a fetus.
+Based on findings from animal studies and its mechanism of action, OMCAZIO can cause fetal harm when administered to a pregnant woman. There are no available data in pregnant women to inform the drug-associated risk. In animal developmental and reproductive toxicology studies, administration of cabozantinib to pregnant rats and rabbits during organogenesis resulted in embryofetal lethality and structural anomalies at exposures that were below those occurring clinically at the recommended dose. Advise pregnant women of the potential risk to a fetus.
 In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2-4% and 15-20%, respectively.
 Data
 Animal Data
@@ -226,7 +226,7 @@ Cabozantinib is primarily metabolized by CYP3A.
 Excretion
 After a single dose of radiolabeled 14C-cabozantinib to healthy participants, approximately 81% of the total administered radioactivity was recovered within 1.6 months. Approximately 54% (43% unchanged) was recovered in feces and 27% in urine. Unchanged cabozantinib was not detectable in urine following a 72-hour collection.
 Specific Populations
-No clinically significant differences in the pharmacokinetics of cabozantinib were observed based on age (32 to 86 years), sex, race (White and non-White), or eGFR ≥ 30 mL/min/1.73m 2(as estimated by MDRD). The pharmacokinetics of cabozantinib is unknown in patients with eGFR < 30 mL/min/1.73m 2or in those requiring dialysis.
+No clinically significant differences in the pharmacokinetics of cabozantinib were observed based on age (32 to 86 years), sex, race (White and non-White), or eGFR ≥ 30 mL/min/1.73m2(as estimated by MDRD). The pharmacokinetics of cabozantinib is unknown in patients with eGFR < 30 mL/min/1.73m2 or in those requiring dialysis.
 Pediatric Patients
 The systemic exposures to cabozantinib in pediatric patients 12 years and older at the recommended dosages are expected to be comparable to the exposure in adults at the dose of OMCAZIO 34.5 mg once daily.
 Patients with Hepatic Impairment
@@ -240,5 +240,3 @@ In Vitro Studies
 CYP Enzymes: Cabozantinib inhibits CYP2C9, CYP2C19, and CYP3A. Cabozantinib does not inhibit CYP1A2 and CYP2D6.
 Cabozantinib induces CYP1A1. Cabozantinib does not induce CYP1A2, CYP2B6, CYP2C9, CYP2C19, or CYP3A.
 Transporters: Cabozantinib is an inhibitor, but not a substrate, of P-gp. Cabozantinib is a substrate of MRP2.
-
-## Clinical Studies

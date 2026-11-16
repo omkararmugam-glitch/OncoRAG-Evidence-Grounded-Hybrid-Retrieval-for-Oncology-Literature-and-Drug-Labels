@@ -68,5 +68,3 @@ It's usually not possible to know exactly why cancer develops in some people but
 - Drinking too much alcohol
 - Not getting enough physical activity
 - Having obesity
-
-NIH: National Cancer Institute

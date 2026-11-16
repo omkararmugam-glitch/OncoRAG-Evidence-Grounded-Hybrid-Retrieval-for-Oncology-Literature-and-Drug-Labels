@@ -5,10 +5,7 @@
 > PDQ last updated: October 15, 2026.
 > Curated excerpt: water-filled to ~2500 words across 6 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Small Cell Lung Cancer
-
-Go to Health Professional Version
 
 ### Small cell lung cancer is a type of fast-growing cancer that forms in the tissues of the lung.
 
@@ -149,8 +146,6 @@ To learn more about how chemotherapy works, how it is given, common side effects
 
 Radiation therapy is a cancer treatment that uses high-energy x-rays or other types of radiation to kill cancer cells or keep them from growing. External radiation therapy uses a machine outside the body to send radiation toward the area of the body with cancer. External radiation therapy is used to treat small cell lung cancer, and may also be used as palliative therapy to relieve symptoms and improve quality of life. Radiation therapy to the brain to lessen the risk that cancer will spread to the brain may also be given.
 
-Learn more about External Beam Radiation Therapy for Cancer and Radiation Therapy Side Effects.
-
 **Immunotherapy.**
 
 Immunotherapy helps a person's immune system fight cancer. Your doctor may suggest biomarker tests to help predict your response to certain immunotherapy drugs. Learn more about Biomarker Testing for Cancer Treatment.
@@ -163,15 +158,11 @@ Immunotherapy drugs used to treat small cell lung cancer include:
 - nivolumab
 - tarlatamab
 
-Learn more about Immunotherapy to Treat Cancer.
-
 **Targeted Therapy.**
 
 Targeted therapy uses drugs or other substances to identify and attack specific cancer cells. Your doctor may suggest biomarker tests to help predict your response to certain targeted therapy drugs. Learn more about Biomarker Testing for Cancer Treatment.
 
 Everolimus is a targeted therapy that blocks the activity of a protein called mTOR, a kinase (enzyme) that is found in high amounts in some small cell lung cancer cells.
-
-Learn more about Targeted Therapy to Treat Cancer.
 
 **Laser therapy.**
 

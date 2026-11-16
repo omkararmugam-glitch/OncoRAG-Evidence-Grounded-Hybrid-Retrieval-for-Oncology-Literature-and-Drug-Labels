@@ -5,10 +5,7 @@
 > PDQ last updated: April 9, 2025.
 > Curated excerpt: all 7 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Chronic Myeloid Leukemia
-
-Go to Health Professional Version
 
 ### Chronic myeloid leukemia is a disease in which the bone marrow makes too many white blood cells.
 
@@ -117,25 +114,17 @@ Targeted therapy is a type of treatment that uses drugs or other substances to i
   - nilotinib
   - bosutinib
 
-Learn more about Targeted Therapy to Treat Cancer and Drugs Approved for Chronic Myeloid Leukemia.
-
 **Chemotherapy.**
 
 Chemotherapy is a cancer treatment that uses drugs to stop the growth of cancer cells, either by killing the cells or by stopping them from dividing. When chemotherapy is taken by mouth or injected into a vein or muscle, the drugs enter the bloodstream and can reach cancer cells throughout the body (systemic chemotherapy).
-
-Learn more about Chemotherapy to Treat Cancer and Drugs Approved for Chronic Myeloid Leukemia.
 
 **Immunotherapy.**
 
 Immunotherapy is a treatment that uses the patient's immune system to fight cancer. Substances made by the body or made in a laboratory are used to boost, direct, or restore the body's natural defenses against cancer. Interferon is a type of immunotherapy used to treat CML. It affects the division of cancer cells and can slow tumor growth.
 
-Learn more about Immunotherapy to Treat Cancer and Drugs Approved for Chronic Myeloid Leukemia.
-
 **High-dose chemotherapy with stem cell transplant (SCT).**
 
 High doses of chemotherapy are given to kill cancer cells. Healthy cells, including blood-forming cells, are also destroyed by the cancer treatment. stem cell transplant is a treatment to replace the blood-forming cells. Stem cells (immature blood cells) are removed from the blood or bone marrow of the patient or a donor and are frozen and stored. After the patient completes chemotherapy, the stored stem cells are thawed and given back to the patient through an infusion. These reinfused stem cells grow into (and restore) the body's blood cells.
-
-Learn more about Stem Cell Transplants in Cancer Treatment.
 
 **Donor lymphocyte infusion (DLI).**
 

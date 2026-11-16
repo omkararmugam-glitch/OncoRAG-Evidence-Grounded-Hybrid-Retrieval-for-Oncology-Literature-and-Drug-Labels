@@ -1,14 +1,11 @@
 # Childhood Heart Tumors (PDQ®) - Patient Version
 
 > Source: https://www.cancer.gov/types/cardiac/patient-child-cardiac-treatment-pdq
-> NCI PDQ(R) cancer information summary, health professional version. Public domain (U.S. Government work); PDQ is a registered trademark of NCI.
+> NCI PDQ(R) cancer information summary, patient version. Public domain (U.S. Government work); PDQ is a registered trademark of NCI.
 > PDQ last updated: October 4, 2024.
 > Curated excerpt: all 9 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## What are childhood heart tumors?
-
-Go to Health Professional Version
 
 Heart tumors (also called cardiac tumors) are rare growths that can form in any part of the heart. They can be benign (not cancerous) or malignant (cancerous). Most heart tumors in children are benign. Although benign tumors do not spread to other parts of the body, they may require treatment to stop them from causing problems with the heart's rhythm and blood flow. Cancerous heart tumors are very rare in children. They can spread to other parts of the body and require more intensive treatment than benign tumors.
 
@@ -140,13 +137,9 @@ Sometimes chemotherapy may be given before surgery to make a cancerous tumor sma
 
 Chemotherapy (also called chemo) uses drugs to stop the growth of cancer cells. Chemotherapy either kills the cancer cells or stops them from dividing. For children with sarcoma, chemotherapy may be given alone or with other types of treatment to reduce the size of the tumor before surgery.
 
-Learn more about Chemotherapy to Treat Cancer.
-
 ### Radiation therapy
 
 Radiation therapy uses high-energy x-rays or other types of radiation to kill cancer cells or keep them from growing. Cancerous heart tumors are sometimes treated with external beam radiation therapy. External beam radiation therapy uses a machine outside the body to send radiation toward the area of the body with cancer. Radiation therapy may be used when the cancer cannot be removed by surgery.
-
-Learn more about External Beam Radiation Therapy for Cancer and Radiation Therapy Side Effects.
 
 ### Targeted therapy
 
@@ -156,8 +149,6 @@ Targeted therapies used to treat benign heart tumors include:
 
 - everolimus
 - sirolimus
-
-Learn more about Targeted Therapy to Treat Cancer.
 
 ### Treatment of childhood heart tumors
 

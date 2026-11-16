@@ -1,14 +1,11 @@
 # Adjustment to Cancer: Anxiety and Distress (PDQ®) - Patient Version
 
 > Source: https://www.cancer.gov/about-cancer/coping/feelings/anxiety-distress-pdq
-> NCI PDQ(R) cancer information summary, health professional version. Public domain (U.S. Government work); PDQ is a registered trademark of NCI.
+> NCI PDQ(R) cancer information summary, patient version. Public domain (U.S. Government work); PDQ is a registered trademark of NCI.
 > PDQ last updated: May 14, 2025.
 > Curated excerpt: water-filled to ~2500 words across 5 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## Overview
-
-Go to Health Professional Version
 
 ### People with cancer have different levels of distress.
 

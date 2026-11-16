@@ -69,11 +69,3 @@ CRC is a common malignant tumor of glandular epithelial origin, and its incidenc
 This review also revealed that processed meat may be associated with the incidence of colon and rectal cancers in Asia; however, a meta-analysis was not possible because of insufficient literature. Wada et al. showed a positive correlation between the consumption of processed meat and colon cancer risk in men. Oba et al. showed that high consumption of processed meat increased the risk of colon cancer in men.
 
 This meta-analysis had certain limitations. The number of selected articles was small. Only Chinese and English studies with Asian populations as the study participants were selected, and data analysis of large numbers and articles in other languages cannot be performed. For the research results of the meta-analysis of influencing factors, some errors were possible because of the small number of existing studies, which need to be further analyzed. Second, some studies were not included because of the incompleteness of data, which may cause publication bias and affect the combined results. Thirdly, this study mainly relies on case-control studies, lacking cohort studies or RCTs, and fails to account for all potential confounding variables such as genetics, lifestyle, dietary patterns, and other factors, which may reduce the reliability of the research findings. Owing to the limitations of this study, more high-quality controlled studies, cohort studies, and randomized controlled trials (RCTs) are needed to further evaluate the association of red meat and processed meat with the incidence of CRC in Asia.
-
-## Generative AI statement
-
-The authors declare that no Generative AI was used in the creation of this manuscript.
-
-## Publisher’s note
-
-All claims expressed in this article are solely those of the authors and do not necessarily represent those of their affiliated organizations, or those of the publisher, the editors and the reviewers. Any product that may be evaluated in this article, or claim that may be made by its manufacturer, is not guaranteed or endorsed by the publisher.

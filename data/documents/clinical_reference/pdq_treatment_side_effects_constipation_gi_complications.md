@@ -5,7 +5,6 @@
 > PDQ last updated: April 3, 2025.
 > Curated excerpt: water-filled to ~7000 words across 6 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## Overview
 
 Gastrointestinal complications such as constipation, fecal impaction, bowel obstruction, diarrhea, and radiation enteritis are common problems in patients with cancer. The growth and spread of cancer, as well as its treatment, contribute to these conditions.

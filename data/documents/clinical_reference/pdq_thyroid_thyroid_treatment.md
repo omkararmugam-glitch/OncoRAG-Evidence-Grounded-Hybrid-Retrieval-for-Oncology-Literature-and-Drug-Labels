@@ -5,10 +5,7 @@
 > PDQ last updated: May 9, 2025.
 > Curated excerpt: water-filled to ~7000 words across 7 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Thyroid Cancer
-
-Go to Patient Version
 
 Thyroid cancer includes the following four main types:
 

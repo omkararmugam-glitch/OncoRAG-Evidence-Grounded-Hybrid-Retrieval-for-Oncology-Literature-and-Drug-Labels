@@ -64,14 +64,14 @@ LIVTENCITY has the potential to increase the drug concentrations of certain immu
 
 **7.2 Potential for Other Drugs to Affect LIVTENCITY.** Maribavir is a substrate of CYP3A4. Coadministration of LIVTENCITY with strong inducers of CYP3A4 is not recommended, except with a dose adjustment when coadministered with selected anticonvulsants (carbamazepine and phenytoin). With the moderate CYP3A4 inducers, rifabutin (antimycobacterial) and phenobarbital (anticonvulsant), a dose adjustment is recommended. For other moderate CYP3A4 inducers, the appropriate maribavir dose adjustment has not been determined.
 
-**7.3 Potential for LIVTENCITY to Affect Other Drugs.** Maribavir is an inhibitor of P-gp and breast cancer resistance protein (BCRP). Coadministration of LIVTENCITY with drugs that are substrates of P-gp and/or BCRP where minimal concentration changes may lead to serious adverse events may result in a clinically relevant increase in plasma concentrations of these substrates (see). Table 4 provides a list of established or potentially clinically significant drug interactions, based on either clinical drug interaction studies or predicted interactions due to the expected magnitude of interaction and potential for serious adverse events or decrease in efficacy.
+**7.3 Potential for LIVTENCITY to Affect Other Drugs.** Maribavir is an inhibitor of P-gp and breast cancer resistance protein (BCRP). Coadministration of LIVTENCITY with drugs that are substrates of P-gp and/or BCRP where minimal concentration changes may lead to serious adverse events may result in a clinically relevant increase in plasma concentrations of these substrates. Table 4 provides a list of established or potentially clinically significant drug interactions, based on either clinical drug interaction studies or predicted interactions due to the expected magnitude of interaction and potential for serious adverse events or decrease in efficacy.
 
 **7.4 Drugs without Clinically Significant Interactions with LIVTENCITY.** No clinically significant interactions were observed in clinical drug-drug interaction studies of LIVTENCITY and ketoconazole, antacid, caffeine, warfarin, voriconazole, dextromethorphan, or midazolam.
 
 ## Use in Specific Populations > Pregnancy
 
 Risk Summary
-No adequate human data are available to establish whether LIVTENCITY poses a risk to pregnancy outcomes. In animal reproduction studies, embryo-fetal survival was decreased in rats, but not in rabbits, at maribavir exposures less than those observed in humans at the recommended human dose (RHD) (see).
+No adequate human data are available to establish whether LIVTENCITY poses a risk to pregnancy outcomes. In animal reproduction studies, embryo-fetal survival was decreased in rats, but not in rabbits, at maribavir exposures less than those observed in humans at the recommended human dose (RHD).
 The background risk of major birth defects and miscarriage for the indicated population is unknown. In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2-4% and 15-20%, respectively.
 
 Data
@@ -145,7 +145,7 @@ Primary Efficacy Endpoint
 The primary efficacy endpoint was confirmed CMV DNA level < LLOQ (i.e., <137 IU/mL) as assessed by COBAS AmpliPrep/COBAS TaqMan CMV test) at the end of Week 8. The key secondary endpoint was CMV DNA level < LLOQ and CMV infection symptom control at the end of Study Week 8 with maintenance of this treatment effect through Study Week 16.
 For the primary endpoint, LIVTENCITY was statistically superior to IAT (56% vs 24%, respectively), as shown in Table 10.
 The reasons for failure to meet the primary endpoint are summarized in Table 11.
-The treatment effect of LIVTENCITY was consistent across transplant type, age group, and the presence of CMV syndrome/disease at baseline. However, LIVTENCITY was less effective against subjects with increased CMV DNA levels (≥50,000 IU/mL) and subjects with absence of genotypic resistance (see).
+The treatment effect of LIVTENCITY was consistent across transplant type, age group, and the presence of CMV syndrome/disease at baseline. However, LIVTENCITY was less effective against subjects with increased CMV DNA levels (≥50,000 IU/mL) and subjects with absence of genotypic resistance.
 
 Secondary Endpoints
 Table 13 shows results of the secondary endpoint, achievement of CMV DNA level < LLOQ and symptom controla at Week 8 with maintenance through Week 16.

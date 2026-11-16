@@ -1,14 +1,11 @@
 # Pruritus (PDQ®) - Patient Version
 
 > Source: https://www.cancer.gov/about-cancer/treatment/side-effects/skin-nail-changes/pruritus-pdq
-> NCI PDQ(R) cancer information summary, health professional version. Public domain (U.S. Government work); PDQ is a registered trademark of NCI.
+> NCI PDQ(R) cancer information summary, patient version. Public domain (U.S. Government work); PDQ is a registered trademark of NCI.
 > PDQ last updated: November 10, 2022.
 > Curated excerpt: all 4 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Pruritus
-
-Go to Health Professional Version
 
 Pruritus is an itchy feeling that makes you want to scratch your skin. It may occur without a rash or skin lesions. Pruritus sometimes feels like pain because the signals for itching and pain travel along the same nerve pathways. Scratching may cause breaks in the skin, bleeding, and infection. If your skin feels itchy, let your doctor know so it can be treated and relieved.
 

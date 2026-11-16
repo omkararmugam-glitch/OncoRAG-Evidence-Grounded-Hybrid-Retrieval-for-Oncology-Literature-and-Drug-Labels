@@ -5,12 +5,9 @@
 > PDQ last updated: April 30, 2025.
 > Curated excerpt: all 4 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## Summary of Evidence
 
 Note: The Summary of Evidence section summarizes the published evidence on this topic. The rest of the summary describes the evidence in more detail.
-
-Other PDQ summaries on Primary Liver Cancer Treatment and Childhood Liver Cancer Treatment are also available.
 
 ### Benefits
 

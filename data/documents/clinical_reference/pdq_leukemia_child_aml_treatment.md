@@ -5,10 +5,7 @@
 > PDQ last updated: April 15, 2025.
 > Curated excerpt: water-filled to ~7000 words across 9 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Childhood Myeloid Malignancies
-
-Go to Patient Version
 
 Approximately 20% of childhood leukemias are of myeloid origin and represent a spectrum of hematopoietic malignancies. Most myeloid leukemias in children are acute; the remainder include chronic and/or subacute myeloproliferative disorders, such as chronic myeloid leukemia and juvenile myelomonocytic leukemia. Myelodysplastic neoplasms (MDS) occur much less frequently in children than in adults and almost invariably represent clonal, preleukemic conditions that often evolve from congenital marrow failure syndromes, such as Fanconi anemia and Shwachman-Diamond syndrome.
 

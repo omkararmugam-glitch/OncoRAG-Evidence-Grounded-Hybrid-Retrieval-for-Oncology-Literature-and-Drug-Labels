@@ -21,5 +21,3 @@ Myelodysplastic syndromes often do not cause early symptoms and are sometimes fo
 - Fever or frequent infections
 
 Myelodysplastic syndromes are rare. People at higher risk are over 60, have had chemotherapy or radiation therapy, or have been exposed to certain chemicals. Treatment options include transfusions, drug therapy, chemotherapy, and blood or bone marrow stem cell transplants.
-
-NIH: National Cancer Institute

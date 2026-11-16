@@ -5,10 +5,7 @@
 > PDQ last updated: May 24, 2024.
 > Curated excerpt: all 4 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## What Is Screening?
-
-Go to Health Professional Version
 
 Screening is looking for cancer before a person has any symptoms. This can help find cancer at an early stage. When abnormal tissue or cancer is found early, it may be easier to treat. By the time symptoms appear, cancer may have begun to spread.
 
@@ -25,12 +22,6 @@ If a screening test result is abnormal, you may need to have more tests done to 
 The lungs are a pair of cone-shaped breathing organs in the chest. The lungs bring oxygen into the body as you breathe in. They release carbon dioxide, a waste product of the body's cells, as you breathe out. Each lung has sections called lobes. The left lung has two lobes. The right lung is slightly larger, and has three lobes. A thin membrane called the pleura surrounds the lungs. Two tubes called bronchi lead from the trachea (windpipe) to the right and left lungs. The bronchi are sometimes also involved in lung cancer. Tiny air sacs called alveoli and small tubes called bronchioles make up the inside of the lungs.
 
 There are two main types of lung cancer: small cell lung cancer and non-small cell lung cancer.
-
-Other PDQ summaries containing information related to lung cancer include:
-
-- Lung Cancer Prevention
-- Non-Small Cell Lung Cancer Treatment
-- Small Cell Lung Cancer Treatment
 
 ### Lung cancer is the leading cause of cancer death in the United States.
 

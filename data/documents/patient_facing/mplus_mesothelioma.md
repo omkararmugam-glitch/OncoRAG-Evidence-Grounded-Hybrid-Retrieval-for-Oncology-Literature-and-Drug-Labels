@@ -33,5 +33,3 @@ Malignant mesothelioma is often found when it is advanced. This makes it harder 
 - Chemotherapy
 - Immunotherapy
 - Targeted therapy, which uses drugs or other substances that attack specific cancer cells with less harm to normal cells
-
-NIH: National Cancer Institute

@@ -79,5 +79,3 @@ Study arms:
 
 - (Arm A) ONI plus TAL (Active comparator): The phase I/II study will evaluate a treatment regimen; nanoliposomal irinotecan (nal-IRN, Onivyde) plus talazoparib (TAL)
 - (Arm B) ONI plus TMZ (Active comparator): The phase I/II study will evaluate a treatment regimen; Onivyde (ONI) plus temozolomide (TMZ)
-
-## Eligibility Criteria

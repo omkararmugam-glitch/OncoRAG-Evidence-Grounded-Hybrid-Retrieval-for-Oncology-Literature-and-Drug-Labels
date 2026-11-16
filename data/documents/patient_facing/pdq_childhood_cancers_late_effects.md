@@ -1,14 +1,11 @@
 # Late Effects of Treatment for Childhood Cancer (PDQ®) - Patient Version
 
 > Source: https://www.cancer.gov/types/childhood-cancers/late-effects-pdq
-> NCI PDQ(R) cancer information summary, health professional version. Public domain (U.S. Government work); PDQ is a registered trademark of NCI.
+> NCI PDQ(R) cancer information summary, patient version. Public domain (U.S. Government work); PDQ is a registered trademark of NCI.
 > PDQ last updated: February 12, 2025.
 > Curated excerpt: water-filled to ~2500 words across 12 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Late Effects
-
-Go to Health Professional Version
 
 ### Late effects are health problems that occur months or years after cancer treatment has ended.
 

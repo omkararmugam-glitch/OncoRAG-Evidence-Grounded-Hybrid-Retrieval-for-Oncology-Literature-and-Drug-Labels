@@ -5,10 +5,7 @@
 > PDQ last updated: February 19, 2025.
 > Curated excerpt: all 7 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Extragonadal Germ Cell Tumors
-
-Go to Health Professional Version
 
 ### Extragonadal germ cell tumors form from developing sperm or egg cells that travel from the gonads to other parts of the body.
 
@@ -59,8 +56,6 @@ In addition to asking about your personal and family health history and doing a 
 ### Some people decide to get a second opinion.
 
 You may want to get a second opinion to confirm your diagnosis and treatment plan. If you seek a second opinion, you will need to get medical test results and reports from the first doctor to share with the second doctor. The second doctor will review the pathology report, slides, and scans. They may agree with the first doctor, suggest changes or another treatment approach, or provide more information about your cancer.
-
-Learn more about choosing a doctor and getting a second opinion at Finding Cancer Care. You can contact NCI’s Cancer Information Service via chat, email, or phone (both in English and Spanish) for help finding a doctor, hospital, or getting a second opinion. For questions you might want to ask at your appointments, visit Questions to Ask Your Doctor About Cancer.
 
 ### Certain factors affect prognosis (chance of recovery) and treatment options.
 
@@ -164,8 +159,6 @@ Chemotherapy drugs used to treat extragonadal germ cell tumors may include:
 
 Combinations of these drugs may be used. Other chemotherapy drugs not listed here may also be used.
 
-Learn more about how chemotherapy works, how it is given, common side effects, and more at Chemotherapy to Treat Cancer and Chemotherapy and You: Support for People With Cancer.
-
 **Surgery.**
 
 If you have benign tumors or tumor remaining after chemotherapy or radiation therapy, surgery may be needed.
@@ -173,8 +166,6 @@ If you have benign tumors or tumor remaining after chemotherapy or radiation the
 ## Treatment of Benign Teratoma
 
 Treatment of benign teratomas is surgery.
-
-Learn more about this treatment in the Treatment Option Overview.
 
 ## Treatment of Seminoma
 

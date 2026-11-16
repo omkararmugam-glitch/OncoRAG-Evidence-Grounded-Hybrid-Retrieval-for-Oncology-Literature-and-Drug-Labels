@@ -51,8 +51,6 @@ Research and development in this field has been driven largely by the desire to 
 
 In addition to their use as anti-cancer drugs, angiogenesis inhibitors are being investigated for their use as anti-obesity agents, as blood vessels in adipose tissue never fully mature, and are thus destroyed by angiogenesis inhibitors. Angiogenesis inhibitors are also used as treatment for the wet form of macular degeneration. By blocking VEGF, inhibitors can cause regression of the abnormal blood vessels in the retina and improve vision when injected directly into the vitreous humor of the eye.
 
-#### Overview
-
 #### Bevacizumab
 
 Through binding to VEGFR and other VEGF receptors in endothelial cells, VEGF can trigger multiple cellular responses like promoting cell survival, preventing apoptosis, and remodeling cytoskeleton, all of which promote angiogenesis. Bevacizumab (brand name Avastin) traps VEGF in the blood, lowering the binding of VEGF to its receptors. This results in reduced activation of the angiogenesis pathway, thus inhibiting new blood vessel formation in tumors.

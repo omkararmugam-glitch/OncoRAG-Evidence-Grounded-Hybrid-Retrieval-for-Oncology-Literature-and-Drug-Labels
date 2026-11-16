@@ -167,5 +167,3 @@ Patients with Renal/Hepatic Impairment
 Pharmacokinetics of ofatumumab in patients with renal or hepatic impairment have not been studied.
 Drug Interaction Studies
 Ofatumumab does not share a common clearance pathway with chemical drugs that are metabolized by the cytochrome P450 system or other drug-metabolizing enzymes. Additionally, there is no evidence that CD20 monoclonal antibodies are involved in the regulation of the expression of drug-metabolizing enzymes. Interactions between KESIMPTA and other medicinal products have not been investigated in formal studies.
-
-## Clinical Studies

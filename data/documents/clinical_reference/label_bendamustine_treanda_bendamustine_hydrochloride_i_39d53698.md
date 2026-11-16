@@ -27,7 +27,7 @@ If a CSTD or adapter that contains polycarbonate or ABS is used as supplemental 
 **2.2 Dosing Instructions for CLL.** Recommended Dosage:
 The recommended dose is 100 mg/m2 administered intravenously over 30 minutes on Days 1 and 2 of a 28-day cycle, up to 6 cycles.
 Dose Delays, Dose Modifications and Reinitiation of Therapy for CLL:
-Delay TREANDA administration in the event of Grade 4 hematologic toxicity or clinically significant ≥ Grade 2 non-hematologic toxicity. Once non-hematologic toxicity has recovered to less than or equal to Grade 1 and/or the blood counts have improved [Absolute Neutrophil Count (ANC) ≥ 1 x 109/L, platelets ≥ 75 x 109/L], reinitiate TREANDA at the discretion of the treating physician. In addition, consider dose reduction.
+Delay TREANDA administration in the event of Grade 4 hematologic toxicity or clinically significant ≥ Grade 2 non-hematologic toxicity. Once non-hematologic toxicity has recovered to less than or equal to Grade 1 and/or the blood counts have improved [Absolute Neutrophil Count (ANC) ≥ 1 x 10^9/L, platelets ≥ 75 x 10^9/L], reinitiate TREANDA at the discretion of the treating physician. In addition, consider dose reduction.
 Dose modifications for hematologic toxicity: for Grade 3 or greater toxicity, reduce the dose to 50 mg/m2 on Days 1 and 2 of each cycle; if Grade 3 or greater toxicity recurs, reduce the dose to 25 mg/m2 on Days 1 and 2 of each cycle.
 Dose modifications for non-hematologic toxicity: for clinically significant Grade 3 or greater toxicity, reduce the dose to 50 mg/m2 on Days 1 and 2 of each cycle.
 Consider dose re-escalation in subsequent cycles at the discretion of the treating physician.
@@ -35,7 +35,7 @@ Consider dose re-escalation in subsequent cycles at the discretion of the treati
 **2.3 Dosing Instructions for NHL.** Recommended Dosage:
 The recommended dose is 120 mg/m2 administered intravenously over 60 minutes on Days 1 and 2 of a 21-day cycle, up to 8 cycles.
 Dose Delays, Dose Modifications and Reinitiation of Therapy for NHL:
-Delay TREANDA administration in the event of a Grade 4 hematologic toxicity or clinically significant greater than or equal to Grade 2 non-hematologic toxicity. Once non-hematologic toxicity has recovered to ≤ Grade 1 and/or the blood counts have improved [Absolute Neutrophil Count (ANC) ≥ 1 x 109/L, platelets ≥ 75 x 109/L], reinitiate TREANDA at the discretion of the treating physician. In addition, consider dose reduction.
+Delay TREANDA administration in the event of a Grade 4 hematologic toxicity or clinically significant greater than or equal to Grade 2 non-hematologic toxicity. Once non-hematologic toxicity has recovered to ≤ Grade 1 and/or the blood counts have improved [Absolute Neutrophil Count (ANC) ≥ 1 x 10^9/L, platelets ≥ 75 x 10^9/L], reinitiate TREANDA at the discretion of the treating physician. In addition, consider dose reduction.
 Dose modifications for hematologic toxicity: for Grade 4 toxicity, reduce the dose to 90 mg/m2 on Days 1 and 2 of each cycle; if Grade 4 toxicity recurs, reduce the dose to 60 mg/m2 on Days 1 and 2 of each cycle.
 Dose modifications for non-hematologic toxicity: for Grade 3 or greater toxicity, reduce the dose to 90 mg/m2 on Days 1 and 2 of each cycle; if Grade 3 or greater toxicity recurs, reduce the dose to 60 mg/m2 on Days 1 and 2 of each cycle.
 
@@ -80,7 +80,7 @@ TREANDA is contraindicated in patients with a known hypersensitivity (e.g., anap
 ## Warnings and Precautions
 
 **5.1 Myelosuppression.** TREANDA caused severe myelosuppression (Grade 3-4) in 98% of patients in the two NHL studies. Three patients (2%) died from myelosuppression-related adverse reactions; one each from neutropenic sepsis, diffuse alveolar hemorrhage with Grade 3 thrombocytopenia, and pneumonia from an opportunistic infection (CMV).
-Monitor complete blood counts, including leukocytes, platelets, hemoglobin (Hgb), and neutrophils frequently. In the clinical trials, blood counts were monitored every week initially. Hematologic nadirs were observed predominantly in the third week of therapy. Myelosuppression may require dose delays and/or subsequent dose reductions if recovery to the recommended values has not occurred by the first day of the next scheduled cycle. Prior to the initiation of the next cycle of therapy, the ANC should be ≥ 1 x 109/L and the platelet count should be ≥ 75 x 109/L.
+Monitor complete blood counts, including leukocytes, platelets, hemoglobin (Hgb), and neutrophils frequently. In the clinical trials, blood counts were monitored every week initially. Hematologic nadirs were observed predominantly in the third week of therapy. Myelosuppression may require dose delays and/or subsequent dose reductions if recovery to the recommended values has not occurred by the first day of the next scheduled cycle. Prior to the initiation of the next cycle of therapy, the ANC should be ≥ 1 x 10^9/L and the platelet count should be ≥ 75 x 10^9/L.
 
 **5.2 Infections.** Infection, including pneumonia, sepsis, septic shock, hepatitis and death has occurred in adult and pediatric patients in clinical trials and in postmarketing reports. Patients with myelosuppression following treatment with TREANDA are more susceptible to infections. Advise patients with myelosuppression following TREANDA treatment to contact a physician if they have symptoms or signs of infection.
 Patients treated with TREANDA are at risk for reactivation of infections including (but not limited to) hepatitis B, cytomegalovirus, Mycobacterium tuberculosis, and herpes zoster. Patients should undergo appropriate measures (including clinical and laboratory monitoring, prophylaxis, and treatment) for infection and infection reactivation prior to administration.
@@ -169,5 +169,3 @@ Based on findings from animal studies, TREANDA may impair male fertility due to 
 **8.6 Renal Impairment.** Do not use TREANDA in patients with creatinine clearance (CLcr) < 30 mL/min.
 
 **8.7 Hepatic Impairment.** Do not use TREANDA in patients with AST or ALT 2.5-10 × upper limit of normal (ULN) and total bilirubin 1.5-3 × ULN, or total bilirubin > 3 × ULN
-
-## Use in Specific Populations > Pregnancy

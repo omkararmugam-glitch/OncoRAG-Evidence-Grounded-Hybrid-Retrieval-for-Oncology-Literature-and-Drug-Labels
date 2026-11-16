@@ -59,7 +59,7 @@ Monitor serum levels of testosterone following injection of CAMCEVI ETM. In the 
 ## Adverse Reactions
 
 The following adverse reactions are discussed in greater detail in other sections of the labeling:
-Tumor Flare [see
+Tumor Flare
 Hyperglycemia and Diabetes
 Cardiovascular Diseases
 QT/QTc Prolongation
@@ -69,7 +69,7 @@ Severe Cutaneous Adverse Reactions
 ## Use in Specific Populations > Pregnancy
 
 Risk Summary
-Based on findings in animal studies and mechanism of action, CAMCEVI ETM can cause fetal harm when administered to a pregnant woman. There are no available data in pregnant women to inform the drug-associated risk. In animal developmental and reproductive toxicology studies, administration of a monthly formulation of leuprolide on day 6 of pregnancy (sustained exposure was expected throughout the period of organogenesis) caused adverse embryo-fetal toxicity in animals at doses less than the human dose based on body surface area using an estimated daily dose (see). Advise pregnant patients and females of reproductive potential of the potential risk to the fetus.
+Based on findings in animal studies and mechanism of action, CAMCEVI ETM can cause fetal harm when administered to a pregnant woman. There are no available data in pregnant women to inform the drug-associated risk. In animal developmental and reproductive toxicology studies, administration of a monthly formulation of leuprolide on day 6 of pregnancy (sustained exposure was expected throughout the period of organogenesis) caused adverse embryo-fetal toxicity in animals at doses less than the human dose based on body surface area using an estimated daily dose. Advise pregnant patients and females of reproductive potential of the potential risk to the fetus.
 Data
 Animal Data
 Major fetal malformations were observed in developmental and reproductive toxicology studies in rabbits after a single administration of a monthly formulation of leuprolide administered on day 6 of pregnancy at test dosages of 0.00024, 0.0024, and 0.024 mg/kg (approximately 1/1500 to 1/15 the human dose based on body surface area using an estimated daily dose in animals and humans). Since a depot formulation was utilized in the study, a sustained exposure to leuprolide was expected throughout the period of organogenesis and to the end of gestation. Similar studies in rats did not demonstrate an increase in fetal malformations, however, there was increased fetal mortality and decreased fetal weights with the two higher doses of the monthly formulation of leuprolide in rabbits and with the highest dose in rats.

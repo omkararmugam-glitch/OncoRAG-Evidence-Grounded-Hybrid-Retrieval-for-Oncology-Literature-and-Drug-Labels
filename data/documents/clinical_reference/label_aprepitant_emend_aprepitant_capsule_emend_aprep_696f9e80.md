@@ -183,7 +183,7 @@ Aprepitant is eliminated primarily by metabolism; aprepitant is not renally excr
 Specific Populations
 
 Geriatric Patients
-Following oral administration of a single 125-mg dose of EMEND on Day 1 and 80 mg once daily on Days 2 through 5 (2 additional days of dosing compared to the recommended duration), the AUC0-24hr of aprepitant was 21% higher on Day 1 and 36% higher on Day 5 in elderly (65 years and older) relative to younger adults. The Cmax was 10% higher on Day 1 and 24% higher on Day 5 in elderly relative to younger adults. These differences are not considered clinically meaningful [see.
+Following oral administration of a single 125-mg dose of EMEND on Day 1 and 80 mg once daily on Days 2 through 5 (2 additional days of dosing compared to the recommended duration), the AUC0-24hr of aprepitant was 21% higher on Day 1 and 36% higher on Day 5 in elderly (65 years and older) relative to younger adults. The Cmax was 10% higher on Day 1 and 24% higher on Day 5 in elderly relative to younger adults. These differences are not considered clinically meaningful.
 
 Pediatric Patients
 As part of a 3-day regimen, dosing of aprepitant capsules (125-mg/80-mg/80-mg) in 18 pediatric patients (aged 12 through 17 years) achieved a mean AUC0-24hr of 17 mcg∙hr/mL on Day 1 with mean peak plasma concentration (Cmax) at 1.3 mcg/mL occurring at approximately 4 hours. The mean concentrations at the end of Day 2 (N=8) and Day 3 (N=16) were both at 0.6 mcg/mL

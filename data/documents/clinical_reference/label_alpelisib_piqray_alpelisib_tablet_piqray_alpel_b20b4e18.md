@@ -181,5 +181,3 @@ Alpelisib AUC decreased by 30% and Cmax by 51% when administered in the fasted s
 Other Drugs: No clinically significant differences in pharmacokinetics of the following drugs when coadministered with alpelisib: midazolam (a CYP3A substrate), repaglinide (a CYP2C8 substrate), warfarin (a CYP2C9 substrate), omeprazole (a CYP2C19 substrate), bupropion (a CYP2B6 substrate) and everolimus (a CYP3A and P-gp substrate).
 In vitro Studies
 Transporter Systems: Alpelisib is a BCRP substrate. Alpelisib is an inhibitor of P-gp but not of BCRP, MRP2, BSEP, OATP1B1, OATP1B3, OCT1, OAT1, OAT3, OCT2, MATE1, and MATE2K.
-
-## Clinical Studies

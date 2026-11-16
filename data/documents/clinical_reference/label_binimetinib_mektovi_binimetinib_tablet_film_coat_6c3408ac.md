@@ -134,7 +134,7 @@ No clinically important drug interactions have been observed with MEKTOVI.
 ## Use in Specific Populations > Pregnancy
 
 Risk Summary
-Based on findings from animal reproduction studies and its mechanism of action, MEKTOVI can cause fetal harm when administered to a pregnant woman. There are no available clinical data on the use of MEKTOVI during pregnancy. In animal reproduction studies, oral administration of binimetinib during the period of organogenesis was embryotoxic and an abortifacient in rabbits at doses greater than or equal to those resulting in exposures approximately 5 times the human exposure at the clinical dose of 45 mg twice daily (see). Advise pregnant women and females of reproductive potential of the potential risk to a fetus.
+Based on findings from animal reproduction studies and its mechanism of action, MEKTOVI can cause fetal harm when administered to a pregnant woman. There are no available clinical data on the use of MEKTOVI during pregnancy. In animal reproduction studies, oral administration of binimetinib during the period of organogenesis was embryotoxic and an abortifacient in rabbits at doses greater than or equal to those resulting in exposures approximately 5 times the human exposure at the clinical dose of 45 mg twice daily. Advise pregnant women and females of reproductive potential of the potential risk to a fetus.
 In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2% to 4% and 15% to 20%, respectively.
 
 Data
@@ -217,5 +217,3 @@ In Vitro Studies
 Effect of Binimetinib on CYP Substrates: Binimetinib is not a time-dependent inhibitor of CYP1A2, CYP2C9, CYP2D6 or CYP3A.
 
 Effect of Transporters on Binimetinib: Binimetinib is a substrate of P-glycoprotein (P-gp) and breast cancer resistance protein (BCRP). Binimetinib is not a substrate of organic anion transporting polypeptide (OATP1B1, OATP1B3, OATP2B1) or organic cation transporter 1 (OCT1).
-
-## Clinical Studies

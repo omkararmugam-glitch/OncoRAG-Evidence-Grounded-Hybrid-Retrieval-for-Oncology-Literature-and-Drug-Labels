@@ -148,5 +148,3 @@ Of 5112 patients who received XTANDI in eight randomized, controlled clinical tr
 ## Overdosage
 
 In the event of an overdosage, stop treatment with XTANDI and initiate general supportive measures taking into consideration the half-life of 5.8 days. In a dose escalation study, no seizures were reported at < 240 mg daily, whereas 3 seizures were reported, 1 each at 360 mg, 480 mg, and 600 mg daily. Patients may be at increased risk of seizure following an overdosage.
-
-## Description

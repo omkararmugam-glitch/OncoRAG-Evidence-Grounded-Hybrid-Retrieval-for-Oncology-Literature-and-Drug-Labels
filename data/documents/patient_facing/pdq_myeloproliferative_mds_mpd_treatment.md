@@ -5,10 +5,7 @@
 > PDQ last updated: March 6, 2025.
 > Curated excerpt: all 9 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Myelodysplastic/ Myeloproliferative Neoplasms
-
-Go to Health Professional Version
 
 ### Myelodysplastic/myeloproliferative neoplasms are a group of diseases in which the bone marrow makes too many white blood cells.
 

@@ -55,7 +55,7 @@ Permanently discontinue ALECENSA for Grade 4 renal toxicity. Withhold ALECENSA f
 
 **5.4 Bradycardia.** Symptomatic bradycardia occurred in patients treated with ALECENSA.
 In the pooled safety population, bradycardia occurred in 11% of patients treated with ALECENSA. Twenty percent of 521 patients treated with ALECENSA, for whom serial electrocardiograms (ECGs) were available, had post-dose heart rates of less than 50 beats per minute (bpm).
-Monitor heart rate and blood pressure regularly. For asymptomatic bradycardia dose modification is not required. For symptomatic bradycardia that is not life-threatening, withhold ALECENSA until recovery to asymptomatic bradycardia or to a heart rate ≥ 60 bpm and evaluate concomitant medications known to cause bradycardia, as well as anti-hypertensive medications. If bradycardia is attributable to a concomitant medication, resume ALECENSA at a reduced dose (see) upon recovery to asymptomatic bradycardia or to a heart rate of ≥ 60 bpm, with frequent monitoring as clinically indicated.
+Monitor heart rate and blood pressure regularly. For asymptomatic bradycardia dose modification is not required. For symptomatic bradycardia that is not life-threatening, withhold ALECENSA until recovery to asymptomatic bradycardia or to a heart rate ≥ 60 bpm and evaluate concomitant medications known to cause bradycardia, as well as anti-hypertensive medications. If bradycardia is attributable to a concomitant medication, resume ALECENSA at a reduced dose upon recovery to asymptomatic bradycardia or to a heart rate of ≥ 60 bpm, with frequent monitoring as clinically indicated.
 Permanently discontinue ALECENSA in cases of life-threatening bradycardia if no contributing concomitant medication is identified. Permanently discontinue ALECENSA for recurrence of life-threatening bradycardia.
 
 **5.5 Severe Myalgia and Creatine Phosphokinase (CPK) Elevation.** Severe myalgia and creatine phosphokinase (CPK) elevation occurred in patients treated with ALECENSA.
@@ -120,7 +120,7 @@ An additional clinically significant adverse drug reaction was photosensitivity,
 
 Risk Summary
 Based on findings from animal studies and its mechanism of action, ALECENSA can cause fetal harm when administered to a pregnant woman. There are no available data on ALECENSA use in pregnant women.
-Administration of alectinib to pregnant rats and rabbits by oral gavage during the period of organogenesis resulted in embryo-fetal toxicity and abortion at maternally toxic doses with exposures approximately 2.7-fold those observed in humans treated with alectinib at 600 mg twice daily (see). Advise pregnant women of the potential risk to a fetus.
+Administration of alectinib to pregnant rats and rabbits by oral gavage during the period of organogenesis resulted in embryo-fetal toxicity and abortion at maternally toxic doses with exposures approximately 2.7-fold those observed in humans treated with alectinib at 600 mg twice daily. Advise pregnant women of the potential risk to a fetus.
 In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2% to 4% and 15% to 20%, respectively.
 
 Data

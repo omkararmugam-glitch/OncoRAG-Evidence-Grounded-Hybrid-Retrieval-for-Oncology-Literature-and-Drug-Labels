@@ -5,10 +5,7 @@
 > PDQ last updated: May 14, 2025.
 > Curated excerpt: water-filled to ~7000 words across 7 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Small Cell Lung Cancer (SCLC)
-
-Go to Patient Version
 
 SCLC accounts for approximately 15% of bronchogenic carcinomas.
 

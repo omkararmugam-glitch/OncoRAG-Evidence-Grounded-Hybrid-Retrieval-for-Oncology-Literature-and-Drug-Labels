@@ -5,10 +5,7 @@
 > PDQ last updated: April 4, 2025.
 > Curated excerpt: all 6 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Rare Cancers of Childhood
-
-Go to Health Professional Version
 
 ### Rare cancers of childhood are cancers not usually seen in children.
 

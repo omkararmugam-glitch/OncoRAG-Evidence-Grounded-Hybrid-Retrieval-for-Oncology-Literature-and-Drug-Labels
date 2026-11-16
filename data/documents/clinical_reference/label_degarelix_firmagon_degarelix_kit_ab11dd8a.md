@@ -65,7 +65,7 @@ Degarelix is not a substrate for the human CYP450 system. Degarelix is not an in
 
 Risk Summary
 The safety and efficacy of FIRMAGON have not been established in women.
-Based on findings in animal studies and mechanism of action, FIRMAGON can cause fetal harm and loss of pregnancy when administered to a pregnant woman. There are no human data on the use of FIRMAGON in pregnant women to inform the drug-associated risk. In animal developmental and reproductive toxicity studies in rats and rabbits, oral administration of degarelix during organogenesis caused embryo-fetal lethality and abortion as well as increased post-implantation loss and decreased the number of live fetuses in animals at doses less than the clinical loading dose based on body surface area (see). Advise pregnant patients and females of reproductive potential of the potential risk to the fetus.
+Based on findings in animal studies and mechanism of action, FIRMAGON can cause fetal harm and loss of pregnancy when administered to a pregnant woman. There are no human data on the use of FIRMAGON in pregnant women to inform the drug-associated risk. In animal developmental and reproductive toxicity studies in rats and rabbits, oral administration of degarelix during organogenesis caused embryo-fetal lethality and abortion as well as increased post-implantation loss and decreased the number of live fetuses in animals at doses less than the clinical loading dose based on body surface area. Advise pregnant patients and females of reproductive potential of the potential risk to the fetus.
 
 Data
 

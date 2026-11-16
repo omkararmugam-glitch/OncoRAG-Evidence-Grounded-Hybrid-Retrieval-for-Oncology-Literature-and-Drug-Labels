@@ -67,5 +67,3 @@ Coping with these changes can be hard. But most people find ways to feel more po
 ## Adjusting to life after treatment
 
 After treatment, you'll have regular cancer follow-up care. Your provider will explain the schedule of checkups and tests you'll need. This is a good time to discuss the challenges you may face ahead. Knowing what to expect may help you make plans as you find a "new normal" with cancer as part of your life.
-
-NIH: National Cancer Institute

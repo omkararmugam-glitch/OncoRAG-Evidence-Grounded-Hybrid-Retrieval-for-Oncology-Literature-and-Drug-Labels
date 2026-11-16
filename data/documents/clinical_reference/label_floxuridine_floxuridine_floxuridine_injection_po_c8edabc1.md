@@ -16,7 +16,7 @@ Floxuridine for Injection, USP is effective in the palliative management of gast
 
 Each vial must be reconstituted with 5 mL of sterile water for injection to yield a solution containing approximately 100 mg of floxuridine/mL. The calculated daily dose(s) of the drug is then diluted with 5% dextrose or 0.9% sodium chloride injection to a volume appropriate for the infusion apparatus to be used. The administration of floxuridine is best achieved with the use of an appropriate pump to overcome pressure in large arteries and to ensure a uniform rate of infusion.
 Parenteral drug products should be inspected visually for particulate matter and discoloration prior to administration whenever solution and container permit.
-The recommended therapeutic dosage schedule of floxuridine by continuous arterial infusion is 0.1 to 0.6 mg/kg/day. The higher dosage ranges (0.4 to 0.6 mg) are usually employed for hepatic artery infusion because the liver metabolizes the drug, thus reducing the potential for systemic toxicity. Therapy can be given until adverse reactions appear. (See). When these side effects have subsided, therapy may be resumed. The patients should be maintained on therapy as long as response to floxuridine continues.
+The recommended therapeutic dosage schedule of floxuridine by continuous arterial infusion is 0.1 to 0.6 mg/kg/day. The higher dosage ranges (0.4 to 0.6 mg) are usually employed for hepatic artery infusion because the liver metabolizes the drug, thus reducing the potential for systemic toxicity. Therapy can be given until adverse reactions appear.. When these side effects have subsided, therapy may be resumed. The patients should be maintained on therapy as long as response to floxuridine continues.
 Procedures for proper handling and disposal of anticancer drugs should be considered. Several guidelines on this subject have been published. 1-7 There is no general agreement that all of the procedures recommended in the guidelines are necessary or appropriate.
 
 ## Contraindications
@@ -88,7 +88,7 @@ The possibility of overdosage with floxuridine is unlikely in view of the mode o
 
 ## Description
 
-Floxuridine for Injection, USP, an antineoplastic antimetabolite, is available as a sterile, nonpyrogenic, lyophilized powder for reconstitution. Each vial contains 500 mg of floxuridine which is to be reconstituted with 5 mL of sterile water for injection. An appropriate amount of reconstituted solution is then diluted with a parenteral solution for intra-arterial infusion (see).
+Floxuridine for Injection, USP, an antineoplastic antimetabolite, is available as a sterile, nonpyrogenic, lyophilized powder for reconstitution. Each vial contains 500 mg of floxuridine which is to be reconstituted with 5 mL of sterile water for injection. An appropriate amount of reconstituted solution is then diluted with a parenteral solution for intra-arterial infusion.
 Floxuridine is a fluorinated pyrimidine. Chemically, floxuridine is 2’-deoxy-5-fluorouridine. It is a white to off-white odorless solid which is freely soluble in water. The 2% aqueous solution has a pH of between 4.0 and 5.5.
 The structural formula is:
 

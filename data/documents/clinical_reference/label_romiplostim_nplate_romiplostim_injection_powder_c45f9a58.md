@@ -23,26 +23,26 @@ Nplate should not be used in an attempt to normalize platelet counts [see Warnin
 
 ## Dosage and Administration
 
-**2.1 Patients with Immune Thrombocytopenia (ITP).** Use the lowest dose of Nplate to achieve and maintain a platelet count ≥ 50 × 109/L as necessary to reduce the risk for bleeding. Administer Nplate as a weekly subcutaneous injection with dose adjustments based upon the platelet count response.
+**2.1 Patients with Immune Thrombocytopenia (ITP).** Use the lowest dose of Nplate to achieve and maintain a platelet count ≥ 50 × 10^9/L as necessary to reduce the risk for bleeding. Administer Nplate as a weekly subcutaneous injection with dose adjustments based upon the platelet count response.
 The prescribed Nplate dose may consist of a very small volume (e.g., 0.15 mL). Administer Nplate only with a syringe that contains 0.01 mL graduations.
 Discontinue Nplate if the platelet count does not increase to a level sufficient to avoid clinically important bleeding after 4 weeks of Nplate therapy at the maximum weekly dose of 10 mcg/kg [see Warnings and Precautions].
 Obtain complete blood counts (CBCs), including platelet counts, weekly during the dose adjustment phase of Nplate therapy and then monthly following establishment of a stable Nplate dose. Obtain CBCs, including platelet counts, weekly for at least 2 weeks following discontinuation of Nplate.
 
 For Adult Patients with ITP
 The initial dose of Nplate is 1 mcg/kg. Actual body weight at initiation of treatment should always be used when calculating the initial dose. In adults, future dose adjustments are based on changes in platelet counts only.
-Adjust the weekly dose of Nplate by increments of 1 mcg/kg until the patient achieves a platelet count ≥ 50 × 109/L as necessary to reduce the risk for bleeding; do not exceed a maximum weekly dose of 10 mcg/kg. In clinical studies, most adult patients who responded to Nplate achieved and maintained platelet counts ≥ 50 × 109/L with a median dose of 2-3 mcg/kg.
+Adjust the weekly dose of Nplate by increments of 1 mcg/kg until the patient achieves a platelet count ≥ 50 × 10^9/L as necessary to reduce the risk for bleeding; do not exceed a maximum weekly dose of 10 mcg/kg. In clinical studies, most adult patients who responded to Nplate achieved and maintained platelet counts ≥ 50 × 10^9/L with a median dose of 2-3 mcg/kg.
 Adjust the dose as follows for adult patients:
-If the platelet count is < 50 × 109/L, increase the dose by 1 mcg/kg.
-If platelet count is > 200 × 109/L and ≤ 400 × 109/L for 2 consecutive weeks, reduce the dose by 1 mcg/kg.
-If platelet count is > 400 × 109/L, do not dose. Continue to assess the platelet count weekly. After the platelet count has fallen to < 200 × 109/L, resume Nplate at a dose reduced by 1 mcg/kg.
+If the platelet count is < 50 × 10^9/L, increase the dose by 1 mcg/kg.
+If platelet count is > 200 × 10^9/L and ≤ 400 × 10^9/L for 2 consecutive weeks, reduce the dose by 1 mcg/kg.
+If platelet count is > 400 × 10^9/L, do not dose. Continue to assess the platelet count weekly. After the platelet count has fallen to < 200 × 10^9/L, resume Nplate at a dose reduced by 1 mcg/kg.
 
 For Pediatric Patients with ITP
 The initial dose of Nplate is 1 mcg/kg. Actual body weight at initiation of treatment should always be used when calculating initial dose. In pediatric patients, future dose adjustments are based on changes in platelet counts and changes in body weight. Reassessment of body weight is recommended every 12 weeks.
-Adjust the weekly dose of Nplate by increments of 1 mcg/kg until the patient achieves a platelet count ≥ 50 × 109/L as necessary to reduce the risk for bleeding; do not exceed a maximum weekly dose of 10 mcg/kg. In a pediatric placebo-controlled clinical study, the median of the most frequent dose of Nplate received by patients during weeks 17 through 24 was 5.5 mcg/kg.
+Adjust the weekly dose of Nplate by increments of 1 mcg/kg until the patient achieves a platelet count ≥ 50 × 10^9/L as necessary to reduce the risk for bleeding; do not exceed a maximum weekly dose of 10 mcg/kg. In a pediatric placebo-controlled clinical study, the median of the most frequent dose of Nplate received by patients during weeks 17 through 24 was 5.5 mcg/kg.
 Adjust the dose as follows for pediatric patients:
-If the platelet count is < 50 × 109/L, increase the dose by 1 mcg/kg.
-If platelet count is > 200 × 109/L and ≤ 400 × 109/L for 2 consecutive weeks, reduce the dose by 1 mcg/kg.
-If platelet count is > 400 × 109/L, do not dose. Continue to assess the platelet count weekly. After the platelet count has fallen to < 200 × 109/L, resume Nplate at a dose reduced by 1 mcg/kg.
+If the platelet count is < 50 × 10^9/L, increase the dose by 1 mcg/kg.
+If platelet count is > 200 × 10^9/L and ≤ 400 × 10^9/L for 2 consecutive weeks, reduce the dose by 1 mcg/kg.
+If platelet count is > 400 × 10^9/L, do not dose. Continue to assess the platelet count weekly. After the platelet count has fallen to < 200 × 10^9/L, resume Nplate at a dose reduced by 1 mcg/kg.
 
 For Adult and Pediatric Patients (including term neonates)
 The recommended dose of Nplate is 10 mcg/kg administered once as a subcutaneous injection. Administer the dose as soon as possible after suspected or confirmed exposure to radiation levels greater than 2 gray (Gy).
@@ -53,7 +53,7 @@ Nplate is supplied in single-dose vials as a sterile, preservative-free, white l
 Calculation of Patient Dose
 Multiply the patient’s weight (kg) by the prescribed dose to obtain the Calculated Patient Dose.
 Reconstitution and Dilution of Nplate Single - Dose Vials
-Reconstitute Nplate with Sterile Water for Injection, USP. Do not reconstitute or dilute with Bacteriostatic Water for Injection, USP or dilute with Bacteriostatic Sodium Chloride Injection, USP. If the Calculated Patient Dose is less than 23 mcg, dilution with 0.9% Sodium Chloride Injection, USP is required to reduce the concentration of Nplate (see). This reduced concentration allows for low-doses to be accurately calculated, and consistently measured with a 0.01 mL graduated syringe.
+Reconstitute Nplate with Sterile Water for Injection, USP. Do not reconstitute or dilute with Bacteriostatic Water for Injection, USP or dilute with Bacteriostatic Sodium Chloride Injection, USP. If the Calculated Patient Dose is less than 23 mcg, dilution with 0.9% Sodium Chloride Injection, USP is required to reduce the concentration of Nplate. This reduced concentration allows for low-doses to be accurately calculated, and consistently measured with a 0.01 mL graduated syringe.
 Gently swirl and invert the vial to reconstitute. Avoid excess or vigorous agitation: DO NOT SHAKE. Generally, dissolution of Nplate takes less than 2 minutes. The reconstituted Nplate solution should be clear and colorless. Visually inspect the reconstituted solution for particulate matter and/or discoloration. Do not administer Nplate if particulate matter and/or discoloration is observed.
 Calculate Volume to Administer by dividing the Calculated Patient Dose (mcg) by the final concentration of prepared solution. See Table 2 for final concentrations.
 Administration of Prepared Nplate Solution
@@ -135,7 +135,7 @@ Nplate increases platelet production through binding and activation of the TPO r
 
 ## Clinical Pharmacology > Pharmacodynamics
 
-In clinical studies, treatment with Nplate resulted in dose-dependent increases in platelet counts. After a single subcutaneous dose of 1 to 10 mcg/kg Nplate in patients with ITP, the peak platelet count was 1.3 to 14.9 times greater than the baseline platelet count over a 2- to 3-week period. The platelet counts were above 50 × 109/L for seven out of eight patients with ITP who received six weekly doses of Nplate at 1 mcg/kg.
+In clinical studies, treatment with Nplate resulted in dose-dependent increases in platelet counts. After a single subcutaneous dose of 1 to 10 mcg/kg Nplate in patients with ITP, the peak platelet count was 1.3 to 14.9 times greater than the baseline platelet count over a 2- to 3-week period. The platelet counts were above 50 × 10^9/L for seven out of eight patients with ITP who received six weekly doses of Nplate at 1 mcg/kg.
 In a clinical study, peak platelet count increased 4.7 to 7.3 fold (mean: 5.8 fold) above baseline values in healthy adults (n = 4) administered a single 10 mcg/kg IV dose of Nplate.
 Results from population modeling and simulation indicate that a single 10 mcg/kg subcutaneous dose of Nplate would result in clinically relevant effects on incidence rate and duration of severe thrombocytopenia in patients acutely exposed to myelosuppressive doses of radiation.
 
@@ -151,5 +151,3 @@ Specific Populations
 
 Pediatric Patients
 Serum concentrations of romiplostim in pediatric patients with ITP were within the range observed in adult patients with ITP receiving the same dose range of romiplostim. Similar to adults with ITP, romiplostim pharmacokinetics are highly variable in pediatric patients with ITP.
-
-## Clinical Studies

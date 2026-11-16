@@ -11,8 +11,7 @@
 
 ## Boxed Warning
 
-WARNING: SEVERE MYELOSUPPRESSION, CARCINOGENICITY • Thiotepa may cause severe marrow suppression, and high doses may cause marrow ablation with resulting infection or bleeding. Monitor hematologic laboratory parameters. Hematopoietic progenitor (stem) cell transplantation (HSCT) is required to prevent potentially fatal complications of the prolonged myelosuppression after high doses of thiotepa • Thiotepa should be considered potentially carcinogenic in humans [see
-
+WARNING: SEVERE MYELOSUPPRESSION, CARCINOGENICITY • Thiotepa may cause severe marrow suppression, and high doses may cause marrow ablation with resulting infection or bleeding. Monitor hematologic laboratory parameters. Hematopoietic progenitor (stem) cell transplantation (HSCT) is required to prevent potentially fatal complications of the prolonged myelosuppression after high doses of thiotepa • Thiotepa should be considered potentially carcinogenic in humans
 ## Indications and Usage
 
 **1.1 Class 3 Beta-Thalassemia.** Thiotepa for injection is indicated to reduce the risk of graft rejection when used in conjunction with high-dose busulfan and cyclophosphamide as a preparative regimen for allogeneic hematopoietic progenitor (stem) cell transplantation (HSCT) for pediatric patients with class 3 beta-thalassemia.
@@ -41,14 +40,12 @@ For injection, 100 mg, lyophilized white powder in single-dose vial for reconsti
 ## Contraindications
 
 Thiotepa for injection is contraindicated in:
-Patients with severe hypersensitivity to thiotepa [see
-Concomitant use with live or attenuated vaccines [see
-
+Patients with severe hypersensitivity to thiotepa
+Concomitant use with live or attenuated vaccines
 ## Warnings and Precautions
 
-**5.1 Myelosuppression.** The consequence of treatment with high doses of thiotepa together with other chemotherapy at the recommended dose and schedule in the preparative regimen for class 3 beta- thalassemia is profound myelosuppression occurring in all patients. Do not begin the preparative regimen if a stem cell donor is not available. Monitor complete blood counts, and provide supportive care for infections, anemia and thrombocytopenia until there is adequate hematopoietic recovery. For patients receiving thiotepa for treatment of adenocarcinoma of the breast, adenocarcinoma of the ovary, malignant effusions and superficial papillary carcinoma of the urinary bladder, if the bone marrow has been compromised by prior irradiation or chemotherapy, or is recovering from chemotherapy, the risk of severe myelosuppression with thiotepa may be increased. Perform periodic complete blood counts during the course of treatment with thiotepa. Provide supportive care for infections, bleeding, and symptomatic anemia [see
-
-**5.2 Hypersensitivity.** Clinically significant hypersensitivity reactions, including anaphylaxis, have occurred following administration of thiotepa. If anaphylactic or other clinically significant allergic reaction occurs, discontinue treatment with thiotepa, initiate appropriate therapy, and monitor until signs and symptoms resolve [see,.
+**5.1 Myelosuppression.** The consequence of treatment with high doses of thiotepa together with other chemotherapy at the recommended dose and schedule in the preparative regimen for class 3 beta- thalassemia is profound myelosuppression occurring in all patients. Do not begin the preparative regimen if a stem cell donor is not available. Monitor complete blood counts, and provide supportive care for infections, anemia and thrombocytopenia until there is adequate hematopoietic recovery. For patients receiving thiotepa for treatment of adenocarcinoma of the breast, adenocarcinoma of the ovary, malignant effusions and superficial papillary carcinoma of the urinary bladder, if the bone marrow has been compromised by prior irradiation or chemotherapy, or is recovering from chemotherapy, the risk of severe myelosuppression with thiotepa may be increased. Perform periodic complete blood counts during the course of treatment with thiotepa. Provide supportive care for infections, bleeding, and symptomatic anemia
+**5.2 Hypersensitivity.** Clinically significant hypersensitivity reactions, including anaphylaxis, have occurred following administration of thiotepa. If anaphylactic or other clinically significant allergic reaction occurs, discontinue treatment with thiotepa, initiate appropriate therapy, and monitor until signs and symptoms resolve.
 
 **5.3 Cutaneous Toxicity.** Thiotepa and/or its active metabolites may be excreted in part via skin patients receiving high-dose therapy. Treatment with thiotepa may cause skin discoloration, pruritus, blistering, desquamation, and peeling that may be more severe in the groin, axillae, skin folds, in the neck area, and under dressings. Instruct patients to shower or bathe with water at least twice daily through 48 hours after administration of thiotepa. Change occlusive dressing and clean the covered skin at least twice daily through 48 hours after administration of thiotepa. Change bed sheets daily during treatment. Skin reactions associated with accidental exposure to thiotepa may also occur. Wash the skin thoroughly with soap and water in case thiotepa solution contacts the skin. Flush mucous membranes in case of thiotepa contact with mucous membranes.
 
@@ -66,8 +63,8 @@ Concomitant use with live or attenuated vaccines [see
 
 The following clinically significant adverse reactions are described elsewhere in the labeling:
 Myelosuppression
-Infection [see
-Hypersensitivity [see
+Infection
+Hypersensitivity
 Cutaneous Toxicity
 Central Nervous System Toxicity
 Carcinogenicity
@@ -117,5 +114,3 @@ Thiotepa is an alkylating agent. Thiotepa for injection, USP is supplied as a no
 100 mg thiotepa. After reconstitution with 10 ml of water for injection, each ml contains 10 mg thiotepa.
 Thiotepa is a synthetic product with antitumor activity. The chemical name for thiotepa is Tris(1-aziridinyl)phosphine sulfide. Thiotepa has the following structural formula:
 Thiotepa has the molecular formula C6H12N3PS, and a molecular weight of 189.22, and it appears as fine, white crystalline flakes, with a melting range of 52°C to 57°C. It is soluble in alcohol, in chloroform and in ether; soluble in water and methanol. When reconstituted with sterile water for injection, the resulting solution has a pH of approximately 5.5 to 7.5. Thiotepa is unstable in acid medium.
-
-## Clinical Pharmacology > Mechanism of Action

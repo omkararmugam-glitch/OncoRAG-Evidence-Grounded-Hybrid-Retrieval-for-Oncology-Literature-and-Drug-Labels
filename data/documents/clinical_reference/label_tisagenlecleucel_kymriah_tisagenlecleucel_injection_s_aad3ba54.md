@@ -31,11 +31,11 @@ This indication is approved under accelerated approval based on response rate an
 Pediatric and Young Adult Relapsed or Refractory B-cell Acute Lymphoblastic Leukemia
 KYMRIAH is provided as a single-dose for infusion containing a suspension of chimeric antigen receptor (CAR)-positive viable T cells.
 Based on the patient weight reported at the time of leukapheresis:
-- Patients 50 kg or less: administer 0.2 to 5.0 x 106 CAR-positive viable T cells per kg body weight.
-- Patients above 50 kg: administer 0.1 to 2.5 x 108 CAR-positive viable T cells.
+- Patients 50 kg or less: administer 0.2 to 5.0 x 10^6 CAR-positive viable T cells per kg body weight.
+- Patients above 50 kg: administer 0.1 to 2.5 x 10^8 CAR-positive viable T cells.
 Adult Relapsed or Refractory Diffuse Large B-cell Lymphoma and Follicular Lymphoma
 KYMRIAH is provided as a single-dose for infusion containing a suspension of chimeric antigen receptor (CAR)-positive viable T cells.
-- For adult patients: administer 0.6 to 6.0 x 108 CAR-positive viable T cells.
+- For adult patients: administer 0.6 to 6.0 x 10^8 CAR-positive viable T cells.
 
 **2.2 Administration.** Preparing Patient for KYMRIAH Administration with Lymphodepletion
 - Confirm availability of KYMRIAH prior to starting the lymphodepleting regimen.
@@ -46,7 +46,7 @@ Adult Relapsed or Refractory Diffuse Large B-cell Lymphoma and r/r Follicular Ly
 • Lymphodepleting chemotherapy: Fludarabine (25 mg/m2 intravenously daily for 3 days) and cyclophosphamide (250 mg/m2 intravenously daily for 3 days starting with the first dose of fludarabine).
 • Alternate lymphodepleting chemotherapy: bendamustine 90 mg/m2 intravenously daily for 2 days if a patient experienced a previous Grade 4 hemorrhagic cystitis with cyclophosphamide or demonstrates resistance to a previous cyclophosphamide containing regimen.
 • Infuse KYMRIAH 2 to 11 days (r/r DLBCL) or 2 to 6 days (r/r FL) after completion of the lymphodepleting chemotherapy.
-• Lymphodepleting chemotherapy may be omitted if a patient is experiencing significant cytopenia, e.g., white blood cell (WBC) count is less than 1 x 109/L within 1 week prior to KYMRIAH infusion.
+• Lymphodepleting chemotherapy may be omitted if a patient is experiencing significant cytopenia, e.g., white blood cell (WBC) count is less than 1 x 10^9/L within 1 week prior to KYMRIAH infusion.
 Preparation of KYMRIAH for Infusion and Administration
 Delay the infusion of KYMRIAH if a patient has unresolved serious adverse reactions (including pulmonary reactions, cardiac reactions, or hypotension) from preceding chemotherapies, active uncontrolled infection, active graft versus host disease (GVHD), or worsening of leukemia burden following lymphodepleting chemotherapy.
 A KYMRIAH dose may be contained in one to three cryopreserved patient specific infusion bag(s). Verify the number of bags received for the dose of KYMRIAH with the Certificate of Conformance (CoC) and Certificate of Analysis (CoA). Coordinate the timing of thaw of KYMRIAH and infusion in the following manner. Confirm the infusion time in advance, and adjust the start time for thaw so that KYMRIAH is available for infusion when the recipient is ready. If more than one bag has been received for the treatment dose, thaw 1 bag at a time. Wait to thaw/infuse the next bag until it is determined that the previous bag is safely administered.
@@ -80,8 +80,8 @@ Patients should be monitored for neurologic toxicities, including ICANS, followi
 
 ## Dosage Forms and Strengths
 
-Pediatric and Young Adult r/r B-cell ALL (up to 25 years of age): A single dose of KYMRIAH contains 0.2 to 5.0 x 106 CAR-positive viable T cells per kg of body weight for patients 50 kg and below or 0.1 to 2.5 x 108 CAR-positive viable T cells for patients above 50 kg, suspended in one to three patient-specific infusion bag(s).
-Adult r/r DLBCL and r/r FL: A single dose of KYMRIAH contains 0.6 to 6.0 x 108 CAR-positive viable T cells, which may be suspended in one to three patient-specific infusion bag(s).
+Pediatric and Young Adult r/r B-cell ALL (up to 25 years of age): A single dose of KYMRIAH contains 0.2 to 5.0 x 10^6 CAR-positive viable T cells per kg of body weight for patients 50 kg and below or 0.1 to 2.5 x 10^8 CAR-positive viable T cells for patients above 50 kg, suspended in one to three patient-specific infusion bag(s).
+Adult r/r DLBCL and r/r FL: A single dose of KYMRIAH contains 0.6 to 6.0 x 10^8 CAR-positive viable T cells, which may be suspended in one to three patient-specific infusion bag(s).
 See the CoA for actual cell count. The volume in the infusion bag ranges from 10 mL to 50 mL.
 
 ## Contraindications
@@ -158,5 +158,3 @@ The safety and efficacy of KYMRIAH in pediatric patients with r/r DLBCL and r/r 
 ## Use in Specific Populations > Geriatric Use
 
 The safety and effectiveness of KYMRIAH have not been established in geriatric patients with r/r B-cell ALL. Clinical studies of KYMRIAH did not include sufficient numbers of subjects aged 65 and over to determine whether they respond differently from younger subjects.
-
-## Description

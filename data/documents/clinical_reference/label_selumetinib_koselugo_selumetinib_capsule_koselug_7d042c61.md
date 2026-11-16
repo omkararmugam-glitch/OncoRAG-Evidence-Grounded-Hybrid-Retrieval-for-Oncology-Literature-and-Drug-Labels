@@ -15,8 +15,7 @@ KOSELUGO is indicated for the treatment of adult and pediatric patients 1 year o
 
 ## Dosage and Administration
 
-**2.1 Recommended Dosage.** The recommended dosage of KOSELUGO capsules (see Table 1) and KOSELUGO oral granules (see Table 2) for adult and pediatric patients 1 year of age and older, based on body surface area, is 25 mg/m2 orally twice daily, until disease progression or unacceptable toxicity [see
-
+**2.1 Recommended Dosage.** The recommended dosage of KOSELUGO capsules (see Table 1) and KOSELUGO oral granules (see Table 2) for adult and pediatric patients 1 year of age and older, based on body surface area, is 25 mg/m2 orally twice daily, until disease progression or unacceptable toxicity
 **2.2 Administration.** KOSELUGO is available in two dosage forms: KOSELUGO capsules and KOSELUGO oral granules. Prescribe KOSELUGO oral granules for patients who have difficulty swallowing whole capsules.
 KOSELUGO Capsules
 Administer KOSELUGO capsules to patients who can swallow a whole capsule.
@@ -180,5 +179,3 @@ Administration of selumetinib to pregnant mice from gestation Day 6 through lact
 The safety and effectiveness have been established in pediatric patients 1 year of age and older with NF1 who have inoperable PN and the information on this use is discussed throughout the labeling. The safety and effectiveness of KOSELUGO have not been established in pediatric patients younger than 1 year of age.
 Animal Toxicity Data
 In 3-month general toxicology studies, male rats receiving selumetinib at doses ≥ 10 mg/kg daily (~60-times the human exposure based on AUC at the clinical dose of 25 mg/m2 twice daily) showed growth plate dysplasia.
-
-## Use in Specific Populations > Geriatric Use

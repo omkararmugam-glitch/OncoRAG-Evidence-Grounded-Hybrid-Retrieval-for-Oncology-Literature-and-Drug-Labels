@@ -6,10 +6,7 @@
 > PDQ last updated: December 12, 2023.
 > Curated excerpt: water-filled to ~7000 words across 8 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## Overview
-
-Go to Patient Version
 
 National surveys consistently support the idea that religion and spirituality are important to most individuals in the general population. More than 90% of adults express a belief in God, and slightly more than 70% of individuals surveyed identified religion as one of the most important influences in their lives. Yet even widely held beliefs, such as survival of the soul after death or a belief in miracles, vary substantially by gender, education, and ethnicity.
 

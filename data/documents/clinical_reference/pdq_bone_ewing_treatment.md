@@ -5,10 +5,7 @@
 > PDQ last updated: November 27, 2024.
 > Curated excerpt: water-filled to ~7000 words across 10 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Ewing Sarcoma and Undifferentiated Small Round Cell Sarcomas of Bone and Soft Tissue
-
-Go to Patient Version
 
 Dramatic improvements in survival have been achieved for children and adolescents with cancer. Between 1975 and 2020, childhood cancer mortality decreased by more than 50%. For Ewing sarcoma, the 5-year survival rate has increased from 59% to a range of 80% to 85% for children younger than 15 years and from 20% to 69% for adolescents aged 15 to 19 years.
 

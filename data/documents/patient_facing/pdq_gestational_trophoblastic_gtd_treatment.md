@@ -5,10 +5,7 @@
 > PDQ last updated: February 25, 2022.
 > Curated excerpt: water-filled to ~2500 words across 5 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Gestational Trophoblastic Disease
-
-Go to Health Professional Version
 
 ### Gestational trophoblastic disease (GTD) is a group of rare diseases in which abnormal trophoblast cells grow inside the uterus after conception.
 

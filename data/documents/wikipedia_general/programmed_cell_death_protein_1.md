@@ -39,5 +39,3 @@ Expression of PD-L1 on tumor cells inhibits anti-tumor activity through engageme
 In mice, expression of this gene is induced in the thymus when anti-CD3 antibodies are injected and large numbers of thymocytes undergo apoptosis. Mice deficient for this gene bred on a BALB/c background developed dilated cardiomyopathy and died from congestive heart failure. These studies suggest that this gene product may also be important in T cell function and contribute to the prevention of autoimmune diseases.
 
 Overexpression of PD1 on CD8+ T cells is one of the indicators of T-cell exhaustion (e.g. in chronic infection or cancer).
-
-## Clinical significance

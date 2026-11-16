@@ -134,7 +134,7 @@ For patients who develop hepatotoxicity during treatment, interruption of treatm
 
 Risk Summary
 The safety and efficacy of abiraterone acetate have not been established in females. Based on findings from animal studies and the mechanism of action, abiraterone acetate can cause fetal harm and potential loss of pregnancy.
-There are no human data on the use of abiraterone acetate in pregnant women. In animal reproduction studies, oral administration of abiraterone acetate to pregnant rats during organogenesis caused adverse developmental effects at maternal exposures approximately ≥ 0.03 times the human exposure (AUC) at the recommended dose (see).
+There are no human data on the use of abiraterone acetate in pregnant women. In animal reproduction studies, oral administration of abiraterone acetate to pregnant rats during organogenesis caused adverse developmental effects at maternal exposures approximately ≥ 0.03 times the human exposure (AUC) at the recommended dose.
 
 **Data.** Animal Data
 In an embryo-fetal developmental toxicity study in rats, abiraterone acetate caused developmental toxicity when administered at oral doses of 10, 30 or 100 mg/kg/day throughout the period of organogenesis (gestational days 6 to 17). Findings included embryo-fetal lethality (increased post implantation loss and resorptions and decreased number of live fetuses), fetal developmental delay (skeletal effects) and urogenital effects (bilateral ureter dilation) at doses ≥10 mg/kg/day, decreased fetal ano-genital distance at ≥30 mg/kg/day, and decreased fetal body weight at 100 mg/kg/day. Doses ≥10 mg/kg/day caused maternal toxicity. The doses tested in rats resulted in systemic exposures (AUC) approximately 0.03, 0.1 and 0.3 times, respectively, the AUC in patients.
@@ -159,5 +159,3 @@ Of the total number of patients receiving abiraterone acetate in randomized clin
 
 Human experience of overdose with abiraterone acetate is limited.
 There is no specific antidote. In the event of an overdose, stop abiraterone acetate, undertake general supportive measures, including monitoring for arrhythmias and cardiac failure and assess liver function.
-
-## Description

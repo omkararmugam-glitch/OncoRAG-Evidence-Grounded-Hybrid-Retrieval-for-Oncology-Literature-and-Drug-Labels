@@ -5,7 +5,6 @@
 > PDQ last updated: July 11, 2024.
 > Curated excerpt: all 7 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## Overview
 
 During and after treatment for cancer, patients experience an average of 10 to14 co-occurring symptoms. Compared with patients with few or no symptoms, patients with multiple concurrent symptoms may experience worse decrements in physical and cognitive function, quality of life, and overall survival. Symptoms that occur together over time may form a cluster.

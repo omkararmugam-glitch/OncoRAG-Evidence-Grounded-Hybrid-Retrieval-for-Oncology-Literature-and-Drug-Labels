@@ -17,10 +17,10 @@ for the treatment of adults with B-cell CLL who have not responded to or whose d
 ## Dosage and Administration
 
 In Combination with Cyclophosphamide and Rituximab
-The recommended dosage of Fludarabine Phosphate Injection is 25 mg/m 2administered intravenously over 30 minutes daily for the first three days (Days 1 to 3) of each 28-day cycle for 6 cycles or until unacceptable toxicity or disease progression, in combination with cyclophosphamide 250 mg/m 2administered intravenously daily for three days (Days 1 to 3), and rituximab 375 mg/m 2administered intravenously on Day 1 of the first cycle, followed by rituximab 500 mg/m 2on Day 1 of subsequent cycles.
+The recommended dosage of Fludarabine Phosphate Injection is 25 mg/m2 administered intravenously over 30 minutes daily for the first three days (Days 1 to 3) of each 28-day cycle for 6 cycles or until unacceptable toxicity or disease progression, in combination with cyclophosphamide 250 mg/m2 administered intravenously daily for three days (Days 1 to 3), and rituximab 375 mg/m2 administered intravenously on Day 1 of the first cycle, followed by rituximab 500 mg/m2 on Day 1 of subsequent cycles.
 Refer to the cyclophosphamide and rituximab prescribing information for additional dosing information as appropriate.
 Single Agent
-The recommended dosage of Fludarabine Phosphate Injection is 25 mg/m 2administered intravenously over 30 minutes daily for five consecutive days (Days 1 to 5) of each 28-day cycle.
+The recommended dosage of Fludarabine Phosphate Injection is 25 mg/m2 administered intravenously over 30 minutes daily for five consecutive days (Days 1 to 5) of each 28-day cycle.
 
 Reduce the Fludarabine Phosphate Injection dosage for patients with renal impairment as shown in Table 1. Closely monitor patients with renal impairment for adverse reactions.
 Table 1: Dosage Modifications for Renal Impairment
@@ -86,7 +86,7 @@ Based on findings in animals and its mechanism of action, Fludarabine Phosphate 
 In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2% to 4% and 15% to 20%, respectively.
 Data
 Animal Data
-In rats, repeated intravenous doses of fludarabine phosphate at 2.4 times and 7.2 times the recommended human intravenous dose (25 mg/m 2) administered during organogenesis caused an increase in resorptions, skeletal and visceral malformations (cleft palate, exencephaly, and fetal vertebrae deformities) and decreased fetal body weights. Maternal toxicity was not apparent at 2.4 times the human intravenous dose, and was limited to slight body weight decreases at 7.2 times the human intravenous dose. In rabbits, repeated intravenous doses of fludarabine phosphate at 3.8 times the human intravenous dose administered during organogenesis increased embryo and fetal lethality as indicated by increased resorptions and a decrease in live fetuses. A significant increase in malformations including cleft palate, hydrocephaly, adactyly, brachydactyly, fusions of the digits, diaphragmatic hernia, heart/great vessel defects, and vertebrae/rib anomalies were seen in all dose levels (≥ 0.5 times the human intravenous dose).
+In rats, repeated intravenous doses of fludarabine phosphate at 2.4 times and 7.2 times the recommended human intravenous dose (25 mg/m2) administered during organogenesis caused an increase in resorptions, skeletal and visceral malformations (cleft palate, exencephaly, and fetal vertebrae deformities) and decreased fetal body weights. Maternal toxicity was not apparent at 2.4 times the human intravenous dose, and was limited to slight body weight decreases at 7.2 times the human intravenous dose. In rabbits, repeated intravenous doses of fludarabine phosphate at 3.8 times the human intravenous dose administered during organogenesis increased embryo and fetal lethality as indicated by increased resorptions and a decrease in live fetuses. A significant increase in malformations including cleft palate, hydrocephaly, adactyly, brachydactyly, fusions of the digits, diaphragmatic hernia, heart/great vessel defects, and vertebrae/rib anomalies were seen in all dose levels (≥ 0.5 times the human intravenous dose).
 8.2 Lactation
 Risk Summary
 There are no data on the presence of fludarabine phosphate or its metabolites in human milk, the effects on the breastfed child, or the effects on milk production. Because of the potential for serious adverse reactions in the breastfed child, advise patients that breastfeeding is not recommended during treatment with Fludarabine Phosphate Injection, and for 1 week after the last dose.
@@ -115,7 +115,7 @@ The total body clearance of 2-fluoro-ara-A is correlated with the creatinine cle
 ## Overdosage
 
 Severe myelosuppression, including thrombocytopenia, neutropenia, anemia, and pancytopenia has occurred in patients treated with doses that exceed the recommended dosage of Fludarabine Phosphate Injection.
-Severe, irreversible, central nervous system effects including blindness, coma, and death have occurred in patients treated at doses approximately four times greater (96 mg/m 2/day for 5 to 7 days) than the recommended dose for fludarabine phosphate.
+Severe, irreversible, central nervous system effects including blindness, coma, and death have occurred in patients treated at doses approximately four times greater (96 mg/m2/day for 5 to 7 days) than the recommended dose for fludarabine phosphate.
 There is no known specific antidote for fludarabine phosphate overdosage. Treatment consists of drug discontinuation and supportive therapy.
 
 ## Description
@@ -149,11 +149,11 @@ I n Combination with Cyclophosphamide and Rituximab
 The efficacy of Fludarabine Phosphate Injection for treatment of adults with B-cell CLL as a component of a combination regimen was derived from studies of fludarabine phosphate in the published literature. Fludarabine phosphate as a component of a combination regimen was evaluated in two randomized clinical trials (NCT00090051 and NCT00281918). In both trials, the major efficacy outcome measure was progression-free survival.
 Single Agent
 The efficacy of fludarabine phosphate was evaluated in two single-arm open-label studies in adult patients with CLL refractory to at least one prior alkylating-agent containing regimen.
-The first study (MDAH) included 48 patients treated with a dose of 22 to 40 mg/m 2for 5 days every 28 days daily (0.9 – 1.6 times the recommended dose). The second study (SWOG) included 31 patients treated with a dose of 15 to 25 mg/m 2daily for 5 days every 28 days daily (0.6 – 1.0 times the recommended dose).
+The first study (MDAH) included 48 patients treated with a dose of 22 to 40 mg/m2 for 5 days every 28 days daily (0.9 – 1.6 times the recommended dose). The second study (SWOG) included 31 patients treated with a dose of 15 to 25 mg/m2 daily for 5 days every 28 days daily (0.6 – 1.0 times the recommended dose).
 Patients in the SWOG trial had a median age of 63 years and a baseline median performance status of 1.
 The overall objective response rates were 48% and 32% in the MDAH and SWOG studies, respectively. The complete response rate in both studies was 13%; the partial response rate was 35% in the MDAH study and 19% in the SWOG study. These response rates were obtained using standardized response criteria developed by the National Cancer Institute CLL Working Group.
 The median time to response in the MDAH and SWOG studies was 7 weeks (range of 1 to 68 weeks) and 21 weeks (range of 1 to 53 weeks), respectively. The median duration of disease control was 91 weeks (MDAH) and 65 weeks (SWOG). The median survival of all refractory CLL patients treated with fludarabine phosphate was 43 weeks and 52 weeks in the MDAH and SWOG studies, respectively.
-Rai stage improved to Stage II or better in 7 of 12 MDAH responders (58%) and in 5 of 7 SWOG responders (71%) who were Stage III or IV at baseline. In the combined studies, mean hemoglobin concentration improved from 9.0 g/dL at baseline to 11.8 g/dL at the time of response in a subgroup of anemic patients. Similarly, average platelet count improved from 63,500/mm 3to 103,300/mm 3at the time of response in a subgroup of patients who were thrombocytopenic at baseline.
+Rai stage improved to Stage II or better in 7 of 12 MDAH responders (58%) and in 5 of 7 SWOG responders (71%) who were Stage III or IV at baseline. In the combined studies, mean hemoglobin concentration improved from 9.0 g/dL at baseline to 11.8 g/dL at the time of response in a subgroup of anemic patients. Similarly, average platelet count improved from 63,500/mm3 to 103,300/mm3 at the time of response in a subgroup of patients who were thrombocytopenic at baseline.
 
 ## Nonclinical Toxicology > Carcinogenesis, Mutagenesis, Impairment of Fertility
 

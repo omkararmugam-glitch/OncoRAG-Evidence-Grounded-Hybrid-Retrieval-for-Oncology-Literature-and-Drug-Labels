@@ -5,10 +5,7 @@
 > PDQ last updated: December 9, 2024.
 > Curated excerpt: all 6 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Extragonadal Germ Cell Tumors
-
-Go to Patient Version
 
 ### Incidence and Mortality
 

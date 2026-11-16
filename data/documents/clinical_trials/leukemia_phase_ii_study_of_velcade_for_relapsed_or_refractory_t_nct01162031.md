@@ -38,8 +38,8 @@ Inclusion Criteria:Each patient must meet all of the following inclusion criteri
 - Confirmed diagnosis of T-cell PLL according to the WHO classification.
 - Confirmed prior therapy to which the subject was documented to be either refractory or has relapsed since treatment and first documented response.
 Exclusion Criteria:Patients meeting any of the following exclusion criteria are not to be enrolled in the study.
-- Patient has a platelet count of <30' 10 9/L within 14 days before enrollment.
-- Patient has an absolute neutrophil count of <1.0 ´ 10 9/L within 14 days before enrollment.
+- Patient has a platelet count of <30' 10^9/L within 14 days before enrollment.
+- Patient has an absolute neutrophil count of <1.0 ´ 10^9/L within 14 days before enrollment.
 - Patient has ³Grade 2 peripheral neuropathy within 14 days before enrollment.
 - Myocardial infarction within 6 months prior to enrollment or has New York Heart Association (NYHA) Class III or IV heart failure (see section 8.4), uncontrolled angina, severe uncontrolled ventricular arrhythmias, or electrocardiographic evidence of acute ischemia or active conduction system abnormalities. Prior to study entry, any ECG abnormality at Screening has to be documented by the investigator as not medically relevant.
 - Patient has hypersensitivity to bortezomib, boron or mannitol.

@@ -178,5 +178,3 @@ In addition, eribulin treatment of human breast cancer cells caused changes in m
 
 Cardiac Electrophysiology
 The effect of eribulin mesylate on the QTc interval was assessed in an open-label, uncontrolled, multicenter, single-arm dedicated QT trial. A total of 26 patients with solid tumors received 1.4 mg/m2 of eribulin mesylate on Days 1 and 8 of a 21-day cycle. A delayed QTc prolongation was observed on Day 8, with no prolongation observed on Day 1. The maximum mean QTcF change from baseline (95% upper confidence interval) was 11.4 ms.
-
-## Clinical Pharmacology > Pharmacokinetics

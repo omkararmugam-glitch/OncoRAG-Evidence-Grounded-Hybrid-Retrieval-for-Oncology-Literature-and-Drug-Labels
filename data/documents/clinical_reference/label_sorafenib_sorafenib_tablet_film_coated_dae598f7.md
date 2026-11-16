@@ -183,5 +183,3 @@ Sorafenib is a kinase inhibitor that decreases tumor cell proliferation in vitro
 
 Cardiac Electrophysiology
 The effect of sorafenib 400 mg twice daily on the QTc interval was evaluated in a multi-center, open-label, non-randomized trial in 53 patients with advanced cancer. No large changes in the mean QTc intervals (that is, >20 ms) from baseline were detected in the trial. After one 28-day treatment cycle, the largest mean QTc interval change of 8.5 ms (upper bound of two-sided 90% confidence interval, 13.3 ms) was observed at 6 hours post-dose on day 1 of cycle 2.
-
-## Clinical Pharmacology > Pharmacokinetics

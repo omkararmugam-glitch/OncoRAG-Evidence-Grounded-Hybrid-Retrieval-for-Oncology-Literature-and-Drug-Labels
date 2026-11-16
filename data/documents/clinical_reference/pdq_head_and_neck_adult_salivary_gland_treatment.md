@@ -5,10 +5,7 @@
 > PDQ last updated: May 13, 2025.
 > Curated excerpt: all 9 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Salivary Gland Cancer
-
-Go to Patient Version
 
 ### Incidence and Mortality
 

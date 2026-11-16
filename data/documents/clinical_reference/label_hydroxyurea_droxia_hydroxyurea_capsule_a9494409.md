@@ -64,7 +64,7 @@ Skin cancer has also been reported in patients receiving long-term hydroxyurea. 
 **5.9 Pulmonary Toxicity.** Interstitial lung disease including pulmonary fibrosis, lung infiltration, pneumonitis, and alveolitis/allergic alveolitis (including fatal cases) have been reported in patients treated for myeloproliferative neoplasm. Safety and effectiveness have not been established for the use of DROXIA in the treatment of myeloproliferative neoplasms and the use is not approved by the FDA. Monitor patients developing pyrexia, cough, dyspnea, or other respiratory symptoms frequently, investigate and treat promptly. Discontinue DROXIA and manage with corticosteroids..
 
 **5.10 Laboratory Test Interference.** Interference with Uric Acid, Urea, or Lactic Acid Assays is possible, rendering falsely elevated results of these in patients treated with hydroxyurea.
-Hydroxyurea may falsely elevate sensor glucose results from certain continuous glucose monitoring (CGM) systems and may lead to hypoglycemia if sensor glucose results are relied upon to dose insulin. If a patient using a CGM is to be prescribed hydroxyurea, consult with the CGM prescriber about alternative glucose monitoring methods [see].
+Hydroxyurea may falsely elevate sensor glucose results from certain continuous glucose monitoring (CGM) systems and may lead to hypoglycemia if sensor glucose results are relied upon to dose insulin. If a patient using a CGM is to be prescribed hydroxyurea, consult with the CGM prescriber about alternative glucose monitoring methods.
 
 ## Adverse Reactions
 
@@ -150,7 +150,7 @@ Hydroxyurea concentrates in leukocytes and erythrocytes.
 
 **Excretion.** In patients with sickle cell anemia, the mean cumulative urinary recovery of hydroxyurea was about 40% of the administered dose.
 
-**Renal Impairment.** The effect of renal impairment on the pharmacokinetics of hydroxyurea was assessed in adult patients with sickle cell disease and renal impairment. Patients with normal renal function (creatinine clearance [CrCl] >80 mL/min), mild (CrCl 50-80 mL/min), moderate (CrCl =30-<50 mL/min), or severe (<30 mL/min) renal impairment received a single oral dose of 15 mg/kg hydroxyurea. Creatinine clearance values were obtained using 24-hour urine collections. Patients with ESRD received two doses of 15 mg/kg separated by 7 days; the first was given following a 4-hour hemodialysis session, the second prior to hemodialysis. The exposure to hydroxyurea (mean AUC) in patients with CrCl <60 mL/min and those with ESRD was 64% higher than in patients with normal renal function (CrCl >60 mL/min). Reduce the dose of DROXIA when it is administered to patients with creatinine clearance of <60 mL/min or with ESRD following hemodialysis [see and].
+**Renal Impairment.** The effect of renal impairment on the pharmacokinetics of hydroxyurea was assessed in adult patients with sickle cell disease and renal impairment. Patients with normal renal function (creatinine clearance [CrCl] >80 mL/min), mild (CrCl 50-80 mL/min), moderate (CrCl =30-<50 mL/min), or severe (<30 mL/min) renal impairment received a single oral dose of 15 mg/kg hydroxyurea. Creatinine clearance values were obtained using 24-hour urine collections. Patients with ESRD received two doses of 15 mg/kg separated by 7 days; the first was given following a 4-hour hemodialysis session, the second prior to hemodialysis. The exposure to hydroxyurea (mean AUC) in patients with CrCl <60 mL/min and those with ESRD was 64% higher than in patients with normal renal function (CrCl >60 mL/min). Reduce the dose of DROXIA when it is administered to patients with creatinine clearance of <60 mL/min or with ESRD following hemodialysis.
 
 ## Clinical Studies
 
@@ -174,7 +174,7 @@ Advise patients of the risk of hemolytic anemia. Advise patients that they will 
 Advise patients that there is a risk of cutaneous vasculitic toxicities and secondary malignancies including leukemia and skin cancers. Advise use of sun protection.
 Advise patients to inform their healthcare provider if they have received or are planning to receive vaccinations while taking DROXIA as this may result in a severe infection.
 Advise patients to notify their healthcare provider if they are using a continuous glucose monitoring system while taking DROXIA.
-Advise females of reproductive potential of the potential risk to a fetus and to inform their healthcare provider of a known or suspected pregnancy. Advise females and males of reproductive potential to use contraception during and after treatment with DROXIA [see and,].
+Advise females of reproductive potential of the potential risk to a fetus and to inform their healthcare provider of a known or suspected pregnancy. Advise females and males of reproductive potential to use contraception during and after treatment with DROXIA.
 Advise females to discontinue breastfeeding during treatment with DROXIA.
 Patients with HIV infection should contact their physician for signs and symptoms of pancreatitis, hepatic events, and peripheral neuropathy.
 Advise patients of the symptoms of potential pulmonary toxicity and instruct them to seek prompt medical attention in the event of pyrexia, cough, dyspnea, or other respiratory symptoms.

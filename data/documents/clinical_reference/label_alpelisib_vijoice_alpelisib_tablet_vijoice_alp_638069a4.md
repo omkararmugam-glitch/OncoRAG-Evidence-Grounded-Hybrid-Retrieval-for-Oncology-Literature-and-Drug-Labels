@@ -196,5 +196,3 @@ In an inducible mouse model of Congenital Lipomatous Overgrowth, Vascular Malfor
 The exposure-response relationship and time course of pharmacodynamic response for the safety and effectiveness of VIJOICE have not been characterized.
 Cardiac Electrophysiology
 At a dose of 300 mg, alpelisib does not prolong the QT interval to any clinically relevant extent in the oncology setting. VIJOICE is not approved for use in the oncology setting.
-
-## Clinical Pharmacology > Pharmacokinetics

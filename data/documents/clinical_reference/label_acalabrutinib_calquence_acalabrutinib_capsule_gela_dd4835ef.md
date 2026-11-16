@@ -72,7 +72,7 @@ Evaluate bilirubin and transaminases at baseline and throughout treatment with C
 ## Adverse Reactions
 
 The following clinically significant adverse reactions are discussed in greater detail in other sections of the labeling:
-Serious and Opportunistic Infections [see]
+Serious and Opportunistic Infections
 Hemorrhage
 Cytopenias
 Second Primary Malignancies
@@ -164,5 +164,3 @@ In a pre- and postnatal development study in rats, acalabrutinib was administere
 ## Use in Specific Populations > Pediatric Use
 
 The safety and efficacy of CALQUENCE in pediatric patients have not been established.
-
-## Use in Specific Populations > Geriatric Use

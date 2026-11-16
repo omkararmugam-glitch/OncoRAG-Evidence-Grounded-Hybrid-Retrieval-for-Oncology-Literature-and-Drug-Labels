@@ -5,10 +5,7 @@
 > PDQ last updated: October 18, 2021.
 > Curated excerpt: water-filled to ~2500 words across 5 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Childhood Melanoma
-
-Go to Health Professional Version
 
 ### Melanoma is a disease in which malignant (cancer) cells form in melanocytes (cells that color the skin).
 

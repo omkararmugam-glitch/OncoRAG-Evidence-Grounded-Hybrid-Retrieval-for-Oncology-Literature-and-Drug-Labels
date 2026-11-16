@@ -5,14 +5,9 @@
 > PDQ last updated: June 15, 2023.
 > Curated excerpt: all 3 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## Summary of Evidence
 
-Go to Patient Version
-
 Note: The Summary of Evidence section summarizes the published evidence on this topic. The rest of the summary describes the evidence in more detail.
-
-Other PDQ summaries on Neuroblastoma Treatment and Levels of Evidence for Cancer Screening and Prevention Studies are also available.
 
 ### Intervention
 

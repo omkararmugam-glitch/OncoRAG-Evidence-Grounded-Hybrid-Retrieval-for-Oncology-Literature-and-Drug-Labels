@@ -5,10 +5,7 @@
 > PDQ last updated: May 7, 2025.
 > Curated excerpt: all 11 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## What is childhood gastrointestinal neuroendocrine tumor?
-
-Go to Health Professional Version
 
 Childhood gastrointestinal neuroendocrine tumor (also called gastrointestinal carcinoid tumor) is a rare cancer that develops in neuroendocrine cells. These cells have features of both nerve cells and hormone-producing cells and are found throughout the body, most often in the chest and abdomen. In the digestive tract, these cells help control digestion and the movement of food through the stomach and intestines.
 

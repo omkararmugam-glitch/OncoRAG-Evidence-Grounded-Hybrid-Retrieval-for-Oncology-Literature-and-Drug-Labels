@@ -5,10 +5,7 @@
 > PDQ last updated: March 7, 2025.
 > Curated excerpt: all 6 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Parathyroid Cancer
-
-Go to Health Professional Version
 
 ### Parathyroid cancer is a rare disease in which malignant (cancer) cells form in the tissues of a parathyroid gland.
 

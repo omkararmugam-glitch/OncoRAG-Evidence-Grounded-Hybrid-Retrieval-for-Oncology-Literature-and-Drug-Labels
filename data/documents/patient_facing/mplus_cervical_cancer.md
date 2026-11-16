@@ -82,5 +82,3 @@ Almost all cervical cancer can be prevented by:
 - Getting the right follow-up treatment if a screening test finds abnormal cells and/or high-risk HPV.
 
 You can lower your risk for cervical cancer by not smoking. Using condoms correctly during sex lowers your risk of getting an HPV infection, but doesn't prevent it completely. Condom use has been linked to fewer cases of cervical cancer. If you or your partner is allergic to latex, you can use polyurethane condoms.
-
-NIH: National Cancer Institute

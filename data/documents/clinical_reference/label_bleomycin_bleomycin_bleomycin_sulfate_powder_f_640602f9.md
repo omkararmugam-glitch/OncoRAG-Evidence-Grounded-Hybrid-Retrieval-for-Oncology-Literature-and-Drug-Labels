@@ -35,7 +35,7 @@ Pulmonary toxicity of bleomycin for injection appears to be dose-related with a 
 Note: When bleomycin for injection is used in combination with other antineoplastic agents, pulmonary toxicities may occur at lower doses.
 Improvement of Hodgkin's disease and testicular tumors is prompt and noted within 2 weeks. If no improvement is seen by this time, improvement is unlikely. Squamous cell cancers respond more slowly, sometimes requiring as long as 3 weeks before any improvement is noted.
 
-Malignant Pleural Effusion – 60 units administered as a single dose bolus intrapleural injection (see).
+Malignant Pleural Effusion – 60 units administered as a single dose bolus intrapleural injection.
 
 **Use in Patients with Renal Insufficiency.** The following dosing reductions are proposed for patients with creatinine clearance (CrCL) values of less than 50 mL/min:
 
@@ -46,8 +46,8 @@ Bleomycin for injection is contraindicated in patients who have demonstrated a h
 ## Warnings
 
 Patients receiving bleomycin must be observed carefully and frequently during and after therapy. It should be used with extreme caution in patients with significant impairment of renal function or compromised pulmonary function.
-Pulmonary toxicities occur in 10% of treated patients. In approximately 1%, the nonspecific pneumonitis induced by bleomycin progresses to pulmonary fibrosis and death. Although this is age and dose related, the toxicity is unpredictable. Frequent roentgenograms are recommended (see).
-A severe idiosyncratic reaction (similar to anaphylaxis) consisting of hypotension, mental confusion, fever, chills, and wheezing has been reported in approximately 1% of lymphoma patients treated with bleomycin. Since these reactions usually occur after the first or second dose, careful monitoring is essential after these doses (see).
+Pulmonary toxicities occur in 10% of treated patients. In approximately 1%, the nonspecific pneumonitis induced by bleomycin progresses to pulmonary fibrosis and death. Although this is age and dose related, the toxicity is unpredictable. Frequent roentgenograms are recommended.
+A severe idiosyncratic reaction (similar to anaphylaxis) consisting of hypotension, mental confusion, fever, chills, and wheezing has been reported in approximately 1% of lymphoma patients treated with bleomycin. Since these reactions usually occur after the first or second dose, careful monitoring is essential after these doses.
 Renal or hepatic toxicity, beginning as a deterioration in renal or liver function tests, have been reported. These toxicities may occur at any time after initiation of therapy.
 
 **Pregnancy “Category D”.** Bleomycin can cause fetal harm when administered to a pregnant woman. It has been shown to be teratogenic in rats. Administration of intraperitoneal doses of 1.5 mg/kg/day to rats (about 1.6 times the recommended human dose on a unit/m2 basis) on days 6 to 15 of gestation caused skeletal malformations, shortened innominate artery and hydroureter. Bleomycin is abortifacient but not teratogenic in rabbits at intravenous doses of 1.2 mg/kg/day (about 2.4 times the recommended human dose on a unit/m2 basis) given on gestation days 6 to 18.
@@ -59,14 +59,14 @@ There have been no studies in pregnant women. If bleomycin is used during pregna
 Because of lack of specificity of the clinical syndrome, the identification of patients with pulmonary toxicity due to bleomycin has been extremely difficult. The earliest symptom associated with bleomycin pulmonary toxicity is dyspnea. The earliest sign is fine rales.
 Radiographically, bleomycin-induced pneumonitis produces nonspecific patchy opacities, usually of the lower lung fields. The most common changes in pulmonary function tests are a decrease in total lung volume and a decrease in vital capacity. However, these changes are not predictive of the development of pulmonary fibrosis.
 The microscopic tissue changes due to bleomycin toxicity include bronchiolar squamous metaplasia, reactive macrophages, atypical alveolar epithelial cells, fibrinous edema, and interstitial fibrosis. The acute stage may involve capillary changes and subsequent fibrinous exudation into alveoli producing a change similar to hyaline membrane formation and progressing to a diffuse interstitial fibrosis resembling the Hamman-Rich syndrome. These microscopic findings are nonspecific; e.g., similar changes are seen in radiation pneumonitis and pneumocystic pneumonitis.
-To monitor the onset of pulmonary toxicity, roentgenograms of the chest should be taken every 1 to 2 weeks (see). If pulmonary changes are noted, treatment should be discontinued until it can be determined if they are drug related. Recent studies have suggested that sequential measurement of the pulmonary diffusion capacity for carbon monoxide (DLco) during treatment with bleomycin may be an indicator of subclinical pulmonary toxicity. It is recommended that the DLco be monitored monthly if it is to be employed to detect pulmonary toxicities, and thus the drug should be discontinued when the DLco falls below 30% to 35% of the pretreatment value.
+To monitor the onset of pulmonary toxicity, roentgenograms of the chest should be taken every 1 to 2 weeks. If pulmonary changes are noted, treatment should be discontinued until it can be determined if they are drug related. Recent studies have suggested that sequential measurement of the pulmonary diffusion capacity for carbon monoxide (DLco) during treatment with bleomycin may be an indicator of subclinical pulmonary toxicity. It is recommended that the DLco be monitored monthly if it is to be employed to detect pulmonary toxicities, and thus the drug should be discontinued when the DLco falls below 30% to 35% of the pretreatment value.
 Because of bleomycin's sensitization of lung tissue, patients who have received bleomycin are at greater risk of developing pulmonary toxicity when oxygen is administered in surgery. While long exposure to very high oxygen concentrations is a known cause of lung damage, after bleomycin administration, lung damage can occur at lower concentrations that are usually considered safe. Suggested preventive measures are:
 Maintain FIO2 at concentrations approximating that of room air (25%) during surgery and the postoperative period.
 Monitor carefully fluid replacement, focusing more on colloid administration rather than crystalloid.
 Sudden onset of an acute chest pain syndrome suggestive of pleuropericarditis has been reported during bleomycin infusions. Although each patient must be individually evaluated, further courses of bleomycin do not appear to be contraindicated.
 Pulmonary adverse events which may be related to the intrapleural administration of bleomycin have been reported.
 
-**Idiosyncratic Reactions.** In approximately 1% of the lymphoma patients treated with bleomycin, an idiosyncratic reaction, similar to anaphylaxis clinically, has been reported. The reaction may be immediate or delayed for several hours, and usually occurs after the first or second dose (see). It consists of hypotension, mental confusion, fever, chills, and wheezing. Treatment is symptomatic including volume expansion, pressor agents, antihistamines, and corticosteroids.
+**Idiosyncratic Reactions.** In approximately 1% of the lymphoma patients treated with bleomycin, an idiosyncratic reaction, similar to anaphylaxis clinically, has been reported. The reaction may be immediate or delayed for several hours, and usually occurs after the first or second dose. It consists of hypotension, mental confusion, fever, chills, and wheezing. Treatment is symptomatic including volume expansion, pressor agents, antihistamines, and corticosteroids.
 
 **Integument and Mucous Membranes.** These adverse reactions have been reported in approximately 50% of treated patients. They consist of erythema, rash, striae, vesiculation, hyperpigmentation, and tenderness of the skin. Hyperkeratosis, nail changes, alopecia, pruritus, and stomatitis have also been reported. It was necessary to discontinue bleomycin therapy in 2% of treated patients because of these toxicities.
 Scleroderma-like skin changes have been reported.
@@ -81,10 +81,6 @@ To report SUSPECTED ADVERSE REACTIONS, contact Meitheal Pharmaceuticals Inc. at 
 ## Drug Interactions
 
 **Drugs that Can Affect Renal Clearance.** Because bleomycin is eliminated predominantly through renal excretion, the administration of nephrotoxic drugs with bleomycin may affect its renal clearance. Specifically, in one report of 2 children receiving concomitant cisplatin with bleomycin, total body clearance of bleomycin decreased from 39 to 18 mL/min/m2 as the cumulative dose of cisplatin exceeded 300 mg/m2. Terminal half-life of bleomycin also increased from 4.4 to 6 hours. Fatal bleomycin pulmonary toxicity has been reported in a patient with unrecognized cisplatin-induced oliguric renal failure.
-
-## Use in Specific Populations > Pregnancy
-
-**Pregnancy “Category D”.** (See)
 
 ## Use in Specific Populations > Lactation
 

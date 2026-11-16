@@ -81,7 +81,7 @@ Withhold FOTIVDA for at least 24 days prior to elective surgery. Do not administ
 **5.10 Reversible Posterior Leukoencephalopathy Syndrome.** Reversible posterior leukoencephalopathy syndrome (RPLS), a syndrome of subcortical vasogenic edema diagnosed by MRI, can occur with FOTIVDA. Perform an evaluation for RPLS in any patient presenting with seizures, headaches, visual disturbances, confusion, or altered mental function.
 Discontinue FOTIVDA in patients who develop RPLS.
 
-**5.11 Embryo-Fetal Toxicity.** Based on findings from animal studies and its mechanism of action, FOTIVDA can cause fetal harm when administered to a pregnant woman. In embryo-fetal developmental studies, oral administration of tivozanib to pregnant animals during the period of organogenesis caused maternal toxicity, fetal malformations and embryo-fetal death at doses below the maximum recommended clinical dose on a mg/m 2basis.
+**5.11 Embryo-Fetal Toxicity.** Based on findings from animal studies and its mechanism of action, FOTIVDA can cause fetal harm when administered to a pregnant woman. In embryo-fetal developmental studies, oral administration of tivozanib to pregnant animals during the period of organogenesis caused maternal toxicity, fetal malformations and embryo-fetal death at doses below the maximum recommended clinical dose on a mg/m2 basis.
 Advise pregnant woman of the potential risk to the fetus. Advise females of reproductive potential to use effective contraception during treatment with FOTIVDA and for one month after the last dose. Advise males with female partners of reproductive potential to use effective contraception during treatment with FOTIVDA and for one month after the last dose.
 
 **5.12 Allergic Reactions to Tartrazine (FD&C Yellow No.5).** FOTIVDA 0.89 mg capsule contains FD&C Yellow No.5 (tartrazine) as an imprint ink which may cause allergic-type reactions (including bronchial asthma) in certain susceptible patients. Although the overall incidence of FD&C Yellow No.5 (tartrazine) sensitivity in the general population is low, it is frequently seen in patients who also have aspirin hypersensitivity.
@@ -109,14 +109,14 @@ Avoid concomitant use of strong CYP3A inducers with FOTIVDA.
 ## Use in Specific Populations > Pregnancy
 
 Risk Summary
-Based on findings in animal studies and its mechanism of action, FOTIVDA can cause fetal harm when administered to a pregnant woman. There are no available data on FOTIVDA use in pregnant woman to inform the drug-associated risk. In embryo-fetal developmental studies, oral administration of tivozanib to pregnant animals during the period of organogenesis caused maternal toxicity, fetal malformations and embryo- fetal death at doses below the maximum recommended clinical dose on a mg/m 2basis. Advise pregnant woman of the potential risk to a fetus.
+Based on findings in animal studies and its mechanism of action, FOTIVDA can cause fetal harm when administered to a pregnant woman. There are no available data on FOTIVDA use in pregnant woman to inform the drug-associated risk. In embryo-fetal developmental studies, oral administration of tivozanib to pregnant animals during the period of organogenesis caused maternal toxicity, fetal malformations and embryo- fetal death at doses below the maximum recommended clinical dose on a mg/m2 basis. Advise pregnant woman of the potential risk to a fetus.
 The estimated background risk of major birth defects and miscarriage for the indicated population is unknown. All pregnancies have a background risk of birth defect, loss, or other adverse outcomes. In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically-recognized pregnancies is 2% to 4% and 15% to 20% respectively.
 
 Data
 
 Animal Data
-In an embryo-fetal developmental study in pregnant rats, daily oral administration of tivozanib at doses ≥ 0.03 mg/kg/day (0.2 times the maximum recommended clinical dose on a mg/m 2basis) during the period of organogenesis resulted in maternal toxicity, increases in early and late resorptions, and an increase in fetal external malformations (body edema, short/kinked tail), and skeletal developmental delays.
-In an embryo-fetal developmental study in pregnant rabbits, daily oral administration of tivozanib at 1 mg/kg/day (14.5 times the maximum recommended clinical dose on a mg/m 2basis) during the period of organogenesis resulted in fetal malformations including ventricular septal defects and major vessel anomalies. No maternal toxicity was reported at doses up to 1 mg/kg/day.
+In an embryo-fetal developmental study in pregnant rats, daily oral administration of tivozanib at doses ≥ 0.03 mg/kg/day (0.2 times the maximum recommended clinical dose on a mg/m2 basis) during the period of organogenesis resulted in maternal toxicity, increases in early and late resorptions, and an increase in fetal external malformations (body edema, short/kinked tail), and skeletal developmental delays.
+In an embryo-fetal developmental study in pregnant rabbits, daily oral administration of tivozanib at 1 mg/kg/day (14.5 times the maximum recommended clinical dose on a mg/m2 basis) during the period of organogenesis resulted in fetal malformations including ventricular septal defects and major vessel anomalies. No maternal toxicity was reported at doses up to 1 mg/kg/day.
 
 ## Use in Specific Populations > Pediatric Use
 
@@ -124,7 +124,7 @@ The safety and effectiveness of FOTIVDA in pediatric patients have not been esta
 
 Animal Data
 Juvenile animal studies have not been conducted with tivozanib.
-In a 13-week repeat-dose study, oral administration of tivozanib to young and growing cynomolgus monkeys resulted in growth plate hypertrophy, absence of active corpora lutea, and no maturing follicles at doses ≥ 0.3 mg/kg/day (4.4 times the maximum recommended clinical dose on a mg/m 2basis). In a 13-week repeat-dose study in rats, teeth abnormalities (thin, brittle teeth, tooth loss, malocclusions) and growth plate hypertrophy were observed following oral administration of tivozanib at doses ≥ 0.1 mg/kg/day (0.7 times the maximum recommended clinical dose on a mg/m 2basis).
+In a 13-week repeat-dose study, oral administration of tivozanib to young and growing cynomolgus monkeys resulted in growth plate hypertrophy, absence of active corpora lutea, and no maturing follicles at doses ≥ 0.3 mg/kg/day (4.4 times the maximum recommended clinical dose on a mg/m2 basis). In a 13-week repeat-dose study in rats, teeth abnormalities (thin, brittle teeth, tooth loss, malocclusions) and growth plate hypertrophy were observed following oral administration of tivozanib at doses ≥ 0.1 mg/kg/day (0.7 times the maximum recommended clinical dose on a mg/m2 basis).
 
 ## Use in Specific Populations > Geriatric Use
 
@@ -214,7 +214,7 @@ Figure 1. Kaplan-Meier Plot of PFS in TIVO-3
 
 Carcinogenicity studies have not been conducted with tivozanib.
 Tivozanib was not mutagenic in a bacterial reverse mutation (Ames) assay and was not clastogenic in an in vitro cytogenetic assay in Chinese hamster ovary cells or in an in vivo mouse bone marrow micronucleus assay.
-In animal studies assessing mating and fertility parameters, oral doses ≥ 0.03 mg/kg/day (0.2 times the maximum recommended clinical dose on a mg/m 2basis) in rats were associated with increased epididymis and testis weights, and doses ≥ 0.3 mg/kg/day (2 times the maximum recommended clinical dose on a mg/m 2basis) reduced mating and produced infertility. An increase in embryo lethality was noted at doses ≥ 0.1 mg/kg/day (0.7 times the maximum recommended clinical dose on a mg/m 2basis).
+In animal studies assessing mating and fertility parameters, oral doses ≥ 0.03 mg/kg/day (0.2 times the maximum recommended clinical dose on a mg/m2 basis) in rats were associated with increased epididymis and testis weights, and doses ≥ 0.3 mg/kg/day (2 times the maximum recommended clinical dose on a mg/m2 basis) reduced mating and produced infertility. An increase in embryo lethality was noted at doses ≥ 0.1 mg/kg/day (0.7 times the maximum recommended clinical dose on a mg/m2 basis).
 
 ## Patient Counseling Information
 

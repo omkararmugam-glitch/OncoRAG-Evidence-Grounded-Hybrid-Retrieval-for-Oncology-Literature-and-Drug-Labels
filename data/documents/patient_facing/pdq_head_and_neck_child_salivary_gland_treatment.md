@@ -5,7 +5,6 @@
 > PDQ last updated: October 10, 2024.
 > Curated excerpt: all 11 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## What are salivary gland tumors?
 
 Salivary gland tumors are abnormal growths that can form in the salivary glands. They can be benign (not cancer) or malignant (cancerous). Although benign tumors do not spread to other parts of the body, they may require treatment to stop them from continuing to grow and press on nearby tissue. Cancerous tumors can spread to other areas of the body and will be treated to kill the cancer cells. Salivary gland tumors rarely occur in children.

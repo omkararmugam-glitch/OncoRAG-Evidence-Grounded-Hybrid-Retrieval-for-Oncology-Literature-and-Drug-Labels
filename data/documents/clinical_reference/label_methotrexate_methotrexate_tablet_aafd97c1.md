@@ -37,14 +37,14 @@ When switching the dosing regimen from oral administration to intravenous, intra
 Do not administer to patients who are unable to swallow a tablet.
 Methotrexate tablets are a cytotoxic drug. Follow applicable special handling and disposal procedures. 1
 
-**2.2 Recommended Dosage for Neoplastic Diseases.** Acute Lymphoblastic Leukemia The recommended starting dosage of methotrexate tablets are 20 mg/m 2 orally once weekly, as part of a combination chemotherapy maintenance regimen. After initiating methotrexate tablets, periodically monitor absolute neutrophil count (ANC) and platelet count and adjust the dose to maintain ANC at a desirable level and for excessive myelosuppression.
-Mycosis Fungoides The recommended dosage of methotrexate tablets are 25 to 75 mg orally once weekly when administered as a single agent or 10 mg/m 2 orally twice weekly as part of a combination chemotherapy regimen.
+**2.2 Recommended Dosage for Neoplastic Diseases.** Acute Lymphoblastic Leukemia The recommended starting dosage of methotrexate tablets are 20 mg/m2 orally once weekly, as part of a combination chemotherapy maintenance regimen. After initiating methotrexate tablets, periodically monitor absolute neutrophil count (ANC) and platelet count and adjust the dose to maintain ANC at a desirable level and for excessive myelosuppression.
+Mycosis Fungoides The recommended dosage of methotrexate tablets are 25 to 75 mg orally once weekly when administered as a single agent or 10 mg/m2 orally twice weekly as part of a combination chemotherapy regimen.
 Relapsed or Refractory Non-Hodgkin Lymphomas The recommended dosage of methotrexate tablets are 2.5 mg orally 2 to 4 times per week (maximum 10 mg per week) as part of a metronomic combination chemotherapy regimen.
 
 **2.3 Recommended Dosage for Rheumatoid Arthritis.** The recommended starting dosage of methotrexate tablets are 7.5 mg orally once weekly with escalation to achieve optimal response. Dosages of more than 20 mg once weekly result in an increased risk of serious adverse reactions, including myelosuppression. When responses are observed, the majority occurred between 3 and 6 weeks from initiation of treatment; however, responses have occurred up to 12 weeks after treatment initiation.
 Administer folic acid or folinic acid to reduce the risk of methotrexate adverse reactions.
 
-**2.4 Recommended Dosage for Polyarticular Juvenile Idiopathic Arthritis.** The recommended starting dosage of methotrexate tablets are 10 mg/m 2 orally once weekly with escalation to achieve optimal response. Dosages of more than 30 mg/m 2 once weekly result in an increased risk of serious adverse reactions, including myelosuppression. When responses are observed, the majority occurred between 3 and 6 weeks from initiation of treatment; however, responses have occurred up to 12 weeks after treatment initiation.
+**2.4 Recommended Dosage for Polyarticular Juvenile Idiopathic Arthritis.** The recommended starting dosage of methotrexate tablets are 10 mg/m2 orally once weekly with escalation to achieve optimal response. Dosages of more than 30 mg/m2 once weekly result in an increased risk of serious adverse reactions, including myelosuppression. When responses are observed, the majority occurred between 3 and 6 weeks from initiation of treatment; however, responses have occurred up to 12 weeks after treatment initiation.
 Administer folic acid or folinic acid to reduce the risk of methotrexate adverse reactions.
 
 **2.5 Recommended Dosage for Psoriasis.** The recommended dosage of methotrexate tablets are 10 to 25 mg orally once weekly until an adequate response is achieved. Adjust the dose gradually to achieve optimal clinical response; do not exceed a dose of 30 mg per week. Once optimal clinical response has been achieved, reduce the dosage to the lowest possible dosing regimen.
@@ -147,12 +147,12 @@ Common adverse reactions were: ulcerative stomatitis, leukopenia, nausea, and ab
 Rheumatoid Arthritis The most common adverse reactions of methotrexate that exceeded the rate of placebo in 12 to 18 week double-blind studies in patients (n=128) with rheumatoid arthritis are listed below.
 Patients received methotrexate 7.5 to 15 mg orally once weekly. Most patients received concomitant nonsteroidal anti-inflammatory drugs (NSAIDs) and some also received corticosteroids. Hepatic histology was not examined in these short-term studies.
 Incidence ≥10%: Elevated liver tests 15%, nausea/vomiting 10%
-Incidence 3% to <10%: Stomatitis, thrombocytopenia (platelet count <100,000/mm 3)
-Incidence 1% to <3%: Rash/pruritus/dermatitis, diarrhea, alopecia, leukopenia (white blood cell count < 3000/mm 3), pancytopenia, dizziness
+Incidence 3% to <10%: Stomatitis, thrombocytopenia (platelet count <100,000/mm3)
+Incidence 1% to <3%: Rash/pruritus/dermatitis, diarrhea, alopecia, leukopenia (white blood cell count < 3000/mm3), pancytopenia, dizziness
 Two other controlled trials of patients (n=680) with rheumatoid arthritis who received methotrexate 7.5 mg to 15 mg orally once weekly showed the following serious adverse reaction:
 Incidence 1%: Interstitial pneumonitis
 Other less common adverse reactions were: anemia, headache, upper respiratory infection, anorexia, arthralgias, chest pain, coughing, dysuria, eye discomfort, epistaxis, fever, infection, sweating, tinnitus, vaginal discharge.
-Polyarticular Juvenile Idiopathic Arthritis (pJIA) The most common adverse reactions reported in patients 2 to 18 years of age with pJIA treated with methotrexate 5 mg/m 2 to 20 mg/m 2 orally once weekly or 0.1 to 0.65 mg/kg orally once weekly were as follows: elevated liver tests 14%; gastrointestinal reactions (e.g., nausea, vomiting, diarrhea) 11%; stomatitis 2%; leukopenia 2%; headache 1.2%; alopecia 0.5%; dizziness 0.2%; rash 0.2%. Most patients received concomitant NSAIDs and some also received corticosteroids.
+Polyarticular Juvenile Idiopathic Arthritis (pJIA) The most common adverse reactions reported in patients 2 to 18 years of age with pJIA treated with methotrexate 5 mg/m2 to 20 mg/m2 orally once weekly or 0.1 to 0.65 mg/kg orally once weekly were as follows: elevated liver tests 14%; gastrointestinal reactions (e.g., nausea, vomiting, diarrhea) 11%; stomatitis 2%; leukopenia 2%; headache 1.2%; alopecia 0.5%; dizziness 0.2%; rash 0.2%. Most patients received concomitant NSAIDs and some also received corticosteroids.
 Psoriasis In two published series of adults with psoriasis (n=204, 248) who received methotrexate up to 25 mg per week for up to 4 years, adverse reaction rates were similar to those in patients with rheumatoid arthritis, except for alopecia, photosensitivity, and "burning of skin lesions" (3% to 10% each). Painful plaque erosions have been reported.
 
 **6.2 Postmarketing Experience.** The following adverse reactions have been identified during postapproval use of methotrexate. Because these reactions are reported voluntarily from a population of uncertain size, it is not always possible to reliably estimate their frequency or establish a causal relationship to drug exposure
@@ -230,5 +230,3 @@ Management Leucovorin and levoleucovorin are indicated for diminishing the metho
 Glucarpidase is indicated for the treatment of toxic plasma methotrexate concentrations (>1 micromole per liter) in patients with delayed methotrexate clearance due to impaired renal function. Refer to the glucarpidase prescribing information for additional dosage information.
 Administer concomitant hydration and urinary alkalinization.
 Neither hemodialysis nor peritoneal dialysis has been shown to improve methotrexate elimination; however, methotrexate has been effectively cleared with acute, intermittent hemodialysis using a high-flux dialyzer.
-
-## Description

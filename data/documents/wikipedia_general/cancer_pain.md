@@ -72,5 +72,3 @@ Cancer pain treatment aims to relieve pain with minimal adverse treatment effect
 Cancer changes over time, and pain management needs to reflect this. Several different types of treatment may be required as the disease progresses. Pain managers should clearly explain to the patient the cause of the pain and the various treatment possibilities, and should consider, as well as drug therapy, directly modifying the underlying disease, raising the pain threshold, interrupting, destroying or stimulating pain pathways, and suggesting lifestyle modification. The relief of psychological, social and spiritual distress is a key element in effective pain management.
 
 A person whose pain cannot be well controlled should be referred to a palliative care or pain management specialist or clinic.
-
-### Psychological

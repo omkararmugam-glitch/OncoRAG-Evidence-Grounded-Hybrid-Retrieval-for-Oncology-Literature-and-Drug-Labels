@@ -5,10 +5,7 @@
 > PDQ last updated: July 21, 2022.
 > Curated excerpt: all 5 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Childhood Pheochromocytoma and Paraganglioma
-
-Go to Health Professional Version
 
 ### Pheochromocytoma forms in the adrenal gland.
 

@@ -5,10 +5,7 @@
 > PDQ last updated: February 21, 2025.
 > Curated excerpt: water-filled to ~7000 words across 9 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Soft Tissue Sarcoma
-
-Go to Patient Version
 
 ### Incidence and Mortality
 

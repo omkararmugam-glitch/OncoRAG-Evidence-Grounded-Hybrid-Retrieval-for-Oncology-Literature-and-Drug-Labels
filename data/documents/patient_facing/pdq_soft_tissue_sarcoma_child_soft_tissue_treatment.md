@@ -5,7 +5,6 @@
 > PDQ last updated: May 9, 2025.
 > Curated excerpt: water-filled to ~2500 words across 13 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## What is childhood soft tissue sarcoma?
 
 Childhood soft tissue sarcoma is cancer that forms in muscle, fat, fibrous tissue, blood vessels, or other supporting tissue of the body.
@@ -157,8 +156,6 @@ Observation may be used for epithelioid hemangioendothelioma, infantile fibrosar
 
 Immunotherapy is a treatment that uses the person's immune system to fight cancer. Pembrolizumab may be used to treat undifferentiated pleomorphic sarcoma (malignant fibrous histiocytoma) and progressive and recurrent soft tissue sarcoma.
 
-Learn more about Immunotherapy to Treat Cancer.
-
 ## Treatment of childhood soft tissue sarcoma
 
 To learn about the treatments listed below, visit Types of treatment for childhood soft tissue sarcoma.
@@ -247,8 +244,6 @@ Learn more at Ewing Sarcoma Treatment.
 **Undifferentiated pleomorphic sarcoma (malignant fibrous histiocytoma).**
 
 Treatment of newly diagnosed undifferentiated pleomorphic sarcoma may include surgery. Treatment of recurrent or refractory undifferentiated pleomorphic sarcoma may include immunotherapy (pembrolizumab).
-
-Learn more about the treatment of malignant fibrous histiocytoma of bone at Osteosarcoma Treatment.
 
 ### Metastatic childhood soft tissue sarcoma
 

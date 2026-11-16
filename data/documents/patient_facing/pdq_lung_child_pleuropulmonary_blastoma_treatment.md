@@ -5,7 +5,6 @@
 > PDQ last updated: May 8, 2025.
 > Curated excerpt: all 11 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## What is pleuropulmonary blastoma?
 
 Pleuropulmonary blastoma is a rare and aggressive type of childhood cancer that forms in the lungs, the tissue that covers the lungs, and the inside wall of the chest cavity called the pleura. It can also form in the heart, aorta, pulmonary artery (the blood vessel that takes blood from the heart to the lungs), and the diaphragm (the main breathing muscle below the lungs). Pleuropulmonary blastoma mainly occurs in younger children, typically before the age of 5 years.
@@ -35,8 +34,6 @@ It may not be clear from the family medical history whether your child's pleurop
 - the risks and benefits of learning genetic information
 
 Genetic counselors can also help you cope with your child's genetic testing results, including how to discuss the results with family members. They can also advise you about whether other members of your family should receive genetic testing.
-
-Learn more about Genetic Testing for Inherited Cancer Risk.
 
 ## Symptoms of pleuropulmonary blastoma
 
@@ -143,8 +140,6 @@ Chemotherapy drugs used alone or in combination to treat pleuropulmonary blastom
 - vincristine
 
 Other chemotherapy drugs not listed here may also be used.
-
-Learn more about Chemotherapy to Treat Cancer.
 
 ### Treatment of pleuropulmonary blastoma
 

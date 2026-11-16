@@ -96,7 +96,7 @@ Coadministration of TALZENNA with BCRP inhibitors may increase talazoparib expos
 ## Use in Specific Populations > Pregnancy
 
 Risk Summary
-Based on findings from animal studies and its mechanism of action, TALZENNA can cause embryo-fetal harm when administered to a pregnant woman. There are no available data on TALZENNA use in pregnant women to inform a drug-associated risk. In an animal reproduction study, the administration of talazoparib to pregnant rats during the period of organogenesis caused fetal malformations and structural skeletal variations and embryo-fetal death at maternal exposures that were 0.24 times the AUC in patients receiving the recommended dose of 1 mg daily (see). Apprise pregnant women and females of reproductive potential of the potential risk to a fetus.
+Based on findings from animal studies and its mechanism of action, TALZENNA can cause embryo-fetal harm when administered to a pregnant woman. There are no available data on TALZENNA use in pregnant women to inform a drug-associated risk. In an animal reproduction study, the administration of talazoparib to pregnant rats during the period of organogenesis caused fetal malformations and structural skeletal variations and embryo-fetal death at maternal exposures that were 0.24 times the AUC in patients receiving the recommended dose of 1 mg daily. Apprise pregnant women and females of reproductive potential of the potential risk to a fetus.
 The background risk of major birth defects and miscarriage for the indicated population is unknown. In the general U.S. population, the estimated background risks of major birth defects and miscarriage in clinically recognized pregnancies are 2% to 4% and 15% to 20%, respectively.
 Data
 Animal Data
@@ -182,5 +182,3 @@ A statistically significant improvement in rPFS was demonstrated at the pre-spec
 Figure 3. Kaplan-Meier Curve for rPFS in TALAPRO-2 (HRR Gene-mutated mCRPC)
 Exploratory subgroup analyses of rPFS for patients with BRCA-mutated (BRCAm) and non-BRCAm HRRm are presented in Table 11.
 Table 11. Exploratory rPFS Subgroup Analyses by BRCAm Status for TALAPRO-2 (HRR Gene-mutated mCRPC)
-
-## Nonclinical Toxicology > Carcinogenesis, Mutagenesis, Impairment of Fertility

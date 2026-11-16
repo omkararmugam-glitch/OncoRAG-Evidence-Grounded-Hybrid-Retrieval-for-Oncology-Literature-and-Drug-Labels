@@ -79,8 +79,6 @@ Several hereditary factors can increase the chance of cancer-causing mutations, 
 
 In later stages, tumors can develop a resistance to cancer treatment. The identification of oncogenes and tumor suppressor genes is important to understand tumor progression and treatment success. The role of a given gene in cancer progression may vary tremendously, depending on the stage and type of cancer involved.
 
-#### Cancer epigenetics
-
 ## Diet and cancer
 
 Periods of intermittent fasting (time-restricted feeding which may not include caloric restriction) is investigated for potential usefulness in cancer prevention and treatment and as of 2021 additional trials are needed to elucidate the risks and benefits. In some cases, "caloric restrictions could hinder both cancer growth and progression, besides enhancing the efficacy of chemotherapy and radiation therapy". Caloric restriction mimetics, including some present in foods like spermidine, are also investigated for these or similar reasons. Such and similar dietary supplements may contribute to prevention or treatment, with candidate substances including apigenin, berberine, jiaogulan, and rhodiola rosea.

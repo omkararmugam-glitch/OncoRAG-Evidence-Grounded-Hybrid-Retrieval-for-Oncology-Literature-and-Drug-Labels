@@ -182,5 +182,3 @@ CYP450 and UGT Enzymes
 Asciminib may reversibly inhibit UGT1A1 at plasma concentrations reached at a total daily dose of 80 mg and 200 mg twice daily. In addition, asciminib may reversibly inhibit CYP2C19 at concentrations reached at 200 mg twice daily dose.
 Transporter Systems
 Asciminib is a substrate of BCRP and P-gp. Asciminib inhibits BCRP, P-gp, OATP1B1, OATP1B3, and OCT1. Asciminib may increase the exposure of BCRP substrates in a dose dependent manner.
-
-## Clinical Studies

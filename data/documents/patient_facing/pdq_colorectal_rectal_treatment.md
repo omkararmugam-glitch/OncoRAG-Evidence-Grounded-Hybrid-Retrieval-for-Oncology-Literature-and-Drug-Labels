@@ -5,10 +5,7 @@
 > PDQ last updated: May 16, 2025.
 > Curated excerpt: water-filled to ~2500 words across 7 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Rectal Cancer
-
-Go to Health Professional Version
 
 ### Rectal cancer is a type of cancer that forms in the tissues of the rectum.
 
@@ -48,8 +45,6 @@ The following tests and procedures may be used in the staging process:
 ### Some people decide to get a second opinion.
 
 You may want to get a second opinion to confirm your rectal cancer diagnosis and treatment plan. If you seek a second opinion, you will need to get medical test results and reports from the first doctor to share with the second doctor. The second doctor will review the pathology report, slides, and scans. They may agree with the first doctor, suggest changes or another treatment approach, or provide more information about your cancer.
-
-Learn more about choosing a doctor and getting a second opinion at Finding Cancer Care. You can contact NCI's Cancer Information Service via chat, email, or phone (both in English and Spanish) for help finding a doctor, hospital, or getting a second opinion.
 
 ### Certain factors affect prognosis (chance of recovery) and treatment options.
 
@@ -139,8 +134,6 @@ Radiation therapy uses high-energy x-rays or other types of radiation to kill ca
 
 Short-course preoperative radiation therapy is used in some types of rectal cancer. This type of external radiation therapy uses fewer and lower doses of radiation than standard treatment, followed by surgery several days after the last dose.
 
-Learn more about External Beam Radiation Therapy for Cancer and Radiation Therapy Side Effects.
-
 **Chemotherapy.**
 
 Chemotherapy (also called chemo) uses drugs to stop the growth of cancer cells, either by killing the cells or by stopping them from dividing.
@@ -192,8 +185,6 @@ Targeted therapies used to treat rectal cancer include:
 - tucatinib
 - ziv-aflibercept
 
-Learn more about Targeted Therapy to Treat Cancer.
-
 **Immunotherapy.**
 
 Immunotherapy helps a person's immune system fight cancer. Your doctor may suggest biomarker tests to help predict your response to certain immunotherapy drugs. Learn more about Biomarker Testing for Cancer Treatment.
@@ -204,8 +195,6 @@ Immunotherapy drugs used to treat rectal cancer include:
 - ipilimumab
 - nivolumab
 - pembrolizumab
-
-Learn more about Immunotherapy to Treat Cancer.
 
 ## Treatment of Stage 0 (carcinoma in situ)
 

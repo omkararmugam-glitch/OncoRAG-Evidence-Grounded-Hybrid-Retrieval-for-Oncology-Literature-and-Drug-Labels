@@ -67,5 +67,3 @@ Spectral flow cytometry uses prisms or diffraction gratings to disperse the emit
 #### Imaging flow cytometry
 
 Imaging flow cytometry (IFC) captures multichannel images of cells. Detectors used in imaging platforms can be equipped with charge-coupled device (CCD) or complementary metal–oxide–semiconductor (CMOS) to capture images of individual cells.
-
-## Data analysis

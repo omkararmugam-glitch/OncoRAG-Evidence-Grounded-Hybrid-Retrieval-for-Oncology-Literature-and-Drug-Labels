@@ -369,6 +369,16 @@ class SubRetrieval(ApiModel):
     gated_out: bool
 
 
+class NoticePlacement(ApiModel):
+    """One closing notice and where the DISPLAY text puts it."""
+
+    kind: Literal["treatment", "research", "trial_records", "legal"]
+    text: str = Field(description="The notice, exactly as enforced. Never edited.")
+    attached_to: str | None = Field(default=None, description="Heading of the section it follows, if any.")
+    placement: Literal["end_of_section", "before_sources", "omitted"]
+    reason: str = ""
+
+
 class QueryResponse(ApiModel):
     """POST /query.
 
@@ -433,6 +443,20 @@ class QueryResponse(ApiModel):
             "context could support, and the note added when the corpus had "
             "nothing on one."
         ),
+    )
+    answer_display_markdown: str | None = Field(
+        default=None,
+        description=(
+            "The text the console shows. `answer_markdown` is the model's text "
+            "VERBATIM and is never changed; this is the same text with each "
+            "closing notice moved to the section that needs it (before Sources) "
+            "and tier headings labelled from the cited documents' source types. "
+            "No word is added; `notices` and `heading_labels` record every change."
+        ),
+    )
+    notices: list[NoticePlacement] = Field(default_factory=list)
+    heading_labels: dict[str, str] = Field(
+        default_factory=dict, description="Heading as generated -> heading as displayed."
     )
 
 

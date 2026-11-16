@@ -12,7 +12,7 @@
 ## Indications and Usage
 
 Ondansetron is indicated for the prevention of nausea and vomiting associated with:
-highly emetogenic cancer chemotherapy, including cisplatin greater than or equal to 50 mg/m 2
+highly emetogenic cancer chemotherapy, including cisplatin greater than or equal to 50 mg/m2
 initial and repeat courses of moderately emetogenic cancer chemotherapy
 radiotherapy in patients receiving either total body irradiation, single high-dose fraction to the abdomen, or daily fractions to the abdomen
 Ondansetron is also indicated for the prevention of postoperative nausea and/or vomiting.
@@ -65,7 +65,7 @@ Masking of Progressive Ileus and Gastric Distension
 **6.1 Clinical Trials Experience.** Because clinical trials are conducted under widely varying conditions, adverse reaction rates observed in the clinical trials of a drug cannot be directly compared with rates in the clinical trials of another drug and may not reflect the rates observed in practice.
 The following adverse reactions have been reported in clinical trials of patients treated with ondansetron, the active ingredient of ondansetron. A causal relationship to therapy with ondansetron was unclear in many cases.
 Prevention of Chemotherapy‑ Induced Nausea and Vomiting
-The most common adverse reactions reported in greater than or equal to 4% of 300 adults receiving a single 24-mg dose of ondansetron orally in 2 trials for the prevention of nausea and vomiting associated with highly emetogenic chemotherapy (cisplatin greater than or equal to 50 mg/m 2) were: headache (11%) and diarrhea (4%).
+The most common adverse reactions reported in greater than or equal to 4% of 300 adults receiving a single 24-mg dose of ondansetron orally in 2 trials for the prevention of nausea and vomiting associated with highly emetogenic chemotherapy (cisplatin greater than or equal to 50 mg/m2) were: headache (11%) and diarrhea (4%).
 The most common adverse reactions reported in 4 trials in adults for the prevention of nausea and vomiting associated with moderately emetogenic chemotherapy (primarily cyclophosphamide-based regimens) are shown in Table 3.
 1Reported in greater than or equal to 5% of patients treated with ondansetron and at a rate that exceeded placebo.
 Less Common Adverse Reactions
@@ -173,5 +173,3 @@ Ondansetron is a selective 5‑HT 3receptor antagonist. While its mechanism of a
 In healthy subjects, single intravenous doses of 0.15 mg/kg of ondansetron had no effect on esophageal motility, gastric motility, lower esophageal sphincter pressure, or small intestinal transit time. Multiday administration of ondansetron has been shown to slow colonic transit in healthy subjects. Ondansetron has no effect on plasma-prolactin concentrations.
 Cardiac Electrophysiology
 QTc interval prolongation was studied in a double-blind, single-intravenous dose, placebo- and positive-controlled, crossover trial in 58 healthy subjects. The maximum mean (95% upper confidence bound) difference in QTcF from placebo after baseline correction was 19.5 milliseconds and 5.6 milliseconds after 15-minute intravenous infusions of 32 mg and 8 mg of ondansetron injection, respectively. A significant exposure-response relationship was identified between ondansetron concentration and ΔΔQTcF. Using the established exposure-response relationship, 24 mg infused intravenously over 15 minutes had a mean predicted (95% upper prediction interval) ΔΔQTcF of 14 milliseconds. In contrast, 16 mg infused intravenously over 15 minutes using the same model had a mean predicted (95% upper prediction interval) ΔΔQTcF of 9.1 milliseconds. In this study, the 8-mg dose infused over 15 minutes did not prolong the QT interval to any clinically relevant extent.
-
-## Clinical Pharmacology > Pharmacokinetics

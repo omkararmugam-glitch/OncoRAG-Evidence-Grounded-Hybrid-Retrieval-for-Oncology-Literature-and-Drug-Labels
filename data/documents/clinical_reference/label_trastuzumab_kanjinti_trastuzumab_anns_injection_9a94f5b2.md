@@ -225,5 +225,3 @@ Trastuzumab product exposure-response relationships and the time course of pharm
 
 Cardiac Electrophysiology
 The effects of trastuzumab on electrocardiographic (ECG) endpoints, including QTc interval duration, were evaluated in patients with HER2 positive solid tumors. Trastuzumab had no clinically relevant effect on the QTc interval duration and there was no apparent relationship between serum trastuzumab concentrations and change in QTcF interval duration in patients with HER2 positive solid tumors.
-
-## Clinical Pharmacology > Pharmacokinetics

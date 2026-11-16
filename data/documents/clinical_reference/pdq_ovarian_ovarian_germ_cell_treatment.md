@@ -5,10 +5,7 @@
 > PDQ last updated: September 18, 2024.
 > Curated excerpt: all 9 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Ovarian Germ Cell Tumors
-
-Go to Patient Version
 
 ### Incidence and Mortality
 

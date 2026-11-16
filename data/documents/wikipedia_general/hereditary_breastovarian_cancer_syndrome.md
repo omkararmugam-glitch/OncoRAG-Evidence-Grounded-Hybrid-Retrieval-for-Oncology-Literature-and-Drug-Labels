@@ -28,8 +28,6 @@ For many of these genes, inheriting both defective alleles usually results in an
 
 Approximately 45% of HBOC cases involve unidentified genes or multiple genes.
 
-## Diagnosis
-
 ## Prevention
 
 People with BRCA1 and BRCA2 mutations are recommended to have a transvaginal ultrasound 1-2 times per year. Screening with CA-125 is also recommended.

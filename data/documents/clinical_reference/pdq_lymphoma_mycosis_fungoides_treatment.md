@@ -6,10 +6,7 @@
 > PDQ last updated: February 19, 2025.
 > Curated excerpt: water-filled to ~7000 words across 12 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Mycosis Fungoides and Other Cutaneous T-Cell Lymphomas
-
-Go to Patient Version
 
 ### Clinical Presentation
 

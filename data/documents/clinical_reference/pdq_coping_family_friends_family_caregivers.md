@@ -5,10 +5,7 @@
 > PDQ last updated: May 6, 2025.
 > Curated excerpt: water-filled to ~7000 words across 8 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## Overview
-
-Go to Patient Version
 
 Informal caregiving is broadly defined as services provided by an unpaid person, such as helping with personal needs and household chores, managing a person's finances, arranging for outside services, or visiting regularly. An informal caregiver is usually a relative or friend and may or may not live in the same household as the person with cancer.
 

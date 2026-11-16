@@ -36,5 +36,3 @@ There are a few contraindications to bone marrow examination. Thrombocytopenia o
 ## Complications
 
 While mild soreness lasting 12–24 hours is common after a bone marrow examination, serious complications are extremely rare. In a large review, an estimated 55,000 bone marrow examinations were performed, with 26 serious adverse events (0.05%), including one fatality. The same author collected data on over 19,000 bone marrow examinations performed in the United Kingdom in 2003, and found 16 adverse events (0.08% of total procedures), the most common of which was bleeding. In this report, complications, while rare, were serious in individual cases.
-
-## Reference ranges for white blood cells in bone marrow

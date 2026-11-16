@@ -5,10 +5,7 @@
 > PDQ last updated: May 14, 2025.
 > Curated excerpt: all 5 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Metastatic Squamous Neck Cancer With Occult Primary
-
-Go to Patient Version
 
 ### Diagnosis
 

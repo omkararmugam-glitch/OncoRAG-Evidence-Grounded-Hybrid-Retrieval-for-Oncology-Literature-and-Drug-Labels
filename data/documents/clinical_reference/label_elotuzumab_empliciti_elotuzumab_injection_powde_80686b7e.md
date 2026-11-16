@@ -18,7 +18,7 @@ EMPLICITI is indicated in combination with pomalidomide and dexamethasone for th
 
 **2.1 Recommended Dosing when EMPLICITI Is Used in Combination with Lenalidomide and Dexamethasone.** The recommended dosage of EMPLICITI is 10 mg/kg administered intravenously every week for the first two cycles (28-day cycle) and every 2 weeks thereafter in conjunction with the recommended dosing of lenalidomide and low-dose dexamethasone as described below. Continue treatment until disease progression or unacceptable toxicity.
 Refer to the dexamethasone and lenalidomide prescribing information for additional information.
-Administer premedications before each dose of EMPLICITI [see and].
+Administer premedications before each dose of EMPLICITI.
 Administer dexamethasone as follows:
 On days that EMPLICITI is administered, give dexamethasone 28 mg orally between 3 and 24 hours before EMPLICITI plus 8 mg intravenously between 45 and 90 minutes before EMPLICITI.
 On days that EMPLICITI is not administered but a dose of dexamethasone is scheduled (Days 8 and 22 of cycle 3 and all subsequent cycles), give 40 mg orally.
@@ -163,5 +163,3 @@ Of the 117 patients across treatment groups in the ELOQUENT-3 randomized trial d
 
 The dose of EMPLICITI at which severe toxicity occurs is not known. EMPLICITI does not appear to be removed by dialysis as determined in a study of patients with renal impairment.
 In case of overdosage, monitor patients closely for signs or symptoms of adverse reactions and institute appropriate symptomatic treatment.
-
-## Description

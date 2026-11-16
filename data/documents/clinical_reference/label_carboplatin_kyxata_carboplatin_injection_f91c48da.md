@@ -26,7 +26,7 @@ Immediately discontinue KYXATA for severe hypersensitivity reactions and adminis
 Premedicate patients with antiemetics prior to each infusion of KYXATA for the prevention of nausea and vomiting. Continue antiemetics following infusion as needed.
 
 **2.2 Recommended Dosage.** Initial Treatment of Advanced Ovarian Carcinoma with Cyclophosphamide
-KYXATA 300 mg/m2 -OR-AUC of 4 mg/mL∙min to 6 mg/mL∙min* intravenously in combination with cyclophosphamide 600 mg/m2intravenously on Day 1 every 4 weeks for each cycle.
+KYXATA 300 mg/m2 -OR-AUC of 4 mg/mL∙min to 6 mg/mL∙min* intravenously in combination with cyclophosphamide 600 mg/m2 intravenously on Day 1 every 4 weeks for each cycle.
 *Carboplatin Dose (mg) = Target Area Under the Curve (AUC) (mg/mL/min) x (GFR + 25). Glomerular filtration rate (GFR) is commonly calculated as estimated creatinine clearance (CLcr) using the Cockroft-Gault formula.
 Administer up to six cycles or until disease progression or unacceptable toxicity occurs.
 Refer to cyclophosphamide prescribing information for additional information.
@@ -179,7 +179,7 @@ KYXATA (carboplatin) injection is supplied as a sterile, clear to pale yellow so
 
 ## Clinical Pharmacology
 
-**12.3 Pharmacokinetics.** Carboplatin pharmacokinetics were observed in patients with creatinine clearance (CLcr) of about 60 mL/min or greater following a dose of 300 mg/m2 to 500 mg/m2as an intravenous infusion over 30-minutes. The Cmax and AUC0-INF increase linearly with dose, although the increase was slightly more than dose proportional.
+**12.3 Pharmacokinetics.** Carboplatin pharmacokinetics were observed in patients with creatinine clearance (CLcr) of about 60 mL/min or greater following a dose of 300 mg/m2 to 500 mg/m2 as an intravenous infusion over 30-minutes. The Cmax and AUC0-INF increase linearly with dose, although the increase was slightly more than dose proportional.
 Distribution
 The volume of distribution is 16 L.
 Carboplatin is not bound to plasma proteins. No significant quantities of protein-free, ultrafilterable platinum-containing species other than carboplatin are present in plasma. However, platinum from carboplatin becomes irreversibly bound to plasma proteins.

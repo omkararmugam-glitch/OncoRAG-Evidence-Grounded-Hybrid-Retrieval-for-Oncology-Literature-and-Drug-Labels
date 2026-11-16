@@ -1,14 +1,11 @@
 # Financial Toxicity (Financial Distress) and Cancer Treatment (PDQ®) - Patient Version
 
 > Source: https://www.cancer.gov/about-cancer/managing-care/track-care-costs/financial-toxicity-pdq
-> NCI PDQ(R) cancer information summary, health professional version. Public domain (U.S. Government work); PDQ is a registered trademark of NCI.
+> NCI PDQ(R) cancer information summary, patient version. Public domain (U.S. Government work); PDQ is a registered trademark of NCI.
 > PDQ last updated: June 6, 2024.
 > Curated excerpt: all 4 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Financial Toxicity (Financial Distress) and Cancer Treatment
-
-Go to Health Professional Version
 
 ### Financial toxicity describes problems a patient has related to the cost of medical care.
 

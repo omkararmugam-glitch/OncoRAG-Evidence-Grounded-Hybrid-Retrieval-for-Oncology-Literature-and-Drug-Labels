@@ -31,9 +31,9 @@ Instruct patients that Gleostine is taken as a single oral dose and will not be 
 Gleostine is a cytotoxic drug. Follow applicable special handling and disposal procedures. 1
 To minimize the risk of dermal exposure, always wear impervious gloves when handling bottles containing Gleostine capsules. Do not break Gleostine capsules; avoid exposure to broken capsules. If dermal contact occurs, wash areas of skin contact immediately and thoroughly.
 
-**2.2 Recommended Dose.** The recommended dose of Gleostine in adult and pediatric patients is 130 mg/m 2taken as a single oral dose every 6 weeks. Round doses to the nearest 10 mg. Give as a single oral dose and do not repeat for at least 6 weeks. Reduce dose to 100 mg/m 2every 6 weeks in patients with compromised bone marrow function. Also reduce dose accordingly when using with other myelosuppressive drugs.
+**2.2 Recommended Dose.** The recommended dose of Gleostine in adult and pediatric patients is 130 mg/m2 taken as a single oral dose every 6 weeks. Round doses to the nearest 10 mg. Give as a single oral dose and do not repeat for at least 6 weeks. Reduce dose to 100 mg/m2 every 6 weeks in patients with compromised bone marrow function. Also reduce dose accordingly when using with other myelosuppressive drugs.
 
-**2.3 Dose Modifications.** Perform weekly complete blood counts and withhold each subsequent dose for more than 6 weeks if needed until platelet counts recover to 100,000/mm 3or greater and leukocytes recover to 4000/mm 3or greater.
+**2.3 Dose Modifications.** Perform weekly complete blood counts and withhold each subsequent dose for more than 6 weeks if needed until platelet counts recover to 100,000/mm3 or greater and leukocytes recover to 4000/mm3 or greater.
 Modify each dose of Gleostine according to the hematologic response of the preceding dose as described in:
 
 ## Dosage Forms and Strengths
@@ -55,7 +55,7 @@ Monitor blood counts for at least 6 weeks after each dose. Do not give Gleostine
 **5.2 Risk of Overdosage.** Fatal toxicity occurs with overdosage of Gleostine. Dispensing or administering more than one dose can lead to fatal toxicity.
 Prescribe only one dose at a time. Dispense only enough capsules for one dose. Both physician and pharmacist should emphasize to the patient that only one dose of Gleostine is taken every 6 weeks.
 
-**5.3 Pulmonary Toxicity.** Pulmonary toxicity characterized by pulmonary infiltrates and/or fibrosis occurs with Gleostine. Patients with a baseline below 70% of the predicted Forced Vital Capacity (FVC) or Carbon Monoxide Diffusing Capacity (DL CO) are at increased risk. The onset of pulmonary toxicity occurs after an interval of 6 months or longer from the start of therapy, with cumulative doses of Gleostine usually greater than 1100 mg/m 2.
+**5.3 Pulmonary Toxicity.** Pulmonary toxicity characterized by pulmonary infiltrates and/or fibrosis occurs with Gleostine. Patients with a baseline below 70% of the predicted Forced Vital Capacity (FVC) or Carbon Monoxide Diffusing Capacity (DL CO) are at increased risk. The onset of pulmonary toxicity occurs after an interval of 6 months or longer from the start of therapy, with cumulative doses of Gleostine usually greater than 1100 mg/m2.
 Obtain baseline pulmonary function tests prior to initiating treatment and repeat frequently during treatment. Permanently discontinue Gleostine in patients diagnosed with pulmonary fibrosis.
 
 **5.4 Secondary Malignancies.** Secondary malignancies, including acute leukemia and myelodysplasia, occur with long term use.
@@ -66,7 +66,7 @@ Monitor liver function.
 **5.6 Nephrotoxicity.** Progressive renal failure with a decrease in kidney size occurs with Gleostine.
 Monitor renal function.
 
-**5.7 Embryo-Fetal Toxicity.** Based on animal data and its mechanism of action, Gleostine can cause fetal harm when administered to a pregnant woman. Embryo-fetal toxicity and teratogenicity occurred in rats and rabbits receiving lomustine daily during organogenesis at doses approximately two to four times the total human dose of 130 mg/m 2over 6 weeks (0.18 to 0.27 times the single human dose of 130 mg/m 2) based on body surface area (BSA). Advise pregnant women of the potential risk to a fetus. Advise females of reproductive potential to use effective contraception during treatment with Gleostine and for 2 weeks after the final dose. Advise males with female partners of reproductive potential to use effective contraception during treatment with Gleostine and for 3.5 months after the final dose.
+**5.7 Embryo-Fetal Toxicity.** Based on animal data and its mechanism of action, Gleostine can cause fetal harm when administered to a pregnant woman. Embryo-fetal toxicity and teratogenicity occurred in rats and rabbits receiving lomustine daily during organogenesis at doses approximately two to four times the total human dose of 130 mg/m2 over 6 weeks (0.18 to 0.27 times the single human dose of 130 mg/m2) based on body surface area (BSA). Advise pregnant women of the potential risk to a fetus. Advise females of reproductive potential to use effective contraception during treatment with Gleostine and for 2 weeks after the final dose. Advise males with female partners of reproductive potential to use effective contraception during treatment with Gleostine and for 3.5 months after the final dose.
 
 ## Adverse Reactions
 
@@ -102,13 +102,13 @@ Based on animal findings and its mechanism of action, Gleostine may result in re
 ## Use in Specific Populations > Pregnancy
 
 Risk Summary
-Based on animal data and its mechanism of action, Gleostine can cause fetal harm when administered to a pregnant woman. There are no available data on Gleostine exposure in pregnant women. Lomustine was teratogenic in rats and embryotoxic in rabbits at total dose levels approximately two to four times the total human dose of 130 mg/m 2over 6 weeks (0.18 to 0.27 times the single human dose of 130 mg/m 2) based on BSA. Advise pregnant women of the potential risk to a fetus.
+Based on animal data and its mechanism of action, Gleostine can cause fetal harm when administered to a pregnant woman. There are no available data on Gleostine exposure in pregnant women. Lomustine was teratogenic in rats and embryotoxic in rabbits at total dose levels approximately two to four times the total human dose of 130 mg/m2 over 6 weeks (0.18 to 0.27 times the single human dose of 130 mg/m2) based on BSA. Advise pregnant women of the potential risk to a fetus.
 In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2-4% and 15-20%, respectively.
 
 Data
 
 Animal Data
-Lomustine was administered by intraperitoneal injection daily to pregnant rats during the period of organogenesis at dose levels of 0, 2, 4, 6, and 8 mg/kg. Resorption rates and post-implantation loss occurred at doses greater than or equal to 4 mg/kg (approximately 0.18 times the clinical dose of 130 mg/m 2based on BSA or approximately twice the total clinical dose of lomustine over 6 weeks). Malformations (omphalocele, ectopia cordis, scoliosis, syndactyly, hydrocephalus, microphthalmia, anophthalmia, anomalies of aortic arch, dextrocardia, malpositioning of the ovaries and testes, sternoschisis, and shortened/misshapen bone of the fore or hind limbs) and decreased fetal body weight occurred at all dose levels. In pregnant rabbits treated with lomustine at 3 mg/kg (approximately 0.27 times the 130 mg/m 2clinical dose based on BSA or approximately four times the total clinical dose of lomustine over 6 weeks) during organogenesis, there were increases in abortions and decreases in surviving pup weight that persisted postnatally.
+Lomustine was administered by intraperitoneal injection daily to pregnant rats during the period of organogenesis at dose levels of 0, 2, 4, 6, and 8 mg/kg. Resorption rates and post-implantation loss occurred at doses greater than or equal to 4 mg/kg (approximately 0.18 times the clinical dose of 130 mg/m2 based on BSA or approximately twice the total clinical dose of lomustine over 6 weeks). Malformations (omphalocele, ectopia cordis, scoliosis, syndactyly, hydrocephalus, microphthalmia, anophthalmia, anomalies of aortic arch, dextrocardia, malpositioning of the ovaries and testes, sternoschisis, and shortened/misshapen bone of the fore or hind limbs) and decreased fetal body weight occurred at all dose levels. In pregnant rabbits treated with lomustine at 3 mg/kg (approximately 0.27 times the 130 mg/m2 clinical dose based on BSA or approximately four times the total clinical dose of lomustine over 6 weeks) during organogenesis, there were increases in abortions and decreases in surviving pup weight that persisted postnatally.
 
 ## Use in Specific Populations > Pediatric Use
 
@@ -150,7 +150,7 @@ Metabolism
 Metabolic pathways involved in the elimination of lomustine have not been characterized.
 
 Excretion
-Following oral administration of radioactive lomustine at doses ranging from 30 mg/m 2to 100 mg/m 2, approximately half of the radioactivity administered was excreted in the urine in the form of degradation products within 24 hours.
+Following oral administration of radioactive lomustine at doses ranging from 30 mg/m2 to 100 mg/m2, approximately half of the radioactivity administered was excreted in the urine in the form of degradation products within 24 hours.
 
 Specific Populations
 The impact of patient specific (e.g., age, sex, and race) or disease (e.g., renal or hepatic impairment) characteristics on the pharmacokinetics of lomustine is unknown.
@@ -158,7 +158,7 @@ The impact of patient specific (e.g., age, sex, and race) or disease (e.g., rena
 ## Nonclinical Toxicology > Carcinogenesis, Mutagenesis, Impairment of Fertility
 
 Lomustine is carcinogenic in rats and mice, producing a marked increase in tumor incidence in doses lower than those employed clinically.
-In female rats, daily intraperitoneal treatment with lomustine for 2 weeks prior to mating with untreated males resulted in dose dependent decreases in number of corpora lutea and resorption rates with no live births at a dose of 3 mg/kg (approximately 0.14 times the recommended clinical dose of 130 mg/m 2based on body surface area (BSA), or approximately twice the total clinical dose of lomustine over 6 weeks) and decreased pup survival during the first 4 postnatal days at doses greater than or equal to 1.5 mg/kg (a daily dose of approximately 0.06 times the recommended clinical dose of 130 mg/m 2based on BSA or approximately equal to the total clinical dose of lomustine over 6 weeks). Gleostine may also result in decreased male fertility. Intraperitoneal injection of lomustine resulted in decreased fertility in male rats mated to untreated females based on decreased implantations and decreased fetal body weight at weekly doses greater than or equal to 5 mg/kg (approximately 0.23 times the single clinical dose of 130 mg/m 2based on BSA, or approximately equal to the total clinical dose of lomustine over 6 weeks), and increased resorptions at doses greater than or equal to 2.5 mg/kg/week.
+In female rats, daily intraperitoneal treatment with lomustine for 2 weeks prior to mating with untreated males resulted in dose dependent decreases in number of corpora lutea and resorption rates with no live births at a dose of 3 mg/kg (approximately 0.14 times the recommended clinical dose of 130 mg/m2 based on body surface area (BSA), or approximately twice the total clinical dose of lomustine over 6 weeks) and decreased pup survival during the first 4 postnatal days at doses greater than or equal to 1.5 mg/kg (a daily dose of approximately 0.06 times the recommended clinical dose of 130 mg/m2 based on BSA or approximately equal to the total clinical dose of lomustine over 6 weeks). Gleostine may also result in decreased male fertility. Intraperitoneal injection of lomustine resulted in decreased fertility in male rats mated to untreated females based on decreased implantations and decreased fetal body weight at weekly doses greater than or equal to 5 mg/kg (approximately 0.23 times the single clinical dose of 130 mg/m2 based on BSA, or approximately equal to the total clinical dose of lomustine over 6 weeks), and increased resorptions at doses greater than or equal to 2.5 mg/kg/week.
 
 ## Patient Counseling Information
 

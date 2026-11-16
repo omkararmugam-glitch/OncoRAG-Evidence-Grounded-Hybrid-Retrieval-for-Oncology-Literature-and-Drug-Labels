@@ -10,9 +10,9 @@
 
 ## Boxed Warning
 
-ODOMZO can cause embryo-fetal death or severe birth defects when administered to a pregnant woman. ODOMZO is embryotoxic, fetotoxic, and teratogenic in animals [see and].
-Verify the pregnancy status of females of reproductive potential prior to initiating therapy. Advise females of reproductive potential to use effective contraception during treatment with ODOMZO and for at least 20 months after the last dose [see and].
-Advise males of the potential risk of exposure through semen and to use condoms with a pregnant partner or a female partner of reproductive potential during treatment with ODOMZO and for at least 8 months after the last dose [see and].
+ODOMZO can cause embryo-fetal death or severe birth defects when administered to a pregnant woman. ODOMZO is embryotoxic, fetotoxic, and teratogenic in animals.
+Verify the pregnancy status of females of reproductive potential prior to initiating therapy. Advise females of reproductive potential to use effective contraception during treatment with ODOMZO and for at least 20 months after the last dose.
+Advise males of the potential risk of exposure through semen and to use condoms with a pregnant partner or a female partner of reproductive potential during treatment with ODOMZO and for at least 8 months after the last dose.
 
 ## Indications and Usage
 
@@ -20,10 +20,10 @@ ODOMZO (sonidegib) is indicated for the treatment of adult patients with locally
 
 ## Dosage and Administration
 
-**2.1 Important Safety Information.** Verify the pregnancy status of females of reproductive potential prior to initiating ODOMZO [see,)].
+**2.1 Important Safety Information.** Verify the pregnancy status of females of reproductive potential prior to initiating ODOMZO.
 
 **2.2 Recommended Dosage.** The recommended dosage of ODOMZO is 200 mg taken orally once daily on an empty stomach, at least 1 hour before or 2 hours after a meal, administered until disease progression or unacceptable toxicity.
-Obtain serum creatine kinase (CK) levels and renal function tests prior to initiating ODOMZO in all patients [see and].
+Obtain serum creatine kinase (CK) levels and renal function tests prior to initiating ODOMZO in all patients.
 If a dose of ODOMZO is missed, resume dosing with the next scheduled dose.
 
 **2.3 Dosage Modifications for Adverse Reactions.** Interrupt ODOMZO for
@@ -172,7 +172,7 @@ Sonidegib resulted in a lack of fertility when administered to female rats at â‰
 ## Patient Counseling Information
 
 Advise the patient to read the FDA-approved patient labeling.
-Embryo-Fetal Toxicity [see and].
+Embryo-Fetal Toxicity.
 Females of Reproductive Potential
 Advise female patients of the potential risk to a fetus. Advise female patients and female partners of male patients to contact their healthcare provider with a known or suspected pregnancy.
 Advise females of reproductive potential to use effective contraception during treatment with ODOMZO and for at least 20 months after the last dose.

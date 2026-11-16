@@ -1,14 +1,11 @@
 # Spirituality in Cancer Care (PDQ®) - Patient Version
 
 > Source: https://www.cancer.gov/about-cancer/coping/day-to-day/faith-and-spirituality/spirituality-pdq
-> NCI PDQ(R) cancer information summary, health professional version. Public domain (U.S. Government work); PDQ is a registered trademark of NCI.
+> NCI PDQ(R) cancer information summary, patient version. Public domain (U.S. Government work); PDQ is a registered trademark of NCI.
 > PDQ last updated: February 12, 2025.
 > Curated excerpt: all 4 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Spirituality
-
-Go to Health Professional Version
 
 ### Religious and spiritual values are important to patients coping with cancer.
 

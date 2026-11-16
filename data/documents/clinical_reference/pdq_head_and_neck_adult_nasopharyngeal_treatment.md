@@ -5,10 +5,7 @@
 > PDQ last updated: May 14, 2025.
 > Curated excerpt: all 7 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Nasopharyngeal Carcinoma
-
-Go to Patient Version
 
 Tumors of many histologies can occur in the nasopharynx, but only nasopharyngeal carcinomas (also called NPC) are covered in this summary. The American Joint Committee on Cancer nasopharynx staging refers exclusively to the World Health Organization's (WHO) classification of grades I, II, and III nasopharyngeal carcinoma.
 

@@ -26,5 +26,3 @@ Types of breast surgery include:
 No matter which breast surgery you choose, you may also need other treatments. These could include radiation therapy, chemotherapy, hormone therapy, or targeted therapy.
 
 You may choose to have breast reconstruction to rebuild your breast at the same time as the mastectomy, or it may be done later. Your health care provider may suggest waiting if radiation therapy is part of your treatment plan.
-
-NIH: National Cancer Institute

@@ -16,7 +16,7 @@ Clofarabine injection is indicated for the treatment of pediatric patients 1 to 
 ## Dosage and Administration
 
 **2.1 Recommended Dosage.** Administer the recommended pediatric dose of 52 mg/m2 as an intravenous infusion over 2 hours daily for 5 consecutive days.
-• Repeat treatment cycles following recovery or return to baseline organ function, approximately every 2 to 6 weeks. Base dosage on the patient’s body surface area (BSA), calculatedusing the actual height and weight before the start of each cycle. To prevent drug incompatibilities, do not administer other medications through the same intravenous line. Administer subsequent cycles no sooner than 14 days from the starting day of the previous cycle and provided the patient’s ANC is ≥0.75 × 109/L.
+• Repeat treatment cycles following recovery or return to baseline organ function, approximately every 2 to 6 weeks. Base dosage on the patient’s body surface area (BSA), calculatedusing the actual height and weight before the start of each cycle. To prevent drug incompatibilities, do not administer other medications through the same intravenous line. Administer subsequent cycles no sooner than 14 days from the starting day of the previous cycle and provided the patient’s ANC is ≥0.75 × 10^9/L.
 • Provide supportive care, such as intravenous fluids, antihyperuricemic treatment, and alkalinize urine throughout the 5 days of clofarabine injection administration to reduce the effects of tumor lysis and other adverse reactions.
 • Discontinue clofarabine injection if hypotension develops during the 5 days of administration.
 • Monitor renal and hepatic function during the 5 days of clofarabine injection administration [see Warnings and Precautions].
@@ -30,7 +30,7 @@ Clofarabine injection is indicated for the treatment of pediatric patients 1 to 
 • Avoid concomitant use of medications known to induce hepatic toxicity.
 
 **2.4 Dose Modifications and Reinitiation of Therapy after Adverse Reactions.** Hematologic Toxicity
-• If a patient experiences a Grade 4 neutropenia (ANC <0.5 x 109/L) lasting ≥4 weeks, reduce dose by 25% for the next cycle.
+• If a patient experiences a Grade 4 neutropenia (ANC <0.5 x 10^9/L) lasting ≥4 weeks, reduce dose by 25% for the next cycle.
 Non-hematologic Toxicity
 • Withhold clofarabine injection if a patient develops a clinically significant infection, until the infection is controlled, then restart at the full dose.
 • Withhold clofarabine injection for a Grade 3 non-infectious non-hematologic toxicity (excluding transient elevations in serum transaminases and/or serum bilirubin and/or nausea/vomiting controlled by antiemetic therapy). Re-institute clofarabine injection administration at a 25% dose reduction when resolution or return to baseline.
@@ -174,5 +174,3 @@ Clofarabine has not been studied in patients with hepatic impairment
 Drug-Drug Interactions
 In vitro studies suggested that clofarabine undergoes limited metabolism and does not inhibit or induce major CYP enzymes. CYP inhibitors and inducers are unlikely to affect the metabolism of clofarabine. Clofarabine is unlikely to affect the metabolism of CYP substrates. However, no in vivo drug interaction studies have been conducted.
 An in vitro transporter study suggested that clofarabine is a substrate of human transporters OAT1, OAT3, and OCT1. A preclinical study using perfused rat kidney demonstrated that the renal excretion of clofarabine was decreased by cimetidine, an inhibitor of the hOCT2. Although the clinical implications of this finding have not been determined, signs of clofarabine injection toxicity should be monitored when administered with other hOAT1, hOAT3, hOCT1 and hOCT2 substrates or inhibitors.
-
-## Clinical Studies

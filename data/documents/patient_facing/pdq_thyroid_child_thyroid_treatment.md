@@ -5,7 +5,6 @@
 > PDQ last updated: October 16, 2024.
 > Curated excerpt: water-filled to ~2500 words across 12 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## What is childhood thyroid cancer?
 
 Thyroid cancer in children is a rare cancer that forms in the thyroid, a butterfly-shaped gland at the base of the throat near the windpipe (also called the trachea). The thyroid gland has a right lobe and a left lobe that is connected by a thin piece of tissue called the isthmus. Although thyroid cancer can affect children of all ages, it's more common in adolescents and girls. It also occurs more often in White people than in Black people.
@@ -64,8 +63,6 @@ It is not always clear from the family medical history whether a condition is in
 Genetic counselors can also help you cope with your child's genetic testing results, including how to discuss the results with family members. They can advise you about whether other members of your family should receive genetic testing.
 
 If your child has been found to have a change in the RET gene, other family members may also be tested to find out if they have an increased risk of medullary thyroid cancer. Family members, including young children, who have the changed gene may have a thyroidectomy (surgery to remove the thyroid). This can decrease the chance of developing medullary thyroid cancer.
-
-Learn more about Genetic Testing for Inherited Cancer Risk.
 
 ## Symptoms of childhood thyroid cancer
 
@@ -170,8 +167,6 @@ Targeted therapy uses drugs or other substances to block the action of specific 
 - larotrectinib
 - selpercatinib
 - vandetanib
-
-Learn more about Targeted Therapy to Treat Cancer.
 
 ### Treatment of newly diagnosed childhood papillary and follicular thyroid cancer
 

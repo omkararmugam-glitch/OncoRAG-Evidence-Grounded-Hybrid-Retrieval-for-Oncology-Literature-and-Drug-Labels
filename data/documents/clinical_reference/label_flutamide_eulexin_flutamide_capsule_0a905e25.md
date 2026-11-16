@@ -36,7 +36,7 @@ Eulexin capsules are contraindicated in patients with severe hepatic impairment 
 
 **Use in Women.** Eulexin capsules are for use only in men. This product has no indication for women and should not be used in this population, particularly for nonserious or nonlife-threatening conditions.
 
-**Fetal toxicity.** Eulexin may cause fetal harm when administered to a pregnant woman (see).
+**Fetal toxicity.** Eulexin may cause fetal harm when administered to a pregnant woman.
 
 **Aniline toxicity.** One metabolite of Eulexin is 4-nitro-3-fluoro-methylaniline. Several toxicities consistent with aniline exposure, including methemoglobinemia, hemolytic anemia and cholestatic jaundice have been observed in both animals and humans after Eulexin administration. In patients susceptible to aniline toxicity (e.g. persons with glucose-6-phosphate dehydrogenase deficiency, hemoglobin M disease and smokers), monitoring of methemoglobin levels should be considered.
 
@@ -104,7 +104,7 @@ In addition, each capsule contains the following inactive ingredients: corn star
 
 **Women, Pediatrics.** Eulexin has not been studied in women or pediatric subjects.
 
-**Drug-Drug Interactions.** Interactions between Eulexin capsules and LHRH-agonists have not occurred. Increases in prothrombin time have been noted in patients receiving warfarin therapy (see).
+**Drug-Drug Interactions.** Interactions between Eulexin capsules and LHRH-agonists have not occurred. Increases in prothrombin time have been noted in patients receiving warfarin therapy.
 
 ## Clinical Studies
 

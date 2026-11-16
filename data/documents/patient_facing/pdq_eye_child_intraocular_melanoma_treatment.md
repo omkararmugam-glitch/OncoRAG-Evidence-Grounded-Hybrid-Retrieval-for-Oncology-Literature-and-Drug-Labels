@@ -5,10 +5,7 @@
 > PDQ last updated: August 24, 2021.
 > Curated excerpt: all 5 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Intraocular Melanoma
-
-Go to Health Professional Version
 
 ### Intraocular melanoma is a disease in which malignant (cancer) cells form in the tissues of the eye.
 

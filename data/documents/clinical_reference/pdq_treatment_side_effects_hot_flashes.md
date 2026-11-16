@@ -5,10 +5,7 @@
 > PDQ last updated: January 15, 2025.
 > Curated excerpt: all 3 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## Overview
-
-Go to Patient Version
 
 Hot flashes and night sweats are common in cancer survivors, particularly women, but they can also occur in men. Pathophysiological mechanisms are complex. Treatment options are broad-based and include hormonal agents, nonhormonal pharmacotherapies, and diverse integrative medicine modalities.
 

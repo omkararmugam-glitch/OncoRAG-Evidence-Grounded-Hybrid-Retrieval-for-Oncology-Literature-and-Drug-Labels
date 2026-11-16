@@ -5,7 +5,6 @@
 > PDQ last updated: May 13, 2025.
 > Curated excerpt: water-filled to ~7000 words across 9 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Cervical Cancer
 
 Cervical cancer is relatively rare but is diagnosed most frequently in women aged 35 to 44 years. It is the fourth most common cancer in women worldwide for both incidence and mortality, with 661,021 new cases and 348,189 deaths in 2022. Most cases of cervical cancer are preventable with routine screening and treatment of precancerous lesions. As a result, most cervical cancer cases are diagnosed in women who live in regions with inadequate screening protocols.

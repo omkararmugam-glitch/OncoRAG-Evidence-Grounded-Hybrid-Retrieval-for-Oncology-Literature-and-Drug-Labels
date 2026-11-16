@@ -5,10 +5,7 @@
 > PDQ last updated: November 4, 2024.
 > Curated excerpt: water-filled to ~2500 words across 11 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## What is esthesioneuroblastoma?
-
-Go to Health Professional Version
 
 Childhood esthesioneuroblastoma is a rare type of cancer that forms in the olfactory nerve endings in the upper part of the nasal cavity. The olfactory nerves (sense of smell) pass through the many tiny holes in the bone at the base of the brain to the olfactory bulb. Esthesioneuroblastoma is also called olfactory neuroblastoma.
 
@@ -73,8 +70,6 @@ The following tests may be done on the sample of cells or tissues that were remo
 If your child is diagnosed with esthesioneuroblastoma, they will be referred to a pediatric oncologist. This is a doctor who specializes in staging and treating esthesioneuroblastoma and other cancers. They will recommend tests to determine the extent (stage) of cancer. Sometimes the cancer is only in the olfactory nerve ending in the upper nasal cavity. Or, it may have spread from the nasal cavity to other parts of the body. The process of learning the extent of cancer in the body is called staging. It is important to know the stage of esthesioneuroblastoma to plan treatment.
 
 Most children with esthesioneuroblastoma are at an advanced stage at the time of diagnosis. Esthesioneuroblastoma spreads most often to nearby tissue, including the olfactory bulb, nasal sinuses, or brain. It can also spread to the lymph nodes, lungs, liver, bone or bone marrow.
-
-Learn more about a specific stage of esthesioneuroblastoma at Stages of childhood esthesioneuroblastoma.
 
 The following tests may be used to determine the esthesioneuroblastoma stage:
 
@@ -151,8 +146,6 @@ After the doctor removes all the cancer that can be seen at the time of the surg
 
 Radiation therapy uses high-energy x-rays or other types of radiation to kill cancer cells or keep them from growing. Esthesioneuroblastoma may be treated with external beam radiation therapy. This type of radiation therapy uses a machine outside the body to send radiation toward the area of the body with cancer. Radiation therapy may be given alone or with other treatments, such as chemotherapy.
 
-Learn more about External Beam Radiation Therapy for Cancer and Radiation Therapy Side Effects.
-
 ### Chemotherapy
 
 Chemotherapy (also called chemo) uses drugs to stop the growth of cancer cells. Chemotherapy either kills the cells or stops them from dividing. Chemotherapy may be given alone or with other types of treatment, such as radiation therapy.
@@ -172,8 +165,6 @@ Chemotherapy drugs used alone or in combination to treat esthesioneuroblastoma i
 - vincristine
 
 Other chemotherapy drugs not listed here may also be used.
-
-Learn more about Chemotherapy to Treat Cancer.
 
 ### Treatment of childhood esthesioneuroblastoma
 

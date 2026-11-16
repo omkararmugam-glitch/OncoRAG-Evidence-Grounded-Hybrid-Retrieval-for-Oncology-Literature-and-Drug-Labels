@@ -61,8 +61,6 @@ Other more specific subtypes of basal-cell carcinoma include:
 
 There are mainly three patterns of aggressiveness, based mainly on the cohesion of cancer cells:
 
-### Differential diagnoses
-
 ### Radicality
 
 In suspected but uncertain BCC cells close to the resection margins, immunohistochemistry with BerEp4 can highlight the BCC cells.

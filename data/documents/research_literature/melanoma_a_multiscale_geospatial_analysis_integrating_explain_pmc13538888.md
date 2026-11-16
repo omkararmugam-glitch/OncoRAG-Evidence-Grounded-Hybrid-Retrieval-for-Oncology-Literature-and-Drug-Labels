@@ -88,5 +88,3 @@ Second, CDC WONDER privacy suppression resulted in the exclusion of sparsely pop
 Third, because directly age-standardized mortality rates were unavailable at the required geographic resolution, crude mortality rates adjusted for median age were used. Although this approach accounts for overall demographic aging, it cannot fully replace direct age standardization, and residual confounding related to age structure may remain.
 
 Finally, our analytical framework used tree-based machine learning for variable selection followed by linear MGWR modeling. Consequently, some potentially important non-linear relationships and interaction effects identified by SHAP could not be fully incorporated into the final additive spatial model, representing an inherent methodological trade-off in current spatial epidemiological modeling. The cross-sectional design also precludes causal inference between environmental exposures and melanoma mortality.
-
-## Conclusions

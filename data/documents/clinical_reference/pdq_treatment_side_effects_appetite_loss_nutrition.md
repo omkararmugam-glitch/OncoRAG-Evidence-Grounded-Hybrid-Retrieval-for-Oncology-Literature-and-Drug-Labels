@@ -5,7 +5,6 @@
 > PDQ last updated: September 20, 2024.
 > Curated excerpt: water-filled to ~7000 words across 7 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## Basic Principles of Nutrition in Patients With Cancer
 
 The nutrition status of patients with cancer can vary at presentation and through the continuum of cancer care. Many patients experience unintentional weight loss leading to a diagnosis of cancer. Studies have reported malnutrition in 30% to 85% of patients with cancer. In addition, malnutrition increases treatment toxicities, diminishes quality of life, and accounts for 10% to 20% of mortality in patients with cancer.[Level of evidence: IV] Because there has previously been no universal definition of malnutrition, reports of malnutrition occurrence vary and may be underreported or overreported in different populations. Historically, weight loss, low body mass index (BMI), and serum albumin levels have been used as surrogate markers for malnutrition.

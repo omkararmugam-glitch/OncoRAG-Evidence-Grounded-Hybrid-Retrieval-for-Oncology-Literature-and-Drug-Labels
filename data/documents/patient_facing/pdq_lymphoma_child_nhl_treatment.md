@@ -5,10 +5,7 @@
 > PDQ last updated: May 9, 2025.
 > Curated excerpt: water-filled to ~2500 words across 4 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Childhood Non-Hodgkin Lymphoma
-
-Go to Health Professional Version
 
 ### Childhood non-Hodgkin lymphoma is a cancer that forms in the lymph system, which is a part of the body's immune system.
 
@@ -177,8 +174,6 @@ Targeted therapy uses drugs or other substances to block the action of specific 
 - denileukin diftitox
 - pembrolizumab
 - rituximab
-
-Learn more about Targeted Therapy to Treat Cancer.
 
 **Other drug therapy.**
 

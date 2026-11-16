@@ -201,5 +201,3 @@ Of the 26 patients with ATC who received MEKINIST in Study BRF117019, 77% were a
 
 The highest doses of MEKINIST evaluated in clinical trials were 4 mg orally once daily and 10 mg administered orally once daily on 2 consecutive days followed by 3 mg once daily. In seven patients treated on one of these two schedules, there were two cases of RPEDs for an incidence of 28%.
 Since trametinib is highly bound to plasma proteins, hemodialysis is likely to be ineffective in the treatment of overdose with MEKINIST.
-
-## Description

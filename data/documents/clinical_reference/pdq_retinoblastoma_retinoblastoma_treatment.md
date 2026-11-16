@@ -5,10 +5,7 @@
 > PDQ last updated: April 3, 2025.
 > Curated excerpt: water-filled to ~7000 words across 9 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Retinoblastoma
-
-Go to Patient Version
 
 Retinoblastoma is a pediatric cancer that requires careful integration of multidisciplinary care. Treatment of retinoblastoma aims to save the patient's life and preserve useful vision. For patients presenting with extraocular retinoblastoma, treatment with systemic chemotherapy and radiation therapy is likely to be curative. However, extraorbital disease requires intensive chemotherapy and may include consolidation with high-dose chemotherapy and autologous hematopoietic stem cell rescue with or without radiation therapy.
 

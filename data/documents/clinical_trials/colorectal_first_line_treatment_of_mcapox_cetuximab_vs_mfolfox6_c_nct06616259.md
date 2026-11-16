@@ -54,7 +54,7 @@ The record lists the following eligibility criteria for this study (eligible sex
 - With an Eastern Cooperative Oncology Group (ECOG) performance status of 0-1.
 - No palliative first-line chemotherapy, targeted, immunotherapy, or prior platinum-based adjuvant chemotherapy, relapse more than 12 months from the end of adjuvant chemotherapy.
 - According to the imaging findings and surgical assessment of initial unresectable, synchronous metastatic colorectal cancer, no serious complications of the primary tumor (obstruction, perforation, massive hemorrhage that cannot be treated in internal medicine, etc.) .
-- Requirements for lab indicators: neutrophils ≥ 1.5 × 10^9/L, platelets ≥ 75 × 10^9/L, hemoglobin ≥ 8 g/dL; total bilirubin ≤ 1.5 × upper limit of normal (UNL); ASAT (SGOT) and/or ALAT (SGPT) ≤ 2.5 × UNL (≤ 5 × UNL if liver metastases); alkaline phosphatase ≤ 2.5 × UNL (≤ 5 × UNL if liver metastases, ≤ 10 × UNL if bone metastases); LDH \&amp;lt; 1500 U/L; creatinine clearance (calculated according to Cockcroft and Gault formula) \&amp;gt; 50 mL/min or serum creatinine ≤ 1.5 × UNL.
+- Requirements for lab indicators: neutrophils ≥ 1.5 × 10^9/L, platelets ≥ 75 × 10^9/L, hemoglobin ≥ 8 g/dL; total bilirubin ≤ 1.5 × upper limit of normal (UNL); ASAT (SGOT) and/or ALAT (SGPT) ≤ 2.5 × UNL (≤ 5 × UNL if liver metastases); alkaline phosphatase ≤ 2.5 × UNL (≤ 5 × UNL if liver metastases, ≤ 10 × UNL if bone metastases); LDH < 1500 U/L; creatinine clearance (calculated according to Cockcroft and Gault formula) > 50 mL/min or serum creatinine ≤ 1.5 × UNL.
 
 **Exclusion Criteria:**
 

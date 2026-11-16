@@ -5,7 +5,6 @@
 > PDQ last updated: September 5, 2024.
 > Curated excerpt: all 6 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## Incidence
 
 Gastrointestinal stromal tumors (GIST) are the most common mesenchymal neoplasms of the gastrointestinal tract in adults. These tumors are rare in children. Approximately 2% of all GIST occur in children and young adults. In one series, pediatric GIST accounted for 2.5% of all pediatric nonrhabdomyosarcomatous soft tissue sarcomas. Previously, these tumors were diagnosed as leiomyomas, leiomyosarcomas, and leiomyoblastomas.

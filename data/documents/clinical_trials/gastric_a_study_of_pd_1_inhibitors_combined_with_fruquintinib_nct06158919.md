@@ -67,7 +67,7 @@ The record lists the following eligibility criteria for this study (eligible sex
 ⑧Fridericia Corrected QT Interval (QTcF) <470 milliseconds;
 ⑨INR≤1.5 x ULN, APTT≤1.5 x ULN;
 ⑩Thyroid function, thyroid stimulating hormone (TSH) ≤ upper limit of normal (ULN), if abnormal FT3 and FT4 levels should be examined, FT3 and FT4 levels can be included if normal;
-9\. Premenopausal and postmenopausal women \&lt; Women of 1 year must have a negative serum or urine pregnancy test before treatment.
+9\. Premenopausal and postmenopausal women < Women of 1 year must have a negative serum or urine pregnancy test before treatment.
 
 **Exclusion Criteria:**
 

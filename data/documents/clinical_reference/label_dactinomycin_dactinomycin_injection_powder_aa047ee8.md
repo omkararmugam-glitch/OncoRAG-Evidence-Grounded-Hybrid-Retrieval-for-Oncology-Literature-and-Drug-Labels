@@ -82,8 +82,7 @@ Based on findings from animal studies and its mechanism of action dactinomycin c
 
 ## Use in Specific Populations > Lactation
 
-Pregnancy Testing Verify the pregnancy status of females of reproductive potential prior to initiating dactinomycin. Contraception Dactinomycin can cause fetal harm when administered to a pregnant woman. Females Advise females of reproductive potential to use effective contraception during treatment with dactinomycin and for at least 6 months after the final dose. Males Because of the potential for genotoxicity, advise males with female partners of reproductive potential to use effective contraception during treatment with dactinomycin and for 3 months after the final dose [see
-].
+Pregnancy Testing Verify the pregnancy status of females of reproductive potential prior to initiating dactinomycin. Contraception Dactinomycin can cause fetal harm when administered to a pregnant woman. Females Advise females of reproductive potential to use effective contraception during treatment with dactinomycin and for at least 6 months after the final dose. Males Because of the potential for genotoxicity, advise males with female partners of reproductive potential to use effective contraception during treatment with dactinomycin and for 3 months after the final dose.
 
 ## Use in Specific Populations > Pediatric Use
 

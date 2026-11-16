@@ -84,5 +84,3 @@ Technology access constraints, particularly among rural and lower-income populat
 Low digital literacy especially among older participants was consistently identified as a barrier to engagement. Complex interfaces, multi-step navigation, or dense informational content reduced usability and confidence in independent use. Participants with lower digital familiarity preferred simpler, more intuitive formats and in some cases defaulted to traditional or telephone-based support options.
 
 Emotional overwhelm and psychological distress also moderated uptake and sustained engagement. Elevated anxiety, depression, or cancer-specific distress were associated with reduced satisfaction and lower perceived benefit from digital decision-support tools. Stigma surrounding psychosocial support and discomfort discussing sensitive topics such as sexual health further reduced participation in some interventions.
-
-## Discussion

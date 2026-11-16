@@ -21,7 +21,7 @@ Grade 2 or 3 toxicity: Treatment with romidepsin should be delayed until toxicit
 Grade 4 toxicity: Treatment with romidepsin should be delayed until toxicity returns to Grade 0-1 or baseline, then the dose should be permanently reduced to 10 mg/m2.
 Romidepsin should be discontinued if Grade 3 or 4 toxicities recur after dose reduction.
 Hematologic toxicities
-Grade 3 or 4 neutropenia or thrombocytopenia: Treatment with romidepsin should be delayed until the specific cytopenia returns to ANC greater than or equal to 1.5×109/L and platelet count greater than or equal to 75×109/L or baseline, then therapy may be restarted at 14 mg/m2.
+Grade 3 or 4 neutropenia or thrombocytopenia: Treatment with romidepsin should be delayed until the specific cytopenia returns to ANC greater than or equal to 1.5×10^9/L and platelet count greater than or equal to 75×10^9/L or baseline, then therapy may be restarted at 14 mg/m2.
 Grade 4 febrile (greater than or equal to 38.5ºC) neutropenia or thrombocytopenia that requires platelet transfusion: Treatment with romidepsin should be delayed until the specific cytopenia returns to less than or equal to Grade 1 or baseline, and then the dose should be permanently reduced to 10 mg/m2.
 
 **2.3 Dosage in Patients with Hepatic Impairment.** For patients with moderate or severe hepatic impairment, reduce the starting dose of Romidepsin for injection as shown in and monitor for toxicities more frequently. Dosage adjustment is not required for patients with mild hepatic impairment.
@@ -99,7 +99,7 @@ Based on findings in animals, romidepsin has the potential to affect male and fe
 
 Risk Summary
 Based on its mechanism of action and findings from animal studies, romidepsin can cause embryo-fetal harm when administered to a pregnant woman.
-There are no available data on romidepsin use in pregnant women to inform a drug associated risk of major birth defects and miscarriage. In an animal reproductive study, romidepsin was embryocidal and caused adverse developmental outcomes including embryo-fetal toxicity and malformations at exposures below those in patients at the recommended dose (see). Advise pregnant women of the potential risk to a fetus and to avoid becoming pregnant while receiving romidepsin and for at least 1 month after the last dose.
+There are no available data on romidepsin use in pregnant women to inform a drug associated risk of major birth defects and miscarriage. In an animal reproductive study, romidepsin was embryocidal and caused adverse developmental outcomes including embryo-fetal toxicity and malformations at exposures below those in patients at the recommended dose. Advise pregnant women of the potential risk to a fetus and to avoid becoming pregnant while receiving romidepsin and for at least 1 month after the last dose.
 The background risk of major birth defects and miscarriage for the indicated population is unknown. All pregnancies have a background risk of birth defect, loss, or other adverse outcomes. In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2-4% and 15-20%, respectively.
 
 Data

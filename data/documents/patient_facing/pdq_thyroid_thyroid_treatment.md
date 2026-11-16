@@ -5,10 +5,7 @@
 > PDQ last updated: February 12, 2025.
 > Curated excerpt: water-filled to ~2500 words across 8 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Thyroid Cancer
-
-Go to Health Professional Version
 
 ### Thyroid cancer is a disease in which malignant (cancer) cells form in the tissues of the thyroid gland.
 

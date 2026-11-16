@@ -172,5 +172,3 @@ Males
 Advise males with partners of reproductive potential to use effective contraception during treatment with temsirolimus injection and for 3 months after the last dose.
 Infertility
 Based on the findings in animal fertility studies, male and female fertility may be compromised by the treatment with temsirolimus injection. It is not known if the effects on fertility in animal studies were reversible.
-
-## Use in Specific Populations > Pediatric Use

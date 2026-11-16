@@ -20,5 +20,3 @@ Thinking of "ABCDE" can help you remember what to watch for:
 - Evolving - the mole has changed over the past few weeks or months
 
 Surgery is the first treatment of all stages of melanoma. Other treatments include chemotherapy and radiation, biologic, and targeted therapies. Biologic therapy boosts your body's own ability to fight cancer. Targeted therapy uses substances that attack cancer cells without harming normal cells.
-
-NIH: National Cancer Institute

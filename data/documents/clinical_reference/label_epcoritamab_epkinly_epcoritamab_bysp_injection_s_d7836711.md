@@ -201,5 +201,3 @@ Circulating B-Cell Count
 Circulating B-cells decreased to undetectable levels (< 10 cells/microliter) after administration of the approved recommended dosage of EPKINLY in patients who had detectable B-cells at treatment initiation by Cycle 1 Day 15 and the depletion was sustained while patients remained on treatment.
 Cytokine Concentrations
 Plasma concentrations of cytokines (IL-2, IL-6, IL-10, TNF-α, and IFN-γ) were measured. Transient elevation of circulating cytokines was observed at dose levels of 0.04 mg and above. After administration of the approved recommended dosages of EPKINLY, cytokine levels increased within 24 hours after the first dose on Cycle 1 Day 1, generally reached maximum levels after the first 48 mg dose, and returned to baseline prior to the second 48 mg full dose.
-
-## Clinical Pharmacology > Pharmacokinetics

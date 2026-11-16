@@ -173,7 +173,12 @@ test.describe("Ask", () => {
         .join(" "),
     );
 
-    for (const line of ANSWER_RESPONSE.answer_markdown.split("\n\n")) {
+    // The console shows the display text: the model's text with each closing notice
+    // moved to the section that needs it. Every other line is still the model's own.
+    const shown =
+      (ANSWER_RESPONSE as { answer_display_markdown?: string | null }).answer_display_markdown ??
+      ANSWER_RESPONSE.answer_markdown;
+    for (const line of shown.split("\n\n")) {
       const normalised = line.replace(/^#+\s*/, "").replace(/\s+/g, " ").trim();
       if (normalised) expect(rendered).toContain(normalised);
     }

@@ -16,12 +16,12 @@
 **1.2 Advanced Systemic Mastocytosis (AdvSM).** AYVAKIT is indicated for the treatment of adult patients with advanced systemic mastocytosis (AdvSM). AdvSM includes patients with aggressive systemic mastocytosis (ASM), systemic mastocytosis with an associated hematological neoplasm (SM-AHN), and mast cell leukemia (MCL).
 
 Limitations of Use:
-AYVAKIT is not recommended for the treatment of patients with AdvSM with platelet counts of less than 50 × 109/L.
+AYVAKIT is not recommended for the treatment of patients with AdvSM with platelet counts of less than 50 × 10^9/L.
 
 **1.3 Indolent Systemic Mastocytosis (ISM).** AYVAKIT is indicated for the treatment of adult patients with indolent systemic mastocytosis (ISM).
 
 Limitations of Use:
-AYVAKIT is not recommended for the treatment of patients with ISM with platelet counts of less than 50 × 109/L.
+AYVAKIT is not recommended for the treatment of patients with ISM with platelet counts of less than 50 × 10^9/L.
 
 ## Dosage and Administration
 
@@ -69,9 +69,9 @@ Gastrointestinal Stromal Tumors
 Intracranial hemorrhage occurred in 3 of 267 patients (1.1%). Two (0.7%) of the events were Grade ≥ 3 and resulted in discontinuation of study drug. Events of intracranial hemorrhage occurred in a range from 1.7 months to 19.3 months after initiating AYVAKIT.
 
 Advanced Systemic Mastocytosis
-In patients with AdvSM who received AYVAKIT at 200 mg daily, intracranial hemorrhage occurred in 2 of 75 patients (2.7%) who had platelet counts ≥ 50 × 109/L prior to initiation of therapy and in 3 of 80 patients (3.8%) regardless of platelet counts.
-In patients with AdvSM, a platelet count must be performed prior to initiating therapy; AYVAKIT is not recommended in patients with AdvSM with platelet counts < 50 × 109/L. Following treatment initiation, platelet counts must be performed every 2 weeks for the first 8 weeks regardless of baseline platelet count. After 8 weeks of treatment, monitor platelet counts every 2 weeks (or more frequently as clinically indicated) if values are less than 75 × 109/L, every 4 weeks if values are between 75 and 100 × 109/L, and as clinically indicated if values are greater than 100 × 109/L.
-Manage platelet counts of < 50 × 109/L by treatment interruption or dose-reduction of AYVAKIT. Platelet support may be necessary. Dose-interruptions and dose-reductions for thrombocytopenia occurred in 20% and 22% of AYVAKIT-treated patients, respectively. Thrombocytopenia was generally reversible by reducing or interrupting AYVAKIT.
+In patients with AdvSM who received AYVAKIT at 200 mg daily, intracranial hemorrhage occurred in 2 of 75 patients (2.7%) who had platelet counts ≥ 50 × 10^9/L prior to initiation of therapy and in 3 of 80 patients (3.8%) regardless of platelet counts.
+In patients with AdvSM, a platelet count must be performed prior to initiating therapy; AYVAKIT is not recommended in patients with AdvSM with platelet counts < 50 × 10^9/L. Following treatment initiation, platelet counts must be performed every 2 weeks for the first 8 weeks regardless of baseline platelet count. After 8 weeks of treatment, monitor platelet counts every 2 weeks (or more frequently as clinically indicated) if values are less than 75 × 10^9/L, every 4 weeks if values are between 75 and 100 × 10^9/L, and as clinically indicated if values are greater than 100 × 10^9/L.
+Manage platelet counts of < 50 × 10^9/L by treatment interruption or dose-reduction of AYVAKIT. Platelet support may be necessary. Dose-interruptions and dose-reductions for thrombocytopenia occurred in 20% and 22% of AYVAKIT-treated patients, respectively. Thrombocytopenia was generally reversible by reducing or interrupting AYVAKIT.
 
 **5.2 Cognitive Effects.** Cognitive adverse reactions can occur in patients receiving AYVAKIT. These cognitive adverse reactions occurred in 33% of the 995 patients with GIST, AdvSM or ISM who received AYVAKIT in clinical trials. These adverse reactions were managed with dose interruption and/or reduction when needed.
 Overall, 10% led to dose interruptions, 7% led to dose reductions and 2.2% led to permanent discontinuation of AYVAKIT treatment in patients with GIST, AdvSM or ISM.
@@ -117,7 +117,7 @@ AYVAKIT is a weak inhibitor of CYP3A, coadministration of AYVAKIT may increase t
 ## Use in Specific Populations > Pregnancy
 
 Risk Summary
-Based on findings from animal studies and its mechanism of action, AYVAKIT can cause fetal harm when administered to a pregnant woman. There are no available data on AYVAKIT use in pregnant women. Oral administration of avapritinib to pregnant rats during the period of organogenesis was teratogenic and embryotoxic at exposure levels approximately 31.4, 6.3 and 2.7 times the human exposure based on AUC at the 25 mg, 200 mg and 300 mg dose, respectively (see). Advise pregnant women of the potential risk to a fetus.
+Based on findings from animal studies and its mechanism of action, AYVAKIT can cause fetal harm when administered to a pregnant woman. There are no available data on AYVAKIT use in pregnant women. Oral administration of avapritinib to pregnant rats during the period of organogenesis was teratogenic and embryotoxic at exposure levels approximately 31.4, 6.3 and 2.7 times the human exposure based on AUC at the 25 mg, 200 mg and 300 mg dose, respectively. Advise pregnant women of the potential risk to a fetus.
 In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2-4% and 15-20%, respectively.
 
 Data

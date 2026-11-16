@@ -5,7 +5,6 @@
 > PDQ last updated: August 13, 2024.
 > Curated excerpt: all 7 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Childhood Pancreatic Cancer
 
 Malignant pancreatic tumors are rare in children and adolescents, with an incidence of 0.46 cases per 1 million individuals younger than 30 years.

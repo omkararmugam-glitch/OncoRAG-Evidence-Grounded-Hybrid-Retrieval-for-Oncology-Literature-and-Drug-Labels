@@ -5,7 +5,6 @@
 > PDQ last updated: April 14, 2025.
 > Curated excerpt: water-filled to ~7000 words across 7 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Childhood Astrocytomas, Other Gliomas, and Glioneuronal/Neuronal Tumors
 
 Primary brain tumors, including gliomas, are a diverse group of diseases that together constitute the most common solid tumors of childhood. Brain tumors are classified according to histology and molecular features, but tumor location and extent of spread are also important factors that affect treatment and prognosis. Histological features, immunohistochemical analysis, and cytogenetic and molecular genetic findings are used in tumor diagnosis and classification.

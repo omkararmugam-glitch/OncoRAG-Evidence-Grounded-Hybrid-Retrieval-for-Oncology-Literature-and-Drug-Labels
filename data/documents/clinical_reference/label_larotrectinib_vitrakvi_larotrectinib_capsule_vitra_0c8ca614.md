@@ -118,7 +118,7 @@ Coadministration of VITRAKVI with sensitive CYP3A4 substrates may increase their
 ## Use in Specific Populations > Pregnancy
 
 Risk Summary
-Based on literature reports in human subjects with congenital mutations leading to changes in TRK signaling, findings from animal studies, and its mechanism of action, VITRAKVI can cause embryo-fetal harm when administered to a pregnant woman. There are no available data on VITRAKVI use in pregnant women. Administration of larotrectinib to pregnant rats and rabbits during the period of organogenesis resulted in malformations at maternal exposures that were approximately 11- and 0.7-times, respectively, those observed at the clinical dose of 100 mg twice daily (see). Advise pregnant women of the potential risk to a fetus.
+Based on literature reports in human subjects with congenital mutations leading to changes in TRK signaling, findings from animal studies, and its mechanism of action, VITRAKVI can cause embryo-fetal harm when administered to a pregnant woman. There are no available data on VITRAKVI use in pregnant women. Administration of larotrectinib to pregnant rats and rabbits during the period of organogenesis resulted in malformations at maternal exposures that were approximately 11- and 0.7-times, respectively, those observed at the clinical dose of 100 mg twice daily. Advise pregnant women of the potential risk to a fetus.
 In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2% to 4% and 15% to 20%, respectively.
 
 Data

@@ -5,10 +5,7 @@
 > PDQ last updated: August 13, 2024.
 > Curated excerpt: all 7 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## Incidence
-
-Go to Patient Version
 
 Uveal melanoma (iris, ciliary body, choroid) is the most common primary intraocular malignancy. About 2,000 cases of uveal melanoma are diagnosed each year in the United States. It accounts for 5% of all cases of melanoma. This tumor is most commonly diagnosed in older patients, and the incidence peaks at age 70 years.
 

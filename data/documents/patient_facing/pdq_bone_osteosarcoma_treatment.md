@@ -5,10 +5,7 @@
 > PDQ last updated: February 25, 2025.
 > Curated excerpt: water-filled to ~2500 words across 7 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Osteosarcoma and Undifferentiated Pleomorphic Sarcoma (UPS) of Bone
-
-Go to Health Professional Version
 
 ### Osteosarcoma and undifferentiated pleomorphic sarcoma (UPS) of bone are diseases in which cancer cells form in bone.
 
@@ -152,8 +149,6 @@ Chemotherapy drugs used alone or in combination to treat osteosarcoma include:
 - methotrexate
 
 Other chemotherapy drugs not listed here may also be used.
-
-Learn more about how chemotherapy works, how it is given, common side effects, and more at Chemotherapy to Treat Cancer.
 
 **Radiation therapy.**
 

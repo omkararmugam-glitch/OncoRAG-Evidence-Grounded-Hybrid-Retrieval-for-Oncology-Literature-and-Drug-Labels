@@ -116,7 +116,3 @@ In summary, IMPT provided the greatest isotoxic escalation benefit when liver fu
 
 IMPT provided greater isotoxic dose-escalation potential than VMAT for selected patients with large HCC, with the greatest relative benefit observed under CP-A and CP-B liver-function assumptions. The advantage resulted primarily from improved sparing of uninvolved liver, which shifted the dominant dose-limiting factor from MLD with VMAT toward focal GI organ constraints with IMPT. Importantly, among patients with a higher IMPT N
 max, the proton plans generally retained a higher ULV/SLV and lower estimated RILD hazard at their respective escalated dose levels. Robust evaluation of serial-organ dose materially affected the modality comparison and should be incorporated alongside baseline liver function and liver-reserve metrics when selecting patients for proton therapy.
-
-## GENERATIVE AI STATEMENT
-
-During the preparation of this work the author(s) used OpenAI's ChatGPT in order to improve linguistic and readability. After using this tool/service, the author(s) reviewed and edited the content as needed and take(s) full responsibility for the content of the publication.

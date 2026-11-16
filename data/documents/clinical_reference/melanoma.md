@@ -6,10 +6,7 @@
 > PDQ last updated: May 2, 2025.
 > Curated excerpt: water-filled to ~7000 words across 10 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Melanoma
-
-Go to Patient Version
 
 Melanoma is a malignant tumor of melanocytes, which are the cells that make the pigment melanin and are derived from the neural crest. Although most melanomas arise in the skin, they may also arise from mucosal surfaces or at other sites to which neural crest cells migrate, including the uveal tract. Uveal melanomas differ significantly from cutaneous melanoma in incidence, prognostic factors, molecular characteristics, and treatment. For more information, visit Intraocular (Uveal) Melanoma Treatment.
 

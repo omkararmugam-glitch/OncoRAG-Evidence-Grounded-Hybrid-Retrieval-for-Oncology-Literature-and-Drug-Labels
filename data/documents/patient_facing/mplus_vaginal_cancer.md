@@ -45,5 +45,3 @@ Vaginal cancer can often be cured if it is found early. Treatments for vaginal c
 ## Can vaginal cancer be prevented?
 
 Vaccines that protect against HPV infection may reduce your risk of vaginal cancer. The vaccines provide the most protection if you get them before you are exposed to HPV. So it's best to get vaccinated before you become sexually active.
-
-NIH: National Cancer Institute

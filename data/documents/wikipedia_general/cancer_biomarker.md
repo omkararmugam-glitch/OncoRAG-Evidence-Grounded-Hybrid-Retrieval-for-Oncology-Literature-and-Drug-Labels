@@ -52,5 +52,3 @@ Similarly, additional laboratory research has shown that tumor cells undergoing 
 #### Recurrence
 
 Cancer biomarkers can also offer value in predicting or monitoring cancer recurrence. The Oncotype DX® breast cancer assay is one such test used to predict the likelihood of breast cancer recurrence. This test is intended for women with early-stage (Stage I or II), node-negative, estrogen receptor-positive (ER+) invasive breast cancer who will be treated with hormone therapy. Oncotype DX looks at a panel of 21 genes in cells taken during tumor biopsy. The results of the test are given in the form of a recurrence score that indicates likelihood of recurrence at 10 years.
-
-### Uses of biomarkers in cancer research

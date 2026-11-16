@@ -185,5 +185,3 @@ Strong CYP3A4 Inducers
 Coadministration with strong CYP3A4 inducers may decreasesunitinib plasma concentrations. Select an alternate concomitant medication with no or minimal enzyme induction potential. Consider a dose increase for sunitinib malate when it must be co-administered with CYP3A4 inducers.
 
 **7.2 Drugs that Prolong QT Interval.** Sunitinib malate is associated with QTc interval prolongation. Monitor the QT interval with ECGs more frequently in patients who require treatment with concomitant medications known to prolong the QT interval.
-
-## Use in Specific Populations > Pregnancy

@@ -5,7 +5,6 @@
 > PDQ last updated: September 5, 2024.
 > Curated excerpt: all 5 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## Risk Factors and Clinical Presentation
 
 Adenocarcinoma of the cervix and vagina is rare in childhood and adolescence. Two-thirds of cases in previous reports have been associated with exposure to diethylstilbestrol (DES) in utero. However, the few case reports of vaginal cancer in children in the last decade have not been associated with exposure to DES in utero.

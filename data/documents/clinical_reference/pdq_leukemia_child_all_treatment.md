@@ -5,10 +5,7 @@
 > PDQ last updated: April 21, 2025.
 > Curated excerpt: water-filled to ~7000 words across 10 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Childhood Acute Lymphoblastic Leukemia (ALL)
-
-Go to Patient Version
 
 Cancer in children and adolescents is rare, although the overall incidence of childhood cancer, including ALL, has slowly increased since 1975. Dramatic improvements in survival have been achieved in children and adolescents with cancer. Between 1975 and 2020, childhood cancer mortality decreased by more than 50%, although cancer remains the leading cause of death by disease past infancy among children in the United States. For ALL, the 5-year survival rate increased over the same time, from 60% to approximately 90% for children younger than 15 years, and from 28% to more than 75% for adolescents aged 15 to 19 years. Childhood and adolescent cancer survivors require close monitoring because cancer therapy side effects may persist or develop months or years after treatment. For specific information about the incidence, type, and monitoring of late effects in childhood and adolescent cancer survivors, see Late Effects of Treatment for Childhood Cancer.
 

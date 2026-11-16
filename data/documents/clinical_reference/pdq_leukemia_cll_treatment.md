@@ -6,10 +6,7 @@
 > PDQ last updated: April 25, 2025.
 > Curated excerpt: water-filled to ~7000 words across 7 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Chronic Lymphocytic Leukemia
-
-Go to Patient Version
 
 ### Incidence and Mortality
 

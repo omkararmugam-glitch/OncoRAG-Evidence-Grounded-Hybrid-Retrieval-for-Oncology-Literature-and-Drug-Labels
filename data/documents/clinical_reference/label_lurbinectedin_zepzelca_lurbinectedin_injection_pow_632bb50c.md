@@ -26,7 +26,7 @@ Dosage modifications for ZEPZELCA for adverse reactions are presented in Table 2
 
 **2.3 Dosage Modifications for Use with Strong or Moderate CYP3A Inhibitors.** Avoid coadministration of ZEPZELCA with strong or moderate CYP3A inhibitors. If coadministration of ZEPZELCA with a strong or moderate CYP3A inhibitor cannot be avoided, reduce the dose of ZEPZELCA by 50%. After discontinuation of a strong or moderate CYP3A inhibitor for 5 half-lives of the inhibitor, increase the ZEPZELCA dose to the dose used before starting the inhibitor.
 
-**2.4 Dosage Modifications for Patients with Severe or Moderate Hepatic Impairment.** Avoid administration of ZEPZELCA in patients with severe hepatic impairment (total bilirubin > 3 × Upper Limit of Normal (ULN)). If administration of ZEPZELCA cannot be avoided, the recommended dosage is 1.6 mg/m2 by intravenous infusion over 60 minutes every 21 days until disease progression or unacceptable toxicity [see and].
+**2.4 Dosage Modifications for Patients with Severe or Moderate Hepatic Impairment.** Avoid administration of ZEPZELCA in patients with severe hepatic impairment (total bilirubin > 3 × Upper Limit of Normal (ULN)). If administration of ZEPZELCA cannot be avoided, the recommended dosage is 1.6 mg/m2 by intravenous infusion over 60 minutes every 21 days until disease progression or unacceptable toxicity.
 In patients with moderate hepatic impairment (total bilirubin > 1.5 to ≤ 3 × ULN and any AST), the recommended dosage of ZEPZELCA is 1.6 mg/m2 by intravenous infusion over 60 minutes every 21 days until disease progression or unacceptable toxicity.
 For patients with baseline severe or moderate hepatic impairment who experience intolerable adverse reactions at the 1.6 mg/m2 recommended dosage, permanently discontinue ZEPZELCA.
 
@@ -211,5 +211,3 @@ Efficacy results are presented in Table 5 and Figures 1 and 2.
 
 Carcinogenicity testing of lurbinectedin has not been performed. Lurbinectedin is genotoxic to mammalian cells in the presence and absence of metabolic activation. Lurbinectedin was not mutagenic in vitro in a bacterial reverse mutation (Ames) assay.
 Fertility studies with lurbinectedin were not performed. There were no findings in reproductive organs in general toxicology studies in rats, dogs, or monkeys; however, the highest doses and exposures in these studies were all at levels lower than those at the human dose of 3.2 mg/m2.
-
-## Patient Counseling Information

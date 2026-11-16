@@ -5,7 +5,6 @@
 > PDQ last updated: May 8, 2025.
 > Curated excerpt: water-filled to ~2500 words across 12 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## What is childhood ovarian cancer?
 
 Childhood ovarian tumors form in the tissues of the ovaries. Most ovarian tumors in children are not cancer. Ovarian cancer in children is very rare but occurs most often in females aged 15 to 19 years.
@@ -51,8 +50,6 @@ It may not be clear from the family medical history whether your child's ovarian
 - the risks and benefits of learning genetic information
 
 Genetic counselors can also help you cope with your child's genetic testing results, including how to discuss the results with family members. They can advise you about whether other members of your family should receive genetic testing.
-
-Learn more about Genetic Testing for Inherited Cancer Risk.
 
 ## Symptoms of childhood ovarian cancer
 
@@ -170,8 +167,6 @@ High doses of chemotherapy are given to kill cancer cells. This cancer treatment
 Targeted therapy uses drugs or other substances to block the action of specific enzymes, proteins, or other molecules involved in the growth and spread of cancer cells.
 
 Tazemetostat is used to treat ovarian cancer.
-
-Learn more about Targeted Therapy to Treat Cancer.
 
 ### Treatment of benign childhood ovarian tumors
 

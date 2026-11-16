@@ -1,14 +1,9 @@
 # Grief, Bereavement, and Loss (PDQ®) - Patient Version
 
 > Source: https://www.cancer.gov/about-cancer/advanced-cancer/caregivers/planning/bereavement-pdq
-> NCI PDQ(R) cancer information summary, health professional version. Public domain (U.S. Government work); PDQ is a registered trademark of NCI.
+> NCI PDQ(R) cancer information summary, patient version. Public domain (U.S. Government work); PDQ is a registered trademark of NCI.
 > PDQ last updated: February 12, 2025.
 > Curated excerpt: water-filled to ~2500 words across 6 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
-
-
-## Overview
-
-Go to Health Professional Version
 
 ## Grief, Mourning, and Bereavement
 

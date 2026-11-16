@@ -31,7 +31,7 @@ Patients who experienced any grade CRS during step-up dose 1 should be hospitali
 For subsequent doses, patients who experienced Grade ≥ 2 CRS with their previous infusion should be hospitalized during and for 24 hours after the completion of the next COLUMVI infusion.
 
 Pretreatment with Obinutuzumab
-Pretreat all patients with a single 1,000 mg dose of obinutuzumab administered as an intravenous infusion on Cycle 1 Day 1, 7 days prior to initiation of COLUMVI (see) to deplete the circulating and lymphoid tissue B cells.
+Pretreat all patients with a single 1,000 mg dose of obinutuzumab administered as an intravenous infusion on Cycle 1 Day 1, 7 days prior to initiation of COLUMVI to deplete the circulating and lymphoid tissue B cells.
 Obinutuzumab should be administered as an intravenous infusion at 50 mg/hour. The rate of infusion can be escalated in 50 mg/hour increments every 30 minutes to a maximum of 400 mg/hour. Refer to the obinutuzumab prescribing information for complete dosing information.
 
 COLUMVI Step-up Dose Schedule
@@ -76,8 +76,8 @@ Parenteral drug products should be inspected visually for particulate matter and
 Use aseptic technique when preparing the COLUMVI diluted solution for intravenous infusion.
 
 Dilution for Intravenous Bag Infusion
-Determine the dose, total volume of COLUMVI solution, and the number of COLUMVI vials needed (see).
-Select an appropriate size infusion bag of 0.9% Sodium Chloride Injection or 0.45% Sodium Chloride Injection (see).
+Determine the dose, total volume of COLUMVI solution, and the number of COLUMVI vials needed.
+Select an appropriate size infusion bag of 0.9% Sodium Chloride Injection or 0.45% Sodium Chloride Injection.
 COLUMVI diluted with 0.9% Sodium Chloride Injection is compatible with intravenous infusion bags composed of polyvinyl chloride (PVC), polyethylene (PE), polypropylene (PP) or polyolefin.
 COLUMVI diluted with 0.45% Sodium Chloride Injection is compatible with intravenous infusion bags composed of PVC.
 Prepare the infusion bag by withdrawing and discarding the volume from the infusion bag according to.
@@ -92,8 +92,8 @@ Parenteral drug products should be inspected visually for particulate matter and
 Use aseptic technique when preparing the COLUMVI diluted solution for intravenous syringe infusion.
 
 Dilution for Intravenous Syringe Infusion (Alternative Method for 2.5 mg Dose Only)
-Draw 22.5 mL of 0.9% Sodium Chloride Injection or 0.45% Sodium Chloride Injection into a 30 mL syringe composed of PP (see).
-Withdraw 2.5 mL of COLUMVI from the vial using a sterile needle into a second syringe (see). Discard any unused COLUMVI left in the vial.
+Draw 22.5 mL of 0.9% Sodium Chloride Injection or 0.45% Sodium Chloride Injection into a 30 mL syringe composed of PP.
+Withdraw 2.5 mL of COLUMVI from the vial using a sterile needle into a second syringe. Discard any unused COLUMVI left in the vial.
 Attach a connector to the two syringes and transfer COLUMVI into the 30 mL syringe. The final concentration of COLUMVI should be 0.1 mg/mL.
 Disconnect the syringes. Draw air into the syringe containing the COLUMVI diluted solution and close.
 Gently invert the syringe to mix the solution, in order to avoid excessive foaming. Do not shake.
@@ -109,7 +109,7 @@ Discard diluted infusion solution if storage time exceeds these limits.
 COLUMVI Administration
 Administer COLUMVI as an intravenous infusion only through a dedicated infusion line that includes a sterile 0.2-micron in-line filter using an intravenous infusion pump or syringe pump. Prime the infusion line with the diluted infusion solution.
 No incompatibilities have been observed with infusion sets with product-contacting surfaces of polyurethane (PUR), PVC, PE, polybutadiene (PBD), polyetherurethane (PEU), polycarbonate (PC), silicone, polytetrafluoroethylene (PTFE), or acrylonitrile butadiene styrene (ABS), and in-line filter membranes composed of polyethersulfone (PES) or polysulfone.
-See for duration of infusion. The maximum time for the administration of the diluted infusion solution may be extended up to 8 hours (see).
+See for duration of infusion. The maximum time for the administration of the diluted infusion solution may be extended up to 8 hours.
 To ensure the entire dose of COLUMVI is administered, replace the empty infusion bag or syringe with an infusion bag or syringe containing 0.9% Sodium Chloride Injection or 0.45% Sodium Chloride Injection connected to the same infusion line. Continue the infusion at the same rate until the recommended infusion duration is reached according to.
 Do not mix COLUMVI with other drugs.
 

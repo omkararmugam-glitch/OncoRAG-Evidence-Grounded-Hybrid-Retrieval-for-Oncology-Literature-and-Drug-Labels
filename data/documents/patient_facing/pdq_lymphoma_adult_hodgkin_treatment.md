@@ -5,10 +5,7 @@
 > PDQ last updated: October 15, 2026.
 > Curated excerpt: water-filled to ~2500 words across 9 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Hodgkin Lymphoma
-
-Go to Health Professional Version
 
 ### Hodgkin lymphoma is a disease in which malignant (cancer) cells form in the lymph system.
 

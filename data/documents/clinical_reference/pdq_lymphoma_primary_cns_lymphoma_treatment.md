@@ -6,10 +6,7 @@
 > PDQ last updated: May 13, 2025.
 > Curated excerpt: all 5 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Primary Central Nervous System Lymphoma
-
-Go to Patient Version
 
 Primary central nervous system (CNS) lymphoma is lymphoma limited to the cranial-spinal axis, including the brain, spinal cord, cerebrospinal fluid (leptomeningeal space), and vitreoretinal space (ocular space), without systemic disease (stage IE). This disease has increasingly been seen among immunocompromised patients, such as those with HIV. Immunosuppression-related primary CNS lymphomas are almost always associated with the Epstein-Barr virus.
 

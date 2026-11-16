@@ -5,7 +5,6 @@
 > PDQ last updated: May 14, 2025.
 > Curated excerpt: all 10 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Vulvar Cancer
 
 This summary addresses squamous cell cancer of the vulva and vulvar intraepithelial neoplasia (VIN). VIN may be a precursor to invasive squamous cell cancer.

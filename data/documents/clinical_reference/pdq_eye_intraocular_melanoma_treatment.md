@@ -5,10 +5,7 @@
 > PDQ last updated: May 16, 2025.
 > Curated excerpt: water-filled to ~7000 words across 10 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Intraocular (Uveal) Melanoma Treatment
-
-Go to Patient Version
 
 ### Incidence and Mortality
 

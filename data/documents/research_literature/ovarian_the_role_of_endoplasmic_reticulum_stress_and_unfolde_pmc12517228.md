@@ -90,5 +90,3 @@ Beyond IRE1α, additional UPR nodes shape treatment response. In high-grade sero
 Together, these pharmacological advances illustrate a dual strategy: disabling IRE1α-mediated adaptive UPR signaling while exploiting PERK-driven apoptotic pathways. By carefully optimizing the dosing and scheduling of IRE1 versus PERK modulators, either as monotherapies or in combination with chemotherapy and immunotherapy, these agents hold promise for more durable responses in ovarian, cervical, and endometrial cancers.
 
 The strengths of the current review lie in bridging basic and translational evidence, highlighting emerging biomarkers and therapeutic opportunities that could inform future research and patient care. Nonetheless, as a narrative review, it is subject to potential selection bias and lacks the quantitative rigor of a systematic analysis, while variability across experimental models and reporting standards may limit the generalizability of some conclusions.
-
-## Conclusions

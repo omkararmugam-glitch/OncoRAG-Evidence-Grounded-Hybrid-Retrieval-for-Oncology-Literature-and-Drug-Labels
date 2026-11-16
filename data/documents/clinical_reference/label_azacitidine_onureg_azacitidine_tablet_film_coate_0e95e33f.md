@@ -84,7 +84,7 @@ Differentiation syndrome
 ## Use in Specific Populations > Pregnancy
 
 Risk Summary
-Based on its mechanism of action and findings in animals, ONUREG can cause fetal harm when administered to a pregnant woman. There are no available data on ONUREG use in pregnant women to evaluate for a drug-associated risk. Azacitidine was teratogenic and caused embryo-fetal lethality in animals at doses less than the recommended human daily dose of oral azacitidine on a mg/m2 basis (see). Advise pregnant women of the potential risk to the fetus.
+Based on its mechanism of action and findings in animals, ONUREG can cause fetal harm when administered to a pregnant woman. There are no available data on ONUREG use in pregnant women to evaluate for a drug-associated risk. Azacitidine was teratogenic and caused embryo-fetal lethality in animals at doses less than the recommended human daily dose of oral azacitidine on a mg/m2 basis. Advise pregnant women of the potential risk to the fetus.
 The estimated background of major birth defects and miscarriage for the indicated population is unknown. All pregnancies have a background risk of birth defect, loss, or other adverse outcomes. In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2% to 4% and 15% to 20%, respectively.
 
 Data
@@ -157,7 +157,7 @@ Transporter Systems: Azacitidine is not a substrate of P-glycoprotein (P-gp). Az
 
 ## Clinical Studies
 
-The efficacy of ONUREG was evaluated in QUAZAR (NCT01757535), a multicenter, randomized, double-blind, placebo-controlled study. Eligible patients were ages 55 years or older, had AML, and were within 4 months of achieving first complete remission (CR) or complete remission with incomplete blood count recovery (CRi) with intensive induction chemotherapy. Patients may have received consolidation (see). Patients were excluded if they were candidates for hematopoietic stem cell transplantation at the time of screening.
+The efficacy of ONUREG was evaluated in QUAZAR (NCT01757535), a multicenter, randomized, double-blind, placebo-controlled study. Eligible patients were ages 55 years or older, had AML, and were within 4 months of achieving first complete remission (CR) or complete remission with incomplete blood count recovery (CRi) with intensive induction chemotherapy. Patients may have received consolidation. Patients were excluded if they were candidates for hematopoietic stem cell transplantation at the time of screening.
 A total of 472 patients who completed induction with or without consolidation therapy were randomized 1:1 to receive ONUREG 300 mg (n=238) or placebo (n=234) orally on Days 1 through 14 of each 28-day cycle. Randomization was stratified by age at time of induction therapy (55 to 64 vs. ≥ 65 years), cytogenetic risk category at time of induction therapy (intermediate risk vs. poor risk), prior history of MDS/CMML (yes vs. no), and received consolidation therapy following induction therapy (yes vs. no). Baseline demographic and disease characteristics are shown in Table 4.
 The efficacy of ONUREG was established on the basis of overall survival (OS). The trial demonstrated a statistically significant improvement in OS for patients randomized to ONUREG compared to placebo. A subgroup analysis showed consistency in the OS benefit for patients in either CR or CRi. The efficacy results are summarized in Table 5 and Figure 1.
 Figure 1: Kaplan-Meier Curve for Overall Survival (ITT Population) in QUAZAR

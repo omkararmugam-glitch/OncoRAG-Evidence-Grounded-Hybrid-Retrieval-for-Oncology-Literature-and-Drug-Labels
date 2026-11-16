@@ -59,7 +59,7 @@ OPDIVO is indicated for the treatment of adult patients with unresectable advanc
 
 **2.1 Patient Selection.** Information on FDA-authorized tests for patient selection is available at:
 
-**Non-Small Cell Lung Cancer.** Select patients with metastatic NSCLC for treatment with OPDIVO in combination with ipilimumab based on PD-L1 expression [see].
+**Non-Small Cell Lung Cancer.** Select patients with metastatic NSCLC for treatment with OPDIVO in combination with ipilimumab based on PD-L1 expression.
 
 **Esophageal Cancer.** Select patients with unresectable advanced or metastatic ESCC for treatment with OPDIVO in combination with fluoropyrimidine- and platinum-containing chemotherapy based on PD-L1 expression.
 Select patients with unresectable advanced or metastatic ESCC for treatment with OPDIVO in combination with ipilimumab based on PD-L1 expression.

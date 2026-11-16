@@ -15,10 +15,6 @@ GCTs are classified by their histology, regardless of location in the body. Howe
 
 The two classes reflect an important clinical difference. Compared with germinomatous tumors, nongerminomatous tumors tend to grow faster, have an earlier mean age at time of diagnosis (around 25 years versus 35 years, in the case of testicular cancers), and have a lower five-year survival rate. The survival rate for germinomatous tumors is higher in part because these tumors are very sensitive to radiation, and they also respond well to chemotherapy. The prognosis for nongerminomatous tumours has improved dramatically, however, due to the use of platinum-based chemotherapy regimens.
 
-### Germinomatous
-
-### Nongerminomatous
-
 ### Mixed
 
 Mixed germ cell tumors occur in many forms. Among these, a common form is teratoma with endodermal sinus tumor.

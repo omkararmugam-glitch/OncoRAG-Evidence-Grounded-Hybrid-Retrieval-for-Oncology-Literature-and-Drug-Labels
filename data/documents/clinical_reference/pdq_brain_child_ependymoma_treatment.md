@@ -5,7 +5,6 @@
 > PDQ last updated: January 6, 2025.
 > Curated excerpt: water-filled to ~7000 words across 9 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Childhood Ependymoma
 
 Primary brain tumors, including ependymomas, are a diverse group of diseases that together constitute the most common solid tumor of childhood. Immunohistochemical analysis, cytogenetic and molecular genetic findings, and measures of mitotic activity are increasingly used in tumor diagnosis and classification. Brain tumors are classified according to histology, but tumor location, extent of spread, molecular features, and age are important factors that affect treatment and prognosis.

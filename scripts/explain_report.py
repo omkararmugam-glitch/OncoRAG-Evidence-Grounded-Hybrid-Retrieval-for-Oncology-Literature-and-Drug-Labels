@@ -17,6 +17,7 @@ evaluation/results/explain_report.md and explain_report.json.
 from __future__ import annotations
 
 import json
+import os
 import re
 import sys
 import time
@@ -78,8 +79,9 @@ def main() -> int:
     # ---- summaries on the first 10 of each depth
     calls = 0
     chosen: dict[str, int] = Counter()
+    limit = 10_000 if os.environ.get("EXPLAIN_SUMMARIES") == "all" else 10
     for rec in records:
-        if chosen[rec["depth"]] >= 10 or rec["outcome"].no_more_detail or not rec["outcome"].passages:
+        if chosen[rec["depth"]] >= limit or rec["outcome"].no_more_detail or not rec["outcome"].passages:
             continue
         chosen[rec["depth"]] += 1
         core.summarise(rec["outcome"], provider=provider, topic=rec["query"], question=rec["sec"]["question"])
@@ -96,7 +98,18 @@ def main() -> int:
         "no_more_detail": sum(r["outcome"].no_more_detail for r in records),
         "withheld_total": sum(len(r["outcome"].withheld) for r in records),
     }
-    (RESULTS / "explain_report.json").write_text(json.dumps(json_out, indent=2), encoding="utf-8")
+    tag = os.environ.get("EXPLAIN_TAG", "")
+    (RESULTS / f"explain_report{tag}.json").write_text(json.dumps(json_out, indent=2), encoding="utf-8")
+    # Every expansion with its passages and summary, for scripts/summary_support_audit.py
+    stored = [{
+        "id": r["sec"]["id"], "depth": r["depth"], "question": r["sec"]["question"],
+        "heading": r["sec"]["heading"], "summary": r["outcome"].summary,
+        "summary_status": r["outcome"].summary_status, "verifier": r["outcome"].verifier_outcome,
+        "failed_checks": r["outcome"].failed_checks,
+        "passages": [{"number": p.number, "chunk_id": p.chunk_id, "title": p.title, "section": p.section,
+                      "tier": p.tier_key, "text": p.text} for p in r["outcome"].passages],
+    } for r in records]
+    (RESULTS / f"explain_expansions{tag}.json").write_text(json.dumps(stored, indent=1), encoding="utf-8")
 
     md = ["# Depth control: report on the real index", "",
           f"Index version `{json.loads((RESULTS / 'release_manifest.json').read_text(encoding='utf-8'))['index']['index_version']}`; "
@@ -138,7 +151,7 @@ def main() -> int:
         shown = [r for r in records if r["depth"] == depth][:10]
         for rec in shown:
             md += render(rec, True)
-    (RESULTS / "explain_report.md").write_text("\n".join(md), encoding="utf-8")
+    (RESULTS / f"explain_report{os.environ.get('EXPLAIN_TAG', '')}.md").write_text("\n".join(md), encoding="utf-8")
     print(json.dumps(json_out, indent=2))
     return 1 if violations else 0
 

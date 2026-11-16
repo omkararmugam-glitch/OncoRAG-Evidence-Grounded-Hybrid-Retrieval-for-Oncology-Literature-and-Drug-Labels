@@ -31,7 +31,7 @@ Table 3: Dosage Regimen for Patients with Previously Untreated Mantle Cell Lymph
 * Dosing may continue for two more cycles (for a total of eight cycles) if response is first seen at Cycle 6.
 
 **2.5 Dose Modification Guidelines for Bortezomib When Given in Combination with Rituximab, Cyclophosphamide, Doxorubicin and Prednisone.** Prior to the first day of each cycle (other than Cycle 1):
-Platelet count should be at least 100 x 109/L and absolute neutrophil count (ANC) should be at least 1.5 x 109/L
+Platelet count should be at least 100 x 10^9/L and absolute neutrophil count (ANC) should be at least 1.5 x 10^9/L
 Hemoglobin should be at least 8 g/dL (at least 4.96 mmol/L)
 Nonhematologic toxicity should have recovered to Grade 1 or baseline
 Interrupt bortezomib treatment at the onset of any Grade 3 hematologic or nonhematological toxicities, excluding neuropathy. For dose adjustments, see Table 4 below.

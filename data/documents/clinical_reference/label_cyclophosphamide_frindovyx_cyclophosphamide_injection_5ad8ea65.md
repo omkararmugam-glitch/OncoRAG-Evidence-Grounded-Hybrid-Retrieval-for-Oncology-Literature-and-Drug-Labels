@@ -112,7 +112,7 @@ Secondary Malignancies
 Veno-occlusive Liver Disease
 Alcohol Content
 Infertility
-Impaired Wound Healing [see
+Impaired Wound Healing
 Hyponatremia
 
 **6.1 Clinical Trials and Postmarketing Experience.** The following adverse reactions associated with the use of cyclophosphamide were identified in clinical studies or postmarketing reports. Because some of these reactions were reported voluntarily from a population of uncertain size, it is not always possible to reliably estimate their frequency or establish a causal relationship to drug exposure.
@@ -235,5 +235,3 @@ The active alkylating metabolites of cyclophosphamide interfere with the growth 
 ## Clinical Pharmacology > Pharmacodynamics
 
 Cyclophosphamide exposure-response relationships and the time course of pharmacodynamic response have not been fully characterized.
-
-## Clinical Pharmacology > Pharmacokinetics

@@ -5,10 +5,7 @@
 > PDQ last updated: April 8, 2025.
 > Curated excerpt: all 7 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## Who Is at Risk?
-
-Go to Patient Version
 
 Individuals who have light-hair and -eye color, freckles, and who sunburn easily are particularly susceptible to developing skin cancer. There are two primary types of skin cancer, keratinocyte carcinoma (including basal cell carcinoma and squamous cell carcinoma [SCC]) and melanoma. Observational and analytic epidemiological studies have consistently shown that increased cumulative sun exposure is a risk factor for keratinocyte carcinoma. Melanoma risk correlates with common and atypical nevi. Some studies suggest that there may be an interplay between genetic phenotype and sun exposure and that there may be two pathways to melanoma development.
 
@@ -17,13 +14,6 @@ Organ transplant recipients taking immunosuppressive drugs are at an elevated ri
 ## Overview
 
 Note: The Overview section summarizes the published evidence on this topic. The rest of the summary describes the evidence in more detail.
-
-Other PDQ summaries containing information related to skin cancer prevention include the following:
-
-- Skin Cancer Screening
-- Skin Cancer Treatment
-- Genetics of Skin Cancer
-- Levels of Evidence for Cancer Screening and Prevention Studies
 
 ### Factors Associated With an Increased Risk of Keratinocyte Carcinoma (Basal Cell Carcinoma, Squamous Cell Carcinoma)
 

@@ -5,7 +5,6 @@
 > PDQ last updated: February 12, 2025.
 > Curated excerpt: water-filled to ~7000 words across 7 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## Overview
 
 The American Cancer Society estimates that 618,120 Americans will die of cancer in 2025. Anticipating the end of life (EOL) and making health care decisions about appropriate or preferred treatment or care near the EOL is intellectually challenging and emotionally distressing for patients with advanced cancer, their families and friends, oncology clinicians, and other professional caregivers. However, the adverse consequences of failing to plan for the transition to EOL care include the following:

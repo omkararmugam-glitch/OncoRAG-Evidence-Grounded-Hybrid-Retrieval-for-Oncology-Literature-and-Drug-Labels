@@ -175,5 +175,3 @@ The combination of nivolumab (anti-PD-1) and relatlimab (anti-LAG-3) results in 
 ## Clinical Pharmacology > Pharmacodynamics
 
 The exposure-response relationship and time course of pharmacodynamic response for the safety and effectiveness of OPDUALAG have not been fully characterized.
-
-## Clinical Pharmacology > Pharmacokinetics

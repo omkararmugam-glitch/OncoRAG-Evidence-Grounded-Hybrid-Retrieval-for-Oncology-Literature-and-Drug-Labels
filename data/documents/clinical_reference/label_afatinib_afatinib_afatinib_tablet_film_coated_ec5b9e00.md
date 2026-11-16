@@ -69,7 +69,7 @@ Effect of P-glycoprotein (P-gp) Inhibitors and Inducers Concomitant taking of P-
 
 ## Use in Specific Populations
 
-**8.6 Renal Impairment.** Patients with severe renal impairment have a higher exposure to afatinib than patients with normal renal function. Administer afatinib at a starting dose of 30 mg once daily in patients with severe renal impairment (eGFR 15 to 29 mL/min/1.73 m 2as determined by Modification of Diet in Renal Disease formula). Adjustments to the starting dose of afatinib are not necessary in patients with mild or moderate renal impairment (eGFR 30 to 89 mL/min /1.73 m 2). Afatinib has not been studied in patients with eGFR <15 mL/min/1.73 m 2or on dialysis.
+**8.6 Renal Impairment.** Patients with severe renal impairment have a higher exposure to afatinib than patients with normal renal function. Administer afatinib at a starting dose of 30 mg once daily in patients with severe renal impairment (eGFR 15 to 29 mL/min/1.73 m2 as determined by Modification of Diet in Renal Disease formula). Adjustments to the starting dose of afatinib are not necessary in patients with mild or moderate renal impairment (eGFR 30 to 89 mL/min /1.73 m2). Afatinib has not been studied in patients with eGFR <15 mL/min/1.73 m2 or on dialysis.
 
 **8.7 Hepatic Impairment.** Afatinib has not been studied in patients with severe (Child Pugh C) hepatic impairment. Adjustments to the starting dose of afatinib are not necessary in patients with mild (Child Pugh A) or moderate (Child Pugh B) hepatic impairment. Closely monitor patients with severe hepatic impairment and adjust afatinib dose if not tolerated.
 
@@ -93,5 +93,3 @@ Overdose was reported in 2 healthy adolescents each of whom ingested 360 mg of a
 
 Afatinib tablets contain afatinib, a tyrosine kinase inhibitor which is a 4-anilinoquinazoline. Afatinib is presented as the dimaleate salt, with the chemical name 2-butenamide, N-[4-[(3-chloro-4-fluorophenyl)amino]-7-[[(3S)-tetrahydro-3-furanyl]oxy]-6-quinazolinyl]-4-(dimethylamino)-,(2E)-,(2Z)-2-butenedioate(1:2). Its structural formula is:
 Afatinib dimaleate is an off-white to yellow color, hygroscopic powder, slightly soluble in dimethyl sulfoxide, dimethylformamide and very slightly soluble in water, with an empirical formula of C 24H 25ClFN 5O 3.2C 4H 4O 4(1:2), and a relative molecular mass of 718.09. Afatinib tablets for oral administration are available in 40 mg, 30 mg, or 20 mg of afatinib (equivalent to 59.12 mg, 44.34 mg, or 29.56 mg afatinib dimaleate, respectively). The inactive ingredients of afatinib tablets are the following: Tablet Core: colloidal silicon dioxide, crospovidone, lactose monohydrate, magnesium stearate, microcrystalline cellulose and Coating: hypromellose, polyethylene glycol, polysorbate 80, talc and titanium dioxide.
-
-## Clinical Pharmacology > Mechanism of Action

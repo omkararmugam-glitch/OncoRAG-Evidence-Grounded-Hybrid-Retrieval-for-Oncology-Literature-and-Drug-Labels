@@ -11,7 +11,7 @@
 ## Boxed Warning
 
 AVOPEF can cause severe myelosuppression resulting in infection or bleeding.
-Do not administer AVOPEF to patients with absolute neutrophil counts of less than 500 cells/mm3or platelets less than 50,000 cells/mm3.
+Do not administer AVOPEF to patients with absolute neutrophil counts of less than 500 cells/mm3 or platelets less than 50,000 cells/mm3.
 Monitor complete blood cell counts, prior to the administration of AVOPEF and before each subsequent cycle, and at appropriate intervals during and after therapy.
 
 ## Indications and Usage
@@ -34,7 +34,7 @@ Repeat treatment cycles every 3 to 4 weeks.
 
 **2.3 Recommended Dosage for Small Cell Lung Cancer.** The recommended dosage of AVOPEF is:
 35 mg/m2 administered intravenously daily on Days 1 to 4, or
-50 mg/m2administered intravenously daily on Days 1 to 5
+50 mg/m2 administered intravenously daily on Days 1 to 5
 Repeat treatment cycles every 3 to 4 weeks.
 
 **2.4 Recommended Dosage in Patients with Renal Impairment.** No dosage modification is recommended for patients with creatinine clearance (CLcr) > 50 mL/min. The recommended dosage of AVOPEF in patients with CLcr of 15 to 50 mL/min is listed in Table 1.
@@ -61,7 +61,7 @@ AVOPEF is contraindicated in patients with hypersensitivity to etoposide or any 
 ## Warnings and Precautions
 
 **5.1 Severe Myelosuppression.** AVOPEF can cause severe and fatal myelosuppression, including neutropenia, febrile neutropenia, anemia, and thrombocytopenia.
-Monitor complete blood counts with differential before each AVOPEF administration and at appropriate intervals during and after treatment with AVOPEF. Do not administer AVOPEF to patients with absolute neutrophil counts of less than 500 cells/mm3or platelets less than 50,000 cells/mm3.
+Monitor complete blood counts with differential before each AVOPEF administration and at appropriate intervals during and after treatment with AVOPEF. Do not administer AVOPEF to patients with absolute neutrophil counts of less than 500 cells/mm3 or platelets less than 50,000 cells/mm3.
 
 **5.2 Hypersensitivity and Infusion-Related Reactions.** AVOPEF can cause severe and fatal infusion-related reactions including anaphylactic reactions characterized by chills, fever, tachycardia, bronchospasm, dyspnea and hypotension. Hypertension and flushing have occurred.
 At the first sign of hypersensitivity, stop the infusion and administer volume expanders, corticosteroids, antihistamines, and pressor agents as appropriate. Permanently discontinue AVOPEF in patients who experience a severe hypersensitivity reaction. Hypotension due to rapid intravenous injection has also occurred. To reduce the risk of hypotension due to an infusion-related reaction, administer AVOPEF by intravenous infusion over 30 to 60 minutes.

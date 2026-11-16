@@ -5,7 +5,6 @@
 > PDQ last updated: November 20, 2024.
 > Curated excerpt: all 9 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## Introduction
 
 Health care professionals and health care systems face many challenges when caring for patients at the end of life (EOL). While hospice is designed specifically for EOL care, patients may decline it for valid reasons. These reasons may include difficulty accepting mortality, the desire to enroll in a clinical trial for a progressive cancer with no other standard treatment options, or the desire to continue receiving transfusions for a hematological malignancy. However, for patients with advanced cancer who prioritize comfort, hospice is the recommended model of care. It is important for oncologists to understand the requirements for and services provided by hospice care as they refer and counsel patients and families.

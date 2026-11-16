@@ -5,10 +5,7 @@
 > PDQ last updated: March 17, 2025.
 > Curated excerpt: all 7 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Acute Lymphoblastic Leukemia (ALL)
-
-Go to Patient Version
 
 ALL (also called acute lymphocytic leukemia) is an aggressive type of leukemia characterized by the presence of too many lymphoblasts or lymphocytes in the bone marrow and peripheral blood. It can spread to the lymph nodes, spleen, liver, central nervous system (CNS), testicles, and other organs. Without treatment, ALL usually progresses quickly.
 

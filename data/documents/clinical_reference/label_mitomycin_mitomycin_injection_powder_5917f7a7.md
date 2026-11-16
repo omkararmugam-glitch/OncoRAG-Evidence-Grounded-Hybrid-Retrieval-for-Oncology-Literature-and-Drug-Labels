@@ -74,7 +74,7 @@ Therapy for the syndrome is investigational.
 **Cardiac Toxicity.** Congestive heart failure, often treated effectively with diuretics and cardiac glycosides, has rarely been reported. Almost all patients who experienced this side effect had received prior doxorubicin therapy.
 Acute Side Effects Due to Mitomycin were fever, anorexia, nausea, and vomiting. They occurred in about 14% of 1,281 patients.
 
-**Other.** Headache, blurring of vision, confusion, drowsiness, syncope, fatigue, edema, thrombophlebitis, hematemesis, diarrhea, and pain. These did not appear to be dose related and were not unequivocally drug related. They may have been due to the primary or metastatic disease processes. Malaise and asthenia have been reported as part of postmarketing surveillance. Bladder fibrosis/contraction has been reported with intravesical administration (see).
+**Other.** Headache, blurring of vision, confusion, drowsiness, syncope, fatigue, edema, thrombophlebitis, hematemesis, diarrhea, and pain. These did not appear to be dose related and were not unequivocally drug related. They may have been due to the primary or metastatic disease processes. Malaise and asthenia have been reported as part of postmarketing surveillance. Bladder fibrosis/contraction has been reported with intravesical administration.
 
 ## Use in Specific Populations > Pregnancy
 

@@ -5,19 +5,9 @@
 > PDQ last updated: April 17, 2025.
 > Curated excerpt: all 8 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## Overview
 
-Go to Patient Version
-
 Note: The Overview section summarizes the published evidence on this topic. The rest of the summary describes the evidence in more detail.
-
-Other PDQ summaries containing information related to lung cancer prevention include the following:
-
-- Lung Cancer Screening
-- Small Cell Lung Cancer Treatment
-- Non-Small Cell Lung Cancer Treatment
-- Cigarette Smoking: Health Risks and How to Quit
 
 ### Who Is at Risk?
 

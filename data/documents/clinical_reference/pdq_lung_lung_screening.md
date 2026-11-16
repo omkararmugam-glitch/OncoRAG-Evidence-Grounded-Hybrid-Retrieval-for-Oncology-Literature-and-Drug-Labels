@@ -5,19 +5,9 @@
 > PDQ last updated: April 17, 2025.
 > Curated excerpt: all 7 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## Overview
 
-Go to Patient Version
-
 Note: The Overview section summarizes the published evidence on this topic. The rest of the summary describes the evidence in more detail.
-
-Other PDQ summaries containing information related to lung cancer screening include the following:
-
-- Lung Cancer Prevention
-- Small Cell Lung Cancer Treatment
-- Non-Small Cell Lung Cancer Treatment
-- Levels of Evidence for Cancer Screening and Prevention Studies
 
 ### Evidence of Benefit Associated With Screening
 

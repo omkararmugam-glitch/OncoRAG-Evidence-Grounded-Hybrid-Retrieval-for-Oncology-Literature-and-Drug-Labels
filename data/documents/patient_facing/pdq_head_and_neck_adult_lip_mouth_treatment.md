@@ -5,10 +5,7 @@
 > PDQ last updated: May 16, 2025.
 > Curated excerpt: water-filled to ~2500 words across 8 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Lip and Oral Cavity Cancer
-
-Go to Health Professional Version
 
 ### Lip and oral cavity cancer is a disease that starts in lips or mouth.
 
@@ -62,8 +59,6 @@ Treatment options depend on:
 Cancer stage describes the extent of cancer in the body, such as the size of the tumor, whether it has spread, and how far it has spread from where it first formed. Knowing the cancer stage helps plan treatment.
 
 There are several staging systems for cancer that describe the extent of the cancer. Lip and oral cavity cancer staging usually uses the TNM staging system. The cancer may be described by this staging system in your pathology report. Based on the TNM results, a stage (I, II, III, or IV, also written as 1, 2, 3, or 4) is assigned to the cancer. When talking to you about your diagnosis, your doctor may describe the cancer as one of these stages.
-
-Learn more about Cancer Staging.
 
 ### The following stages are used for lip and oral cavity cancer:
 

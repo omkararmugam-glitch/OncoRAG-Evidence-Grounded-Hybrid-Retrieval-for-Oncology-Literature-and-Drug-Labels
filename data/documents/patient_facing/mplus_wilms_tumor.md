@@ -14,5 +14,3 @@ Wilms tumor is a rare type of kidney cancer. It causes a tumor on one or both ki
 Symptoms include a lump in the abdomen, blood in the urine, and a fever for no reason. Tests that examine the kidney and blood are used to find the tumor.
 
 Doctors usually diagnose and remove the tumor in surgery. Other treatments include chemotherapy and radiation and biologic therapies. Biologic therapy boosts your body's own ability to fight cancer.
-
-NIH: National Cancer Institute

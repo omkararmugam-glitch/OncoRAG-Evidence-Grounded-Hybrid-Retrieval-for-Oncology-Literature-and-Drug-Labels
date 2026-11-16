@@ -5,10 +5,7 @@
 > PDQ last updated: April 9, 2025.
 > Curated excerpt: all 8 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## Who Is at Risk?
-
-Go to Patient Version
 
 Ovarian cancer is a rare disease, with carcinomas comprising approximately 90% of tumors and germ cell and stromal tumors accounting for the remainder. Ovarian carcinoma is a disease that predominantly affects postmenopausal women. Ovarian carcinomas consist of several histopathological types, with high-grade serous being both the most common and most lethal. The category of ovarian borderline tumor or tumor of low-malignant potential, which historically had been considered in the context of ovarian cancer, is now generally considered a nonmalignant entity, although it has a postulated relationship with the development of some histological subtypes of low-grade ovarian carcinomas.
 
@@ -19,8 +16,6 @@ Associations of some risk factors with ovarian cancer vary by histopathological 
 ## Overview
 
 Note: The Overview section summarizes the published evidence on this topic. The rest of the summary describes the evidence in more detail.
-
-Other PDQ summaries on Ovarian, Fallopian Tube, and Primary Peritoneal Cancers Screening and Ovarian Epithelial, Fallopian Tube, and Primary Peritoneal Cancer Treatment are also available.
 
 ### Factors With Adequate Evidence of an Increased Risk of Ovarian, Fallopian Tube, and Primary Peritoneal Cancers
 

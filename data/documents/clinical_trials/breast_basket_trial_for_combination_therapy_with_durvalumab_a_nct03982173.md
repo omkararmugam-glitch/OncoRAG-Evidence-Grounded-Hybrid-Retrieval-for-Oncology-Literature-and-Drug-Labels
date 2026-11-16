@@ -95,5 +95,3 @@ The record lists the following eligibility criteria for this study (eligible sex
 22. Known allergy or hypersensitivity to any of the study drugs or any of the study drug excipients.
 23. Any condition that, in the opinion of the investigator, would interfere with evaluation of study treatment or interpretation of patient safety or study results
 24. Patient under guardianship or deprived of his liberty by a judicial or administrative decision or incapable of giving its consent
-
-## Outcome Measures

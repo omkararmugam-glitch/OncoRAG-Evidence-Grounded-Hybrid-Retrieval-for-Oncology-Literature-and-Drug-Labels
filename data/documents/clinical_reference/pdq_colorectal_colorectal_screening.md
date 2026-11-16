@@ -5,14 +5,9 @@
 > PDQ last updated: April 10, 2025.
 > Curated excerpt: water-filled to ~7000 words across 4 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## Summary of Evidence
 
-Go to Patient Version
-
 Note: The Summary of Evidence section summarizes the published evidence on this topic. The rest of the summary describes the evidence in more detail.
-
-Other PDQ summaries on Colorectal Cancer Prevention; Colon Cancer Treatment; and Rectal Cancer Treatment are also available.
 
 ### Evidence of Benefit Associated With Colorectal Cancer Screening
 

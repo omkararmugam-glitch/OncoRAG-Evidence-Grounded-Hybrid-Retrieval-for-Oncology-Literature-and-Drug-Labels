@@ -5,10 +5,7 @@
 > PDQ last updated: April 8, 2022.
 > Curated excerpt: water-filled to ~2500 words across 5 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Childhood Rhabdomyosarcoma
-
-Go to Health Professional Version
 
 ### Childhood rhabdomyosarcoma is a disease in which malignant (cancer) cells form in muscle tissue.
 

@@ -136,7 +136,7 @@ In an 8-week study of 63 postmenopausal women, a dose of raloxifene HCl 600 mg/d
 In postmarketing spontaneous reports, raloxifene overdose has been reported very rarely (less than 1 out of 10,000 [<0.01%] patients treated). The highest overdose has been approximately 1.5 grams. No fatalities associated with raloxifene overdose have been reported. Adverse reactions were reported in approximately half of the adults who took ≥180 mg raloxifene and included leg cramps and dizziness.
 Two 18-month-old children each ingested raloxifene 180 mg. In these two children, symptoms reported included ataxia, dizziness, vomiting, rash, diarrhea, tremor and flushing, as well as elevation in alkaline phosphatase.
 There is no specific antidote for raloxifene.
-No mortality was seen after a single oral dose in rats or mice at 5000 mg/kg (810 times the human dose for rats and 405 times the human dose for mice based on surface area, mg/m 2) or in monkeys at 1000 mg/kg (80 times the AUC in humans).
+No mortality was seen after a single oral dose in rats or mice at 5000 mg/kg (810 times the human dose for rats and 405 times the human dose for mice based on surface area, mg/m2) or in monkeys at 1000 mg/kg (80 times the AUC in humans).
 
 ## Description
 
@@ -155,5 +155,3 @@ Decreases in estrogen levels after oophorectomy or menopause lead to increases i
 In both the osteoporosis treatment and prevention trials, raloxifene HCl therapy resulted in consistent, statistically significant suppression of bone resorption and bone formation, as reflected by changes in serum and urine markers of bone turnover (e.g., bone-specific alkaline phosphatase, osteocalcin and collagen breakdown products). The suppression of bone turnover markers was evident by 3 months and persisted throughout the 36-month and 24-month observation periods.
 In a 31-week, open-label, radiocalcium kinetics study, 33 early postmenopausal women were randomized to treatment with once-daily raloxifene HCl 60 mg, cyclic estrogen/progestin (0.625 mg conjugated estrogens daily with 5 mg medroxyprogesterone acetate daily for the first 2 weeks of each month [hormone therapy]), or no treatment. Treatment with either raloxifene HCl or hormone therapy was associated with reduced bone resorption and a positive shift in calcium balance (-82 mg Ca/day and +60 mg Ca/day, respectively, for raloxifene HCl and -162 mg Ca/day and +91 mg Ca/day, respectively, for hormone therapy).
 There were small decreases in serum total calcium, inorganic phosphate, total protein and albumin, which were generally of lesser magnitude than decreases observed during estrogen or hormone therapy. Platelet count was also decreased slightly and was not different from estrogen therapy.
-
-## Clinical Pharmacology > Pharmacokinetics

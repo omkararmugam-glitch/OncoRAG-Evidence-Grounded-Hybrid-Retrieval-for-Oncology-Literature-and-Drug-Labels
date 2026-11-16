@@ -117,7 +117,7 @@ Coadministration of ALUNBRIG with a strong or moderate CYP3A inducer decreased b
 ## Use in Specific Populations > Pregnancy
 
 Risk Summary
-Based on its mechanism of action and findings in animals, ALUNBRIG can cause fetal harm when administered to a pregnant woman. There are no clinical data on the use of ALUNBRIG in pregnant women. Administration of brigatinib to pregnant rats during the period of organogenesis resulted in dose-related skeletal anomalies at doses as low as 12.5 mg/kg/day (approximately 0.7 times the human exposure by AUC at 180 mg once daily) as well as increased post-implantation loss, malformations, and decreased fetal body weight at doses of 25 mg/kg/day (approximately 1.26 times the human exposure at 180 mg once daily) or greater (see). Advise pregnant women of the potential risk to a fetus.
+Based on its mechanism of action and findings in animals, ALUNBRIG can cause fetal harm when administered to a pregnant woman. There are no clinical data on the use of ALUNBRIG in pregnant women. Administration of brigatinib to pregnant rats during the period of organogenesis resulted in dose-related skeletal anomalies at doses as low as 12.5 mg/kg/day (approximately 0.7 times the human exposure by AUC at 180 mg once daily) as well as increased post-implantation loss, malformations, and decreased fetal body weight at doses of 25 mg/kg/day (approximately 1.26 times the human exposure at 180 mg once daily) or greater. Advise pregnant women of the potential risk to a fetus.
 In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2% to 4% and 15% to 20%, respectively.
 
 Data

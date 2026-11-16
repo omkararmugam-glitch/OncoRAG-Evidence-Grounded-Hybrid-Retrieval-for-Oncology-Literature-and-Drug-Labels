@@ -178,5 +178,3 @@ In these pediatric patients receiving 4 mg/kg monthly intramuscular dose of fulv
 ## Use in Specific Populations > Geriatric Use
 
 No overall differences in safety and effectiveness of fulvestrant were observed between older and younger patients.
-
-## Description

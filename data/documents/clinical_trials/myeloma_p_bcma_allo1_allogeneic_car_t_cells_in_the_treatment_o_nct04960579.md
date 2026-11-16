@@ -104,7 +104,7 @@ The record lists the following eligibility criteria for this study (eligible sex
 
 1. Is pregnant or lactating.
 2. Has inadequate venous access.
-3. Has active hemolytic anemia, plasma cell leukemia, Waldenstrom\&amp;#39;s macroglobulinemia, POEMS syndrome, disseminated intravascular coagulation, leukostasis, or amyloidosis.
+3. Has active hemolytic anemia, plasma cell leukemia, Waldenstrom's macroglobulinemia, POEMS syndrome, disseminated intravascular coagulation, leukostasis, or amyloidosis.
 4. Has an active second malignancy (not disease-free for at least 5 years) in addition to MM, excluding low-risk neoplasms such as non-metastatic basal cell or squamous cell skin carcinoma.
 5. Has active autoimmune disease.
 6. Has a history of significant central nervous system (CNS) disease, such as stroke, epilepsy, etc.

@@ -174,7 +174,7 @@ Nervous System: Posterior reversible encephalopathy syndrome (PRES)
 ## Use in Specific Populations > Pregnancy
 
 Risk Summary
-Based on animal data and its mechanism of action, Gemcitabine Injection can cause fetal harm when administered to a pregnant woman. There are no available data on the use of gemcitabine in pregnant women. In animal reproduction studies, gemcitabine was teratogenic, embryotoxic, and fetotoxic in mice and rabbits (see). Advise pregnant women of the potential risk to a fetus.
+Based on animal data and its mechanism of action, Gemcitabine Injection can cause fetal harm when administered to a pregnant woman. There are no available data on the use of gemcitabine in pregnant women. In animal reproduction studies, gemcitabine was teratogenic, embryotoxic, and fetotoxic in mice and rabbits. Advise pregnant women of the potential risk to a fetus.
 In the U.S. general population, the estimated background risk of major birth defects and miscarriages in clinically recognized pregnancies is 2–4% and 15–20%, respectively.
 
 Data

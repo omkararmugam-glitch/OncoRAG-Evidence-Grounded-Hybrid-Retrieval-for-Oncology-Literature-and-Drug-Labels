@@ -6,10 +6,7 @@
 > PDQ last updated: October 16, 2023.
 > Curated excerpt: all 15 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## Purpose of Summary
-
-Go to Patient Version
 
 The purpose of this summary is to present an evidence-based approach used in the development of the screening summaries. Evaluating screening requires weighing risks and benefits. Monetary cost and cost-effectiveness are not considered when evaluating the evidence. Levels of evidence are assigned when evaluating screening tests.
 

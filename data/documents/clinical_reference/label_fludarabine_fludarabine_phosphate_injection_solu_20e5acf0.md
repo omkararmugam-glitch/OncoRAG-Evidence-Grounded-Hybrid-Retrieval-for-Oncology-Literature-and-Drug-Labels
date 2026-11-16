@@ -10,7 +10,7 @@
 
 ## Boxed Warning
 
-Fludarabine phosphate injection should be administered under the supervision of a qualified physician experienced in the use of antineoplastic therapy. Fludarabine phosphate injection can severely suppress bone marrow function. When used at high doses in dose-ranging studies in patients with acute leukemia, fludarabine phosphate injection was associated with severe neurologic effects, including blindness, coma, and death. This severe central nervous system toxicity occurred in 36% of patients treated with doses approximately four times greater (96 mg/m 2 /day for 5 to 7 days) than the recommended dose. Similar severe central nervous system toxicity, including coma, seizures, agitation and confusion, has been reported in patients treated at doses in the range of the dose recommended for chronic lymphocytic leukemia.
+Fludarabine phosphate injection should be administered under the supervision of a qualified physician experienced in the use of antineoplastic therapy. Fludarabine phosphate injection can severely suppress bone marrow function. When used at high doses in dose-ranging studies in patients with acute leukemia, fludarabine phosphate injection was associated with severe neurologic effects, including blindness, coma, and death. This severe central nervous system toxicity occurred in 36% of patients treated with doses approximately four times greater (96 mg/m2 /day for 5 to 7 days) than the recommended dose. Similar severe central nervous system toxicity, including coma, seizures, agitation and confusion, has been reported in patients treated at doses in the range of the dose recommended for chronic lymphocytic leukemia.
 Instances of life-threatening and sometimes fatal autoimmune phenomena such as hemolytic anemia, autoimmune thrombocytopenia/thrombocytopenic purpura (ITP), Evans syndrome, and acquired hemophilia have been reported to occur after one or more cycles of treatment with fludarabine phosphate injection. Patients undergoing treatment with fludarabine phosphate injection should be evaluated and closely monitored for hemolysis.
 In a clinical investigation using fludarabine phosphate in combination with pentostatin (deoxycoformycin) for the treatment of refractory chronic lymphocytic leukemia (CLL), there was an unacceptably high incidence of fatal pulmonary toxicity. Therefore, the use of fludarabine phosphate injection in combination with pentostatin is not recommended.
 
@@ -39,8 +39,6 @@ Fludarabine Phosphate Injection, USP is supplied as a 50 mg per 2 mL (25 mg per 
 None
 
 ## Warnings and Precautions
-
-(see)
 
 **5.1 Dose Dependent Neurologic Toxicities.** There are clear dose dependent toxic effects seen with fludarabine phosphate. Dose levels approximately 4 times greater (96 mg/m2/day for 5 to 7 days) than that recommended for CLL (25 mg/m2/day for 5 days) were associated with a syndrome characterized by delayed blindness, coma and death. Symptoms appeared from 21 to 60 days following the last dose. Thirteen of 36 patients (36%) who received fludarabine phosphate at high doses (96 mg/m2/day for 5 to 7 days) developed this severe neurotoxicity. Similar severe central nervous system toxicity, including coma, seizures, agitation and confusion, has been reported in patients treated at doses in the range of the dose recommended for chronic lymphocytic leukemia.
 In post-marketing experience neurotoxicity has been reported to occur either earlier or later than in clinical trials (range 7 to 225 days).

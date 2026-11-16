@@ -5,10 +5,7 @@
 > PDQ last updated: April 16, 2025.
 > Curated excerpt: water-filled to ~7000 words across 8 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Childhood Hodgkin Lymphoma
-
-Go to Patient Version
 
 Dramatic improvements in survival have been achieved for children and adolescents with cancer. Between 2013 and 2019, the 5-year overall survival rate was 98% for patients younger than 20 years with Hodgkin lymphoma.
 

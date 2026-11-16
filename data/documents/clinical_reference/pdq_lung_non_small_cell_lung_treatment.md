@@ -5,10 +5,7 @@
 > PDQ last updated: May 15, 2025.
 > Curated excerpt: water-filled to ~7000 words across 12 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Non-Small Cell Lung Cancer (NSCLC)
-
-Go to Patient Version
 
 NSCLC is any type of epithelial lung cancer other than small cell lung cancer (SCLC). The most common types of NSCLC are squamous cell carcinoma, large cell carcinoma, and adenocarcinoma, but there are several other types that occur less frequently, and all types can occur in unusual histological variants. Although NSCLCs are associated with cigarette smoke, adenocarcinomas may be found in patients who never smoked.
 

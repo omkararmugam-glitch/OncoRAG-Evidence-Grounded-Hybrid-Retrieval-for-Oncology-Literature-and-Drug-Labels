@@ -6,10 +6,7 @@
 > PDQ last updated: January 17, 2025.
 > Curated excerpt: all 4 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## Overview
-
-Go to Patient Version
 
 Pruritus is usually an unpleasant sensation that elicits a desire to scratch, subjectively quantified by intensity, severity, location, and intractability. It may be proposed that itch is akin to pain because both sensations are thought to be transmitted from the skin to the central nervous system (CNS) through nociceptive small-caliber C nerve fibers. The perception of pruritus, much like the perception of pain, is greatly altered by psychological and CNS factors, accounting for great subjective variability between individuals in perceived pruritus from the same pruritogen. Because of the subjective nature of pruritus, the lack of a precise definition, and only recent development of a suitable murine model, pruritus is a disorder that has not been researched adequately.
 

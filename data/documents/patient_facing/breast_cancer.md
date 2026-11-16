@@ -12,7 +12,6 @@
 > Pages last updated: December 2, 2025; March 4, 2026.
 > Curated excerpt: water-filled to ~2500 words across 4 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## What Is Breast Cancer?
 
 Breast cancer is cancer that starts in the breast. It can start in one or both breasts. Breast cancer happens when cells in the breast grow without control, creating a mass called a tumor that may spread elsewhere in the body. Breast cancer mostly affects females aged 45 and older, but anyone with breasts can get breast cancer. It is rare in children and males.

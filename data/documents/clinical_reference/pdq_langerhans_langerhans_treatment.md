@@ -5,10 +5,7 @@
 > PDQ last updated: January 6, 2025.
 > Curated excerpt: water-filled to ~7000 words across 4 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Langerhans Cell Histiocytosis (LCH)
-
-Go to Patient Version
 
 Histiocytic diseases in children and adults are caused by an abnormal accumulation of cells of the mononuclear phagocytic system. This summary discusses only Langerhans cell histiocytosis (LCH), a myeloid-derived dendritic cell disorder.
 

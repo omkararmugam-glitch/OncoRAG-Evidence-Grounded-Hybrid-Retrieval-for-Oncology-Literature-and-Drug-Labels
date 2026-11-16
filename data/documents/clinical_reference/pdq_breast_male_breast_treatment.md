@@ -5,7 +5,6 @@
 > PDQ last updated: February 28, 2025.
 > Curated excerpt: all 6 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Male Breast Cancer
 
 ### Incidence and Mortality

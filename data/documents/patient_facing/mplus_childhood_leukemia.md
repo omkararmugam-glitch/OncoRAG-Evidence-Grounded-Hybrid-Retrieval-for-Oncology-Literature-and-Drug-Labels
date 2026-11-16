@@ -85,5 +85,3 @@ The treatments for leukemia depend on which type it is, how severe the leukemia 
 - Targeted therapy, which uses drugs or other substances that attack specific cancer cells with less harm to normal cells
 
 Treatment for childhood leukemia is often successful. But the treatments can cause complications right away or later in life. Children who survived leukemia will need follow-up care the rest of their lives to watch for and treat any complications they may have.
-
-NIH: National Cancer Institute

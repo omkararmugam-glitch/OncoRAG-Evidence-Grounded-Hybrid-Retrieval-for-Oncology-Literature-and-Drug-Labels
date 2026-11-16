@@ -50,5 +50,3 @@ Talk with your provider about how often you should be screened for cervical canc
 If you are over age 65 and have had regular Pap smear screenings with normal results, your provider may tell you that you no longer need them. If you have HIV, you may need to continue screenings after age 65.
 
 You don't need cervical cancer screening if you had a total hysterectomy (surgery to remove your uterus and cervix) because of a condition that was not cancer. But if your hysterectomy was related to cervical cancer or precancer, ask your provider whether you need screening.
-
-NIH: National Cancer Institute

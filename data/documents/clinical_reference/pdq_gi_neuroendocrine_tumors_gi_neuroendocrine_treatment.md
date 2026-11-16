@@ -5,10 +5,7 @@
 > PDQ last updated: May 9, 2025.
 > Curated excerpt: water-filled to ~7000 words across 12 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Gastrointestinal Neuroendocrine (Carcinoid) Tumors
-
-Go to Patient Version
 
 ### Epidemiology
 

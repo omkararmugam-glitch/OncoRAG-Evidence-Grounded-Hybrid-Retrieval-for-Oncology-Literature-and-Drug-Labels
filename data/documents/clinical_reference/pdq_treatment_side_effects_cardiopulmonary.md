@@ -5,10 +5,7 @@
 > PDQ last updated: February 20, 2025.
 > Curated excerpt: water-filled to ~7000 words across 6 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## Overview
-
-Go to Patient Version
 
 Patients with cancer often have comorbid medical problems. Patients older than 65 years bear a disproportionate burden of cancer as well as increased prevalence of medical problems such as chronic obstructive pulmonary disease, heart disease, diabetes, and hypertension. In both primary care and cancer care settings, unexplained symptoms often frustrate physicians and patients. Because many advanced cancers spread to the thorax, symptoms such as dyspnea, cough, chest pain, and palpitations are common. Sorting out the likely cause of these problems and developing appropriate interventions can be difficult. Evidence-based recommendations describing various approaches to cancer-related fatigue, anorexia, depression, and dyspnea have been published. Cancer patients are also often at higher risk of developing pulmonary infections.
 

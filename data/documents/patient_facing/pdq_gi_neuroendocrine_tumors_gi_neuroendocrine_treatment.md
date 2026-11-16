@@ -5,10 +5,7 @@
 > PDQ last updated: February 20, 2025.
 > Curated excerpt: water-filled to ~2500 words across 10 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Gastrointestinal Neuroendocrine Tumors
-
-Go to Health Professional Version
 
 ### A gastrointestinal neuroendocrine tumor is cancer that forms in the lining of the gastrointestinal tract.
 

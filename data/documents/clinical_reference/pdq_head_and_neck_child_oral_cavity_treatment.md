@@ -5,7 +5,6 @@
 > PDQ last updated: September 16, 2024.
 > Curated excerpt: all 7 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## Incidence
 
 More than 90% of tumors and tumor-like lesions in the oral cavity are benign. Oral cavity cancer is extremely rare in children and adolescents. According to the Surveillance, Epidemiology, and End Results Program Stat Fact Sheets, only 0.4% of all cases are diagnosed in patients younger than 20 years. From 2017 to 2021, the age-adjusted incidence rate for this population was 0.2 cases per 100,000.

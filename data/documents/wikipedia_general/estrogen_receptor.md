@@ -56,5 +56,3 @@ Some ERs interact with cell membranes by binding to caveolin-1 and forming compl
 Glycogen synthase kinase-3 (GSK)-3β inhibits nuclear ER transcription by preventing phosphorylation of serine 118 on nuclear ERα. The PI3K/AKT and MAPK/ERK pathways can phosphorylate GSK-3β, thereby removing its inhibitory effect, with the latter pathway acting via rsk.
 
 17β-Estradiol has been shown to activate the G protein-coupled receptor GPR30. However, the subcellular localization and precise role of this receptor remain controversial.
-
-## Clinical significance

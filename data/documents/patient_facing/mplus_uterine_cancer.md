@@ -67,5 +67,3 @@ You may have more than one type of treatment. Other treatments may include:
 ## Can uterine cancer be prevented?
 
 There is no sure way to prevent uterine cancer. But you can do things that may help lower your risk such as aiming for a healthy weight, getting regular physical activity, and talking to your provider about the benefits and risks of hormone therapy.
-
-NIH: National Cancer Institute

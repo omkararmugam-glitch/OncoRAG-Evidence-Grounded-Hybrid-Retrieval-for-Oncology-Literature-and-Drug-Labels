@@ -51,7 +51,7 @@ The optimal duration of therapy is not known, however, in two breast cancer stud
 
 **Calcium and Vitamin D Supplementation.** In the absence of hypercalcemia, patients with predominantly lytic bone metastases or multiple myeloma, who are at risk of calcium or vitamin D deficiency, and patients with Paget’s disease of the bone, should be given oral calcium and vitamin D supplementation in order to minimize the risk of hypocalcemia.
 
-**Method of Administration.** DUE TO THE RISK OF CLINICALLY SIGNIFICANT DETERIORATION IN RENAL FUNCTION, WHICH MAY PROGRESS TO RENAL FAILURE, SINGLE DOSES OF PAMIDRONATE DISODIUM SHOULD NOT EXCEED 90 MG. (SEE)
+**Method of Administration.** DUE TO THE RISK OF CLINICALLY SIGNIFICANT DETERIORATION IN RENAL FUNCTION, WHICH MAY PROGRESS TO RENAL FAILURE, SINGLE DOSES OF PAMIDRONATE DISODIUM SHOULD NOT EXCEED 90 MG.
 There must be strict adherence to the intravenous administration recommendations for pamidronate disodium in order to decrease the risk of deterioration in renal function.
 
 **Hypercalcemia of Malignancy.** The daily dose must be administered as an intravenous infusion over at least 2 to 24 hours for the 60 mg and 90 mg doses. The recommended dose should be diluted in 1000 mL of sterile 0.45% or 0.9% Sodium Chloride, USP, or 5% Dextrose Injection, USP. This infusion solution is stable for up to 24 hours at room temperature.
@@ -71,11 +71,11 @@ Pamidronate disodium is contraindicated in patients with clinically significant 
 ## Warnings
 
 **Deterioration in Renal Function.** Bisphosphonates, including pamidronate disodium, have been associated with renal toxicity manifested as deterioration of renal function and potential renal failure.
-DUE TO THE RISK OF CLINICALLY SIGNIFICANT DETERIORATION IN RENAL FUNCTION, WHICH MAY PROGRESS TO RENAL FAILURE, SINGLE DOSES OF PAMIDRONATE DISODIUM SHOULD NOT EXCEED 90 MG (see). Renal deterioration, progression to renal failure, and dialysis have been reported in patients after the initial or a single dose of pamidronate disodium.
+DUE TO THE RISK OF CLINICALLY SIGNIFICANT DETERIORATION IN RENAL FUNCTION, WHICH MAY PROGRESS TO RENAL FAILURE, SINGLE DOSES OF PAMIDRONATE DISODIUM SHOULD NOT EXCEED 90 MG. Renal deterioration, progression to renal failure, and dialysis have been reported in patients after the initial or a single dose of pamidronate disodium.
 Focal segmental glomerulosclerosis (including the collapsing variant) with or without nephrotic syndrome, which may lead to renal failure, has been reported in pamidronate disodium–treated patients, particularly in the setting of multiple myeloma and breast cancer. Some of these patients had gradual improvement in renal status after pamidronate disodium was discontinued.
-Patients who receive pamidronate disodium should have serum creatinine assessed prior to each treatment. Patients treated with pamidronate disodium for bone metastases should have the dose withheld if renal function has deteriorated. (See)
+Patients who receive pamidronate disodium should have serum creatinine assessed prior to each treatment. Patients treated with pamidronate disodium for bone metastases should have the dose withheld if renal function has deteriorated.
 PREGNANCY: PAMIDRONATE DISODIUM SHOULD NOT BE USED DURING PREGNANCY
-Pamidronate disodium may cause fetal harm when administered to a pregnant woman. (See)
+Pamidronate disodium may cause fetal harm when administered to a pregnant woman.
 There are no studies in pregnant women using pamidronate disodium. If the patient becomes pregnant while taking this drug, the patient should be apprised of the potential harm to the fetus. Women of childbearing potential should be advised to avoid becoming pregnant.
 Studies conducted in young rats have reported the disruption of dental dentine formation following single- and multi-dose administration of bisphosphonates. The clinical significance of these findings is unknown.
 
@@ -109,8 +109,8 @@ Bisphosphonates are incorporated into the bone matrix, from where they are gradu
 
 **Renal Toxicity.** In a study of the safety and efficacy of pamidronate disodium 90 mg (2 hour infusion) versus Zometa 4 mg (15 minute infusion) in bone metastases patients with multiple myeloma or breast cancer, renal deterioration was defined as an increase in serum creatinine of 0.5 mg/dL for patients with normal baseline creatinine (<1.4 mg/dL) or an increase of 1.0 mg/dL for patients with an abnormal baseline creatinine (≥1.4 mg/dL). The following are data on the incidence of renal deterioration in patients in this trial. See table below.
 
-**Post-Marketing Experience.** The following adverse reactions have been reported in post-marketing use: General: reactivation of Herpes simplex and Herpes zoster, influenza-like symptoms; CNS: confusion and visual hallucinations, sometimes in the presence of electrolyte imbalance; Skin: rash, pruritus; Special senses: conjunctivitis; Renal: focal segmental glomerulosclerosis including the collapsing variant, nephrotic syndrome; Laboratory abnormalities: hyperkalemia, hypernatremia, hematuria. Rare instances of allergic manifestations have been reported, including hypotension, dyspnea, or angioedema, and very rarely, anaphylactic shock. Pamidronate disodium is contraindicated in patients with clinically significant hypersensitivity to pamidronate disodium or other bisphosphonates (see).
-Cases of osteonecrosis (primarily of the jaws) have been reported since market introduction. Osteonecrosis of the jaws has other well documented multiple risk factors. It is not possible to determine if these events are related to pamidronate disodium or other bisphosphonates, to concomitant drugs or other therapies (e.g., chemotherapy, radiotherapy, corticosteroid), to patient’s underlying disease, or to other comorbid risk factors (e.g., anemia, infection, preexisting oral disease). (See)
+**Post-Marketing Experience.** The following adverse reactions have been reported in post-marketing use: General: reactivation of Herpes simplex and Herpes zoster, influenza-like symptoms; CNS: confusion and visual hallucinations, sometimes in the presence of electrolyte imbalance; Skin: rash, pruritus; Special senses: conjunctivitis; Renal: focal segmental glomerulosclerosis including the collapsing variant, nephrotic syndrome; Laboratory abnormalities: hyperkalemia, hypernatremia, hematuria. Rare instances of allergic manifestations have been reported, including hypotension, dyspnea, or angioedema, and very rarely, anaphylactic shock. Pamidronate disodium is contraindicated in patients with clinically significant hypersensitivity to pamidronate disodium or other bisphosphonates.
+Cases of osteonecrosis (primarily of the jaws) have been reported since market introduction. Osteonecrosis of the jaws has other well documented multiple risk factors. It is not possible to determine if these events are related to pamidronate disodium or other bisphosphonates, to concomitant drugs or other therapies (e.g., chemotherapy, radiotherapy, corticosteroid), to patient’s underlying disease, or to other comorbid risk factors (e.g., anemia, infection, preexisting oral disease).
 
 ## Drug Interactions
 
@@ -132,7 +132,7 @@ Of the total number of subjects in clinical studies of pamidronate disodium, app
 
 ## Overdosage
 
-There have been several cases of drug maladministration of intravenous pamidronate disodium in hypercalcemia patients with total doses of 225 mg to 300 mg given over 21/2 to 4 days. All of these patients survived, but they experienced hypocalcemia that required intravenous and/or oral administration of calcium. Single doses of pamidronate disodium should not exceed 90 mg and the duration of the intravenous infusion should be no less than 2 hours. (See).
+There have been several cases of drug maladministration of intravenous pamidronate disodium in hypercalcemia patients with total doses of 225 mg to 300 mg given over 21/2 to 4 days. All of these patients survived, but they experienced hypocalcemia that required intravenous and/or oral administration of calcium. Single doses of pamidronate disodium should not exceed 90 mg and the duration of the intravenous infusion should be no less than 2 hours..
 In addition, one obese woman (95 kg) who was treated with 285 mg of pamidronate disodium/day for 3 days experienced high fever (39.5°C), hypotension (from 170/90 mmHg to 90/60 mmHg), and transient taste perversion, noted about 6 hours after the first infusion. The fever and hypotension were rapidly corrected with steroids.
 If overdosage occurs, symptomatic hypocalcemia could also result; such patients should be treated with short-term intravenous calcium.
 

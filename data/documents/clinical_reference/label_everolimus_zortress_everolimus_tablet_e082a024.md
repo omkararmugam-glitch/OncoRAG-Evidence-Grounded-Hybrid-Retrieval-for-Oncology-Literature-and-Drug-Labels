@@ -179,5 +179,3 @@ In a pre- and post-natal development study in rats, animals were dosed from impl
 ## Use in Specific Populations > Pediatric Use
 
 The safe and effective use of Zortress in kidney or liver transplant patients younger than 18 years of age has not been established.
-
-## Use in Specific Populations > Geriatric Use

@@ -5,10 +5,7 @@
 > PDQ last updated: April 24, 2025.
 > Curated excerpt: water-filled to ~7000 words across 6 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Cancer Pain
-
-Go to Patient Version
 
 Pain is one of the most common symptoms in patients with cancer and often has a negative impact on their functional status and quality of life (QOL). This summary provides evidence-based, up-to-date, and practical information on the management of cancer pain.
 

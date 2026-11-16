@@ -5,10 +5,7 @@
 > PDQ last updated: May 7, 2025.
 > Curated excerpt: all 5 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Cancer of Unknown Primary
-
-Go to Patient Version
 
 A cancer of unknown primary (CUP) is defined as a biopsy-confirmed malignancy with no established primary site after pathological evaluation and radiographic studies. With the advent of comprehensive genomic profiling and positron emission tomography–computed tomography scanning, less than 1% of new cancer diagnoses are designated as CUP.
 

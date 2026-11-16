@@ -27,7 +27,7 @@ Individualize the dose and dosing schedule of IDAMYCIN PFS based on the specific
 **2.2 Dosage Modifications for Adverse Reactions.** Cardiomyopathy
 Discontinue IDAMYCIN PFS in patients who develop signs or symptoms of cardiomyopathy.
 Myelosuppression
-If patients develop severe myelosuppression, reduce the dose of IDAMYCIN PFS by 25% or as clinically indicated in subsequent cycles [see.
+If patients develop severe myelosuppression, reduce the dose of IDAMYCIN PFS by 25% or as clinically indicated in subsequent cycles.
 Mucositis
 If patients develop severe mucositis with IDAMYCIN PFS, reduce the dose by 25% in subsequent cycles. If a second cycle is planned, delay administration in patients who develop severe mucositis until this adverse reaction has resolved.
 
@@ -72,8 +72,7 @@ Discontinue IDAMYCIN PFS in patients who develop signs or symptoms of cardiomyop
 
 **5.3 Severe Local Tissue Necrosis with Extravasation.** Extravasation of IDAMYCIN PFS at the site of intravenous administration can cause severe local tissue injury including blistering, ulceration, thrombophlebitis, and necrosis requiring wide excision of the affected area and skin grafting.
 Monitor patients during the IDAMYCIN PFS infusion for signs and symptoms of extravasation (including erythematous streaking, burning, or stinging sensations, thrombosis) or perivenous infiltration.
-If extravasation occurs during administration, immediately discontinue the intravenous injection or continuous intravenous infusion of IDAMYCIN PFS and manage per institutional guidelines [see
-
+If extravasation occurs during administration, immediately discontinue the intravenous injection or continuous intravenous infusion of IDAMYCIN PFS and manage per institutional guidelines
 **5.4 Severe Myelosuppression.** Severe myelosuppression resulting in severe infection, septic shock, hemorrhage, or death may occur during treatment with IDAMYCIN PFS, and some patients may require blood product transfusions.
 Obtain complete blood counts prior to each treatment and closely monitor patients during treatment for possible clinical complications due to myelosuppression. Delay next dose of IDAMYCIN PFS if severe myelosuppression has not improved. Consider dose reduction for patients with prolonged myelosuppression.
 Discontinue IDAMYCIN PFS in patients who develop severe myelosuppression.
@@ -86,8 +85,7 @@ Clinical signs and symptoms of hypersensitivity may include, but are not limited
 
 **5.7 Use in Patients with Renal Impairment.** Renal impairment may result in increased risk of toxicity in patients treated with IDAMYCIN PFS.
 Assess renal function prior to and during treatment with IDAMYCIN PFS.
-Reduce the dose of IDAMYCIN PFS in patients on dialysis or those with GFR <30 mL/min [see
-
+Reduce the dose of IDAMYCIN PFS in patients on dialysis or those with GFR <30 mL/min
 **5.8 Use in Patients with Hepatic Impairment.** Hepatic impairment may result in increased risk of toxicity in patients treated with IDAMYCIN PFS.
 Obtain liver tests including ALT, AST, alkaline phosphatase, and bilirubin prior to and during therapy.
 Reduce the dose of IDAMYCIN PFS in patients with serum bilirubin levels of 2.6 to 5 mg/dL. Avoid use of IDAMYCIN PFS in patients with serum bilirubin greater than 5 mg/dL.

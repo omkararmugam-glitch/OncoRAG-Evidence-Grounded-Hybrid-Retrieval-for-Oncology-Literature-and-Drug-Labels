@@ -5,10 +5,7 @@
 > PDQ last updated: April 10, 2025.
 > Curated excerpt: water-filled to ~2500 words across 5 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Pheochromocytoma and Paraganglioma
-
-Go to Health Professional Version
 
 ### Pheochromocytoma and paraganglioma are rare tumors that come from the same type of tissue.
 

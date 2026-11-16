@@ -183,5 +183,3 @@ The pharmacokinetics of fulvestrant were evaluated after a single dose of 100 mg
 A dose of fulvestrant 250 mg is recommended in patients with moderate hepatic impairment (Child-Pugh class B).
 
 **8.7 Renal Impairment.** Negligible amounts of fulvestrant are eliminated in urine; therefore, a study in patients with renal impairment was not conducted. In the advanced breast cancer trials, fulvestrant concentrations in women with estimated creatinine clearance as low as 30 mL/min were similar to women with normal creatinine.
-
-## Use in Specific Populations > Pregnancy

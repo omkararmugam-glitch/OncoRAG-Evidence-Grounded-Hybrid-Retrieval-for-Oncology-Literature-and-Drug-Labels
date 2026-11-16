@@ -5,10 +5,7 @@
 > PDQ last updated: May 8, 2025.
 > Curated excerpt: all 4 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## What Is Screening?
-
-Go to Health Professional Version
 
 Screening is looking for cancer before a person has any symptoms. This can help find cancer at an early stage. When abnormal tissue or cancer is found early, it may be easier to treat. By the time symptoms appear, cancer may have begun to spread.
 
@@ -36,12 +33,6 @@ Oral cavity cancer forms in any of these tissues of the oral cavity:
 
 Pharyngeal cancer forms in the tissues of the pharynx (throat), including the nasopharynx, oropharynx, and hypopharynx. This summary covers nasopharyngeal cancer, which forms in the tissue of the nasopharynx (the upper part of the throat behind the nose).
 
-Other PDQ summaries containing information related to oral cavity and nasopharyngeal cancers include:
-
-- Oral Cavity, Oropharyngeal, Hypopharyngeal, and Laryngeal Cancers Prevention
-- Lip and Oral Cavity Cancer Treatment
-- Nasopharyngeal Cancer Treatment
-
 ### The number of new cases of oral cavity and nasopharyngeal cancers and the number of deaths from these cancers vary by sex and geographic region.
 
 From 2012 to 2021, the number of new cases of oral cavity cancer in the United States increased slightly each year.
@@ -57,11 +48,6 @@ Nasopharyngeal cancer is rare in the United States. Some indigenous populations 
 Anything that increases your chance of getting a disease is called a risk factor. Anything that decreases your chance of getting a disease is called a protective factor.
 
 Being infected with Epstein-Barr virus (EBV) increases the risk of nasopharyngeal cancer.
-
-Other PDQ summaries containing information related to oral cavity and nasopharyngeal cancers include:
-
-- Oral Cavity, Oropharyngeal, Hypopharyngeal, and Laryngeal Cancers Prevention
-- Lip and Oral Cavity Cancer Treatment
 
 ## Oral Cavity and Nasopharyngeal Cancers Screening
 

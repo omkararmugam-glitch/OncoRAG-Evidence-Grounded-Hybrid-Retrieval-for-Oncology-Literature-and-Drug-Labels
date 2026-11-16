@@ -37,7 +37,7 @@ Dose Calculation
 For patients with body surface area (BSA) of 2.2 m2 or less, calculate the Kyprolis dose using actual BSA. Dose adjustments do not need to be made for weight changes of 20% or less.
 For patients with a BSA greater than 2.2 m2, calculate the Kyprolis dose using a BSA of 2.2 m2.
 
-Once Weekly 20/70 mg/m2 (30-minute infusion)
+Once Weekly 20/70 mg/m2(30-minute infusion)
 Kyprolis once weekly 20/70 mg/m2 administered in combination with
 dexamethasone (Kd),
 daratumumab plus dexamethasone (DKd), or
@@ -163,7 +163,7 @@ Progressive Multifocal Leukoencephalopathy
 ## Use in Specific Populations > Pregnancy
 
 Risk Summary
-Kyprolis can cause fetal harm based on findings from animal studies and its mechanism of action. There are no available data on Kyprolis use in pregnant women to evaluate for drug-associated risks. Kyprolis caused embryo-fetal lethality in rabbits at doses lower than the clinical dose (see). Advise pregnant women of the potential risk to the fetus.
+Kyprolis can cause fetal harm based on findings from animal studies and its mechanism of action. There are no available data on Kyprolis use in pregnant women to evaluate for drug-associated risks. Kyprolis caused embryo-fetal lethality in rabbits at doses lower than the clinical dose. Advise pregnant women of the potential risk to the fetus.
 In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2%–4% and 15%–20%, respectively.
 
 Data
@@ -199,5 +199,3 @@ Carfilzomib is a tetrapeptide epoxyketone proteasome inhibitor that irreversibly
 ## Clinical Pharmacology > Pharmacodynamics
 
 Intravenous carfilzomib administration resulted in suppression of proteasome chymotrypsin-like (CT-L) activity when measured in blood 1 hour after the first dose. Doses of carfilzomib ≥ 15 mg/m2 with or without lenalidomide and dexamethasone induced a ≥ 80% inhibition of the CT-L activity of the proteasome. In addition, carfilzomib, 20 mg/m2 intravenously as a single agent, resulted in a mean inhibition of the low molecular mass polypeptide 2 (LMP2) and multicatalytic endopeptidase complex-like 1 (MECL1) subunits of the proteasome ranging from 26% to 32% and 41% to 49%, respectively. Proteasome inhibition was maintained for ≥ 48 hours following the first dose of carfilzomib for each week of dosing.
-
-## Clinical Pharmacology > Pharmacokinetics

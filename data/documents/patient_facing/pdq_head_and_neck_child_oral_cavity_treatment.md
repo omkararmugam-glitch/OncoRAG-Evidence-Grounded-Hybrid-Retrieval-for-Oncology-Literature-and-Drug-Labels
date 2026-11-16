@@ -5,7 +5,6 @@
 > PDQ last updated: March 12, 2025.
 > Curated excerpt: all 9 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## What is childhood oral cavity cancer?
 
 Childhood oral cavity cancer is a rare type of cancer that forms in the mouth. There are several types of oral cavity cancers, including lymphoma, sarcoma, squamous cell carcinoma, and mucoepidermoid carcinoma. Most of the tumors (more than 90%) that children get in their mouth are not cancer. All types of tumors in the mouth can affect eating or speaking and need treatment.

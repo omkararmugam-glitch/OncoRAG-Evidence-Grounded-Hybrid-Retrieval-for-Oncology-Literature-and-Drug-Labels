@@ -195,5 +195,3 @@ No clinically significant differences in the pharmacokinetics of tarlatamab-dlle
 The effects of severe renal impairment (eGFR 15 to < 30 mL/min), end-stage renal disease (eGFR <15 mL/min), or moderate to severe hepatic impairment (total bilirubin > 1.5 × ULN and any AST) on the pharmacokinetics of tarlatamab-dlle are unknown.
 Effects of Tarlatamab-dlle on CYP450 Substrates
 Tarlatamab-dlle causes transient release of cytokines that may suppress CYP450 enzymes and may result in an increased exposure of concomitant CYP substrates during and up to 14 days after occurrence of cytokine release syndrome.
-
-## Clinical Studies

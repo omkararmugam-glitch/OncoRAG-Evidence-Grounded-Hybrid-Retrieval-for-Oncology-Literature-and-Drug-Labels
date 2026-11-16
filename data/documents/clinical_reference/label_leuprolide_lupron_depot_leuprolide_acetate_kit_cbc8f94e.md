@@ -40,18 +40,18 @@ Inject the suspension immediately or discard if not used within two hours, becau
 2. To prepare for injection, screw the white plunger into the end stopper until the stopper begins to turn (see and).
 Figure 1
 Figure 2
-3. Hold the syringe UPRIGHT. Release the diluent by SLOWLY PUSHING (6 to 8 seconds) the plunger until the first middle stopper is at the blue line in the middle of the barrel (see).
+3. Hold the syringe UPRIGHT. Release the diluent by SLOWLY PUSHING (6 to 8 seconds) the plunger until the first middle stopper is at the blue line in the middle of the barrel.
 Figure 3
-4. Keep the syringe UPRIGHT. Mix the microspheres (powder) thoroughly by gently shaking the syringe until the powder forms a uniform suspension. The suspension will appear milky. If the powder adheres to the stopper or caking/clumping is present, tap the syringe with your finger to disperse. DO NOT USE if any of the powder has not gone into suspension (see).
+4. Keep the syringe UPRIGHT. Mix the microspheres (powder) thoroughly by gently shaking the syringe until the powder forms a uniform suspension. The suspension will appear milky. If the powder adheres to the stopper or caking/clumping is present, tap the syringe with your finger to disperse. DO NOT USE if any of the powder has not gone into suspension.
 Figure 4
 5. Keep the syringe UPRIGHT. With the opposite hand pull the needle cap upward without twisting.
 6. Keep the syringe UPRIGHT. Advance the plunger to expel the air from the syringe. Now the syringe is ready for injection.
-7. After cleaning the injection site with an alcohol swab, administer the intramuscular injection by inserting the needle at a 90 degree angle into the gluteal area, anterior thigh, or deltoid; injection sites should be alternated (see).
+7. After cleaning the injection site with an alcohol swab, administer the intramuscular injection by inserting the needle at a 90 degree angle into the gluteal area, anterior thigh, or deltoid; injection sites should be alternated.
 Figure 5
-NOTE: If a blood vessel is accidentally penetrated, aspirated blood will be visible just below the luer lock (see) and can be seen through the transparent LuproLoc safety device. If blood is present, remove the needle immediately. Do not inject the medication.
+NOTE: If a blood vessel is accidentally penetrated, aspirated blood will be visible just below the luer lock and can be seen through the transparent LuproLoc safety device. If blood is present, remove the needle immediately. Do not inject the medication.
 Figure 6
 8. Inject the entire contents of the syringe intramuscularly.
-9. Withdraw the needle. Once the syringe has been withdrawn, immediately activate the LuproLoc® safety device by pushing the arrow on the lock upward towards the needle tip with the thumb or finger, as illustrated, until the needle cover of the safety device over the needle is fully extended and a CLICK is heard or felt (see).
+9. Withdraw the needle. Once the syringe has been withdrawn, immediately activate the LuproLoc® safety device by pushing the arrow on the lock upward towards the needle tip with the thumb or finger, as illustrated, until the needle cover of the safety device over the needle is fully extended and a CLICK is heard or felt.
 Figure 7
 10. Dispose of the syringe according to local regulations/procedures.
 
@@ -192,5 +192,3 @@ Administration of leuprolide acetate has resulted in inhibition of the growth of
 
 In humans, administration of leuprolide acetate results in an initial increase in circulating concentrations of luteinizing hormone (LH) and follicle stimulating hormone (FSH), leading to a transient increase in concentrations of the gonadal steroids (testosterone and dihydrotestosterone in males, and estrone and estradiol in premenopausal females). However, continuous administration of leuprolide acetate results in decreased concentrations of LH and FSH. In males, testosterone is reduced to castrate concentrations. In premenopausal females, estrogens are reduced to postmenopausal concentrations. These decreases occur within two to four weeks after initiation of treatment, and castrate concentrations of testosterone in prostatic cancer patients have been demonstrated for more than five years.
 Leuprolide acetate is not active when given orally.
-
-## Clinical Pharmacology > Pharmacokinetics

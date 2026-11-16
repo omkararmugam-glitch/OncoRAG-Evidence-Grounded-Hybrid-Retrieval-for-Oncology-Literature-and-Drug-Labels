@@ -32,8 +32,6 @@ For many assays, different assay techniques are available. It is important that 
 
 Interlaboratory proficiency testing for tumor marker tests, and for clinical tests more generally, is routine in Europe and an emerging field in the United States. New York state is prominent in advocating such research.
 
-## List of commonly used markers
-
 ## Accuracy and specific use
 
 The ideal tumor marker has the following characteristics:

@@ -5,7 +5,6 @@
 > PDQ last updated: February 26, 2025.
 > Curated excerpt: all 3 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## Childhood Laryngeal Cancer
 
 ### Incidence

@@ -124,7 +124,7 @@ Specific Populations
 Patients with Renal Impairment
 The pharmacokinetics of glucarpidase in the absence of methotrexate were studied in 4 subjects with severe renal impairment (CLcr <30 mL/min). Following a dose of VORAXAZE of 50 Units/kg, the mean pharmacokinetic parameters were similar to those observed in healthy subjects except for a longer half-life of 8.2 hours in subjects with severe renal impairment as compared to 5.6 hours in healthy subjects using an enzymatic assay to measure serum glucarpidase activity levels.
 Drug Interaction Studies
-In patients with cancer receiving high-dose methotrexate (≥1 g/m 2) and leucovorin rescue, a VORAXAZE dose of 50 Units/kg administered intravenously 2 hours before leucovorin, reduced (6S)-leucovorin AUC 0-3hby 33% and C maxby 52% and reduced its active metabolite (6S)-5-methyltetrahydrofolate AUC 0-3hby 92% and C maxby 93%.
+In patients with cancer receiving high-dose methotrexate (≥1 g/m2) and leucovorin rescue, a VORAXAZE dose of 50 Units/kg administered intravenously 2 hours before leucovorin, reduced (6S)-leucovorin AUC 0-3hby 33% and C maxby 52% and reduced its active metabolite (6S)-5-methyltetrahydrofolate AUC 0-3hby 92% and C maxby 93%.
 
 ## Clinical Studies
 

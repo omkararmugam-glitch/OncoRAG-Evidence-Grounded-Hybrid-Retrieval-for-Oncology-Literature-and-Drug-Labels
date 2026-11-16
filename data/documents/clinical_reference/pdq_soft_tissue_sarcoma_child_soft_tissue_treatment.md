@@ -5,7 +5,6 @@
 > PDQ last updated: April 21, 2025.
 > Curated excerpt: water-filled to ~7000 words across 17 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Childhood Soft Tissue Sarcoma
 
 Dramatic improvements in survival have been achieved for children and adolescents with cancer. Between 1975 and 2020, childhood cancer mortality decreased by more than 50%. Childhood and adolescent cancer survivors require close monitoring because cancer therapy side effects may persist or develop months or years after treatment. For information about the incidence, type, and monitoring of late effects in childhood and adolescent cancer survivors, see Late Effects of Treatment for Childhood Cancer.

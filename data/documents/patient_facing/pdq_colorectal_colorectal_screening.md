@@ -5,10 +5,7 @@
 > PDQ last updated: May 2, 2025.
 > Curated excerpt: all 4 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## What Is Screening?
-
-Go to Health Professional Version
 
 Screening is looking for cancer before a person has any symptoms. This can help find cancer at an early stage. When abnormal tissue or cancer is found early, it may be easier to treat. By the time symptoms appear, cancer may have begun to spread.
 
@@ -26,13 +23,6 @@ The colon and rectum are parts of the body's digestive system. The digestive sys
 
 Cancer that begins in the colon is called colon cancer, and cancer that begins in the rectum is called rectal cancer. Cancer that begins in either of these organs may also be called colorectal cancer.
 
-Other PDQ summaries containing information related to colorectal cancer include:
-
-- Colorectal Cancer Prevention
-- Colon Cancer Treatment
-- Rectal Cancer Treatment
-- Genetics of Colorectal Cancer (written for health professionals)
-
 ### Colorectal cancer is the second leading cause of death from cancer in the United States.
 
 Colorectal cancer is the third most common cancer worldwide and the second leading cause of cancer death in the United States when numbers for men and women are combined. Between 2012 and 2021, the number of new colorectal cancer cases in the United States decreased. This decline was largely driven by falling rates in adults aged 65 and older, who continue to have the highest overall rates of colorectal cancer. The drop in older adults may be due in part to increased colorectal cancer screening, which can detect and remove precancerous growths before they develop into cancer. However, trends vary by age group. Among adults younger than 50, the number of new cases of colorectal cancer rose by about 2.4% per year, the largest increase among all age groups. In people aged 50 to 64, the number of new cases increased slightly per year.
@@ -42,8 +32,6 @@ Since 1970, the death rate from colorectal cancer has declined in men and women.
 ### Different factors increase or decrease the risk of getting colorectal cancer.
 
 Anything that increases your chance of getting a disease is called a risk factor. Anything that decreases your chance of getting a disease is called a protective factor.
-
-Learn more about risk factors and protective factors for colorectal cancer in Colorectal Cancer Prevention.
 
 ## Colorectal Cancer Screening
 

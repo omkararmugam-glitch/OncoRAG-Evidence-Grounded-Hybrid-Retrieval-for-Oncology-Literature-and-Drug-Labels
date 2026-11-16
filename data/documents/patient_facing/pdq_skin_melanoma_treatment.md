@@ -5,10 +5,7 @@
 > PDQ last updated: May 16, 2025.
 > Curated excerpt: water-filled to ~2500 words across 8 sections. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Melanoma
-
-Go to Health Professional Version
 
 ### There are different types of cancer that start in the skin.
 
@@ -157,8 +154,6 @@ The way the chemotherapy is given depends on the type and stage of the cancer be
 
 Radiation therapy uses high-energy x-rays or other types of radiation to kill cancer cells or keep them from growing. External radiation therapy uses a machine outside the body to send radiation toward the area of the body with cancer. External radiation therapy is used to treat melanoma and may also be used as palliative therapy to relieve symptoms and improve quality of life.
 
-Learn more about External Beam Radiation Therapy for Cancer and Radiation Therapy Side Effects.
-
 **Immunotherapy.**
 
 Immunotherapy helps a person's immune system fight cancer. Your doctor may suggest biomarker tests to help predict your response to certain immunotherapy drugs. Learn more about Biomarker Testing for Cancer Treatment.
@@ -175,8 +170,6 @@ Immunotherapy drugs used to treat melanoma include:
 - pembrolizumab
 - tebentafusp-tebn
 
-Learn more about Immunotherapy to Treat Cancer.
-
 **Targeted therapy.**
 
 Targeted therapy uses drugs or other substances to identify and attack specific cancer cells. Your doctor may suggest biomarker tests to help predict your response to certain targeted therapy drugs. Learn more about Biomarker Testing for Cancer Treatment.
@@ -189,8 +182,6 @@ Targeted therapies used to treat melanoma include:
 - encorafenib
 - trametinib
 - vemurafenib
-
-Learn more about Targeted Therapy to Treat Cancer.
 
 **Oncolytic virus therapy.**
 

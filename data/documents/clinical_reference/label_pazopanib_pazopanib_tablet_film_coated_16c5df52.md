@@ -190,5 +190,3 @@ Coadministration of pazopanib with agents with narrow therapeutic windows that a
 **7.4 Concomitant Use with Gastric Acid-Reducing Agents.** Concomitant use of pazopanib with esomeprazole, a PPI, decreased the exposure of pazopanib. Avoid concomitant use of pazopanib with gastric acid-reducing agents. If concomitant administration with a gastric acid-reducing agent cannot be avoided, consider short-acting antacids in place of PPIs and H2-receptor antagonists. Separate short-acting antacid and pazopanib dosing by several hours to avoid a reduction in pazopanib exposure.
 
 **7.5 Drugs That Prolong the QT Interval.** Pazopanib is associated with QTc interval prolongation. Avoid coadministration of pazopanib with drugs known to prolong the QT/QTc interval.
-
-## Use in Specific Populations

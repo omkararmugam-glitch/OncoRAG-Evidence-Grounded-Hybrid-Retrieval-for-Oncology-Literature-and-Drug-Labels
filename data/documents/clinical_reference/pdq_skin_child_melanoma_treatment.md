@@ -5,10 +5,7 @@
 > PDQ last updated: April 3, 2025.
 > Curated excerpt: all 8 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## Incidence
-
-Go to Patient Version
 
 Melanoma is rare in children. However, it is the most common skin cancer in children, followed by basal cell carcinomas and squamous cell carcinomas.
 

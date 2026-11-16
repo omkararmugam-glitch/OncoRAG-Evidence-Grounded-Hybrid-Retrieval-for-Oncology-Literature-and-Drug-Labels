@@ -23,5 +23,3 @@ Symptoms can include:
 Tests to diagnose bile duct cancer may include a physical exam, imaging tests of the liver and bile ducts, blood tests, and a biopsy.
 
 Treatments include surgery, radiation therapy, and chemotherapy.
-
-NIH: National Cancer Institute

@@ -169,7 +169,7 @@ Ocular Toxicity
 ## Use in Specific Populations > Pregnancy
 
 Risk Summary
-Based on the mechanism of action and findings in animal models, RYBREVANT can cause fetal harm when administered to a pregnant woman. There are no available data on the use of RYBREVANT in pregnant women or animal data to assess the risk of RYBREVANT in pregnancy. Disruption or depletion of EGFR in animal models resulted in impairment of embryo-fetal development including effects on placental, lung, cardiac, skin, and neural development. The absence of EGFR or MET signaling has resulted in embryo lethality, malformations, and post-natal death in animals (see). Advise pregnant women of the potential risk to a fetus.
+Based on the mechanism of action and findings in animal models, RYBREVANT can cause fetal harm when administered to a pregnant woman. There are no available data on the use of RYBREVANT in pregnant women or animal data to assess the risk of RYBREVANT in pregnancy. Disruption or depletion of EGFR in animal models resulted in impairment of embryo-fetal development including effects on placental, lung, cardiac, skin, and neural development. The absence of EGFR or MET signaling has resulted in embryo lethality, malformations, and post-natal death in animals. Advise pregnant women of the potential risk to a fetus.
 In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2% to 4% and 15% to 20%, respectively.
 
 Data
@@ -218,5 +218,3 @@ No clinically meaningful differences in the pharmacokinetics of amivantamab-vmjw
 
 Body Weight
 Increases in body weight increased the volume of distribution and clearance of amivantamab-vmjw. Amivantamab-vmjw exposures are 30 to 40% lower in patients who weighed ≥ 80 kg compared to patients with body weight < 80 kg at the same dose. Exposures of amivantamab-vmjw were comparable between patients who weighed < 80 kg and received 1,050 mg dose and patients who weighed ≥ 80 kg and received 1,400 mg dose.
-
-## Clinical Studies

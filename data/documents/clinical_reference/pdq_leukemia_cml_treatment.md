@@ -6,10 +6,7 @@
 > PDQ last updated: March 13, 2025.
 > Curated excerpt: all 8 content sections kept. Citations, reference lists, figures and trial listings removed. Not medical advice.
 
-
 ## General Information About Chronic Myeloid Leukemia (CML)
-
-Go to Patient Version
 
 ### Incidence and Mortality
 
