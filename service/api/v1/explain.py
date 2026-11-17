@@ -160,7 +160,7 @@ def post_explain(
             section_chunks=corpus.section_chunks,
             query_parts=parts,
             section_cancers=section_cancers,
-            document_cancer=document_cancer,
+            document_cancers=corpus.document_cancers,
         )
         if payload.depth == "large" and parts.drugs:
             outcome.drug_coverage = core.drug_coverage(

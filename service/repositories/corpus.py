@@ -42,6 +42,7 @@ from pathlib import Path
 from typing import Any
 
 from ..core.logging import get_logger
+from src.corpus_sources import cancer_keys_in
 
 logger = get_logger(__name__)
 
@@ -268,6 +269,20 @@ class CorpusRepository:
             for cid in self._by_document.get(document_id, [])
             if self._chunks[cid].section == section
         ]
+
+    def document_cancers(self, document_id: str) -> set[str]:
+        """Cancer types a document NAMES in its title, section headings and indication or
+        condition text. A metadata lookup (cached); retrieval is not involved."""
+        cache = self.__dict__.setdefault("_doc_cancers", {})
+        if document_id in cache:
+            return cache[document_id]
+        ids = self._by_document.get(document_id, [])
+        chunks = [self._chunks[c] for c in ids]
+        pieces = [chunks[0].title] if chunks else []
+        pieces += sorted({c.section for c in chunks if c.section})
+        pieces += [c.text for c in chunks if re.search(r"indication|condition", c.section or "", re.IGNORECASE)][:6]
+        cache[document_id] = cancer_keys_in(*pieces)
+        return cache[document_id]
 
     def active_moieties(self) -> dict[str, set[str]]:
         """document_id -> active moieties, read from the `> Active moiety:` line of a

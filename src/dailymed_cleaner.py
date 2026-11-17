@@ -473,25 +473,15 @@ def parse_spl_xml(
 
 
 def _pretty_title(raw: str) -> str:
-    """SPL titles are shouted and carry the dosage form and labeler.
+    """The title exactly as the source states it (task 46, stage A item 5).
 
-    "HERCESSI (TRASTUZUMAB-STRF) INJECTION, POWDER, ... [ACCORD BIOPHARMA INC.]"
-    becomes "Hercessi (trastuzumab-strf) Injection, Powder". The labeler is
-    recorded in the provenance stanza instead, and the full original title stays
-    available in the DailyMed record the Source line points at.
+    Earlier versions "tidied" the DailyMed listing title: title-cased it, dropped the
+    `[LABELER]` suffix, kept two comma parts and cut at 160 characters, so
+    "OGIVRI (TRASTUZUMAB-DKST) KIT ... [BIOCON]" was stored as "Ogivri (Trastuzumab-Dkst)
+    Kit" and six titles ended inside an open bracket. A stored title is now the source's
+    own text with only whitespace collapsed. The name is kept for its callers.
     """
-    text = re.sub(r"\[[^\]]*\]\s*$", "", raw).strip()
-    text = re.sub(r"\s+", " ", text)
-    # Drop the repeated "NAME (ingredient) KIT" tail some labels carry twice.
-    parts = re.split(r"\s{2,}", text)
-    text = parts[0] if parts else text
-    words = text.split(", ")
-    if len(words) > 2:
-        text = ", ".join(words[:2])
-    if text.isupper() or sum(c.isupper() for c in text) > len(text) * 0.6:
-        text = text.title()
-        text = re.sub(r"\bIv\b", "IV", text)
-    return text.strip(" ,;")[:160] or raw[:160]
+    return re.sub(r"\s+", " ", raw).strip()
 
 
 def to_markdown_document(label: DrugLabel, max_words: int = 4000) -> str:

@@ -128,7 +128,7 @@ class TestStructure:
         assert doc.version == "health professional"
         assert doc.updated == "April 25, 2025"
         assert doc.board == "PDQ Adult Treatment Editorial Board"
-        assert doc.title.endswith("- Health Professional Version")
+        assert doc.title.endswith("–Health Professional Version")      # the page's own dash, not rewritten
 
     def test_source_url_line_is_emitted_for_ingestion(self):
         out = render(section("S", "<p>x.</p>"))

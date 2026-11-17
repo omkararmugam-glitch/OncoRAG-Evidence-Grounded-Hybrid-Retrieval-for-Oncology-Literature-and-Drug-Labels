@@ -227,7 +227,7 @@ def run() -> int:
                                        exclude_chunk_ids=set(sec["all_cited_chunk_ids"]), lookup=lookup,
                                        answer_chunk_texts=answer_texts, section_chunks=corpus.section_chunks, query_parts=parts,
                                        section_cancers=section_cancers,
-                                       document_cancer=lambda d: (corpus.get_document(d).cancer_type if corpus.get_document(d) else None))
+                                       document_cancers=corpus.document_cancers)
             if depth == "large" and parts.drugs:
                 out.drug_coverage = core.drug_coverage(parts.drugs, documents_for_drug=corpus.documents_for_drug, outcome=out,
                                                        answer_document_ids={c.split("::")[0] for c in sec["all_cited_chunk_ids"]})

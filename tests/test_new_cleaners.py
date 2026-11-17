@@ -536,3 +536,11 @@ def test_topic_markdown_header_and_sections():
 def test_navigation_sections_are_dropped():
     html = 'Learn More<p>Links to other sites about breast cancer and screening.</p>'
     assert parse_summary(html) == []
+
+
+def test_dailymed_title_is_stored_as_the_source_states_it():
+    from src.dailymed_cleaner import _pretty_title
+    raw = "OGIVRI (TRASTUZUMAB-DKST) KIT  OGIVRI (TRASTUZUMAB-DKST) INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [BIOCON BIOLOGICS INC.]"
+    assert _pretty_title(raw) == " ".join(raw.split())          # only whitespace is collapsed
+    long = "A (B) " * 40 + "[LABELER]"
+    assert _pretty_title(long) == long.strip() and len(_pretty_title(long)) > 160

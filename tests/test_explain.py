@@ -651,18 +651,23 @@ def test_merging_a_section_keeps_every_line_break_so_provenance_lines_stay_prove
 
 
 def test_a_passage_from_a_different_cancer_type_is_withheld_and_listed():
-    """The cancer type is a named factor: judged on the DOCUMENT'S recorded type, and only when
-    both sides name a specific one ('general' never conflicts)."""
-    kinds = {"clinical_reference/lk": "leukemia", "clinical_reference/br": "breast", "clinical_reference/gen": "general",
-             "clinical_reference/none": None}
-    items = [item("lk"), item("br"), item("gen"), item("none")]
-    out = select(items, section_cancers={"breast"}, document_cancer=lambda d: kinds.get(d))
-    assert {p.chunk_id for p in out.passages} == {"br", "gen", "none"}
+    """Withheld only when NONE of the document's titles, headings or indications names a cancer
+    type the section is about. A document naming no type, or naming the section's type among
+    others (a multi-indication label), is kept."""
+    named = {"clinical_reference/lk": {"leukemia"}, "clinical_reference/br": {"breast"},
+             "clinical_reference/multi": {"ovarian", "breast", "lung"}, "clinical_reference/none": set()}
+    items = [item("lk"), item("br"), item("multi"), item("none")]
+    out = select(items, section_cancers={"breast"}, document_cancers=lambda d: named.get(d, set()))
+    assert {p.chunk_id for p in out.passages} == {"br", "multi", "none"}
     withheld = {w.chunk_id: w.reason for w in out.withheld}
     assert "leukemia" in withheld["lk"] and "breast" in withheld["lk"]
-    assert withheld["lk"].startswith("is about leukemia cancer")
-    # no cancer type named by the section: nothing is withheld on this rule
-    assert len(select(items, depth="large", section_cancers=set(), document_cancer=lambda d: kinds.get(d)).passages) == 4
+    assert len(select(items, depth="large", section_cancers=set(), document_cancers=lambda d: named.get(d, set())).passages) == 4
+
+
+def test_a_passage_naming_the_sections_cancer_type_is_never_withheld_for_it():
+    text = body("alpha", 14) + " Hodgkin lymphoma is discussed here."
+    out = select([item("trial", text)], section_cancers={"lymphoma"}, document_cancers=lambda d: {"leukemia"})
+    assert [p.chunk_id for p in out.passages] == ["trial"]
 
 
 def test_a_whole_section_leaves_out_a_chunk_that_is_only_provenance():
@@ -674,3 +679,29 @@ def test_a_whole_section_leaves_out_a_chunk_that_is_only_provenance():
     passage = out.passages[0]
     assert passage.whole_section and passage.chunk_ids == ["d::1", "d::2"]
     assert "> Source" not in passage.text and "Labeler" not in passage.text
+
+
+# --------------------------------------------------------------------------
+# Task 46 (stage A, item 2): short real sections under a clinical heading
+# --------------------------------------------------------------------------
+def test_kanjinti_contraindications_none_is_shown_not_dropped():
+    none = item("kanjinti", "None.", title="Kanjinti (Trastuzumab-Anns) Injection", section="Contraindications")
+    outcome = select([none, item("real")], depth="large")
+    assert "kanjinti" in {p.chunk_id for p in outcome.passages}
+    assert next(p for p in outcome.passages if p.chunk_id == "kanjinti").text == "None."
+
+
+@pytest.mark.parametrize("heading", ["Warnings and Precautions", "Drug Interactions", "Boxed Warning", "Contraindications"])
+def test_short_text_is_exempt_under_each_clinical_heading(heading):
+    outcome = select([item("s", "Not applicable.", section=heading), item("real")], depth="large")
+    assert "s" in {p.chunk_id for p in outcome.passages}
+
+
+def test_short_text_under_an_ordinary_heading_is_still_dropped():
+    outcome = select([item("s", "Not applicable.", section="Dosage Forms"), item("real")], depth="large")
+    assert "s" not in {p.chunk_id for p in outcome.passages}
+
+
+def test_header_only_chunk_under_a_clinical_heading_stays_dropped():
+    outcome = select([item("h", HEADER, section="Contraindications"), item("real")], depth="large")
+    assert {d.chunk_id: d.reason_code for d in outcome.dropped}["h"] == "header_only"

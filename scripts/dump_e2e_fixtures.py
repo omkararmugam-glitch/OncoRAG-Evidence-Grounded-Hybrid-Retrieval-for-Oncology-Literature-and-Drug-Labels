@@ -308,9 +308,14 @@ Try rephrasing using the vocabulary the documents use, or ask about a topic that
     # the single most important label in the evaluation UI - is rendered from
     # the detail payload's per-set `synthetic` flag.
     runs = client.get("/api/v1/eval/runs").json()
+    def has_synthetic_set(run_id: str) -> bool:
+        detail = client.get(f"/api/v1/eval/runs/{run_id}").json()
+        return any(s.get("synthetic") for s in detail.get("sets", []))
+
+    # The badge test needs a run with a synthetic set; the newest metrics run may have none.
     metrics_run = next(
-        (row["run_id"] for row in runs if row.get("kind") == "metrics"),
-        runs[0]["run_id"] if runs else None,
+        (row["run_id"] for row in runs if row.get("kind") == "metrics" and has_synthetic_set(row["run_id"])),
+        next((row["run_id"] for row in runs if row.get("kind") == "metrics"), runs[0]["run_id"] if runs else None),
     )
     if metrics_run is None:
         raise SystemExit("no evaluation runs found; run the measurement scripts first")

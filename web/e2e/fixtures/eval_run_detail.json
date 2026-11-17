@@ -1,66 +1,1484 @@
 {
-  "run_id": "v12-synthetic",
+  "run_id": "scale-metrics",
   "kind": "metrics",
-  "generated_at": null,
+  "generated_at": "2026-11-15T22:47:17Z",
   "corpus_documents": null,
-  "corpus_chunks": null,
+  "corpus_chunks": 85328,
   "measured_index_version": null,
-  "git_commit": "a2c648d4fee102fb2083a8a36ba04bc8fb205127",
-  "headline": "SYNTHETIC, n=125: source chunk in top 5 110/125 (88.0%) [0.811, 0.926]",
+  "git_commit": "373bdecec495b1b3681520eee6f28959fa19f495",
+  "headline": "regression n=24 best hybrid_rerank hit 0.917; chunk_grounded n=199 best hybrid_rerank hit 0.904",
   "config_snapshot": {},
   "corpus_hash": null,
-  "sets": [],
-  "methods": [],
-  "breakdowns": [],
+  "sets": [
+    {
+      "name": "regression",
+      "sample_size": 24,
+      "synthetic": false,
+      "note": "Hand-written, one question per pre-scale document. 24 questions, so intervals are wide."
+    },
+    {
+      "name": "chunk_grounded",
+      "sample_size": 199,
+      "synthetic": true,
+      "note": "SYNTHETIC: LLM-generated, one question per randomly sampled chunk, that chunk the only ground truth. Precision@K is a FLOOR because other chunks may also answer the question but score as wrong. Favours lexical retrieval because the question inherits the chunk's vocabulary."
+    }
+  ],
+  "methods": [
+    {
+      "method": "regression:bm25",
+      "label": "BM25 only (regression)",
+      "sample_size": 24,
+      "metrics": [
+        {
+          "name": "recall",
+          "value": 0.5,
+          "interval": {
+            "low": 0.2957,
+            "high": 0.7043,
+            "kind": "mean"
+          },
+          "sample_size": 24
+        },
+        {
+          "name": "precision",
+          "value": 0.15,
+          "interval": {
+            "low": 0.0709,
+            "high": 0.2291,
+            "kind": "mean"
+          },
+          "sample_size": 24
+        },
+        {
+          "name": "mrr",
+          "value": 0.2812,
+          "interval": {
+            "low": 0.1329,
+            "high": 0.4296,
+            "kind": "mean"
+          },
+          "sample_size": 24
+        },
+        {
+          "name": "hit_rate",
+          "value": 0.5,
+          "interval": {
+            "low": 0.3143,
+            "high": 0.6857,
+            "kind": "wilson"
+          },
+          "sample_size": 24
+        }
+      ],
+      "p95_latency_ms": 244.2
+    },
+    {
+      "method": "regression:vector",
+      "label": "Vector only (regression)",
+      "sample_size": 24,
+      "metrics": [
+        {
+          "name": "recall",
+          "value": 0.7083,
+          "interval": {
+            "low": 0.5226,
+            "high": 0.8941,
+            "kind": "mean"
+          },
+          "sample_size": 24
+        },
+        {
+          "name": "precision",
+          "value": 0.3333,
+          "interval": {
+            "low": 0.2006,
+            "high": 0.4661,
+            "kind": "mean"
+          },
+          "sample_size": 24
+        },
+        {
+          "name": "mrr",
+          "value": 0.3778,
+          "interval": {
+            "low": 0.2312,
+            "high": 0.5243,
+            "kind": "mean"
+          },
+          "sample_size": 24
+        },
+        {
+          "name": "hit_rate",
+          "value": 0.7083,
+          "interval": {
+            "low": 0.5083,
+            "high": 0.8509,
+            "kind": "wilson"
+          },
+          "sample_size": 24
+        }
+      ],
+      "p95_latency_ms": 21.4
+    },
+    {
+      "method": "regression:hybrid",
+      "label": "Hybrid (RRF) (regression)",
+      "sample_size": 24,
+      "metrics": [
+        {
+          "name": "recall",
+          "value": 0.8333,
+          "interval": {
+            "low": 0.681,
+            "high": 0.9856,
+            "kind": "mean"
+          },
+          "sample_size": 24
+        },
+        {
+          "name": "precision",
+          "value": 0.2667,
+          "interval": {
+            "low": 0.1861,
+            "high": 0.3473,
+            "kind": "mean"
+          },
+          "sample_size": 24
+        },
+        {
+          "name": "mrr",
+          "value": 0.4785,
+          "interval": {
+            "low": 0.3378,
+            "high": 0.6191,
+            "kind": "mean"
+          },
+          "sample_size": 24
+        },
+        {
+          "name": "hit_rate",
+          "value": 0.8333,
+          "interval": {
+            "low": 0.6415,
+            "high": 0.9332,
+            "kind": "wilson"
+          },
+          "sample_size": 24
+        }
+      ],
+      "p95_latency_ms": 308.5
+    },
+    {
+      "method": "regression:hybrid_rerank",
+      "label": "Hybrid + rerank (regression)",
+      "sample_size": 24,
+      "metrics": [
+        {
+          "name": "recall",
+          "value": 0.9167,
+          "interval": {
+            "low": 0.8037,
+            "high": 1.0,
+            "kind": "mean"
+          },
+          "sample_size": 24
+        },
+        {
+          "name": "precision",
+          "value": 0.3833,
+          "interval": {
+            "low": 0.2679,
+            "high": 0.4987,
+            "kind": "mean"
+          },
+          "sample_size": 24
+        },
+        {
+          "name": "mrr",
+          "value": 0.5729,
+          "interval": {
+            "low": 0.4384,
+            "high": 0.7075,
+            "kind": "mean"
+          },
+          "sample_size": 24
+        },
+        {
+          "name": "hit_rate",
+          "value": 0.9167,
+          "interval": {
+            "low": 0.7415,
+            "high": 0.9768,
+            "kind": "wilson"
+          },
+          "sample_size": 24
+        }
+      ],
+      "p95_latency_ms": 1045.2
+    },
+    {
+      "method": "chunk_grounded:bm25",
+      "label": "BM25 only (chunk_grounded)",
+      "sample_size": 199,
+      "metrics": [
+        {
+          "name": "recall",
+          "value": 0.8794,
+          "interval": {
+            "low": 0.834,
+            "high": 0.9248,
+            "kind": "mean"
+          },
+          "sample_size": 199
+        },
+        {
+          "name": "precision",
+          "value": 0.4804,
+          "interval": {
+            "low": 0.4328,
+            "high": 0.528,
+            "kind": "mean"
+          },
+          "sample_size": 199
+        },
+        {
+          "name": "mrr",
+          "value": 0.7988,
+          "interval": {
+            "low": 0.7486,
+            "high": 0.849,
+            "kind": "mean"
+          },
+          "sample_size": 199
+        },
+        {
+          "name": "hit_rate",
+          "value": 0.8794,
+          "interval": {
+            "low": 0.8268,
+            "high": 0.9176,
+            "kind": "wilson"
+          },
+          "sample_size": 199
+        }
+      ],
+      "p95_latency_ms": 446.5
+    },
+    {
+      "method": "chunk_grounded:vector",
+      "label": "Vector only (chunk_grounded)",
+      "sample_size": 199,
+      "metrics": [
+        {
+          "name": "recall",
+          "value": 0.7789,
+          "interval": {
+            "low": 0.7211,
+            "high": 0.8367,
+            "kind": "mean"
+          },
+          "sample_size": 199
+        },
+        {
+          "name": "precision",
+          "value": 0.4412,
+          "interval": {
+            "low": 0.3905,
+            "high": 0.492,
+            "kind": "mean"
+          },
+          "sample_size": 199
+        },
+        {
+          "name": "mrr",
+          "value": 0.6587,
+          "interval": {
+            "low": 0.5991,
+            "high": 0.7183,
+            "kind": "mean"
+          },
+          "sample_size": 199
+        },
+        {
+          "name": "hit_rate",
+          "value": 0.7789,
+          "interval": {
+            "low": 0.7163,
+            "high": 0.831,
+            "kind": "wilson"
+          },
+          "sample_size": 199
+        }
+      ],
+      "p95_latency_ms": 21.9
+    },
+    {
+      "method": "chunk_grounded:hybrid",
+      "label": "Hybrid (RRF) (chunk_grounded)",
+      "sample_size": 199,
+      "metrics": [
+        {
+          "name": "recall",
+          "value": 0.8794,
+          "interval": {
+            "low": 0.834,
+            "high": 0.9248,
+            "kind": "mean"
+          },
+          "sample_size": 199
+        },
+        {
+          "name": "precision",
+          "value": 0.5095,
+          "interval": {
+            "low": 0.4612,
+            "high": 0.5579,
+            "kind": "mean"
+          },
+          "sample_size": 199
+        },
+        {
+          "name": "mrr",
+          "value": 0.7549,
+          "interval": {
+            "low": 0.7024,
+            "high": 0.8073,
+            "kind": "mean"
+          },
+          "sample_size": 199
+        },
+        {
+          "name": "hit_rate",
+          "value": 0.8794,
+          "interval": {
+            "low": 0.8268,
+            "high": 0.9176,
+            "kind": "wilson"
+          },
+          "sample_size": 199
+        }
+      ],
+      "p95_latency_ms": 519.3
+    },
+    {
+      "method": "chunk_grounded:hybrid_rerank",
+      "label": "Hybrid + rerank (chunk_grounded)",
+      "sample_size": 199,
+      "metrics": [
+        {
+          "name": "recall",
+          "value": 0.9045,
+          "interval": {
+            "low": 0.8636,
+            "high": 0.9455,
+            "kind": "mean"
+          },
+          "sample_size": 199
+        },
+        {
+          "name": "precision",
+          "value": 0.5005,
+          "interval": {
+            "low": 0.4531,
+            "high": 0.5479,
+            "kind": "mean"
+          },
+          "sample_size": 199
+        },
+        {
+          "name": "mrr",
+          "value": 0.8072,
+          "interval": {
+            "low": 0.7583,
+            "high": 0.8561,
+            "kind": "mean"
+          },
+          "sample_size": 199
+        },
+        {
+          "name": "hit_rate",
+          "value": 0.9045,
+          "interval": {
+            "low": 0.8557,
+            "high": 0.938,
+            "kind": "wilson"
+          },
+          "sample_size": 199
+        }
+      ],
+      "p95_latency_ms": 1702.4
+    }
+  ],
+  "breakdowns": [
+    {
+      "dimension": "tier",
+      "key": "regression:patient_facing",
+      "sample_size": 8,
+      "hit_rate": 1.0,
+      "hit_rate_interval": {
+        "low": 0.6756,
+        "high": 1.0,
+        "kind": "wilson"
+      },
+      "recall": 1.0,
+      "mrr": 0.5417
+    },
+    {
+      "dimension": "tier",
+      "key": "regression:clinical_reference",
+      "sample_size": 8,
+      "hit_rate": 0.75,
+      "hit_rate_interval": {
+        "low": 0.4093,
+        "high": 0.9285,
+        "kind": "wilson"
+      },
+      "recall": 0.75,
+      "mrr": 0.4062
+    },
+    {
+      "dimension": "tier",
+      "key": "regression:wikipedia_general",
+      "sample_size": 8,
+      "hit_rate": 1.0,
+      "hit_rate_interval": {
+        "low": 0.6756,
+        "high": 1.0,
+        "kind": "wilson"
+      },
+      "recall": 1.0,
+      "mrr": 0.7708
+    },
+    {
+      "dimension": "tier",
+      "key": "chunk_grounded:clinical_reference",
+      "sample_size": 51,
+      "hit_rate": 0.8824,
+      "hit_rate_interval": {
+        "low": 0.7662,
+        "high": 0.9449,
+        "kind": "wilson"
+      },
+      "recall": 0.8824,
+      "mrr": 0.6931
+    },
+    {
+      "dimension": "tier",
+      "key": "chunk_grounded:clinical_trials",
+      "sample_size": 46,
+      "hit_rate": 0.913,
+      "hit_rate_interval": {
+        "low": 0.7968,
+        "high": 0.9657,
+        "kind": "wilson"
+      },
+      "recall": 0.913,
+      "mrr": 0.8406
+    },
+    {
+      "dimension": "tier",
+      "key": "chunk_grounded:patient_facing",
+      "sample_size": 34,
+      "hit_rate": 0.7647,
+      "hit_rate_interval": {
+        "low": 0.6,
+        "high": 0.8756,
+        "kind": "wilson"
+      },
+      "recall": 0.7647,
+      "mrr": 0.6348
+    },
+    {
+      "dimension": "tier",
+      "key": "chunk_grounded:wikipedia_general",
+      "sample_size": 34,
+      "hit_rate": 0.9706,
+      "hit_rate_interval": {
+        "low": 0.8508,
+        "high": 0.9948,
+        "kind": "wilson"
+      },
+      "recall": 0.9706,
+      "mrr": 0.9363
+    },
+    {
+      "dimension": "tier",
+      "key": "chunk_grounded:research_literature",
+      "sample_size": 34,
+      "hit_rate": 1.0,
+      "hit_rate_interval": {
+        "low": 0.8985,
+        "high": 1.0,
+        "kind": "wilson"
+      },
+      "recall": 1.0,
+      "mrr": 0.9765
+    },
+    {
+      "dimension": "cancer_type",
+      "key": "chunk_grounded:liver",
+      "sample_size": 12,
+      "hit_rate": 0.8333,
+      "hit_rate_interval": {
+        "low": 0.552,
+        "high": 0.953,
+        "kind": "wilson"
+      },
+      "recall": 0.8333,
+      "mrr": 0.8333
+    },
+    {
+      "dimension": "cancer_type",
+      "key": "chunk_grounded:lung",
+      "sample_size": 12,
+      "hit_rate": 0.9167,
+      "hit_rate_interval": {
+        "low": 0.6461,
+        "high": 0.9851,
+        "kind": "wilson"
+      },
+      "recall": 0.9167,
+      "mrr": 0.8542
+    },
+    {
+      "dimension": "cancer_type",
+      "key": "chunk_grounded:lymphoma",
+      "sample_size": 12,
+      "hit_rate": 0.9167,
+      "hit_rate_interval": {
+        "low": 0.6461,
+        "high": 0.9851,
+        "kind": "wilson"
+      },
+      "recall": 0.9167,
+      "mrr": 0.8542
+    },
+    {
+      "dimension": "cancer_type",
+      "key": "chunk_grounded:melanoma",
+      "sample_size": 12,
+      "hit_rate": 1.0,
+      "hit_rate_interval": {
+        "low": 0.7575,
+        "high": 1.0,
+        "kind": "wilson"
+      },
+      "recall": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "dimension": "cancer_type",
+      "key": "chunk_grounded:myeloma",
+      "sample_size": 12,
+      "hit_rate": 0.9167,
+      "hit_rate_interval": {
+        "low": 0.6461,
+        "high": 0.9851,
+        "kind": "wilson"
+      },
+      "recall": 0.9167,
+      "mrr": 0.9167
+    },
+    {
+      "dimension": "cancer_type",
+      "key": "chunk_grounded:gastric",
+      "sample_size": 12,
+      "hit_rate": 0.8333,
+      "hit_rate_interval": {
+        "low": 0.552,
+        "high": 0.953,
+        "kind": "wilson"
+      },
+      "recall": 0.8333,
+      "mrr": 0.8333
+    },
+    {
+      "dimension": "cancer_type",
+      "key": "chunk_grounded:brain",
+      "sample_size": 12,
+      "hit_rate": 1.0,
+      "hit_rate_interval": {
+        "low": 0.7575,
+        "high": 1.0,
+        "kind": "wilson"
+      },
+      "recall": 1.0,
+      "mrr": 0.7208
+    },
+    {
+      "dimension": "cancer_type",
+      "key": "chunk_grounded:genitourinary",
+      "sample_size": 12,
+      "hit_rate": 0.8333,
+      "hit_rate_interval": {
+        "low": 0.552,
+        "high": 0.953,
+        "kind": "wilson"
+      },
+      "recall": 0.8333,
+      "mrr": 0.7917
+    },
+    {
+      "dimension": "cancer_type",
+      "key": "chunk_grounded:breast",
+      "sample_size": 12,
+      "hit_rate": 0.9167,
+      "hit_rate_interval": {
+        "low": 0.6461,
+        "high": 0.9851,
+        "kind": "wilson"
+      },
+      "recall": 0.9167,
+      "mrr": 0.7944
+    },
+    {
+      "dimension": "cancer_type",
+      "key": "chunk_grounded:colorectal",
+      "sample_size": 12,
+      "hit_rate": 1.0,
+      "hit_rate_interval": {
+        "low": 0.7575,
+        "high": 1.0,
+        "kind": "wilson"
+      },
+      "recall": 1.0,
+      "mrr": 0.8333
+    },
+    {
+      "dimension": "cancer_type",
+      "key": "chunk_grounded:head_and_neck",
+      "sample_size": 12,
+      "hit_rate": 0.9167,
+      "hit_rate_interval": {
+        "low": 0.6461,
+        "high": 0.9851,
+        "kind": "wilson"
+      },
+      "recall": 0.9167,
+      "mrr": 0.7639
+    },
+    {
+      "dimension": "cancer_type",
+      "key": "chunk_grounded:leukemia",
+      "sample_size": 12,
+      "hit_rate": 0.75,
+      "hit_rate_interval": {
+        "low": 0.4677,
+        "high": 0.9111,
+        "kind": "wilson"
+      },
+      "recall": 0.75,
+      "mrr": 0.5347
+    },
+    {
+      "dimension": "cancer_type",
+      "key": "chunk_grounded:ovarian",
+      "sample_size": 11,
+      "hit_rate": 1.0,
+      "hit_rate_interval": {
+        "low": 0.7412,
+        "high": 1.0,
+        "kind": "wilson"
+      },
+      "recall": 1.0,
+      "mrr": 0.8939
+    },
+    {
+      "dimension": "cancer_type",
+      "key": "chunk_grounded:pancreatic",
+      "sample_size": 11,
+      "hit_rate": 0.8182,
+      "hit_rate_interval": {
+        "low": 0.523,
+        "high": 0.9486,
+        "kind": "wilson"
+      },
+      "recall": 0.8182,
+      "mrr": 0.7121
+    },
+    {
+      "dimension": "cancer_type",
+      "key": "chunk_grounded:prostate",
+      "sample_size": 11,
+      "hit_rate": 0.8182,
+      "hit_rate_interval": {
+        "low": 0.523,
+        "high": 0.9486,
+        "kind": "wilson"
+      },
+      "recall": 0.8182,
+      "mrr": 0.7727
+    },
+    {
+      "dimension": "cancer_type",
+      "key": "chunk_grounded:sarcoma",
+      "sample_size": 11,
+      "hit_rate": 1.0,
+      "hit_rate_interval": {
+        "low": 0.7412,
+        "high": 1.0,
+        "kind": "wilson"
+      },
+      "recall": 1.0,
+      "mrr": 0.7682
+    },
+    {
+      "dimension": "cancer_type",
+      "key": "chunk_grounded:general",
+      "sample_size": 11,
+      "hit_rate": 0.9091,
+      "hit_rate_interval": {
+        "low": 0.6226,
+        "high": 0.9838,
+        "kind": "wilson"
+      },
+      "recall": 0.9091,
+      "mrr": 0.8409
+    }
+  ],
   "refusal_rates": null,
   "regression": [],
-  "notes": [],
+  "notes": [
+    "On set regression these methods are NOT distinguishable from the best at n=24 (overlapping 95% intervals): Vector only, Hybrid (RRF)",
+    "On set chunk_grounded these methods are NOT distinguishable from the best at n=199 (overlapping 95% intervals): BM25 only, Hybrid (RRF)"
+  ],
   "raw": {
-    "summary": {
-      "SYNTHETIC": true,
-      "n": 125,
-      "index_chunks": 85323,
-      "chunk_hit_at_5": "110/125 (88.0%) [0.811, 0.926]",
-      "document_hit_at_5": "118/125 (94.4%) [0.889, 0.973]",
-      "mrr_chunk": 0.728,
-      "gated_out_answerable": "0/125 (0.0%) [0.000, 0.030]",
-      "by_tier": {
-        "clinical_reference": {
-          "n": 34,
-          "chunk_hit_at_5": "28/34 (82.4%) [0.665, 0.917]",
-          "document_hit_at_5": "33/34 (97.1%) [0.851, 0.995]"
-        },
-        "clinical_trials": {
-          "n": 34,
-          "chunk_hit_at_5": "32/34 (94.1%) [0.809, 0.984]",
-          "document_hit_at_5": "33/34 (97.1%) [0.851, 0.995]"
-        },
-        "patient_facing": {
-          "n": 25,
-          "chunk_hit_at_5": "21/25 (84.0%) [0.653, 0.936]",
-          "document_hit_at_5": "21/25 (84.0%) [0.653, 0.936]"
-        },
-        "research_literature": {
-          "n": 16,
-          "chunk_hit_at_5": "14/16 (87.5%) [0.640, 0.965]",
-          "document_hit_at_5": "16/16 (100.0%) [0.806, 1.000]"
-        },
-        "wikipedia_general": {
-          "n": 16,
-          "chunk_hit_at_5": "15/16 (93.8%) [0.717, 0.989]",
-          "document_hit_at_5": "15/16 (93.8%) [0.717, 0.989]"
-        }
+    "generated_at": "2026-11-15T22:47:17",
+    "chunks_in_index": 85328,
+    "k": 5,
+    "relevance_level": "document",
+    "set_notes": {
+      "regression": "Hand-written, one question per pre-scale document. 24 questions, so intervals are wide.",
+      "chunk_grounded": "SYNTHETIC: LLM-generated, one question per randomly sampled chunk, that chunk the only ground truth. Precision@K is a FLOOR because other chunks may also answer the question but score as wrong. Favours lexical retrieval because the question inherits the chunk's vocabulary."
+    },
+    "sets": {
+      "regression": {
+        "n": 24,
+        "note": "Hand-written, one question per pre-scale document. 24 questions, so intervals are wide.",
+        "hand_written": true,
+        "methods": [
+          {
+            "method": "bm25",
+            "label": "BM25 only",
+            "n": 24,
+            "recall": 0.5,
+            "recall_ci": [
+              0.2957,
+              0.7043
+            ],
+            "precision": 0.15,
+            "precision_ci": [
+              0.0709,
+              0.2291
+            ],
+            "mrr": 0.2812,
+            "mrr_ci": [
+              0.1329,
+              0.4296
+            ],
+            "hit_rate": 0.5,
+            "hit_rate_ci": [
+              0.3143,
+              0.6857
+            ],
+            "hit_count": 12,
+            "rank1_rate": 0.1667,
+            "rank1_ci": [
+              0.0668,
+              0.3585
+            ],
+            "latency": {
+              "n": 24,
+              "mean_ms": 158.0,
+              "p50_ms": 150.0,
+              "p95_ms": 244.2,
+              "p99_ms": 287.4,
+              "max_ms": 300.3
+            }
+          },
+          {
+            "method": "vector",
+            "label": "Vector only",
+            "n": 24,
+            "recall": 0.7083,
+            "recall_ci": [
+              0.5226,
+              0.8941
+            ],
+            "precision": 0.3333,
+            "precision_ci": [
+              0.2006,
+              0.4661
+            ],
+            "mrr": 0.3778,
+            "mrr_ci": [
+              0.2312,
+              0.5243
+            ],
+            "hit_rate": 0.7083,
+            "hit_rate_ci": [
+              0.5083,
+              0.8509
+            ],
+            "hit_count": 17,
+            "rank1_rate": 0.2083,
+            "rank1_ci": [
+              0.0924,
+              0.4047
+            ],
+            "latency": {
+              "n": 24,
+              "mean_ms": 447.9,
+              "p50_ms": 18.2,
+              "p95_ms": 21.4,
+              "p99_ms": 7955.0,
+              "max_ms": 10324.8
+            }
+          },
+          {
+            "method": "hybrid",
+            "label": "Hybrid (RRF)",
+            "n": 24,
+            "recall": 0.8333,
+            "recall_ci": [
+              0.681,
+              0.9856
+            ],
+            "precision": 0.2667,
+            "precision_ci": [
+              0.1861,
+              0.3473
+            ],
+            "mrr": 0.4785,
+            "mrr_ci": [
+              0.3378,
+              0.6191
+            ],
+            "hit_rate": 0.8333,
+            "hit_rate_ci": [
+              0.6415,
+              0.9332
+            ],
+            "hit_count": 20,
+            "rank1_rate": 0.25,
+            "rank1_ci": [
+              0.12,
+              0.449
+            ],
+            "latency": {
+              "n": 24,
+              "mean_ms": 226.8,
+              "p50_ms": 220.2,
+              "p95_ms": 308.5,
+              "p99_ms": 382.3,
+              "max_ms": 404.3
+            }
+          },
+          {
+            "method": "hybrid_rerank",
+            "label": "Hybrid + rerank",
+            "n": 24,
+            "recall": 0.9167,
+            "recall_ci": [
+              0.8037,
+              1.0
+            ],
+            "precision": 0.3833,
+            "precision_ci": [
+              0.2679,
+              0.4987
+            ],
+            "mrr": 0.5729,
+            "mrr_ci": [
+              0.4384,
+              0.7075
+            ],
+            "hit_rate": 0.9167,
+            "hit_rate_ci": [
+              0.7415,
+              0.9768
+            ],
+            "hit_count": 22,
+            "rank1_rate": 0.3333,
+            "rank1_ci": [
+              0.1797,
+              0.5329
+            ],
+            "latency": {
+              "n": 24,
+              "mean_ms": 1013.9,
+              "p50_ms": 699.8,
+              "p95_ms": 1045.2,
+              "p99_ms": 6039.5,
+              "max_ms": 7528.6
+            }
+          }
+        ],
+        "per_tier": [
+          {
+            "tier": "patient_facing",
+            "n": 8,
+            "hit_rate": 1.0,
+            "hit_rate_ci": [
+              0.6756,
+              1.0
+            ],
+            "recall": 1.0,
+            "recall_ci": [
+              1.0,
+              1.0
+            ],
+            "mrr": 0.5417
+          },
+          {
+            "tier": "clinical_reference",
+            "n": 8,
+            "hit_rate": 0.75,
+            "hit_rate_ci": [
+              0.4093,
+              0.9285
+            ],
+            "recall": 0.75,
+            "recall_ci": [
+              0.4292,
+              1.0
+            ],
+            "mrr": 0.4062
+          },
+          {
+            "tier": "wikipedia_general",
+            "n": 8,
+            "hit_rate": 1.0,
+            "hit_rate_ci": [
+              0.6756,
+              1.0
+            ],
+            "recall": 1.0,
+            "recall_ci": [
+              1.0,
+              1.0
+            ],
+            "mrr": 0.7708
+          }
+        ],
+        "per_cancer_type": [],
+        "best_method": "hybrid_rerank",
+        "methods_not_distinguishable_from_best": [
+          "Vector only",
+          "Hybrid (RRF)"
+        ]
       },
-      "dropped_pointer": 0,
-      "dropped_low_confidence": 0
+      "chunk_grounded": {
+        "n": 199,
+        "note": "SYNTHETIC: LLM-generated, one question per randomly sampled chunk, that chunk the only ground truth. Precision@K is a FLOOR because other chunks may also answer the question but score as wrong. Favours lexical retrieval because the question inherits the chunk's vocabulary.",
+        "hand_written": false,
+        "methods": [
+          {
+            "method": "bm25",
+            "label": "BM25 only",
+            "n": 199,
+            "recall": 0.8794,
+            "recall_ci": [
+              0.834,
+              0.9248
+            ],
+            "precision": 0.4804,
+            "precision_ci": [
+              0.4328,
+              0.528
+            ],
+            "mrr": 0.7988,
+            "mrr_ci": [
+              0.7486,
+              0.849
+            ],
+            "hit_rate": 0.8794,
+            "hit_rate_ci": [
+              0.8268,
+              0.9176
+            ],
+            "hit_count": 175,
+            "rank1_rate": 0.7437,
+            "rank1_ci": [
+              0.6788,
+              0.7994
+            ],
+            "latency": {
+              "n": 199,
+              "mean_ms": 328.2,
+              "p50_ms": 325.4,
+              "p95_ms": 446.5,
+              "p99_ms": 480.4,
+              "max_ms": 493.0
+            }
+          },
+          {
+            "method": "vector",
+            "label": "Vector only",
+            "n": 199,
+            "recall": 0.7789,
+            "recall_ci": [
+              0.7211,
+              0.8367
+            ],
+            "precision": 0.4412,
+            "precision_ci": [
+              0.3905,
+              0.492
+            ],
+            "mrr": 0.6587,
+            "mrr_ci": [
+              0.5991,
+              0.7183
+            ],
+            "hit_rate": 0.7789,
+            "hit_rate_ci": [
+              0.7163,
+              0.831
+            ],
+            "hit_count": 155,
+            "rank1_rate": 0.5879,
+            "rank1_ci": [
+              0.5185,
+              0.654
+            ],
+            "latency": {
+              "n": 199,
+              "mean_ms": 18.9,
+              "p50_ms": 18.4,
+              "p95_ms": 21.9,
+              "p99_ms": 24.0,
+              "max_ms": 63.7
+            }
+          },
+          {
+            "method": "hybrid",
+            "label": "Hybrid (RRF)",
+            "n": 199,
+            "recall": 0.8794,
+            "recall_ci": [
+              0.834,
+              0.9248
+            ],
+            "precision": 0.5095,
+            "precision_ci": [
+              0.4612,
+              0.5579
+            ],
+            "mrr": 0.7549,
+            "mrr_ci": [
+              0.7024,
+              0.8073
+            ],
+            "hit_rate": 0.8794,
+            "hit_rate_ci": [
+              0.8268,
+              0.9176
+            ],
+            "hit_count": 175,
+            "rank1_rate": 0.6834,
+            "rank1_ci": [
+              0.6158,
+              0.744
+            ],
+            "latency": {
+              "n": 199,
+              "mean_ms": 408.1,
+              "p50_ms": 398.1,
+              "p95_ms": 519.3,
+              "p99_ms": 569.7,
+              "max_ms": 584.3
+            }
+          },
+          {
+            "method": "hybrid_rerank",
+            "label": "Hybrid + rerank",
+            "n": 199,
+            "recall": 0.9045,
+            "recall_ci": [
+              0.8636,
+              0.9455
+            ],
+            "precision": 0.5005,
+            "precision_ci": [
+              0.4531,
+              0.5479
+            ],
+            "mrr": 0.8072,
+            "mrr_ci": [
+              0.7583,
+              0.8561
+            ],
+            "hit_rate": 0.9045,
+            "hit_rate_ci": [
+              0.8557,
+              0.938
+            ],
+            "hit_count": 180,
+            "rank1_rate": 0.7538,
+            "rank1_ci": [
+              0.6895,
+              0.8084
+            ],
+            "latency": {
+              "n": 199,
+              "mean_ms": 1164.0,
+              "p50_ms": 1096.8,
+              "p95_ms": 1702.4,
+              "p99_ms": 1813.8,
+              "max_ms": 2020.0
+            }
+          }
+        ],
+        "per_tier": [
+          {
+            "tier": "clinical_reference",
+            "n": 51,
+            "hit_rate": 0.8824,
+            "hit_rate_ci": [
+              0.7662,
+              0.9449
+            ],
+            "recall": 0.8824,
+            "recall_ci": [
+              0.793,
+              0.9717
+            ],
+            "mrr": 0.6931
+          },
+          {
+            "tier": "clinical_trials",
+            "n": 46,
+            "hit_rate": 0.913,
+            "hit_rate_ci": [
+              0.7968,
+              0.9657
+            ],
+            "recall": 0.913,
+            "recall_ci": [
+              0.8307,
+              0.9954
+            ],
+            "mrr": 0.8406
+          },
+          {
+            "tier": "patient_facing",
+            "n": 34,
+            "hit_rate": 0.7647,
+            "hit_rate_ci": [
+              0.6,
+              0.8756
+            ],
+            "recall": 0.7647,
+            "recall_ci": [
+              0.62,
+              0.9094
+            ],
+            "mrr": 0.6348
+          },
+          {
+            "tier": "wikipedia_general",
+            "n": 34,
+            "hit_rate": 0.9706,
+            "hit_rate_ci": [
+              0.8508,
+              0.9948
+            ],
+            "recall": 0.9706,
+            "recall_ci": [
+              0.9129,
+              1.0
+            ],
+            "mrr": 0.9363
+          },
+          {
+            "tier": "research_literature",
+            "n": 34,
+            "hit_rate": 1.0,
+            "hit_rate_ci": [
+              0.8985,
+              1.0
+            ],
+            "recall": 1.0,
+            "recall_ci": [
+              1.0,
+              1.0
+            ],
+            "mrr": 0.9765
+          }
+        ],
+        "per_cancer_type": [
+          {
+            "cancer_type": "liver",
+            "n": 12,
+            "hit_rate": 0.8333,
+            "hit_rate_ci": [
+              0.552,
+              0.953
+            ],
+            "recall": 0.8333,
+            "recall_ci": [
+              0.6131,
+              1.0
+            ],
+            "mrr": 0.8333
+          },
+          {
+            "cancer_type": "lung",
+            "n": 12,
+            "hit_rate": 0.9167,
+            "hit_rate_ci": [
+              0.6461,
+              0.9851
+            ],
+            "recall": 0.9167,
+            "recall_ci": [
+              0.7533,
+              1.0
+            ],
+            "mrr": 0.8542
+          },
+          {
+            "cancer_type": "lymphoma",
+            "n": 12,
+            "hit_rate": 0.9167,
+            "hit_rate_ci": [
+              0.6461,
+              0.9851
+            ],
+            "recall": 0.9167,
+            "recall_ci": [
+              0.7533,
+              1.0
+            ],
+            "mrr": 0.8542
+          },
+          {
+            "cancer_type": "melanoma",
+            "n": 12,
+            "hit_rate": 1.0,
+            "hit_rate_ci": [
+              0.7575,
+              1.0
+            ],
+            "recall": 1.0,
+            "recall_ci": [
+              1.0,
+              1.0
+            ],
+            "mrr": 1.0
+          },
+          {
+            "cancer_type": "myeloma",
+            "n": 12,
+            "hit_rate": 0.9167,
+            "hit_rate_ci": [
+              0.6461,
+              0.9851
+            ],
+            "recall": 0.9167,
+            "recall_ci": [
+              0.7533,
+              1.0
+            ],
+            "mrr": 0.9167
+          },
+          {
+            "cancer_type": "gastric",
+            "n": 12,
+            "hit_rate": 0.8333,
+            "hit_rate_ci": [
+              0.552,
+              0.953
+            ],
+            "recall": 0.8333,
+            "recall_ci": [
+              0.6131,
+              1.0
+            ],
+            "mrr": 0.8333
+          },
+          {
+            "cancer_type": "brain",
+            "n": 12,
+            "hit_rate": 1.0,
+            "hit_rate_ci": [
+              0.7575,
+              1.0
+            ],
+            "recall": 1.0,
+            "recall_ci": [
+              1.0,
+              1.0
+            ],
+            "mrr": 0.7208
+          },
+          {
+            "cancer_type": "genitourinary",
+            "n": 12,
+            "hit_rate": 0.8333,
+            "hit_rate_ci": [
+              0.552,
+              0.953
+            ],
+            "recall": 0.8333,
+            "recall_ci": [
+              0.6131,
+              1.0
+            ],
+            "mrr": 0.7917
+          },
+          {
+            "cancer_type": "breast",
+            "n": 12,
+            "hit_rate": 0.9167,
+            "hit_rate_ci": [
+              0.6461,
+              0.9851
+            ],
+            "recall": 0.9167,
+            "recall_ci": [
+              0.7533,
+              1.0
+            ],
+            "mrr": 0.7944
+          },
+          {
+            "cancer_type": "colorectal",
+            "n": 12,
+            "hit_rate": 1.0,
+            "hit_rate_ci": [
+              0.7575,
+              1.0
+            ],
+            "recall": 1.0,
+            "recall_ci": [
+              1.0,
+              1.0
+            ],
+            "mrr": 0.8333
+          },
+          {
+            "cancer_type": "head_and_neck",
+            "n": 12,
+            "hit_rate": 0.9167,
+            "hit_rate_ci": [
+              0.6461,
+              0.9851
+            ],
+            "recall": 0.9167,
+            "recall_ci": [
+              0.7533,
+              1.0
+            ],
+            "mrr": 0.7639
+          },
+          {
+            "cancer_type": "leukemia",
+            "n": 12,
+            "hit_rate": 0.75,
+            "hit_rate_ci": [
+              0.4677,
+              0.9111
+            ],
+            "recall": 0.75,
+            "recall_ci": [
+              0.4941,
+              1.0
+            ],
+            "mrr": 0.5347
+          },
+          {
+            "cancer_type": "ovarian",
+            "n": 11,
+            "hit_rate": 1.0,
+            "hit_rate_ci": [
+              0.7412,
+              1.0
+            ],
+            "recall": 1.0,
+            "recall_ci": [
+              1.0,
+              1.0
+            ],
+            "mrr": 0.8939
+          },
+          {
+            "cancer_type": "pancreatic",
+            "n": 11,
+            "hit_rate": 0.8182,
+            "hit_rate_ci": [
+              0.523,
+              0.9486
+            ],
+            "recall": 0.8182,
+            "recall_ci": [
+              0.5791,
+              1.0
+            ],
+            "mrr": 0.7121
+          },
+          {
+            "cancer_type": "prostate",
+            "n": 11,
+            "hit_rate": 0.8182,
+            "hit_rate_ci": [
+              0.523,
+              0.9486
+            ],
+            "recall": 0.8182,
+            "recall_ci": [
+              0.5791,
+              1.0
+            ],
+            "mrr": 0.7727
+          },
+          {
+            "cancer_type": "sarcoma",
+            "n": 11,
+            "hit_rate": 1.0,
+            "hit_rate_ci": [
+              0.7412,
+              1.0
+            ],
+            "recall": 1.0,
+            "recall_ci": [
+              1.0,
+              1.0
+            ],
+            "mrr": 0.7682
+          },
+          {
+            "cancer_type": "general",
+            "n": 11,
+            "hit_rate": 0.9091,
+            "hit_rate_ci": [
+              0.6226,
+              0.9838
+            ],
+            "recall": 0.9091,
+            "recall_ci": [
+              0.7309,
+              1.0
+            ],
+            "mrr": 0.8409
+          }
+        ],
+        "best_method": "hybrid_rerank",
+        "methods_not_distinguishable_from_best": [
+          "BM25 only",
+          "Hybrid (RRF)"
+        ]
+      }
     },
     "_omitted_from_raw": {
       "keys": {
-        "rows": 125
+        "sets.regression.per_question": 4,
+        "sets.chunk_grounded.per_question": 4
       },
       "why": "Per-item arrays are omitted from this response to keep it small; they are in the result file under evaluation/results/. The normalised sets, methods and breakdowns above are derived from them."
     }
   },
-  "request_id": "0c1fc8e903a646ab",
+  "request_id": "60684ae1d1e541f0",
   "index_version": "5ebca85c362e1f9a"
 }

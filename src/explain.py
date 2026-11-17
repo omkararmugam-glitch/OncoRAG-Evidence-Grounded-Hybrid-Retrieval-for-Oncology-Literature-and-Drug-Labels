@@ -59,6 +59,7 @@ from .answer_verifier import (
     drugs_in,
     verify_answer,
 )
+from .corpus_sources import cancer_keys_in
 from .clinical_factors import conflicting_value, extract_factors
 from .config import CONFIG
 from .context_builder import ContextBlock, deduplicate
@@ -90,6 +91,12 @@ MIN_CONTENT_WORDS = 12
 DUPLICATE_OVERLAP = 0.60
 FULL_SECTION_MAX_WORDS = 600
 MEDIUM_MIN_CONTENT_PASSAGES = 3
+
+# A short chunk under one of these clinical headings is a real answer ("None.", "Not
+# applicable"), so the 12-word minimum does not apply to it. It still needs at least one
+# content word: a chunk that is only provenance lines stays dropped as header-only.
+SHORT_OK_HEADING = re.compile(
+    r"contraindication|warning|interaction|boxed", re.IGNORECASE)
 
 # Lines or phrases that describe where a chunk came from rather than what it says.
 PROVENANCE_PHRASES = (
@@ -581,7 +588,7 @@ def select_passages(
     section_chunks: Callable[[str, str], list[Any]] | None = None,
     query_parts: QueryParts | None = None,
     section_cancers: set[str] | None = None,
-    document_cancer: Callable[[str], str | None] | None = None,
+    document_cancers: Callable[[str], set[str]] | None = None,
 ) -> ExplainOutcome:
     """Apply the gate, the quality filter, scope, tier preference and the budget.
 
@@ -633,19 +640,22 @@ def select_passages(
             outcome.dropped.append(_dropped_from(item, "below_gate", f"relevance score {float(score):.2f} is below the gate ({floor})", lookup))
             continue
         words = content_word_count(chunk.text)
-        if words < MIN_CONTENT_WORDS:
+        short_ok = words >= 1 and bool(SHORT_OK_HEADING.search(chunk.section or ""))
+        if words < MIN_CONTENT_WORDS and not short_ok:
             outcome.dropped.append(_dropped_from(
                 item, "header_only",
                 f"{words} content words once source and provenance lines are removed (minimum {MIN_CONTENT_WORDS})", lookup))
             continue
         conflict = _scope_conflict(factors, chunk.text)
-        if not conflict and section_cancers and document_cancer is not None:
-            # The cancer type is a named factor too. Compared on the DOCUMENT'S recorded type
-            # (manifest metadata), and only when both sides name a specific type.
-            kind = document_cancer(chunk.document_id)
-            if kind and kind != "general" and kind not in section_cancers:
-                conflict = (f"is about {kind} cancer, while this section is about "
-                            + " and ".join(sorted(section_cancers)))
+        if not conflict and section_cancers and document_cancers is not None:
+            # The cancer type is a named factor too. A document is withheld only when NONE of
+            # its titles, section headings or indications, and nothing in this passage, names
+            # a cancer type the section is about (a multi-indication label or a general page
+            # that mentions the type is kept). A document naming no cancer type is not withheld.
+            named = set(document_cancers(chunk.document_id)) | cancer_keys_in(chunk.title, chunk.section, chunk.text)
+            if named and not (named & section_cancers):
+                conflict = (f"names only {' and '.join(sorted(named))} cancer in its title, headings and indications, "
+                            f"while this section is about {' and '.join(sorted(section_cancers))}")
         if conflict:
             outcome.withheld.append(Withheld(chunk.chunk_id, chunk.title, chunk.section, conflict, chunk.document_id))
             continue

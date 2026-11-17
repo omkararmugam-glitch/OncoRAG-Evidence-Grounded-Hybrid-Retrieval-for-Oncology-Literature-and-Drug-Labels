@@ -470,7 +470,7 @@ def parse_pdq_page(page: str, url: str) -> PDQDocument:
     root = parse_html(page)
     h1 = next((n for n in root.iter() if n.tag == "h1"), None)
     title = inline_text(h1) if h1 else "PDQ Summary"
-    title = re.sub(r"\s*[–—-]\s*(Patient|Health Professional) Version", r" - \1 Version", title)
+    title = re.sub(r"\s+", " ", title).strip()  # as the page states it: dashes and case are not rewritten
 
     updated = ""
     match = re.search(r"Updated:</strong>\s*<time[^>]*>([^<]+)</time>", page)
@@ -484,7 +484,7 @@ def parse_pdq_page(page: str, url: str) -> PDQDocument:
     # The URL carries `/patient/` for the cancer-type summaries but NOT for the
     # supportive-care and coping pages, whose own title says "- Patient Version".
     # Reading the URL alone labelled 22 patient pages "health professional".
-    version = ("patient" if ("/patient/" in url or re.search(r"-\s*Patient Version\s*$", title))
+    version = ("patient" if ("/patient/" in url or re.search(r"[–—-]\s*Patient Version\s*$", title))
                else "health professional")
     sections = [s for s in (build_section(n) for n in _top_level_sections(root)) if s]
     return PDQDocument(title=title, url=url, version=version, updated=updated,

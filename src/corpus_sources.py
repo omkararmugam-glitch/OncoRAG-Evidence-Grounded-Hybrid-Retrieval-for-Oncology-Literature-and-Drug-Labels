@@ -279,6 +279,12 @@ def classify_cancer_type(*texts: str) -> str:
     return best_key
 
 
+def cancer_keys_in(*texts: str) -> set[str]:
+    """Every registry cancer type the texts name at least once (display-time scope check only)."""
+    blob = " \n ".join(t for t in texts if t)
+    return {key for key, patterns in _SYNONYM_PATTERNS if any(p.search(blob) for p in patterns)}
+
+
 def is_oncology_text(*texts: str) -> bool:
     """True when the text is about cancer at all.
 
