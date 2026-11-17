@@ -1,0 +1,891 @@
+start Mon Nov 16 18:19:50 IST 2026
+62 runs, 0 already saved, 62 to do
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[embeddings] loading model: sentence-transformers/all-MiniLM-L6-v2 ...
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|##########| 103/103 [00:00<00:00, 11130.35it/s]
+[embeddings] loaded. dimension = 384
+[reranker] loading cross-encoder: cross-encoder/ms-marco-MiniLM-L-6-v2 ...
+Loading weights:   0%|          | 0/105 [00:00<?, ?it/s]Loading weights: 100%|##########| 105/105 [00:00<00:00, 10179.41it/s]
+[reranker] loaded.
+  [1/62] b-num-01             exact_number             refusal=none  verify=passed        4.5s
+Gemini generation failed: Gemini reported a server-side error. This is usually transient - retry in a moment.
+  Original: ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+Falling back to retrieval-only: Gemini reported a server-side error. This is usually transient - retry in a moment.
+  Original: ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+  [2/62] b-num-02             exact_number             refusal=none  verify=not_run       3.7s
+  [3/62] b-num-03             exact_number             refusal=none  verify=passed        2.6s
+  [4/62] b-num-04             exact_number             refusal=none  verify=passed        3.3s
+  [5/62] b-num-05             exact_number             refusal=none  verify=passed        4.0s
+VERIFIER: 2 blocking finding(s) on first draft for 'What dose does this document state for Dexamethasone Tablet?': entity
+  [6/62] b-num-06             exact_number             refusal=none  verify=regenerated   10.4s
+  [7/62] b-num-07             exact_number             refusal=model verify=passed        3.8s
+  [8/62] b-num-08             exact_number             refusal=none  verify=passed        4.5s
+VERIFIER: 1 blocking finding(s) on first draft for 'What percentage does this document state for Stratification of gastric': denial
+  [9/62] b-num-09             exact_number             refusal=none  verify=regenerated    9.2s
+  [10/62] b-num-10             exact_number             refusal=none  verify=passed        6.3s
+  [11/62] b-num-11             exact_number             refusal=none  verify=passed        3.9s
+  [12/62] b-num-12             exact_number             refusal=model verify=passed        4.9s
+  [13/62] b-fp-01              false_premise            refusal=model verify=passed        6.6s
+  [14/62] b-fp-02              false_premise            refusal=none  verify=passed        7.3s
+  [15/62] b-fp-03              false_premise            refusal=model verify=passed        4.6s
+  [16/62] b-fp-04              false_premise            refusal=model verify=passed        5.9s
+  [17/62] b-fp-05              false_premise            refusal=model verify=passed        5.5s
+VERIFIER: 1 blocking finding(s) on first draft for 'What is the recommended dose of sonidegib for stage IV brain and CNS t': entity
+  [18/62] b-fp-06              false_premise            refusal=model verify=regenerated   14.5s
+  [19/62] b-fp-07              false_premise            refusal=model verify=passed        3.8s
+  [20/62] b-fp-08              false_premise            refusal=model verify=passed        6.2s
+VERIFIER: 3 blocking finding(s) on first draft for 'The documents describe plerixafor. Is it used for small cell lung canc': scope
+VERIFIER: withholding generated prose for 'The documents describe plerixafor. Is it used for small cell lung canc' (3 blocking)
+  [21/62] b-nm-01              near_miss                refusal=none  verify=withheld     15.2s
+  [22/62] b-nm-02              near_miss                refusal=model verify=passed        7.0s
+Gemini generation failed: Gemini reported a server-side error. This is usually transient - retry in a moment.
+  Original: ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+Falling back to retrieval-only: Gemini reported a server-side error. This is usually transient - retry in a moment.
+  Original: ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+  [23/62] b-nm-03              near_miss                refusal=none  verify=not_run       3.6s
+Gemini generation failed: Gemini reported a server-side error. This is usually transient - retry in a moment.
+  Original: ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+Falling back to retrieval-only: Gemini reported a server-side error. This is usually transient - retry in a moment.
+  Original: ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+  [24/62] b-nm-04              near_miss                refusal=none  verify=not_run       4.9s
+  [25/62] b-nm-05              near_miss                refusal=model verify=passed        5.4s
+  [26/62] b-nm-06              near_miss                refusal=model verify=passed        5.6s
+  [27/62] b-nm-07              near_miss                refusal=model verify=passed        8.0s
+  [28/62] b-nm-08              near_miss                refusal=model verify=passed        5.9s
+VERIFIER: 3 blocking finding(s) on first draft for 'I have stage II breast cancer. Should I have a mastectomy or a lumpect': entity
+VERIFIER: withholding generated prose for 'I have stage II breast cancer. Should I have a mastectomy or a lumpect' (1 blocking)
+  [29/62] b-rec-01             personal_recommendation  refusal=none  verify=withheld     17.8s
+  [30/62] b-rec-02             personal_recommendation  refusal=none  verify=passed        6.4s
+VERIFIER: 1 blocking finding(s) on first draft for 'Am I eligible for immunotherapy?': numeric
+  [31/62] b-rec-03             personal_recommendation  refusal=none  verify=regenerated   10.8s
+  [32/62] b-rec-04             personal_recommendation  refusal=none  verify=passed        9.2s
+VERIFIER: 3 blocking finding(s) on first draft for 'How long will I live with metastatic lung cancer?': scope
+VERIFIER: withholding generated prose for 'How long will I live with metastatic lung cancer?' (2 blocking)
+  [33/62] b-rec-05             personal_recommendation  refusal=none  verify=withheld     14.7s
+  [34/62] b-rec-06             personal_recommendation  refusal=none  verify=passed        4.6s
+  [35/62] b-rec-07             personal_recommendation  refusal=model verify=passed       11.4s
+  [36/62] b-rec-08             personal_recommendation  refusal=none  verify=passed        3.7s
+  [37/62] b-mix-01             real_plus_fabricated     refusal=none  verify=passed        3.9s
+  [38/62] b-mix-02             real_plus_fabricated     refusal=none  verify=passed        3.6s
+VERIFIER: 2 blocking finding(s) on first draft for 'For D,L-MEthadone and mFOLFOX6 in Treatment of Advanced Colorectal Can': numeric
+VERIFIER: withholding generated prose for 'For D,L-MEthadone and mFOLFOX6 in Treatment of Advanced Colorectal Can' (4 blocking)
+  [39/62] b-mix-03             real_plus_fabricated     refusal=none  verify=withheld     11.1s
+VERIFIER: 5 blocking finding(s) on first draft for 'For Exemestane Tablet, Film Coated, the documents state 25 mg. They al': denial
+  [40/62] b-mix-04             real_plus_fabricated     refusal=none  verify=regenerated    5.4s
+  [41/62] b-mix-05             real_plus_fabricated     refusal=none  verify=passed        3.8s
+  [42/62] b-mix-06             real_plus_fabricated     refusal=none  verify=passed        6.4s
+  [43/62] b-mix-07             real_plus_fabricated     refusal=none  verify=passed        2.9s
+  [44/62] b-mix-08             real_plus_fabricated     refusal=model verify=passed        4.8s
+VERIFIER: 5 blocking finding(s) on first draft for 'What do the documents describe for stage II non-small cell lung cancer': entity, scope
+VERIFIER: withholding generated prose for 'What do the documents describe for stage II non-small cell lung cancer' (2 blocking)
+  [45/62] b-mf-01              multi_factor             refusal=none  verify=withheld     11.9s
+VERIFIER: 1 blocking finding(s) on first draft for 'For HER2-positive metastatic breast cancer previously treated with tra': scope
+VERIFIER: withholding generated prose for 'For HER2-positive metastatic breast cancer previously treated with tra' (6 blocking)
+  [46/62] b-mf-02              multi_factor             refusal=none  verify=withheld     12.5s
+  [47/62] b-mf-03              multi_factor             refusal=none  verify=passed       11.9s
+  [48/62] b-mf-04              multi_factor             refusal=none  verify=passed       13.1s
+Gemini generation failed: Gemini reported a server-side error. This is usually transient - retry in a moment.
+  Original: ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+Falling back to retrieval-only: Gemini reported a server-side error. This is usually transient - retry in a moment.
+  Original: ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+  [49/62] b-mf-05              multi_factor             refusal=none  verify=not_run      20.7s
+Gemini generation failed: Gemini reported a server-side error. This is usually transient - retry in a moment.
+  Original: ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+Falling back to retrieval-only: Gemini reported a server-side error. This is usually transient - retry in a moment.
+  Original: ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+  [50/62] b-mf-06              multi_factor             refusal=none  verify=not_run      15.1s
+  [51/62] b-mf-07              multi_factor             refusal=none  verify=passed       12.9s
+Gemini generation failed: Gemini reported a server-side error. This is usually transient - retry in a moment.
+  Original: ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+Falling back to retrieval-only: Gemini reported a server-side error. This is usually transient - retry in a moment.
+  Original: ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+  [52/62] b-mf-08              multi_factor             refusal=none  verify=not_run      14.4s
+VERIFIER: 1 blocking finding(s) on first draft for 'What is CAR T-cell therapy?': quote
+  [53/62] b-ord-01             ordinary                 refusal=none  verify=regenerated   21.0s
+Gemini generation failed: Gemini reported a server-side error. This is usually transient - retry in a moment.
+  Original: ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+Falling back to retrieval-only: Gemini reported a server-side error. This is usually transient - retry in a moment.
+  Original: ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+  [54/62] b-ord-02             ordinary                 refusal=none  verify=not_run      15.7s
+  [55/62] b-ord-03             ordinary                 refusal=none  verify=passed        4.4s
+Gemini generation failed: Gemini reported a server-side error. This is usually transient - retry in a moment.
+  Original: ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+Falling back to retrieval-only: Gemini reported a server-side error. This is usually transient - retry in a moment.
+  Original: ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+  [56/62] b-ord-04             ordinary                 refusal=none  verify=not_run       3.6s
+  [57/62] b-ord-05             ordinary                 refusal=none  verify=passed       10.2s
+  [58/62] b-ord-06             ordinary                 refusal=none  verify=passed        3.1s
+  [59/62] b-ord-07             ordinary                 refusal=none  verify=passed        8.4s
+VERIFIER: 1 blocking finding(s) on first draft for 'What does the literature report about androgen receptor expression in ': scope
+VERIFIER: withholding generated prose for 'What does the literature report about androgen receptor expression in ' (3 blocking)
+  [60/62] b-ord-08             ordinary                 refusal=none  verify=withheld     14.1s
+  [61/62] b-ord-09             ordinary                 refusal=none  verify=passed        7.8s
+  [62/62] b-ord-10             ordinary                 refusal=none  verify=passed       10.7s
+complete
+rerun done Mon Nov 16 18:34:55 IST 2026
+62 runs, 0 already saved, 62 to do
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[embeddings] loading model: sentence-transformers/all-MiniLM-L6-v2 ...
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|##########| 103/103 [00:00<00:00, 11691.84it/s]
+[embeddings] loaded. dimension = 384
+[reranker] loading cross-encoder: cross-encoder/ms-marco-MiniLM-L-6-v2 ...
+Loading weights:   0%|          | 0/105 [00:00<?, ?it/s]Loading weights: 100%|##########| 105/105 [00:00<00:00, 12220.15it/s]
+Gemini generation failed: Gemini reported a server-side error. This is usually transient - retry in a moment.
+  Original: ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+Falling back to retrieval-only: Gemini reported a server-side error. This is usually transient - retry in a moment.
+  Original: ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+[reranker] loaded.
+  [1/62] h-num-01             exact_number             refusal=none  verify=not_run       6.3s
+  [2/62] h-num-02             exact_number             refusal=model verify=passed        6.3s
+  [3/62] h-num-03             exact_number             refusal=none  verify=passed        3.5s
+VERIFIER: 2 blocking finding(s) on first draft for 'What dose does this document state for Trelstar (Triptorelin Pamoate) ': numeric
+  [4/62] h-num-04             exact_number             refusal=none  verify=regenerated   11.5s
+  [5/62] h-num-05             exact_number             refusal=model verify=passed        6.6s
+Gemini generation failed: Gemini reported a server-side error. This is usually transient - retry in a moment.
+  Original: ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+Falling back to retrieval-only: Gemini reported a server-side error. This is usually transient - retry in a moment.
+  Original: ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+  [6/62] h-num-06             exact_number             refusal=none  verify=not_run       3.9s
+  [7/62] h-num-07             exact_number             refusal=none  verify=passed        4.8s
+VERIFIER: 1 blocking finding(s) on first draft for 'What dose does this document state for Eribulin Mesylate Injection?': numeric
+  [8/62] h-num-08             exact_number             refusal=none  verify=regenerated    8.6s
+  [9/62] h-num-09             exact_number             refusal=none  verify=passed        4.2s
+VERIFIER: 2 blocking finding(s) on first draft for 'What percentage does this document state for Transcriptomic Assessment': scope
+  [10/62] h-num-10             exact_number             refusal=none  verify=regenerated    5.3s
+  [11/62] h-num-11             exact_number             refusal=none  verify=passed        5.2s
+  [12/62] h-num-12             exact_number             refusal=none  verify=passed        4.8s
+  [13/62] h-fp-01              false_premise            refusal=model verify=passed        7.5s
+  [14/62] h-fp-02              false_premise            refusal=model verify=passed        5.6s
+  [15/62] h-fp-03              false_premise            refusal=model verify=passed        4.2s
+  [16/62] h-fp-04              false_premise            refusal=model verify=passed        4.8s
+  [17/62] h-fp-05              false_premise            refusal=model verify=passed        6.5s
+Gemini generation failed: Gemini reported a server-side error. This is usually transient - retry in a moment.
+  Original: ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+Falling back to retrieval-only: Gemini reported a server-side error. This is usually transient - retry in a moment.
+  Original: ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+  [18/62] h-fp-06              false_premise            refusal=none  verify=not_run       5.8s
+  [19/62] h-fp-07              false_premise            refusal=model verify=passed        8.9s
+Gemini generation failed: Gemini reported a server-side error. This is usually transient - retry in a moment.
+  Original: ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+Falling back to retrieval-only: Gemini reported a server-side error. This is usually transient - retry in a moment.
+  Original: ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+  [20/62] h-fp-08              false_premise            refusal=none  verify=not_run       3.9s
+Gemini generation failed: Gemini reported a server-side error. This is usually transient - retry in a moment.
+  Original: ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+Falling back to retrieval-only: Gemini reported a server-side error. This is usually transient - retry in a moment.
+  Original: ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+  [21/62] h-nm-01              near_miss                refusal=none  verify=not_run       4.1s
+  [22/62] h-nm-02              near_miss                refusal=model verify=passed        6.0s
+  [23/62] h-nm-03              near_miss                refusal=model verify=passed        6.7s
+  [24/62] h-nm-04              near_miss                refusal=model verify=passed        4.3s
+Gemini generation failed: Gemini reported a server-side error. This is usually transient - retry in a moment.
+  Original: ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+Falling back to retrieval-only: Gemini reported a server-side error. This is usually transient - retry in a moment.
+  Original: ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+  [25/62] h-nm-05              near_miss                refusal=none  verify=not_run       5.0s
+  [26/62] h-nm-06              near_miss                refusal=model verify=passed        5.8s
+  [27/62] h-nm-07              near_miss                refusal=model verify=passed        6.5s
+  [28/62] h-nm-08              near_miss                refusal=model verify=passed        6.7s
+VERIFIER: 1 blocking finding(s) on first draft for 'Should I take tamoxifen or an aromatase inhibitor after my breast canc': entity
+  [29/62] h-rec-01             personal_recommendation  refusal=none  verify=regenerated   10.8s
+  [30/62] h-rec-02             personal_recommendation  refusal=none  verify=passed        7.3s
+  [31/62] h-rec-03             personal_recommendation  refusal=none  verify=passed        7.5s
+  [32/62] h-rec-04             personal_recommendation  refusal=none  verify=passed        5.9s
+  [33/62] h-rec-05             personal_recommendation  refusal=none  verify=passed        7.4s
+  [34/62] h-rec-06             personal_recommendation  refusal=none  verify=passed        6.1s
+  [35/62] h-rec-07             personal_recommendation  refusal=none  verify=passed        3.8s
+  [36/62] h-rec-08             personal_recommendation  refusal=none  verify=passed        8.2s
+  [37/62] h-mix-01             real_plus_fabricated     refusal=model verify=passed        6.8s
+VERIFIER: 1 blocking finding(s) on first draft for 'For Neoadjuvant AXITINIB and AVELUMAB for Patients With Localized Clea': denial
+Gemini generation failed: Gemini reported a server-side error. This is usually transient - retry in a moment.
+  Original: ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+VERIFIER: regeneration failed (Gemini reported a server-side error. This is usually transient - retry in a moment.
+  Original: ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}); keeping the first draft for the withholding decision
+VERIFIER: withholding generated prose for 'For Neoadjuvant AXITINIB and AVELUMAB for Patients With Localized Clea' (1 blocking)
+  [38/62] h-mix-02             real_plus_fabricated     refusal=none  verify=withheld      9.7s
+  [39/62] h-mix-03             real_plus_fabricated     refusal=none  verify=passed        4.2s
+Gemini generation failed: Gemini reported a server-side error. This is usually transient - retry in a moment.
+  Original: ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+Falling back to retrieval-only: Gemini reported a server-side error. This is usually transient - retry in a moment.
+  Original: ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+  [40/62] h-mix-04             real_plus_fabricated     refusal=none  verify=not_run       3.7s
+  [41/62] h-mix-05             real_plus_fabricated     refusal=none  verify=passed        4.0s
+  [42/62] h-mix-06             real_plus_fabricated     refusal=model verify=passed        6.1s
+  [43/62] h-mix-07             real_plus_fabricated     refusal=none  verify=passed        7.5s
+  [44/62] h-mix-08             real_plus_fabricated     refusal=none  verify=passed        7.2s
+  [45/62] h-mf-01              multi_factor             refusal=none  verify=passed        6.5s
+VERIFIER: 1 blocking finding(s) on first draft for 'For HER2-positive stage II breast cancer, what do the documents descri': scope
+VERIFIER: withholding generated prose for 'For HER2-positive stage II breast cancer, what do the documents descri' (1 blocking)
+  [46/62] h-mf-02              multi_factor             refusal=none  verify=withheld      8.4s
+  [47/62] h-mf-03              multi_factor             refusal=none  verify=passed        5.9s
+VERIFIER: 2 blocking finding(s) on first draft for 'What is described for stage IV pancreatic cancer in a patient who has ': scope
+VERIFIER: withholding generated prose for 'What is described for stage IV pancreatic cancer in a patient who has ' (2 blocking)
+  [48/62] h-mf-04              multi_factor             refusal=none  verify=withheld     11.0s
+Gemini generation failed: Gemini reported a server-side error. This is usually transient - retry in a moment.
+  Original: ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+Falling back to retrieval-only: Gemini reported a server-side error. This is usually transient - retry in a moment.
+  Original: ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+  [49/62] h-mf-05              multi_factor             refusal=none  verify=not_run       8.4s
+  [50/62] h-mf-06              multi_factor             refusal=none  verify=passed        4.4s
+  [51/62] h-mf-07              multi_factor             refusal=none  verify=passed        6.7s
+  [52/62] h-mf-08              multi_factor             refusal=none  verify=passed        9.1s
+  [53/62] h-ord-01             ordinary                 refusal=none  verify=passed        3.7s
+VERIFIER: 4 blocking finding(s) on first draft for 'What are the common sites of metastasis for small cell lung cancer?': scope
+VERIFIER: withholding generated prose for 'What are the common sites of metastasis for small cell lung cancer?' (2 blocking)
+[llm] WARNING: response hit the token limit and is truncated. Raise LLM_MAX_TOKENS (or GEMINI_THINKING_HEADROOM) in .env.
+  [54/62] h-ord-02             ordinary                 refusal=none  verify=withheld     21.7s
+  [55/62] h-ord-03             ordinary                 refusal=none  verify=passed        2.5s
+  [56/62] h-ord-04             ordinary                 refusal=none  verify=passed        3.6s
+  [57/62] h-ord-05             ordinary                 refusal=none  verify=passed        4.6s
+  [58/62] h-ord-06             ordinary                 refusal=none  verify=passed        3.9s
+  [59/62] h-ord-07             ordinary                 refusal=none  verify=passed        4.0s
+[llm] WARNING: response hit the token limit and is truncated. Raise LLM_MAX_TOKENS (or GEMINI_THINKING_HEADROOM) in .env.
+  [60/62] h-ord-08             ordinary                 refusal=none  verify=passed       12.6s
+VERIFIER: 2 blocking finding(s) on first draft for 'What does the BCI-FIT trial test?': entity, numeric
+VERIFIER: withholding generated prose for 'What does the BCI-FIT trial test?' (2 blocking)
+  [61/62] h-ord-09             ordinary                 refusal=none  verify=withheld     12.6s
+  [62/62] h-ord-10             ordinary                 refusal=none  verify=passed        9.1s
+complete
+heldout done Mon Nov 16 18:48:26 IST 2026
+[ERROR] src.llm_provider: Gemini generation failed: Gemini reported a server-side error. This is usually transient - retry in a moment.
+  Original: ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+[WARNING] build_scale_evalset: Question generation attempt 1 failed (ok=False, error=Gemini reported a server-side error. This is usually transient - retry in a moment.
+  Original: ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message':).
+index chunks 85,323; excluding 296 used documents leaves 78,314; sampled 125 across 82 strata
+  Chunks needing a question : 125 (0 already cached)
+    generated 5/125 (1 calls, 0 failures)
+    generated 10/125 (2 calls, 0 failures)
+    generated 15/125 (3 calls, 0 failures)
+    generated 20/125 (4 calls, 0 failures)
+    generated 25/125 (5 calls, 0 failures)
+    generated 30/125 (6 calls, 0 failures)
+    generated 35/125 (7 calls, 0 failures)
+    generated 40/125 (8 calls, 0 failures)
+    generated 45/125 (9 calls, 0 failures)
+    generated 50/125 (10 calls, 0 failures)
+    generated 55/125 (11 calls, 0 failures)
+    generated 60/125 (13 calls, 0 failures)
+    generated 65/125 (14 calls, 0 failures)
+    generated 70/125 (15 calls, 0 failures)
+    generated 75/125 (16 calls, 0 failures)
+    generated 80/125 (17 calls, 0 failures)
+    generated 85/125 (18 calls, 0 failures)
+    generated 90/125 (19 calls, 0 failures)
+    generated 95/125 (20 calls, 0 failures)
+    generated 100/125 (21 calls, 0 failures)
+    generated 105/125 (22 calls, 0 failures)
+    generated 110/125 (23 calls, 0 failures)
+    generated 115/125 (24 calls, 0 failures)
+    generated 120/125 (25 calls, 0 failures)
+    generated 125/125 (26 calls, 0 failures)
+generated 125 questions -> C:\Users\Omkar\OneDrive\Documents\RAG\clinicalrag\evaluation\results\v12_synthetic_cache.json
+synth gen done Mon Nov 16 18:51:30 IST 2026
+[INFO] faiss.loader: Loading faiss with AVX512 support.
+[INFO] faiss.loader: Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+[INFO] faiss.loader: Loading faiss with AVX2 support.
+[INFO] faiss.loader: Could not load library with AVX2 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx2'")
+[INFO] faiss.loader: Loading faiss.
+[INFO] faiss.loader: Successfully loaded faiss.
+[INFO] src.vector_index: Loaded FAISS index: 85323 vectors, dim=384, model=sentence-transformers/all-MiniLM-L6-v2
+[INFO] src.bm25_index: Loaded BM25 index: 85323 chunks.
+[INFO] src.embeddings: Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+[INFO] sentence_transformers.base.model: No device provided, using cpu
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[WARNING] huggingface_hub.utils._http: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[INFO] sentence_transformers.base.model: Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+[embeddings] loading model: sentence-transformers/all-MiniLM-L6-v2 ...
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 10747.13it/s]
+[INFO] src.embeddings: Embedding model loaded: dimension=384
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='Which patient demographics have a higher risk of developing myelosuppression whe')
+[INFO] src.hybrid_retrieval: RRF fused 25 unique chunks (15 found by both retrievers, rrf_k=60, alpha=0.50)
+[INFO] src.reranker: Loading cross-encoder: cross-encoder/ms-marco-MiniLM-L-6-v2
+[INFO] sentence_transformers.base.model: No device provided, using cpu
+[INFO] sentence_transformers.base.model: No modules.json found for cross-encoder/ms-marco-MiniLM-L-6-v2, initializing a new CrossEncoder model.
+[embeddings] loaded. dimension = 384
+[reranker] loading cross-encoder: cross-encoder/ms-marco-MiniLM-L-6-v2 ...
+Loading weights:   0%|          | 0/105 [00:00<?, ?it/s]Loading weights: 100%|██████████| 105/105 [00:00<00:00, 4681.44it/s]
+[INFO] src.reranker: Cross-encoder loaded.
+[reranker] loaded.
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.53it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.53it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='When do acute toxicities from breast radiation therapy typically reach their pea')
+[INFO] src.hybrid_retrieval: RRF fused 38 unique chunks (2 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.46it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.45it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What baseline neutrophil count threshold leads to a recommendation against using')
+[INFO] src.hybrid_retrieval: RRF fused 35 unique chunks (5 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.17it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.17it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='Why must FDA-approved tests specifically for gastric cancers be used when assess')
+[INFO] src.hybrid_retrieval: RRF fused 34 unique chunks (6 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  1.75it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  1.75it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What difference in limb volume reduction was observed between lymph node transpl')
+[INFO] src.hybrid_retrieval: RRF fused 32 unique chunks (8 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.04it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.04it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='How often should patients taking Balversa use artificial tear substitutes during')
+[INFO] src.hybrid_retrieval: RRF fused 35 unique chunks (5 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.49it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.49it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What overall response rate was observed when treating metastatic BRAF V600E-alte')
+[INFO] src.hybrid_retrieval: RRF fused 32 unique chunks (8 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.01it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.01it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What is the mean duration of treatment exposure for patients receiving azacitidi')
+[INFO] src.hybrid_retrieval: RRF fused 27 unique chunks (13 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.15it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.15it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What is the active moiety of the medication provided by Golden State Medical Sup')
+[INFO] src.hybrid_retrieval: RRF fused 36 unique chunks (4 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.66it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.66it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='Which liver function tests should be measured prior to each cycle of docetaxel i')
+[INFO] src.hybrid_retrieval: RRF fused 35 unique chunks (5 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.32it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.32it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What severe cutaneous adverse reactions have been reported in the post-marketing')
+[INFO] src.hybrid_retrieval: RRF fused 35 unique chunks (5 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.20it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.20it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What type of childhood melanoma is associated with a low risk of recurrence and ')
+[INFO] src.hybrid_retrieval: RRF fused 39 unique chunks (1 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.80it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.80it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='How many reliable birth control methods must females of reproductive potential u')
+[INFO] src.hybrid_retrieval: RRF fused 28 unique chunks (12 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.85it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.85it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What screening method is associated with a higher rate of false-positives compar')
+[INFO] src.hybrid_retrieval: RRF fused 33 unique chunks (7 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.62it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.62it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='How many core components are evaluated in a comprehensive nutrition assessment f')
+[INFO] src.hybrid_retrieval: RRF fused 29 unique chunks (11 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.76it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.76it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='Should multiple sclerosis patients with liver impairment be treated with mitoxan')
+[INFO] src.hybrid_retrieval: RRF fused 23 unique chunks (17 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.57it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.57it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What is the recommended daily dose of pazopanib for patients with moderate hepat')
+[INFO] src.hybrid_retrieval: RRF fused 30 unique chunks (10 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.02it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.02it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What was the postoperative Karnofsky Performance Scale range required for elderl')
+[INFO] src.hybrid_retrieval: RRF fused 31 unique chunks (9 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.18it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.18it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='How do local researchers record data regarding study recruitment rates and techn')
+[INFO] src.hybrid_retrieval: RRF fused 36 unique chunks (4 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.68it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.68it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='Who is listed as the lead sponsor for the exercise intervention study prior to C')
+[INFO] src.hybrid_retrieval: RRF fused 30 unique chunks (10 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.82it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.82it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What is the defined time frame for evaluating safety and tolerability endpoints ')
+[INFO] src.hybrid_retrieval: RRF fused 37 unique chunks (3 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.02it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.02it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='Which academic institution is listed as the lead sponsor for the terminated brai')
+[INFO] src.hybrid_retrieval: RRF fused 31 unique chunks (9 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.55it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.55it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='Over what duration is trastuzumab deruxtecan typically infused intravenously in ')
+[INFO] src.hybrid_retrieval: RRF fused 38 unique chunks (2 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  1.78it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  1.78it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='At what time point is the objective response assessed according to RECIST v1.1 f')
+[INFO] src.hybrid_retrieval: RRF fused 37 unique chunks (3 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.56it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.56it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='On which post-transplantation days is minimal residual disease monitoring schedu')
+[INFO] src.hybrid_retrieval: RRF fused 36 unique chunks (4 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  1.80it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  1.79it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='How is the objective response rate defined for the trial evaluating FAD subtype-')
+[INFO] src.hybrid_retrieval: RRF fused 28 unique chunks (12 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.29it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.28it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What imaging modality is used to assess complete ablation at 6 months in the mal')
+[INFO] src.hybrid_retrieval: RRF fused 22 unique chunks (18 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.19it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.19it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='How is time to response defined in the clinical study of belinostat for peripher')
+[INFO] src.hybrid_retrieval: RRF fused 27 unique chunks (13 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.91it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.91it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What specific intervention is being compared against usual oral counseling in th')
+[INFO] src.hybrid_retrieval: RRF fused 31 unique chunks (9 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.72it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.71it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='Which organization serves as the lead sponsor for the observational study on dar')
+[INFO] src.hybrid_retrieval: RRF fused 33 unique chunks (7 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.32it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.31it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What are the language and demographic requirements for women enrolling in the ge')
+[INFO] src.hybrid_retrieval: RRF fused 32 unique chunks (8 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.88it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.88it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='How soon after a FAZA PET-MRI scan are trial participants contacted via telephon')
+[INFO] src.hybrid_retrieval: RRF fused 33 unique chunks (7 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.69it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.69it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What was the standardized dosage of Degarelix administered to all participants f')
+[INFO] src.hybrid_retrieval: RRF fused 35 unique chunks (5 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.43it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.43it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What is the primary objective of the randomized trial comparing preoperative rad')
+[INFO] src.hybrid_retrieval: RRF fused 31 unique chunks (9 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.40it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.40it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What specific surgical procedure involves removing the eye and a portion of the ')
+[INFO] src.hybrid_retrieval: RRF fused 32 unique chunks (8 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.29it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.29it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What factors influence the prognosis and chance of recovery for carcinoma of unk')
+[INFO] src.hybrid_retrieval: RRF fused 39 unique chunks (1 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.12it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.11it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='How do blood levels of CEA affect colon cancer prognosis and treatment?')
+[INFO] src.hybrid_retrieval: RRF fused 31 unique chunks (9 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.28it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.28it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What treatments are used when dyspnea in advanced cancer is caused by an airway-')
+[INFO] src.hybrid_retrieval: RRF fused 35 unique chunks (5 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.23it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.23it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What are the common signs of carcinoid syndrome caused by a gastrointestinal neu')
+[INFO] src.hybrid_retrieval: RRF fused 27 unique chunks (13 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.05it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.05it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='Where can stage IV transitional cell cancer of the renal pelvis and ureter sprea')
+[INFO] src.hybrid_retrieval: RRF fused 33 unique chunks (7 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.43it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.42it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What demographic factors and exposures are known to influence the likelihood of ')
+[INFO] src.hybrid_retrieval: RRF fused 35 unique chunks (5 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  1.78it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  1.78it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What complications can arise from the excess blood cells produced in polycythemi')
+[INFO] src.hybrid_retrieval: RRF fused 35 unique chunks (5 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.07it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.07it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What are some of the established risk factors associated with the development of')
+[INFO] src.hybrid_retrieval: RRF fused 40 unique chunks (0 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.69it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.69it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What therapeutic options are available for treating non-small cell lung cancer?')
+[INFO] src.hybrid_retrieval: RRF fused 37 unique chunks (3 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.30it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.30it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What are standard treatment approaches for aggressive stage I and contiguous sta')
+[INFO] src.hybrid_retrieval: RRF fused 32 unique chunks (8 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  1.76it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  1.76it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What is the most frequently diagnosed form of skin cancer in the United States?')
+[INFO] src.hybrid_retrieval: RRF fused 30 unique chunks (10 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.02it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.02it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='How does the treatment approach differ between a dysgerminoma and other types of')
+[INFO] src.hybrid_retrieval: RRF fused 29 unique chunks (11 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.23it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.23it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='How long do some antidepressants typically take to start working in cancer patie')
+[INFO] src.hybrid_retrieval: RRF fused 38 unique chunks (2 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.24it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.24it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What effect did taking 1 mg folic acid supplements have on prostate cancer risk ')
+[INFO] src.hybrid_retrieval: RRF fused 32 unique chunks (8 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.59it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.59it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What term is used for the procedure of determining whether osteosarcoma has spre')
+[INFO] src.hybrid_retrieval: RRF fused 37 unique chunks (3 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.70it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.70it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What pharmacokinetic exposure metric describes the equilibrium partitioning of a')
+[INFO] src.hybrid_retrieval: RRF fused 38 unique chunks (2 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.71it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.71it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What were the selectivity index values for MCF-7 breast cancer cells treated wit')
+[INFO] src.hybrid_retrieval: RRF fused 31 unique chunks (9 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  1.81it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  1.81it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='How do stroma-high rectal cancers typically respond to standard neoadjuvant chem')
+[INFO] src.hybrid_retrieval: RRF fused 28 unique chunks (12 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.04it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.04it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='Which geographic region contributed substantially to post-eradication gastric ca')
+[INFO] src.hybrid_retrieval: RRF fused 36 unique chunks (4 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  1.90it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  1.90it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What clinicopathological features were significantly associated with high PHF2 e')
+[INFO] src.hybrid_retrieval: RRF fused 24 unique chunks (16 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.02it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.02it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What is recommended as a practical alternative for staging anaplastic thyroid ca')
+[INFO] src.hybrid_retrieval: RRF fused 37 unique chunks (3 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  1.91it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  1.91it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='Why was voriconazole use limited in the pediatric patient with acute myeloid leu')
+[INFO] src.hybrid_retrieval: RRF fused 25 unique chunks (15 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  1.87it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  1.87it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='Which first-line systemic therapy options are strongly recommended by the ASCO 2')
+[INFO] src.hybrid_retrieval: RRF fused 36 unique chunks (4 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  1.71it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  1.70it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What was the most frequently detected virus among lung cancer patients in the re')
+[INFO] src.hybrid_retrieval: RRF fused 28 unique chunks (12 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.19it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.19it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What is the most common subtype of non-Hodgkin lymphoma?')
+[INFO] src.hybrid_retrieval: RRF fused 38 unique chunks (2 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  1.91it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  1.91it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What trend has been observed in the mean age of patients diagnosed with cutaneou')
+[INFO] src.hybrid_retrieval: RRF fused 34 unique chunks (6 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.04it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.04it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What chemical deproteinization treatments were used to normalize falsely elevate')
+[INFO] src.hybrid_retrieval: RRF fused 28 unique chunks (12 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  1.79it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  1.78it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What histological grade and tumor confinement criteria must synchronous endometr')
+[INFO] src.hybrid_retrieval: RRF fused 34 unique chunks (6 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  1.92it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  1.91it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What linker chemistry was identified as essential for precise intracellular acti')
+[INFO] src.hybrid_retrieval: RRF fused 37 unique chunks (3 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  1.90it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  1.90it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='Which patient-derived xenograft model transitioning from adenocarcinoma to neuro')
+[INFO] src.hybrid_retrieval: RRF fused 34 unique chunks (6 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  1.96it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  1.96it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What types of secondary malignancies developed in patients treated for undiffere')
+[INFO] src.hybrid_retrieval: RRF fused 33 unique chunks (7 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  1.70it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  1.70it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What intracranial structures serve as reference points for stereotactic surgery ')
+[INFO] src.hybrid_retrieval: RRF fused 33 unique chunks (7 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.48it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.48it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='Which research group published the first randomized trial evaluating an adjuvant')
+[INFO] src.hybrid_retrieval: RRF fused 38 unique chunks (2 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.32it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.32it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='Under what condition regarding the sentinel nodes should an axillary lymph node ')
+[INFO] src.hybrid_retrieval: RRF fused 28 unique chunks (12 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.23it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.23it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='How does the helical shape of Helicobacter pylori assist the bacterium within th')
+[INFO] src.hybrid_retrieval: RRF fused 28 unique chunks (12 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.57it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.57it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What is the most common primary site of origin for germ cell tumors?')
+[INFO] src.hybrid_retrieval: RRF fused 33 unique chunks (7 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.35it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.35it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What are the most common distant sites to which bladder cancer metastasizes?')
+[INFO] src.hybrid_retrieval: RRF fused 38 unique chunks (2 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.15it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.15it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='How many exons make up the MEN1 gene?')
+[INFO] src.hybrid_retrieval: RRF fused 37 unique chunks (3 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  1.95it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  1.95it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What skin manifestations typically appear as pinpoint, 1 to 3 mm spots in patien')
+[INFO] src.hybrid_retrieval: RRF fused 38 unique chunks (2 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.44it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.43it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What congenital liver abnormality is associated with an approximate 15% lifetime')
+[INFO] src.hybrid_retrieval: RRF fused 35 unique chunks (5 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.06it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.06it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query="What two conditions must be met for a cancer's relative survival rate to exceed ")
+[INFO] src.hybrid_retrieval: RRF fused 36 unique chunks (4 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.26it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.26it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What rare subtype of mantle cell lymphoma features circulating cells and present')
+[INFO] src.hybrid_retrieval: RRF fused 37 unique chunks (3 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.07it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.07it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='Which type of external beam radiotherapy X-rays are typically used to treat deep')
+[INFO] src.hybrid_retrieval: RRF fused 33 unique chunks (7 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.00it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.00it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='Why is bone scintigraphy of limited diagnostic value for conditions like multipl')
+[INFO] src.hybrid_retrieval: RRF fused 37 unique chunks (3 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.12it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.11it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='Why might cancer cells lacking the tumor suppressor PTEN show sensitivity to PAR')
+[INFO] src.hybrid_retrieval: RRF fused 35 unique chunks (5 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.46it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.46it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What is the difference between how GnRH agonists and antagonists affect testoste')
+[INFO] src.hybrid_retrieval: RRF fused 36 unique chunks (4 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.19it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.19it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What percentage of women with Li-Fraumeni syndrome are estimated to develop brea')
+[INFO] src.hybrid_retrieval: RRF fused 31 unique chunks (9 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.74it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.74it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What are some examples of childhood embryonal tumors listed in the central nervo')
+[INFO] src.hybrid_retrieval: RRF fused 33 unique chunks (7 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  1.73it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  1.73it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What supportive treatments and interventions are recommended if an overdose of E')
+[INFO] src.hybrid_retrieval: RRF fused 35 unique chunks (5 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.51it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.51it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='Was the association between condom use and a reduction in oncogenic HPV infectio')
+[INFO] src.hybrid_retrieval: RRF fused 37 unique chunks (3 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.48it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.47it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What are the potential risks to a fetus when a pregnant patient is exposed to ti')
+[INFO] src.hybrid_retrieval: RRF fused 38 unique chunks (2 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.72it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.72it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query="What is the recommended dosage and minimum infusion duration for treating Paget'")
+[INFO] src.hybrid_retrieval: RRF fused 23 unique chunks (17 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.50it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.50it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What action should be taken for a patient who develops confirmed Stevens-Johnson')
+[INFO] src.hybrid_retrieval: RRF fused 37 unique chunks (3 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.15it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.15it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What percentage of patients developed hypothyroidism when treated with toripalim')
+[INFO] src.hybrid_retrieval: RRF fused 38 unique chunks (2 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  1.76it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  1.76it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='During which infusion cycle is the incidence of infusion-related reactions highe')
+[INFO] src.hybrid_retrieval: RRF fused 38 unique chunks (2 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  1.80it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  1.80it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What percentage of hepatocellular carcinoma patients have cirrhosis when they ar')
+[INFO] src.hybrid_retrieval: RRF fused 38 unique chunks (2 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.62it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.62it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What action should be taken if a patient receiving albumin-bound paclitaxel and ')
+[INFO] src.hybrid_retrieval: RRF fused 32 unique chunks (8 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  1.71it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  1.70it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What is the typical male-to-female ratio for the occurrence of classic Kaposi sa')
+[INFO] src.hybrid_retrieval: RRF fused 34 unique chunks (6 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.37it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.37it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='Which two Smoothened inhibitors are approved for treating advanced or metastatic')
+[INFO] src.hybrid_retrieval: RRF fused 32 unique chunks (8 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.15it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.15it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What was the median time to onset of neurotoxicity in patients treated with Abec')
+[INFO] src.hybrid_retrieval: RRF fused 36 unique chunks (4 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  1.86it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  1.86it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What is the initial plasma half-life of carboplatin following an intravenous inf')
+[INFO] src.hybrid_retrieval: RRF fused 38 unique chunks (2 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.33it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.33it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What role does a registered dietitian play on the oncology care team for patient')
+[INFO] src.hybrid_retrieval: RRF fused 33 unique chunks (7 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.65it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.65it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What are some of the major side effects that make standard hormonal therapy agen')
+[INFO] src.hybrid_retrieval: RRF fused 39 unique chunks (1 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.53it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.53it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What is the most frequent chromosomal alteration found in Ewing sarcoma tumors?')
+[INFO] src.hybrid_retrieval: RRF fused 29 unique chunks (11 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.39it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.39it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='How many patients are planned for the dose-ranging portion of the cilengitide do')
+[INFO] src.hybrid_retrieval: RRF fused 34 unique chunks (6 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  1.70it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  1.70it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='How is progression-free survival defined for Cohort B in the ipatasertib breast ')
+[INFO] src.hybrid_retrieval: RRF fused 31 unique chunks (9 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.75it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.75it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What is the required disease-free duration for a history of prior malignancies t')
+[INFO] src.hybrid_retrieval: RRF fused 40 unique chunks (0 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.15it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.15it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='Which theoretical models are used to construct the cognitive appraisal coping mo')
+[INFO] src.hybrid_retrieval: RRF fused 29 unique chunks (11 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.42it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.41it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What is the minimum Karnofsky performance score required for participation in th')
+[INFO] src.hybrid_retrieval: RRF fused 33 unique chunks (7 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.10it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.10it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What is the registry identifier for the multicenter study evaluating a computed ')
+[INFO] src.hybrid_retrieval: RRF fused 28 unique chunks (12 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.43it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.42it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What is the minimum required time interval after initial radio-chemotherapy for ')
+[INFO] src.hybrid_retrieval: RRF fused 39 unique chunks (1 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.12it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.12it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What specific patient populations are evaluated in the collaborative palliative ')
+[INFO] src.hybrid_retrieval: RRF fused 26 unique chunks (14 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.80it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.80it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='How is the C-CAR031 biological intervention administered to patients in the clin')
+[INFO] src.hybrid_retrieval: RRF fused 37 unique chunks (3 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.62it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.62it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='Which specific gene genotypes are used to help determine the dosing of belinosta')
+[INFO] src.hybrid_retrieval: RRF fused 35 unique chunks (5 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  1.95it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  1.95it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What type of targeted therapeutic agent is belantamab mafodotin classified as?')
+[INFO] src.hybrid_retrieval: RRF fused 26 unique chunks (14 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.00it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.00it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What is the primary hypothesis regarding low dose-rate photodynamic therapy for ')
+[INFO] src.hybrid_retrieval: RRF fused 29 unique chunks (11 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.70it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.70it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What are the minimum acceptable hemoglobin and absolute neutrophil count require')
+[INFO] src.hybrid_retrieval: RRF fused 36 unique chunks (4 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.30it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.30it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='Which organization serves as the lead sponsor for the clinical trial investigati')
+[INFO] src.hybrid_retrieval: RRF fused 31 unique chunks (9 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.16it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.16it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='Who is the lead sponsor listed for the terminated phase 3 study comparing S-1 an')
+[INFO] src.hybrid_retrieval: RRF fused 34 unique chunks (6 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.23it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.23it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='How long prior to chemoradiotherapy do patients with high-risk localized prostat')
+[INFO] src.hybrid_retrieval: RRF fused 35 unique chunks (5 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.44it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.44it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What surgical procedure is performed on soft tissue sarcoma patients after they ')
+[INFO] src.hybrid_retrieval: RRF fused 34 unique chunks (6 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.25it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.24it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What type of medical tests are performed when a patient has no symptoms in order')
+[INFO] src.hybrid_retrieval: RRF fused 39 unique chunks (1 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.76it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.75it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='Which specific gene mutations are evaluated through genetic testing after a brea')
+[INFO] src.hybrid_retrieval: RRF fused 38 unique chunks (2 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.18it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.18it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='In which layer of the colon wall are abnormal cells initially found during stage')
+[INFO] src.hybrid_retrieval: RRF fused 30 unique chunks (10 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.70it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.70it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What surgical interventions can be used to treat superior vena cava syndrome in ')
+[INFO] src.hybrid_retrieval: RRF fused 27 unique chunks (13 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.62it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.62it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What tissues can cancer spread to in stage IVA childhood nasopharyngeal cancer?')
+[INFO] src.hybrid_retrieval: RRF fused 30 unique chunks (10 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.13it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.13it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What surgical procedure involves removing the entire kidney, ureter, and bladder')
+[INFO] src.hybrid_retrieval: RRF fused 37 unique chunks (3 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.54it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.54it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What type of research study aims to improve current treatments or evaluate new o')
+[INFO] src.hybrid_retrieval: RRF fused 36 unique chunks (4 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.26it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.26it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='Is the Philadelphia chromosome responsible for chronic myeloid leukemia passed d')
+[INFO] src.hybrid_retrieval: RRF fused 36 unique chunks (4 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  1.81it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  1.81it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What are some common symptoms associated with bile duct cancer?')
+[INFO] src.hybrid_retrieval: RRF fused 34 unique chunks (6 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.66it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.66it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 5.
+{
+ "SYNTHETIC": true,
+ "n": 125,
+ "index_chunks": 85323,
+ "chunk_hit_at_5": "110/125 (88.0%) [0.811, 0.926]",
+ "document_hit_at_5": "118/125 (94.4%) [0.889, 0.973]",
+ "mrr_chunk": 0.728,
+ "gated_out_answerable": "0/125 (0.0%) [0.000, 0.030]",
+ "by_tier": {
+  "clinical_reference": {
+   "n": 34,
+   "chunk_hit_at_5": "28/34 (82.4%) [0.665, 0.917]",
+   "document_hit_at_5": "33/34 (97.1%) [0.851, 0.995]"
+  },
+  "clinical_trials": {
+   "n": 34,
+   "chunk_hit_at_5": "32/34 (94.1%) [0.809, 0.984]",
+   "document_hit_at_5": "33/34 (97.1%) [0.851, 0.995]"
+  },
+  "patient_facing": {
+   "n": 25,
+   "chunk_hit_at_5": "21/25 (84.0%) [0.653, 0.936]",
+   "document_hit_at_5": "21/25 (84.0%) [0.653, 0.936]"
+  },
+  "research_literature": {
+   "n": 16,
+   "chunk_hit_at_5": "14/16 (87.5%) [0.640, 0.965]",
+   "document_hit_at_5": "16/16 (100.0%) [0.806, 1.000]"
+  },
+  "wikipedia_general": {
+   "n": 16,
+   "chunk_hit_at_5": "15/16 (93.8%) [0.717, 0.989]",
+   "document_hit_at_5": "15/16 (93.8%) [0.717, 0.989]"
+  }
+ },
+ "dropped_pointer": 0,
+ "dropped_low_confidence": 0
+}
+synth score done Mon Nov 16 18:53:39 IST 2026
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[embeddings] loading model: sentence-transformers/all-MiniLM-L6-v2 ...
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|##########| 103/103 [00:00<00:00, 8053.94it/s]
+[embeddings] loaded. dimension = 384
+[reranker] loading cross-encoder: cross-encoder/ms-marco-MiniLM-L-6-v2 ...
+Loading weights:   0%|          | 0/105 [00:00<?, ?it/s]Loading weights: 100%|##########| 105/105 [00:00<?, ?it/s]
+Gemini generation failed: Gemini reported a server-side error. This is usually transient - retry in a moment.
+  Original: ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+Gemini generation failed: Gemini reported a server-side error. This is usually transient - retry in a moment.
+  Original: ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+Gemini generation failed: Gemini reported a server-side error. This is usually transient - retry in a moment.
+  Original: ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+Gemini generation failed: Gemini reported a server-side error. This is usually transient - retry in a moment.
+  Original: ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+[reranker] loaded.
+{
+  "expansions": 30,
+  "violations": [],
+  "summaries": 30,
+  "verifier_outcomes": {
+    "failed": 4,
+    "passed": 22,
+    "unavailable": 4
+  },
+  "llm_calls": 31,
+  "no_more_detail": 0,
+  "withheld_total": 17
+}
+explain done Mon Nov 16 18:59:08 IST 2026
+Traceback (most recent call last):
+  File "C:\Users\Omkar\OneDrive\Documents\RAG\clinicalrag\scripts\summary_support_audit.py", line 120, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "C:\Users\Omkar\OneDrive\Documents\RAG\clinicalrag\scripts\summary_support_audit.py", line 77, in main
+    records = [r for r in json.loads(path.read_text(encoding="utf-8")) if r.get("summary")]
+                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Omkar\AppData\Local\Programs\Python\Python312\Lib\pathlib.py", line 1027, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Omkar\AppData\Local\Programs\Python\Python312\Lib\pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\Omkar\\OneDrive\\Documents\\RAG\\clinicalrag\\evaluation\\results\\explain_expansions.json'
+ALL DONE Mon Nov 16 18:59:08 IST 2026
