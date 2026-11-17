@@ -285,16 +285,24 @@ class CorpusRepository:
         return cache[document_id]
 
     def active_moieties(self) -> dict[str, set[str]]:
-        """document_id -> active moieties, read from the `> Active moiety:` line of a
-        document's first chunk. A metadata lookup; no retrieval is involved."""
+        """document_id -> active moieties, read from the `> Active moiety:` line of the
+        STORED document file (the provenance stanza is no longer part of any chunk's text).
+        A metadata lookup; no retrieval is involved."""
         cached = getattr(self, "_moieties", None)
         if cached is not None:
             return cached
+        from src.config import CONFIG
+
         found: dict[str, set[str]] = {}
         for document_id, ids in self._by_document.items():
-            if not ids:
+            if not ids or not document_id.startswith("clinical_reference/"):
                 continue
-            head = self._chunks[ids[0]].text
+            path = Path(CONFIG.documents_dir) / f"{document_id}.md"
+            try:
+                with path.open(encoding="utf-8") as handle:
+                    head = handle.read(3000)
+            except OSError:
+                head = self._chunks[ids[0]].text         # a corpus without the file: fall back to the chunk
             match = re.search(r"^>\s*Active moiety:\s*(.+)$", head, re.MULTILINE | re.IGNORECASE)
             if match:
                 found[document_id] = {

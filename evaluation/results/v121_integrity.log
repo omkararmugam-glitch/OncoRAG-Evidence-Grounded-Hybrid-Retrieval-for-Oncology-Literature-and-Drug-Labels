@@ -1,0 +1,27 @@
+chunks in metadata: 81,329
+1/3 chunk text and metadata ...
+2/3 chunk boundaries ...
+3/3 index alignment (re-embedding a sample) ...
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[embeddings] loading model: sentence-transformers/all-MiniLM-L6-v2 ...
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|##########| 103/103 [00:00<00:00, 7070.25it/s]
+[embeddings] loaded. dimension = 384
+
+  chunks checked        : 81,329
+  documents             : 4,170
+  not recoverable       : 0   <- the only category that is a violation
+  whitespace normalised : 11,181   (documented: sentences rejoined with a space)
+    of those, in a table: 110   <- ROW BOUNDARIES LOST
+  heading removed       : 114   (documented: headings live in metadata)
+  metadata mismatches   : 0
+  missing documents     : 0
+  boundary issues       : {'number_split_from_unit': 51, 'hyphenated_term_split': 4}
+  counts agree          : True
+  re-embedded           : 200
+  cosine min / mean     : 0.9999997615814209 / 1.0
+  vector mismatches     : 0
+  bm25 token mismatches : 0
+  bm25 chunk-id mismatch: 0
+  bm25 size agrees      : True
+
+wrote C:\Users\Omkar\OneDrive\Documents\RAG\clinicalrag\evaluation\results\index_integrity.json

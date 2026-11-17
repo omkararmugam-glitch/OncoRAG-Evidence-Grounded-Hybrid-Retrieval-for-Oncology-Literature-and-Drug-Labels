@@ -338,7 +338,13 @@ _INLINE_CLAUSE_PATTERNS: tuple[re.Pattern[str], ...] = (
 # Tiers whose documents carry a multi-line provenance stanza that must not be
 # indexed as content. See strip_provenance_header for why this is a set rather
 # than a rule applied everywhere.
-PROVENANCE_HEADER_TIERS = frozenset({"legal_case_law", "legal_reference"})
+# Task 46 (stage C): applied to EVERY tier. Measured before the change: 3,916 of 85,323 chunks
+# (4.6%) held nothing but this stanza, 23% of questions had one in the final context, and the
+# stanza stays in the stored document file and manifest as the provenance record.
+PROVENANCE_HEADER_TIERS = frozenset({
+    "legal_case_law", "legal_reference", "clinical_reference", "patient_facing", "clinical_trials",
+    "research_literature", "wikipedia_general",
+})
 
 _BLOCKQUOTE_RE = re.compile(r"^\s*>")
 _ANY_HEADING_RE = re.compile(r"^#{1,6}\s")

@@ -1,0 +1,343 @@
+[INFO] faiss.loader: Loading faiss with AVX512 support.
+[INFO] faiss.loader: Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+[INFO] faiss.loader: Loading faiss with AVX2 support.
+[INFO] faiss.loader: Could not load library with AVX2 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx2'")
+[INFO] faiss.loader: Loading faiss.
+[INFO] faiss.loader: Successfully loaded faiss.
+[INFO] src.vector_index: Loaded FAISS index: 81329 vectors, dim=384, model=sentence-transformers/all-MiniLM-L6-v2
+[INFO] src.bm25_index: Loaded BM25 index: 81329 chunks.
+[INFO] src.embeddings: Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+[INFO] sentence_transformers.base.model: No device provided, using cpu
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[WARNING] huggingface_hub.utils._http: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[INFO] sentence_transformers.base.model: Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+
+======================================================================================================================
+  DomainRAG - Retrieval Coverage Sweep
+======================================================================================================================
+[embeddings] loading model: sentence-transformers/all-MiniLM-L6-v2 ...
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 13092.50it/s]
+[INFO] src.embeddings: Embedding model loaded: dimension=384
+[INFO] src.reranker: Loading cross-encoder: cross-encoder/ms-marco-MiniLM-L-6-v2
+[INFO] sentence_transformers.base.model: No device provided, using cpu
+[INFO] sentence_transformers.base.model: No modules.json found for cross-encoder/ms-marco-MiniLM-L-6-v2, initializing a new CrossEncoder model.
+[embeddings] loaded. dimension = 384
+[reranker] loading cross-encoder: cross-encoder/ms-marco-MiniLM-L-6-v2 ...
+Loading weights:   0%|          | 0/105 [00:00<?, ?it/s]Loading weights: 100%|██████████| 105/105 [00:00<00:00, 7431.06it/s]
+[INFO] src.reranker: Cross-encoder loaded.
+[INFO] src.decomposition: DECOMPOSITION: single-intent (single) | no coordinating boundary opens a new interrogative clause
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What are the signs and symptoms of acute myeloid leukemia?')
+[INFO] src.hybrid_retrieval: RRF fused 30 unique chunks (10 found by both retrievers, rrf_k=60, alpha=0.50)
+[reranker] loaded.
+  --no-llm: retrieval stages only; cited_in_answer will be n/a.
+  Questions            : 24 (one per document)
+  Documents in corpus  : 4170
+  vector_top_k/bm25    : 20 / 20
+  Gates                : POOL_FLOOR -3.00 (answer at all), RELATIVE_MARGIN 9.0 / ABSOLUTE_FLOOR -8.00
+  Test set             : oncology (24 questions)
+======================================================================================================================
+
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.42it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.42it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 18.
+[INFO] src.tier_selection: Relative gate: pool top 11.03, margin 9.0, floor -8.0 -> keep scores >= 2.03
+[INFO] src.tier_selection: Tier selection: sections=['wikipedia_general', 'patient_facing', 'clinical_reference'] counts={'wikipedia_general': 3, 'patient_facing': 3, 'clinical_reference': 2} rejected={}
+[INFO] src.pipeline: Generation via gemini/gemini-flash-lite-latest: ok=True, 11710 ms (retrieval 531 ms, 6 context blocks)
+[INFO] src.decomposition: DECOMPOSITION: single-intent (single) | no coordinating boundary opens a new interrogative clause
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What are the symptoms of breast cancer?')
+[INFO] src.hybrid_retrieval: RRF fused 34 unique chunks (6 found by both retrievers, rrf_k=60, alpha=0.50)
+  [ 1/24] PASS  acute_myeloid_leukemia     dense=  3 bm25=  2 rerank=  9.981 margin= 12.981
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.28it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.28it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 18.
+[INFO] src.tier_selection: Relative gate: pool top 10.25, margin 9.0, floor -8.0 -> keep scores >= 1.25
+[INFO] src.tier_selection: TIER_GATE_REJECTED: clinical_reference best score -4.491 < 1.247
+[INFO] src.tier_selection: TIER_GATE_REJECTED: research_literature best score -5.285 < 1.247
+[INFO] src.tier_selection: Tier selection: sections=['patient_facing'] counts={'patient_facing': 3} rejected={'clinical_reference': -4.491219997406006, 'research_literature': -5.285241603851318}
+[INFO] src.pipeline: Generation via gemini/gemini-flash-lite-latest: ok=True, 11930 ms (retrieval 492 ms, 3 context blocks)
+[INFO] src.pipeline: DISCLAIMER_ADDED: model omitted 1 required closing line(s) for 'What are the symptoms of breast cancer?'
+[INFO] src.decomposition: DECOMPOSITION: single-intent (single) | no coordinating boundary opens a new interrogative clause
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What tests are used to diagnose colon cancer?')
+[INFO] src.hybrid_retrieval: RRF fused 38 unique chunks (2 found by both retrievers, rrf_k=60, alpha=0.50)
+  [ 2/24] PASS  breast_cancer              dense=  2 bm25=  1 rerank=  9.051 margin= 12.051
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.94it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.94it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 18.
+[INFO] src.tier_selection: Relative gate: pool top 8.66, margin 9.0, floor -8.0 -> keep scores >= -0.34
+[INFO] src.tier_selection: Tier selection: sections=['wikipedia_general', 'patient_facing', 'clinical_reference', 'research_literature', 'clinical_trials'] counts={'wikipedia_general': 1, 'patient_facing': 3, 'clinical_reference': 1, 'clinical_trials': 1, 'research_literature': 2} rejected={}
+[INFO] src.pipeline: Generation via gemini/gemini-flash-lite-latest: ok=True, 20479 ms (retrieval 599 ms, 6 context blocks)
+[INFO] src.decomposition: DECOMPOSITION: single-intent (single) | no coordinating boundary opens a new interrogative clause
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What are the signs of Hodgkin lymphoma?')
+[INFO] src.hybrid_retrieval: RRF fused 32 unique chunks (8 found by both retrievers, rrf_k=60, alpha=0.50)
+  [ 3/24] PASS  colon_cancer               dense= 10 bm25=  1 rerank=  8.659 margin= 11.659
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.95it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.95it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 18.
+[INFO] src.tier_selection: Relative gate: pool top 9.85, margin 9.0, floor -8.0 -> keep scores >= 0.85
+[INFO] src.tier_selection: Tier selection: sections=['patient_facing', 'clinical_reference'] counts={'patient_facing': 3, 'clinical_reference': 2} rejected={}
+[INFO] src.pipeline: Generation via gemini/gemini-flash-lite-latest: ok=True, 12623 ms (retrieval 528 ms, 3 context blocks)
+[INFO] src.decomposition: DECOMPOSITION: single-intent (single) | no coordinating boundary opens a new interrogative clause
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What are the warning signs of melanoma?')
+[INFO] src.hybrid_retrieval: RRF fused 40 unique chunks (0 found by both retrievers, rrf_k=60, alpha=0.50)
+  [ 4/24] PASS  hodgkin_lymphoma           dense=  3 bm25=  7 rerank=  8.781 margin= 11.781
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.25it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.25it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 18.
+[INFO] src.tier_selection: Relative gate: pool top 3.46, margin 9.0, floor -8.0 -> keep scores >= -5.54
+[INFO] src.tier_selection: Tier selection: sections=['patient_facing', 'clinical_reference', 'research_literature'] counts={'clinical_reference': 2, 'patient_facing': 3, 'research_literature': 3} rejected={}
+[INFO] src.pipeline: Generation via gemini/gemini-flash-lite-latest: ok=True, 9530 ms (retrieval 842 ms, 7 context blocks)
+[INFO] src.decomposition: DECOMPOSITION: single-intent (single) | no coordinating boundary opens a new interrogative clause
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What is the main risk factor for non-small cell lung cancer?')
+[INFO] src.hybrid_retrieval: RRF fused 37 unique chunks (3 found by both retrievers, rrf_k=60, alpha=0.50)
+  [ 5/24] PASS  melanoma                   dense=  - bm25=  9 rerank=  2.815 margin=  5.815
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  1.40it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  1.40it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 18.
+[INFO] src.tier_selection: Relative gate: pool top 9.46, margin 9.0, floor -8.0 -> keep scores >= 0.46
+[INFO] src.tier_selection: Tier selection: sections=['patient_facing', 'clinical_reference', 'research_literature'] counts={'research_literature': 2, 'patient_facing': 3, 'clinical_reference': 3} rejected={}
+[INFO] src.pipeline: Generation via gemini/gemini-flash-lite-latest: ok=True, 22415 ms (retrieval 1138 ms, 6 context blocks)
+[INFO] src.decomposition: DECOMPOSITION: single-intent (single) | no coordinating boundary opens a new interrogative clause
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What are the signs of pancreatic cancer?')
+[INFO] src.hybrid_retrieval: RRF fused 38 unique chunks (2 found by both retrievers, rrf_k=60, alpha=0.50)
+  [ 6/24] PASS  non_small_cell_lung_cancer dense=  - bm25=  2 rerank=  9.456 margin= 12.456
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.44it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.44it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 18.
+[INFO] src.tier_selection: Relative gate: pool top 8.54, margin 9.0, floor -8.0 -> keep scores >= -0.46
+[INFO] src.tier_selection: Tier selection: sections=['patient_facing', 'clinical_reference', 'research_literature'] counts={'research_literature': 3, 'patient_facing': 3, 'clinical_reference': 2} rejected={}
+[INFO] src.pipeline: Generation via gemini/gemini-flash-lite-latest: ok=True, 14114 ms (retrieval 610 ms, 6 context blocks)
+[INFO] src.decomposition: DECOMPOSITION: single-intent (single) | no coordinating boundary opens a new interrogative clause
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What tests are used to check for prostate cancer?')
+[INFO] src.hybrid_retrieval: RRF fused 36 unique chunks (4 found by both retrievers, rrf_k=60, alpha=0.50)
+  [ 7/24] PASS  pancreatic_cancer          dense=  4 bm25=  2 rerank=  8.542 margin= 11.542
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  1.50it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  1.50it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 18.
+[INFO] src.tier_selection: Relative gate: pool top 9.87, margin 9.0, floor -8.0 -> keep scores >= 0.87
+[INFO] src.tier_selection: Tier selection: sections=['wikipedia_general', 'patient_facing', 'clinical_reference'] counts={'wikipedia_general': 1, 'patient_facing': 3, 'clinical_reference': 2} rejected={}
+[ERROR] src.llm_provider: Gemini generation failed: Gemini reported a server-side error. This is usually transient - retry in a moment.
+  Original: ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+[INFO] src.pipeline: Generation via gemini/gemini-flash-lite-latest: ok=False, 18352 ms (retrieval 975 ms, 6 context blocks)
+[WARNING] src.pipeline: Falling back to retrieval-only: Gemini reported a server-side error. This is usually transient - retry in a moment.
+  Original: ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+[INFO] src.decomposition: DECOMPOSITION: single-intent (single) | no coordinating boundary opens a new interrogative clause
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What is the histopathological classification of breast cancer?')
+[INFO] src.hybrid_retrieval: RRF fused 34 unique chunks (6 found by both retrievers, rrf_k=60, alpha=0.50)
+  [ 8/24] PASS  prostate_cancer            dense=  6 bm25= 12 rerank=   8.41 margin=  11.41
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  1.33it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  1.33it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 18.
+[INFO] src.tier_selection: Relative gate: pool top 7.24, margin 9.0, floor -8.0 -> keep scores >= -1.76
+[INFO] src.tier_selection: Tier selection: sections=['wikipedia_general', 'clinical_reference', 'research_literature'] counts={'research_literature': 3, 'wikipedia_general': 1, 'clinical_reference': 3} rejected={}
+[INFO] src.pipeline: Generation via gemini/gemini-flash-lite-latest: ok=True, 17889 ms (retrieval 992 ms, 6 context blocks)
+[INFO] src.decomposition: DECOMPOSITION: single-intent (single) | no coordinating boundary opens a new interrogative clause
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What are the prognostic factors in non-small cell lung cancer?')
+[INFO] src.hybrid_retrieval: RRF fused 35 unique chunks (5 found by both retrievers, rrf_k=60, alpha=0.50)
+  [ 9/24] PASS  breast_cancer              dense=  4 bm25=  1 rerank=  7.236 margin= 10.236
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.60it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.60it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 18.
+[INFO] src.tier_selection: Relative gate: pool top 9.11, margin 9.0, floor -8.0 -> keep scores >= 0.11
+[INFO] src.tier_selection: Tier selection: sections=['patient_facing', 'clinical_reference', 'research_literature'] counts={'research_literature': 3, 'patient_facing': 3, 'clinical_reference': 2} rejected={}
+[INFO] src.pipeline: Generation via gemini/gemini-flash-lite-latest: ok=True, 11058 ms (retrieval 672 ms, 6 context blocks)
+[INFO] src.decomposition: DECOMPOSITION: single-intent (single) | no coordinating boundary opens a new interrogative clause
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='How is colon cancer staged under the AJCC TNM system?')
+[INFO] src.hybrid_retrieval: RRF fused 33 unique chunks (7 found by both retrievers, rrf_k=60, alpha=0.50)
+  [10/24] PASS  non_small_cell_lung_cancer dense=  4 bm25=  5 rerank=  9.112 margin= 12.112
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  1.78it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  1.78it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 18.
+[INFO] src.tier_selection: Relative gate: pool top 6.00, margin 9.0, floor -8.0 -> keep scores >= -3.00
+[INFO] src.tier_selection: Tier selection: sections=['wikipedia_general', 'clinical_reference'] counts={'wikipedia_general': 3, 'clinical_reference': 3} rejected={}
+[INFO] src.pipeline: Generation via gemini/gemini-flash-lite-latest: ok=True, 21357 ms (retrieval 911 ms, 5 context blocks)
+[INFO] src.decomposition: DECOMPOSITION: single-intent (single) | no coordinating boundary opens a new interrogative clause
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What is the Gleason score in prostate cancer?')
+[INFO] src.hybrid_retrieval: RRF fused 34 unique chunks (6 found by both retrievers, rrf_k=60, alpha=0.50)
+  [11/24] PASS  colon_cancer               dense=  2 bm25= 13 rerank=   5.57 margin=   8.57
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  1.46it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  1.46it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 18.
+[INFO] src.tier_selection: Relative gate: pool top 7.45, margin 9.0, floor -8.0 -> keep scores >= -1.55
+[INFO] src.tier_selection: Tier selection: sections=['wikipedia_general', 'patient_facing', 'clinical_reference', 'research_literature', 'clinical_trials'] counts={'wikipedia_general': 1, 'patient_facing': 2, 'clinical_reference': 3, 'clinical_trials': 1, 'research_literature': 1} rejected={}
+[INFO] src.pipeline: Generation via gemini/gemini-flash-lite-latest: ok=True, 11949 ms (retrieval 1030 ms, 6 context blocks)
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What is the Gleason score in prostate cancer?')
+[INFO] src.hybrid_retrieval: RRF fused 34 unique chunks (6 found by both retrievers, rrf_k=60, alpha=0.50)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  1.23it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  1.22it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 18.
+[INFO] src.decomposition: DECOMPOSITION: single-intent (single) | no coordinating boundary opens a new interrogative clause
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='How is acute myeloid leukemia classified?')
+[INFO] src.hybrid_retrieval: RRF fused 39 unique chunks (1 found by both retrievers, rrf_k=60, alpha=0.50)
+  [12/24] FAIL  prostate_cancer            dense=  7 bm25=  4 rerank=  5.257 margin=  8.257
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  1.05it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  1.05it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 18.
+[INFO] src.tier_selection: Relative gate: pool top 7.78, margin 9.0, floor -8.0 -> keep scores >= -1.22
+[INFO] src.tier_selection: Tier selection: sections=['patient_facing', 'clinical_reference', 'research_literature'] counts={'research_literature': 2, 'patient_facing': 3, 'clinical_reference': 3} rejected={}
+[INFO] src.pipeline: Generation via gemini/gemini-flash-lite-latest: ok=True, 9905 ms (retrieval 1177 ms, 6 context blocks)
+[INFO] src.decomposition: DECOMPOSITION: single-intent (single) | no coordinating boundary opens a new interrogative clause
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What is the International Prognostic Score in Hodgkin lymphoma?')
+[INFO] src.hybrid_retrieval: RRF fused 33 unique chunks (7 found by both retrievers, rrf_k=60, alpha=0.50)
+  [13/24] PASS  acute_myeloid_leukemia     dense=  2 bm25=  - rerank=  7.742 margin= 10.742
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  1.48it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  1.48it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 18.
+[INFO] src.tier_selection: Relative gate: pool top 6.41, margin 9.0, floor -8.0 -> keep scores >= -2.59
+[INFO] src.tier_selection: TIER_GATE_REJECTED: patient_facing best score -5.518 < -2.587
+[INFO] src.tier_selection: Tier selection: sections=['clinical_reference', 'research_literature'] counts={'research_literature': 3, 'clinical_reference': 3} rejected={'patient_facing': -5.5176825523376465}
+[INFO] src.pipeline: Generation via gemini/gemini-flash-lite-latest: ok=True, 10316 ms (retrieval 1041 ms, 5 context blocks)
+[WARNING] src.pipeline: VERIFIER: 4 blocking finding(s) on first draft for 'What is the International Prognostic Score in Hodgkin lymphoma?': numeric
+[INFO] src.pipeline: VERIFIER: second draft verified for 'What is the International Prognostic Score in Hodgkin lymphoma?'
+[INFO] src.decomposition: DECOMPOSITION: single-intent (single) | no coordinating boundary opens a new interrogative clause
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What is the role of surgical resection in pancreatic cancer?')
+[INFO] src.hybrid_retrieval: RRF fused 37 unique chunks (3 found by both retrievers, rrf_k=60, alpha=0.50)
+  [14/24] PASS  hodgkin_lymphoma           dense=  7 bm25=  4 rerank=  6.413 margin=  9.413
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  1.67it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  1.67it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 18.
+[INFO] src.tier_selection: Relative gate: pool top 7.00, margin 9.0, floor -8.0 -> keep scores >= -2.00
+[INFO] src.tier_selection: Tier selection: sections=['wikipedia_general', 'clinical_reference', 'research_literature'] counts={'research_literature': 3, 'wikipedia_general': 3, 'clinical_reference': 2} rejected={}
+[INFO] src.pipeline: Generation via gemini/gemini-flash-lite-latest: ok=True, 21653 ms (retrieval 1075 ms, 6 context blocks)
+[INFO] src.decomposition: DECOMPOSITION: single-intent (single) | no coordinating boundary opens a new interrogative clause
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What are the prognostic factors for cutaneous melanoma?')
+[INFO] src.hybrid_retrieval: RRF fused 40 unique chunks (0 found by both retrievers, rrf_k=60, alpha=0.50)
+  [15/24] PASS  pancreatic_cancer          dense=  4 bm25=  2 rerank=  7.001 margin= 10.001
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  1.86it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  1.86it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 18.
+[INFO] src.tier_selection: Relative gate: pool top 6.98, margin 9.0, floor -8.0 -> keep scores >= -2.02
+[INFO] src.tier_selection: Tier selection: sections=['clinical_reference', 'research_literature'] counts={'clinical_reference': 2, 'research_literature': 3} rejected={}
+[ERROR] src.llm_provider: Gemini generation failed: Gemini reported a server-side error. This is usually transient - retry in a moment.
+  Original: ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+[INFO] src.pipeline: Generation via gemini/gemini-flash-lite-latest: ok=False, 20829 ms (retrieval 753 ms, 4 context blocks)
+[WARNING] src.pipeline: Falling back to retrieval-only: Gemini reported a server-side error. This is usually transient - retry in a moment.
+  Original: ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+[INFO] src.decomposition: DECOMPOSITION: single-intent (single) | no coordinating boundary opens a new interrogative clause
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What is a cancer biomarker?')
+[INFO] src.hybrid_retrieval: RRF fused 40 unique chunks (0 found by both retrievers, rrf_k=60, alpha=0.50)
+  [16/24] PASS  melanoma                   dense=  - bm25=  4 rerank=  1.868 margin=  4.868
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.33it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.33it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 18.
+[INFO] src.tier_selection: Relative gate: pool top 10.10, margin 9.0, floor -8.0 -> keep scores >= 1.10
+[INFO] src.tier_selection: TIER_GATE_REJECTED: research_literature best score -0.335 < 1.099
+[INFO] src.tier_selection: TIER_GATE_REJECTED: clinical_reference best score -9.972 < 1.099
+[INFO] src.tier_selection: TIER_GATE_REJECTED: patient_facing best score -10.500 < 1.099
+[INFO] src.tier_selection: Tier selection: sections=['wikipedia_general', 'clinical_trials'] counts={'wikipedia_general': 3, 'clinical_trials': 1} rejected={'research_literature': -0.33493858575820923, 'clinical_reference': -9.972304344177246, 'patient_facing': -10.499818801879883}
+[INFO] src.pipeline: Generation via gemini/gemini-flash-lite-latest: ok=True, 10134 ms (retrieval 591 ms, 4 context blocks)
+[WARNING] src.pipeline: VERIFIER: 1 blocking finding(s) on first draft for 'What is a cancer biomarker?': leakage
+[INFO] src.pipeline: VERIFIER: second draft verified for 'What is a cancer biomarker?'
+[INFO] src.decomposition: DECOMPOSITION: single-intent (single) | no coordinating boundary opens a new interrogative clause
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='How does cancer immunotherapy work?')
+[INFO] src.hybrid_retrieval: RRF fused 38 unique chunks (2 found by both retrievers, rrf_k=60, alpha=0.50)
+  [17/24] PASS  cancer_biomarker           dense=  1 bm25=  - rerank= 10.099 margin= 13.099
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.03it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.03it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 18.
+[INFO] src.tier_selection: Relative gate: pool top 10.74, margin 9.0, floor -8.0 -> keep scores >= 1.74
+[INFO] src.tier_selection: Tier selection: sections=['wikipedia_general', 'patient_facing', 'research_literature', 'clinical_trials'] counts={'research_literature': 1, 'wikipedia_general': 3, 'patient_facing': 3, 'clinical_trials': 1} rejected={}
+[INFO] src.pipeline: Generation via gemini/gemini-flash-lite-latest: ok=True, 11216 ms (retrieval 695 ms, 6 context blocks)
+[INFO] src.pipeline: DISCLAIMER_ADDED: model omitted 3 required closing line(s) for 'How does cancer immunotherapy work?'
+[INFO] src.decomposition: DECOMPOSITION: single-intent (single) | no coordinating boundary opens a new interrogative clause
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What is cancer staging?')
+[INFO] src.hybrid_retrieval: RRF fused 38 unique chunks (2 found by both retrievers, rrf_k=60, alpha=0.50)
+  [18/24] PASS  cancer_immunotherapy       dense=  2 bm25=  - rerank=  8.769 margin= 11.769
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.98it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.98it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 18.
+[INFO] src.tier_selection: Relative gate: pool top 10.17, margin 9.0, floor -8.0 -> keep scores >= 1.17
+[INFO] src.tier_selection: TIER_GATE_REJECTED: research_literature best score -2.772 < 1.167
+[INFO] src.tier_selection: TIER_GATE_REJECTED: clinical_reference best score -9.315 < 1.167
+[INFO] src.tier_selection: Tier selection: sections=['wikipedia_general', 'patient_facing'] counts={'wikipedia_general': 3, 'patient_facing': 2} rejected={'research_literature': -2.7719600200653076, 'clinical_reference': -9.315149307250977}
+[INFO] src.pipeline: Generation via gemini/gemini-flash-lite-latest: ok=True, 20928 ms (retrieval 488 ms, 5 context blocks)
+[INFO] src.pipeline: DISCLAIMER_ADDED: model omitted 1 required closing line(s) for 'What is cancer staging?'
+[WARNING] src.pipeline: VERIFIER: 2 blocking finding(s) on first draft for 'What is cancer staging?': entity
+[INFO] src.pipeline: VERIFIER: second draft verified for 'What is cancer staging?'
+[INFO] src.decomposition: DECOMPOSITION: single-intent (single) | no coordinating boundary opens a new interrogative clause
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='How does chemotherapy work?')
+[INFO] src.hybrid_retrieval: RRF fused 40 unique chunks (0 found by both retrievers, rrf_k=60, alpha=0.50)
+  [19/24] PASS  cancer_staging             dense=  1 bm25= 10 rerank= 10.167 margin= 13.167
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.43it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.42it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 18.
+[INFO] src.tier_selection: Relative gate: pool top 8.63, margin 9.0, floor -8.0 -> keep scores >= -0.37
+[INFO] src.tier_selection: TIER_GATE_REJECTED: research_literature best score -3.198 < -0.368
+[INFO] src.tier_selection: Tier selection: sections=['wikipedia_general', 'patient_facing', 'clinical_trials'] counts={'wikipedia_general': 3, 'patient_facing': 2, 'clinical_trials': 3} rejected={'research_literature': -3.198357582092285}
+[INFO] src.pipeline: Generation via gemini/gemini-flash-lite-latest: ok=True, 8774 ms (retrieval 564 ms, 6 context blocks)
+[INFO] src.pipeline: DISCLAIMER_ADDED: model omitted 1 required closing line(s) for 'How does chemotherapy work?'
+[INFO] src.decomposition: DECOMPOSITION: single-intent (single) | no coordinating boundary opens a new interrogative clause
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What is metastasis?')
+[INFO] src.hybrid_retrieval: RRF fused 39 unique chunks (1 found by both retrievers, rrf_k=60, alpha=0.50)
+  [20/24] PASS  chemotherapy               dense=  3 bm25=  - rerank=  5.335 margin=  8.335
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.81it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.81it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 18.
+[INFO] src.tier_selection: Relative gate: pool top 9.88, margin 9.0, floor -8.0 -> keep scores >= 0.88
+[INFO] src.tier_selection: TIER_GATE_REJECTED: clinical_reference best score 0.486 < 0.881
+[INFO] src.tier_selection: Tier selection: sections=['wikipedia_general', 'patient_facing', 'research_literature'] counts={'wikipedia_general': 3, 'patient_facing': 1, 'research_literature': 2} rejected={'clinical_reference': 0.4860650897026062}
+[INFO] src.pipeline: Generation via gemini/gemini-flash-lite-latest: ok=True, 13930 ms (retrieval 467 ms, 6 context blocks)
+[INFO] src.pipeline: DISCLAIMER_ADDED: model omitted 2 required closing line(s) for 'What is metastasis?'
+[INFO] src.decomposition: DECOMPOSITION: single-intent (single) | no coordinating boundary opens a new interrogative clause
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What is oncology?')
+[INFO] src.hybrid_retrieval: RRF fused 40 unique chunks (0 found by both retrievers, rrf_k=60, alpha=0.50)
+  [21/24] PASS  metastasis                 dense=  1 bm25=  - rerank=  9.881 margin= 12.881
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.11it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.11it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 18.
+[INFO] src.tier_selection: Relative gate: pool top 8.61, margin 9.0, floor -8.0 -> keep scores >= -0.39
+[INFO] src.tier_selection: TIER_GATE_REJECTED: patient_facing best score -1.983 < -0.392
+[INFO] src.tier_selection: TIER_GATE_REJECTED: clinical_reference best score -2.338 < -0.392
+[INFO] src.tier_selection: TIER_GATE_REJECTED: research_literature best score -3.795 < -0.392
+[INFO] src.tier_selection: Tier selection: sections=['wikipedia_general'] counts={'wikipedia_general': 3} rejected={'patient_facing': -1.982930064201355, 'clinical_reference': -2.338454008102417, 'research_literature': -3.79485821723938}
+[INFO] src.pipeline: Generation via gemini/gemini-flash-lite-latest: ok=True, 2379 ms (retrieval 430 ms, 3 context blocks)
+[INFO] src.decomposition: DECOMPOSITION: single-intent (single) | no coordinating boundary opens a new interrogative clause
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='How does radiation therapy work?')
+[INFO] src.hybrid_retrieval: RRF fused 38 unique chunks (2 found by both retrievers, rrf_k=60, alpha=0.50)
+  [22/24] PASS  oncology                   dense=  1 bm25=  - rerank=  8.608 margin= 11.608
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.39it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.39it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 18.
+[INFO] src.tier_selection: Relative gate: pool top 8.35, margin 9.0, floor -8.0 -> keep scores >= -0.65
+[INFO] src.tier_selection: Tier selection: sections=['wikipedia_general', 'patient_facing', 'clinical_trials'] counts={'wikipedia_general': 3, 'patient_facing': 3, 'clinical_trials': 2} rejected={}
+[ERROR] src.llm_provider: Gemini generation failed: Gemini reported a server-side error. This is usually transient - retry in a moment.
+  Original: ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+[INFO] src.pipeline: Generation via gemini/gemini-flash-lite-latest: ok=False, 5284 ms (retrieval 610 ms, 6 context blocks)
+[WARNING] src.pipeline: Falling back to retrieval-only: Gemini reported a server-side error. This is usually transient - retry in a moment.
+  Original: ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+[INFO] src.decomposition: DECOMPOSITION: single-intent (single) | no coordinating boundary opens a new interrogative clause
+[INFO] src.hybrid_retrieval: Retrieval stage counts: dense=20 bm25=20 (query='What is targeted therapy?')
+[INFO] src.hybrid_retrieval: RRF fused 39 unique chunks (1 found by both retrievers, rrf_k=60, alpha=0.50)
+  [23/24] PASS  radiation_therapy          dense=  3 bm25=  - rerank=  7.807 margin= 10.807
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.13it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.13it/s]
+[INFO] src.hybrid_retrieval: Reranked 18 candidates (cap=18) -> returning top 18.
+[INFO] src.tier_selection: Relative gate: pool top 10.05, margin 9.0, floor -8.0 -> keep scores >= 1.05
+[INFO] src.tier_selection: Tier selection: sections=['wikipedia_general', 'patient_facing', 'research_literature'] counts={'wikipedia_general': 3, 'patient_facing': 3, 'research_literature': 1} rejected={}
+[INFO] src.pipeline: Generation via gemini/gemini-flash-lite-latest: ok=True, 2807 ms (retrieval 467 ms, 7 context blocks)
+[INFO] src.pipeline: DISCLAIMER_ADDED: model omitted 2 required closing line(s) for 'What is targeted therapy?'
+  [24/24] PASS  targeted_therapy           dense=  1 bm25=  - rerank= 10.045 margin= 13.045
+
+======================================================================================================================
+  COVERAGE TABLE
+======================================================================================================================
+  DOCUMENT                         DENSE   BM25   RERANK    SCORE   MARGIN  CITED  RESULT
+  ------------------------------ ------- ------ -------- -------- -------- ------  ------------
+  acute_myeloid_leukemia              r3     r2      yes    +9.98   +12.98    n/a  PASS
+  breast_cancer                       r2     r1      yes    +9.05   +12.05    n/a  PASS
+  colon_cancer                       r10     r1      yes    +8.66   +11.66    n/a  PASS
+  hodgkin_lymphoma                    r3     r7      yes    +8.78   +11.78    n/a  PASS
+  melanoma                            no     r9      yes    +2.81    +5.82    n/a  PASS
+  non_small_cell_lung_cancer          no     r2      yes    +9.46   +12.46    n/a  PASS
+  pancreatic_cancer                   r4     r2      yes    +8.54   +11.54    n/a  PASS
+  prostate_cancer                     r6    r12      yes    +8.41   +11.41    n/a  PASS
+  breast_cancer                       r4     r1      yes    +7.24   +10.24    n/a  PASS
+  non_small_cell_lung_cancer          r4     r5      yes    +9.11   +12.11    n/a  PASS
+  colon_cancer                        r2    r13      yes    +5.57    +8.57    n/a  PASS
+  prostate_cancer                     r7     r4       no    +5.26    +8.26    n/a  FAIL
+  acute_myeloid_leukemia              r2     no      yes    +7.74   +10.74    n/a  PASS
+  hodgkin_lymphoma                    r7     r4      yes    +6.41    +9.41    n/a  PASS
+  pancreatic_cancer                   r4     r2      yes    +7.00   +10.00    n/a  PASS
+  melanoma                            no     r4      yes    +1.87    +4.87    n/a  PASS
+  cancer_biomarker                    r1     no      yes   +10.10   +13.10    n/a  PASS
+  cancer_immunotherapy                r2     no      yes    +8.77   +11.77    n/a  PASS
+  cancer_staging                      r1    r10      yes   +10.17   +13.17    n/a  PASS
+  chemotherapy                        r3     no      yes    +5.33    +8.34    n/a  PASS
+  metastasis                          r1     no      yes    +9.88   +12.88    n/a  PASS
+  oncology                            r1     no      yes    +8.61   +11.61    n/a  PASS
+  radiation_therapy                   r3     no      yes    +7.81   +10.81    n/a  PASS
+  targeted_therapy                    r1     no      yes   +10.04   +13.04    n/a  PASS
+
+======================================================================================================================
+  SUMMARY: 23/24 passed  (retrieval-only: pass = reached prompt and cleared gate)
+======================================================================================================================
+  TIER                       PASS   MARGINAL
+  patient_facing         8/8               0
+  clinical_reference     7/8               0
+  wikipedia_general      8/8               0
+
+  FAILURES, by stage:
+    clinical_reference/prostate_cancer             RERANK stage - reached candidates but was out-scored (reranking problem)
+           "What is the Gleason score in prostate cancer?"
+           dense=7 bm25=4 score=5.257 margin=8.257
+
+  JSON     : C:\Users\Omkar\OneDrive\Documents\RAG\clinicalrag\evaluation\results\coverage_sweep.json
+  Markdown : C:\Users\Omkar\OneDrive\Documents\RAG\clinicalrag\evaluation\results\coverage_sweep.md
+======================================================================================================================
+

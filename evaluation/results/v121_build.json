@@ -1,0 +1,99 @@
+{
+  "generated_at": "2026-11-17T18:36:06",
+  "documents": 4170,
+  "chunks": 81329,
+  "documents_by_tier": {
+    "clinical_reference": 918,
+    "clinical_trials": 1400,
+    "patient_facing": 197,
+    "research_literature": 1401,
+    "wikipedia_general": 254
+  },
+  "chunks_by_tier": {
+    "clinical_reference": 30925,
+    "clinical_trials": 14839,
+    "patient_facing": 2953,
+    "research_literature": 30350,
+    "wikipedia_general": 2262
+  },
+  "tokens_per_chunk": {
+    "min": 1,
+    "max": 220,
+    "mean": 135.9
+  },
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "dimension": 384,
+  "chunk_size_tokens": 220,
+  "chunk_overlap_tokens": 40,
+  "shard_size": 4000,
+  "stages": [
+    {
+      "stage": "1. ingest",
+      "seconds": 3.275,
+      "rss_before_mb": 0.0,
+      "rss_after_mb": 0.0,
+      "rss_peak_mb": 0.0,
+      "python_peak_mb": 123.9,
+      "detail": {
+        "documents": 4170
+      }
+    },
+    {
+      "stage": "2. chunk",
+      "seconds": 26.889,
+      "rss_before_mb": 0.0,
+      "rss_after_mb": 0.0,
+      "rss_peak_mb": 0.0,
+      "python_peak_mb": 253.2,
+      "detail": {
+        "chunks": 81329
+      }
+    },
+    {
+      "stage": "3. embed",
+      "seconds": 1962.619,
+      "rss_before_mb": 0.0,
+      "rss_after_mb": 0.0,
+      "rss_peak_mb": 0.0,
+      "python_peak_mb": 382.0,
+      "detail": {
+        "vectors": 81329,
+        "dimension": 384,
+        "chunks_per_second": 41.4
+      }
+    },
+    {
+      "stage": "4. faiss index",
+      "seconds": 9.037,
+      "rss_before_mb": 0.0,
+      "rss_after_mb": 0.0,
+      "rss_peak_mb": 0.0,
+      "python_peak_mb": 693.7,
+      "detail": {
+        "dimension": 384
+      }
+    },
+    {
+      "stage": "5. bm25 index",
+      "seconds": 33.157,
+      "rss_before_mb": 0.0,
+      "rss_after_mb": 0.0,
+      "rss_peak_mb": 0.0,
+      "python_peak_mb": 1103.3,
+      "detail": {
+        "documents": 81329
+      }
+    }
+  ],
+  "total_seconds": 2184.02,
+  "artefact_sizes": {
+    "faiss_index_mb": 119.13,
+    "chunk_metadata_mb": 217.73,
+    "bm25_pickle_mb": 309.27,
+    "manifest_mb": 2.9
+  },
+  "bm25_vocabulary": 77229,
+  "bm25_total_tokens": 9409322,
+  "rss_start_mb": 0.0,
+  "rss_end_mb": 0.0
+}

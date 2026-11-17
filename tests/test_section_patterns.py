@@ -208,11 +208,12 @@ class TestStripProvenanceHeader:
         assert "## Analysis" in out
         assert "Respondents smoked light cigarettes." in out
 
-    def test_medical_tiers_are_untouched(self):
-        """Scoped on purpose - see the docstring. Medical chunking must not move."""
-        for tier in ("clinical_reference", "patient_facing", "wikipedia_general"):
-            assert tier not in PROVENANCE_HEADER_TIERS
-            assert strip_provenance_header(self.DOCUMENT, tier) == self.DOCUMENT
+    def test_every_tier_now_drops_the_provenance_stanza(self):
+        """Task 46: the stanza is metadata, never indexed text, for every tier."""
+        for tier in ("clinical_reference", "patient_facing", "wikipedia_general", "clinical_trials", "research_literature"):
+            assert tier in PROVENANCE_HEADER_TIERS
+            out = strip_provenance_header(self.DOCUMENT, tier)
+            assert "Source:" not in out.split("##")[0] and "## Analysis" in out
 
 
 class TestChunkingIsAdditive:
@@ -298,7 +299,10 @@ class TestChunkingIsAdditive:
             tier = path.parent.name
             text = path.read_text(encoding="utf-8")
             assert promote_inline_sections(text, tier) == text, path.name
-            assert strip_provenance_header(text, tier) == text, path.name
+            stripped = strip_provenance_header(text, tier)
+            # only leading '> ' stanza lines may differ: every other line is kept as it was
+            removed = [l for l in text.splitlines() if l.strip() and l not in set(stripped.splitlines())]
+            assert all(l.lstrip().startswith(">") for l in removed), path.name
 
     def test_no_legal_chunk_is_a_provenance_header(self):
         """The header block must not be retrievable as though it were content."""
