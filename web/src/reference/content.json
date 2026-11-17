@@ -28,6 +28,7 @@
     "configuration",
     "api",
     "index-lifecycle",
+    "what-is-different",
     "changelog"
   ],
   "pages": [
@@ -261,7 +262,7 @@
       "depends_on": [
         "tiers"
       ],
-      "body": "## The tiers, and what each is for\n\n| Tier | Documents | Chunks |\n|---|---:|---:|\n| `research_literature` | 1,401 | 30,350 |\n| `clinical_trials` | 1,400 | 14,839 |\n| `clinical_reference` | 918 | 30,925 |\n| `wikipedia_general` | 254 | 2,262 |\n| `patient_facing` | 197 | 2,953 |\n| **total** | **4,170** | **81,329** |\n\n- **Patient-facing** material is the plain-language layer. Best for\n  orientation; least detailed.\n- **Clinical reference** is health-professional summaries and drug labels.\n  Most detailed on established practice and on specific dosing and warnings.\n- **Research literature** is individual open-access papers. A single study,\n  not settled practice, and only included where the licence permits reuse.\n- **Clinical trials** are registry records: what a study was registered to\n  do, including the entry rules it set for itself. Not findings, and not\n  guidance.\n- **Wikipedia** is general background for orientation only.\n\n## Worked example\n\nAsking *What are the symptoms of breast cancer?* returns, with the full pipeline:\n\n| # | Document | Section | Tier | Score |\n|---:|---|---|---|---:|\n| 1 | Breast Cancer | What are the signs and symptoms of breast cancer? | `patient_facing` | 10.247 |\n| 2 | Breast Cancer - Patient Information (NCI, not PDQ) | Breast Cancer Signs and Symptoms > What are the symptoms of breast cancer? | `patient_facing` | 9.051 |\n| 3 | Breast Cancer - Patient Information (NCI, not PDQ) | Breast Cancer Signs and Symptoms | `patient_facing` | 8.870 |\n| 4 | Breast Cancer - Patient Information (NCI, not PDQ) | Breast Cancer Signs and Symptoms > What are the symptoms of breast cancer? | `patient_facing` | 8.405 |\n| 5 | Breast Cancer - Patient Information (NCI, not PDQ) | Breast Cancer Signs and Symptoms > What are symptoms of metastatic breast cancer? | `patient_facing` | 8.339 |\n\nNote the tier column. A question phrased in plain language tends to surface\npatient-facing material first, which is the behaviour you would want.\n\n## How a tier earns a heading\n\nTier selection happens after re-scoring. Each tier's best passage is compared\nagainst -3; a tier that clears it earns a\nheading and contributes text, and a tier that does not is dropped entirely.\nThe Evidence trace page lists the dropped tiers with their scores.\n\n## Common confusions\n\n- **\"More tiers in an answer means a better answer.\"** It means more kinds of\n  source had something above the threshold. A precise question about dosing\n  should return one tier.\n- **\"A trial record describes a treatment that works.\"** It describes a study\n  that was registered. The record's eligibility criteria are that study's own\n  rules.\n- **\"Research literature is the strongest evidence here.\"** It is the most\n  specific and the least settled. A single paper is one result.\n\n> Educational and research tool. Not medical advice, not for diagnosis or\n> treatment planning, and not reviewed by a clinician.",
+      "body": "## The tiers, and what each is for\n\n| Tier | Documents | Chunks |\n|---|---:|---:|\n| `research_literature` | 1,401 | 30,350 |\n| `clinical_trials` | 1,400 | 14,839 |\n| `clinical_reference` | 918 | 30,925 |\n| `wikipedia_general` | 254 | 2,262 |\n| `patient_facing` | 197 | 2,953 |\n| **total** | **4,170** | **81,329** |\n\n- **Patient-facing** material is the plain-language layer. Suited to\n  orientation; least detailed.\n- **Clinical reference** is health-professional summaries and drug labels.\n  Most detailed on established practice and on specific dosing and warnings.\n- **Research literature** is individual open-access papers. A single study,\n  not settled practice, and only included where the licence permits reuse.\n- **Clinical trials** are registry records: what a study was registered to\n  do, including the entry rules it set for itself. Not findings, and not\n  guidance.\n- **Wikipedia** is general background for orientation only.\n\n## Worked example\n\nAsking *What are the symptoms of breast cancer?* returns, with the full pipeline:\n\n| # | Document | Section | Tier | Score |\n|---:|---|---|---|---:|\n| 1 | Breast Cancer | What are the signs and symptoms of breast cancer? | `patient_facing` | 10.247 |\n| 2 | Breast Cancer - Patient Information (NCI, not PDQ) | Breast Cancer Signs and Symptoms > What are the symptoms of breast cancer? | `patient_facing` | 9.051 |\n| 3 | Breast Cancer - Patient Information (NCI, not PDQ) | Breast Cancer Signs and Symptoms | `patient_facing` | 8.870 |\n| 4 | Breast Cancer - Patient Information (NCI, not PDQ) | Breast Cancer Signs and Symptoms > What are the symptoms of breast cancer? | `patient_facing` | 8.405 |\n| 5 | Breast Cancer - Patient Information (NCI, not PDQ) | Breast Cancer Signs and Symptoms > What are symptoms of metastatic breast cancer? | `patient_facing` | 8.339 |\n\nNote the tier column. A question phrased in plain language tends to surface\npatient-facing material first, which is the behaviour you would want.\n\n## How a tier earns a heading\n\nTier selection happens after re-scoring. Each tier's best passage is compared\nagainst -3; a tier that clears it earns a\nheading and contributes text, and a tier that does not is dropped entirely.\nThe Evidence trace page lists the dropped tiers with their scores.\n\n## Common confusions\n\n- **\"More tiers in an answer means a better answer.\"** It means more kinds of\n  source had something above the threshold. A precise question about dosing\n  should return one tier.\n- **\"A trial record describes a treatment that works.\"** It describes a study\n  that was registered. The record's eligibility criteria are that study's own\n  rules.\n- **\"Research literature is the strongest evidence here.\"** It is the most\n  specific and the least settled. A single paper is one result.\n\n> Educational and research tool. Not medical advice, not for diagnosis or\n> treatment planning, and not reviewed by a clinician.",
       "words": 481,
       "reading_grade": 8.3,
       "placeholders": [
@@ -668,9 +669,9 @@
       "audience": "anyone",
       "last_verified": "2026-11-09",
       "depends_on": [],
-      "body": "Use the words the documents use. Asking about a named drug, a named test or a\nnamed cancer type works better than asking in general terms, because the\nsearch matches both wording and meaning.\n\nAsk one thing at a time where you can. A question naming a cancer type, a\nstage, a marker and a past treatment is really four questions; the tool does\nsplit those up, but each part still needs enough to go on.\n\nAsking what to do next is the one thing it cannot answer. The question it can\nanswer is what the documents say.\n\n> **What this is not**\n>\n> Not medical advice. Not a tool for diagnosis or treatment planning. Not a\n> substitute for an oncologist, who has your full clinical picture and this\n> system does not.",
-      "words": 135,
-      "reading_grade": 6.1,
+      "body": "Use the words the documents use. Asking about a named drug, a named test or a\nnamed cancer type gives the search more to match on than asking in general\nterms, because the search matches both wording and meaning.\n\nAsk one thing at a time where you can. A question naming a cancer type, a\nstage, a marker and a past treatment is really four questions; the tool does\nsplit those up, but each part still needs enough to go on.\n\nAsking what to do next is the one thing it cannot answer. The question it can\nanswer is what the documents say.\n\n> **What this is not**\n>\n> Not medical advice. Not a tool for diagnosis or treatment planning. Not a\n> substitute for an oncologist, who has your full clinical picture and this\n> system does not.",
+      "words": 140,
+      "reading_grade": 6.2,
       "placeholders": [],
       "generated": false,
       "next_depth": "medium",
@@ -795,9 +796,9 @@
       "depends_on": [
         "compare-methods"
       ],
-      "body": "## The four methods\n\n- **BM25** is keyword matching. Finds exact terms reliably; misses\n  paraphrase entirely.\n- **Vector** is meaning-based. Finds paraphrase; can miss an exact term.\n- **Hybrid** merges the two ranked lists by position.\n- **Hybrid + rerank** adds a slower model that reads question and passage\n  together and re-orders the shortlist.\n\nMeasured on the hand-written question set, each finding the right document:\n\n- BM25 alone: 0.500 (95% CI 0.296\u20130.704, n=24, hand-written)\n- Vector alone: 0.708 (95% CI 0.523\u20130.894, n=24, hand-written)\n- Hybrid: 0.833 (95% CI 0.681\u20130.986, n=24, hand-written)\n- Hybrid + rerank: 0.917 (95% CI 0.804\u20131.000, n=24, hand-written)\n\nThe intervals overlap in places. Where they do, the honest reading is that\nthis sample cannot separate those two methods.\n\n## Worked example\n\n*What is the Gleason score in prostate cancer?* under all four methods, showing where\neach passage ranked:\n\n| Document / section | BM25 | Vector | Hybrid | + rerank |\n|---|---:|---:|---:|---:|\n| Prostate Cancer Treatment (PDQ\u00ae) - Patient Version - Stages of Prostate Cancer > The Grade Group and PSA level are used to stage prostate cancer. | 1 | 3 | 1 | 1 |\n| Prostate Cancer Treatment (PDQ\u00ae) - Patient Version - Stages of Prostate Cancer > The Grade Group and PSA level are used to stage prostate cancer. | 2 | 2 | 2 | 2 |\n| Grading (tumors) - Categories > Specific systems | \u2014 | \u2014 | \u2014 | 3 |\n| Application of Ultrasound Radiomics in Ultrasound Fusion Targeted Prostate Biopsy (NCT05761912) - Outcome Measures | \u2014 | \u2014 | \u2014 | 4 |\n| Prostate Cancer Screening (PDQ\u00ae) - Health Professional Version - Prostate Cancer Diagnosis | \u2014 | \u2014 | 5 | 5 |\n| Prostate Cancer Treatment (PDQ\u00ae) - Health Professional Version - Stage Information for Prostate Cancer > AJCC Stage Groupings and TNM Definitions | 3 | \u2014 | \u2014 | \u2014 |\n| Prostate Cancer Treatment (PDQ\u00ae) - Health Professional Version - Stage Information for Prostate Cancer > AJCC Stage Groupings and TNM Definitions | 4 | \u2014 | \u2014 | \u2014 |\n| Prostate Cancer Treatment (PDQ\u00ae) - Health Professional Version - Stage Information for Prostate Cancer > AJCC Stage Groupings and TNM Definitions | 5 | \u2014 | \u2014 | \u2014 |\n| Prostate Cancer Screening (PDQ\u00ae) - Health Professional Version - Population Observations of Early Detection, Incidence, and Prostate Cancer Mortality | \u2014 | 1 | \u2014 | \u2014 |\n| DNA Methylation and TMPRSS2-ERG Fusion Status in Patients with Prostate Cancer from The Republic of North Macedonia - Results | \u2014 | 4 | \u2014 | \u2014 |\n| Prostate Cancer Screening (PDQ\u00ae) - Health Professional Version - Biology and Natural History of Prostate Cancer | \u2014 | 5 | 3 | \u2014 |\n| Prostate Cancer Prevention (PDQ\u00ae) - Health Professional Version - Overview | \u2014 | \u2014 | 4 | \u2014 |\n\nA dash means that method did not return the passage at all. Those cells are\nthe informative ones: they are where the methods genuinely disagree, and they\nare the reason for running both.\n\n## Why this page is free to use\n\nIt calls no language model. Search is local computation, so you can run it as\noften as you like without consuming the generation quota.\n\n## Common confusions\n\n- **\"Hybrid is always best.\"** It is best on average on these sets. On an\n  individual question, keyword search alone sometimes puts the right passage\n  first.\n- **\"A higher score means a better answer.\"** Scores are comparable only\n  within a method. BM25 scores are unbounded; vector scores sit in -1 to 1;\n  re-scoring produces logits.\n- **\"The reranker finds new documents.\"** It only re-orders the shortlist the\n  other two produced. If neither found a passage, re-scoring cannot rescue it.\n\n> Educational and research tool. Not medical advice, not for diagnosis or\n> treatment planning, and not reviewed by a clinician.",
-      "words": 654,
-      "reading_grade": 6.6,
+      "body": "## The four methods\n\n- **BM25** is keyword matching. Finds exact terms reliably; misses\n  paraphrase entirely.\n- **Vector** is meaning-based. Finds paraphrase; can miss an exact term.\n- **Hybrid** merges the two ranked lists by position.\n- **Hybrid + rerank** adds a slower model that reads question and passage\n  together and re-orders the shortlist.\n\nMeasured on the hand-written question set, each finding the right document:\n\n- BM25 alone: 0.500 (95% CI 0.296\u20130.704, n=24, hand-written)\n- Vector alone: 0.708 (95% CI 0.523\u20130.894, n=24, hand-written)\n- Hybrid: 0.833 (95% CI 0.681\u20130.986, n=24, hand-written)\n- Hybrid + rerank: 0.917 (95% CI 0.804\u20131.000, n=24, hand-written)\n\nThe intervals overlap in places. Where they do, the honest reading is that\nthis sample cannot separate those two methods.\n\n## Worked example\n\n*What is the Gleason score in prostate cancer?* under all four methods, showing where\neach passage ranked:\n\n| Document / section | BM25 | Vector | Hybrid | + rerank |\n|---|---:|---:|---:|---:|\n| Prostate Cancer Treatment (PDQ\u00ae) - Patient Version - Stages of Prostate Cancer > The Grade Group and PSA level are used to stage prostate cancer. | 1 | 3 | 1 | 1 |\n| Prostate Cancer Treatment (PDQ\u00ae) - Patient Version - Stages of Prostate Cancer > The Grade Group and PSA level are used to stage prostate cancer. | 2 | 2 | 2 | 2 |\n| Grading (tumors) - Categories > Specific systems | \u2014 | \u2014 | \u2014 | 3 |\n| Application of Ultrasound Radiomics in Ultrasound Fusion Targeted Prostate Biopsy (NCT05761912) - Outcome Measures | \u2014 | \u2014 | \u2014 | 4 |\n| Prostate Cancer Screening (PDQ\u00ae) - Health Professional Version - Prostate Cancer Diagnosis | \u2014 | \u2014 | 5 | 5 |\n| Prostate Cancer Treatment (PDQ\u00ae) - Health Professional Version - Stage Information for Prostate Cancer > AJCC Stage Groupings and TNM Definitions | 3 | \u2014 | \u2014 | \u2014 |\n| Prostate Cancer Treatment (PDQ\u00ae) - Health Professional Version - Stage Information for Prostate Cancer > AJCC Stage Groupings and TNM Definitions | 4 | \u2014 | \u2014 | \u2014 |\n| Prostate Cancer Treatment (PDQ\u00ae) - Health Professional Version - Stage Information for Prostate Cancer > AJCC Stage Groupings and TNM Definitions | 5 | \u2014 | \u2014 | \u2014 |\n| Prostate Cancer Screening (PDQ\u00ae) - Health Professional Version - Population Observations of Early Detection, Incidence, and Prostate Cancer Mortality | \u2014 | 1 | \u2014 | \u2014 |\n| DNA Methylation and TMPRSS2-ERG Fusion Status in Patients with Prostate Cancer from The Republic of North Macedonia - Results | \u2014 | 4 | \u2014 | \u2014 |\n| Prostate Cancer Screening (PDQ\u00ae) - Health Professional Version - Biology and Natural History of Prostate Cancer | \u2014 | 5 | 3 | \u2014 |\n| Prostate Cancer Prevention (PDQ\u00ae) - Health Professional Version - Overview | \u2014 | \u2014 | 4 | \u2014 |\n\nA dash means that method did not return the passage at all. Those cells are\nthe informative ones: they are where the methods genuinely disagree, and they\nare the reason for running both.\n\n## Why this page is free to use\n\nIt calls no language model. Search is local computation, so you can run it as\noften as you like without consuming the generation quota.\n\n## Common confusions\n\n- **\"Hybrid is always ahead.\"** On these questions it scored\n  0.833 (95% CI 0.681\u20130.986, n=24, hand-written) against 0.708 (95% CI 0.523\u20130.894, n=24, hand-written) for vector\n  alone. The intervals overlap, so this does not show a difference. On an\n  individual question, keyword search alone sometimes puts the right passage\n  first.\n- **\"A higher score means a better answer.\"** Scores are comparable only\n  within a method. BM25 scores are unbounded; vector scores sit in -1 to 1;\n  re-scoring produces logits.\n- **\"The reranker finds new documents.\"** It only re-orders the shortlist the\n  other two produced. If neither found a passage, re-scoring cannot rescue it.\n\n> Educational and research tool. Not medical advice, not for diagnosis or\n> treatment planning, and not reviewed by a clinician.",
+      "words": 677,
+      "reading_grade": 6.4,
       "placeholders": [
         "eval.recall_at_5.bm25",
         "eval.recall_at_5.hybrid",
@@ -2582,6 +2583,97 @@
       ]
     },
     {
+      "topic": "what-is-different",
+      "depth": "large",
+      "title": "What this project does differently",
+      "summary": "Each design choice, the file that measured it, the figure, and what the figure does not show.",
+      "audience": "engineers, reviewers and mentors",
+      "last_verified": "2026-11-17",
+      "depends_on": [
+        "evaluation",
+        "limitations"
+      ],
+      "body": "This is educational and research software and is not medical advice. This page lists what the project did\ndifferently from a plain retrieval-and-answer setup, the file that holds the evidence for each choice, and the\nfigure that file contains. Every figure is resolved from its results file when the page is built. A choice is\nlisted with what its figure does not show, because a figure without its limits reads as more than it is. No\nchoice here is ranked against published systems: the only comparison made is to a naive baseline on this\ncorpus, in `evaluation/results/DIFFERENTIATION_REPORT.md`.\n\n## 1. Batteries fixed before they were run\n\n- **What it is.** The question files were written and committed before any output was generated, and a\n  question is never edited after its result is seen.\n- **Evidence.** `evaluation/final_battery.json`, `evaluation/results/final_battery_scores.json`.\n- **Figure.** 62 questions; 36/62 (58.1%) [0.457, 0.695] judged by hand by one reader; 3 showed something wrong. Commit order: the question file was first committed 2026-11-15T20:16, its scores 2026-11-15T20:51.\n- **What it shows.** The verdict was not chosen after reading the answers, and the set was frozen first.\n- **What it does not show.** That the pass rate carries over to other questions. One reader made every\n  verdict. The set has since been re-run, so a re-run of it measures a seen set.\n\n## 2. Hybrid retrieval with a hand-written fusion step\n\n- **What it is.** Keyword search and meaning-based search run separately and are merged by reciprocal rank\n  fusion, written in this repository (`src/rrf.py`) rather than taken from a library, then re-scored by a\n  cross-encoder.\n- **Evidence.** `evaluation/results/fusion_and_pool_experiments.json` (archived corpus),\n  `evaluation/results/compare_arms_scores.json` (this corpus).\n- **Figure.** On the archived corpus, on the archived corpus (243 chunks, 59 questions) vector-only scored Recall@5 0.983 and MRR 0.975; the default hybrid scored 0.983 and 0.966. On this corpus, the answer-bearing value was in\n  the top five for vector-only retrieval in 13 of 24 (54.2%, 95% interval 35.1% to 72.1%) and for hybrid with re-scoring in\n  19 of 24 (79.2%, 95% interval 59.5% to 90.8%).\n- **What it shows.** How each retrieval arm behaves on questions whose source document is known.\n- **What it does not show.** That one arm is ahead: compare the two intervals before reading a difference into\n  them, because they are wide at this sample size. The archived-corpus figure shows no difference between\n  vector-only and hybrid at that size.\n\n## 3. An answer verifier that checks, not only prompts\n\n- **What it is.** After generation, code checks each number with its unit, each drug, gene symbol and stage,\n  the scope of the question, quoted text and every citation against the retrieved passages, and withholds an\n  answer it cannot tie to them.\n- **Evidence.** `src/answer_verifier.py`, `evaluation/results/verifier_fix_heldout.json`,\n  `evaluation/results/final_battery_failure_breakdown.json`.\n- **Figure.** on 93 held-out prose answers it withheld 17 (down from 44 before its false-positive fix), and 14 of those 17 were hand-labelled wrongful. on the 62-question battery it withheld 13 drafts and passed 3 answers that showed something wrong.\n- **What it shows.** The checks run on every answer and their results are counted.\n- **What it does not show.** A number passes when it appears in a cited passage, not when that passage answers\n  the question asked. Many withheld drafts were hand-labelled as false alarms, so withholding costs good answers.\n\n## 4. The split-gate finding, written with its dates\n\n- **What it is.** A relevance gate whose floor was chosen on a small corpus. When the corpus grew, the same floor\n  stopped separating answerable from absent questions. The history was recorded with the corpus size beside each\n  measurement and the floor was left unchanged rather than tuned to look better.\n- **Evidence.** `evaluation/results/relevance_gate_history.md`, `evaluation/results/gate_calibration_result.json`.\n- **Figure.** measured at 85,328 chunks (before the v1.2.1 re-index): the gate alone refused 6 of 30 questions whose subject is absent, and 0 of 20 false-premise and near-miss ones. the dated history of the split gate is in evaluation/results/relevance_gate_history.md.\n- **What it shows.** That a threshold measured at one size cannot be assumed at another.\n- **What it does not show.** A working gate. The figure is from the index before the latest rebuild.\n\n## 5. A cross-domain leakage metric\n\n- **What it is.** When a second domain (legal) shared the index, retrieval, context and citations were checked\n  for answers drawing on the wrong domain. The legal domain is now archived and is not in the live index.\n- **Evidence.** `evaluation/results/domain_leakage.json`.\n- **Figure.** on 19 questions (16 single-domain) against the archived medical-and-legal corpus, retrieval leakage 0.0%, context leakage 0.0%, citation leakage 0.0%.\n- **What it shows.** The metric exists and was measured on that corpus.\n- **What it does not show.** Leakage on the current corpus, which holds one domain.\n\n## 6. A corpus lint and an ingestion quality gate\n\n- **What it is.** Eleven detectors run over every document and chunk; defect classes are fixed once, in the\n  cleaner that caused them, and only where a hand-labelled sample showed the detector to be at least 95% precise.\n  A document that fails the ingestion gate is not indexed.\n- **Evidence.** `evaluation/results/data_quality.json`, `src/corpus_lint.py`, `src/quality_gate.py`.\n- **Figure.** 19,185 words removed and 3,826 inserted across 4,172 documents, every inserted word present in the raw download. After the last rebuild, 1 of 200 previously retrievable questions lost their expected document.\n- **What it shows.** The repairs are checked word by word against the raw download, and retrieval was\n  re-measured after them.\n- **What it does not show.** That every defect class is fixed. Classes whose detector was below the precision\n  bar stay report-only, and the precision labels come from one reader.\n\n## 7. Self-correction, measured and shipped as an opt-in\n\n- **What it is.** A bounded loop that repairs an answer the verifier would withhold, with a visible list of\n  every change. It is off by default and is switched on per request with the Ask page toggle.\n- **Evidence.** `evaluation/results/ab_criteria.md` (written before the run),\n  `evaluation/results/self_correction_ab_heldout.json`, `evaluation/results/self_correction_ab_heldout_rerun.json`,\n  `evaluation/results/self_correction_ab.json`.\n- **Figure.** Held-out run: whole-answer withholding 10.6% (17 of 161) to\n  1.2% (2 of 161); meaning changed in 1 of 17 changed answers; false corrections\n  0 of 17 changed answers (95% upper bound 0.184). Run again: 9.3% (15 of 161) to\n  0.6% (1 of 161) with 15 changed answers. First run on the design set, which ran before\n  the verifier fix and is superseded as a decision: 30.6% (22 of 72) to\n  4.2% (3 of 72), meaning changed in 4 of 22 changed answers.\n- **What it shows.** The loop withholds fewer whole answers, and every change can be read.\n- **What it does not show.** That the loop is safe to rely on. The false-correction bound the criteria asked for\n  could not be reached (could not be evaluated: too few changed answers), many repairs replace a section with a statement that\n  the documentation lacks the information, and the rate of changed meaning is not shown to be zero.\n\n## 8. Limitations written from measurements\n\n- **What it is.** The limitations are taken from result files, each with its rate, including the case where the\n  system passed a wrong answer.\n- **Evidence.** `evaluation/results/FINAL_REPORT.md` (items 22 to 32), `evaluation/results/STAGE_C_REPORT.md`.\n- **Figure.** 3 of 62 battery answers showed something wrong and the verifier passed them, among them b-fp-02 (a true dose in the wrong context).\n- **What it shows.** Where the checks fail is recorded, not only where they work.\n- **What it does not show.** That the list is complete. No clinician has reviewed it.\n\n## What this page does not claim\n\nIt makes no ranking against any published system. The only comparison it makes is to a naive\nbaseline on this corpus, with synthetic and partly synthetic questions, one non-clinician reader, and no\nindependent expert review.",
+      "words": 1281,
+      "reading_grade": 6.2,
+      "placeholders": [
+        "diff.battery_committed",
+        "diff.battery_pass",
+        "diff.battery_size",
+        "diff.fusion_small",
+        "diff.fusion_value_a",
+        "diff.fusion_value_b",
+        "diff.gate_history",
+        "diff.gate_inert",
+        "diff.leakage_rate",
+        "diff.limits_shown_wrong",
+        "diff.lint_regression",
+        "diff.lint_words",
+        "diff.sc_design_meaning_changed",
+        "diff.sc_design_withheld_after",
+        "diff.sc_design_withheld_before",
+        "diff.sc_heldout_criterion_b",
+        "diff.sc_heldout_false_correction",
+        "diff.sc_heldout_meaning_changed",
+        "diff.sc_heldout_withheld_after",
+        "diff.sc_heldout_withheld_before",
+        "diff.sc_rerun_changed",
+        "diff.sc_rerun_withheld_after",
+        "diff.sc_rerun_withheld_before",
+        "diff.verifier_battery",
+        "diff.verifier_heldout"
+      ],
+      "generated": false,
+      "next_depth": null,
+      "anchors": [
+        {
+          "id": "1-batteries-fixed-before-they-were-run",
+          "text": "1. Batteries fixed before they were run",
+          "level": 2
+        },
+        {
+          "id": "2-hybrid-retrieval-with-a-hand-written-fusion-step",
+          "text": "2. Hybrid retrieval with a hand-written fusion step",
+          "level": 2
+        },
+        {
+          "id": "3-an-answer-verifier-that-checks-not-only-prompts",
+          "text": "3. An answer verifier that checks, not only prompts",
+          "level": 2
+        },
+        {
+          "id": "4-the-split-gate-finding-written-with-its-dates",
+          "text": "4. The split-gate finding, written with its dates",
+          "level": 2
+        },
+        {
+          "id": "5-a-cross-domain-leakage-metric",
+          "text": "5. A cross-domain leakage metric",
+          "level": 2
+        },
+        {
+          "id": "6-a-corpus-lint-and-an-ingestion-quality-gate",
+          "text": "6. A corpus lint and an ingestion quality gate",
+          "level": 2
+        },
+        {
+          "id": "7-self-correction-measured-and-shipped-as-an-opt-in",
+          "text": "7. Self-correction, measured and shipped as an opt-in",
+          "level": 2
+        },
+        {
+          "id": "8-limitations-written-from-measurements",
+          "text": "8. Limitations written from measurements",
+          "level": 2
+        },
+        {
+          "id": "what-this-page-does-not-claim",
+          "text": "What this page does not claim",
+          "level": 2
+        }
+      ]
+    },
+    {
       "topic": "changelog",
       "depth": "large",
       "title": "Changelog",
@@ -3261,6 +3353,31 @@
     "config.RELEVANCE_THRESHOLD": "src/config.py::Config.relevance_threshold",
     "config.USE_RELATIVE_GATE": "src/config.py::Config.use_relative_gate",
     "config.USE_RERANKER": "src/config.py::Config.use_reranker",
+    "diff.battery_committed": "git history of evaluation/final_battery.json",
+    "diff.battery_pass": "evaluation/results/final_battery_scores.json",
+    "diff.battery_size": "evaluation/results/final_battery_scores.json",
+    "diff.fusion_small": "evaluation/results/fusion_and_pool_experiments.json",
+    "diff.fusion_value_a": "evaluation/results/compare_arms_scores.json",
+    "diff.fusion_value_b": "evaluation/results/compare_arms_scores.json",
+    "diff.gate_history": "evaluation/results/relevance_gate_history.md",
+    "diff.gate_inert": "evaluation/results/gate_calibration_result.json",
+    "diff.leakage_rate": "evaluation/results/domain_leakage.json",
+    "diff.limits_shown_wrong": "evaluation/results/final_battery_scores.json",
+    "diff.lint_regression": "evaluation/results/data_quality.json",
+    "diff.lint_words": "evaluation/results/data_quality.json",
+    "diff.sc_design_meaning_changed": "evaluation/correction_review_verdicts.json",
+    "diff.sc_design_withheld_after": "evaluation/results/self_correction_ab.json",
+    "diff.sc_design_withheld_before": "evaluation/results/self_correction_ab.json",
+    "diff.sc_heldout_criterion_b": "evaluation/results/ab_criteria_result.json",
+    "diff.sc_heldout_false_correction": "evaluation/results/self_correction_ab_heldout.json",
+    "diff.sc_heldout_meaning_changed": "evaluation/results/ab_criteria_result.json",
+    "diff.sc_heldout_withheld_after": "evaluation/results/self_correction_ab_heldout.json",
+    "diff.sc_heldout_withheld_before": "evaluation/results/self_correction_ab_heldout.json",
+    "diff.sc_rerun_changed": "evaluation/results/self_correction_ab_heldout_rerun.json",
+    "diff.sc_rerun_withheld_after": "evaluation/results/self_correction_ab_heldout_rerun.json",
+    "diff.sc_rerun_withheld_before": "evaluation/results/self_correction_ab_heldout_rerun.json",
+    "diff.verifier_battery": "evaluation/results/final_battery_failure_breakdown.json",
+    "diff.verifier_heldout": "evaluation/results/verifier_fix_heldout.json",
     "index.build_seconds": "evaluation/results/scale_build.json",
     "quality.summary_unsupported": "evaluation/results/data_quality.json",
     "quality.words_inserted": "evaluation/results/data_quality.json"

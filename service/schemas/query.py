@@ -83,6 +83,14 @@ class QueryRequest(QuestionRequest):
             "afterwards if it is a successful full answer."
         ),
     )
+    self_correct: bool = Field(
+        default=False,
+        description=(
+            "EXPERIMENTAL. Run the bounded correction loop on this answer (at most 2 rounds, 1 targeted "
+            "re-retrieval) instead of withholding it whole. Off by default. It does not change retrieval, the "
+            "gate or the prompts. The result is cached separately from an ordinary answer."
+        ),
+    )
 
 
 class RetrieveRequest(QuestionRequest):
@@ -387,6 +395,10 @@ class QueryResponse(ApiModel):
     """
 
     question: str = Field(description="The question as normalized by the API.")
+    self_correct_requested: bool = Field(
+        default=False,
+        description="True when this answer was produced with the experimental correction loop switched on.",
+    )
     answer_markdown: str = Field(
         description=(
             "The generated answer, VERBATIM - tier headings, citation markers, "

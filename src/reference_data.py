@@ -771,7 +771,19 @@ def _example(key: str) -> Resolved:
     )
 
 
+def _diff(key: str) -> Resolved:
+    """diff.* - the figures behind the differentiators page (src/evidence_data.py)."""
+    from .evidence_data import EvidenceError, resolve as _resolve_evidence
+
+    try:
+        text, value, source = _resolve_evidence(key)
+    except EvidenceError as exc:
+        raise PlaceholderError(str(exc)) from exc
+    return Resolved(text, value, source)
+
+
 NAMESPACES = {
+    "diff": _diff,
     "corpus": _corpus,
     "config": _config,
     "index": _index,

@@ -15,6 +15,7 @@ cost at startup and not per question.
 
 from __future__ import annotations
 
+import contextvars
 import time
 from dataclasses import dataclass, field
 
@@ -60,6 +61,16 @@ from .llm_provider import (
 )
 
 logger = get_logger(__name__)
+
+# Per-request switch for the correction loop (task 47). None means "use CONFIG.self_correction", which is
+# False in the shipped build. A ContextVar so concurrent requests on worker threads cannot see each other's.
+_SELF_CORRECT_REQUEST: contextvars.ContextVar[bool | None] = contextvars.ContextVar("self_correct_request", default=None)
+
+
+def self_correction_active() -> bool:
+    """The loop runs when this request asked for it, else when the configuration enables it (off by default)."""
+    requested = _SELF_CORRECT_REQUEST.get()
+    return CONFIG.self_correction if requested is None else bool(requested)
 
 INSUFFICIENT_CONTEXT_MESSAGE = (
     "The available documentation does not contain enough information to answer "
@@ -287,14 +298,25 @@ class RAGPipeline:
         question: str,
         top_k: int | None = None,
         use_reranker: bool | None = None,
+        self_correct: bool | None = None,
     ) -> RAGAnswer:
         """Answer one question, decomposing it first if it bundles several.
+
+        `self_correct=True` runs the bounded correction loop for this call only; None keeps the configured
+        default (off). It changes nothing else: retrieval, the gate and the prompts are not touched.
 
         The routing decision is made once, here, by a regex rule, and there are
         exactly two destinations. Nothing further in the run depends on a model
         deciding anything - see src/decomposition.py for why that matters to
         the scope claim.
         """
+        token = _SELF_CORRECT_REQUEST.set(self_correct)
+        try:
+            return self._answer_inner(question, top_k, use_reranker)
+        finally:
+            _SELF_CORRECT_REQUEST.reset(token)
+
+    def _answer_inner(self, question: str, top_k: int | None, use_reranker: bool | None) -> RAGAnswer:
         timings: dict[str, float] = {}
 
         started = time.perf_counter()
@@ -927,7 +949,7 @@ class RAGPipeline:
         if not CONFIG.verify_answers:
             return answer_text, VerificationReport(), "not_run", ""
 
-        if CONFIG.self_correction:
+        if self_correction_active():
             return self._correct_answer(
                 question, answer_text, context, system_prompt, user_prompt,
                 timings,

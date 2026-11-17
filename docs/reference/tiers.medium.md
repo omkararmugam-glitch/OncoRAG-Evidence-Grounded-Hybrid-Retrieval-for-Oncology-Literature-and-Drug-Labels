@@ -12,7 +12,7 @@ depends_on: [tiers]
 
 {{corpus.by_tier}}
 
-- **Patient-facing** material is the plain-language layer. Best for
+- **Patient-facing** material is the plain-language layer. Suited to
   orientation; least detailed.
 - **Clinical reference** is health-professional summaries and drug labels.
   Most detailed on established practice and on specific dosing and warnings.

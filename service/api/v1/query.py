@@ -74,7 +74,9 @@ def post_query(
 
     key = cache.build_key(
         question=payload.question,
-        config_hash=state.config_hash,
+        # An answer made with the correction loop is a different answer: it must not be served to, or
+        # from, a request that did not ask for it.
+        config_hash=state.config_hash + ("+self_correct" if payload.self_correct else ""),
         prompt_hash=state.prompt_hash,
         model=state.model_name,
         index_version=state.index_version,
@@ -98,7 +100,7 @@ def post_query(
     stage_timings: dict[str, float] = {}
 
     def run() -> Any:
-        return state.pipeline.answer(payload.question)
+        return state.pipeline.answer(payload.question, self_correct=True if payload.self_correct else None)
 
     rag_answer = executor.run(run)
 
@@ -126,6 +128,9 @@ def post_query(
         cached=False,
         extra_timings=stage_timings,
     )
+
+    if payload.self_correct:
+        built = built.model_copy(update={"self_correct_requested": True})
 
     record_answer_metrics(
         refused_by=built.refusal.by,

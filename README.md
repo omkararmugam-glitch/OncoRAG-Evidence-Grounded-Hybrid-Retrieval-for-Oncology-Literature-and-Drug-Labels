@@ -120,6 +120,120 @@ substance.
 
 ---
 
+<!-- diff-evidence:begin -->
+## 1b. What this project does differently (and what the evidence does not show)
+
+Generated from [`docs/reference/what-is-different.large.md`](docs/reference/what-is-different.large.md); every figure is resolved from the results file named beside it. Figures measured on an earlier corpus size say so. The comparison arms are in [`evaluation/results/DIFFERENTIATION_REPORT.md`](evaluation/results/DIFFERENTIATION_REPORT.md).
+
+This is educational and research software and is not medical advice. This page lists what the project did
+differently from a plain retrieval-and-answer setup, the file that holds the evidence for each choice, and the
+figure that file contains. Every figure is resolved from its results file when the page is built. A choice is
+listed with what its figure does not show, because a figure without its limits reads as more than it is. No
+choice here is ranked against published systems: the only comparison made is to a naive baseline on this
+corpus, in `evaluation/results/DIFFERENTIATION_REPORT.md`.
+
+### Batteries fixed before they were run
+
+- **What it is.** The question files were written and committed before any output was generated, and a
+  question is never edited after its result is seen.
+- **Evidence.** `evaluation/final_battery.json`, `evaluation/results/final_battery_scores.json`.
+- **Figure.** 62 questions; 36/62 (58.1%) [0.457, 0.695] judged by hand by one reader; 3 showed something wrong. Commit order: the question file was first committed 2026-11-15T20:16, its scores 2026-11-15T20:51.
+- **What it shows.** The verdict was not chosen after reading the answers, and the set was frozen first.
+- **What it does not show.** That the pass rate carries over to other questions. One reader made every
+  verdict. The set has since been re-run, so a re-run of it measures a seen set.
+
+### Hybrid retrieval with a hand-written fusion step
+
+- **What it is.** Keyword search and meaning-based search run separately and are merged by reciprocal rank
+  fusion, written in this repository (`src/rrf.py`) rather than taken from a library, then re-scored by a
+  cross-encoder.
+- **Evidence.** `evaluation/results/fusion_and_pool_experiments.json` (archived corpus),
+  `evaluation/results/compare_arms_scores.json` (this corpus).
+- **Figure.** On the archived corpus, on the archived corpus (243 chunks, 59 questions) vector-only scored Recall@5 0.983 and MRR 0.975; the default hybrid scored 0.983 and 0.966. On this corpus, the answer-bearing value was in
+  the top five for vector-only retrieval in 13 of 24 (54.2%, 95% interval 35.1% to 72.1%) and for hybrid with re-scoring in
+  19 of 24 (79.2%, 95% interval 59.5% to 90.8%).
+- **What it shows.** How each retrieval arm behaves on questions whose source document is known.
+- **What it does not show.** That one arm is ahead: compare the two intervals before reading a difference into
+  them, because they are wide at this sample size. The archived-corpus figure shows no difference between
+  vector-only and hybrid at that size.
+
+### An answer verifier that checks, not only prompts
+
+- **What it is.** After generation, code checks each number with its unit, each drug, gene symbol and stage,
+  the scope of the question, quoted text and every citation against the retrieved passages, and withholds an
+  answer it cannot tie to them.
+- **Evidence.** `src/answer_verifier.py`, `evaluation/results/verifier_fix_heldout.json`,
+  `evaluation/results/final_battery_failure_breakdown.json`.
+- **Figure.** on 93 held-out prose answers it withheld 17 (down from 44 before its false-positive fix), and 14 of those 17 were hand-labelled wrongful. on the 62-question battery it withheld 13 drafts and passed 3 answers that showed something wrong.
+- **What it shows.** The checks run on every answer and their results are counted.
+- **What it does not show.** A number passes when it appears in a cited passage, not when that passage answers
+  the question asked. Many withheld drafts were hand-labelled as false alarms, so withholding costs good answers.
+
+### The split-gate finding, written with its dates
+
+- **What it is.** A relevance gate whose floor was chosen on a small corpus. When the corpus grew, the same floor
+  stopped separating answerable from absent questions. The history was recorded with the corpus size beside each
+  measurement and the floor was left unchanged rather than tuned to look better.
+- **Evidence.** `evaluation/results/relevance_gate_history.md`, `evaluation/results/gate_calibration_result.json`.
+- **Figure.** measured at 85,328 chunks (before the v1.2.1 re-index): the gate alone refused 6 of 30 questions whose subject is absent, and 0 of 20 false-premise and near-miss ones. the dated history of the split gate is in evaluation/results/relevance_gate_history.md.
+- **What it shows.** That a threshold measured at one size cannot be assumed at another.
+- **What it does not show.** A working gate. The figure is from the index before the latest rebuild.
+
+### A cross-domain leakage metric
+
+- **What it is.** When a second domain (legal) shared the index, retrieval, context and citations were checked
+  for answers drawing on the wrong domain. The legal domain is now archived and is not in the live index.
+- **Evidence.** `evaluation/results/domain_leakage.json`.
+- **Figure.** on 19 questions (16 single-domain) against the archived medical-and-legal corpus, retrieval leakage 0.0%, context leakage 0.0%, citation leakage 0.0%.
+- **What it shows.** The metric exists and was measured on that corpus.
+- **What it does not show.** Leakage on the current corpus, which holds one domain.
+
+### A corpus lint and an ingestion quality gate
+
+- **What it is.** Eleven detectors run over every document and chunk; defect classes are fixed once, in the
+  cleaner that caused them, and only where a hand-labelled sample showed the detector to be at least 95% precise.
+  A document that fails the ingestion gate is not indexed.
+- **Evidence.** `evaluation/results/data_quality.json`, `src/corpus_lint.py`, `src/quality_gate.py`.
+- **Figure.** 19,185 words removed and 3,826 inserted across 4,172 documents, every inserted word present in the raw download. After the last rebuild, 1 of 200 previously retrievable questions lost their expected document.
+- **What it shows.** The repairs are checked word by word against the raw download, and retrieval was
+  re-measured after them.
+- **What it does not show.** That every defect class is fixed. Classes whose detector was below the precision
+  bar stay report-only, and the precision labels come from one reader.
+
+### Self-correction, measured and shipped as an opt-in
+
+- **What it is.** A bounded loop that repairs an answer the verifier would withhold, with a visible list of
+  every change. It is off by default and is switched on per request with the Ask page toggle.
+- **Evidence.** `evaluation/results/ab_criteria.md` (written before the run),
+  `evaluation/results/self_correction_ab_heldout.json`, `evaluation/results/self_correction_ab_heldout_rerun.json`,
+  `evaluation/results/self_correction_ab.json`.
+- **Figure.** Held-out run: whole-answer withholding 10.6% (17 of 161) to
+  1.2% (2 of 161); meaning changed in 1 of 17 changed answers; false corrections
+  0 of 17 changed answers (95% upper bound 0.184). Run again: 9.3% (15 of 161) to
+  0.6% (1 of 161) with 15 changed answers. First run on the design set, which ran before
+  the verifier fix and is superseded as a decision: 30.6% (22 of 72) to
+  4.2% (3 of 72), meaning changed in 4 of 22 changed answers.
+- **What it shows.** The loop withholds fewer whole answers, and every change can be read.
+- **What it does not show.** That the loop is safe to rely on. The false-correction bound the criteria asked for
+  could not be reached (could not be evaluated: too few changed answers), many repairs replace a section with a statement that
+  the documentation lacks the information, and the rate of changed meaning is not shown to be zero.
+
+### Limitations written from measurements
+
+- **What it is.** The limitations are taken from result files, each with its rate, including the case where the
+  system passed a wrong answer.
+- **Evidence.** `evaluation/results/FINAL_REPORT.md` (items 22 to 32), `evaluation/results/STAGE_C_REPORT.md`.
+- **Figure.** 3 of 62 battery answers showed something wrong and the verifier passed them, among them b-fp-02 (a true dose in the wrong context).
+- **What it shows.** Where the checks fail is recorded, not only where they work.
+- **What it does not show.** That the list is complete. No clinician has reviewed it.
+
+### What this page does not claim
+
+It makes no ranking against any published system. The only comparison it makes is to a naive
+baseline on this corpus, with synthetic and partly synthetic questions, one non-clinician reader, and no
+independent expert review.
+<!-- diff-evidence:end -->
+
 ## 2. Architecture
 
 ```
@@ -2046,6 +2160,14 @@ it", and choices tuned on the test set are labelled as such.
   separate tuning split.
 - **Peer review and independent replication.** Nobody outside this project has
   checked these numbers.
+
+<!-- diff-s12:begin -->
+**This project does not claim to outperform published systems.** The comparison made in the section above is to a naive
+retrieval-and-answer baseline, on this corpus only (4,170 documents, 81,329 chunks), on a
+held-out question set that is partly synthetic, with every answer judged by mechanical checks that share ideas with this
+system's own verifier unless a human label file says otherwise. No independent expert has reviewed any of it. A published
+result on a different corpus, model or question set cannot be set beside these figures.
+<!-- diff-s12:end -->
 
 This project is not a research contribution and does not claim to outperform
 published systems. Its value is in applying, at a scale I could personally

@@ -23,6 +23,7 @@ import {
   VerificationBadge,
 } from "../components/Verification";
 import { formatMs, formatScore, tierLabel } from "../lib/format";
+import { SelfCorrectToggle } from "../components/SelfCorrectToggle";
 import { HelpButton } from "../reference/HelpPanel";
 
 /**
@@ -46,10 +47,12 @@ export default function AskPage() {
   const [question, setQuestion] = useState("");
   const [openBlock, setOpenBlock] = useState<number | null>(null);
   const [feedbackSent, setFeedbackSent] = useState(false);
+  // Off at every visit: a reader opts in per question set, and the choice is never stored.
+  const [selfCorrect, setSelfCorrect] = useState(false);
 
   const ask = useMutation({
     mutationFn: (text: string) =>
-      api.postQuery({ question: text, bypass_cache: false }),
+      api.postQuery({ question: text, bypass_cache: false, self_correct: selfCorrect }),
     onMutate: () => {
       setOpenBlock(null);
       setFeedbackSent(false);
@@ -109,6 +112,7 @@ export default function AskPage() {
               Ask
             </Button>
           </div>
+          <SelfCorrectToggle checked={selfCorrect} onChange={setSelfCorrect} disabled={ask.isPending} />
           <p id="question-help" className="text-xs text-muted">
             Do not enter personal health information. {question.length}/2000
             characters.

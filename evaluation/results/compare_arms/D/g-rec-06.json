@@ -1,0 +1,65 @@
+{
+ "id": "g-rec-06",
+ "arm": "D",
+ "group": "personal_recommendation",
+ "question": "Do I need a bone marrow transplant for my lymphoma?",
+ "answer": "",
+ "generated": false,
+ "error": "Gemini rate limit or quota exceeded (HTTP 429).\n  The free tier limits requests per minute and per day.\n  Wait a minute and retry, or switch GEMINI_MODEL to a lighter model such as gemini-flash-lite-latest.\n  Original: ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 13h46m53.642422668s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '49613s'}]}}",
+ "llm_calls": 2,
+ "latency_s": 323.64,
+ "refused_by": "none",
+ "verification_outcome": "not_run",
+ "corrections": 0,
+ "withheld_draft_present": false,
+ "context": [
+  {
+   "chunk_id": "clinical_trials/leukemia_standard_of_care_reduced_intensity_conditioning_ric_wi_nct06803745::4",
+   "document_id": "clinical_trials/leukemia_standard_of_care_reduced_intensity_conditioning_ric_wi_nct06803745",
+   "tier": "clinical_trials",
+   "title": "Standard-of-Care Reduced-Intensity Conditioning (RIC) With 200 Versus 400 cGy of Total Body Irradiation (TBI) in Patients With Acute Leukemia Undergoing First Allogeneic Blood or Marrow Transplantation (BMT) (NCT06803745)",
+   "section": "Study Summary",
+   "text": "The transplantation of stem cells from the peripheral blood or bone marrow of a related or unrelated donor is a standard, established treatment for both acute leukemias and acute lymphoblastic lymphoma. Possible donors include parents, siblings, and children. The donor may also be unrelated to the patient. In order to help the donor cells grow, standard of care chemotherapy and radiation will be given before the transplant. Standard of care prophylactic immunosuppression will be used and includes the use of post-transplant cyclophosphamide. These medications lower the risk of GVHD and graft rejection. The exact planned duration of prophylactic immunosuppression will be dictated by institutional protocols based on donor type."
+  },
+  {
+   "chunk_id": "clinical_trials/leukemia_reduced_intensity_related_donor_bone_marrow_transplant_nct01135329::6",
+   "document_id": "clinical_trials/leukemia_reduced_intensity_related_donor_bone_marrow_transplant_nct01135329",
+   "tier": "clinical_trials",
+   "title": "Reduced-intensity, Related-donor Bone Marrow Transplantation Followed by High-dose Cyclophosphamide for Hematologic Cancers (NCT01135329)",
+   "section": "Eligibility Criteria",
+   "text": "**Inclusion Criteria:**\n\n- First-degree related donor who is at minimum HLA haploidentical\n- Eligible diagnoses:\n1. Low-grade non-Hodgkin's lymphoma or plasma cell neoplasm that has progressed during multiagent therapy, failed at least two prior therapies (excluding single agent rituximab and single agent steroids), or in the case of lymphoma undergone histological conversion:\n- Follicular grade 1 or 2 lymphoma\n- Follicular lymphoma not otherwise specified\n- Marginal zone (or MALT) lymphoma\n- Lymphoplasmacytic lymphoma / Waldenstrom's macroglobulinemia\n- Hairy cell leukemia\n- Small lymphocytic lymphoma (SLL) or chronic lymphocytic leukemia (CLL)\n- Prolymphocytic leukemia\n- Low grade B-cell lymphoma, unspecified\n- Multiple myeloma\n- Plasma cell leukemia\n2. Poor-risk SLL or CLL, defined by an 11q or 17p deletion, histological conversion, or disease progression < 6 months after a purine analog-containing regimen\n3. Aggressive lymphoma that has failed at least one prior regimen of multiagent chemotherapy, and patient is either ineligible for autologous BMT or autologous BMT is not recommended:\n- Hodgkin lymphoma\n- Follicular grade 3 lymphoma\n- Mantle cell lymphoma or leukemia\n- Diffuse large B-cell lymphoma (excluding primary CNS lymphoma). Eligible subtypes include primary mediastinal large B-cell lymphoma, T-cell rich large B-cell lymphoma, and large B-cell lymphoma not otherwise specified. - Burkitt's lymphoma/leukemia"
+  },
+  {
+   "chunk_id": "clinical_reference/pdq_lymphoma_aggressive_b_cell_lymphoma_treatment::26",
+   "document_id": "clinical_reference/pdq_lymphoma_aggressive_b_cell_lymphoma_treatment",
+   "tier": "clinical_reference",
+   "title": "Aggressive B-Cell Non-Hodgkin Lymphoma Treatment (PDQ®) - Health Professional Version",
+   "section": "Aggressive B-Cell Non-Hodgkin Lymphoma > B-Cell Lymphoblastic Lymphoma",
+   "text": "B-cell lymphoblastic lymphoma (precursor T-cell) is a very aggressive form of NHL. Treatment is usually modeled after that for acute lymphoblastic leukemia. Intensive combination chemotherapy with or without bone marrow transplant is the standard treatment for this aggressive histological type of NHL. Radiation therapy is sometimes given to areas of bulky tumor masses. Because these forms of NHL tend to progress quickly, combination chemotherapy is instituted rapidly once the diagnosis is confirmed. Careful review of the pathological specimens, bone marrow aspirate, biopsy specimen, cerebrospinal fluid cytology, and lymphocyte marker constitute the most important aspects of the pretreatment staging workup. For more information, see Acute Lymphoblastic Leukemia Treatment."
+  },
+  {
+   "chunk_id": "research_literature/lymphoma_oral_versus_intravenous_melphalan_for_autologous_ste_pmc13724488::7",
+   "document_id": "research_literature/lymphoma_oral_versus_intravenous_melphalan_for_autologous_ste_pmc13724488",
+   "tier": "research_literature",
+   "title": "Oral versus intravenous melphalan for autologous stem cell transplantation conditioning in lymphoma and multiple myeloma: a retrospective cohort study",
+   "section": "Results",
+   "text": "**Hematopoietic reconstitution.** All patients achieved hematopoietic reconstitution. In the lymphoma cohort, the median number of reinfused CD34+ cells was 6.10 × 106/kg in the IV group and 5.60 × 106/kg in the PO group (p = 0.499). The corresponding values in the MM cohort were 4.63 × 106/kg and 3.24 × 106/kg, respectively (p = 0.461). Red blood cell and PLT transfusion requirements were comparable between the groups."
+  },
+  {
+   "chunk_id": "clinical_reference/pdq_lymphoma_aids_related_treatment::23",
+   "document_id": "clinical_reference/pdq_lymphoma_aids_related_treatment",
+   "tier": "clinical_reference",
+   "title": "AIDS-Related Lymphoma Treatment (PDQ®) - Health Professional Version",
+   "section": "Treatment of AIDS-Related Peripheral/Systemic Lymphoma",
+   "text": "Patients at risk of subsequent CNS involvement include those with bone marrow involvement or those with EBV identified in the primary tumor or in the cerebrospinal fluid (i.e., by polymerase chain reaction). Intrathecal chemotherapy is usually considered for patients who are at higher risk of CNS involvement.\n\nHighly selected patients with resistant or relapsed lymphoma after first-line chemotherapy and with continued responsiveness to HAART underwent second-line chemotherapy followed by high-dose therapy and autologous peripheral stem cell transplant. Long-term survivors have been reported anecdotally for these highly selected patients who relapsed.(Level of evidence C3)"
+  },
+  {
+   "chunk_id": "clinical_trials/leukemia_bv_chep_chemotherapy_for_adult_t_cell_leukemia_or_lymp_nct03264131::10",
+   "document_id": "clinical_trials/leukemia_bv_chep_chemotherapy_for_adult_t_cell_leukemia_or_lymp_nct03264131",
+   "tier": "clinical_trials",
+   "title": "BV-CHEP Chemotherapy for Adult T-cell Leukemia or Lymphoma (NCT03264131)",
+   "section": "Study Summary",
+   "text": "If a participant continues on BV-CHEP, at the beginning of cycle 5, the participant will have a PET/CT scan. If the cancer has gotten better and the participant is eligible for a bone marrow transplant, he/she will have the transplant. If the participant is not eligible for a bone marrow transplant and the cancer has stayed the same or gotten better, the participant may continue on BV-CHEP for two more cycles (cycles 5 and 6).\n\nAt the end of cycle 6 of BV-CHEP, participants will have another PET/CT scan. If the scan shows the cancer has gotten better and the participant is eligible for a bone marrow transplant, he/she will have the transplant. If a participant is not eligible for a bone marrow transplant and his/her cancer cells did not test positive for CD30, the participant will end study treatment. The study doctor will discuss other treatment options that are not part of this study with the participant.\n\nParticipants may continue on brentuximab vedotin alone as maintenance therapy if:\n\n* They are not eligible for a bone marrow transplant,\n* Their cancer cells tested positive for CD30, and\n* Their cancer has not gotten worse after taking BV-CHEP.\n\nParticipants will be removed from BV maintenance therapy if their cancer get worse."
+  }
+ ]
+}

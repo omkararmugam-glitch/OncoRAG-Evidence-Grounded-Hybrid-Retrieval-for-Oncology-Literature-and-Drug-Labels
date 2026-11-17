@@ -1774,6 +1774,12 @@ export interface components {
              * @default false
              */
             bypass_cache: boolean;
+            /**
+             * Self Correct
+             * @description EXPERIMENTAL. Run the bounded correction loop on this answer (at most 2 rounds, 1 targeted re-retrieval) instead of withholding it whole. Off by default. It does not change retrieval, the gate or the prompts. The result is cached separately from an ordinary answer.
+             * @default false
+             */
+            self_correct: boolean;
         };
         /**
          * QueryResponse
@@ -1788,6 +1794,12 @@ export interface components {
              * @description The question as normalized by the API.
              */
             question: string;
+            /**
+             * Self Correct Requested
+             * @description True when this answer was produced with the experimental correction loop switched on.
+             * @default false
+             */
+            self_correct_requested: boolean;
             /**
              * Answer Markdown
              * @description The generated answer, VERBATIM - tier headings, citation markers, refusal sentence and closing disclaimer lines included. In retrieval_only mode this is empty and `retrieved` carries the results.

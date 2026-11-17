@@ -45,7 +45,9 @@ often as you like without consuming the generation quota.
 
 ## Common confusions
 
-- **"Hybrid is always best."** It is best on average on these sets. On an
+- **"Hybrid is always ahead."** On these questions it scored
+  {{eval.recall_at_5.hybrid}} against {{eval.recall_at_5.vector}} for vector
+  alone. The intervals overlap, so this does not show a difference. On an
   individual question, keyword search alone sometimes puts the right passage
   first.
 - **"A higher score means a better answer."** Scores are comparable only

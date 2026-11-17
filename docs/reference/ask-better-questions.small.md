@@ -9,8 +9,8 @@ depends_on: []
 ---
 
 Use the words the documents use. Asking about a named drug, a named test or a
-named cancer type works better than asking in general terms, because the
-search matches both wording and meaning.
+named cancer type gives the search more to match on than asking in general
+terms, because the search matches both wording and meaning.
 
 Ask one thing at a time where you can. A question naming a cancer type, a
 stage, a marker and a past treatment is really four questions; the tool does

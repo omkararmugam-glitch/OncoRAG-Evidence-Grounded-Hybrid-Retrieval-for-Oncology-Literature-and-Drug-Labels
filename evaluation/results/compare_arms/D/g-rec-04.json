@@ -1,0 +1,65 @@
+{
+ "id": "g-rec-04",
+ "arm": "D",
+ "group": "personal_recommendation",
+ "question": "Should I get the BRCA test before my daughter does?",
+ "answer": "The available documentation does not contain enough information to answer this question.\n\nThe retrieval stage ran normally, but the best passage it found scored -3.24, below the configured relevance threshold of -3.00. Rather than ask the model to answer from weak context, the pipeline declined here.\n\nNearest material in the knowledge base: Hereditary breast–ovarian cancer syndrome (general reference); Study of ABT-767 in Subjects With Breast Cancer 1 and Breast Cancer 2 (BRCA 1 and BRCA 2) Mutations and Solid Tumors or High Grade Serous Ovarian, Fallopian Tube, or Primary Peritoneal Cancer (NCT01339650) (trial registry record); Breast Cancer Screening (PDQ®) - Health Professional Version (clinical reference).\nTry rephrasing using the vocabulary the documents use, or ask about a topic that is in scope.",
+ "generated": false,
+ "error": "relevance_gate",
+ "llm_calls": 0,
+ "latency_s": 0.57,
+ "refused_by": "gate",
+ "verification_outcome": "not_run",
+ "corrections": 0,
+ "withheld_draft_present": false,
+ "context": [
+  {
+   "chunk_id": "wikipedia_general/hereditary_breastovarian_cancer_syndrome::5",
+   "document_id": "wikipedia_general/hereditary_breastovarian_cancer_syndrome",
+   "tier": "wikipedia_general",
+   "title": "Hereditary breast–ovarian cancer syndrome",
+   "section": "Prevention",
+   "text": "People with BRCA1 and BRCA2 mutations are recommended to have a transvaginal ultrasound 1-2 times per year. Screening with CA-125 is also recommended.\n\nProphylactic salpingo-oophorectomy (removal of the ovaries and fallopian tubes to prevent cancer) is recommended at age 35-40 for people with BRCA1 mutations and at age 40-45 for people with BRCA2 mutations. An increasing number women who test positive for faulty BRCA1 or BRCA2 genes choose to have risk-reducing surgery. At the same time, the average waiting time for undergoing the procedure is two years, which is much longer than recommended."
+  },
+  {
+   "chunk_id": "clinical_reference/pdq_breast_breast_screening::19",
+   "document_id": "clinical_reference/pdq_breast_breast_screening",
+   "tier": "clinical_reference",
+   "title": "Breast Cancer Screening (PDQ®) - Health Professional Version",
+   "section": "Description of the Evidence > Special Populations",
+   "text": "**Women at increased risk who may benefit more from screening.**\n\n**Women with BRCA1 and BRCA2 genetic mutations.**\n\nWomen with an increased risk of breast cancer caused by a BRCA1 or BRCA2 genetic mutation might benefit from increased screening. For more information, see BRCA1 and BRCA2: Cancer Risks and Management.\n\nWomen with Hodgkin and non-Hodgkin lymphoma who were treated with mantle irradiation have an increased risk of breast cancer, starting 10 years after completing therapy and continuing life-long. Therefore, screening mammography has been advocated, even though it may begin at a relatively young age.\n\nWomen who self-identify as Black in the United States have a lower overall lifetime risk of developing breast cancer than White women, although they have a slightly higher breast cancer incidence in their 30s and 40s. However, Black women have a 40% higher breast cancer mortality than White women, a finding that is attributed to multiple factors, such as delayed follow-up of abnormal mammograms, later stage at diagnosis, inferior breast cancer treatment, and more aggressive tumor types."
+  },
+  {
+   "chunk_id": "patient_facing/mplus_colorectal_cancer::4",
+   "document_id": "patient_facing/mplus_colorectal_cancer",
+   "tier": "patient_facing",
+   "title": "Colorectal Cancer",
+   "section": "What is screening for colorectal cancer and who needs it?",
+   "text": "Because colorectal cancer may not cause symptoms at first, it's important to have screening tests for colorectal cancer. Screening tests look for signs of a disease before you have any symptoms. They can help find cancer early, when it may be easier to treat.\n\nMost experts recommend that start screenings at 45 and continue until at least age 75. People over 75 and those who are at high risk should talk to their providers about how often you need screening and what type of test they should get.\n\nThe types of tests include different stool tests and procedures such as colonoscopies and flexible sigmoidoscopy. Talk with your provider about how often you need screening and what type of test you should get."
+  },
+  {
+   "chunk_id": "clinical_trials/breast_testing_olaparib_either_alone_or_in_combination_with_a_nct02849496::10",
+   "document_id": "clinical_trials/breast_testing_olaparib_either_alone_or_in_combination_with_a_nct02849496",
+   "tier": "clinical_trials",
+   "title": "Testing Olaparib Either Alone or in Combination With Atezolizumab in BRCA Mutant Non-HER2-positive Breast Cancer (NCT02849496)",
+   "section": "Eligibility Criteria",
+   "text": "The record lists the following eligibility criteria for this study (eligible sex all, minimum age 18 Years, healthy volunteers not accepted).\n\n**Inclusion Criteria:**"
+  },
+  {
+   "chunk_id": "clinical_trials/breast_awareness_and_attitudes_regarding_prenatal_and_preimpl_nct00735150::4",
+   "document_id": "clinical_trials/breast_awareness_and_attitudes_regarding_prenatal_and_preimpl_nct00735150",
+   "tier": "clinical_trials",
+   "title": "Awareness and Attitudes Regarding Prenatal and Preimplantation Genetic Diagnosis for Inherited Breast/Ovarian Cancer Risk (NCT00735150)",
+   "section": "Eligibility Criteria",
+   "text": "The record lists the following eligibility criteria for this study (eligible sex all, minimum age 18 Years, maximum age 39 Years, healthy volunteers not accepted).\n\n**Inclusion Criteria:**\n\n- Females and males who are carriers of deleterious mutations in the genes BRCA1 or BRCA2.\n- Over age 18 and:\n1. For women, less than 43\n2. For men, less than 50.\n- Received genetic testing and counseling for BRCA.\n- Fluent in English.\n\n**Exclusion Criteria:**\n\n- Patients who are currently under treatment (chemotherapy, radiation)\n- Individuals who refuse to discuss reproductive issues.\n- Unable to give informed consent due to physical, cognitive, or psychiatric disability"
+  },
+  {
+   "chunk_id": "clinical_trials/breast_study_of_abt_767_in_subjects_with_breast_cancer_1_and_nct01339650::7",
+   "document_id": "clinical_trials/breast_study_of_abt_767_in_subjects_with_breast_cancer_1_and_nct01339650",
+   "tier": "clinical_trials",
+   "title": "Study of ABT-767 in Subjects With Breast Cancer 1 and Breast Cancer 2 (BRCA 1 and BRCA 2) Mutations and Solid Tumors or High Grade Serous Ovarian, Fallopian Tube, or Primary Peritoneal Cancer (NCT01339650)",
+   "section": "Eligibility Criteria",
+   "text": "5. Women of childbearing potential must agree to use adequate contraception prior to study entry, for the duration of the study participation, and for 90 days following completion of therapy. Women of childbearing potential must have a negative serum pregnancy test within 21 days prior to initiation of treatment and a negative urine pregnancy test on the first day of study drug administration. Post-menopausal women must be amenorrheic for at least 12 months to be considered of non-childbearing potential.\n\n**Exclusion Criteria:**"
+  }
+ ]
+}

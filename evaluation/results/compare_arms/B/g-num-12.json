@@ -1,0 +1,55 @@
+{
+ "id": "g-num-12",
+ "arm": "B",
+ "group": "exact_number",
+ "question": "What percentage does this document state for Noninvasive Detection and Subtyping of Esophageal Cancer by Circulating Cell-Free mtDNA Fr?",
+ "answer": "Based on the provided context, the document states the following percentages and performance metrics regarding the models:\n\n* **ED model classification of early-stage EC (with HGIN final pathology):** 93.10% (95% CI: 78.04–98.77%)\n* **ED model sensitivity:** 93.18% (significantly higher than the 21.1% sensitivity of conventional serum biomarkers)\n* **PSP model sensitivity (for ESCC at predefined threshold):** 87.50% (95% CI: 73.89–94.54%)\n* **PSP model specificity (for EAC at predefined threshold):** 90.00% (95% CI: 76.95–96.04%)\n* **PSP model overall accuracy:** 88.75%\n* **Gastric cancer cases correctly classified as true negatives (at cut-off 0.5167):** 95.00% (with 5.00% false positives)\n* **Colorectal cancer cases correctly classified as true-negatives:** 92.50% (with 7.50% false-positives)\n* **ED model sensitivity for stage I EC in the combined validation cohort:** 92.16%\n* **ED model correctly identified early EC cases missed by preoperative biopsy:** 93.10%\n* **PSP model accuracy for distinguishing ESCC from EAC:** 89.71%, improving to 90.74% after integrating key clinical parameters.",
+ "generated": true,
+ "error": null,
+ "llm_calls": 1,
+ "latency_s": 7.04,
+ "refused_by": "none",
+ "verification_outcome": "not_run",
+ "context": [
+  {
+   "chunk_id": "research_literature/gastric_noninvasive_detection_and_subtyping_of_esophageal_ca_pmc13715668::18",
+   "document_id": "research_literature/gastric_noninvasive_detection_and_subtyping_of_esophageal_ca_pmc13715668",
+   "tier": "research_literature",
+   "title": "Noninvasive Detection and Subtyping of Esophageal Cancer by Circulating Cell-Free mtDNA Fragmentomics: A Multi-Center Validation Study",
+   "section": "Results",
+   "text": "only HGIN but whose final pathology confirmed early-stage EC, the ED model correctly classified 93.10% (95% CI: 78.04–98.77%) as EC (Figure; Table).\n\nThis indicates that the model can detect invasive molecular features even when tissue sampling is limited or non-representative, offering a valuable blood-based adjunct to histopathology for guiding timely surgical intervention. Furthermore, the ED model achieved a sensitivity of 93.18%, which was significantly higher than the 21.1% sensitivity of conventional serum biomarkers (Figure). Collectively, these results affirm the ED model's robust and reliable performance across diverse, real-world clinical scenarios, while its ability to reflect tumor burden and uncover occult invasion sets the stage for future studies on tracking disease progression from precancerous states."
+  },
+  {
+   "chunk_id": "research_literature/gastric_noninvasive_detection_and_subtyping_of_esophageal_ca_pmc13715668::24",
+   "document_id": "research_literature/gastric_noninvasive_detection_and_subtyping_of_esophageal_ca_pmc13715668",
+   "tier": "research_literature",
+   "title": "Noninvasive Detection and Subtyping of Esophageal Cancer by Circulating Cell-Free mtDNA Fragmentomics: A Multi-Center Validation Study",
+   "section": "Results",
+   "text": "Table).\n\nTo verify generalization independent of cross-validation splits, we performed 5×5 nested cross-validation for the PSP model in the combined ESCC/EAC cohort. The unbiased outer-loop AUC was 0.9504 (95% CI: 0.8776-1.0000; Figure), supporting the robustness of model generalization. DCA confirmed that the PSP model provided higher net clinical benefit than a uniform ESCC classification strategy across probability thresholds of 0.1-0.8 (Figure). The PR curve yielded AP of 0.9945 (Figure), indicating excellent reliability for distinguishing ESCC from EAC even with the minority EAC class. The PSP model was further evaluated in the independent validation cohort using the prespecified decision threshold of 0.7603, without any model refitting or threshold re-optimization. At this predefined threshold, the model achieved a sensitivity of 87.50% (95% CI: 73.89–94.54%) for ESCC and a specificity of 90.00% (95% CI: 76.95–96.04%) for EAC (Table). The model also demonstrated strong overall discrimination, with an AUC of 0.9231 (95% CI: 0.8557-0.9905; Figure), an overall accuracy of 88.75% (Figure), and an AP of 0.9432 (Figure). These results demonstrate that the predefined PSP model and decision threshold retain robust performance in previously unseen patients, supporting the potential of ccf-mtDNA fragmentomics for non-invasive EC subtyping."
+  },
+  {
+   "chunk_id": "research_literature/gastric_noninvasive_detection_and_subtyping_of_esophageal_ca_pmc13715668::19",
+   "document_id": "research_literature/gastric_noninvasive_detection_and_subtyping_of_esophageal_ca_pmc13715668",
+   "tier": "research_literature",
+   "title": "Noninvasive Detection and Subtyping of Esophageal Cancer by Circulating Cell-Free mtDNA Fragmentomics: A Multi-Center Validation Study",
+   "section": "Results",
+   "text": "This indicates that the model can detect invasive molecular features even when tissue sampling is limited or non-representative, offering a valuable blood-based adjunct to histopathology for guiding timely surgical intervention. Furthermore, the ED model achieved a sensitivity of 93.18%, which was significantly higher than the 21.1% sensitivity of conventional serum biomarkers (Figure). Collectively, these results affirm the ED model's robust and reliable performance across diverse, real-world clinical scenarios, while its ability to reflect tumor burden and uncover occult invasion sets the stage for future studies on tracking disease progression from precancerous states."
+  },
+  {
+   "chunk_id": "research_literature/gastric_noninvasive_detection_and_subtyping_of_esophageal_ca_pmc13715668::15",
+   "document_id": "research_literature/gastric_noninvasive_detection_and_subtyping_of_esophageal_ca_pmc13715668",
+   "tier": "research_literature",
+   "title": "Noninvasive Detection and Subtyping of Esophageal Cancer by Circulating Cell-Free mtDNA Fragmentomics: A Multi-Center Validation Study",
+   "section": "Results",
+   "text": "To further contextualize the performance of the ED model, we compared it with five representative blood-based approaches previously reported for esophageal cancer detection, including cfDNA methylation, cfDNA fragmentomics, multi-protein classifiers, metabolomics, and circulating microRNAs (Figure). Although direct cross-study comparisons should be interpreted cautiously due to differences in cohort composition and study design, the ED model achieved competitive performance in terms of AUC, sensitivity, and specificity (Figure). These results support the potential clinical utility of ccf-mtDNA fragmentomics as a complementary strategy for esophageal cancer detection.\n\nTo determine whether the ED model's high performance is specific to EC rather than reflecting a pan-gastrointestinal cancer signal, we further evaluated the model on an independent cohort of patients with other gastrointestinal cancers, including 40 gastric cancer (GC) and 40 colorectal cancer (CRC) patients. At a cut-off value of 0.5167, 95.00% of gastric cancer cases were correctly classified as true negatives, while 5.00% were false positives (misclassified as EC); 92.50% of CRC cases were correctly classified as true-negatives, while 7.50% were false-positives (Figure). These results demonstrate that the ccf-mtDNA fragmentomic features captured by the ED model are specifically associated with esophageal cancer and do not simply represent a common malignancy-associated signal."
+  },
+  {
+   "chunk_id": "research_literature/gastric_noninvasive_detection_and_subtyping_of_esophageal_ca_pmc13715668::0",
+   "document_id": "research_literature/gastric_noninvasive_detection_and_subtyping_of_esophageal_ca_pmc13715668",
+   "tier": "research_literature",
+   "title": "Noninvasive Detection and Subtyping of Esophageal Cancer by Circulating Cell-Free mtDNA Fragmentomics: A Multi-Center Validation Study",
+   "section": "Abstract",
+   "text": "Esophageal cancer (EC) is highly lethal due to late diagnosis, and accurate non-invasive tools for early detection and subtyping remain lacking. Circulating cell-free mitochondrial DNA (ccf-mtDNA) fragmentomics offers a promising biomarker source. In this large multi-center study enrolling 1,260 participants spanning healthy control (HC), benign esophageal diseases (BED), precancerous lesions and EC patients, we developed two machine learning models based on plasma ccf-mtDNA fragmentomic profiles: an EC detection (ED) model and a pathological subtyping prediction (PSP) model. The ED model achieved an AUC of 0.9706 (EC vs. non-EC) in the training cohort, with high performance in internal (0.9762), external (0.9748), and Chinese minority (0.9668, Uyghur and Kazakh) validation cohorts. At the optimal cut-off, it yielded 92.16% sensitivity for stage I EC in the combined validation cohort and correctly identified 93.10% of early EC cases missed by preoperative biopsy. It also discriminated high-grade intraepithelial neoplasia from non-EC with an AUC of 0.9597. The PSP model distinguished ESCC from EAC with 89.71% accuracy, improving to 90.74% after integrating key clinical parameters. In summary, ccf-mtDNA fragmentomics provides a robust, non-invasive platform for early EC detection, precancerous risk stratification, and histological subtyping, demonstrating strong potential to transform clinical management."
+  }
+ ]
+}

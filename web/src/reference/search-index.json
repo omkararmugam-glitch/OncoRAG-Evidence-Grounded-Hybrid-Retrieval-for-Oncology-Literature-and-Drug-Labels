@@ -141,7 +141,7 @@
     "title": "Working with the kinds of source",
     "heading": "The tiers, and what each is for",
     "anchor": "the-tiers-and-what-each-is-for",
-    "text": "The tiers, and what each is for Tier Documents Chunks --- ---: ---: research literature 1,401 30,350 clinical trials 1,400 14,839 clinical reference 918 30,925 wikipedia general 254 2,262 patient facing 197 2,953 total 4,170 81,329 - Patient-facing material is the plain-language layer. Best for orientation; least detailed. - Clinical reference is health-professional summaries and drug labels. Most detailed on established practice and on specific dosing and warnings. - Research literature is individual open-access papers. A single study, not settled practice, and only included where the licence permits reuse. - Clinical trials are registry records: what a study was registered to do, including the entry rules it set for itself. Not findings, and not guidance. - Wikipedia is general background for orientation only."
+    "text": "The tiers, and what each is for Tier Documents Chunks --- ---: ---: research literature 1,401 30,350 clinical trials 1,400 14,839 clinical reference 918 30,925 wikipedia general 254 2,262 patient facing 197 2,953 total 4,170 81,329 - Patient-facing material is the plain-language layer. Suited to orientation; least detailed. - Clinical reference is health-professional summaries and drug labels. Most detailed on established practice and on specific dosing and warnings. - Research literature is individual open-access papers. A single study, not settled practice, and only included where the licence permits reuse. - Clinical trials are registry records: what a study was registered to do, including the entry rules it set for itself. Not findings, and not guidance. - Wikipedia is general background for orientation only."
   },
   {
     "kind": "page",
@@ -483,7 +483,7 @@
     "title": "Asking better questions",
     "heading": "Asking better questions",
     "anchor": "asking-better-questions",
-    "text": "Use the words the documents use. Asking about a named drug, a named test or a named cancer type works better than asking in general terms, because the search matches both wording and meaning. Ask one thing at a time where you can. A question naming a cancer type, a stage, a marker and a past treatment is really four questions; the tool does split those up, but each part still needs enough to go on. Asking what to do next is the one thing it cannot answer. The question it can answer is what the documents say. What this is not Not medical advice. Not a tool for diagnosis or treatment planning. Not a substitute for an oncologist, who has your full clinical picture and this system does not."
+    "text": "Use the words the documents use. Asking about a named drug, a named test or a named cancer type gives the search more to match on than asking in general terms, because the search matches both wording and meaning. Ask one thing at a time where you can. A question naming a cancer type, a stage, a marker and a past treatment is really four questions; the tool does split those up, but each part still needs enough to go on. Asking what to do next is the one thing it cannot answer. The question it can answer is what the documents say. What this is not Not medical advice. Not a tool for diagnosis or treatment planning. Not a substitute for an oncologist, who has your full clinical picture and this system does not."
   },
   {
     "kind": "page",
@@ -609,7 +609,7 @@
     "title": "Comparing the four retrieval methods",
     "heading": "Common confusions",
     "anchor": "common-confusions",
-    "text": "Common confusions - \"Hybrid is always best.\" It is best on average on these sets. On an individual question, keyword search alone sometimes puts the right passage first. - \"A higher score means a better answer.\" Scores are comparable only within a method. BM25 scores are unbounded; vector scores sit in -1 to 1; re-scoring produces logits. - \"The reranker finds new documents.\" It only re-orders the shortlist the other two produced. If neither found a passage, re-scoring cannot rescue it. Educational and research tool. Not medical advice, not for diagnosis or treatment planning, and not reviewed by a clinician."
+    "text": "Common confusions - \"Hybrid is always ahead.\" On these questions it scored 0.833 (95% CI 0.681\u20130.986, n=24, hand-written) against 0.708 (95% CI 0.523\u20130.894, n=24, hand-written) for vector alone. The intervals overlap, so this does not show a difference. On an individual question, keyword search alone sometimes puts the right passage first. - \"A higher score means a better answer.\" Scores are comparable only within a method. BM25 scores are unbounded; vector scores sit in -1 to 1; re-scoring produces logits. - \"The reranker finds new documents.\" It only re-orders the shortlist the other two produced. If neither found a passage, re-scoring cannot rescue it. Educational and research tool. Not medical advice, not for diagnosis or treatment planning, and not reviewed by a clinician."
   },
   {
     "kind": "page",
@@ -2644,6 +2644,96 @@
     "heading": "Rolling back",
     "anchor": "rolling-back",
     "text": "Rolling back Reload the previous index directory. The cache needs no action: entries for a version you roll back to are still valid, because they were produced by exactly that index, config and prompt. Educational and research tool. Not medical advice, not for diagnosis or treatment planning, and not clinically validated."
+  },
+  {
+    "kind": "page",
+    "topic": "what-is-different",
+    "depth": "large",
+    "title": "What this project does differently",
+    "heading": "What this project does differently",
+    "anchor": "what-this-project-does-differently",
+    "text": "This is educational and research software and is not medical advice. This page lists what the project did differently from a plain retrieval-and-answer setup, the file that holds the evidence for each choice, and the figure that file contains. Every figure is resolved from its results file when the page is built. A choice is listed with what its figure does not show, because a figure without its limits reads as more than it is. No choice here is ranked against published systems: the only comparison made is to a naive baseline on this corpus, in evaluation/results/DIFFERENTIATION REPORT.md ."
+  },
+  {
+    "kind": "page",
+    "topic": "what-is-different",
+    "depth": "large",
+    "title": "What this project does differently",
+    "heading": "1. Batteries fixed before they were run",
+    "anchor": "1-batteries-fixed-before-they-were-run",
+    "text": "1. Batteries fixed before they were run - What it is. The question files were written and committed before any output was generated, and a question is never edited after its result is seen. - Evidence. evaluation/final battery.json , evaluation/results/final battery scores.json . - Figure. 62 questions; 36/62 (58.1%) 0.457, 0.695 judged by hand by one reader; 3 showed something wrong. Commit order: the question file was first committed 2026-11-15T20:16, its scores 2026-11-15T20:51. - What it shows. The verdict was not chosen after reading the answers, and the set was frozen first. - What it does not show. That the pass rate carries over to other questions. One reader made every verdict. The set has since been re-run, so a re-run of it measures a seen set."
+  },
+  {
+    "kind": "page",
+    "topic": "what-is-different",
+    "depth": "large",
+    "title": "What this project does differently",
+    "heading": "2. Hybrid retrieval with a hand-written fusion step",
+    "anchor": "2-hybrid-retrieval-with-a-hand-written-fusion-step",
+    "text": "2. Hybrid retrieval with a hand-written fusion step - What it is. Keyword search and meaning-based search run separately and are merged by reciprocal rank fusion, written in this repository ( src/rrf.py ) rather than taken from a library, then re-scored by a cross-encoder. - Evidence. evaluation/results/fusion and pool experiments.json (archived corpus), evaluation/results/compare arms scores.json (this corpus). - Figure. On the archived corpus, on the archived corpus (243 chunks, 59 questions) vector-only scored Recall@5 0.983 and MRR 0.975; the default hybrid scored 0.983 and 0.966. On this corpus, the answer-bearing value was in the top five for vector-only retrieval in 13 of 24 (54.2%, 95% interval 35.1% to 72.1%) and for hybrid with re-scoring in 19 of 24 (79.2%, 95% interval 59.5% to 90.8%). - What it shows. How each retrieval arm behaves on questions whose source document is known. - What it does not show. That one arm is ahead: compare the two intervals before reading a difference into them, because they are wide at this sample size. The archived-corpus figure shows no difference between vector-only and hybrid at that size."
+  },
+  {
+    "kind": "page",
+    "topic": "what-is-different",
+    "depth": "large",
+    "title": "What this project does differently",
+    "heading": "3. An answer verifier that checks, not only prompts",
+    "anchor": "3-an-answer-verifier-that-checks-not-only-prompts",
+    "text": "3. An answer verifier that checks, not only prompts - What it is. After generation, code checks each number with its unit, each drug, gene symbol and stage, the scope of the question, quoted text and every citation against the retrieved passages, and withholds an answer it cannot tie to them. - Evidence. src/answer verifier.py , evaluation/results/verifier fix heldout.json , evaluation/results/final battery failure breakdown.json . - Figure. on 93 held-out prose answers it withheld 17 (down from 44 before its false-positive fix), and 14 of those 17 were hand-labelled wrongful. on the 62-question battery it withheld 13 drafts and passed 3 answers that showed something wrong. - What it shows. The checks run on every answer and their results are counted. - What it does not show. A number passes when it appears in a cited passage, not when that passage answers the question asked. Many withheld drafts were hand-labelled as false alarms, so withholding costs good answers."
+  },
+  {
+    "kind": "page",
+    "topic": "what-is-different",
+    "depth": "large",
+    "title": "What this project does differently",
+    "heading": "4. The split-gate finding, written with its dates",
+    "anchor": "4-the-split-gate-finding-written-with-its-dates",
+    "text": "4. The split-gate finding, written with its dates - What it is. A relevance gate whose floor was chosen on a small corpus. When the corpus grew, the same floor stopped separating answerable from absent questions. The history was recorded with the corpus size beside each measurement and the floor was left unchanged rather than tuned to look better. - Evidence. evaluation/results/relevance gate history.md , evaluation/results/gate calibration result.json . - Figure. measured at 85,328 chunks (before the v1.2.1 re-index): the gate alone refused 6 of 30 questions whose subject is absent, and 0 of 20 false-premise and near-miss ones. the dated history of the split gate is in evaluation/results/relevance gate history.md. - What it shows. That a threshold measured at one size cannot be assumed at another. - What it does not show. A working gate. The figure is from the index before the latest rebuild."
+  },
+  {
+    "kind": "page",
+    "topic": "what-is-different",
+    "depth": "large",
+    "title": "What this project does differently",
+    "heading": "5. A cross-domain leakage metric",
+    "anchor": "5-a-cross-domain-leakage-metric",
+    "text": "5. A cross-domain leakage metric - What it is. When a second domain (legal) shared the index, retrieval, context and citations were checked for answers drawing on the wrong domain. The legal domain is now archived and is not in the live index. - Evidence. evaluation/results/domain leakage.json . - Figure. on 19 questions (16 single-domain) against the archived medical-and-legal corpus, retrieval leakage 0.0%, context leakage 0.0%, citation leakage 0.0%. - What it shows. The metric exists and was measured on that corpus. - What it does not show. Leakage on the current corpus, which holds one domain."
+  },
+  {
+    "kind": "page",
+    "topic": "what-is-different",
+    "depth": "large",
+    "title": "What this project does differently",
+    "heading": "6. A corpus lint and an ingestion quality gate",
+    "anchor": "6-a-corpus-lint-and-an-ingestion-quality-gate",
+    "text": "6. A corpus lint and an ingestion quality gate - What it is. Eleven detectors run over every document and chunk; defect classes are fixed once, in the cleaner that caused them, and only where a hand-labelled sample showed the detector to be at least 95% precise. A document that fails the ingestion gate is not indexed. - Evidence. evaluation/results/data quality.json , src/corpus lint.py , src/quality gate.py . - Figure. 19,185 words removed and 3,826 inserted across 4,172 documents, every inserted word present in the raw download. After the last rebuild, 1 of 200 previously retrievable questions lost their expected document. - What it shows. The repairs are checked word by word against the raw download, and retrieval was re-measured after them. - What it does not show. That every defect class is fixed. Classes whose detector was below the precision bar stay report-only, and the precision labels come from one reader."
+  },
+  {
+    "kind": "page",
+    "topic": "what-is-different",
+    "depth": "large",
+    "title": "What this project does differently",
+    "heading": "7. Self-correction, measured and shipped as an opt-in",
+    "anchor": "7-self-correction-measured-and-shipped-as-an-opt-in",
+    "text": "7. Self-correction, measured and shipped as an opt-in - What it is. A bounded loop that repairs an answer the verifier would withhold, with a visible list of every change. It is off by default and is switched on per request with the Ask page toggle. - Evidence. evaluation/results/ab criteria.md (written before the run), evaluation/results/self correction ab heldout.json , evaluation/results/self correction ab heldout rerun.json , evaluation/results/self correction ab.json . - Figure. Held-out run: whole-answer withholding 10.6% (17 of 161) to 1.2% (2 of 161); meaning changed in 1 of 17 changed answers; false corrections 0 of 17 changed answers (95% upper bound 0.184). Run again: 9.3% (15 of 161) to 0.6% (1 of 161) with 15 changed answers. First run on the design set, which ran before the verifier fix and is superseded as a decision: 30.6% (22 of 72) to 4.2% (3 of 72), meaning changed in 4 of 22 changed answers. - What it shows. The loop withholds fewer whole answers, and every change can be read. - What it does not show. That the loop is safe to rely on. The false-correction bound the criteria asked for could not be reached (could not be evaluated: too few changed answers), many re"
+  },
+  {
+    "kind": "page",
+    "topic": "what-is-different",
+    "depth": "large",
+    "title": "What this project does differently",
+    "heading": "8. Limitations written from measurements",
+    "anchor": "8-limitations-written-from-measurements",
+    "text": "8. Limitations written from measurements - What it is. The limitations are taken from result files, each with its rate, including the case where the system passed a wrong answer. - Evidence. evaluation/results/FINAL REPORT.md (items 22 to 32), evaluation/results/STAGE C REPORT.md . - Figure. 3 of 62 battery answers showed something wrong and the verifier passed them, among them b-fp-02 (a true dose in the wrong context). - What it shows. Where the checks fail is recorded, not only where they work. - What it does not show. That the list is complete. No clinician has reviewed it."
+  },
+  {
+    "kind": "page",
+    "topic": "what-is-different",
+    "depth": "large",
+    "title": "What this project does differently",
+    "heading": "What this page does not claim",
+    "anchor": "what-this-page-does-not-claim",
+    "text": "What this page does not claim It makes no ranking against any published system. The only comparison it makes is to a naive baseline on this corpus, with synthetic and partly synthetic questions, one non-clinician reader, and no independent expert review."
   },
   {
     "kind": "page",

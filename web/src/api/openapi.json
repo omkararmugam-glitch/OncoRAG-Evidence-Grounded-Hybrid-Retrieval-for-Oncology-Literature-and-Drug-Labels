@@ -4390,6 +4390,12 @@
             "title": "Bypass Cache",
             "description": "Skip the cache for this request. The response is still cached afterwards if it is a successful full answer.",
             "default": false
+          },
+          "self_correct": {
+            "type": "boolean",
+            "title": "Self Correct",
+            "description": "EXPERIMENTAL. Run the bounded correction loop on this answer (at most 2 rounds, 1 targeted re-retrieval) instead of withholding it whole. Off by default. It does not change retrieval, the gate or the prompts. The result is cached separately from an ordinary answer.",
+            "default": false
           }
         },
         "additionalProperties": false,
@@ -4406,6 +4412,12 @@
             "type": "string",
             "title": "Question",
             "description": "The question as normalized by the API."
+          },
+          "self_correct_requested": {
+            "type": "boolean",
+            "title": "Self Correct Requested",
+            "description": "True when this answer was produced with the experimental correction loop switched on.",
+            "default": false
           },
           "answer_markdown": {
             "type": "string",

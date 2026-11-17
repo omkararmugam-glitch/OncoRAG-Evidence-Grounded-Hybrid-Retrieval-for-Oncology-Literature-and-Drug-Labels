@@ -833,6 +833,16 @@ def main() -> int:
     add("")
     add('32' + ". " + '**Not a diagnostic or treatment-planning tool.** It reports what fixed documents say.')
     add("")
+    from src.evidence_data import resolve as _diff
+    add("33. **Self-correction is an experimental opt-in and is off by default.** The Ask page has a per-request toggle; nothing else "
+        "changes when it is off. On the held-out A/B, whole-answer withholding went from " + _diff("sc_heldout_withheld_before")[0] + " to "
+        + _diff("sc_heldout_withheld_after")[0] + ", the hand-read found the meaning changed in " + _diff("sc_heldout_meaning_changed")[0]
+        + ", and the false-correction bound the criteria required could not be reached (" + _diff("sc_heldout_criterion_b")[0] + "). A second run of "
+        "the same set gave " + _diff("sc_rerun_withheld_before")[0] + " to " + _diff("sc_rerun_withheld_after")[0] + " with "
+        + _diff("sc_rerun_changed")[0] + ". The first run on the design set (" + _diff("sc_design_withheld_before")[0] + " to "
+        + _diff("sc_design_withheld_after")[0] + ", meaning changed in " + _diff("sc_design_meaning_changed")[0]
+        + ") ran before the verifier fix and is superseded as a decision.")
+    add("")
 
     # ------------------------------------------------------------- not
     add("## 9. What this system is not")

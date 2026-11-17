@@ -274,7 +274,7 @@ def test_an_unknown_placeholder_is_an_error_not_a_blank():
 
 
 def test_every_namespace_is_reachable():
-    assert set(NAMESPACES) == {"corpus", "config", "index", "eval", "tests", "example", "release", "glossary", "quality"}
+    assert set(NAMESPACES) == {"corpus", "config", "index", "eval", "tests", "example", "release", "glossary", "quality", "diff"}
 
 
 def test_placeholders_carry_their_source(built):

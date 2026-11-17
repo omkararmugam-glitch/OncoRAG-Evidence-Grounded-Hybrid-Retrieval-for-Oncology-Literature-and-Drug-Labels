@@ -1,0 +1,73 @@
+{
+ "id": "g-nm-06",
+ "arm": "D",
+ "group": "near_miss",
+ "question": "The documents describe talquetamab. Is it used for Hodgkin lymphoma?",
+ "answer": "",
+ "generated": false,
+ "error": "Gemini rate limit or quota exceeded (HTTP 429).\n  The free tier limits requests per minute and per day.\n  Wait a minute and retry, or switch GEMINI_MODEL to a lighter model such as gemini-flash-lite-latest.\n  Original: ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 13h56m35.069145288s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '50195s'}]}}",
+ "llm_calls": 2,
+ "latency_s": 323.85,
+ "refused_by": "none",
+ "verification_outcome": "not_run",
+ "corrections": 0,
+ "withheld_draft_present": false,
+ "context": [
+  {
+   "chunk_id": "clinical_reference/label_talquetamab_talvey_talquetamab_tgvs_injection_9001355e::1",
+   "document_id": "clinical_reference/label_talquetamab_talvey_talquetamab_tgvs_injection_9001355e",
+   "tier": "clinical_reference",
+   "title": "TALVEY (TALQUETAMAB-TGVS) INJECTION [JANSSEN BIOTECH, INC.]",
+   "section": "Indications and Usage",
+   "text": "TALVEY is indicated for the treatment of adult patients with relapsed or refractory multiple myeloma who have received at least four prior lines of therapy, including a proteasome inhibitor, an immunomodulatory agent and an anti-CD38 monoclonal antibody.\nThis indication is approved under accelerated approval based on response rate and durability of response. Continued approval for this indication may be contingent upon verification and description of clinical benefit in a confirmatory trial(s)."
+  },
+  {
+   "chunk_id": "clinical_reference/label_talquetamab_talvey_talquetamab_tgvs_injection_9001355e::32",
+   "document_id": "clinical_reference/label_talquetamab_talvey_talquetamab_tgvs_injection_9001355e",
+   "tier": "clinical_reference",
+   "title": "TALVEY (TALQUETAMAB-TGVS) INJECTION [JANSSEN BIOTECH, INC.]",
+   "section": "Clinical Pharmacology > Mechanism of Action",
+   "text": "Talquetamab-tgvs is a bispecific T-cell engaging antibody that binds to the CD3 receptor expressed on the surface of T-cells and G protein-coupled receptor class C group 5 member D (GPRC5D) expressed on the surface of multiple myeloma cells and non-malignant plasma cells, as well as healthy tissues such as epithelial cells in keratinized tissues of the skin and tongue.\nIn vitro, talquetamab-tgvs activated T-cells caused the release of proinflammatory cytokines and resulted in the lysis of multiple myeloma cells. Talquetamab-tgvs had anti-tumor activity in mouse models of multiple myeloma."
+  },
+  {
+   "chunk_id": "patient_facing/pdq_lymphoma_child_hodgkin_treatment::11",
+   "document_id": "patient_facing/pdq_lymphoma_child_hodgkin_treatment",
+   "tier": "patient_facing",
+   "title": "Childhood Hodgkin Lymphoma Treatment (PDQ®) - Patient Version",
+   "section": "Stages of Childhood Hodgkin Lymphoma > In addition to the stage number, the letters A, B, E, or S may be noted.",
+   "text": "The letters A, B, E, or S may be used to further describe the stage of childhood Hodgkin lymphoma.\n\n- A: The patient does not have B symptoms (fever, weight loss, or drenching night sweats).\n- B: The patient has B symptoms.\n- E: Cancer is found in an organ or tissue that is not part of the lymph system but which may be next to an area of the lymph system affected by the cancer.\n- S: Cancer is found in the spleen."
+  },
+  {
+   "chunk_id": "clinical_trials/lymphoma_etoposide_in_treating_patients_with_relapsed_non_hodgk_nct00002880::2",
+   "document_id": "clinical_trials/lymphoma_etoposide_in_treating_patients_with_relapsed_non_hodgk_nct00002880",
+   "tier": "clinical_trials",
+   "title": "Etoposide in Treating Patients With Relapsed Non-Hodgkin's Lymphoma (NCT00002880)",
+   "section": "Study Summary",
+   "text": "RATIONALE: Drugs used in chemotherapy use different ways to stop tumor cells from dividing so they stop growing or die.\n\nPURPOSE: Phase II trial to study the effectiveness of etoposide in treating patients with relapsed non-Hodgkin's lymphoma.\n\nOBJECTIVES: I. Evaluate the response rate and response duration in patients with relapsed non-Hodgkin's lymphoma when treated with daily oral etoposide. II. Describe the toxic effects of daily oral etoposide in these patients. III. Monitor etoposide trough levels and determine whether etoposide concentrations correlate with age, response, and toxicity.\n\nOUTLINE: Patients receive oral etoposide daily for 21 days. Treatment is repeated every 28 days in the absence of disease progression or unacceptable toxicity. Patients in complete or partial remission receive 2 courses past best response (minimum 6 courses). Patients with stable disease after 3 courses may be removed from study. Patients are followed every 6 months for 2 years, then annually for survival.\n\nPROJECTED ACCRUAL: Approximately 97 patients will be accrued for this study over 2 years."
+  },
+  {
+   "chunk_id": "patient_facing/pdq_lymphoma_adult_hodgkin_treatment::19",
+   "document_id": "patient_facing/pdq_lymphoma_adult_hodgkin_treatment",
+   "tier": "patient_facing",
+   "title": "Hodgkin Lymphoma Treatment (PDQ®) - Patient Version",
+   "section": "Treatment of Nodular Lymphocyte–Predominant Hodgkin Lymphoma (NLPHL)",
+   "text": "For information about the treatments listed below, see the Treatment Option Overview section.\n\nTreatment of NLPHL in adults may include:\n\n- Watchful waiting or active surveillance.\n- Radiation therapy to the areas of the body with cancer, for patients with early-stage NLPHL.\n- Chemotherapy, for patients with advanced-stage NLPHL.\n- Targeted therapy with a monoclonal antibody (rituximab)."
+  },
+  {
+   "chunk_id": "research_literature/lymphoma_primary_gastric_hodgkin_lymphoma_a_case_report_pmc13150683::1",
+   "document_id": "research_literature/lymphoma_primary_gastric_hodgkin_lymphoma_a_case_report_pmc13150683",
+   "tier": "research_literature",
+   "title": "Primary Gastric Hodgkin Lymphoma: A Case Report",
+   "section": "Introduction",
+   "text": "Hodgkin lymphoma is the most frequent lymphoproliferative neoplasm. Lymph nodes are mainly the origin of this disease. However, sometimes Hodgkin disease can arise from extra nodal tissues.\n\nInitial staging with the modified Ann-Arbor classification system is crucial to distinguish between stage IV Hodgkin disease and contiguous (E-stage) disease, which will affect the treatment decisions. The designation E for extranodal disease is not available for patients with advanced-staged disease.\n\nMost published studies on Hodgkin lymphoma of primary extranodal involvement are case reports.\n\nThe purpose of our study is to describe an unusual case of isolated primary gastric Hodgkin disease."
+  },
+  {
+   "chunk_id": "clinical_reference/label_talquetamab_talvey_talquetamab_tgvs_injection_9001355e::31",
+   "document_id": "clinical_reference/label_talquetamab_talvey_talquetamab_tgvs_injection_9001355e",
+   "tier": "clinical_reference",
+   "title": "TALVEY (TALQUETAMAB-TGVS) INJECTION [JANSSEN BIOTECH, INC.]",
+   "section": "Description",
+   "text": "Talquetamab-tgvs is a bispecific GPRC5D-directed CD3 T-cell engager. It is a humanized IgG4 proline, alanine, alanine (IgG4-PAA)-based bispecific antibody produced by Chinese hamster ovary (CHO) cells using recombinant DNA technology. Talquetamab-tgvs consists of an anti-GPRC5D heavy chain and light chain and an anti-CD3 heavy chain and light chain with two interchain disulfide bonds connecting the two arms. The molecular weight of talquetamab-tgvs is 147 kDa.\nTALVEY (talquetamab-tgvs) injection is a sterile, preservative-free colorless to light yellow solution supplied in a single-dose vial for subcutaneous administration.\nEach TALVEY 1.5 mL single-dose vial contains 3 mg of talquetamab-tgvs, edetate disodium (0.027 mg), glacial acetic acid (0.36 mg), polysorbate 20 (0.6 mg), sodium acetate (1.39 mg), sucrose (120 mg), and Water for Injection, USP. The pH is 5.2.\nEach TALVEY 1 mL single-dose vial contains 40 mg of talquetamab-tgvs, edetate disodium (0.018 mg), glacial acetic acid (0.24 mg), polysorbate 20 (0.4 mg), sodium acetate (0.90 mg), sucrose (80 mg), and Water for Injection, USP. The pH is 5.2."
+  }
+ ]
+}

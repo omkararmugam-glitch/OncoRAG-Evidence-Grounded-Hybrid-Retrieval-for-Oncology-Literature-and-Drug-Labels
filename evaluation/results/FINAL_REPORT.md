@@ -22,7 +22,7 @@ Also: **13 of 62** battery questions were withheld by the verifier, and in the r
 |---|---|
 | Release candidate tag | `v1.2.1` |
 | Release candidate commit | `127931c5e33e` |
-| Commit this report was generated at | `127931c5e33e` |
+| Commit this report was generated at | `0f6d27cf2c7f` |
 | Corpus | 4,231 documents (including 59 archived, not indexed); sha256 `c787676ce34a0545...` |
 | Index | version `857e37f9dd71bb68`, 81,329 vectors, dimension 384 |
 | Embedding model | `sentence-transformers/all-MiniLM-L6-v2` |
@@ -390,6 +390,8 @@ Numbered. Items 1 and 2 are the two that matter most; item 3 is the accepted dir
 31. **Source documents may contain errors.** Stored text is the source’s text, typos included; 4 stored documents have a title split across two lines, and DailyMed titles are now stored as the source states them (upper case, with the labeler).
 
 32. **Not a diagnostic or treatment-planning tool.** It reports what fixed documents say.
+
+33. **Self-correction is an experimental opt-in and is off by default.** The Ask page has a per-request toggle; nothing else changes when it is off. On the held-out A/B, whole-answer withholding went from 10.6% (17 of 161) to 1.2% (2 of 161), the hand-read found the meaning changed in 1 of 17 changed answers, and the false-correction bound the criteria required could not be reached (could not be evaluated: too few changed answers). A second run of the same set gave 9.3% (15 of 161) to 0.6% (1 of 161) with 15 changed answers. The first run on the design set (30.6% (22 of 72) to 4.2% (3 of 72), meaning changed in 4 of 22 changed answers) ran before the verifier fix and is superseded as a decision.
 
 ## 9. What this system is not
 

@@ -56,6 +56,7 @@ from typing import Any
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
+from src.claims_lint import find_unsupported  # noqa: E402
 from src.reference_data import (  # noqa: E402
     PlaceholderError,
     Resolved,
@@ -96,6 +97,7 @@ LARGE_ONLY_TOPICS = (
     "configuration",
     "api",
     "index-lifecycle",
+    "what-is-different",
     "changelog",
 )
 
@@ -367,6 +369,14 @@ def check_rendered_rules(rendered: str, where: str, problems: list[str],
         problems.append(
             f"{where}: mentions the chunk_grounded set without the word "
             "'synthetic'."
+        )
+
+
+def check_superlatives(source: str, where: str, problems: list[str]) -> None:
+    """Task 47: a superlative or comparative claim word needs a placeholder in its paragraph."""
+    for line_no, word, excerpt in find_unsupported(source):
+        problems.append(
+            f"{where}:{line_no}: unsupported claim word {word!r} with no placeholder in its paragraph: {excerpt}"
         )
 
 
@@ -665,6 +675,9 @@ def build_pages(glossary: list[dict[str, Any]], problems: list[str]) -> list[Pag
             # hand-typed would make the rule fire on its own success.
             check_hand_typed_numbers(body, where, problems)
             check_hand_typed_figures(body, where, problems)
+            # A superlative or comparative claim must sit beside a placeholder, which points at its evidence.
+            # Checked on the SOURCE text, where the placeholder is still a placeholder.
+            check_superlatives(body, where, problems)
 
             if is_generated:
                 if topic == "configuration":

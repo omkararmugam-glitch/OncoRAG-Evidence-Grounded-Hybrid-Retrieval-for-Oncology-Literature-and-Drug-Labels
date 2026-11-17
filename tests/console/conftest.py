@@ -208,11 +208,13 @@ class FakePipeline:
 
     def __init__(self) -> None:
         self.calls: list[str] = []
+        self.self_correct_flags: list[bool | None] = []
         self.next_answer: FakeAnswer | None = None
         self.raise_on_answer: Exception | None = None
 
-    def answer(self, question: str) -> FakeAnswer:
+    def answer(self, question: str, self_correct: bool | None = None) -> FakeAnswer:
         self.calls.append(question)
+        self.self_correct_flags.append(self_correct)
         if self.raise_on_answer is not None:
             raise self.raise_on_answer
         return self.next_answer or make_fake_answer(question)
