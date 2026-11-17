@@ -53,7 +53,7 @@ PRE_AUDIT_BASELINE = (
 )
 BASELINE = (
     Path(__file__).resolve().parent.parent
-    / "evaluation" / "baseline_small" / "chunk_metadata_v2_post_audit.json"
+    / "evaluation" / "baseline_small" / "chunk_metadata_v3_post_reindex.json"
 )
 ORIGINAL_TIERS = ("clinical_reference", "patient_facing", "wikipedia_general")
 
@@ -150,7 +150,7 @@ def _baseline_chunks() -> list[dict]:
 def test_existing_tiers_chunk_identically():
     """Re-chunk the 24 original documents and compare to the v2 baseline.
 
-    The baseline is `chunk_metadata_v2_post_audit.json`, captured after the
+    The baseline is `chunk_metadata_v3_post_reindex.json` (v2 post-audit is kept), captured after the v1.2.1 provenance-stanza re-index and the
     data-fidelity audit; see the note on BASELINE above for why it is not v1.
     Re-capture it with `python scripts/capture_chunk_baseline.py` ONLY when a
     change to the original tiers' chunking has been investigated and accepted,

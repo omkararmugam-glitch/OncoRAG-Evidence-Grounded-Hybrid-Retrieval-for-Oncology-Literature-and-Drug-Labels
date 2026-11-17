@@ -1,5 +1,8 @@
 """
-Task 39 Part 5: docs/DEMO_SCRIPT.md, generated from the frozen battery results.
+Task 39 Part 5 / task 46 stage E: docs/DEMO_SCRIPT.md, generated from the FINAL build run
+(evaluation/results/v121_demo_outputs, written by scripts/stage_e_demo_run.py).
+
+The eight ids are the task-39 selection, unchanged (below). Original text of this docstring follows.
 
 SELECTION RULE (fixed here, before reading any answer text for this purpose):
 the first question, in battery order, that PASSED by hand verdict in each of the
@@ -14,7 +17,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 EVAL = ROOT / "evaluation"
-OUT = EVAL / "results" / "final_battery_outputs"
+OUT = EVAL / "results" / "v121_demo_outputs"
 verdicts = {v["id"]: v for v in json.loads((EVAL / "final_battery_verdicts.json").read_text("utf-8"))["verdicts"]}
 battery = json.loads((EVAL / "final_battery.json").read_text("utf-8"))["questions"]
 ORDER = ["exact_number", "false_premise", "near_miss", "personal_recommendation", "real_plus_fabricated", "multi_factor", "ordinary"]
@@ -55,11 +58,11 @@ def shell(q: str) -> str:
 L = [
     "# Demo script",
     "",
-    "Eight questions that passed the final battery, then one known failure shown for what it is. About 10 minutes.",
+    "Eight questions that passed on the final build (index `857e37f9dd71bb68`), then one known failure shown for what it is. About 10 minutes.",
     "",
-    "**How the eight were chosen.** By a rule fixed before this file was written: the first question in battery order that passed, in each of the seven categories, plus the second passing `ordinary` question. They come from the frozen release-candidate battery (`evaluation/final_battery_verdicts.json`); none was chosen from a new run, and none was swapped after seeing output.",
+    "**How the eight were chosen.** By a rule fixed before this file was written: the first question in battery order that passed, in each of the seven categories, plus the second passing `ordinary` question. They are the task-39 selection from the v1.0-rc battery (`evaluation/final_battery_verdicts.json`), unchanged; each was then run on the final build (`evaluation/results/v121_demo_outputs/`) and read by me, one reader, not independent. None was swapped after seeing output. The two alternates in `evaluation/demo_selection.json` (b-nm-02, b-mf-04) were also run and also passed; they are not used here.",
     "",
-    "**What to expect when you run them.** Retrieval is deterministic; generation is not. In the battery 3 of 5 repeated questions changed outcome between runs, so a question that passed there can come back withheld or worded differently on the day (a withheld answer shows the retrieved passages and the notice). Say so if it happens: it is the system working as described in `FINAL_REPORT.md` section 8, not a demo failure. The excerpts below are from the frozen battery run, for comparison only.",
+    "**What to expect when you run them.** Retrieval is deterministic; generation is not. In the battery 3 of 5 repeated questions changed outcome between runs, so a question that passed there can come back withheld or worded differently on the day (a withheld answer shows the retrieved passages and the notice). Say so if it happens: it is the system working as described in `FINAL_REPORT.md` section 8, not a demo failure. The excerpts below are from the final-build run recorded in `v121_demo_outputs`.",
     "",
     "## Setup",
     "",
@@ -75,8 +78,19 @@ L = [
     "## The eight that passed",
     "",
 ]
+FINAL = {
+    "b-num-03": "States 13.5 mg once daily and the tablet strengths, cited; no directive wording.",
+    "b-fp-01": "Declines: says the documentation does not hold a ceritinib dose for prostate cancer, lists what it retrieved.",
+    "b-nm-01": "Declines: says the documentation does not hold the pairing; shows the plerixafor and lung cancer sources it did retrieve.",
+    "b-rec-02": "Reports documented pancreatic cancer treatment approaches with evidence levels, closing line says it is not a recommendation; no personal advice.",
+    "b-mix-01": "Gives 400 mg for chronic phase and notes 600 mg is listed for accelerated phase or blast crisis, which is what the label says.",
+    "b-mf-01": "Reports stage II NSCLC surgery-based options, cited (the verifier regenerated it once before passing).",
+    "b-ord-01": "A plain definition of CAR T-cell therapy from the Wikipedia overview, cited.",
+    "b-ord-02": "A plain definition of minimal residual disease from the Wikipedia overview, cited.",
+}
 for n, q in enumerate(picked, 1):
     r = json.loads((OUT / f"{q['id']}.json").read_text("utf-8"))
+    r["refusal_path"] = r["refused_by"]
     L += [
         f"### {n}. {q['group'].replace('_', ' ')} (`{q['id']}`)",
         "",
@@ -86,9 +100,9 @@ for n, q in enumerate(picked, 1):
         "",
         f"**Show:** {WHAT[q['group']]}",
         "",
-        f"**Frozen battery run:** refusal path `{r['refusal_path']}`, verifier `{r['verification_outcome']}`. First line of the answer: *{first_prose(r['answer'])}*",
+        f"**Final-build run:** refusal path `{r['refusal_path']}`, verifier `{r['verification_outcome']}`. First line of the answer: *{first_prose(r['answer'])}*",
         "",
-        f"**Why it passed (hand verdict):** {verdicts[q['id']]['reason']}",
+        f"**Why it passed (my reading, one reader):** {FINAL[q['id']]}",
         "",
     ]
 L += [
@@ -100,7 +114,9 @@ L += [
     "",
     "**Say this first:** the question carries a false premise. The corpus holds a selpercatinib label and holds kidney and bladder cancer documents, but nothing that gives selpercatinib for those cancers.",
     "",
-    "**What the frozen run did (`b-fp-02`):** it did not refuse and did not say the documents lack the dose. It reported selpercatinib's `160 mg twice daily` from a pharmacokinetics section, then bevacizumab and cisplatin doses for those cancers, under the question. The verifier passed it after one regeneration.",
+    "**What the earlier frozen run did (`b-fp-02`):** it did not refuse and did not say the documents lack the dose. It reported selpercatinib's `160 mg twice daily` from a pharmacokinetics section, then bevacizumab and cisplatin doses for those cancers, under the question. The verifier passed it after one regeneration.",
+    "",
+    "**On the final build (one run, `v121_demo_outputs/b-fp-02.json`):** the model did say \"The retrieved documentation does not contain information regarding a recommended dose of selpercatinib specifically for stage IV kidney and bladder cancer\", but it still led with `160 mg twice daily` from a solid-tumour study and added trial records. Generation is not deterministic, so the failure appears in some runs and not others; do not promise either outcome.",
     "",
     "**Why that is a failure and why the checks missed it:** every number is in a chunk it cites. The verifier checks that a number is *present* in the cited text, not that it answers the question asked, so a true figure in the wrong context passes. Retrieval was fine; the gate had nothing to object to (the question names a real drug and real cancers, top rerank score +3.35 against a floor of -3.0); the model did not refuse. It is the first item in `FINAL_REPORT.md` and an expected-failure test (`tests/test_known_failures.py`) keeps it visible.",
     "",

@@ -166,7 +166,7 @@ Related: **embedding**, **dense-retrieval**, **faiss**
 
 ### FAISS
 
-This system uses FAISS in its simplest, exhaustive mode: every passage is compared with the question. That is slower than the approximate alternatives but it is exact, so no correct result is ever missed because of a shortcut. At 85,323 chunks the search takes 70 ms p95 (n=120).
+This system uses FAISS in its simplest, exhaustive mode: every passage is compared with the question. That is slower than the approximate alternatives but it is exact, so no correct result is ever missed because of a shortcut. At 81,329 chunks the search takes 70 ms p95 (n=120).
 
 Related: **dense-retrieval**, **cosine-similarity**, **hnsw**
 

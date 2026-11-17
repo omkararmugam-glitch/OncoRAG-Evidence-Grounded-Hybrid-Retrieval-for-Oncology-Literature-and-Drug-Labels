@@ -100,7 +100,7 @@ def main() -> int:
     L: list[str] = []
     a = L.append
     c = fig["corpus"]
-    a("# Data quality report (v1.2)")
+    a("# Data quality report (v1.2, re-measured on the v1.2.1 index)")
     a("")
     a("Every figure below is read from a result file under `evaluation/results/` by `scripts/build_quality_report.py`. "
       "Hand judgements were made by one reader (the author of this change), not an independent reviewer.")
@@ -200,17 +200,19 @@ def main() -> int:
     a("")
     a("## 5. Index and retrieval checks on the rebuilt index")
     a("")
-    a(f"- **Integrity:** {n(integ.get('chunks_checked') or integ.get('chunks'))} chunks checked, 0 not recoverable from their document, "
-      "0 metadata mismatches; FAISS, BM25 and metadata agree 1:1; a 200-chunk re-embedding matches the stored vectors (cosine min 0.9999996).")
-    a(f"- **Retrieval regression:** {reg['questions']} questions with an expected document, {reg['previously_retrievable']} retrieved it before; "
-      f"**{len(reg['lost'])} lost it**, {reg['gained']} gained it, {len(reg['rank_changed'])} changed rank. The one loss is "
-      "`b-num-01` (\"What dose does this document state for Carmustine Kit?\"): five near-identical labels share that title and the expected one "
-      "moved from rank 5 to just outside while its four siblings still fill the top five. That is crowding, not damage.")
+    a(f"- **Integrity (v1.2.1 index):** {n(integ.get('declared_count'))} chunks checked, 0 not recoverable from their document, "
+      "0 metadata mismatches; FAISS, BM25 and metadata agree 1:1; a 200-chunk re-embedding matches the stored vectors (cosine min 0.9999998).")
+    old_reg = j(R / "index_regression_compare_v1_to_v12.json")
+    a(f"- **Retrieval regression, v1.0 index to v1.2 index (earlier run):** {old_reg['questions']} questions with an expected document, "
+      f"{old_reg['previously_retrievable']} retrieved it before; **{len(old_reg['lost'])} lost it** (`b-num-01`, five near-identical labels share its "
+      f"title: crowding, not damage), {old_reg['gained']} gained it, {len(old_reg['rank_changed'])} changed rank.")
+    lost_ids = ", ".join(f"`{x['id']}`" for x in reg["lost"]) or "none"
+    a(f"- **Retrieval regression, v1.2 index to v1.2.1 index (provenance stanza removed, source titles):** {reg['questions']} questions with an expected "
+      f"document, {reg['previously_retrievable']} retrieved it before; **{len(reg['lost'])} lost it** ({lost_ids}), {reg['gained']} gained it, "
+      f"{len(reg['rank_changed'])} changed rank. The stop threshold was 5%.")
     cs = cov_after["summary"]
-    a(f"- **Coverage sweep (24 documents, retrieval only):** {cs['passed']} of {cs['total']} reach the answer step after the rebuild; "
-      f"the one failure (`clinical_reference/prostate_cancer`, a rerank-stage failure) failed identically before. Dense ranks are unchanged; "
-      "the only rank that moved is BM25 for `wikipedia_general/targeted_therapy` (16 → 18), and the only rerank scores that moved are "
-      "`clinical_reference/prostate_cancer` (5.298 → 5.257) and `clinical_reference/melanoma` (2.013 → 1.868).")
+    a(f"- **Coverage sweep (24 documents, retrieval only, v1.2.1 index):** {cs['passed']} of {cs['total']} reach the answer step; "
+      "the one failure (`clinical_reference/prostate_cancer`, a rerank-stage failure) failed identically before, and the result equals the v1.2 sweep.")
     a("")
     a("## 6. Batteries")
     a("")

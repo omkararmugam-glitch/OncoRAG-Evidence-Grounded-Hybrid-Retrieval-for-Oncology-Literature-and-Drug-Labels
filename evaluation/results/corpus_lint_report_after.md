@@ -1,6 +1,6 @@
 # Corpus lint report
 
-4,172 indexed documents, 85,323 chunks (archived documents are not indexed and are not linted). Counts are hits; the rate is documents with at least one hit over documents in that tier or source.
+4,172 indexed documents, 81,329 chunks (archived documents are not indexed and are not linted). Counts are hits; the rate is documents with at least one hit over documents in that tier or source.
 
 ## Defect class by tier (documents affected / documents, hits)
 
@@ -11,11 +11,11 @@
 | unit_spacing | 18/920 (2.0%), 19 | 1/1400 (0.1%), 1 | 0/197 (0.0%), 0 | 5/1401 (0.4%), 5 | 0/254 (0.0%), 0 | 25 |
 | dashes | 159/920 (17.3%), 175 | 0/1400 (0.0%), 0 | 7/197 (3.6%), 7 | 284/1401 (20.3%), 296 | 23/254 (9.1%), 23 | 501 |
 | word_damage | 7/920 (0.8%), 9 | 6/1400 (0.4%), 7 | 0/197 (0.0%), 0 | 14/1401 (1.0%), 19 | 0/254 (0.0%), 0 | 35 |
-| duplicates | 779/920 (84.7%), 6,186 | 499/1400 (35.6%), 1,177 | 90/197 (45.7%), 391 | 111/1401 (7.9%), 155 | 6/254 (2.4%), 8 | 7,917 |
+| duplicates | 779/920 (84.7%), 6,185 | 499/1400 (35.6%), 1,177 | 90/197 (45.7%), 391 | 111/1401 (7.9%), 154 | 6/254 (2.4%), 8 | 7,915 |
 | structure | 147/920 (16.0%), 370 | 420/1400 (30.0%), 572 | 55/197 (27.9%), 91 | 0/1401 (0.0%), 0 | 5/254 (2.0%), 7 | 1,040 |
 | metadata | 0/920 (0.0%), 0 | 0/1400 (0.0%), 0 | 0/197 (0.0%), 0 | 0/1401 (0.0%), 0 | 0/254 (0.0%), 0 | 0 |
-| truncation | 772/920 (83.9%), 5,106 | 296/1400 (21.1%), 440 | 15/197 (7.6%), 26 | 1177/1401 (84.0%), 3,266 | 46/254 (18.1%), 52 | 8,890 |
-| overlap | 911/920 (99.0%), 17,805 | 1162/1400 (83.0%), 5,264 | 129/197 (65.5%), 1,374 | 1376/1401 (98.2%), 11,529 | 190/254 (74.8%), 388 | 36,360 |
+| truncation | 772/920 (83.9%), 5,106 | 296/1400 (21.1%), 440 | 15/197 (7.6%), 26 | 1177/1401 (84.0%), 3,270 | 46/254 (18.1%), 51 | 8,893 |
+| overlap | 911/920 (99.0%), 17,805 | 1162/1400 (83.0%), 5,264 | 129/197 (65.5%), 1,374 | 1376/1401 (98.2%), 11,543 | 178/254 (70.1%), 338 | 36,324 |
 | budget_trim | 84/920 (9.1%), 563 | 0/1400 (0.0%), 0 | 77/197 (39.1%), 277 | 0/1401 (0.0%), 0 | 0/254 (0.0%), 0 | 840 |
 | table_spanning_cells | 127/920 (13.8%), 1,189 | 0/1400 (0.0%), 0 | 1/197 (0.5%), 1 | 0/1401 (0.0%), 0 | 0/254 (0.0%), 0 | 1,190 |
 | empty_brackets | 8/920 (0.9%), 10 | 29/1400 (2.1%), 29 | 0/197 (0.0%), 0 | 0/1401 (0.0%), 0 | 17/254 (6.7%), 34 | 73 |
@@ -34,7 +34,7 @@
 | structure | 420/1400 (30.0%) | 12/719 (1.7%) | 0/1401 (0.0%) | 9/23 (39.1%) | 3/65 (4.6%) | 178/317 (56.2%) | 5/247 (2.0%) |
 | metadata | 0/1400 (0.0%) | 0/719 (0.0%) | 0/1401 (0.0%) | 0/23 (0.0%) | 0/65 (0.0%) | 0/317 (0.0%) | 0/247 (0.0%) |
 | truncation | 296/1400 (21.1%) | 712/719 (99.0%) | 1177/1401 (84.0%) | 6/23 (26.1%) | 2/65 (3.1%) | 69/317 (21.8%) | 44/247 (17.8%) |
-| overlap | 1162/1400 (83.0%) | 712/719 (99.0%) | 1376/1401 (98.2%) | 22/23 (95.7%) | 5/65 (7.7%) | 307/317 (96.8%) | 184/247 (74.5%) |
+| overlap | 1162/1400 (83.0%) | 712/719 (99.0%) | 1376/1401 (98.2%) | 21/23 (91.3%) | 5/65 (7.7%) | 307/317 (96.8%) | 173/247 (70.0%) |
 | budget_trim | 0/1400 (0.0%) | 0/719 (0.0%) | 0/1401 (0.0%) | 16/23 (69.6%) | 0/65 (0.0%) | 145/317 (45.7%) | 0/247 (0.0%) |
 | table_spanning_cells | 0/1400 (0.0%) | 0/719 (0.0%) | 0/1401 (0.0%) | 8/23 (34.8%) | 0/65 (0.0%) | 120/317 (37.9%) | 0/247 (0.0%) |
 | empty_brackets | 29/1400 (2.1%) | 8/719 (1.1%) | 0/1401 (0.0%) | 0/23 (0.0%) | 0/65 (0.0%) | 0/317 (0.0%) | 17/247 (6.9%) |
@@ -103,34 +103,34 @@ Hits 25 in 24 documents. By kind: `boundary_number_unit_split` 25
 
 Examples (cleaned text beside the raw source):
 
-1. `boundary_number_unit_split` · `clinical_reference/label_palifermin_kepivance_palifermin_injection_powde_426f6e64` · chunk `clinical_reference/label_palifermin_kepivance_palifermin_injection_powde_426f6e64::19`
+1. `boundary_number_unit_split` · `clinical_reference/label_palifermin_kepivance_palifermin_injection_powde_426f6e64` · chunk `clinical_reference/label_palifermin_kepivance_palifermin_injection_powde_426f6e64::18`
    - cleaned: ted adverse events was highest in the 80 ‖ μg/kg cohort.⏎⏎The overall inc
    - raw: r to those reported in adult studies. The incidence of palifermin related adverse events was highest in the 80 μg/kg cohort. The overall incidence of WHO grade 3 and 4 oral mucositis was 10/27 (37%). 
-2. `boundary_number_unit_split` · `clinical_reference/label_allopurinol_allopurinol_tablet_5d330416` · chunk `clinical_reference/label_allopurinol_allopurinol_tablet_5d330416::5`
+2. `boundary_number_unit_split` · `clinical_reference/label_allopurinol_allopurinol_tablet_5d330416` · chunk `clinical_reference/label_allopurinol_allopurinol_tablet_5d330416::4`
    - cleaned: in patients with mild gout, and with 400 ‖ mg to 600 mg daily in patients
    - raw: ase. In general, gout control is achieved with 200 mg to 300 mg daily in patients with mild gout, and with 400 mg to 600 mg daily in patients with moderate to severe tophaceous gout. Gout attacks usual
-3. `boundary_number_unit_split` · `clinical_reference/label_allopurinol_allopurinol_tablet_156d743c` · chunk `clinical_reference/label_allopurinol_allopurinol_tablet_156d743c::5`
+3. `boundary_number_unit_split` · `clinical_reference/label_allopurinol_allopurinol_tablet_156d743c` · chunk `clinical_reference/label_allopurinol_allopurinol_tablet_156d743c::4`
    - cleaned: in patients with mild gout, and with 400 ‖ mg to 600 mg daily in patients
    - raw: ase. In general, gout control is achieved with 200 mg to 300 mg daily in patients with mild gout, and with 400 mg to 600 mg daily in patients with moderate to severe tophaceous gout. Gout attacks usual
-4. `boundary_number_unit_split` · `clinical_reference/label_allopurinol_allopurinol_tablet_bb1cb8ea` · chunk `clinical_reference/label_allopurinol_allopurinol_tablet_bb1cb8ea::5`
+4. `boundary_number_unit_split` · `clinical_reference/label_allopurinol_allopurinol_tablet_bb1cb8ea` · chunk `clinical_reference/label_allopurinol_allopurinol_tablet_bb1cb8ea::4`
    - cleaned: in patients with mild gout, and with 400 ‖ mg to 600 mg daily in patients
    - raw: ase. In general, gout control is achieved with 200 mg to 300 mg daily in patients with mild gout, and with 400 mg to 600 mg daily in patients with moderate to severe tophaceous gout. Gout attacks usual
-5. `boundary_number_unit_split` · `clinical_reference/label_letrozole_letrozole_tablet_3baa3912` · chunk `clinical_reference/label_letrozole_letrozole_tablet_3baa3912::26`
+5. `boundary_number_unit_split` · `clinical_reference/label_letrozole_letrozole_tablet_3baa3912` · chunk `clinical_reference/label_letrozole_letrozole_tablet_3baa3912::25`
    - cleaned:  treated with daily doses of 0.1 mg to 5 ‖ mg.⏎⏎This indicates that the b
    - raw: lasma concentrations of androstenedione among postmenopausal patients treated with daily doses of 0.1 mg to 5 mg. This indicates that the blockade of estrogen biosynthesis does not lead to accumulation of
-6. `boundary_number_unit_split` · `clinical_reference/label_letrozole_letrozole_tablet_63e54b62` · chunk `clinical_reference/label_letrozole_letrozole_tablet_63e54b62::26`
+6. `boundary_number_unit_split` · `clinical_reference/label_letrozole_letrozole_tablet_63e54b62` · chunk `clinical_reference/label_letrozole_letrozole_tablet_63e54b62::25`
    - cleaned:  treated with daily doses of 0.1 mg to 5 ‖ mg.⏎⏎This indicates that the b
    - raw: lasma concentrations of androstenedione among postmenopausal patients treated with daily doses of 0.1 mg to 5 mg. This indicates that the blockade of estrogen biosynthesis does not lead to accumulation of
-7. `boundary_number_unit_split` · `research_literature/lung_evaluation_of_antitumor_potential_of_an_anti_glypica_pmc11220310` · chunk `research_literature/lung_evaluation_of_antitumor_potential_of_an_anti_glypica_pmc11220310::14`
+7. `boundary_number_unit_split` · `research_literature/lung_evaluation_of_antitumor_potential_of_an_anti_glypica_pmc11220310` · chunk `research_literature/lung_evaluation_of_antitumor_potential_of_an_anti_glypica_pmc11220310::13`
    - cleaned:  Treatment with 5 μg/mL, 10 μg/mL and 20 ‖ μg/mL of anti-GPC1 mAb signifi
    - raw: ompared with the vehicle treatment ( P < 0.01 for all; Figure 2B ). Treatment with 5 μg/mL, 10 μg/mL and 20 μg/mL of anti-GPC1 mAb significantly decreased the colony areas (%) as compared with trea
-8. `boundary_number_unit_split` · `clinical_reference/label_allopurinol_allopurinol_tablet_71fd88d2` · chunk `clinical_reference/label_allopurinol_allopurinol_tablet_71fd88d2::5`
+8. `boundary_number_unit_split` · `clinical_reference/label_allopurinol_allopurinol_tablet_71fd88d2` · chunk `clinical_reference/label_allopurinol_allopurinol_tablet_71fd88d2::4`
    - cleaned: in patients with mild gout, and with 400 ‖ mg to 600 mg daily in patients
    - raw: ase. In general, gout control is achieved with 200 mg to 300 mg daily in patients with mild gout, and with 400 mg to 600 mg daily in patients with moderate to severe tophaceous gout. Gout attacks usual
-9. `boundary_number_unit_split` · `clinical_reference/label_mitoxantrone_mitoxantrone_injection_solution_1634528a` · chunk `clinical_reference/label_mitoxantrone_mitoxantrone_injection_solution_1634528a::20`
+9. `boundary_number_unit_split` · `clinical_reference/label_mitoxantrone_mitoxantrone_injection_solution_1634528a` · chunk `clinical_reference/label_mitoxantrone_mitoxantrone_injection_solution_1634528a::19`
    - cleaned: ceived a cumulative lifetime dose of 140 ‖ mg/m2.⏎⏎MS patients should hav
    - raw: ce a clinically significant reduction in LVEF, or to those who have received a cumulative lifetime dose of 140 mg/m 2 . MS patients should have yearly quantitative LVEF evaluation after stopping mitoxantrone 
-10. `boundary_number_unit_split` · `research_literature/leukemia_acute_pancreatitis_as_the_initial_manifestation_of_a_pmc13472795` · chunk `research_literature/leukemia_acute_pancreatitis_as_the_initial_manifestation_of_a_pmc13472795::9`
+10. `boundary_number_unit_split` · `research_literature/leukemia_acute_pancreatitis_as_the_initial_manifestation_of_a_pmc13472795` · chunk `research_literature/leukemia_acute_pancreatitis_as_the_initial_manifestation_of_a_pmc13472795::8`
    - cleaned:  was 159.48 mg/L (reference range: 0–6.0 ‖ mg/dL), and the total bilirubi
    - raw: /L (reference range: 100–350 × 10 9 /L). The C-reactive protein level was 159.48 mg/L (reference range: 0–6.0 mg/dL), and the total bilirubin level increased to 32.38 μmol/L (reference range: 0
 
@@ -220,42 +220,42 @@ Examples (cleaned text beside the raw source):
 
 repeated sentences/paragraphs inside a document; near-duplicate chunks across documents
 
-Hits 7,917 in 1,485 documents. By kind: `repeated_sentence_in_document` 4,204, `exact_duplicate_chunk_across_documents` 3,713
+Hits 7,915 in 1,485 documents. By kind: `repeated_sentence_in_document` 4,204, `exact_duplicate_chunk_across_documents` 3,711
 
-- exact_duplicate_chunk_groups: 3,713
-- exact_duplicate_chunks: 10,206
-- near_duplicate_pairs: 16,180
+- exact_duplicate_chunk_groups: 3,711
+- exact_duplicate_chunks: 10,202
+- near_duplicate_pairs: 15,708
 
 Examples (cleaned text beside the raw source):
 
 1. `repeated_sentence_in_document` · `clinical_reference/pdq_head_and_neck_adult_nasopharyngeal_treatment`
    - cleaned: x2: table notes t primary tumor n regional lymph node m distant metastasis
    - raw: (match not found in raw: this text is not in the raw download)
-2. `exact_duplicate_chunk_across_documents` · `clinical_reference/pancreatic_cancer` · chunk `clinical_reference/pancreatic_cancer::8`
+2. `exact_duplicate_chunk_across_documents` · `clinical_reference/pancreatic_cancer` · chunk `clinical_reference/pancreatic_cancer::7`
    - cleaned: 2 chunks in 2 documents: 'Palliation of symptoms may be achieved with conventional treatment (systemic chemotherapy).\n\nPalliative measur'
    - raw: (raw not located: no locator for source 'legacy_header')
 3. `repeated_sentence_in_document` · `clinical_reference/label_cladribine_cladribine_tablet_e0b363cb`
    - cleaned: x2: in patients with prior malignancy or with increased risk of malignancy evaluate the benefits and risks of the use of cladribine on an indivi
    - raw: (match not found in raw: this text is not in the raw download)
-4. `exact_duplicate_chunk_across_documents` · `clinical_reference/label_temozolomide_temozolomide_capsule_28fae355` · chunk `clinical_reference/label_temozolomide_temozolomide_capsule_28fae355::3`
+4. `exact_duplicate_chunk_across_documents` · `clinical_reference/label_temozolomide_temozolomide_capsule_28fae355` · chunk `clinical_reference/label_temozolomide_temozolomide_capsule_28fae355::2`
    - cleaned: 5 chunks in 5 documents: '**2.2 Recommended Dosage and Dosage Modifications for Newly Diagnosed Glioblastoma.** Administer Temozolomide '
    - raw:  Warnings and Precautions (5.1 , 5.2 , 5.4 , 5.5 , 5.6) 
 5. `repeated_sentence_in_document` · `clinical_trials/sarcoma_radiation_therapy_to_treat_musculoskeletal_tumors_nct00186992`
    - cleaned: x2: range of motion occurrence of organ specific e g
    - raw: (match not found in raw: this text is not in the raw download)
-6. `exact_duplicate_chunk_across_documents` · `clinical_reference/label_mercaptopurine_mercaptopurine_tablet_4bae5ffb` · chunk `clinical_reference/label_mercaptopurine_mercaptopurine_tablet_4bae5ffb::11`
+6. `exact_duplicate_chunk_across_documents` · `clinical_reference/label_mercaptopurine_mercaptopurine_tablet_4bae5ffb` · chunk `clinical_reference/label_mercaptopurine_mercaptopurine_tablet_4bae5ffb::10`
    - cleaned: 2 chunks in 2 documents: '**5.5 Macrophage Activation Syndrome.** Macrophage activation syndrome (MAS) (hemophagocytic lymphohistiocytos'
    - raw:  54;420 
 7. `repeated_sentence_in_document` · `clinical_reference/label_lurbinectedin_zepzelca_lurbinectedin_injection_pow_632bb50c`
    - cleaned: x2: withhold reduce the dose or permanently discontinue zepzelca based on severity
    - raw: (match not found in raw: this text is not in the raw download)
-8. `exact_duplicate_chunk_across_documents` · `clinical_reference/label_flutamide_eulexin_flutamide_capsule_0a905e25` · chunk `clinical_reference/label_flutamide_eulexin_flutamide_capsule_0a905e25::6`
+8. `exact_duplicate_chunk_across_documents` · `clinical_reference/label_flutamide_eulexin_flutamide_capsule_0a905e25` · chunk `clinical_reference/label_flutamide_eulexin_flutamide_capsule_0a905e25::5`
    - cleaned: 2 chunks in 2 documents: '**Stage B2-C Prostatic Carcinoma.** Treatment with Eulexin capsules and the goserelin acetate implant did not '
    - raw: ess. If at any time, a patient has jaundice, or their ALT rises above 2 times the upper limit of normal, Eulexin ® should be immediately discontinued with close follow-up of liver 
 9. `repeated_sentence_in_document` · `clinical_reference/label_everolimus_everolimus_tablet_59cb86d5`
    - cleaned: x2: patients receiving the drug should be managed in facilities equipped and staffed with adequate laboratory and supportive medical resources
    - raw: (match not found in raw: this text is not in the raw download)
-10. `exact_duplicate_chunk_across_documents` · `clinical_reference/label_methotrexate_methotrexate_injection_solution_0d63ba29` · chunk `clinical_reference/label_methotrexate_methotrexate_injection_solution_0d63ba29::18`
+10. `exact_duplicate_chunk_across_documents` · `clinical_reference/label_methotrexate_methotrexate_injection_solution_0d63ba29` · chunk `clinical_reference/label_methotrexate_methotrexate_injection_solution_0d63ba29::17`
    - cleaned: 3 chunks in 3 documents: '**5.2 Hypersensitivity Reactions.** Hypersensitivity reactions, including anaphylaxis, can occur with methotre'
    - raw: muscular, subcutaneous, or intrathecal use Initial U.S. Approval: 1953 Hospira, Inc. 
 
@@ -276,25 +276,25 @@ Examples (cleaned text beside the raw source):
 2. `orphan_marker` · `clinical_reference/label_amifostine_ethyol_amifostine_injection_a17563f2`
    - cleaned: '-'
    - raw: (no word to anchor on)
-3. `orphan_lead_in_at_chunk_end` · `clinical_trials/leukemia_study_of_ct071_injection_in_rrmm_or_ppcl_nct05838131` · chunk `clinical_trials/leukemia_study_of_ct071_injection_in_rrmm_or_ppcl_nct05838131::13`
+3. `orphan_lead_in_at_chunk_end` · `clinical_trials/leukemia_study_of_ct071_injection_in_rrmm_or_ppcl_nct05838131` · chunk `clinical_trials/leukemia_study_of_ct071_injection_in_rrmm_or_ppcl_nct05838131::12`
    - cleaned: nd of treatment (up to 12 months))⏎⏎Secondary outcome measures the record lists: ‖ - DLT after CT071 infusion - Evaluate DLT and adve
    - raw: mean a worse outcome. From first dose of study drug adminisration to end of treatment (up to 12 months) Adverse Events (AE) after CT071 infusion An assessment of severity grade will be made according
 4. `ragged_table` · `clinical_reference/pdq_coping_feelings_depression`
    - cleaned: 14 rows with column counts [2, 3]: | Question | Symptom |
    - raw:  NIH Websites Are Changing Per Executive Order 14434 , federal agencies are now using "Super Intelligence" (SI) in place of "Artificial Intelligence" (AI). You
-5. `orphan_lead_in_at_chunk_end` · `clinical_trials/lymphoma_polymorphism_of_the_igh_locus_regulatory_region_as_a_p_nct01715623` · chunk `clinical_trials/lymphoma_polymorphism_of_the_igh_locus_regulatory_region_as_a_p_nct01715623::4`
+5. `orphan_lead_in_at_chunk_end` · `clinical_trials/lymphoma_polymorphism_of_the_igh_locus_regulatory_region_as_a_p_nct01715623` · chunk `clinical_trials/lymphoma_polymorphism_of_the_igh_locus_regulatory_region_as_a_p_nct01715623::3`
    - cleaned: ld thus finally provide answers to 5 questions which are currently un-addressed: ‖ * IgH 3'RR genotypes⏎* The serum accumulation of t
    - raw: vels of IgG and IgE production in normal individuals). This study should thus finally provide answers to 5 questions which are currently un-addressed: * How the 3'RR alleles are linked to IgG allotypes 
 6. `ragged_table` · `clinical_reference/pdq_bone_osteosarcoma_treatment`
    - cleaned: 25 rows with column counts [2, 4]: | Treatment Group | Treatment Group | Treatment Options |
    - raw: on of patients with lower-grade tumors in the cohorts reported.[ 23 - 25 ] A meta-analysis concluded that systemic adjuvant chemotherapy improves the prognosis for patients with 
-7. `orphan_lead_in_at_chunk_end` · `clinical_reference/pdq_advanced_cancer_planning_hospice` · chunk `clinical_reference/pdq_advanced_cancer_planning_hospice::5`
+7. `orphan_lead_in_at_chunk_end` · `clinical_reference/pdq_advanced_cancer_planning_hospice` · chunk `clinical_reference/pdq_advanced_cancer_planning_hospice::4`
    - cleaned: y benefits to patients, their families, and caregivers, including the following: ‖ - A holistic approach to care by an interdisciplin
    - raw: ow. Benefits of Hospice Hospice care offers many benefits to patients, their families, and caregivers, including the following: A holistic approach to care by an interdi
 8. `ragged_table` · `clinical_reference/pdq_treatment_side_effects_fatigue_fatigue`
    - cleaned: 14 rows with column counts [2, 4]: | Instrument | Description | Reference |
    - raw:  NIH Websites Are Changing Per Executive Order 14434 , federal agencies are now using "Super Intelligence" (SI) in place of "Artificial Intelligence" (AI). You
-9. `orphan_lead_in_at_chunk_end` · `clinical_reference/pdq_lymphoma_hodgkin_lymphoma_treatment_during_pregnancy` · chunk `clinical_reference/pdq_lymphoma_hodgkin_lymphoma_treatment_during_pregnancy::7`
+9. `orphan_lead_in_at_chunk_end` · `clinical_reference/pdq_lymphoma_hodgkin_lymphoma_treatment_during_pregnancy` · chunk `clinical_reference/pdq_lymphoma_hodgkin_lymphoma_treatment_during_pregnancy::6`
    - cleaned: Evidence (chemotherapy during the first trimester): ‖ - Chemotherapy that is administered during the fir
    - raw: be considered.[ 15 ] Chemotherapy Evidence (chemotherapy during the first trimester): Chemotherapy that is administered during the first trimester has been associate
 10. `ragged_table` · `clinical_reference/pdq_lymphoma_adult_hodgkin_treatment`
@@ -312,7 +312,7 @@ Hits 0 in 0 documents. By kind: none
 
 documents or chunks ending mid-sentence
 
-Hits 8,890 in 2,306 documents. By kind: `chunk_ends_mid_sentence` 8,685, `document_ends_mid_sentence` 205
+Hits 8,893 in 2,306 documents. By kind: `chunk_ends_mid_sentence` 8,688, `document_ends_mid_sentence` 205
 
 
 Examples (cleaned text beside the raw source):
@@ -320,31 +320,31 @@ Examples (cleaned text beside the raw source):
 1. `document_ends_mid_sentence` · `clinical_reference/label_carboplatin_kyxata_carboplatin_injection_f91c48da`
    - cleaned: …Made in Switzerland
    - raw: ma, LLC New Jersey 07054, USA Made in Switzerland 
-2. `chunk_ends_mid_sentence` · `clinical_reference/label_raloxifene_raloxifene_hydrochloride_raloxifene_f5c25553` · chunk `clinical_reference/label_raloxifene_raloxifene_hydrochloride_raloxifene_f5c25553::18`
+2. `chunk_ends_mid_sentence` · `clinical_reference/label_raloxifene_raloxifene_hydrochloride_raloxifene_f5c25553` · chunk `clinical_reference/label_raloxifene_raloxifene_hydrochloride_raloxifene_f5c25553::17`
    - cleaned: …60 mg once daily) was assessed in a placebo-controlled multinational trial of 10,101 postmenopausal women (age
    - raw: Frequency ≥2.0% and in more Raloxifene Hydrochloride Tablets-Treated (60 mg Once Daily) Women than Placebo-Treated Women A: Placebo incidence greater than or equal to raloxifene hydrochloride 
 3. `document_ends_mid_sentence` · `clinical_reference/label_cisplatin_cisplatin_injection_powder_508496cb`
    - cleaned: …Made in Italy
    - raw: are, LLC Paramus, NJ 07652 Made in Italy 
-4. `chunk_ends_mid_sentence` · `research_literature/gastric_tumor_associated_macrophages_in_gastric_cancer_perit_pmc13579403` · chunk `research_literature/gastric_tumor_associated_macrophages_in_gastric_cancer_perit_pmc13579403::1`
+4. `chunk_ends_mid_sentence` · `research_literature/gastric_tumor_associated_macrophages_in_gastric_cancer_perit_pmc13579403` · chunk `research_literature/gastric_tumor_associated_macrophages_in_gastric_cancer_perit_pmc13579403::0`
    - cleaned: …munosuppressive microenvironment, macrophage polarization, peritoneal metastasis, tumor-associated macrophages
    - raw: outcomes of this devastating disease. Keywords: gastric cancer, immunosuppressive microenvironment, macrophage polarization, peritoneal metastasis, tumor-associated macrophages status released display-pdf yes is-olf no 
 5. `document_ends_mid_sentence` · `clinical_reference/label_hydroxyurea_xromi_hydroxyurea_solution_4b37d336`
    - cleaned: …Part Number: D001506/1
    - raw:  U.S. Patent: 12,409,156 Part Number: D001506/1 
-6. `chunk_ends_mid_sentence` · `research_literature/melanoma_burden_of_malignant_melanoma_among_the_elderly_popul_pmc13568703` · chunk `research_literature/melanoma_burden_of_malignant_melanoma_among_the_elderly_popul_pmc13568703::17`
-   - cleaned: …overall changes. Both rates increased significantly during 1990–2000, declined significantly during 2000–2009,
-   - raw: and ASDR (AAPC = 0.23%; 95% CI: −0.24%–0.71%; p = 0.336) showed small overall changes. Both rates increased significantly during 1990–2000, declined significantly during 2000–2009, displayed non-significant 
+6. `chunk_ends_mid_sentence` · `research_literature/melanoma_association_of_braf_mutation_status_with_histopathol_pmc13410214` · chunk `research_literature/melanoma_association_of_braf_mutation_status_with_histopathol_pmc13410214::4`
+   - cleaned: …essive behavior occurring in younger patients, with more frequent superficial spreading subtype histology, and
+   - raw: mutant melanomas display different clinical features, with a more aggressive behavior occurring in younger patients, with more frequent superficial spreading subtype histology, and a higher tendency to metast
 7. `document_ends_mid_sentence` · `clinical_trials/lung_lmb_9_immunotoxin_in_treating_patients_with_advanced_s_nct00019435`
    - cleaned: … hormonal therapy Radiotherapy: At least 3 weeks since prior radiotherapy and recovered Surgery: Not specified
    - raw: sourea) and recovered Endocrine therapy: At least 3 weeks since prior hormonal therapy Radiotherapy: At least 3 weeks since prior radiotherapy and recovered Surgery: Not specified ALL 18 Years ADULT OLDER_ADULT Ir
-8. `chunk_ends_mid_sentence` · `research_literature/colorectal_prognostic_and_diagnostic_significance_of_annexin_a1_pmc13410380` · chunk `research_literature/colorectal_prognostic_and_diagnostic_significance_of_annexin_a1_pmc13410380::1`
+8. `chunk_ends_mid_sentence` · `research_literature/colorectal_prognostic_and_diagnostic_significance_of_annexin_a1_pmc13410380` · chunk `research_literature/colorectal_prognostic_and_diagnostic_significance_of_annexin_a1_pmc13410380::0`
    - cleaned: …Keywords: annexin 1, colorectal cancer, neoadjuvant therapy, rectal cancer diagnosis, rectal cancer prognosis
    - raw: certify ANXA1 diagnostic and therapeutic relevance in RC patients. Keywords: annexin 1, colorectal cancer, neoadjuvant therapy, rectal cancer diagnosis, rectal cancer prognosis status released displa
 9. `document_ends_mid_sentence` · `clinical_reference/label_eflapegrastim_rolvedon_eflapegrastim_xnst_injectio_6e436115`
    - cleaned: …Manufactured by: Spectrum Pharmaceuticals, Inc. Lake Forest, IL 60045 U.S. License No. 2312
    - raw: equirements for proper disposal of used syringes. Manufactured by: Spectrum Pharmaceuticals, Inc. Lake Forest, IL 60045 U.S. License No. 2312 
-10. `chunk_ends_mid_sentence` · `research_literature/gastric_analysis_of_differences_between_early_onset_and_late_pmc13529541` · chunk `research_literature/gastric_analysis_of_differences_between_early_onset_and_late_pmc13529541::13`
+10. `chunk_ends_mid_sentence` · `research_literature/gastric_analysis_of_differences_between_early_onset_and_late_pmc13529541` · chunk `research_literature/gastric_analysis_of_differences_between_early_onset_and_late_pmc13529541::12`
    - cleaned: …ases of EO-EGC were treated with curative ESD, whereas 4 of the 37 cases of LO-EGC required additional surgery
    - raw: en the disease is at an earlier stage. This also explains why all 37 cases of EO-EGC were treated with curative ESD, whereas 4 of the 37 cases of LO-EGC required additional surgery due to deeper
 
@@ -352,43 +352,43 @@ Examples (cleaned text beside the raw source):
 
 chunks of one document sharing more than 60% of their words (measure only)
 
-Hits 36,360 in 3,768 documents. By kind: `adjacent_pair` 21,331, `distant_pair` 15,029
+Hits 36,324 in 3,756 documents. By kind: `adjacent_pair` 21,283, `distant_pair` 15,041
 
-- pairs: 36,360
-- adjacent_pairs: 21,331
+- pairs: 36,324
+- adjacent_pairs: 21,283
 
 Examples (cleaned text beside the raw source):
 
-1. `adjacent_pair` · `patient_facing/pdq_myeloma_myeloma_treatment` · chunk `patient_facing/pdq_myeloma_myeloma_treatment::20`
-   - cleaned: 20 & 21: 0.82
-   - raw:  Updated: November 17, 2023 If you would like to reproduce some or all of this cont
-2. `distant_pair` · `clinical_reference/label_ifosfamide_ifosfamide_injection_powder_91e433a9` · chunk `clinical_reference/label_ifosfamide_ifosfamide_injection_powder_91e433a9::7`
-   - cleaned: 7 & 32: 0.86
-   - raw:  • Veno-occlusive Liver Disease can occur. ( 5.7 ) • Embryo-Fetal Toxicity: Can cause fetal harm.
-3. `adjacent_pair` · `clinical_trials/gastric_study_of_anti_pd_l1_in_combination_with_chemo_radio_th_nct02735239` · chunk `clinical_trials/gastric_study_of_anti_pd_l1_in_combination_with_chemo_radio_th_nct02735239::11`
-   - cleaned: 11 & 12: 0.81
-   - raw: 6-06-24 ACTUAL 2022-06-16 ACTUAL 2022-06-16 ACTUAL 2016-03-17 2016-04-11 2016-04-12 ESTIMATED 2022-11-01 2023-09-12 2024-03-22 ACTUAL 2023-09-12 2024-03-22 ACTUAL SPONSOR Ludwig Inst
-4. `distant_pair` · `clinical_trials/ovarian_evaluation_of_response_to_the_neoadjuvant_chemotherapy_nct02792959` · chunk `clinical_trials/ovarian_evaluation_of_response_to_the_neoadjuvant_chemotherapy_nct02792959::15`
-   - cleaned: 15 & 17: 0.92
-   - raw: cliniques/ NO The first steering committee (which met on 30th June, 2015) decided that one patient was not assessable for primary endpoint and had to be replaced. This patient deceas
-5. `adjacent_pair` · `wikipedia_general/oncology` · chunk `wikipedia_general/oncology::3`
-   - cleaned: 3 & 4: 0.81
-   - raw: (raw not located: no locator for source 'legacy_header')
-6. `distant_pair` · `clinical_reference/label_bortezomib_bortezomib_bortezomib_injection_powd_b605b541` · chunk `clinical_reference/label_bortezomib_bortezomib_bortezomib_injection_powd_b605b541::34`
-   - cleaned: 34 & 36: 1.00
-   - raw:  Table 9 describes safety data from 340 patients with previously untreated multiple myeloma who received bortezomib (1.3 mg/m 2 ) administered intra
-7. `adjacent_pair` · `research_literature/prostate_diet_and_physical_activity_as_mediators_of_weight_lo_pmc13504590` · chunk `research_literature/prostate_diet_and_physical_activity_as_mediators_of_weight_lo_pmc13504590::21`
-   - cleaned: 21 & 22: 1.00
-   - raw: ificantly mediated by both diet and physical activity, accounting for 21% and 16% of the total effect, respectively. The direct effect of the intervention remained significant. These
-8. `distant_pair` · `clinical_trials/gastric_s0415_cetuximab_in_treating_patients_with_metastatic_e_nct00096031` · chunk `clinical_trials/gastric_s0415_cetuximab_in_treating_patients_with_metastatic_e_nct00096031::8`
-   - cleaned: 8 & 10: 0.89
-   - raw: e Therapy In Patients With Metastatic Esophageal Cancer - Phase II 2018-08 COMPLETED 2004-10 2008-01 ACTUAL 2010-01 ACTUAL 2004-11-09 2004-11-08 2004-11-09 ESTIMATED 2012-04-04 2012
-9. `adjacent_pair` · `clinical_reference/pdq_breast_breast_prevention` · chunk `clinical_reference/pdq_breast_breast_prevention::37`
-   - cleaned: 37 & 38: 0.68
-   - raw: cer.gov, or call the NCI's Contact Center 1-800-4-CANCER (1-800-422-6237) (toll-free from the United States)."> Email 
-10. `distant_pair` · `clinical_reference/pdq_leukemia_child_aml_treatment_pdq_childhood_cml_treatment` · chunk `clinical_reference/pdq_leukemia_child_aml_treatment_pdq_childhood_cml_treatment::10`
-   - cleaned: 10 & 35: 0.61
-   - raw: actory Childhood CML Latest Updates to This Summary (12/10/2024) About This PDQ Summary Incidence and Cl
+1. `adjacent_pair` · `patient_facing/pdq_myeloma_myeloma_treatment` · chunk `patient_facing/pdq_myeloma_myeloma_treatment::19`
+   - cleaned: 19 & 20: 0.82
+   - raw: aType": "json" } } }; window.ncidsNavInfo = { nav: { id: "11932", menu_type: "section-nav"}, item_id: 940608}; <meta name="description" content="Treatment of plasma cell 
+2. `distant_pair` · `clinical_reference/label_ifosfamide_ifosfamide_injection_powder_91e433a9` · chunk `clinical_reference/label_ifosfamide_ifosfamide_injection_powder_91e433a9::6`
+   - cleaned: 6 & 31: 0.86
+   - raw:  Warnings and Precautions ( 5.8 ) 10/2026 
+3. `adjacent_pair` · `clinical_trials/gastric_study_of_anti_pd_l1_in_combination_with_chemo_radio_th_nct02735239` · chunk `clinical_trials/gastric_study_of_anti_pd_l1_in_combination_with_chemo_radio_th_nct02735239::10`
+   - cleaned: 10 & 11: 0.81
+   - raw: NCT02735239 LUD2015-005 2015-005298-19 EUDRACT_NUMBER ESR 15-10891 OTHER AstraZeneca reference number 2015 NIH https://reporter.nih.gov/quickSearch/2015 Ludwig Institute for
+4. `distant_pair` · `clinical_trials/ovarian_evaluation_of_response_to_the_neoadjuvant_chemotherapy_nct02792959` · chunk `clinical_trials/ovarian_evaluation_of_response_to_the_neoadjuvant_chemotherapy_nct02792959::14`
+   - cleaned: 14 & 16: 0.92
+   - raw: ctional Imaging (Fusion MRI and FDG-PET-CT) IMOVA 2021-03 COMPLETED 2014-08 2017-01 ACTUAL 2017-08 ACTUAL 2016-04-26 2016-06-02 2016-06-08 ESTIMATED 2020-12-11 2021-03-25 2021-04-21 
+5. `adjacent_pair` · `wikipedia_general/proton_therapy` · chunk `wikipedia_general/proton_therapy::3`
+   - cleaned: 3 & 4: 0.72
+   - raw: 1372383267 1164549 Proton therapy https://en.wikipedia.org/wiki/Proton_therapy 2026-08-31T13:54:54Z {{Short desc
+6. `distant_pair` · `clinical_reference/label_bortezomib_bortezomib_bortezomib_injection_powd_b605b541` · chunk `clinical_reference/label_bortezomib_bortezomib_bortezomib_injection_powd_b605b541::33`
+   - cleaned: 33 & 35: 1.00
+   - raw:  Number of Patients (N=331) Data were missing at baseline for one patient 
+7. `adjacent_pair` · `research_literature/prostate_diet_and_physical_activity_as_mediators_of_weight_lo_pmc13504590` · chunk `research_literature/prostate_diet_and_physical_activity_as_mediators_of_weight_lo_pmc13504590::18`
+   - cleaned: 18 & 19: 0.69
+   - raw: response to clinic advertisements. Eligibility criteria included age ≥18 years, suitability for low-to-moderate physical activity as confirmed by the study physician, ability to atte
+8. `distant_pair` · `clinical_trials/gastric_s0415_cetuximab_in_treating_patients_with_metastatic_e_nct00096031` · chunk `clinical_trials/gastric_s0415_cetuximab_in_treating_patients_with_metastatic_e_nct00096031::7`
+   - cleaned: 7 & 9: 0.89
+   - raw: r at University of Arkansas for Medical Sciences Little Rock Arkansas 72205 United States 34.74648 -92.28959 Eden Medical Center Castro Valley California 94546 United States 37.6941
+9. `adjacent_pair` · `clinical_reference/pdq_breast_breast_prevention` · chunk `clinical_reference/pdq_breast_breast_prevention::36`
+   - cleaned: 36 & 37: 0.68
+   - raw:  women with breast cancer and 96973 women without the disease. Lancet 360 (9328): 187-95, 2002. [PUBMED Abstract] Cuzick J, Sestak I, Bonanni B, et al.: Selective oestrogen recept
+10. `distant_pair` · `clinical_reference/pdq_leukemia_child_aml_treatment_pdq_childhood_cml_treatment` · chunk `clinical_reference/pdq_leukemia_child_aml_treatment_pdq_childhood_cml_treatment::9`
+   - cleaned: 9 & 34: 0.61
+   - raw: Type": "json" } } }; window.ncidsNavInfo = { nav: { id: "11922", menu_type: "section-nav"}, item_id: 947382}; { "@context":
 
 ## budget_trim
 

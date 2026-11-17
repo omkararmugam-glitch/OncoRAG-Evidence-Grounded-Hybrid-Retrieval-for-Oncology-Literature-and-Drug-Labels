@@ -1,0 +1,52 @@
+{
+ "release": "v1.2.1",
+ "index_version": "857e37f9dd71bb68",
+ "documents": 4170,
+ "chunks": 81329,
+ "chunks_before": 85323,
+ "header_only_chunks_before": 3916,
+ "questions_with_header_chunk_in_final_context": "19 of 82 (23.2%)",
+ "regression": {
+  "previously_retrievable": 200,
+  "lost": 1,
+  "gained": 3,
+  "rank_changed": 15
+ },
+ "retrieval_only": {
+  "battery_rerun_of_seen": {
+   "scoreable": 38,
+   "retrieval_pass": 23,
+   "pass_rate": 0.605,
+   "wilson95": [
+    0.447,
+    0.744
+   ]
+  },
+  "v121_heldout_new_partly_synthetic": {
+   "scoreable": 32,
+   "retrieval_pass": 24,
+   "pass_rate": 0.75,
+   "wilson95": [
+    0.579,
+    0.867
+   ]
+  }
+ },
+ "generation_subset": {
+  "questions": 25,
+  "judged": 23,
+  "pass": 19,
+  "wilson95": [
+   0.629,
+   0.93
+  ],
+  "failures_by_reason": {
+   "wrongly_refused": 1,
+   "wrongly_withheld": 2,
+   "wrong_content": 1
+  },
+  "gate_only_refusals": 1,
+  "end_to_end_refusals": 9,
+  "judged_by": "Claude (one reader; a judgement, not independent)"
+ }
+}

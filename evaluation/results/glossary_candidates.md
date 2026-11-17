@@ -1,6 +1,6 @@
 # Clinical glossary candidates, for review
 
-From 85,323 chunks. A term is listed when it appears in at least 12 documents, which is the point at which a reader is likely to meet it.
+From 81,329 chunks. A term is listed when it appears in at least 12 documents, which is the point at which a reader is likely to meet it.
 
 **Two sections, and the second is the one that matters.** A term with a defining chunk can be explained from the corpus, which is what Part 2 requires. A term with none is common AND unexplained: the honest options are a definition from a cited external source, or leaving the term unmarked. That is a reviewer's decision, so those terms are listed rather than dropped.
 
@@ -10,8 +10,8 @@ The quoted sentence is what a pattern match found, not a definition. Read it bef
 
 | Term | Kind | Documents | Tier of the definition | Quoted sentence |
 |---|---|---:|---|---|
-| `metastatic` | statistical | 1,661 | `clinical_reference` | ascular involvement) that preclude surgical intervention. - Metastatic: cancer that has spread beyond the primary pancreatic tumor to other organs. Th |
-| `eligibility criteria` | statistical | 1,475 | `research_literature` | g screening, four records were excluded for not meeting the eligibility criteria: one narrative review, one experimental in vitro study, one bioinform |
+| `metastatic` | statistical | 1,661 | `clinical_reference` | nly alongside systemic therapy. Patients with unresectable, metastatic, or recurrent disease are unlikely to benefit from surgical resection. Patients |
+| `eligibility criteria` | statistical | 1,459 | `research_literature` | g screening, four records were excluded for not meeting the eligibility criteria: one narrative review, one experimental in vitro study, one bioinform |
 | `median` | statistical | 1,301 | `research_literature` | points) showed lengths ranging from 10.92 to 108.9 µm. The median mean TNT length across 12 independent biological experiments was 35.31 µm (Fig. left |
 | `randomized` | statistical | 1,256 | `clinical_reference` | py. Other movement studies used one-group designs, were not randomized, or were secondary analyses. **Attention restoration.** An intervention focused |
 | `overall survival` | statistical | 1,088 | `clinical_trials` | (OS) - The primary end point will be overall survival (OS). Overall survival is defined as the time from randomization until death due to any cause. P |
@@ -44,7 +44,7 @@ The quoted sentence is what a pattern match found, not a definition. Read it bef
 | `HER2` | biomarker or gene symbol | 265 | `clinical_reference` | s or more is considered positive for PR. - HER2 expression: HER2 is measured primarily by either IHC to assess expression of the HER2 protein or by in |
 | `EGFR` | biomarker or gene symbol | 260 | `wikipedia_general` | o target EGFR in mice was reported in 2014 to show promise. EGFR is a well-established target for monoclonal antibodies and specific tyrosine kinase i |
 | `PI3K` | biomarker or gene symbol | 255 | `research_literature` | **PI3K/AKT/mTOR inhibitors.** PI3K is a family of enzymes that regulate anabolic and catabolic cellular activities. Aberrations in the PI3K/AKT/mTOR p |
-| `pembrolizumab` | drug (biologic) | 248 | `clinical_reference` | ion (>1%) resulting in permanent discontinuation of INLYTA, pembrolizumab, or the combination was hepatotoxicity (13%), diarrhea/colitis (1.9%), acute |
+| `pembrolizumab` | drug (biologic) | 247 | `clinical_reference` | ion (>1%) resulting in permanent discontinuation of INLYTA, pembrolizumab, or the combination was hepatotoxicity (13%), diarrhea/colitis (1.9%), acute |
 | `disease-free survival` | statistical | 245 | `research_literature` | f distant metastasis (15.5% vs. 7.8%, p = 0.04) and shorter disease-free survival (OR = 2.17), suggesting that HT may serve as an independent predicto |
 | `carboplatin` | drug (cytotoxic) | 240 | `clinical_reference` | tion is not dependent on CYP3A4 metabolism. Paclitaxel plus Carboplatin: The co-administration of paclitaxel (200 mg/m2 IV dose over 3 hours) plus car |
 | `TP53` | biomarker or gene symbol | 235 | `clinical_reference` | aged 10 years or younger. **TP53 variants.** Variants in TP53 are the most common germline alterations associated with osteosarcoma. Variants in this  |
@@ -57,7 +57,7 @@ The quoted sentence is what a pattern match found, not a definition. Read it bef
 | `CD4` | biomarker or gene symbol | 188 | `wikipedia_general` | o types of co-receptors, CD4 and CD8. These two cell types, called CD4+ and CD8+, respectively, have different and interacting cytotoxic effects. Ther |
 | `docetaxel` | drug (cytotoxic) | 187 | `clinical_reference` | Day 1 and by 2.5-fold on Day 3. Chemotherapeutic agents: Docetaxel: In a pharmacokinetic study, oral aprepitant administered as a 3-day regimen (125 m |
 | `oxaliplatin` | drug (cytotoxic) | 179 | `clinical_reference` | ion during or after prior treatment with fluoropyrimidine-, oxaliplatin, or irinotecan-based chemotherapy. Patients older than 75 years of age, Easter |
-| `nivolumab` | drug (biologic) | 177 | `clinical_reference` | combination of two IgG4 kappa monoclonal antibodies (mAbs). Nivolumab is a programmed death receptor-1 (PD-1) blocking antibody that has a calculated  |
+| `nivolumab` | drug (biologic) | 176 | `clinical_reference` | combination of two IgG4 kappa monoclonal antibodies (mAbs). Nivolumab is a programmed death receptor-1 (PD-1) blocking antibody that has a calculated  |
 | `methotrexate` | drug (cytotoxic) | 171 | `clinical_reference` | te and result in sustained methotrexate concentrations when methotrexate is used at high doses (≥500 mg/m2). Refer to the prescribing information for  |
 | `vincristine` | drug (cytotoxic) | 171 | `clinical_reference` | warranted when vincristine is used in combination with other agents known to be ototoxic such as the platinum–containing oncolytics. Pulmonary – See s |
 | `irinotecan` | drug (cytotoxic) | 146 | `clinical_reference` | Irinotecan is a derivative of camptothecin. Camptothecins interact specifically with the enzyme topoisomerase I, which relieves torsional strain in DN |
@@ -73,12 +73,12 @@ The quoted sentence is what a pattern match found, not a definition. Read it bef
 | `ALK` | biomarker or gene symbol | 120 | `clinical_reference` | ients with non-small cell lung cancer (NSCLC) who had EGFR, ALK, or ROS1 mutations and received targeted therapy had better quality-of-life and sympto |
 | `temozolomide` | drug (cytotoxic) | 117 | `clinical_reference` | reatment and as clinically indicated during treatment. When TEMOZOLOMIDE is used in combination with radiotherapy, obtain a complete blood count prior |
 | `lenalidomide` | drug (targeted) | 115 | `clinical_reference` | stered in combination with SARCLISA ESCENA, bortezomib, and lenalidomide: Dexamethasone 20 mg orally. Leukotriene receptor antagonist, at cycle 1 only |
-| `leucovorin` | drug (supportive_care) | 113 | `clinical_reference` | Leucovorin is a mixture of the diastereoisomers of the 5-formyl derivative of tetrahydrofolic acid (THF). The biologically active compound of the mixt |
 | `bortezomib` | drug (targeted) | 112 | `clinical_reference` | with bortezomib and for four months following treatment. If bortezomib is used during pregnancy or if the patient becomes pregnant during bortezomib t |
+| `leucovorin` | drug (supportive_care) | 111 | `clinical_reference` | Leucovorin is a mixture of the diastereoisomers of the 5-formyl derivative of tetrahydrofolic acid (THF). The biologically active compound of the mixt |
 | `tamoxifen` | drug (targeted) | 108 | `clinical_reference` | VERZENIO as monotherapy or in combination with fulvestrant, tamoxifen, or an aromatase inhibitor have been observed between these patients and younger |
 | `ifosfamide` | drug (cytotoxic) | 106 | `clinical_reference` | uctive potential of the potential risk to the fetus, and if ifosfamide is used during pregnancy, monitor amniotic fluid volume. Verify the pregnancy s |
 | `trastuzumab` | drug (biologic) | 105 | `clinical_reference` | are clinical considerations if PERJETA in combination with trastuzumab is used during pregnancy or within 7 months prior to conception. The estimated  |
-| `ipilimumab` | drug (biologic) | 104 | `clinical_reference` | (N=252) or Investigator’s choice (N=126) of pembrolizumab, ipilimumab, or dacarbazine. Randomization was stratified by lactate dehydrogenase (LDH) lev |
+| `ipilimumab` | drug (biologic) | 103 | `clinical_reference` | (N=252) or Investigator’s choice (N=126) of pembrolizumab, ipilimumab, or dacarbazine. Randomization was stratified by lactate dehydrogenase (LDH) lev |
 | `BRCA2` | biomarker or gene symbol | 101 | `clinical_reference` | metastases (present or not), and type of mutation ( BRCA1, BRCA2, or ATM). If patients were being treated with androgen deprivation therapy (ADT), the |
 | `imatinib` | drug (targeted) | 100 | `clinical_reference` | traconazole oral solution has not been fully characterized. Imatinib: The asciminib AUCinf and Cmax increased 2.08-fold and 1.59-fold, respectively fo |
 | `IC50` | biomarker or gene symbol | 99 | `clinical_trials` | y with panobinostat. Cell viability and IC50 is determined. IC50 is the inhibitory concentration that kills 50% of cells. Results are reported in conc |

@@ -16,10 +16,10 @@ on the same pipeline, and a `docker-compose.yml` runs them together. They add
 no behaviour of their own: the answer, its citations and its refusals come
 from the same code the terminal demo runs.
 
-**Scale (default oncology corpus):** 4,170 documents across 5 tiers → 85,323 chunks, 9,481,368 indexed words ·
+**Scale (default oncology corpus):** 4,170 documents across 5 tiers → 81,329 chunks (v1.2.1), 9,484,018 indexed words ·
 16 cancer types, largest 11.4% of the corpus ·
 24-question regression sweep · 150+ chunk-grounded, 22 unanswerable and 10
-multi-factor evaluation questions · 1,308 unit tests (plus 174 integration). Every document is
+multi-factor evaluation questions · 1,344 unit tests (plus 174 integration). Every document is
 about cancer; nothing else is indexed. Every document is real published text
 with its source URL and licence recorded. Numbers: [`SCALE_REPORT.md`](evaluation/results/SCALE_REPORT.md).
 
@@ -30,6 +30,10 @@ with its source URL and licence recorded. Numbers: [`SCALE_REPORT.md`](evaluatio
 <!-- v12-quality:status:begin -->
 > **v1.2: corpus-wide data-quality repairs.** Each defect class was found across all 4,172 documents and fixed once, in the cleaner that caused it, then checked against the raw download (19,185 words removed, 3,826 inserted: restored units, every one present in the raw text). The index was rebuilt once: 85,323 chunks (was 85,328). 1 of 200 previously retrievable questions lost their expected document. **Re-run of a seen battery** (the v1.0 questions, unchanged): **37/62 (59.7%) [0.473, 0.710])**, against 36/62 in v1.0; this set was seen during development, so it only shows the rebuild did not move it. **Held-out set** (62 questions, written and committed before any run): **48/62 (77.4%) [0.656, 0.860])**. **Synthetic** (SYNTHETIC, retrieval only, n=125): source chunk in the top 5 for 110/125 (88.0%) [0.811, 0.926]. Gate-only refusal on verified-absent questions was 0/16 (0.0%) [0.000, 0.194] and end-to-end 16/16 (100.0%) [0.806, 1.000] (held-out). No wrong answer was shown in either battery. The one-reader hand verdicts, what was fixed and what was not, and what this cannot guarantee: [`DATA_QUALITY_REPORT.md`](evaluation/results/DATA_QUALITY_REPORT.md). Figures elsewhere in this README that were not re-measured on the rebuilt corpus describe the corpus before it (85,328 chunks).
 <!-- v12-quality:status:end -->
+
+<!-- v121:status:begin -->
+> **v1.2.1: provenance lines out of indexed text, titles as the source states them.** Header-only chunks (3,916 of 85,323) reached the final context for 23.2% of 82 questions, so the `> Source:` stanza is no longer chunked (it stays in the document file and manifest). The index was rebuilt once: **81,329 chunks**, version `857e37f9dd71bb68`; 719 DailyMed titles are stored as DailyMed lists them. Checks on all chunks and documents: 0 unrecoverable, 0 metadata or vector mismatches, 0 body words lost. Retrieval regression: 1 of 200 previously retrievable questions lost (0.5%; limit 5%). Retrieval-only passes are identical question by question before and after: **battery re-run of a seen set 23/38 (60.5%) [44.7%, 74.4%]; new partly-synthetic held-out set (60) 24/32 (75.0%) [57.9%, 86.7%]**. Generation subset of 25: 19 of 23 judged passed (82.6%) [62.9%, 93.0%] by one reader. Details and limits: [`STAGE_A_REPORT.md`](evaluation/results/STAGE_A_REPORT.md), [`STAGE_B_REPORT.md`](evaluation/results/STAGE_B_REPORT.md), [`STAGE_C_REPORT.md`](evaluation/results/STAGE_C_REPORT.md). Figures elsewhere in this README measured at 85,323 or 85,328 chunks describe earlier builds.
+<!-- v121:status:end -->
 
 
 > **This is categorically not a diagnostic or treatment-planning tool.** It
@@ -245,7 +249,7 @@ python scripts/query.py                    # 2. interactive demo
 python scripts/coverage_sweep.py --no-llm  # 3. is every document reachable? (24 questions)
 python scripts/oncology_eval.py            # 4. multi-factor answers + out-of-corpus refusal
                                            #    (live LLM calls; full answer text saved)
-python -m pytest                           # 5. 1,308 unit tests (plus 174 integration) (plus 174 integration)
+python -m pytest                           # 5. 1,344 unit tests (plus 174 integration) (plus 174 integration)
 
 # Corpus builders - only needed to (re)fetch source documents
 python scripts/fetch_pdq.py                # NCI PDQ patient + professional summaries
@@ -339,12 +343,12 @@ data/documents/
 
 | Tier | n | Words | Chunks | Origin |
 | --- | ---: | ---: | ---: | --- |
-| `patient_facing` | 197 | 321,216 | 3,150 | **real** — NCI PDQ patient summaries, NCI cancer.gov pages, MedlinePlus topics |
-| `clinical_reference` | 918 | 3,575,866 | 31,843 | **real** — NCI PDQ health-professional summaries + FDA labels from DailyMed |
-| `wikipedia_general` | 254 | 273,798 | 2,344 | **real** — MediaWiki API, off-topic sentences removed |
-| `research_literature` | 1,401 | 3,844,532 | 31,747 | **real** — Europe PMC / PMC OA, CC BY and CC0 only |
-| `clinical_trials` | 1,400 | 1,465,956 | 16,239 | **real** — ClinicalTrials.gov API v2 |
-| **total** | **4,170** | **9,481,368** | **85,323** | |
+| `patient_facing` | 197 | 321,216 | 2,953 | **real** — NCI PDQ patient summaries, NCI cancer.gov pages, MedlinePlus topics |
+| `clinical_reference` | 918 | 3,578,516 | 30,925 | **real** — NCI PDQ health-professional summaries + FDA labels from DailyMed |
+| `wikipedia_general` | 254 | 273,798 | 2,262 | **real** — MediaWiki API, off-topic sentences removed |
+| `research_literature` | 1,401 | 3,844,532 | 30,350 | **real** — Europe PMC / PMC OA, CC BY and CC0 only |
+| `clinical_trials` | 1,400 | 1,465,956 | 14,839 | **real** — ClinicalTrials.gov API v2 |
+| **total** | **4,170** | **9,484,018** | **81,329** | |
 
 Chunks per document varies by an order of magnitude across tiers — 34
 for an FDA label, 12 for a trial record, 9 for a
@@ -1695,7 +1699,7 @@ clinicalrag/
 │         test_context_and_gate,test_section_patterns,test_legal_cleaner,
 │         test_legal_reference_cleaner,test_domain_leakage,
 │         test_decomposition,test_abstention,test_pdq_cleaner,
-│         test_clinical_factors}.py                     1,308 unit tests (plus 174 integration) (section 8)
+│         test_clinical_factors}.py                     1,344 unit tests (plus 174 integration) (section 8)
 ├── docs/reference/<topic>.{small,medium,large}.md   the Reference section's source
 ├── docs/reference/{glossary.yml,AUTHORING.md,_examples/}  one glossary, how to add a page
 ├── evaluation/eval_dataset.json       67 retrieval + 19 leakage questions (archived corpus)

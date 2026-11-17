@@ -99,6 +99,11 @@ KNOWN_RUNS: dict[str, tuple[str, str, str]] = {
         "safety",
         "v1.2: held-out battery, written and committed before any run",
     ),
+    "v121-reindex": (
+        "v121_summary.json",
+        "corpus",
+        "v1.2.1: provenance stanza out of indexed text, re-index, regression and fresh evaluation",
+    ),
     "v12-synthetic": (
         "v12_synthetic_results.json",
         "metrics",
@@ -266,6 +271,14 @@ def _headline(run_id: str, payload: dict[str, Any]) -> str | None:
             return (f"{w.get('removed'):,} words removed, {w.get('inserted'):,} inserted across "
                     f"{w.get('documents_compared'):,} documents; {payload.get('regression', {}).get('lost')} of "
                     f"{payload.get('regression', {}).get('previously_retrievable')} retrievable questions lost")
+        if run_id == "v121-reindex":
+            r = payload["regression"]
+            o = payload["retrieval_only"]
+            return (f"{payload['chunks_before']:,} to {payload['chunks']:,} chunks; {r['lost']} of {r['previously_retrievable']} "
+                    f"retrievable questions lost; retrieval-only pass {o['battery_rerun_of_seen']['retrieval_pass']} of "
+                    f"{o['battery_rerun_of_seen']['scoreable']} (seen battery re-run), "
+                    f"{o['v121_heldout_new_partly_synthetic']['retrieval_pass']} of "
+                    f"{o['v121_heldout_new_partly_synthetic']['scoreable']} (new, partly synthetic)")
         if run_id in ("v12-battery-rerun", "v12-heldout"):
             kind = "re-run of a seen battery" if run_id == "v12-battery-rerun" else "held-out set"
             return (f"{payload['overall']['pass']} of {payload['judged']} passed ({kind}); "
