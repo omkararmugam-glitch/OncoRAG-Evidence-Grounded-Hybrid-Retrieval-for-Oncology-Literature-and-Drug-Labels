@@ -1,4 +1,4 @@
-# Vonjo (Pacritinib) Capsule
+# VONJO (PACRITINIB) CAPSULE [SOBI, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4b5ab444-0e1a-4984-99db-76ad11a298ee
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

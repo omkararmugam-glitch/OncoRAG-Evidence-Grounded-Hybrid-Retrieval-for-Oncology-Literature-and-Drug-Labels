@@ -1,4 +1,4 @@
-# Ovugel (Triptorelin Acetate) Gel
+# OVUGEL (TRIPTORELIN ACETATE) GEL [AURORA PHARMACEUTICAL, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bcb5b01b-b5bb-46a9-b844-2a9799013325
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

@@ -1,4 +1,4 @@
-# Vyxeos ((Daunorubicin And Cytarabine) Liposome) Injection, Powder
+# VYXEOS ((DAUNORUBICIN AND CYTARABINE) LIPOSOME) INJECTION, POWDER, LYOPHILIZED, FOR SUSPENSION [JAZZ PHARMACEUTICALS, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7ea701ce-e7d3-4349-a9c2-642a501d45c8
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

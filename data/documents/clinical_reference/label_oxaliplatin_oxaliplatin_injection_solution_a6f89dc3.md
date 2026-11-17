@@ -1,4 +1,4 @@
-# Oxaliplatin Injection, Solution
+# OXALIPLATIN INJECTION, SOLUTION [GLAND PHARMA LIMITED]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a6f89dc3-a594-4b5b-8728-272e20c1ecb5
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

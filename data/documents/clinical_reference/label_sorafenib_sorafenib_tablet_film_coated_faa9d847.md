@@ -1,4 +1,4 @@
-# Sorafenib Tablet, Film Coated
+# SORAFENIB TABLET, FILM COATED [GOLDEN STATE MEDICAL SUPPLY, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=faa9d847-2cd5-6538-e053-6394a90aa92b
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

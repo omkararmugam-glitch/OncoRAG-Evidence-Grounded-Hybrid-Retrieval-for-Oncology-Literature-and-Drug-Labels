@@ -1,4 +1,4 @@
-# Cavhanza (Nilotinib) Tablet, Orally Disintegrating
+# CAVHANZA (NILOTINIB) TABLET, ORALLY DISINTEGRATING [CYCLE PHARMACEUTICALS LTD]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=98b197ea-bca4-427e-8737-97f70a3262bc
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

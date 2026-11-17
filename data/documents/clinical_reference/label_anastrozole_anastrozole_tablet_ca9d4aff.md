@@ -1,4 +1,4 @@
-# Anastrozole Tablet
+# ANASTROZOLE TABLET [BRECKENRIDGE PHARMACEUTICAL, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ca9d4aff-ffdf-4a46-ad20-e47e5886a19e
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

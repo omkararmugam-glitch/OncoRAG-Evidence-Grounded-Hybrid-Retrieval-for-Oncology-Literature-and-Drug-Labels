@@ -1,4 +1,4 @@
-# Lenalidomide Capsule
+# LENALIDOMIDE CAPSULE [BIOCON PHARMA INC.,]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ed7a3099-ce31-4865-b212-358d9ff6261b
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

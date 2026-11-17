@@ -1,4 +1,4 @@
-# Phyrago (Dasatinib) Tablet
+# PHYRAGO (DASATINIB) TABLET [CYCLE PHARMACEUTICALS LTD]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=60976d1e-c415-417f-8168-4e07999a7281
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

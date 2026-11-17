@@ -1,4 +1,4 @@
-# Ibrance (Palbociclib) Capsule
+# IBRANCE (PALBOCICLIB) CAPSULE [PFIZER LABORATORIES DIV PFIZER INC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e0e6412f-50b4-4fd4-9364-62818d121a07
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

@@ -1,4 +1,4 @@
-# Decitabine Injection, Powder
+# DECITABINE INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [BRYANT RANCH PREPACK]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c731a9f0-46ee-41c3-8f89-179cab13bdd2
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

@@ -1,4 +1,4 @@
-# Zortress (Everolimus) Tablet
+# ZORTRESS (EVEROLIMUS) TABLET [NOVARTIS PHARMACEUTICALS CORPORATION]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e082a024-7850-400b-a5c2-2a140612562a
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

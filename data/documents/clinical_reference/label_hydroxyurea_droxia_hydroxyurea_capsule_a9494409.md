@@ -1,4 +1,4 @@
-# Droxia (Hydroxyurea) Capsule
+# DROXIA (HYDROXYUREA) CAPSULE [H2-PHARMA LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a9494409-3571-4a81-9ad3-15ef7cb636a2
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

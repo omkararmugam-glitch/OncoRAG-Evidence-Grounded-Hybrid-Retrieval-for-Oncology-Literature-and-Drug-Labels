@@ -1,4 +1,4 @@
-# Turalio (Pexidartinib Hydrochloride) Capsule
+# TURALIO (PEXIDARTINIB HYDROCHLORIDE) CAPSULE [DAIICHI SANKYO INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7b0ec4bf-b2ac-49ee-96af-7740ad3f2e16
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

@@ -1,4 +1,4 @@
-# Dronabinol Capsule
+# DRONABINOL CAPSULE [CAMBER PHARMACEUTICALS INC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=66f36fe0-9808-4b73-a99a-794d86ff0c1c
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

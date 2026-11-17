@@ -1,4 +1,4 @@
-# Mekinist (Trametinib) Tablet, Film Coated Mekinist (Trametinib) Powder
+# MEKINIST (TRAMETINIB) TABLET, FILM COATED MEKINIST (TRAMETINIB) POWDER, FOR SOLUTION [NOVARTIS PHARMACEUTICALS CORPORATION]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0002ad27-779d-42ab-83b5-bc65453412a1
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

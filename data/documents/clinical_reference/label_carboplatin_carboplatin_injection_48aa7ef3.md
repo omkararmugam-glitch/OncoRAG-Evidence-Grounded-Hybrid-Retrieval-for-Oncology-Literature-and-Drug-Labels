@@ -1,4 +1,4 @@
-# Carboplatin Injection
+# CARBOPLATIN INJECTION [ACCORD HEALTHCARE, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=48aa7ef3-9f44-2a08-e054-00144ff88e88
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

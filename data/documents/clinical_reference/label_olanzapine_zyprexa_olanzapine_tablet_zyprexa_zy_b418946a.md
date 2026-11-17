@@ -1,4 +1,4 @@
-# Zyprexa (Olanzapine) Tablet Zyprexa Zydis (Olanzapine) Tablet, Orally Disintegrating Zyprexa Intramuscular (Olanzapine) Injection
+# ZYPREXA (OLANZAPINE) TABLET ZYPREXA ZYDIS (OLANZAPINE) TABLET, ORALLY DISINTEGRATING ZYPREXA INTRAMUSCULAR (OLANZAPINE) INJECTION, POWDER, FOR SOLUTION [H2-PHARMA LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b418946a-1ab4-4d89-a012-d94fc361a3c4
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

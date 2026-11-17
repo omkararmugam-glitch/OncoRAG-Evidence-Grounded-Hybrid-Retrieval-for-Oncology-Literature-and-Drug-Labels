@@ -1,4 +1,4 @@
-# Tamoxifen Citrate Tablet
+# TAMOXIFEN CITRATE TABLET [MYLAN PHARMACEUTICALS INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7ee3d3d2-85d1-4018-8e70-5ed8a64ae1f0
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

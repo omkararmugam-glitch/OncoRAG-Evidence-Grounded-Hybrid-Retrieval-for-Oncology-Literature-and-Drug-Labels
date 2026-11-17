@@ -1,4 +1,4 @@
-# Lenalidomide Capsule
+# LENALIDOMIDE CAPSULE [ALVOGEN, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=adee5af1-c9ab-c0c7-e400-dea7d2a0d4be
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

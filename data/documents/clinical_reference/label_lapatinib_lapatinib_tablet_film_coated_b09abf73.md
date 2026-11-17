@@ -1,4 +1,4 @@
-# Lapatinib Tablet, Film Coated
+# LAPATINIB TABLET, FILM COATED [TEVA PHARMACEUTICALS, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b09abf73-1eef-4e12-b400-c030d546d223
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

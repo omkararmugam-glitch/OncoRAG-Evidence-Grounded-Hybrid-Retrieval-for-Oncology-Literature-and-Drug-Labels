@@ -1,4 +1,4 @@
-# Odomzo (Sonidegib) Capsule
+# ODOMZO (SONIDEGIB) CAPSULE [SUN PHARMACEUTICAL INDUSTRIES, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=028312dc-d155-4fd5-8abd-6bb9f011d3cc
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

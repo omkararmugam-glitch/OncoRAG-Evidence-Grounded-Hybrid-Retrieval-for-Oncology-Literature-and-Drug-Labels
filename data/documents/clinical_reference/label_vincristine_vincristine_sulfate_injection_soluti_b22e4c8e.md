@@ -1,4 +1,4 @@
-# Vincristine Sulfate Injection, Solution
+# VINCRISTINE SULFATE INJECTION, SOLUTION [HOSPIRA, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b22e4c8e-dbe1-4d4b-a026-e1812974071c
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

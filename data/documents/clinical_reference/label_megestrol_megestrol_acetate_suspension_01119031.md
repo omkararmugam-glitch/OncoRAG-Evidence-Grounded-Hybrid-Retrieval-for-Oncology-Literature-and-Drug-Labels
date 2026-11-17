@@ -1,4 +1,4 @@
-# Megestrol Acetate Suspension
+# MEGESTROL ACETATE SUSPENSION [ATLANTIC BIOLOGICALS CORP.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=01119031-9943-4afb-8b45-cb71682f0482
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

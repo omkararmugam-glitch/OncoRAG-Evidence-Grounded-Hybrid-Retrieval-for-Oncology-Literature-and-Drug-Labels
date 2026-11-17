@@ -1,4 +1,4 @@
-# Tretinoin Capsule
+# TRETINOIN CAPSULE [PAR HEALTH USA, LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9c4ae9d9-c2a0-4995-a27a-e3f0f0284db9
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

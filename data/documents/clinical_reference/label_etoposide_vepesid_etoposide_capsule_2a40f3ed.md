@@ -1,4 +1,4 @@
-# Vepesid (Etoposide) Capsule
+# VEPESID (ETOPOSIDE) CAPSULE [AMNEAL PHARMACEUTICALS LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2a40f3ed-4a36-4616-af6c-b616140fd5ee
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

@@ -1,4 +1,4 @@
-# Zoladex (Goserelin Acetate) Implant
+# ZOLADEX (GOSERELIN ACETATE) IMPLANT [A-S MEDICATION SOLUTIONS]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a906a5bd-d2ec-4e35-8962-c0c86c637630
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

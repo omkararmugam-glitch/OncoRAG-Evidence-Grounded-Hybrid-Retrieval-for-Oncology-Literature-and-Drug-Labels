@@ -1,4 +1,4 @@
-# Pemazyre (Pemigatinib) Tablet
+# PEMAZYRE (PEMIGATINIB) TABLET [INCYTE CORPORATION]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9e1f2222-1d89-4e63-989c-ccebe2ab1eb4
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

@@ -1,4 +1,4 @@
-# Kyprolis (Carfilzomib) Injection, Powder
+# KYPROLIS (CARFILZOMIB) INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [ONYX PHARMACEUTICALS, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ea66eb30-e665-4693-99a1-a9d3b4bbe2d6
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

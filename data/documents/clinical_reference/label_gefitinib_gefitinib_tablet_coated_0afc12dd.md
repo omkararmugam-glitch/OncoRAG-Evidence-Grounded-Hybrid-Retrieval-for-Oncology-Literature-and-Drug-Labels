@@ -1,4 +1,4 @@
-# Gefitinib Tablet, Coated
+# GEFITINIB TABLET, COATED [QILU PHARMACEUTICAL CO., LTD.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0afc12dd-12f8-4def-9027-f38412a862b9
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

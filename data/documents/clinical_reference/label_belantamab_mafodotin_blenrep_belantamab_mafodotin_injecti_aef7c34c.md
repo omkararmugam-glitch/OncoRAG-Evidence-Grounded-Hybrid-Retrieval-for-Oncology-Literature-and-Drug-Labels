@@ -1,4 +1,4 @@
-# Blenrep (Belantamab Mafodotin) Injection, Powder
+# BLENREP (BELANTAMAB MAFODOTIN) INJECTION, POWDER, FOR SOLUTION [GLAXOSMITHKLINE LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=aef7c34c-fef8-407c-99c0-a68aded53c60
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

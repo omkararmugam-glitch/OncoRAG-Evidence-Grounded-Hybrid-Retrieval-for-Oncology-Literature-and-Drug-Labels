@@ -1,4 +1,4 @@
-# Opdualag (Nivolumab And Relatlimab-Rmbw) Injection
+# OPDUALAG (NIVOLUMAB AND RELATLIMAB-RMBW) INJECTION [E.R. SQUIBB & SONS, L.L.C.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b22c9d83-3256-4e17-85f7-f331a504adc6
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

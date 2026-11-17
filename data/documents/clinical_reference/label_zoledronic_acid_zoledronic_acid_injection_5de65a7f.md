@@ -1,4 +1,4 @@
-# Zoledronic Acid Injection
+# ZOLEDRONIC ACID INJECTION [BLUEPOINT LABORATORIES]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5de65a7f-a219-4b22-9155-61fedc84433b
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

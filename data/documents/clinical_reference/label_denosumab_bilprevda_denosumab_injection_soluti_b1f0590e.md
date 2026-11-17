@@ -1,4 +1,4 @@
-# Bilprevda (Denosumab) Injection, Solution
+# BILPREVDA (DENOSUMAB) INJECTION, SOLUTION [ORGANON LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b1f0590e-f5bb-44ac-99a0-4aa4596c7e54
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

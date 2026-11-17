@@ -1,4 +1,4 @@
-# Vinorelbine Injection, Solution
+# VINORELBINE INJECTION, SOLUTION [SAGENT PHARMACEUTICALS]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=10a70995-e04d-4044-b1dc-c9aa27460397
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

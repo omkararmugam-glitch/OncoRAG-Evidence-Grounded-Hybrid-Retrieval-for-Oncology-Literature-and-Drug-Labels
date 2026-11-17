@@ -1,4 +1,4 @@
-# Fludarabine Phosphate Injection, Powder
+# FLUDARABINE PHOSPHATE INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [ACTAVIS PHARMA, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3adca34b-4f65-4e21-8058-3c01fc7fc9bb
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

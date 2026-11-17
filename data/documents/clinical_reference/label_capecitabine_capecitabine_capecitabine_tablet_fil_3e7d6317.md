@@ -1,4 +1,4 @@
-# Capecitabine (Capecitabine) Tablet, Film Coated
+# CAPECITABINE (CAPECITABINE) TABLET, FILM COATED [CAMBER PHARMACEUTICALS, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3e7d6317-1439-4976-ae00-6f62619ec3dd
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

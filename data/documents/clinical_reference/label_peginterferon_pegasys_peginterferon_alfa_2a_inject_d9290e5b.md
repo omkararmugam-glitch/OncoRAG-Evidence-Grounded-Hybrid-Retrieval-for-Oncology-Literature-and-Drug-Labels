@@ -1,4 +1,4 @@
-# Pegasys (Peginterferon Alfa-2A) Injection, Solution
+# PEGASYS (PEGINTERFERON ALFA-2A) INJECTION, SOLUTION [PHARMAAND GMBH]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d9290e5b-6d40-2318-e053-2995a90a9916
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

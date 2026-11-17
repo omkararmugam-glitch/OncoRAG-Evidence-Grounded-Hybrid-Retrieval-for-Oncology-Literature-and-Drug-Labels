@@ -1,4 +1,4 @@
-# Dexrazoxane (Dexrazoxane For Injection) Injection, Powder
+# DEXRAZOXANE (DEXRAZOXANE FOR INJECTION) INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [FOSUN PHARMA USA INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c1d98fbe-5fd9-4518-b1a5-fac92e32928f
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

@@ -1,4 +1,4 @@
-# Calquence (Acalabrutinib) Capsule, Gelatin Coated
+# CALQUENCE (ACALABRUTINIB) CAPSULE, GELATIN COATED [ASTRAZENECA PHARMACEUTICALS LP]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dd4835ef-e1bc-4997-a399-1ffa2556fbfe
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

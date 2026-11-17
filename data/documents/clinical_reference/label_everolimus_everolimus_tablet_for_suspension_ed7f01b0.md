@@ -1,4 +1,4 @@
-# Everolimus Tablet, For Suspension
+# EVEROLIMUS TABLET, FOR SUSPENSION [ANI PHARMACEUTICALS, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ed7f01b0-3660-4785-a057-a32eea78d64b
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

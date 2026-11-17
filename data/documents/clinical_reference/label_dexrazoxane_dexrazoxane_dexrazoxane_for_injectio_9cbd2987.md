@@ -1,4 +1,4 @@
-# Dexrazoxane (Dexrazoxane For Injection) Injection, Powder
+# DEXRAZOXANE (DEXRAZOXANE FOR INJECTION) INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [ALMAJECT, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9cbd2987-10bb-eceb-153d-ee7be1ed0c84
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

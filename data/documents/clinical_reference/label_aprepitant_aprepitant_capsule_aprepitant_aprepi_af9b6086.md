@@ -1,4 +1,4 @@
-# Aprepitant Capsule Aprepitant (Aprepitant) Kit
+# APREPITANT CAPSULE APREPITANT (APREPITANT) KIT [TORRENT PHARMACEUTICALS LIMITED]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=af9b6086-4bf2-472c-8740-4134eaaebace
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

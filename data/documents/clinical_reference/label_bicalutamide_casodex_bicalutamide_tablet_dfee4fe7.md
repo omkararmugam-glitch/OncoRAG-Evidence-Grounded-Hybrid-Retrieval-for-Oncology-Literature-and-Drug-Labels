@@ -1,4 +1,4 @@
-# Casodex (Bicalutamide) Tablet
+# CASODEX (BICALUTAMIDE) TABLET [ANI PHARMACEUTICALS, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dfee4fe7-8478-4a3e-925d-00be3cd0ab67
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

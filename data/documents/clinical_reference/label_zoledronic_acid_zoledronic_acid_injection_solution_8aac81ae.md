@@ -1,4 +1,4 @@
-# Zoledronic Acid Injection, Solution
+# ZOLEDRONIC ACID INJECTION, SOLUTION [MEITHEAL PHARMACEUTICALS INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8aac81ae-f92c-4f0b-b480-44badf72b5f5
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

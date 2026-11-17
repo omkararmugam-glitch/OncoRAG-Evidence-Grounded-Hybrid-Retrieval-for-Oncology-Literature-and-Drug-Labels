@@ -1,4 +1,4 @@
-# Imatinib Mesylate (Imatinib) Tablet, Film Coated
+# IMATINIB MESYLATE (IMATINIB) TABLET, FILM COATED [GOLDEN STATE MEDICAL SUPPLY, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9131b2ce-752d-3a30-e053-2a95a90adaab
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

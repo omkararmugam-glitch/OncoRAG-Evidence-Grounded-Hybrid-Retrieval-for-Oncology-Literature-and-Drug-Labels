@@ -1,4 +1,4 @@
-# Proleukin (Aldesleukin) Injection, Powder
+# PROLEUKIN (ALDESLEUKIN) INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [PROMETHEUS LABORATORIES INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4e2b687e-47f2-4f3c-80ab-e3224befffca
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

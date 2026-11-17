@@ -1,4 +1,4 @@
-# Melphalan Hydrochloride (Melphalan Hydrochloride) Kit
+# MELPHALAN HYDROCHLORIDE (MELPHALAN HYDROCHLORIDE) KIT [HERITAGE PHARMACEUTICALS INC. D/B/A AVET PHARMACEUTICALS INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2c18beeb-7bd4-4591-94cb-9d7156c1b8e0
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

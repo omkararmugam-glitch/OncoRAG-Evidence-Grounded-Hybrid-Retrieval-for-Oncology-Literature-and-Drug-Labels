@@ -1,4 +1,4 @@
-# Dactinomycin Injection, Powder
+# DACTINOMYCIN INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [HISUN PHARMACEUTICALS USA, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=95d5c152-aa00-41e6-83e8-8df374a56447
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

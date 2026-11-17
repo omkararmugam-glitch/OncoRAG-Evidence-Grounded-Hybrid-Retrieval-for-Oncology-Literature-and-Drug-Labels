@@ -1,4 +1,4 @@
-# Dexamethasone Tablet
+# DEXAMETHASONE TABLET [REMEDYREPACK INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f5c9b70b-b835-4f3b-9643-0aec50a0d3f2
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

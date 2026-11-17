@@ -1,4 +1,4 @@
-# Imfinzi (Durvalumab) Injection, Solution
+# IMFINZI (DURVALUMAB) INJECTION, SOLUTION [ASTRAZENECA PHARMACEUTICALS LP]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8baba4ea-2855-42fa-9bd9-5a7548d4cec3
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

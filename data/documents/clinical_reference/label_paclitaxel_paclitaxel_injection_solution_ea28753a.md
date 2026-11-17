@@ -1,4 +1,4 @@
-# Paclitaxel Injection, Solution
+# PACLITAXEL INJECTION, SOLUTION [HOSPIRA, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ea28753a-8631-460a-bfdc-b101eb8ac84a
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

@@ -1,4 +1,4 @@
-# Rezlidhia (Olutasidenib) Capsule
+# REZLIDHIA (OLUTASIDENIB) CAPSULE [RIGEL PHARMACEUTICALS, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4a0c7c8b-b95f-455d-9600-b7351e4397fe
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

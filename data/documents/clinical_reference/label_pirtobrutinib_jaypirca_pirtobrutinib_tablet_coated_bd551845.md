@@ -1,4 +1,4 @@
-# Jaypirca (Pirtobrutinib) Tablet, Coated
+# JAYPIRCA (PIRTOBRUTINIB) TABLET, COATED [ELI LILLY AND COMPANY]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bd551845-0878-49a4-860f-839b83f6b801
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

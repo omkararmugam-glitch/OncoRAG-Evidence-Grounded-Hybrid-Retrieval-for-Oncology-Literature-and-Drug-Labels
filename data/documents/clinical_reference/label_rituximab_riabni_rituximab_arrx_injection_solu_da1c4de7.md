@@ -1,4 +1,4 @@
-# Riabni (Rituximab-Arrx) Injection, Solution
+# RIABNI (RITUXIMAB-ARRX) INJECTION, SOLUTION [AMGEN, INC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=da1c4de7-0e5b-4f72-97ec-7a8d368f085f
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

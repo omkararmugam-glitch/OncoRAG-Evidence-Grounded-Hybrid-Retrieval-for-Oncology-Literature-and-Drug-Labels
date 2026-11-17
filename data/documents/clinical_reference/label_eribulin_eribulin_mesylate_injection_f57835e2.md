@@ -1,4 +1,4 @@
-# Eribulin Mesylate Injection
+# ERIBULIN MESYLATE INJECTION [GLAND PHARMA LIMITED]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f57835e2-4c53-4e93-b54b-7d7a5000ae3d
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

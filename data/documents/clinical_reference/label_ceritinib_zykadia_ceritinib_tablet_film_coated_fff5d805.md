@@ -1,4 +1,4 @@
-# Zykadia (Ceritinib) Tablet, Film Coated
+# ZYKADIA (CERITINIB) TABLET, FILM COATED [NOVARTIS PHARMACEUTICALS CORPORATION]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fff5d805-4ffd-4e8e-8e63-6f129697563e
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

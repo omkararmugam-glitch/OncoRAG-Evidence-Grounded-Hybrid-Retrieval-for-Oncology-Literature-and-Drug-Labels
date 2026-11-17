@@ -1,4 +1,4 @@
-# Oziltus (Denosumab-Mobz) Injection, Solution
+# OZILTUS (DENOSUMAB-MOBZ) INJECTION, SOLUTION [AMNEAL PHARMACEUTICALS LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f040a245-1be4-4962-a8b7-a13ee7fac707
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

@@ -1,4 +1,4 @@
-# Fludarabine (Fludarabine Phosphate) Injection, Solution
+# FLUDARABINE (FLUDARABINE PHOSPHATE) INJECTION, SOLUTION [FRESENIUS KABI USA, LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cf5255cc-91fd-4132-973b-764dba142eae
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

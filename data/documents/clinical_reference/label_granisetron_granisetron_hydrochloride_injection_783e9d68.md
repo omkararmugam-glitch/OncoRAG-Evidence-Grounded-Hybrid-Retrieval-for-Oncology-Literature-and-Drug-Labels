@@ -1,4 +1,4 @@
-# Granisetron Hydrochloride Injection, Solution
+# GRANISETRON HYDROCHLORIDE INJECTION, SOLUTION [EUGIA US LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=783e9d68-2371-4fd4-8d7a-a5e36f8718d0
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

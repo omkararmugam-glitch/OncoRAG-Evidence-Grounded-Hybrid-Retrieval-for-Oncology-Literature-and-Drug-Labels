@@ -1,4 +1,4 @@
-# Orserdu (Elacestrant) Tablet, Film Coated
+# ORSERDU (ELACESTRANT) TABLET, FILM COATED [STEMLINE THERAPEUTICS, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=aa66ae5c-2bd2-4444-8178-b55651e054ef
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

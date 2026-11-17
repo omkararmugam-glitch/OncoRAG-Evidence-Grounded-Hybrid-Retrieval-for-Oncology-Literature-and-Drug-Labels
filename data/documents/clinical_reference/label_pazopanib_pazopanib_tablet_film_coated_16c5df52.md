@@ -1,4 +1,4 @@
-# Pazopanib Tablet, Film Coated
+# PAZOPANIB TABLET, FILM COATED [AVKARE]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=16c5df52-0031-034d-e063-6294a90a1717
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

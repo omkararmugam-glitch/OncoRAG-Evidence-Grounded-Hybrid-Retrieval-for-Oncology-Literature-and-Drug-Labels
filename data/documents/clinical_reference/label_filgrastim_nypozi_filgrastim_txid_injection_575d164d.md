@@ -1,4 +1,4 @@
-# Nypozi (Filgrastim-Txid) Injection
+# NYPOZI (FILGRASTIM-TXID) INJECTION [CIPLA USA INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=575d164d-45fa-4e3e-81e4-2652d96673d1
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

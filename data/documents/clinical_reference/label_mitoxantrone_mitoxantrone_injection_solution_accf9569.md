@@ -1,4 +1,4 @@
-# Mitoxantrone Injection, Solution
+# MITOXANTRONE INJECTION, SOLUTION, CONCENTRATE [HOSPIRA, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=accf9569-4b57-4e83-a7db-4e890a75d1ba
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

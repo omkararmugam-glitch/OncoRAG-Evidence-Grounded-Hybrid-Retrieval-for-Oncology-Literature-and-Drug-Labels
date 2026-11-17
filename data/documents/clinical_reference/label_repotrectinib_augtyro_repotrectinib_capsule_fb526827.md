@@ -1,4 +1,4 @@
-# Augtyro (Repotrectinib) Capsule
+# AUGTYRO (REPOTRECTINIB) CAPSULE [E.R. SQUIBB & SONS, L.L.C.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fb526827-40ba-4462-94cf-179ae3b0cb8a
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

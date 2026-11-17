@@ -1,4 +1,4 @@
-# Evomela (Melphalan) Injection, Powder
+# EVOMELA (MELPHALAN) INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [ACROTECH BIOPHARMA INC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=69f55869-dc11-408e-8fc7-47634269a52c
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

@@ -1,4 +1,4 @@
-# Weltruza (Olanzapine) Kit
+# WELTRUZA (OLANZAPINE) KIT [TEVA PHARMACEUTICALS USA, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a23e99c7-fb76-46d2-95af-e03d5a4d1f2c
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

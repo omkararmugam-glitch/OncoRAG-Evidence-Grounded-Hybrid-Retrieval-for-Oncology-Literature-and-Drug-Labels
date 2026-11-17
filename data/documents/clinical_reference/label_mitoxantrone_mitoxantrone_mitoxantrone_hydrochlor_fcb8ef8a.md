@@ -1,4 +1,4 @@
-# Mitoxantrone (Mitoxantrone Hydrochloride) Injection, Solution
+# MITOXANTRONE (MITOXANTRONE HYDROCHLORIDE) INJECTION, SOLUTION [FRESENIUS KABI USA, LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fcb8ef8a-f770-4416-8fc5-fa01d98c8eee
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

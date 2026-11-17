@@ -1,4 +1,4 @@
-# Bendamustine (Bendamustine Hcl) Injection, Powder
+# BENDAMUSTINE (BENDAMUSTINE HCL) INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION BENDAMUSTINE (BENDAMUSTINE HCL) INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [MEITHEAL PHARMACEUTICALS INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=40f6f58d-d9ac-4f65-9fc7-16984bf1f180
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

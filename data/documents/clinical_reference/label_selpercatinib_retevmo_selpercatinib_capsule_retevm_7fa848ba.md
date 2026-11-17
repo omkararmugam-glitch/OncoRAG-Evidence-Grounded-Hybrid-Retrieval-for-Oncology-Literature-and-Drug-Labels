@@ -1,4 +1,4 @@
-# Retevmo (Selpercatinib) Capsule Retevmo (Selpercatinib) Tablet, Coated
+# RETEVMO (SELPERCATINIB) CAPSULE RETEVMO (SELPERCATINIB) TABLET, COATED [ELI LILLY AND COMPANY]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7fa848ba-a59c-4144-9f52-64d090f4d828
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

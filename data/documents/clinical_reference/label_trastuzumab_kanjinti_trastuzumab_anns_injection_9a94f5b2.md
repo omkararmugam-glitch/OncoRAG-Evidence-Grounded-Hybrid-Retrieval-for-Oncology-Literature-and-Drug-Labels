@@ -1,4 +1,4 @@
-# Kanjinti (Trastuzumab-Anns) Injection, Powder
+# KANJINTI (TRASTUZUMAB-ANNS) INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [AMGEN, INC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9a94f5b2-b84e-4987-8ea1-c4346db5a5fa
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

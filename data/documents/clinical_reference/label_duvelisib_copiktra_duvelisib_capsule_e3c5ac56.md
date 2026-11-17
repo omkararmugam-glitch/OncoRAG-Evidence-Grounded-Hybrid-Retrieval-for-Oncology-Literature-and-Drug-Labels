@@ -1,4 +1,4 @@
-# Copiktra (Duvelisib) Capsule
+# COPIKTRA (DUVELISIB) CAPSULE [SECURA BIO, INC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e3c5ac56-e1f6-473a-bc73-687836534780
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

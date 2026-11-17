@@ -1,4 +1,4 @@
-# Irinotecan Hydrochloride Injection, Solution
+# IRINOTECAN HYDROCHLORIDE INJECTION, SOLUTION [HOSPIRA, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5c527c2e-9062-4afe-dbbb-f650db3a340f
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

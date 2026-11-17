@@ -1,4 +1,4 @@
-# Tevimbra (Tislelizumab-Jsgr) Injection, Solution
+# TEVIMBRA (TISLELIZUMAB-JSGR) INJECTION, SOLUTION, CONCENTRATE [BEONE MEDICINES USA, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=08ef1e3e-496f-4b0b-94ee-fbba3cc1985a
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

@@ -1,4 +1,4 @@
-# Fareston (Toremifene Citrate) Tablet
+# FARESTON (TOREMIFENE CITRATE) TABLET [KYOWA KIRIN, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2cab8dd1-3a10-48e6-86ce-0e5275ed49e5
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

@@ -1,4 +1,4 @@
-# Zevalin (Ibritumomab Tiuxetan) Kit
+# ZEVALIN (IBRITUMOMAB TIUXETAN) KIT [ACROTECH BIOPHARMA INC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=25d367dc-da65-44c9-a844-1bf15339c285
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

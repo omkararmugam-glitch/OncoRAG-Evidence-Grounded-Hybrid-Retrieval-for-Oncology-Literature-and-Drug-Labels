@@ -1,4 +1,4 @@
-# Triptodur (Triptorelin) Kit
+# TRIPTODUR (TRIPTORELIN) KIT [AZURITY PHARMACEUTICALS, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f41380e7-b830-432d-a5f5-a872932f107e
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

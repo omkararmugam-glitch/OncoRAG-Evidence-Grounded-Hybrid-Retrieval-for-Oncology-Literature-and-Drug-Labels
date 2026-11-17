@@ -1,4 +1,4 @@
-# Sarclisa Escena (Isatuximab-Irfc) Injection, Solution
+# SARCLISA ESCENA (ISATUXIMAB-IRFC) INJECTION, SOLUTION [SANOFI-AVENTIS U.S. LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=07730e8c-1340-4d30-8d71-e20f850db8da
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

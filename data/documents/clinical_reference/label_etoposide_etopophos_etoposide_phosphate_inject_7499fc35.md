@@ -1,4 +1,4 @@
-# Etopophos (Etoposide Phosphate) Injection, Powder
+# ETOPOPHOS (ETOPOSIDE PHOSPHATE) INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [H2-PHARMA, LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7499fc35-fae8-44ad-bbab-9a1a589bf3ee
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

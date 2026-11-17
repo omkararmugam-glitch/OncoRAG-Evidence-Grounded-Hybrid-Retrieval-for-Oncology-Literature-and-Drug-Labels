@@ -1,4 +1,4 @@
-# Dexamethasone Sodium Phosphate Injection
+# DEXAMETHASONE SODIUM PHOSPHATE INJECTION [HENRY SCHEIN, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d9b935d5-1b4f-4a08-8d40-57f397368fef
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

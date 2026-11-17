@@ -1,4 +1,4 @@
-# Xuriden (Uridine Triacetate) Granule
+# XURIDEN (URIDINE TRIACETATE) GRANULE [BTG INTERNATIONAL INC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=88ca4d2b-3905-474b-9fd6-c81474f2fb4b
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

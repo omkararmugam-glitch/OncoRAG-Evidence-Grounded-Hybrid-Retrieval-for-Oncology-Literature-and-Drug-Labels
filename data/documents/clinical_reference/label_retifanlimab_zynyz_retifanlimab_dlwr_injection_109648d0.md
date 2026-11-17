@@ -1,4 +1,4 @@
-# Zynyz (Retifanlimab-Dlwr) Injection
+# ZYNYZ (RETIFANLIMAB-DLWR) INJECTION [INCYTE CORPORATION]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=109648d0-d30a-42fc-8273-39cb1540a751
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

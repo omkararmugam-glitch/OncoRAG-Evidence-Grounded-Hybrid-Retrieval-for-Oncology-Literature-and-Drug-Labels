@@ -1,4 +1,4 @@
-# Khapzory (Levoleucovorin) Injection, Powder
+# KHAPZORY (LEVOLEUCOVORIN) INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [ACROTECH BIOPHARMA INC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=344f65ac-9f04-49d7-b7c3-4ba19bd7b429
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

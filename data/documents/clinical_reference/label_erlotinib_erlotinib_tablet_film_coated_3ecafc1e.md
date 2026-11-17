@@ -1,4 +1,4 @@
-# Erlotinib Tablet, Film Coated
+# ERLOTINIB TABLET, FILM COATED [AUROBINDO PHARMA LIMITED]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3ecafc1e-979a-4aff-a276-18fc0b110491
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

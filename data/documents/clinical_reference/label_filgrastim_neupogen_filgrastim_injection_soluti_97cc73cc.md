@@ -1,4 +1,4 @@
-# Neupogen (Filgrastim) Injection, Solution
+# NEUPOGEN (FILGRASTIM) INJECTION, SOLUTION [AMGEN, INC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=97cc73cc-b5b7-458a-a933-77b00523e193
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

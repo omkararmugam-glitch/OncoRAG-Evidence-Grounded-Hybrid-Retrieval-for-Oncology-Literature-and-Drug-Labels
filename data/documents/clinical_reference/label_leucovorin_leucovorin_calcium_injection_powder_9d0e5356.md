@@ -1,4 +1,4 @@
-# Leucovorin Calcium Injection, Powder
+# LEUCOVORIN CALCIUM INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [SAGENT PHARMACEUTICALS]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9d0e5356-ff39-4a8e-944c-e808a21ef4b2
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

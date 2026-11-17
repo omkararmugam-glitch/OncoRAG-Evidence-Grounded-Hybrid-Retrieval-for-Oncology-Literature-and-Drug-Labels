@@ -1,4 +1,4 @@
-# Plerixafor Injection, Solution
+# PLERIXAFOR INJECTION, SOLUTION [BRYANT RANCH PREPACK]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b42fda2a-80c8-4bdd-a91d-03d11bef064a
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

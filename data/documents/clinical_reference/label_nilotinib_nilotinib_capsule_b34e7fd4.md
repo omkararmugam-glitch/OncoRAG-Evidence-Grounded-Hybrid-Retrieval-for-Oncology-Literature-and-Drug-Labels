@@ -1,4 +1,4 @@
-# Nilotinib Capsule
+# NILOTINIB CAPSULE [TORRENT PHARMACEUTICALS LIMITED]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b34e7fd4-53c5-46d8-bf8a-1fcbe7a16504
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

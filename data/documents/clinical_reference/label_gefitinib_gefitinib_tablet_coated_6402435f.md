@@ -1,4 +1,4 @@
-# Gefitinib Tablet, Coated
+# GEFITINIB TABLET, COATED [INGENUS PHARMACEUTICALS, LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6402435f-9f6a-4f02-91a2-6267d783fa78
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

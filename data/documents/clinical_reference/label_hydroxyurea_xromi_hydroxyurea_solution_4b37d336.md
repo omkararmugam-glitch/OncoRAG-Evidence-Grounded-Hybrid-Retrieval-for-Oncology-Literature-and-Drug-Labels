@@ -1,4 +1,4 @@
-# Xromi (Hydroxyurea) Solution
+# XROMI (HYDROXYUREA) SOLUTION [NOVA LABORATORIES, LTD.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4b37d336-86da-4363-aef1-34a7d3ba973b
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

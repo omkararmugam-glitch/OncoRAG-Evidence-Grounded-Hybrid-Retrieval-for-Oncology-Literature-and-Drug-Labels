@@ -1,4 +1,4 @@
-# Darzalex Faspro (Daratumumab And Hyaluronidase-Fihj (Human Recombinant)) Injection
+# DARZALEX FASPRO (DARATUMUMAB AND HYALURONIDASE-FIHJ (HUMAN RECOMBINANT)) INJECTION [JANSSEN BIOTECH, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4bb241af-4299-4373-8762-2d6709515db0
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

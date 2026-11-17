@@ -1,4 +1,4 @@
-# Loqtorzi (Toripalimab-Tpzi) Injection
+# LOQTORZI (TORIPALIMAB-TPZI) INJECTION [COHERUS ONCOLOGY, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=82e7921a-1e84-4988-9799-0ad7d19b2a75
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

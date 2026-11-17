@@ -1,4 +1,4 @@
-# Dasatinib (Dasatinib) Tablet, Film Coated Dasatinib (Dasatinib) Tablet
+# DASATINIB (DASATINIB) TABLET, FILM COATED DASATINIB (DASATINIB) TABLET, FILM COATED [BIOCON PHARMA INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=76e1833c-e105-5a3d-0f01-1330d8cc7ae1
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

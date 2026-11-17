@@ -1,4 +1,4 @@
-# Qinlock (Ripretinib) Tablet
+# QINLOCK (RIPRETINIB) TABLET [DECIPHERA PHARMACEUTICALS, LLC ]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9f18e462-03dd-4296-a02a-a0577e3ee78d
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

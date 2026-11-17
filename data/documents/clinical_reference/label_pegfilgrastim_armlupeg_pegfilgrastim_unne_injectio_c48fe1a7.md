@@ -1,4 +1,4 @@
-# Armlupeg (Pegfilgrastim-Unne) Injection
+# ARMLUPEG (PEGFILGRASTIM-UNNE) INJECTION [LUPIN PHARMACEUTICALS, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c48fe1a7-63d7-4dce-bb53-a913cb0ade83
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

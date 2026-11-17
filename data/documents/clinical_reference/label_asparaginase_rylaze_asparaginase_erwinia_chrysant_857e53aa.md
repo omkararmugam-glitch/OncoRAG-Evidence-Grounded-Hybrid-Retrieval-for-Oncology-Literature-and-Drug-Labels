@@ -1,4 +1,4 @@
-# Rylaze (Asparaginase Erwinia Chrysanthemi (Recombinant)-Rywn) Injection
+# RYLAZE (ASPARAGINASE ERWINIA CHRYSANTHEMI (RECOMBINANT)-RYWN) INJECTION [JAZZ PHARMACEUTICALS, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=857e53aa-1098-4dad-b654-0276cdd43e03
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

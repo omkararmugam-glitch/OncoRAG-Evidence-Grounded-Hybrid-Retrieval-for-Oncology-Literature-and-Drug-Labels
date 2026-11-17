@@ -1,4 +1,4 @@
-# Tepadina (Thiotepa) Injection, Powder
+# TEPADINA (THIOTEPA) INJECTION, POWDER, FOR SOLUTION TEPADINA (THIOTEPA) INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [AMNEAL PHARMACEUTICALS LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=559e353c-2dc0-16ba-e054-00144ff8d46c
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

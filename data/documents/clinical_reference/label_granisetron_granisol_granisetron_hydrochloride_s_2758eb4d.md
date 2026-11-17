@@ -1,4 +1,4 @@
-# Granisol (Granisetron Hydrochloride) Solution
+# GRANISOL (GRANISETRON HYDROCHLORIDE) SOLUTION [INTRA-SANA LABORATORIES]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2758eb4d-2fe0-4f74-b3f5-b4903009e97c
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

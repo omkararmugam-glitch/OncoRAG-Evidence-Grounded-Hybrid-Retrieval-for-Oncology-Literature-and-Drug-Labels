@@ -1,4 +1,4 @@
-# Eltrombopag Tablet, Film Coated Eltrombopag (Eltrombopag Olamine) Tablet
+# ELTROMBOPAG TABLET, FILM COATED ELTROMBOPAG (ELTROMBOPAG OLAMINE) TABLET, FILM COATED [BIOCON PHARMA INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=074dbfa7-eadb-e722-0a7a-86a97882f031
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

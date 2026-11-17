@@ -1,4 +1,4 @@
-# Mozobil (Plerixafor) Injection, Solution
+# MOZOBIL (PLERIXAFOR) INJECTION, SOLUTION [SANOFI-AVENTIS U.S. LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0ed08d2b-5051-46b2-aa37-1d6275bf9003
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

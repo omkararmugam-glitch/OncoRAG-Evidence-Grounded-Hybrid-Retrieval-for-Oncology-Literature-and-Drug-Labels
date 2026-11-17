@@ -1,4 +1,4 @@
-# Cisplatin (Cisplatin) Injection, Solution
+# CISPLATIN (CISPLATIN) INJECTION, SOLUTION [FRESENIUS KABI USA, LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=de6302d5-85f0-4116-a709-57826c2c84fe
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

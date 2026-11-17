@@ -1,4 +1,4 @@
-# Nilotinib Capsule
+# NILOTINIB CAPSULE [CIPLA USA INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e27c3e09-bc4f-4f01-be05-1c43ac72285d
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

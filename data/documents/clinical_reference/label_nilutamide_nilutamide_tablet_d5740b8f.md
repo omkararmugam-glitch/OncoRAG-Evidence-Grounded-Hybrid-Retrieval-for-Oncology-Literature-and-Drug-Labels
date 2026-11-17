@@ -1,4 +1,4 @@
-# Nilutamide Tablet
+# NILUTAMIDE TABLET [ANI PHARMACEUTICALS, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d5740b8f-fbb3-4023-9133-9e359a9ab980
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

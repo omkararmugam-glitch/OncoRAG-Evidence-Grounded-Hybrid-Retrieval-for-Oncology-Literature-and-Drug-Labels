@@ -1,4 +1,4 @@
-# Pazopanib Tablet
+# PAZOPANIB TABLET [APOTEX CORP.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b05ea49a-a764-5ff2-6e4a-26add69da9e2
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

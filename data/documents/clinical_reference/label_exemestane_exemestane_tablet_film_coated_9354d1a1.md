@@ -1,4 +1,4 @@
-# Exemestane Tablet, Film Coated
+# EXEMESTANE TABLET, FILM COATED [FLORIDA PHARMACEUTICAL PRODUCTS, LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9354d1a1-8e8c-4c6a-b7ad-d4fe14b10a8b
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

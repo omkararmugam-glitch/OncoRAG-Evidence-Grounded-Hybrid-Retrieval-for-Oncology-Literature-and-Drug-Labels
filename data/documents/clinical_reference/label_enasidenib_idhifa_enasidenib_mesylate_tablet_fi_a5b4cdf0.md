@@ -1,4 +1,4 @@
-# Idhifa (Enasidenib Mesylate) Tablet, Film Coated
+# IDHIFA (ENASIDENIB MESYLATE) TABLET, FILM COATED [CELGENE CORPORATION]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a5b4cdf0-3fa8-4c6c-80f6-8d8a00e3a5b6
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

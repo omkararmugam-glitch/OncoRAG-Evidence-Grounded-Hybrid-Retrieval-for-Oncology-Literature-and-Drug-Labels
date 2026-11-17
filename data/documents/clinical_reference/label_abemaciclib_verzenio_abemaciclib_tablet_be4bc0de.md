@@ -1,4 +1,4 @@
-# Verzenio (Abemaciclib) Tablet
+# VERZENIO (ABEMACICLIB) TABLET [ELI LILLY AND COMPANY]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=be4bc0de-0fdc-4d46-8d25-be43c79e6a06
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

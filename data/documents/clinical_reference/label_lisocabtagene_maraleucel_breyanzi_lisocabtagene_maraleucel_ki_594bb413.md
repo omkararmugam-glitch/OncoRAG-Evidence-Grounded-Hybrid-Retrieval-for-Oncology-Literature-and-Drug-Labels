@@ -1,4 +1,4 @@
-# Breyanzi (Lisocabtagene Maraleucel) Kit
+# BREYANZI (LISOCABTAGENE MARALEUCEL) KIT [JUNO THERAPEUTICS, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=594bb413-af3b-4b97-afb3-bfe2b174f2ed
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

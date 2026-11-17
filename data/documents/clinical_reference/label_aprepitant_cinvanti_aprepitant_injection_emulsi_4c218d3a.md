@@ -1,4 +1,4 @@
-# Cinvanti (Aprepitant) Injection, Emulsion
+# CINVANTI (APREPITANT) INJECTION, EMULSION [HERON THERAPEUTICS, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4c218d3a-a508-4abc-9ed8-a6e8e191d1b4
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

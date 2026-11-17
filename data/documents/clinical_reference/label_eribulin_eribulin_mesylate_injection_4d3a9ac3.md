@@ -1,4 +1,4 @@
-# Eribulin Mesylate Injection
+# ERIBULIN MESYLATE INJECTION [XGEN PHARMACEUTICALS DJB, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4d3a9ac3-10e9-cad5-e063-6394a90a461f
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

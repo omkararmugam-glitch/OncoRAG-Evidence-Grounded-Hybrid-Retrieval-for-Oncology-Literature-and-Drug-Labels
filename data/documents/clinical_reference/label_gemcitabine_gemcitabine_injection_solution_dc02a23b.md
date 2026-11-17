@@ -1,4 +1,4 @@
-# Gemcitabine Injection, Solution
+# GEMCITABINE INJECTION, SOLUTION [HOSPIRA, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dc02a23b-3ff9-4441-aa91-8e9e629a7315
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

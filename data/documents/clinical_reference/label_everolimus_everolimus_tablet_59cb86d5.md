@@ -1,4 +1,4 @@
-# Everolimus Tablet
+# EVEROLIMUS TABLET [PAR HEALTH USA, LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=59cb86d5-8706-4619-b074-af253d3e0b68
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

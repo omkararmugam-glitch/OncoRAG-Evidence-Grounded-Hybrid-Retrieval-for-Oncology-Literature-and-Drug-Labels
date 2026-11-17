@@ -1,4 +1,4 @@
-# Vistogard (Uridine Triacetate) Granule
+# VISTOGARD (URIDINE TRIACETATE) GRANULE [BTG INTERNATIONAL INC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=269f7363-63ed-444e-85f1-f0009e44818b
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

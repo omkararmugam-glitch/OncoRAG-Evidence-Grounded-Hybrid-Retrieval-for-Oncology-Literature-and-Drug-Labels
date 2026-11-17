@@ -1,4 +1,4 @@
-# Raloxifene Hydrochloride (Raloxifene) Tablet
+# RALOXIFENE HYDROCHLORIDE (RALOXIFENE) TABLET [AMERICAN HEALTH PACKAGING]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f5c25553-1546-451d-8069-c0f484c47741
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

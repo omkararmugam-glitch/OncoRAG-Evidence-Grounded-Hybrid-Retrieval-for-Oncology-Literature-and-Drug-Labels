@@ -1,4 +1,4 @@
-# Pamidronate Disodium Injection, Solution
+# PAMIDRONATE DISODIUM INJECTION, SOLUTION [GENERAMEDIX, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=da574350-be6b-49f3-b2ef-64da06af9b9d
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

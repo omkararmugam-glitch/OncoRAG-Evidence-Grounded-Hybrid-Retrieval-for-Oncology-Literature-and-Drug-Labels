@@ -1,4 +1,4 @@
-# Zirabev (Bevacizumab-Bvzr) Injection, Solution
+# ZIRABEV (BEVACIZUMAB-BVZR) INJECTION, SOLUTION [PFIZER LABORATORIES DIV PFIZER INC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=aa27acbd-d117-4350-aeee-17bc2e2c0ca4
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

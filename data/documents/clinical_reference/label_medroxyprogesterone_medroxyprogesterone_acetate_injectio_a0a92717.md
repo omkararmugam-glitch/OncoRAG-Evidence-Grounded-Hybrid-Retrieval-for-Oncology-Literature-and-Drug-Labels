@@ -1,4 +1,4 @@
-# Medroxyprogesterone Acetate Injection, Suspension
+# MEDROXYPROGESTERONE ACETATE INJECTION, SUSPENSION [REMEDYREPACK INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a0a92717-c1cb-40eb-a95a-1c5dfd32cfc0
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

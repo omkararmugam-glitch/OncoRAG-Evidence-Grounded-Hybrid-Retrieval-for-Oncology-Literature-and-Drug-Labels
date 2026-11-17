@@ -1,4 +1,4 @@
-# Dronabinol Capsule
+# DRONABINOL CAPSULE [ASCEND LABORATORIES, LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=adb1801c-0fb5-4e16-b969-1db91230e0b9
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

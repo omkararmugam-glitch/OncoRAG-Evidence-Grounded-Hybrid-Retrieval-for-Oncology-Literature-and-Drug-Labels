@@ -1,4 +1,4 @@
-# Cyclophosphamide (Cyclophosphamide For Injection) Injection, Powder
+# CYCLOPHOSPHAMIDE (CYCLOPHOSPHAMIDE FOR INJECTION) INJECTION, POWDER, FOR SOLUTION [HISUN PHARMACEUTICALS USA, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5bad5bfc-12c0-46a2-8355-1028f108ecbf
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

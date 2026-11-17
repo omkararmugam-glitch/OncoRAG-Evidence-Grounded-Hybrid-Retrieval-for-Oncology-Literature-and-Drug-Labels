@@ -1,4 +1,4 @@
-# Allopurinol Tablet
+# ALLOPURINOL TABLET [AVPAK]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5d330416-4289-762e-e063-6294a90a532e
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

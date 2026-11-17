@@ -1,4 +1,4 @@
-# Palonosetron (Palonosetron Hydrochloride) Injection
+# PALONOSETRON (PALONOSETRON HYDROCHLORIDE) INJECTION [BLUEPOINT LABORATORIES]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bb2be46a-56f7-48b6-bb05-3c6b12c8b1ea
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

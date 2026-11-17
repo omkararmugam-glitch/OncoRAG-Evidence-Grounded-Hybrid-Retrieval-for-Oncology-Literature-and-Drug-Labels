@@ -1,4 +1,4 @@
-# Iclusig (Ponatinib Hydrochloride) Tablet, Film Coated
+# ICLUSIG (PONATINIB HYDROCHLORIDE) TABLET, FILM COATED [TAKEDA PHARMACEUTICALS AMERICA, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=16d804b6-4957-43ee-b18c-3b36ec37c5ac
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

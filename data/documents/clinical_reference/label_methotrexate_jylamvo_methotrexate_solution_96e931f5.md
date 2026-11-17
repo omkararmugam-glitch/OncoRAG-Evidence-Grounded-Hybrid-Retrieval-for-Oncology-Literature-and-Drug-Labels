@@ -1,4 +1,4 @@
-# Jylamvo (Methotrexate) Solution
+# JYLAMVO (METHOTREXATE) SOLUTION [SHORLA ONCOLOGY INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=96e931f5-51ae-4bdf-a441-bb0dd26d4c0e
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

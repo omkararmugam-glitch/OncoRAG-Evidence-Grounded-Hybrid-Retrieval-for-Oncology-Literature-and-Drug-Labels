@@ -1,4 +1,4 @@
-# Piqray (Alpelisib) Tablet Piqray (Alpelisib) Kit
+# PIQRAY (ALPELISIB) TABLET PIQRAY (ALPELISIB) KIT [NOVARTIS PHARMACEUTICALS CORPORATION]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b20b4e18-7a4b-4500-a08f-06c6dab0ee5b
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

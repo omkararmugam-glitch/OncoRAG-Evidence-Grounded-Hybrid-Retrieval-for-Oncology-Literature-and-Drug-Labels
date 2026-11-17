@@ -1,4 +1,4 @@
-# Levoleucovorin Calcium (Levoleucovorin Injection) Injection, Solution
+# LEVOLEUCOVORIN CALCIUM (LEVOLEUCOVORIN INJECTION) INJECTION, SOLUTION [SLATE RUN PHARMACEUTICALS]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=124bc214-62f8-40f9-a227-a35e2d1ff2a0
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

@@ -1,4 +1,4 @@
-# Doxorubicin Hydrochloride Injection, Suspension
+# DOXORUBICIN HYDROCHLORIDE INJECTION, SUSPENSION, LIPOSOMAL [DR. REDDY'S LABORATORIES INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0885dddf-727e-4692-92dd-a26c69cc278d
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

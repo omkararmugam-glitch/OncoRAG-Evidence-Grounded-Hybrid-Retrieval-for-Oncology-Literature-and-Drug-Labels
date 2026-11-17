@@ -1,4 +1,4 @@
-# Mercaptopurine Tablet
+# MERCAPTOPURINE TABLET [FLORIDA PHARMACEUTICAL PRODUCTS, LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e7309808-5ae8-4a55-90e3-3992ace0da62
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

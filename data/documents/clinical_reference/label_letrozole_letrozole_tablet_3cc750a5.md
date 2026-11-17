@@ -1,4 +1,4 @@
-# Letrozole Tablet
+# LETROZOLE TABLET [BRYANT RANCH PREPACK]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3cc750a5-cc88-4b42-b4ab-a87e760f291d
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

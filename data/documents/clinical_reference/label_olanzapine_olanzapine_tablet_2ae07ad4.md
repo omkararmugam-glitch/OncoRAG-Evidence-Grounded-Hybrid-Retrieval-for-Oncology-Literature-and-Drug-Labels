@@ -1,4 +1,4 @@
-# Olanzapine Tablet
+# OLANZAPINE TABLET [CADILA PHARMACEUTICALS LIMITED]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2ae07ad4-4e58-4740-9f02-035ec061fefc
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

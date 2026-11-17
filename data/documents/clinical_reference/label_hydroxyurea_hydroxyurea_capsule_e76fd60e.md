@@ -1,4 +1,4 @@
-# Hydroxyurea Capsule
+# HYDROXYUREA CAPSULE [MAJOR PHARMACEUTICALS]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e76fd60e-7644-48c5-9857-3608a045000b
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

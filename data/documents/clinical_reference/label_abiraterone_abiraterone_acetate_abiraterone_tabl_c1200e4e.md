@@ -1,4 +1,4 @@
-# Abiraterone Acetate (Abiraterone) Tablet
+# ABIRATERONE ACETATE (ABIRATERONE) TABLET [AVKARE]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c1200e4e-c4f7-9067-e053-2a95a90af509
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

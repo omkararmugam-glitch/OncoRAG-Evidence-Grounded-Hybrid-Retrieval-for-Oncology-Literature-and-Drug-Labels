@@ -1,4 +1,4 @@
-# Carboplatin Injection, Solution
+# CARBOPLATIN INJECTION, SOLUTION [BPI LABS LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5484d2f0-0cc2-4bba-8f26-c7f6539a9606
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

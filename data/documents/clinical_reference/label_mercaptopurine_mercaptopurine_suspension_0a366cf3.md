@@ -1,4 +1,4 @@
-# Mercaptopurine Suspension
+# MERCAPTOPURINE SUSPENSION [HIKMA PHARMACEUTICALS USA INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0a366cf3-91f0-4aa4-8f34-a7a27cad8f15
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

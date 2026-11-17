@@ -1,4 +1,4 @@
-# Mvasi (Bevacizumab-Awwb) Injection, Solution
+# MVASI (BEVACIZUMAB-AWWB) INJECTION, SOLUTION [AMGEN, INC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0a562b4e-67ce-4bab-852c-d9ee71e55fb8
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

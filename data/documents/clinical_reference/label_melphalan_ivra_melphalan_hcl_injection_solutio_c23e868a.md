@@ -1,4 +1,4 @@
-# Ivra (Melphalan Hcl) Injection, Solution
+# IVRA (MELPHALAN HCL) INJECTION, SOLUTION [APOTEX CORP]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c23e868a-dc62-2181-5099-76c9226602b2
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

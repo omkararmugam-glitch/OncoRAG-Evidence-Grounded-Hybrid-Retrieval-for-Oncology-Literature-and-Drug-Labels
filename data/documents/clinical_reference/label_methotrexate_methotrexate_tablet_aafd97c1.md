@@ -1,4 +1,4 @@
-# Methotrexate Tablet
+# METHOTREXATE TABLET [AMERICAN HEALTH PACKAGING]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=aafd97c1-3a0a-42b2-845a-a9db9bb7d876
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

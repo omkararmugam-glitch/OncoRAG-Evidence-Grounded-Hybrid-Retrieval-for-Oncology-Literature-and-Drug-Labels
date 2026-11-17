@@ -1,4 +1,4 @@
-# Bosulif (Bosutinib) Tablet, Film Coated Bosulif (Bosutinib) Capsule
+# BOSULIF (BOSUTINIB) TABLET, FILM COATED BOSULIF (BOSUTINIB) CAPSULE [PFIZER LABORATORIES DIV PFIZER INC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=adc84ad5-a04d-4fee-9ba8-91f7abd928e3
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

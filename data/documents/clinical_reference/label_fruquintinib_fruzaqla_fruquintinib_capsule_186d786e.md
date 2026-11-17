@@ -1,4 +1,4 @@
-# Fruzaqla (Fruquintinib) Capsule
+# FRUZAQLA (FRUQUINTINIB) CAPSULE [TAKEDA PHARMACEUTICALS AMERICA, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=186d786e-dc8a-45f2-b5e1-01ac0201879f
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

@@ -1,4 +1,4 @@
-# Afatinib (Afatinib) Tablet, Film Coated
+# AFATINIB (AFATINIB) TABLET, FILM COATED [CAMBER PHARMACEUTICALS, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ec5b9e00-3eab-4dbd-9bb3-75865b1af485
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

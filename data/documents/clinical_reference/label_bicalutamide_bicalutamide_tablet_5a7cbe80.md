@@ -1,4 +1,4 @@
-# Bicalutamide Tablet
+# BICALUTAMIDE TABLET [VIONA PHARMACEUTICALS INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5a7cbe80-f119-4b3d-949a-c7824ea91908
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

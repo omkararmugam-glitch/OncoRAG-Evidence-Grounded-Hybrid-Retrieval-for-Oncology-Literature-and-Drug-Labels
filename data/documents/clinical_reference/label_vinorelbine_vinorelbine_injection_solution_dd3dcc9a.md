@@ -1,4 +1,4 @@
-# Vinorelbine Injection, Solution
+# VINORELBINE INJECTION, SOLUTION [ACTAVIS PHARMA, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dd3dcc9a-e40c-4677-9ee6-f318e7c7d835
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

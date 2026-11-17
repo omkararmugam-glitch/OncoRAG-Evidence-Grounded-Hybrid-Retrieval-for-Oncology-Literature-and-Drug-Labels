@@ -1,4 +1,4 @@
-# Zokinvy (Lonafarnib) Capsule
+# ZOKINVY (LONAFARNIB) CAPSULE [EIGER BIOPHARMACEUTICALS, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=956a142f-35d6-4fe3-8aef-7e4878d275ed
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

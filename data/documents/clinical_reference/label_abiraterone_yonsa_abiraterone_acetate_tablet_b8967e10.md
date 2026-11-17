@@ -1,4 +1,4 @@
-# Yonsa (Abiraterone Acetate) Tablet
+# YONSA (ABIRATERONE ACETATE) TABLET [SUN PHARMACEUTICAL INDUSTRIES, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b8967e10-f768-47ce-ac9e-2324c8390132
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

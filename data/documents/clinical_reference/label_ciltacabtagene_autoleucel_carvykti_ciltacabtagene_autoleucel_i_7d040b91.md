@@ -1,4 +1,4 @@
-# Carvykti (Ciltacabtagene Autoleucel) Injection, Suspension
+# CARVYKTI (CILTACABTAGENE AUTOLEUCEL) INJECTION, SUSPENSION [JANSSEN BIOTECH, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7d040b91-3fb8-41db-ba7f-60a36f06e2c2
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

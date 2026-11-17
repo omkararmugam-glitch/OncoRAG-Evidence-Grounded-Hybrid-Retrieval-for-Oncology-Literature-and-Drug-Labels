@@ -1,4 +1,4 @@
-# Fluorouracil Injection, Solution
+# FLUOROURACIL INJECTION, SOLUTION [BLUEPOINT LABORATORIES]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9c42eeff-ab0c-4820-94d7-e1a3df9fda74
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

@@ -1,4 +1,4 @@
-# Abiraterone Acetate (Abiraterone) Tablet Abiraterone Acetate (Abiraterone) Tablet
+# ABIRATERONE ACETATE (ABIRATERONE) TABLET ABIRATERONE ACETATE (ABIRATERONE) TABLET [AMNEAL PHARMACEUTICALS LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6fda6b92-59ed-4180-af68-94052a5e82cf
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

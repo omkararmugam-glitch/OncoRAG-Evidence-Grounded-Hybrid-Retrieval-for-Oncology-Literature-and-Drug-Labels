@@ -1,4 +1,4 @@
-# Columvi (Glofitamab) Concentrate Columvi (Glofitamab) Solution, Concentrate
+# COLUMVI (GLOFITAMAB) CONCENTRATE COLUMVI (GLOFITAMAB) SOLUTION, CONCENTRATE [GENENTECH, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3516e753-f064-4d30-9bd5-e3f2e143f75d
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

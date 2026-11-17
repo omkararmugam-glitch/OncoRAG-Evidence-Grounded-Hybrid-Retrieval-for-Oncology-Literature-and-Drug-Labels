@@ -1,4 +1,4 @@
-# Kadcyla (Ado-Trastuzumab Emtansine) Injection, Powder
+# KADCYLA (ADO-TRASTUZUMAB EMTANSINE) INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [GENENTECH, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=23f3c1f4-0fc8-4804-a9e3-04cf25dd302e
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

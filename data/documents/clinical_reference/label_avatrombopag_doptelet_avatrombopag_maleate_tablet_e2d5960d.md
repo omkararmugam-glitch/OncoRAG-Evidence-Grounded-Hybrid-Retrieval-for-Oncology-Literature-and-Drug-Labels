@@ -1,4 +1,4 @@
-# Doptelet (Avatrombopag Maleate) Tablet, Film Coated Doptelet Sprinkle (Avatrombopag) Granule
+# DOPTELET (AVATROMBOPAG MALEATE) TABLET, FILM COATED DOPTELET SPRINKLE (AVATROMBOPAG) GRANULE [AKARX, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e2d5960d-6c18-46cc-86bd-089222b09852
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

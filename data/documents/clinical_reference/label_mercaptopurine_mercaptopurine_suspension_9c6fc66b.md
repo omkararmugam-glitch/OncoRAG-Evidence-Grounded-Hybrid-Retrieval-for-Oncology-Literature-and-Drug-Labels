@@ -1,4 +1,4 @@
-# Mercaptopurine Suspension
+# MERCAPTOPURINE SUSPENSION [NOVA LABORATORIES, LTD]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9c6fc66b-522f-499d-961a-cde6ca0ec2e5
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

@@ -1,4 +1,4 @@
-# Floxuridine (Floxuridine) Injection, Powder
+# FLOXURIDINE (FLOXURIDINE) INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [FRESENIUS KABI USA, LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c8edabc1-67cd-421b-a147-7c1f19f05b8e
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

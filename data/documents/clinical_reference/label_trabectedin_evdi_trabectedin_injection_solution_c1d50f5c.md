@@ -1,4 +1,4 @@
-# Evdi (Trabectedin) Injection, Solution
+# EVDI (TRABECTEDIN) INJECTION, SOLUTION, CONCENTRATE [APOTEX CORP.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c1d50f5c-4202-27f3-4798-a9708114ddea
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

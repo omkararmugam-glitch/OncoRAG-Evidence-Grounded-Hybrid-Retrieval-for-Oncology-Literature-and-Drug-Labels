@@ -1,4 +1,4 @@
-# Aprepitant Capsule Aprepitant Kit
+# APREPITANT CAPSULE APREPITANT KIT [GLENMARK PHARMACEUTICALS INC., USA]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d72e0e10-4557-41b0-b65d-d395468cad19
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

@@ -1,4 +1,4 @@
-# Beizray (Docetaxel) Injection, Solution
+# BEIZRAY (DOCETAXEL) INJECTION, SOLUTION [ZHUHAI BEIHAI BIOTECH CO., LTD.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3538b979-8cac-49ed-b8dc-50f73ce38c72
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

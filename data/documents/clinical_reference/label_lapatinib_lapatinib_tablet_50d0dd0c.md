@@ -1,4 +1,4 @@
-# Lapatinib Tablet
+# LAPATINIB TABLET [LUPIN PHARMACEUTICALS, INC. ]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=50d0dd0c-7682-43d0-aa1b-ca26e9181aee
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

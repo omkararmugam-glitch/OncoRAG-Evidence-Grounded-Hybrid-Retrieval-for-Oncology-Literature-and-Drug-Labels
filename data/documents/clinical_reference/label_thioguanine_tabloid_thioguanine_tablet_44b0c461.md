@@ -1,4 +1,4 @@
-# Tabloid (Thioguanine) Tablet
+# TABLOID (THIOGUANINE) TABLET [WAYLIS THERAPEUTICS LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=44b0c461-47fb-4106-ba11-6ed85530235c
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

@@ -1,4 +1,4 @@
-# Fosaprepitant Injection, Powder
+# FOSAPREPITANT INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [MYLAN INSTITUTIONAL LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9b6d5ea3-2f7a-4501-9a4a-6fa1a7c2d50a
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

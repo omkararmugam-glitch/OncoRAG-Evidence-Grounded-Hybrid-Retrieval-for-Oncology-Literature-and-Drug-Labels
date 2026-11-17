@@ -1,4 +1,4 @@
-# Scopolamine Patch, Extended Release
+# SCOPOLAMINE PATCH, EXTENDED RELEASE [A-S MEDICATION SOLUTIONS]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=804f580a-a6b9-4dca-b480-be3576682aa9
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

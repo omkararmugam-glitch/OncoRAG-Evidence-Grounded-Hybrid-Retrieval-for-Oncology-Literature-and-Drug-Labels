@@ -1,4 +1,4 @@
-# Vegzelma (Bevacizumab-Adcd) Injection, Solution
+# VEGZELMA (BEVACIZUMAB-ADCD) INJECTION, SOLUTION [CELLTRION USA, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4cdcccda-7b9a-49d0-ac50-f4605a3c0ebe
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

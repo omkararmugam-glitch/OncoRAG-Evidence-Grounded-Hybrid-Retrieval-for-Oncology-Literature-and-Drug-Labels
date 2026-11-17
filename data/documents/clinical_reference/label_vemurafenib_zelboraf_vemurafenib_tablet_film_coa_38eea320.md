@@ -1,4 +1,4 @@
-# Zelboraf (Vemurafenib) Tablet, Film Coated
+# ZELBORAF (VEMURAFENIB) TABLET, FILM COATED [GENENTECH, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=38eea320-7e0c-485a-bc30-98c3c45e2763
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

@@ -1,4 +1,4 @@
-# Everolimus Tablet
+# EVEROLIMUS TABLET [AUROBINDO PHARMA LIMITED]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=43ef3c29-0e25-4fdd-aea1-06a20af9bbab
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

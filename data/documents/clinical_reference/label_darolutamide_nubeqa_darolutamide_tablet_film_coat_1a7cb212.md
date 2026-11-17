@@ -1,4 +1,4 @@
-# Nubeqa (Darolutamide) Tablet, Film Coated
+# NUBEQA (DAROLUTAMIDE) TABLET, FILM COATED [BAYER HEALTHCARE PHARMACEUTICALS INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1a7cb212-56e4-4b9d-a73d-bfee7fe4735e
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

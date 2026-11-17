@@ -1,4 +1,4 @@
-# Krazati (Adagrasib) Tablet, Coated
+# KRAZATI (ADAGRASIB) TABLET, COATED [MIRATI THERAPEUTICS, INC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0b8bf078-34c2-4f45-9012-38a8ac082b01
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

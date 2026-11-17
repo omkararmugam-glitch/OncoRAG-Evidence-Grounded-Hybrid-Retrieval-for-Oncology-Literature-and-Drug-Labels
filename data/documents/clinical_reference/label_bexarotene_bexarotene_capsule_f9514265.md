@@ -1,4 +1,4 @@
-# Bexarotene Capsule
+# BEXAROTENE CAPSULE [AVKARE]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f9514265-6e2c-9030-e053-6394a90aa04b
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

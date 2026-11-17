@@ -1,4 +1,4 @@
-# Medroxyprogesterone Acetate Tablet
+# MEDROXYPROGESTERONE ACETATE TABLET [PD-RX PHARMACEUTICALS, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6a541749-5d14-44aa-a409-5e51f5bbf929
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

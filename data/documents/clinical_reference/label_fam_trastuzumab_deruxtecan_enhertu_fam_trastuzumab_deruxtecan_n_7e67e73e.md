@@ -1,4 +1,4 @@
-# Enhertu (Fam-Trastuzumab Deruxtecan-Nxki) Injection, Powder
+# ENHERTU (FAM-TRASTUZUMAB DERUXTECAN-NXKI) INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [DAIICHI SANKYO INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7e67e73e-ddf4-4e4d-8b50-09d7514910b6
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

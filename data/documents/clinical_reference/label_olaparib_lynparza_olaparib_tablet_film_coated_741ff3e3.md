@@ -1,4 +1,4 @@
-# Lynparza (Olaparib) Tablet, Film Coated
+# LYNPARZA (OLAPARIB) TABLET, FILM COATED [ASTRAZENECA PHARMACEUTICALS LP]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=741ff3e3-dc1a-45a6-84e5-2481b27131aa
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

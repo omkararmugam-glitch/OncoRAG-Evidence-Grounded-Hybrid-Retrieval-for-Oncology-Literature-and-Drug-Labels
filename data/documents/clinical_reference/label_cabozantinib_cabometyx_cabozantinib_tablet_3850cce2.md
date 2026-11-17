@@ -1,4 +1,4 @@
-# Cabometyx (Cabozantinib) Tablet
+# CABOMETYX (CABOZANTINIB) TABLET [EXELIXIS, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3850cce2-6137-42e5-a792-d318c4a4b3b5
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

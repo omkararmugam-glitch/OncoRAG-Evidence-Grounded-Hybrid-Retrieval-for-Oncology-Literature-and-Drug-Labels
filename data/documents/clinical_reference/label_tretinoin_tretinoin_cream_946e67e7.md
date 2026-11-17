@@ -1,4 +1,4 @@
-# Tretinoin Cream
+# TRETINOIN CREAM [VIONA PHARMACEUTICALS INC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=946e67e7-458e-4607-b5f9-d5f6e021f7bd
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

@@ -1,4 +1,4 @@
-# Cytarabine Injection, Solution
+# CYTARABINE INJECTION, SOLUTION [HOSPIRA, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=277597b0-7d85-40a3-a34a-70c6a883fc6d
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

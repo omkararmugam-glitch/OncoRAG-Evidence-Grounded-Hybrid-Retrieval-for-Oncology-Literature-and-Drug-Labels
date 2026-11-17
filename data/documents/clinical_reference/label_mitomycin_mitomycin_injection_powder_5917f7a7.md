@@ -1,4 +1,4 @@
-# Mitomycin Injection, Powder
+# MITOMYCIN INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [HIKMA PHARMACEUTICALS USA INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5917f7a7-cd20-407b-8dda-9fd58c5f47a6
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

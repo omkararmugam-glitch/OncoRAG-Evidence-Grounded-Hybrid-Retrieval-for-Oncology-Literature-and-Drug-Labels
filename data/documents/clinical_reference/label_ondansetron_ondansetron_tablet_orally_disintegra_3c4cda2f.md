@@ -1,4 +1,4 @@
-# Ondansetron Tablet, Orally Disintegrating
+# ONDANSETRON TABLET, ORALLY DISINTEGRATING [SPORTPHARM LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3c4cda2f-13d9-42c5-b449-77deb06c8de5
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

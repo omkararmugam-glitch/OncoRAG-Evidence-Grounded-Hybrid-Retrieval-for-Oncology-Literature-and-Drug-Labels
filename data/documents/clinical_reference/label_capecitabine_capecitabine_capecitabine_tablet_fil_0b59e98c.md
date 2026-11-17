@@ -1,4 +1,4 @@
-# Capecitabine (Capecitabine) Tablet, Film Coated
+# CAPECITABINE (CAPECITABINE) TABLET, FILM COATED [NORTHSTAR RXLLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0b59e98c-5b34-4b93-90f6-20526f4d4f88
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

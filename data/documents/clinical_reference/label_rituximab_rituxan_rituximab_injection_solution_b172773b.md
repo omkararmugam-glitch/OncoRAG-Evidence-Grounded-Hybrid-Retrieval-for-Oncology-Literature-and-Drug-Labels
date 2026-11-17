@@ -1,4 +1,4 @@
-# Rituxan (Rituximab) Injection, Solution
+# RITUXAN (RITUXIMAB) INJECTION, SOLUTION [GENENTECH, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b172773b-3905-4a1c-ad95-bab4b6126563
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

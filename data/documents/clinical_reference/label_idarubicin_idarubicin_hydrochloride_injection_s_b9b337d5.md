@@ -1,4 +1,4 @@
-# Idarubicin Hydrochloride Injection, Solution
+# IDARUBICIN HYDROCHLORIDE INJECTION, SOLUTION [HIKMA PHARMACEUTICALS USA INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b9b337d5-50f7-4ea9-9df4-72c86e4c0b91
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

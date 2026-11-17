@@ -1,4 +1,4 @@
-# Fotivda (Tivozanib) Capsule
+# FOTIVDA (TIVOZANIB) CAPSULE [AVEO PHARMACEUTICALS, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=de77155c-ecf2-4f15-9758-21d271449d83
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

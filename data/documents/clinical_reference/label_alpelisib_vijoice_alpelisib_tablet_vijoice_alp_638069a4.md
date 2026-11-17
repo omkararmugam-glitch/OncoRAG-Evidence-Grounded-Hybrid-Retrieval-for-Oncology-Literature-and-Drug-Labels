@@ -1,4 +1,4 @@
-# Vijoice (Alpelisib) Tablet Vijoice (Alpelisib) Kit Vijoice (Alpelisib) Granule
+# VIJOICE (ALPELISIB) TABLET VIJOICE (ALPELISIB) KIT VIJOICE (ALPELISIB) GRANULE [NOVARTIS PHARMACEUTICALS CORPORATION]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=638069a4-aee0-46c9-9e21-54ad449c163c
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

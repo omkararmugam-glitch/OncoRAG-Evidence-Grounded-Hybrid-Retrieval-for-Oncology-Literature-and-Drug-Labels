@@ -1,4 +1,4 @@
-# Bortezomib Injection, Powder
+# BORTEZOMIB INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [NINGBO SHUANGCHENG PHARMACEUTICAL CO., LTD.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b17ca681-59a5-4af7-98a4-953b38379893
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

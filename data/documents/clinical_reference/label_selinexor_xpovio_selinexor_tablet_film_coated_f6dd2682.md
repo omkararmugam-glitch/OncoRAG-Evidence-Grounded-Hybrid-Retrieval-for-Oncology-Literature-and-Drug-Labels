@@ -1,4 +1,4 @@
-# Xpovio (Selinexor) Tablet, Film Coated
+# XPOVIO (SELINEXOR) TABLET, FILM COATED [KARYOPHARM THERAPEUTICS INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f6dd2682-75a6-4863-90a8-a3197f6f78a8
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

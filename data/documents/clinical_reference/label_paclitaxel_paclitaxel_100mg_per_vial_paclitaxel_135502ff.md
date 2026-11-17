@@ -1,4 +1,4 @@
-# Paclitaxel 100Mg Per Vial (Paclitaxel Protein-Bound Particles) Injection, Powder
+# PACLITAXEL 100MG PER VIAL (PACLITAXEL PROTEIN-BOUND PARTICLES) INJECTION, POWDER, LYOPHILIZED, FOR SUSPENSION [EXELAN PHARMACEUTICALS INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=135502ff-002c-4a29-ba93-60855cf44f31
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

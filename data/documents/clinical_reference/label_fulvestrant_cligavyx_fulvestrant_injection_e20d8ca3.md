@@ -1,4 +1,4 @@
-# Cligavyx (Fulvestrant) Injection
+# CLIGAVYX (FULVESTRANT) INJECTION [AVYXA PHARMA, LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e20d8ca3-8837-4003-8b01-1ebec342062a
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

@@ -1,4 +1,4 @@
-# Fulvestrant Injection, Solution
+# FULVESTRANT INJECTION, SOLUTION [DR.REDDY'S LABORATORIES INC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2fc17ba3-83c7-a2b4-8a75-6a0cb1e07682
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

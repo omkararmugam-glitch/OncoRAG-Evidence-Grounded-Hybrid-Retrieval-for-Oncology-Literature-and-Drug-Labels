@@ -1,4 +1,4 @@
-# Cisplatin Injection
+# CISPLATIN INJECTION [ACCORD HEALTHCARE INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b2b029f5-0d7e-4e7f-accc-b722aec34c68
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

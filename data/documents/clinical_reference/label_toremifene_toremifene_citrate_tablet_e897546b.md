@@ -1,4 +1,4 @@
-# Toremifene Citrate Tablet
+# TOREMIFENE CITRATE TABLET [NOVADOZ PHARMACEUTICALS LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e897546b-4136-4cb5-a262-d94cf3fa3298
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

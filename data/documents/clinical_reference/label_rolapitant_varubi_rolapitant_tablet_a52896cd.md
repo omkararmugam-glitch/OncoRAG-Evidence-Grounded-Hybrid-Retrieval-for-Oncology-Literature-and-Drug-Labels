@@ -1,4 +1,4 @@
-# Varubi (Rolapitant) Tablet
+# VARUBI (ROLAPITANT) TABLET [TERSERA THERAPEUTICS LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a52896cd-4a98-49b8-82db-bf1985a64d97
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

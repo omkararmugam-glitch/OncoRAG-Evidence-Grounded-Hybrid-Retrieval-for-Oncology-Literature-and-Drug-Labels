@@ -1,4 +1,4 @@
-# Inqovi (Cedazuridine And Decitabine) Tablet, Film Coated
+# INQOVI (CEDAZURIDINE AND DECITABINE) TABLET, FILM COATED [TAIHO PHARMACEUTICAL CO., LTD.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=91a0f80b-f865-4d06-a40d-4d148d99ee71
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

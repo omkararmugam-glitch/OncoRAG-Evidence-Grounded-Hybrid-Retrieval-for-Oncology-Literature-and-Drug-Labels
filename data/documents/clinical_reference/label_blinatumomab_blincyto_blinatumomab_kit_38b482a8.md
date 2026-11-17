@@ -1,4 +1,4 @@
-# Blincyto (Blinatumomab) Kit
+# BLINCYTO (BLINATUMOMAB) KIT [AMGEN, INC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=38b482a8-960b-4591-9857-5031ecb830aa
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

@@ -1,4 +1,4 @@
-# Paclitaxel Injection, Solution
+# PACLITAXEL INJECTION, SOLUTION, CONCENTRATE [TEVA PARENTERAL MEDICINES, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fbd32bd2-9685-41cb-bee2-730a45526b65
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

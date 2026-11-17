@@ -1,4 +1,4 @@
-# Ethyol (Amifostine) Injection
+# ETHYOL (AMIFOSTINE) INJECTION [LEGACY PHARMA USA INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a17563f2-d231-4385-bc94-0217be78b89d
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

@@ -1,4 +1,4 @@
-# Sorafenib Tablet, Film Coated
+# SORAFENIB TABLET, FILM COATED [DR.REDDYS LABORATORIES INC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=93f9c3b2-d4c5-80d3-5421-8b4c29fbf8a6
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

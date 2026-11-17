@@ -1,4 +1,4 @@
-# Anzemet (Dolasetron Mesylate) Tablet, Film Coated
+# ANZEMET (DOLASETRON MESYLATE) TABLET, FILM COATED [VALIDUS PHARMACEUTICALS LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=201b0eb8-4a1e-4e22-ab4b-addb642710d6
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

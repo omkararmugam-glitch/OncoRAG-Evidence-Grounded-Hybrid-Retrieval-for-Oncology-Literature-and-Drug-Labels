@@ -1,4 +1,4 @@
-# Doxorubicin Hydrochloride Injection, Suspension
+# DOXORUBICIN HYDROCHLORIDE INJECTION, SUSPENSION, LIPOSOMAL [BLUEPOINT LABORATORIES]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=55889588-c5f1-d9bc-e063-6294a90a5791
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

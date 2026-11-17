@@ -1,4 +1,4 @@
-# Elitek (Rasburicase) Kit
+# ELITEK (RASBURICASE) KIT [SANOFI-AVENTIS U.S. LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0ae10bc4-6b65-402f-9db5-2d7753054922
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

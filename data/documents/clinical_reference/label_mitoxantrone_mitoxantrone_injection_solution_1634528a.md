@@ -1,4 +1,4 @@
-# Mitoxantrone Injection, Solution
+# MITOXANTRONE INJECTION, SOLUTION, CONCENTRATE [MEITHEAL PHARMACEUTICALS INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1634528a-30c5-4309-acc8-4c0293ae14ae
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

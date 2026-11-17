@@ -1,4 +1,4 @@
-# Pomalidomide Capsule Pomalidomide Capsule
+# POMALIDOMIDE CAPSULE POMALIDOMIDE CAPSULE [SANDOZ INC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4fcd4978-b2d1-4d1a-b239-717cddb8be1f
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

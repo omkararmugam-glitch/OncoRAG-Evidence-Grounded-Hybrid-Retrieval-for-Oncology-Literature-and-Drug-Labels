@@ -1,4 +1,4 @@
-# Elzonris (Tagraxofusp) Injection, Solution
+# ELZONRIS (TAGRAXOFUSP) INJECTION, SOLUTION [STEMLINE THERAPEUTICS, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=80eb1080-fe20-4af0-b2a5-a67999923fa8
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

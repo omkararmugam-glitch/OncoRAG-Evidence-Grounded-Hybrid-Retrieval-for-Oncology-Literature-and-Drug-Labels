@@ -1,4 +1,4 @@
-# Megestrol Acetate Suspension
+# MEGESTROL ACETATE SUSPENSION [UPSHER-SMITH LABORATORIES, LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2dc921d5-e423-4379-a345-151e87d13651
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

@@ -1,4 +1,4 @@
-# Ogivri (Trastuzumab-Dkst) Kit Ogivri (Trastuzumab-Dkst) Injection, Powder
+# OGIVRI (TRASTUZUMAB-DKST) KIT OGIVRI (TRASTUZUMAB-DKST) INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [BIOCON BIOLOGICS INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b6465b44-a6dd-f99c-d009-6851cf05169c
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

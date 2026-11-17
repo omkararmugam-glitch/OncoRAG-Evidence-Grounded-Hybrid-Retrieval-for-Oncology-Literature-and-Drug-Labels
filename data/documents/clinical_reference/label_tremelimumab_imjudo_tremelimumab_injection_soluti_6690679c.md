@@ -1,4 +1,4 @@
-# Imjudo (Tremelimumab) Injection, Solution
+# IMJUDO (TREMELIMUMAB) INJECTION, SOLUTION [ASTRAZENECA PHARMACEUTICALS LP]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6690679c-be2f-4588-a2e4-89fff74dd6be
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

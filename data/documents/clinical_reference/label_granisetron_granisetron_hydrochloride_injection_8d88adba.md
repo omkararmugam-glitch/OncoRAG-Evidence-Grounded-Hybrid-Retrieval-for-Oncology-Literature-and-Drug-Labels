@@ -1,4 +1,4 @@
-# Granisetron Hydrochloride Injection, Solution
+# GRANISETRON HYDROCHLORIDE INJECTION, SOLUTION [MYLAN INSTITUTIONAL LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8d88adba-7f5e-4e97-84b3-6ca8ec98c023
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

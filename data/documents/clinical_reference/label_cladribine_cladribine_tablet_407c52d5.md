@@ -1,4 +1,4 @@
-# Cladribine Tablet
+# CLADRIBINE TABLET [APOTEX CORP.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=407c52d5-6498-7da5-da35-acc9ca73ced3
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

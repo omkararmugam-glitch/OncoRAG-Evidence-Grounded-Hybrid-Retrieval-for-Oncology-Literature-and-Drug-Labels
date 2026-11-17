@@ -1,4 +1,4 @@
-# Lenvima (Lenvatinib) Capsule Lenvima (Lenvatinib) Kit
+# LENVIMA (LENVATINIB) CAPSULE LENVIMA (LENVATINIB) KIT [EISAI INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f4bedd21-efde-44c6-9d9c-b48b78d7ed1e
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

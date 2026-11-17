@@ -1,4 +1,4 @@
-# Capecitabine Tablet, Film Coated
+# CAPECITABINE TABLET, FILM COATED [ASCEND LABORATORIES, LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=06a88b03-6c06-4dae-b3bc-1e8dd81c9067
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

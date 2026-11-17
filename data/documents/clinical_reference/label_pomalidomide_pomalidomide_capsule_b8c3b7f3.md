@@ -1,4 +1,4 @@
-# Pomalidomide Capsule
+# POMALIDOMIDE CAPSULE [NOVADOZ PHARMACEUTICALS LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b8c3b7f3-7e72-47af-be23-133e7bb3db59
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

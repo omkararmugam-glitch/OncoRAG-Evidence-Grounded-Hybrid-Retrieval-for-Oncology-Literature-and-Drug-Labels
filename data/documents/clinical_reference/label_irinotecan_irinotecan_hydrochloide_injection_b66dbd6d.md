@@ -1,4 +1,4 @@
-# Irinotecan Hydrochloide Injection
+# IRINOTECAN HYDROCHLOIDE INJECTION [BLUEPOINT LABORATORIES]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b66dbd6d-6ccb-ce9d-e053-2995a90a4c3c
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

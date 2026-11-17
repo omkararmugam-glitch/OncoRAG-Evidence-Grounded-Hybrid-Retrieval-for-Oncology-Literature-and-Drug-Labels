@@ -1,4 +1,4 @@
-# Azacitidine Injection, Powder
+# AZACITIDINE INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [BLUEPOINT LABORATORIES.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cd9db533-8a49-4d01-99e2-b2db8db1ed38
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

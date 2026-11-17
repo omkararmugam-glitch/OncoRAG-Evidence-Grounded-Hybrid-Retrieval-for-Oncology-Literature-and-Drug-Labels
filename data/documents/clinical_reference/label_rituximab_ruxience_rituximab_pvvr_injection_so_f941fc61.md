@@ -1,4 +1,4 @@
-# Ruxience (Rituximab-Pvvr) Injection, Solution
+# RUXIENCE (RITUXIMAB-PVVR) INJECTION, SOLUTION [PFIZER LABORATORIES DIV PFIZER INC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f941fc61-f7a3-4e4a-ab7c-87c1667fa05b
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

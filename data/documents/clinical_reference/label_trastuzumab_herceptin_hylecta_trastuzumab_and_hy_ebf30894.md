@@ -1,4 +1,4 @@
-# Herceptin Hylecta (Trastuzumab And Hyaluronidase-Oysk) Injection, Solution
+# HERCEPTIN HYLECTA (TRASTUZUMAB AND HYALURONIDASE-OYSK) INJECTION, SOLUTION [GENENTECH, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ebf30894-41cf-480c-8bc3-56f592a13813
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

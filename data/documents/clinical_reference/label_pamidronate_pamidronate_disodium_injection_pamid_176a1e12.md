@@ -1,4 +1,4 @@
-# Pamidronate Disodium Injection Pamidronate Disodium (Pamidronate Disodium Injection) Injection
+# PAMIDRONATE DISODIUM INJECTION PAMIDRONATE DISODIUM (PAMIDRONATE DISODIUM INJECTION) INJECTION [AKORN-STRIDES, LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=176a1e12-a9a1-4901-8900-a530f7937f03
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

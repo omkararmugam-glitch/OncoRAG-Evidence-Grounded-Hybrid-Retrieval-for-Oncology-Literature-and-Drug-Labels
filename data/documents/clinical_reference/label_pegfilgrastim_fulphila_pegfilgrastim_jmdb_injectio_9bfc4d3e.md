@@ -1,4 +1,4 @@
-# Fulphila (Pegfilgrastim-Jmdb) Injection
+# FULPHILA (PEGFILGRASTIM-JMDB) INJECTION [BIOCON BIOLOGICS INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9bfc4d3e-6120-7fec-f1d6-0b3743752034
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

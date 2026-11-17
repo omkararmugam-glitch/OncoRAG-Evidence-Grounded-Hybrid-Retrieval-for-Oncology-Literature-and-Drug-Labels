@@ -1,4 +1,4 @@
-# Eribulin Mesylate Injection
+# ERIBULIN MESYLATE INJECTION [APOTEX CORP.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7752b084-cdc7-6eac-e294-e45db82c372a
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

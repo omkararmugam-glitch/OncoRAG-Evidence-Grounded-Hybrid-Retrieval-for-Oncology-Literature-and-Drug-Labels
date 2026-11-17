@@ -1,4 +1,4 @@
-# Sutent (Sunitinib Malate) Capsule
+# SUTENT (SUNITINIB MALATE) CAPSULE [PFIZER LABORATORIES DIV PFIZER INC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=43a4d7f8-48ae-4a63-9108-2fa8e3ea9d9c
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

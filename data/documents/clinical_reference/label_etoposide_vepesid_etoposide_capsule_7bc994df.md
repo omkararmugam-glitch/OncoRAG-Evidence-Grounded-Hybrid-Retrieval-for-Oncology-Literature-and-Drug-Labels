@@ -1,4 +1,4 @@
-# Vepesid (Etoposide) Capsule
+# VEPESID (ETOPOSIDE) CAPSULE [ONESOURCE SPECIALTY PHARMA LIMITED]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7bc994df-ee84-4ed7-80fa-737f70918953
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

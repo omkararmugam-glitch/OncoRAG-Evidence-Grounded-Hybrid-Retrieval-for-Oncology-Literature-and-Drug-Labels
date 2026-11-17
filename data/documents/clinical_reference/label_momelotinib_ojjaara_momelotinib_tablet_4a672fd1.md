@@ -1,4 +1,4 @@
-# Ojjaara (Momelotinib) Tablet
+# OJJAARA (MOMELOTINIB) TABLET [GLAXOSMITHKLINE LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4a672fd1-eb7b-4aa9-9b23-845e4b5dc400
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

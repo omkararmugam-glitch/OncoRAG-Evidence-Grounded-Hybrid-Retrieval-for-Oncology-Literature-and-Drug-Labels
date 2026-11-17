@@ -1,4 +1,4 @@
-# Arsenic Trioxide Injection, Solution
+# ARSENIC TRIOXIDE INJECTION, SOLUTION [NORDIC PHARMA, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d1e2107c-26c3-40fc-978e-0ba5b84098ac
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

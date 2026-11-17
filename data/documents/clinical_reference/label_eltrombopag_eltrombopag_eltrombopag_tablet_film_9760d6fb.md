@@ -1,4 +1,4 @@
-# Eltrombopag (Eltrombopag) Tablet, Film Coated
+# ELTROMBOPAG (ELTROMBOPAG) TABLET, FILM COATED [QUALLENT PHARMACEUTICALS HEALTH LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9760d6fb-9e64-40c0-9f66-d9b92b89e762
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

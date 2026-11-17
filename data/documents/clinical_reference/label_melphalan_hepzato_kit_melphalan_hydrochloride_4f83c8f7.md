@@ -1,4 +1,4 @@
-# Hepzato Kit (Melphalan Hydrochloride Injection, Powder
+# HEPZATO KIT (MELPHALAN HYDROCHLORIDE INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION) KIT [DELCATH SYSTEMS, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4f83c8f7-4cc0-4219-88d5-7cfddce91198
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

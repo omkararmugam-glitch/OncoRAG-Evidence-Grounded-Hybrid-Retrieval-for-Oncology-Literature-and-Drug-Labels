@@ -1,4 +1,4 @@
-# Valstar (Valrubicin) Solution, Concentrate
+# VALSTAR (VALRUBICIN) SOLUTION, CONCENTRATE [ENDO USA, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e96f30a0-6662-11de-8f80-0002a5d5c51b
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

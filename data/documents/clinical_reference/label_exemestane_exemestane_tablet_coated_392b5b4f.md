@@ -1,4 +1,4 @@
-# Exemestane Tablet, Coated
+# EXEMESTANE TABLET, COATED [OPKO PHARMACEUTICALS, LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=392b5b4f-3fb4-4ba7-a15a-6022298db719
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

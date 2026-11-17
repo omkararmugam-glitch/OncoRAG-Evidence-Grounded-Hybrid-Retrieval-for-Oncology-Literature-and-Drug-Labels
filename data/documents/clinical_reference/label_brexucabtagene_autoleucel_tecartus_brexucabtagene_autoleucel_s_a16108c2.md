@@ -1,4 +1,4 @@
-# Tecartus (Brexucabtagene Autoleucel) Suspension
+# TECARTUS (BREXUCABTAGENE AUTOLEUCEL) SUSPENSION [KITE PHARMA, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a16108c2-7ca7-45af-965e-54bda4713022
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

@@ -1,4 +1,4 @@
-# Doxil (Doxorubicin Hydrochloride) Injection, Suspension
+# DOXIL (DOXORUBICIN HYDROCHLORIDE) INJECTION, SUSPENSION, LIPOSOMAL [BAXTER HEALTHCARE COMPANY]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1c153e9e-4cf2-4ac7-9cf9-16f9b48d7dce
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

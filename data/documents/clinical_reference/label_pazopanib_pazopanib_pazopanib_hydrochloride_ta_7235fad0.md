@@ -1,4 +1,4 @@
-# Pazopanib (Pazopanib Hydrochloride) Tablet, Film Coated
+# PAZOPANIB (PAZOPANIB HYDROCHLORIDE) TABLET, FILM COATED [TORRENT PHARMACEUTICALS LIMITED]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7235fad0-eb5b-4fdf-a362-c8c65c9bfe1d
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

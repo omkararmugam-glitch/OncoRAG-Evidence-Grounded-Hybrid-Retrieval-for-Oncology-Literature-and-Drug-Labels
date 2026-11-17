@@ -1,4 +1,4 @@
-# Danyelza (Naxitamab) Injection
+# DANYELZA (NAXITAMAB) INJECTION [Y-MABS THERAPEUTICS, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=29a80c6b-8bad-4650-8c7f-f18490c868ec
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

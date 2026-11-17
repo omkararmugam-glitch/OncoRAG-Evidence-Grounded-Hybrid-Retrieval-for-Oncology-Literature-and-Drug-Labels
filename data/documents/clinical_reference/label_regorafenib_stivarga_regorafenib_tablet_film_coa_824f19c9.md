@@ -1,4 +1,4 @@
-# Stivarga (Regorafenib) Tablet, Film Coated
+# STIVARGA (REGORAFENIB) TABLET, FILM COATED [BAYER HEALTHCARE PHARMACEUTICALS INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=824f19c9-0546-4a8a-8d8f-c4055c04f7c7
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

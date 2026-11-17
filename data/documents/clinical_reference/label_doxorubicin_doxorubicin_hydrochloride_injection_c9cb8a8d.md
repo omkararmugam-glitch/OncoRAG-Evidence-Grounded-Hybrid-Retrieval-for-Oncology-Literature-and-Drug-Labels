@@ -1,4 +1,4 @@
-# Doxorubicin Hydrochloride Injection, Suspension
+# DOXORUBICIN HYDROCHLORIDE INJECTION, SUSPENSION, LIPOSOMAL [ALEMBIC PHARMACEUTICALS INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c9cb8a8d-944f-4fe1-bfba-c55904a79fda
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

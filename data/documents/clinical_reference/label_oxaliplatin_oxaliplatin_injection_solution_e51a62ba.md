@@ -1,4 +1,4 @@
-# Oxaliplatin Injection, Solution
+# OXALIPLATIN INJECTION, SOLUTION, CONCENTRATE [HOSPIRA, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e51a62ba-d163-4c57-835c-8c86cf097e40
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

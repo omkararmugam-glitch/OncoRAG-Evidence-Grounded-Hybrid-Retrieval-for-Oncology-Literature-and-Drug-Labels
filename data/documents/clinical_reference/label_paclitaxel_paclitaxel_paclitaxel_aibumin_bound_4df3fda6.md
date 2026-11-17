@@ -1,4 +1,4 @@
-# Paclitaxel (Paclitaxel (Aibumin-Bound)) Injection, Powder
+# PACLITAXEL (PACLITAXEL (AIBUMIN-BOUND)) INJECTION, POWDER, LYOPHILIZED, FOR SUSPENSION [NINGBO SHUANGCHENG PHARMACEUTICAL CO., LTD]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4df3fda6-0b29-420e-ab91-81441ce914ed
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

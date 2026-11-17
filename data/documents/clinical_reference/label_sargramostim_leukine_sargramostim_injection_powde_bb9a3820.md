@@ -1,4 +1,4 @@
-# Leukine (Sargramostim) Injection, Powder
+# LEUKINE (SARGRAMOSTIM) INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [PARTNER THERAPEUTICS, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bb9a3820-f31a-4dd9-bef4-97094c01a398
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

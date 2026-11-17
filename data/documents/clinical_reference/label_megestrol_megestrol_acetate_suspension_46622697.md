@@ -1,4 +1,4 @@
-# Megestrol Acetate Suspension
+# MEGESTROL ACETATE SUSPENSION [PAI HOLDINGS, LLC DBA PAI PHARMA]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=46622697-2c51-44d5-9f1f-e48f8526f132
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

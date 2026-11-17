@@ -1,4 +1,4 @@
-# Nyvepria (Pegfilgrastim-Apgf) Injection, Solution
+# NYVEPRIA (PEGFILGRASTIM-APGF) INJECTION, SOLUTION [PFIZER LABORATORIES DIV PFIZER INC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=99d30b99-2743-446b-98f3-0430bf4ea869
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

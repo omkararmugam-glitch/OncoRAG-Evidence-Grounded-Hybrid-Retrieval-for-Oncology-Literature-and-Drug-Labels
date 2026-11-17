@@ -1,4 +1,4 @@
-# Syndros (Dronabinol) Solution
+# SYNDROS (DRONABINOL) SOLUTION [BENUVIA OPERATIONS, LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a7801c70-995d-46a2-91ee-141ef427c6b5
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

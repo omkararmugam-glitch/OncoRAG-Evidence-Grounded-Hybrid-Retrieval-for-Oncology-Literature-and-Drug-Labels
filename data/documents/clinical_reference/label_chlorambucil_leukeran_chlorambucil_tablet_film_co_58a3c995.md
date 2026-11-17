@@ -1,4 +1,4 @@
-# Leukeran (Chlorambucil) Tablet, Film Coated
+# LEUKERAN (CHLORAMBUCIL) TABLET, FILM COATED [WAYLIS THERAPEUTICS LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=58a3c995-5ad6-465d-8437-5970c9088213
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

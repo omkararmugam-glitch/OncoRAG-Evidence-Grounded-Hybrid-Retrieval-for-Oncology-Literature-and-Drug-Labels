@@ -1,4 +1,4 @@
-# Imlygic (Talimogene Laherparepvec) Injection, Suspension
+# IMLYGIC (TALIMOGENE LAHERPAREPVEC) INJECTION, SUSPENSION [AMGEN INC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=64ffb680-ea8c-42fc-9649-9e8c0eb77ddb
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

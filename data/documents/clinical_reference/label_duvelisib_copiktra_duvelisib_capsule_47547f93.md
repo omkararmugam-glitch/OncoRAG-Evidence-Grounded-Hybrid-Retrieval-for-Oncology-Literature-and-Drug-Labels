@@ -1,4 +1,4 @@
-# Copiktra (Duvelisib) Capsule
+# COPIKTRA (DUVELISIB) CAPSULE [VERASTEM, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=47547f93-489c-4298-aeea-d6a37ca6cb1d
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

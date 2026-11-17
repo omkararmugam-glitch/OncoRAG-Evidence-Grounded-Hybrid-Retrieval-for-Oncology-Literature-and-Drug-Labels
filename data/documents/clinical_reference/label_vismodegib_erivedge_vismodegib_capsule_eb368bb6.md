@@ -1,4 +1,4 @@
-# Erivedge (Vismodegib) Capsule
+# ERIVEDGE (VISMODEGIB) CAPSULE [GENENTECH, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=eb368bb6-80e3-4df9-8a85-91df0a2ada6a
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

@@ -1,4 +1,4 @@
-# Tukysa (Tucatinib) Tablet
+# TUKYSA (TUCATINIB) TABLET [SEAGEN INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f27eb1b9-b7fc-424e-988f-84dd7bb195a3
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

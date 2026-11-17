@@ -1,4 +1,4 @@
-# Thiotepa Injection, Powder
+# THIOTEPA INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [GLAND PHARMA LIMITED]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6cd6ae89-c553-4328-9262-4363610a1f19
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

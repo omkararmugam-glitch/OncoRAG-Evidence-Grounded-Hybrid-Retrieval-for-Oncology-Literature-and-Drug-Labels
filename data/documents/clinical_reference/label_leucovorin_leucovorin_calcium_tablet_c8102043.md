@@ -1,4 +1,4 @@
-# Leucovorin Calcium Tablet
+# LEUCOVORIN CALCIUM TABLET [LEADING PHARMA, LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c8102043-79f2-421a-b849-94bac19007a6
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

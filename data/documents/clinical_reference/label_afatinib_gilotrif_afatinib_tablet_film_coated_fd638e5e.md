@@ -1,4 +1,4 @@
-# Gilotrif (Afatinib) Tablet, Film Coated
+# GILOTRIF (AFATINIB) TABLET, FILM COATED [BOEHRINGER INGELHEIM PHARMACEUTICALS, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fd638e5e-8032-e7ca-0179-95e96ab5d387
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

@@ -1,4 +1,4 @@
-# Daunorubicin Hydrochloride Injection, Solution
+# DAUNORUBICIN HYDROCHLORIDE INJECTION, SOLUTION [HISUN PHARMACEUTICALS USA, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f4312095-3c21-296b-e053-2995a90a0d9c
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

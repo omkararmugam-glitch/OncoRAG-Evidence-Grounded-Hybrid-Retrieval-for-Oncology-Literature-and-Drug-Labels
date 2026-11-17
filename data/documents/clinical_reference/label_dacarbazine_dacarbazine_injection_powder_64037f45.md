@@ -1,4 +1,4 @@
-# Dacarbazine Injection, Powder
+# DACARBAZINE INJECTION, POWDER, FOR SOLUTION [MEITHEAL PHARMACEUTICALS INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=64037f45-6245-49f0-9ae8-18d75753ae1f
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

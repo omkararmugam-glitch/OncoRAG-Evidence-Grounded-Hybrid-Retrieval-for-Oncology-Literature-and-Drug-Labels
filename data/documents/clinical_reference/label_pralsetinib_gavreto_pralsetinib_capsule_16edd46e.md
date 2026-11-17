@@ -1,4 +1,4 @@
-# Gavreto (Pralsetinib) Capsule
+# GAVRETO (PRALSETINIB) CAPSULE [RIGEL PHARMACEUTICALS, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=16edd46e-28b8-f06d-e063-6394a90ae31b
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

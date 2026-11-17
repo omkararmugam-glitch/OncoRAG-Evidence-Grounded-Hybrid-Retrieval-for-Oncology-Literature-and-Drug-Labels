@@ -1,4 +1,4 @@
-# Myleran (Busulfan) Tablet, Film Coated
+# MYLERAN (BUSULFAN) TABLET, FILM COATED [WAYLIS THERAPEUTICS LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2da33e5b-dcfb-4cdf-b163-50398e42f41c
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

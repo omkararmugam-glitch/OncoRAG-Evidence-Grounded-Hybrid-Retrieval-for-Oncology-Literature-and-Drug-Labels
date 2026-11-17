@@ -1,4 +1,4 @@
-# Bortezomib Injection, Powder
+# BORTEZOMIB INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [AVENACY, LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=decb5d94-2ea2-48d8-b08b-3196b24c0ed3
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

@@ -1,4 +1,4 @@
-# Retacrit (Epoetin Alfa-Epbx) Injection, Solution
+# RETACRIT (EPOETIN ALFA-EPBX) INJECTION, SOLUTION [VIFOR (INTERNATIONAL) INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e6e4dd0c-25ca-40b2-ba6b-6138a68621fe
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

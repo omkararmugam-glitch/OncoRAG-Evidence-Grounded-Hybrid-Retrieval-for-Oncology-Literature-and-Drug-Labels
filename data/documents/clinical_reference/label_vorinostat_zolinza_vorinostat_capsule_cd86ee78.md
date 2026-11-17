@@ -1,4 +1,4 @@
-# Zolinza (Vorinostat) Capsule
+# ZOLINZA (VORINOSTAT) CAPSULE [MERCK SHARP & DOHME LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cd86ee78-2781-468b-930c-3c4677bcc092
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

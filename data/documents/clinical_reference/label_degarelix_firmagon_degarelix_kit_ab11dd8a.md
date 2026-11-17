@@ -1,4 +1,4 @@
-# Firmagon (Degarelix) Kit
+# FIRMAGON (DEGARELIX) KIT [FERRING PHARMACEUTICALS INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ab11dd8a-0fd9-4013-89ab-e114557c7e4b
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

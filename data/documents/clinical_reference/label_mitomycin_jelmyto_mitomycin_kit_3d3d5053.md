@@ -1,4 +1,4 @@
-# Jelmyto (Mitomycin) Kit
+# JELMYTO (MITOMYCIN) KIT [UROGEN PHARMA, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3d3d5053-5427-4a68-a40b-edb60699521e
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

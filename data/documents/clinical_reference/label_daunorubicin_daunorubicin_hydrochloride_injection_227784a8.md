@@ -1,4 +1,4 @@
-# Daunorubicin Hydrochloride Injection
+# DAUNORUBICIN HYDROCHLORIDE INJECTION [HIKMA PHARMACEUTICALS USA INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=227784a8-ce68-4dd4-8ac5-a65265969677
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

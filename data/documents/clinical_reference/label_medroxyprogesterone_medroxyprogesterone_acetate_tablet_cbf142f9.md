@@ -1,4 +1,4 @@
-# Medroxyprogesterone Acetate Tablet
+# MEDROXYPROGESTERONE ACETATE TABLET [AMERICAN HEALTH PACKAGING]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cbf142f9-9af3-4d79-9343-0ab42d6dbe9f
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

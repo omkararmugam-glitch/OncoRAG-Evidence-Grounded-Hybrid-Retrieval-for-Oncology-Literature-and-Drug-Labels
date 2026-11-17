@@ -1,4 +1,4 @@
-# Leuprolide Acetate Kit
+# LEUPROLIDE ACETATE KIT [MEITHEAL PHARMACEUTICALS INC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d6bd26bd-b8d8-4c5a-bc5c-7b8a1efaa584
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

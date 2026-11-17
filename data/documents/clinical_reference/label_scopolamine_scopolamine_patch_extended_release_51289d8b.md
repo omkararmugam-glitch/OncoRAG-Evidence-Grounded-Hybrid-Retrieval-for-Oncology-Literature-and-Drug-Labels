@@ -1,4 +1,4 @@
-# Scopolamine Patch, Extended Release
+# SCOPOLAMINE PATCH, EXTENDED RELEASE [NUCARE PHARMACEUTICALS, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=51289d8b-f7e3-a3e0-e063-6294a90add43
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

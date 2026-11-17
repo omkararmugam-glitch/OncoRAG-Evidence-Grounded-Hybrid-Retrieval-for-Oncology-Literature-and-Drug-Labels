@@ -1,4 +1,4 @@
-# Imdelltra (Amg757) (Tarlatamab-Dlle) Kit
+# IMDELLTRA (AMG757) (TARLATAMAB-DLLE) KIT [AMGEN, INC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1e7b6163-5d83-42ea-82c9-cf7620cdc782
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

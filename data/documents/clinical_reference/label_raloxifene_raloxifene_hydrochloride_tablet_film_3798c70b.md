@@ -1,4 +1,4 @@
-# Raloxifene Hydrochloride Tablet, Film Coated
+# RALOXIFENE HYDROCHLORIDE TABLET, FILM COATED [AMNEAL PHARMACEUTICALS LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3798c70b-a4b0-4811-9788-e4c9cff47ebe
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

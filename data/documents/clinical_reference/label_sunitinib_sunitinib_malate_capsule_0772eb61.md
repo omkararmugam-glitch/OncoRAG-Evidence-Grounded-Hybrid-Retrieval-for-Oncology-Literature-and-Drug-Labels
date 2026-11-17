@@ -1,4 +1,4 @@
-# Sunitinib Malate Capsule
+# SUNITINIB MALATE CAPSULE [AVKARE]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0772eb61-ca42-39de-e063-6294a90a6632
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

@@ -1,4 +1,4 @@
-# Tamoxifen Citrate Tablet
+# TAMOXIFEN CITRATE TABLET [BRYANT RANCH PREPACK]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8c0eb763-420a-4106-ba56-526b53a7f72b
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

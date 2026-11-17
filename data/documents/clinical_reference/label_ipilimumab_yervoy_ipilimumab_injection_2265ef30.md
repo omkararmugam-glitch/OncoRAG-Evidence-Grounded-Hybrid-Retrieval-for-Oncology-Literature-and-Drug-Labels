@@ -1,4 +1,4 @@
-# Yervoy (Ipilimumab) Injection
+# YERVOY (IPILIMUMAB) INJECTION [E.R. SQUIBB & SONS, L.L.C.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2265ef30-253e-11df-8a39-0800200c9a66
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

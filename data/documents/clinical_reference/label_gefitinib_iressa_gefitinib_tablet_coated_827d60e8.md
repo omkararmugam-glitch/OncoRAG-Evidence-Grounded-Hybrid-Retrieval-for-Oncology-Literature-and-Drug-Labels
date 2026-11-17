@@ -1,4 +1,4 @@
-# Iressa (Gefitinib) Tablet, Coated
+# IRESSA (GEFITINIB) TABLET, COATED [ASTRAZENECA PHARMACEUTICALS LP]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=827d60e8-7e07-41b7-c28b-49ef1c4a5a41
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

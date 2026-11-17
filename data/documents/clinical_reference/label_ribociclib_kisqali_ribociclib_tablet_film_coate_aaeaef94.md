@@ -1,4 +1,4 @@
-# Kisqali (Ribociclib) Tablet, Film Coated
+# KISQALI (RIBOCICLIB) TABLET, FILM COATED [NOVARTIS PHARMACEUTICALS CORPORATION]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=aaeaef94-f3f5-4367-8ea2-b181d7be2da8
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

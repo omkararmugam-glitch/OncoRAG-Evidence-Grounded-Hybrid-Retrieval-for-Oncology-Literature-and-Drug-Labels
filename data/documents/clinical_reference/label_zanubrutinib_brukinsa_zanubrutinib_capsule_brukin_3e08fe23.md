@@ -1,4 +1,4 @@
-# Brukinsa (Zanubrutinib) Capsule Brukinsa (Zanubrutinib) Tablet, Film Coated
+# BRUKINSA (ZANUBRUTINIB) CAPSULE BRUKINSA (ZANUBRUTINIB) TABLET, FILM COATED [BEONE MEDICINES USA, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3e08fe23-d70e-424c-bc51-1222e320f902
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

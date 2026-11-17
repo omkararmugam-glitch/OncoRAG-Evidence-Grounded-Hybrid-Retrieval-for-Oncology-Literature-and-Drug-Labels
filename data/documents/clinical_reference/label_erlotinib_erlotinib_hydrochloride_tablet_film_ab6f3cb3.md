@@ -1,4 +1,4 @@
-# Erlotinib Hydrochloride Tablet, Film Coated
+# ERLOTINIB HYDROCHLORIDE TABLET, FILM COATED [ALEMBIC PHARMACEUTICALS LIMITED]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ab6f3cb3-34a8-4492-a5d7-fb6b055a2d6b
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

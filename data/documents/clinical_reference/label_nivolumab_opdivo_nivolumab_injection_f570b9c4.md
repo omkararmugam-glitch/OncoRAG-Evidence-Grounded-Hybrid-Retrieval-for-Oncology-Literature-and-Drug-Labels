@@ -1,4 +1,4 @@
-# Opdivo (Nivolumab) Injection
+# OPDIVO (NIVOLUMAB) INJECTION [E.R. SQUIBB & SONS, L.L.C.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f570b9c4-6846-4de2-abfa-4d0a4ae4e394
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

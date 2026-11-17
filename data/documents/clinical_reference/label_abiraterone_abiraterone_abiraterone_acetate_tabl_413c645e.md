@@ -1,4 +1,4 @@
-# Abiraterone (Abiraterone Acetate) Tablet
+# ABIRATERONE (ABIRATERONE ACETATE) TABLET [PD-RX PHARMACEUTICALS, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=413c645e-074d-4276-b39a-d83521077602
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

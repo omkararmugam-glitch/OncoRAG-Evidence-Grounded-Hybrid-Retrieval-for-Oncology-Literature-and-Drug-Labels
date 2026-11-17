@@ -1,4 +1,4 @@
-# Neomycin Polymyxin B Sulfates And Dexamethasone (Neomycin Sulfate, Polymyxin B Sulfate And Dexamethasone) Suspension/ Drops
+# NEOMYCIN POLYMYXIN B SULFATES AND DEXAMETHASONE (NEOMYCIN SULFATE, POLYMYXIN B SULFATE AND DEXAMETHASONE) SUSPENSION/ DROPS [SPORTPHARM LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d35d9fbb-4dd6-4565-9d5a-a14ceaafc021
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

@@ -1,4 +1,4 @@
-# Alunbrig (Brigatinib) Tablet, Film Coated Alunbrig (Brigatinib) Kit
+# ALUNBRIG (BRIGATINIB) TABLET, FILM COATED ALUNBRIG (BRIGATINIB) KIT [TAKEDA PHARMACEUTICALS AMERICA, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0fe9ff20-d402-41f3-bc1e-7002ea7007db
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

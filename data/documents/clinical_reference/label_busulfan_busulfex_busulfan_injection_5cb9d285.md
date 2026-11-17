@@ -1,4 +1,4 @@
-# Busulfex (Busulfan) Injection
+# BUSULFEX (BUSULFAN) INJECTION [OTSUKA AMERICA PHARMACEUTICAL, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5cb9d285-1803-4a99-946a-d0b239b32df6
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

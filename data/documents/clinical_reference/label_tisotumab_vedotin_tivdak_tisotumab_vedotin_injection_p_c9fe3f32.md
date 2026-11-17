@@ -1,4 +1,4 @@
-# Tivdak (Tisotumab Vedotin) Injection, Powder
+# TIVDAK (TISOTUMAB VEDOTIN) INJECTION, POWDER, FOR SOLUTION [SEAGEN INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c9fe3f32-4219-466e-acb9-3f609b4f4df1
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

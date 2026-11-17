@@ -1,4 +1,4 @@
-# Thiotepa Injection, Powder
+# THIOTEPA INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [DR.REDDY'S LABORATORIES INC.,]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0def6a5e-4bf5-b1fd-47b7-0f17ecfd9bc2
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

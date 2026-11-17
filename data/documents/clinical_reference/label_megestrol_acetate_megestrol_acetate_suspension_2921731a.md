@@ -1,4 +1,4 @@
-# Megestrol Acetate Suspension
+# MEGESTROL ACETATE SUSPENSION [AMERICAN HEALTH PACKAGING]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2921731a-6866-4dc8-8f6b-b636abf7bcf8
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

@@ -1,4 +1,4 @@
-# Thiotepa Injection, Powder
+# THIOTEPA INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [SAGENT PHARMACEUTICALS]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=448c29f1-6d9c-4f8e-8a69-9b85e973e728
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

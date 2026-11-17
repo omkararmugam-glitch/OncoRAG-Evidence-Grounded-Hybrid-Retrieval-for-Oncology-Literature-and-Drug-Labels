@@ -1,4 +1,4 @@
-# Zejula (Niraparib) Tablet, Film Coated
+# ZEJULA (NIRAPARIB) TABLET, FILM COATED [GLAXOSMITHKLINE LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b7f675e2-159c-490c-b6f4-3f16d9492b7d
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

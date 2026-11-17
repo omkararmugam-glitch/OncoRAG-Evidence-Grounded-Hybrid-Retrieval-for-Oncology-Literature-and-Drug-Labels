@@ -1,4 +1,4 @@
-# Leuprolide Acetate Injection
+# LEUPROLIDE ACETATE INJECTION [ENDO USA, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=290b0716-2fd5-43a1-8d3c-4857c1b2eefa
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

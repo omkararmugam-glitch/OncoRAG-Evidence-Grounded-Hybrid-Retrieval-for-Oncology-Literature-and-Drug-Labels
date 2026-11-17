@@ -1,4 +1,4 @@
-# Plegridy (Peginterferon Beta-1A) Injection, Solution Plegridy Pen (Peginterferon Beta-1A) Injection
+# PLEGRIDY (PEGINTERFERON BETA-1A) INJECTION, SOLUTION PLEGRIDY PEN (PEGINTERFERON BETA-1A) INJECTION, SOLUTION PLEGRIDY (PEGINTERFERON BETA-1A) KIT [BIOGEN INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=08f0ea03-4e6d-195d-aef4-886e32befa95
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

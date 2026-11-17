@@ -1,4 +1,4 @@
-# Trelstar (Triptorelin Pamoate) Kit
+# TRELSTAR (TRIPTORELIN PAMOATE) KIT [VERITY PHARMACEUTICALS INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b1b84d62-a369-a4b7-5c41-dd1f553a18f3
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

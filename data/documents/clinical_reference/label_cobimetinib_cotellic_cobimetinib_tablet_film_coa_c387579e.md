@@ -1,4 +1,4 @@
-# Cotellic (Cobimetinib) Tablet, Film Coated
+# COTELLIC (COBIMETINIB) TABLET, FILM COATED [GENENTECH, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c387579e-cee0-4334-bd1e-73f93ac1bde6
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

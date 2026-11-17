@@ -1,4 +1,4 @@
-# Fosaprepitant Injection, Powder
+# FOSAPREPITANT INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [DR. REDDY'S LABORATORIES INC.,]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d624667d-ee3b-3501-53fe-da453352042d
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

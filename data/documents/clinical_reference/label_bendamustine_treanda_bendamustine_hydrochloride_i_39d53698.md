@@ -1,4 +1,4 @@
-# Treanda (Bendamustine Hydrochloride) Injection, Solution
+# TREANDA (BENDAMUSTINE HYDROCHLORIDE) INJECTION, SOLUTION, CONCENTRATE TREANDA (BENDAMUSTINE HYDROCHLORIDE) INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [CEPHALON, LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=39d53698-57fa-7c99-fc5b-f52a55684826
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

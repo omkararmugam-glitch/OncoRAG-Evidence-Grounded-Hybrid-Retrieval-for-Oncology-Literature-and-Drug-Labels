@@ -1,4 +1,4 @@
-# Bosutinib Tablet, Film Coated
+# BOSUTINIB TABLET, FILM COATED [DR. REDDY'S LABORATORIES INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cb7a8d1d-07c0-462d-960f-214d44705e76
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

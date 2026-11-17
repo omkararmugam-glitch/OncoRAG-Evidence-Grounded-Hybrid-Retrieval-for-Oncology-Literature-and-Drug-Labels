@@ -1,4 +1,4 @@
-# Dexrazoxane Injection, Powder
+# DEXRAZOXANE INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [NOVADOZ PHARMACEUTICALS LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a7c01089-85f5-40aa-b679-f53a425b4d68
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

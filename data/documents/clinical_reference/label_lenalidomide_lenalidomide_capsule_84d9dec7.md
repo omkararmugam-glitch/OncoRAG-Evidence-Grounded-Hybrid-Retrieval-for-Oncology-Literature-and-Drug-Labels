@@ -1,4 +1,4 @@
-# Lenalidomide Capsule
+# LENALIDOMIDE CAPSULE [SUN PHARMACEUTICAL INDUSTRIES, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=84d9dec7-9250-4dbd-9a0d-23e75f111892
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

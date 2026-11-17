@@ -1,4 +1,4 @@
-# Valrubicin Intravesical Solution Solution, Concentrate
+# VALRUBICIN INTRAVESICAL SOLUTION SOLUTION, CONCENTRATE [HIKMA PHARMACEUTICALS USA INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8739ae02-e4c5-0fa2-e053-2a91aa0a1b74
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

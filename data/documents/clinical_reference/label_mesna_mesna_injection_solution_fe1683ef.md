@@ -1,4 +1,4 @@
-# Mesna Injection, Solution
+# MESNA INJECTION, SOLUTION [BAXTER HEALTHCARE COMPANY]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fe1683ef-0569-411e-8188-0499884632ad
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

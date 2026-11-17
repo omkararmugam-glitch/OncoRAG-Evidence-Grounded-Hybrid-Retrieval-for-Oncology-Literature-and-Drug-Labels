@@ -1,4 +1,4 @@
-# Altreno (Tretinoin) Lotion
+# ALTRENO (TRETINOIN) LOTION [BAUSCH HEALTH US, LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1412aba5-71aa-4cce-8db4-c189bed1852c
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

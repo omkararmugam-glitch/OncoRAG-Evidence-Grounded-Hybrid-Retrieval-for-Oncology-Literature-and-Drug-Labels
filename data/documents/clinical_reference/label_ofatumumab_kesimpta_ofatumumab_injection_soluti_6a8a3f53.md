@@ -1,4 +1,4 @@
-# Kesimpta (Ofatumumab) Injection, Solution
+# KESIMPTA (OFATUMUMAB) INJECTION, SOLUTION [NOVARTIS PHARMACEUTICALS CORPORATION]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6a8a3f53-2062-48ff-9dbe-b939df133ca3
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

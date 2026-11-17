@@ -1,4 +1,4 @@
-# Sunitinib Malate Capsule
+# SUNITINIB MALATE CAPSULE [TEVA PHARMACEUTICALS USA, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a9479e5f-914f-46ca-95c1-327c66457e47
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

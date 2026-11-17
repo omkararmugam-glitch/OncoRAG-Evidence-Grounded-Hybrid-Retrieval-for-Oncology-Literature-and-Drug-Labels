@@ -1,4 +1,4 @@
-# Carmustine (Carmustine) Kit
+# CARMUSTINE (CARMUSTINE) KIT [HERITAGE PHARMACEUTICALS INC. D/B/A AVET PHARMACEUTICALS INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b9b47082-32ee-4abb-a7b2-52292894d3f8
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

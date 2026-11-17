@@ -1,4 +1,4 @@
-# Topotecan Hydrochloride Injection, Powder
+# TOPOTECAN HYDROCHLORIDE INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [ACTAVIS PHARMA, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=996430c0-ee26-4ed9-82b8-a8b645becba6
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

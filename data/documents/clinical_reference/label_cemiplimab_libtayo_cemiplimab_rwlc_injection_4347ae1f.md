@@ -1,4 +1,4 @@
-# Libtayo (Cemiplimab-Rwlc) Injection
+# LIBTAYO (CEMIPLIMAB-RWLC) INJECTION [REGENERON PHARMACEUTICALS, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4347ae1f-d397-4f18-8b70-03897e1c054a
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

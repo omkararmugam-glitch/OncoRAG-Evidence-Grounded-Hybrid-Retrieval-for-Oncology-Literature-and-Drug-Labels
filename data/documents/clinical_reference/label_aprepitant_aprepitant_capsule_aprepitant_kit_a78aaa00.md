@@ -1,4 +1,4 @@
-# Aprepitant Capsule Aprepitant Kit
+# APREPITANT CAPSULE APREPITANT KIT [BLUEPOINT LABORATORIES]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a78aaa00-a46b-4f9e-a415-2fca9e9a4fb4
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

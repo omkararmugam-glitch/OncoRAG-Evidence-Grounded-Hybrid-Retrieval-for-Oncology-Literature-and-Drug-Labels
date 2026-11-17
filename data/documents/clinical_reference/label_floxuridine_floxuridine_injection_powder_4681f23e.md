@@ -1,4 +1,4 @@
-# Floxuridine Injection, Powder
+# FLOXURIDINE INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [JND THERAPEUTICS, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4681f23e-6b5e-433b-b245-3d0b4e64ebb2
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

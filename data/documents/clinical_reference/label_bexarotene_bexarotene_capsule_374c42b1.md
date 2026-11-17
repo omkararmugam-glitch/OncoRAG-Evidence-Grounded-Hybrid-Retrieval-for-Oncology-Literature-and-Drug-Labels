@@ -1,4 +1,4 @@
-# Bexarotene Capsule
+# BEXAROTENE CAPSULE [CAMBER PHARMACEUTICALS, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=374c42b1-3d7f-4ca3-9d3a-2a111286f7ca
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

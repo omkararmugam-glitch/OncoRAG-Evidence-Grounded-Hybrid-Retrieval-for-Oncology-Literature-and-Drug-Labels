@@ -1,4 +1,4 @@
-# Rozlytrek (Entrectinib) Capsule Rozlytrek (Entrectinib) Pellet
+# ROZLYTREK (ENTRECTINIB) CAPSULE ROZLYTREK (ENTRECTINIB) PELLET [GENENTECH, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c7c71b0c-2549-4495-86b6-c2807fa54908
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

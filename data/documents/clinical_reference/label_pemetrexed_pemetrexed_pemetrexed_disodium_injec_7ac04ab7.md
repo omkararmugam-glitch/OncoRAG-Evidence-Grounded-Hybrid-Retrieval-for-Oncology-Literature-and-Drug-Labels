@@ -1,4 +1,4 @@
-# Pemetrexed (Pemetrexed Disodium) Injection, Solution
+# PEMETREXED (PEMETREXED DISODIUM) INJECTION, SOLUTION [SANDOZ INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7ac04ab7-7f8c-46ce-ab56-a7a08cd02ab3
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

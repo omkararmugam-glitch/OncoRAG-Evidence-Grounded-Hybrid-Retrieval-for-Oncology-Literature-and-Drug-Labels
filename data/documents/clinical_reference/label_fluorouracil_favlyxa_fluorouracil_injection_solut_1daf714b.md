@@ -1,4 +1,4 @@
-# Favlyxa (Fluorouracil) Injection, Solution
+# FAVLYXA (FLUOROURACIL) INJECTION, SOLUTION [AVYXA PHARMA, LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1daf714b-704c-4bcc-b6e0-6f0eb2bfe66b
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

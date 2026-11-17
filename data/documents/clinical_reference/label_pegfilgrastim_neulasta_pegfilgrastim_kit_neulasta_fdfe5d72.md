@@ -1,4 +1,4 @@
-# Neulasta (Pegfilgrastim) Kit Neulasta (Pegfilgrastim) Injection Neulasta (Pegfilgrastim) Solution
+# NEULASTA (PEGFILGRASTIM) KIT NEULASTA (PEGFILGRASTIM) INJECTION NEULASTA (PEGFILGRASTIM) SOLUTION [AMGEN, INC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fdfe5d72-6b80-435a-afa4-c5d74dd852ce
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

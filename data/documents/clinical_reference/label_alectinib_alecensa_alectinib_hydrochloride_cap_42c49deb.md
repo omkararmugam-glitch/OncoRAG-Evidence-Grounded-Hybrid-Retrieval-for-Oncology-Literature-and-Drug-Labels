@@ -1,4 +1,4 @@
-# Alecensa (Alectinib Hydrochloride) Capsule
+# ALECENSA (ALECTINIB HYDROCHLORIDE) CAPSULE [GENENTECH, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=42c49deb-713b-427a-9670-08af08adcffb
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

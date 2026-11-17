@@ -1,4 +1,4 @@
-# Elrexfio (Elranatamab-Bcmm) Injection, Solution
+# ELREXFIO (ELRANATAMAB-BCMM) INJECTION, SOLUTION [PFIZER LABORATORIES DIV PFIZER INC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f6fea598-ff58-4a20-b5e8-8a51f37d8beb
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

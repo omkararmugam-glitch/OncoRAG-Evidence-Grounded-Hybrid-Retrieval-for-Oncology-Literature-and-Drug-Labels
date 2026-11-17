@@ -1,4 +1,4 @@
-# Abiraterone Acetate Tablet
+# ABIRATERONE ACETATE TABLET [APOTEX CORP.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2ac063f0-4177-c90f-27c3-e70e29689255
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

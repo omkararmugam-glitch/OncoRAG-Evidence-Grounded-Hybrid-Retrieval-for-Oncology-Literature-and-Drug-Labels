@@ -1,4 +1,4 @@
-# Bleomycin Powder, For Solution
+# BLEOMYCIN POWDER, FOR SOLUTION [NORTHSTAR RX LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6824b1e1-e5fa-4371-ade9-1346e12ab0c7
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

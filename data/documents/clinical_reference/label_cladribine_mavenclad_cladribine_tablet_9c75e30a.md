@@ -1,4 +1,4 @@
-# Mavenclad (Cladribine) Tablet
+# MAVENCLAD (CLADRIBINE) TABLET [EMD SERONO, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9c75e30a-a410-40f1-b653-04d532bd9144
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

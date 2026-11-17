@@ -1,4 +1,4 @@
-# Ondansetron Tablet, Orally Disintegrating
+# ONDANSETRON TABLET, ORALLY DISINTEGRATING [REMEDYREPACK INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c0d827d0-333f-4187-ac75-9dc7d34b6169
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

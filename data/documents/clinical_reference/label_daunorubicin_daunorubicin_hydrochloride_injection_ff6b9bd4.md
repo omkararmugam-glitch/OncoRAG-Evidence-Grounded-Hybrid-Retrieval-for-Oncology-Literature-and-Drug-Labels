@@ -1,4 +1,4 @@
-# Daunorubicin Hydrochloride Injection, Solution
+# DAUNORUBICIN HYDROCHLORIDE INJECTION, SOLUTION [MEITHEAL PHARMACEUTICALS INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ff6b9bd4-8a9f-400f-a0b9-70e25fa8a28f
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

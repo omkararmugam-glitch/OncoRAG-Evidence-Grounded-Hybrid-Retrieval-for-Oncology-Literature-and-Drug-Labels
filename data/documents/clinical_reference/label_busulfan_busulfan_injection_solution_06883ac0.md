@@ -1,4 +1,4 @@
-# Busulfan Injection, Solution
+# BUSULFAN INJECTION, SOLUTION [EUGIA US LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=06883ac0-4b2a-4f26-89bf-512d37b9ba7f
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

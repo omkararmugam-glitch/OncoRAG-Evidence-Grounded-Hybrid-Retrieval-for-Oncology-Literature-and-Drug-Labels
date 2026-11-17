@@ -1,4 +1,4 @@
-# Ifosfamide Injection, Powder
+# IFOSFAMIDE INJECTION, POWDER, FOR SOLUTION [BAXTER HEALTHCARE COMPANY]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=efb1d03b-2d91-406e-8110-d3a58b8fa7cc
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

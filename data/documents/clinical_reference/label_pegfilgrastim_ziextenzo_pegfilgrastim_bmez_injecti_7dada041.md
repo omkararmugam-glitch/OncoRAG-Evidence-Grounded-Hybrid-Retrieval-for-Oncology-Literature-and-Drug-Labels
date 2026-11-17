@@ -1,4 +1,4 @@
-# Ziextenzo (Pegfilgrastim-Bmez) Injection
+# ZIEXTENZO (PEGFILGRASTIM-BMEZ) INJECTION [SANDOZ INC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7dada041-6528-4acf-809c-62d271538c9a
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

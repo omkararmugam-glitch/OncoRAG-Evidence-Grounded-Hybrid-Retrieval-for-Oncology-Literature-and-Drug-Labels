@@ -1,4 +1,4 @@
-# Voraxaze (Glucarpidase) Injection, Powder
+# VORAXAZE (GLUCARPIDASE) INJECTION, POWDER, FOR SOLUTION [BTG INTERNATIONAL INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=acaef5a6-b740-40e3-8ffe-74a75c74745c
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

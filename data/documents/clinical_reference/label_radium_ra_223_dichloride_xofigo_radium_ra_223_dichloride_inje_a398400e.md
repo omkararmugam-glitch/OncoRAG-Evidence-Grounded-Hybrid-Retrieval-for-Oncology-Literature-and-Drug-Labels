@@ -1,4 +1,4 @@
-# Xofigo (Radium Ra 223 Dichloride) Injection
+# XOFIGO (RADIUM RA 223 DICHLORIDE) INJECTION [BAYER HEALTHCARE PHARMACEUTICALS INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a398400e-bd31-41a9-9696-4f7c06569ede
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

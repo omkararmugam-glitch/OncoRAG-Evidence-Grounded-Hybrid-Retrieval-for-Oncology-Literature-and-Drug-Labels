@@ -1,4 +1,4 @@
-# Akeega (Niraparib Tosylate Monohydrate And Abiraterone Acetate) Tablet, Film Coated
+# AKEEGA (NIRAPARIB TOSYLATE MONOHYDRATE AND ABIRATERONE ACETATE) TABLET, FILM COATED [JANSSEN BIOTECH, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8245a990-3268-4613-b5c5-9537858a1eb9
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

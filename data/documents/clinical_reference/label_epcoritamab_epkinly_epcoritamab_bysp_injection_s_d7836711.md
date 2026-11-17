@@ -1,4 +1,4 @@
-# Epkinly (Epcoritamab-Bysp) Injection, Solution
+# EPKINLY (EPCORITAMAB-BYSP) INJECTION, SOLUTION [GENMAB US, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d7836711-b677-412d-bf2d-0f7c8444103a
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

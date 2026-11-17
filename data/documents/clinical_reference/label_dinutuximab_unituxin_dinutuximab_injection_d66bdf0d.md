@@ -1,4 +1,4 @@
-# Unituxin (Dinutuximab) Injection
+# UNITUXIN (DINUTUXIMAB) INJECTION [UNITED THERAPEUTICS CORPORATION]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d66bdf0d-9d65-45de-ae5b-a58617c27492
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

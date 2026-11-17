@@ -1,4 +1,4 @@
-# Erlotinib (Erlotinib) Tablet, Film Coated
+# ERLOTINIB (ERLOTINIB) TABLET, FILM COATED [CAMBER PHARMACEUTICALS, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a3b2d622-b4d5-4819-862b-f8fd3adcec6f
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

@@ -1,4 +1,4 @@
-# Trisenox (Arsenic Trioxide) Injection, Solution
+# TRISENOX (ARSENIC TRIOXIDE) INJECTION, SOLUTION [CEPHALON, LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=101fc347-d0ad-4aee-8b06-9feb187fd741
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

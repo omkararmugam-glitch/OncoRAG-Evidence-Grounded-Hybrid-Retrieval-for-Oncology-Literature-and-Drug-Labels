@@ -1,4 +1,4 @@
-# Inlexzo (Gemcitabine Intravesical) System
+# INLEXZO (GEMCITABINE INTRAVESICAL) SYSTEM [JANSSEN BIOTECH, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3aef8dbc-34d0-4150-89f0-3b16cf0fbfdb
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

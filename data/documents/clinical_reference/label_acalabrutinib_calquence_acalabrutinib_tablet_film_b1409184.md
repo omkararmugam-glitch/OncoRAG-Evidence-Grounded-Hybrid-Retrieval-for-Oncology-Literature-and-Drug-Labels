@@ -1,4 +1,4 @@
-# Calquence (Acalabrutinib) Tablet, Film Coated
+# CALQUENCE (ACALABRUTINIB) TABLET, FILM COATED [ASTRAZENECA PHARMACEUTICALS LP]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b1409184-3267-4d8c-8f17-4e01f69828b1
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

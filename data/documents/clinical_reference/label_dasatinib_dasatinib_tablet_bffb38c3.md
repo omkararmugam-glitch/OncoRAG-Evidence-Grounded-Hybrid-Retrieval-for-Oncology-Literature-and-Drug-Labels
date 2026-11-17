@@ -1,4 +1,4 @@
-# Dasatinib Tablet
+# DASATINIB TABLET [NOVADOZ PHARMACEUTICALS LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bffb38c3-f556-492f-a9db-aa417ec0a856
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

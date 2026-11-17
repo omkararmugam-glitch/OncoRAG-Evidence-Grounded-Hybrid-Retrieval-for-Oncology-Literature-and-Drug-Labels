@@ -1,4 +1,4 @@
-# Lymphir (Denileukin Diftitox-Cxdl) Injection, Powder
+# LYMPHIR (DENILEUKIN DIFTITOX-CXDL) INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [CITIUS PHARMACEUTICALS, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ac3613d7-4304-40e7-a3f5-adb8a8adca5d
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

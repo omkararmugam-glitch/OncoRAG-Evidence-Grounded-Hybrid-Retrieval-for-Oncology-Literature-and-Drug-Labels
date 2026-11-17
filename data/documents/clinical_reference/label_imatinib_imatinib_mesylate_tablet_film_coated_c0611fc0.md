@@ -1,4 +1,4 @@
-# Imatinib Mesylate Tablet, Film Coated
+# IMATINIB MESYLATE TABLET, FILM COATED [BLUEPOINT LABORATORIES]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c0611fc0-b217-4988-acd4-b8c629ce489b
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

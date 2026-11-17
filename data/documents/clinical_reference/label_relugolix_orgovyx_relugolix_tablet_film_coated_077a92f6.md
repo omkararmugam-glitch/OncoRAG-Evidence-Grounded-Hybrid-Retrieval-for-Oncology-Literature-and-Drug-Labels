@@ -1,4 +1,4 @@
-# Orgovyx (Relugolix) Tablet, Film Coated
+# ORGOVYX (RELUGOLIX) TABLET, FILM COATED [SUMITOMO PHARMA AMERICA, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=077a92f6-9f1b-479a-87c7-c92b5db6aa9c
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

@@ -1,4 +1,4 @@
-# Floxuridine Injection, Powder
+# FLOXURIDINE INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [HIKMA PHARMACEUTICALS USA INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e3c2e3e7-bc83-465d-b615-3ad56580b3a7
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

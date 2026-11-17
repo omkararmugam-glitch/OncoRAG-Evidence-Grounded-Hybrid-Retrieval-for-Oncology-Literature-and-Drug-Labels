@@ -1,4 +1,4 @@
-# Xtandi (Enzalutamide) Capsule Xtandi (Enzalutamide) Tablet
+# XTANDI (ENZALUTAMIDE) CAPSULE XTANDI (ENZALUTAMIDE) TABLET [ASTELLAS PHARMA US, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b129fdc9-1d8e-425c-a5a9-8a2ed36dfbdf
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

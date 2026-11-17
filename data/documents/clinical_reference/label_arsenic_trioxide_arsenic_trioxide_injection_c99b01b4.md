@@ -1,4 +1,4 @@
-# Arsenic Trioxide Injection
+# ARSENIC TRIOXIDE INJECTION [INGENUS PHARMACEUTICALS, LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c99b01b4-67ff-4793-8375-fe3a21c6c9be
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

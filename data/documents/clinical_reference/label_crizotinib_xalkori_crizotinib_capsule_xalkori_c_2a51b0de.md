@@ -1,4 +1,4 @@
-# Xalkori (Crizotinib) Capsule Xalkori (Crizotinib) Capsule, Coated Pellets
+# XALKORI (CRIZOTINIB) CAPSULE XALKORI (CRIZOTINIB) CAPSULE, COATED PELLETS [PFIZER LABORATORIES DIV PFIZER INC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2a51b0de-47d6-455e-a94c-d2c737b04ff7
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

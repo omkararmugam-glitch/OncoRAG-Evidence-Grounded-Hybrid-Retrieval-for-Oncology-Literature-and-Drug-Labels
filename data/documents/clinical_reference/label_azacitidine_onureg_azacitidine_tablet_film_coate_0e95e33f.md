@@ -1,4 +1,4 @@
-# Onureg (Azacitidine) Tablet, Film Coated
+# ONUREG (AZACITIDINE) TABLET, FILM COATED [CELGENE CORPORATION]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0e95e33f-8aba-4f19-b332-2416580d358b
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

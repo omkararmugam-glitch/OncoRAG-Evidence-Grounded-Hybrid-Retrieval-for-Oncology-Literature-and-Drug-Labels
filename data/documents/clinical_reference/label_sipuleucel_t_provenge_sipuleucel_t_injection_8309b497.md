@@ -1,4 +1,4 @@
-# Provenge (Sipuleucel-T) Injection
+# PROVENGE (SIPULEUCEL-T) INJECTION [DENDREON PHARMACEUTICALS LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8309b497-5d4e-4408-ac0c-2452c11c8a35
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

@@ -1,4 +1,4 @@
-# Anastrozole Tablet, Coated
+# ANASTROZOLE TABLET, COATED [PD-RX PHARMACEUTICALS, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b023a9f2-1a99-4b40-a953-edac7e3a79bf
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

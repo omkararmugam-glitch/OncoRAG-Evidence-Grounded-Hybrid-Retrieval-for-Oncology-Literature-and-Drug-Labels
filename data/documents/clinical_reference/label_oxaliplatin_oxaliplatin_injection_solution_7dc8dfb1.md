@@ -1,4 +1,4 @@
-# Oxaliplatin Injection, Solution
+# OXALIPLATIN INJECTION, SOLUTION [NORTHSTAR RX LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7dc8dfb1-dec8-43b3-b2ea-05eac054b2c6
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

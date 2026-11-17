@@ -1,4 +1,4 @@
-# Torisel (Temsirolimus) Kit
+# TORISEL (TEMSIROLIMUS) KIT [WYETH PHARMACEUTICALS LLC, A SUBSIDIARY OF PFIZER INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=95b7dc92-2180-42f1-8699-3c28f609e674
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

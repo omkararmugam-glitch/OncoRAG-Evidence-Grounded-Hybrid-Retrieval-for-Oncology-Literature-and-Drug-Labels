@@ -1,4 +1,4 @@
-# Ellence (Epirubicin Hydrochloride) Injection, Solution
+# ELLENCE (EPIRUBICIN HYDROCHLORIDE) INJECTION, SOLUTION [PHARMACIA & UPJOHN COMPANY LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0a03c798-a652-4895-b29c-3b521a89ba42
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

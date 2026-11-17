@@ -1,4 +1,4 @@
-# Palonosetron Hydrochloride Injection, Solution
+# PALONOSETRON HYDROCHLORIDE INJECTION, SOLUTION [TEVA PARENTERAL MEDICINES, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=911783eb-91a8-4ef4-bd6f-809211e207d6
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

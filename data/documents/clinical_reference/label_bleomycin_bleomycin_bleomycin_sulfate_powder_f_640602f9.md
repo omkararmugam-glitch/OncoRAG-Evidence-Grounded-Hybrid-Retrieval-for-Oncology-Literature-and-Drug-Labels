@@ -1,4 +1,4 @@
-# Bleomycin (Bleomycin Sulfate) Powder, For Solution
+# BLEOMYCIN (BLEOMYCIN SULFATE) POWDER, FOR SOLUTION [MEITHEAL PHARMACEUTICALS INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=640602f9-a7df-46f0-a9b1-19c471008bee
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

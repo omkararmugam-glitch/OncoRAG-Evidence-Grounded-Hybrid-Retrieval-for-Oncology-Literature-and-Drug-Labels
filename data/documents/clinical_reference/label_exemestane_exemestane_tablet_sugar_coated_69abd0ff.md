@@ -1,4 +1,4 @@
-# Exemestane Tablet, Sugar Coated
+# EXEMESTANE TABLET, SUGAR COATED [MYLAN PHARMACEUTICALS INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=69abd0ff-b200-4d1a-b14a-80e980a8e781
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

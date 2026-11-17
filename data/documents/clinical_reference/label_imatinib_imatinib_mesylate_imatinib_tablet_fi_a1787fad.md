@@ -1,4 +1,4 @@
-# Imatinib Mesylate (Imatinib) Tablet, Film Coated
+# IMATINIB MESYLATE (IMATINIB) TABLET, FILM COATED [MYLAN PHARMACEUTICALS INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a1787fad-3612-43e1-98fa-ce62361e0b3c
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

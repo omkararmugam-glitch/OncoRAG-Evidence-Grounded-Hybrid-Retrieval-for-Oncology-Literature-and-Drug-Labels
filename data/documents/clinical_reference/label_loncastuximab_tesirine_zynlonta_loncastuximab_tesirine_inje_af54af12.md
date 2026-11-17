@@ -1,4 +1,4 @@
-# Zynlonta (Loncastuximab Tesirine) Injection, Powder
+# ZYNLONTA (LONCASTUXIMAB TESIRINE) INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [ADC THERAPEUTICS AMERICA, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=af54af12-3edf-4301-8bc5-0446bc813c1d
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

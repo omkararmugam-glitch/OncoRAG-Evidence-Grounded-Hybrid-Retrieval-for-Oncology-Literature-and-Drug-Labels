@@ -1,4 +1,4 @@
-# Retacrit (Epoetin Alfa-Epbx) Injection, Solution
+# RETACRIT (EPOETIN ALFA-EPBX) INJECTION, SOLUTION [PFIZER LABORATORIES DIV PFIZER INC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3af26b0d-8ad0-44e1-a538-8bdb5ab39374
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

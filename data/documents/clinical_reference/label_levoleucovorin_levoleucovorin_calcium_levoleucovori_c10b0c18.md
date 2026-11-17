@@ -1,4 +1,4 @@
-# Levoleucovorin Calcium (Levoleucovorin Injection) Injection, Solution
+# LEVOLEUCOVORIN CALCIUM (LEVOLEUCOVORIN INJECTION) INJECTION, SOLUTION [HAINAN POLY PHARM. CO., LTD.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c10b0c18-dd7c-4a76-a79b-b8d38a08ab87
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

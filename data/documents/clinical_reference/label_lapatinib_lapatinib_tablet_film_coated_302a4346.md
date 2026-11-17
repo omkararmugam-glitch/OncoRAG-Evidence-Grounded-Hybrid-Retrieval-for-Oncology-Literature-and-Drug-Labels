@@ -1,4 +1,4 @@
-# Lapatinib Tablet, Film Coated
+# LAPATINIB TABLET, FILM COATED [AVKARE]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=302a4346-a68d-af3e-e063-6294a90a4a6f
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

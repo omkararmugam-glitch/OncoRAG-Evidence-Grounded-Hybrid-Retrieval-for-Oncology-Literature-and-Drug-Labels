@@ -1,4 +1,4 @@
-# Kymriah (Tisagenlecleucel) Injection, Suspension
+# KYMRIAH (TISAGENLECLEUCEL) INJECTION, SUSPENSION [NOVARTIS PHARMACEUTICALS CORPORATION]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=aad3ba54-dfd3-4cb3-9e2b-c5ef89559189
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

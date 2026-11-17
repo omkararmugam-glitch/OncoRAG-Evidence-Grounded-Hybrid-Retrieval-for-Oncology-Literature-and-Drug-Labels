@@ -1,4 +1,4 @@
-# Gleostine (Lomustine) Capsule, Gelatin Coated
+# GLEOSTINE (LOMUSTINE) CAPSULE, GELATIN COATED [NEXTSOURCE BIOTECHNOLOGY, LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7f77526b-4c40-409c-82ea-d0f934d89cc2
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

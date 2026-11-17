@@ -1,4 +1,4 @@
-# Zoladex (Goserelin) Implant
+# ZOLADEX (GOSERELIN) IMPLANT [TERSERA THERAPEUTICS LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e4cb3c20-2738-400a-b522-3f36f71fe6c5
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

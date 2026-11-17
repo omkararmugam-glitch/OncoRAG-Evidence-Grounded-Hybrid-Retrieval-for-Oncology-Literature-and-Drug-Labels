@@ -1,4 +1,4 @@
-# Cyclophosphamide Capsule
+# CYCLOPHOSPHAMIDE CAPSULE [AMNEAL PHARMACEUTICALS LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b75d72ab-861c-4463-884b-d499d306bbd2
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

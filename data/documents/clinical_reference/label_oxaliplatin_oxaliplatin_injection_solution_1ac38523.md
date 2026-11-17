@@ -1,4 +1,4 @@
-# Oxaliplatin Injection, Solution
+# OXALIPLATIN INJECTION, SOLUTION [SHANDONG NEW TIME PHARMACEUTICAL CO., LTD.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1ac38523-480b-4c0f-97a1-7dfa1432923c
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

@@ -1,4 +1,4 @@
-# Mektovi (Binimetinib) Tablet, Film Coated
+# MEKTOVI (BINIMETINIB) TABLET, FILM COATED [ARRAY BIOPHARMA INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6c3408ac-d401-4925-8a03-26591afbc240
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

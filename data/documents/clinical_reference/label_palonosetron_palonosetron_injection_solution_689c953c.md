@@ -1,4 +1,4 @@
-# Palonosetron Injection, Solution
+# PALONOSETRON INJECTION, SOLUTION [NORTHSTAR RX LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=689c953c-2120-2546-67a4-22bb34ba3330
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

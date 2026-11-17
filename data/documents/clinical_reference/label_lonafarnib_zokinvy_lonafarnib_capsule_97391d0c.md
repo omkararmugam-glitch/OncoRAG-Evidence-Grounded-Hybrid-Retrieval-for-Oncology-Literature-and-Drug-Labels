@@ -1,4 +1,4 @@
-# Zokinvy (Lonafarnib) Capsule
+# ZOKINVY (LONAFARNIB) CAPSULE [SENTYNL THERAPEUTICS, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=97391d0c-943e-4c5a-8423-68e163aa7f50
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

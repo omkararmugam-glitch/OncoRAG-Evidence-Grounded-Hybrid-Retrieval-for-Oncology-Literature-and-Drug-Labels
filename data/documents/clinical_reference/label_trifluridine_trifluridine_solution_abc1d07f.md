@@ -1,4 +1,4 @@
-# Trifluridine Solution
+# TRIFLURIDINE SOLUTION [SANDOZ INC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=abc1d07f-91ee-4421-bc9b-457d0ed41f4c
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

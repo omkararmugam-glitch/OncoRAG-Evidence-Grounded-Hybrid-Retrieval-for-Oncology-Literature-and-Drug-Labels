@@ -1,4 +1,4 @@
-# Sorafenib Tablet, Film Coated
+# SORAFENIB TABLET, FILM COATED [YABAO PHARMACEUTICAL CO., LTD. BEIJING]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=06f442d6-071e-4081-b7f7-40f3b803ab3f
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

@@ -1,4 +1,4 @@
-# Idarubicin Hydrochloride Injection, Solution
+# IDARUBICIN HYDROCHLORIDE INJECTION, SOLUTION [MEITHEAL PHARMACEUTICALS INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d31254be-6bd2-4ac1-acab-bc00e2209d28
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

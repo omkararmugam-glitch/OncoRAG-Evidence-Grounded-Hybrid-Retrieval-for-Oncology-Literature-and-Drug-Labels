@@ -1,4 +1,4 @@
-# Thiotepa Injection, Powder
+# THIOTEPA INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [NOVADOZ PHARMACEUTICALS LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b702dcc9-dd0e-4386-b1e2-f20562fd2ad9
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

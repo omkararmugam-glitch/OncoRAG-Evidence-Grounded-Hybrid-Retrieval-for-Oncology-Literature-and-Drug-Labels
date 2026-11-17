@@ -1,4 +1,4 @@
-# Hydroxyurea Capsule
+# HYDROXYUREA CAPSULE [AMERICAN HEALTH PACKAGING]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c84a2241-6c05-480f-8a5b-049e08c27d73
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

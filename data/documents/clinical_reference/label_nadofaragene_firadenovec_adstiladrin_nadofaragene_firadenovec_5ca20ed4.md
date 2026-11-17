@@ -1,4 +1,4 @@
-# Adstiladrin (Nadofaragene Firadenovec-Vncg) Suspension
+# ADSTILADRIN (NADOFARAGENE FIRADENOVEC-VNCG) SUSPENSION [FERRING PHARMACEUTICALS INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5ca20ed4-da4f-463c-ac2a-ccd6ab3774fa
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

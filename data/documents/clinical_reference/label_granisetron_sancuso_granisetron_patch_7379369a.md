@@ -1,4 +1,4 @@
-# Sancuso (Granisetron) Patch
+# SANCUSO (GRANISETRON) PATCH [CUMBERLAND PHARMACEUTICALS INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7379369a-03df-4ec3-8f2e-66645cc736d8
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

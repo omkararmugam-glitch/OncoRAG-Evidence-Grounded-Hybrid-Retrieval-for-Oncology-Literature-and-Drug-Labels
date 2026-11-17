@@ -1,4 +1,4 @@
-# Matulane (Procarbazine Hydrochloride) Capsule
+# MATULANE (PROCARBAZINE HYDROCHLORIDE) CAPSULE [LEADIANT BIOSCIENCES, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1aa75a3a-18c9-49e1-91a6-293d0b7da756
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

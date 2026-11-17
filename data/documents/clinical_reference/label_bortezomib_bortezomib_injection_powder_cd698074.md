@@ -1,4 +1,4 @@
-# Bortezomib Injection, Powder
+# BORTEZOMIB INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [GLAND PHARMA LIMITED]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cd698074-da21-4b53-8f6b-241535a8d598
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

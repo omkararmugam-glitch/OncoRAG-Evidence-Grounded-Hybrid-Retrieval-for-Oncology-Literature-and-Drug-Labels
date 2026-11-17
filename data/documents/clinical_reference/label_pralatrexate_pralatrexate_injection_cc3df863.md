@@ -1,4 +1,4 @@
-# Pralatrexate Injection
+# PRALATREXATE INJECTION [DR.REDDY'S LABORATORIES INC.,]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cc3df863-c51c-49c5-283a-d6808fb49258
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

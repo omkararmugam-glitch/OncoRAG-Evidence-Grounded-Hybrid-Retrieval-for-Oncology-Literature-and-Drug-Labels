@@ -1,4 +1,4 @@
-# Azacitidine (Azacitidine) Injection, Powder
+# AZACITIDINE (AZACITIDINE) INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [SOMERSET THERAPEUTICS LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3bc4f406-2ec7-7169-e063-6394a90a81d9
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

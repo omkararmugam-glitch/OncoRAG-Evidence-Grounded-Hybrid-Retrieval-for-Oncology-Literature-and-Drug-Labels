@@ -1,4 +1,4 @@
-# Bendamustine Hydrochloride Injection
+# BENDAMUSTINE HYDROCHLORIDE INJECTION [AVYXA PHARMA, LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f359e7c6-d104-457d-a7fe-597c74440353
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

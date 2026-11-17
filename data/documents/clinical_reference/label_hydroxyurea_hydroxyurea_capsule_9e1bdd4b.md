@@ -1,4 +1,4 @@
-# Hydroxyurea Capsule
+# HYDROXYUREA CAPSULE [PAR HEALTH USA, LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9e1bdd4b-043a-4cf6-b1ff-8de49e02b7a6
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

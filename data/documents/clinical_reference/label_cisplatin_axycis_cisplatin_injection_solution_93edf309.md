@@ -1,4 +1,4 @@
-# Axycis (Cisplatin) Injection, Solution
+# AXYCIS (CISPLATIN) INJECTION, SOLUTION [AVYXA PHARMA, LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=93edf309-993c-48ec-be90-27d89c86b62b
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

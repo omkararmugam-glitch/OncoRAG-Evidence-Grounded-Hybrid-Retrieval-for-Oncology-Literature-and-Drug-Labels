@@ -1,4 +1,4 @@
-# Raloxifene Hydrochloride Tablet, Film Coated
+# RALOXIFENE HYDROCHLORIDE TABLET, FILM COATED [TEVA PHARMACEUTICALS USA, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e6be5b1d-757d-4bab-ad6a-c421960a104d
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

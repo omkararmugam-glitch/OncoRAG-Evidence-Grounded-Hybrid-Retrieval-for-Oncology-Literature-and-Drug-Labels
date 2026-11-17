@@ -1,4 +1,4 @@
-# Letrozole Tablet, Film Coated
+# LETROZOLE TABLET, FILM COATED [CARNEGIE PHARMACEUTICALS LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cb1da0ac-8db1-4482-824d-430511d1b7a0
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

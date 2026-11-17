@@ -1,4 +1,4 @@
-# Poteligeo (Mogamulizumab-Kpkc) Injection
+# POTELIGEO (MOGAMULIZUMAB-KPKC) INJECTION [KYOWA KIRIN, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e53960ab-42a1-40d1-9c7d-eb013fe7f18f
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

@@ -1,4 +1,4 @@
-# Dacarbazine (Dacarbazine) Injection, Powder
+# DACARBAZINE (DACARBAZINE) INJECTION, POWDER, FOR SOLUTION [FRESENIUS KABI USA, LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b6b97e41-5f15-498c-abfb-d8443ea4d216
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

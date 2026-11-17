@@ -1,4 +1,4 @@
-# Inlyta (Axitinib) Tablet, Film Coated
+# INLYTA (AXITINIB) TABLET, FILM COATED [PFIZER LABORATORIES DIV PFIZER INC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=84137882-e000-47da-bd5b-fa76ab3c76f9
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

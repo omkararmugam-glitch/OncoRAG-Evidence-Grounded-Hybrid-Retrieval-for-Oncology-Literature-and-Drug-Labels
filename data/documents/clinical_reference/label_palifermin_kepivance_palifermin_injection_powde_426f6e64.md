@@ -1,4 +1,4 @@
-# Kepivance (Palifermin) Injection, Powder
+# KEPIVANCE (PALIFERMIN) INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [SWEDISH ORPHAN BIOVITRUM AB (PUBL)]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=426f6e64-2c20-4a61-6d65-7320426f6e64
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

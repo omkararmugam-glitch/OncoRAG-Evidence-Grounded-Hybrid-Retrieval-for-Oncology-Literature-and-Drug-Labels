@@ -1,4 +1,4 @@
-# Tabrecta (Capmatinib) Tablet, Film Coated
+# TABRECTA (CAPMATINIB) TABLET, FILM COATED [NOVARTIS PHARMACEUTICALS CORPORATION]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=455892c3-d144-4ba8-9ab4-79cabff9876d
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

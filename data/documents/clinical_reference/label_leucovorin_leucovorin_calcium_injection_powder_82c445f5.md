@@ -1,4 +1,4 @@
-# Leucovorin Calcium Injection, Powder
+# LEUCOVORIN CALCIUM INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [GLAND PHARMA LIMITED]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=82c445f5-4cb7-4457-af19-3b5b8a121b4f
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

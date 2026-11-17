@@ -1,4 +1,4 @@
-# Letrozole Tablet
+# LETROZOLE TABLET [BRECKENRIDGE PHARMACEUTICAL, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=63e54b62-a30d-4a56-9215-75e7a0b0bf02
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

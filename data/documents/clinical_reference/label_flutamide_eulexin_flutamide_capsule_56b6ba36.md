@@ -1,4 +1,4 @@
-# Eulexin (Flutamide) Capsule
+# EULEXIN (FLUTAMIDE) CAPSULE [WAYLIS THERAPEUTICS LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=56b6ba36-9b49-4422-a2a4-7bfa0d941a5d
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

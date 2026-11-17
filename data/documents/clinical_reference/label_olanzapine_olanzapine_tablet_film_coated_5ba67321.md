@@ -1,4 +1,4 @@
-# Olanzapine Tablet, Film Coated
+# OLANZAPINE TABLET, FILM COATED [CARDINAL HEALTH 107, LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5ba67321-6988-46ea-97a0-549954e2c405
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

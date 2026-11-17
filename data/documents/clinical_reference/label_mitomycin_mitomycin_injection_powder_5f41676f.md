@@ -1,4 +1,4 @@
-# Mitomycin Injection, Powder
+# MITOMYCIN INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [BRYANT RANCH PREPACK]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5f41676f-f687-47db-871c-35bbf2447a98
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

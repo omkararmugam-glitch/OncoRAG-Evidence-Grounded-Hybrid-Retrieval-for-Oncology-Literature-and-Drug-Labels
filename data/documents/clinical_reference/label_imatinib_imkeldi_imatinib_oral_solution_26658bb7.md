@@ -1,4 +1,4 @@
-# Imkeldi (Imatinib Oral) Solution
+# IMKELDI (IMATINIB ORAL) SOLUTION [SHORLA ONCOLOGY INC.,]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=26658bb7-9ba1-a10e-e063-6394a90a172e
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

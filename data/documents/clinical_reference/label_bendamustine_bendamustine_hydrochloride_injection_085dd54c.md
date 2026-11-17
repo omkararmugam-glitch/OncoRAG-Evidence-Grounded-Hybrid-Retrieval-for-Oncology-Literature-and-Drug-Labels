@@ -1,4 +1,4 @@
-# Bendamustine Hydrochloride Injection, Solution
+# BENDAMUSTINE HYDROCHLORIDE INJECTION, SOLUTION [APOTEX CORP]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=085dd54c-4212-d879-afef-ee52732a48c0
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

@@ -1,4 +1,4 @@
-# Oncaspar (Pegaspargase) Injection, Solution
+# ONCASPAR (PEGASPARGASE) INJECTION, SOLUTION [SERVIER PHARMACEUTICALS LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ac7b6a6f-6ddb-48c6-8088-d8a8e3fea6ce
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

@@ -1,4 +1,4 @@
-# Rubraca (Rucaparib) Tablet, Film Coated
+# RUBRACA (RUCAPARIB) TABLET, FILM COATED [PHARMAAND GMBH]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0295d202-1cfe-7659-e063-6294a90a476e
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

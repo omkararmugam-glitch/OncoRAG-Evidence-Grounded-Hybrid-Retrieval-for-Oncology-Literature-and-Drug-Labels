@@ -1,4 +1,4 @@
-# Nilotinib Capsule
+# NILOTINIB CAPSULE [APOTEX CORP.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8283672c-619f-fe60-3d25-040f95ac1440
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

@@ -1,4 +1,4 @@
-# Jubbonti (Denosumab) Injection
+# JUBBONTI (DENOSUMAB) INJECTION [SANDOZ INC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4bf239bb-c467-4add-b7cf-ea666e4fc693
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

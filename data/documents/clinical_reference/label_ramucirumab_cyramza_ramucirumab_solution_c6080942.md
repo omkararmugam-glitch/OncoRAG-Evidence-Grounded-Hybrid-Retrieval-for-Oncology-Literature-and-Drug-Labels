@@ -1,4 +1,4 @@
-# Cyramza (Ramucirumab) Solution
+# CYRAMZA (RAMUCIRUMAB) SOLUTION [ELI LILLY AND COMPANY]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c6080942-dee6-423e-b688-1272c2ae90d4
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

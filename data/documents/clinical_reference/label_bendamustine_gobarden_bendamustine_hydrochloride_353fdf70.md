@@ -1,4 +1,4 @@
-# Gobarden (Bendamustine Hydrochloride) Injection, Solution
+# GOBARDEN (BENDAMUSTINE HYDROCHLORIDE) INJECTION, SOLUTION [AVYXA PHARMA, LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=353fdf70-2720-41d3-a6fc-7baf0d793282
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

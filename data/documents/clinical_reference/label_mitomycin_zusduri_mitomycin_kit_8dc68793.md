@@ -1,4 +1,4 @@
-# Zusduri (Mitomycin) Kit
+# ZUSDURI (MITOMYCIN) KIT [UROGEN PHARMA, INC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8dc68793-bca8-4e3d-b672-622961b58255
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

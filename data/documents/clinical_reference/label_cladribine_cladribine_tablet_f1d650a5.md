@@ -1,4 +1,4 @@
-# Cladribine Tablet
+# CLADRIBINE TABLET [GENVION CORPORATION]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f1d650a5-4205-720b-f39b-4213277b6612
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

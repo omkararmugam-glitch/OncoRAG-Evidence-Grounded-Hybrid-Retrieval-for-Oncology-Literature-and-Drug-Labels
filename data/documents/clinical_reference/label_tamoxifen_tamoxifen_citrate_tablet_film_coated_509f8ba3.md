@@ -1,4 +1,4 @@
-# Tamoxifen Citrate Tablet, Film Coated
+# TAMOXIFEN CITRATE TABLET, FILM COATED [NUCARE PHARMACEUTICALS, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=509f8ba3-214d-aec8-e063-6294a90af498
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

@@ -1,4 +1,4 @@
-# Bexarotene Capsule, Liquid Filled
+# BEXAROTENE CAPSULE, LIQUID FILLED [MYLAN PHARMACEUTICALS INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2d1eb4bd-51f9-4c9b-9fb1-0be5e30a3dc5
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

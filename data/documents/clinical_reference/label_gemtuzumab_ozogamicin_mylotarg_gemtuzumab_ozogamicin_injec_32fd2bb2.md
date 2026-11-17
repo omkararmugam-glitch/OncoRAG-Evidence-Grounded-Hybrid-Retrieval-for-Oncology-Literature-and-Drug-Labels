@@ -1,4 +1,4 @@
-# Mylotarg (Gemtuzumab Ozogamicin) Injection, Powder
+# MYLOTARG (GEMTUZUMAB OZOGAMICIN) INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [WYETH PHARMACEUTICALS LLC, A SUBSIDIARY OF PFIZER INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=32fd2bb2-1cfa-4250-feb8-d7956c794e05
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

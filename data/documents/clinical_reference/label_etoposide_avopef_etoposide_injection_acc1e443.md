@@ -1,4 +1,4 @@
-# Avopef (Etoposide) Injection
+# AVOPEF (ETOPOSIDE) INJECTION [AVYXA PHARMA, LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=acc1e443-ef7b-486f-a638-710a20e81059
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

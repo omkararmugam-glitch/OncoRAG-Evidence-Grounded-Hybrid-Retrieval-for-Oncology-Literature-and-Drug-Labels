@@ -1,4 +1,4 @@
-# Everolimus Tablet
+# EVEROLIMUS TABLET [BIOCON PHARMA INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5fb55800-f322-6bb6-9dde-622925ef28bd
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

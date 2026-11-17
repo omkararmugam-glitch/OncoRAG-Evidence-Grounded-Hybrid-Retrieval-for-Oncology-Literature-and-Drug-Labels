@@ -1,4 +1,4 @@
-# Erwinase (Asparaginase) Injection, Powder
+# ERWINASE (ASPARAGINASE) INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [PORTON BIOPHARMA LIMITED]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bd0f5322-a1d3-79c3-e053-2995a90acd70
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

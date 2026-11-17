@@ -1,4 +1,4 @@
-# Bleomycin Injection, Powder
+# BLEOMYCIN INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [HOSPIRA, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=905e0984-2ce3-481c-b1a0-0ef0a616479a
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

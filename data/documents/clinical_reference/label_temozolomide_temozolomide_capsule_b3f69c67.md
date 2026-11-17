@@ -1,4 +1,4 @@
-# Temozolomide Capsule
+# TEMOZOLOMIDE CAPSULE [OPKO PHARMACEUTICALS, LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b3f69c67-db30-4266-8075-9b18c71c9fc1
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

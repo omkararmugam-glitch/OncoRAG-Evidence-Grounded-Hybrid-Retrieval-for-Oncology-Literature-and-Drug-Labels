@@ -1,4 +1,4 @@
-# Daurismo (Glasdegib) Tablet, Film Coated
+# DAURISMO (GLASDEGIB) TABLET, FILM COATED [PFIZER LABORATORIES DIV PFIZER INC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=204a6f7e-c9a4-472b-abd2-9527bda64d17
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

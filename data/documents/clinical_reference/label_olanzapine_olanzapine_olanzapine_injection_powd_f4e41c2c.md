@@ -1,4 +1,4 @@
-# Olanzapine (Olanzapine) Injection, Powder
+# OLANZAPINE (OLANZAPINE) INJECTION, POWDER, FOR SOLUTION [NORTHSTAR RXLLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f4e41c2c-d32d-40c2-8afb-b6df998ba6b0
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

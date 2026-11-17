@@ -1,4 +1,4 @@
-# Zoledronic Acid Injection, Solution
+# ZOLEDRONIC ACID INJECTION, SOLUTION [SAGENT PHARMACEUTICALS]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=164500d7-51cf-438a-8bee-7a7dce76ad7a
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

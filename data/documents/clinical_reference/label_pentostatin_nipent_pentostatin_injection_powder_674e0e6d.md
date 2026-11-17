@@ -1,4 +1,4 @@
-# Nipent (Pentostatin) Injection, Powder
+# NIPENT (PENTOSTATIN) INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [HOSPIRA, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=674e0e6d-46ed-4868-9196-04019d667716
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

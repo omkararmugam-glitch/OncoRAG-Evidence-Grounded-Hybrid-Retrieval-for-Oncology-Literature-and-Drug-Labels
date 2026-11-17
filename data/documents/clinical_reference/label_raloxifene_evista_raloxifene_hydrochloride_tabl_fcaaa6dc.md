@@ -1,4 +1,4 @@
-# Evista (Raloxifene Hydrochloride) Tablet
+# EVISTA (RALOXIFENE HYDROCHLORIDE) TABLET [ELI LILLY AND COMPANY]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fcaaa6dc-74e8-4fb8-800c-5574bf0f8de9
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

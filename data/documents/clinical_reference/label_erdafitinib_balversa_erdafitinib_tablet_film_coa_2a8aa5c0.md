@@ -1,4 +1,4 @@
-# Balversa (Erdafitinib) Tablet, Film Coated
+# BALVERSA (ERDAFITINIB) TABLET, FILM COATED [JANSSEN PRODUCTS LP]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2a8aa5c0-6c92-4566-8c45-e8f4d1fc20ee
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

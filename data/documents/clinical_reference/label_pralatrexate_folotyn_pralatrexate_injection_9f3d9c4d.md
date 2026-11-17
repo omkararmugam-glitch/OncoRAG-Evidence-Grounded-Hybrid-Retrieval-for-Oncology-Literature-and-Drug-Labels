@@ -1,4 +1,4 @@
-# Folotyn (Pralatrexate) Injection
+# FOLOTYN (PRALATREXATE) INJECTION [ACROTECH BIOPHARMA INC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9f3d9c4d-9386-4451-b712-0fbdc5478d8f
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

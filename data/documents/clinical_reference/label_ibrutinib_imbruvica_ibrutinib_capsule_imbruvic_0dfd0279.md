@@ -1,4 +1,4 @@
-# Imbruvica (Ibrutinib) Capsule Imbruvica (Ibrutinib) Tablet, Film Coated Imbruvica (Ibrutinib) Suspension
+# IMBRUVICA (IBRUTINIB) CAPSULE IMBRUVICA (IBRUTINIB) TABLET, FILM COATED IMBRUVICA (IBRUTINIB) SUSPENSION [PHARMACYCLICS LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0dfd0279-ff17-4ea9-89be-9803c71bab44
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

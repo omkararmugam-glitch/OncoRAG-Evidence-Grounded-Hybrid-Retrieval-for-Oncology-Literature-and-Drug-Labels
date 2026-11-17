@@ -1,4 +1,4 @@
-# Farydak (Panobinostat) Capsule
+# FARYDAK (PANOBINOSTAT) CAPSULE [SECURA BIO, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1b97bd3a-1040-4511-b0e6-4758e8083ae5
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

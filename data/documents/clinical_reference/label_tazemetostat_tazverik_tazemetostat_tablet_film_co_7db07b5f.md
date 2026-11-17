@@ -1,4 +1,4 @@
-# Tazverik (Tazemetostat) Tablet, Film Coated
+# TAZVERIK (TAZEMETOSTAT) TABLET, FILM COATED [EPIZYME, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7db07b5f-4e22-467c-9c0a-f830b08dbb1d
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

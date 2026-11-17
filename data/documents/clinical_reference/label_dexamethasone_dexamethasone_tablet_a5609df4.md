@@ -1,4 +1,4 @@
-# Dexamethasone Tablet
+# DEXAMETHASONE TABLET [PD-RX PHARMACEUTICALS, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a5609df4-4933-4f85-a7b8-bc54a70a2bac
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

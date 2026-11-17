@@ -1,4 +1,4 @@
-# Livtencity (Maribavir) Tablet, Coated
+# LIVTENCITY (MARIBAVIR) TABLET, COATED [TAKEDA PHARMACEUTICALS AMERICA, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c94fc2c5-e840-4f18-b7d8-d5eacb26d3a0
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

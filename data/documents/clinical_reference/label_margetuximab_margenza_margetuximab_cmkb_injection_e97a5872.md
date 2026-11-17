@@ -1,4 +1,4 @@
-# Margenza (Margetuximab-Cmkb) Injection, Solution
+# MARGENZA (MARGETUXIMAB-CMKB) INJECTION, SOLUTION, CONCENTRATE [MACROGENICS, INC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e97a5872-eabf-463b-8f4c-5b5aed9c7bf0
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

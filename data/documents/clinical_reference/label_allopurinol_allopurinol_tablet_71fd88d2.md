@@ -1,4 +1,4 @@
-# Allopurinol Tablet
+# ALLOPURINOL TABLET [A-S MEDICATION SOLUTIONS]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=71fd88d2-cfd8-4abd-bb15-7ef2699ccf9d
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

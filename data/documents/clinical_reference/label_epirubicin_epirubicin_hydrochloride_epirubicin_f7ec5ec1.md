@@ -1,4 +1,4 @@
-# Epirubicin Hydrochloride (Epirubicin Hydrochloride ) Injection, Solution
+# EPIRUBICIN HYDROCHLORIDE (EPIRUBICIN HYDROCHLORIDE ) INJECTION, SOLUTION [OTN GENERICS INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f7ec5ec1-fb05-4c78-b821-9aea638cf144
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

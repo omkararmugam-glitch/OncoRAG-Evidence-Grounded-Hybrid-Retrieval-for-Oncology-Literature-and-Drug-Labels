@@ -1,4 +1,4 @@
-# Sorafenib Tablet, Film Coated
+# SORAFENIB TABLET, FILM COATED [UPSHER-SMITH LABORATORIES, LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=68aa4b7f-3f13-4e73-b572-aa6c11a8429c
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

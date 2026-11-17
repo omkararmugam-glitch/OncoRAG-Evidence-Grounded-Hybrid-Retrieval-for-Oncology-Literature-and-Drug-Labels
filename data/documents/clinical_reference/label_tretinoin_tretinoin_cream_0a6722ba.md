@@ -1,4 +1,4 @@
-# Tretinoin Cream
+# TRETINOIN CREAM [A-S MEDICATION SOLUTIONS]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0a6722ba-c2e5-4d7a-82ea-bcd6a54033b5
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

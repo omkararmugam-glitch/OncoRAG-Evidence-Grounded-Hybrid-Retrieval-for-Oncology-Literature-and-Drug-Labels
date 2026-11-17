@@ -1,4 +1,4 @@
-# Topotecan Injection
+# TOPOTECAN INJECTION [ACCORD HEALTHCARE INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7636bc1e-77b6-46ad-9df0-c8bb1c5e503f
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

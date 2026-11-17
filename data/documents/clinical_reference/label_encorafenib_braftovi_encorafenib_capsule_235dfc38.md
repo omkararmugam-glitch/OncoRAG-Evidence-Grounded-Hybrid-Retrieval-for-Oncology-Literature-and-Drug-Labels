@@ -1,4 +1,4 @@
-# Braftovi (Encorafenib) Capsule
+# BRAFTOVI (ENCORAFENIB) CAPSULE [ARRAY BIOPHARMA INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=235dfc38-0f0b-4037-b501-7a9f4294740c
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

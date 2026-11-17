@@ -1,4 +1,4 @@
-# Mesnex (Mesna) Tablet, Film Coated
+# MESNEX (MESNA) TABLET, FILM COATED [BAXTER HEALTHCARE COMPANY]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4a51ffdb-f59f-4e02-b3c4-f3457ab7b514
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

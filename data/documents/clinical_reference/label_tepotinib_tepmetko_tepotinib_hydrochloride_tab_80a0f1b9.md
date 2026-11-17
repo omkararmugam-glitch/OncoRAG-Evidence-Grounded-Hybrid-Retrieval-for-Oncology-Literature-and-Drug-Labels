@@ -1,4 +1,4 @@
-# Tepmetko (Tepotinib Hydrochloride) Tablet
+# TEPMETKO (TEPOTINIB HYDROCHLORIDE) TABLET [EMD SERONO, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=80a0f1b9-071a-47f5-9e67-32d638a669dc
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

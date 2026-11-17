@@ -1,4 +1,4 @@
-# Gleostine (Lomustine) Capsule, Gelatin Coated
+# GLEOSTINE (LOMUSTINE) CAPSULE, GELATIN COATED [AZURITY PHARMACEUTICALS, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3529fe2f-3c23-4862-bb20-b48026957082
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

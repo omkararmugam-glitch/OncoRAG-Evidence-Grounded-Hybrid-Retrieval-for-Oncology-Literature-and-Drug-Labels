@@ -1,4 +1,4 @@
-# Zoledronic Acid (Zoledronic Acid ) Injection, Solution
+# ZOLEDRONIC ACID (ZOLEDRONIC ACID ) INJECTION, SOLUTION [DR.REDDY'S LABORATORIES LTD]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f94a5c9e-74bc-d09e-cd65-394b2a5de2ad
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

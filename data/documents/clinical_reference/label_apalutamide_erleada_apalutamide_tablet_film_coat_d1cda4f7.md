@@ -1,4 +1,4 @@
-# Erleada (Apalutamide) Tablet, Film Coated
+# ERLEADA (APALUTAMIDE) TABLET, FILM COATED [JANSSEN PRODUCTS, LP]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d1cda4f7-cb33-46ea-b9ac-431f6452b1a5
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

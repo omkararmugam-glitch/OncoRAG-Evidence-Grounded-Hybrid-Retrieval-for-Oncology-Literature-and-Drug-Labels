@@ -1,4 +1,4 @@
-# Sunitinib Malate Capsule
+# SUNITINIB MALATE CAPSULE [NOVADOZ PHARMACEUTICALS LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=15dd0555-b33f-4f56-94d3-0f4ce888df01
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

@@ -1,4 +1,4 @@
-# Thalomid (Thalidomide) Capsule
+# THALOMID (THALIDOMIDE) CAPSULE [CELGENE CORPORATION]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2eda833b-1357-4ed4-a093-194524fcb061
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

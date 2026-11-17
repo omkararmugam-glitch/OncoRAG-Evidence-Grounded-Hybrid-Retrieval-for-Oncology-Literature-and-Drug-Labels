@@ -1,4 +1,4 @@
-# Vanflyta (Quizartinib) Tablet, Film Coated
+# VANFLYTA (QUIZARTINIB) TABLET, FILM COATED [DAIICHI SANKYO INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=29cdbcfe-497d-4e78-bb7b-2d4acafe8e86
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

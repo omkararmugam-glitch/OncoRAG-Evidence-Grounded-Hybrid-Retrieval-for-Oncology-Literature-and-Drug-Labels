@@ -1,4 +1,4 @@
-# Vizimpro (Dacomitinib) Tablet, Film Coated
+# VIZIMPRO (DACOMITINIB) TABLET, FILM COATED [PFIZER LABORATORIES DIV PFIZER INC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4ab27d2f-e385-4e9c-b324-fa69c10b855a
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

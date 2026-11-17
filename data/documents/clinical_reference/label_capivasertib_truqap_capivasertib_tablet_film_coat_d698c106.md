@@ -1,4 +1,4 @@
-# Truqap (Capivasertib) Tablet, Film Coated
+# TRUQAP (CAPIVASERTIB) TABLET, FILM COATED [ASTRAZENECA PHARMACEUTICALS LP]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d698c106-2322-401e-b738-cbd83c843ecf
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

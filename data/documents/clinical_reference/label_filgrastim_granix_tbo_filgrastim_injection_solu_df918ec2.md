@@ -1,4 +1,4 @@
-# Granix (Tbo-Filgrastim) Injection, Solution
+# GRANIX (TBO-FILGRASTIM) INJECTION, SOLUTION [CEPHALON, LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=df918ec2-0907-443f-a52a-b72866959644
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

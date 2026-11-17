@@ -1,4 +1,4 @@
-# Capecitabine Tablet
+# CAPECITABINE TABLET [QUALLENT PHARMACEUTICALS HEALTH LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d23f023a-ea62-4ac0-f615-d5d26d59526d
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

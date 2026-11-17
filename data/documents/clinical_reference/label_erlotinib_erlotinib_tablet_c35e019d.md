@@ -1,4 +1,4 @@
-# Erlotinib Tablet
+# ERLOTINIB TABLET [ZYDUS PHARMACEUTICALS USA INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c35e019d-ec34-4e61-9400-a7ae7913e025
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

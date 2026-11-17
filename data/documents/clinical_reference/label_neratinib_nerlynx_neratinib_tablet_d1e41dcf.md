@@ -1,4 +1,4 @@
-# Nerlynx (Neratinib) Tablet
+# NERLYNX (NERATINIB) TABLET [PUMA BIOTECHNOLOGY, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d1e41dcf-e82a-47c2-a0ad-6c6eef621834
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

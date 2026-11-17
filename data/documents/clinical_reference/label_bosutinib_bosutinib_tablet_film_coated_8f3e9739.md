@@ -1,4 +1,4 @@
-# Bosutinib Tablet, Film Coated
+# BOSUTINIB TABLET, FILM COATED [ALEMBIC PHARMACEUTICALS LIMITED]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8f3e9739-8ec1-4ea9-b1bc-185fd07d84e4
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

@@ -1,4 +1,4 @@
-# Rybrevant (Amivantamab-Vmjw) Injection
+# RYBREVANT (AMIVANTAMAB-VMJW) INJECTION [JANSSEN BIOTECH, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1466c070-9f97-4fa4-a955-6a6b59981fb8
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

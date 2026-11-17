@@ -1,4 +1,4 @@
-# Bicalutamide Tablet
+# BICALUTAMIDE TABLET [PINNACLE LIFE SCIENCE PRIVATE LIMITED]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8e7747d8-0e4f-4284-9cd1-407d0fe5b946
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

@@ -1,4 +1,4 @@
-# Doxorubicin Hydrochloride Injection, Suspension
+# DOXORUBICIN HYDROCHLORIDE INJECTION, SUSPENSION, LIPOSOMAL [QILU PHARMACEUTICAL CO., LTD.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ed634b03-87cf-4a1c-a513-f34196dabd6f
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

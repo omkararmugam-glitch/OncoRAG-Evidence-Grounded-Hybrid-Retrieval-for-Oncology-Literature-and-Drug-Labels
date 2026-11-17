@@ -1,4 +1,4 @@
-# Ryzneuta (Efbemalenograstim Alfa-Vuxw) Injection
+# RYZNEUTA (EFBEMALENOGRASTIM ALFA-VUXW) INJECTION [ACROTECH BIOPHARMA INC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=290ed754-758c-9cae-e063-6294a90ae68b
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

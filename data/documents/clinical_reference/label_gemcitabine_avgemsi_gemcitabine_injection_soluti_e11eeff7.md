@@ -1,4 +1,4 @@
-# Avgemsi (Gemcitabine) Injection, Solution
+# AVGEMSI (GEMCITABINE) INJECTION, SOLUTION [AVYXA PHARMA, LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e11eeff7-bcaf-4bf1-8da8-88138e01af84
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

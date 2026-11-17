@@ -1,4 +1,4 @@
-# Empliciti (Elotuzumab) Injection, Powder
+# EMPLICITI (ELOTUZUMAB) INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [E.R. SQUIBB & SONS, L.L.C.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=80686b7e-f6f4-4154-b5c0-c846425e2d91
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

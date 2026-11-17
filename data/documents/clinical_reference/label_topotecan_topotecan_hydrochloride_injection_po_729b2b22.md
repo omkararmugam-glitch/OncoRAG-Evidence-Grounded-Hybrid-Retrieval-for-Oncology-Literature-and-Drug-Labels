@@ -1,4 +1,4 @@
-# Topotecan Hydrochloride Injection, Powder
+# TOPOTECAN HYDROCHLORIDE INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [ACCORD HEALTHCARE, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=729b2b22-1344-44f3-b614-14f6ec3c263e
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

@@ -1,4 +1,4 @@
-# Bexarotene Capsule, Liquid Filled
+# BEXAROTENE CAPSULE, LIQUID FILLED [ANI PHARMACEUTICALS, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e713c60d-f623-4260-b0ca-db07e1365fd2
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

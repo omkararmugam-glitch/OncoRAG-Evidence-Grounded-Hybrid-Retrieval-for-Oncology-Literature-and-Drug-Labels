@@ -1,4 +1,4 @@
-# Vitrakvi (Larotrectinib) Capsule Vitrakvi (Larotrectinib) Solution, Concentrate
+# VITRAKVI (LAROTRECTINIB) CAPSULE VITRAKVI (LAROTRECTINIB) SOLUTION, CONCENTRATE [BAYER HEALTHCARE PHARMACEUTICALS INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0c8ca614-58b2-4aa4-83d3-0387a8f782fd
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

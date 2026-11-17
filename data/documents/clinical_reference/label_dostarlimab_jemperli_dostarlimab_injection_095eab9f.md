@@ -1,4 +1,4 @@
-# Jemperli (Dostarlimab) Injection
+# JEMPERLI (DOSTARLIMAB) INJECTION [GLAXOSMITHKLINE LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=095eab9f-545a-4f12-bfb7-19477fb901a5
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

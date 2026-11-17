@@ -1,4 +1,4 @@
-# Scemblix (Asciminib) Tablet, Film Coated
+# SCEMBLIX (ASCIMINIB) TABLET, FILM COATED [NOVARTIS PHARMACEUTICALS CORPORATION]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e33001e7-3650-42b1-ae56-cddb5c43aa2b
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

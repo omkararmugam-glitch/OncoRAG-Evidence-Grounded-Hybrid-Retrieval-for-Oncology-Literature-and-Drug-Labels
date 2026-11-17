@@ -1,4 +1,4 @@
-# Romidepsin ( Romidepsin ) Kit
+# ROMIDEPSIN ( ROMIDEPSIN ) KIT [ZYDUS PHARMACEUTICALS USA INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7e306d8e-0e00-4f1c-b179-2027d44092ce
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

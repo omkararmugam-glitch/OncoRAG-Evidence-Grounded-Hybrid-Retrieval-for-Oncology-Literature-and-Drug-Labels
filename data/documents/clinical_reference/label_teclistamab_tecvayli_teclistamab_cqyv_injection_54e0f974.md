@@ -1,4 +1,4 @@
-# Tecvayli (Teclistamab-Cqyv) Injection
+# TECVAYLI (TECLISTAMAB-CQYV) INJECTION [JANSSEN BIOTECH, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=54e0f974-ccee-44ea-9254-40e9883cee1e
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

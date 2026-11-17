@@ -1,4 +1,4 @@
-# Arranon (Nelarabine) Injection
+# ARRANON (NELARABINE) INJECTION [SANDOZ INC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0f9051de-5c4d-4c0f-8c19-e15214498cca
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

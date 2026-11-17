@@ -1,4 +1,4 @@
-# Tafinlar (Dabrafenib) Capsule Tafinlar (Dabrafenib) Tablet, For Suspension
+# TAFINLAR (DABRAFENIB) CAPSULE TAFINLAR (DABRAFENIB) TABLET, FOR SUSPENSION [NOVARTIS PHARMACEUTICALS CORPORATION]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fee1e6b1-e1a5-4254-9f2e-a70e0f8dbdea
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

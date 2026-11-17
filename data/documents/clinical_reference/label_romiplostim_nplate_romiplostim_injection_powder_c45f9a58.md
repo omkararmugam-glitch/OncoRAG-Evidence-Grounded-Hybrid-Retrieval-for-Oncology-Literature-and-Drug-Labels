@@ -1,4 +1,4 @@
-# Nplate (Romiplostim) Injection, Powder
+# NPLATE (ROMIPLOSTIM) INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [AMGEN, INC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c45f9a58-37c1-4f76-8e36-97d38c577037
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

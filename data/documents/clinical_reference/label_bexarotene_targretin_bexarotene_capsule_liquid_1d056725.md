@@ -1,4 +1,4 @@
-# Targretin (Bexarotene) Capsule, Liquid Filled
+# TARGRETIN (BEXAROTENE) CAPSULE, LIQUID FILLED [BAUSCH HEALTH US, LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1d056725-0576-4338-8089-6336e768ccdc
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

@@ -1,4 +1,4 @@
-# Ninlaro (Ixazomib) Capsule
+# NINLARO (IXAZOMIB) CAPSULE [TAKEDA PHARMACEUTICALS AMERICA, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=038f2461-834b-4488-9ebd-863c83eef5a7
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

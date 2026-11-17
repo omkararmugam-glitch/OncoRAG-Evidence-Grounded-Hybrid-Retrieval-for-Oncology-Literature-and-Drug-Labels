@@ -1,4 +1,4 @@
-# Asparlas (Calaspargase Pegol) Injection, Solution
+# ASPARLAS (CALASPARGASE PEGOL) INJECTION, SOLUTION [SERVIER PHARMACEUTICALS LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6585bd0d-bd78-4341-9e87-0f7664821f05
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

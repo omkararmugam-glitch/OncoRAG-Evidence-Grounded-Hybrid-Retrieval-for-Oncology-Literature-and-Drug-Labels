@@ -1,4 +1,4 @@
-# Kimmtrak (Tebentafusp) Injection, Solution
+# KIMMTRAK (TEBENTAFUSP) INJECTION, SOLUTION, CONCENTRATE [IMMUNOCORE COMMERCIAL LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=24a49f57-d2fc-4ffe-9eb1-fe0460c6b067
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

@@ -1,4 +1,4 @@
-# Gefitinib Tablet, Film Coated
+# GEFITINIB TABLET, FILM COATED [NATCO PHARMA USA LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1a3c0ce7-06a1-4e04-9106-14ddb2a866a5
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

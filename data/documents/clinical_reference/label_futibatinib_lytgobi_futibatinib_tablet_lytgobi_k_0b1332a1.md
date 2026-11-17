@@ -1,4 +1,4 @@
-# Lytgobi (Futibatinib) Tablet Lytgobi Kit
+# LYTGOBI (FUTIBATINIB) TABLET LYTGOBI KIT [TAIHO PHARMACEUTICAL CO., LTD.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0b1332a1-0581-4707-9bf6-1eccfa39bef4
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

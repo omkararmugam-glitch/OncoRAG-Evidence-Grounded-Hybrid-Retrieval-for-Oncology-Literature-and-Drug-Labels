@@ -1,4 +1,4 @@
-# Bavencio (Avelumab) Injection, Solution
+# BAVENCIO (AVELUMAB) INJECTION, SOLUTION, CONCENTRATE [EMD SERONO, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5cd725a1-2fa4-408a-a651-57a7b84b2118
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

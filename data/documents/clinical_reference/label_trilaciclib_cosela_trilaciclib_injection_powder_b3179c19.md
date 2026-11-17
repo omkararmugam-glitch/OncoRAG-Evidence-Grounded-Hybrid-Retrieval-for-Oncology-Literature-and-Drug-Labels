@@ -1,4 +1,4 @@
-# Cosela (Trilaciclib) Injection, Powder
+# COSELA (TRILACICLIB) INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [PHARMACOSMOS THERAPEUTICS INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b3179c19-78f3-4bf1-b73e-7f7638522ab1
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

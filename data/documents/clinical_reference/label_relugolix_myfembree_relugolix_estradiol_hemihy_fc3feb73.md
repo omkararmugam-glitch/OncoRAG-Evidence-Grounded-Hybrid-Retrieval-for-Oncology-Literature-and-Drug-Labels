@@ -1,4 +1,4 @@
-# Myfembree (Relugolix, Estradiol Hemihydrate
+# MYFEMBREE (RELUGOLIX, ESTRADIOL HEMIHYDRATE, AND NORETHINDRONE ACETATE) TABLET, FILM COATED [SUMITOMO PHARMA AMERICA, INC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fc3feb73-cc84-43a8-aa32-b262460495e8
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

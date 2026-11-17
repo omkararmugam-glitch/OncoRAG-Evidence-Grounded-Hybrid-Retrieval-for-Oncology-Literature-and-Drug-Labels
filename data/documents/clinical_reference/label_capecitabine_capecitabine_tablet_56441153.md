@@ -1,4 +1,4 @@
-# Capecitabine Tablet
+# CAPECITABINE TABLET [AUROBINDO PHARMA LIMITED]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=56441153-a1e5-4fdc-96d6-f21baa6b5fbe
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

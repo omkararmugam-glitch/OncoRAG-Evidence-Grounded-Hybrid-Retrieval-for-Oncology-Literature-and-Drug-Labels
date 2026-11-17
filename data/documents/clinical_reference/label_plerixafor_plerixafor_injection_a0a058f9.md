@@ -1,4 +1,4 @@
-# Plerixafor Injection
+# PLERIXAFOR INJECTION [ZYDUS PHARMACEUTICALS USA INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a0a058f9-1618-4853-9b8a-e9768ee86b39
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

@@ -1,4 +1,4 @@
-# Lysodren (Mitotane) Tablet
+# LYSODREN (MITOTANE) TABLET [HRA PHARMA RARE DISEASES]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f0cd76e9-460c-450e-b094-172e636f340a
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

@@ -1,4 +1,4 @@
-# Cisplatin Injection, Powder
+# CISPLATIN INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [WG CRITICAL CARE, LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=508496cb-3441-46b3-a4fe-e0d440e6adc6
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

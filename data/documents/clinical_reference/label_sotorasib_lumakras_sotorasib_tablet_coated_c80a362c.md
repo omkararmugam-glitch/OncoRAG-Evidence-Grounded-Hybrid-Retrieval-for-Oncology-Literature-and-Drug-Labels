@@ -1,4 +1,4 @@
-# Lumakras (Sotorasib) Tablet, Coated
+# LUMAKRAS (SOTORASIB) TABLET, COATED [AMGEN INC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c80a362c-7ac3-4894-a076-0691e68ef8c1
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

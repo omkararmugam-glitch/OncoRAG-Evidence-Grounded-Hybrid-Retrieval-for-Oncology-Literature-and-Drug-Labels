@@ -1,4 +1,4 @@
-# Cabazitaxel Kit
+# CABAZITAXEL KIT [ACCORD HEALTHCARE INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ec6892c8-01e1-6a8b-e053-2995a90a956f
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

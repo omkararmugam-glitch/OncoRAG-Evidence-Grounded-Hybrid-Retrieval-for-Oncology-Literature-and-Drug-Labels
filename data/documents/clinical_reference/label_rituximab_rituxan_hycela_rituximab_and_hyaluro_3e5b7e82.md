@@ -1,4 +1,4 @@
-# Rituxan Hycela (Rituximab And Hyaluronidase) Injection, Solution
+# RITUXAN HYCELA (RITUXIMAB AND HYALURONIDASE) INJECTION, SOLUTION [GENENTECH, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3e5b7e82-f018-4eaf-ae78-d6145a906b20
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

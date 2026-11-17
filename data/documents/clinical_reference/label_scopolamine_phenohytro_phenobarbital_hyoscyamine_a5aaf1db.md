@@ -1,4 +1,4 @@
-# Phenohytro (Phenobarbital, Hyoscyamine Sulfate
+# PHENOHYTRO (PHENOBARBITAL, HYOSCYAMINE SULFATE, ATROPINE SULFATE, AND SCOPOLAMINE HYDROBROMIDE) ELIXIR [ATLANTIC BIOLOGICALS CORP.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a5aaf1db-1938-4073-9da4-c47f959d013e
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

@@ -1,4 +1,4 @@
-# Abecma (Idecabtagene Vicleucel) Suspension
+# ABECMA (IDECABTAGENE VICLEUCEL) SUSPENSION [CELGENE CORPORATION]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b90c1fe7-f5cc-464e-958a-af36e9c26d7c
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

@@ -1,4 +1,4 @@
-# Istodax (Romidepsin) Kit
+# ISTODAX (ROMIDEPSIN) KIT [CELGENE CORPORATION]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=03b39d40-90fe-11df-9de6-0002a5d5c51b
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

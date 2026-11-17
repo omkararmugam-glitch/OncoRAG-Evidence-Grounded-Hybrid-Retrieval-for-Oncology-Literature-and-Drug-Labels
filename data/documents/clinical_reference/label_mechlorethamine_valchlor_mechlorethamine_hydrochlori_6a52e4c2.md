@@ -1,4 +1,4 @@
-# Valchlor (Mechlorethamine Hydrochloride) Gel
+# VALCHLOR (MECHLORETHAMINE HYDROCHLORIDE) GEL [HELSINN THERAPEUTICS (U.S.), INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6a52e4c2-6a9f-4ebb-bc77-046b4f8bcd57
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

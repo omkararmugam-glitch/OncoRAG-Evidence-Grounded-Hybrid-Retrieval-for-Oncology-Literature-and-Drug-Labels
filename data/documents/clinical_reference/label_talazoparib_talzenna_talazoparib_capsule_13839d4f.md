@@ -1,4 +1,4 @@
-# Talzenna (Talazoparib) Capsule
+# TALZENNA (TALAZOPARIB) CAPSULE [U.S. PHARMACEUTICALS]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=13839d4f-6acf-4ffb-a128-79df59319273
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

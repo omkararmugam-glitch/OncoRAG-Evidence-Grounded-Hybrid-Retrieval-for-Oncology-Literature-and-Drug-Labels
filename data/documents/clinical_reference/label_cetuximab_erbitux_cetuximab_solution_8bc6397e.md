@@ -1,4 +1,4 @@
-# Erbitux (Cetuximab) Solution
+# ERBITUX (CETUXIMAB) SOLUTION [IMCLONE LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8bc6397e-4bd8-4d37-a007-a327e4da34d9
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

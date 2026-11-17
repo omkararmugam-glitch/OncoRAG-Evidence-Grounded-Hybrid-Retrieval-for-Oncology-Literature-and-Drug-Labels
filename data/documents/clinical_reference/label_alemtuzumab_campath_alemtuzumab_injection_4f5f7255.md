@@ -1,4 +1,4 @@
-# Campath (Alemtuzumab) Injection
+# CAMPATH (ALEMTUZUMAB) INJECTION [GENZYME CORPORATION]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4f5f7255-7abc-4328-bd1a-ceaf139ef3e0
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

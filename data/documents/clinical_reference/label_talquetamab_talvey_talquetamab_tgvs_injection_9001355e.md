@@ -1,4 +1,4 @@
-# Talvey (Talquetamab-Tgvs) Injection
+# TALVEY (TALQUETAMAB-TGVS) INJECTION [JANSSEN BIOTECH, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9001355e-003d-4d4e-b4ce-337e0fd14952
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

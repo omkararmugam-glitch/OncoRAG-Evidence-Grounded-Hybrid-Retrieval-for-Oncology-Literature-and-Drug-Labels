@@ -1,4 +1,4 @@
-# Lomustine Capsule
+# LOMUSTINE CAPSULE [CARNEGIE PHARMACEUTICALS LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=916dfac8-da11-40e4-9e44-a909e29a6b5f
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

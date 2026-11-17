@@ -1,4 +1,4 @@
-# Bildyos (Denosumab) Injection, Solution
+# BILDYOS (DENOSUMAB) INJECTION, SOLUTION [ORGANON LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b9e32bf7-d70a-4083-8577-c15751c7f769
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

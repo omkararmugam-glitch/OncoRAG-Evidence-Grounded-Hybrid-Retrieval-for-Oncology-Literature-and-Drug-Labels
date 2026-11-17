@@ -1,4 +1,4 @@
-# Dactinomycin Injection, Powder
+# DACTINOMYCIN INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [XGEN PHARMACEUTICALS DJB, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=efe03d73-eb11-45ff-a3cb-09a540ed352f
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

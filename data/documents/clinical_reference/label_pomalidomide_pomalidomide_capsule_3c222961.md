@@ -1,4 +1,4 @@
-# Pomalidomide Capsule
+# POMALIDOMIDE CAPSULE [SUN PHARMACEUTICAL INDUSTRIES, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3c222961-5398-4185-b2d0-defe90230094
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

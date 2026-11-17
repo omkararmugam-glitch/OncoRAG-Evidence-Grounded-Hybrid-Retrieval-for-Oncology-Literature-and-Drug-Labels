@@ -1,4 +1,4 @@
-# Dactinomycin Injection, Powder
+# DACTINOMYCIN INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [EUGIA US LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=aa047ee8-f2e8-4720-84b1-d1c4532d6c63
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

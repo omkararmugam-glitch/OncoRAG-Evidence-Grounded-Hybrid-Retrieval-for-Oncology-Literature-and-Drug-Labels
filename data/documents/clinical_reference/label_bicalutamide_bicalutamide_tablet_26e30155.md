@@ -1,4 +1,4 @@
-# Bicalutamide Tablet
+# BICALUTAMIDE TABLET [GOLDEN STATE MEDICAL SUPPLY, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=26e30155-a50b-df14-e063-6394a90a9be4
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

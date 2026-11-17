@@ -1,4 +1,4 @@
-# Eltrombopag Tablet, Film Coated
+# ELTROMBOPAG TABLET, FILM COATED [TEVA PHARMACEUTICALS, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=42ad8f58-bd6c-4f0e-9017-f2da2893fcae
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

@@ -1,4 +1,4 @@
-# Frindovyx (Cyclophosphamide) Injection
+# FRINDOVYX (CYCLOPHOSPHAMIDE) INJECTION [AVYXA PHARMA, LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5ad8ea65-4c98-487a-9c8d-df778765ec5e
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

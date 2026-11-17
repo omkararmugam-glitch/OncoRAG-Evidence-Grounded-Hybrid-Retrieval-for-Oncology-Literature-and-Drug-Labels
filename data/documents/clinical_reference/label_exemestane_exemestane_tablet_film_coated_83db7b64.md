@@ -1,4 +1,4 @@
-# Exemestane Tablet, Film Coated
+# EXEMESTANE TABLET, FILM COATED [NORTHSTAR RX LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=83db7b64-7e98-4bd5-83ce-37444e6dd971
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

@@ -1,4 +1,4 @@
-# Lenalidomide Capsule
+# LENALIDOMIDE CAPSULE [NOVUGEN PHARMA (USA) LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2166bbdf-eb12-4564-b9e4-b63ca21312bc
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

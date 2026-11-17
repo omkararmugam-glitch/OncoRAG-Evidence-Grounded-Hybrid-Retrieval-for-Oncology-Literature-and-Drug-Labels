@@ -1,4 +1,4 @@
-# Decitabine Injection, Powder
+# DECITABINE INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [SAGENT PHARMACEUTICALS]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=749f8d8c-e378-42a1-b94a-136b606dadb4
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

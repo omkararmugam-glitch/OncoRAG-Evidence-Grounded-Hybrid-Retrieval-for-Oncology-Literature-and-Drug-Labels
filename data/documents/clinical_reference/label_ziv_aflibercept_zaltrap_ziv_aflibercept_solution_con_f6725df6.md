@@ -1,4 +1,4 @@
-# Zaltrap (Ziv-Aflibercept) Solution, Concentrate
+# ZALTRAP (ZIV-AFLIBERCEPT) SOLUTION, CONCENTRATE [SANOFI-AVENTIS U.S. LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f6725df6-50ee-4b0a-b900-d02ba634395d
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

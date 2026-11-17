@@ -1,4 +1,4 @@
-# Xospata (Gilteritinib) Tablet
+# XOSPATA (GILTERITINIB) TABLET [ASTELLAS PHARMA US, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b5ff59aa-9c0d-49a8-9053-1f179b482383
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

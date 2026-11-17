@@ -1,4 +1,4 @@
-# Vabrinty (Leuprolide Acetate) Injection, Suspension
+# VABRINTY (LEUPROLIDE ACETATE) INJECTION, SUSPENSION, EXTENDED RELEASE [URONOVA PHARMACEUTICALS, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=008776cc-83f1-4f8c-819b-6471425da15f
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

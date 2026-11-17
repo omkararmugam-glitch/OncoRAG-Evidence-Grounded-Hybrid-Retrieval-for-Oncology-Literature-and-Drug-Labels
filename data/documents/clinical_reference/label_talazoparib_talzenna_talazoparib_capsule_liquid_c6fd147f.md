@@ -1,4 +1,4 @@
-# Talzenna (Talazoparib) Capsule, Liquid Filled
+# TALZENNA (TALAZOPARIB) CAPSULE, LIQUID FILLED [PFIZER LABORATORIES DIV PFIZER INC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c6fd147f-a77e-4a0b-9280-e82ecc41b4be
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

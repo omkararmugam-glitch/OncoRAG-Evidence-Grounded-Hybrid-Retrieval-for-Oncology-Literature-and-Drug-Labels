@@ -1,4 +1,4 @@
-# Ifosfamide Injection
+# IFOSFAMIDE INJECTION [HIKMA PHARMACEUTICALS USA INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c90ab05f-8fe5-437e-a1c0-8b11ef63291e
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

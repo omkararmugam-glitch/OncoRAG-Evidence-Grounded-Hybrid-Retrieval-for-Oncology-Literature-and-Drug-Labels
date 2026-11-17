@@ -1,4 +1,4 @@
-# Yondelis (Trabectedin) Injection, Powder
+# YONDELIS (TRABECTEDIN) INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [JANSSEN PRODUCTS, LP]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=472bd78e-be17-4b9d-90f4-9482c3aec9ff
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

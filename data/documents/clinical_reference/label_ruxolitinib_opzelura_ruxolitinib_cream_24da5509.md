@@ -1,4 +1,4 @@
-# Opzelura (Ruxolitinib) Cream
+# OPZELURA (RUXOLITINIB) CREAM [INCYTE CORPORATION]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=24da5509-6631-4795-9d42-273faecd08e7
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

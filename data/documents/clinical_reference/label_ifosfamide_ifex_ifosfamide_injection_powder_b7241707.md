@@ -1,4 +1,4 @@
-# Ifex (Ifosfamide) Injection, Powder
+# IFEX (IFOSFAMIDE) INJECTION, POWDER, FOR SOLUTION [BAXTER HEALTHCARE CORPORATION]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b7241707-7538-4d1a-91e7-3a25a91e0b9a
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

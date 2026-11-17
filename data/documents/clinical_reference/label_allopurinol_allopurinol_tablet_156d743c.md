@@ -1,4 +1,4 @@
-# Allopurinol Tablet
+# ALLOPURINOL TABLET [BRYANT RANCH PREPACK]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=156d743c-6324-44db-9230-21f762d64cfd
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

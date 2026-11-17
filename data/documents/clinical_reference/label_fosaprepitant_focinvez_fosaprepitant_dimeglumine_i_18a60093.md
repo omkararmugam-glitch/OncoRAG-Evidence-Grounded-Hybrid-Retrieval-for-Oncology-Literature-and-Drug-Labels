@@ -1,4 +1,4 @@
-# Focinvez (Fosaprepitant Dimeglumine) Injection
+# FOCINVEZ (FOSAPREPITANT DIMEGLUMINE) INJECTION [STERISCIENCE SPECIALTIES PRIVATE LIMITED]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=18a60093-cec8-1b8c-e063-6394a90a8902
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

@@ -1,4 +1,4 @@
-# Sunitinib Malate Capsule
+# SUNITINIB MALATE CAPSULE [AUROBINDO PHARMA LIMITED]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=810dfcb2-d35b-4971-887c-2e78e82e9e07
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

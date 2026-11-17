@@ -1,4 +1,4 @@
-# Danyelza (Naxitamab) Injection
+# DANYELZA (NAXITAMAB) INJECTION [BTG INTERNATIONAL INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b0f5ee96-369f-4cb9-a783-3bfa70fe8f90
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

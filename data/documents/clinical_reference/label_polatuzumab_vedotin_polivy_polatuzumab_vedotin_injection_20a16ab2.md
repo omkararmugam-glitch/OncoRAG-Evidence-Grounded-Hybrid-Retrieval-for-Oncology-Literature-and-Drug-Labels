@@ -1,4 +1,4 @@
-# Polivy (Polatuzumab Vedotin) Injection, Powder
+# POLIVY (POLATUZUMAB VEDOTIN) INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [GENENTECH, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=20a16ab2-f338-4abb-9dcd-254bd949a2bc
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

@@ -1,4 +1,4 @@
-# Irinotecan Hydrochloide Injection Irinotecan Hydrochloride Injection
+# IRINOTECAN HYDROCHLOIDE INJECTION IRINOTECAN HYDROCHLORIDE INJECTION [XIROMED LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b26e5d27-dba5-7538-9e7b-48b358998cbb
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

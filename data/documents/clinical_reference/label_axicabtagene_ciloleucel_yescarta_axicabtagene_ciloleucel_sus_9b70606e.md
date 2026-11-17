@@ -1,4 +1,4 @@
-# Yescarta (Axicabtagene Ciloleucel) Suspension
+# YESCARTA (AXICABTAGENE CILOLEUCEL) SUSPENSION [KITE PHARMA, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9b70606e-b99c-4272-a0f1-b5523cce0c59
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

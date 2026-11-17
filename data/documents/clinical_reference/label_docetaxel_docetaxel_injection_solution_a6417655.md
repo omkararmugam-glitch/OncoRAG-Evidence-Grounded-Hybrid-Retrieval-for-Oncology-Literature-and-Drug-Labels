@@ -1,4 +1,4 @@
-# Docetaxel Injection, Solution
+# DOCETAXEL INJECTION, SOLUTION, CONCENTRATE [MYLAN INSTITUTIONAL LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a6417655-9448-4886-ba03-f57f36bcbd14
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

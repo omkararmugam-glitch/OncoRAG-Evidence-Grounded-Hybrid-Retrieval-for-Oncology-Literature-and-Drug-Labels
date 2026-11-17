@@ -1,4 +1,4 @@
-# Gazyva (Obinutuzumab) Injection, Solution
+# GAZYVA (OBINUTUZUMAB) INJECTION, SOLUTION, CONCENTRATE [GENENTECH, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=df12ceb2-5b4b-4ab5-a317-2a36bf2a3cda
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

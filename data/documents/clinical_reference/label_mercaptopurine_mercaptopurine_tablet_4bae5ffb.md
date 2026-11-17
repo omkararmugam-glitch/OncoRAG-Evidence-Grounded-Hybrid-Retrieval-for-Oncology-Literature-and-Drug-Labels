@@ -1,4 +1,4 @@
-# Mercaptopurine Tablet
+# MERCAPTOPURINE TABLET [GOLDEN STATE MEDICAL SUPPLY, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4bae5ffb-a535-3fa0-e063-6294a90aa90a
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

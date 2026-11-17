@@ -1,4 +1,4 @@
-# Pomalidomide Capsule
+# POMALIDOMIDE CAPSULE [CIPLA USA INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a0c16478-1a0c-4be0-be75-cb9e4543d71a
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

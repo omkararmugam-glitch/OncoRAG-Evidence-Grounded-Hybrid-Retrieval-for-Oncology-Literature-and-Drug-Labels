@@ -1,4 +1,4 @@
-# Zarxio (Filgrastim-Sndz) Injection, Solution
+# ZARXIO (FILGRASTIM-SNDZ) INJECTION, SOLUTION [SANDOZ INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c0d1c22b-566b-4776-bdbf-00f96dad0cae
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

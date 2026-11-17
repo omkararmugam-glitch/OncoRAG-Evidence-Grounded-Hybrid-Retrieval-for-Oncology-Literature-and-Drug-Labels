@@ -1,4 +1,4 @@
-# Tamoxifen Citrate Tablet
+# TAMOXIFEN CITRATE TABLET [ACTAVIS PHARMA, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9b8a4211-120f-4981-ad69-928accb97637
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

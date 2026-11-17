@@ -1,4 +1,4 @@
-# Caprelsa (Vandetanib) Tablet, Film Coated
+# CAPRELSA (VANDETANIB) TABLET, FILM COATED [GENZYME CORPORATION]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e5721cb8-4185-47b9-bbb3-1c587e558a03
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

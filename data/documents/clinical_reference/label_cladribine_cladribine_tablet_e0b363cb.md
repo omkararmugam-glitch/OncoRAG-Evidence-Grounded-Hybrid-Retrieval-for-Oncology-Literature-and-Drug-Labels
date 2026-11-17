@@ -1,4 +1,4 @@
-# Cladribine Tablet
+# CLADRIBINE TABLET [SANDOZ INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e0b363cb-db83-44d6-89d0-1f7176be7459
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

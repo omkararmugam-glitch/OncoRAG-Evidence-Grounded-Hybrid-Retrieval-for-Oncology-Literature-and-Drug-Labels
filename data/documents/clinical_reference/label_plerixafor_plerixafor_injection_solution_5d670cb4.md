@@ -1,4 +1,4 @@
-# Plerixafor Injection, Solution
+# PLERIXAFOR INJECTION, SOLUTION [FRESENIUS KABI USA, LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5d670cb4-163e-498c-b5fa-c193ea9d55c0
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

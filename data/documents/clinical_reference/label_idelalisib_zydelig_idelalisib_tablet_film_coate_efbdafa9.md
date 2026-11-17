@@ -1,4 +1,4 @@
-# Zydelig (Idelalisib) Tablet, Film Coated
+# ZYDELIG (IDELALISIB) TABLET, FILM COATED [GILEAD SCIENCES, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=efbdafa9-d18c-4e85-b4a2-1e620fc74e50
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

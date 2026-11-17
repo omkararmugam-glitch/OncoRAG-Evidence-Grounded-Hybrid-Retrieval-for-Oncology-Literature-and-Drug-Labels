@@ -1,4 +1,4 @@
-# Transderm Scop (Scopolamine) Patch, Extended Release
+# TRANSDERM SCOP (SCOPOLAMINE) PATCH, EXTENDED RELEASE [BAXTER HEALTHCARE CORPORATION]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b877a694-a1d0-4280-937a-a06820b12a88
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

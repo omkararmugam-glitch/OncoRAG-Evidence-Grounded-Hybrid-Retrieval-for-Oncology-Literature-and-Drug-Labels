@@ -1,4 +1,4 @@
-# Ifosfamide Injection, Solution
+# IFOSFAMIDE INJECTION, SOLUTION [MEITHEAL PHARMACEUTICAL INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ee600728-df69-4e61-9c94-5ef3801b80ad
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

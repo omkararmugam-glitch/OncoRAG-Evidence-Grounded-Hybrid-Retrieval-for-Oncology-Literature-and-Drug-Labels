@@ -1,4 +1,4 @@
-# Methotrexate Injection, Solution
+# METHOTREXATE INJECTION, SOLUTION [HOSPIRA, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bd287e89-32f9-4396-95fa-4b562869f476
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

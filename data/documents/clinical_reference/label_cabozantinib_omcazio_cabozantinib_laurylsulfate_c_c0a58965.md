@@ -1,4 +1,4 @@
-# Omcazio (Cabozantinib Laurylsulfate) Capsule
+# OMCAZIO (CABOZANTINIB LAURYLSULFATE) CAPSULE [HANDA PHARMA]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c0a58965-24c8-4f4e-ac71-9b36226c7b18
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

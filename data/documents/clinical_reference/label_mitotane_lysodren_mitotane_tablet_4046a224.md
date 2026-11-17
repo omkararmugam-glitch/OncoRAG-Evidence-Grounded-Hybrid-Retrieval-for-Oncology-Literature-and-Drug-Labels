@@ -1,4 +1,4 @@
-# Lysodren (Mitotane) Tablet
+# LYSODREN (MITOTANE) TABLET [ESTEVE PHARMACEUTICALS, S.A.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4046a224-8832-daa2-e063-6294a90a11d7
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

@@ -1,4 +1,4 @@
-# Gefitinib Tablet, Film Coated
+# GEFITINIB TABLET, FILM COATED [TEVA PHARMACEUTICALS, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3dd135f0-5db1-4236-9756-04533b66dc9d
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

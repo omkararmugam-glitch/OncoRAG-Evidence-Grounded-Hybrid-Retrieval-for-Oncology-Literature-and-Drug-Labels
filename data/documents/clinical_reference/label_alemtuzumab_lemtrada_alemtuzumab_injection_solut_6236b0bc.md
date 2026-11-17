@@ -1,4 +1,4 @@
-# Lemtrada (Alemtuzumab) Injection, Solution
+# LEMTRADA (ALEMTUZUMAB) INJECTION, SOLUTION, CONCENTRATE [GENZYME CORPORATION]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6236b0bc-82e9-4447-9a78-f57d94770269
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

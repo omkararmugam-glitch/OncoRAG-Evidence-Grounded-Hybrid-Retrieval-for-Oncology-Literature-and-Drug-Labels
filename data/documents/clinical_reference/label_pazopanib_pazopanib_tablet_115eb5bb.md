@@ -1,4 +1,4 @@
-# Pazopanib Tablet
+# PAZOPANIB TABLET [GOLDEN STATE MEDICAL SUPPLY, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=115eb5bb-1403-fb3d-e063-6394a90ad320
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

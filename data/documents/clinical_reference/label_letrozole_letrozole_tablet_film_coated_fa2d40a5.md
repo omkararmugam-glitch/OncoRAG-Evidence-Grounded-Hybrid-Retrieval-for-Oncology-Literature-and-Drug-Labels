@@ -1,4 +1,4 @@
-# Letrozole Tablet, Film Coated
+# LETROZOLE TABLET, FILM COATED [CHARTWELL RX, LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fa2d40a5-3504-44ef-8f5c-aa4c06308074
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

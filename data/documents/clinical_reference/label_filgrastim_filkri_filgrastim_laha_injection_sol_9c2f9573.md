@@ -1,4 +1,4 @@
-# Filkri (Filgrastim-Laha) Injection, Solution
+# FILKRI (FILGRASTIM-LAHA) INJECTION, SOLUTION [ACCORD BIOPHARMA INC.,]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9c2f9573-08fd-43be-a489-8a5e5d8ab2ff
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

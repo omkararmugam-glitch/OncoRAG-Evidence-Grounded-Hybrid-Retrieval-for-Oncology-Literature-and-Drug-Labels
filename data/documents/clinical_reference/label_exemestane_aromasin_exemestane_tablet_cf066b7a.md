@@ -1,4 +1,4 @@
-# Aromasin (Exemestane) Tablet
+# AROMASIN (EXEMESTANE) TABLET [PHARMACIA & UPJOHN COMPANY LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cf066b7a-032a-416c-8d40-15ba581423e3
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

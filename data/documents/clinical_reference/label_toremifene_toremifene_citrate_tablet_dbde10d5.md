@@ -1,4 +1,4 @@
-# Toremifene Citrate Tablet
+# TOREMIFENE CITRATE TABLET [RISING PHARMA HOLDINGS, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dbde10d5-c689-428f-841d-b34aa5addf2d
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

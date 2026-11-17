@@ -1,4 +1,4 @@
-# Busulfan Injection, Solution
+# BUSULFAN INJECTION, SOLUTION, CONCENTRATE [SAGENT PHARMACEUTICALS]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=086a715e-4958-4bb5-9ebd-86171e6b6203
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

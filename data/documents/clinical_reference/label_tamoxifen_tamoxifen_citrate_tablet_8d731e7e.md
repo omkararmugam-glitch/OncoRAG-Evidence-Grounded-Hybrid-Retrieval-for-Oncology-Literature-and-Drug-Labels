@@ -1,4 +1,4 @@
-# Tamoxifen Citrate Tablet
+# TAMOXIFEN CITRATE TABLET [A-S MEDICATION SOLUTIONS]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8d731e7e-3b04-49a2-a0f6-3779422174cc
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

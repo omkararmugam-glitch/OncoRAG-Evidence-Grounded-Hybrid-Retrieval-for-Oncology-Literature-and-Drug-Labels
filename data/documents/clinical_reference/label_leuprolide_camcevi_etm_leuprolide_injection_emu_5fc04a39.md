@@ -1,4 +1,4 @@
-# Camcevi Etm (Leuprolide) Injection, Emulsion
+# CAMCEVI ETM (LEUPROLIDE) INJECTION, EMULSION [FORESEE PHARMACEUTICALS CO., LTD.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5fc04a39-4024-4d95-a32c-b8ea6cd6f223
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

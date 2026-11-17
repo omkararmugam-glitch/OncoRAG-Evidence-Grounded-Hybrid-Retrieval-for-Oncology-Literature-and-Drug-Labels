@@ -1,4 +1,4 @@
-# Pralatrexate Injection
+# PRALATREXATE INJECTION [FRESENIUS KABI USA, LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a5daa583-4965-4564-ad87-41ffe6c08a11
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

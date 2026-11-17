@@ -1,4 +1,4 @@
-# Ibrance (Palbociclib) Tablet, Film Coated
+# IBRANCE (PALBOCICLIB) TABLET, FILM COATED [U.S. PHARMACEUTICALS]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=89a142d5-7e61-48bf-9e77-e2cd124c4792
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

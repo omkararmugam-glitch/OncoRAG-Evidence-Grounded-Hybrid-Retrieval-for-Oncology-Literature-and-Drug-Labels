@@ -1,4 +1,4 @@
-# Eltrombopag (Eltrombopag Olamine) Tablet
+# ELTROMBOPAG (ELTROMBOPAG OLAMINE) TABLET [HIKMA PHARMACEUTICALS USA INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=20e91f76-06a8-4ab7-86c7-1df29850b5bd
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

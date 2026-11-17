@@ -1,4 +1,4 @@
-# Cyclophosphamide Capsule
+# CYCLOPHOSPHAMIDE CAPSULE [OPKO PHARMACEUTICALS, LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7d6447e3-22c9-48d9-87c0-d0b576d7ea9e
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

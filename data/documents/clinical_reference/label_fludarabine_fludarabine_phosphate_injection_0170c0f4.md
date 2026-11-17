@@ -1,4 +1,4 @@
-# Fludarabine Phosphate Injection
+# FLUDARABINE PHOSPHATE INJECTION [LANNETT COMPANY, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0170c0f4-d502-4f8f-bdbf-6439f3ed33fb
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

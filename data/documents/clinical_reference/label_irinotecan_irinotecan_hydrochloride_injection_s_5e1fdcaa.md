@@ -1,4 +1,4 @@
-# Irinotecan Hydrochloride Injection, Solution
+# IRINOTECAN HYDROCHLORIDE INJECTION, SOLUTION [ACTAVIS PHARMA, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5e1fdcaa-918f-4cd8-9c7a-4c538d866198
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

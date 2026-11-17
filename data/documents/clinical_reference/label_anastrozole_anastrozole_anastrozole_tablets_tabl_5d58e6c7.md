@@ -1,4 +1,4 @@
-# Anastrozole (Anastrozole Tablets) Tablet
+# ANASTROZOLE (ANASTROZOLE TABLETS) TABLET [NUCARE PHARMACEUTICALS, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5d58e6c7-db5b-8aa7-e063-6294a90ae3a2
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

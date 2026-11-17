@@ -1,4 +1,4 @@
-# Lumoxiti (Moxetumomab Pasudotox) Injection, Powder
+# LUMOXITI (MOXETUMOMAB PASUDOTOX) INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION IV STABILIZER (POLYSORBATE 80) SOLUTION [INNATE PHARMA, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8ddffb08-aab1-41f5-bbc6-09457e4e80ca
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

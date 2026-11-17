@@ -1,4 +1,4 @@
-# Akynzeo (Netupitant And Palonosetron) Capsule Akynzeo (Fosnetupitant And Palonosetron) Injection
+# AKYNZEO (NETUPITANT AND PALONOSETRON) CAPSULE AKYNZEO (FOSNETUPITANT AND PALONOSETRON) INJECTION [HELSINN THERAPEUTICS (U.S.), INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8e47618e-af46-4d82-94e8-1507c042252d
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

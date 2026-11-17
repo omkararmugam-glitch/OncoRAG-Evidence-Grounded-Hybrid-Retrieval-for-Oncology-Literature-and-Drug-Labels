@@ -1,4 +1,4 @@
-# Bortezomib Injection, Powder
+# BORTEZOMIB INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [EUGIA US LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ed526447-a4fe-403b-8f08-21ce1b2fa8b7
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

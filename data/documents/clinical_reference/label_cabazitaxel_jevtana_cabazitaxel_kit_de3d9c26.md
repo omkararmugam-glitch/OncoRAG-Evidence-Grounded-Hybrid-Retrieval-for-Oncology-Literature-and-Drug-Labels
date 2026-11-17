@@ -1,4 +1,4 @@
-# Jevtana (Cabazitaxel) Kit
+# JEVTANA (CABAZITAXEL) KIT [SANOFI-AVENTIS U.S. LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=de3d9c26-572b-4ea4-9b2d-dd58a2b3e8fa
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

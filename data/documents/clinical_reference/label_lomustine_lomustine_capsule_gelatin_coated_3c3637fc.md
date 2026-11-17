@@ -1,4 +1,4 @@
-# Lomustine Capsule, Gelatin Coated
+# LOMUSTINE CAPSULE, GELATIN COATED [WILSHIRE PHARMACEUTICALS, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3c3637fc-4499-4331-a3c4-6969fc86704e
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

@@ -1,4 +1,4 @@
-# Fosaprepitant Dimeglumine Injection, Powder
+# FOSAPREPITANT DIMEGLUMINE INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [EUGIA US LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=19919480-960b-4741-9611-c133d68512f5
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

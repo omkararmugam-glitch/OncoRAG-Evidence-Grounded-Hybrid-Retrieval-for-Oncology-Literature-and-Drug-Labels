@@ -1,4 +1,4 @@
-# Syndros (Dronabinol) Solution
+# SYNDROS (DRONABINOL) SOLUTION [WELLHOUSE PHARMA, LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3cdcb4f5-5af9-4ff7-b535-2a5cf4c6da89
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

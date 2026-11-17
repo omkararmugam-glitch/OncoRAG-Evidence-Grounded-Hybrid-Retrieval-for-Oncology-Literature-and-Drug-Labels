@@ -1,4 +1,4 @@
-# Imatinib Mesylate Tablet, Film Coated
+# IMATINIB MESYLATE TABLET, FILM COATED [AMERICAN HEALTH PACKAGING]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6e7ed4ef-24e3-4545-9a99-2e34c946e8e7
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

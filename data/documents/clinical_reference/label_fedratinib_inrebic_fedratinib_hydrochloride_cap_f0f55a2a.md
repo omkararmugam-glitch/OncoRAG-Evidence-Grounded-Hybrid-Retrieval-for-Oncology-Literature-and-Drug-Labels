@@ -1,4 +1,4 @@
-# Inrebic (Fedratinib Hydrochloride) Capsule
+# INREBIC (FEDRATINIB HYDROCHLORIDE) CAPSULE [CELGENE CORPORATION]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f0f55a2a-4e0c-4cba-8571-03e1424486d7
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

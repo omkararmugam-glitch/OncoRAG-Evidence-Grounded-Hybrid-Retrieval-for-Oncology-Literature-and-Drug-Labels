@@ -1,4 +1,4 @@
-# Letrozole Tablet
+# LETROZOLE TABLET [A-S MEDICATION SOLUTIONS]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3baa3912-3e64-473b-8ec6-8557aa7907c2
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

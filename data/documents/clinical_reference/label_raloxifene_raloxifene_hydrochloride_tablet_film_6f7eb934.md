@@ -1,4 +1,4 @@
-# Raloxifene Hydrochloride Tablet, Film Coated
+# RALOXIFENE HYDROCHLORIDE TABLET, FILM COATED [AVPAK]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6f7eb934-aa60-51e1-e053-2a91aa0a3914
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

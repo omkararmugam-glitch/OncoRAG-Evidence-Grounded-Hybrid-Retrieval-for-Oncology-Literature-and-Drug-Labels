@@ -1,4 +1,4 @@
-# Idamycin Pfs (Idarubicin Hydrochloride) Solution
+# IDAMYCIN PFS (IDARUBICIN HYDROCHLORIDE) SOLUTION [PFIZER LABORATORIES DIV PFIZER INC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0a5a6d93-cc1e-4d7f-8da1-446c134503b3
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

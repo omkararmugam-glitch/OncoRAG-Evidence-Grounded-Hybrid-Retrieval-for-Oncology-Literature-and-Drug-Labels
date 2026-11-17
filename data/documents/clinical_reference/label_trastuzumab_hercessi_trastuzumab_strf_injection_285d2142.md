@@ -1,4 +1,4 @@
-# Hercessi (Trastuzumab-Strf) Injection, Powder
+# HERCESSI (TRASTUZUMAB-STRF) INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION HERCESSI (TRASTUZUMAB-STRF) KIT [ACCORD BIOPHARMA INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=285d2142-5bfa-401c-9246-7de21c4451af
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

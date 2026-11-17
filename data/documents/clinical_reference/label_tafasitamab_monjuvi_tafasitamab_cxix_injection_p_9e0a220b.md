@@ -1,4 +1,4 @@
-# Monjuvi (Tafasitamab-Cxix) Injection, Powder
+# MONJUVI (TAFASITAMAB-CXIX) INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [INCYTE CORPORATION]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9e0a220b-517f-4c86-b581-ffbab493fb58
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

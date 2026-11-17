@@ -1,4 +1,4 @@
-# Pamidronate Disodium Injection
+# PAMIDRONATE DISODIUM INJECTION [MYLAN INSTITUTIONAL LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c2ca033e-fa5f-4141-b702-11f8b4303da1
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

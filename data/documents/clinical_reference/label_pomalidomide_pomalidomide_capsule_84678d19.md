@@ -1,4 +1,4 @@
-# Pomalidomide Capsule
+# POMALIDOMIDE CAPSULE [DR. REDDY'S LABORATORIES INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=84678d19-fd8d-268e-2fe6-88e21195fcca
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

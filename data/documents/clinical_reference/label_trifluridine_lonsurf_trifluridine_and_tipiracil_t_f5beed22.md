@@ -1,4 +1,4 @@
-# Lonsurf (Trifluridine And Tipiracil) Tablet, Film Coated
+# LONSURF (TRIFLURIDINE AND TIPIRACIL) TABLET, FILM COATED [TAIHO PHARMACEUTICAL CO., LTD.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f5beed22-d71d-4c0d-8dca-2c7317d65d85
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

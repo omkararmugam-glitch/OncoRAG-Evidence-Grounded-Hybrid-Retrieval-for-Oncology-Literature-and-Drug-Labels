@@ -1,4 +1,4 @@
-# Lorbrena (Lorlatinib) Tablet, Film Coated
+# LORBRENA (LORLATINIB) TABLET, FILM COATED [U.S. PHARMACEUTICALS]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=004f93d7-a1cd-4b67-9207-31cdcb5c5976
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

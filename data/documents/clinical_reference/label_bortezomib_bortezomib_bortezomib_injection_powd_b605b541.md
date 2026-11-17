@@ -1,4 +1,4 @@
-# Bortezomib (Bortezomib) Injection, Powder
+# BORTEZOMIB (BORTEZOMIB) INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [APOTEX CORP ]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b605b541-4bfd-db3e-9710-11c27f6dee6c
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

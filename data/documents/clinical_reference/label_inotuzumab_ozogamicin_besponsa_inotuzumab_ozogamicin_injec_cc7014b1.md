@@ -1,4 +1,4 @@
-# Besponsa (Inotuzumab Ozogamicin) Injection, Powder
+# BESPONSA (INOTUZUMAB OZOGAMICIN) INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [WYETH PHARMACEUTICALS LLC, A SUBSIDIARY OF PFIZER INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cc7014b1-c775-411d-b374-8113248b4077
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

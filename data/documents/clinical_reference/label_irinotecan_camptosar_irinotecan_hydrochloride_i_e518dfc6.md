@@ -1,4 +1,4 @@
-# Camptosar (Irinotecan Hydrochloride) Injection, Solution
+# CAMPTOSAR (IRINOTECAN HYDROCHLORIDE) INJECTION, SOLUTION [PHARMACIA & UPJOHN COMPANY LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e518dfc6-7e93-4fee-a66c-51e1ab71c056
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

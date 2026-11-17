@@ -1,4 +1,4 @@
-# Lupron Depot (Leuprolide Acetate) Kit
+# LUPRON DEPOT (LEUPROLIDE ACETATE) KIT [ABBVIE INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cbc8f94e-7330-4465-05ad-16d64493a5dd
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

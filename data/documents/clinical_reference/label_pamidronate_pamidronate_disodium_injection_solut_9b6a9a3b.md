@@ -1,4 +1,4 @@
-# Pamidronate Disodium Injection, Solution
+# PAMIDRONATE DISODIUM INJECTION, SOLUTION [HOSPIRA, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9b6a9a3b-71c9-4dcb-b857-5d1de25c3a23
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

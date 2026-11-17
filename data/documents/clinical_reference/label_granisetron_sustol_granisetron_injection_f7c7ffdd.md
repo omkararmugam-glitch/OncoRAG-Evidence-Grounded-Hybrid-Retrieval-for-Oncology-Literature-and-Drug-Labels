@@ -1,4 +1,4 @@
-# Sustol (Granisetron) Injection
+# SUSTOL (GRANISETRON) INJECTION [HERON THERAPEUTICS, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f7c7ffdd-8270-4030-bc1e-a1cb28a6de56
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

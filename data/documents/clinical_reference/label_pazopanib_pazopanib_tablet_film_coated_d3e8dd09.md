@@ -1,4 +1,4 @@
-# Pazopanib Tablet, Film Coated
+# PAZOPANIB TABLET, FILM COATED [SUN PHARMACEUTICAL INDUSTRIES, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d3e8dd09-d7d2-43da-8f63-bdf0ea0fcdf5
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

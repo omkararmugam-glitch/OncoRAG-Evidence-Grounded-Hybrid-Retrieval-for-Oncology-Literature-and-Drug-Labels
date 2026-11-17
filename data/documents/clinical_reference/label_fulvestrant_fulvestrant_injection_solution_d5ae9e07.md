@@ -1,4 +1,4 @@
-# Fulvestrant Injection, Solution
+# FULVESTRANT INJECTION, SOLUTION [SAGENT PHARMACEUTICALS]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d5ae9e07-73b0-4063-a9e4-0ffc5614c2b8
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

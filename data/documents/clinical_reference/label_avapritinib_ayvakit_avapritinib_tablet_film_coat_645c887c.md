@@ -1,4 +1,4 @@
-# Ayvakit (Avapritinib) Tablet, Film Coated
+# AYVAKIT (AVAPRITINIB) TABLET, FILM COATED [BLUEPRINT MEDICINES CORPORATION]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=645c887c-8cd4-4623-8da9-ac223d71a8b9
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

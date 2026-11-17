@@ -1,4 +1,4 @@
-# Allopurinol Tablet
+# ALLOPURINOL TABLET [SPORTPHARM LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=76ca6bea-5f63-4e76-b161-1dbcbad18421
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

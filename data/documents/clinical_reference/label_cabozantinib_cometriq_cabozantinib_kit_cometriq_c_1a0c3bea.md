@@ -1,4 +1,4 @@
-# Cometriq (Cabozantinib) Kit Cometriq (Cabozantinib) Capsule
+# COMETRIQ (CABOZANTINIB) KIT COMETRIQ (CABOZANTINIB) CAPSULE [EXELIXIS, INC.]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1a0c3bea-c87b-4d25-bb44-5f0174da6b34
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

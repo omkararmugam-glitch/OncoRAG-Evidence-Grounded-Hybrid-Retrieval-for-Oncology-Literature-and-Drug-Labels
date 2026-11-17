@@ -1,4 +1,4 @@
-# Carboplatin Injection, Solution
+# CARBOPLATIN INJECTION, SOLUTION [EUGIA US LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5abfcb87-bb02-4384-9c9d-7d0e3e809311
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

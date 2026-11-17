@@ -1,4 +1,4 @@
-# Zoledronic Acid Injection
+# ZOLEDRONIC ACID INJECTION [FOSUN PHARMA USA INC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fd0324d8-b9bd-fd4c-e053-6394a90a5465
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).

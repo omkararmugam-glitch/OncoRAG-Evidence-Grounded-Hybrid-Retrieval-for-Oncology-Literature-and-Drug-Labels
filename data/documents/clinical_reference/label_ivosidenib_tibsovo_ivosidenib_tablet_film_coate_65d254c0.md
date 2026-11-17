@@ -1,4 +1,4 @@
-# Tibsovo (Ivosidenib) Tablet, Film Coated
+# TIBSOVO (IVOSIDENIB) TABLET, FILM COATED [SERVIER PHARMACEUTICAL LLC]
 
 > Source: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=65d254c0-67ad-42c4-b972-ad463b755b2d
 > FDA Structured Product Labeling (SPL) from DailyMed, U.S. National Library of Medicine. Public domain (U.S. Government work).
