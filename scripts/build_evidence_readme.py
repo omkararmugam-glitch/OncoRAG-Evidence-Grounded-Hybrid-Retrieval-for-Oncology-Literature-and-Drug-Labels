@@ -74,7 +74,7 @@ def v13_status() -> str:
             "New partly-synthetic held-out set of 70 questions, committed before it ran: **" + c(h["pass"]) + "** of " + str(h["judged"]) + " judged (" + str(h["run_incomplete"]) + " run incomplete). "
             "Synthetic chunk-grounded set (retrieval only, model-written questions): source chunk in the top 5 for " + d["synthetic_chunk_hit_at_5"] + ". "
             "One reader judged everything; the answers passed on a mechanical rule were not individually read. "
-            "Details, the twelve limitations and the failures in full: [`STAGE_E_REPORT.md`](evaluation/results/STAGE_E_REPORT.md), "
+            "Every item of the close-out with its status and evidence: [`CLOSEOUT_REPORT.md`](evaluation/results/CLOSEOUT_REPORT.md). Details, the twelve limitations and the failures in full: [`STAGE_E_REPORT.md`](evaluation/results/STAGE_E_REPORT.md), "
             "[`FINAL_REPORT.md`](evaluation/results/FINAL_REPORT.md), [`DIFFERENTIATION_REPORT.md`](evaluation/results/DIFFERENTIATION_REPORT.md).")
 
 
