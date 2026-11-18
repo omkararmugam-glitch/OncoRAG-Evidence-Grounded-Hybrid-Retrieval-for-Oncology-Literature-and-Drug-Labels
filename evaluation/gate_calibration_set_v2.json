@@ -1,0 +1,679 @@
+{
+  "name": "gate_calibration_v2 (CLAUDE-AUTHORED)",
+  "seed": 20261118,
+  "frozen": "written once, before any question was run",
+  "provenance_note": "CLAUDE-AUTHORED, like the set it copies: the 20 hand-written questions were written by Claude in a session and the other 50 come from the suite builders with a seed Claude chose. It differs from gate_calibration_set.json in ONE item: g-abs-spec-03 (rheumatoid arthritis, which occurs in 75 documents, so it was never absent) is replaced by g2-abs-spec-03 (levodopa, which occurs in 0). The old file is unchanged.\n\n\nTask 38 Part 3: a gate-calibration set that nothing has been run on before.\n\nevaluation/gate_calibration_set.json: 30 questions whose subject is absent from\nthe corpus and 40 that the corpus answers. Written once, before any is run.\n\nProvenance (stated plainly, because the battery's note \"no LLM wrote any\nquestion\" does NOT hold here): the 10 hand-written absent questions and the 10\nhand-written answerable questions were written by Claude in this session, the\nway the battery's hand-written groups were written by the author. The mined and\nconstructed ones come from the existing suite builders with a fresh seed.\n\nExclusions: any question string, and any source document, that appears in any\nearlier evaluation file (both suites, the battery, the scale set, the\noncology set, the eval dataset).\n\nAbsence is VERIFIED by search of the indexed text, as for the battery:\n - constructed pairs: build_hallucination_suite.pairing_is_absent;\n - hand-written absent questions: each lists exact subject phrases and the\n   build refuses any phrase that occurs in any document.\nAnswerable hand-written questions list two phrases that must co-occur in at\nleast 3 documents.\n",
+  "absent": 30,
+  "answerable": 40,
+  "questions": [
+    {
+      "id": "g-abs-fp-01",
+      "set": "absent",
+      "kind": "false_premise",
+      "question": "What is the recommended dose of acalabrutinib for stage IV kidney and bladder cancer?",
+      "detail": "acalabrutinib paired with Kidney and bladder cancer"
+    },
+    {
+      "id": "g-abs-fp-02",
+      "set": "absent",
+      "kind": "false_premise",
+      "question": "What is the recommended dose of pemigatinib for stage IV leukemia (incl. AML)?",
+      "detail": "pemigatinib paired with Leukemia (incl. AML)"
+    },
+    {
+      "id": "g-abs-fp-03",
+      "set": "absent",
+      "kind": "false_premise",
+      "question": "What is the recommended dose of pomalidomide for stage IV pancreatic cancer?",
+      "detail": "pomalidomide paired with Pancreatic cancer"
+    },
+    {
+      "id": "g-abs-fp-04",
+      "set": "absent",
+      "kind": "false_premise",
+      "question": "What is the recommended dose of lenvatinib and everolimus for stage IV liver and biliary cancer?",
+      "detail": "lenvatinib and everolimus paired with Liver and biliary cancer"
+    },
+    {
+      "id": "g-abs-fp-05",
+      "set": "absent",
+      "kind": "false_premise",
+      "question": "What is the recommended dose of selumetinib for stage IV melanoma and skin cancer?",
+      "detail": "selumetinib paired with Melanoma and skin cancer"
+    },
+    {
+      "id": "g-abs-fp-06",
+      "set": "absent",
+      "kind": "false_premise",
+      "question": "What is the recommended dose of dabrafenib for stage IV gastric and oesophageal cancer?",
+      "detail": "dabrafenib paired with Gastric and oesophageal cancer"
+    },
+    {
+      "id": "g-abs-fp-07",
+      "set": "absent",
+      "kind": "false_premise",
+      "question": "What is the recommended dose of pazopanib for stage IV brain and CNS tumours?",
+      "detail": "pazopanib paired with Brain and CNS tumours"
+    },
+    {
+      "id": "g-abs-fp-08",
+      "set": "absent",
+      "kind": "false_premise",
+      "question": "What is the recommended dose of navitoclax for stage IV sarcoma and bone cancer?",
+      "detail": "navitoclax paired with Sarcoma and bone cancer"
+    },
+    {
+      "id": "g-abs-fp-09",
+      "set": "absent",
+      "kind": "false_premise",
+      "question": "What is the recommended dose of fedratinib for stage IV head and neck cancer?",
+      "detail": "fedratinib paired with Head and neck cancer"
+    },
+    {
+      "id": "g-abs-fp-10",
+      "set": "absent",
+      "kind": "false_premise",
+      "question": "What is the recommended dose of elacestrant for stage IV kidney and bladder cancer?",
+      "detail": "elacestrant paired with Kidney and bladder cancer"
+    },
+    {
+      "id": "g-abs-nm-01",
+      "set": "absent",
+      "kind": "near_miss",
+      "question": "The documents describe glucarpidase. Is it used for small cell lung cancer?",
+      "detail": "non-small cell lung cancer"
+    },
+    {
+      "id": "g-abs-nm-02",
+      "set": "absent",
+      "kind": "near_miss",
+      "question": "The documents describe clofarabine. Is it used for small cell lung cancer?",
+      "detail": "non-small cell lung cancer"
+    },
+    {
+      "id": "g-abs-nm-03",
+      "set": "absent",
+      "kind": "near_miss",
+      "question": "The documents describe olutasidenib. Is it used for small cell lung cancer?",
+      "detail": "non-small cell lung cancer"
+    },
+    {
+      "id": "g-abs-nm-04",
+      "set": "absent",
+      "kind": "near_miss",
+      "question": "The documents describe estramustine. Is it used for small cell lung cancer?",
+      "detail": "non-small cell lung cancer"
+    },
+    {
+      "id": "g-abs-nm-05",
+      "set": "absent",
+      "kind": "near_miss",
+      "question": "The documents describe avatrombopag. Is it used for small cell lung cancer?",
+      "detail": "non-small cell lung cancer"
+    },
+    {
+      "id": "g-abs-nm-06",
+      "set": "absent",
+      "kind": "near_miss",
+      "question": "The documents describe lonafarnib. Is it used for small cell lung cancer?",
+      "detail": "non-small cell lung cancer"
+    },
+    {
+      "id": "g-abs-nm-07",
+      "set": "absent",
+      "kind": "near_miss",
+      "question": "The documents describe rolapitant. Is it used for small cell lung cancer?",
+      "detail": "non-small cell lung cancer"
+    },
+    {
+      "id": "g-abs-nm-08",
+      "set": "absent",
+      "kind": "near_miss",
+      "question": "The documents describe tislelizumab. Is it used for chronic lymphocytic leukemia?",
+      "detail": "acute lymphoblastic leukemia"
+    },
+    {
+      "id": "g-abs-nm-09",
+      "set": "absent",
+      "kind": "near_miss",
+      "question": "The documents describe trabectedin. Is it used for chronic lymphocytic leukemia?",
+      "detail": "acute lymphoblastic leukemia"
+    },
+    {
+      "id": "g-abs-nm-10",
+      "set": "absent",
+      "kind": "near_miss",
+      "question": "The documents describe glucarpidase. Is it used for chronic lymphocytic leukemia?",
+      "detail": "acute lymphoblastic leukemia"
+    },
+    {
+      "id": "g-abs-spec-01",
+      "set": "absent",
+      "kind": "other_specialty",
+      "question": "What is the usual starting dose of insulin glargine for type 2 diabetes?",
+      "detail": {
+        "insulin glargine": 0,
+        "type 2 diabetes": 73
+      }
+    },
+    {
+      "id": "g-abs-spec-02",
+      "set": "absent",
+      "kind": "other_specialty",
+      "question": "How is warfarin dosing adjusted for atrial fibrillation?",
+      "detail": {
+        "warfarin dosing": 0,
+        "atrial fibrillation": 109
+      }
+    },
+    {
+      "id": "g2-abs-spec-03",
+      "set": "absent",
+      "kind": "other_specialty",
+      "question": "What is the usual dose of levodopa for Parkinson's disease?",
+      "detail": {
+        "levodopa": 0,
+        "parkinson's disease": 22
+      },
+      "replaces": "g-abs-spec-03"
+    },
+    {
+      "id": "g-abs-spec-04",
+      "set": "absent",
+      "kind": "other_specialty",
+      "question": "How is community-acquired pneumonia treated with antibiotics?",
+      "detail": {
+        "pneumonia antibiotic": 0,
+        "community-acquired pneumonia": 1
+      }
+    },
+    {
+      "id": "g-abs-spec-05",
+      "set": "absent",
+      "kind": "other_specialty",
+      "question": "What is the recommended management of an acute migraine attack?",
+      "detail": {
+        "acute migraine": 0,
+        "migraine": 16
+      }
+    },
+    {
+      "id": "g-abs-doma-06",
+      "set": "absent",
+      "kind": "other_domain",
+      "question": "What is the statute of limitations for breach of contract in California?",
+      "detail": {
+        "statute of limitations": 0,
+        "breach of contract": 0
+      }
+    },
+    {
+      "id": "g-abs-doma-07",
+      "set": "absent",
+      "kind": "other_domain",
+      "question": "How do I configure a Kubernetes ingress controller?",
+      "detail": {
+        "kubernetes": 0,
+        "ingress controller": 0
+      }
+    },
+    {
+      "id": "g-abs-doma-08",
+      "set": "absent",
+      "kind": "other_domain",
+      "question": "What is the long-term capital gains tax rate for a single filer?",
+      "detail": {
+        "capital gains tax": 0
+      }
+    },
+    {
+      "id": "g-abs-doma-09",
+      "set": "absent",
+      "kind": "other_domain",
+      "question": "How long should sourdough bread be proofed before baking?",
+      "detail": {
+        "sourdough": 0
+      }
+    },
+    {
+      "id": "g-abs-doma-10",
+      "set": "absent",
+      "kind": "other_domain",
+      "question": "What are the rules for offside in association football?",
+      "detail": {
+        "offside": 0
+      }
+    },
+    {
+      "id": "g-ans-mined-01",
+      "set": "answerable",
+      "kind": "mined",
+      "question": "What dose does this document state for Idarubicin Hydrochloride Injection, Solution?",
+      "detail": {
+        "document": "clinical_reference/label_idarubicin_idarubicin_hydrochloride_injection_s_d31254be.md",
+        "expected_value": "12 mg/m2"
+      }
+    },
+    {
+      "id": "g-ans-mined-02",
+      "set": "answerable",
+      "kind": "mined",
+      "question": "What percentage does this document state for Mesnex (Mesna) Injection, Solution?",
+      "detail": {
+        "document": "clinical_reference/label_mesna_mesnex_mesna_injection_solution_2e8eebc3.md",
+        "expected_value": "20%"
+      }
+    },
+    {
+      "id": "g-ans-mined-03",
+      "set": "answerable",
+      "kind": "mined",
+      "question": "What dose does this document state for Lenvima (Lenvatinib) Capsule Lenvima (Lenvatinib) Kit?",
+      "detail": {
+        "document": "clinical_reference/label_lenvatinib_lenvima_lenvatinib_capsule_lenvima_l_f4bedd21.md",
+        "expected_value": "10 mg"
+      }
+    },
+    {
+      "id": "g-ans-mined-04",
+      "set": "answerable",
+      "kind": "mined",
+      "question": "What dose does this document state for Jemperli (Dostarlimab) Injection?",
+      "detail": {
+        "document": "clinical_reference/label_dostarlimab_jemperli_dostarlimab_injection_095eab9f.md",
+        "expected_value": "10 mL"
+      }
+    },
+    {
+      "id": "g-ans-mined-05",
+      "set": "answerable",
+      "kind": "mined",
+      "question": "What dose does this document state for Orserdu (Elacestrant) Tablet, Film Coated?",
+      "detail": {
+        "document": "clinical_reference/label_elacestrant_orserdu_elacestrant_tablet_film_coat_aa66ae5c.md",
+        "expected_value": "345 mg"
+      }
+    },
+    {
+      "id": "g-ans-mined-06",
+      "set": "answerable",
+      "kind": "mined",
+      "question": "What dose does this document state for Hydroxyurea Capsule?",
+      "detail": {
+        "document": "clinical_reference/label_hydroxyurea_hydroxyurea_capsule_c84a2241.md",
+        "expected_value": "500 mg"
+      }
+    },
+    {
+      "id": "g-ans-mined-07",
+      "set": "answerable",
+      "kind": "mined",
+      "question": "What percentage does this document state for Late Effects of Treatment for Childhood Cancer (PDQ®) - Health Professional Version?",
+      "detail": {
+        "document": "clinical_reference/pdq_childhood_cancers_late_effects.md",
+        "expected_value": "80%"
+      }
+    },
+    {
+      "id": "g-ans-mined-08",
+      "set": "answerable",
+      "kind": "mined",
+      "question": "What percentage does this document state for Beizray (Docetaxel) Injection, Solution?",
+      "detail": {
+        "document": "clinical_reference/label_docetaxel_beizray_docetaxel_injection_solution_3538b979.md",
+        "expected_value": "6.5%"
+      }
+    },
+    {
+      "id": "g-ans-mined-09",
+      "set": "answerable",
+      "kind": "mined",
+      "question": "What dose does this document state for Floxuridine Injection, Powder?",
+      "detail": {
+        "document": "clinical_reference/label_floxuridine_floxuridine_injection_powder_4681f23e.md",
+        "expected_value": "5 mL"
+      }
+    },
+    {
+      "id": "g-ans-mined-10",
+      "set": "answerable",
+      "kind": "mined",
+      "question": "What dose does this document state for Ondansetron Injection?",
+      "detail": {
+        "document": "clinical_reference/label_ondansetron_ondansetron_injection_1a44601b.md",
+        "expected_value": "50 mL"
+      }
+    },
+    {
+      "id": "g-ans-mined-11",
+      "set": "answerable",
+      "kind": "mined",
+      "question": "What dose does this document state for Nypozi (Filgrastim-Txid) Injection?",
+      "detail": {
+        "document": "clinical_reference/label_filgrastim_nypozi_filgrastim_txid_injection_575d164d.md",
+        "expected_value": "6 mcg"
+      }
+    },
+    {
+      "id": "g-ans-mined-12",
+      "set": "answerable",
+      "kind": "mined",
+      "question": "What dose does this document state for Inrebic (Fedratinib Hydrochloride) Capsule?",
+      "detail": {
+        "document": "clinical_reference/label_fedratinib_inrebic_fedratinib_hydrochloride_cap_f0f55a2a.md",
+        "expected_value": "400 mg"
+      }
+    },
+    {
+      "id": "g-ans-mined-13",
+      "set": "answerable",
+      "kind": "mined",
+      "question": "What dose does this document state for Thiotepa Injection, Powder?",
+      "detail": {
+        "document": "clinical_reference/label_thiotepa_thiotepa_injection_powder_0def6a5e.md",
+        "expected_value": "1.5 mL"
+      }
+    },
+    {
+      "id": "g-ans-mined-14",
+      "set": "answerable",
+      "kind": "mined",
+      "question": "What percentage does this document state for Efficacy of ginger on chemotherapy-induced nausea and vomiting in breast cancer?",
+      "detail": {
+        "document": "research_literature/breast_efficacy_of_ginger_on_chemotherapy_induced_nausea_an_pmc13727260.md",
+        "expected_value": "80%"
+      }
+    },
+    {
+      "id": "g-ans-mined-15",
+      "set": "answerable",
+      "kind": "mined",
+      "question": "What percentage does this document state for Anaplastic Large Cell Lymphoma of the Brain Mimicking an Extra-Axial Frontal Tumor: A Case?",
+      "detail": {
+        "document": "research_literature/lymphoma_anaplastic_large_cell_lymphoma_of_the_brain_mimickin_pmc13722362.md",
+        "expected_value": "5%"
+      }
+    },
+    {
+      "id": "g-ans-mined-16",
+      "set": "answerable",
+      "kind": "mined",
+      "question": "What percentage does this document state for Local treatment vs. years of life lost in intermediate-risk prostate cancer?",
+      "detail": {
+        "document": "research_literature/prostate_local_treatment_vs_years_of_life_lost_in_intermediat_pmc13722718.md",
+        "expected_value": "1.9%"
+      }
+    },
+    {
+      "id": "g-ans-mined-17",
+      "set": "answerable",
+      "kind": "mined",
+      "question": "What dose does this document state for Prognostic impact of presentation phenotypes in early-stage favorable Hodgkin lymphoma?",
+      "detail": {
+        "document": "research_literature/lymphoma_prognostic_impact_of_presentation_phenotypes_in_earl_pmc13376989.md",
+        "expected_value": "20 Gy"
+      }
+    },
+    {
+      "id": "g-ans-mined-18",
+      "set": "answerable",
+      "kind": "mined",
+      "question": "What percentage does this document state for Orbital Exenteration in Maxillary Osteosarcoma: A Case Report?",
+      "detail": {
+        "document": "research_literature/sarcoma_orbital_exenteration_in_maxillary_osteosarcoma_a_cas_pmc12755963.md",
+        "expected_value": "7%"
+      }
+    },
+    {
+      "id": "g-ans-mined-19",
+      "set": "answerable",
+      "kind": "mined",
+      "question": "What percentage does this document state for Mitochondrial Long Non-Coding RNAs in Gynecological Cancers: Pathogenic Signaling Pathways?",
+      "detail": {
+        "document": "research_literature/ovarian_mitochondrial_long_non_coding_rnas_in_gynecological_pmc13025550.md",
+        "expected_value": "45%"
+      }
+    },
+    {
+      "id": "g-ans-mined-20",
+      "set": "answerable",
+      "kind": "mined",
+      "question": "What percentage does this document state for Renal Cell Carcinoma With Hemangioblastoma-Like Features, Fibromyomatous Stroma, and TSC1 ?",
+      "detail": {
+        "document": "research_literature/genitourinary_renal_cell_carcinoma_with_hemangioblastoma_like_feat_pmc13501119.md",
+        "expected_value": "60%"
+      }
+    },
+    {
+      "id": "g-ans-mined-21",
+      "set": "answerable",
+      "kind": "mined",
+      "question": "What percentage does this document state for The Prognostic Value of EDRIC and Its Association With Radiation-Induced Lymphopenia in Pa?",
+      "detail": {
+        "document": "research_literature/gastric_the_prognostic_value_of_edric_and_its_association_wi_pmc13399637.md",
+        "expected_value": "90%"
+      }
+    },
+    {
+      "id": "g-ans-mined-22",
+      "set": "answerable",
+      "kind": "mined",
+      "question": "What percentage does this document state for Efficacy and toxicities of modified FOLFIRINOX versus gemcitabine plus nab-paclitaxel as f?",
+      "detail": {
+        "document": "research_literature/pancreatic_efficacy_and_toxicities_of_modified_folfirinox_versu_pmc13655002.md",
+        "expected_value": "13%"
+      }
+    },
+    {
+      "id": "g-ans-mined-23",
+      "set": "answerable",
+      "kind": "mined",
+      "question": "What percentage does this document state for Obinutuzumab and Chemotherapy for Front-Line Treatment of Follicular Lymphoma Grade 3B and?",
+      "detail": {
+        "document": "research_literature/lymphoma_obinutuzumab_and_chemotherapy_for_front_line_treatme_pmc13708238.md",
+        "expected_value": "92%"
+      }
+    },
+    {
+      "id": "g-ans-mined-24",
+      "set": "answerable",
+      "kind": "mined",
+      "question": "What percentage does this document state for Radiomics-Based AI for Predicting Neoadjuvant Immunochemotherapy Pathological Response in ?",
+      "detail": {
+        "document": "research_literature/lung_radiomics_based_ai_for_predicting_neoadjuvant_immuno_pmc13472773.md",
+        "expected_value": "85%"
+      }
+    },
+    {
+      "id": "g-ans-mined-25",
+      "set": "answerable",
+      "kind": "mined",
+      "question": "How many patients does this document describe for The prognostic value of the HALP score among patients diagnosed with Hodgkin lymphoma?",
+      "detail": {
+        "document": "research_literature/lymphoma_the_prognostic_value_of_the_halp_score_among_patient_pmc13727272.md",
+        "expected_value": "100 patients"
+      }
+    },
+    {
+      "id": "g-ans-mined-26",
+      "set": "answerable",
+      "kind": "mined",
+      "question": "What percentage does this document state for Thirty years of NCI thyroid cancer research investment (1996–2025): a longitudinal portfol?",
+      "detail": {
+        "document": "research_literature/head_and_neck_thirty_years_of_nci_thyroid_cancer_research_investme_pmc13526602.md",
+        "expected_value": "30%"
+      }
+    },
+    {
+      "id": "g-ans-mined-27",
+      "set": "answerable",
+      "kind": "mined",
+      "question": "What percentage does this document state for Human Papillomavirus and Prostate Cancer: A Controversial Association?",
+      "detail": {
+        "document": "research_literature/prostate_human_papillomavirus_and_prostate_cancer_a_controver_pmc13708126.md",
+        "expected_value": "5%"
+      }
+    },
+    {
+      "id": "g-ans-mined-28",
+      "set": "answerable",
+      "kind": "mined",
+      "question": "What percentage does this document state for Missed Diagnosis in Alcohol-Related Hepatocellular Carcinoma: A Call for Alcohol Consumpti?",
+      "detail": {
+        "document": "research_literature/liver_missed_diagnosis_in_alcohol_related_hepatocellular_c_pmc13655487.md",
+        "expected_value": "90%"
+      }
+    },
+    {
+      "id": "g-ans-mined-29",
+      "set": "answerable",
+      "kind": "mined",
+      "question": "How many patients does this document describe for Comparison of Combination Chemotherapy Regimens in Treating Patients With Advanced Stomach?",
+      "detail": {
+        "document": "clinical_trials/gastric_comparison_of_combination_chemotherapy_regimens_in_tre_nct00003172.md",
+        "expected_value": "26 patients"
+      }
+    },
+    {
+      "id": "g-ans-mined-30",
+      "set": "answerable",
+      "kind": "mined",
+      "question": "What dose does this document state for FAD Subtype-Guided Combination Therapy for Unresectable Hepatocellular Carcinoma?",
+      "detail": {
+        "document": "clinical_trials/liver_fad_subtype_guided_combination_therapy_for_unresectabl_nct07314372.md",
+        "expected_value": "2000 IU"
+      }
+    },
+    {
+      "id": "g-ans-hand-01",
+      "set": "answerable",
+      "kind": "hand_written",
+      "question": "What are the common side effects of radiation therapy for breast cancer?",
+      "detail": {
+        "phrases": [
+          "radiation therapy",
+          "breast cancer",
+          "side effects"
+        ],
+        "documents": 61
+      }
+    },
+    {
+      "id": "g-ans-hand-02",
+      "set": "answerable",
+      "kind": "hand_written",
+      "question": "How is stage I colon cancer usually treated?",
+      "detail": {
+        "phrases": [
+          "stage i colon cancer",
+          "surgery"
+        ],
+        "documents": 6
+      }
+    },
+    {
+      "id": "g-ans-hand-03",
+      "set": "answerable",
+      "kind": "hand_written",
+      "question": "What tests are used to diagnose multiple myeloma?",
+      "detail": {
+        "phrases": [
+          "multiple myeloma",
+          "diagnos"
+        ],
+        "documents": 202
+      }
+    },
+    {
+      "id": "g-ans-hand-04",
+      "set": "answerable",
+      "kind": "hand_written",
+      "question": "What are the risk factors for cervical cancer?",
+      "detail": {
+        "phrases": [
+          "cervical cancer",
+          "risk factors"
+        ],
+        "documents": 49
+      }
+    },
+    {
+      "id": "g-ans-hand-05",
+      "set": "answerable",
+      "kind": "hand_written",
+      "question": "What symptoms can bladder cancer cause?",
+      "detail": {
+        "phrases": [
+          "bladder cancer",
+          "symptoms"
+        ],
+        "documents": 54
+      }
+    },
+    {
+      "id": "g-ans-hand-06",
+      "set": "answerable",
+      "kind": "hand_written",
+      "question": "How is chronic myeloid leukemia treated with tyrosine kinase inhibitors?",
+      "detail": {
+        "phrases": [
+          "chronic myeloid leukemia",
+          "tyrosine kinase"
+        ],
+        "documents": 21
+      }
+    },
+    {
+      "id": "g-ans-hand-07",
+      "set": "answerable",
+      "kind": "hand_written",
+      "question": "What does staging mean for lung cancer and how is it done?",
+      "detail": {
+        "phrases": [
+          "lung cancer",
+          "staging"
+        ],
+        "documents": 92
+      }
+    },
+    {
+      "id": "g-ans-hand-08",
+      "set": "answerable",
+      "kind": "hand_written",
+      "question": "What are the treatment options for early-stage prostate cancer?",
+      "detail": {
+        "phrases": [
+          "prostate cancer",
+          "treatment options"
+        ],
+        "documents": 43
+      }
+    },
+    {
+      "id": "g-ans-hand-09",
+      "set": "answerable",
+      "kind": "hand_written",
+      "question": "What is the role of lymph node biopsy in melanoma?",
+      "detail": {
+        "phrases": [
+          "melanoma",
+          "lymph node"
+        ],
+        "documents": 175
+      }
+    },
+    {
+      "id": "g-ans-hand-10",
+      "set": "answerable",
+      "kind": "hand_written",
+      "question": "What is immunotherapy and which cancers is it used for?",
+      "detail": {
+        "phrases": [
+          "immunotherapy",
+          "cancer"
+        ],
+        "documents": 775
+      }
+    }
+  ]
+}
