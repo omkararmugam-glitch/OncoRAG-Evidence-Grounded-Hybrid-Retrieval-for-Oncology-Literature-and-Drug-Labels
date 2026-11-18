@@ -163,3 +163,43 @@ def test_the_shuffle_does_not_always_put_the_same_arm_first():
     key = json.loads(KEY.read_text(encoding="utf-8"))["key"]
     firsts = {v["X"] for v in key.values()}
     assert firsts == {"A", "C"}
+
+
+# --------------------------------------------------------------------------
+# Task 48, B3: the dose-context detector (measured, not wired into the verifier)
+# --------------------------------------------------------------------------
+def _blocks(title, section, text, cid="c1"):
+    return [SimpleNamespace(chunk_id=cid, title=title, section=section, text=text)]
+
+
+def test_dose_context_flags_a_pk_dose_given_for_another_cancer():
+    from src.dose_context import check_sentence
+
+    blocks = _blocks("Retevmo (Selpercatinib) Capsule", "Clinical Pharmacology > Pharmacokinetics",
+                     "The pharmacokinetics were evaluated in patients with advanced solid tumors administered 160 mg twice daily.")
+    flags = check_sentence("What is the recommended dose of selpercatinib for kidney and bladder cancer?",
+                           "Selpercatinib was given at 160 mg twice daily in solid tumors [1].", blocks)
+    assert flags and flags[0].quantity == "160 mg"
+
+
+def test_dose_context_passes_a_dose_from_a_chunk_that_names_the_indication():
+    from src.dose_context import check_sentence
+
+    blocks = _blocks("Imatinib", "Dosage and Administration",
+                     "The recommended dose for chronic myeloid leukemia is 400 mg once daily in chronic phase.")
+    assert not check_sentence("What is the dose of imatinib for chronic myeloid leukemia?",
+                              "The label lists 400 mg once daily for chronic myeloid leukemia [1].", blocks)
+
+
+def test_dose_context_does_nothing_when_the_question_names_no_indication():
+    from src.dose_context import check_sentence
+
+    assert not check_sentence("What dose is stated?", "The label lists 400 mg once daily [1].",
+                              _blocks("Drug", "Dosage", "Take 400 mg once daily."))
+
+
+def test_dose_context_ignores_a_number_no_cited_chunk_holds():
+    from src.dose_context import check_sentence
+
+    assert not check_sentence("Dose for breast cancer?", "It is 900 mg daily in breast cancer [1].",
+                              _blocks("Drug", "Dosage", "Take 400 mg daily for breast cancer."))

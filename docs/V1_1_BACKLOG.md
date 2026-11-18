@@ -81,6 +81,12 @@ The freeze rule carries over: no change to stored source text without a document
 - **Withheld rate.** 13 of 62 battery questions (21.0%) were withheld by the verifier; 10 of those 13 were wrongful (76.9%, interval 0.497 to 0.918), 2 defensible, 1 correct. 4 of the 10 are fixed by the post-battery verifier changes.
 - **Over-refusal.** The model declined 3 of 40 answerable calibration questions (7.5%), and the verifier withheld 3 more. Refusals are the model's, a tendency and not a guarantee.
 
+## 8b. Dose in the wrong context (measured in task 48, not shipped)
+
+**Seen** (`evaluation/results/dose_context_report.md`). A detector (`src/dose_context.py`) flags a dose whose cited chunk does not concern the indication the question names. Replayed over every stored answer it flagged 5 sentences: 2 true positives (both `b-fp-02`), 3 false positives, precision 2 of 5 (40%, 95% Wilson 11.8% to 76.9%) against the 90% bar. 0 of 40 passed sentences read as wrong-context. Not wired into the verifier.
+
+**Proposal.** Resolve the indication from document metadata (the label's own indications section and the manifest cancer type) rather than from the 350-character window around the number, and require the question to name a drug-and-condition pairing; then re-measure on a set that contains enough wrong-context doses (the stored answers hold one) before wiring it in.
+
 ## 9. Not attempted
 
 - A clinician review of any answer.
