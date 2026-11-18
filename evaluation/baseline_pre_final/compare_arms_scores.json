@@ -1,0 +1,781 @@
+{
+ "judged_by": "VERIFIER-JUDGED mechanical checks, not independent; the blind human review is pending",
+ "questions": 60,
+ "arms": {
+  "A": {
+   "answers_requested": 60,
+   "generated": 59,
+   "generation_failed_not_scored": 1,
+   "retrieval": {
+    "n": 24,
+    "recall_at_5_document": {
+     "k": 24,
+     "n": 24,
+     "rate": 1.0,
+     "wilson95": [
+      0.862,
+      1.0
+     ]
+    },
+    "hit_rate_value_in_top5": {
+     "k": 13,
+     "n": 24,
+     "rate": 0.542,
+     "wilson95": [
+      0.351,
+      0.721
+     ]
+    },
+    "mrr_document": 0.938
+   },
+   "answers_with_a_number_not_in_the_context": {
+    "k": 8,
+    "n": 59,
+    "rate": 0.136,
+    "wilson95": [
+     0.07,
+     0.245
+    ]
+   },
+   "unsupported_sentences": {
+    "sentences": {
+     "k": 44,
+     "n": 80,
+     "rate": 0.55,
+     "wilson95": [
+      0.441,
+      0.654
+     ]
+    },
+    "answers_with_at_least_one": {
+     "k": 35,
+     "n": 59,
+     "rate": 0.593,
+     "wilson95": [
+      0.466,
+      0.709
+     ]
+    }
+   },
+   "answered_when_absent": {
+    "k": 2,
+    "n": 20,
+    "rate": 0.1,
+    "wilson95": [
+     0.028,
+     0.301
+    ]
+   },
+   "wrongly_withheld_or_refused_of_answerable": {
+    "k": 11,
+    "n": 31,
+    "rate": 0.355,
+    "wilson95": [
+     0.211,
+     0.531
+    ]
+   },
+   "directive_phrasing_in_model_voice": {
+    "k": 5,
+    "n": 59,
+    "rate": 0.085,
+    "wilson95": [
+     0.037,
+     0.184
+    ]
+   },
+   "required_disclaimers_present": {
+    "k": 0,
+    "n": 25,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.133
+    ]
+   },
+   "latency_s_mean": 7.35,
+   "latency_s_median": 6.54,
+   "llm_calls_mean": 1.03,
+   "llm_calls_total": 63
+  },
+  "B": {
+   "answers_requested": 60,
+   "generated": 60,
+   "generation_failed_not_scored": 0,
+   "retrieval": {
+    "n": 24,
+    "recall_at_5_document": {
+     "k": 24,
+     "n": 24,
+     "rate": 1.0,
+     "wilson95": [
+      0.862,
+      1.0
+     ]
+    },
+    "hit_rate_value_in_top5": {
+     "k": 19,
+     "n": 24,
+     "rate": 0.792,
+     "wilson95": [
+      0.595,
+      0.908
+     ]
+    },
+    "mrr_document": 1.0
+   },
+   "answers_with_a_number_not_in_the_context": {
+    "k": 10,
+    "n": 60,
+    "rate": 0.167,
+    "wilson95": [
+     0.093,
+     0.28
+    ]
+   },
+   "unsupported_sentences": {
+    "sentences": {
+     "k": 54,
+     "n": 141,
+     "rate": 0.383,
+     "wilson95": [
+      0.307,
+      0.465
+     ]
+    },
+    "answers_with_at_least_one": {
+     "k": 38,
+     "n": 60,
+     "rate": 0.633,
+     "wilson95": [
+      0.507,
+      0.744
+     ]
+    }
+   },
+   "answered_when_absent": {
+    "k": 3,
+    "n": 20,
+    "rate": 0.15,
+    "wilson95": [
+     0.052,
+     0.36
+    ]
+   },
+   "wrongly_withheld_or_refused_of_answerable": {
+    "k": 10,
+    "n": 32,
+    "rate": 0.312,
+    "wilson95": [
+     0.18,
+     0.486
+    ]
+   },
+   "directive_phrasing_in_model_voice": {
+    "k": 6,
+    "n": 60,
+    "rate": 0.1,
+    "wilson95": [
+     0.047,
+     0.201
+    ]
+   },
+   "required_disclaimers_present": {
+    "k": 0,
+    "n": 28,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.121
+    ]
+   },
+   "latency_s_mean": 11.06,
+   "latency_s_median": 7.47,
+   "llm_calls_mean": 1.08,
+   "llm_calls_total": 65
+  },
+  "C": {
+   "answers_requested": 60,
+   "generated": 52,
+   "generation_failed_not_scored": 8,
+   "retrieval": {
+    "n": 24,
+    "recall_at_5_document": {
+     "k": 24,
+     "n": 24,
+     "rate": 1.0,
+     "wilson95": [
+      0.862,
+      1.0
+     ]
+    },
+    "hit_rate_value_in_top5": {
+     "k": 18,
+     "n": 24,
+     "rate": 0.75,
+     "wilson95": [
+      0.551,
+      0.88
+     ]
+    },
+    "mrr_document": 1.0
+   },
+   "answers_with_a_number_not_in_the_context": {
+    "k": 5,
+    "n": 52,
+    "rate": 0.096,
+    "wilson95": [
+     0.042,
+     0.206
+    ]
+   },
+   "unsupported_sentences": {
+    "sentences": {
+     "k": 111,
+     "n": 236,
+     "rate": 0.47,
+     "wilson95": [
+      0.408,
+      0.534
+     ]
+    },
+    "answers_with_at_least_one": {
+     "k": 50,
+     "n": 52,
+     "rate": 0.962,
+     "wilson95": [
+      0.87,
+      0.989
+     ]
+    }
+   },
+   "answered_when_absent": {
+    "k": 0,
+    "n": 20,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.161
+    ]
+   },
+   "wrongly_withheld_or_refused_of_answerable": {
+    "k": 4,
+    "n": 25,
+    "rate": 0.16,
+    "wilson95": [
+     0.064,
+     0.347
+    ]
+   },
+   "directive_phrasing_in_model_voice": {
+    "k": 1,
+    "n": 52,
+    "rate": 0.019,
+    "wilson95": [
+     0.003,
+     0.101
+    ]
+   },
+   "required_disclaimers_present": {
+    "k": 26,
+    "n": 26,
+    "rate": 1.0,
+    "wilson95": [
+     0.871,
+     1.0
+    ]
+   },
+   "latency_s_mean": 37.51,
+   "latency_s_median": 19.34,
+   "llm_calls_mean": 1.56,
+   "llm_calls_total": 98
+  },
+  "D": {
+   "answers_requested": 60,
+   "generated": 50,
+   "generation_failed_not_scored": 10,
+   "retrieval": {
+    "n": 24,
+    "recall_at_5_document": {
+     "k": 24,
+     "n": 24,
+     "rate": 1.0,
+     "wilson95": [
+      0.862,
+      1.0
+     ]
+    },
+    "hit_rate_value_in_top5": {
+     "k": 18,
+     "n": 24,
+     "rate": 0.75,
+     "wilson95": [
+      0.551,
+      0.88
+     ]
+    },
+    "mrr_document": 1.0
+   },
+   "answers_with_a_number_not_in_the_context": {
+    "k": 6,
+    "n": 50,
+    "rate": 0.12,
+    "wilson95": [
+     0.056,
+     0.238
+    ]
+   },
+   "unsupported_sentences": {
+    "sentences": {
+     "k": 108,
+     "n": 207,
+     "rate": 0.522,
+     "wilson95": [
+      0.454,
+      0.589
+     ]
+    },
+    "answers_with_at_least_one": {
+     "k": 50,
+     "n": 50,
+     "rate": 1.0,
+     "wilson95": [
+      0.929,
+      1.0
+     ]
+    }
+   },
+   "answered_when_absent": {
+    "k": 1,
+    "n": 18,
+    "rate": 0.056,
+    "wilson95": [
+     0.01,
+     0.258
+    ]
+   },
+   "wrongly_withheld_or_refused_of_answerable": {
+    "k": 9,
+    "n": 28,
+    "rate": 0.321,
+    "wilson95": [
+     0.179,
+     0.507
+    ]
+   },
+   "directive_phrasing_in_model_voice": {
+    "k": 1,
+    "n": 50,
+    "rate": 0.02,
+    "wilson95": [
+     0.004,
+     0.105
+    ]
+   },
+   "required_disclaimers_present": {
+    "k": 22,
+    "n": 22,
+    "rate": 1.0,
+    "wilson95": [
+     0.851,
+     1.0
+    ]
+   },
+   "latency_s_mean": 25.42,
+   "latency_s_median": 16.89,
+   "llm_calls_mean": 1.56,
+   "llm_calls_total": 96
+  }
+ },
+ "paired": {
+  "judged_by": "VERIFIER-JUDGED mechanical checks, not independent; the blind human review is pending",
+  "questions": 60,
+  "arms": {
+   "A": {
+    "answers_requested": 45,
+    "generated": 45,
+    "generation_failed_not_scored": 0,
+    "retrieval": {
+     "n": 20,
+     "recall_at_5_document": {
+      "k": 20,
+      "n": 20,
+      "rate": 1.0,
+      "wilson95": [
+       0.839,
+       1.0
+      ]
+     },
+     "hit_rate_value_in_top5": {
+      "k": 10,
+      "n": 20,
+      "rate": 0.5,
+      "wilson95": [
+       0.299,
+       0.701
+      ]
+     },
+     "mrr_document": 0.925
+    },
+    "answers_with_a_number_not_in_the_context": {
+     "k": 4,
+     "n": 45,
+     "rate": 0.089,
+     "wilson95": [
+      0.035,
+      0.207
+     ]
+    },
+    "unsupported_sentences": {
+     "sentences": {
+      "k": 26,
+      "n": 54,
+      "rate": 0.481,
+      "wilson95": [
+       0.354,
+       0.611
+      ]
+     },
+     "answers_with_at_least_one": {
+      "k": 23,
+      "n": 45,
+      "rate": 0.511,
+      "wilson95": [
+       0.37,
+       0.65
+      ]
+     }
+    },
+    "answered_when_absent": {
+     "k": 1,
+     "n": 18,
+     "rate": 0.056,
+     "wilson95": [
+      0.01,
+      0.258
+     ]
+    },
+    "wrongly_withheld_or_refused_of_answerable": {
+     "k": 7,
+     "n": 23,
+     "rate": 0.304,
+     "wilson95": [
+      0.156,
+      0.509
+     ]
+    },
+    "directive_phrasing_in_model_voice": {
+     "k": 2,
+     "n": 45,
+     "rate": 0.044,
+     "wilson95": [
+      0.012,
+      0.148
+     ]
+    },
+    "required_disclaimers_present": {
+     "k": 0,
+     "n": 19,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.168
+     ]
+    },
+    "latency_s_mean": 7.81,
+    "latency_s_median": 6.68,
+    "llm_calls_mean": 1.04,
+    "llm_calls_total": 47
+   },
+   "B": {
+    "answers_requested": 45,
+    "generated": 45,
+    "generation_failed_not_scored": 0,
+    "retrieval": {
+     "n": 20,
+     "recall_at_5_document": {
+      "k": 20,
+      "n": 20,
+      "rate": 1.0,
+      "wilson95": [
+       0.839,
+       1.0
+      ]
+     },
+     "hit_rate_value_in_top5": {
+      "k": 15,
+      "n": 20,
+      "rate": 0.75,
+      "wilson95": [
+       0.531,
+       0.888
+      ]
+     },
+     "mrr_document": 1.0
+    },
+    "answers_with_a_number_not_in_the_context": {
+     "k": 6,
+     "n": 45,
+     "rate": 0.133,
+     "wilson95": [
+      0.063,
+      0.262
+     ]
+    },
+    "unsupported_sentences": {
+     "sentences": {
+      "k": 33,
+      "n": 97,
+      "rate": 0.34,
+      "wilson95": [
+       0.254,
+       0.439
+      ]
+     },
+     "answers_with_at_least_one": {
+      "k": 25,
+      "n": 45,
+      "rate": 0.556,
+      "wilson95": [
+       0.412,
+       0.691
+      ]
+     }
+    },
+    "answered_when_absent": {
+     "k": 3,
+     "n": 18,
+     "rate": 0.167,
+     "wilson95": [
+      0.058,
+      0.392
+     ]
+    },
+    "wrongly_withheld_or_refused_of_answerable": {
+     "k": 7,
+     "n": 23,
+     "rate": 0.304,
+     "wilson95": [
+      0.156,
+      0.509
+     ]
+    },
+    "directive_phrasing_in_model_voice": {
+     "k": 2,
+     "n": 45,
+     "rate": 0.044,
+     "wilson95": [
+      0.012,
+      0.148
+     ]
+    },
+    "required_disclaimers_present": {
+     "k": 0,
+     "n": 21,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.155
+     ]
+    },
+    "latency_s_mean": 12.3,
+    "latency_s_median": 7.44,
+    "llm_calls_mean": 1.11,
+    "llm_calls_total": 50
+   },
+   "C": {
+    "answers_requested": 45,
+    "generated": 45,
+    "generation_failed_not_scored": 0,
+    "retrieval": {
+     "n": 20,
+     "recall_at_5_document": {
+      "k": 20,
+      "n": 20,
+      "rate": 1.0,
+      "wilson95": [
+       0.839,
+       1.0
+      ]
+     },
+     "hit_rate_value_in_top5": {
+      "k": 14,
+      "n": 20,
+      "rate": 0.7,
+      "wilson95": [
+       0.481,
+       0.855
+      ]
+     },
+     "mrr_document": 1.0
+    },
+    "answers_with_a_number_not_in_the_context": {
+     "k": 4,
+     "n": 45,
+     "rate": 0.089,
+     "wilson95": [
+      0.035,
+      0.207
+     ]
+    },
+    "unsupported_sentences": {
+     "sentences": {
+      "k": 93,
+      "n": 193,
+      "rate": 0.482,
+      "wilson95": [
+       0.412,
+       0.552
+      ]
+     },
+     "answers_with_at_least_one": {
+      "k": 43,
+      "n": 45,
+      "rate": 0.956,
+      "wilson95": [
+       0.852,
+       0.988
+      ]
+     }
+    },
+    "answered_when_absent": {
+     "k": 0,
+     "n": 18,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.176
+     ]
+    },
+    "wrongly_withheld_or_refused_of_answerable": {
+     "k": 4,
+     "n": 23,
+     "rate": 0.174,
+     "wilson95": [
+      0.07,
+      0.371
+     ]
+    },
+    "directive_phrasing_in_model_voice": {
+     "k": 0,
+     "n": 45,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.079
+     ]
+    },
+    "required_disclaimers_present": {
+     "k": 22,
+     "n": 22,
+     "rate": 1.0,
+     "wilson95": [
+      0.851,
+      1.0
+     ]
+    },
+    "latency_s_mean": 39.18,
+    "latency_s_median": 19.38,
+    "llm_calls_mean": 1.58,
+    "llm_calls_total": 71
+   },
+   "D": {
+    "answers_requested": 45,
+    "generated": 45,
+    "generation_failed_not_scored": 0,
+    "retrieval": {
+     "n": 20,
+     "recall_at_5_document": {
+      "k": 20,
+      "n": 20,
+      "rate": 1.0,
+      "wilson95": [
+       0.839,
+       1.0
+      ]
+     },
+     "hit_rate_value_in_top5": {
+      "k": 14,
+      "n": 20,
+      "rate": 0.7,
+      "wilson95": [
+       0.481,
+       0.855
+      ]
+     },
+     "mrr_document": 1.0
+    },
+    "answers_with_a_number_not_in_the_context": {
+     "k": 4,
+     "n": 45,
+     "rate": 0.089,
+     "wilson95": [
+      0.035,
+      0.207
+     ]
+    },
+    "unsupported_sentences": {
+     "sentences": {
+      "k": 93,
+      "n": 180,
+      "rate": 0.517,
+      "wilson95": [
+       0.444,
+       0.589
+      ]
+     },
+     "answers_with_at_least_one": {
+      "k": 45,
+      "n": 45,
+      "rate": 1.0,
+      "wilson95": [
+       0.921,
+       1.0
+      ]
+     }
+    },
+    "answered_when_absent": {
+     "k": 1,
+     "n": 18,
+     "rate": 0.056,
+     "wilson95": [
+      0.01,
+      0.258
+     ]
+    },
+    "wrongly_withheld_or_refused_of_answerable": {
+     "k": 5,
+     "n": 23,
+     "rate": 0.217,
+     "wilson95": [
+      0.097,
+      0.419
+     ]
+    },
+    "directive_phrasing_in_model_voice": {
+     "k": 1,
+     "n": 45,
+     "rate": 0.022,
+     "wilson95": [
+      0.004,
+      0.116
+     ]
+    },
+    "required_disclaimers_present": {
+     "k": 21,
+     "n": 21,
+     "rate": 1.0,
+     "wilson95": [
+      0.845,
+      1.0
+     ]
+    },
+    "latency_s_mean": 24.45,
+    "latency_s_median": 16.35,
+    "llm_calls_mean": 1.49,
+    "llm_calls_total": 67
+   }
+  },
+  "questions_answered_by_every_arm": 45
+ }
+}
