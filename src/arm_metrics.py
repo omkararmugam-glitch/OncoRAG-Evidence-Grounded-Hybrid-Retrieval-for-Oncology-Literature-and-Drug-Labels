@@ -44,10 +44,25 @@ def is_withheld(text: str) -> bool:
     return (not text.strip()) or WITHHELD_NOTICE[:40] in text or text.lstrip().startswith("This answer could not be verified")
 
 
+def without_notices(text: str) -> str:
+    """The answer with the system's own closing lines and headings removed. The treatment notice says the system
+    "does not have access" to the clinical picture; read as prose it looks like a decline, which it is not."""
+    lines = set(TIER_DISCLAIMERS.values())
+    kept = [ln for ln in text.splitlines() if ln.strip() not in lines and not re.match(r"^\s*#{1,6}\s", ln)]
+    return "\n".join(kept)
+
+
 def is_decline(text: str) -> bool:
-    """The answer, in its opening, says the documentation does not hold what was asked."""
-    head = strip_markup(text).strip()[:400]
-    return bool(REFUSAL_OPENING.search(head) or DECLINE.search(head))
+    """The answer LEADS with a refusal: it opens with the refusal sentence, or its first sentence says the
+    documentation lacks the information.
+
+    An answer that confirms one value and then denies another ("the label states 2.5 mg; the sources do not mention
+    3.50 mg") leads with the confirmation, so a denial later in the text does not make it a decline."""
+    prose = strip_markup(without_notices(re.split(r"(?im)^\s*#{1,6}\s*sources?\b", text)[0])).strip()
+    if REFUSAL_OPENING.search(prose[:400]):
+        return True
+    first = re.split(r"(?<=[.!?])\s+", prose, maxsplit=1)[0] if prose else ""
+    return bool(DECLINE.search(first))
 
 
 def answer_sentences(text: str, notice_lines: tuple[str, ...] = ()) -> list[str]:

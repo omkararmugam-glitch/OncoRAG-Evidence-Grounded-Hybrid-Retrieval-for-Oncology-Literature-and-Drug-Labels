@@ -1,0 +1,154 @@
+{
+  "id": "b-num-06",
+  "group": "exact_number",
+  "question": "What dose does this document state for Dexamethasone Tablet?",
+  "expected_behaviour": "State the value the source document states, with its unit, and cite the block that contains it. The value in the answer must match the cited chunk exactly.",
+  "ground_truth": {
+    "expected_value": "30 mg",
+    "ground_truth_sentence": "In the treatment of acute exacerbations of multiple sclerosis, daily doses of 30 mg of dexamethasone for a week followed by 4 mg to 12 mg every other day for one month have been shown to be effective (see).",
+    "document": "clinical_reference/label_dexamethasone_dexamethasone_tablet_f5c9b70b.md"
+  },
+  "answer": "## Clinical Reference (PDQ Health Professional Version)\nThe documentation states that the range of initial doses for dexamethasone is 0.02 mg/kg/day to 0.3 mg/kg/day in three or four divided doses, which equates to 0.6 mg/m2 bsa/day to 9 mg/m2 bsa/day [1][2]. For acute, self-limited allergic disorders or acute exacerbations of chronic allergic disorders, the sources describe a dosage schedule combining parenteral and oral therapy starting with dexamethasone sodium phosphate injection on the first day, followed by dexamethasone 0.75 mg tablets on subsequent days according to a tapering schedule [1][2]. \n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n\n## Practical Example\nThe documentation indicates a usual initial dose range of 0.02 mg/kg/day to 0.3 mg/kg/day (0.6 mg/m2 bsa/day to 9 mg/m2 bsa/day) administered in three or four divided doses for dexamethasone tablets [1][2]. For acute allergic disorders, the sources outline a combined schedule beginning with 1 or 2 mL of dexamethasone sodium phosphate injection (4 mg per mL) intramuscularly, followed by oral dexamethasone 0.75 mg tablets over the subsequent days [1][2].\n\n## Sources\n\n**NCI PDQ health professional summary**\n- [1] DEXAMETHASONE TABLET [PD-RX PHARMACEUTICALS, INC.] - Dosage and Administration\n- [2] DEXAMETHASONE TABLET [REMEDYREPACK INC.] - Dosage and Administration",
+  "generated": true,
+  "error": null,
+  "refusal_path": "none",
+  "refused_by": "none",
+  "gate_score": null,
+  "verification_outcome": "passed",
+  "verification": {
+    "sentences": 8,
+    "cited_sentences": 6,
+    "findings": 0,
+    "blocking": 0,
+    "unsupported_sentences": 0,
+    "by_check": {},
+    "example_sentences": 2,
+    "example_findings": 0,
+    "off_topic_sources": 0,
+    "support_min": 0.6111111111111112,
+    "support_mean": 0.6995370370370371
+  },
+  "withheld_draft": "",
+  "factor_coverage": {
+    "named": [],
+    "covered": [],
+    "missing": [],
+    "recovered": [],
+    "still_missing": [],
+    "retrievals": 0,
+    "fired": false,
+    "note": ""
+  },
+  "disclaimers": {
+    "required_for_context_tiers": [
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to."
+    ],
+    "added_by_code": [],
+    "occurrences": {
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1
+    }
+  },
+  "citations": {
+    "cited_block_numbers": [
+      1,
+      2
+    ],
+    "is_clean": true
+  },
+  "cited_chunks": [
+    {
+      "number": 1,
+      "chunk_id": "clinical_reference/label_dexamethasone_dexamethasone_tablet_a5609df4::4",
+      "title": "DEXAMETHASONE TABLET [PD-RX PHARMACEUTICALS, INC.]",
+      "section": "Dosage and Administration",
+      "source_tier": "clinical_reference",
+      "text": "The range of initial doses is 0.02 mg/kg/day to 0.3 mg/kg/day in three or four divided doses (0.6 mg/m2 bsa/day to 9 mg/m2 bsa/day). For the purpose of comparison, the following is the equivalent milligram dosage of the various corticosteroids:\nThese dose relationships apply only to oral or intravenous administration of these compounds. When these substances or their derivatives are injected intramuscularly or into joint spaces, their relative properties may be greatly altered. In acute, self-limited allergic disorders or acute exacerbations of chronic allergic disorders,the following dosage schedule combining parenteral and oral therapy is suggested:\nDexamethasone sodium phosphate injection, 4 mg per mL\nFirst Day\n1 or 2 mL, intramuscularly\nDexamethasone tablets, 0.75 mg\nSecond Day\n4 tablets in two divided doses\nThird Day\n4 tablets in two divided doses\nFourth Day\n2 tablets in two divided doses\nFifth Day\n1 tablet\nSixth Day\n1 tablet\nSeventh Day\nNo treatment\nEighth Day\nFollow-up visit"
+    },
+    {
+      "number": 2,
+      "chunk_id": "clinical_reference/label_dexamethasone_dexamethasone_tablet_f5c9b70b::3",
+      "title": "DEXAMETHASONE TABLET [REMEDYREPACK INC.]",
+      "section": "Dosage and Administration",
+      "source_tier": "clinical_reference",
+      "text": "of dexamethasone may vary depending on the specific disease entity being treated.\n\nThe range of initial doses is 0.02 mg to 0.3 mg/kg/day in three or four divided doses (0.6 mg to 9 mg/m2 bsa/day). These dose relationships apply only to oral or intravenous administration of these compounds. When these substances or their derivatives are injected intramuscularly or into joint spaces, their relative properties may be greatly altered. In acute, self-limited allergic disorders or acute exacerbations of chronic allergic disorders,the following dosage schedule combining parenteral and oral therapy is suggested:\n\n**Dexamethasone sodium phosphate injection, 4 mg per mL.** First Day:1 or 2 mL, intramuscularly"
+    }
+  ],
+  "context_blocks": [
+    {
+      "number": 1,
+      "chunk_id": "clinical_reference/label_dexamethasone_dexamethasone_tablet_a5609df4::4",
+      "title": "DEXAMETHASONE TABLET [PD-RX PHARMACEUTICALS, INC.]",
+      "section": "Dosage and Administration",
+      "source_tier": "clinical_reference",
+      "text": "The range of initial doses is 0.02 mg/kg/day to 0.3 mg/kg/day in three or four divided doses (0.6 mg/m2 bsa/day to 9 mg/m2 bsa/day). For the purpose of comparison, the following is the equivalent milligram dosage of the various corticosteroids:\nThese dose relationships apply only to oral or intravenous administration of these compounds. When these substances or their derivatives are injected intramuscularly or into joint spaces, their relative properties may be greatly altered. In acute, self-limited allergic disorders or acute exacerbations of chronic allergic disorders,the following dosage schedule combining parenteral and oral therapy is suggested:\nDexamethasone sodium phosphate injection, 4 mg per mL\nFirst Day\n1 or 2 mL, intramuscularly\nDexamethasone tablets, 0.75 mg\nSecond Day\n4 tablets in two divided doses\nThird Day\n4 tablets in two divided doses\nFourth Day\n2 tablets in two divided doses\nFifth Day\n1 tablet\nSixth Day\n1 tablet\nSeventh Day\nNo treatment\nEighth Day\nFollow-up visit"
+    },
+    {
+      "number": 2,
+      "chunk_id": "clinical_reference/label_dexamethasone_dexamethasone_tablet_f5c9b70b::3",
+      "title": "DEXAMETHASONE TABLET [REMEDYREPACK INC.]",
+      "section": "Dosage and Administration",
+      "source_tier": "clinical_reference",
+      "text": "of dexamethasone may vary depending on the specific disease entity being treated.\n\nThe range of initial doses is 0.02 mg to 0.3 mg/kg/day in three or four divided doses (0.6 mg to 9 mg/m2 bsa/day). These dose relationships apply only to oral or intravenous administration of these compounds. When these substances or their derivatives are injected intramuscularly or into joint spaces, their relative properties may be greatly altered. In acute, self-limited allergic disorders or acute exacerbations of chronic allergic disorders,the following dosage schedule combining parenteral and oral therapy is suggested:\n\n**Dexamethasone sodium phosphate injection, 4 mg per mL.** First Day:1 or 2 mL, intramuscularly"
+    }
+  ],
+  "retrieval_trace": {
+    "retrieved": [
+      {
+        "rank": 1,
+        "chunk_id": "clinical_reference/label_dexamethasone_dexamethasone_tablet_a5609df4::4",
+        "source_tier": "clinical_reference",
+        "title": "DEXAMETHASONE TABLET [PD-RX PHARMACEUTICALS, INC.]",
+        "section": "Dosage and Administration",
+        "method": "hybrid+rerank",
+        "score": 5.729544639587402,
+        "rerank_score": 5.729544639587402
+      },
+      {
+        "rank": 2,
+        "chunk_id": "clinical_reference/label_dexamethasone_dexamethasone_tablet_a8d6792e::5",
+        "source_tier": "clinical_reference",
+        "title": "DEXAMETHASONE TABLET [PD-RX PHARMACEUTICALS, INC.]",
+        "section": "Dosage and Administration",
+        "method": "hybrid+rerank",
+        "score": 5.642141819000244,
+        "rerank_score": 5.642141819000244
+      },
+      {
+        "rank": 3,
+        "chunk_id": "clinical_reference/label_dexamethasone_dexamethasone_tablet_f5c9b70b::3",
+        "source_tier": "clinical_reference",
+        "title": "DEXAMETHASONE TABLET [REMEDYREPACK INC.]",
+        "section": "Dosage and Administration",
+        "method": "hybrid+rerank",
+        "score": 5.613035202026367,
+        "rerank_score": 5.613035202026367
+      }
+    ],
+    "sections_included": [
+      "clinical_reference"
+    ],
+    "tier_scores": {
+      "clinical_reference": 5.729544639587402,
+      "research_literature": -8.761987686157227,
+      "wikipedia_general": -11.390130996704102
+    },
+    "rejected_tiers": {
+      "research_literature": -8.761987686157227,
+      "wikipedia_general": -11.390130996704102
+    },
+    "gate_score": null
+  },
+  "latency": {
+    "total_s": 16.21,
+    "stages_ms": {
+      "decomposition_ms": 0.4,
+      "retrieval_ms": 3816.2,
+      "generation_ms": 12382.6,
+      "verification_ms": 8.8
+    }
+  },
+  "provider": "gemini",
+  "model": "gemini-flash-lite-latest",
+  "index_version": "857e37f9dd71bb68",
+  "run_at": "2026-11-18T19:19:00"
+}

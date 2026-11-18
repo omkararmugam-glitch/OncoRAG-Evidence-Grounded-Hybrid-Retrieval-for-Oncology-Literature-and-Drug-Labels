@@ -1,0 +1,149 @@
+{
+  "id": "k-num-04",
+  "group": "exact_number",
+  "question": "What dose does this document state for BENDAMUSTINE HYDROCHLORIDE INJECTION [AVYXA PHARMA, LLC]?",
+  "expected_behaviour": "State the value the source document states, with its unit, and cite the block that contains it. The value in the answer must match the cited chunk exactly.",
+  "ground_truth": {
+    "expected_value": "100 mg/m2",
+    "ground_truth_sentence": "The recommended dosage is 100 mg/m2 administered intravenously over 30 minutes on Days 1 and 2 of a 28-day cycle, up to 6 cycles.",
+    "document": "clinical_reference/label_bendamustine_bendamustine_hydrochloride_injection_f359e7c6.md"
+  },
+  "answer": "## Clinical Reference (PDQ Health Professional Version)\nThe documentation states a dosage form and strength of bendamustine hydrochloride injection as 100 mg/4 mL (25 mg/mL), supplied as a clear, pale yellow to yellow solution in a multiple-dose vial [1]. Regarding overdosage and clinical experience, the label lists a reported maximum single dose received of 280 mg/m2, noting that three of four patients treated at this dose experienced dose-limiting ECG changes at 7 and 21 days post-dosing, while cardiac enzymes and ejection fractions remained normal [2]. The label also notes an intravenous LD50 of 240 mg/m2 in the mouse and rat, and states that no specific antidote is known, recommending management with general supportive measures including monitoring of hematologic parameters and ECGs [2].\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n\n## Practical Example\nThe documentation for bendamustine hydrochloride injection lists a strength of 100 mg/4 mL (25 mg/mL) [1]. Across clinical experience, the label notes a maximum single dose received of 280 mg/m2, which was associated with dose-limiting ECG changes in three of four patients [2].\n\n## Sources\n\n**NCI PDQ health professional summary**\n- [1] SOURCE: BENDAMUSTINE HYDROCHLORIDE INJECTION [AVYXA PHARMA, LLC] - Dosage Forms and Strengths\n- [2] SOURCE: BENDAMUSTINE HYDROCHLORIDE INJECTION [AVYXA PHARMA, LLC] - Overdosage",
+  "generated": true,
+  "error": null,
+  "refusal_path": "none",
+  "refused_by": "none",
+  "gate_score": null,
+  "verification_outcome": "passed",
+  "verification": {
+    "sentences": 9,
+    "cited_sentences": 7,
+    "findings": 0,
+    "blocking": 0,
+    "unsupported_sentences": 0,
+    "by_check": {},
+    "example_sentences": 2,
+    "example_findings": 0,
+    "off_topic_sources": 0,
+    "support_min": 0.5,
+    "support_mean": 0.7180137844611529
+  },
+  "withheld_draft": "",
+  "factor_coverage": {
+    "named": [],
+    "covered": [],
+    "missing": [],
+    "recovered": [],
+    "still_missing": [],
+    "retrievals": 0,
+    "fired": false,
+    "note": ""
+  },
+  "disclaimers": {
+    "required_for_context_tiers": [
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to."
+    ],
+    "added_by_code": [],
+    "occurrences": {
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1
+    }
+  },
+  "citations": {
+    "cited_block_numbers": [
+      1,
+      2
+    ],
+    "is_clean": true
+  },
+  "cited_chunks": [
+    {
+      "number": 1,
+      "chunk_id": "clinical_reference/label_bendamustine_bendamustine_hydrochloride_injection_f359e7c6::8",
+      "title": "BENDAMUSTINE HYDROCHLORIDE INJECTION [AVYXA PHARMA, LLC]",
+      "section": "Dosage Forms and Strengths",
+      "source_tier": "clinical_reference",
+      "text": "Injection:100 mg/4 mL (25 mg/mL). Each mL contains 25 mg of bendamustine hydrochloride as a clear, pale yellow to yellow solution in a multiple-dose vial."
+    },
+    {
+      "number": 2,
+      "chunk_id": "clinical_reference/label_bendamustine_bendamustine_hydrochloride_injection_f359e7c6::33",
+      "title": "BENDAMUSTINE HYDROCHLORIDE INJECTION [AVYXA PHARMA, LLC]",
+      "section": "Overdosage",
+      "source_tier": "clinical_reference",
+      "text": "The intravenous LD50 of bendamustine hydrochloride is 240 mg/m2 in the mouse and rat. Toxicities included sedation, tremor, ataxia, convulsions and respiratory distress.\nAcross all clinical experience, the reported maximum single dose received was 280 mg/m2. Three of four patients treated at this dose showed ECG changes considered dose-limiting at 7 and 21 days post-dosing. These changes included QT prolongation (one patient), sinus tachycardia (one patient), ST and T wave deviations (two patients) and left anterior fascicular block (one patient). Cardiac enzymes and ejection fractions remained normal in all patients.\nNo specific antidote for bendamustine hydrochloride overdose is known. Management of overdosage should include general supportive measures, including monitoring of hematologic parameters and ECGs."
+    }
+  ],
+  "context_blocks": [
+    {
+      "number": 1,
+      "chunk_id": "clinical_reference/label_bendamustine_bendamustine_hydrochloride_injection_f359e7c6::8",
+      "title": "BENDAMUSTINE HYDROCHLORIDE INJECTION [AVYXA PHARMA, LLC]",
+      "section": "Dosage Forms and Strengths",
+      "source_tier": "clinical_reference",
+      "text": "Injection:100 mg/4 mL (25 mg/mL). Each mL contains 25 mg of bendamustine hydrochloride as a clear, pale yellow to yellow solution in a multiple-dose vial."
+    },
+    {
+      "number": 2,
+      "chunk_id": "clinical_reference/label_bendamustine_bendamustine_hydrochloride_injection_f359e7c6::33",
+      "title": "BENDAMUSTINE HYDROCHLORIDE INJECTION [AVYXA PHARMA, LLC]",
+      "section": "Overdosage",
+      "source_tier": "clinical_reference",
+      "text": "The intravenous LD50 of bendamustine hydrochloride is 240 mg/m2 in the mouse and rat. Toxicities included sedation, tremor, ataxia, convulsions and respiratory distress.\nAcross all clinical experience, the reported maximum single dose received was 280 mg/m2. Three of four patients treated at this dose showed ECG changes considered dose-limiting at 7 and 21 days post-dosing. These changes included QT prolongation (one patient), sinus tachycardia (one patient), ST and T wave deviations (two patients) and left anterior fascicular block (one patient). Cardiac enzymes and ejection fractions remained normal in all patients.\nNo specific antidote for bendamustine hydrochloride overdose is known. Management of overdosage should include general supportive measures, including monitoring of hematologic parameters and ECGs."
+    }
+  ],
+  "retrieval_trace": {
+    "retrieved": [
+      {
+        "rank": 1,
+        "chunk_id": "clinical_reference/label_bendamustine_bendamustine_hydrochloride_injection_f359e7c6::8",
+        "source_tier": "clinical_reference",
+        "title": "BENDAMUSTINE HYDROCHLORIDE INJECTION [AVYXA PHARMA, LLC]",
+        "section": "Dosage Forms and Strengths",
+        "method": "hybrid+rerank",
+        "score": 7.456360816955566,
+        "rerank_score": 7.456360816955566
+      },
+      {
+        "rank": 2,
+        "chunk_id": "clinical_reference/label_bendamustine_gobarden_bendamustine_hydrochloride_353fdf70::7",
+        "source_tier": "clinical_reference",
+        "title": "GOBARDEN (BENDAMUSTINE HYDROCHLORIDE) INJECTION, SOLUTION [AVYXA PHARMA, LLC]",
+        "section": "Dosage Forms and Strengths",
+        "method": "hybrid+rerank",
+        "score": 6.874534606933594,
+        "rerank_score": 6.874534606933594
+      },
+      {
+        "rank": 3,
+        "chunk_id": "clinical_reference/label_bendamustine_bendamustine_hydrochloride_injection_f359e7c6::33",
+        "source_tier": "clinical_reference",
+        "title": "BENDAMUSTINE HYDROCHLORIDE INJECTION [AVYXA PHARMA, LLC]",
+        "section": "Overdosage",
+        "method": "hybrid+rerank",
+        "score": 6.733246803283691,
+        "rerank_score": 6.733246803283691
+      }
+    ],
+    "sections_included": [
+      "clinical_reference"
+    ],
+    "tier_scores": {
+      "clinical_reference": 7.456360816955566
+    },
+    "rejected_tiers": {},
+    "gate_score": null
+  },
+  "latency": {
+    "total_s": 11.05,
+    "stages_ms": {
+      "decomposition_ms": 0.5,
+      "retrieval_ms": 1725.6,
+      "generation_ms": 9301.4,
+      "verification_ms": 25.3
+    }
+  },
+  "provider": "gemini",
+  "model": "gemini-flash-lite-latest",
+  "index_version": "857e37f9dd71bb68",
+  "run_at": "2026-11-18T19:50:28"
+}

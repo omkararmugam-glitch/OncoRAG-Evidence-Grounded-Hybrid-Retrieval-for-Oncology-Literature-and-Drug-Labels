@@ -1,0 +1,157 @@
+{
+  "id": "k-num-05",
+  "group": "exact_number",
+  "question": "What dose does this document state for BUSULFAN INJECTION, SOLUTION, CONCENTRATE [SAGENT PHARMACEUTICALS]?",
+  "expected_behaviour": "State the value the source document states, with its unit, and cite the block that contains it. The value in the answer must match the cited chunk exactly.",
+  "ground_truth": {
+    "expected_value": "0.8 mg",
+    "ground_truth_sentence": "Busulfan Injection 0.8 mg per kg (ideal body weight or actual body weight, whichever is lower) intravenously via a central venous catheter as a two-hour infusion every six hours for four consecutive days for a total of 16 doses (Days -7, -6, -5 and -4).",
+    "document": "clinical_reference/label_busulfan_busulfan_injection_solution_086a715e.md"
+  },
+  "answer": "## Clinical Reference (PDQ Health Professional Version)\nThe documentation states that Busulfan Injection has a strength of 60 mg per 10 mL (6 mg per mL) in a single-dose vial [1]. For administration, the documentation describes a calculation example for a 70 kg patient using a dose of 0.8 mg per kg, which calculates to a 56 mg total dose utilizing 9.3 mL of Busulfan Injection [2].\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n\n## Practical Example\nThe documentation describes the preparation and dosage calculation for Busulfan Injection, noting a strength of 60 mg per 10 mL (6 mg per mL) and detailing a calculation for a 70 kg patient using a dose of 0.8 mg per kg to yield a total dose of 56 mg [1][2].\n\n## Sources\n\n**NCI PDQ health professional summary**\n- [1] BUSULFAN INJECTION, SOLUTION, CONCENTRATE [SAGENT PHARMACEUTICALS] - Dosage Forms and Strengths\n- [2] BUSULFAN INJECTION, SOLUTION, CONCENTRATE [SAGENT PHARMACEUTICALS] - Dosage and Administration",
+  "generated": true,
+  "error": null,
+  "refusal_path": "none",
+  "refused_by": "none",
+  "gate_score": null,
+  "verification_outcome": "passed",
+  "verification": {
+    "sentences": 7,
+    "cited_sentences": 5,
+    "findings": 0,
+    "blocking": 0,
+    "unsupported_sentences": 0,
+    "by_check": {},
+    "example_sentences": 1,
+    "example_findings": 0,
+    "off_topic_sources": 0,
+    "support_min": 0.5714285714285714,
+    "support_mean": 0.5753968253968254
+  },
+  "withheld_draft": "",
+  "factor_coverage": {
+    "named": [],
+    "covered": [],
+    "missing": [],
+    "recovered": [],
+    "still_missing": [],
+    "retrievals": 0,
+    "fired": false,
+    "note": ""
+  },
+  "disclaimers": {
+    "required_for_context_tiers": [
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to."
+    ],
+    "added_by_code": [],
+    "occurrences": {
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1
+    }
+  },
+  "citations": {
+    "cited_block_numbers": [
+      1,
+      2
+    ],
+    "is_clean": true
+  },
+  "cited_chunks": [
+    {
+      "number": 1,
+      "chunk_id": "clinical_reference/label_busulfan_busulfan_injection_solution_086a715e::8",
+      "title": "BUSULFAN INJECTION, SOLUTION, CONCENTRATE [SAGENT PHARMACEUTICALS]",
+      "section": "Dosage Forms and Strengths",
+      "source_tier": "clinical_reference",
+      "text": "Injection: 60 mg per 10 mL (6 mg per mL) as a clear, colorless, sterile, solution in a single-dose vial for intravenous infusion only."
+    },
+    {
+      "number": 2,
+      "chunk_id": "clinical_reference/label_busulfan_busulfan_injection_solution_086a715e::6",
+      "title": "BUSULFAN INJECTION, SOLUTION, CONCENTRATE [SAGENT PHARMACEUTICALS]",
+      "section": "Dosage and Administration",
+      "source_tier": "clinical_reference",
+      "text": "**2.3 Preparation for Intravenous Administration.** Busulfan Injection must be diluted prior to intravenous infusion with either 0.9% Sodium Chloride Injection, USP (normal saline) or 5% Dextrose Injection, USP (D5W). The diluent quantity should be 10 times the volume of Busulfan Injection, so that the final concentration of busulfan is approximately 0.5 mg per mL. Calculation of the dose for a 70 kg patient would be performed as follows:\n(70 kg patient) x (0.8 mg per kg) ÷ (6 mg per mL) = 9.3 mL Busulfan Injection (56 mg total dose). To prepare the final solution for infusion, add 9.3 mL of Busulfan Injection to 93 mL of diluent (normal saline or D5W) as calculated below:"
+    }
+  ],
+  "context_blocks": [
+    {
+      "number": 1,
+      "chunk_id": "clinical_reference/label_busulfan_busulfan_injection_solution_086a715e::8",
+      "title": "BUSULFAN INJECTION, SOLUTION, CONCENTRATE [SAGENT PHARMACEUTICALS]",
+      "section": "Dosage Forms and Strengths",
+      "source_tier": "clinical_reference",
+      "text": "Injection: 60 mg per 10 mL (6 mg per mL) as a clear, colorless, sterile, solution in a single-dose vial for intravenous infusion only."
+    },
+    {
+      "number": 2,
+      "chunk_id": "clinical_reference/label_busulfan_busulfan_injection_solution_086a715e::6",
+      "title": "BUSULFAN INJECTION, SOLUTION, CONCENTRATE [SAGENT PHARMACEUTICALS]",
+      "section": "Dosage and Administration",
+      "source_tier": "clinical_reference",
+      "text": "**2.3 Preparation for Intravenous Administration.** Busulfan Injection must be diluted prior to intravenous infusion with either 0.9% Sodium Chloride Injection, USP (normal saline) or 5% Dextrose Injection, USP (D5W). The diluent quantity should be 10 times the volume of Busulfan Injection, so that the final concentration of busulfan is approximately 0.5 mg per mL. Calculation of the dose for a 70 kg patient would be performed as follows:\n(70 kg patient) x (0.8 mg per kg) ÷ (6 mg per mL) = 9.3 mL Busulfan Injection (56 mg total dose). To prepare the final solution for infusion, add 9.3 mL of Busulfan Injection to 93 mL of diluent (normal saline or D5W) as calculated below:"
+    },
+    {
+      "number": 3,
+      "chunk_id": "clinical_reference/label_busulfan_busulfan_injection_solution_086a715e::24",
+      "title": "BUSULFAN INJECTION, SOLUTION, CONCENTRATE [SAGENT PHARMACEUTICALS]",
+      "section": "Use in Specific Populations > Pediatric Use",
+      "source_tier": "clinical_reference",
+      "text": "was performed at dose 9 and 13."
+    }
+  ],
+  "retrieval_trace": {
+    "retrieved": [
+      {
+        "rank": 1,
+        "chunk_id": "clinical_reference/label_busulfan_busulfan_injection_solution_086a715e::8",
+        "source_tier": "clinical_reference",
+        "title": "BUSULFAN INJECTION, SOLUTION, CONCENTRATE [SAGENT PHARMACEUTICALS]",
+        "section": "Dosage Forms and Strengths",
+        "method": "hybrid+rerank",
+        "score": 7.400665283203125,
+        "rerank_score": 7.400665283203125
+      },
+      {
+        "rank": 2,
+        "chunk_id": "clinical_reference/label_busulfan_busulfan_injection_solution_086a715e::24",
+        "source_tier": "clinical_reference",
+        "title": "BUSULFAN INJECTION, SOLUTION, CONCENTRATE [SAGENT PHARMACEUTICALS]",
+        "section": "Use in Specific Populations > Pediatric Use",
+        "method": "hybrid+rerank",
+        "score": 6.662138938903809,
+        "rerank_score": 6.662138938903809
+      },
+      {
+        "rank": 3,
+        "chunk_id": "clinical_reference/label_busulfan_busulfan_injection_solution_086a715e::6",
+        "source_tier": "clinical_reference",
+        "title": "BUSULFAN INJECTION, SOLUTION, CONCENTRATE [SAGENT PHARMACEUTICALS]",
+        "section": "Dosage and Administration",
+        "method": "hybrid+rerank",
+        "score": 6.5433197021484375,
+        "rerank_score": 6.5433197021484375
+      }
+    ],
+    "sections_included": [
+      "clinical_reference"
+    ],
+    "tier_scores": {
+      "clinical_reference": 7.400665283203125
+    },
+    "rejected_tiers": {},
+    "gate_score": null
+  },
+  "latency": {
+    "total_s": 12.55,
+    "stages_ms": {
+      "decomposition_ms": 0.5,
+      "retrieval_ms": 1477.1,
+      "generation_ms": 11058.8,
+      "verification_ms": 12.7
+    }
+  },
+  "provider": "gemini",
+  "model": "gemini-flash-lite-latest",
+  "index_version": "857e37f9dd71bb68",
+  "run_at": "2026-11-18T19:50:48"
+}

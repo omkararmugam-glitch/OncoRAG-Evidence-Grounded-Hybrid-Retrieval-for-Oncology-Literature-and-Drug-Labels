@@ -2,71 +2,80 @@
 
 Found by `scripts/title_issues.py` over every indexed document. **No title was changed**: the console shows each title exactly as stored, with a "title may be incomplete" marker. Fixing them belongs to the data-quality re-index, which is not approved.
 
-4,170 documents checked; 134 flagged.
+4,170 documents checked; 138 flagged.
 
 | Reason | Documents | By source type |
 |---|---:|---|
-| `repeats_its_own_name` | 128 | ClinicalTrials.gov record 42, Europe PMC article 30, FDA drug label 54, NCI PDQ 2 |
-| `unclosed_bracket` | 6 | FDA drug label 6 |
+| `repeats_its_own_name` | 138 | ClinicalTrials.gov record 42, Europe PMC article 30, FDA drug label 64, NCI PDQ 2 |
 
-## `repeats_its_own_name`: 128 documents
+## `repeats_its_own_name`: 138 documents
 
 | Document id | Stored title | Source type |
 |---|---|---|
-| `clinical_reference/label_abiraterone_abiraterone_acetate_abiraterone_tabl_6fda6b92` | Abiraterone Acetate (Abiraterone) Tablet Abiraterone Acetate (Abiraterone) Tablet | FDA drug label |
-| `clinical_reference/label_afatinib_afatinib_afatinib_tablet_film_coated_ec5b9e00` | Afatinib (Afatinib) Tablet, Film Coated | FDA drug label |
-| `clinical_reference/label_alpelisib_piqray_alpelisib_tablet_piqray_alpel_b20b4e18` | Piqray (Alpelisib) Tablet Piqray (Alpelisib) Kit | FDA drug label |
-| `clinical_reference/label_alpelisib_vijoice_alpelisib_tablet_vijoice_alp_638069a4` | Vijoice (Alpelisib) Tablet Vijoice (Alpelisib) Kit Vijoice (Alpelisib) Granule | FDA drug label |
-| `clinical_reference/label_aprepitant_aprepitant_capsule_aprepitant_aprepi_af9b6086` | Aprepitant Capsule Aprepitant (Aprepitant) Kit | FDA drug label |
-| `clinical_reference/label_aprepitant_emend_aprepitant_capsule_emend_aprep_696f9e80` | Emend (Aprepitant) Capsule Emend (Aprepitant) Kit Emend (Aprepitant) Powder, For Suspension | FDA drug label |
-| `clinical_reference/label_azacitidine_azacitidine_azacitidine_injection_po_3bc4f406` | Azacitidine (Azacitidine) Injection, Powder | FDA drug label |
-| `clinical_reference/label_bortezomib_bortezomib_bortezomib_injection_powd_b605b541` | Bortezomib (Bortezomib) Injection, Powder | FDA drug label |
-| `clinical_reference/label_bosutinib_bosulif_bosutinib_tablet_film_coated_adc84ad5` | Bosulif (Bosutinib) Tablet, Film Coated Bosulif (Bosutinib) Capsule | FDA drug label |
-| `clinical_reference/label_brigatinib_alunbrig_brigatinib_tablet_film_coat_0fe9ff20` | Alunbrig (Brigatinib) Tablet, Film Coated Alunbrig (Brigatinib) Kit | FDA drug label |
-| `clinical_reference/label_cabozantinib_cometriq_cabozantinib_kit_cometriq_c_1a0c3bea` | Cometriq (Cabozantinib) Kit Cometriq (Cabozantinib) Capsule | FDA drug label |
-| `clinical_reference/label_capecitabine_capecitabine_capecitabine_tablet_fil_0b59e98c` | Capecitabine (Capecitabine) Tablet, Film Coated | FDA drug label |
-| `clinical_reference/label_capecitabine_capecitabine_capecitabine_tablet_fil_3e7d6317` | Capecitabine (Capecitabine) Tablet, Film Coated | FDA drug label |
-| `clinical_reference/label_carmustine_carmustine_carmustine_kit_06a0322b` | Carmustine (Carmustine) Kit | FDA drug label |
-| `clinical_reference/label_carmustine_carmustine_carmustine_kit_0bdd91e1` | Carmustine (Carmustine ) Kit | FDA drug label |
-| `clinical_reference/label_carmustine_carmustine_carmustine_kit_b9b47082` | Carmustine (Carmustine) Kit | FDA drug label |
-| `clinical_reference/label_cisplatin_cisplatin_cisplatin_injection_soluti_de6302d5` | Cisplatin (Cisplatin) Injection, Solution | FDA drug label |
-| `clinical_reference/label_crizotinib_xalkori_crizotinib_capsule_xalkori_c_2a51b0de` | Xalkori (Crizotinib) Capsule Xalkori (Crizotinib) Capsule, Coated Pellets | FDA drug label |
-| `clinical_reference/label_dabrafenib_tafinlar_dabrafenib_capsule_tafinlar_fee1e6b1` | Tafinlar (Dabrafenib) Capsule Tafinlar (Dabrafenib) Tablet, For Suspension | FDA drug label |
-| `clinical_reference/label_dacarbazine_dacarbazine_dacarbazine_injection_po_b6b97e41` | Dacarbazine (Dacarbazine) Injection, Powder | FDA drug label |
-| `clinical_reference/label_darbepoetin_alfa_aranesp_darbepoetin_alfa_injection_s_0fd36cb9` | Aranesp (Darbepoetin Alfa) Injection, Solution Aranesp (Darbepoetin Alfa) Solution | FDA drug label |
-| `clinical_reference/label_dasatinib_dasatinib_dasatinib_tablet_film_coat_4582bf1e` | Dasatinib (Dasatinib) Tablet, Film Coated Dasatinib (Dasatinib) Tablet | FDA drug label |
-| `clinical_reference/label_dasatinib_dasatinib_dasatinib_tablet_film_coat_76e1833c` | Dasatinib (Dasatinib) Tablet, Film Coated Dasatinib (Dasatinib) Tablet | FDA drug label |
-| `clinical_reference/label_dexamethasone_neomycin_polymyxin_b_sulfates_and_de_d35d9fbb` | Neomycin Polymyxin B Sulfates And Dexamethasone (Neomycin Sulfate, Polymyxin B Sulfate And Dexamethasone) Suspension/ Drops | FDA drug label |
-| `clinical_reference/label_eltrombopag_eltrombopag_eltrombopag_tablet_film_9760d6fb` | Eltrombopag (Eltrombopag) Tablet, Film Coated | FDA drug label |
-| `clinical_reference/label_entrectinib_rozlytrek_entrectinib_capsule_rozlyt_c7c71b0c` | Rozlytrek (Entrectinib) Capsule Rozlytrek (Entrectinib) Pellet | FDA drug label |
-| `clinical_reference/label_enzalutamide_xtandi_enzalutamide_capsule_xtandi_e_b129fdc9` | Xtandi (Enzalutamide) Capsule Xtandi (Enzalutamide) Tablet | FDA drug label |
-| `clinical_reference/label_epirubicin_epirubicin_hydrochloride_epirubicin_aacee94d` | Epirubicin Hydrochloride (Epirubicin Hydrochloride) Injection, Solution | FDA drug label |
-| `clinical_reference/label_epirubicin_epirubicin_hydrochloride_epirubicin_f7ec5ec1` | Epirubicin Hydrochloride (Epirubicin Hydrochloride ) Injection, Solution | FDA drug label |
-| `clinical_reference/label_erlotinib_erlotinib_erlotinib_tablet_film_coat_a3b2d622` | Erlotinib (Erlotinib) Tablet, Film Coated | FDA drug label |
-| `clinical_reference/label_floxuridine_floxuridine_floxuridine_injection_po_c8edabc1` | Floxuridine (Floxuridine) Injection, Powder | FDA drug label |
-| `clinical_reference/label_glofitamab_columvi_glofitamab_concentrate_colum_3516e753` | Columvi (Glofitamab) Concentrate Columvi (Glofitamab) Solution, Concentrate | FDA drug label |
-| `clinical_reference/label_ibrutinib_imbruvica_ibrutinib_capsule_imbruvic_0dfd0279` | Imbruvica (Ibrutinib) Capsule Imbruvica (Ibrutinib) Tablet, Film Coated Imbruvica (Ibrutinib) Suspension | FDA drug label |
-| `clinical_reference/label_larotrectinib_vitrakvi_larotrectinib_capsule_vitra_0c8ca614` | Vitrakvi (Larotrectinib) Capsule Vitrakvi (Larotrectinib) Solution, Concentrate | FDA drug label |
-| `clinical_reference/label_larotrectinib_vitrakvi_larotrectinib_capsule_vitra_9525f887` | Vitrakvi (Larotrectinib) Capsule Vitrakvi (Larotrectinib) Solution | FDA drug label |
-| `clinical_reference/label_lenvatinib_lenvima_lenvatinib_capsule_lenvima_l_f4bedd21` | Lenvima (Lenvatinib) Capsule Lenvima (Lenvatinib) Kit | FDA drug label |
-| `clinical_reference/label_melphalan_melphalan_hydrochloride_melphalan_hy_2c18beeb` | Melphalan Hydrochloride (Melphalan Hydrochloride) Kit | FDA drug label |
-| `clinical_reference/label_olanzapine_olanzapine_olanzapine_injection_powd_f4e41c2c` | Olanzapine (Olanzapine) Injection, Powder | FDA drug label |
-| `clinical_reference/label_olanzapine_zyprexa_olanzapine_tablet_zyprexa_zy_b418946a` | Zyprexa (Olanzapine) Tablet Zyprexa Zydis (Olanzapine) Tablet, Orally Disintegrating Zyprexa Intramuscular (Olanzapine) Injection | FDA drug label |
-| `clinical_reference/label_palonosetron_akynzeo_netupitant_and_palonosetron_8e47618e` | Akynzeo (Netupitant And Palonosetron) Capsule Akynzeo (Fosnetupitant And Palonosetron) Injection | FDA drug label |
-| `clinical_reference/label_pamidronate_pamidronate_disodium_injection_pamid_176a1e12` | Pamidronate Disodium Injection Pamidronate Disodium (Pamidronate Disodium Injection) Injection | FDA drug label |
-| `clinical_reference/label_pegfilgrastim_neulasta_pegfilgrastim_kit_neulasta_fdfe5d72` | Neulasta (Pegfilgrastim) Kit Neulasta (Pegfilgrastim) Injection Neulasta (Pegfilgrastim) Solution | FDA drug label |
-| `clinical_reference/label_peginterferon_plegridy_peginterferon_beta_1a_injec_08f0ea03` | Plegridy (Peginterferon Beta-1A) Injection, Solution Plegridy Pen (Peginterferon Beta-1A) Injection | FDA drug label |
-| `clinical_reference/label_plerixafor_plerixafor_plerixafor_injection_solu_bb8e1167` | Plerixafor (Plerixafor) Injection, Solution | FDA drug label |
-| `clinical_reference/label_pomalidomide_pomalidomide_capsule_pomalidomide_ca_4fcd4978` | Pomalidomide Capsule Pomalidomide Capsule | FDA drug label |
-| `clinical_reference/label_romidepsin_romidepsin_romidepsin_kit_7e306d8e` | Romidepsin ( Romidepsin ) Kit | FDA drug label |
-| `clinical_reference/label_ruxolitinib_jakafi_ruxolitinib_tablet_jakafi_xr_f1c82580` | Jakafi (Ruxolitinib) Tablet Jakafi Xr (Ruxolitinib) Tablet, Extended Release | FDA drug label |
-| `clinical_reference/label_selpercatinib_retevmo_selpercatinib_capsule_retevm_7fa848ba` | Retevmo (Selpercatinib) Capsule Retevmo (Selpercatinib) Tablet, Coated | FDA drug label |
-| `clinical_reference/label_selumetinib_koselugo_selumetinib_capsule_koselug_7d042c61` | Koselugo (Selumetinib) Capsule Koselugo (Selumetinib) Granule | FDA drug label |
-| `clinical_reference/label_trametinib_mekinist_trametinib_tablet_film_coat_0002ad27` | Mekinist (Trametinib) Tablet, Film Coated Mekinist (Trametinib) Powder | FDA drug label |
-| `clinical_reference/label_trastuzumab_ogivri_trastuzumab_dkst_kit_ogivri_t_b6465b44` | Ogivri (Trastuzumab-Dkst) Kit Ogivri (Trastuzumab-Dkst) Injection, Powder | FDA drug label |
-| `clinical_reference/label_venetoclax_venclexta_venetoclax_kit_venclexta_v_b118a40d` | Venclexta (Venetoclax) Kit Venclexta (Venetoclax) Tablet, Film Coated | FDA drug label |
-| `clinical_reference/label_zanubrutinib_brukinsa_zanubrutinib_capsule_brukin_3e08fe23` | Brukinsa (Zanubrutinib) Capsule Brukinsa (Zanubrutinib) Tablet, Film Coated | FDA drug label |
-| `clinical_reference/label_zoledronic_acid_zoledronic_acid_zoledronic_acid_inje_f94a5c9e` | Zoledronic Acid (Zoledronic Acid ) Injection, Solution | FDA drug label |
+| `clinical_reference/label_abiraterone_abiraterone_acetate_abiraterone_tabl_6fda6b92` | ABIRATERONE ACETATE (ABIRATERONE) TABLET ABIRATERONE ACETATE (ABIRATERONE) TABLET [AMNEAL PHARMACEUTICALS LLC] | FDA drug label |
+| `clinical_reference/label_afatinib_afatinib_afatinib_tablet_film_coated_ec5b9e00` | AFATINIB (AFATINIB) TABLET, FILM COATED [CAMBER PHARMACEUTICALS, INC.] | FDA drug label |
+| `clinical_reference/label_alpelisib_piqray_alpelisib_tablet_piqray_alpel_b20b4e18` | PIQRAY (ALPELISIB) TABLET PIQRAY (ALPELISIB) KIT [NOVARTIS PHARMACEUTICALS CORPORATION] | FDA drug label |
+| `clinical_reference/label_alpelisib_vijoice_alpelisib_tablet_vijoice_alp_638069a4` | VIJOICE (ALPELISIB) TABLET VIJOICE (ALPELISIB) KIT VIJOICE (ALPELISIB) GRANULE [NOVARTIS PHARMACEUTICALS CORPORATION] | FDA drug label |
+| `clinical_reference/label_aprepitant_aprepitant_capsule_aprepitant_aprepi_af9b6086` | APREPITANT CAPSULE APREPITANT (APREPITANT) KIT [TORRENT PHARMACEUTICALS LIMITED] | FDA drug label |
+| `clinical_reference/label_aprepitant_emend_aprepitant_capsule_emend_aprep_696f9e80` | EMEND (APREPITANT) CAPSULE EMEND (APREPITANT) KIT EMEND (APREPITANT) POWDER, FOR SUSPENSION [MERCK SHARP & DOHME LLC] | FDA drug label |
+| `clinical_reference/label_azacitidine_azacitidine_azacitidine_injection_po_3bc4f406` | AZACITIDINE (AZACITIDINE) INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [SOMERSET THERAPEUTICS LLC] | FDA drug label |
+| `clinical_reference/label_bendamustine_bendamustine_bendamustine_hcl_inject_40f6f58d` | BENDAMUSTINE (BENDAMUSTINE HCL) INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION BENDAMUSTINE (BENDAMUSTINE HCL) INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [MEITHEAL PHARMACEUTICALS INC.] | FDA drug label |
+| `clinical_reference/label_bendamustine_treanda_bendamustine_hydrochloride_i_39d53698` | TREANDA (BENDAMUSTINE HYDROCHLORIDE) INJECTION, SOLUTION, CONCENTRATE TREANDA (BENDAMUSTINE HYDROCHLORIDE) INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [CEPHALON, LLC] | FDA drug label |
+| `clinical_reference/label_bortezomib_bortezomib_bortezomib_injection_powd_b605b541` | BORTEZOMIB (BORTEZOMIB) INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [APOTEX CORP ] | FDA drug label |
+| `clinical_reference/label_bosutinib_bosulif_bosutinib_tablet_film_coated_adc84ad5` | BOSULIF (BOSUTINIB) TABLET, FILM COATED BOSULIF (BOSUTINIB) CAPSULE [PFIZER LABORATORIES DIV PFIZER INC] | FDA drug label |
+| `clinical_reference/label_brigatinib_alunbrig_brigatinib_tablet_film_coat_0fe9ff20` | ALUNBRIG (BRIGATINIB) TABLET, FILM COATED ALUNBRIG (BRIGATINIB) KIT [TAKEDA PHARMACEUTICALS AMERICA, INC.] | FDA drug label |
+| `clinical_reference/label_cabozantinib_cometriq_cabozantinib_kit_cometriq_c_1a0c3bea` | COMETRIQ (CABOZANTINIB) KIT COMETRIQ (CABOZANTINIB) CAPSULE [EXELIXIS, INC.] | FDA drug label |
+| `clinical_reference/label_capecitabine_capecitabine_capecitabine_tablet_fil_0b59e98c` | CAPECITABINE (CAPECITABINE) TABLET, FILM COATED [NORTHSTAR RXLLC] | FDA drug label |
+| `clinical_reference/label_capecitabine_capecitabine_capecitabine_tablet_fil_3e7d6317` | CAPECITABINE (CAPECITABINE) TABLET, FILM COATED [CAMBER PHARMACEUTICALS, INC.] | FDA drug label |
+| `clinical_reference/label_carmustine_carmustine_carmustine_kit_06a0322b` | CARMUSTINE (CARMUSTINE) KIT [NAVINTA LLC] | FDA drug label |
+| `clinical_reference/label_carmustine_carmustine_carmustine_kit_0bdd91e1` | CARMUSTINE (CARMUSTINE ) KIT [ZYDUS PHARMACEUTICALS USA INC.] | FDA drug label |
+| `clinical_reference/label_carmustine_carmustine_carmustine_kit_b9b47082` | CARMUSTINE (CARMUSTINE) KIT [HERITAGE PHARMACEUTICALS INC. D/B/A AVET PHARMACEUTICALS INC.] | FDA drug label |
+| `clinical_reference/label_cisplatin_cisplatin_cisplatin_injection_soluti_de6302d5` | CISPLATIN (CISPLATIN) INJECTION, SOLUTION [FRESENIUS KABI USA, LLC] | FDA drug label |
+| `clinical_reference/label_crizotinib_xalkori_crizotinib_capsule_xalkori_c_2a51b0de` | XALKORI (CRIZOTINIB) CAPSULE XALKORI (CRIZOTINIB) CAPSULE, COATED PELLETS [PFIZER LABORATORIES DIV PFIZER INC] | FDA drug label |
+| `clinical_reference/label_dabrafenib_tafinlar_dabrafenib_capsule_tafinlar_fee1e6b1` | TAFINLAR (DABRAFENIB) CAPSULE TAFINLAR (DABRAFENIB) TABLET, FOR SUSPENSION [NOVARTIS PHARMACEUTICALS CORPORATION] | FDA drug label |
+| `clinical_reference/label_dacarbazine_dacarbazine_dacarbazine_injection_po_b6b97e41` | DACARBAZINE (DACARBAZINE) INJECTION, POWDER, FOR SOLUTION [FRESENIUS KABI USA, LLC] | FDA drug label |
+| `clinical_reference/label_daratumumab_darzalex_daratumumab_injection_solut_a4d0efe9` | DARZALEX (DARATUMUMAB) INJECTION, SOLUTION, CONCENTRATE DARZALEX IV (DARATUMUMAB) INJECTION, SOLUTION, CONCENTRATE [JANSSEN BIOTECH, INC.] | FDA drug label |
+| `clinical_reference/label_darbepoetin_alfa_aranesp_darbepoetin_alfa_injection_s_0fd36cb9` | ARANESP (DARBEPOETIN ALFA) INJECTION, SOLUTION ARANESP (DARBEPOETIN ALFA) SOLUTION [AMGEN, INC] | FDA drug label |
+| `clinical_reference/label_dasatinib_dasatinib_dasatinib_tablet_film_coat_4582bf1e` | DASATINIB (DASATINIB) TABLET, FILM COATED DASATINIB (DASATINIB) TABLET, FILM COATED [QUALLENT PHARMACEUTICALS HEALTH LLC] | FDA drug label |
+| `clinical_reference/label_dasatinib_dasatinib_dasatinib_tablet_film_coat_76e1833c` | DASATINIB (DASATINIB) TABLET, FILM COATED DASATINIB (DASATINIB) TABLET, FILM COATED [BIOCON PHARMA INC.] | FDA drug label |
+| `clinical_reference/label_dexamethasone_neomycin_polymyxin_b_sulfates_and_de_d35d9fbb` | NEOMYCIN POLYMYXIN B SULFATES AND DEXAMETHASONE (NEOMYCIN SULFATE, POLYMYXIN B SULFATE AND DEXAMETHASONE) SUSPENSION/ DROPS [SPORTPHARM LLC] | FDA drug label |
+| `clinical_reference/label_docetaxel_docetaxel_injection_81686d37` | DOCETAXEL INJECTION [HERITAGE PHARMACEUTICALS INC. D/B/A AVET PHARMACEUTICALS INC.] | FDA drug label |
+| `clinical_reference/label_eltrombopag_eltrombopag_eltrombopag_tablet_film_9760d6fb` | ELTROMBOPAG (ELTROMBOPAG) TABLET, FILM COATED [QUALLENT PHARMACEUTICALS HEALTH LLC] | FDA drug label |
+| `clinical_reference/label_eltrombopag_eltrombopag_tablet_film_coated_eltro_074dbfa7` | ELTROMBOPAG TABLET, FILM COATED ELTROMBOPAG (ELTROMBOPAG OLAMINE) TABLET, FILM COATED [BIOCON PHARMA INC.] | FDA drug label |
+| `clinical_reference/label_entrectinib_rozlytrek_entrectinib_capsule_rozlyt_c7c71b0c` | ROZLYTREK (ENTRECTINIB) CAPSULE ROZLYTREK (ENTRECTINIB) PELLET [GENENTECH, INC.] | FDA drug label |
+| `clinical_reference/label_enzalutamide_xtandi_enzalutamide_capsule_xtandi_e_b129fdc9` | XTANDI (ENZALUTAMIDE) CAPSULE XTANDI (ENZALUTAMIDE) TABLET [ASTELLAS PHARMA US, INC.] | FDA drug label |
+| `clinical_reference/label_epirubicin_epirubicin_hydrochloride_epirubicin_aacee94d` | EPIRUBICIN HYDROCHLORIDE (EPIRUBICIN HYDROCHLORIDE) INJECTION, SOLUTION [GENERAMEDIX, INC.] | FDA drug label |
+| `clinical_reference/label_epirubicin_epirubicin_hydrochloride_epirubicin_f7ec5ec1` | EPIRUBICIN HYDROCHLORIDE (EPIRUBICIN HYDROCHLORIDE ) INJECTION, SOLUTION [OTN GENERICS INC.] | FDA drug label |
+| `clinical_reference/label_erlotinib_erlotinib_erlotinib_tablet_film_coat_a3b2d622` | ERLOTINIB (ERLOTINIB) TABLET, FILM COATED [CAMBER PHARMACEUTICALS, INC.] | FDA drug label |
+| `clinical_reference/label_floxuridine_floxuridine_floxuridine_injection_po_c8edabc1` | FLOXURIDINE (FLOXURIDINE) INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [FRESENIUS KABI USA, LLC] | FDA drug label |
+| `clinical_reference/label_glofitamab_columvi_glofitamab_concentrate_colum_3516e753` | COLUMVI (GLOFITAMAB) CONCENTRATE COLUMVI (GLOFITAMAB) SOLUTION, CONCENTRATE [GENENTECH, INC.] | FDA drug label |
+| `clinical_reference/label_ibrutinib_imbruvica_ibrutinib_capsule_imbruvic_0dfd0279` | IMBRUVICA (IBRUTINIB) CAPSULE IMBRUVICA (IBRUTINIB) TABLET, FILM COATED IMBRUVICA (IBRUTINIB) SUSPENSION [PHARMACYCLICS LLC] | FDA drug label |
+| `clinical_reference/label_larotrectinib_vitrakvi_larotrectinib_capsule_vitra_0c8ca614` | VITRAKVI (LAROTRECTINIB) CAPSULE VITRAKVI (LAROTRECTINIB) SOLUTION, CONCENTRATE [BAYER HEALTHCARE PHARMACEUTICALS INC.] | FDA drug label |
+| `clinical_reference/label_larotrectinib_vitrakvi_larotrectinib_capsule_vitra_9525f887` | VITRAKVI (LAROTRECTINIB) CAPSULE VITRAKVI (LAROTRECTINIB) SOLUTION [LOXO ONCOLOGY, INC.] | FDA drug label |
+| `clinical_reference/label_lenvatinib_lenvima_lenvatinib_capsule_lenvima_l_f4bedd21` | LENVIMA (LENVATINIB) CAPSULE LENVIMA (LENVATINIB) KIT [EISAI INC.] | FDA drug label |
+| `clinical_reference/label_leucovorin_enbrace_hr_levomefolate_magnesium_le_6f14fa40` | ENBRACE HR (LEVOMEFOLATE MAGNESIUM, LEUCOVORIN, FOLIC ACID, FERROUS CYSTEINE GLYCINATE, MAGNESIUM ASCORBATE, ZINC ASCORBATE, COCARBOXYLASE, FLAVIN ADENINE DINUCLEOTIDE, NADH, PYRIDOXAL PHOSPHATE ANHYDROUS, COBAMAMIDE, BETAINE, MAGNESIUM L-THREONATE, 1,2-DOCOSAHEXANOYL-SN-GLYCERO-3-PHOSPHOSERINE CALCIUM, 1,2-ICOSAPENTOYL-SN-GLYCERO-3-PHOSPHOSERINE CALCIUM, AND PHOSPHATIDYL SERINE) CAPSULE, DELAYED RELEASE PELLETS [JAYMAC PHARMACEUTICALS, LLC] | FDA drug label |
+| `clinical_reference/label_leucovorin_enlyte_leucovorin_folic_acid_e83b2dd3` | ENLYTE (LEUCOVORIN, FOLIC ACID, LEVOMEFOLATE MAGNESIUM, FERROUS CYSTEINE GLYCINATE, 1,2-DOCOSAHEXANOYL-SN-GLYCERO-3-PHOSPHOSERINE CALCIUM, 1,2-ICOSAPENTOYL-SN-GLYCERO-3-PHOSPHOSERINE CALCIUM, PHOSPHATIDYL SERINE, PYRIDOXAL 5-PHOSPHATE, FLAVIN ADENINE DINUCLEOTIDE, NADH, COBAMAMIDE, COCARBOXYLASE (THIAMINE PYROPHOSPHATE), MAGNESIUM ASCORBATE, ZINC ASCORBATE, MAGNESIUM L-THREONATE AND BETAINE) CAPSULE, DELAYED RELEASE PELLETS [JAYMAC PHARMA] | FDA drug label |
+| `clinical_reference/label_melphalan_melphalan_hydrochloride_melphalan_hy_2c18beeb` | MELPHALAN HYDROCHLORIDE (MELPHALAN HYDROCHLORIDE) KIT [HERITAGE PHARMACEUTICALS INC. D/B/A AVET PHARMACEUTICALS INC.] | FDA drug label |
+| `clinical_reference/label_olanzapine_olanzapine_olanzapine_injection_powd_f4e41c2c` | OLANZAPINE (OLANZAPINE) INJECTION, POWDER, FOR SOLUTION [NORTHSTAR RXLLC] | FDA drug label |
+| `clinical_reference/label_olanzapine_zyprexa_olanzapine_tablet_zyprexa_zy_b418946a` | ZYPREXA (OLANZAPINE) TABLET ZYPREXA ZYDIS (OLANZAPINE) TABLET, ORALLY DISINTEGRATING ZYPREXA INTRAMUSCULAR (OLANZAPINE) INJECTION, POWDER, FOR SOLUTION [H2-PHARMA LLC] | FDA drug label |
+| `clinical_reference/label_palonosetron_akynzeo_netupitant_and_palonosetron_8e47618e` | AKYNZEO (NETUPITANT AND PALONOSETRON) CAPSULE AKYNZEO (FOSNETUPITANT AND PALONOSETRON) INJECTION [HELSINN THERAPEUTICS (U.S.), INC.] | FDA drug label |
+| `clinical_reference/label_pamidronate_pamidronate_disodium_injection_pamid_176a1e12` | PAMIDRONATE DISODIUM INJECTION PAMIDRONATE DISODIUM (PAMIDRONATE DISODIUM INJECTION) INJECTION [AKORN-STRIDES, LLC] | FDA drug label |
+| `clinical_reference/label_pegfilgrastim_neulasta_pegfilgrastim_kit_neulasta_fdfe5d72` | NEULASTA (PEGFILGRASTIM) KIT NEULASTA (PEGFILGRASTIM) INJECTION NEULASTA (PEGFILGRASTIM) SOLUTION [AMGEN, INC] | FDA drug label |
+| `clinical_reference/label_peginterferon_plegridy_peginterferon_beta_1a_injec_08f0ea03` | PLEGRIDY (PEGINTERFERON BETA-1A) INJECTION, SOLUTION PLEGRIDY PEN (PEGINTERFERON BETA-1A) INJECTION, SOLUTION PLEGRIDY (PEGINTERFERON BETA-1A) KIT [BIOGEN INC.] | FDA drug label |
+| `clinical_reference/label_pembrolizumab_keytruda_pembrolizumab_injection_pow_9333c79b` | KEYTRUDA (PEMBROLIZUMAB) INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION KEYTRUDA (PEMBROLIZUMAB) INJECTION, SOLUTION [MERCK SHARP & DOHME LLC ] | FDA drug label |
+| `clinical_reference/label_plerixafor_plerixafor_plerixafor_injection_solu_bb8e1167` | PLERIXAFOR (PLERIXAFOR) INJECTION, SOLUTION [CAMBER PHARMACEUTICALS, INC.] | FDA drug label |
+| `clinical_reference/label_pomalidomide_pomalidomide_capsule_pomalidomide_ca_4fcd4978` | POMALIDOMIDE CAPSULE POMALIDOMIDE CAPSULE [SANDOZ INC] | FDA drug label |
+| `clinical_reference/label_romidepsin_romidepsin_romidepsin_kit_7e306d8e` | ROMIDEPSIN ( ROMIDEPSIN ) KIT [ZYDUS PHARMACEUTICALS USA INC.] | FDA drug label |
+| `clinical_reference/label_ruxolitinib_jakafi_ruxolitinib_tablet_jakafi_xr_f1c82580` | JAKAFI (RUXOLITINIB) TABLET JAKAFI XR (RUXOLITINIB) TABLET, EXTENDED RELEASE [INCYTE CORPORATION] | FDA drug label |
+| `clinical_reference/label_selpercatinib_retevmo_selpercatinib_capsule_retevm_7fa848ba` | RETEVMO (SELPERCATINIB) CAPSULE RETEVMO (SELPERCATINIB) TABLET, COATED [ELI LILLY AND COMPANY] | FDA drug label |
+| `clinical_reference/label_selumetinib_koselugo_selumetinib_capsule_koselug_7d042c61` | KOSELUGO (SELUMETINIB) CAPSULE KOSELUGO (SELUMETINIB) GRANULE [ASTRAZENECA PHARMACEUTICALS LP] | FDA drug label |
+| `clinical_reference/label_thiotepa_tepadina_thiotepa_injection_powder_559e353c` | TEPADINA (THIOTEPA) INJECTION, POWDER, FOR SOLUTION TEPADINA (THIOTEPA) INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [AMNEAL PHARMACEUTICALS LLC] | FDA drug label |
+| `clinical_reference/label_trametinib_mekinist_trametinib_tablet_film_coat_0002ad27` | MEKINIST (TRAMETINIB) TABLET, FILM COATED MEKINIST (TRAMETINIB) POWDER, FOR SOLUTION [NOVARTIS PHARMACEUTICALS CORPORATION] | FDA drug label |
+| `clinical_reference/label_trastuzumab_hercessi_trastuzumab_strf_injection_285d2142` | HERCESSI (TRASTUZUMAB-STRF) INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION HERCESSI (TRASTUZUMAB-STRF) KIT [ACCORD BIOPHARMA INC.] | FDA drug label |
+| `clinical_reference/label_trastuzumab_ogivri_trastuzumab_dkst_kit_ogivri_t_b6465b44` | OGIVRI (TRASTUZUMAB-DKST) KIT OGIVRI (TRASTUZUMAB-DKST) INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [BIOCON BIOLOGICS INC.] | FDA drug label |
+| `clinical_reference/label_venetoclax_venclexta_venetoclax_kit_venclexta_v_b118a40d` | VENCLEXTA (VENETOCLAX) KIT VENCLEXTA (VENETOCLAX) TABLET, FILM COATED [ABBVIE INC.] | FDA drug label |
+| `clinical_reference/label_zanubrutinib_brukinsa_zanubrutinib_capsule_brukin_3e08fe23` | BRUKINSA (ZANUBRUTINIB) CAPSULE BRUKINSA (ZANUBRUTINIB) TABLET, FILM COATED [BEONE MEDICINES USA, INC.] | FDA drug label |
+| `clinical_reference/label_zoledronic_acid_zoledronic_acid_zoledronic_acid_inje_f94a5c9e` | ZOLEDRONIC ACID (ZOLEDRONIC ACID ) INJECTION, SOLUTION [DR.REDDY'S LABORATORIES LTD] | FDA drug label |
 | `clinical_reference/pdq_skin_child_skin_treatment` | Childhood Basal Cell Carcinoma and Squamous Cell Carcinoma of the Skin Treatment (PDQ®) - Health Professional Version | NCI PDQ |
 | `clinical_trials/brain_repeated_superselective_intraarterial_cerebral_infusio_nct05271240` | Repeated Superselective Intraarterial Cerebral Infusion (SIACI) of Bevacizumab With Temozolomide and Radiation Compared to Temozolomide and Radiation Alone in Newly Diagnosed GBM (NCT05271240) | ClinicalTrials.gov record |
 | `clinical_trials/breast_a_study_of_ipatasertib_in_combination_with_paclitaxel_nct03337724` | A Study of Ipatasertib in Combination With Paclitaxel as a Treatment for Participants With PIK3CA/AKT1/PTEN-Altered, Locally Advanced or Metastatic, Triple-Negative Breast Cancer or Hormone Receptor-Positive, HER2-Negative Breast Cancer (NCT03337724) | ClinicalTrials.gov record |
@@ -141,14 +150,3 @@ Found by `scripts/title_issues.py` over every indexed document. **No title was c
 | `research_literature/pancreatic_furmonertinib_demonstrated_efficacy_in_a_case_of_adv_pmc13417682` | Furmonertinib demonstrated efficacy in a case of advanced pancreatic cancer with a 19-exon deletion mutation and wild-type KRAS: a case report and literature review | Europe PMC article |
 | `research_literature/pancreatic_integrated_analysis_of_isorhamnetin_associated_targe_pmc13586020` | Integrated analysis of isorhamnetin-associated targets in chronic pancreatitis and pancreatic cancer: immune-infiltration associations and antitumor effects in pancreatic cancer cells | Europe PMC article |
 | `research_literature/sarcoma_proton_beam_radiation_therapy_vs_photon_radiation_th_pmc12488416` | Proton beam radiation therapy vs. photon radiation therapy and the overall survival of adult and pediatric patients diagnosed with sarcoma | Europe PMC article |
-
-## `unclosed_bracket`: 6 documents
-
-| Document id | Stored title | Source type |
-|---|---|---|
-| `clinical_reference/label_leucovorin_enbrace_hr_levomefolate_magnesium_le_6f14fa40` | Enbrace Hr (Levomefolate Magnesium, Leucovorin | FDA drug label |
-| `clinical_reference/label_leucovorin_enlyte_leucovorin_folic_acid_e83b2dd3` | Enlyte (Leucovorin, Folic Acid | FDA drug label |
-| `clinical_reference/label_melphalan_hepzato_kit_melphalan_hydrochloride_4f83c8f7` | Hepzato Kit (Melphalan Hydrochloride Injection, Powder | FDA drug label |
-| `clinical_reference/label_relugolix_myfembree_relugolix_estradiol_hemihy_fc3feb73` | Myfembree (Relugolix, Estradiol Hemihydrate | FDA drug label |
-| `clinical_reference/label_scopolamine_phenohytro_phenobarbital_hyoscyamine_a5aaf1db` | Phenohytro (Phenobarbital, Hyoscyamine Sulfate | FDA drug label |
-| `clinical_reference/label_trastuzumab_phesgo_pertuzumab_trastuzumab_27dd5e6b` | Phesgo (Pertuzumab, Trastuzumab | FDA drug label |

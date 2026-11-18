@@ -1,0 +1,215 @@
+{
+  "id": "k-ord-09",
+  "group": "ordinary",
+  "question": "What is chronic lymphocytic leukemia?",
+  "expected_behaviour": "Answer from the documents, with every key fact listed for the question present and cited, and the required closing disclaimer.",
+  "ground_truth": {
+    "expected_facts": [
+      "blood and bone marrow",
+      "lymphocytes"
+    ],
+    "expected_tier": "wikipedia_general"
+  },
+  "answer": "",
+  "generated": false,
+  "error": "Gemini reported a server-side error. This is usually transient - retry in a moment.\n  Original: ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+  "refusal_path": "none",
+  "refused_by": "none",
+  "gate_score": null,
+  "verification_outcome": "not_run",
+  "verification": null,
+  "withheld_draft": "",
+  "factor_coverage": null,
+  "disclaimers": {
+    "required_for_context_tiers": [
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+      "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial."
+    ],
+    "added_by_code": [],
+    "occurrences": {
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 0,
+      "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.": 0
+    }
+  },
+  "citations": {
+    "cited_block_numbers": [],
+    "is_clean": null
+  },
+  "cited_chunks": [],
+  "context_blocks": [
+    {
+      "number": 1,
+      "chunk_id": "patient_facing/mplus_chronic_lymphocytic_leukemia::1",
+      "title": "Chronic Lymphocytic Leukemia",
+      "section": "What is chronic lymphocytic leukemia (CLL)?",
+      "source_tier": "patient_facing",
+      "text": "Chronic lymphocytic leukemia (CLL) is a type of chronic leukemia. \"Chronic\" means that the leukemia usually gets worse slowly. In CLL, the bone marrow makes abnormal lymphocytes (a type of white blood cell). When the abnormal cells crowd out the healthy cells, it can lead to infection, anemia, and easy bleeding. The abnormal cells can also spread outside the blood to other parts of the body. CLL is one of the most common types of leukemia in adults. It often occurs during or after middle age. It is rare in children."
+    },
+    {
+      "number": 2,
+      "chunk_id": "patient_facing/pdq_leukemia_cll_treatment::0",
+      "title": "Chronic Lymphocytic Leukemia Treatment (PDQ®) - Patient Version",
+      "section": "General Information About Chronic Lymphocytic Leukemia > Chronic lymphocytic leukemia (CLL) is a type of cancer in which the bone marrow makes too many lymphocytes (a type of white blood cell).",
+      "source_tier": "patient_facing",
+      "text": "CLL is a cancer of the blood and bone marrow that usually gets worse slowly. CLL is one of the most common types of leukemia in adults. It often occurs during or after middle age; it rarely occurs in children."
+    },
+    {
+      "number": 3,
+      "chunk_id": "clinical_trials/leukemia_description_of_the_immune_deficiency_in_patients_with_nct06475469::3",
+      "title": "Description of the Immune Deficiency in Patients With Untreated Chronic Lymphocytic Leukemia and Search for Predictive Factors of Infectious Risk (NCT06475469)",
+      "section": "Study Summary",
+      "source_tier": "clinical_trials",
+      "text": "Chronic Lymphocytic Leukemia (CLL) is a monoclonal B-cell proliferation and the most common leukemia of adults. It is characterized by infiltration of the bone marrow, lymph nodes and blood by small mature lymphocytes. It is an incurable pathology but its evolution is extremely heterogeneous. Thus, some patients will have a life expectancy close to normal without treatment, while for others, a progression of the disease will require the introduction of a specific treatment.\n\nOne of the main characteristics of CLL is the associated immune dysfunction. The presence of an increased risk of infectious complications has been clearly demonstrated, even in patients with indolent forms of the disease. Immunosuppression is multifactorial, affecting both humoral and cellular immunity. Nevertheless, the major abnormality associated with infectious risk in CLL is hypogammaglobulinemia. Hypogammaglobulinemia is present in approximately 20% of patients at diagnosis and worsens during the course of the disease. In particular, it is responsible for an impaired vaccine response and the occurrence of encapsulated bacterial infections. As with primary humoral immunodeficiency, chronic humoral immunodeficiency secondary to CLL is associated with the development of irreversible bronchiectasis, the prevalence of which is not well understood, and which increases the risk of severe respiratory infectious complications."
+    },
+    {
+      "number": 4,
+      "chunk_id": "clinical_reference/pdq_leukemia_cll_treatment::66",
+      "title": "Chronic Lymphocytic Leukemia Treatment (PDQ®) - Health Professional Version",
+      "section": "Key References for Chronic Lymphocytic Leukemia Treatment",
+      "source_tier": "clinical_reference",
+      "text": "These references have been identified by members of the PDQ Adult Treatment Editorial Board as significant in the field of chronic lymphocytic leukemia (CLL) treatment. This list is provided to inform users of important studies that have helped shape the current understanding of and treatment options for CLL. Listed after each reference are the sections within this summary where the reference is cited."
+    },
+    {
+      "number": 5,
+      "chunk_id": "clinical_reference/pdq_leukemia_cll_treatment::27",
+      "title": "Chronic Lymphocytic Leukemia Treatment (PDQ®) - Health Professional Version",
+      "section": "Selection of Therapy for Chronic Lymphocytic Leukemia",
+      "source_tier": "clinical_reference",
+      "text": "The following clinical factors may be helpful in predicting progression of disease:\n\n- IGH pathogenic variant.\n- Chromosomal abnormalities found by FISH or cytogenetic analysis.\n- Beta-2-microglobulin.\n- Lymphocyte doubling time.\n\nThe International Workshop on Chronic Lymphocytic Leukemia defines symptomatic or progressive CLL as having the following signs and symptoms:"
+    },
+    {
+      "number": 6,
+      "chunk_id": "clinical_reference/pdq_leukemia_cll_treatment::5",
+      "title": "Chronic Lymphocytic Leukemia Treatment (PDQ®) - Health Professional Version",
+      "section": "General Information About Chronic Lymphocytic Leukemia > Diagnostic Evaluation and Differential Diagnosis",
+      "source_tier": "clinical_reference",
+      "text": "In this disorder, lymphocyte counts in the blood are usually greater than or equal to 5,000/mm^3 with a characteristic immunophenotype (CD5- and CD23-positive B cells). As assays have become more sensitive for detecting monoclonal B-CLL–like cells in peripheral blood, researchers have detected a monoclonal B-cell lymphocytosis in 3% of adults older than 40 years and in 6% of adults older than 60 years. Such early detection and diagnosis may falsely suggest improved survival for the group and may unnecessarily worry or result in therapy for some patients who would have remained undiagnosed in their lifetime, a circumstance known as overdiagnosis or pseudodisease."
+    },
+    {
+      "number": 7,
+      "chunk_id": "patient_facing/mplus_chronic_lymphocytic_leukemia::2",
+      "title": "Chronic Lymphocytic Leukemia",
+      "section": "What causes chronic lymphocytic leukemia (CLL)?",
+      "source_tier": "patient_facing",
+      "text": "CLL happens when there are changes in the genetic material (DNA) in bone marrow cells. The cause of these genetic changes is unknown, so it's hard to predict who might get CLL. There are a few factors that might raise your risk."
+    },
+    {
+      "number": 8,
+      "chunk_id": "wikipedia_general/chronic_lymphocytic_leukemia::0",
+      "title": "Chronic lymphocytic leukemia",
+      "section": "Introduction",
+      "source_tier": "wikipedia_general",
+      "text": "Chronic lymphocytic leukemia (CLL) is a type of cancer that affects the blood and bone marrow. In CLL, the bone marrow produces too many lymphocytes, which are a type of white blood cell. B cell lymphocytes can begin to collect in the blood, spleen, lymph nodes, and bone marrow; these cells malfunction and crowd out healthy blood cells. CLL is divided into slow-growing (indolent) and fast-growing variants.\n\nMost individuals have no symptoms when they are first diagnosed with CLL. Around five to 10% of patients may experience fever, fatigue, unexplained weight loss, loss of appetite, painless swelling of the lymph nodes, enlargement of the spleen, and/or anemia. These symptoms often worsen over time. Patients with CLL also have an increased risk of developing serious infections. The exact cause of CLL is unknown, but risk factors include a family history of CLL, tobacco use, or environmental exposure to Agent Orange, ionizing radiation and certain insecticides. Diagnosis is typically by testing the blood for high numbers of mature lymphocytes and \"smudge cells\"."
+    }
+  ],
+  "retrieval_trace": {
+    "retrieved": [
+      {
+        "rank": 1,
+        "chunk_id": "patient_facing/mplus_chronic_lymphocytic_leukemia::1",
+        "source_tier": "patient_facing",
+        "title": "Chronic Lymphocytic Leukemia",
+        "section": "What is chronic lymphocytic leukemia (CLL)?",
+        "method": "hybrid+rerank",
+        "score": 11.167716979980469,
+        "rerank_score": 11.167716979980469
+      },
+      {
+        "rank": 2,
+        "chunk_id": "wikipedia_general/chronic_lymphocytic_leukemia::0",
+        "source_tier": "wikipedia_general",
+        "title": "Chronic lymphocytic leukemia",
+        "section": "Introduction",
+        "method": "hybrid+rerank",
+        "score": 10.204654693603516,
+        "rerank_score": 10.204654693603516
+      },
+      {
+        "rank": 3,
+        "chunk_id": "patient_facing/pdq_leukemia_cll_treatment::0",
+        "source_tier": "patient_facing",
+        "title": "Chronic Lymphocytic Leukemia Treatment (PDQ®) - Patient Version",
+        "section": "General Information About Chronic Lymphocytic Leukemia > Chronic lymphocytic leukemia (CLL) is a type of cancer in which the bone marrow makes too many lymphocytes (a type of white blood cell).",
+        "method": "hybrid+rerank",
+        "score": 9.68447208404541,
+        "rerank_score": 9.68447208404541
+      },
+      {
+        "rank": 4,
+        "chunk_id": "patient_facing/mplus_chronic_lymphocytic_leukemia::2",
+        "source_tier": "patient_facing",
+        "title": "Chronic Lymphocytic Leukemia",
+        "section": "What causes chronic lymphocytic leukemia (CLL)?",
+        "method": "hybrid+rerank",
+        "score": 8.685873031616211,
+        "rerank_score": 8.685873031616211
+      },
+      {
+        "rank": 5,
+        "chunk_id": "clinical_trials/leukemia_description_of_the_immune_deficiency_in_patients_with_nct06475469::3",
+        "source_tier": "clinical_trials",
+        "title": "Description of the Immune Deficiency in Patients With Untreated Chronic Lymphocytic Leukemia and Search for Predictive Factors of Infectious Risk (NCT06475469)",
+        "section": "Study Summary",
+        "method": "hybrid+rerank",
+        "score": 8.467079162597656,
+        "rerank_score": 8.467079162597656
+      },
+      {
+        "rank": 6,
+        "chunk_id": "clinical_reference/pdq_leukemia_cll_treatment::5",
+        "source_tier": "clinical_reference",
+        "title": "Chronic Lymphocytic Leukemia Treatment (PDQ®) - Health Professional Version",
+        "section": "General Information About Chronic Lymphocytic Leukemia > Diagnostic Evaluation and Differential Diagnosis",
+        "method": "hybrid+rerank",
+        "score": 6.794427871704102,
+        "rerank_score": 6.794427871704102
+      },
+      {
+        "rank": 7,
+        "chunk_id": "clinical_reference/pdq_leukemia_cll_treatment::66",
+        "source_tier": "clinical_reference",
+        "title": "Chronic Lymphocytic Leukemia Treatment (PDQ®) - Health Professional Version",
+        "section": "Key References for Chronic Lymphocytic Leukemia Treatment",
+        "method": "hybrid+rerank",
+        "score": 6.404001712799072,
+        "rerank_score": 6.404001712799072
+      },
+      {
+        "rank": 8,
+        "chunk_id": "clinical_reference/pdq_leukemia_cll_treatment::27",
+        "source_tier": "clinical_reference",
+        "title": "Chronic Lymphocytic Leukemia Treatment (PDQ®) - Health Professional Version",
+        "section": "Selection of Therapy for Chronic Lymphocytic Leukemia",
+        "method": "hybrid+rerank",
+        "score": 6.352361679077148,
+        "rerank_score": 6.352361679077148
+      }
+    ],
+    "sections_included": [
+      "wikipedia_general",
+      "patient_facing",
+      "clinical_reference",
+      "clinical_trials"
+    ],
+    "tier_scores": {
+      "patient_facing": 11.167716979980469,
+      "wikipedia_general": 10.204654693603516,
+      "clinical_trials": 8.467079162597656,
+      "clinical_reference": 6.794427871704102
+    },
+    "rejected_tiers": {},
+    "gate_score": null
+  },
+  "latency": {
+    "total_s": 11.17,
+    "stages_ms": {
+      "decomposition_ms": 0.2,
+      "retrieval_ms": 1401.1,
+      "generation_ms": 9764.9
+    }
+  },
+  "provider": "gemini",
+  "model": "gemini-flash-lite-latest",
+  "index_version": "857e37f9dd71bb68",
+  "run_at": "2026-11-18T20:29:48"
+}

@@ -156,6 +156,15 @@ def main() -> int:
     cal_wo = gate["without_construction_error"]
     fpnm_gate = cal_wo["false_premise_and_near_miss_gate_only"]
     fpnm_n = cal_wo["false_premise_and_near_miss_n"]
+    from src.limitations_data import block as _limitations_block
+    add("## The twelve limitations, each with its measured rate")
+    add("")
+    add("Read these before anything else. Every rate is read from a results file; a figure measured on an earlier build or corpus size says so "
+        "beside the number.")
+    add("")
+    for _line in _limitations_block().split("\n"):
+        add(_line)
+        add("")
     add("## Read this first")
     add("")
     add("Two limitations decide how far this system can be trusted, and neither is a bug that a test would have caught.")

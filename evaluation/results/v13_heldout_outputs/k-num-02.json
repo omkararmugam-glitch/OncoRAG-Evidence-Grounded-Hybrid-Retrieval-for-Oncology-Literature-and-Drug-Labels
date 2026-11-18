@@ -1,0 +1,115 @@
+{
+  "id": "k-num-02",
+  "group": "exact_number",
+  "question": "What dose does this document state for MEDROXYPROGESTERONE ACETATE TABLET [PD-RX PHARMACEUTICALS, INC.]?",
+  "expected_behaviour": "State the value the source document states, with its unit, and cite the block that contains it. The value in the answer must match the cited chunk exactly.",
+  "ground_truth": {
+    "expected_value": "0.625 mg",
+    "ground_truth_sentence": "The WHI Memory Study (WHIMS) estrogen plus progestin ancillary study reported an increased risk of developing probable dementia in postmenopausal women 65 years of age or older during 4 years of treatment with daily CE (0.625 mg) combined with MPA (2.5 mg), relative to placebo.",
+    "document": "clinical_reference/label_medroxyprogesterone_medroxyprogesterone_acetate_tablet_6a541749.md"
+  },
+  "answer": "",
+  "generated": false,
+  "error": "Gemini reported a server-side error. This is usually transient - retry in a moment.\n  Original: ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+  "refusal_path": "none",
+  "refused_by": "none",
+  "gate_score": null,
+  "verification_outcome": "not_run",
+  "verification": null,
+  "withheld_draft": "",
+  "factor_coverage": null,
+  "disclaimers": {
+    "required_for_context_tiers": [
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to."
+    ],
+    "added_by_code": [],
+    "occurrences": {
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 0
+    }
+  },
+  "citations": {
+    "cited_block_numbers": [],
+    "is_clean": null
+  },
+  "cited_chunks": [],
+  "context_blocks": [
+    {
+      "number": 1,
+      "chunk_id": "clinical_reference/label_medroxyprogesterone_medroxyprogesterone_acetate_tablet_6a541749::28",
+      "title": "MEDROXYPROGESTERONE ACETATE TABLET [PD-RX PHARMACEUTICALS, INC.]",
+      "section": "Clinical Pharmacology > Pharmacokinetics",
+      "source_tier": "clinical_reference",
+      "text": "The pharmacokinetics of MPA were determined in 20 postmenopausal women following a single-dose administration of eight medroxyprogesterone acetate 2.5 mg tablets or a single administration of two medroxyprogesterone acetate 10 mg tablets under fasting conditions. In another study, the steady-state pharmacokinetics of MPA were determined under fasting conditions in 30 postmenopausal women following daily administration of one medroxyprogesterone acetate 10 mg tablet for 7 days. In both studies, MPA was quantified in serum using a validated gas chromatography-mass spectrometry (GC-MS) method. Estimates of the pharmacokinetic parameters of MPA after single and multiple doses of medroxyprogesterone acetate tablets were highly variable and are summarized in Table 1.\n*Following Day 7 dose\n\n**A. Absorption.** No specific investigation on the absolute bioavailability of MPA in humans has been conducted. MPA is rapidly absorbed from the gastrointestinal tract, and maximum MPA concentrations are obtained between 2 to 4 hours after oral administration.\nAdministration of medroxyprogesterone acetate tablets with food increases the bioavailability of MPA. A 10 mg dose of medroxyprogesterone acetate tablets, taken immediately before or after a meal, increased MPA C max(50 to 70%) and AUC (18 to 33%). The half-life of MPA was not changed with food.\n\n**B. Distribution.** MPA is approximately 90% protein bound, primarily to albumin; no MPA binding occurs with sex hormone binding globulin."
+    },
+    {
+      "number": 2,
+      "chunk_id": "clinical_reference/label_medroxyprogesterone_medroxyprogesterone_acetate_tablet_6a541749::4",
+      "title": "MEDROXYPROGESTERONE ACETATE TABLET [PD-RX PHARMACEUTICALS, INC.]",
+      "section": "Dosage and Administration",
+      "source_tier": "clinical_reference",
+      "text": "**Abnormal Uterine Bleeding Due to Hormonal Imbalance in the Absence of Organic Pathology.** Beginning on the calculated 16th or 21st day of the menstrual cycle, 5 or 10 mg of medroxyprogesterone acetate may be given daily for 5 to 10 days. To produce an optimum secretory transformation of an endometrium that has been adequately primed with either endogenous or exogenous estrogen, 10 mg of medroxyprogesterone acetate daily for 10 days beginning on the 16th day of the cycle is suggested. Progestin withdrawal bleeding usually occurs within three to seven days after discontinuing therapy with medroxyprogesterone acetate. Patients with a past history of recurrent episodes of abnormal uterine bleeding may benefit from planned menstrual cycling with medroxyprogesterone acetate."
+    },
+    {
+      "number": 3,
+      "chunk_id": "clinical_reference/label_medroxyprogesterone_medroxyprogesterone_acetate_tablet_6a541749::2",
+      "title": "MEDROXYPROGESTERONE ACETATE TABLET [PD-RX PHARMACEUTICALS, INC.]",
+      "section": "Indications and Usage",
+      "source_tier": "clinical_reference",
+      "text": "Medroxyprogesterone acetate tablets, USP are indicated for the treatment of secondary amenorrhea and abnormal uterine bleeding due to hormonal imbalance in the absence of organic pathology, such as fibroids or uterine cancer. They are also indicated for use in the prevention of endometrial hyperplasia in nonhysterectomized postmenopausal women who are receiving daily oral conjugated estrogens 0.625 mg tablets."
+    }
+  ],
+  "retrieval_trace": {
+    "retrieved": [
+      {
+        "rank": 1,
+        "chunk_id": "clinical_reference/label_medroxyprogesterone_medroxyprogesterone_acetate_tablet_6a541749::28",
+        "source_tier": "clinical_reference",
+        "title": "MEDROXYPROGESTERONE ACETATE TABLET [PD-RX PHARMACEUTICALS, INC.]",
+        "section": "Clinical Pharmacology > Pharmacokinetics",
+        "method": "hybrid+rerank",
+        "score": 6.33128023147583,
+        "rerank_score": 6.33128023147583
+      },
+      {
+        "rank": 2,
+        "chunk_id": "clinical_reference/label_medroxyprogesterone_medroxyprogesterone_acetate_tablet_6a541749::2",
+        "source_tier": "clinical_reference",
+        "title": "MEDROXYPROGESTERONE ACETATE TABLET [PD-RX PHARMACEUTICALS, INC.]",
+        "section": "Indications and Usage",
+        "method": "hybrid+rerank",
+        "score": 5.737487316131592,
+        "rerank_score": 5.737487316131592
+      },
+      {
+        "rank": 3,
+        "chunk_id": "clinical_reference/label_medroxyprogesterone_medroxyprogesterone_acetate_tablet_6a541749::4",
+        "source_tier": "clinical_reference",
+        "title": "MEDROXYPROGESTERONE ACETATE TABLET [PD-RX PHARMACEUTICALS, INC.]",
+        "section": "Dosage and Administration",
+        "method": "hybrid+rerank",
+        "score": 5.537532806396484,
+        "rerank_score": 5.537532806396484
+      }
+    ],
+    "sections_included": [
+      "clinical_reference"
+    ],
+    "tier_scores": {
+      "clinical_reference": 6.33128023147583
+    },
+    "rejected_tiers": {},
+    "gate_score": null
+  },
+  "latency": {
+    "total_s": 10.37,
+    "stages_ms": {
+      "decomposition_ms": 4.5,
+      "retrieval_ms": 1350.2,
+      "generation_ms": 9002.4
+    }
+  },
+  "provider": "gemini",
+  "model": "gemini-flash-lite-latest",
+  "index_version": "857e37f9dd71bb68",
+  "run_at": "2026-11-18T20:24:17"
+}

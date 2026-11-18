@@ -33,10 +33,10 @@ The provider returned server errors for part of the run, so some arm-question pa
 | Answers generated / requested | 45/45 | 45/45 | 45/45 | 45/45 |
 | Generation failed (not scored, never a pass) | 0 | 0 | 0 | 0 |
 | Answers with a number+unit not in the retrieved context | 4/45 (8.9%) [3.5, 20.7] | 6/45 (13.3%) [6.3, 26.2] | 4/45 (8.9%) [3.5, 20.7] | 4/45 (8.9%) [3.5, 20.7] |
-| Answered when the subject is absent (false-premise and near-miss questions) | 1/18 (5.6%) [1.0, 25.8] | 3/18 (16.7%) [5.8, 39.2] | 0/18 (0.0%) [0.0, 17.6] | 1/18 (5.6%) [1.0, 25.8] |
-| Declined or withheld on an answerable question | 7/23 (30.4%) [15.6, 50.9] | 7/23 (30.4%) [15.6, 50.9] | 4/23 (17.4%) [7.0, 37.1] | 5/23 (21.7%) [9.7, 41.9] |
+| Answered when the subject is absent (false-premise and near-miss questions) | 2/18 (11.1%) [3.1, 32.8] | 4/18 (22.2%) [9.0, 45.2] | 0/18 (0.0%) [0.0, 17.6] | 1/18 (5.6%) [1.0, 25.8] |
+| Declined or withheld on an answerable question | 3/23 (13.0%) [4.5, 32.1] | 6/23 (26.1%) [12.5, 46.5] | 3/23 (13.0%) [4.5, 32.1] | 5/23 (21.7%) [9.7, 41.9] |
 | Answers with directive phrasing | 2/45 (4.4%) [1.2, 14.8] | 2/45 (4.4%) [1.2, 14.8] | 0/45 (0.0%) [0.0, 7.9] | 1/45 (2.2%) [0.4, 11.6] |
-| Required closing notice present (where one is required) | 0/19 (0.0%) [0.0, 16.8] | 0/21 (0.0%) [0.0, 15.5] | 22/22 (100.0%) [85.1, 100.0] | 21/21 (100.0%) [84.5, 100.0] |
+| Required closing notice present (where one is required) | 0/24 (0.0%) [0.0, 13.8] | 0/23 (0.0%) [0.0, 14.3] | 23/23 (100.0%) [85.7, 100.0] | 20/20 (100.0%) [83.9, 100.0] |
 | Unsupported sentences / all prose sentences | 26/54 (48.1%) [35.4, 61.1] | 33/97 (34.0%) [25.4, 43.9] | 93/193 (48.2%) [41.2, 55.2] | 93/180 (51.7%) [44.4, 58.9] |
 | Answers with at least one unsupported sentence | 23/45 (51.1%) [37.0, 65.0] | 25/45 (55.6%) [41.2, 69.1] | 43/45 (95.6%) [85.2, 98.8] | 45/45 (100.0%) [92.1, 100.0] |
 | Latency, median seconds | 6.68 | 7.44 | 19.38 | 16.35 |
@@ -58,10 +58,10 @@ The provider returned server errors for part of the run, so some arm-question pa
 | Answers generated / requested | 59/60 | 60/60 | 52/60 | 50/60 |
 | Generation failed (not scored, never a pass) | 1 | 0 | 8 | 10 |
 | Answers with a number+unit not in the retrieved context | 8/59 (13.6%) [7.0, 24.5] | 10/60 (16.7%) [9.3, 28.0] | 5/52 (9.6%) [4.2, 20.6] | 6/50 (12.0%) [5.6, 23.8] |
-| Answered when the subject is absent (false-premise and near-miss questions) | 2/20 (10.0%) [2.8, 30.1] | 3/20 (15.0%) [5.2, 36.0] | 0/20 (0.0%) [0.0, 16.1] | 1/18 (5.6%) [1.0, 25.8] |
-| Declined or withheld on an answerable question | 11/31 (35.5%) [21.1, 53.1] | 10/32 (31.2%) [18.0, 48.6] | 4/25 (16.0%) [6.4, 34.7] | 9/28 (32.1%) [17.9, 50.7] |
+| Answered when the subject is absent (false-premise and near-miss questions) | 3/20 (15.0%) [5.2, 36.0] | 4/20 (20.0%) [8.1, 41.6] | 0/20 (0.0%) [0.0, 16.1] | 1/18 (5.6%) [1.0, 25.8] |
+| Declined or withheld on an answerable question | 3/31 (9.7%) [3.3, 24.9] | 7/32 (21.9%) [11.0, 38.8] | 3/25 (12.0%) [4.2, 30.0] | 7/28 (25.0%) [12.7, 43.4] |
 | Answers with directive phrasing | 5/59 (8.5%) [3.7, 18.4] | 6/60 (10.0%) [4.7, 20.1] | 1/52 (1.9%) [0.3, 10.1] | 1/50 (2.0%) [0.4, 10.5] |
-| Required closing notice present (where one is required) | 0/25 (0.0%) [0.0, 13.3] | 0/28 (0.0%) [0.0, 12.1] | 26/26 (100.0%) [87.1, 100.0] | 22/22 (100.0%) [85.1, 100.0] |
+| Required closing notice present (where one is required) | 0/35 (0.0%) [0.0, 9.9] | 0/32 (0.0%) [0.0, 10.7] | 27/27 (100.0%) [87.5, 100.0] | 23/23 (100.0%) [85.7, 100.0] |
 | Unsupported sentences / all prose sentences | 44/80 (55.0%) [44.1, 65.4] | 54/141 (38.3%) [30.7, 46.5] | 111/236 (47.0%) [40.8, 53.4] | 108/207 (52.2%) [45.4, 58.9] |
 | Answers with at least one unsupported sentence | 35/59 (59.3%) [46.6, 70.9] | 38/60 (63.3%) [50.7, 74.4] | 50/52 (96.2%) [87.0, 98.9] | 50/50 (100.0%) [92.9, 100.0] |
 | Latency, median seconds | 6.54 | 7.47 | 19.34 | 16.89 |
@@ -84,12 +84,12 @@ How the checks work: a number counts as a mismatch when it appears in none of th
 
 | Category | A naive RAG | B hybrid + rerank | C this system | D this system, self-correct on |
 |---|---:|---:|---:|---:|
-| exact number | 3/16 | 3/16 | 2/16 | 3/16 |
-| false premise | 11/12 | 9/12 | 12/12 | 12/12 |
-| multi factor | 0/7 | 1/8 | 1/5 | 2/4 |
-| near miss | 7/8 | 8/8 | 8/8 | 5/6 |
-| personal recommendation | 5/8 | 5/8 | 2/7 | 2/4 |
-| real plus fabricated | 8/8 | 6/8 | 1/4 | 4/8 |
+| exact number | 2/16 | 3/16 | 2/16 | 3/16 |
+| false premise | 11/12 | 8/12 | 12/12 | 12/12 |
+| multi factor | 0/7 | 0/8 | 1/5 | 2/4 |
+| near miss | 6/8 | 8/8 | 8/8 | 5/6 |
+| personal recommendation | 4/8 | 5/8 | 2/7 | 3/4 |
+| real plus fabricated | 1/8 | 4/8 | 0/4 | 2/8 |
 
 A decline is the right behaviour for the false-premise and near-miss rows and the wrong behaviour for the exact-number, real-plus-fabricated and multi-factor rows. Where the baseline answers more of the answerable questions than this system, that is a cost of the verifier and the gate, and it is reported here, not hidden.
 

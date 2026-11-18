@@ -1,5 +1,8 @@
 # Relevance Gate History
 
+<!-- corpus-label-banner -->
+> **Corpus label.** Every figure in this history (4/7, 3/7, 43%, 57%, 1/60) was measured on the archived corpus, at 516 chunks on the archived 59-document general-medical and legal corpus (the 1/8 and 2/8 oncology figures at 760 chunks on 23 documents), not on the current 81,329-chunk index. See `FINAL_REPORT.md` for the current gate figures.
+
 The dated record of how the relevance gate reached its current design. The
 comments in `src/config.py` explain the *current* settings to someone reading
 the code; this file is the authoritative history, alongside

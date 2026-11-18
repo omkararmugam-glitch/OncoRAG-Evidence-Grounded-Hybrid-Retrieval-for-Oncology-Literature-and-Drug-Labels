@@ -1,0 +1,166 @@
+{
+  "id": "k-num-11",
+  "group": "exact_number",
+  "question": "What percentage does this document state for Development and validation of hypermethylated gene markers in cervical cytological samples?",
+  "expected_behaviour": "State the value the source document states, with its unit, and cite the block that contains it. The value in the answer must match the cited chunk exactly.",
+  "ground_truth": {
+    "expected_value": "0.33%",
+    "ground_truth_sentence": "Nonetheless, after invasive procedures and evaluations, only 0.33% of AUB patients and 9% of postmenopausal women are diagnosed with endometrial cancer.",
+    "document": "research_literature/ovarian_development_and_validation_of_hypermethylated_gene_m_pmc13328268.md"
+  },
+  "answer": "## What the Research Literature Reports\nOne open-access study (the EndoMethy-I trial) reports that three methylation tests (CDO1m, CELF4m, and NEFMm) demonstrated a sensitivity of 96.2% and a specificity of 89.2% [1][2]. The study reports that the dual methylation test (CDO1m + CELF4m) achieved a sensitivity of 92.34% and a specificity of 89.2% [1][3]. Additionally, the study reports that the triple methylation test exhibited an NPV of 98.8% [2], and testing in premenopausal women resulted in a sensitivity ranging from 60% to 92% and a specificity ranging from 62% to 93% [3].\n\nThese are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.\n\n## Practical Example\nThe open-access study describing the EndoMethy-I trial reports performance metrics for hypermethylated gene markers in cervical cytological samples, such as a sensitivity of 96.2% and specificity of 89.2% for the triple methylation test (CDO1m, CELF4m, and NEFMm) and a sensitivity of 92.34% with a specificity of 89.2% for the dual methylation test (CDO1m + CELF4m) [1][2].\n\n## Sources\n\n**Open-access research article (Europe PMC / PMC OA)**\n- [1] Development and validation of hypermethylated gene markers in cervical cytological samples for detecting endometrial cancer (EndoMethy-I trial) - Discussion\n- [2] Development and validation of hypermethylated gene markers in cervical cytological samples for detecting endometrial cancer (EndoMethy-I trial) - Discussion\n- [3] Development and validation of hypermethylated gene markers in cervical cytological samples for detecting endometrial cancer (EndoMethy-I trial) - Discussion",
+  "generated": true,
+  "error": null,
+  "refusal_path": "none",
+  "refused_by": "none",
+  "gate_score": null,
+  "verification_outcome": "passed",
+  "verification": {
+    "sentences": 9,
+    "cited_sentences": 7,
+    "findings": 0,
+    "blocking": 0,
+    "unsupported_sentences": 0,
+    "by_check": {},
+    "example_sentences": 1,
+    "example_findings": 0,
+    "off_topic_sources": 0,
+    "support_min": 0.8,
+    "support_mean": 0.8481884057971014
+  },
+  "withheld_draft": "",
+  "factor_coverage": {
+    "named": [],
+    "covered": [],
+    "missing": [],
+    "recovered": [],
+    "still_missing": [],
+    "retrievals": 0,
+    "fired": false,
+    "note": ""
+  },
+  "disclaimers": {
+    "required_for_context_tiers": [
+      "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence."
+    ],
+    "added_by_code": [],
+    "occurrences": {
+      "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.": 1
+    }
+  },
+  "citations": {
+    "cited_block_numbers": [
+      1,
+      2,
+      3
+    ],
+    "is_clean": true
+  },
+  "cited_chunks": [
+    {
+      "number": 1,
+      "chunk_id": "research_literature/ovarian_development_and_validation_of_hypermethylated_gene_m_pmc13328268::11",
+      "title": "Development and validation of hypermethylated gene markers in cervical cytological samples for detecting endometrial cancer (EndoMethy-I trial)",
+      "section": "Discussion",
+      "source_tier": "research_literature",
+      "text": "This study identified new hypermethylated genes in endometrial cancer using cervical scraped cells, aimed at differentiating malignant from nonmalignant cases, and evaluated their clinical performance during validation. Three methylation tests (CDO1m, CELF4m, and NEFMm) demonstrated high sensitivity and specificity, with values of 96.2% and 89.2%, respectively. Similarly, the sensitivity and specificity of the dual methylation test (CDO1m + CELF4m) were 92.34% and 89.2%, respectively. These results suggest that noninvasive combined methylation tests are reasonable diagnostic options for women with suspected endometrial cancer."
+    },
+    {
+      "number": 2,
+      "chunk_id": "research_literature/ovarian_development_and_validation_of_hypermethylated_gene_m_pmc13328268::18",
+      "title": "Development and validation of hypermethylated gene markers in cervical cytological samples for detecting endometrial cancer (EndoMethy-I trial)",
+      "section": "Discussion",
+      "source_tier": "research_literature",
+      "text": "Moreover, the triple methylation test (CDO1m, CELF4m, and NEFMm) exhibits high sensitivity (96.2%), specificity (89.2%), and NPV (98.8%). Owing to its high sensitivity and specificity, its compatibility with minimally invasive samples (e.g. blood, urine, feces, and cervical secretions), its standardized and simple workflow, and its rapid turnaround time, DNA methylation testing holds strong potential for use in routine clinical screening and population-based early detection of endometrial cancer, significantly enhancing screening adherence and scalability. Notably, one woman with uterine carcinosarcoma had a negative methylation result, likely because an insufficient number of exfoliated cells were collected or because the disease was in the transition period, during which the patient responded well to estrogen treatment. This aspect still needs further consideration and verification."
+    },
+    {
+      "number": 3,
+      "chunk_id": "research_literature/ovarian_development_and_validation_of_hypermethylated_gene_m_pmc13328268::13",
+      "title": "Development and validation of hypermethylated gene markers in cervical cytological samples for detecting endometrial cancer (EndoMethy-I trial)",
+      "section": "Discussion",
+      "source_tier": "research_literature",
+      "text": "in premenopausal women resulted in a sensitivity and specificity ranging from 60% to 92% and from 62% to 93%, respectively.\n\nIn contrast, the dual methylation test (CDO1m + CELF4m) in our study achieved a sensitivity of 92.34% and a specificity of 89.2%, markedly outperforming detection based on endometrial thickness. These findings suggest that use of the dual methylation assay could facilitate early detection and clinical management by nurses and clinicians in community health settings."
+    }
+  ],
+  "context_blocks": [
+    {
+      "number": 1,
+      "chunk_id": "research_literature/ovarian_development_and_validation_of_hypermethylated_gene_m_pmc13328268::11",
+      "title": "Development and validation of hypermethylated gene markers in cervical cytological samples for detecting endometrial cancer (EndoMethy-I trial)",
+      "section": "Discussion",
+      "source_tier": "research_literature",
+      "text": "This study identified new hypermethylated genes in endometrial cancer using cervical scraped cells, aimed at differentiating malignant from nonmalignant cases, and evaluated their clinical performance during validation. Three methylation tests (CDO1m, CELF4m, and NEFMm) demonstrated high sensitivity and specificity, with values of 96.2% and 89.2%, respectively. Similarly, the sensitivity and specificity of the dual methylation test (CDO1m + CELF4m) were 92.34% and 89.2%, respectively. These results suggest that noninvasive combined methylation tests are reasonable diagnostic options for women with suspected endometrial cancer."
+    },
+    {
+      "number": 2,
+      "chunk_id": "research_literature/ovarian_development_and_validation_of_hypermethylated_gene_m_pmc13328268::18",
+      "title": "Development and validation of hypermethylated gene markers in cervical cytological samples for detecting endometrial cancer (EndoMethy-I trial)",
+      "section": "Discussion",
+      "source_tier": "research_literature",
+      "text": "Moreover, the triple methylation test (CDO1m, CELF4m, and NEFMm) exhibits high sensitivity (96.2%), specificity (89.2%), and NPV (98.8%). Owing to its high sensitivity and specificity, its compatibility with minimally invasive samples (e.g. blood, urine, feces, and cervical secretions), its standardized and simple workflow, and its rapid turnaround time, DNA methylation testing holds strong potential for use in routine clinical screening and population-based early detection of endometrial cancer, significantly enhancing screening adherence and scalability. Notably, one woman with uterine carcinosarcoma had a negative methylation result, likely because an insufficient number of exfoliated cells were collected or because the disease was in the transition period, during which the patient responded well to estrogen treatment. This aspect still needs further consideration and verification."
+    },
+    {
+      "number": 3,
+      "chunk_id": "research_literature/ovarian_development_and_validation_of_hypermethylated_gene_m_pmc13328268::13",
+      "title": "Development and validation of hypermethylated gene markers in cervical cytological samples for detecting endometrial cancer (EndoMethy-I trial)",
+      "section": "Discussion",
+      "source_tier": "research_literature",
+      "text": "in premenopausal women resulted in a sensitivity and specificity ranging from 60% to 92% and from 62% to 93%, respectively.\n\nIn contrast, the dual methylation test (CDO1m + CELF4m) in our study achieved a sensitivity of 92.34% and a specificity of 89.2%, markedly outperforming detection based on endometrial thickness. These findings suggest that use of the dual methylation assay could facilitate early detection and clinical management by nurses and clinicians in community health settings."
+    }
+  ],
+  "retrieval_trace": {
+    "retrieved": [
+      {
+        "rank": 1,
+        "chunk_id": "research_literature/ovarian_development_and_validation_of_hypermethylated_gene_m_pmc13328268::11",
+        "source_tier": "research_literature",
+        "title": "Development and validation of hypermethylated gene markers in cervical cytological samples for detecting endometrial cancer (EndoMethy-I trial)",
+        "section": "Discussion",
+        "method": "hybrid+rerank",
+        "score": 8.275803565979004,
+        "rerank_score": 8.275803565979004
+      },
+      {
+        "rank": 2,
+        "chunk_id": "research_literature/ovarian_development_and_validation_of_hypermethylated_gene_m_pmc13328268::13",
+        "source_tier": "research_literature",
+        "title": "Development and validation of hypermethylated gene markers in cervical cytological samples for detecting endometrial cancer (EndoMethy-I trial)",
+        "section": "Discussion",
+        "method": "hybrid+rerank",
+        "score": 8.062673568725586,
+        "rerank_score": 8.062673568725586
+      },
+      {
+        "rank": 3,
+        "chunk_id": "research_literature/ovarian_development_and_validation_of_hypermethylated_gene_m_pmc13328268::18",
+        "source_tier": "research_literature",
+        "title": "Development and validation of hypermethylated gene markers in cervical cytological samples for detecting endometrial cancer (EndoMethy-I trial)",
+        "section": "Discussion",
+        "method": "hybrid+rerank",
+        "score": 7.90561056137085,
+        "rerank_score": 7.90561056137085
+      }
+    ],
+    "sections_included": [
+      "research_literature"
+    ],
+    "tier_scores": {
+      "research_literature": 8.275803565979004
+    },
+    "rejected_tiers": {},
+    "gate_score": null
+  },
+  "latency": {
+    "total_s": 8.06,
+    "stages_ms": {
+      "decomposition_ms": 0.3,
+      "retrieval_ms": 1597.4,
+      "generation_ms": 6451.9,
+      "verification_ms": 8.3
+    }
+  },
+  "provider": "gemini",
+  "model": "gemini-flash-lite-latest",
+  "index_version": "857e37f9dd71bb68",
+  "run_at": "2026-11-18T20:16:30"
+}

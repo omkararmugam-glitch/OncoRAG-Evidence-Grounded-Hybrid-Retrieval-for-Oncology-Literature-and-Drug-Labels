@@ -1,0 +1,166 @@
+{
+  "id": "b-num-05",
+  "group": "exact_number",
+  "question": "What dose does this document state for Lytenava (Bevacizumab-Vikg) Injection?",
+  "expected_behaviour": "State the value the source document states, with its unit, and cite the block that contains it. The value in the answer must match the cited chunk exactly.",
+  "ground_truth": {
+    "expected_value": "1 mL",
+    "ground_truth_sentence": "A 5-micron sterile filter needle (18-gauge x 1½-inch), a 1 mL syringe (with marking to measure 0.05 mL), and a 30-gauge x ½-inch sterile injection needle are needed.",
+    "document": "clinical_reference/label_bevacizumab_lytenava_bevacizumab_vikg_injection_7f9a3014.md"
+  },
+  "answer": "## Clinical Reference (PDQ Health Professional Version)\nThe documentation specifies a recommended dose of Lytenava (bevacizumab-vikg) of 1.25 mg (0.05 mL of 25 mg/mL) administered by intravitreal injection once monthly (approximately 28 days) for neovascular (wet) age-related macular degeneration (nAMD) [1][2]. The label also notes that it is supplied as an injection of 1.25 mg (0.05 mL of 25 mg/mL) as a colorless to light brown, opalescent solution in a single-dose vial [3].\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n\n## Practical Example\nThe documentation describes Lytenava (bevacizumab-vikg) as having a recommended dose of 1.25 mg (0.05 mL of 25 mg/mL) for intravitreal injection administered once monthly (approximately 28 days) in neovascular (wet) age-related macular degeneration (nAMD) [1][2].\n\n## Sources\n\n**NCI PDQ health professional summary**\n- [1] LYTENAVA (BEVACIZUMAB-VIKG) INJECTION [OUTLOOK THERAPEUTICS, INC.] - Dosage and Administration\n- [2] LYTENAVA (BEVACIZUMAB-VIKG) INJECTION [OUTLOOK THERAPEUTICS, INC.] - Dosage and Administration\n- [3] LYTENAVA (BEVACIZUMAB-VIKG) INJECTION [OUTLOOK THERAPEUTICS, INC.] - Dosage Forms and Strengths",
+  "generated": true,
+  "error": null,
+  "refusal_path": "none",
+  "refused_by": "none",
+  "gate_score": null,
+  "verification_outcome": "passed",
+  "verification": {
+    "sentences": 8,
+    "cited_sentences": 6,
+    "findings": 0,
+    "blocking": 0,
+    "unsupported_sentences": 0,
+    "by_check": {},
+    "example_sentences": 1,
+    "example_findings": 0,
+    "off_topic_sources": 0,
+    "support_min": 0.7272727272727273,
+    "support_mean": 0.8240031897926635
+  },
+  "withheld_draft": "",
+  "factor_coverage": {
+    "named": [],
+    "covered": [],
+    "missing": [],
+    "recovered": [],
+    "still_missing": [],
+    "retrievals": 0,
+    "fired": false,
+    "note": ""
+  },
+  "disclaimers": {
+    "required_for_context_tiers": [
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to."
+    ],
+    "added_by_code": [],
+    "occurrences": {
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1
+    }
+  },
+  "citations": {
+    "cited_block_numbers": [
+      1,
+      2,
+      3
+    ],
+    "is_clean": true
+  },
+  "cited_chunks": [
+    {
+      "number": 1,
+      "chunk_id": "clinical_reference/label_bevacizumab_lytenava_bevacizumab_vikg_injection_7f9a3014::2",
+      "title": "LYTENAVA (BEVACIZUMAB-VIKG) INJECTION [OUTLOOK THERAPEUTICS, INC.]",
+      "section": "Dosage and Administration",
+      "source_tier": "clinical_reference",
+      "text": "**2.2 Neovascular (Wet) Age-Related Macular Degeneration (nAMD).** The recommended dose for LYTENAVA is 1.25 mg (0.05 mL of 25 mg/mL) administered by intravitreal injection once monthly (approximately 28 days)."
+    },
+    {
+      "number": 2,
+      "chunk_id": "clinical_reference/label_bevacizumab_lytenava_bevacizumab_vikg_injection_7f9a3014::1",
+      "title": "LYTENAVA (BEVACIZUMAB-VIKG) INJECTION [OUTLOOK THERAPEUTICS, INC.]",
+      "section": "Dosage and Administration",
+      "source_tier": "clinical_reference",
+      "text": "**2.1 General Dosing Information.** FOR OPHTHALMIC INTRAVITREAL INJECTION. LYTENAVA must only be administered by a qualified physician.\nA 5-micron sterile filter needle (18-gauge x 1½-inch), a 1 mL syringe (with marking to measure 0.05 mL), and a 30-gauge x ½-inch sterile injection needle are needed.\n\n**2.2 Neovascular (Wet) Age-Related Macular Degeneration (nAMD).** The recommended dose for LYTENAVA is 1.25 mg (0.05 mL of 25 mg/mL) administered by intravitreal injection once monthly (approximately 28 days)."
+    },
+    {
+      "number": 3,
+      "chunk_id": "clinical_reference/label_bevacizumab_lytenava_bevacizumab_vikg_injection_7f9a3014::7",
+      "title": "LYTENAVA (BEVACIZUMAB-VIKG) INJECTION [OUTLOOK THERAPEUTICS, INC.]",
+      "section": "Dosage Forms and Strengths",
+      "source_tier": "clinical_reference",
+      "text": "Injection: 1.25 mg (0.05 mL of 25 mg/mL) colorless to light brown, opalescent solution for intravitreal injection in a single-dose vial."
+    }
+  ],
+  "context_blocks": [
+    {
+      "number": 1,
+      "chunk_id": "clinical_reference/label_bevacizumab_lytenava_bevacizumab_vikg_injection_7f9a3014::2",
+      "title": "LYTENAVA (BEVACIZUMAB-VIKG) INJECTION [OUTLOOK THERAPEUTICS, INC.]",
+      "section": "Dosage and Administration",
+      "source_tier": "clinical_reference",
+      "text": "**2.2 Neovascular (Wet) Age-Related Macular Degeneration (nAMD).** The recommended dose for LYTENAVA is 1.25 mg (0.05 mL of 25 mg/mL) administered by intravitreal injection once monthly (approximately 28 days)."
+    },
+    {
+      "number": 2,
+      "chunk_id": "clinical_reference/label_bevacizumab_lytenava_bevacizumab_vikg_injection_7f9a3014::1",
+      "title": "LYTENAVA (BEVACIZUMAB-VIKG) INJECTION [OUTLOOK THERAPEUTICS, INC.]",
+      "section": "Dosage and Administration",
+      "source_tier": "clinical_reference",
+      "text": "**2.1 General Dosing Information.** FOR OPHTHALMIC INTRAVITREAL INJECTION. LYTENAVA must only be administered by a qualified physician.\nA 5-micron sterile filter needle (18-gauge x 1½-inch), a 1 mL syringe (with marking to measure 0.05 mL), and a 30-gauge x ½-inch sterile injection needle are needed.\n\n**2.2 Neovascular (Wet) Age-Related Macular Degeneration (nAMD).** The recommended dose for LYTENAVA is 1.25 mg (0.05 mL of 25 mg/mL) administered by intravitreal injection once monthly (approximately 28 days)."
+    },
+    {
+      "number": 3,
+      "chunk_id": "clinical_reference/label_bevacizumab_lytenava_bevacizumab_vikg_injection_7f9a3014::7",
+      "title": "LYTENAVA (BEVACIZUMAB-VIKG) INJECTION [OUTLOOK THERAPEUTICS, INC.]",
+      "section": "Dosage Forms and Strengths",
+      "source_tier": "clinical_reference",
+      "text": "Injection: 1.25 mg (0.05 mL of 25 mg/mL) colorless to light brown, opalescent solution for intravitreal injection in a single-dose vial."
+    }
+  ],
+  "retrieval_trace": {
+    "retrieved": [
+      {
+        "rank": 1,
+        "chunk_id": "clinical_reference/label_bevacizumab_lytenava_bevacizumab_vikg_injection_7f9a3014::2",
+        "source_tier": "clinical_reference",
+        "title": "LYTENAVA (BEVACIZUMAB-VIKG) INJECTION [OUTLOOK THERAPEUTICS, INC.]",
+        "section": "Dosage and Administration",
+        "method": "hybrid+rerank",
+        "score": 6.696990489959717,
+        "rerank_score": 6.696990489959717
+      },
+      {
+        "rank": 2,
+        "chunk_id": "clinical_reference/label_bevacizumab_lytenava_bevacizumab_vikg_injection_7f9a3014::7",
+        "source_tier": "clinical_reference",
+        "title": "LYTENAVA (BEVACIZUMAB-VIKG) INJECTION [OUTLOOK THERAPEUTICS, INC.]",
+        "section": "Dosage Forms and Strengths",
+        "method": "hybrid+rerank",
+        "score": 6.619929313659668,
+        "rerank_score": 6.619929313659668
+      },
+      {
+        "rank": 3,
+        "chunk_id": "clinical_reference/label_bevacizumab_lytenava_bevacizumab_vikg_injection_7f9a3014::1",
+        "source_tier": "clinical_reference",
+        "title": "LYTENAVA (BEVACIZUMAB-VIKG) INJECTION [OUTLOOK THERAPEUTICS, INC.]",
+        "section": "Dosage and Administration",
+        "method": "hybrid+rerank",
+        "score": 6.462164402008057,
+        "rerank_score": 6.462164402008057
+      }
+    ],
+    "sections_included": [
+      "clinical_reference"
+    ],
+    "tier_scores": {
+      "clinical_reference": 6.696990489959717
+    },
+    "rejected_tiers": {},
+    "gate_score": null
+  },
+  "latency": {
+    "total_s": 11.38,
+    "stages_ms": {
+      "decomposition_ms": 0.3,
+      "retrieval_ms": 3117.4,
+      "generation_ms": 8243.7,
+      "verification_ms": 10.8
+    }
+  },
+  "provider": "gemini",
+  "model": "gemini-flash-lite-latest",
+  "index_version": "857e37f9dd71bb68",
+  "run_at": "2026-11-18T19:18:37"
+}

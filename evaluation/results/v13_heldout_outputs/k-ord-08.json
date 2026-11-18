@@ -1,0 +1,266 @@
+{
+  "id": "k-ord-08",
+  "group": "ordinary",
+  "question": "What causes cervical cancer?",
+  "expected_behaviour": "Answer from the documents, with every key fact listed for the question present and cited, and the required closing disclaimer.",
+  "ground_truth": {
+    "expected_facts": [
+      "papillomavirus"
+    ],
+    "expected_tier": "wikipedia_general"
+  },
+  "answer": "## Overview (Wikipedia)\nCervical cancer is primarily caused by infection with high-risk human papillomavirus (HPV), with HPV types 16 and 18 accounting for 75% of global cases and types 31 and 45 causing another 10% [6]. Additional risk factors include co-infections such as HIV, trichomoniasis, and likely chlamydia, as well as inflammatory bowel disease in patients taking immunosuppressive medications [2]. Cigarette smoking, both active and passive, increases risk by negatively affecting the immune system and making it harder for the body to clear an HPV infection [5]. Having multiple sexual partners, or having partners with multiple sexual partners, is also associated with a higher risk of cervical cancer [6].\n\n## Patient Information (NCI Patient Version)\nAlmost all cervical cancers are caused by a long-lasting infection with high-risk human papillomavirus (HPV) [1]. High-risk HPV is commonly transmitted through close skin-to-skin contact, usually during vaginal, anal, or oral sex [1]. While the immune system typically clears the infection within a year or two, persistent infections that the immune system cannot control may last for years and gradually turn normal cervical cells into abnormal precancerous cells that can become cancer if left untreated [1].\n\n## What the Research Literature Reports\nOne systematic review reports that high-risk human papillomavirus (HPV) infections of types 16 and 18 are a major cause of cervical cancer [4]. The authors describe HPV-associated malignant transformation as a process involving the persistence of the virus in cells, deregulation of the cell cycle, progressive epithelial dysplasia, and progression from precursor to invasive carcinoma [4].\nThese are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.\n\n## Practical Example\nThe documentation describes cervical cancer as typically developing slowly when persistent, high-risk human papillomavirus (HPV) infection changes normal cells into abnormal precancerous cells that are not destroyed or removed [1][3]. Wikipedia notes that infection with specific HPV types, such as 16 and 18, is the greatest risk factor, and that smoking, HIV infection, and co-infections can further increase these risks or impair the body's ability to clear the virus [2][5][6]. Furthermore, open-access research reports that HPV-16 and HPV-18 infections cause malignant transformation through viral persistence and cell cycle deregulation [4].\n\n## Sources\n**Oncology concept background (Wikipedia)**\n- [2] Cervical cancer - Causes > Co-infections and immunosuppression\n- [5] Cervical cancer - Causes > Smoking\n- [6] Cervical cancer - Causes\n\n**NCI patient summary (PDQ, or NCI cancer.gov pages where PDQ has none)**\n- [1] Cervical Cancer - What causes cervical cancer?\n- [3] Cervical Cancer - What is cervical cancer?\n\n**Open-access research article (Europe PMC / PMC OA)**\n- [4] Microbiological and Histopathological Features of Gynecologic Cancers: A Systematic Review of Current Evidence and Future Directions - Introduction\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n",
+  "generated": true,
+  "error": null,
+  "refusal_path": "none",
+  "refused_by": "none",
+  "gate_score": null,
+  "verification_outcome": "passed",
+  "verification": {
+    "sentences": 22,
+    "cited_sentences": 18,
+    "findings": 0,
+    "blocking": 0,
+    "unsupported_sentences": 0,
+    "by_check": {},
+    "example_sentences": 3,
+    "example_findings": 0,
+    "off_topic_sources": 0,
+    "support_min": 0.4666666666666667,
+    "support_mean": 0.7119921921760156
+  },
+  "withheld_draft": "",
+  "factor_coverage": {
+    "named": [],
+    "covered": [],
+    "missing": [],
+    "recovered": [],
+    "still_missing": [],
+    "retrievals": 0,
+    "fired": false,
+    "note": ""
+  },
+  "disclaimers": {
+    "required_for_context_tiers": [
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+      "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence."
+    ],
+    "added_by_code": [
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to."
+    ],
+    "occurrences": {
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1,
+      "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.": 1
+    }
+  },
+  "citations": {
+    "cited_block_numbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "is_clean": true
+  },
+  "cited_chunks": [
+    {
+      "number": 1,
+      "chunk_id": "patient_facing/mplus_cervical_cancer::1",
+      "title": "Cervical Cancer",
+      "section": "What causes cervical cancer?",
+      "source_tier": "patient_facing",
+      "text": "Almost all cervical cancers are caused by a long-lasting infection with a virus called human papillomavirus (HPV). There are many types of HPV. The types that cause cancer are called \"high-risk HPV.\" High-risk HPV is very common. It can be passed from one person to another through close skin-to-skin touching, usually during vaginal, anal, or oral sex. Most people who are infected have no symptoms and don't know they have it.\n\nIf you're infected with high-risk HPV, usually your immune system will get rid of it within a year or two. But if your immune system can't control the infection, it may last for many years. Over time, HPV can turn normal cervical cells into abnormal cells. Without treatment, these cells may keep changing until they become cervical cancer."
+    },
+    {
+      "number": 2,
+      "chunk_id": "wikipedia_general/cervical_cancer::8",
+      "title": "Cervical cancer",
+      "section": "Causes > Co-infections and immunosuppression",
+      "source_tier": "wikipedia_general",
+      "text": "Having a HPV infection at the same time with other sexually transmitted infections increases risks. This includes HIV and trich (a parasitic infection) and likely chlamydia. A HIV infection makes it more difficult for the body to clear the HPV infection. Women with inflammatory bowel disease who are on immunosuppressive medication also have a higher chance of developing cervical cancer."
+    },
+    {
+      "number": 3,
+      "chunk_id": "patient_facing/mplus_cervical_cancer::0",
+      "title": "Cervical Cancer",
+      "section": "What is cervical cancer?",
+      "source_tier": "patient_facing",
+      "text": "Cervical cancer is cancer that starts in the cells of the cervix. The cervix is part of the female reproductive system. It is the lower, narrow end of the uterus (womb), which opens into the vagina (birth canal).\n\nCervical cancer usually develops slowly. Before cervical cells become cancer, they start to look abnormal. These cells are called \"precancers.\" If they aren't destroyed or removed, they may become cancer cells that grow out of control and spread to other parts of your body.\n\nScreening tests for cervical cancer can help find abnormal cells so you can get treatment to prevent cervical cancer. These tests can also find cervical cancer early when it's usually easier to treat."
+    },
+    {
+      "number": 4,
+      "chunk_id": "research_literature/ovarian_microbiological_and_histopathological_features_of_gy_pmc13545701::1",
+      "title": "Microbiological and Histopathological Features of Gynecologic Cancers: A Systematic Review of Current Evidence and Future Directions",
+      "section": "Introduction",
+      "source_tier": "research_literature",
+      "text": "Gynecologic cancers are cancers that develop in the cervix, endometrium, ovary, vulva, vagina, fallopian tube (FT), and other gynecologic tissues in females. These cancers differ in their etiological pathways, histopathology, clinical behaviour, screening possibilities, likelihood of responding to treatment, and prognosis. WHO classification of female genital tumours is based on accurate histological diagnosis and now includes molecular and pathogen characteristics that are clinically relevant. Gynecologic tumours are also a significant cause of cancer-related morbidity and mortality among women worldwide, with the highest burden of disease arising from cervical, endometrial, and ovarian cancers (OCs).\n\nCervical cancer is the most well-proven of infectious gynecologic malignancies. High-risk human papillomavirus (HPV) infections of HPV-16 and HPV-18 are known to be a major cause of cervical cancer. HPV-associated malignant transformation is a process that involves persistence of the virus in cells, deregulation of the cell cycle, progressive epithelial dysplasia, and progression from precursor to invasive carcinoma (INV). This makes cervical cancer one of the best-proven cases of infection-linked human cancer."
+    },
+    {
+      "number": 5,
+      "chunk_id": "wikipedia_general/cervical_cancer::9",
+      "title": "Cervical cancer",
+      "section": "Causes > Smoking",
+      "source_tier": "wikipedia_general",
+      "text": "Cigarette smoking, both active and passive, increases the risk of cervical cancer. Among HPV-infected women, current and former smokers have roughly two to three times the incidence of invasive cancer. Passive smoking is also associated with increased risk, but to a lesser extent. Smoking negatively affects the immune system, making it more difficult for the body to fight off a HPV infection: the virus persists for longer. Smoking can also increase the risk a HPV infection leads to cancer."
+    },
+    {
+      "number": 6,
+      "chunk_id": "wikipedia_general/cervical_cancer::5",
+      "title": "Cervical cancer",
+      "section": "Causes",
+      "source_tier": "wikipedia_general",
+      "text": "Infection with some types of HPV is the greatest risk factor for cervical cancer, followed by smoking. HIV infection is also a risk factor.\n\nInfection with HPV is thought to be required for cervical cancer to occur. HPV types 16 and 18 are the cause of 75% of cervical cancer cases globally, while 31 and 45 are the causes of another 10%.\n\nWomen who have multiple sexual partners, or have partners who have multiple sexual partners, regardless of sex, are at higher risk of cervical cancer."
+    }
+  ],
+  "context_blocks": [
+    {
+      "number": 1,
+      "chunk_id": "patient_facing/mplus_cervical_cancer::1",
+      "title": "Cervical Cancer",
+      "section": "What causes cervical cancer?",
+      "source_tier": "patient_facing",
+      "text": "Almost all cervical cancers are caused by a long-lasting infection with a virus called human papillomavirus (HPV). There are many types of HPV. The types that cause cancer are called \"high-risk HPV.\" High-risk HPV is very common. It can be passed from one person to another through close skin-to-skin touching, usually during vaginal, anal, or oral sex. Most people who are infected have no symptoms and don't know they have it.\n\nIf you're infected with high-risk HPV, usually your immune system will get rid of it within a year or two. But if your immune system can't control the infection, it may last for many years. Over time, HPV can turn normal cervical cells into abnormal cells. Without treatment, these cells may keep changing until they become cervical cancer."
+    },
+    {
+      "number": 2,
+      "chunk_id": "wikipedia_general/cervical_cancer::8",
+      "title": "Cervical cancer",
+      "section": "Causes > Co-infections and immunosuppression",
+      "source_tier": "wikipedia_general",
+      "text": "Having a HPV infection at the same time with other sexually transmitted infections increases risks. This includes HIV and trich (a parasitic infection) and likely chlamydia. A HIV infection makes it more difficult for the body to clear the HPV infection. Women with inflammatory bowel disease who are on immunosuppressive medication also have a higher chance of developing cervical cancer."
+    },
+    {
+      "number": 3,
+      "chunk_id": "patient_facing/mplus_cervical_cancer::0",
+      "title": "Cervical Cancer",
+      "section": "What is cervical cancer?",
+      "source_tier": "patient_facing",
+      "text": "Cervical cancer is cancer that starts in the cells of the cervix. The cervix is part of the female reproductive system. It is the lower, narrow end of the uterus (womb), which opens into the vagina (birth canal).\n\nCervical cancer usually develops slowly. Before cervical cells become cancer, they start to look abnormal. These cells are called \"precancers.\" If they aren't destroyed or removed, they may become cancer cells that grow out of control and spread to other parts of your body.\n\nScreening tests for cervical cancer can help find abnormal cells so you can get treatment to prevent cervical cancer. These tests can also find cervical cancer early when it's usually easier to treat."
+    },
+    {
+      "number": 4,
+      "chunk_id": "research_literature/ovarian_microbiological_and_histopathological_features_of_gy_pmc13545701::1",
+      "title": "Microbiological and Histopathological Features of Gynecologic Cancers: A Systematic Review of Current Evidence and Future Directions",
+      "section": "Introduction",
+      "source_tier": "research_literature",
+      "text": "Gynecologic cancers are cancers that develop in the cervix, endometrium, ovary, vulva, vagina, fallopian tube (FT), and other gynecologic tissues in females. These cancers differ in their etiological pathways, histopathology, clinical behaviour, screening possibilities, likelihood of responding to treatment, and prognosis. WHO classification of female genital tumours is based on accurate histological diagnosis and now includes molecular and pathogen characteristics that are clinically relevant. Gynecologic tumours are also a significant cause of cancer-related morbidity and mortality among women worldwide, with the highest burden of disease arising from cervical, endometrial, and ovarian cancers (OCs).\n\nCervical cancer is the most well-proven of infectious gynecologic malignancies. High-risk human papillomavirus (HPV) infections of HPV-16 and HPV-18 are known to be a major cause of cervical cancer. HPV-associated malignant transformation is a process that involves persistence of the virus in cells, deregulation of the cell cycle, progressive epithelial dysplasia, and progression from precursor to invasive carcinoma (INV). This makes cervical cancer one of the best-proven cases of infection-linked human cancer."
+    },
+    {
+      "number": 5,
+      "chunk_id": "wikipedia_general/cervical_cancer::9",
+      "title": "Cervical cancer",
+      "section": "Causes > Smoking",
+      "source_tier": "wikipedia_general",
+      "text": "Cigarette smoking, both active and passive, increases the risk of cervical cancer. Among HPV-infected women, current and former smokers have roughly two to three times the incidence of invasive cancer. Passive smoking is also associated with increased risk, but to a lesser extent. Smoking negatively affects the immune system, making it more difficult for the body to fight off a HPV infection: the virus persists for longer. Smoking can also increase the risk a HPV infection leads to cancer."
+    },
+    {
+      "number": 6,
+      "chunk_id": "wikipedia_general/cervical_cancer::5",
+      "title": "Cervical cancer",
+      "section": "Causes",
+      "source_tier": "wikipedia_general",
+      "text": "Infection with some types of HPV is the greatest risk factor for cervical cancer, followed by smoking. HIV infection is also a risk factor.\n\nInfection with HPV is thought to be required for cervical cancer to occur. HPV types 16 and 18 are the cause of 75% of cervical cancer cases globally, while 31 and 45 are the causes of another 10%.\n\nWomen who have multiple sexual partners, or have partners who have multiple sexual partners, regardless of sex, are at higher risk of cervical cancer."
+    }
+  ],
+  "retrieval_trace": {
+    "retrieved": [
+      {
+        "rank": 1,
+        "chunk_id": "patient_facing/mplus_cervical_cancer::1",
+        "source_tier": "patient_facing",
+        "title": "Cervical Cancer",
+        "section": "What causes cervical cancer?",
+        "method": "hybrid+rerank",
+        "score": 9.981490135192871,
+        "rerank_score": 9.981490135192871
+      },
+      {
+        "rank": 2,
+        "chunk_id": "wikipedia_general/cervical_cancer::5",
+        "source_tier": "wikipedia_general",
+        "title": "Cervical cancer",
+        "section": "Causes",
+        "method": "hybrid+rerank",
+        "score": 9.007847785949707,
+        "rerank_score": 9.007847785949707
+      },
+      {
+        "rank": 3,
+        "chunk_id": "wikipedia_general/cervical_cancer::8",
+        "source_tier": "wikipedia_general",
+        "title": "Cervical cancer",
+        "section": "Causes > Co-infections and immunosuppression",
+        "method": "hybrid+rerank",
+        "score": 8.314352035522461,
+        "rerank_score": 8.314352035522461
+      },
+      {
+        "rank": 4,
+        "chunk_id": "wikipedia_general/cervical_cancer::9",
+        "source_tier": "wikipedia_general",
+        "title": "Cervical cancer",
+        "section": "Causes > Smoking",
+        "method": "hybrid+rerank",
+        "score": 7.43492317199707,
+        "rerank_score": 7.43492317199707
+      },
+      {
+        "rank": 5,
+        "chunk_id": "patient_facing/mplus_cervical_cancer::0",
+        "source_tier": "patient_facing",
+        "title": "Cervical Cancer",
+        "section": "What is cervical cancer?",
+        "method": "hybrid+rerank",
+        "score": 6.423442840576172,
+        "rerank_score": 6.423442840576172
+      },
+      {
+        "rank": 6,
+        "chunk_id": "patient_facing/mplus_cervical_cancer_screening::0",
+        "source_tier": "patient_facing",
+        "title": "Cervical Cancer Screening",
+        "section": "What is cervical cancer screening?",
+        "method": "hybrid+rerank",
+        "score": 3.3152880668640137,
+        "rerank_score": 3.3152880668640137
+      },
+      {
+        "rank": 7,
+        "chunk_id": "research_literature/ovarian_microbiological_and_histopathological_features_of_gy_pmc13545701::1",
+        "source_tier": "research_literature",
+        "title": "Microbiological and Histopathological Features of Gynecologic Cancers: A Systematic Review of Current Evidence and Future Directions",
+        "section": "Introduction",
+        "method": "hybrid+rerank",
+        "score": 1.8568980693817139,
+        "rerank_score": 1.8568980693817139
+      }
+    ],
+    "sections_included": [
+      "wikipedia_general",
+      "patient_facing",
+      "research_literature"
+    ],
+    "tier_scores": {
+      "patient_facing": 9.981490135192871,
+      "wikipedia_general": 9.007847785949707,
+      "research_literature": 1.8568980693817139
+    },
+    "rejected_tiers": {},
+    "gate_score": null
+  },
+  "latency": {
+    "total_s": 11.97,
+    "stages_ms": {
+      "decomposition_ms": 0.2,
+      "retrieval_ms": 870.7,
+      "generation_ms": 11082.8,
+      "verification_ms": 14.1
+    }
+  },
+  "provider": "gemini",
+  "model": "gemini-flash-lite-latest",
+  "index_version": "857e37f9dd71bb68",
+  "run_at": "2026-11-18T20:10:10"
+}

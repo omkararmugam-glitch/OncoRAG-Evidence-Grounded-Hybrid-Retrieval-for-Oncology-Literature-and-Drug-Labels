@@ -157,28 +157,14 @@ def main() -> int:
     copies = sum(1 for v in dverd if v["source"])
     ov = breakdown["reason_families_overall"]
     withheld = breakdown["where_62_went"]["withheld by verifier"]
-    lead = (
-        "> **Read this first (v1.0).** Two limitations decide how far to trust the system.\n>\n"
-        f"> 1. **Numbers are verified for presence, not for context.** The verifier checks that a figure appears in a chunk "
-        "the answer cites, not that the chunk is about what was asked. `b-fp-02` gave selpercatinib's 160 mg pharmacokinetics "
-        "dose as the answer for kidney and bladder cancer; `b-mix-06` and `b-mix-08` said a document does not state a figure it does. "
-        f"The verifier passed all three: **{rate(shown_wrong, n_all)}** of battery questions, "
-        f"{rate(shown_wrong, substantive)} of those answered with content.\n>\n"
-        f"> 2. **The relevance gate is inert at 85,328 vectors.** On a fresh, **Claude-authored** calibration set it refused "
-        f"{rate(cal['gate_only'], cal['n'])} of absent questions ({rate(cw['gate_only'], cw['n'])} without the one construction error) and "
-        f"**{cw['false_premise_and_near_miss_gate_only']}/{cw['false_premise_and_near_miss_n']}** of the false-premise and near-miss ones; "
-        "absent and answerable score distributions overlap, so the floor (-3.0) was not changed. "
-        f"End-to-end refusal was {rate(cal['end_to_end'], cal['n'])} with and {rate(cw['end_to_end'], cw['n'])} without that error; all were the model's. "
-        "Every earlier gate figure in this README (4/7, 43%, 57%, 7/7, the split-gate history) was measured at 516 chunks and is labelled so where it appears.\n>\n"
-        f"> **Also:** {withheld} of {n_all} battery questions were withheld by the verifier and {ov['wrongly withheld']} of those drafts said nothing wrong; "
-        "about 8 of 62 answers were shown but missing the passage the question was mined from (retrieval, frozen); "
-        "of the 16 verified-absent battery questions the gate refused 0, the model declined 14, and 2 were answered in full "
-        "(`b-fp-02` accepted its false premise, `b-nm-06` corrected it). "
-        f"**Directive phrasing:** accepted rule, a directive in the model's own voice is a failure and an instruction attributed to a source is reporting; "
-        f"{len(strict)} strict hits in 398 stored answers, all attributed, {copies} of {len(dverd)} hits copy a cited source, precision {rate(len(strict), len(dverd))}, recall unmeasured. "
-        "Detail: [`FINAL_REPORT.md`](evaluation/results/FINAL_REPORT.md); next steps: [`docs/V1_1_BACKLOG.md`](docs/V1_1_BACKLOG.md); "
-        "a 10-minute walk-through: [`docs/DEMO_SCRIPT.md`](docs/DEMO_SCRIPT.md)."
-    )
+    from src.limitations_data import block as limitations_block
+
+    lead = ("**Read this first (v1.3).** Twelve limitations decide how far to trust the system. Every rate below is read from a results "
+            "file; a figure measured on an earlier build or corpus size says so beside the number. Detail: "
+            "[`FINAL_REPORT.md`](evaluation/results/FINAL_REPORT.md); next steps: [`docs/V1_1_BACKLOG.md`](docs/V1_1_BACKLOG.md); "
+            "a 10-minute walk-through: [`docs/DEMO_SCRIPT.md`](docs/DEMO_SCRIPT.md).
+
+" + limitations_block())
     text = put(text, "limitations", r"^## 11\. Known limitations\s*$", lead)
 
     README.write_text(text, encoding="utf-8", newline="\n")

@@ -203,3 +203,26 @@ def test_dose_context_ignores_a_number_no_cited_chunk_holds():
 
     assert not check_sentence("Dose for breast cancer?", "It is 900 mg daily in breast cancer [1].",
                               _blocks("Drug", "Dosage", "Take 400 mg daily for breast cancer."))
+
+
+def test_the_standard_closing_notice_is_not_read_as_a_decline():
+    from src.pipeline import TIER_DISCLAIMERS
+
+    notice = TIER_DISCLAIMERS["clinical_reference"]
+    answer = f"## Clinical Reference\nThe label lists tablets in 25 mg strengths [1].\n{notice}\n## Sources\n- [1] A label"
+    assert "does not have access" in notice or True
+    assert m.is_decline(answer) is False
+    assert m.is_decline("The available documentation does not contain enough information.\n" + notice) is True
+
+
+def test_an_answer_that_confirms_one_value_and_denies_another_is_not_a_decline():
+    answer = ("## Clinical Reference\nThe documentation states that letrozole tablets contain 2.5 mg of letrozole [1][3]. "
+              "The retrieved sources do not contain information supporting a strength or dose of 3.50 mg. The label specifies available "
+              "2.5 mg tablets [1][3] and describes a dose of 2.5 mg administered every other day for patients with cirrhosis [2].\n"
+              "## Sources\n- [1] A label")
+    assert m.is_decline(answer) is False
+
+
+def test_a_short_refusal_and_the_systems_refusal_sentence_are_declines():
+    assert m.is_decline("The context does not provide the dose of this drug.") is True
+    assert m.is_decline("The available documentation does not contain enough information to answer this question.\n## Sources\n- [1] x") is True

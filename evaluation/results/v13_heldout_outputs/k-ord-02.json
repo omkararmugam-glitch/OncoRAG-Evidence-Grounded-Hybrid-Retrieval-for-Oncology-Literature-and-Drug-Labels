@@ -1,0 +1,197 @@
+{
+  "id": "k-ord-02",
+  "group": "ordinary",
+  "question": "What is adrenocortical carcinoma?",
+  "expected_behaviour": "Answer from the documents, with every key fact listed for the question present and cited, and the required closing disclaimer.",
+  "ground_truth": {
+    "expected_facts": [
+      "adrenal gland",
+      "cortex"
+    ],
+    "expected_tier": "wikipedia_general"
+  },
+  "answer": "This answer could not be verified against the source documents, so the generated text has been withheld. The retrieved passages are shown below with their citations, so the documents can be read directly. This is not medical advice.\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n",
+  "generated": false,
+  "error": "verification_withheld",
+  "refusal_path": "none",
+  "refused_by": "none",
+  "gate_score": null,
+  "verification_outcome": "withheld",
+  "verification": {
+    "sentences": 16,
+    "cited_sentences": 14,
+    "findings": 1,
+    "blocking": 1,
+    "unsupported_sentences": 1,
+    "by_check": {
+      "numeric": 1
+    },
+    "example_sentences": 2,
+    "example_findings": 0,
+    "off_topic_sources": 0,
+    "support_min": 0.6923076923076923,
+    "support_mean": 0.8664794197031039
+  },
+  "withheld_draft": "## Overview (Wikipedia)\nAdrenocortical carcinoma (ACC) is described as an aggressive cancer originating in the cortex, which is the steroid hormone-producing tissue of the adrenal gland [1]. It is a rare tumor with an annual incidence of one to two per million population, and it can occur at any age, though it shows a bimodal distribution with cases clustering in children under 5 and in adults 30 to 40 years old, or between 40 and 60 years of age [1]. The cancer is notable for hormonal syndromes occurring in functional tumors, including Cushing's syndrome, Conn syndrome, virilization, and feminization [1]. Additionally, ACC often invades nearby tissues or metastasizes to distant organs by the time of diagnosis, and it can occur sporadically or as part of hereditary syndromes such as Li-Fraumeni syndrome, Lynch syndrome, Multiple endocrine neoplasia (MEN), and Familial adenomatous polyposis [1].\n\n## Clinical Reference (PDQ Health Professional Version)\nAdrenocortical tumors encompass a spectrum of diseases with an often-seamless transition from benign adenoma to malignant carcinoma characteristics [3]. In children, adrenocortical tumors are extremely low in incidence, representing 0.2% of pediatric cancers, with an estimated annual incidence of 0.2 to 0.3 cases per 1 million individuals in the United States [3]. For adults, the documentation notes that ACC is a rare tumor with an annual incidence of 2 cases per 1 million people and a median age at diagnosis of 46 years [6]. Approximately 60% of patients seek medical attention due to symptoms related to excessive hormone secretion, and biochemical hormone testing reveals that up to 80% of tumors are functioning [4]. \nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n\n## Practical Example\nThe Wikipedia background notes that adrenocortical carcinoma is an aggressive cancer arising from the steroid hormone-producing cortex of the adrenal gland [1]. Furthermore, health professional summaries document that ACC is a rare tumor with an annual incidence of 2 cases per 1 million people [6], and that up to 80% of these tumors are functioning based on biochemical hormone testing [4].\n\n## Sources\n\n**Oncology concept background (Wikipedia)**\n- [1] Adrenocortical carcinoma - Introduction\n\n**NCI PDQ health professional summary**\n- [3] Childhood Adrenocortical Carcinoma Treatment (PDQ®) - Health Professional Version - Incidence\n- [4] Adrenocortical Carcinoma Treatment (PDQ®) - Health Professional Version - General Information About Adrenocortical Carcinoma > Clinical Features\n- [6] Adrenocortical Carcinoma Treatment (PDQ®) - Health Professional Version - General Information About Adrenocortical Carcinoma > Incidence and Mortality",
+  "factor_coverage": {
+    "named": [],
+    "covered": [],
+    "missing": [],
+    "recovered": [],
+    "still_missing": [],
+    "retrievals": 0,
+    "fired": false,
+    "note": ""
+  },
+  "disclaimers": {
+    "required_for_context_tiers": [
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to."
+    ],
+    "added_by_code": [],
+    "occurrences": {
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1
+    }
+  },
+  "citations": {
+    "cited_block_numbers": [],
+    "is_clean": null
+  },
+  "cited_chunks": [],
+  "context_blocks": [
+    {
+      "number": 1,
+      "chunk_id": "wikipedia_general/adrenocortical_carcinoma::0",
+      "title": "Adrenocortical carcinoma",
+      "section": "Introduction",
+      "source_tier": "wikipedia_general",
+      "text": "Adrenocortical carcinoma (ACC) is an aggressive cancer originating in the cortex (steroid hormone-producing tissue) of the adrenal gland.\n\nAdrenocortical carcinoma is remarkable for the many hormonal syndromes that can occur in patients with steroid hormone-producing (\"functional\") tumors, including Cushing's syndrome, Conn syndrome, virilization, and feminization. Adrenocortical carcinoma has often invaded nearby tissues or metastasized to distant organs at the time of diagnosis, and the overall 5-year survival rate is about 50%.\n\nAdrenocortical carcinoma is a rare tumor, with incidence of one to two per million population annually. It has a bimodal distribution by age, with cases clustering in children under 5 and in adults 30–40 years old. The widely used angiotensin-II-responsive steroid-producing cell line H295R was originally isolated from a tumor diagnosed as adrenocortical carcinoma.\n\nAdrenocortical carcinoma can occur at any age, with the highest incidence between 40 and 60 years of age. Women are more frequently affected (55 to 60%) than men (40 to 45%). Adrenocortical carcinomas usually occur sporadically in adults. However, they sometimes occur as part of hereditary syndromes, such as:\n- Li-Fraumeni syndrome\n- Lynch syndrome\n- Multiple endocrine neoplasia (MEN)\n- Familial adenomatous polyposis (see also adenomatosis)"
+    },
+    {
+      "number": 2,
+      "chunk_id": "wikipedia_general/adrenocortical_carcinoma::4",
+      "title": "Adrenocortical carcinoma",
+      "section": "Diagnosis > Incidental discovery",
+      "source_tier": "wikipedia_general",
+      "text": "Approximately 30% of adrenal gland carcinomas are diagnosed incidentally (incidentalomas). However, the probability that an adrenal gland incidentaloma is a carcinoma of the adrenal cortex is very low. Adenomas are much more common in this situation. Other benign or malignant tumors can also be the underlying cause."
+    },
+    {
+      "number": 3,
+      "chunk_id": "clinical_reference/pdq_adrenocortical_child_adrenocortical_treatment::0",
+      "title": "Childhood Adrenocortical Carcinoma Treatment (PDQ®) - Health Professional Version",
+      "section": "Incidence",
+      "source_tier": "clinical_reference",
+      "text": "Adrenocortical tumors encompass a spectrum of diseases with an often-seamless transition from benign (adenoma) to malignant (carcinoma) characteristics.\n\nThe incidence of adrenocortical tumors in children is extremely low (only 0.2% of pediatric cancers). In children, 25 new cases generally occur annually in the United States, for an estimated annual incidence of 0.2 to 0.3 cases per 1 million individuals. Internationally, however, the incidence of adrenocortical tumors appears to vary substantially. In southern Brazil, it is approximately 10 to 15 times higher than that observed in the United States.\n\nIncidence rates of adrenocortical tumors appear to follow a bimodal distribution, with peaks during the first and fourth decades. Childhood adrenocortical tumors typically present during the first 5 years of life (median age, 3–4 years), although there is a second, smaller peak during adolescence.\n\nFemale sex is consistently predominant in most studies, with a female-to-male ratio of 1.6:1.0."
+    },
+    {
+      "number": 4,
+      "chunk_id": "clinical_reference/pdq_adrenocortical_adrenocortical_treatment::2",
+      "title": "Adrenocortical Carcinoma Treatment (PDQ®) - Health Professional Version",
+      "section": "General Information About Adrenocortical Carcinoma > Clinical Features",
+      "source_tier": "clinical_reference",
+      "text": "In approximately 60% of patients, symptoms related to excessive hormone secretion are the main reason for seeking medical attention. Biochemical hormone testing reveals that up to 80% of tumors are functioning. The second most common symptoms at time of initial presentation are unspecific abdominal symptoms, such as abdominal pain or fullness. A small percentage of ACCs are incidentally discovered when imaging studies are conducted for reasons other than potential adrenal disease."
+    },
+    {
+      "number": 5,
+      "chunk_id": "wikipedia_general/adrenocortical_carcinoma::8",
+      "title": "Adrenocortical carcinoma",
+      "section": "Diagnosis > Differential diagnosis",
+      "source_tier": "wikipedia_general",
+      "text": "Differential diagnosis includes:\n- Adrenocortical adenoma\n- Renal cell carcinoma\n- Pheochromocytoma\n- Hepatocellular carcinoma\n\nAdrenocortical carcinomas are most commonly distinguished from adrenocortical adenomas (their benign counterparts) by the Weiss system, as follows:\n\nTotal score indicates:\n- 0-2: Adrenocortical adenoma\n- 3: Undetermined\n- 4-9: Adrenocortical carcinoma"
+    },
+    {
+      "number": 6,
+      "chunk_id": "clinical_reference/pdq_adrenocortical_adrenocortical_treatment::0",
+      "title": "Adrenocortical Carcinoma Treatment (PDQ®) - Health Professional Version",
+      "section": "General Information About Adrenocortical Carcinoma > Incidence and Mortality",
+      "source_tier": "clinical_reference",
+      "text": "Adrenocortical carcinoma (ACC) is a rare tumor with an annual incidence of 2 cases per 1 million people. Although it mainly occurs in adults, children may be affected. The median age at diagnosis is 46 years. Historically, about 30% of these malignancies are confined to the adrenal gland at diagnosis. However, more ACCs are being diagnosed at early stages, most likely because of the widespread use of high-quality imaging techniques."
+    }
+  ],
+  "retrieval_trace": {
+    "retrieved": [
+      {
+        "rank": 1,
+        "chunk_id": "wikipedia_general/adrenocortical_carcinoma::0",
+        "source_tier": "wikipedia_general",
+        "title": "Adrenocortical carcinoma",
+        "section": "Introduction",
+        "method": "hybrid+rerank",
+        "score": 10.00054931640625,
+        "rerank_score": 10.00054931640625
+      },
+      {
+        "rank": 2,
+        "chunk_id": "clinical_reference/pdq_adrenocortical_adrenocortical_treatment::0",
+        "source_tier": "clinical_reference",
+        "title": "Adrenocortical Carcinoma Treatment (PDQ®) - Health Professional Version",
+        "section": "General Information About Adrenocortical Carcinoma > Incidence and Mortality",
+        "method": "hybrid+rerank",
+        "score": 8.533899307250977,
+        "rerank_score": 8.533899307250977
+      },
+      {
+        "rank": 3,
+        "chunk_id": "wikipedia_general/adrenocortical_carcinoma::4",
+        "source_tier": "wikipedia_general",
+        "title": "Adrenocortical carcinoma",
+        "section": "Diagnosis > Incidental discovery",
+        "method": "hybrid+rerank",
+        "score": 6.086223125457764,
+        "rerank_score": 6.086223125457764
+      },
+      {
+        "rank": 4,
+        "chunk_id": "wikipedia_general/adrenocortical_carcinoma::8",
+        "source_tier": "wikipedia_general",
+        "title": "Adrenocortical carcinoma",
+        "section": "Diagnosis > Differential diagnosis",
+        "method": "hybrid+rerank",
+        "score": 5.895748138427734,
+        "rerank_score": 5.895748138427734
+      },
+      {
+        "rank": 5,
+        "chunk_id": "clinical_reference/pdq_adrenocortical_child_adrenocortical_treatment::0",
+        "source_tier": "clinical_reference",
+        "title": "Childhood Adrenocortical Carcinoma Treatment (PDQ®) - Health Professional Version",
+        "section": "Incidence",
+        "method": "hybrid+rerank",
+        "score": 4.609513282775879,
+        "rerank_score": 4.609513282775879
+      },
+      {
+        "rank": 6,
+        "chunk_id": "clinical_reference/pdq_adrenocortical_adrenocortical_treatment::2",
+        "source_tier": "clinical_reference",
+        "title": "Adrenocortical Carcinoma Treatment (PDQ®) - Health Professional Version",
+        "section": "General Information About Adrenocortical Carcinoma > Clinical Features",
+        "method": "hybrid+rerank",
+        "score": 4.234977722167969,
+        "rerank_score": 4.234977722167969
+      }
+    ],
+    "sections_included": [
+      "wikipedia_general",
+      "clinical_reference"
+    ],
+    "tier_scores": {
+      "wikipedia_general": 10.00054931640625,
+      "clinical_reference": 8.533899307250977
+    },
+    "rejected_tiers": {},
+    "gate_score": null
+  },
+  "latency": {
+    "total_s": 19.77,
+    "stages_ms": {
+      "decomposition_ms": 0.1,
+      "retrieval_ms": 1104.8,
+      "generation_ms": 3236.2,
+      "verification_ms": 15423.6
+    }
+  },
+  "provider": "gemini",
+  "model": "gemini-flash-lite-latest",
+  "index_version": "857e37f9dd71bb68",
+  "run_at": "2026-11-18T20:19:59"
+}

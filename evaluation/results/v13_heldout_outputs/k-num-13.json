@@ -1,0 +1,170 @@
+{
+  "id": "k-num-13",
+  "group": "exact_number",
+  "question": "What percentage does this document state for Prospective Evidence on Artificial Intelligence−Assisted Melanoma Diagnostics?",
+  "expected_behaviour": "State the value the source document states, with its unit, and cite the block that contains it. The value in the answer must match the cited chunk exactly.",
+  "ground_truth": {
+    "expected_value": "91.9%",
+    "ground_truth_sentence": "The single study reporting dermatologists’ performance assisted by AI achieved a sensitivity of 91.9% and a specificity of 83.7%, corresponding to 86.4% accuracy and 87.8% balanced accuracy (eTable 5 in).",
+    "document": "research_literature/melanoma_prospective_evidence_on_artificial_intelligence_assi_pmc13019344.md"
+  },
+  "answer": "## What the Research Literature Reports\nOne systematic review and meta-analysis of prospective studies involving more than 2,500 patients and 50 participant-dermatologists reports that dermatologists achieved a pooled sensitivity of 78.6% (95% CI, 67.5%-88.1%) and a specificity of 75.2% (95% CI, 63.3%-84.3%), while artificial intelligence (AI) alone reached 80.9% (95% CI, 63.6%-94.5%) sensitivity and 75.6% (95% CI, 64.5%-85.6%) specificity [2]. In the single study within the review reporting on AI-assisted dermatologists, the sensitivity was 91.9% and the specificity was 83.7% [2]. Under actual clinical conditions and pooled estimates, the study reports that AI performs at a level comparable to dermatologists, with pooled sensitivity of 80.9% versus 78.6%, specificity of 75.6% versus 75.3%, accuracy of 73.3% versus 75.3%, and balanced accuracy of 78.3% versus 77.4% [1]. Furthermore, direct head-to-head comparisons within the same clinical setting indicate higher specificity for AI (such as 94.0% and 98.3% versus 85.5%; 78.8% and 75.3% versus 29.3%; and 88.9% versus 72.1%) at comparable sensitivity (50.9% versus 61.8%; 88.1% and 83.1% versus 96.6%; and 81.6% versus 84.2%) [1][3]. The authors note that most included studies were at high risk of bias in patient selection and index test domains due to the preselection of lesions suspected of melanoma and binary classifications [2].\nThese are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.\n\n## Practical Example\nThe documentation describes a systematic review and meta-analysis evaluating prospective studies on melanoma diagnostics, in which AI alone reached an 80.9% sensitivity and 75.6% specificity, compared to dermatologists who achieved a pooled sensitivity of 78.6% and a specificity of 75.2% [2]. In direct head-to-head comparisons within the same clinical setting, the study reports that AI demonstrated higher specificity while maintaining comparable sensitivity [1][2][3].\n\n## Sources\n\n**Open-access research article (Europe PMC / PMC OA)**\n- [1] Prospective Evidence on Artificial Intelligence−Assisted Melanoma Diagnostics - Discussion\n- [2] Prospective Evidence on Artificial Intelligence−Assisted Melanoma Diagnostics - Abstract\n- [3] Prospective Evidence on Artificial Intelligence−Assisted Melanoma Diagnostics - Discussion",
+  "generated": true,
+  "error": null,
+  "refusal_path": "none",
+  "refused_by": "none",
+  "gate_score": null,
+  "verification_outcome": "passed",
+  "verification": {
+    "sentences": 12,
+    "cited_sentences": 10,
+    "findings": 0,
+    "blocking": 0,
+    "unsupported_sentences": 0,
+    "by_check": {},
+    "example_sentences": 2,
+    "example_findings": 0,
+    "off_topic_sources": 0,
+    "support_min": 0.7777777777777778,
+    "support_mean": 0.8456150678895039
+  },
+  "withheld_draft": "",
+  "factor_coverage": {
+    "named": [
+      "Melanoma"
+    ],
+    "covered": [
+      "Melanoma"
+    ],
+    "missing": [],
+    "recovered": [],
+    "still_missing": [],
+    "retrievals": 0,
+    "fired": false,
+    "note": ""
+  },
+  "disclaimers": {
+    "required_for_context_tiers": [
+      "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence."
+    ],
+    "added_by_code": [],
+    "occurrences": {
+      "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.": 1
+    }
+  },
+  "citations": {
+    "cited_block_numbers": [
+      1,
+      2,
+      3
+    ],
+    "is_clean": true
+  },
+  "cited_chunks": [
+    {
+      "number": 1,
+      "chunk_id": "research_literature/melanoma_prospective_evidence_on_artificial_intelligence_assi_pmc13019344::13",
+      "title": "Prospective Evidence on Artificial Intelligence−Assisted Melanoma Diagnostics",
+      "section": "Discussion",
+      "source_tier": "research_literature",
+      "text": "This systematic review and meta-analysis assessed prospective studies comparing dermatologists, AI alone, and AI-assisted dermatologists to evaluate diagnostic performance and clinical readiness. Prospective evidence indicates that AI performs at a level comparable to dermatologists in melanoma diagnosis, with similar pooled sensitivity (80.9% vs 78.6%), specificity (75.6% vs 75.3%), accuracy (73.3% vs 75.3%), and balanced accuracy (78.3% vs 77.4%) even under actual clinical conditions, suggesting its potential as a decision-support tool beyond retrospective benchmarks, which often overestimate performance. Notably, models trained on larger and more diverse databases performed better in clinical practice, highlighting the importance of dataset size and heterogeneity for real-world applicability.\n\nAlthough pooled estimates suggest similar overall performance between AI and dermatologists, direct head-to-head comparisons within the same clinical setting, indicate higher specificity (94.0% and 98.3% vs 85.5%; 78.8% and 75.3% vs 29.3%; 88.9% vs 72.1%) at comparable sensitivity for AI (50.9% vs 61.8%; 88.1% and 83.1% vs 96.6%; 81.6% vs 84.2%). This observation may be explained by the fact that dermatologists tend to act cautiously and are more likely to recommend biopsy in cases of diagnostic uncertainty. In contrast, AI-based assessments could help reduce unnecessary biopsies."
+    },
+    {
+      "number": 2,
+      "chunk_id": "research_literature/melanoma_prospective_evidence_on_artificial_intelligence_assi_pmc13019344::2",
+      "title": "Prospective Evidence on Artificial Intelligence−Assisted Melanoma Diagnostics",
+      "section": "Abstract",
+      "source_tier": "research_literature",
+      "text": "**Results.** Eleven prospective studies with a total of more than 2500 patients and 50 participant-dermatologists were included in the analyses. Dermatologists achieved a pooled sensitivity of 78.6% (95% CI, 67.5%-88.1%) and specificity of 75.2% (95% CI, 63.3%-84.3%), whereas AI alone reached 80.9% (95% CI, 63.6%-94.5%) sensitivity and 75.6% (95% CI, 64.5%-85.6%) specificity. In the single study reporting AI-assisted dermatologists, sensitivity was 91.9% and specificity was 83.7%. In direct clinical comparisons, AI demonstrated higher specificity and similar sensitivity. Most studies were at high risk of bias in patient selection and index test domains, primarily due to the preselection of lesions suspected of melanoma and binary classifications.\n\n**Conclusions and Relevance.** In the systematic review and meta-analysis of prospective settings, AI systems perform at comparable levels to dermatologists for melanoma diagnostics and may enhance performance when used as a decision-support tool. However, the frequent risk of bias and limited generalizability of current studies highlight the need for broader validation in unselected patient populations in the clinical setting."
+    },
+    {
+      "number": 3,
+      "chunk_id": "research_literature/melanoma_prospective_evidence_on_artificial_intelligence_assi_pmc13019344::14",
+      "title": "Prospective Evidence on Artificial Intelligence−Assisted Melanoma Diagnostics",
+      "section": "Discussion",
+      "source_tier": "research_literature",
+      "text": "Although pooled estimates suggest similar overall performance between AI and dermatologists, direct head-to-head comparisons within the same clinical setting, indicate higher specificity (94.0% and 98.3% vs 85.5%; 78.8% and 75.3% vs 29.3%; 88.9% vs 72.1%) at comparable sensitivity for AI (50.9% vs 61.8%; 88.1% and 83.1% vs 96.6%; 81.6% vs 84.2%). This observation may be explained by the fact that dermatologists tend to act cautiously and are more likely to recommend biopsy in cases of diagnostic uncertainty. In contrast, AI-based assessments could help reduce unnecessary biopsies."
+    }
+  ],
+  "context_blocks": [
+    {
+      "number": 1,
+      "chunk_id": "research_literature/melanoma_prospective_evidence_on_artificial_intelligence_assi_pmc13019344::13",
+      "title": "Prospective Evidence on Artificial Intelligence−Assisted Melanoma Diagnostics",
+      "section": "Discussion",
+      "source_tier": "research_literature",
+      "text": "This systematic review and meta-analysis assessed prospective studies comparing dermatologists, AI alone, and AI-assisted dermatologists to evaluate diagnostic performance and clinical readiness. Prospective evidence indicates that AI performs at a level comparable to dermatologists in melanoma diagnosis, with similar pooled sensitivity (80.9% vs 78.6%), specificity (75.6% vs 75.3%), accuracy (73.3% vs 75.3%), and balanced accuracy (78.3% vs 77.4%) even under actual clinical conditions, suggesting its potential as a decision-support tool beyond retrospective benchmarks, which often overestimate performance. Notably, models trained on larger and more diverse databases performed better in clinical practice, highlighting the importance of dataset size and heterogeneity for real-world applicability.\n\nAlthough pooled estimates suggest similar overall performance between AI and dermatologists, direct head-to-head comparisons within the same clinical setting, indicate higher specificity (94.0% and 98.3% vs 85.5%; 78.8% and 75.3% vs 29.3%; 88.9% vs 72.1%) at comparable sensitivity for AI (50.9% vs 61.8%; 88.1% and 83.1% vs 96.6%; 81.6% vs 84.2%). This observation may be explained by the fact that dermatologists tend to act cautiously and are more likely to recommend biopsy in cases of diagnostic uncertainty. In contrast, AI-based assessments could help reduce unnecessary biopsies."
+    },
+    {
+      "number": 2,
+      "chunk_id": "research_literature/melanoma_prospective_evidence_on_artificial_intelligence_assi_pmc13019344::2",
+      "title": "Prospective Evidence on Artificial Intelligence−Assisted Melanoma Diagnostics",
+      "section": "Abstract",
+      "source_tier": "research_literature",
+      "text": "**Results.** Eleven prospective studies with a total of more than 2500 patients and 50 participant-dermatologists were included in the analyses. Dermatologists achieved a pooled sensitivity of 78.6% (95% CI, 67.5%-88.1%) and specificity of 75.2% (95% CI, 63.3%-84.3%), whereas AI alone reached 80.9% (95% CI, 63.6%-94.5%) sensitivity and 75.6% (95% CI, 64.5%-85.6%) specificity. In the single study reporting AI-assisted dermatologists, sensitivity was 91.9% and specificity was 83.7%. In direct clinical comparisons, AI demonstrated higher specificity and similar sensitivity. Most studies were at high risk of bias in patient selection and index test domains, primarily due to the preselection of lesions suspected of melanoma and binary classifications.\n\n**Conclusions and Relevance.** In the systematic review and meta-analysis of prospective settings, AI systems perform at comparable levels to dermatologists for melanoma diagnostics and may enhance performance when used as a decision-support tool. However, the frequent risk of bias and limited generalizability of current studies highlight the need for broader validation in unselected patient populations in the clinical setting."
+    },
+    {
+      "number": 3,
+      "chunk_id": "research_literature/melanoma_prospective_evidence_on_artificial_intelligence_assi_pmc13019344::14",
+      "title": "Prospective Evidence on Artificial Intelligence−Assisted Melanoma Diagnostics",
+      "section": "Discussion",
+      "source_tier": "research_literature",
+      "text": "Although pooled estimates suggest similar overall performance between AI and dermatologists, direct head-to-head comparisons within the same clinical setting, indicate higher specificity (94.0% and 98.3% vs 85.5%; 78.8% and 75.3% vs 29.3%; 88.9% vs 72.1%) at comparable sensitivity for AI (50.9% vs 61.8%; 88.1% and 83.1% vs 96.6%; 81.6% vs 84.2%). This observation may be explained by the fact that dermatologists tend to act cautiously and are more likely to recommend biopsy in cases of diagnostic uncertainty. In contrast, AI-based assessments could help reduce unnecessary biopsies."
+    }
+  ],
+  "retrieval_trace": {
+    "retrieved": [
+      {
+        "rank": 1,
+        "chunk_id": "research_literature/melanoma_prospective_evidence_on_artificial_intelligence_assi_pmc13019344::13",
+        "source_tier": "research_literature",
+        "title": "Prospective Evidence on Artificial Intelligence−Assisted Melanoma Diagnostics",
+        "section": "Discussion",
+        "method": "hybrid+rerank",
+        "score": 8.317304611206055,
+        "rerank_score": 8.317304611206055
+      },
+      {
+        "rank": 2,
+        "chunk_id": "research_literature/melanoma_prospective_evidence_on_artificial_intelligence_assi_pmc13019344::14",
+        "source_tier": "research_literature",
+        "title": "Prospective Evidence on Artificial Intelligence−Assisted Melanoma Diagnostics",
+        "section": "Discussion",
+        "method": "hybrid+rerank",
+        "score": 8.162276268005371,
+        "rerank_score": 8.162276268005371
+      },
+      {
+        "rank": 3,
+        "chunk_id": "research_literature/melanoma_prospective_evidence_on_artificial_intelligence_assi_pmc13019344::2",
+        "source_tier": "research_literature",
+        "title": "Prospective Evidence on Artificial Intelligence−Assisted Melanoma Diagnostics",
+        "section": "Abstract",
+        "method": "hybrid+rerank",
+        "score": 7.6341938972473145,
+        "rerank_score": 7.6341938972473145
+      }
+    ],
+    "sections_included": [
+      "research_literature"
+    ],
+    "tier_scores": {
+      "research_literature": 8.317304611206055
+    },
+    "rejected_tiers": {},
+    "gate_score": null
+  },
+  "latency": {
+    "total_s": 10.35,
+    "stages_ms": {
+      "decomposition_ms": 0.3,
+      "retrieval_ms": 1403.4,
+      "generation_ms": 8894.4,
+      "verification_ms": 50.5
+    }
+  },
+  "provider": "gemini",
+  "model": "gemini-flash-lite-latest",
+  "index_version": "857e37f9dd71bb68",
+  "run_at": "2026-11-18T19:53:24"
+}

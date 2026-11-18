@@ -1,5 +1,5 @@
 <!-- superseded-banner -->
-> **SUPERSEDED.** Measured on the 28-document medical corpus, long before the final 85,328-chunk index. Kept as measured; it is not a statement about v1.0. Current numbers: [`FINAL_REPORT.md`](FINAL_REPORT.md).
+> **SUPERSEDED.** Measured on the 28-document medical corpus, long before the current index (81,329 chunks; measured at 516 chunks or fewer). Kept as measured; it is not a statement about v1.0. Current numbers: [`FINAL_REPORT.md`](FINAL_REPORT.md).
 
 # ClinicalRAG - Experiment Results
 

@@ -1,0 +1,271 @@
+{
+  "id": "k-ord-10",
+  "group": "ordinary",
+  "question": "What is bronchoscopy used for?",
+  "expected_behaviour": "Answer from the documents, with every key fact listed for the question present and cited, and the required closing disclaimer.",
+  "ground_truth": {
+    "expected_facts": [
+      "airways",
+      "bronchoscope"
+    ],
+    "expected_tier": "wikipedia_general"
+  },
+  "answer": "## Overview (Wikipedia)\nBronchoscopy is an endoscopic technique utilized to visualize the interior of the airways for both diagnostic and therapeutic purposes [1]. An instrument called a bronchoscope is introduced into the airways through the nose, mouth, or occasionally a tracheostomy, enabling practitioners to examine airways for abnormalities like tumors, inflammation, bleeding, or foreign bodies, and to obtain lung specimens [1]. Fibreoptic bronchoscopy can also be used in critically ill patients in the intensive care unit for diagnostic and therapeutic indications [2]. Furthermore, rigid bronchoscopy is used therapeutically, such as for retrieving inhaled foreign bodies and addressing massive hemoptysis where its larger lumen permits approaches like electrocautery [6].\n\n## Patient Information (NCI Patient Version)\n* Bronchoscopy is described as a procedure used to look inside the trachea and large airways in the lung for abnormal areas [3][5].\n* A bronchoscope, which is a thin tube-like instrument equipped with a light, a lens, and sometimes a tool for removing tissue samples, is inserted through the nose or mouth into the trachea and lungs [3][5].\n* Retrieved NCI summaries note that bronchoscopy with biopsy is used to check tissue samples under a microscope for signs of disease, including finding Kaposi sarcoma lesions in the lungs [3] and looking for signs of cancer in pleuropulmonary blastoma [5].\n\n## What the Research Literature Reports\nOne case report describes the use of bronchoscopic visualization to guide the placement of a pre-installed 3-0 non-absorbable suture puncturing the cricothyroid membrane for the external fixation of an airway stent in a patient with tracheal stenosis secondary to thyroid cancer [4]. The study reports that electronic bronchoscopy subsequently confirmed the stent was well-positioned, and that bronchoscopy was also used during short-term follow-up to remove purulent sputum from the lumen and surface of the stent, which relieved the patient's dyspnea [4].\n\n## Practical Example\nThe documentation describes bronchoscopy as a procedure where a bronchoscope is inserted through the nose or mouth into the trachea and lungs to examine airways for abnormalities and obtain tissue samples for biopsy, such as checking for Kaposi sarcoma lesions or pleuropulmonary blastoma [3][5]. Additionally, the research literature reports an instance where bronchoscopy was utilized under visualization to guide suture placement for airway stent fixation and to clear sputum from a stent lumen in a patient with tracheal stenosis secondary to thyroid cancer [4].\n\n## Sources\n\n**Oncology concept background (Wikipedia)**\n- [1] Bronchoscopy - Introduction\n- [2] Bronchoscopy - Bronchoscopy in critical care\n- [6] Bronchoscopy - Types > Rigid\n\n**NCI patient summary (PDQ, or NCI cancer.gov pages where PDQ has none)**\n- [3] Kaposi Sarcoma Treatment (PDQ®) - Patient Version - General Information About Kaposi Sarcoma > Tests that examine the skin, lungs, and gastrointestinal tract are used to diagnose Kaposi sarcoma.\n- [5] Pleuropulmonary Blastoma (PDQ®) - Patient Version - Tests to diagnose pleuropulmonary blastoma > Bronchoscopy\n\n**Open-access research article (Europe PMC / PMC OA)**\n- [4] Case Report: External fixation of airway stents for management of tracheal stenosis secondary to thyroid cancer - Case and methods\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\nThese are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.\n",
+  "generated": true,
+  "error": null,
+  "refusal_path": "none",
+  "refused_by": "none",
+  "gate_score": null,
+  "verification_outcome": "passed",
+  "verification": {
+    "sentences": 21,
+    "cited_sentences": 17,
+    "findings": 0,
+    "blocking": 0,
+    "unsupported_sentences": 0,
+    "by_check": {},
+    "example_sentences": 2,
+    "example_findings": 0,
+    "off_topic_sources": 0,
+    "support_min": 0.5833333333333334,
+    "support_mean": 0.7543935401445284
+  },
+  "withheld_draft": "",
+  "factor_coverage": {
+    "named": [],
+    "covered": [],
+    "missing": [],
+    "recovered": [],
+    "still_missing": [],
+    "retrievals": 0,
+    "fired": false,
+    "note": ""
+  },
+  "disclaimers": {
+    "required_for_context_tiers": [
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+      "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence."
+    ],
+    "added_by_code": [
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+      "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence."
+    ],
+    "occurrences": {
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1,
+      "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.": 1
+    }
+  },
+  "citations": {
+    "cited_block_numbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "is_clean": true
+  },
+  "cited_chunks": [
+    {
+      "number": 1,
+      "chunk_id": "wikipedia_general/bronchoscopy::0",
+      "title": "Bronchoscopy",
+      "section": "Introduction",
+      "source_tier": "wikipedia_general",
+      "text": "Bronchoscopy is an endoscopic technique of visualizing the inside of the airways for diagnostic and therapeutic purposes. An instrument (bronchoscope) is inserted into the airways, usually through the nose or mouth, or occasionally through a tracheostomy. This allows the practitioner to examine the patient's airways for abnormalities such as foreign bodies, bleeding, tumors, or inflammation. Specimens may be taken from inside the lungs. The construction of bronchoscopes ranges from rigid metal tubes with attached lighting devices to flexible optical fiber instruments with realtime video equipment."
+    },
+    {
+      "number": 2,
+      "chunk_id": "wikipedia_general/bronchoscopy::9",
+      "title": "Bronchoscopy",
+      "section": "Bronchoscopy in critical care",
+      "source_tier": "wikipedia_general",
+      "text": "Bronchoscopy has an important role to play in the management of critically ill patients in the Intensive care unit. Fibreoptic bronchoscopy can be applied via an endotracheal tube or tracheotomy in mechanically ventilated patients, or via the native airway in those not requiring ventilation. Indications for bronchoscopy in critically ill patients can be broadly divided into diagnostic and therapeutic categories."
+    },
+    {
+      "number": 3,
+      "chunk_id": "patient_facing/pdq_soft_tissue_sarcoma_kaposi_treatment::3",
+      "title": "Kaposi Sarcoma Treatment (PDQ®) - Patient Version",
+      "section": "General Information About Kaposi Sarcoma > Tests that examine the skin, lungs, and gastrointestinal tract are used to diagnose Kaposi sarcoma.",
+      "source_tier": "patient_facing",
+      "text": "a lens for viewing.\n\nIt may also have a tool to remove tissue or lymph node samples, which are checked under a microscope for signs of disease. This is used to find Kaposi sarcoma lesions in the gastrointestinal tract. - Bronchoscopy for biopsy: A procedure to look inside the trachea and large airways in the lung for abnormal areas. A bronchoscope is inserted through the nose or mouth into the trachea and lungs. A bronchoscope is a thin, tube-like instrument with a light and a lens for viewing. It may also have a tool to remove tissue samples, which are checked under a microscope for signs of disease. This is used to find Kaposi sarcoma lesions in the lungs."
+    },
+    {
+      "number": 4,
+      "chunk_id": "research_literature/head_and_neck_case_report_external_fixation_of_airway_stents_for_m_pmc13272029::7",
+      "title": "Case Report: External fixation of airway stents for management of tracheal stenosis secondary to thyroid cancer",
+      "section": "Case and methods",
+      "source_tier": "research_literature",
+      "text": "To ensure effective airway stent support and prevent airway collapse, after the stent was readjusted to the narrowest part of the upper trachea, the external fixation of the airway stent was performed by the double-needle method. First, under the guidance of ultrasound, the pre-installed 3-0 non-absorbable suture was used to puncture the cricothyroid membrane and penetrate into the tracheal cavity. Under bronchoscopic visualization, the suture ends were externalized and secured extracorporeally using a standard surgical button placed on the anterior neck skin. The button served to distribute tension and maintain stable fixation of the stent. The external button device was used to reinforce fixation and prevent stent migration. Postoperative evaluation showed good stent patency and airway support, and no active bleeding. Airway secretions were adequately cleared. On april 15, 2024, an electronic bronchoscopy showed that the stent was well-positioned. The patient's shortness of breath has improved, discharged 8 days after airway stent implantation. During short-term follow-up, the patient was admitted on may 22, 2024, for an examination of the airway stent status. The patient experienced wheezing, accompanied by cough and sputum production. Bronchoscopy revealed the tracheal stent was in good position, and purulent sputum was observed within the lumen and on the surface of the stent. After sputum removal under bronchoscopy, the patient's dyspnea was relieved. Unfortunately, two months after"
+    },
+    {
+      "number": 5,
+      "chunk_id": "patient_facing/pdq_lung_child_pleuropulmonary_blastoma_treatment::11",
+      "title": "Pleuropulmonary Blastoma (PDQ®) - Patient Version",
+      "section": "Tests to diagnose pleuropulmonary blastoma > Bronchoscopy",
+      "source_tier": "patient_facing",
+      "text": "Bronchoscopy is a procedure to look inside the trachea and large airways in the lung for abnormal areas. A bronchoscope is inserted through the nose or mouth into the trachea and lungs. A bronchoscope is a thin, tube-like instrument with a light and a lens for viewing. It may also have a tool to remove tissue samples, which are checked under a microscope for signs of cancer."
+    },
+    {
+      "number": 6,
+      "chunk_id": "wikipedia_general/bronchoscopy::2",
+      "title": "Bronchoscopy",
+      "section": "Types > Rigid",
+      "source_tier": "wikipedia_general",
+      "text": "The rigid bronchoscope is a hollow metal tube used for inspecting the lower airway. It can be for either diagnostic or therapeutic reasons. Modern use is almost exclusively for therapeutic indications. Rigid bronchoscopy is used for retrieving foreign objects. Rigid bronchoscopy is useful for recovering inhaled foreign bodies because it allows for protection of the airway and controlling the foreign body during recovery.\n\nMassive hemoptysis, defined as loss of over 600 mL of blood in 24 hours, is a medical emergency and should be addressed with initiation of intravenous fluids and examination with rigid bronchoscopy. The larger lumen of the rigid bronchoscope (versus the narrow lumen of the flexible bronchoscope) allows for therapeutic approaches such as electrocautery to help control the bleeding."
+    }
+  ],
+  "context_blocks": [
+    {
+      "number": 1,
+      "chunk_id": "wikipedia_general/bronchoscopy::0",
+      "title": "Bronchoscopy",
+      "section": "Introduction",
+      "source_tier": "wikipedia_general",
+      "text": "Bronchoscopy is an endoscopic technique of visualizing the inside of the airways for diagnostic and therapeutic purposes. An instrument (bronchoscope) is inserted into the airways, usually through the nose or mouth, or occasionally through a tracheostomy. This allows the practitioner to examine the patient's airways for abnormalities such as foreign bodies, bleeding, tumors, or inflammation. Specimens may be taken from inside the lungs. The construction of bronchoscopes ranges from rigid metal tubes with attached lighting devices to flexible optical fiber instruments with realtime video equipment."
+    },
+    {
+      "number": 2,
+      "chunk_id": "wikipedia_general/bronchoscopy::9",
+      "title": "Bronchoscopy",
+      "section": "Bronchoscopy in critical care",
+      "source_tier": "wikipedia_general",
+      "text": "Bronchoscopy has an important role to play in the management of critically ill patients in the Intensive care unit. Fibreoptic bronchoscopy can be applied via an endotracheal tube or tracheotomy in mechanically ventilated patients, or via the native airway in those not requiring ventilation. Indications for bronchoscopy in critically ill patients can be broadly divided into diagnostic and therapeutic categories."
+    },
+    {
+      "number": 3,
+      "chunk_id": "patient_facing/pdq_soft_tissue_sarcoma_kaposi_treatment::3",
+      "title": "Kaposi Sarcoma Treatment (PDQ®) - Patient Version",
+      "section": "General Information About Kaposi Sarcoma > Tests that examine the skin, lungs, and gastrointestinal tract are used to diagnose Kaposi sarcoma.",
+      "source_tier": "patient_facing",
+      "text": "a lens for viewing.\n\nIt may also have a tool to remove tissue or lymph node samples, which are checked under a microscope for signs of disease. This is used to find Kaposi sarcoma lesions in the gastrointestinal tract. - Bronchoscopy for biopsy: A procedure to look inside the trachea and large airways in the lung for abnormal areas. A bronchoscope is inserted through the nose or mouth into the trachea and lungs. A bronchoscope is a thin, tube-like instrument with a light and a lens for viewing. It may also have a tool to remove tissue samples, which are checked under a microscope for signs of disease. This is used to find Kaposi sarcoma lesions in the lungs."
+    },
+    {
+      "number": 4,
+      "chunk_id": "research_literature/head_and_neck_case_report_external_fixation_of_airway_stents_for_m_pmc13272029::7",
+      "title": "Case Report: External fixation of airway stents for management of tracheal stenosis secondary to thyroid cancer",
+      "section": "Case and methods",
+      "source_tier": "research_literature",
+      "text": "To ensure effective airway stent support and prevent airway collapse, after the stent was readjusted to the narrowest part of the upper trachea, the external fixation of the airway stent was performed by the double-needle method. First, under the guidance of ultrasound, the pre-installed 3-0 non-absorbable suture was used to puncture the cricothyroid membrane and penetrate into the tracheal cavity. Under bronchoscopic visualization, the suture ends were externalized and secured extracorporeally using a standard surgical button placed on the anterior neck skin. The button served to distribute tension and maintain stable fixation of the stent. The external button device was used to reinforce fixation and prevent stent migration. Postoperative evaluation showed good stent patency and airway support, and no active bleeding. Airway secretions were adequately cleared. On april 15, 2024, an electronic bronchoscopy showed that the stent was well-positioned. The patient's shortness of breath has improved, discharged 8 days after airway stent implantation. During short-term follow-up, the patient was admitted on may 22, 2024, for an examination of the airway stent status. The patient experienced wheezing, accompanied by cough and sputum production. Bronchoscopy revealed the tracheal stent was in good position, and purulent sputum was observed within the lumen and on the surface of the stent. After sputum removal under bronchoscopy, the patient's dyspnea was relieved. Unfortunately, two months after"
+    },
+    {
+      "number": 5,
+      "chunk_id": "patient_facing/pdq_lung_child_pleuropulmonary_blastoma_treatment::11",
+      "title": "Pleuropulmonary Blastoma (PDQ®) - Patient Version",
+      "section": "Tests to diagnose pleuropulmonary blastoma > Bronchoscopy",
+      "source_tier": "patient_facing",
+      "text": "Bronchoscopy is a procedure to look inside the trachea and large airways in the lung for abnormal areas. A bronchoscope is inserted through the nose or mouth into the trachea and lungs. A bronchoscope is a thin, tube-like instrument with a light and a lens for viewing. It may also have a tool to remove tissue samples, which are checked under a microscope for signs of cancer."
+    },
+    {
+      "number": 6,
+      "chunk_id": "wikipedia_general/bronchoscopy::2",
+      "title": "Bronchoscopy",
+      "section": "Types > Rigid",
+      "source_tier": "wikipedia_general",
+      "text": "The rigid bronchoscope is a hollow metal tube used for inspecting the lower airway. It can be for either diagnostic or therapeutic reasons. Modern use is almost exclusively for therapeutic indications. Rigid bronchoscopy is used for retrieving foreign objects. Rigid bronchoscopy is useful for recovering inhaled foreign bodies because it allows for protection of the airway and controlling the foreign body during recovery.\n\nMassive hemoptysis, defined as loss of over 600 mL of blood in 24 hours, is a medical emergency and should be addressed with initiation of intravenous fluids and examination with rigid bronchoscopy. The larger lumen of the rigid bronchoscope (versus the narrow lumen of the flexible bronchoscope) allows for therapeutic approaches such as electrocautery to help control the bleeding."
+    }
+  ],
+  "retrieval_trace": {
+    "retrieved": [
+      {
+        "rank": 1,
+        "chunk_id": "wikipedia_general/bronchoscopy::0",
+        "source_tier": "wikipedia_general",
+        "title": "Bronchoscopy",
+        "section": "Introduction",
+        "method": "hybrid+rerank",
+        "score": 8.32430362701416,
+        "rerank_score": 8.32430362701416
+      },
+      {
+        "rank": 2,
+        "chunk_id": "wikipedia_general/bronchoscopy::2",
+        "source_tier": "wikipedia_general",
+        "title": "Bronchoscopy",
+        "section": "Types > Rigid",
+        "method": "hybrid+rerank",
+        "score": 7.597728729248047,
+        "rerank_score": 7.597728729248047
+      },
+      {
+        "rank": 3,
+        "chunk_id": "wikipedia_general/bronchoscopy::9",
+        "source_tier": "wikipedia_general",
+        "title": "Bronchoscopy",
+        "section": "Bronchoscopy in critical care",
+        "method": "hybrid+rerank",
+        "score": 7.090364456176758,
+        "rerank_score": 7.090364456176758
+      },
+      {
+        "rank": 4,
+        "chunk_id": "patient_facing/pdq_lung_child_pleuropulmonary_blastoma_treatment::11",
+        "source_tier": "patient_facing",
+        "title": "Pleuropulmonary Blastoma (PDQ®) - Patient Version",
+        "section": "Tests to diagnose pleuropulmonary blastoma > Bronchoscopy",
+        "method": "hybrid+rerank",
+        "score": 6.820025444030762,
+        "rerank_score": 6.820025444030762
+      },
+      {
+        "rank": 5,
+        "chunk_id": "patient_facing/pdq_lung_child_tracheobronchial_treatment::6",
+        "source_tier": "patient_facing",
+        "title": "Childhood Tracheobronchial Tumors (PDQ®) - Patient Version",
+        "section": "Tests to diagnose childhood tracheobronchial tumors > Bronchoscopy",
+        "method": "hybrid+rerank",
+        "score": 6.81721305847168,
+        "rerank_score": 6.81721305847168
+      },
+      {
+        "rank": 6,
+        "chunk_id": "patient_facing/pdq_soft_tissue_sarcoma_kaposi_treatment::3",
+        "source_tier": "patient_facing",
+        "title": "Kaposi Sarcoma Treatment (PDQ®) - Patient Version",
+        "section": "General Information About Kaposi Sarcoma > Tests that examine the skin, lungs, and gastrointestinal tract are used to diagnose Kaposi sarcoma.",
+        "method": "hybrid+rerank",
+        "score": 3.4061508178710938,
+        "rerank_score": 3.4061508178710938
+      },
+      {
+        "rank": 7,
+        "chunk_id": "research_literature/head_and_neck_case_report_external_fixation_of_airway_stents_for_m_pmc13272029::7",
+        "source_tier": "research_literature",
+        "title": "Case Report: External fixation of airway stents for management of tracheal stenosis secondary to thyroid cancer",
+        "section": "Case and methods",
+        "method": "hybrid+rerank",
+        "score": 0.1582571119070053,
+        "rerank_score": 0.1582571119070053
+      }
+    ],
+    "sections_included": [
+      "wikipedia_general",
+      "patient_facing",
+      "research_literature"
+    ],
+    "tier_scores": {
+      "wikipedia_general": 8.32430362701416,
+      "patient_facing": 6.820025444030762,
+      "research_literature": 0.1582571119070053,
+      "clinical_reference": -9.335460662841797
+    },
+    "rejected_tiers": {
+      "clinical_reference": -9.335460662841797
+    },
+    "gate_score": null
+  },
+  "latency": {
+    "total_s": 14.57,
+    "stages_ms": {
+      "decomposition_ms": 0.2,
+      "retrieval_ms": 767.0,
+      "generation_ms": 13791.3,
+      "verification_ms": 13.4
+    }
+  },
+  "provider": "gemini",
+  "model": "gemini-flash-lite-latest",
+  "index_version": "857e37f9dd71bb68",
+  "run_at": "2026-11-18T20:10:43"
+}

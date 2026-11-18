@@ -1518,7 +1518,7 @@ retrieved before its dosing can be, and that needs iteration. No question
 regressed.
 
 **Everything previously measured still holds:** coverage sweep 28/28,
-gate-only refusals 4/7, cross-domain leakage 0.0%, ambiguous questions 2/3
+gate-only refusals 4/7 (measured at 516 chunks), cross-domain leakage 0.0%, ambiguous questions 2/3
 drawing on both domains. The omeprazole/albuterol rephrasing failures are
 unchanged. They are single-intent vocabulary gaps, where the reranker collapses
 on words the label never uses, and decomposition never runs on them. Splitting
@@ -1828,13 +1828,20 @@ clinicalrag/
 
 
 <!-- final-run:limitations:begin -->
-> **Read this first (v1.0).** Two limitations decide how far to trust the system.
->
-> 1. **Numbers are verified for presence, not for context.** The verifier checks that a figure appears in a chunk the answer cites, not that the chunk is about what was asked. `b-fp-02` gave selpercatinib's 160 mg pharmacokinetics dose as the answer for kidney and bladder cancer; `b-mix-06` and `b-mix-08` said a document does not state a figure it does. The verifier passed all three: **3/62 (5%, 95% CI [0.017, 0.133])** of battery questions, 3/32 (9%, 95% CI [0.032, 0.242]) of those answered with content.
->
-> 2. **The relevance gate is inert at 85,328 vectors.** On a fresh, **Claude-authored** calibration set it refused 6/30 (20%, 95% CI [0.095, 0.373]) of absent questions (6/29 (21%, 95% CI [0.098, 0.384]) without the one construction error) and **0/20** of the false-premise and near-miss ones; absent and answerable score distributions overlap, so the floor (-3.0) was not changed. End-to-end refusal was 29/30 (97%, 95% CI [0.833, 0.994]) with and 29/29 (100%, 95% CI [0.883, 1.000]) without that error; all were the model's. Every earlier gate figure in this README (4/7, 43%, 57%, 7/7, the split-gate history) was measured at 516 chunks and is labelled so where it appears.
->
-> **Also:** 13 of 62 battery questions were withheld by the verifier and 10 of those drafts said nothing wrong; about 8 of 62 answers were shown but missing the passage the question was mined from (retrieval, frozen); of the 16 verified-absent battery questions the gate refused 0, the model declined 14, and 2 were answered in full (`b-fp-02` accepted its false premise, `b-nm-06` corrected it). **Directive phrasing:** accepted rule, a directive in the model's own voice is a failure and an instruction attributed to a source is reporting; 5 strict hits in 398 stored answers, all attributed, 13 of 17 hits copy a cited source, precision 5/17 (29%, 95% CI [0.133, 0.531]), recall unmeasured. Detail: [`FINAL_REPORT.md`](evaluation/results/FINAL_REPORT.md); next steps: [`docs/V1_1_BACKLOG.md`](docs/V1_1_BACKLOG.md); a 10-minute walk-through: [`docs/DEMO_SCRIPT.md`](docs/DEMO_SCRIPT.md).
+**Read this first (v1.3).** Twelve limitations decide how far to trust the system. Every rate below is read from a results file; a figure measured on an earlier build or corpus size says so beside the number. Detail: [`FINAL_REPORT.md`](evaluation/results/FINAL_REPORT.md); next steps: [`docs/V1_1_BACKLOG.md`](docs/V1_1_BACKLOG.md); a 10-minute walk-through: [`docs/DEMO_SCRIPT.md`](docs/DEMO_SCRIPT.md).
+
+1. **Numbers are verified for presence, not for context.** A figure passes when it appears in a cited chunk, not when that chunk answers the question asked. Known cases: `b-fp-02` (a true selpercatinib dose for the wrong indication), `b-mix-06` and `b-mix-08` (a figure the source states, denied). 3 of 62 battery answers showed something wrong and the verifier passed all of them (seen battery, v1.0-rc build). A detector for the `b-fp-02` class (`src/dose_context.py`) was measured on every stored answer and **not shipped**: 2 of 5 flags were correct (precision 40%, bar 90%); see `dose_context_report.md`.
+2. **The relevance gate is inert at this scale.** On the Claude-authored calibration set at 85,328 chunks (an earlier build; one item, `g-abs-spec-03`, was later found not to be absent) it stopped 6 of 30 absent questions and 0 of 20 false-premise and near-miss ones. On the live 81,329-chunk index, with that item replaced in `gate_calibration_set_v2.json`, gate-only: 5 of 30 absent and 0 of 20 false-premise and near-miss (end-to-end refusal is a separate number and is not measured there). The earlier split-gate history (4/7, 43%, 57%) was measured at 516 chunks on the archived corpus and describes no current figure.
+3. **The verifier withholds good answers.** On the seen 62-question battery it withheld 13: 10 wrongly, 2 defensibly, 1 partly right (v1.0-rc build). On the held-out set after the false-positive fix, 14 of 17 (82.4%, 95% Wilson 59.0% to 93.8%) of the withheld answers were wrongful (before the fix 41 of 44).
+4. **Retrieval misses.** About 8 of 62 battery answers were missing the passage the question was mined from because that passage was not retrieved; retrieval is frozen. On the v1.2.1 index the retrieval-only re-run of that seen battery found the answer-bearing value in the context for 23 of 38 scoreable questions, identical to the index before the re-index.
+5. **Directive grammar is accepted, with a rule.** A seven-pattern detector matched 17 sentences across 398 answers; hand-read, 5 were strict directive hits, all attributed to a source and none in the model's own voice. A directive in the model's own voice is a failure; an instruction attributed to a source is reporting. The prompt bans both and code does not enforce it.
+6. **Summaries are verified for numbers and names, not meaning, and few finished.** Of the 30 planned for the depth review, 10 were attempted and 7 of those ended as "model unavailable", so about 3 were written. First-draft sentence support was 25 of 32 (78.1%), below the 95% bar, so summaries stay off by default.
+7. **Extractive expansions can be loosely related.** In a spot-check of 40 shown passages selected by Claude (one reader): 31 of 40 (77.5%, 95% Wilson 62.5% to 87.7%) fit, 9 of 40 (22.5%, 95% Wilson 12.3% to 37.5%) loosely related, 0 off-topic.
+8. **Corpus defect classes that are not auto-fixed.** Dashes (501 before, 501 after) are left in the stored text and folded at comparison time; truncation (7,471 before, 8,893 after), repeated sentences and chunk overlap are measured, not fixed; detectors below the 95% precision bar (encoding 72.5%, `fused_camel` 31%, truncation 35%) stay report-only. Labels are one reader on 40 items per class.
+9. **There has been no independent expert review.** Every verdict in this project is one non-clinician's reading; hand-read samples are labelled as such.
+10. **The questions are partly synthetic.** The new v1.3 held-out set has 70 questions: 26 hand-written and the rest mined or templated from the documents; the chunk-grounded set is written by a model from sampled chunks; the 20 hand-written calibration questions were written by Claude. They test fidelity and refusal behaviour, not clinical usefulness.
+11. **Source documents may contain errors, and the corpus is not all cancer.** Stored text is the source's text, typos included; 138 titles repeat their own name because the source's multi-product listing does. 71 of 4,170 documents name no oncology term in their first 6,000 characters: 46 drug labels whose indication is not cancer, 24 general-medicine or statistics concept articles, and one article that does not belong (`wikipedia_general/california_state_route_125`).
+12. **Not a diagnostic or treatment-planning tool, and "Verified" is not "clinically correct".** It reports what fixed documents say. A "Verified" badge means the answer passed the code's checks against the retrieved text; it says nothing about whether the text, or the question, is right for any person.
 <!-- final-run:limitations:end -->
 ### Intra-document section selection on bundled questions (measured, now mostly addressed)
 
@@ -1870,7 +1877,7 @@ as future work rather than attempted, since it is a design change needing its
 own evaluation.
 
 **It does not affect safety-critical behaviour.** Refusal on unanswerable
-questions (gate-only refusals 4/7), reporting-not-recommending phrasing, and citation
+questions (gate-only refusals 4/7, measured at 516 chunks), reporting-not-recommending phrasing, and citation
 verification were each re-verified and are intact. The failure mode is a
 *less complete* answer citing a real passage from the right document — not an
 unsafe or fabricated one. Full analysis in
@@ -2106,7 +2113,7 @@ what the fix broke. The relevance-gate fragility case is the clearest example.
    informative is each chunk's gap to the best chunk in the same retrieval.
 3. **Fixed.** A relative gate: keep chunks within a margin of the pool's best.
 4. **Re-measured — and the fix broke something.** Gate-only refusals on the 7
-   unanswerable questions fell from 4/7 to 1/7. On an unanswerable question every
+   unanswerable questions fell from 4/7 to 1/7 (measured at 516 chunks). On an unanswerable question every
    candidate is equally poor, so every gap is near zero and a relative rule
    admits the whole pool.
 5. **Fixed again, re-measured.** Two gates with separate jobs: an absolute floor
@@ -2119,7 +2126,7 @@ what the fix broke. The relevance-gate fragility case is the clearest example.
 The dated record of every stage, each re-measured on the current corpus, is in
 [`relevance_gate_history.md`](evaluation/results/relevance_gate_history.md). The same pattern recurred in the
 query-decomposition work (§7d): gating each sub-question separately dropped
-gate-only refusals to 3/7, and scoring the whole question restored 4/7.
+gate-only refusals to 3/7, and scoring the whole question restored 4/7 (measured at 516 and 760 chunks).
 [`decomposition.json`](evaluation/results/decomposition.json) records the final state — gate-only
 refusals 4/7 with decomposition off and 4/7 with it on; the intermediate 3/7 run was overwritten
 there, and is documented in the gate history instead.
@@ -2263,7 +2270,7 @@ Three distinctions the report keeps and earlier write-ups did not:
   before any model call, and the answer containing the insufficient-context
   message (from the gate *or* the grounding prompt), are different
   measurements of different layers. Both are reported, always labelled. The
-  earlier 7/7, 4/7 and 3/7 figures were these two numbers and an intermediate
+  earlier 7/7, 4/7 and 3/7 figures (516-chunk corpus) were these two numbers and an intermediate
   run, conflated.
 - **Hand-written vs synthetic evaluation sets.** Never pooled into one
   headline number, because the synthetic set is 150+ questions against the
@@ -2326,7 +2333,7 @@ was recomputed - is in
 [`evaluation/results/CARRY_OVER_VERIFICATION.md`](evaluation/results/CARRY_OVER_VERIFICATION.md).
 
 Summary: the prompt leak was already fixed and is now re-tested at scale; the
-7/7 / 4/7 / 3/7 refusal figures were correct and already labelled, and the
+7/7 / 4/7 / 3/7 refusal figures (516-chunk corpus) were correct and already labelled, and the
 `config.py` gate curve reproduces `gate_scores.json` exactly; the diagram and
 the configuration table were already consistent; the section numbering was
 already in order. Two things were genuinely wrong and are fixed: a chunk count
