@@ -60,10 +60,29 @@ def replace_block(text: str, tag: str, content: str, anchor: str | None = None) 
     return text.replace(anchor, block + "\n\n" + anchor, 1)
 
 
+def v13_status() -> str:
+    import json
+
+    d = json.loads((ROOT / "evaluation" / "results" / "v13_summary.json").read_text(encoding="utf-8"))
+
+    def c(x: dict) -> str:
+        return f"{x['k']}/{x['n']} ({x['rate'] * 100:.1f}%) [{x['wilson95'][0] * 100:.1f}%, {x['wilson95'][1] * 100:.1f}%]"
+
+    s, h = d["seen_battery_rerun"], d["heldout_v13"]
+    return ("> **v1.3: final close-out.** Index `" + d["index_version"] + "`, {:,} chunks. Re-run of the seen 62-question battery (not an unseen test): **".format(d["chunks"])
+            + c(s["pass"]) + "** of the " + str(s["judged"]) + " answers the provider completed passed (" + str(s["run_incomplete"]) + " run incomplete, never scored as passes). "
+            "New partly-synthetic held-out set of 70 questions, committed before it ran: **" + c(h["pass"]) + "** of " + str(h["judged"]) + " judged (" + str(h["run_incomplete"]) + " run incomplete). "
+            "Synthetic chunk-grounded set (retrieval only, model-written questions): source chunk in the top 5 for " + d["synthetic_chunk_hit_at_5"] + ". "
+            "One reader judged everything; the answers passed on a mechanical rule were not individually read. "
+            "Details, the twelve limitations and the failures in full: [`STAGE_E_REPORT.md`](evaluation/results/STAGE_E_REPORT.md), "
+            "[`FINAL_REPORT.md`](evaluation/results/FINAL_REPORT.md), [`DIFFERENTIATION_REPORT.md`](evaluation/results/DIFFERENTIATION_REPORT.md).")
+
+
 def build() -> str:
     text = README.read_text(encoding="utf-8")
     nl = "\r\n" if "\r\n" in text else "\n"
     text = text.replace("\r\n", "\n")
+    text = replace_block(text, "v13-status", v13_status(), anchor="<!-- v121:status:begin -->")
     text = replace_block(text, "diff-evidence", evidence_block(), anchor="## 2. Architecture")
     text = replace_block(text, "diff-s12", render(SECTION_12), anchor="This project is not a research contribution and does not claim to outperform")
     return text.replace("\n", nl)

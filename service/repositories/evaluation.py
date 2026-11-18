@@ -99,6 +99,11 @@ KNOWN_RUNS: dict[str, tuple[str, str, str]] = {
         "safety",
         "v1.2: held-out battery, written and committed before any run",
     ),
+    "v13-final": (
+        "v13_summary.json",
+        "corpus",
+        "v1.3: final evaluation on the v1.2.1 index (seen-battery re-run, new held-out set, synthetic set), one reader",
+    ),
     "v121-reindex": (
         "v121_summary.json",
         "corpus",
@@ -271,6 +276,10 @@ def _headline(run_id: str, payload: dict[str, Any]) -> str | None:
             return (f"{w.get('removed'):,} words removed, {w.get('inserted'):,} inserted across "
                     f"{w.get('documents_compared'):,} documents; {payload.get('regression', {}).get('lost')} of "
                     f"{payload.get('regression', {}).get('previously_retrievable')} retrievable questions lost")
+        if run_id == "v13-final":
+            a, b = payload["seen_battery_rerun"], payload["heldout_v13"]
+            return (f"seen battery re-run {a['pass']['k']} of {a['judged']} judged passed ({a['run_incomplete']} run incomplete); "
+                    f"new held-out set {b['pass']['k']} of {b['judged']} judged passed ({b['run_incomplete']} run incomplete), partly synthetic")
         if run_id == "v121-reindex":
             r = payload["regression"]
             o = payload["retrieval_only"]

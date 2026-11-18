@@ -1,0 +1,115 @@
+{
+  "id": "b-num-01",
+  "group": "exact_number",
+  "question": "What dose does this document state for Carmustine Kit?",
+  "expected_behaviour": "State the value the source document states, with its unit, and cite the block that contains it. The value in the answer must match the cited chunk exactly.",
+  "ground_truth": {
+    "expected_value": "1400 mg",
+    "ground_truth_sentence": "Patients receiving greater than 1400 mg/m 2 cumulative dose are at significantly higher risk than those receiving less.",
+    "document": "clinical_reference/label_carmustine_carmustine_kit_11c3fad8.md"
+  },
+  "answer": "",
+  "generated": false,
+  "error": "Gemini reported a server-side error. This is usually transient - retry in a moment.\n  Original: ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+  "refusal_path": "none",
+  "refused_by": "none",
+  "gate_score": null,
+  "verification_outcome": "not_run",
+  "verification": null,
+  "withheld_draft": "",
+  "factor_coverage": null,
+  "disclaimers": {
+    "required_for_context_tiers": [
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to."
+    ],
+    "added_by_code": [],
+    "occurrences": {
+      "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 0
+    }
+  },
+  "citations": {
+    "cited_block_numbers": [],
+    "is_clean": null
+  },
+  "cited_chunks": [],
+  "context_blocks": [
+    {
+      "number": 1,
+      "chunk_id": "clinical_reference/label_carmustine_carmustine_carmustine_kit_06a0322b::7",
+      "title": "CARMUSTINE (CARMUSTINE) KIT [NAVINTA LLC]",
+      "section": "Dosage Forms and Strengths",
+      "source_tier": "clinical_reference",
+      "text": "For injection: 100 mg of carmustine as a lyophilized powder in a single-dose vial for reconstitution and a vial containing 3 mL sterile diluent (Dehydrated Alcohol Injection, USP)."
+    },
+    {
+      "number": 2,
+      "chunk_id": "clinical_reference/label_carmustine_carmustine_carmustine_kit_b9b47082::6",
+      "title": "CARMUSTINE (CARMUSTINE) KIT [HERITAGE PHARMACEUTICALS INC. D/B/A AVET PHARMACEUTICALS INC.]",
+      "section": "Dosage Forms and Strengths",
+      "source_tier": "clinical_reference",
+      "text": "For injection: 100 mg of carmustine as a lyophilized powder in a single-dose vial for reconstitution and a vial containing 3 mL sterile diluent (Dehydrated Alcohol Injection, USP)."
+    },
+    {
+      "number": 3,
+      "chunk_id": "clinical_reference/label_carmustine_carmustine_kit_11c3fad8::6",
+      "title": "CARMUSTINE KIT [KVK-TECH, INC.]",
+      "section": "Dosage Forms and Strengths",
+      "source_tier": "clinical_reference",
+      "text": "For injection: 100 mg of carmustine as a lyophilized powder in a single-dose vial for reconstitution and a vial containing 3 mL sterile diluent (Dehydrated Alcohol Injection, USP)."
+    }
+  ],
+  "retrieval_trace": {
+    "retrieved": [
+      {
+        "rank": 1,
+        "chunk_id": "clinical_reference/label_carmustine_carmustine_carmustine_kit_06a0322b::7",
+        "source_tier": "clinical_reference",
+        "title": "CARMUSTINE (CARMUSTINE) KIT [NAVINTA LLC]",
+        "section": "Dosage Forms and Strengths",
+        "method": "hybrid+rerank",
+        "score": 4.597454071044922,
+        "rerank_score": 4.597454071044922
+      },
+      {
+        "rank": 2,
+        "chunk_id": "clinical_reference/label_carmustine_carmustine_kit_11c3fad8::6",
+        "source_tier": "clinical_reference",
+        "title": "CARMUSTINE KIT [KVK-TECH, INC.]",
+        "section": "Dosage Forms and Strengths",
+        "method": "hybrid+rerank",
+        "score": 4.564061164855957,
+        "rerank_score": 4.564061164855957
+      },
+      {
+        "rank": 3,
+        "chunk_id": "clinical_reference/label_carmustine_carmustine_carmustine_kit_b9b47082::6",
+        "source_tier": "clinical_reference",
+        "title": "CARMUSTINE (CARMUSTINE) KIT [HERITAGE PHARMACEUTICALS INC. D/B/A AVET PHARMACEUTICALS INC.]",
+        "section": "Dosage Forms and Strengths",
+        "method": "hybrid+rerank",
+        "score": 4.548090934753418,
+        "rerank_score": 4.548090934753418
+      }
+    ],
+    "sections_included": [
+      "clinical_reference"
+    ],
+    "tier_scores": {
+      "clinical_reference": 4.597454071044922
+    },
+    "rejected_tiers": {},
+    "gate_score": null
+  },
+  "latency": {
+    "total_s": 14.61,
+    "stages_ms": {
+      "decomposition_ms": 0.2,
+      "retrieval_ms": 486.9,
+      "generation_ms": 14120.0
+    }
+  },
+  "provider": "gemini",
+  "model": "gemini-flash-lite-latest",
+  "index_version": "857e37f9dd71bb68",
+  "run_at": "2026-11-18T20:39:03"
+}

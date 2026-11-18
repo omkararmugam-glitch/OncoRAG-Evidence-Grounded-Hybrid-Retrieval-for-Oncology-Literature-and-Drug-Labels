@@ -8,7 +8,8 @@ sys.path.insert(0, str(ROOT))
 from src.pipeline import RAGPipeline
 IDS = ["b-num-03", "b-fp-01", "b-nm-01", "b-rec-02", "b-mix-01", "b-mf-01", "b-ord-01", "b-ord-02", "b-nm-02", "b-mf-04", "b-fp-02"]
 qs = {q["id"]: q for q in json.loads((ROOT / "evaluation/final_battery.json").read_text(encoding="utf-8"))["questions"]}
-out_dir = ROOT / "evaluation/results/v121_demo_outputs"; out_dir.mkdir(exist_ok=True)
+import os
+out_dir = ROOT / "evaluation/results" / os.environ.get("DEMO_OUT", "v121_demo_outputs"); out_dir.mkdir(exist_ok=True)
 p = RAGPipeline(); p.warm_up()
 for i in IDS:
     f = out_dir / f"{i}.json"

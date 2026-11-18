@@ -2,7 +2,7 @@
 
 All commands run from the `clinicalrag` folder. Windows PowerShell shown; Python 3.11 or 3.12.
 
-> **Python on this machine.** `.venv\Scripts\python.exe` could not load `faiss` here (a Windows Application Control policy blocks its DLL). Every v1.2.1 measurement was run with the system Python 3.12 (`C:\Users\Omkar\AppData\Local\Programs\Python\Python312\python.exe`). On another machine, use your own environment with `requirements.txt` installed.
+> **Python on this machine.** A Windows Application Control policy blocks the `faiss` DLL for one interpreter at a time: during v1.2.1 it blocked `.venv\Scripts\python.exe` and the system Python 3.12 ran everything; during the v1.3 close-out it blocked the system Python 3.12 and `.venv` ran everything. Check with `python -c "import faiss"` and use whichever interpreter imports it; nothing in the code depends on which. Scripts that use f-strings with backslashes (`scripts/title_issues.py`) need Python 3.12.
 
 ## Build the index
 ```powershell
