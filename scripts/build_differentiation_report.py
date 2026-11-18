@@ -119,7 +119,11 @@ def main() -> int:
           "Section 3b gives each arm every answer it did generate, over different question sets, and should not be compared across columns.", "",
           "### 3a. Paired: only questions every arm answered", ""] + answers_table(paired["arms"]) + [
           "", "### 3b. Every generated answer, per arm (different question sets per column)", ""] + answers_table(arms) + [
-          "", "**Caution on the unsupported-sentence rows.** That check is strict and lexical: it flags a paraphrase, a sentence that merges "
+          "", "**Correction note.** The first version of this report used a decline detector that read the standard closing notice (which says the system "
+          "does not have access to the clinical picture) and a denial of the question's own fabricated figure as declines. That inflated the 'declined' counts "
+          "for arms C and D. The detector now counts an answer as a decline only when it opens with the refusal sentence or its first sentence says the "
+          "documentation lacks the information (tests in `tests/test_baseline_arms.py`); every table here was regenerated with it.", "",
+          "**Caution on the unsupported-sentence rows.** That check is strict and lexical: it flags a paraphrase, a sentence that merges "
           "two passages, and a heading-like line, and it flags a large share of this system's own answers even though its verifier passed them. "
           "It measures distance from the context wording, not whether a sentence is false. Treat the row as a noisy screen, not as a rate of "
           "unsupported claims, and wait for the blind labels.", "",

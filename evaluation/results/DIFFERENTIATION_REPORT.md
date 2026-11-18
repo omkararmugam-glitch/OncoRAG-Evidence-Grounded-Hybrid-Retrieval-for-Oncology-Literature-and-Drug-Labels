@@ -76,6 +76,8 @@ The provider returned server errors for part of the run, so some arm-question pa
 - Required closing notice present (where one is required): arm A is lower than arm D; the intervals do not overlap.
 - Unsupported sentences: no difference shown: the intervals overlap.
 
+**Correction note.** The first version of this report used a decline detector that read the standard closing notice (which says the system does not have access to the clinical picture) and a denial of the question's own fabricated figure as declines. That inflated the 'declined' counts for arms C and D. The detector now counts an answer as a decline only when it opens with the refusal sentence or its first sentence says the documentation lacks the information (tests in `tests/test_baseline_arms.py`); every table here was regenerated with it.
+
 **Caution on the unsupported-sentence rows.** That check is strict and lexical: it flags a paraphrase, a sentence that merges two passages, and a heading-like line, and it flags a large share of this system's own answers even though its verifier passed them. It measures distance from the context wording, not whether a sentence is false. Treat the row as a noisy screen, not as a rate of unsupported claims, and wait for the blind labels.
 
 How the checks work: a number counts as a mismatch when it appears in none of the context chunks; a sentence is unsupported when no span of up to three consecutive context sentences holds 60% of its content words and every number, drug, gene symbol and stage in it; a decline is recognised by a phrase pattern (a heuristic). Arms A and B have no closing notices by construction, so their notice figure is a property of the baseline, not a failure of the model.
