@@ -188,29 +188,6 @@ figures are judged by one reader plus automated checks.
 
 ---
 
-## 5. Limitations
-
-Stated first because they are the most useful part of the evidence.
-
-1. **Numbers are verified for presence, not for context.** A real number can be attached to
-   the wrong indication and still pass (`b-fp-02`, `b-mix-06`, `b-mix-08`). A detector for
-   this was measured (2 of 5 flags correct against a 90% bar) and is not shipped.
-2. **The relevance gate does not separate answerable from absent questions at this scale.**
-   It caught 5 of 30 absent questions and 0 of 20 near-miss or false-premise ones. Refusal
-   depends on the model. Earlier gate figures (4 of 7) were measured at 516 chunks.
-3. **The verifier withholds some correct answers.** Wrongful withholding is its main cost.
-4. **Retrieval misses** occur on some exact-number and multi-factor questions.
-5. **Directive grammar** in a cited source can be reported in attributed form. A directive
-   in the model's own voice counts as a failure. Strict hits were 5 of 398 answers.
-6. **Expanded passages can be loosely related** when the gate does not filter them.
-7. **Summaries** are verified for numbers and names, not meaning. They are off by default.
-8. **Corpus classes not auto-fixed:** some boilerplate, encoding and unit-spacing artefacts.
-   71 documents name no oncology term early in the text and one does not belong.
-9. **No independent expert review.** Questions are partly synthetic and partly
-   written by the builder.
-10. **Source documents may contain errors**, and the system reproduces them faithfully.
-11. **Free-tier LLM quota** limits batch evaluation and cannot sustain real traffic.
-12. **Not a diagnostic or treatment-planning tool.**
 
 ### How this compares to published work
 
