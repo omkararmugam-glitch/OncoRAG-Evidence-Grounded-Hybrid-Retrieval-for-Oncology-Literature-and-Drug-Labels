@@ -45,8 +45,9 @@ RUN python -m venv /opt/venv \
       "torch==2.6.0" \
  && /opt/venv/bin/pip install -r requirements-service.txt
 
-# ---------------------------------------------------------------- runtime
-FROM python:3.11-slim-bookworm AS runtime
+# ---------------------------------------------------------------- base
+# Everything the service needs. `runtime` (last, so it is the default) is exactly this.
+FROM python:3.11-slim-bookworm AS base
 
 ENV PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1 \
@@ -84,6 +85,7 @@ WORKDIR /app
 # the fetchers are NOT in the image: the first two are mounted data, the rest
 # are development tooling that has no business in a serving container.
 COPY --chown=console:console src/ ./src/
+COPY --chown=console:console rag/ ./rag/
 COPY --chown=console:console service/ ./service/
 COPY --chown=console:console alembic.ini ./
 COPY --chown=console:console migrations/ ./migrations/
@@ -108,3 +110,19 @@ CMD ["uvicorn", "service.main:app", \
      "--workers", "1", \
      "--log-config", "service/logging_uvicorn.json", \
      "--timeout-keep-alive", "65"]
+
+# ---------------------------------------------------------------- demo
+# docker-compose.demo.yml only: a small public-domain corpus (demo/corpus.txt) indexed at build time.
+# The build downloads the two retrieval models, so it needs a network connection once.
+FROM base AS demo
+ENV DOCUMENTS_DIR=/app/demo_data/documents \
+    INDEX_DIR=/app/demo_data/indexes
+COPY --chown=console:console scripts/build_index.py scripts/build_demo_corpus.py ./scripts/
+COPY --chown=console:console demo/corpus.txt ./demo/
+RUN --mount=type=bind,source=data/documents,target=/tmp/documents \
+    python scripts/build_demo_corpus.py --source /tmp/documents --out /app/demo_data/documents \
+ && python scripts/build_index.py --no-per-document \
+ && python -c "from sentence_transformers import CrossEncoder; CrossEncoder('cross-encoder/ms-marco-MiniLM-L-6-v2')"
+
+# ---------------------------------------------------------------- runtime
+FROM base AS runtime

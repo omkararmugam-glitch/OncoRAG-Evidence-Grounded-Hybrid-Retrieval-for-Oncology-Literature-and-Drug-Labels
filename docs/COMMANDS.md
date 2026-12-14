@@ -69,3 +69,19 @@ robocopy data\cache   "$dest\cache"   /E
 Get-ChildItem -Recurse "$dest\indexes" | Get-FileHash -Algorithm SHA256 | Export-Csv "$dest\indexes.sha256.csv"
 ```
 Restore by copying the folders back into `data\` and running `python scripts/index_integrity.py`. `data\documents` is tracked in git and `data\indexes_v121pre` holds the pre-v1.2.1 index (index `c205d7ed539561b6`) if a rollback is needed: copy it over `data\indexes`.
+
+## Demo stack (no API key, small public-domain corpus)
+```powershell
+docker compose -f docker-compose.demo.yml up --build                  # retrieval only
+docker compose -f docker-compose.demo.yml --profile llm up --build    # with a local model (about 2 GB download)
+```
+Then open http://localhost:8080. The corpus is listed in `demo/corpus.txt`; the index is built inside the image.
+
+## Fine-tuned reranker (opt-in)
+```powershell
+python scripts/finetune_reranker.py data    # needs Ollama with qwen2.5:3b
+python scripts/finetune_reranker.py check   # leakage check
+python scripts/finetune_reranker.py train   # CPU, or a free Colab GPU: clone, pip install -r requirements.txt, run this line
+python scripts/finetune_reranker.py eval
+$env:RERANKER="finetuned"; python scripts/query.py "..."   # default is base
+```
