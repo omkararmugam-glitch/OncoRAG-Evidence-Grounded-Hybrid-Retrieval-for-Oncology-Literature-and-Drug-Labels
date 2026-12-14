@@ -18,11 +18,14 @@ Commands inside the loop:
 
 from __future__ import annotations
 
+import argparse
 import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
+from rag import orchestrator  # noqa: E402
+from rag.orchestrator.numpy_index import load_retriever  # noqa: E402
 from src.citations import format_source_list
 from src.config import CONFIG, configure_stdout
 from src.logging_config import setup_logging
@@ -211,6 +214,21 @@ def print_answer(answer: RAGAnswer, show_trace: bool) -> None:
     print()
 
 
+def ask(pipeline: RAGPipeline, question: str, mode: str) -> RAGAnswer:
+    """classic is pipeline.answer; any other mode also prints what it did."""
+    answer, trace = orchestrator.run(pipeline, question, mode)
+    if trace:
+        grades = [g["grade"] for g in trace["grades"]]
+        print(f"\n  MODE {mode}  route={trace['route']} ({trace['rule']})  model calls={trace['llm_calls']}")
+        if grades:
+            print("  grades: " + ", ".join(f"{grades.count(g)} {g}" for g in ("CORRECT", "AMBIGUOUS", "INCORRECT")))
+        for r in trace["rewrites"]:
+            print(f"  rewrite: {r['to']}")
+        for s in trace["steps"]:
+            print(f"  step: {s['action']} -> {s.get('observation', s.get('query', ''))}")
+    return answer
+
+
 def print_help() -> None:
     print()
     print("  Commands:")
@@ -224,9 +242,14 @@ def print_help() -> None:
 
 
 def main() -> int:
+    parser = argparse.ArgumentParser(description="Ask the knowledge base")
+    parser.add_argument("--mode", choices=orchestrator.API_MODES, default="classic",
+                        help="classic (default) is the shipped pipeline; the others are experimental")
+    parser.add_argument("question", nargs="*")
+    args = parser.parse_args()
     print("\n  Loading DomainRAG (indexes + models)...")
     try:
-        pipeline = RAGPipeline(config=CONFIG)
+        pipeline = RAGPipeline(retriever=load_retriever(CONFIG), config=CONFIG)   # None unless FAISS is blocked
     except FileNotFoundError as exc:
         print(f"\n  ERROR: {exc}")
         return 1
@@ -236,10 +259,10 @@ def main() -> int:
 
     pipeline.warm_up()
 
-    # Single-shot mode: `python scripts/query.py "how do I ..."`
-    if len(sys.argv) > 1:
-        question = " ".join(sys.argv[1:]).strip()
-        print_answer(pipeline.answer(question), show_trace=True)
+    # Single-shot mode: `python scripts/query.py [--mode agentic] "how do I ..."`
+    if args.question:
+        question = " ".join(args.question).strip()
+        print_answer(ask(pipeline, question, args.mode), show_trace=True)
         return 0
 
     print_banner(pipeline)
@@ -307,7 +330,7 @@ def main() -> int:
             continue
 
         try:
-            last_answer = pipeline.answer(question)
+            last_answer = ask(pipeline, question, args.mode)
             print_answer(last_answer, show_trace)
         except KeyboardInterrupt:
             print("\n  (interrupted)\n")

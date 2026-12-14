@@ -1780,6 +1780,13 @@ export interface components {
              * @default false
              */
             self_correct: boolean;
+            /**
+             * Mode
+             * @description `classic` is the shipped pipeline. The others are EXPERIMENTAL opt-in modes (rag/orchestrator); see evaluation/results/ADVANCED_MODES_REPORT.md for what was measured.
+             * @default classic
+             * @enum {string}
+             */
+            mode: "classic" | "adaptive" | "corrective" | "full" | "agentic";
         };
         /**
          * QueryResponse
@@ -1800,6 +1807,19 @@ export interface components {
              * @default false
              */
             self_correct_requested: boolean;
+            /**
+             * Rag Mode
+             * @description The request's `mode`: which retrieval strategy produced this answer.
+             * @default classic
+             */
+            rag_mode: string;
+            /**
+             * Mode Trace
+             * @description Null for classic. Otherwise the route, chunk grades, query rewrites, controller steps and reflection record.
+             */
+            mode_trace?: {
+                [key: string]: unknown;
+            } | null;
             /**
              * Answer Markdown
              * @description The generated answer, VERBATIM - tier headings, citation markers, refusal sentence and closing disclaimer lines included. In retrieval_only mode this is empty and `retrieved` carries the results.

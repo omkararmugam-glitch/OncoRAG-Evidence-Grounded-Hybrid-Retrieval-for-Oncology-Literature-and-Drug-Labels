@@ -4396,6 +4396,19 @@
             "title": "Self Correct",
             "description": "EXPERIMENTAL. Run the bounded correction loop on this answer (at most 2 rounds, 1 targeted re-retrieval) instead of withholding it whole. Off by default. It does not change retrieval, the gate or the prompts. The result is cached separately from an ordinary answer.",
             "default": false
+          },
+          "mode": {
+            "type": "string",
+            "enum": [
+              "classic",
+              "adaptive",
+              "corrective",
+              "full",
+              "agentic"
+            ],
+            "title": "Mode",
+            "description": "`classic` is the shipped pipeline. The others are EXPERIMENTAL opt-in modes (rag/orchestrator); see evaluation/results/ADVANCED_MODES_REPORT.md for what was measured.",
+            "default": "classic"
           }
         },
         "additionalProperties": false,
@@ -4418,6 +4431,25 @@
             "title": "Self Correct Requested",
             "description": "True when this answer was produced with the experimental correction loop switched on.",
             "default": false
+          },
+          "rag_mode": {
+            "type": "string",
+            "title": "Rag Mode",
+            "description": "The request's `mode`: which retrieval strategy produced this answer.",
+            "default": "classic"
+          },
+          "mode_trace": {
+            "anyOf": [
+              {
+                "additionalProperties": true,
+                "type": "object"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Mode Trace",
+            "description": "Null for classic. Otherwise the route, chunk grades, query rewrites, controller steps and reflection record."
           },
           "answer_markdown": {
             "type": "string",

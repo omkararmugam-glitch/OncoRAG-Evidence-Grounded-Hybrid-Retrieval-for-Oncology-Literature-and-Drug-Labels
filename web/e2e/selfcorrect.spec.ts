@@ -71,3 +71,40 @@ test.describe("Self-correct (experimental)", () => {
     expect(results.violations.map((v) => `${v.id}: ${v.help}`)).toEqual([]);
   });
 });
+
+test.describe("Advanced modes (experimental)", () => {
+  test("classic is the default; a chosen mode is sent, its trace is shown, and the page passes axe", async ({ page }) => {
+    await mockApi(page);
+    const bodies: Array<Record<string, unknown>> = [];
+    await page.route("**/api/v1/query", (route) => {
+      bodies.push(route.request().postDataJSON());
+      const traced = {
+        ...ANSWER_RESPONSE,
+        rag_mode: "agentic",
+        mode_trace: {
+          route: "single_fact",
+          rule: "none of the above",
+          llm_calls: 1,
+          steps: [{ action: "search", reason: "first search", observation: "3 chunks" }],
+          grades: [{ chunk_id: "clinical_reference/x::1", grade: "CORRECT", score: 4.2 }],
+        },
+      };
+      return route.fulfill({ status: 200, contentType: "application/json", body: JSON.stringify(traced) });
+    });
+    await page.goto("/ask");
+    const select = page.getByRole("combobox", { name: "Mode" });
+    await expect(select).toHaveValue("classic");
+    await select.selectOption("agentic");
+    await expect(page.getByRole("checkbox", { name: /self-correct/i })).toBeDisabled();
+    await page.getByLabel("Your question").fill("What does the label state about dosing?");
+    await page.getByRole("button", { name: "Ask" }).click();
+    await expect.poll(() => bodies.length).toBe(1);
+    expect(bodies[0]).toMatchObject({ mode: "agentic", self_correct: false });
+    await page.getByText("Chunk grades (1)").click();
+    await expect(page.getByRole("cell", { name: "CORRECT" })).toBeVisible();
+    const results = await new AxeBuilder({ page: page as unknown as AxePage })
+      .withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"])
+      .analyze();
+    expect(results.violations.map((v) => `${v.id}: ${v.help}`)).toEqual([]);
+  });
+});

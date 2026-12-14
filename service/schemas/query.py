@@ -21,9 +21,9 @@ renders it as markdown.
 from __future__ import annotations
 
 from datetime import datetime
-from typing import Literal
+from typing import Any, Literal
 
-from pydantic import ConfigDict, Field, field_validator
+from pydantic import ConfigDict, Field, field_validator, model_validator
 
 from .common import ApiModel
 
@@ -91,6 +91,19 @@ class QueryRequest(QuestionRequest):
             "gate or the prompts. The result is cached separately from an ordinary answer."
         ),
     )
+    mode: Literal["classic", "adaptive", "corrective", "full", "agentic"] = Field(
+        default="classic",
+        description=(
+            "`classic` is the shipped pipeline. The others are EXPERIMENTAL opt-in modes (rag/orchestrator); "
+            "see evaluation/results/ADVANCED_MODES_REPORT.md for what was measured."
+        ),
+    )
+
+    @model_validator(mode="after")
+    def _one_experiment_at_a_time(self) -> "QueryRequest":
+        if self.self_correct and self.mode != "classic":
+            raise ValueError("self_correct applies to classic mode only; `full` already includes the correction loop")
+        return self
 
 
 class RetrieveRequest(QuestionRequest):
@@ -398,6 +411,11 @@ class QueryResponse(ApiModel):
     self_correct_requested: bool = Field(
         default=False,
         description="True when this answer was produced with the experimental correction loop switched on.",
+    )
+    rag_mode: str = Field(default="classic", description="The request's `mode`: which retrieval strategy produced this answer.")
+    mode_trace: dict[str, Any] | None = Field(
+        default=None,
+        description="Null for classic. Otherwise the route, chunk grades, query rewrites, controller steps and reflection record.",
     )
     answer_markdown: str = Field(
         description=(

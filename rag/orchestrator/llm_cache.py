@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import time
 from pathlib import Path
 
 from src.config import CONFIG
@@ -18,6 +19,7 @@ class CachedProvider:
         self.inner, self.cap = inner, cap
         self.dir = Path(cache_dir or CACHE_DIR)
         self.calls = self.cache_hits = 0
+        self.model_seconds = self.waited_seconds = 0.0      # recorded model time, and what this run really waited
 
     def __getattr__(self, name):
         return getattr(self.inner, name)
@@ -31,9 +33,15 @@ class CachedProvider:
         path = self.dir / f"{key}.json"
         if path.exists():
             self.cache_hits += 1
-            return LLMResponse(**json.loads(path.read_text(encoding="utf-8")))
+            data = json.loads(path.read_text(encoding="utf-8"))
+            self.model_seconds += data.pop("seconds", 0.0)
+            return LLMResponse(**data)
+        started = time.perf_counter()
         response = self.inner.generate(system_prompt, user_prompt)
+        seconds = time.perf_counter() - started
+        self.model_seconds += seconds
+        self.waited_seconds += seconds
         if response.ok and response.text:          # a failure is never cached: it must be retried
             self.dir.mkdir(parents=True, exist_ok=True)
-            path.write_text(json.dumps(vars(response), ensure_ascii=False), encoding="utf-8")
+            path.write_text(json.dumps({**vars(response), "seconds": round(seconds, 2)}, ensure_ascii=False), encoding="utf-8")
         return response

@@ -20,6 +20,8 @@ from typing import Annotated, Any
 
 from fastapi import APIRouter, Depends, Request, Response
 
+from rag import orchestrator
+
 from ...core.config import Settings, get_settings
 from ...core.errors import error_responses
 from ...core.logging import get_logger, get_request_id
@@ -76,7 +78,8 @@ def post_query(
         question=payload.question,
         # An answer made with the correction loop is a different answer: it must not be served to, or
         # from, a request that did not ask for it.
-        config_hash=state.config_hash + ("+self_correct" if payload.self_correct else ""),
+        config_hash=(state.config_hash + ("+self_correct" if payload.self_correct else "")
+                     + ("" if payload.mode == "classic" else f"+mode:{payload.mode}")),
         prompt_hash=state.prompt_hash,
         model=state.model_name,
         index_version=state.index_version,
@@ -99,7 +102,13 @@ def post_query(
     executor = get_executor()
     stage_timings: dict[str, float] = {}
 
+    mode_trace: dict[str, Any] = {}
+
     def run() -> Any:
+        if payload.mode != "classic":
+            answer, trace = orchestrator.run(state.pipeline, payload.question, payload.mode)
+            mode_trace.update(trace)
+            return answer
         return state.pipeline.answer(payload.question, self_correct=True if payload.self_correct else None)
 
     rag_answer = executor.run(run)
@@ -131,6 +140,8 @@ def post_query(
 
     if payload.self_correct:
         built = built.model_copy(update={"self_correct_requested": True})
+    if payload.mode != "classic":
+        built = built.model_copy(update={"rag_mode": payload.mode, "mode_trace": mode_trace})
 
     record_answer_metrics(
         refused_by=built.refusal.by,
