@@ -353,3 +353,27 @@ class EvalRun(Base):
     config_snapshot: Mapped[dict[str, Any] | None] = mapped_column(JSON, nullable=True)
     headline: Mapped[str | None] = mapped_column(Text, nullable=True)
     source_file: Mapped[str | None] = mapped_column(String(255), nullable=True)
+
+
+class LlmUsage(Base):
+    """What one `/query` cost. No question text or hash: counts only."""
+
+    __tablename__ = "llm_usage"
+
+    id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True)
+    created_at: Mapped[datetime] = mapped_column(
+        DateTime(timezone=True), default=utcnow, nullable=False, index=True
+    )
+    request_id: Mapped[str] = mapped_column(String(64), nullable=False)
+    rag_mode: Mapped[str] = mapped_column(String(20), nullable=False, default="classic")
+    provider: Mapped[str] = mapped_column(String(50), nullable=False)
+    model: Mapped[str] = mapped_column(String(100), nullable=False)
+    answer_cached: Mapped[bool] = mapped_column(Boolean, nullable=False, default=False)
+    calls: Mapped[int] = mapped_column(Integer, nullable=False, default=0)
+    cache_hits: Mapped[int] = mapped_column(Integer, nullable=False, default=0)
+    retries: Mapped[int] = mapped_column(Integer, nullable=False, default=0)
+    provider_failed: Mapped[int] = mapped_column(Integer, nullable=False, default=0)
+    input_tokens: Mapped[int | None] = mapped_column(Integer, nullable=True)
+    output_tokens: Mapped[int | None] = mapped_column(Integer, nullable=True)
+    estimated_cost_usd: Mapped[float] = mapped_column(Float, nullable=False, default=0.0)
+    latency_ms: Mapped[float] = mapped_column(Float, nullable=False, default=0.0)

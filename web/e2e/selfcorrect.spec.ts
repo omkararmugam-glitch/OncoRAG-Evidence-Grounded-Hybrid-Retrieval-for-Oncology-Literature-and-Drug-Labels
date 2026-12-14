@@ -72,6 +72,22 @@ test.describe("Self-correct (experimental)", () => {
   });
 });
 
+test.describe("Model provider", () => {
+  test("is left to the server unless the reader picks one", async ({ page }) => {
+    await mockApi(page);
+    const bodies = await captureQueryBodies(page);
+    await page.goto("/ask");
+    await page.getByLabel("Your question").fill("What does the label state about dosing?");
+    await page.getByRole("button", { name: "Ask" }).click();
+    await expect.poll(() => bodies.length).toBe(1);
+    expect(bodies[0]?.provider).toBeUndefined();
+    await page.getByLabel("Answered by").selectOption("ollama");
+    await page.getByRole("button", { name: "Ask" }).click();
+    await expect.poll(() => bodies.length).toBe(2);
+    expect(bodies[1]?.provider).toBe("ollama");
+  });
+});
+
 test.describe("Advanced modes (experimental)", () => {
   test("classic is the default; a chosen mode is sent, its trace is shown, and the page passes axe", async ({ page }) => {
     await mockApi(page);

@@ -24,7 +24,7 @@ import {
 } from "../components/Verification";
 import { formatMs, formatScore, tierLabel } from "../lib/format";
 import { SelfCorrectToggle } from "../components/SelfCorrectToggle";
-import { ModeSelect, ModeTracePanel, type RagMode } from "../components/ModeTrace";
+import { ModeSelect, ModeTracePanel, ProviderSelect, type ProviderChoice, type RagMode } from "../components/ModeTrace";
 import { HelpButton } from "../reference/HelpPanel";
 
 /**
@@ -51,6 +51,7 @@ export default function AskPage() {
   // Off at every visit: a reader opts in per question set, and the choice is never stored.
   const [selfCorrect, setSelfCorrect] = useState(false);
   const [mode, setMode] = useState<RagMode>("classic");
+  const [provider, setProvider] = useState<ProviderChoice>("");
 
   const ask = useMutation({
     mutationFn: (text: string) =>
@@ -59,6 +60,7 @@ export default function AskPage() {
         bypass_cache: false,
         mode,
         self_correct: mode === "classic" && selfCorrect,
+        ...(provider ? { provider } : {}),
       }),
     onMutate: () => {
       setOpenBlock(null);
@@ -120,6 +122,7 @@ export default function AskPage() {
             </Button>
           </div>
           <ModeSelect value={mode} onChange={setMode} disabled={ask.isPending} />
+          <ProviderSelect value={provider} onChange={setProvider} disabled={ask.isPending} />
           <SelfCorrectToggle
             checked={selfCorrect}
             onChange={setSelfCorrect}

@@ -10,6 +10,38 @@ export const RAG_MODES = [
 
 export type RagMode = (typeof RAG_MODES)[number]["value"];
 
+// "" is the server's configured model. The API never substitutes another one for a named provider.
+export type ProviderChoice = "" | "gemini" | "ollama";
+
+export function ProviderSelect({
+  value,
+  onChange,
+  disabled,
+}: {
+  value: ProviderChoice;
+  onChange: (provider: ProviderChoice) => void;
+  disabled?: boolean;
+}) {
+  return (
+    <div className="flex flex-wrap items-center gap-2 text-sm">
+      <label htmlFor="llm-provider" className="font-medium">
+        Answered by
+      </label>
+      <select
+        id="llm-provider"
+        value={value}
+        disabled={disabled}
+        onChange={(event) => onChange(event.target.value as ProviderChoice)}
+        className="rounded-md border border-border bg-bg px-2 py-1 text-sm"
+      >
+        <option value="">Server default</option>
+        <option value="gemini">Gemini</option>
+        <option value="ollama">Local (Ollama)</option>
+      </select>
+    </div>
+  );
+}
+
 export function ModeSelect({
   value,
   onChange,

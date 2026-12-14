@@ -404,6 +404,47 @@ class NoticePlacement(ApiModel):
     reason: str = ""
 
 
+class Usage(ApiModel):
+    """What the model cost for this request."""
+
+    calls: int = Field(description="Model calls, including ones answered from the model cache.")
+    cache: Literal["hit", "miss", "partial", "none", "answer_cache"] = Field(
+        description="`answer_cache`: the whole answer was cached. `none`: no model call (refused in code, or no model)."
+    )
+    cache_hits: int = 0
+    retries: int = 0
+    provider_failed: int = Field(default=0, description="Calls lost to 429, 503, timeouts or an unreachable server.")
+    input_tokens: int | None = Field(default=None, description="Null when the provider did not report it.")
+    output_tokens: int | None = None
+    estimated_cost_usd: float = Field(default=0.0, description="From LLM_PRICE_TABLE; 0 for free tier and local.")
+
+
+class UsageGroup(ApiModel):
+    name: str
+    requests: int
+    answer_cache_hits: int
+    model_calls: int
+    input_tokens: int
+    output_tokens: int
+    estimated_cost_usd: float
+    latency_p50_ms: float
+    latency_p95_ms: float
+    model_cache_hit_rate: float
+    provider_failed_rate: float
+    retries: int
+
+
+class UsageResponse(ApiModel):
+    """GET /usage. Counts only; no question text."""
+
+    window_hours: int
+    total: UsageGroup
+    by_mode: list[UsageGroup]
+    by_provider: list[UsageGroup]
+    truncated: bool
+    request_id: str
+
+
 class QueryResponse(ApiModel):
     """POST /query.
 
@@ -456,6 +497,7 @@ class QueryResponse(ApiModel):
     )
     model: str
     provider: str
+    usage: Usage | None = None
     index_version: str
     prompt_version: str
     request_id: str

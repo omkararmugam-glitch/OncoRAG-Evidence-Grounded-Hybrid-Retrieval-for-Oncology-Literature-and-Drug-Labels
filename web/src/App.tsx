@@ -5,6 +5,7 @@ import {
   BookOpen,
   LifeBuoy,
   Database,
+  Gauge,
   GitCompare,
   MessageSquare,
   Moon,
@@ -22,6 +23,7 @@ import CorpusPage from "./pages/CorpusPage";
 import EvaluationPage from "./pages/EvaluationPage";
 import OperationsPage from "./pages/OperationsPage";
 import ReferencePage from "./pages/ReferencePage";
+import UsagePage from "./pages/UsagePage";
 import { HelpProvider } from "./reference/HelpPanel";
 import { TermProvider } from "./explain/TermPanel";
 
@@ -32,6 +34,7 @@ const NAV = [
   { to: "/corpus", label: "Corpus", icon: Database },
   { to: "/evaluation", label: "Evaluation", icon: BookOpen },
   { to: "/operations", label: "Operations", icon: Activity },
+  { to: "/usage", label: "Usage", icon: Gauge },
   { to: "/reference", label: "Reference", icon: LifeBuoy },
 ];
 
@@ -143,6 +146,7 @@ export default function App() {
           <Route path="/evaluation" element={<EvaluationPage />} />
           <Route path="/evaluation/:runId" element={<EvaluationPage />} />
           <Route path="/operations" element={<OperationsPage />} />
+          <Route path="/usage" element={<UsagePage />} />
           {/* The depth is a query parameter, not a path segment, so a
               topic link keeps working when the reader switches depth. */}
           <Route path="/reference" element={<ReferencePage />} />

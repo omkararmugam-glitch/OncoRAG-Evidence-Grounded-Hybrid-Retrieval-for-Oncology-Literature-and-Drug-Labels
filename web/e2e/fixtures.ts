@@ -177,6 +177,17 @@ export async function mockApi(
     return json(route, isDetail ? evalRunDetail : evalRuns);
   });
   await page.route("**/api/v1/feedback", (route) => json(route, feedback));
+  await page.route("**/api/v1/usage**", (route) => {
+    const group = (name: string) => ({
+      name, requests: 4, answer_cache_hits: 1, model_calls: 3, input_tokens: 9000, output_tokens: 700,
+      estimated_cost_usd: 0, latency_p50_ms: 1200, latency_p95_ms: 4000, model_cache_hit_rate: 0.333,
+      provider_failed_rate: 0, retries: 0,
+    });
+    return json(route, {
+      window_hours: 24, total: group("all"), by_mode: [group("classic")], by_provider: [group("gemini")],
+      truncated: false, request_id: "e2e0000000000000",
+    });
+  });
 
   // Depth control. One handler dispatches on the request body so every depth
   // is served; `explainStatus` lets a spec force a failure.

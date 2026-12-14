@@ -61,6 +61,21 @@ def cost_usd(provider: str, model: str, input_tokens: int | None, output_tokens:
     return ((input_tokens or 0) * price[0] + (output_tokens or 0) * price[1]) / 1_000_000
 
 
+def summarise(records: list[dict]) -> dict:
+    """One request's records as one line. Token counts are None when no provider reported any."""
+    def total(field: str) -> int | None:
+        values = [r[field] for r in records if r[field] is not None]
+        return sum(values) if values else None
+
+    hits = sum(r["cache"] == "hit" for r in records)
+    cache = "none" if not records else "hit" if hits == len(records) else "miss" if not hits else "partial"
+    return {"calls": len(records), "cache": cache, "cache_hits": hits,
+            "retries": sum(r["retries"] for r in records),
+            "provider_failed": sum(r["provider_failed"] for r in records),
+            "input_tokens": total("input_tokens"), "output_tokens": total("output_tokens"),
+            "estimated_cost_usd": round(sum(r["cost_usd"] for r in records), 6)}
+
+
 @contextmanager
 def collect(use_cache: bool = True):
     """The usage records of every call made inside this block (same thread/context)."""

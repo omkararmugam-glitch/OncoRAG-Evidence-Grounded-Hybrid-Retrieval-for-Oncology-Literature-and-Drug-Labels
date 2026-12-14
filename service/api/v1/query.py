@@ -16,9 +16,10 @@ is awaitable. See docs/adr/0006-concurrency-model.md.
 
 from __future__ import annotations
 
+import time
 from typing import Annotated, Any
 
-from fastapi import APIRouter, Depends, Request, Response
+from fastapi import APIRouter, Depends, Query, Request, Response
 
 from rag import orchestrator
 from src import llm_gateway
@@ -27,7 +28,7 @@ from src.llm_provider import provider_by_name
 from ...core.config import Settings, get_settings
 from ...core.errors import error_responses
 from ...core.logging import get_logger, get_request_id
-from ...core.metrics import llm_calls_total, llm_errors_total, record_answer_metrics
+from ...core.metrics import llm_calls_total, llm_errors_total, record_answer_metrics, record_usage_metrics
 from ...core.security import Principal, get_rate_limiter, require_viewer
 from ...repositories import logs as log_repo
 from ...schemas.query import (
@@ -37,6 +38,8 @@ from ...schemas.query import (
     QueryResponse,
     RetrieveRequest,
     RetrieveResponse,
+    Usage,
+    UsageResponse,
 )
 from ...services import answer as answer_service
 from ...services import retrieval as retrieval_service
@@ -92,6 +95,7 @@ def post_query(
         model=model_name,
         index_version=state.index_version,
     )
+    started = time.perf_counter()
     lookup = cache.get(key, bypass=payload.bypass_cache)
     response.headers["X-Cache"] = lookup.header_value
 
@@ -101,9 +105,12 @@ def post_query(
         # cached answer - a client correlating logs needs the id of the call
         # it actually made. `generated_at` stays as it was, so the UI can show
         # that the answer is not fresh.
+        no_calls = llm_gateway.summarise([])
         cached_response = cached_response.model_copy(
-            update={"request_id": request_id, "cached": True}
+            update={"request_id": request_id, "cached": True,
+                    "usage": Usage(**{**no_calls, "cache": "answer_cache"})}
         )
+        _record_usage(cached_response, rag_mode=payload.mode, latency_ms=(time.perf_counter() - started) * 1000)
         log_repo.record_query(cached_response, question=payload.question, cached=True)
         return cached_response
 
@@ -157,6 +164,8 @@ def post_query(
         built = built.model_copy(update={"self_correct_requested": True})
     if payload.mode != "classic":
         built = built.model_copy(update={"rag_mode": payload.mode, "mode_trace": mode_trace})
+    built = built.model_copy(update={"usage": Usage(**llm_gateway.summarise(usage))})
+    record_usage_metrics(usage)
 
     record_answer_metrics(
         refused_by=built.refusal.by,
@@ -173,7 +182,31 @@ def post_query(
         logger.debug("not_cached", extra={"reason": why})
 
     log_repo.record_query(built, question=payload.question, cached=False)
+    _record_usage(built, rag_mode=payload.mode, latency_ms=(time.perf_counter() - started) * 1000)
     return built
+
+
+def _record_usage(built: QueryResponse, *, rag_mode: str, latency_ms: float) -> None:
+    log_repo.record_usage(
+        request_id=built.request_id, rag_mode=rag_mode, provider=built.provider, model=built.model,
+        answer_cached=built.cached, usage=built.usage.model_dump(), latency_ms=latency_ms)
+
+
+@router.get(
+    "/usage",
+    response_model=UsageResponse,
+    responses=error_responses(401, 422, 429, 503, 500),
+    summary="Model usage totals: calls, tokens, cost, latency, cache and provider-failure rates",
+    description="Counts only, grouped by mode and by provider. No question text is stored or returned.",
+)
+def get_usage(
+    request: Request,
+    settings: Annotated[Settings, Depends(get_settings)],
+    principal: Annotated[Principal, Depends(require_viewer)],
+    window_hours: int = Query(default=24, ge=1, le=720),
+) -> UsageResponse:
+    get_rate_limiter().check(request, "read", settings.rate_limit_read_per_minute)
+    return UsageResponse(**log_repo.usage_summary(window_hours=window_hours), request_id=get_request_id())
 
 
 @router.post(

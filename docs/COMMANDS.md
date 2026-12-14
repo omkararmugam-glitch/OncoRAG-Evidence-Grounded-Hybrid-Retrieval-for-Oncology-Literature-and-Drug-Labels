@@ -42,6 +42,9 @@ Every model call goes through one disk cache (`data/cache/llm/`, gitignored; it 
 
 `python scripts/check_default_parity.py` (see its docstring) shows the default mode sends the same prompts and returns the same answers as `main`.
 
+## Usage and cost
+Every `/query` response has `usage` (calls, cache, retries, tokens, estimated cost). Totals per mode and per provider: the dashboard's **Usage** page, or `GET /api/v1/usage?window_hours=24`. Prometheus: `console_llm_tokens_total`, `console_llm_cost_usd_total`, `console_llm_cache_total`, `console_llm_retries_total`, `console_llm_provider_failed_total`, `console_llm_call_seconds`. An existing Postgres needs `alembic upgrade head` for the `llm_usage` table; SQLite creates it on start.
+
 ## Run the tests
 ```powershell
 python -m pytest tests -q                 # Python: 1,344 passed (174 integration tests are deselected by default), 2 xfailed
