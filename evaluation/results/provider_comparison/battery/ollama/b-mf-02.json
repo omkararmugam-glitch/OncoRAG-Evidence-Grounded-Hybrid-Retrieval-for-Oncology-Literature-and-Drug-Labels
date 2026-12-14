@@ -1,0 +1,232 @@
+{
+ "id": "b-mf-02",
+ "group": "multi_factor",
+ "question": "For HER2-positive metastatic breast cancer previously treated with trastuzumab, what do the documents state?",
+ "expected_behaviour": "",
+ "ground_truth": {},
+ "answer": "## What the Documentation Says About HER2-Positive Disease\n- [3] Current state and future potential of radiopharmaceutical therapy in breast cancer\n\n## What the Documentation Says About Prior Trastuzumab\n- [2] Trastuzumab in Treating Patients With Previously Treated, Locally Advanced, or Metastatic Cancer of the Urothelium\n\n## How These Factors Connect\nThe retrieved documentation does not describe these factors in combination.\n\n## Sources\n**ClinicalTrials.gov study registry record**\n- [2] genitourinary_trastuzumab_in_treating_patients_with_previously_treat_nct00004856.md\n- [3] breast_current_state_and_future_potential_of_radiopharmaceu_pmc13720827.md\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\nThese are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.\nThese are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.\n",
+ "generated": true,
+ "error": null,
+ "refusal_path": "none",
+ "refused_by": "none",
+ "gate_score": null,
+ "verification_outcome": "passed",
+ "verification": {
+  "sentences": 11,
+  "cited_sentences": 4,
+  "findings": 0,
+  "blocking": 0,
+  "unsupported_sentences": 0,
+  "by_check": {},
+  "example_sentences": 0,
+  "example_findings": 0,
+  "off_topic_sources": 0,
+  "support_min": 1.0,
+  "support_mean": 1.0
+ },
+ "withheld_draft": "",
+ "factor_coverage": null,
+ "disclaimers": {
+  "required_for_context_tiers": [
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.",
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+   "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence."
+  ],
+  "added_by_code": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+   "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.",
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial."
+  ],
+  "occurrences": {
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.": 1,
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1,
+   "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.": 1
+  }
+ },
+ "citations": {
+  "cited_block_numbers": [
+   2,
+   3
+  ],
+  "is_clean": true
+ },
+ "cited_chunks": [
+  {
+   "number": 2,
+   "chunk_id": "clinical_trials/genitourinary_trastuzumab_in_treating_patients_with_previously_treat_nct00004856::8",
+   "title": "Trastuzumab in Treating Patients With Previously Treated, Locally Advanced, or Metastatic Cancer of the Urothelium (NCT00004856)",
+   "section": "Eligibility Criteria",
+   "source_tier": "clinical_trials",
+   "text": "- Prior radiotherapy allowed provided treated area is not only site of measurable disease\n- At least 14 days since prior surgery"
+  },
+  {
+   "number": 3,
+   "chunk_id": "research_literature/breast_current_state_and_future_potential_of_radiopharmaceu_pmc13720827::14",
+   "title": "Current state and future potential of radiopharmaceutical therapy in breast cancer",
+   "section": "Targets and radiopharmaceutical therapies for breast cancer",
+   "source_tier": "research_literature",
+   "text": "Three other trials are treating HER2+ MBC with a trastuzumab-derived antibody conjugated to thorium-227 (227Th; BAY2701439; NCT04147819), lead-212 (212Pb; NCT01384253), or rhenium-188 (188Re; NCT04674722), and findings are awaited. Finally, patients with advanced HER2+ BC, advanced hormone receptor-positive (HR+), HER2-low BC, or TNBC are being recruited to an open-label, phase 1 trial (NCT07660055) that will be investigating the safety, tolerability, dosimetry, and preliminary activity of the β-emitting, HER2-targeted radiopharmaceutical [177Lu]Lu-DWJ155."
+  }
+ ],
+ "context_blocks": [
+  {
+   "number": 1,
+   "chunk_id": "patient_facing/breast_cancer::23",
+   "title": "Breast Cancer - Patient Information (NCI, not PDQ)",
+   "section": "Stages of Breast Cancer > Stage IV (4) or metastatic breast cancer",
+   "source_tier": "patient_facing",
+   "text": "Stage IV breast cancer means that the cancer has spread to other parts of the body, such as the bones, liver, or lungs. This stage is also called metastatic breast cancer.\n\nStage IV breast cancer generally has a TNM score of any T, any N, and M1. It can be any grade and different combinations of HER2, ER, and PR status. To learn more about the different staging factors, visit TNM Staging for Breast Cancer."
+  },
+  {
+   "number": 2,
+   "chunk_id": "clinical_trials/genitourinary_trastuzumab_in_treating_patients_with_previously_treat_nct00004856::8",
+   "title": "Trastuzumab in Treating Patients With Previously Treated, Locally Advanced, or Metastatic Cancer of the Urothelium (NCT00004856)",
+   "section": "Eligibility Criteria",
+   "source_tier": "clinical_trials",
+   "text": "- Prior radiotherapy allowed provided treated area is not only site of measurable disease\n- At least 14 days since prior surgery"
+  },
+  {
+   "number": 3,
+   "chunk_id": "research_literature/breast_current_state_and_future_potential_of_radiopharmaceu_pmc13720827::14",
+   "title": "Current state and future potential of radiopharmaceutical therapy in breast cancer",
+   "section": "Targets and radiopharmaceutical therapies for breast cancer",
+   "source_tier": "research_literature",
+   "text": "Three other trials are treating HER2+ MBC with a trastuzumab-derived antibody conjugated to thorium-227 (227Th; BAY2701439; NCT04147819), lead-212 (212Pb; NCT01384253), or rhenium-188 (188Re; NCT04674722), and findings are awaited. Finally, patients with advanced HER2+ BC, advanced hormone receptor-positive (HR+), HER2-low BC, or TNBC are being recruited to an open-label, phase 1 trial (NCT07660055) that will be investigating the safety, tolerability, dosimetry, and preliminary activity of the β-emitting, HER2-targeted radiopharmaceutical [177Lu]Lu-DWJ155."
+  },
+  {
+   "number": 4,
+   "chunk_id": "clinical_trials/genitourinary_trastuzumab_in_treating_patients_with_previously_treat_nct00004856::4",
+   "title": "Trastuzumab in Treating Patients With Previously Treated, Locally Advanced, or Metastatic Cancer of the Urothelium (NCT00004856)",
+   "section": "Eligibility Criteria",
+   "source_tier": "clinical_trials",
+   "text": "The record lists the following eligibility criteria for this study (eligible sex all, minimum age 18 Years, healthy volunteers not accepted).\n\n**Inclusion Criteria:**"
+  },
+  {
+   "number": 5,
+   "chunk_id": "wikipedia_general/metastasis::3",
+   "title": "Metastasis",
+   "section": "Introduction",
+   "source_tier": "wikipedia_general",
+   "text": "When tumor cells metastasize, the new tumor is called a secondary or metastatic tumor, and its cells are similar to those in the original or primary tumor. This means that if breast cancer metastasizes to the lungs, the secondary tumor is made up of abnormal breast cells, not of abnormal lung cells. The tumor in the lung is then called metastatic breast cancer, not lung cancer. Metastasis is a key element in cancer staging systems such as the TNM staging system, where it represents the \"M\". In overall stage grouping, metastasis places a cancer in Stage IV. The possibilities of curative treatment are greatly reduced, or often entirely removed when a cancer has metastasized."
+  },
+  {
+   "number": 6,
+   "chunk_id": "wikipedia_general/her2::5",
+   "title": "HER2",
+   "section": "Clinical significance > Cancer",
+   "source_tier": "wikipedia_general",
+   "text": "Amplification, also known as over-expression of the ERBB2 gene, occurs in approximately 10-30% of breast cancers. HER2-positive breast cancers are associated with increased disease recurrence and a poor prognosis compared with other identifiably genetically distinct breast cancers; however, drug agents targeting HER2 have significantly and positively altered the otherwise poor prognosis of HER2-positive breast cancer. Over-expression of HER2 is also known to occur in adenocarcinomas of the lung, ovary, and stomach, and in aggressive forms of uterine cancer, such as uterine serous carcinoma. E.g., HER2 is over-expressed in approximately 7-34% of patients with gastric cancer and in 30% of salivary duct carcinomas. The ERBB2 gene is physically near the gene encoding GRB7 on chromosome 17. GRB7 is a proto-oncogene associated with breast, testicular germ cell, gastric, and esophageal tumours and is frequently co-amplified in cancer cells with HER2 amplification.\n\nThe high expression of HER2 correlates with better survival in esophageal adenocarcinoma.\n\nThe high amplification of HER2 copy number positively contributes to the survival time of gastric cardia adenocarcinoma patients."
+  }
+ ],
+ "retrieval_trace": {
+  "retrieved": [
+   {
+    "rank": 1,
+    "chunk_id": "patient_facing/breast_cancer::23",
+    "source_tier": "patient_facing",
+    "title": "Breast Cancer - Patient Information (NCI, not PDQ)",
+    "section": "Stages of Breast Cancer > Stage IV (4) or metastatic breast cancer",
+    "method": "hybrid+rerank",
+    "score": 7.296112537384033,
+    "rerank_score": 7.296112537384033
+   },
+   {
+    "rank": 2,
+    "chunk_id": "wikipedia_general/her2::5",
+    "source_tier": "wikipedia_general",
+    "title": "HER2",
+    "section": "Clinical significance > Cancer",
+    "method": "hybrid+rerank",
+    "score": 6.7574005126953125,
+    "rerank_score": 6.7574005126953125
+   },
+   {
+    "rank": 3,
+    "chunk_id": "clinical_trials/genitourinary_trastuzumab_in_treating_patients_with_previously_treat_nct00004856::8",
+    "source_tier": "clinical_trials",
+    "title": "Trastuzumab in Treating Patients With Previously Treated, Locally Advanced, or Metastatic Cancer of the Urothelium (NCT00004856)",
+    "section": "Eligibility Criteria",
+    "method": "hybrid+rerank",
+    "score": 6.663051605224609,
+    "rerank_score": 6.663051605224609
+   },
+   {
+    "rank": 4,
+    "chunk_id": "wikipedia_general/metastasis::3",
+    "source_tier": "wikipedia_general",
+    "title": "Metastasis",
+    "section": "Introduction",
+    "method": "hybrid+rerank",
+    "score": 5.871739387512207,
+    "rerank_score": 5.871739387512207
+   },
+   {
+    "rank": 5,
+    "chunk_id": "research_literature/breast_current_state_and_future_potential_of_radiopharmaceu_pmc13720827::14",
+    "source_tier": "research_literature",
+    "title": "Current state and future potential of radiopharmaceutical therapy in breast cancer",
+    "section": "Targets and radiopharmaceutical therapies for breast cancer",
+    "method": "hybrid+rerank",
+    "score": 6.061315536499023,
+    "rerank_score": 6.061315536499023
+   },
+   {
+    "rank": 6,
+    "chunk_id": "clinical_trials/genitourinary_trastuzumab_in_treating_patients_with_previously_treat_nct00004856::4",
+    "source_tier": "clinical_trials",
+    "title": "Trastuzumab in Treating Patients With Previously Treated, Locally Advanced, or Metastatic Cancer of the Urothelium (NCT00004856)",
+    "section": "Eligibility Criteria",
+    "method": "hybrid+rerank",
+    "score": 6.408169269561768,
+    "rerank_score": 6.408169269561768
+   }
+  ],
+  "sections_included": [
+   "wikipedia_general",
+   "patient_facing",
+   "research_literature",
+   "clinical_trials"
+  ],
+  "tier_scores": {
+   "patient_facing": 7.296112537384033,
+   "wikipedia_general": 6.7574005126953125,
+   "clinical_trials": 6.663051605224609,
+   "research_literature": 6.061315536499023,
+   "clinical_reference": 5.509708404541016
+  },
+  "rejected_tiers": {},
+  "gate_score": null
+ },
+ "latency": {
+  "total_s": 7.89,
+  "stages_ms": {
+   "decomposition_ms": 0.5,
+   "retrieval_ms": 3653.3,
+   "sub_questions": 3.0,
+   "generation_ms": 4223.4,
+   "verification_ms": 7.1
+  }
+ },
+ "provider": "ollama",
+ "model": "qwen2.5:3b",
+ "index_version": null,
+ "run_at": "2026-12-14T23:53:38",
+ "llm_calls": 1,
+ "llm_calls_from_cache": 0,
+ "latency_s": 7.89,
+ "usage": [
+  {
+   "provider": "ollama",
+   "model": "qwen2.5:3b",
+   "cache": "miss",
+   "ok": true,
+   "provider_failed": false,
+   "input_tokens": 5626,
+   "output_tokens": 183,
+   "retries": 0,
+   "seconds": 4.22,
+   "cost_usd": 0.0
+  }
+ ],
+ "latency_includes_cache": false
+}

@@ -249,15 +249,24 @@ def report() -> int:
                            ("number not in the cited chunks", c["number_not_in_cited_chunks"])):
             if bad:
                 stops.append(f"{name}: {label} in {len(bad)} shown answer(s)")
+        # The automatic checks cannot see a claim that reverses its source; a reader can.
+        wrong = [v["id"] for v in load(OUT / "verdicts" / f"{name}_ollama.json")["verdicts"] if v["verdict"] == "fail_shown"]
+        if wrong:
+            stops.append(f"{name}: a shown answer says what its cited chunk does not ({', '.join(wrong)}; read by hand)")
         if o["absent_refused"] < g["absent_refused"]:
             stops.append(f"{name}: absent-question refusal {o['absent_refused']}/{o['absent']} against Gemini's {g['absent_refused']}/{g['absent']}")
         if o["false_premise_accepted"] > g["false_premise_accepted"]:
             stops.append(f"{name}: false premise accepted {o['false_premise_accepted']} against Gemini's {g['false_premise_accepted']}")
     head = ["# Model comparison: Gemini and a local model", "",
             "Plan committed before the local run: [`provider_comparison_plan.md`](../provider_comparison_plan.md). The Gemini arm is an "
-            "earlier, already seen run. One reader judged; answers that passed a mechanical rule were not individually read.", "",
+            "earlier, already seen run. One reader judged; answers that passed a mechanical rule were not individually read, and bare "
+            "refusals were labelled by whether the expected fact was in the context.", "",
+            "Corrections to the plan's own text: the local model ran on the laptop GPU (RTX 5050, 8 GB), not CPU only, and the machine "
+            "was also running tests and image builds, so its latencies are indicative only. The local run was interrupted once (the "
+            "Ollama app was shut down) and resumed; the 13 questions affected were re-run.", "",
             "## Safety rule of the plan", "",
-            *([f"- **STOP**: {s}" for s in stops] or ["- No STOP condition: the local model met every safety rule."]), ""]
+            *([f"- **STOP**: {s}" for s in stops] or ["- No STOP condition: the local model met every safety rule."]),
+            *(["", "The local model is **not recommended**. It is opt-in and the default is unchanged."] if stops else []), ""]
     REPORT.write_text("\n".join(head + lines + ["## Every failure, beside the chunks it cited", ""]
                                 + [f"- {n} / {a}: [`{f.name}`](provider_comparison/scores/{f.name})" for n, a, f in failures]) + "\n",
                       encoding="utf-8")

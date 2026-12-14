@@ -1,0 +1,168 @@
+{
+ "id": "k-num-03",
+ "group": "exact_number",
+ "question": "What dose does this document state for THIOTEPA INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [SAGENT PHARMACEUTICALS]?",
+ "expected_behaviour": "",
+ "ground_truth": {},
+ "answer": "This answer could not be verified against the source documents, so the generated text has been withheld. The retrieved passages are shown below with their citations, so the documents can be read directly. This is not medical advice.\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n",
+ "generated": false,
+ "error": "verification_withheld",
+ "refusal_path": "none",
+ "refused_by": "none",
+ "gate_score": null,
+ "verification_outcome": "withheld",
+ "verification": {
+  "sentences": 13,
+  "cited_sentences": 3,
+  "findings": 4,
+  "blocking": 4,
+  "unsupported_sentences": 3,
+  "by_check": {
+   "numeric": 3,
+   "entity": 1
+  },
+  "example_sentences": 1,
+  "example_findings": 0,
+  "off_topic_sources": 0,
+  "support_min": null,
+  "support_mean": null
+ },
+ "withheld_draft": "The available documentation does not contain enough information to answer this question.\n\n## Clinical Reference (PDQ Health Professional Version)\n**Initial and Maintenance Doses.** Initially the higher dose in the given range is commonly administered. The maintenance dose should be adjusted weekly on the basis of pretreatment control blood counts and subsequent blood counts.\n\n**Intravenous Administration.** Thiotepa for injection may be given by rapid intravenous administration in doses of 0.3 to 0.4 mg/kg. Doses should be given at 1 to 4 week intervals.\n\n**Intracavitary Administration.** The dosage recommended is 0.6 to 0.8 mg/kg. Administration is usually effected through the same tubing which is used to remove the fluid from the cavity involved.\n\n## Practical Example\nNo example available from the retrieved sources.\n\n## Sources\n**NCI PDQ health professional summary**\n- [1] label_thiotepa_thiotepa_injection_powder_448c29f1.md\n- [2] label_thiotepa_tepadina_thiotepa_injection_powder_559e353c.md\n- [3] label_thiotepa_thiotepa_injection_powder_b702dcc9.md\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n",
+ "factor_coverage": {
+  "named": [],
+  "covered": [],
+  "missing": [],
+  "recovered": [],
+  "still_missing": [],
+  "retrievals": 0,
+  "fired": false,
+  "note": ""
+ },
+ "disclaimers": {
+  "required_for_context_tiers": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to."
+  ],
+  "added_by_code": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to."
+  ],
+  "occurrences": {
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1
+  }
+ },
+ "citations": {
+  "cited_block_numbers": [],
+  "is_clean": null
+ },
+ "cited_chunks": [],
+ "context_blocks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_reference/label_thiotepa_thiotepa_injection_powder_448c29f1::4",
+   "title": "THIOTEPA INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [SAGENT PHARMACEUTICALS]",
+   "section": "Dosage and Administration",
+   "source_tier": "clinical_reference",
+   "text": "**Initial and Maintenance Doses.** Initially the higher dose in the given range is commonly administered. The maintenance dose should be adjusted weekly on the basis of pretreatment control blood counts and subsequent blood counts.\n\n**Intravenous Administration.** Thiotepa for injection may be given by rapid intravenous administration in doses of 0.3 to 0.4 mg/kg. Doses should be given at 1 to 4 week intervals.\n\n**Intracavitary Administration.** The dosage recommended is 0.6 to 0.8 mg/kg. Administration is usually effected through the same tubing which is used to remove the fluid from the cavity involved."
+  },
+  {
+   "number": 2,
+   "chunk_id": "clinical_reference/label_thiotepa_tepadina_thiotepa_injection_powder_559e353c::11",
+   "title": "TEPADINA (THIOTEPA) INJECTION, POWDER, FOR SOLUTION TEPADINA (THIOTEPA) INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [AMNEAL PHARMACEUTICALS LLC]",
+   "section": "Dosage Forms and Strengths",
+   "source_tier": "clinical_reference",
+   "text": "For injection:15 mg, lyophilized white powder in single-dose vial for reconstitution.\nFor injection:100 mg, lyophilized white powder in single-dose vial for reconstitution.\nFor injection: 200 mg, lyophilized white powder thiotepa and 200 mL 0.9% Sodium Chloride Injection in single-dose multichamber flexible bag for reconstitution.\nFor injection: 400 mg, lyophilized white powder thiotepa and 400 mL 0.9% Sodium Chloride Injection in single-dose multichamber flexible bag for reconstitution."
+  },
+  {
+   "number": 3,
+   "chunk_id": "clinical_reference/label_thiotepa_thiotepa_injection_powder_b702dcc9::8",
+   "title": "THIOTEPA INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [NOVADOZ PHARMACEUTICALS LLC]",
+   "section": "Dosage Forms and Strengths",
+   "source_tier": "clinical_reference",
+   "text": "For injection, 15 mg, lyophilized white powder in single-dose vial for reconstitution\nFor injection, 100 mg, lyophilized white powder in single-dose vial for reconstitution"
+  }
+ ],
+ "retrieval_trace": {
+  "retrieved": [
+   {
+    "rank": 1,
+    "chunk_id": "clinical_reference/label_thiotepa_thiotepa_injection_powder_448c29f1::4",
+    "source_tier": "clinical_reference",
+    "title": "THIOTEPA INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [SAGENT PHARMACEUTICALS]",
+    "section": "Dosage and Administration",
+    "method": "hybrid+rerank",
+    "score": 7.300046920776367,
+    "rerank_score": 7.300046920776367
+   },
+   {
+    "rank": 2,
+    "chunk_id": "clinical_reference/label_thiotepa_thiotepa_injection_powder_b702dcc9::8",
+    "source_tier": "clinical_reference",
+    "title": "THIOTEPA INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [NOVADOZ PHARMACEUTICALS LLC]",
+    "section": "Dosage Forms and Strengths",
+    "method": "hybrid+rerank",
+    "score": 6.9821553230285645,
+    "rerank_score": 6.9821553230285645
+   },
+   {
+    "rank": 3,
+    "chunk_id": "clinical_reference/label_thiotepa_tepadina_thiotepa_injection_powder_559e353c::11",
+    "source_tier": "clinical_reference",
+    "title": "TEPADINA (THIOTEPA) INJECTION, POWDER, FOR SOLUTION TEPADINA (THIOTEPA) INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [AMNEAL PHARMACEUTICALS LLC]",
+    "section": "Dosage Forms and Strengths",
+    "method": "hybrid+rerank",
+    "score": 6.897761821746826,
+    "rerank_score": 6.897761821746826
+   }
+  ],
+  "sections_included": [
+   "clinical_reference"
+  ],
+  "tier_scores": {
+   "clinical_reference": 7.300046920776367
+  },
+  "rejected_tiers": {},
+  "gate_score": null
+ },
+ "latency": {
+  "total_s": 13.2,
+  "stages_ms": {
+   "decomposition_ms": 0.5,
+   "retrieval_ms": 1566.4,
+   "generation_ms": 5857.0,
+   "verification_ms": 5765.5
+  }
+ },
+ "provider": "ollama",
+ "model": "qwen2.5:3b",
+ "index_version": null,
+ "run_at": "2026-12-14T23:20:25",
+ "llm_calls": 2,
+ "llm_calls_from_cache": 0,
+ "latency_s": 13.2,
+ "usage": [
+  {
+   "provider": "ollama",
+   "model": "qwen2.5:3b",
+   "cache": "miss",
+   "ok": true,
+   "provider_failed": false,
+   "input_tokens": 5721,
+   "output_tokens": 254,
+   "retries": 0,
+   "seconds": 5.853,
+   "cost_usd": 0.0
+  },
+  {
+   "provider": "ollama",
+   "model": "qwen2.5:3b",
+   "cache": "miss",
+   "ok": true,
+   "provider_failed": false,
+   "input_tokens": 5834,
+   "output_tokens": 267,
+   "retries": 0,
+   "seconds": 5.734,
+   "cost_usd": 0.0
+  }
+ ],
+ "latency_includes_cache": false
+}

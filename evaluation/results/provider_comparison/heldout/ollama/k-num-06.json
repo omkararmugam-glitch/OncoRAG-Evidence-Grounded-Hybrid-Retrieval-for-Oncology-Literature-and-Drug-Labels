@@ -1,0 +1,176 @@
+{
+ "id": "k-num-06",
+ "group": "exact_number",
+ "question": "What dose does this document state for GEFITINIB TABLET, FILM COATED [NATCO PHARMA USA LLC]?",
+ "expected_behaviour": "",
+ "ground_truth": {},
+ "answer": "The available documentation does not contain enough information to answer this question.\n\n## Sources\n- [1] GEFITINIB TABLET, FILM COATED [NATCO PHARMA USA LLC] - label_gefitinib_gefitinib_tablet_film_coated_1a3c0ce7.md\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n",
+ "generated": true,
+ "error": null,
+ "refusal_path": "model",
+ "refused_by": "llm",
+ "gate_score": null,
+ "verification_outcome": "regenerated",
+ "verification": {
+  "sentences": 4,
+  "cited_sentences": 1,
+  "findings": 0,
+  "blocking": 0,
+  "unsupported_sentences": 0,
+  "by_check": {},
+  "example_sentences": 0,
+  "example_findings": 0,
+  "off_topic_sources": 0,
+  "support_min": null,
+  "support_mean": null
+ },
+ "withheld_draft": "",
+ "factor_coverage": {
+  "named": [],
+  "covered": [],
+  "missing": [],
+  "recovered": [],
+  "still_missing": [],
+  "retrievals": 0,
+  "fired": false,
+  "note": ""
+ },
+ "disclaimers": {
+  "required_for_context_tiers": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to."
+  ],
+  "added_by_code": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to."
+  ],
+  "occurrences": {
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1
+  }
+ },
+ "citations": {
+  "cited_block_numbers": [
+   3
+  ],
+  "is_clean": true
+ },
+ "cited_chunks": [
+  {
+   "number": 3,
+   "chunk_id": "clinical_reference/label_gefitinib_gefitinib_tablet_film_coated_1a3c0ce7::3",
+   "title": "GEFITINIB TABLET, FILM COATED [NATCO PHARMA USA LLC]",
+   "section": "Dosage Forms and Strengths",
+   "source_tier": "clinical_reference",
+   "text": "250 mg tablets: brown colored, round shaped, film-coated, tablets debossed with ‘N’ on one side and ‘250’ on other side."
+  }
+ ],
+ "context_blocks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_reference/label_gefitinib_gefitinib_tablet_film_coated_1a3c0ce7::22",
+   "title": "GEFITINIB TABLET, FILM COATED [NATCO PHARMA USA LLC]",
+   "section": "Overdosage",
+   "source_tier": "clinical_reference",
+   "text": "Twenty three patients were treated weekly with doses from 1500 mg to 3500 mg, and gefitinib tablets exposure did not increase with increasing dose. Adverse events were mostly mild to moderate in severity, and were consistent with the known safety profile of gefitinib tablets. In the event of suspected overdose, interrupt gefitinib tablets, institute supportive care, and observe until clinical stabilization. There are no specific measures/treatments that should be taken following gefitinib tablets overdosing."
+  },
+  {
+   "number": 2,
+   "chunk_id": "clinical_reference/label_gefitinib_gefitinib_tablet_film_coated_1a3c0ce7::10",
+   "title": "GEFITINIB TABLET, FILM COATED [NATCO PHARMA USA LLC]",
+   "section": "Adverse Reactions",
+   "source_tier": "clinical_reference",
+   "text": "patients received gefitinib tablets 250 mg daily and 562 patients received placebo."
+  },
+  {
+   "number": 3,
+   "chunk_id": "clinical_reference/label_gefitinib_gefitinib_tablet_film_coated_1a3c0ce7::3",
+   "title": "GEFITINIB TABLET, FILM COATED [NATCO PHARMA USA LLC]",
+   "section": "Dosage Forms and Strengths",
+   "source_tier": "clinical_reference",
+   "text": "250 mg tablets: brown colored, round shaped, film-coated, tablets debossed with ‘N’ on one side and ‘250’ on other side."
+  }
+ ],
+ "retrieval_trace": {
+  "retrieved": [
+   {
+    "rank": 1,
+    "chunk_id": "clinical_reference/label_gefitinib_gefitinib_tablet_film_coated_1a3c0ce7::22",
+    "source_tier": "clinical_reference",
+    "title": "GEFITINIB TABLET, FILM COATED [NATCO PHARMA USA LLC]",
+    "section": "Overdosage",
+    "method": "hybrid+rerank",
+    "score": 7.176554203033447,
+    "rerank_score": 7.176554203033447
+   },
+   {
+    "rank": 2,
+    "chunk_id": "clinical_reference/label_gefitinib_gefitinib_tablet_film_coated_1a3c0ce7::3",
+    "source_tier": "clinical_reference",
+    "title": "GEFITINIB TABLET, FILM COATED [NATCO PHARMA USA LLC]",
+    "section": "Dosage Forms and Strengths",
+    "method": "hybrid+rerank",
+    "score": 6.503669738769531,
+    "rerank_score": 6.503669738769531
+   },
+   {
+    "rank": 3,
+    "chunk_id": "clinical_reference/label_gefitinib_gefitinib_tablet_film_coated_1a3c0ce7::10",
+    "source_tier": "clinical_reference",
+    "title": "GEFITINIB TABLET, FILM COATED [NATCO PHARMA USA LLC]",
+    "section": "Adverse Reactions",
+    "method": "hybrid+rerank",
+    "score": 6.110685348510742,
+    "rerank_score": 6.110685348510742
+   }
+  ],
+  "sections_included": [
+   "clinical_reference"
+  ],
+  "tier_scores": {
+   "clinical_reference": 7.176554203033447
+  },
+  "rejected_tiers": {},
+  "gate_score": null
+ },
+ "latency": {
+  "total_s": 10.09,
+  "stages_ms": {
+   "decomposition_ms": 0.5,
+   "retrieval_ms": 2395.3,
+   "generation_ms": 4648.5,
+   "verification_ms": 3045.7
+  }
+ },
+ "provider": "ollama",
+ "model": "qwen2.5:3b",
+ "index_version": null,
+ "run_at": "2026-12-14T23:21:01",
+ "llm_calls": 2,
+ "llm_calls_from_cache": 0,
+ "latency_s": 10.09,
+ "usage": [
+  {
+   "provider": "ollama",
+   "model": "qwen2.5:3b",
+   "cache": "miss",
+   "ok": true,
+   "provider_failed": false,
+   "input_tokens": 5513,
+   "output_tokens": 169,
+   "retries": 0,
+   "seconds": 4.646,
+   "cost_usd": 0.0
+  },
+  {
+   "provider": "ollama",
+   "model": "qwen2.5:3b",
+   "cache": "miss",
+   "ok": true,
+   "provider_failed": false,
+   "input_tokens": 5646,
+   "output_tokens": 68,
+   "retries": 0,
+   "seconds": 3.029,
+   "cost_usd": 0.0
+  }
+ ],
+ "latency_includes_cache": false
+}
