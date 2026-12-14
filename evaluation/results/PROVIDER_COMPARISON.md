@@ -10,6 +10,22 @@ Corrections to the plan's own text: the local model ran on the laptop GPU (RTX 5
 
 The local model is **not recommended**. It is opt-in and the default is unchanged.
 
+## Named failure case: b-mf-06, a reversed claim that passed verification
+
+Question: What is described for stage IV colorectal cancer with a KRAS mutation?
+
+Source sentence, cited block [6]:
+
+> Primary KRAS mutations generally lead to a self-limiting hyperplastic or borderline lesion, but if they occur after a previous APC mutation it often progresses to cancer.
+
+Local model's sentence, shown to the reader:
+
+> The documentation associates KRAS mutation with a self-limiting hyperplastic or borderline lesion if it occurs after a previous APC mutation. [6]
+
+The source says these lesions are self-limiting when the KRAS mutation is **primary**, and that a KRAS mutation **after** an APC mutation often **progresses to cancer**. The answer says the opposite of the second half.
+
+The verifier's outcome was `regenerated`. It passed the sentence because it checks names, numbers and entities against the cited text, not meaning: every name in the sentence is in block [6]. No automatic check in this project would have caught it; a reader did.
+
 ## Held-out set (70 questions)
 
 Both arms answered 69 questions, 20 of them verified-absent. Rates below are over those.

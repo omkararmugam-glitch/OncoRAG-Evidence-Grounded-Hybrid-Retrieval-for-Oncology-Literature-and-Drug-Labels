@@ -24,6 +24,11 @@ import {
 } from "../components/Verification";
 import { formatMs, formatScore, tierLabel } from "../lib/format";
 import { SelfCorrectToggle } from "../components/SelfCorrectToggle";
+import {
+  LocalModelWarning,
+  UnverifiedDraftWarning,
+  unverifiedDraft,
+} from "../components/ModelWarnings";
 import { ModeSelect, ModeTracePanel, ProviderSelect, type ProviderChoice, type RagMode } from "../components/ModeTrace";
 import { HelpButton } from "../reference/HelpPanel";
 
@@ -123,6 +128,7 @@ export default function AskPage() {
           </div>
           <ModeSelect value={mode} onChange={setMode} disabled={ask.isPending} />
           <ProviderSelect value={provider} onChange={setProvider} disabled={ask.isPending} />
+          <LocalModelWarning selected={provider === "ollama"} />
           <SelfCorrectToggle
             checked={selfCorrect}
             onChange={setSelfCorrect}
@@ -299,7 +305,11 @@ function AnswerView({
         }
         actions={
           <div className="flex flex-wrap items-center gap-1.5">
-            <VerificationBadge verification={response.verification} />
+            {unverifiedDraft(response) ? (
+              <Badge tone="danger">Unverified draft</Badge>
+            ) : (
+              <VerificationBadge verification={response.verification} />
+            )}
             {cacheStatus ? (
               <Badge
                 tone={cacheStatus === "HIT" ? "accent" : "neutral"}
@@ -318,6 +328,8 @@ function AnswerView({
           </div>
         }
       >
+        <UnverifiedDraftWarning response={response} />
+        {response.provider === "ollama" ? <LocalModelWarning selected /> : null}
         <FactorCoverageNotice coverage={response.factor_coverage} />
 
         {response.answer_markdown.trim() ? (

@@ -72,6 +72,43 @@ test.describe("Self-correct (experimental)", () => {
   });
 });
 
+test.describe("Self-correct never shows unverified text as verified", () => {
+  const draft = (verification: Record<string, unknown>, markdown?: string) => ({
+    ...(ANSWER_RESPONSE as unknown as Record<string, unknown>),
+    ...(markdown ? { answer_markdown: markdown, answer_display_markdown: markdown } : {}),
+    self_correct_requested: true,
+    verification: { outcome: "corrected", corrections: [], ...verification },
+  });
+  const cases: [string, Record<string, unknown>][] = [
+    ["no budget left to check", draft({ outcome: "skipped_no_quota" })],
+    ["checks still failing", draft({ outcome: "corrected", blocking: 2 })],
+    ["cites a passage that is not shown", draft({ blocking: 0 }, "## Direct Answer\nA claim [99].")],
+  ];
+  for (const [name, body] of cases) {
+    test(`labels the text an unverified draft: ${name}`, async ({ page }) => {
+      await mockApi(page, { queryResponse: body });
+      await page.goto("/ask");
+      await page.getByLabel("Your question").fill("What does the label state about dosing?");
+      await page.getByRole("button", { name: "Ask" }).click();
+      await expect(page.getByRole("alert").filter({ hasText: "Unverified draft" })).toBeVisible();
+      await expect(page.getByText("Corrected", { exact: true })).toHaveCount(0);
+      await expect(page.getByText("Verified", { exact: true })).toHaveCount(0);
+    });
+  }
+});
+
+test.describe("The local model", () => {
+  test("carries a warning as soon as it is chosen, and the page passes axe", async ({ page }) => {
+    await mockApi(page);
+    await page.goto("/ask");
+    await expect(page.getByText("Local model: not recommended", { exact: true })).toHaveCount(0);
+    await page.getByLabel("Answered by").selectOption("ollama");
+    await expect(page.getByRole("alert").filter({ hasText: "Local model: not recommended" })).toBeVisible();
+    const results = await new AxeBuilder({ page: page as unknown as AxePage }).withTags(["wcag2a", "wcag2aa"]).analyze();
+    expect(results.violations.map((v) => `${v.id}: ${v.help}`)).toEqual([]);
+  });
+});
+
 test.describe("Model provider", () => {
   test("is left to the server unless the reader picks one", async ({ page }) => {
     await mockApi(page);

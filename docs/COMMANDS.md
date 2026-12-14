@@ -30,7 +30,7 @@ python scripts/build_advanced_report.py   # scores every arm with score_v13.py a
 In the dashboard the Ask page has a **Mode** selector (default Classic) and shows a **Trace** panel for any other mode. The API field is `mode`.
 
 ## Choose the model (Gemini or a local one)
-Default is Gemini (`GEMINI_API_KEY`, `LLM_PROVIDER=gemini` in `.env`). A local model needs no key:
+Default is Gemini (`GEMINI_API_KEY`, `LLM_PROVIDER=gemini` in `.env`). A local model needs no key, but it is **not recommended**: it passed far fewer questions and showed one reversed claim ([`PROVIDER_COMPARISON.md`](../evaluation/results/PROVIDER_COMPARISON.md)).
 ```powershell
 winget install Ollama.Ollama            # Windows; other systems: https://ollama.com/download
 ollama pull qwen2.5:3b                  # about 2 GB
@@ -72,8 +72,8 @@ Restore by copying the folders back into `data\` and running `python scripts/ind
 
 ## Demo stack (no API key, small public-domain corpus)
 ```powershell
-docker compose -f docker-compose.demo.yml up --build                  # retrieval only
-docker compose -f docker-compose.demo.yml --profile llm up --build    # with a local model (about 2 GB download)
+docker compose -f docker-compose.demo.yml up --build                  # default: retrieval only, no key
+docker compose -f docker-compose.demo.yml --profile llm up --build    # offers a local model too (not recommended)
 ```
 Then open http://localhost:8080. The corpus is listed in `demo/corpus.txt`; the index is built inside the image.
 

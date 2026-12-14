@@ -36,7 +36,7 @@ export function ProviderSelect({
       >
         <option value="">Server default</option>
         <option value="gemini">Gemini</option>
-        <option value="ollama">Local (Ollama)</option>
+        <option value="ollama">Local (Ollama): not recommended</option>
       </select>
     </div>
   );

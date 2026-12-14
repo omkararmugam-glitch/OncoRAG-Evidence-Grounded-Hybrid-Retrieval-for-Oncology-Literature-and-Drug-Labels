@@ -245,7 +245,8 @@ def print_help() -> None:
 def main() -> int:
     parser = argparse.ArgumentParser(description="Ask the knowledge base")
     parser.add_argument("--provider", choices=SELECTABLE_PROVIDERS, default=None,
-                        help="answer with this model; default is LLM_PROVIDER")
+                        help="answer with this model; default is LLM_PROVIDER. ollama (local) is NOT RECOMMENDED: see "
+                             "evaluation/results/PROVIDER_COMPARISON.md")
     parser.add_argument("--mode", choices=orchestrator.API_MODES, default="classic",
                         help="classic (default) is the shipped pipeline; the others are experimental")
     parser.add_argument("question", nargs="*")

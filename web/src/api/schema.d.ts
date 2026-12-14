@@ -1796,7 +1796,7 @@ export interface components {
             bypass_cache: boolean;
             /**
              * Provider
-             * @description Which model answers. Omit for the server's configured provider. Never falls back to another.
+             * @description Which model answers. Omit for the server's configured provider. Never falls back to another. `ollama` (a local model) is NOT RECOMMENDED: see evaluation/results/PROVIDER_COMPARISON.md.
              */
             provider?: ("gemini" | "ollama") | null;
             /**

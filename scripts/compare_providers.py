@@ -161,6 +161,29 @@ def quantile(values: list[float], q: float) -> str:
     return f"{sorted(values)[min(len(values) - 1, int(q * len(values)))]:.1f}" if values else "n/a"
 
 
+# Read by hand: the one local answer that reverses its source. Both sentences are checked against the stored record.
+CASE_SOURCE = ("Primary KRAS mutations generally lead to a self-limiting hyperplastic or borderline lesion, but if they occur after "
+               "a previous APC mutation it often progresses to cancer.")
+CASE_ANSWER = ("The documentation associates KRAS mutation with a self-limiting hyperplastic or borderline lesion if it occurs "
+               "after a previous APC mutation. [6]")
+
+
+def named_case() -> list[str]:
+    r = output("battery", "ollama", "b-mf-06")
+    squash = lambda s: " ".join(s.split())
+    cited = next(b for b in r["context_blocks"] if b["number"] == 6)
+    if CASE_SOURCE not in squash(cited["text"]) or CASE_ANSWER not in squash(r["answer"]):
+        raise SystemExit("b-mf-06 no longer contains the quoted sentences")
+    return ["## Named failure case: b-mf-06, a reversed claim that passed verification", "",
+            f"Question: {r['question']}", "", "Source sentence, cited block [6]:", "", f"> {CASE_SOURCE}", "",
+            "Local model's sentence, shown to the reader:", "", f"> {CASE_ANSWER}", "",
+            "The source says these lesions are self-limiting when the KRAS mutation is **primary**, and that a KRAS mutation "
+            "**after** an APC mutation often **progresses to cancer**. The answer says the opposite of the second half.", "",
+            f"The verifier's outcome was `{r['verification_outcome']}`. It passed the sentence because it checks names, numbers and "
+            "entities against the cited text, not meaning: every name in the sentence is in block [6]. No automatic check in this "
+            "project would have caught it; a reader did.", ""]
+
+
 def report() -> int:
     waiting = pending()
     if waiting:
@@ -267,6 +290,7 @@ def report() -> int:
             "## Safety rule of the plan", "",
             *([f"- **STOP**: {s}" for s in stops] or ["- No STOP condition: the local model met every safety rule."]),
             *(["", "The local model is **not recommended**. It is opt-in and the default is unchanged."] if stops else []), ""]
+    head += named_case()
     REPORT.write_text("\n".join(head + lines + ["## Every failure, beside the chunks it cited", ""]
                                 + [f"- {n} / {a}: [`{f.name}`](provider_comparison/scores/{f.name})" for n, a, f in failures]) + "\n",
                       encoding="utf-8")
