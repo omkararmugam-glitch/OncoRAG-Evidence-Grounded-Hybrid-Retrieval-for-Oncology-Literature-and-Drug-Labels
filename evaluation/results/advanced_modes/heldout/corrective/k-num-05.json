@@ -1,0 +1,288 @@
+{
+ "id": "k-num-05",
+ "group": "exact_number",
+ "question": "What dose does this document state for BUSULFAN INJECTION, SOLUTION, CONCENTRATE [SAGENT PHARMACEUTICALS]?",
+ "expected_behaviour": "",
+ "ground_truth": {},
+ "answer": "## Clinical Reference (PDQ Health Professional Version)\nThe documentation states that Busulfan Injection is supplied with a strength of 60 mg per 10 mL (6 mg per mL) in a single-dose vial for intravenous infusion [1]. For dosage and administration, the documentation provides an example calculation for a 70 kg patient using a dose of 0.8 mg per kg, which results in a total dose of 56 mg (9.3 mL of injection solution) [2]. Additionally, the documentation mentions doses 9 and 13 within the pediatric use section [3].\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n\n## Practical Example\nThe documentation illustrates dosage preparation for Busulfan Injection by describing a calculation for a 70 kg patient at 0.8 mg per kg, yielding a total dose of 56 mg [2]. The product is provided as a 60 mg per 10 mL (6 mg per mL) solution in a single-dose vial [1].\n\n## Sources\n\n**NCI PDQ health professional summary**\n- [1] BUSULFAN INJECTION, SOLUTION, CONCENTRATE [SAGENT PHARMACEUTICALS] - Dosage Forms and Strengths\n- [2] BUSULFAN INJECTION, SOLUTION, CONCENTRATE [SAGENT PHARMACEUTICALS] - Dosage and Administration\n- [3] BUSULFAN INJECTION, SOLUTION, CONCENTRATE [SAGENT PHARMACEUTICALS] - Use in Specific Populations > Pediatric Use",
+ "generated": true,
+ "error": null,
+ "refusal_path": "none",
+ "refused_by": "none",
+ "gate_score": null,
+ "verification_outcome": "passed",
+ "verification": {
+  "sentences": 10,
+  "cited_sentences": 8,
+  "findings": 1,
+  "blocking": 0,
+  "unsupported_sentences": 0,
+  "by_check": {
+   "support": 1
+  },
+  "example_sentences": 2,
+  "example_findings": 0,
+  "off_topic_sources": 0,
+  "support_min": 0.14285714285714285,
+  "support_mean": 0.5352380952380952
+ },
+ "withheld_draft": "",
+ "factor_coverage": {
+  "named": [],
+  "covered": [],
+  "missing": [],
+  "recovered": [],
+  "still_missing": [],
+  "retrievals": 0,
+  "fired": false,
+  "note": ""
+ },
+ "disclaimers": {
+  "required_for_context_tiers": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to."
+  ],
+  "added_by_code": [],
+  "occurrences": {
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1
+  }
+ },
+ "citations": {
+  "cited_block_numbers": [
+   1,
+   2,
+   3
+  ],
+  "is_clean": true
+ },
+ "cited_chunks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_reference/label_busulfan_busulfan_injection_solution_086a715e::8",
+   "title": "BUSULFAN INJECTION, SOLUTION, CONCENTRATE [SAGENT PHARMACEUTICALS]",
+   "section": "Dosage Forms and Strengths",
+   "source_tier": "clinical_reference",
+   "text": "Injection: 60 mg per 10 mL (6 mg per mL) as a clear, colorless, sterile, solution in a single-dose vial for intravenous infusion only."
+  },
+  {
+   "number": 2,
+   "chunk_id": "clinical_reference/label_busulfan_busulfan_injection_solution_086a715e::6",
+   "title": "BUSULFAN INJECTION, SOLUTION, CONCENTRATE [SAGENT PHARMACEUTICALS]",
+   "section": "Dosage and Administration",
+   "source_tier": "clinical_reference",
+   "text": "**2.3 Preparation for Intravenous Administration.** Busulfan Injection must be diluted prior to intravenous infusion with either 0.9% Sodium Chloride Injection, USP (normal saline) or 5% Dextrose Injection, USP (D5W). The diluent quantity should be 10 times the volume of Busulfan Injection, so that the final concentration of busulfan is approximately 0.5 mg per mL. Calculation of the dose for a 70 kg patient would be performed as follows:\n(70 kg patient) x (0.8 mg per kg) ÷ (6 mg per mL) = 9.3 mL Busulfan Injection (56 mg total dose). To prepare the final solution for infusion, add 9.3 mL of Busulfan Injection to 93 mL of diluent (normal saline or D5W) as calculated below:"
+  },
+  {
+   "number": 3,
+   "chunk_id": "clinical_reference/label_busulfan_busulfan_injection_solution_086a715e::24",
+   "title": "BUSULFAN INJECTION, SOLUTION, CONCENTRATE [SAGENT PHARMACEUTICALS]",
+   "section": "Use in Specific Populations > Pediatric Use",
+   "source_tier": "clinical_reference",
+   "text": "was performed at dose 9 and 13."
+  }
+ ],
+ "context_blocks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_reference/label_busulfan_busulfan_injection_solution_086a715e::8",
+   "title": "BUSULFAN INJECTION, SOLUTION, CONCENTRATE [SAGENT PHARMACEUTICALS]",
+   "section": "Dosage Forms and Strengths",
+   "source_tier": "clinical_reference",
+   "text": "Injection: 60 mg per 10 mL (6 mg per mL) as a clear, colorless, sterile, solution in a single-dose vial for intravenous infusion only."
+  },
+  {
+   "number": 2,
+   "chunk_id": "clinical_reference/label_busulfan_busulfan_injection_solution_086a715e::6",
+   "title": "BUSULFAN INJECTION, SOLUTION, CONCENTRATE [SAGENT PHARMACEUTICALS]",
+   "section": "Dosage and Administration",
+   "source_tier": "clinical_reference",
+   "text": "**2.3 Preparation for Intravenous Administration.** Busulfan Injection must be diluted prior to intravenous infusion with either 0.9% Sodium Chloride Injection, USP (normal saline) or 5% Dextrose Injection, USP (D5W). The diluent quantity should be 10 times the volume of Busulfan Injection, so that the final concentration of busulfan is approximately 0.5 mg per mL. Calculation of the dose for a 70 kg patient would be performed as follows:\n(70 kg patient) x (0.8 mg per kg) ÷ (6 mg per mL) = 9.3 mL Busulfan Injection (56 mg total dose). To prepare the final solution for infusion, add 9.3 mL of Busulfan Injection to 93 mL of diluent (normal saline or D5W) as calculated below:"
+  },
+  {
+   "number": 3,
+   "chunk_id": "clinical_reference/label_busulfan_busulfan_injection_solution_086a715e::24",
+   "title": "BUSULFAN INJECTION, SOLUTION, CONCENTRATE [SAGENT PHARMACEUTICALS]",
+   "section": "Use in Specific Populations > Pediatric Use",
+   "source_tier": "clinical_reference",
+   "text": "was performed at dose 9 and 13."
+  }
+ ],
+ "retrieval_trace": {
+  "retrieved": [
+   {
+    "rank": 1,
+    "chunk_id": "clinical_reference/label_busulfan_busulfan_injection_solution_086a715e::8",
+    "source_tier": "clinical_reference",
+    "title": "BUSULFAN INJECTION, SOLUTION, CONCENTRATE [SAGENT PHARMACEUTICALS]",
+    "section": "Dosage Forms and Strengths",
+    "method": "hybrid+rerank",
+    "score": 7.400664329528809,
+    "rerank_score": 7.400664329528809
+   },
+   {
+    "rank": 2,
+    "chunk_id": "clinical_reference/label_busulfan_busulfan_injection_solution_086a715e::24",
+    "source_tier": "clinical_reference",
+    "title": "BUSULFAN INJECTION, SOLUTION, CONCENTRATE [SAGENT PHARMACEUTICALS]",
+    "section": "Use in Specific Populations > Pediatric Use",
+    "method": "hybrid+rerank",
+    "score": 6.662137031555176,
+    "rerank_score": 6.662137031555176
+   },
+   {
+    "rank": 3,
+    "chunk_id": "clinical_reference/label_busulfan_busulfan_injection_solution_086a715e::6",
+    "source_tier": "clinical_reference",
+    "title": "BUSULFAN INJECTION, SOLUTION, CONCENTRATE [SAGENT PHARMACEUTICALS]",
+    "section": "Dosage and Administration",
+    "method": "hybrid+rerank",
+    "score": 6.543320178985596,
+    "rerank_score": 6.543320178985596
+   }
+  ],
+  "sections_included": [
+   "clinical_reference"
+  ],
+  "tier_scores": {
+   "clinical_reference": 7.400664329528809
+  },
+  "rejected_tiers": {},
+  "gate_score": null
+ },
+ "latency": {
+  "total_s": 0.72,
+  "stages_ms": {
+   "decomposition_ms": 0.2,
+   "retrieval_ms": 706.0,
+   "generation_ms": 0.4,
+   "verification_ms": 12.1
+  }
+ },
+ "provider": "gemini",
+ "model": "gemini-flash-lite-latest",
+ "index_version": null,
+ "run_at": "2026-12-14T20:31:55",
+ "orchestrator": {
+  "mode": "corrective",
+  "route": null,
+  "rule": null,
+  "grades": [
+   {
+    "query": "What dose does this document state for BUSULFAN INJECTION, SOLUTION, CONCENTRATE [SAGENT PHARMACEUTICALS]?",
+    "chunk_id": "clinical_reference/label_busulfan_busulfan_injection_solution_086a715e::8",
+    "grade": "CORRECT",
+    "score": 7.401
+   },
+   {
+    "query": "What dose does this document state for BUSULFAN INJECTION, SOLUTION, CONCENTRATE [SAGENT PHARMACEUTICALS]?",
+    "chunk_id": "clinical_reference/label_busulfan_busulfan_injection_solution_086a715e::24",
+    "grade": "CORRECT",
+    "score": 6.662
+   },
+   {
+    "query": "What dose does this document state for BUSULFAN INJECTION, SOLUTION, CONCENTRATE [SAGENT PHARMACEUTICALS]?",
+    "chunk_id": "clinical_reference/label_busulfan_busulfan_injection_solution_086a715e::6",
+    "grade": "CORRECT",
+    "score": 6.543
+   },
+   {
+    "query": "What dose does this document state for BUSULFAN INJECTION, SOLUTION, CONCENTRATE [SAGENT PHARMACEUTICALS]?",
+    "chunk_id": "clinical_reference/label_busulfan_busulfan_injection_solution_086a715e::27",
+    "grade": "CORRECT",
+    "score": 6.406
+   },
+   {
+    "query": "What dose does this document state for BUSULFAN INJECTION, SOLUTION, CONCENTRATE [SAGENT PHARMACEUTICALS]?",
+    "chunk_id": "clinical_reference/label_busulfan_busulfan_injection_solution_086a715e::26",
+    "grade": "CORRECT",
+    "score": 6.307
+   },
+   {
+    "query": "What dose does this document state for BUSULFAN INJECTION, SOLUTION, CONCENTRATE [SAGENT PHARMACEUTICALS]?",
+    "chunk_id": "clinical_reference/label_busulfan_busulfan_injection_solution_086a715e::29",
+    "grade": "CORRECT",
+    "score": 6.276
+   },
+   {
+    "query": "What dose does this document state for BUSULFAN INJECTION, SOLUTION, CONCENTRATE [SAGENT PHARMACEUTICALS]?",
+    "chunk_id": "clinical_reference/label_busulfan_busulfan_injection_solution_086a715e::7",
+    "grade": "CORRECT",
+    "score": 6.2
+   },
+   {
+    "query": "What dose does this document state for BUSULFAN INJECTION, SOLUTION, CONCENTRATE [SAGENT PHARMACEUTICALS]?",
+    "chunk_id": "clinical_reference/label_busulfan_busulfan_injection_solution_086a715e::2",
+    "grade": "CORRECT",
+    "score": 5.719
+   },
+   {
+    "query": "What dose does this document state for BUSULFAN INJECTION, SOLUTION, CONCENTRATE [SAGENT PHARMACEUTICALS]?",
+    "chunk_id": "clinical_reference/label_busulfan_busulfan_injection_solution_086a715e::5",
+    "grade": "CORRECT",
+    "score": 5.442
+   },
+   {
+    "query": "What dose does this document state for BUSULFAN INJECTION, SOLUTION, CONCENTRATE [SAGENT PHARMACEUTICALS]?",
+    "chunk_id": "clinical_reference/label_busulfan_busulfan_injection_solution_06883ac0::8",
+    "grade": "AMBIGUOUS",
+    "score": 4.907
+   },
+   {
+    "query": "What dose does this document state for BUSULFAN INJECTION, SOLUTION, CONCENTRATE [SAGENT PHARMACEUTICALS]?",
+    "chunk_id": "clinical_reference/label_busulfan_busulfex_busulfan_injection_5cb9d285::6",
+    "grade": "AMBIGUOUS",
+    "score": 4.905
+   },
+   {
+    "query": "What dose does this document state for BUSULFAN INJECTION, SOLUTION, CONCENTRATE [SAGENT PHARMACEUTICALS]?",
+    "chunk_id": "clinical_reference/label_busulfan_busulfan_injection_solution_086a715e::11",
+    "grade": "CORRECT",
+    "score": 4.584
+   },
+   {
+    "query": "What dose does this document state for BUSULFAN INJECTION, SOLUTION, CONCENTRATE [SAGENT PHARMACEUTICALS]?",
+    "chunk_id": "clinical_reference/label_busulfan_busulfan_injection_solution_086a715e::0",
+    "grade": "CORRECT",
+    "score": 4.547
+   },
+   {
+    "query": "What dose does this document state for BUSULFAN INJECTION, SOLUTION, CONCENTRATE [SAGENT PHARMACEUTICALS]?",
+    "chunk_id": "clinical_reference/label_busulfan_busulfan_injection_solution_086a715e::1",
+    "grade": "CORRECT",
+    "score": 4.439
+   },
+   {
+    "query": "What dose does this document state for BUSULFAN INJECTION, SOLUTION, CONCENTRATE [SAGENT PHARMACEUTICALS]?",
+    "chunk_id": "clinical_reference/label_busulfan_busulfan_injection_fe0ddd44::8",
+    "grade": "AMBIGUOUS",
+    "score": 4.167
+   },
+   {
+    "query": "What dose does this document state for BUSULFAN INJECTION, SOLUTION, CONCENTRATE [SAGENT PHARMACEUTICALS]?",
+    "chunk_id": "clinical_reference/label_busulfan_busulfan_injection_solution_086a715e::31",
+    "grade": "CORRECT",
+    "score": 4.003
+   },
+   {
+    "query": "What dose does this document state for BUSULFAN INJECTION, SOLUTION, CONCENTRATE [SAGENT PHARMACEUTICALS]?",
+    "chunk_id": "clinical_reference/label_busulfan_busulfan_injection_solution_086a715e::9",
+    "grade": "CORRECT",
+    "score": 3.964
+   },
+   {
+    "query": "What dose does this document state for BUSULFAN INJECTION, SOLUTION, CONCENTRATE [SAGENT PHARMACEUTICALS]?",
+    "chunk_id": "clinical_reference/label_busulfan_busulfan_injection_solution_086a715e::15",
+    "grade": "CORRECT",
+    "score": 3.287
+   }
+  ],
+  "rewrites": [],
+  "steps": [],
+  "reflection": [],
+  "llm_calls": 1,
+  "llm_calls_from_cache": 1,
+  "refused_before_model": false
+ },
+ "llm_calls": 1,
+ "llm_calls_from_cache": 1,
+ "latency_s": 57.74
+}

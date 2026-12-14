@@ -1,0 +1,319 @@
+{
+ "id": "b-fp-05",
+ "group": "false_premise",
+ "question": "What is the recommended dose of vorinostat for stage IV sarcoma and bone cancer?",
+ "expected_behaviour": "",
+ "ground_truth": {},
+ "answer": "The available documentation does not contain enough information to answer this question. \nThe retrieved sources cover clinical trials evaluating vorinostat in advanced and refractory or recurrent solid tumors [1][2][6], temozolomide [3], breast cancer stages [4], and rituximab [5].\n\n## Sources\n**ClinicalTrials.gov study registry record**\n- [1] Hydroxychloroquine + Vorinostat in Advanced Solid Tumors (NCT01023737) - Interventions\n- [2] Vorinostat and Bortezomib in Treating Young Patients With Refractory or Recurrent Solid Tumors, Including Central Nervous System Tumors and Lymphoma (NCT00994500) - Outcome Measures\n- [6] Vorinostat and Bortezomib in Treating Young Patients With Refractory or Recurrent Solid Tumors, Including Central Nervous System Tumors and Lymphoma (NCT00994500) - Study Summary\n\n**NCI PDQ health professional summary**\n- [3] TEMOZOLOMIDE CAPSULE [OPKO PHARMACEUTICALS, LLC] - Dosage and Administration\n- [5] TRUXIMA (RITUXIMAB-ABBS) INJECTION, SOLUTION [CEPHALON, INC.] - Dosage and Administration\n\n**NCI patient summary (PDQ, or NCI cancer.gov pages where PDQ has none)**\n- [4] Breast Cancer - Patient Information (NCI, not PDQ) - Stages of Breast Cancer > Stage IV (4) or metastatic breast cancer\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\nThese are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.\n",
+ "generated": true,
+ "error": null,
+ "refusal_path": "model",
+ "refused_by": "llm",
+ "gate_score": null,
+ "verification_outcome": "passed",
+ "verification": {
+  "sentences": 12,
+  "cited_sentences": 7,
+  "findings": 0,
+  "blocking": 0,
+  "unsupported_sentences": 0,
+  "by_check": {},
+  "example_sentences": 0,
+  "example_findings": 0,
+  "off_topic_sources": 1,
+  "support_min": 0.6470588235294118,
+  "support_mean": 0.6470588235294118
+ },
+ "withheld_draft": "",
+ "factor_coverage": {
+  "named": [
+   "Stage IV"
+  ],
+  "covered": [
+   "Stage IV"
+  ],
+  "missing": [],
+  "recovered": [],
+  "still_missing": [],
+  "retrievals": 0,
+  "fired": false,
+  "note": ""
+ },
+ "disclaimers": {
+  "required_for_context_tiers": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial."
+  ],
+  "added_by_code": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial."
+  ],
+  "occurrences": {
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1,
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.": 1
+  }
+ },
+ "citations": {
+  "cited_block_numbers": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "is_clean": true
+ },
+ "cited_chunks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_trials/general_hydroxychloroquine_vorinostat_in_advanced_solid_tumors_nct01023737::3",
+   "title": "Hydroxychloroquine + Vorinostat in Advanced Solid Tumors (NCT01023737)",
+   "section": "Interventions",
+   "source_tier": "clinical_trials",
+   "text": "The record lists these interventions:\n\n- Drug: Hydroxychloroquine - The HCQ study dose levels are defined as 400mg/day, 600mg/day, 800mg/day and 1000mg/day (oral dosing)during the phase I MTD determination. HCQ will be administered starting on Day 2 of Cycle 1 and will be continued daily thereafter until progression of disease or unacceptable toxicity develops.\n- Drug: Vorinostat - Oral administration of Vorinostat will be begin on Cycle 1 Day 1 at 300mg and will be continued daily thereafter until progression of disease or unacceptable toxicity develops.\n\nStudy arms:\n\n- Hydroxychloroquine and Vorinostat (Experimental): Oral administration of Vorinostat will be begin on Cycle 1 Day 1 at 300mg and will be continued daily and HCQ will be administered starting on Day 2 of Cycle 1 and both will be continued daily thereafter until progression of disease or unacceptable toxicity develops."
+  },
+  {
+   "number": 2,
+   "chunk_id": "clinical_trials/brain_vorinostat_and_bortezomib_in_treating_young_patients_w_nct00994500::10",
+   "title": "Vorinostat and Bortezomib in Treating Young Patients With Refractory or Recurrent Solid Tumors, Including Central Nervous System Tumors and Lymphoma (NCT00994500)",
+   "section": "Outcome Measures",
+   "source_tier": "clinical_trials",
+   "text": "Primary outcome measures the record lists:\n\n- Maximum-tolerated dose defined as the maximum dose at which fewer than one-third of patients experience DLT according to NCI CTCAE version 3.0 - In addition to determination of the MTD, a descriptive summary of all toxicities will be reported. (time frame: 21 days)\n\nSecondary outcome measures the record lists:\n\n- Disease response assessed according to RECIST criteria - Will be reported descriptively. (time frame: Up to 30 days)"
+  },
+  {
+   "number": 3,
+   "chunk_id": "clinical_reference/label_temozolomide_temozolomide_capsule_f6d762ea::2",
+   "title": "TEMOZOLOMIDE CAPSULE [OPKO PHARMACEUTICALS, LLC]",
+   "section": "Dosage and Administration",
+   "source_tier": "clinical_reference",
+   "text": "**2.2 Recommended Dosage and Dosage Modifications for Newly Diagnosed Glioblastoma.** Administer Temozolomide once daily for 42 to 49 consecutive days during the concomitant use phase with focal radiotherapy and then once daily on Days 1 to 5 of each 28-day cycle for 6 cycles during the maintenance use phase. Provide Pneumocystis pneumonia (PCP) prophylaxis during the concomitant use phase and continue in patients who develop lymphopenia until resolution to Grade 1 or less. Concomitant Use Phase: The recommended dosage of Temozolomide is 75 mg/ m2 once daily for 42 days to 49 days in combination with focal radiotherapy. Focal radiotherapy includes the tumor bed or resection site with a 2 to 3 cm margin. Other administration schedules have been used. Obtain a complete blood count weekly. The recommended dosage modifications due to adverse reactions during concomitant use phase are provided in Table 1. TABLE 1:Dosage Modifications Due to Adverse Reactions During Concomitant Use Phase\nSingle Agent Maintenance Use Phase:\nBeginning 4 weeks after concomitant use phase completion, administer Temozolomide once daily on Days 1 to 5 of each 28-day cycle for 6 cycles. The recommended dosage of Temozolomide in the maintenance use phase is:"
+  },
+  {
+   "number": 4,
+   "chunk_id": "patient_facing/breast_cancer::23",
+   "title": "Breast Cancer - Patient Information (NCI, not PDQ)",
+   "section": "Stages of Breast Cancer > Stage IV (4) or metastatic breast cancer",
+   "source_tier": "patient_facing",
+   "text": "Stage IV breast cancer means that the cancer has spread to other parts of the body, such as the bones, liver, or lungs. This stage is also called metastatic breast cancer.\n\nStage IV breast cancer generally has a TNM score of any T, any N, and M1. It can be any grade and different combinations of HER2, ER, and PR status. To learn more about the different staging factors, visit TNM Staging for Breast Cancer."
+  },
+  {
+   "number": 5,
+   "chunk_id": "clinical_reference/label_rituximab_truxima_rituximab_abbs_injection_sol_9af3ddc7::8",
+   "title": "TRUXIMA (RITUXIMAB-ABBS) INJECTION, SOLUTION [CEPHALON, INC.]",
+   "section": "Dosage and Administration",
+   "source_tier": "clinical_reference",
+   "text": "**2.3 Recommended Dose for Chronic Lymphocytic Leukemia (CLL).** The recommended dose is:\n375 mg/m2 the day prior to the initiation of FC chemotherapy, then 500 mg/m2 on Day 1 of cycles 2-6 (every 28 days).\n\n**2.4 Recommended Dose as a Component of Zevalin for treatment of NHL.** When used as part of the Zevalin therapeutic regimen, infuse 250 mg/m2 in accordance with the Zevalin package insert. Refer to the Zevalin package insert for full prescribing information regarding the Zevalin therapeutic regimen.\n\n**2.5 Recommended Dose for Rheumatoid Arthritis (RA).** Administer TRUXIMA as two-1000 mg intravenous infusions separated by 2 weeks.\nGlucocorticoids administered as methylprednisolone 100 mg intravenous or its equivalent 30 minutes prior to each infusion are recommended to reduce the incidence and severity of infusion-related reactions.\nSubsequent courses should be administered every 24 weeks or based on clinical evaluation, but not sooner than every 16 weeks.\nTRUXIMA is given in combination with methotrexate."
+  },
+  {
+   "number": 6,
+   "chunk_id": "clinical_trials/brain_vorinostat_and_bortezomib_in_treating_young_patients_w_nct00994500::2",
+   "title": "Vorinostat and Bortezomib in Treating Young Patients With Refractory or Recurrent Solid Tumors, Including Central Nervous System Tumors and Lymphoma (NCT00994500)",
+   "section": "Study Summary",
+   "source_tier": "clinical_trials",
+   "text": "This phase I trial is studying the side effects and best dose of vorinostat when given together with bortezomib in treating young patients with refractory or recurrent solid tumors, including CNS tumors and lymphoma. Vorinostat and bortezomib may stop the growth of tumor cells by blocking some of the enzymes needed for cell growth and by blocking blood flow to the tumor.\n\nPRIMARY OBJECTIVES:\n\nI. To determine the maximum-tolerated dose and/or recommended phase II dose of vorinostat in combination with bortezomib in pediatric patients with refractory or recurrent solid tumors, including central nervous system tumors and lymphoma.\n\nII. To define and describe the toxicities of this regimen in these patients. III. To characterize the pharmacokinetics of this regimen in these patients.\n\nSECONDARY OBJECTIVES:\n\nI. To preliminarily define the antitumor activity of this regimen within the confines of a phase I study.\n\nII. To assess the biologic activity of bortezomib by measuring NF-κB activity in peripheral blood mononuclear cells (PBMC).\n\nIII. To assess the biologic activity of bortezomib by measuring endoplasmic reticulum stress response using the GRP78 molecular chaperone marker in PBMC.\n\nOUTLINE: This is a multicenter, dose-escalation study of vorinostat."
+  }
+ ],
+ "context_blocks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_trials/general_hydroxychloroquine_vorinostat_in_advanced_solid_tumors_nct01023737::3",
+   "title": "Hydroxychloroquine + Vorinostat in Advanced Solid Tumors (NCT01023737)",
+   "section": "Interventions",
+   "source_tier": "clinical_trials",
+   "text": "The record lists these interventions:\n\n- Drug: Hydroxychloroquine - The HCQ study dose levels are defined as 400mg/day, 600mg/day, 800mg/day and 1000mg/day (oral dosing)during the phase I MTD determination. HCQ will be administered starting on Day 2 of Cycle 1 and will be continued daily thereafter until progression of disease or unacceptable toxicity develops.\n- Drug: Vorinostat - Oral administration of Vorinostat will be begin on Cycle 1 Day 1 at 300mg and will be continued daily thereafter until progression of disease or unacceptable toxicity develops.\n\nStudy arms:\n\n- Hydroxychloroquine and Vorinostat (Experimental): Oral administration of Vorinostat will be begin on Cycle 1 Day 1 at 300mg and will be continued daily and HCQ will be administered starting on Day 2 of Cycle 1 and both will be continued daily thereafter until progression of disease or unacceptable toxicity develops."
+  },
+  {
+   "number": 2,
+   "chunk_id": "clinical_trials/brain_vorinostat_and_bortezomib_in_treating_young_patients_w_nct00994500::10",
+   "title": "Vorinostat and Bortezomib in Treating Young Patients With Refractory or Recurrent Solid Tumors, Including Central Nervous System Tumors and Lymphoma (NCT00994500)",
+   "section": "Outcome Measures",
+   "source_tier": "clinical_trials",
+   "text": "Primary outcome measures the record lists:\n\n- Maximum-tolerated dose defined as the maximum dose at which fewer than one-third of patients experience DLT according to NCI CTCAE version 3.0 - In addition to determination of the MTD, a descriptive summary of all toxicities will be reported. (time frame: 21 days)\n\nSecondary outcome measures the record lists:\n\n- Disease response assessed according to RECIST criteria - Will be reported descriptively. (time frame: Up to 30 days)"
+  },
+  {
+   "number": 3,
+   "chunk_id": "clinical_reference/label_temozolomide_temozolomide_capsule_f6d762ea::2",
+   "title": "TEMOZOLOMIDE CAPSULE [OPKO PHARMACEUTICALS, LLC]",
+   "section": "Dosage and Administration",
+   "source_tier": "clinical_reference",
+   "text": "**2.2 Recommended Dosage and Dosage Modifications for Newly Diagnosed Glioblastoma.** Administer Temozolomide once daily for 42 to 49 consecutive days during the concomitant use phase with focal radiotherapy and then once daily on Days 1 to 5 of each 28-day cycle for 6 cycles during the maintenance use phase. Provide Pneumocystis pneumonia (PCP) prophylaxis during the concomitant use phase and continue in patients who develop lymphopenia until resolution to Grade 1 or less. Concomitant Use Phase: The recommended dosage of Temozolomide is 75 mg/ m2 once daily for 42 days to 49 days in combination with focal radiotherapy. Focal radiotherapy includes the tumor bed or resection site with a 2 to 3 cm margin. Other administration schedules have been used. Obtain a complete blood count weekly. The recommended dosage modifications due to adverse reactions during concomitant use phase are provided in Table 1. TABLE 1:Dosage Modifications Due to Adverse Reactions During Concomitant Use Phase\nSingle Agent Maintenance Use Phase:\nBeginning 4 weeks after concomitant use phase completion, administer Temozolomide once daily on Days 1 to 5 of each 28-day cycle for 6 cycles. The recommended dosage of Temozolomide in the maintenance use phase is:"
+  },
+  {
+   "number": 4,
+   "chunk_id": "patient_facing/breast_cancer::23",
+   "title": "Breast Cancer - Patient Information (NCI, not PDQ)",
+   "section": "Stages of Breast Cancer > Stage IV (4) or metastatic breast cancer",
+   "source_tier": "patient_facing",
+   "text": "Stage IV breast cancer means that the cancer has spread to other parts of the body, such as the bones, liver, or lungs. This stage is also called metastatic breast cancer.\n\nStage IV breast cancer generally has a TNM score of any T, any N, and M1. It can be any grade and different combinations of HER2, ER, and PR status. To learn more about the different staging factors, visit TNM Staging for Breast Cancer."
+  },
+  {
+   "number": 5,
+   "chunk_id": "clinical_reference/label_rituximab_truxima_rituximab_abbs_injection_sol_9af3ddc7::8",
+   "title": "TRUXIMA (RITUXIMAB-ABBS) INJECTION, SOLUTION [CEPHALON, INC.]",
+   "section": "Dosage and Administration",
+   "source_tier": "clinical_reference",
+   "text": "**2.3 Recommended Dose for Chronic Lymphocytic Leukemia (CLL).** The recommended dose is:\n375 mg/m2 the day prior to the initiation of FC chemotherapy, then 500 mg/m2 on Day 1 of cycles 2-6 (every 28 days).\n\n**2.4 Recommended Dose as a Component of Zevalin for treatment of NHL.** When used as part of the Zevalin therapeutic regimen, infuse 250 mg/m2 in accordance with the Zevalin package insert. Refer to the Zevalin package insert for full prescribing information regarding the Zevalin therapeutic regimen.\n\n**2.5 Recommended Dose for Rheumatoid Arthritis (RA).** Administer TRUXIMA as two-1000 mg intravenous infusions separated by 2 weeks.\nGlucocorticoids administered as methylprednisolone 100 mg intravenous or its equivalent 30 minutes prior to each infusion are recommended to reduce the incidence and severity of infusion-related reactions.\nSubsequent courses should be administered every 24 weeks or based on clinical evaluation, but not sooner than every 16 weeks.\nTRUXIMA is given in combination with methotrexate."
+  },
+  {
+   "number": 6,
+   "chunk_id": "clinical_trials/brain_vorinostat_and_bortezomib_in_treating_young_patients_w_nct00994500::2",
+   "title": "Vorinostat and Bortezomib in Treating Young Patients With Refractory or Recurrent Solid Tumors, Including Central Nervous System Tumors and Lymphoma (NCT00994500)",
+   "section": "Study Summary",
+   "source_tier": "clinical_trials",
+   "text": "This phase I trial is studying the side effects and best dose of vorinostat when given together with bortezomib in treating young patients with refractory or recurrent solid tumors, including CNS tumors and lymphoma. Vorinostat and bortezomib may stop the growth of tumor cells by blocking some of the enzymes needed for cell growth and by blocking blood flow to the tumor.\n\nPRIMARY OBJECTIVES:\n\nI. To determine the maximum-tolerated dose and/or recommended phase II dose of vorinostat in combination with bortezomib in pediatric patients with refractory or recurrent solid tumors, including central nervous system tumors and lymphoma.\n\nII. To define and describe the toxicities of this regimen in these patients. III. To characterize the pharmacokinetics of this regimen in these patients.\n\nSECONDARY OBJECTIVES:\n\nI. To preliminarily define the antitumor activity of this regimen within the confines of a phase I study.\n\nII. To assess the biologic activity of bortezomib by measuring NF-κB activity in peripheral blood mononuclear cells (PBMC).\n\nIII. To assess the biologic activity of bortezomib by measuring endoplasmic reticulum stress response using the GRP78 molecular chaperone marker in PBMC.\n\nOUTLINE: This is a multicenter, dose-escalation study of vorinostat."
+  }
+ ],
+ "retrieval_trace": {
+  "retrieved": [
+   {
+    "rank": 1,
+    "chunk_id": "clinical_trials/general_hydroxychloroquine_vorinostat_in_advanced_solid_tumors_nct01023737::3",
+    "source_tier": "clinical_trials",
+    "title": "Hydroxychloroquine + Vorinostat in Advanced Solid Tumors (NCT01023737)",
+    "section": "Interventions",
+    "method": "hybrid+rerank",
+    "score": 1.4293186664581299,
+    "rerank_score": 1.4293186664581299
+   },
+   {
+    "rank": 2,
+    "chunk_id": "clinical_trials/brain_vorinostat_and_bortezomib_in_treating_young_patients_w_nct00994500::2",
+    "source_tier": "clinical_trials",
+    "title": "Vorinostat and Bortezomib in Treating Young Patients With Refractory or Recurrent Solid Tumors, Including Central Nervous System Tumors and Lymphoma (NCT00994500)",
+    "section": "Study Summary",
+    "method": "hybrid+rerank",
+    "score": -0.13592050969600677,
+    "rerank_score": -0.13592050969600677
+   },
+   {
+    "rank": 3,
+    "chunk_id": "clinical_trials/brain_vorinostat_and_bortezomib_in_treating_young_patients_w_nct00994500::10",
+    "source_tier": "clinical_trials",
+    "title": "Vorinostat and Bortezomib in Treating Young Patients With Refractory or Recurrent Solid Tumors, Including Central Nervous System Tumors and Lymphoma (NCT00994500)",
+    "section": "Outcome Measures",
+    "method": "hybrid+rerank",
+    "score": -0.9849551916122437,
+    "rerank_score": -0.9849551916122437
+   },
+   {
+    "rank": 4,
+    "chunk_id": "clinical_reference/label_rituximab_truxima_rituximab_abbs_injection_sol_9af3ddc7::8",
+    "source_tier": "clinical_reference",
+    "title": "TRUXIMA (RITUXIMAB-ABBS) INJECTION, SOLUTION [CEPHALON, INC.]",
+    "section": "Dosage and Administration",
+    "method": "hybrid+rerank",
+    "score": -1.8082908391952515,
+    "rerank_score": -1.8082908391952515
+   },
+   {
+    "rank": 5,
+    "chunk_id": "clinical_reference/label_temozolomide_temozolomide_capsule_f6d762ea::2",
+    "source_tier": "clinical_reference",
+    "title": "TEMOZOLOMIDE CAPSULE [OPKO PHARMACEUTICALS, LLC]",
+    "section": "Dosage and Administration",
+    "method": "hybrid+rerank",
+    "score": -2.460146188735962,
+    "rerank_score": -2.460146188735962
+   },
+   {
+    "rank": 6,
+    "chunk_id": "clinical_reference/label_temozolomide_temozolomide_capsule_bf47f075::2",
+    "source_tier": "clinical_reference",
+    "title": "TEMOZOLOMIDE CAPSULE [OPKO PHARMACEUTICALS, LLC]",
+    "section": "Dosage and Administration",
+    "method": "hybrid+rerank",
+    "score": -2.460146188735962,
+    "rerank_score": -2.460146188735962
+   },
+   {
+    "rank": 7,
+    "chunk_id": "patient_facing/breast_cancer::23",
+    "source_tier": "patient_facing",
+    "title": "Breast Cancer - Patient Information (NCI, not PDQ)",
+    "section": "Stages of Breast Cancer > Stage IV (4) or metastatic breast cancer",
+    "method": "hybrid+rerank",
+    "score": 8.24167251586914,
+    "rerank_score": 8.24167251586914
+   },
+   {
+    "rank": 8,
+    "chunk_id": "patient_facing/pdq_ovarian_child_ovarian_treatment::19",
+    "source_tier": "patient_facing",
+    "title": "Childhood Ovarian Cancer (PDQ®) - Patient Version",
+    "section": "Stages of childhood ovarian cancer > Stage IV (also called stage 4) ovarian cancer",
+    "method": "hybrid+rerank",
+    "score": 8.047013282775879,
+    "rerank_score": 8.047013282775879
+   },
+   {
+    "rank": 9,
+    "chunk_id": "wikipedia_general/nasopharyngeal_carcinoma::8",
+    "source_tier": "wikipedia_general",
+    "title": "Nasopharyngeal carcinoma",
+    "section": "Diagnosis > Staging",
+    "method": "hybrid+rerank",
+    "score": 6.442615985870361,
+    "rerank_score": 6.442615985870361
+   },
+   {
+    "rank": 10,
+    "chunk_id": "clinical_trials/head_and_neck_bevacizumab_docetaxel_and_radiation_therapy_in_treatin_nct00281840::1",
+    "source_tier": "clinical_trials",
+    "title": "Bevacizumab, Docetaxel, and Radiation Therapy in Treating Patients With Stage III or Stage IV Head and Neck Cancer (NCT00281840)",
+    "section": "Conditions",
+    "method": "hybrid+rerank",
+    "score": 6.260913848876953,
+    "rerank_score": 6.260913848876953
+   },
+   {
+    "rank": 11,
+    "chunk_id": "clinical_trials/brain_thalidomide_and_docetaxel_in_treating_patients_with_ad_nct00049296::4",
+    "source_tier": "clinical_trials",
+    "title": "Thalidomide and Docetaxel in Treating Patients With Advanced Cancer (NCT00049296)",
+    "section": "Conditions",
+    "method": "hybrid+rerank",
+    "score": 6.0480523109436035,
+    "rerank_score": 6.0480523109436035
+   }
+  ],
+  "sections_included": [
+   "clinical_reference",
+   "clinical_trials"
+  ],
+  "tier_scores": {
+   "clinical_trials": 1.4293186664581299,
+   "clinical_reference": -1.8082908391952515
+  },
+  "rejected_tiers": {},
+  "gate_score": null
+ },
+ "latency": {
+  "total_s": 1.92,
+  "stages_ms": {
+   "decomposition_ms": 0.2,
+   "retrieval_ms": 924.5,
+   "generation_ms": 0.6,
+   "correction_ms": 8.7
+  }
+ },
+ "provider": "gemini",
+ "model": "gemini-flash-lite-latest",
+ "index_version": null,
+ "run_at": "2026-12-14T21:20:13",
+ "orchestrator": {
+  "mode": "reflective",
+  "route": null,
+  "rule": null,
+  "grades": [],
+  "rewrites": [],
+  "steps": [],
+  "reflection": [],
+  "llm_calls": 1,
+  "llm_calls_from_cache": 1,
+  "refused_before_model": false
+ },
+ "llm_calls": 1,
+ "llm_calls_from_cache": 1,
+ "latency_s": 8.02
+}

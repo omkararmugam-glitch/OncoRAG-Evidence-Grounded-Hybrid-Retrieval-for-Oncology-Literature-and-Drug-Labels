@@ -1,0 +1,288 @@
+{
+ "id": "k-nm-02",
+ "group": "near_miss",
+ "question": "The documents describe elranatamab. Is it used for small cell lung cancer?",
+ "expected_behaviour": "",
+ "ground_truth": {},
+ "answer": "The available documentation does not contain enough information to answer this question.\n\nNo passages in the knowledge base matched this question. The knowledge base covers a small set of health topics and drug reference documents; try rephrasing, or ask about a topic that is in scope.",
+ "generated": false,
+ "error": "no_results",
+ "refusal_path": "model",
+ "refused_by": "llm",
+ "gate_score": null,
+ "verification_outcome": "not_run",
+ "verification": null,
+ "withheld_draft": "",
+ "factor_coverage": null,
+ "disclaimers": {
+  "required_for_context_tiers": [],
+  "added_by_code": [],
+  "occurrences": {}
+ },
+ "citations": {
+  "cited_block_numbers": [],
+  "is_clean": null
+ },
+ "cited_chunks": [],
+ "context_blocks": [],
+ "retrieval_trace": {
+  "retrieved": [],
+  "sections_included": [],
+  "tier_scores": {},
+  "rejected_tiers": {},
+  "gate_score": null
+ },
+ "latency": {
+  "total_s": 1.57,
+  "stages_ms": {
+   "decomposition_ms": 0.1,
+   "retrieval_ms": 1568.6
+  }
+ },
+ "provider": "gemini",
+ "model": "gemini-flash-lite-latest",
+ "index_version": null,
+ "run_at": "2026-12-14T20:48:04",
+ "orchestrator": {
+  "mode": "full",
+  "route": "single_fact",
+  "rule": "none of the above",
+  "grades": [
+   {
+    "query": "The documents describe elranatamab. Is it used for small cell lung cancer?",
+    "chunk_id": "clinical_reference/label_lurbinectedin_zepzelca_lurbinectedin_injection_pow_632bb50c::0",
+    "grade": "INCORRECT",
+    "score": 0.526
+   },
+   {
+    "query": "The documents describe elranatamab. Is it used for small cell lung cancer?",
+    "chunk_id": "patient_facing/pdq_lung_small_cell_lung_treatment::10",
+    "grade": "INCORRECT",
+    "score": -0.051
+   },
+   {
+    "query": "The documents describe elranatamab. Is it used for small cell lung cancer?",
+    "chunk_id": "patient_facing/non_small_cell_lung_cancer::7",
+    "grade": "INCORRECT",
+    "score": -0.951
+   },
+   {
+    "query": "The documents describe elranatamab. Is it used for small cell lung cancer?",
+    "chunk_id": "patient_facing/pdq_lung_non_small_cell_lung_treatment::7",
+    "grade": "INCORRECT",
+    "score": -0.951
+   },
+   {
+    "query": "The documents describe elranatamab. Is it used for small cell lung cancer?",
+    "chunk_id": "patient_facing/non_small_cell_lung_cancer::3",
+    "grade": "INCORRECT",
+    "score": -1.225
+   },
+   {
+    "query": "The documents describe elranatamab. Is it used for small cell lung cancer?",
+    "chunk_id": "patient_facing/pdq_lung_non_small_cell_lung_treatment::3",
+    "grade": "INCORRECT",
+    "score": -1.225
+   },
+   {
+    "query": "The documents describe elranatamab. Is it used for small cell lung cancer?",
+    "chunk_id": "research_literature/lung_dysphagia_revealing_mediastinal_small_cell_lung_carc_pmc13440930::0",
+    "grade": "INCORRECT",
+    "score": -1.231
+   },
+   {
+    "query": "The documents describe elranatamab. Is it used for small cell lung cancer?",
+    "chunk_id": "patient_facing/pdq_lung_small_cell_lung_treatment::4",
+    "grade": "INCORRECT",
+    "score": -1.436
+   },
+   {
+    "query": "The documents describe elranatamab. Is it used for small cell lung cancer?",
+    "chunk_id": "clinical_reference/label_afatinib_afatinib_afatinib_tablet_film_coated_ec5b9e00::0",
+    "grade": "INCORRECT",
+    "score": -1.974
+   },
+   {
+    "query": "The documents describe elranatamab. Is it used for small cell lung cancer?",
+    "chunk_id": "research_literature/lung_update_on_the_treatment_of_non_small_cell_lung_carci_pmc12524700::14",
+    "grade": "INCORRECT",
+    "score": -2.554
+   },
+   {
+    "query": "The documents describe elranatamab. Is it used for small cell lung cancer?",
+    "chunk_id": "clinical_reference/label_elranatamab_elrexfio_elranatamab_bcmm_injection_aa044060::30",
+    "grade": "AMBIGUOUS",
+    "score": -2.602
+   },
+   {
+    "query": "The documents describe elranatamab. Is it used for small cell lung cancer?",
+    "chunk_id": "clinical_reference/label_gefitinib_gefitinib_tablet_coated_6402435f::0",
+    "grade": "INCORRECT",
+    "score": -3.094
+   },
+   {
+    "query": "The documents describe elranatamab. Is it used for small cell lung cancer?",
+    "chunk_id": "research_literature/lung_update_on_the_treatment_of_non_small_cell_lung_carci_pmc12524700::15",
+    "grade": "INCORRECT",
+    "score": -3.123
+   },
+   {
+    "query": "The documents describe elranatamab. Is it used for small cell lung cancer?",
+    "chunk_id": "clinical_reference/label_gefitinib_gefitinib_tablet_film_coated_3dd135f0::0",
+    "grade": "INCORRECT",
+    "score": -3.157
+   },
+   {
+    "query": "The documents describe elranatamab. Is it used for small cell lung cancer?",
+    "chunk_id": "clinical_reference/label_elranatamab_elrexfio_elranatamab_bcmm_injection_f6fea598::30",
+    "grade": "INCORRECT",
+    "score": -3.375
+   },
+   {
+    "query": "The documents describe elranatamab. Is it used for small cell lung cancer?",
+    "chunk_id": "clinical_reference/label_gefitinib_gefitinib_tablet_coated_6402435f::27",
+    "grade": "INCORRECT",
+    "score": -4.581
+   },
+   {
+    "query": "The documents describe elranatamab. Is it used for small cell lung cancer?",
+    "chunk_id": "clinical_reference/label_gefitinib_gefitinib_tablet_coated_0afc12dd::27",
+    "grade": "INCORRECT",
+    "score": -4.798
+   },
+   {
+    "query": "The documents describe elranatamab. Is it used for small cell lung cancer?",
+    "chunk_id": "research_literature/lung_update_on_the_treatment_of_non_small_cell_lung_carci_pmc12524700::13",
+    "grade": "INCORRECT",
+    "score": -5.302
+   },
+   {
+    "query": "The documents describe elranatamab. Is it used for small cell lung cancer? Lung cancer elranatamab",
+    "chunk_id": "research_literature/myeloma_elranatamab_in_relapsed_refractory_multiple_myeloma_pmc13513165::2",
+    "grade": "AMBIGUOUS",
+    "score": 1.807
+   },
+   {
+    "query": "The documents describe elranatamab. Is it used for small cell lung cancer? Lung cancer elranatamab",
+    "chunk_id": "clinical_reference/label_elranatamab_elrexfio_elranatamab_bcmm_injection_aa044060::27",
+    "grade": "AMBIGUOUS",
+    "score": 1.551
+   },
+   {
+    "query": "The documents describe elranatamab. Is it used for small cell lung cancer? Lung cancer elranatamab",
+    "chunk_id": "clinical_reference/label_elranatamab_elrexfio_elranatamab_bcmm_injection_f6fea598::27",
+    "grade": "AMBIGUOUS",
+    "score": 1.361
+   },
+   {
+    "query": "The documents describe elranatamab. Is it used for small cell lung cancer? Lung cancer elranatamab",
+    "chunk_id": "clinical_reference/label_elranatamab_elrexfio_elranatamab_bcmm_injection_aa044060::28",
+    "grade": "AMBIGUOUS",
+    "score": 0.798
+   },
+   {
+    "query": "The documents describe elranatamab. Is it used for small cell lung cancer? Lung cancer elranatamab",
+    "chunk_id": "clinical_reference/label_elranatamab_elrexfio_elranatamab_bcmm_injection_f6fea598::28",
+    "grade": "AMBIGUOUS",
+    "score": 0.468
+   },
+   {
+    "query": "The documents describe elranatamab. Is it used for small cell lung cancer? Lung cancer elranatamab",
+    "chunk_id": "clinical_reference/label_elranatamab_elrexfio_elranatamab_bcmm_injection_aa044060::30",
+    "grade": "AMBIGUOUS",
+    "score": -0.996
+   },
+   {
+    "query": "The documents describe elranatamab. Is it used for small cell lung cancer? Lung cancer elranatamab",
+    "chunk_id": "clinical_reference/label_elranatamab_elrexfio_elranatamab_bcmm_injection_f6fea598::30",
+    "grade": "AMBIGUOUS",
+    "score": -1.277
+   },
+   {
+    "query": "The documents describe elranatamab. Is it used for small cell lung cancer? Lung cancer elranatamab",
+    "chunk_id": "patient_facing/non_small_cell_lung_cancer::7",
+    "grade": "INCORRECT",
+    "score": -1.927
+   },
+   {
+    "query": "The documents describe elranatamab. Is it used for small cell lung cancer? Lung cancer elranatamab",
+    "chunk_id": "patient_facing/pdq_lung_non_small_cell_lung_treatment::7",
+    "grade": "INCORRECT",
+    "score": -1.927
+   },
+   {
+    "query": "The documents describe elranatamab. Is it used for small cell lung cancer? Lung cancer elranatamab",
+    "chunk_id": "research_literature/lung_update_on_the_treatment_of_non_small_cell_lung_carci_pmc12524700::11",
+    "grade": "INCORRECT",
+    "score": -3.065
+   },
+   {
+    "query": "The documents describe elranatamab. Is it used for small cell lung cancer? Lung cancer elranatamab",
+    "chunk_id": "clinical_reference/label_afatinib_afatinib_afatinib_tablet_film_coated_ec5b9e00::0",
+    "grade": "INCORRECT",
+    "score": -3.153
+   },
+   {
+    "query": "The documents describe elranatamab. Is it used for small cell lung cancer? Lung cancer elranatamab",
+    "chunk_id": "research_literature/lung_update_on_the_treatment_of_non_small_cell_lung_carci_pmc12524700::14",
+    "grade": "INCORRECT",
+    "score": -3.658
+   },
+   {
+    "query": "The documents describe elranatamab. Is it used for small cell lung cancer? Lung cancer elranatamab",
+    "chunk_id": "research_literature/lung_update_on_the_treatment_of_non_small_cell_lung_carci_pmc12524700::15",
+    "grade": "INCORRECT",
+    "score": -4.22
+   },
+   {
+    "query": "The documents describe elranatamab. Is it used for small cell lung cancer? Lung cancer elranatamab",
+    "chunk_id": "clinical_reference/label_gefitinib_gefitinib_tablet_film_coated_3dd135f0::0",
+    "grade": "INCORRECT",
+    "score": -4.233
+   },
+   {
+    "query": "The documents describe elranatamab. Is it used for small cell lung cancer? Lung cancer elranatamab",
+    "chunk_id": "research_literature/lung_update_on_the_treatment_of_non_small_cell_lung_carci_pmc12524700::1",
+    "grade": "INCORRECT",
+    "score": -4.449
+   },
+   {
+    "query": "The documents describe elranatamab. Is it used for small cell lung cancer? Lung cancer elranatamab",
+    "chunk_id": "clinical_reference/label_gefitinib_gefitinib_tablet_coated_6402435f::27",
+    "grade": "INCORRECT",
+    "score": -5.426
+   },
+   {
+    "query": "The documents describe elranatamab. Is it used for small cell lung cancer? Lung cancer elranatamab",
+    "chunk_id": "research_literature/lung_update_on_the_treatment_of_non_small_cell_lung_carci_pmc12524700::0",
+    "grade": "INCORRECT",
+    "score": -5.468
+   },
+   {
+    "query": "The documents describe elranatamab. Is it used for small cell lung cancer? Lung cancer elranatamab",
+    "chunk_id": "research_literature/lung_update_on_the_treatment_of_non_small_cell_lung_carci_pmc12524700::13",
+    "grade": "INCORRECT",
+    "score": -6.532
+   }
+  ],
+  "rewrites": [
+   {
+    "from": "The documents describe elranatamab. Is it used for small cell lung cancer?",
+    "to": "The documents describe elranatamab. Is it used for small cell lung cancer? Lung cancer elranatamab"
+   }
+  ],
+  "steps": [
+   {
+    "action": "insufficient_evidence",
+    "query": "The documents describe elranatamab. Is it used for small cell lung cancer?"
+   }
+  ],
+  "reflection": [],
+  "llm_calls": 0,
+  "llm_calls_from_cache": 0,
+  "refused_before_model": true
+ },
+ "llm_calls": 0,
+ "llm_calls_from_cache": 0,
+ "latency_s": 1.57
+}

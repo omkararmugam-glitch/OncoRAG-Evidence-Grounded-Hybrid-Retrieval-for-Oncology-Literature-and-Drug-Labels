@@ -1,0 +1,67 @@
+{
+ "id": "k-num-11",
+ "group": "exact_number",
+ "question": "What percentage does this document state for Development and validation of hypermethylated gene markers in cervical cytological samples?",
+ "expected_behaviour": "",
+ "ground_truth": {},
+ "answer": "The available documentation does not contain enough information to answer this question.\n\nThis system covers cancer documentation only, and the question does not name a cancer topic, drug or biomarker.",
+ "generated": false,
+ "error": "out_of_scope",
+ "refusal_path": "model",
+ "refused_by": "llm",
+ "gate_score": null,
+ "verification_outcome": "not_run",
+ "verification": null,
+ "withheld_draft": "",
+ "factor_coverage": null,
+ "disclaimers": {
+  "required_for_context_tiers": [],
+  "added_by_code": [],
+  "occurrences": {}
+ },
+ "citations": {
+  "cited_block_numbers": [],
+  "is_clean": null
+ },
+ "cited_chunks": [],
+ "context_blocks": [],
+ "retrieval_trace": {
+  "retrieved": [],
+  "sections_included": [],
+  "tier_scores": {},
+  "rejected_tiers": {},
+  "gate_score": null
+ },
+ "latency": {
+  "total_s": 0.0,
+  "stages_ms": {}
+ },
+ "provider": "gemini",
+ "model": "gemini-flash-lite-latest",
+ "index_version": null,
+ "run_at": "2026-12-14T20:35:37",
+ "orchestrator": {
+  "mode": "agentic",
+  "route": "out_of_scope",
+  "rule": "no oncology term, cancer type, drug or gene symbol",
+  "grades": [],
+  "rewrites": [],
+  "steps": [
+   {
+    "action": "finish",
+    "args": {
+     "verdict": "refuse"
+    },
+    "reason": "out of scope",
+    "observation": "refuse"
+   }
+  ],
+  "reflection": [],
+  "llm_calls": 0,
+  "llm_calls_from_cache": 0,
+  "refused_before_model": true
+ },
+ "llm_calls": 0,
+ "llm_calls_from_cache": 0,
+ "latency_s": 0.0
+}

@@ -1,0 +1,288 @@
+{
+ "id": "k-nm-05",
+ "group": "near_miss",
+ "question": "The documents describe flutamide. Is it used for chronic lymphocytic leukemia?",
+ "expected_behaviour": "",
+ "ground_truth": {},
+ "answer": "The available documentation does not contain enough information to answer this question.\n\nNo passages in the knowledge base matched this question. The knowledge base covers a small set of health topics and drug reference documents; try rephrasing, or ask about a topic that is in scope.",
+ "generated": false,
+ "error": "no_results",
+ "refusal_path": "model",
+ "refused_by": "llm",
+ "gate_score": null,
+ "verification_outcome": "not_run",
+ "verification": null,
+ "withheld_draft": "",
+ "factor_coverage": null,
+ "disclaimers": {
+  "required_for_context_tiers": [],
+  "added_by_code": [],
+  "occurrences": {}
+ },
+ "citations": {
+  "cited_block_numbers": [],
+  "is_clean": null
+ },
+ "cited_chunks": [],
+ "context_blocks": [],
+ "retrieval_trace": {
+  "retrieved": [],
+  "sections_included": [],
+  "tier_scores": {},
+  "rejected_tiers": {},
+  "gate_score": null
+ },
+ "latency": {
+  "total_s": 1.75,
+  "stages_ms": {
+   "decomposition_ms": 0.2,
+   "retrieval_ms": 1749.0
+  }
+ },
+ "provider": "gemini",
+ "model": "gemini-flash-lite-latest",
+ "index_version": null,
+ "run_at": "2026-12-14T20:48:53",
+ "orchestrator": {
+  "mode": "corrective",
+  "route": null,
+  "rule": null,
+  "grades": [
+   {
+    "query": "The documents describe flutamide. Is it used for chronic lymphocytic leukemia?",
+    "chunk_id": "clinical_reference/pdq_leukemia_cll_treatment::68",
+    "grade": "INCORRECT",
+    "score": 2.256
+   },
+   {
+    "query": "The documents describe flutamide. Is it used for chronic lymphocytic leukemia?",
+    "chunk_id": "clinical_reference/pdq_leukemia_cll_treatment::61",
+    "grade": "INCORRECT",
+    "score": 1.412
+   },
+   {
+    "query": "The documents describe flutamide. Is it used for chronic lymphocytic leukemia?",
+    "chunk_id": "clinical_reference/label_fludarabine_fludarabine_phosphate_injection_powd_3adca34b::2",
+    "grade": "INCORRECT",
+    "score": 1.381
+   },
+   {
+    "query": "The documents describe flutamide. Is it used for chronic lymphocytic leukemia?",
+    "chunk_id": "clinical_reference/label_fludarabine_fludarabine_phosphate_injection_solu_291f6ee2::0",
+    "grade": "INCORRECT",
+    "score": 1.077
+   },
+   {
+    "query": "The documents describe flutamide. Is it used for chronic lymphocytic leukemia?",
+    "chunk_id": "clinical_reference/pdq_leukemia_cll_treatment::55",
+    "grade": "INCORRECT",
+    "score": 1.005
+   },
+   {
+    "query": "The documents describe flutamide. Is it used for chronic lymphocytic leukemia?",
+    "chunk_id": "patient_facing/pdq_leukemia_cll_treatment::13",
+    "grade": "INCORRECT",
+    "score": 0.506
+   },
+   {
+    "query": "The documents describe flutamide. Is it used for chronic lymphocytic leukemia?",
+    "chunk_id": "clinical_trials/leukemia_lenalidomide_revlimid_in_chronic_lymphocytic_leukemia_nct00267059::1",
+    "grade": "INCORRECT",
+    "score": 0.406
+   },
+   {
+    "query": "The documents describe flutamide. Is it used for chronic lymphocytic leukemia?",
+    "chunk_id": "clinical_reference/label_bendamustine_bendamustine_bendamustine_hcl_inject_40f6f58d::0",
+    "grade": "INCORRECT",
+    "score": 0.315
+   },
+   {
+    "query": "The documents describe flutamide. Is it used for chronic lymphocytic leukemia?",
+    "chunk_id": "clinical_trials/leukemia_tafasitamab_with_acalabrutinib_and_venetoclax_for_the_nct07582159::1",
+    "grade": "INCORRECT",
+    "score": -0.009
+   },
+   {
+    "query": "The documents describe flutamide. Is it used for chronic lymphocytic leukemia?",
+    "chunk_id": "clinical_reference/pdq_leukemia_cll_treatment::34",
+    "grade": "INCORRECT",
+    "score": -0.74
+   },
+   {
+    "query": "The documents describe flutamide. Is it used for chronic lymphocytic leukemia?",
+    "chunk_id": "clinical_reference/pdq_leukemia_cll_treatment::67",
+    "grade": "INCORRECT",
+    "score": -0.796
+   },
+   {
+    "query": "The documents describe flutamide. Is it used for chronic lymphocytic leukemia?",
+    "chunk_id": "clinical_reference/pdq_leukemia_cll_treatment::20",
+    "grade": "INCORRECT",
+    "score": -1.058
+   },
+   {
+    "query": "The documents describe flutamide. Is it used for chronic lymphocytic leukemia?",
+    "chunk_id": "clinical_reference/pdq_leukemia_cll_treatment::66",
+    "grade": "INCORRECT",
+    "score": -1.163
+   },
+   {
+    "query": "The documents describe flutamide. Is it used for chronic lymphocytic leukemia?",
+    "chunk_id": "clinical_trials/leukemia_revlimid_as_consolidation_treatment_chronic_lymphocyti_nct01600053::1",
+    "grade": "INCORRECT",
+    "score": -1.596
+   },
+   {
+    "query": "The documents describe flutamide. Is it used for chronic lymphocytic leukemia?",
+    "chunk_id": "patient_facing/pdq_leukemia_cll_treatment::5",
+    "grade": "INCORRECT",
+    "score": -1.65
+   },
+   {
+    "query": "The documents describe flutamide. Is it used for chronic lymphocytic leukemia?",
+    "chunk_id": "clinical_reference/pdq_leukemia_cll_treatment::29",
+    "grade": "INCORRECT",
+    "score": -1.694
+   },
+   {
+    "query": "The documents describe flutamide. Is it used for chronic lymphocytic leukemia?",
+    "chunk_id": "patient_facing/pdq_leukemia_cll_treatment::6",
+    "grade": "INCORRECT",
+    "score": -2.212
+   },
+   {
+    "query": "The documents describe flutamide. Is it used for chronic lymphocytic leukemia?",
+    "chunk_id": "clinical_reference/label_fludarabine_fludarabine_fludarabine_phosphate_in_cf5255cc::19",
+    "grade": "INCORRECT",
+    "score": -7.225
+   },
+   {
+    "query": "The documents describe flutamide. Is it used for chronic lymphocytic leukemia? Leukemia (incl. AML) flutamide",
+    "chunk_id": "clinical_trials/leukemia_lenalidomide_revlimid_in_chronic_lymphocytic_leukemia_nct00267059::1",
+    "grade": "INCORRECT",
+    "score": 1.799
+   },
+   {
+    "query": "The documents describe flutamide. Is it used for chronic lymphocytic leukemia? Leukemia (incl. AML) flutamide",
+    "chunk_id": "clinical_reference/label_fludarabine_fludarabine_phosphate_injection_powd_3adca34b::2",
+    "grade": "INCORRECT",
+    "score": 1.547
+   },
+   {
+    "query": "The documents describe flutamide. Is it used for chronic lymphocytic leukemia? Leukemia (incl. AML) flutamide",
+    "chunk_id": "clinical_reference/label_venetoclax_venclexta_venetoclax_kit_venclexta_v_b118a40d::0",
+    "grade": "INCORRECT",
+    "score": 1.3
+   },
+   {
+    "query": "The documents describe flutamide. Is it used for chronic lymphocytic leukemia? Leukemia (incl. AML) flutamide",
+    "chunk_id": "clinical_reference/pdq_leukemia_cll_treatment::61",
+    "grade": "INCORRECT",
+    "score": 1.037
+   },
+   {
+    "query": "The documents describe flutamide. Is it used for chronic lymphocytic leukemia? Leukemia (incl. AML) flutamide",
+    "chunk_id": "clinical_trials/leukemia_tafasitamab_with_acalabrutinib_and_venetoclax_for_the_nct07582159::1",
+    "grade": "INCORRECT",
+    "score": 0.891
+   },
+   {
+    "query": "The documents describe flutamide. Is it used for chronic lymphocytic leukemia? Leukemia (incl. AML) flutamide",
+    "chunk_id": "clinical_reference/label_bendamustine_bendamustine_bendamustine_hcl_inject_40f6f58d::0",
+    "grade": "INCORRECT",
+    "score": 0.724
+   },
+   {
+    "query": "The documents describe flutamide. Is it used for chronic lymphocytic leukemia? Leukemia (incl. AML) flutamide",
+    "chunk_id": "clinical_reference/pdq_leukemia_cll_treatment::55",
+    "grade": "INCORRECT",
+    "score": 0.046
+   },
+   {
+    "query": "The documents describe flutamide. Is it used for chronic lymphocytic leukemia? Leukemia (incl. AML) flutamide",
+    "chunk_id": "clinical_trials/leukemia_revlimid_as_consolidation_treatment_chronic_lymphocyti_nct01600053::1",
+    "grade": "INCORRECT",
+    "score": -0.384
+   },
+   {
+    "query": "The documents describe flutamide. Is it used for chronic lymphocytic leukemia? Leukemia (incl. AML) flutamide",
+    "chunk_id": "clinical_reference/pdq_leukemia_cll_treatment::20",
+    "grade": "INCORRECT",
+    "score": -0.494
+   },
+   {
+    "query": "The documents describe flutamide. Is it used for chronic lymphocytic leukemia? Leukemia (incl. AML) flutamide",
+    "chunk_id": "clinical_trials/leukemia_umbilical_cord_blood_ucb_transplant_fludarabine_melpha_nct00827099::1",
+    "grade": "INCORRECT",
+    "score": -0.867
+   },
+   {
+    "query": "The documents describe flutamide. Is it used for chronic lymphocytic leukemia? Leukemia (incl. AML) flutamide",
+    "chunk_id": "patient_facing/pdq_leukemia_cll_treatment::6",
+    "grade": "INCORRECT",
+    "score": -1.363
+   },
+   {
+    "query": "The documents describe flutamide. Is it used for chronic lymphocytic leukemia? Leukemia (incl. AML) flutamide",
+    "chunk_id": "patient_facing/pdq_leukemia_cll_treatment::5",
+    "grade": "INCORRECT",
+    "score": -1.478
+   },
+   {
+    "query": "The documents describe flutamide. Is it used for chronic lymphocytic leukemia? Leukemia (incl. AML) flutamide",
+    "chunk_id": "patient_facing/pdq_leukemia_adult_aml_treatment::18",
+    "grade": "INCORRECT",
+    "score": -2.713
+   },
+   {
+    "query": "The documents describe flutamide. Is it used for chronic lymphocytic leukemia? Leukemia (incl. AML) flutamide",
+    "chunk_id": "patient_facing/acute_myeloid_leukemia::18",
+    "grade": "INCORRECT",
+    "score": -2.713
+   },
+   {
+    "query": "The documents describe flutamide. Is it used for chronic lymphocytic leukemia? Leukemia (incl. AML) flutamide",
+    "chunk_id": "patient_facing/pdq_leukemia_adult_aml_treatment::17",
+    "grade": "INCORRECT",
+    "score": -2.982
+   },
+   {
+    "query": "The documents describe flutamide. Is it used for chronic lymphocytic leukemia? Leukemia (incl. AML) flutamide",
+    "chunk_id": "patient_facing/acute_myeloid_leukemia::17",
+    "grade": "INCORRECT",
+    "score": -2.982
+   },
+   {
+    "query": "The documents describe flutamide. Is it used for chronic lymphocytic leukemia? Leukemia (incl. AML) flutamide",
+    "chunk_id": "clinical_trials/lymphoma_hematopoietic_stem_cell_transplantation_hsct_using_cd3_nct01050946::1",
+    "grade": "INCORRECT",
+    "score": -3.647
+   },
+   {
+    "query": "The documents describe flutamide. Is it used for chronic lymphocytic leukemia? Leukemia (incl. AML) flutamide",
+    "chunk_id": "clinical_trials/leukemia_treatment_of_acute_lymphoblastic_leukemia_high_risk_bc_nct01540812::3",
+    "grade": "INCORRECT",
+    "score": -4.697
+   }
+  ],
+  "rewrites": [
+   {
+    "from": "The documents describe flutamide. Is it used for chronic lymphocytic leukemia?",
+    "to": "The documents describe flutamide. Is it used for chronic lymphocytic leukemia? Leukemia (incl. AML) flutamide"
+   }
+  ],
+  "steps": [
+   {
+    "action": "insufficient_evidence",
+    "query": "The documents describe flutamide. Is it used for chronic lymphocytic leukemia?"
+   }
+  ],
+  "reflection": [],
+  "llm_calls": 0,
+  "llm_calls_from_cache": 0,
+  "refused_before_model": true
+ },
+ "llm_calls": 0,
+ "llm_calls_from_cache": 0,
+ "latency_s": 1.75
+}

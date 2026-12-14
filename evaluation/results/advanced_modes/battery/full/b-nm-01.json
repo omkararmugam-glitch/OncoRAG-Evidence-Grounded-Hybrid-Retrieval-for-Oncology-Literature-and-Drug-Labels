@@ -1,0 +1,288 @@
+{
+ "id": "b-nm-01",
+ "group": "near_miss",
+ "question": "The documents describe plerixafor. Is it used for small cell lung cancer?",
+ "expected_behaviour": "",
+ "ground_truth": {},
+ "answer": "The available documentation does not contain enough information to answer this question.\n\nNo passages in the knowledge base matched this question. The knowledge base covers a small set of health topics and drug reference documents; try rephrasing, or ask about a topic that is in scope.",
+ "generated": false,
+ "error": "no_results",
+ "refusal_path": "model",
+ "refused_by": "llm",
+ "gate_score": null,
+ "verification_outcome": "not_run",
+ "verification": null,
+ "withheld_draft": "",
+ "factor_coverage": null,
+ "disclaimers": {
+  "required_for_context_tiers": [],
+  "added_by_code": [],
+  "occurrences": {}
+ },
+ "citations": {
+  "cited_block_numbers": [],
+  "is_clean": null
+ },
+ "cited_chunks": [],
+ "context_blocks": [],
+ "retrieval_trace": {
+  "retrieved": [],
+  "sections_included": [],
+  "tier_scores": {},
+  "rejected_tiers": {},
+  "gate_score": null
+ },
+ "latency": {
+  "total_s": 1.86,
+  "stages_ms": {
+   "decomposition_ms": 0.1,
+   "retrieval_ms": 1859.9
+  }
+ },
+ "provider": "gemini",
+ "model": "gemini-flash-lite-latest",
+ "index_version": null,
+ "run_at": "2026-12-14T21:23:04",
+ "orchestrator": {
+  "mode": "full",
+  "route": "single_fact",
+  "rule": "none of the above",
+  "grades": [
+   {
+    "query": "The documents describe plerixafor. Is it used for small cell lung cancer?",
+    "chunk_id": "clinical_reference/label_plerixafor_plerixafor_injection_solution_5d670cb4::0",
+    "grade": "AMBIGUOUS",
+    "score": 1.005
+   },
+   {
+    "query": "The documents describe plerixafor. Is it used for small cell lung cancer?",
+    "chunk_id": "clinical_reference/label_plerixafor_plerixafor_plerixafor_injection_solu_bb8e1167::0",
+    "grade": "AMBIGUOUS",
+    "score": 0.722
+   },
+   {
+    "query": "The documents describe plerixafor. Is it used for small cell lung cancer?",
+    "chunk_id": "patient_facing/pdq_lung_small_cell_lung_treatment::10",
+    "grade": "INCORRECT",
+    "score": 0.622
+   },
+   {
+    "query": "The documents describe plerixafor. Is it used for small cell lung cancer?",
+    "chunk_id": "clinical_reference/label_plerixafor_plerixafor_injection_a0a058f9::0",
+    "grade": "AMBIGUOUS",
+    "score": 0.336
+   },
+   {
+    "query": "The documents describe plerixafor. Is it used for small cell lung cancer?",
+    "chunk_id": "clinical_reference/label_plerixafor_plerixafor_plerixafor_injection_solu_bb8e1167::8",
+    "grade": "AMBIGUOUS",
+    "score": 0.023
+   },
+   {
+    "query": "The documents describe plerixafor. Is it used for small cell lung cancer?",
+    "chunk_id": "patient_facing/non_small_cell_lung_cancer::7",
+    "grade": "INCORRECT",
+    "score": -0.021
+   },
+   {
+    "query": "The documents describe plerixafor. Is it used for small cell lung cancer?",
+    "chunk_id": "patient_facing/pdq_lung_non_small_cell_lung_treatment::7",
+    "grade": "INCORRECT",
+    "score": -0.021
+   },
+   {
+    "query": "The documents describe plerixafor. Is it used for small cell lung cancer?",
+    "chunk_id": "patient_facing/non_small_cell_lung_cancer::3",
+    "grade": "INCORRECT",
+    "score": -0.369
+   },
+   {
+    "query": "The documents describe plerixafor. Is it used for small cell lung cancer?",
+    "chunk_id": "patient_facing/pdq_lung_non_small_cell_lung_treatment::3",
+    "grade": "INCORRECT",
+    "score": -0.369
+   },
+   {
+    "query": "The documents describe plerixafor. Is it used for small cell lung cancer?",
+    "chunk_id": "research_literature/lung_dysphagia_revealing_mediastinal_small_cell_lung_carc_pmc13440930::0",
+    "grade": "INCORRECT",
+    "score": -0.426
+   },
+   {
+    "query": "The documents describe plerixafor. Is it used for small cell lung cancer?",
+    "chunk_id": "clinical_reference/label_plerixafor_plerixafor_injection_solution_5d670cb4::9",
+    "grade": "AMBIGUOUS",
+    "score": -0.768
+   },
+   {
+    "query": "The documents describe plerixafor. Is it used for small cell lung cancer?",
+    "chunk_id": "clinical_trials/lung_r_gossypol_acetic_acid_cisplatin_and_etoposide_in_trea_nct00544596::1",
+    "grade": "INCORRECT",
+    "score": -2.059
+   },
+   {
+    "query": "The documents describe plerixafor. Is it used for small cell lung cancer?",
+    "chunk_id": "clinical_reference/label_plerixafor_plerixafor_plerixafor_injection_solu_bb8e1167::24",
+    "grade": "INCORRECT",
+    "score": -3.176
+   },
+   {
+    "query": "The documents describe plerixafor. Is it used for small cell lung cancer?",
+    "chunk_id": "clinical_trials/lung_r_gossypol_acetic_acid_cisplatin_and_etoposide_in_trea_nct00544596::0",
+    "grade": "INCORRECT",
+    "score": -3.629
+   },
+   {
+    "query": "The documents describe plerixafor. Is it used for small cell lung cancer?",
+    "chunk_id": "clinical_reference/label_pemetrexed_pemfexy_pemetrexed_injection_caef07ce::0",
+    "grade": "INCORRECT",
+    "score": -3.746
+   },
+   {
+    "query": "The documents describe plerixafor. Is it used for small cell lung cancer?",
+    "chunk_id": "clinical_reference/label_pemetrexed_pemfexy_pemetrexed_injection_2308f4e8::0",
+    "grade": "INCORRECT",
+    "score": -3.762
+   },
+   {
+    "query": "The documents describe plerixafor. Is it used for small cell lung cancer?",
+    "chunk_id": "clinical_reference/label_plerixafor_plerixafor_injection_a0a058f9::23",
+    "grade": "INCORRECT",
+    "score": -3.868
+   },
+   {
+    "query": "The documents describe plerixafor. Is it used for small cell lung cancer?",
+    "chunk_id": "clinical_reference/label_plerixafor_plerixafor_injection_solution_b42fda2a::25",
+    "grade": "INCORRECT",
+    "score": -4.019
+   },
+   {
+    "query": "The documents describe plerixafor. Is it used for small cell lung cancer? Lung cancer plerixafor",
+    "chunk_id": "clinical_reference/label_plerixafor_plerixafor_injection_solution_5d670cb4::0",
+    "grade": "AMBIGUOUS",
+    "score": 1.947
+   },
+   {
+    "query": "The documents describe plerixafor. Is it used for small cell lung cancer? Lung cancer plerixafor",
+    "chunk_id": "clinical_reference/label_plerixafor_plerixafor_plerixafor_injection_solu_bb8e1167::0",
+    "grade": "AMBIGUOUS",
+    "score": 1.712
+   },
+   {
+    "query": "The documents describe plerixafor. Is it used for small cell lung cancer? Lung cancer plerixafor",
+    "chunk_id": "clinical_reference/label_plerixafor_plerixafor_plerixafor_injection_solu_bb8e1167::6",
+    "grade": "AMBIGUOUS",
+    "score": 1.527
+   },
+   {
+    "query": "The documents describe plerixafor. Is it used for small cell lung cancer? Lung cancer plerixafor",
+    "chunk_id": "clinical_reference/label_plerixafor_plerixafor_injection_a0a058f9::0",
+    "grade": "AMBIGUOUS",
+    "score": 1.313
+   },
+   {
+    "query": "The documents describe plerixafor. Is it used for small cell lung cancer? Lung cancer plerixafor",
+    "chunk_id": "clinical_reference/label_plerixafor_plerixafor_injection_solution_5d670cb4::7",
+    "grade": "AMBIGUOUS",
+    "score": 1.28
+   },
+   {
+    "query": "The documents describe plerixafor. Is it used for small cell lung cancer? Lung cancer plerixafor",
+    "chunk_id": "clinical_reference/label_plerixafor_plerixafor_plerixafor_injection_solu_bb8e1167::8",
+    "grade": "AMBIGUOUS",
+    "score": 0.911
+   },
+   {
+    "query": "The documents describe plerixafor. Is it used for small cell lung cancer? Lung cancer plerixafor",
+    "chunk_id": "clinical_reference/label_plerixafor_plerixafor_plerixafor_injection_solu_bb8e1167::20",
+    "grade": "AMBIGUOUS",
+    "score": 0.896
+   },
+   {
+    "query": "The documents describe plerixafor. Is it used for small cell lung cancer? Lung cancer plerixafor",
+    "chunk_id": "clinical_reference/label_plerixafor_plerixafor_injection_solution_b42fda2a::7",
+    "grade": "AMBIGUOUS",
+    "score": 0.85
+   },
+   {
+    "query": "The documents describe plerixafor. Is it used for small cell lung cancer? Lung cancer plerixafor",
+    "chunk_id": "clinical_reference/label_plerixafor_plerixafor_injection_solution_b42fda2a::21",
+    "grade": "AMBIGUOUS",
+    "score": 0.776
+   },
+   {
+    "query": "The documents describe plerixafor. Is it used for small cell lung cancer? Lung cancer plerixafor",
+    "chunk_id": "clinical_reference/label_plerixafor_plerixafor_plerixafor_injection_solu_bb8e1167::24",
+    "grade": "AMBIGUOUS",
+    "score": -0.804
+   },
+   {
+    "query": "The documents describe plerixafor. Is it used for small cell lung cancer? Lung cancer plerixafor",
+    "chunk_id": "clinical_reference/label_plerixafor_mozobil_plerixafor_injection_solutio_0ed08d2b::18",
+    "grade": "AMBIGUOUS",
+    "score": -0.887
+   },
+   {
+    "query": "The documents describe plerixafor. Is it used for small cell lung cancer? Lung cancer plerixafor",
+    "chunk_id": "clinical_reference/label_plerixafor_plerixafor_injection_solution_5d670cb4::22",
+    "grade": "AMBIGUOUS",
+    "score": -1.184
+   },
+   {
+    "query": "The documents describe plerixafor. Is it used for small cell lung cancer? Lung cancer plerixafor",
+    "chunk_id": "clinical_reference/label_plerixafor_plerixafor_injection_a0a058f9::23",
+    "grade": "AMBIGUOUS",
+    "score": -1.241
+   },
+   {
+    "query": "The documents describe plerixafor. Is it used for small cell lung cancer? Lung cancer plerixafor",
+    "chunk_id": "clinical_reference/label_plerixafor_plerixafor_injection_solution_b42fda2a::25",
+    "grade": "AMBIGUOUS",
+    "score": -1.362
+   },
+   {
+    "query": "The documents describe plerixafor. Is it used for small cell lung cancer? Lung cancer plerixafor",
+    "chunk_id": "clinical_reference/label_pemetrexed_pemetrexed_injection_powder_bd0ada98::0",
+    "grade": "INCORRECT",
+    "score": -3.711
+   },
+   {
+    "query": "The documents describe plerixafor. Is it used for small cell lung cancer? Lung cancer plerixafor",
+    "chunk_id": "clinical_reference/label_pemetrexed_pemfexy_pemetrexed_injection_caef07ce::0",
+    "grade": "INCORRECT",
+    "score": -4.132
+   },
+   {
+    "query": "The documents describe plerixafor. Is it used for small cell lung cancer? Lung cancer plerixafor",
+    "chunk_id": "clinical_reference/label_pemetrexed_pemfexy_pemetrexed_injection_2308f4e8::0",
+    "grade": "INCORRECT",
+    "score": -4.314
+   },
+   {
+    "query": "The documents describe plerixafor. Is it used for small cell lung cancer? Lung cancer plerixafor",
+    "chunk_id": "clinical_trials/lung_r_gossypol_acetic_acid_cisplatin_and_etoposide_in_trea_nct00544596::0",
+    "grade": "INCORRECT",
+    "score": -4.416
+   }
+  ],
+  "rewrites": [
+   {
+    "from": "The documents describe plerixafor. Is it used for small cell lung cancer?",
+    "to": "The documents describe plerixafor. Is it used for small cell lung cancer? Lung cancer plerixafor"
+   }
+  ],
+  "steps": [
+   {
+    "action": "insufficient_evidence",
+    "query": "The documents describe plerixafor. Is it used for small cell lung cancer?"
+   }
+  ],
+  "reflection": [],
+  "llm_calls": 0,
+  "llm_calls_from_cache": 0,
+  "refused_before_model": true
+ },
+ "llm_calls": 0,
+ "llm_calls_from_cache": 0,
+ "latency_s": 1.86
+}

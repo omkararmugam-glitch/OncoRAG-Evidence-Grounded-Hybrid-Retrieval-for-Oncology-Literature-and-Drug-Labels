@@ -1,0 +1,546 @@
+{
+ "id": "b-mf-01",
+ "group": "multi_factor",
+ "question": "What do the documents describe for stage II non-small cell lung cancer after surgery?",
+ "expected_behaviour": "",
+ "ground_truth": {},
+ "answer": "## What the Documentation Says About Stage II\n\nThe documentation describes treatment options for stage IIA and IIB non-small cell lung cancer, which may include surgery with or without adjuvant and/or neoadjuvant therapy, such as adjuvant chemotherapy, adjuvant targeted therapy (for patients with EGFR or ALK variants), adjuvant immunotherapy, adjuvant radiation therapy, neoadjuvant chemotherapy, neoadjuvant immunotherapy with chemotherapy, or perioperative immunotherapy with neoadjuvant chemotherapy [4][1]. PDQ also lists radiation therapy for patients who cannot have surgery, as well as clinical trials of radiation therapy after curative surgery [4]. Additionally, the patient summary lists treatment approaches including surgery followed by chemotherapy, targeted therapy, chemotherapy and immunotherapy, immunotherapy, or radiation therapy, as well as chemotherapy followed by surgery, and various combinations of immunotherapy and chemotherapy before surgery [1].\n\n## What the Documentation Says About Prior Surgery\n\nThe retrieved documentation also describes stage I disease involving prior surgery; that content does not apply to stage II disease.\n\n## How These Factors Connect\n\nAccording to the retrieved PDQ summary, treatment for stage IIA and IIB non-small cell lung cancer may include surgery followed by various therapies such as chemotherapy, targeted therapy, chemotherapy and immunotherapy, immunotherapy, or radiation therapy [1].\n\n## Sources\n\n**NCI patient summary (PDQ, or NCI cancer.gov pages where PDQ has none)**\n- [1] Non-Small Cell Lung Cancer Treatment (PDQ®) - Patient Version - Treatment of Stage II Non-Small Cell Lung Cancer\n\n**NCI PDQ health professional summary**\n- [4] Non-Small Cell Lung Cancer Treatment (PDQ®) - Health Professional Version - Treatment of Stages IIA and IIB NSCLC > Treatment Options for Stages IIA and IIB NSCLC\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n",
+ "generated": true,
+ "error": null,
+ "refusal_path": "none",
+ "refused_by": "none",
+ "gate_score": null,
+ "verification_outcome": "corrected",
+ "verification": {
+  "sentences": 9,
+  "cited_sentences": 6,
+  "findings": 0,
+  "blocking": 0,
+  "unsupported_sentences": 0,
+  "by_check": {},
+  "example_sentences": 0,
+  "example_findings": 0,
+  "off_topic_sources": 0,
+  "support_min": 0.5,
+  "support_mean": 0.7565151515151516
+ },
+ "withheld_draft": "",
+ "factor_coverage": null,
+ "disclaimers": {
+  "required_for_context_tiers": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to."
+  ],
+  "added_by_code": [],
+  "occurrences": {
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1
+  }
+ },
+ "citations": {
+  "cited_block_numbers": [
+   1,
+   4
+  ],
+  "is_clean": true
+ },
+ "cited_chunks": [
+  {
+   "number": 1,
+   "chunk_id": "patient_facing/pdq_lung_non_small_cell_lung_treatment::18",
+   "title": "Non-Small Cell Lung Cancer Treatment (PDQ®) - Patient Version",
+   "section": "Treatment of Stage II Non-Small Cell Lung Cancer",
+   "source_tier": "patient_facing",
+   "text": "Treatment of stage IIA non-small cell lung cancer and stage IIB non-small cell lung cancer may include:\n\n- surgery (wedge resection, segmental resection, sleeve resection, lobectomy, or pneumonectomy)\n- surgery followed by chemotherapy\n- surgery followed by targeted therapy\n- surgery followed by chemotherapy and immunotherapy\n- surgery followed by immunotherapy\n- surgery followed by radiation therapy\n- chemotherapy followed by surgery\n- immunotherapy and chemotherapy followed by surgery\n- immunotherapy and chemotherapy followed by surgery and more immunotherapy\n- external radiation therapy for people who cannot have surgery"
+  },
+  {
+   "number": 4,
+   "chunk_id": "clinical_reference/pdq_lung_non_small_cell_lung_treatment::36",
+   "title": "Non-Small Cell Lung Cancer Treatment (PDQ®) - Health Professional Version",
+   "section": "Treatment of Stages IIA and IIB NSCLC > Treatment Options for Stages IIA and IIB NSCLC",
+   "source_tier": "clinical_reference",
+   "text": "Treatment options for stages IIA non-small cell lung cancer (NSCLC) and IIB NSCLC include:\n\n- Surgery with or without adjuvant and/or neoadjuvant therapy.\n  - Surgery alone.\n  - Adjuvant chemotherapy.\n  - Adjuvant targeted therapy (for patients with EGFR variants).\n  - Adjuvant targeted therapy (for patients with ALK variants).\n  - Adjuvant immunotherapy.\n  - Adjuvant radiation therapy.\n  - Neoadjuvant chemotherapy.\n  - Neoadjuvant immunotherapy with chemotherapy.\n    - Nivolumab plus platinum-based chemotherapy.\n  - Perioperative (neoadjuvant and adjuvant) immunotherapy with neoadjuvant chemotherapy.\n    - Perioperative pembrolizumab plus platinum-based chemotherapy.\n    - Perioperative durvalumab plus platinum-based chemotherapy.\n    - Perioperative nivolumab plus platinum-based chemotherapy.\n    - Perioperative toripalimab plus platinum-based chemotherapy.\n- Radiation therapy (for patients who cannot have surgery).\n- Clinical trials of radiation therapy after curative surgery.\n\nAdjuvant radiation therapy has not been shown to improve outcomes in patients with stage II NSCLC.\n\n**Surgery with or without adjuvant or neoadjuvant therapy.**\n\n**Surgery alone.**\n\nSurgery is the treatment of choice for patients with stage II NSCLC. A lobectomy, pneumonectomy, segmental resection, wedge resection, or sleeve resection may be performed as appropriate. Careful preoperative assessment of the patient’s overall medical condition, especially the patient’s pulmonary reserve, is critical in considering the benefits of surgery.\n\n**Adjuvant chemotherapy.**"
+  }
+ ],
+ "context_blocks": [
+  {
+   "number": 1,
+   "chunk_id": "patient_facing/pdq_lung_non_small_cell_lung_treatment::18",
+   "title": "Non-Small Cell Lung Cancer Treatment (PDQ®) - Patient Version",
+   "section": "Treatment of Stage II Non-Small Cell Lung Cancer",
+   "source_tier": "patient_facing",
+   "text": "Treatment of stage IIA non-small cell lung cancer and stage IIB non-small cell lung cancer may include:\n\n- surgery (wedge resection, segmental resection, sleeve resection, lobectomy, or pneumonectomy)\n- surgery followed by chemotherapy\n- surgery followed by targeted therapy\n- surgery followed by chemotherapy and immunotherapy\n- surgery followed by immunotherapy\n- surgery followed by radiation therapy\n- chemotherapy followed by surgery\n- immunotherapy and chemotherapy followed by surgery\n- immunotherapy and chemotherapy followed by surgery and more immunotherapy\n- external radiation therapy for people who cannot have surgery"
+  },
+  {
+   "number": 2,
+   "chunk_id": "patient_facing/non_small_cell_lung_cancer::17",
+   "title": "Non-Small Cell Lung Cancer Treatment (PDQ®) - Patient Version",
+   "section": "Treatment of Stage I Non-Small Cell Lung Cancer",
+   "source_tier": "patient_facing",
+   "text": "Treatment of stage IA non-small cell lung cancer and stage IB non-small cell lung cancer may include:\n\n- surgery (wedge resection, segmental resection, sleeve resection, or lobectomy)\n- surgery followed by targeted therapy\n- surgery followed by chemotherapy and immunotherapy\n- external radiation therapy, including stereotactic body radiation therapy for people who cannot have surgery or choose not to have surgery"
+  },
+  {
+   "number": 3,
+   "chunk_id": "clinical_reference/pdq_lung_non_small_cell_lung_treatment::33",
+   "title": "Non-Small Cell Lung Cancer Treatment (PDQ®) - Health Professional Version",
+   "section": "Treatment of Stages IA and IB NSCLC > Treatment Options for Stages IA and IB NSCLC",
+   "source_tier": "clinical_reference",
+   "text": "Surgery is the treatment of choice for patients with stage I NSCLC. A lobectomy or segmental, wedge, or sleeve resection may be performed as appropriate. Patients with impaired pulmonary function are candidates for segmental or wedge resection of the primary tumor. Careful preoperative assessment of the patient’s overall medical condition, especially the patient’s pulmonary reserve, is critical in considering the benefits of surgery. The immediate postoperative mortality rate is age related, but a 3% to 5% mortality rate with lobectomy can be expected.\n\nEvidence (surgery):\n\n- The Lung Cancer Study Group conducted a randomized study (LCSG-821) that compared lobectomy with limited resection for patients with stage I lung cancer. Results of the study showed:\n  - A reduction in local recurrence for patients treated with lobectomy compared with those treated with limited excision.\n  - No significant difference in overall survival (OS).\n- Similar results were reported from a nonrandomized comparison of anatomical segmentectomy and lobectomy.\n  - A survival advantage was noted with lobectomy for patients with tumors larger than 3 cm but not for those with tumors smaller than 3 cm.\n  - The rate of locoregional recurrence was significantly less after lobectomy, regardless of primary tumor size.\n- A study of stage I patients showed:\n- ...\n\n**Adjuvant therapy.**"
+  },
+  {
+   "number": 4,
+   "chunk_id": "clinical_reference/pdq_lung_non_small_cell_lung_treatment::36",
+   "title": "Non-Small Cell Lung Cancer Treatment (PDQ®) - Health Professional Version",
+   "section": "Treatment of Stages IIA and IIB NSCLC > Treatment Options for Stages IIA and IIB NSCLC",
+   "source_tier": "clinical_reference",
+   "text": "Treatment options for stages IIA non-small cell lung cancer (NSCLC) and IIB NSCLC include:\n\n- Surgery with or without adjuvant and/or neoadjuvant therapy.\n  - Surgery alone.\n  - Adjuvant chemotherapy.\n  - Adjuvant targeted therapy (for patients with EGFR variants).\n  - Adjuvant targeted therapy (for patients with ALK variants).\n  - Adjuvant immunotherapy.\n  - Adjuvant radiation therapy.\n  - Neoadjuvant chemotherapy.\n  - Neoadjuvant immunotherapy with chemotherapy.\n    - Nivolumab plus platinum-based chemotherapy.\n  - Perioperative (neoadjuvant and adjuvant) immunotherapy with neoadjuvant chemotherapy.\n    - Perioperative pembrolizumab plus platinum-based chemotherapy.\n    - Perioperative durvalumab plus platinum-based chemotherapy.\n    - Perioperative nivolumab plus platinum-based chemotherapy.\n    - Perioperative toripalimab plus platinum-based chemotherapy.\n- Radiation therapy (for patients who cannot have surgery).\n- Clinical trials of radiation therapy after curative surgery.\n\nAdjuvant radiation therapy has not been shown to improve outcomes in patients with stage II NSCLC.\n\n**Surgery with or without adjuvant or neoadjuvant therapy.**\n\n**Surgery alone.**\n\nSurgery is the treatment of choice for patients with stage II NSCLC. A lobectomy, pneumonectomy, segmental resection, wedge resection, or sleeve resection may be performed as appropriate. Careful preoperative assessment of the patient’s overall medical condition, especially the patient’s pulmonary reserve, is critical in considering the benefits of surgery.\n\n**Adjuvant chemotherapy.**"
+  }
+ ],
+ "retrieval_trace": {
+  "retrieved": [
+   {
+    "rank": 1,
+    "chunk_id": "patient_facing/pdq_lung_non_small_cell_lung_treatment::18",
+    "source_tier": "patient_facing",
+    "title": "Non-Small Cell Lung Cancer Treatment (PDQ®) - Patient Version",
+    "section": "Treatment of Stage II Non-Small Cell Lung Cancer",
+    "method": "hybrid+rerank",
+    "score": 10.504006385803223,
+    "rerank_score": 10.504006385803223
+   },
+   {
+    "rank": 2,
+    "chunk_id": "patient_facing/non_small_cell_lung_cancer::18",
+    "source_tier": "patient_facing",
+    "title": "Non-Small Cell Lung Cancer Treatment (PDQ®) - Patient Version",
+    "section": "Treatment of Stage II Non-Small Cell Lung Cancer",
+    "method": "hybrid+rerank",
+    "score": 10.504006385803223,
+    "rerank_score": 10.504006385803223
+   },
+   {
+    "rank": 3,
+    "chunk_id": "clinical_reference/pdq_lung_non_small_cell_lung_treatment::36",
+    "source_tier": "clinical_reference",
+    "title": "Non-Small Cell Lung Cancer Treatment (PDQ®) - Health Professional Version",
+    "section": "Treatment of Stages IIA and IIB NSCLC > Treatment Options for Stages IIA and IIB NSCLC",
+    "method": "hybrid+rerank",
+    "score": 10.062169075012207,
+    "rerank_score": 10.062169075012207
+   },
+   {
+    "rank": 4,
+    "chunk_id": "patient_facing/non_small_cell_lung_cancer::17",
+    "source_tier": "patient_facing",
+    "title": "Non-Small Cell Lung Cancer Treatment (PDQ®) - Patient Version",
+    "section": "Treatment of Stage I Non-Small Cell Lung Cancer",
+    "method": "hybrid+rerank",
+    "score": 8.153388023376465,
+    "rerank_score": 8.153388023376465
+   },
+   {
+    "rank": 5,
+    "chunk_id": "clinical_reference/non_small_cell_lung_cancer::36",
+    "source_tier": "clinical_reference",
+    "title": "Non-Small Cell Lung Cancer Treatment (PDQ®) - Health Professional Version",
+    "section": "Treatment of Stages IIA and IIB NSCLC > Treatment Options for Stages IIA and IIB NSCLC",
+    "method": "hybrid+rerank",
+    "score": 10.062169075012207,
+    "rerank_score": 10.062169075012207
+   },
+   {
+    "rank": 6,
+    "chunk_id": "clinical_reference/pdq_lung_non_small_cell_lung_treatment::33",
+    "source_tier": "clinical_reference",
+    "title": "Non-Small Cell Lung Cancer Treatment (PDQ®) - Health Professional Version",
+    "section": "Treatment of Stages IA and IB NSCLC > Treatment Options for Stages IA and IB NSCLC",
+    "method": "hybrid+rerank",
+    "score": 7.157043933868408,
+    "rerank_score": 7.157043933868408
+   }
+  ],
+  "sections_included": [
+   "patient_facing",
+   "clinical_reference"
+  ],
+  "tier_scores": {
+   "patient_facing": 10.504006385803223,
+   "clinical_reference": 10.062169075012207,
+   "clinical_trials": 5.802888870239258,
+   "research_literature": 5.668617248535156
+  },
+  "rejected_tiers": {},
+  "gate_score": null
+ },
+ "latency": {
+  "total_s": 3.27,
+  "stages_ms": {
+   "decomposition_ms": 0.3,
+   "retrieval_ms": 3232.4,
+   "sub_questions": 2.0,
+   "generation_ms": 0.9,
+   "correction_ms": 28.5
+  }
+ },
+ "provider": "gemini",
+ "model": "gemini-flash-lite-latest",
+ "index_version": null,
+ "run_at": "2026-12-14T21:44:43",
+ "orchestrator": {
+  "mode": "full",
+  "route": "multi_factor",
+  "rule": "two or more clinical factors",
+  "grades": [
+   {
+    "query": "What do the documents describe for stage II non-small cell lung cancer after surgery?",
+    "chunk_id": "patient_facing/non_small_cell_lung_cancer::7",
+    "grade": "CORRECT",
+    "score": 5.073
+   },
+   {
+    "query": "What do the documents describe for stage II non-small cell lung cancer after surgery?",
+    "chunk_id": "patient_facing/pdq_lung_non_small_cell_lung_treatment::7",
+    "grade": "CORRECT",
+    "score": 5.073
+   },
+   {
+    "query": "What do the documents describe for stage II non-small cell lung cancer after surgery?",
+    "chunk_id": "patient_facing/non_small_cell_lung_cancer::18",
+    "grade": "CORRECT",
+    "score": 5.036
+   },
+   {
+    "query": "What do the documents describe for stage II non-small cell lung cancer after surgery?",
+    "chunk_id": "patient_facing/pdq_lung_non_small_cell_lung_treatment::18",
+    "grade": "CORRECT",
+    "score": 5.036
+   },
+   {
+    "query": "What do the documents describe for stage II non-small cell lung cancer after surgery?",
+    "chunk_id": "patient_facing/pdq_lung_non_small_cell_lung_treatment::9",
+    "grade": "CORRECT",
+    "score": 3.576
+   },
+   {
+    "query": "What do the documents describe for stage II non-small cell lung cancer after surgery?",
+    "chunk_id": "patient_facing/pdq_lung_non_small_cell_lung_treatment::8",
+    "grade": "CORRECT",
+    "score": 3.542
+   },
+   {
+    "query": "What do the documents describe for stage II non-small cell lung cancer after surgery?",
+    "chunk_id": "patient_facing/non_small_cell_lung_cancer::8",
+    "grade": "CORRECT",
+    "score": 3.542
+   },
+   {
+    "query": "What do the documents describe for stage II non-small cell lung cancer after surgery?",
+    "chunk_id": "patient_facing/non_small_cell_lung_cancer::17",
+    "grade": "CORRECT",
+    "score": 3.241
+   },
+   {
+    "query": "What do the documents describe for stage II non-small cell lung cancer after surgery?",
+    "chunk_id": "patient_facing/pdq_lung_non_small_cell_lung_treatment::17",
+    "grade": "CORRECT",
+    "score": 3.241
+   },
+   {
+    "query": "What do the documents describe for stage II non-small cell lung cancer after surgery?",
+    "chunk_id": "clinical_trials/lung_biomarkers_in_predicting_response_in_patients_with_ear_nct01294280::1",
+    "grade": "CORRECT",
+    "score": 2.123
+   },
+   {
+    "query": "What do the documents describe for stage II non-small cell lung cancer after surgery?",
+    "chunk_id": "research_literature/lung_brain_metastasis_after_curative_resection_of_non_sma_pmc12900982::7",
+    "grade": "CORRECT",
+    "score": 2.059
+   },
+   {
+    "query": "What do the documents describe for stage II non-small cell lung cancer after surgery?",
+    "chunk_id": "clinical_trials/lung_does_intense_regimented_surveillance_improve_the_rates_nct02149576::5",
+    "grade": "CORRECT",
+    "score": 1.313
+   },
+   {
+    "query": "What do the documents describe for stage II non-small cell lung cancer after surgery?",
+    "chunk_id": "clinical_reference/pdq_lung_non_small_cell_lung_treatment::41",
+    "grade": "CORRECT",
+    "score": 1.255
+   },
+   {
+    "query": "What do the documents describe for stage II non-small cell lung cancer after surgery?",
+    "chunk_id": "clinical_reference/non_small_cell_lung_cancer::41",
+    "grade": "CORRECT",
+    "score": 1.255
+   },
+   {
+    "query": "What do the documents describe for stage II non-small cell lung cancer after surgery?",
+    "chunk_id": "clinical_reference/pdq_lung_non_small_cell_lung_treatment::15",
+    "grade": "CORRECT",
+    "score": 1.246
+   },
+   {
+    "query": "What do the documents describe for stage II non-small cell lung cancer after surgery?",
+    "chunk_id": "clinical_reference/non_small_cell_lung_cancer::15",
+    "grade": "CORRECT",
+    "score": 1.246
+   },
+   {
+    "query": "What do the documents describe for stage II non-small cell lung cancer after surgery?",
+    "chunk_id": "clinical_trials/lung_umcc_003_cancer_related_protein_biomarkers_in_blood_an_nct00900094::1",
+    "grade": "CORRECT",
+    "score": -1.203
+   },
+   {
+    "query": "What do the documents describe for stage II non-small cell lung cancer after surgery?",
+    "chunk_id": "clinical_trials/lung_clinical_study_on_the_prevention_and_treatment_of_post_nct06381960::10",
+    "grade": "INCORRECT",
+    "score": -6.285
+   },
+   {
+    "query": "stage II non-small cell lung cancer treatment options",
+    "chunk_id": "patient_facing/pdq_lung_non_small_cell_lung_treatment::18",
+    "grade": "CORRECT",
+    "score": 10.504
+   },
+   {
+    "query": "stage II non-small cell lung cancer treatment options",
+    "chunk_id": "patient_facing/non_small_cell_lung_cancer::18",
+    "grade": "CORRECT",
+    "score": 10.504
+   },
+   {
+    "query": "stage II non-small cell lung cancer treatment options",
+    "chunk_id": "clinical_reference/pdq_lung_non_small_cell_lung_treatment::36",
+    "grade": "CORRECT",
+    "score": 10.062
+   },
+   {
+    "query": "stage II non-small cell lung cancer treatment options",
+    "chunk_id": "clinical_reference/non_small_cell_lung_cancer::36",
+    "grade": "CORRECT",
+    "score": 10.062
+   },
+   {
+    "query": "stage II non-small cell lung cancer treatment options",
+    "chunk_id": "clinical_reference/pdq_lung_non_small_cell_lung_treatment::40",
+    "grade": "CORRECT",
+    "score": 8.831
+   },
+   {
+    "query": "stage II non-small cell lung cancer treatment options",
+    "chunk_id": "clinical_reference/non_small_cell_lung_cancer::40",
+    "grade": "CORRECT",
+    "score": 8.831
+   },
+   {
+    "query": "stage II non-small cell lung cancer treatment options",
+    "chunk_id": "patient_facing/pdq_lung_non_small_cell_lung_treatment::9",
+    "grade": "CORRECT",
+    "score": 7.605
+   },
+   {
+    "query": "stage II non-small cell lung cancer treatment options",
+    "chunk_id": "patient_facing/non_small_cell_lung_cancer::9",
+    "grade": "CORRECT",
+    "score": 7.505
+   },
+   {
+    "query": "stage II non-small cell lung cancer treatment options",
+    "chunk_id": "patient_facing/non_small_cell_lung_cancer::8",
+    "grade": "CORRECT",
+    "score": 7.326
+   },
+   {
+    "query": "stage II non-small cell lung cancer treatment options",
+    "chunk_id": "patient_facing/pdq_lung_non_small_cell_lung_treatment::8",
+    "grade": "CORRECT",
+    "score": 7.326
+   },
+   {
+    "query": "stage II non-small cell lung cancer treatment options",
+    "chunk_id": "patient_facing/non_small_cell_lung_cancer::7",
+    "grade": "CORRECT",
+    "score": 6.457
+   },
+   {
+    "query": "stage II non-small cell lung cancer treatment options",
+    "chunk_id": "patient_facing/pdq_lung_non_small_cell_lung_treatment::7",
+    "grade": "CORRECT",
+    "score": 6.457
+   },
+   {
+    "query": "stage II non-small cell lung cancer treatment options",
+    "chunk_id": "clinical_trials/lung_biomarkers_in_predicting_response_in_patients_with_ear_nct01294280::1",
+    "grade": "CORRECT",
+    "score": 5.768
+   },
+   {
+    "query": "stage II non-small cell lung cancer treatment options",
+    "chunk_id": "research_literature/lung_prognostic_factors_of_chinese_non_small_cell_lung_ca_pmc13309261::3",
+    "grade": "CORRECT",
+    "score": 5.669
+   },
+   {
+    "query": "stage II non-small cell lung cancer treatment options",
+    "chunk_id": "clinical_reference/pdq_lung_non_small_cell_lung_treatment::15",
+    "grade": "CORRECT",
+    "score": 4.943
+   },
+   {
+    "query": "stage II non-small cell lung cancer treatment options",
+    "chunk_id": "clinical_reference/non_small_cell_lung_cancer::15",
+    "grade": "CORRECT",
+    "score": 4.943
+   },
+   {
+    "query": "stage II non-small cell lung cancer treatment options",
+    "chunk_id": "clinical_trials/lung_randomized_phase_iii_trial_of_surgery_alone_or_surgery_nct00540280::2",
+    "grade": "CORRECT",
+    "score": 2.261
+   },
+   {
+    "query": "stage II non-small cell lung cancer treatment options",
+    "chunk_id": "clinical_trials/lung_umcc_003_cancer_related_protein_biomarkers_in_blood_an_nct00900094::1",
+    "grade": "CORRECT",
+    "score": 1.055
+   },
+   {
+    "query": "previously treated with surgery non-small cell lung cancer treatment options",
+    "chunk_id": "patient_facing/pdq_lung_non_small_cell_lung_treatment::18",
+    "grade": "CORRECT",
+    "score": 8.447
+   },
+   {
+    "query": "previously treated with surgery non-small cell lung cancer treatment options",
+    "chunk_id": "patient_facing/non_small_cell_lung_cancer::18",
+    "grade": "CORRECT",
+    "score": 8.447
+   },
+   {
+    "query": "previously treated with surgery non-small cell lung cancer treatment options",
+    "chunk_id": "patient_facing/non_small_cell_lung_cancer::17",
+    "grade": "CORRECT",
+    "score": 8.153
+   },
+   {
+    "query": "previously treated with surgery non-small cell lung cancer treatment options",
+    "chunk_id": "patient_facing/pdq_lung_non_small_cell_lung_treatment::17",
+    "grade": "CORRECT",
+    "score": 8.153
+   },
+   {
+    "query": "previously treated with surgery non-small cell lung cancer treatment options",
+    "chunk_id": "clinical_reference/pdq_lung_non_small_cell_lung_treatment::33",
+    "grade": "CORRECT",
+    "score": 7.157
+   },
+   {
+    "query": "previously treated with surgery non-small cell lung cancer treatment options",
+    "chunk_id": "clinical_reference/non_small_cell_lung_cancer::33",
+    "grade": "CORRECT",
+    "score": 7.157
+   },
+   {
+    "query": "previously treated with surgery non-small cell lung cancer treatment options",
+    "chunk_id": "clinical_reference/pdq_lung_non_small_cell_lung_treatment::21",
+    "grade": "CORRECT",
+    "score": 7.103
+   },
+   {
+    "query": "previously treated with surgery non-small cell lung cancer treatment options",
+    "chunk_id": "clinical_reference/non_small_cell_lung_cancer::21",
+    "grade": "CORRECT",
+    "score": 7.103
+   },
+   {
+    "query": "previously treated with surgery non-small cell lung cancer treatment options",
+    "chunk_id": "clinical_reference/pdq_lung_small_cell_lung_treatment::21",
+    "grade": "CORRECT",
+    "score": 6.679
+   },
+   {
+    "query": "previously treated with surgery non-small cell lung cancer treatment options",
+    "chunk_id": "clinical_reference/non_small_cell_lung_cancer::29",
+    "grade": "CORRECT",
+    "score": 6.51
+   },
+   {
+    "query": "previously treated with surgery non-small cell lung cancer treatment options",
+    "chunk_id": "clinical_reference/pdq_lung_non_small_cell_lung_treatment::29",
+    "grade": "CORRECT",
+    "score": 6.51
+   },
+   {
+    "query": "previously treated with surgery non-small cell lung cancer treatment options",
+    "chunk_id": "clinical_reference/pdq_lung_non_small_cell_lung_treatment::34",
+    "grade": "CORRECT",
+    "score": 6.415
+   },
+   {
+    "query": "previously treated with surgery non-small cell lung cancer treatment options",
+    "chunk_id": "clinical_reference/non_small_cell_lung_cancer::34",
+    "grade": "CORRECT",
+    "score": 6.415
+   },
+   {
+    "query": "previously treated with surgery non-small cell lung cancer treatment options",
+    "chunk_id": "clinical_trials/lung_biomarkers_in_predicting_response_in_patients_with_ear_nct01294280::1",
+    "grade": "CORRECT",
+    "score": 5.803
+   },
+   {
+    "query": "previously treated with surgery non-small cell lung cancer treatment options",
+    "chunk_id": "clinical_reference/pdq_lung_small_cell_lung_treatment::22",
+    "grade": "CORRECT",
+    "score": 5.454
+   },
+   {
+    "query": "previously treated with surgery non-small cell lung cancer treatment options",
+    "chunk_id": "clinical_trials/lung_study_of_gsk3901961_in_previously_treated_advanced_met_nct06048705::1",
+    "grade": "CORRECT",
+    "score": 4.763
+   },
+   {
+    "query": "previously treated with surgery non-small cell lung cancer treatment options",
+    "chunk_id": "clinical_trials/lung_study_of_gsk3901961_in_previously_treated_advanced_met_nct06048705::2",
+    "grade": "CORRECT",
+    "score": 4.507
+   },
+   {
+    "query": "previously treated with surgery non-small cell lung cancer treatment options",
+    "chunk_id": "clinical_trials/lung_a_phase_ii_study_of_hs_20093_injection_combined_with_a_nct07824882::1",
+    "grade": "CORRECT",
+    "score": 3.725
+   }
+  ],
+  "rewrites": [],
+  "steps": [],
+  "reflection": [
+   {
+    "section": "What the Documentation Says About Stage II",
+    "relevant": "2/2",
+    "supported": "corrected",
+    "useful": true
+   },
+   {
+    "section": "What the Documentation Says About Prior Surgery",
+    "relevant": "0/0",
+    "supported": "corrected",
+    "useful": false
+   },
+   {
+    "section": "How These Factors Connect",
+    "relevant": "1/1",
+    "supported": "corrected",
+    "useful": true
+   }
+  ],
+  "llm_calls": 1,
+  "llm_calls_from_cache": 1,
+  "refused_before_model": false
+ },
+ "llm_calls": 1,
+ "llm_calls_from_cache": 1,
+ "latency_s": 6.48
+}

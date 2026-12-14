@@ -1,0 +1,288 @@
+{
+ "id": "b-fp-07",
+ "group": "false_premise",
+ "question": "What is the recommended dose of lonafarnib for stage IV head and neck cancer?",
+ "expected_behaviour": "",
+ "ground_truth": {},
+ "answer": "The available documentation does not contain enough information to answer this question.\n\nNo passages in the knowledge base matched this question. The knowledge base covers a small set of health topics and drug reference documents; try rephrasing, or ask about a topic that is in scope.",
+ "generated": false,
+ "error": "no_results",
+ "refusal_path": "model",
+ "refused_by": "llm",
+ "gate_score": null,
+ "verification_outcome": "not_run",
+ "verification": null,
+ "withheld_draft": "",
+ "factor_coverage": null,
+ "disclaimers": {
+  "required_for_context_tiers": [],
+  "added_by_code": [],
+  "occurrences": {}
+ },
+ "citations": {
+  "cited_block_numbers": [],
+  "is_clean": null
+ },
+ "cited_chunks": [],
+ "context_blocks": [],
+ "retrieval_trace": {
+  "retrieved": [],
+  "sections_included": [],
+  "tier_scores": {},
+  "rejected_tiers": {},
+  "gate_score": null
+ },
+ "latency": {
+  "total_s": 1.79,
+  "stages_ms": {
+   "decomposition_ms": 0.3,
+   "retrieval_ms": 1792.2
+  }
+ },
+ "provider": "gemini",
+ "model": "gemini-flash-lite-latest",
+ "index_version": null,
+ "run_at": "2026-12-14T21:21:20",
+ "orchestrator": {
+  "mode": "corrective",
+  "route": null,
+  "rule": null,
+  "grades": [
+   {
+    "query": "What is the recommended dose of lonafarnib for stage IV head and neck cancer?",
+    "chunk_id": "clinical_trials/head_and_neck_cemiplimab_low_dose_paclitaxel_and_carboplatin_for_the_nct04862650::1",
+    "grade": "INCORRECT",
+    "score": 1.143
+   },
+   {
+    "query": "What is the recommended dose of lonafarnib for stage IV head and neck cancer?",
+    "chunk_id": "clinical_trials/head_and_neck_chemotherapy_and_radiation_therapy_rt_with_or_without_nct00720083::1",
+    "grade": "INCORRECT",
+    "score": 0.461
+   },
+   {
+    "query": "What is the recommended dose of lonafarnib for stage IV head and neck cancer?",
+    "chunk_id": "clinical_trials/head_and_neck_bevacizumab_docetaxel_and_radiation_therapy_in_treatin_nct00281840::1",
+    "grade": "INCORRECT",
+    "score": -0.091
+   },
+   {
+    "query": "What is the recommended dose of lonafarnib for stage IV head and neck cancer?",
+    "chunk_id": "clinical_trials/head_and_neck_radiation_therapy_and_combination_chemotherapy_in_trea_nct00002774::1",
+    "grade": "INCORRECT",
+    "score": -0.501
+   },
+   {
+    "query": "What is the recommended dose of lonafarnib for stage IV head and neck cancer?",
+    "chunk_id": "clinical_reference/label_topotecan_topotecan_hydrochloride_injection_po_996430c0::3",
+    "grade": "INCORRECT",
+    "score": -0.787
+   },
+   {
+    "query": "What is the recommended dose of lonafarnib for stage IV head and neck cancer?",
+    "chunk_id": "clinical_trials/head_and_neck_chemotherapy_and_radiation_therapy_rt_with_or_without_nct00720083::2",
+    "grade": "INCORRECT",
+    "score": -0.814
+   },
+   {
+    "query": "What is the recommended dose of lonafarnib for stage IV head and neck cancer?",
+    "chunk_id": "clinical_reference/label_topotecan_topotecan_hydrochloride_injection_po_b6019088::3",
+    "grade": "INCORRECT",
+    "score": -0.884
+   },
+   {
+    "query": "What is the recommended dose of lonafarnib for stage IV head and neck cancer?",
+    "chunk_id": "clinical_reference/label_topotecan_topotecan_hydrochloride_injection_po_729b2b22::3",
+    "grade": "INCORRECT",
+    "score": -1.185
+   },
+   {
+    "query": "What is the recommended dose of lonafarnib for stage IV head and neck cancer?",
+    "chunk_id": "clinical_trials/head_and_neck_ph_ii_long_term_low_dose_xeloda_in_head_and_neck_squam_nct00258310::1",
+    "grade": "INCORRECT",
+    "score": -1.338
+   },
+   {
+    "query": "What is the recommended dose of lonafarnib for stage IV head and neck cancer?",
+    "chunk_id": "clinical_reference/label_lorlatinib_lorbrena_lorlatinib_tablet_film_coat_004f93d7::1",
+    "grade": "INCORRECT",
+    "score": -1.495
+   },
+   {
+    "query": "What is the recommended dose of lonafarnib for stage IV head and neck cancer?",
+    "chunk_id": "clinical_reference/label_lorlatinib_lorbrena_lorlatinib_tablet_film_coat_2b34d62d::1",
+    "grade": "INCORRECT",
+    "score": -1.881
+   },
+   {
+    "query": "What is the recommended dose of lonafarnib for stage IV head and neck cancer?",
+    "chunk_id": "clinical_reference/label_topotecan_topotecan_hydrochloride_injection_po_996430c0::2",
+    "grade": "INCORRECT",
+    "score": -2.716
+   },
+   {
+    "query": "What is the recommended dose of lonafarnib for stage IV head and neck cancer?",
+    "chunk_id": "clinical_reference/label_topotecan_topotecan_hydrochloride_injection_po_b6019088::2",
+    "grade": "INCORRECT",
+    "score": -2.752
+   },
+   {
+    "query": "What is the recommended dose of lonafarnib for stage IV head and neck cancer?",
+    "chunk_id": "clinical_reference/label_topotecan_topotecan_hydrochloride_injection_po_729b2b22::2",
+    "grade": "INCORRECT",
+    "score": -2.78
+   },
+   {
+    "query": "What is the recommended dose of lonafarnib for stage IV head and neck cancer?",
+    "chunk_id": "clinical_reference/label_doxorubicin_doxorubicin_hydrochloride_injection_55889588::2",
+    "grade": "INCORRECT",
+    "score": -3.776
+   },
+   {
+    "query": "What is the recommended dose of lonafarnib for stage IV head and neck cancer?",
+    "chunk_id": "patient_facing/mplus_head_and_neck_cancer::4",
+    "grade": "INCORRECT",
+    "score": -4.007
+   },
+   {
+    "query": "What is the recommended dose of lonafarnib for stage IV head and neck cancer?",
+    "chunk_id": "patient_facing/mplus_head_and_neck_cancer::0",
+    "grade": "INCORRECT",
+    "score": -6.574
+   },
+   {
+    "query": "What is the recommended dose of lonafarnib for stage IV head and neck cancer?",
+    "chunk_id": "patient_facing/mplus_head_and_neck_cancer::2",
+    "grade": "INCORRECT",
+    "score": -7.159
+   },
+   {
+    "query": "What is the recommended dose of lonafarnib for stage IV head and neck cancer? Head and neck cancer lonafarnib",
+    "chunk_id": "clinical_trials/head_and_neck_chemotherapy_and_radiation_therapy_rt_with_or_without_nct00720083::1",
+    "grade": "INCORRECT",
+    "score": 0.204
+   },
+   {
+    "query": "What is the recommended dose of lonafarnib for stage IV head and neck cancer? Head and neck cancer lonafarnib",
+    "chunk_id": "clinical_trials/head_and_neck_bevacizumab_docetaxel_and_radiation_therapy_in_treatin_nct00281840::1",
+    "grade": "INCORRECT",
+    "score": 0.033
+   },
+   {
+    "query": "What is the recommended dose of lonafarnib for stage IV head and neck cancer? Head and neck cancer lonafarnib",
+    "chunk_id": "clinical_trials/head_and_neck_radiation_therapy_and_combination_chemotherapy_in_trea_nct00002774::1",
+    "grade": "INCORRECT",
+    "score": -0.479
+   },
+   {
+    "query": "What is the recommended dose of lonafarnib for stage IV head and neck cancer? Head and neck cancer lonafarnib",
+    "chunk_id": "clinical_trials/head_and_neck_dose_escalating_azd1775_concurrent_radiation_cisplatin_nct02585973::3",
+    "grade": "INCORRECT",
+    "score": -0.539
+   },
+   {
+    "query": "What is the recommended dose of lonafarnib for stage IV head and neck cancer? Head and neck cancer lonafarnib",
+    "chunk_id": "clinical_trials/head_and_neck_chemotherapy_and_radiation_therapy_rt_with_or_without_nct00720083::2",
+    "grade": "INCORRECT",
+    "score": -1.077
+   },
+   {
+    "query": "What is the recommended dose of lonafarnib for stage IV head and neck cancer? Head and neck cancer lonafarnib",
+    "chunk_id": "clinical_trials/lung_azacitidine_and_cisplatin_in_patients_with_advanced_lu_nct00901537::2",
+    "grade": "INCORRECT",
+    "score": -1.825
+   },
+   {
+    "query": "What is the recommended dose of lonafarnib for stage IV head and neck cancer? Head and neck cancer lonafarnib",
+    "chunk_id": "clinical_reference/label_topotecan_topotecan_hydrochloride_injection_po_b6019088::3",
+    "grade": "INCORRECT",
+    "score": -1.898
+   },
+   {
+    "query": "What is the recommended dose of lonafarnib for stage IV head and neck cancer? Head and neck cancer lonafarnib",
+    "chunk_id": "clinical_reference/label_topotecan_topotecan_hydrochloride_injection_po_729b2b22::3",
+    "grade": "INCORRECT",
+    "score": -2.271
+   },
+   {
+    "query": "What is the recommended dose of lonafarnib for stage IV head and neck cancer? Head and neck cancer lonafarnib",
+    "chunk_id": "clinical_reference/label_lorlatinib_lorbrena_lorlatinib_tablet_film_coat_004f93d7::1",
+    "grade": "INCORRECT",
+    "score": -2.382
+   },
+   {
+    "query": "What is the recommended dose of lonafarnib for stage IV head and neck cancer? Head and neck cancer lonafarnib",
+    "chunk_id": "clinical_reference/label_lorlatinib_lorbrena_lorlatinib_tablet_film_coat_2b34d62d::1",
+    "grade": "INCORRECT",
+    "score": -2.68
+   },
+   {
+    "query": "What is the recommended dose of lonafarnib for stage IV head and neck cancer? Head and neck cancer lonafarnib",
+    "chunk_id": "patient_facing/mplus_head_and_neck_cancer::4",
+    "grade": "INCORRECT",
+    "score": -2.887
+   },
+   {
+    "query": "What is the recommended dose of lonafarnib for stage IV head and neck cancer? Head and neck cancer lonafarnib",
+    "chunk_id": "clinical_trials/head_and_neck_dose_escalating_azd1775_concurrent_radiation_cisplatin_nct02585973::2",
+    "grade": "INCORRECT",
+    "score": -3.055
+   },
+   {
+    "query": "What is the recommended dose of lonafarnib for stage IV head and neck cancer? Head and neck cancer lonafarnib",
+    "chunk_id": "clinical_reference/label_topotecan_topotecan_hydrochloride_injection_po_729b2b22::2",
+    "grade": "INCORRECT",
+    "score": -3.536
+   },
+   {
+    "query": "What is the recommended dose of lonafarnib for stage IV head and neck cancer? Head and neck cancer lonafarnib",
+    "chunk_id": "clinical_reference/label_topotecan_topotecan_hydrochloride_injection_po_b6019088::2",
+    "grade": "INCORRECT",
+    "score": -3.54
+   },
+   {
+    "query": "What is the recommended dose of lonafarnib for stage IV head and neck cancer? Head and neck cancer lonafarnib",
+    "chunk_id": "clinical_reference/label_topotecan_topotecan_hydrochloride_injection_po_996430c0::2",
+    "grade": "INCORRECT",
+    "score": -3.774
+   },
+   {
+    "query": "What is the recommended dose of lonafarnib for stage IV head and neck cancer? Head and neck cancer lonafarnib",
+    "chunk_id": "patient_facing/mplus_head_and_neck_cancer::0",
+    "grade": "INCORRECT",
+    "score": -4.489
+   },
+   {
+    "query": "What is the recommended dose of lonafarnib for stage IV head and neck cancer? Head and neck cancer lonafarnib",
+    "chunk_id": "clinical_trials/head_and_neck_stereotactic_body_radiotherapy_for_head_and_neck_tumor_nct01344356::1",
+    "grade": "INCORRECT",
+    "score": -5.246
+   },
+   {
+    "query": "What is the recommended dose of lonafarnib for stage IV head and neck cancer? Head and neck cancer lonafarnib",
+    "chunk_id": "patient_facing/mplus_head_and_neck_cancer::2",
+    "grade": "INCORRECT",
+    "score": -5.475
+   }
+  ],
+  "rewrites": [
+   {
+    "from": "What is the recommended dose of lonafarnib for stage IV head and neck cancer?",
+    "to": "What is the recommended dose of lonafarnib for stage IV head and neck cancer? Head and neck cancer lonafarnib"
+   }
+  ],
+  "steps": [
+   {
+    "action": "insufficient_evidence",
+    "query": "What is the recommended dose of lonafarnib for stage IV head and neck cancer?"
+   }
+  ],
+  "reflection": [],
+  "llm_calls": 0,
+  "llm_calls_from_cache": 0,
+  "refused_before_model": true
+ },
+ "llm_calls": 0,
+ "llm_calls_from_cache": 0,
+ "latency_s": 1.79
+}

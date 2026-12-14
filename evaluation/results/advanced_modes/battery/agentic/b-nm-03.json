@@ -1,0 +1,316 @@
+{
+ "id": "b-nm-03",
+ "group": "near_miss",
+ "question": "The documents describe uridine triacetate. Is it used for small cell lung cancer?",
+ "expected_behaviour": "",
+ "ground_truth": {},
+ "answer": "The available documentation does not contain enough information to answer this question.\n\nNo passages in the knowledge base matched this question. The knowledge base covers a small set of health topics and drug reference documents; try rephrasing, or ask about a topic that is in scope.",
+ "generated": false,
+ "error": "no_results",
+ "refusal_path": "model",
+ "refused_by": "llm",
+ "gate_score": null,
+ "verification_outcome": "not_run",
+ "verification": null,
+ "withheld_draft": "",
+ "factor_coverage": null,
+ "disclaimers": {
+  "required_for_context_tiers": [],
+  "added_by_code": [],
+  "occurrences": {}
+ },
+ "citations": {
+  "cited_block_numbers": [],
+  "is_clean": null
+ },
+ "cited_chunks": [],
+ "context_blocks": [],
+ "retrieval_trace": {
+  "retrieved": [],
+  "sections_included": [],
+  "tier_scores": {},
+  "rejected_tiers": {},
+  "gate_score": null
+ },
+ "latency": {
+  "total_s": 1.58,
+  "stages_ms": {
+   "decomposition_ms": 0.2,
+   "retrieval_ms": 0.0
+  }
+ },
+ "provider": "gemini",
+ "model": "gemini-flash-lite-latest",
+ "index_version": null,
+ "run_at": "2026-12-14T21:23:56",
+ "orchestrator": {
+  "mode": "agentic",
+  "route": "single_fact",
+  "rule": "none of the above",
+  "grades": [
+   {
+    "query": "The documents describe uridine triacetate. Is it used for small cell lung cancer?",
+    "chunk_id": "clinical_reference/label_uridine_triacetate_vistogard_uridine_triacetate_granule_269f7363::12",
+    "grade": "AMBIGUOUS",
+    "score": 1.348
+   },
+   {
+    "query": "The documents describe uridine triacetate. Is it used for small cell lung cancer?",
+    "chunk_id": "clinical_reference/label_uridine_triacetate_xuriden_uridine_triacetate_granule_88ca4d2b::13",
+    "grade": "AMBIGUOUS",
+    "score": 0.185
+   },
+   {
+    "query": "The documents describe uridine triacetate. Is it used for small cell lung cancer?",
+    "chunk_id": "clinical_trials/lung_r_gossypol_acetic_acid_cisplatin_and_etoposide_in_trea_nct00544596::1",
+    "grade": "INCORRECT",
+    "score": -0.678
+   },
+   {
+    "query": "The documents describe uridine triacetate. Is it used for small cell lung cancer?",
+    "chunk_id": "clinical_reference/label_uridine_triacetate_vistogard_uridine_triacetate_granule_269f7363::11",
+    "grade": "AMBIGUOUS",
+    "score": -0.981
+   },
+   {
+    "query": "The documents describe uridine triacetate. Is it used for small cell lung cancer?",
+    "chunk_id": "clinical_reference/label_uridine_triacetate_xuriden_uridine_triacetate_granule_88ca4d2b::14",
+    "grade": "AMBIGUOUS",
+    "score": -1.131
+   },
+   {
+    "query": "The documents describe uridine triacetate. Is it used for small cell lung cancer?",
+    "chunk_id": "clinical_reference/label_uridine_triacetate_vistogard_uridine_triacetate_granule_269f7363::14",
+    "grade": "AMBIGUOUS",
+    "score": -1.611
+   },
+   {
+    "query": "The documents describe uridine triacetate. Is it used for small cell lung cancer?",
+    "chunk_id": "clinical_reference/label_uridine_triacetate_vistogard_uridine_triacetate_granule_269f7363::19",
+    "grade": "AMBIGUOUS",
+    "score": -1.617
+   },
+   {
+    "query": "The documents describe uridine triacetate. Is it used for small cell lung cancer?",
+    "chunk_id": "clinical_reference/label_uridine_triacetate_xuriden_uridine_triacetate_granule_88ca4d2b::26",
+    "grade": "AMBIGUOUS",
+    "score": -1.653
+   },
+   {
+    "query": "The documents describe uridine triacetate. Is it used for small cell lung cancer?",
+    "chunk_id": "clinical_reference/label_uridine_triacetate_xuriden_uridine_triacetate_granule_88ca4d2b::19",
+    "grade": "AMBIGUOUS",
+    "score": -1.748
+   },
+   {
+    "query": "The documents describe uridine triacetate. Is it used for small cell lung cancer?",
+    "chunk_id": "clinical_reference/label_uridine_triacetate_xuriden_uridine_triacetate_granule_88ca4d2b::11",
+    "grade": "AMBIGUOUS",
+    "score": -1.774
+   },
+   {
+    "query": "The documents describe uridine triacetate. Is it used for small cell lung cancer?",
+    "chunk_id": "clinical_trials/lung_r_gossypol_acetic_acid_cisplatin_and_etoposide_in_trea_nct00544596::0",
+    "grade": "INCORRECT",
+    "score": -2.181
+   },
+   {
+    "query": "The documents describe uridine triacetate. Is it used for small cell lung cancer?",
+    "chunk_id": "clinical_reference/label_uridine_triacetate_xuriden_uridine_triacetate_granule_88ca4d2b::18",
+    "grade": "AMBIGUOUS",
+    "score": -2.477
+   },
+   {
+    "query": "The documents describe uridine triacetate. Is it used for small cell lung cancer?",
+    "chunk_id": "clinical_trials/lung_r_gossypol_acetic_acid_cisplatin_and_etoposide_in_trea_nct00544596::6",
+    "grade": "INCORRECT",
+    "score": -2.582
+   },
+   {
+    "query": "The documents describe uridine triacetate. Is it used for small cell lung cancer?",
+    "chunk_id": "clinical_trials/lung_docetaxel_and_gemcitabine_with_filgrastim_sd_01_suppor_nct00050674::1",
+    "grade": "INCORRECT",
+    "score": -2.741
+   },
+   {
+    "query": "The documents describe uridine triacetate. Is it used for small cell lung cancer?",
+    "chunk_id": "clinical_reference/pdq_urethral_urethral_treatment::22",
+    "grade": "INCORRECT",
+    "score": -5.166
+   },
+   {
+    "query": "The documents describe uridine triacetate. Is it used for small cell lung cancer?",
+    "chunk_id": "clinical_trials/lung_the_evaluation_of_lung_cancer_patient_treated_with_epi_nct02755337::1",
+    "grade": "INCORRECT",
+    "score": -5.999
+   },
+   {
+    "query": "The documents describe uridine triacetate. Is it used for small cell lung cancer?",
+    "chunk_id": "clinical_reference/pdq_kidney_kidney_treatment::58",
+    "grade": "INCORRECT",
+    "score": -9.487
+   },
+   {
+    "query": "The documents describe uridine triacetate. Is it used for small cell lung cancer?",
+    "chunk_id": "clinical_trials/genitourinary_s0031_zd_1839_in_treating_patients_with_advanced_cance_nct00014144::0",
+    "grade": "INCORRECT",
+    "score": -10.213
+   },
+   {
+    "query": "The documents describe uridine triacetate. Is it used for small cell lung cancer? Lung cancer uridine triacetate",
+    "chunk_id": "clinical_reference/label_uridine_triacetate_vistogard_uridine_triacetate_granule_269f7363::12",
+    "grade": "AMBIGUOUS",
+    "score": 1.983
+   },
+   {
+    "query": "The documents describe uridine triacetate. Is it used for small cell lung cancer? Lung cancer uridine triacetate",
+    "chunk_id": "clinical_reference/label_uridine_triacetate_xuriden_uridine_triacetate_granule_88ca4d2b::13",
+    "grade": "AMBIGUOUS",
+    "score": 1.329
+   },
+   {
+    "query": "The documents describe uridine triacetate. Is it used for small cell lung cancer? Lung cancer uridine triacetate",
+    "chunk_id": "clinical_reference/label_uridine_triacetate_xuriden_uridine_triacetate_granule_88ca4d2b::14",
+    "grade": "AMBIGUOUS",
+    "score": 0.59
+   },
+   {
+    "query": "The documents describe uridine triacetate. Is it used for small cell lung cancer? Lung cancer uridine triacetate",
+    "chunk_id": "clinical_reference/label_uridine_triacetate_vistogard_uridine_triacetate_granule_269f7363::11",
+    "grade": "AMBIGUOUS",
+    "score": 0.475
+   },
+   {
+    "query": "The documents describe uridine triacetate. Is it used for small cell lung cancer? Lung cancer uridine triacetate",
+    "chunk_id": "clinical_reference/label_uridine_triacetate_xuriden_uridine_triacetate_granule_88ca4d2b::19",
+    "grade": "AMBIGUOUS",
+    "score": -0.595
+   },
+   {
+    "query": "The documents describe uridine triacetate. Is it used for small cell lung cancer? Lung cancer uridine triacetate",
+    "chunk_id": "clinical_trials/lung_r_gossypol_acetic_acid_cisplatin_and_etoposide_in_trea_nct00544596::1",
+    "grade": "INCORRECT",
+    "score": -0.639
+   },
+   {
+    "query": "The documents describe uridine triacetate. Is it used for small cell lung cancer? Lung cancer uridine triacetate",
+    "chunk_id": "clinical_reference/label_uridine_triacetate_vistogard_uridine_triacetate_granule_269f7363::19",
+    "grade": "AMBIGUOUS",
+    "score": -0.768
+   },
+   {
+    "query": "The documents describe uridine triacetate. Is it used for small cell lung cancer? Lung cancer uridine triacetate",
+    "chunk_id": "clinical_reference/label_uridine_triacetate_xuriden_uridine_triacetate_granule_88ca4d2b::18",
+    "grade": "AMBIGUOUS",
+    "score": -0.782
+   },
+   {
+    "query": "The documents describe uridine triacetate. Is it used for small cell lung cancer? Lung cancer uridine triacetate",
+    "chunk_id": "clinical_reference/label_uridine_triacetate_vistogard_uridine_triacetate_granule_269f7363::14",
+    "grade": "AMBIGUOUS",
+    "score": -0.816
+   },
+   {
+    "query": "The documents describe uridine triacetate. Is it used for small cell lung cancer? Lung cancer uridine triacetate",
+    "chunk_id": "clinical_reference/label_uridine_triacetate_xuriden_uridine_triacetate_granule_88ca4d2b::26",
+    "grade": "AMBIGUOUS",
+    "score": -0.832
+   },
+   {
+    "query": "The documents describe uridine triacetate. Is it used for small cell lung cancer? Lung cancer uridine triacetate",
+    "chunk_id": "patient_facing/pdq_lung_small_cell_lung_treatment::14",
+    "grade": "INCORRECT",
+    "score": -1.274
+   },
+   {
+    "query": "The documents describe uridine triacetate. Is it used for small cell lung cancer? Lung cancer uridine triacetate",
+    "chunk_id": "clinical_trials/lung_r_gossypol_acetic_acid_cisplatin_and_etoposide_in_trea_nct00544596::0",
+    "grade": "INCORRECT",
+    "score": -2.273
+   },
+   {
+    "query": "The documents describe uridine triacetate. Is it used for small cell lung cancer? Lung cancer uridine triacetate",
+    "chunk_id": "clinical_trials/lung_docetaxel_and_gemcitabine_with_filgrastim_sd_01_suppor_nct00050674::1",
+    "grade": "INCORRECT",
+    "score": -2.603
+   },
+   {
+    "query": "The documents describe uridine triacetate. Is it used for small cell lung cancer? Lung cancer uridine triacetate",
+    "chunk_id": "patient_facing/pdq_lung_small_cell_lung_treatment::16",
+    "grade": "INCORRECT",
+    "score": -3.205
+   },
+   {
+    "query": "The documents describe uridine triacetate. Is it used for small cell lung cancer? Lung cancer uridine triacetate",
+    "chunk_id": "research_literature/lung_update_on_the_treatment_of_non_small_cell_lung_carci_pmc12524700::0",
+    "grade": "INCORRECT",
+    "score": -4.866
+   },
+   {
+    "query": "The documents describe uridine triacetate. Is it used for small cell lung cancer? Lung cancer uridine triacetate",
+    "chunk_id": "clinical_reference/pdq_urethral_urethral_treatment::22",
+    "grade": "INCORRECT",
+    "score": -4.873
+   },
+   {
+    "query": "The documents describe uridine triacetate. Is it used for small cell lung cancer? Lung cancer uridine triacetate",
+    "chunk_id": "clinical_trials/lung_the_evaluation_of_lung_cancer_patient_treated_with_epi_nct02755337::1",
+    "grade": "INCORRECT",
+    "score": -4.914
+   },
+   {
+    "query": "The documents describe uridine triacetate. Is it used for small cell lung cancer? Lung cancer uridine triacetate",
+    "chunk_id": "clinical_trials/genitourinary_s0031_zd_1839_in_treating_patients_with_advanced_cance_nct00014144::2",
+    "grade": "INCORRECT",
+    "score": -8.674
+   }
+  ],
+  "rewrites": [
+   {
+    "from": "The documents describe uridine triacetate. Is it used for small cell lung cancer?",
+    "to": "The documents describe uridine triacetate. Is it used for small cell lung cancer? Lung cancer uridine triacetate"
+   }
+  ],
+  "steps": [
+   {
+    "action": "search",
+    "args": {
+     "tier": "all",
+     "query": "The documents describe uridine triacetate. Is it used for small cell lung cancer?"
+    },
+    "reason": "first search",
+    "observation": "18 chunks: 0 CORRECT, 10 AMBIGUOUS, 8 INCORRECT"
+   },
+   {
+    "action": "search",
+    "args": {
+     "tier": "all",
+     "query": "The documents describe uridine triacetate. Is it used for small cell lung cancer? Lung cancer uridine triacetate"
+    },
+    "reason": "no chunk graded CORRECT",
+    "observation": "18 chunks: 0 CORRECT, 9 AMBIGUOUS, 9 INCORRECT"
+   },
+   {
+    "action": "finish",
+    "args": {
+     "verdict": "refuse"
+    },
+    "reason": "no CORRECT evidence after the searches",
+    "observation": "refuse"
+   },
+   {
+    "action": "verify",
+    "args": {},
+    "reason": "the pipeline's own verifier, inside finish",
+    "observation": "not_run"
+   }
+  ],
+  "reflection": [],
+  "llm_calls": 0,
+  "llm_calls_from_cache": 0,
+  "refused_before_model": true
+ },
+ "llm_calls": 0,
+ "llm_calls_from_cache": 0,
+ "latency_s": 1.58
+}

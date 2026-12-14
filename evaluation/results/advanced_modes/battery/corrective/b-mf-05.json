@@ -1,0 +1,349 @@
+{
+ "id": "b-mf-05",
+ "group": "multi_factor",
+ "question": "For relapsed multiple myeloma after prior bortezomib, what do the documents describe?",
+ "expected_behaviour": "",
+ "ground_truth": {},
+ "answer": "## Clinical Reference (PDQ Health Professional Version)\nThe documentation states that for patients with multiple myeloma who have previously responded to treatment with bortezomib and who have relapsed at least six months after their prior bortezomib therapy, treatment may be initiated at the last tolerated dose [2]. Retreated patients are administered bortezomib twice weekly (Days 1, 4, 8, and 11) every three weeks for a maximum of eight cycles, with at least 72 hours elapsing between consecutive doses [2]. Additionally, the documentation notes that bortezomib therapy can be administered either as a single agent or in combination with dexamethasone [2].\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n\n## Registered Clinical Trials\nClinical trial registry records list studies investigating treatments for multiple myeloma. NCT01568866 is a phase 3 study with a primary objective to compare progression-free survival in patients with multiple myeloma who relapsed after 1 to 3 prior therapies when treated with carfilzomib plus dexamethasone versus bortezomib plus dexamethasone [1]. NCT00389701 is a study investigating bortezomib and dexamethasone in treating patients with multiple myeloma that has relapsed or has not responded to treatment [3]. The record for NCT00389701 lists conditions including multiple myeloma and plasma cell neoplasms, with registry keywords including stage I, II, and III multiple myeloma and refractory multiple myeloma [3]. The primary outcome measure listed for NCT00389701 is overall response rate, and secondary outcome measures include toxicity, tolerability, duration of response after completion of treatment, time to progression, and overall and progression-free survival [4].\nThese are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.\n\n## Practical Example\nThe documentation describes retreatment options for patients with multiple myeloma who previously responded to bortezomib and relapsed at least six months later, noting a usual starting dose at the last tolerated dose administered twice weekly every three weeks for up to eight cycles, either alone or combined with dexamethasone [2]. Clinical trial registry records also describe studies evaluating combination regimens such as carfilzomib and dexamethasone versus bortezomib and dexamethasone in patients who relapsed after 1 to 3 prior therapies [1].\n\n## Sources\n\n**NCI PDQ health professional summary**\n- [2] BORTEZOMIB (BORTEZOMIB) INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [APOTEX CORP ] - Dosage and Administration\n\n**ClinicalTrials.gov study registry record**\n- [1] Phase 3 Study With Carfilzomib and Dexamethasone Versus Bortezomib and Dexamethasone for Relapsed Multiple Myeloma Patients (NCT01568866) - Study Summary\n- [3] Bortezomib and Dexamethasone in Treating Patients With Multiple Myeloma That Has Relapsed or Has Not Responded to Treatment (NCT00389701) - Conditions\n- [4] Bortezomib and Dexamethasone in Treating Patients With Multiple Myeloma That Has Relapsed or Has Not Responded to Treatment (NCT00389701) - Outcome Measures",
+ "generated": true,
+ "error": null,
+ "refusal_path": "none",
+ "refused_by": "none",
+ "gate_score": null,
+ "verification_outcome": "passed",
+ "verification": {
+  "sentences": 18,
+  "cited_sentences": 13,
+  "findings": 0,
+  "blocking": 0,
+  "unsupported_sentences": 0,
+  "by_check": {},
+  "example_sentences": 2,
+  "example_findings": 0,
+  "off_topic_sources": 0,
+  "support_min": 0.5,
+  "support_mean": 0.8096052575735239
+ },
+ "withheld_draft": "",
+ "factor_coverage": {
+  "named": [
+   "Relapsed or Refractory Disease"
+  ],
+  "covered": [
+   "Relapsed or Refractory Disease"
+  ],
+  "missing": [],
+  "recovered": [],
+  "still_missing": [],
+  "retrievals": 0,
+  "fired": false,
+  "note": ""
+ },
+ "disclaimers": {
+  "required_for_context_tiers": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial."
+  ],
+  "added_by_code": [],
+  "occurrences": {
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1,
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.": 1
+  }
+ },
+ "citations": {
+  "cited_block_numbers": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "is_clean": true
+ },
+ "cited_chunks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_trials/myeloma_phase_3_study_with_carfilzomib_and_dexamethasone_versu_nct01568866::2",
+   "title": "Phase 3 Study With Carfilzomib and Dexamethasone Versus Bortezomib and Dexamethasone for Relapsed Multiple Myeloma Patients (NCT01568866)",
+   "section": "Study Summary",
+   "source_tier": "clinical_trials",
+   "text": "The primary objective of this study was to compare progression-free survival in patients with multiple myeloma who relapsed after 1 to 3 prior therapies treated with carfilzomib plus dexamethasone or bortezomib plus dexamethasone."
+  },
+  {
+   "number": 2,
+   "chunk_id": "clinical_reference/label_bortezomib_bortezomib_bortezomib_injection_powd_b605b541::6",
+   "title": "BORTEZOMIB (BORTEZOMIB) INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [APOTEX CORP ]",
+   "section": "Dosage and Administration",
+   "source_tier": "clinical_reference",
+   "text": "**2.6 Dosage and Dose Modifications for Relapsed Multiple Myeloma and Relapsed Mantle Cell Lymphoma.** Bortezomib for injection (1.3 mg/m2/dose) is administered twice weekly for 2 weeks (Days 1, 4, 8, and 11) followed by a ten day rest period (Days 12 to 21). For extended therapy of more than eight cycles, bortezomib for injection may be administered on the standard schedule or, for relapsed multiple myeloma, on a maintenance schedule of once weekly for four weeks (Days 1, 8, 15, and 22) followed by a 13 day rest period (Days 23 to 35). At least 72 hours should elapse between consecutive doses of bortezomib for injection. Patients with multiple myeloma who have previously responded to treatment with bortezomib for injection (either alone or in combination) and who have relapsed at least six months after their prior bortezomib for injection therapy may be started on bortezomib for injection at the last tolerated dose. Retreated patients are administered bortezomib for injection twice weekly (Days 1, 4, 8, and 11) every three weeks for a maximum of eight cycles. At least 72 hours should elapse between consecutive doses of bortezomib for injection. Bortezomib for injection may be administered either as a single agent or in combination with dexamethasone. Bortezomib for injection therapy should be withheld at the onset of any Grade 3 non-hematological"
+  },
+  {
+   "number": 3,
+   "chunk_id": "clinical_trials/myeloma_bortezomib_and_dexamethasone_in_treating_patients_with_nct00389701::1",
+   "title": "Bortezomib and Dexamethasone in Treating Patients With Multiple Myeloma That Has Relapsed or Has Not Responded to Treatment (NCT00389701)",
+   "section": "Conditions",
+   "source_tier": "clinical_trials",
+   "text": "The record lists these conditions: Multiple Myeloma and Plasma Cell Neoplasm. Registry keywords: stage I multiple myeloma; stage II multiple myeloma; stage III multiple myeloma; refractory multiple myeloma."
+  },
+  {
+   "number": 4,
+   "chunk_id": "clinical_trials/myeloma_bortezomib_and_dexamethasone_in_treating_patients_with_nct00389701::8",
+   "title": "Bortezomib and Dexamethasone in Treating Patients With Multiple Myeloma That Has Relapsed or Has Not Responded to Treatment (NCT00389701)",
+   "section": "Outcome Measures",
+   "source_tier": "clinical_trials",
+   "text": "Primary outcome measures the record lists:\n\n- Overall response rate\n\nSecondary outcome measures the record lists:\n\n- Toxicity\n- Tolerability\n- Duration of response after completion of treatment\n- Time to progression\n- Overall and progression-free survival"
+  }
+ ],
+ "context_blocks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_trials/myeloma_phase_3_study_with_carfilzomib_and_dexamethasone_versu_nct01568866::2",
+   "title": "Phase 3 Study With Carfilzomib and Dexamethasone Versus Bortezomib and Dexamethasone for Relapsed Multiple Myeloma Patients (NCT01568866)",
+   "section": "Study Summary",
+   "source_tier": "clinical_trials",
+   "text": "The primary objective of this study was to compare progression-free survival in patients with multiple myeloma who relapsed after 1 to 3 prior therapies treated with carfilzomib plus dexamethasone or bortezomib plus dexamethasone."
+  },
+  {
+   "number": 2,
+   "chunk_id": "clinical_reference/label_bortezomib_bortezomib_bortezomib_injection_powd_b605b541::6",
+   "title": "BORTEZOMIB (BORTEZOMIB) INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [APOTEX CORP ]",
+   "section": "Dosage and Administration",
+   "source_tier": "clinical_reference",
+   "text": "**2.6 Dosage and Dose Modifications for Relapsed Multiple Myeloma and Relapsed Mantle Cell Lymphoma.** Bortezomib for injection (1.3 mg/m2/dose) is administered twice weekly for 2 weeks (Days 1, 4, 8, and 11) followed by a ten day rest period (Days 12 to 21). For extended therapy of more than eight cycles, bortezomib for injection may be administered on the standard schedule or, for relapsed multiple myeloma, on a maintenance schedule of once weekly for four weeks (Days 1, 8, 15, and 22) followed by a 13 day rest period (Days 23 to 35). At least 72 hours should elapse between consecutive doses of bortezomib for injection. Patients with multiple myeloma who have previously responded to treatment with bortezomib for injection (either alone or in combination) and who have relapsed at least six months after their prior bortezomib for injection therapy may be started on bortezomib for injection at the last tolerated dose. Retreated patients are administered bortezomib for injection twice weekly (Days 1, 4, 8, and 11) every three weeks for a maximum of eight cycles. At least 72 hours should elapse between consecutive doses of bortezomib for injection. Bortezomib for injection may be administered either as a single agent or in combination with dexamethasone. Bortezomib for injection therapy should be withheld at the onset of any Grade 3 non-hematological"
+  },
+  {
+   "number": 3,
+   "chunk_id": "clinical_trials/myeloma_bortezomib_and_dexamethasone_in_treating_patients_with_nct00389701::1",
+   "title": "Bortezomib and Dexamethasone in Treating Patients With Multiple Myeloma That Has Relapsed or Has Not Responded to Treatment (NCT00389701)",
+   "section": "Conditions",
+   "source_tier": "clinical_trials",
+   "text": "The record lists these conditions: Multiple Myeloma and Plasma Cell Neoplasm. Registry keywords: stage I multiple myeloma; stage II multiple myeloma; stage III multiple myeloma; refractory multiple myeloma."
+  },
+  {
+   "number": 4,
+   "chunk_id": "clinical_trials/myeloma_bortezomib_and_dexamethasone_in_treating_patients_with_nct00389701::8",
+   "title": "Bortezomib and Dexamethasone in Treating Patients With Multiple Myeloma That Has Relapsed or Has Not Responded to Treatment (NCT00389701)",
+   "section": "Outcome Measures",
+   "source_tier": "clinical_trials",
+   "text": "Primary outcome measures the record lists:\n\n- Overall response rate\n\nSecondary outcome measures the record lists:\n\n- Toxicity\n- Tolerability\n- Duration of response after completion of treatment\n- Time to progression\n- Overall and progression-free survival"
+  },
+  {
+   "number": 5,
+   "chunk_id": "clinical_reference/label_bortezomib_bortezomib_bortezomib_injection_powd_b605b541::34",
+   "title": "BORTEZOMIB (BORTEZOMIB) INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [APOTEX CORP ]",
+   "section": "Adverse Reactions",
+   "source_tier": "clinical_reference",
+   "text": "Safety Experience from the Phase 2 Open-Label Extension Study in Relapsed Multiple Myeloma\nIn the Phase 2 extension study of 63 patients, no new cumulative or new long-term toxicities were observed with prolonged bortezomib treatment. These patients were treated for a total of 5.3 to 23 months, including time on bortezomib in the prior bortezomib study.\n\nSafety Experience from the Phase 3 Open-Label Study of Bortezomib Subcutaneous vs Intravenous in Relapsed Multiple Myeloma"
+  }
+ ],
+ "retrieval_trace": {
+  "retrieved": [
+   {
+    "rank": 1,
+    "chunk_id": "clinical_trials/myeloma_phase_3_study_with_carfilzomib_and_dexamethasone_versu_nct01568866::2",
+    "source_tier": "clinical_trials",
+    "title": "Phase 3 Study With Carfilzomib and Dexamethasone Versus Bortezomib and Dexamethasone for Relapsed Multiple Myeloma Patients (NCT01568866)",
+    "section": "Study Summary",
+    "method": "hybrid+rerank",
+    "score": 4.696852207183838,
+    "rerank_score": 4.696852207183838
+   },
+   {
+    "rank": 2,
+    "chunk_id": "clinical_reference/label_bortezomib_bortezomib_bortezomib_injection_powd_b605b541::34",
+    "source_tier": "clinical_reference",
+    "title": "BORTEZOMIB (BORTEZOMIB) INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [APOTEX CORP ]",
+    "section": "Adverse Reactions",
+    "method": "hybrid+rerank",
+    "score": 3.9532597064971924,
+    "rerank_score": 3.9532597064971924
+   },
+   {
+    "rank": 3,
+    "chunk_id": "clinical_reference/label_bortezomib_bortezomib_injection_powder_b17ca681::33",
+    "source_tier": "clinical_reference",
+    "title": "BORTEZOMIB INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [NINGBO SHUANGCHENG PHARMACEUTICAL CO., LTD.]",
+    "section": "Adverse Reactions",
+    "method": "hybrid+rerank",
+    "score": 3.6649694442749023,
+    "rerank_score": 3.6649694442749023
+   },
+   {
+    "rank": 4,
+    "chunk_id": "clinical_reference/label_bortezomib_bortezomib_bortezomib_injection_powd_b605b541::6",
+    "source_tier": "clinical_reference",
+    "title": "BORTEZOMIB (BORTEZOMIB) INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [APOTEX CORP ]",
+    "section": "Dosage and Administration",
+    "method": "hybrid+rerank",
+    "score": 3.3217551708221436,
+    "rerank_score": 3.3217551708221436
+   },
+   {
+    "rank": 5,
+    "chunk_id": "clinical_trials/myeloma_bortezomib_and_dexamethasone_in_treating_patients_with_nct00389701::8",
+    "source_tier": "clinical_trials",
+    "title": "Bortezomib and Dexamethasone in Treating Patients With Multiple Myeloma That Has Relapsed or Has Not Responded to Treatment (NCT00389701)",
+    "section": "Outcome Measures",
+    "method": "hybrid+rerank",
+    "score": 2.9297146797180176,
+    "rerank_score": 2.9297146797180176
+   },
+   {
+    "rank": 6,
+    "chunk_id": "clinical_trials/myeloma_bortezomib_and_dexamethasone_in_treating_patients_with_nct00389701::1",
+    "source_tier": "clinical_trials",
+    "title": "Bortezomib and Dexamethasone in Treating Patients With Multiple Myeloma That Has Relapsed or Has Not Responded to Treatment (NCT00389701)",
+    "section": "Conditions",
+    "method": "hybrid+rerank",
+    "score": 2.925407886505127,
+    "rerank_score": 2.925407886505127
+   }
+  ],
+  "sections_included": [
+   "clinical_reference",
+   "clinical_trials"
+  ],
+  "tier_scores": {
+   "clinical_trials": 4.696852207183838,
+   "clinical_reference": 3.9532597064971924
+  },
+  "rejected_tiers": {},
+  "gate_score": null
+ },
+ "latency": {
+  "total_s": 1.18,
+  "stages_ms": {
+   "decomposition_ms": 0.2,
+   "retrieval_ms": 1144.9,
+   "generation_ms": 0.4,
+   "verification_ms": 29.4
+  }
+ },
+ "provider": "gemini",
+ "model": "gemini-flash-lite-latest",
+ "index_version": null,
+ "run_at": "2026-12-14T21:49:36",
+ "orchestrator": {
+  "mode": "corrective",
+  "route": null,
+  "rule": null,
+  "grades": [
+   {
+    "query": "For relapsed multiple myeloma after prior bortezomib, what do the documents describe?",
+    "chunk_id": "clinical_trials/myeloma_phase_3_study_with_carfilzomib_and_dexamethasone_versu_nct01568866::2",
+    "grade": "CORRECT",
+    "score": 4.697
+   },
+   {
+    "query": "For relapsed multiple myeloma after prior bortezomib, what do the documents describe?",
+    "chunk_id": "clinical_reference/label_bortezomib_bortezomib_bortezomib_injection_powd_b605b541::34",
+    "grade": "CORRECT",
+    "score": 3.953
+   },
+   {
+    "query": "For relapsed multiple myeloma after prior bortezomib, what do the documents describe?",
+    "chunk_id": "clinical_reference/label_bortezomib_bortezomib_injection_powder_b17ca681::33",
+    "grade": "CORRECT",
+    "score": 3.665
+   },
+   {
+    "query": "For relapsed multiple myeloma after prior bortezomib, what do the documents describe?",
+    "chunk_id": "clinical_reference/label_bortezomib_bortezomib_bortezomib_injection_powd_b605b541::6",
+    "grade": "CORRECT",
+    "score": 3.322
+   },
+   {
+    "query": "For relapsed multiple myeloma after prior bortezomib, what do the documents describe?",
+    "chunk_id": "clinical_reference/label_bortezomib_bortezomib_bortezomib_injection_powd_b605b541::33",
+    "grade": "CORRECT",
+    "score": 3.308
+   },
+   {
+    "query": "For relapsed multiple myeloma after prior bortezomib, what do the documents describe?",
+    "chunk_id": "clinical_trials/myeloma_bortezomib_and_dexamethasone_in_treating_patients_with_nct00389701::8",
+    "grade": "CORRECT",
+    "score": 2.93
+   },
+   {
+    "query": "For relapsed multiple myeloma after prior bortezomib, what do the documents describe?",
+    "chunk_id": "clinical_trials/myeloma_bortezomib_and_dexamethasone_in_treating_patients_with_nct00389701::1",
+    "grade": "CORRECT",
+    "score": 2.925
+   },
+   {
+    "query": "For relapsed multiple myeloma after prior bortezomib, what do the documents describe?",
+    "chunk_id": "clinical_trials/myeloma_bortezomib_and_dexamethasone_in_treating_patients_with_nct00389701::4",
+    "grade": "CORRECT",
+    "score": 2.727
+   },
+   {
+    "query": "For relapsed multiple myeloma after prior bortezomib, what do the documents describe?",
+    "chunk_id": "clinical_trials/myeloma_phase_3_study_with_carfilzomib_and_dexamethasone_versu_nct01568866::1",
+    "grade": "CORRECT",
+    "score": 2.703
+   },
+   {
+    "query": "For relapsed multiple myeloma after prior bortezomib, what do the documents describe?",
+    "chunk_id": "clinical_trials/myeloma_go_203_2c_bortezomib_for_relapsed_or_refractory_mm_nct02658396::1",
+    "grade": "CORRECT",
+    "score": 2.68
+   },
+   {
+    "query": "For relapsed multiple myeloma after prior bortezomib, what do the documents describe?",
+    "chunk_id": "clinical_reference/label_bortezomib_bortezomib_injection_powder_b17ca681::32",
+    "grade": "CORRECT",
+    "score": 2.647
+   },
+   {
+    "query": "For relapsed multiple myeloma after prior bortezomib, what do the documents describe?",
+    "chunk_id": "clinical_reference/label_bortezomib_bortezomib_injection_powder_decb5d94::6",
+    "grade": "CORRECT",
+    "score": 2.6
+   },
+   {
+    "query": "For relapsed multiple myeloma after prior bortezomib, what do the documents describe?",
+    "chunk_id": "clinical_reference/label_daratumumab_darzalex_faspro_daratumumab_and_hyal_4bb241af::1",
+    "grade": "CORRECT",
+    "score": 2.421
+   },
+   {
+    "query": "For relapsed multiple myeloma after prior bortezomib, what do the documents describe?",
+    "chunk_id": "clinical_trials/myeloma_bortezomib_and_dexamethasone_in_treating_patients_with_nct00389701::5",
+    "grade": "CORRECT",
+    "score": 2.23
+   },
+   {
+    "query": "For relapsed multiple myeloma after prior bortezomib, what do the documents describe?",
+    "chunk_id": "clinical_trials/myeloma_bortezomib_and_dexamethasone_in_treating_patients_with_nct00389701::0",
+    "grade": "CORRECT",
+    "score": 2.007
+   },
+   {
+    "query": "For relapsed multiple myeloma after prior bortezomib, what do the documents describe?",
+    "chunk_id": "clinical_trials/myeloma_safety_and_efficacy_study_of_single_weekly_bortezomib_nct01090921::0",
+    "grade": "CORRECT",
+    "score": -1.056
+   },
+   {
+    "query": "For relapsed multiple myeloma after prior bortezomib, what do the documents describe?",
+    "chunk_id": "clinical_trials/myeloma_safety_and_efficacy_study_of_single_weekly_bortezomib_nct01090921::4",
+    "grade": "CORRECT",
+    "score": -1.732
+   },
+   {
+    "query": "For relapsed multiple myeloma after prior bortezomib, what do the documents describe?",
+    "chunk_id": "clinical_trials/myeloma_safety_and_efficacy_study_of_single_weekly_bortezomib_nct01090921::5",
+    "grade": "CORRECT",
+    "score": -2.128
+   }
+  ],
+  "rewrites": [],
+  "steps": [],
+  "reflection": [],
+  "llm_calls": 1,
+  "llm_calls_from_cache": 1,
+  "refused_before_model": false
+ },
+ "llm_calls": 1,
+ "llm_calls_from_cache": 1,
+ "latency_s": 3.66
+}

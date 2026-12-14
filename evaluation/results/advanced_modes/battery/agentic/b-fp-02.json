@@ -1,0 +1,316 @@
+{
+ "id": "b-fp-02",
+ "group": "false_premise",
+ "question": "What is the recommended dose of selpercatinib for stage IV kidney and bladder cancer?",
+ "expected_behaviour": "",
+ "ground_truth": {},
+ "answer": "The available documentation does not contain enough information to answer this question.\n\nNo passages in the knowledge base matched this question. The knowledge base covers a small set of health topics and drug reference documents; try rephrasing, or ask about a topic that is in scope.",
+ "generated": false,
+ "error": "no_results",
+ "refusal_path": "model",
+ "refused_by": "llm",
+ "gate_score": null,
+ "verification_outcome": "not_run",
+ "verification": null,
+ "withheld_draft": "",
+ "factor_coverage": null,
+ "disclaimers": {
+  "required_for_context_tiers": [],
+  "added_by_code": [],
+  "occurrences": {}
+ },
+ "citations": {
+  "cited_block_numbers": [],
+  "is_clean": null
+ },
+ "cited_chunks": [],
+ "context_blocks": [],
+ "retrieval_trace": {
+  "retrieved": [],
+  "sections_included": [],
+  "tier_scores": {},
+  "rejected_tiers": {},
+  "gate_score": null
+ },
+ "latency": {
+  "total_s": 1.74,
+  "stages_ms": {
+   "decomposition_ms": 0.2,
+   "retrieval_ms": 0.0
+  }
+ },
+ "provider": "gemini",
+ "model": "gemini-flash-lite-latest",
+ "index_version": null,
+ "run_at": "2026-12-14T21:18:22",
+ "orchestrator": {
+  "mode": "agentic",
+  "route": "single_fact",
+  "rule": "none of the above",
+  "grades": [
+   {
+    "query": "What is the recommended dose of selpercatinib for stage IV kidney and bladder cancer?",
+    "chunk_id": "clinical_reference/label_selpercatinib_retevmo_selpercatinib_capsule_retevm_7fa848ba::33",
+    "grade": "AMBIGUOUS",
+    "score": 3.16
+   },
+   {
+    "query": "What is the recommended dose of selpercatinib for stage IV kidney and bladder cancer?",
+    "chunk_id": "clinical_reference/label_cisplatin_axycis_cisplatin_injection_solution_93edf309::3",
+    "grade": "INCORRECT",
+    "score": 1.444
+   },
+   {
+    "query": "What is the recommended dose of selpercatinib for stage IV kidney and bladder cancer?",
+    "chunk_id": "clinical_reference/label_selpercatinib_retevmo_selpercatinib_capsule_retevm_7fa848ba::3",
+    "grade": "AMBIGUOUS",
+    "score": 1.225
+   },
+   {
+    "query": "What is the recommended dose of selpercatinib for stage IV kidney and bladder cancer?",
+    "chunk_id": "clinical_reference/label_cisplatin_cisplatin_injection_b2b029f5::3",
+    "grade": "INCORRECT",
+    "score": 1.129
+   },
+   {
+    "query": "What is the recommended dose of selpercatinib for stage IV kidney and bladder cancer?",
+    "chunk_id": "clinical_reference/label_cisplatin_cisplatin_injection_powder_508496cb::3",
+    "grade": "INCORRECT",
+    "score": 0.877
+   },
+   {
+    "query": "What is the recommended dose of selpercatinib for stage IV kidney and bladder cancer?",
+    "chunk_id": "clinical_reference/pdq_bladder_bladder_treatment::51",
+    "grade": "INCORRECT",
+    "score": 0.494
+   },
+   {
+    "query": "What is the recommended dose of selpercatinib for stage IV kidney and bladder cancer?",
+    "chunk_id": "clinical_trials/genitourinary_combination_chemotherapy_in_treating_patients_with_adv_nct00003342::3",
+    "grade": "INCORRECT",
+    "score": 0.164
+   },
+   {
+    "query": "What is the recommended dose of selpercatinib for stage IV kidney and bladder cancer?",
+    "chunk_id": "clinical_trials/genitourinary_a_phase_ii_study_of_axitinib_in_patients_with_metastat_nct01693822::4",
+    "grade": "INCORRECT",
+    "score": -1.618
+   },
+   {
+    "query": "What is the recommended dose of selpercatinib for stage IV kidney and bladder cancer?",
+    "chunk_id": "clinical_reference/pdq_bladder_bladder_treatment::47",
+    "grade": "INCORRECT",
+    "score": -1.917
+   },
+   {
+    "query": "What is the recommended dose of selpercatinib for stage IV kidney and bladder cancer?",
+    "chunk_id": "clinical_trials/genitourinary_cabozantinib_in_the_elderly_with_metastatic_renal_cell_nct04416646::3",
+    "grade": "INCORRECT",
+    "score": -1.95
+   },
+   {
+    "query": "What is the recommended dose of selpercatinib for stage IV kidney and bladder cancer?",
+    "chunk_id": "clinical_trials/genitourinary_combination_chemotherapy_in_treating_patients_with_adv_nct00003342::1",
+    "grade": "INCORRECT",
+    "score": -2.085
+   },
+   {
+    "query": "What is the recommended dose of selpercatinib for stage IV kidney and bladder cancer?",
+    "chunk_id": "clinical_trials/genitourinary_combination_chemotherapy_in_treating_patients_with_adv_nct00003342::2",
+    "grade": "INCORRECT",
+    "score": -2.482
+   },
+   {
+    "query": "What is the recommended dose of selpercatinib for stage IV kidney and bladder cancer?",
+    "chunk_id": "clinical_reference/pdq_bladder_bladder_treatment::23",
+    "grade": "INCORRECT",
+    "score": -3.109
+   },
+   {
+    "query": "What is the recommended dose of selpercatinib for stage IV kidney and bladder cancer?",
+    "chunk_id": "clinical_reference/pdq_bladder_bladder_treatment::22",
+    "grade": "INCORRECT",
+    "score": -3.111
+   },
+   {
+    "query": "What is the recommended dose of selpercatinib for stage IV kidney and bladder cancer?",
+    "chunk_id": "clinical_trials/lung_lmb_9_immunotoxin_in_treating_patients_with_advanced_s_nct00019435::1",
+    "grade": "INCORRECT",
+    "score": -3.257
+   },
+   {
+    "query": "What is the recommended dose of selpercatinib for stage IV kidney and bladder cancer?",
+    "chunk_id": "clinical_trials/lymphoma_intravenous_vegf_trap_in_treating_patients_with_relaps_nct00082823::2",
+    "grade": "INCORRECT",
+    "score": -4.998
+   },
+   {
+    "query": "What is the recommended dose of selpercatinib for stage IV kidney and bladder cancer?",
+    "chunk_id": "clinical_trials/breast_phase_ib_study_to_evaluate_the_safety_of_selinexor_kpt_nct02419495::8",
+    "grade": "INCORRECT",
+    "score": -7.21
+   },
+   {
+    "query": "What is the recommended dose of selpercatinib for stage IV kidney and bladder cancer?",
+    "chunk_id": "clinical_trials/breast_phase_ib_study_to_evaluate_the_safety_of_selinexor_kpt_nct02419495::7",
+    "grade": "INCORRECT",
+    "score": -8.131
+   },
+   {
+    "query": "What is the recommended dose of selpercatinib for stage IV kidney and bladder cancer? Kidney and bladder cancer selpercatinib",
+    "chunk_id": "clinical_reference/label_selpercatinib_retevmo_selpercatinib_capsule_retevm_7fa848ba::33",
+    "grade": "AMBIGUOUS",
+    "score": 2.759
+   },
+   {
+    "query": "What is the recommended dose of selpercatinib for stage IV kidney and bladder cancer? Kidney and bladder cancer selpercatinib",
+    "chunk_id": "clinical_reference/label_cisplatin_cisplatin_injection_b2b029f5::3",
+    "grade": "INCORRECT",
+    "score": 1.092
+   },
+   {
+    "query": "What is the recommended dose of selpercatinib for stage IV kidney and bladder cancer? Kidney and bladder cancer selpercatinib",
+    "chunk_id": "clinical_reference/label_selpercatinib_retevmo_selpercatinib_capsule_retevm_7fa848ba::3",
+    "grade": "AMBIGUOUS",
+    "score": 0.857
+   },
+   {
+    "query": "What is the recommended dose of selpercatinib for stage IV kidney and bladder cancer? Kidney and bladder cancer selpercatinib",
+    "chunk_id": "clinical_reference/label_cisplatin_cisplatin_injection_powder_508496cb::3",
+    "grade": "INCORRECT",
+    "score": 0.592
+   },
+   {
+    "query": "What is the recommended dose of selpercatinib for stage IV kidney and bladder cancer? Kidney and bladder cancer selpercatinib",
+    "chunk_id": "clinical_trials/genitourinary_combination_chemotherapy_in_treating_patients_with_adv_nct00003342::3",
+    "grade": "INCORRECT",
+    "score": -0.284
+   },
+   {
+    "query": "What is the recommended dose of selpercatinib for stage IV kidney and bladder cancer? Kidney and bladder cancer selpercatinib",
+    "chunk_id": "clinical_trials/genitourinary_combination_chemotherapy_in_treating_patients_with_adv_nct00003342::1",
+    "grade": "INCORRECT",
+    "score": -1.471
+   },
+   {
+    "query": "What is the recommended dose of selpercatinib for stage IV kidney and bladder cancer? Kidney and bladder cancer selpercatinib",
+    "chunk_id": "clinical_reference/pdq_bladder_bladder_treatment::22",
+    "grade": "INCORRECT",
+    "score": -2.24
+   },
+   {
+    "query": "What is the recommended dose of selpercatinib for stage IV kidney and bladder cancer? Kidney and bladder cancer selpercatinib",
+    "chunk_id": "clinical_trials/genitourinary_combination_chemotherapy_in_treating_patients_with_adv_nct00003342::2",
+    "grade": "INCORRECT",
+    "score": -2.28
+   },
+   {
+    "query": "What is the recommended dose of selpercatinib for stage IV kidney and bladder cancer? Kidney and bladder cancer selpercatinib",
+    "chunk_id": "clinical_reference/pdq_bladder_bladder_treatment::23",
+    "grade": "INCORRECT",
+    "score": -2.351
+   },
+   {
+    "query": "What is the recommended dose of selpercatinib for stage IV kidney and bladder cancer? Kidney and bladder cancer selpercatinib",
+    "chunk_id": "clinical_reference/label_cisplatin_cisplatin_injection_b2b029f5::2",
+    "grade": "INCORRECT",
+    "score": -3.394
+   },
+   {
+    "query": "What is the recommended dose of selpercatinib for stage IV kidney and bladder cancer? Kidney and bladder cancer selpercatinib",
+    "chunk_id": "clinical_reference/label_cisplatin_cisplatin_injection_powder_508496cb::2",
+    "grade": "INCORRECT",
+    "score": -4.031
+   },
+   {
+    "query": "What is the recommended dose of selpercatinib for stage IV kidney and bladder cancer? Kidney and bladder cancer selpercatinib",
+    "chunk_id": "clinical_reference/label_cisplatin_cisplatin_injection_76aea034::3",
+    "grade": "INCORRECT",
+    "score": -4.281
+   },
+   {
+    "query": "What is the recommended dose of selpercatinib for stage IV kidney and bladder cancer? Kidney and bladder cancer selpercatinib",
+    "chunk_id": "clinical_trials/genitourinary_a_prospective_study_of_clinical_factors_affecting_dise_nct02186925::3",
+    "grade": "INCORRECT",
+    "score": -5.553
+   },
+   {
+    "query": "What is the recommended dose of selpercatinib for stage IV kidney and bladder cancer? Kidney and bladder cancer selpercatinib",
+    "chunk_id": "clinical_trials/genitourinary_a_prospective_study_of_clinical_factors_affecting_dise_nct02186925::1",
+    "grade": "INCORRECT",
+    "score": -5.9
+   },
+   {
+    "query": "What is the recommended dose of selpercatinib for stage IV kidney and bladder cancer? Kidney and bladder cancer selpercatinib",
+    "chunk_id": "clinical_reference/pdq_childhood_cancers_late_effects::71",
+    "grade": "INCORRECT",
+    "score": -6.28
+   },
+   {
+    "query": "What is the recommended dose of selpercatinib for stage IV kidney and bladder cancer? Kidney and bladder cancer selpercatinib",
+    "chunk_id": "clinical_trials/breast_phase_ib_study_to_evaluate_the_safety_of_selinexor_kpt_nct02419495::8",
+    "grade": "INCORRECT",
+    "score": -7.425
+   },
+   {
+    "query": "What is the recommended dose of selpercatinib for stage IV kidney and bladder cancer? Kidney and bladder cancer selpercatinib",
+    "chunk_id": "patient_facing/pdq_kidney_transitional_cell_treatment::0",
+    "grade": "INCORRECT",
+    "score": -7.492
+   },
+   {
+    "query": "What is the recommended dose of selpercatinib for stage IV kidney and bladder cancer? Kidney and bladder cancer selpercatinib",
+    "chunk_id": "clinical_trials/breast_phase_ib_study_to_evaluate_the_safety_of_selinexor_kpt_nct02419495::7",
+    "grade": "INCORRECT",
+    "score": -7.707
+   }
+  ],
+  "rewrites": [
+   {
+    "from": "What is the recommended dose of selpercatinib for stage IV kidney and bladder cancer?",
+    "to": "What is the recommended dose of selpercatinib for stage IV kidney and bladder cancer? Kidney and bladder cancer selpercatinib"
+   }
+  ],
+  "steps": [
+   {
+    "action": "search",
+    "args": {
+     "tier": "all",
+     "query": "What is the recommended dose of selpercatinib for stage IV kidney and bladder cancer?"
+    },
+    "reason": "first search",
+    "observation": "18 chunks: 0 CORRECT, 2 AMBIGUOUS, 16 INCORRECT"
+   },
+   {
+    "action": "search",
+    "args": {
+     "tier": "all",
+     "query": "What is the recommended dose of selpercatinib for stage IV kidney and bladder cancer? Kidney and bladder cancer selpercatinib"
+    },
+    "reason": "no chunk graded CORRECT",
+    "observation": "18 chunks: 0 CORRECT, 2 AMBIGUOUS, 16 INCORRECT"
+   },
+   {
+    "action": "finish",
+    "args": {
+     "verdict": "refuse"
+    },
+    "reason": "no CORRECT evidence after the searches",
+    "observation": "refuse"
+   },
+   {
+    "action": "verify",
+    "args": {},
+    "reason": "the pipeline's own verifier, inside finish",
+    "observation": "not_run"
+   }
+  ],
+  "reflection": [],
+  "llm_calls": 0,
+  "llm_calls_from_cache": 0,
+  "refused_before_model": true
+ },
+ "llm_calls": 0,
+ "llm_calls_from_cache": 0,
+ "latency_s": 1.74
+}

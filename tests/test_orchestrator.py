@@ -6,6 +6,7 @@ import pytest
 
 from rag import orchestrator as orc
 from rag.orchestrator import agentic, grader, llm_cache, router
+from src.answer_verifier import VerificationReport
 from src.chunking import Chunk
 from src.hybrid_retrieval import RetrievedChunk
 from src.llm_provider import LLMResponse
@@ -156,3 +157,16 @@ def test_cache_and_call_cap(tmp_path):
     assert llm_cache.CachedProvider(inner, tmp_path).generate("s", "u").ok and len(inner.prompts) == 1
     first.generate("s", "v")
     assert not first.generate("s", "w").ok and len(inner.prompts) == 2
+
+
+def test_a_reflective_answer_the_loop_could_not_check_is_withheld(tmp_path, monkeypatch):
+    monkeypatch.setattr(RAGPipeline, "_verify_answer", lambda self, q, text, *a: (text, VerificationReport(), "skipped_no_quota", ""))
+    answer, _ = orc.run(pipeline(item(GOOD)), QUESTION, "reflective", cache_dir=tmp_path)
+    assert answer.verification_outcome == "withheld" and "400 mg" not in answer.answer and "400 mg" in answer.withheld_draft
+
+
+def test_a_citation_to_a_block_the_reader_never_sees_is_withheld(tmp_path, monkeypatch):
+    monkeypatch.setattr(RAGPipeline, "_verify_answer",
+                        lambda self, q, text, *a: ("Imatinib 400 mg [7].", VerificationReport(), "corrected", ""))
+    answer, _ = orc.run(pipeline(item(GOOD)), QUESTION, "reflective", cache_dir=tmp_path)
+    assert answer.verification_outcome == "withheld" and "[7]" not in answer.answer

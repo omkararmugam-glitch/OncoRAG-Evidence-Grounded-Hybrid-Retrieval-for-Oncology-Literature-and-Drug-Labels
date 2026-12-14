@@ -138,6 +138,13 @@ python scripts/query.py "What is the recommended dose of selpercatinib for stage
 
 **Do not promise** that a refusal is guaranteed on a question like this. On the battery's 16 verified-absent questions the model declined 14 and the gate declined 0.
 
+## Optional: the experimental modes
+Say first that none of them measured better than classic (`evaluation/results/ADVANCED_MODES_REPORT.md`). To show what a trace looks like:
+
+```powershell
+python scripts/query.py --mode agentic "What dose of imatinib is described for chronic myeloid leukemia?"
+```
+
 ## If asked
 
 - *Is it safe for patients?* No claim of that is made. It reports what fixed documents say, checks numbers against retrieved text, and has had no expert review (`FINAL_REPORT.md`, "What this system is not").

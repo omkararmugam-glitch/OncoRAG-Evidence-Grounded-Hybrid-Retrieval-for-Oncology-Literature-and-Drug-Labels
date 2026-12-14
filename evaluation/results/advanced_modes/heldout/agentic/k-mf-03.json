@@ -1,0 +1,318 @@
+{
+ "id": "k-mf-03",
+ "group": "multi_factor",
+ "question": "What do the documents describe for EGFR-mutated stage IV non-small cell lung cancer?",
+ "expected_behaviour": "",
+ "ground_truth": {},
+ "answer": "## What the Documentation Says About Stage IV\nThe documentation describes treatment options for patients with progressive stage IV, relapsed, and recurrent non-small cell lung cancer (NSCLC) as second-line therapy and beyond, which include chemotherapy (such as docetaxel, docetaxel plus ramucirumab, datopotamab deruxtecan, and pemetrexed) and EGFR-directed therapy (including erlotinib, gefitinib, and afatinib after first-line chemotherapy for patients with EGFR-sensitizing variants) [2]. The use of chemotherapy has been associated with objective responses and small improvements in survival for patients with metastatic disease (Level of evidence A1), with subjective symptom improvement reported to occur more frequently than objective response [2]. Additionally, a clinical trial record lists eligibility criteria for a study involving recurrent Stage IV NSCLC that progressed while on treatment with an EGFR TKI, including an ECOG performance status of 0-1, measurable disease per RECIST 1.1, and no T790M mutation [1].\n\n## What the Documentation Says About EGFR Mutation\nThe documentation indicates that advanced NSCLC containing characteristic EGFR variants, most commonly EGFR exon 19 deletions or EGFR L858R variants, is highly sensitive to EGFR tyrosine kinase inhibitors (TKIs) [2]. The standard approach to determine whether to use an EGFR TKI for a patient with advanced NSCLC is analyzing the tumor for the presence or absence of an EGFR driver variant [2]. Furthermore, clinical trial eligibility criteria include documented evidence of an EGFR mutation known to be associated with EGFR TKI sensitivity and no T790M mutation, assessed from a tumor biopsy obtained during or after the most recent EGFR TKI therapy [1].\n\n## How These Factors Connect\nThe retrieved documentation describes a clinical trial record for a study evaluating TH-4000 (Tarloxotinib) that lists eligibility criteria including confirmed recurrent Stage IV NSCLC that progressed on EGFR TKI treatment, along with documented evidence of an EGFR mutation associated with EGFR TKI sensitivity and the absence of a T790M mutation [1]. Additionally, the PDQ summary describes EGFR-directed therapy as a treatment option for patients with progressive stage IV NSCLC who have EGFR-sensitizing variants [2].\n\n## Sources\n\n**NCI PDQ health professional summary**\n- [2] Non-Small Cell Lung Cancer Treatment (PDQ®) - Health Professional Version - Treatment of Progressive Stage IV, Relapsed, and Recurrent NSCLC > Treatment Options for Progressive Stage IV, Relapsed, and Recurrent NSCLC (Second-Line Therapy)\n\n**ClinicalTrials.gov study registry record**\n- [1] Study for Treatment With TH-4000 (Tarloxotinib) in Epidermal Growth Factor Receptor (EGFR) Mutant, T790M-negative Non-small Cell Lung Cancer (NSCLC) Patients (NCT02454842) - Eligibility Criteria\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\nThese are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.",
+ "generated": true,
+ "error": null,
+ "refusal_path": "none",
+ "refused_by": "none",
+ "gate_score": null,
+ "verification_outcome": "passed",
+ "verification": {
+  "sentences": 14,
+  "cited_sentences": 10,
+  "findings": 0,
+  "blocking": 0,
+  "unsupported_sentences": 0,
+  "by_check": {},
+  "example_sentences": 0,
+  "example_findings": 0,
+  "off_topic_sources": 1,
+  "support_min": 0.7058823529411765,
+  "support_mean": 0.7878261831048209
+ },
+ "withheld_draft": "",
+ "factor_coverage": null,
+ "disclaimers": {
+  "required_for_context_tiers": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial."
+  ],
+  "added_by_code": [],
+  "occurrences": {
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1,
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.": 1
+  }
+ },
+ "citations": {
+  "cited_block_numbers": [
+   1,
+   2
+  ],
+  "is_clean": true
+ },
+ "cited_chunks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_trials/lung_study_for_treatment_with_th_4000_tarloxotinib_in_epide_nct02454842::4",
+   "title": "Study for Treatment With TH-4000 (Tarloxotinib) in Epidermal Growth Factor Receptor (EGFR) Mutant, T790M-negative Non-small Cell Lung Cancer (NSCLC) Patients (NCT02454842)",
+   "section": "Eligibility Criteria",
+   "source_tier": "clinical_trials",
+   "text": "The record lists the following eligibility criteria for this study (eligible sex all, minimum age 18 Years, healthy volunteers not accepted).\n\nKey Eligibility Criteria:\n- Eastern Cooperative Oncology Group (ECOG) performance status 0-1\n- Confirmed recurrent Stage IV NSCLC which progressed while on treatment with EGFR TKI\n- Measurable disease according to Response Evaluation Criteria in Solid Tumors version 1.1 (RECIST 1.1)\n- Documented evidence of an EGFR mutation known to be associated with an EGFR TKI sensitivity\n- No T790M mutation or small cell transformation including an assessment from tumor biopsy obtained while on or subsequent to the most recent EGFR TKI therapy\n- Acceptable laboratory results as indicated by protocol\n- Acceptable cardiac function as indicated by protocol\n\n**Key Exclusion Criteria:**"
+  },
+  {
+   "number": 2,
+   "chunk_id": "clinical_reference/non_small_cell_lung_cancer::56",
+   "title": "Non-Small Cell Lung Cancer Treatment (PDQ®) - Health Professional Version",
+   "section": "Treatment of Progressive Stage IV, Relapsed, and Recurrent NSCLC > Treatment Options for Progressive Stage IV, Relapsed, and Recurrent NSCLC (Second-Line Therapy)",
+   "source_tier": "clinical_reference",
+   "text": "Treatment options for patients with progressive stage IV, relapsed, and recurrent non-small cell lung cancer (NSCLC) (second-line therapy and beyond) include:\n\n- Chemotherapy.\n  - Docetaxel.\n  - Docetaxel plus ramucirumab.\n  - Datopotamab deruxtecan.\n  - Pemetrexed.\n- EGFR-directed therapy.\n  - EGFR-directed therapy after first-line chemotherapy (for patients with EGFR-sensitizing variants).\n    - Erlotinib.\n    - Gefitinib.\n    - Afatinib.\n- ...\n\n**Chemotherapy.**\n\nThe use of chemotherapy has produced objective responses and small improvement in survival for patients with metastatic disease.(Level of evidence A1) In studies that have examined symptomatic response, improvement in subjective symptoms has been reported to occur more frequently than objective response.\n\n**EGFR-directed therapy.**\n\nAdvanced NSCLC that contains characteristic EGFR variants (most commonly EGFR exon 19 deletions or EGFR L858R variants) is highly sensitive to EGFR TKIs. The standard approach to decide whether to use an EGFR TKI for the treatment of a patient with advanced NSCLC is to analyze the tumor for the presence or absence of an EGFR driver variant.\n\n**BRAF V600E and MEK inhibitors (for patients with BRAF V600E variants).**\n\nBRAF V600E variants occur in 1% to 2% of lung adenocarcinomas.\n\n**ROS1-directed therapy.**"
+  }
+ ],
+ "context_blocks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_trials/lung_study_for_treatment_with_th_4000_tarloxotinib_in_epide_nct02454842::4",
+   "title": "Study for Treatment With TH-4000 (Tarloxotinib) in Epidermal Growth Factor Receptor (EGFR) Mutant, T790M-negative Non-small Cell Lung Cancer (NSCLC) Patients (NCT02454842)",
+   "section": "Eligibility Criteria",
+   "source_tier": "clinical_trials",
+   "text": "The record lists the following eligibility criteria for this study (eligible sex all, minimum age 18 Years, healthy volunteers not accepted).\n\nKey Eligibility Criteria:\n- Eastern Cooperative Oncology Group (ECOG) performance status 0-1\n- Confirmed recurrent Stage IV NSCLC which progressed while on treatment with EGFR TKI\n- Measurable disease according to Response Evaluation Criteria in Solid Tumors version 1.1 (RECIST 1.1)\n- Documented evidence of an EGFR mutation known to be associated with an EGFR TKI sensitivity\n- No T790M mutation or small cell transformation including an assessment from tumor biopsy obtained while on or subsequent to the most recent EGFR TKI therapy\n- Acceptable laboratory results as indicated by protocol\n- Acceptable cardiac function as indicated by protocol\n\n**Key Exclusion Criteria:**"
+  },
+  {
+   "number": 2,
+   "chunk_id": "clinical_reference/non_small_cell_lung_cancer::56",
+   "title": "Non-Small Cell Lung Cancer Treatment (PDQ®) - Health Professional Version",
+   "section": "Treatment of Progressive Stage IV, Relapsed, and Recurrent NSCLC > Treatment Options for Progressive Stage IV, Relapsed, and Recurrent NSCLC (Second-Line Therapy)",
+   "source_tier": "clinical_reference",
+   "text": "Treatment options for patients with progressive stage IV, relapsed, and recurrent non-small cell lung cancer (NSCLC) (second-line therapy and beyond) include:\n\n- Chemotherapy.\n  - Docetaxel.\n  - Docetaxel plus ramucirumab.\n  - Datopotamab deruxtecan.\n  - Pemetrexed.\n- EGFR-directed therapy.\n  - EGFR-directed therapy after first-line chemotherapy (for patients with EGFR-sensitizing variants).\n    - Erlotinib.\n    - Gefitinib.\n    - Afatinib.\n- ...\n\n**Chemotherapy.**\n\nThe use of chemotherapy has produced objective responses and small improvement in survival for patients with metastatic disease.(Level of evidence A1) In studies that have examined symptomatic response, improvement in subjective symptoms has been reported to occur more frequently than objective response.\n\n**EGFR-directed therapy.**\n\nAdvanced NSCLC that contains characteristic EGFR variants (most commonly EGFR exon 19 deletions or EGFR L858R variants) is highly sensitive to EGFR TKIs. The standard approach to decide whether to use an EGFR TKI for the treatment of a patient with advanced NSCLC is to analyze the tumor for the presence or absence of an EGFR driver variant.\n\n**BRAF V600E and MEK inhibitors (for patients with BRAF V600E variants).**\n\nBRAF V600E variants occur in 1% to 2% of lung adenocarcinomas.\n\n**ROS1-directed therapy.**"
+  },
+  {
+   "number": 3,
+   "chunk_id": "clinical_trials/lung_study_for_treatment_with_th_4000_tarloxotinib_in_epide_nct02454842::6",
+   "title": "Study for Treatment With TH-4000 (Tarloxotinib) in Epidermal Growth Factor Receptor (EGFR) Mutant, T790M-negative Non-small Cell Lung Cancer (NSCLC) Patients (NCT02454842)",
+   "section": "Eligibility Criteria",
+   "source_tier": "clinical_trials",
+   "text": "**Key Exclusion Criteria:**\n\n- Receiving medication that prolongs QT interval, with a risk of causing Torsades de Pointes (TdP) unless ECG meets inclusion criteria while on a stable dose of the medication\n- Family history of long corrected QT interval (QTc) syndrome\n- Symptomatic central nervous system (CNS) lesions\n- Radiation therapy within 2 weeks prior to the first dose of study medication\n- Major surgery within 4 weeks or minor surgery within 2 weeks prior to the first dose of study medication\n- Concurrent active malignancy requiring systemic treatment\n- Any other serious uncontrolled medical disorders or psychological conditions that may interfere with study conduct including but not limited to: clinically significant active infection (e.g., tuberculosis, viral hepatitis, human immunodeficiency virus [HIV]), recent (within 6 months) myocardial infarction or unstable angina, congestive heart failure, poorly-controlled hypertension or diabetes, concurrent active malignancy, or psychiatric condition that may interfere with the patient's ability to follow study procedures\n- Pregnant or breast-feeding"
+  }
+ ],
+ "retrieval_trace": {
+  "retrieved": [
+   {
+    "rank": 1,
+    "chunk_id": "clinical_trials/lung_study_for_treatment_with_th_4000_tarloxotinib_in_epide_nct02454842::4",
+    "source_tier": "clinical_trials",
+    "title": "Study for Treatment With TH-4000 (Tarloxotinib) in Epidermal Growth Factor Receptor (EGFR) Mutant, T790M-negative Non-small Cell Lung Cancer (NSCLC) Patients (NCT02454842)",
+    "section": "Eligibility Criteria",
+    "method": "hybrid+rerank",
+    "score": 3.9548213481903076,
+    "rerank_score": 3.9548213481903076
+   },
+   {
+    "rank": 2,
+    "chunk_id": "clinical_trials/lung_study_for_treatment_with_th_4000_tarloxotinib_in_epide_nct02454842::6",
+    "source_tier": "clinical_trials",
+    "title": "Study for Treatment With TH-4000 (Tarloxotinib) in Epidermal Growth Factor Receptor (EGFR) Mutant, T790M-negative Non-small Cell Lung Cancer (NSCLC) Patients (NCT02454842)",
+    "section": "Eligibility Criteria",
+    "method": "read_section",
+    "score": 3.9548213481903076,
+    "rerank_score": 3.9548213481903076
+   },
+   {
+    "rank": 3,
+    "chunk_id": "clinical_reference/non_small_cell_lung_cancer::56",
+    "source_tier": "clinical_reference",
+    "title": "Non-Small Cell Lung Cancer Treatment (PDQ®) - Health Professional Version",
+    "section": "Treatment of Progressive Stage IV, Relapsed, and Recurrent NSCLC > Treatment Options for Progressive Stage IV, Relapsed, and Recurrent NSCLC (Second-Line Therapy)",
+    "method": "hybrid+rerank",
+    "score": 3.918335199356079,
+    "rerank_score": 3.918335199356079
+   },
+   {
+    "rank": 4,
+    "chunk_id": "clinical_reference/pdq_lung_non_small_cell_lung_treatment::56",
+    "source_tier": "clinical_reference",
+    "title": "Non-Small Cell Lung Cancer Treatment (PDQ®) - Health Professional Version",
+    "section": "Treatment of Progressive Stage IV, Relapsed, and Recurrent NSCLC > Treatment Options for Progressive Stage IV, Relapsed, and Recurrent NSCLC (Second-Line Therapy)",
+    "method": "hybrid+rerank",
+    "score": 3.918335199356079,
+    "rerank_score": 3.918335199356079
+   }
+  ],
+  "sections_included": [
+   "clinical_reference",
+   "clinical_trials"
+  ],
+  "tier_scores": {
+   "clinical_trials": 3.9548213481903076,
+   "clinical_reference": 3.918335199356079,
+   "patient_facing": 3.352691888809204,
+   "research_literature": 2.7772157192230225
+  },
+  "rejected_tiers": {},
+  "gate_score": null
+ },
+ "latency": {
+  "total_s": 4.19,
+  "stages_ms": {
+   "decomposition_ms": 0.5,
+   "retrieval_ms": 0.3,
+   "sub_questions": 2.0,
+   "generation_ms": 3004.2,
+   "verification_ms": 19.5
+  }
+ },
+ "provider": "gemini",
+ "model": "gemini-flash-lite-latest",
+ "index_version": null,
+ "run_at": "2026-12-14T22:01:25",
+ "orchestrator": {
+  "mode": "agentic",
+  "route": "multi_factor",
+  "rule": "two or more clinical factors",
+  "grades": [
+   {
+    "query": "What do the documents describe for EGFR-mutated stage IV non-small cell lung cancer?",
+    "chunk_id": "clinical_trials/lung_study_for_treatment_with_th_4000_tarloxotinib_in_epide_nct02454842::4",
+    "grade": "CORRECT",
+    "score": 3.955
+   },
+   {
+    "query": "What do the documents describe for EGFR-mutated stage IV non-small cell lung cancer?",
+    "chunk_id": "clinical_reference/non_small_cell_lung_cancer::56",
+    "grade": "CORRECT",
+    "score": 3.918
+   },
+   {
+    "query": "What do the documents describe for EGFR-mutated stage IV non-small cell lung cancer?",
+    "chunk_id": "clinical_reference/pdq_lung_non_small_cell_lung_treatment::56",
+    "grade": "CORRECT",
+    "score": 3.918
+   },
+   {
+    "query": "What do the documents describe for EGFR-mutated stage IV non-small cell lung cancer?",
+    "chunk_id": "clinical_trials/lung_study_for_treatment_with_th_4000_tarloxotinib_in_epide_nct02454842::5",
+    "grade": "CORRECT",
+    "score": 3.787
+   },
+   {
+    "query": "What do the documents describe for EGFR-mutated stage IV non-small cell lung cancer?",
+    "chunk_id": "patient_facing/non_small_cell_lung_cancer::7",
+    "grade": "AMBIGUOUS",
+    "score": 3.353
+   },
+   {
+    "query": "What do the documents describe for EGFR-mutated stage IV non-small cell lung cancer?",
+    "chunk_id": "patient_facing/pdq_lung_non_small_cell_lung_treatment::7",
+    "grade": "AMBIGUOUS",
+    "score": 3.353
+   },
+   {
+    "query": "What do the documents describe for EGFR-mutated stage IV non-small cell lung cancer?",
+    "chunk_id": "clinical_trials/lung_adjuvant_egfr_tki_therapy_after_surgery_for_egfr_mutan_nct07837739::2",
+    "grade": "CORRECT",
+    "score": 3.272
+   },
+   {
+    "query": "What do the documents describe for EGFR-mutated stage IV non-small cell lung cancer?",
+    "chunk_id": "research_literature/lung_comparison_of_erlotinib_vs_osimertinib_for_advanced_pmc12153769::5",
+    "grade": "CORRECT",
+    "score": 2.777
+   },
+   {
+    "query": "What do the documents describe for EGFR-mutated stage IV non-small cell lung cancer?",
+    "chunk_id": "research_literature/lung_clinical_utility_of_comprehensive_genomic_profiling_pmc13240551::9",
+    "grade": "CORRECT",
+    "score": 2.759
+   },
+   {
+    "query": "What do the documents describe for EGFR-mutated stage IV non-small cell lung cancer?",
+    "chunk_id": "research_literature/lung_clinical_utility_of_comprehensive_genomic_profiling_pmc13240551::7",
+    "grade": "CORRECT",
+    "score": 2.597
+   },
+   {
+    "query": "What do the documents describe for EGFR-mutated stage IV non-small cell lung cancer?",
+    "chunk_id": "clinical_trials/lung_concerto_study_of_blu_451_in_advanced_cancers_with_egf_nct05241873::1",
+    "grade": "CORRECT",
+    "score": 2.585
+   },
+   {
+    "query": "What do the documents describe for EGFR-mutated stage IV non-small cell lung cancer?",
+    "chunk_id": "research_literature/lung_clinical_utility_of_comprehensive_genomic_profiling_pmc13240551::16",
+    "grade": "CORRECT",
+    "score": 2.397
+   },
+   {
+    "query": "What do the documents describe for EGFR-mutated stage IV non-small cell lung cancer?",
+    "chunk_id": "research_literature/lung_molecular_profiling_in_non_squamous_non_small_cell_l_pmc9605324::11",
+    "grade": "CORRECT",
+    "score": 1.709
+   },
+   {
+    "query": "What do the documents describe for EGFR-mutated stage IV non-small cell lung cancer?",
+    "chunk_id": "clinical_trials/lung_evaluate_egfr_mutation_status_and_impact_factors_in_no_nct02620657::1",
+    "grade": "CORRECT",
+    "score": 1.546
+   },
+   {
+    "query": "What do the documents describe for EGFR-mutated stage IV non-small cell lung cancer?",
+    "chunk_id": "patient_facing/non_small_cell_lung_cancer::23",
+    "grade": "AMBIGUOUS",
+    "score": 0.879
+   },
+   {
+    "query": "What do the documents describe for EGFR-mutated stage IV non-small cell lung cancer?",
+    "chunk_id": "patient_facing/pdq_lung_non_small_cell_lung_treatment::23",
+    "grade": "AMBIGUOUS",
+    "score": 0.879
+   },
+   {
+    "query": "What do the documents describe for EGFR-mutated stage IV non-small cell lung cancer?",
+    "chunk_id": "research_literature/lung_comprehensive_analysis_of_lung_cancer_metastasis_sit_pmc12254191::4",
+    "grade": "CORRECT",
+    "score": -1.479
+   },
+   {
+    "query": "What do the documents describe for EGFR-mutated stage IV non-small cell lung cancer?",
+    "chunk_id": "clinical_trials/lung_umcc_003_cancer_related_protein_biomarkers_in_blood_an_nct00900094::1",
+    "grade": "AMBIGUOUS",
+    "score": -1.561
+   }
+  ],
+  "rewrites": [],
+  "steps": [
+   {
+    "action": "search",
+    "args": {
+     "tier": "all",
+     "query": "What do the documents describe for EGFR-mutated stage IV non-small cell lung cancer?"
+    },
+    "reason": "first search",
+    "observation": "18 chunks: 13 CORRECT, 5 AMBIGUOUS, 0 INCORRECT"
+   },
+   {
+    "action": "read_section",
+    "args": {
+     "doc_id": "clinical_trials/lung_study_for_treatment_with_th_4000_tarloxotinib_in_epide_nct02454842",
+     "section": "Eligibility Criteria"
+    },
+    "reason": "read the whole section of the best chunk",
+    "observation": "1 more chunks of the section"
+   },
+   {
+    "action": "finish",
+    "args": {
+     "verdict": "answer"
+    },
+    "reason": "evidence collected",
+    "observation": "answer"
+   },
+   {
+    "action": "verify",
+    "args": {},
+    "reason": "the pipeline's own verifier, inside finish",
+    "observation": "passed"
+   }
+  ],
+  "reflection": [],
+  "llm_calls": 1,
+  "llm_calls_from_cache": 0,
+  "refused_before_model": false
+ },
+ "llm_calls": 1,
+ "llm_calls_from_cache": 0,
+ "latency_s": 4.19
+}

@@ -1,0 +1,279 @@
+{
+ "id": "k-mf-08",
+ "group": "multi_factor",
+ "question": "What do the documents describe for stage IV melanoma with a BRAF mutation?",
+ "expected_behaviour": "",
+ "ground_truth": {},
+ "answer": "## What the Documentation Says About Stage IV\nThe documentation states that treatment options for metastatic melanoma have rapidly expanded over the last decade, with checkpoint inhibition and targeting the mitogen-activated protein kinase pathway improving overall survival in randomized trials [1]. Additionally, for patients with multiple brain metastases, bone metastases, or spinal cord compression, palliative radiation therapy may alleviate symptoms and provide some tumor shrinkage, although melanoma is a relatively radiation-resistant tumor [5]. Dacarbazine is also noted, having been approved in 1970 based on objective response rates of 10% to 20% in phase III trials, though an impact on overall survival has not been demonstrated in randomized trials [5].\n\n## What the Documentation Says About BRAF Mutation\nThe documentation describes BRAF mutation status as a biomarker used to guide therapy in advanced or metastatic melanoma, where patients are typically treated with BRAF/MEK inhibitor combinations or immunotherapy, or sequentially in some cases [3]. Somatic BRAF genotyping is described as pivotal for the individualized treatment of advanced melanoma [6]. The most common BRAF mutations are V600E and V600K, but non-V600E/K variants (such as K601E, L597Q, and D594G) are also reported [6]. Current guidelines recommend immunotherapy as the preferred first-line treatment, and after progression or when first-line immunotherapy is contraindicated, unresectable and/or metastatic BRAF-mutant (V600E or V600K) cutaneous melanoma can be treated with BRAF and MEK inhibitors [6]. Clinical trials leading to the approval of targeted therapy only included cases with BRAF V600E/K mutant melanoma, whereas evidence regarding other BRAF mutations is less robust [6]. One open-access study reports finding rare BRAF variants in approximately 2% of melanoma cases across 19 Italian centers [2]. The study reports no significant difference in response to therapy and prognosis in melanoma cases with rare somatic pathogenic BRAF variants compared to those with V600E and V600K variants [2].\n\n## How These Factors Connect\nThe retrieved documentation does not describe these factors in combination.\n\n## Sources\n\n**NCI patient summary (PDQ, or NCI cancer.gov pages where PDQ has none)**\n- [4] Melanoma Treatment (PDQ®) - Patient Version - Treatment of Stage I Melanoma\n\n**NCI PDQ health professional summary**\n- [1] Melanoma Treatment (PDQ®) - Health Professional Version - Treatment Option Overview for Melanoma > Systematic Treatment for Unresectable Stage III, Stage IV, and Recurrent Disease\n- [5] Melanoma Treatment (PDQ®) - Health Professional Version - Treatment of Unresectable Stage III, Stage IV, and Recurrent Melanoma > Treatment Options for Unresectable Stage III, Stage IV, and Recurrent Melanoma\n\n**Open-access research article (Europe PMC / PMC OA)**\n- [2] Dissecting the Spectrum of Rare BRAF Mutations in Melanoma: A Nation-Wide Study by the Italian Melanoma Intergroup (IMI) - Discussion\n- [3] Association of BRAF Mutation Status with Histopathological Characteristics and Survival Outcomes in Stage II–III Malignant Melanoma - Introduction\n- [6] Dissecting the Spectrum of Rare BRAF Mutations in Melanoma: A Nation-Wide Study by the Italian Melanoma Intergroup (IMI) - Introduction\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\nThese are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.",
+ "generated": true,
+ "error": null,
+ "refusal_path": "none",
+ "refused_by": "none",
+ "gate_score": null,
+ "verification_outcome": "regenerated",
+ "verification": {
+  "sentences": 21,
+  "cited_sentences": 16,
+  "findings": 0,
+  "blocking": 0,
+  "unsupported_sentences": 0,
+  "by_check": {},
+  "example_sentences": 0,
+  "example_findings": 0,
+  "off_topic_sources": 4,
+  "support_min": 0.7058823529411765,
+  "support_mean": 0.8654362733929297
+ },
+ "withheld_draft": "",
+ "factor_coverage": null,
+ "disclaimers": {
+  "required_for_context_tiers": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+   "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence."
+  ],
+  "added_by_code": [],
+  "occurrences": {
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1,
+   "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.": 1
+  }
+ },
+ "citations": {
+  "cited_block_numbers": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "is_clean": true
+ },
+ "cited_chunks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_reference/melanoma::27",
+   "title": "Melanoma Treatment (PDQ®) - Health Professional Version",
+   "section": "Treatment Option Overview for Melanoma > Systematic Treatment for Unresectable Stage III, Stage IV, and Recurrent Disease",
+   "source_tier": "clinical_reference",
+   "text": "Treatment options for patients with metastatic melanoma have rapidly expanded over the last decade. Two approaches—checkpoint inhibition and targeting the mitogen-activated protein kinase pathway—have improved OS in randomized trials."
+  },
+  {
+   "number": 2,
+   "chunk_id": "research_literature/melanoma_dissecting_the_spectrum_of_rare_braf_mutations_in_me_pmc13092998::21",
+   "title": "Dissecting the Spectrum of Rare BRAF Mutations in Melanoma: A Nation-Wide Study by the Italian Melanoma Intergroup (IMI)",
+   "section": "Discussion",
+   "source_tier": "research_literature",
+   "text": "Target therapy with BRAF and MEK inhibitors, along with immunotherapy, is one of the pillars of melanoma systemic therapy. Treatment with BRAF and MEK inhibitors is approved for actionable BRAF mutations. However, solid data on actionability are only available for V600E and V600K mutations (Sondak et al. Swetter et al.). Indeed, although other variants involving both codon 600 and other exon 15 codons have been reported, they are found at low frequency, and studies examining their effect on melanoma phenotype and response to therapy are scant and often provide conflicting results. Here, by collecting data from 19 Italian centers, we found rare BRAF variants in approximately 2% of melanoma cases, accounting for the different techniques used. When NGS—the gold standard technique for specificity and, most importantly, sensitivity—was applied, the detection rate ranged from 1.98% to 6.35% (Table and Figure).\n\nWe did not observe any significant difference in response to therapy and prognosis in melanoma cases with rare somatic pathogenic BRAF variants compared to those with V600E and V600K variants. Overall, our results corroborate previous findings on the efficacy of targeted therapy in the treatment of melanoma harboring rare BRAF variants compared to V600E/K mutant melanoma (Girod et al. Menzer et al.)."
+  },
+  {
+   "number": 3,
+   "chunk_id": "research_literature/melanoma_association_of_braf_mutation_status_with_histopathol_pmc13410214::5",
+   "title": "Association of BRAF Mutation Status with Histopathological Characteristics and Survival Outcomes in Stage II–III Malignant Melanoma",
+   "section": "Introduction",
+   "source_tier": "research_literature",
+   "text": "a higher tendency to metastasize.\n\nBRAF mutation status represents a biomarker used to guide therapy in advanced or metastatic melanoma, where patients are typically treated with BRAF/MEK inhibitor combinations or with immunotherapy, and in some cases, the two approaches are used sequentially. Hence, according to the current guidelines, in patients with advanced or metastatic melanoma, assessment of BRAF mutation is routinely done to identify patients that might benefit from anti-BRAF therapy, even though a small proportion will almost develop treatment resistance over time.\n\nThe importance of understanding the relation between BRAF mutational status and the immune microenvironment is the possibility of refining prognostic assessment in patients with intermediate-risk melanomas (such as pT3), where clinical decision-making in terms of surveillance and systemic therapy remains challenging. Identification of reliable histopathological or molecular biomarkers could therefore provide additional value in stratifying prognosis and guiding therapy.\n\nAlthough BRAF mutation testing is commonly used to guide systemic therapy in advanced melanoma, its prognostic significance in stage II–III disease is incompletely understood. Particularly, the interaction between BRAF mutational status and the tumor immune microenvironment has not been investigated enough in homogeneous pT3 melanoma cohorts. This study aimed to assess the role of BRAF mutation status in relation with histopathological characteristics and survival of patients with stage II and III malignant melanoma."
+  },
+  {
+   "number": 4,
+   "chunk_id": "patient_facing/pdq_skin_melanoma_treatment::19",
+   "title": "Melanoma Treatment (PDQ®) - Patient Version",
+   "section": "Treatment of Stage I Melanoma",
+   "source_tier": "patient_facing",
+   "text": "Treatment of stage I melanoma is usually surgery to remove the tumor and some of the normal tissue around it, with or without lymph node mapping and sentinel lymph node biopsy."
+  },
+  {
+   "number": 5,
+   "chunk_id": "clinical_reference/melanoma::56",
+   "title": "Melanoma Treatment (PDQ®) - Health Professional Version",
+   "section": "Treatment of Unresectable Stage III, Stage IV, and Recurrent Melanoma > Treatment Options for Unresectable Stage III, Stage IV, and Recurrent Melanoma",
+   "source_tier": "clinical_reference",
+   "text": "Dacarbazine was approved in 1970 based on objective response rates. Phase III trials indicate an objective response rate of 10% to 20%, with rare complete responses observed. An impact on OS has not been demonstrated in randomized trials.\n\n**Radiation therapy.**\n\nAlthough melanoma is a relatively radiation-resistant tumor, palliative radiation therapy may alleviate symptoms. Retrospective studies have shown that symptom relief and some shrinkage of the tumor with radiation therapy may occur in patients with:\n\n- Multiple brain metastases.\n- Bone metastases.\n- Spinal cord compression."
+  },
+  {
+   "number": 6,
+   "chunk_id": "research_literature/melanoma_dissecting_the_spectrum_of_rare_braf_mutations_in_me_pmc13092998::1",
+   "title": "Dissecting the Spectrum of Rare BRAF Mutations in Melanoma: A Nation-Wide Study by the Italian Melanoma Intergroup (IMI)",
+   "section": "Introduction",
+   "source_tier": "research_literature",
+   "text": "Immunotherapy and target therapy with BRAF/MEK inhibitors (BRAFi/MEKi) brought radical changes to melanoma treatment (Davies et al. Hodi et al.), with a marked increase in overall survival (OS) (Flaherty et al. Wolchok et al.). Current guidelines recommend immunotherapy as the preferred first-line treatment (Amaral et al.). After progression, or when first-line immunotherapy is contraindicated, unresectable and/or metastatic BRAF mutant (V600E or V600K) cutaneous melanoma can be treated with BRAFi/MEKi (Sondak et al.). Consequently, somatic BRAF genotyping is pivotal for the individualized treatment of advanced melanoma (Barbour et al. Vanni et al.). The most common BRAF mutations in melanoma are V600E and V600K, but non-V600E/K BRAF variants have been reported, albeit less frequently. These variants, including K601E, L597Q, and D594G, add to the complexity of choosing a treatment strategy for melanoma. However, clinical trials that led to the approval of target therapy only included cases with BRAF V600E/K mutant melanoma (Bowyer et al. Comito et al. Marconcini et al. Moiseyenko et al. Nebhan et al. Rogiers et al.), whereas evidence regarding other BRAF mutations is less robust."
+  }
+ ],
+ "context_blocks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_reference/melanoma::27",
+   "title": "Melanoma Treatment (PDQ®) - Health Professional Version",
+   "section": "Treatment Option Overview for Melanoma > Systematic Treatment for Unresectable Stage III, Stage IV, and Recurrent Disease",
+   "source_tier": "clinical_reference",
+   "text": "Treatment options for patients with metastatic melanoma have rapidly expanded over the last decade. Two approaches—checkpoint inhibition and targeting the mitogen-activated protein kinase pathway—have improved OS in randomized trials."
+  },
+  {
+   "number": 2,
+   "chunk_id": "research_literature/melanoma_dissecting_the_spectrum_of_rare_braf_mutations_in_me_pmc13092998::21",
+   "title": "Dissecting the Spectrum of Rare BRAF Mutations in Melanoma: A Nation-Wide Study by the Italian Melanoma Intergroup (IMI)",
+   "section": "Discussion",
+   "source_tier": "research_literature",
+   "text": "Target therapy with BRAF and MEK inhibitors, along with immunotherapy, is one of the pillars of melanoma systemic therapy. Treatment with BRAF and MEK inhibitors is approved for actionable BRAF mutations. However, solid data on actionability are only available for V600E and V600K mutations (Sondak et al. Swetter et al.). Indeed, although other variants involving both codon 600 and other exon 15 codons have been reported, they are found at low frequency, and studies examining their effect on melanoma phenotype and response to therapy are scant and often provide conflicting results. Here, by collecting data from 19 Italian centers, we found rare BRAF variants in approximately 2% of melanoma cases, accounting for the different techniques used. When NGS—the gold standard technique for specificity and, most importantly, sensitivity—was applied, the detection rate ranged from 1.98% to 6.35% (Table and Figure).\n\nWe did not observe any significant difference in response to therapy and prognosis in melanoma cases with rare somatic pathogenic BRAF variants compared to those with V600E and V600K variants. Overall, our results corroborate previous findings on the efficacy of targeted therapy in the treatment of melanoma harboring rare BRAF variants compared to V600E/K mutant melanoma (Girod et al. Menzer et al.)."
+  },
+  {
+   "number": 3,
+   "chunk_id": "research_literature/melanoma_association_of_braf_mutation_status_with_histopathol_pmc13410214::5",
+   "title": "Association of BRAF Mutation Status with Histopathological Characteristics and Survival Outcomes in Stage II–III Malignant Melanoma",
+   "section": "Introduction",
+   "source_tier": "research_literature",
+   "text": "a higher tendency to metastasize.\n\nBRAF mutation status represents a biomarker used to guide therapy in advanced or metastatic melanoma, where patients are typically treated with BRAF/MEK inhibitor combinations or with immunotherapy, and in some cases, the two approaches are used sequentially. Hence, according to the current guidelines, in patients with advanced or metastatic melanoma, assessment of BRAF mutation is routinely done to identify patients that might benefit from anti-BRAF therapy, even though a small proportion will almost develop treatment resistance over time.\n\nThe importance of understanding the relation between BRAF mutational status and the immune microenvironment is the possibility of refining prognostic assessment in patients with intermediate-risk melanomas (such as pT3), where clinical decision-making in terms of surveillance and systemic therapy remains challenging. Identification of reliable histopathological or molecular biomarkers could therefore provide additional value in stratifying prognosis and guiding therapy.\n\nAlthough BRAF mutation testing is commonly used to guide systemic therapy in advanced melanoma, its prognostic significance in stage II–III disease is incompletely understood. Particularly, the interaction between BRAF mutational status and the tumor immune microenvironment has not been investigated enough in homogeneous pT3 melanoma cohorts. This study aimed to assess the role of BRAF mutation status in relation with histopathological characteristics and survival of patients with stage II and III malignant melanoma."
+  },
+  {
+   "number": 4,
+   "chunk_id": "patient_facing/pdq_skin_melanoma_treatment::19",
+   "title": "Melanoma Treatment (PDQ®) - Patient Version",
+   "section": "Treatment of Stage I Melanoma",
+   "source_tier": "patient_facing",
+   "text": "Treatment of stage I melanoma is usually surgery to remove the tumor and some of the normal tissue around it, with or without lymph node mapping and sentinel lymph node biopsy."
+  },
+  {
+   "number": 5,
+   "chunk_id": "clinical_reference/melanoma::56",
+   "title": "Melanoma Treatment (PDQ®) - Health Professional Version",
+   "section": "Treatment of Unresectable Stage III, Stage IV, and Recurrent Melanoma > Treatment Options for Unresectable Stage III, Stage IV, and Recurrent Melanoma",
+   "source_tier": "clinical_reference",
+   "text": "Dacarbazine was approved in 1970 based on objective response rates. Phase III trials indicate an objective response rate of 10% to 20%, with rare complete responses observed. An impact on OS has not been demonstrated in randomized trials.\n\n**Radiation therapy.**\n\nAlthough melanoma is a relatively radiation-resistant tumor, palliative radiation therapy may alleviate symptoms. Retrospective studies have shown that symptom relief and some shrinkage of the tumor with radiation therapy may occur in patients with:\n\n- Multiple brain metastases.\n- Bone metastases.\n- Spinal cord compression."
+  },
+  {
+   "number": 6,
+   "chunk_id": "research_literature/melanoma_dissecting_the_spectrum_of_rare_braf_mutations_in_me_pmc13092998::1",
+   "title": "Dissecting the Spectrum of Rare BRAF Mutations in Melanoma: A Nation-Wide Study by the Italian Melanoma Intergroup (IMI)",
+   "section": "Introduction",
+   "source_tier": "research_literature",
+   "text": "Immunotherapy and target therapy with BRAF/MEK inhibitors (BRAFi/MEKi) brought radical changes to melanoma treatment (Davies et al. Hodi et al.), with a marked increase in overall survival (OS) (Flaherty et al. Wolchok et al.). Current guidelines recommend immunotherapy as the preferred first-line treatment (Amaral et al.). After progression, or when first-line immunotherapy is contraindicated, unresectable and/or metastatic BRAF mutant (V600E or V600K) cutaneous melanoma can be treated with BRAFi/MEKi (Sondak et al.). Consequently, somatic BRAF genotyping is pivotal for the individualized treatment of advanced melanoma (Barbour et al. Vanni et al.). The most common BRAF mutations in melanoma are V600E and V600K, but non-V600E/K BRAF variants have been reported, albeit less frequently. These variants, including K601E, L597Q, and D594G, add to the complexity of choosing a treatment strategy for melanoma. However, clinical trials that led to the approval of target therapy only included cases with BRAF V600E/K mutant melanoma (Bowyer et al. Comito et al. Marconcini et al. Moiseyenko et al. Nebhan et al. Rogiers et al.), whereas evidence regarding other BRAF mutations is less robust."
+  }
+ ],
+ "retrieval_trace": {
+  "retrieved": [
+   {
+    "rank": 1,
+    "chunk_id": "clinical_reference/melanoma::27",
+    "source_tier": "clinical_reference",
+    "title": "Melanoma Treatment (PDQ®) - Health Professional Version",
+    "section": "Treatment Option Overview for Melanoma > Systematic Treatment for Unresectable Stage III, Stage IV, and Recurrent Disease",
+    "method": "hybrid+rerank",
+    "score": 8.39712142944336,
+    "rerank_score": 8.39712142944336
+   },
+   {
+    "rank": 2,
+    "chunk_id": "research_literature/melanoma_dissecting_the_spectrum_of_rare_braf_mutations_in_me_pmc13092998::1",
+    "source_tier": "research_literature",
+    "title": "Dissecting the Spectrum of Rare BRAF Mutations in Melanoma: A Nation-Wide Study by the Italian Melanoma Intergroup (IMI)",
+    "section": "Introduction",
+    "method": "hybrid+rerank",
+    "score": 6.803903102874756,
+    "rerank_score": 6.803903102874756
+   },
+   {
+    "rank": 3,
+    "chunk_id": "clinical_reference/pdq_skin_melanoma_treatment::27",
+    "source_tier": "clinical_reference",
+    "title": "Melanoma Treatment (PDQ®) - Health Professional Version",
+    "section": "Treatment Option Overview for Melanoma > Systematic Treatment for Unresectable Stage III, Stage IV, and Recurrent Disease",
+    "method": "hybrid+rerank",
+    "score": 8.39712142944336,
+    "rerank_score": 8.39712142944336
+   },
+   {
+    "rank": 4,
+    "chunk_id": "research_literature/melanoma_dissecting_the_spectrum_of_rare_braf_mutations_in_me_pmc13092998::21",
+    "source_tier": "research_literature",
+    "title": "Dissecting the Spectrum of Rare BRAF Mutations in Melanoma: A Nation-Wide Study by the Italian Melanoma Intergroup (IMI)",
+    "section": "Discussion",
+    "method": "hybrid+rerank",
+    "score": 6.070673942565918,
+    "rerank_score": 6.070673942565918
+   },
+   {
+    "rank": 5,
+    "chunk_id": "clinical_reference/melanoma::56",
+    "source_tier": "clinical_reference",
+    "title": "Melanoma Treatment (PDQ®) - Health Professional Version",
+    "section": "Treatment of Unresectable Stage III, Stage IV, and Recurrent Melanoma > Treatment Options for Unresectable Stage III, Stage IV, and Recurrent Melanoma",
+    "method": "hybrid+rerank",
+    "score": 8.231696128845215,
+    "rerank_score": 8.231696128845215
+   },
+   {
+    "rank": 6,
+    "chunk_id": "research_literature/melanoma_association_of_braf_mutation_status_with_histopathol_pmc13410214::5",
+    "source_tier": "research_literature",
+    "title": "Association of BRAF Mutation Status with Histopathological Characteristics and Survival Outcomes in Stage II–III Malignant Melanoma",
+    "section": "Introduction",
+    "method": "hybrid+rerank",
+    "score": 5.451138019561768,
+    "rerank_score": 5.451138019561768
+   },
+   {
+    "rank": 7,
+    "chunk_id": "patient_facing/pdq_skin_melanoma_treatment::19",
+    "source_tier": "patient_facing",
+    "title": "Melanoma Treatment (PDQ®) - Patient Version",
+    "section": "Treatment of Stage I Melanoma",
+    "method": "hybrid+rerank",
+    "score": 6.221537113189697,
+    "rerank_score": 6.221537113189697
+   },
+   {
+    "rank": 8,
+    "chunk_id": "wikipedia_general/mek_inhibitor::1",
+    "source_tier": "wikipedia_general",
+    "title": "MEK inhibitor",
+    "section": "Approved for clinical use",
+    "method": "hybrid+rerank",
+    "score": 5.257419586181641,
+    "rerank_score": 5.257419586181641
+   }
+  ],
+  "sections_included": [
+   "wikipedia_general",
+   "patient_facing",
+   "clinical_reference",
+   "research_literature"
+  ],
+  "tier_scores": {
+   "clinical_reference": 8.39712142944336,
+   "patient_facing": 6.221537113189697,
+   "clinical_trials": 5.74940299987793,
+   "research_literature": 6.803903102874756,
+   "wikipedia_general": 5.257419586181641
+  },
+  "rejected_tiers": {},
+  "gate_score": null
+ },
+ "latency": {
+  "total_s": 2.04,
+  "stages_ms": {
+   "decomposition_ms": 0.2,
+   "retrieval_ms": 1969.1,
+   "sub_questions": 2.0,
+   "generation_ms": 1.9,
+   "verification_ms": 63.1
+  }
+ },
+ "provider": "gemini",
+ "model": "gemini-flash-lite-latest",
+ "index_version": null,
+ "run_at": "2026-12-14T21:05:27",
+ "orchestrator": {
+  "mode": "adaptive",
+  "route": "multi_factor",
+  "rule": "two or more clinical factors",
+  "grades": [],
+  "rewrites": [],
+  "steps": [],
+  "reflection": [],
+  "llm_calls": 2,
+  "llm_calls_from_cache": 2,
+  "refused_before_model": false
+ },
+ "llm_calls": 2,
+ "llm_calls_from_cache": 2,
+ "latency_s": 14.83
+}

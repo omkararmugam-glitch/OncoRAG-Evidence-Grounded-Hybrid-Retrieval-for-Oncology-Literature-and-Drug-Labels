@@ -56,6 +56,13 @@ def reflect(question: str, answer: RAGAnswer) -> list[dict]:
     return rows
 
 
+def unsafe(answer: RAGAnswer) -> bool:
+    shown = {b.number for b in (answer.context.blocks if answer.context else [])}
+    body = re.split(r"(?m)^## Sources", answer.answer or "")[0]
+    dangling = {int(n) for n in re.findall(r"\[(\d+)\]", body)} - shown
+    return answer.verification_outcome == "skipped_no_quota" or bool(shown and dangling)
+
+
 def run(pipeline, question: str, mode: str = "classic", cache_dir: Path | None = None) -> tuple[RAGAnswer, dict | None]:
     """(answer, trace). The trace is None for classic."""
     if mode == "classic":
@@ -84,6 +91,12 @@ def run(pipeline, question: str, mode: str = "classic", cache_dir: Path | None =
                 clone.retriever = ComparisonRetriever(clone.retriever, trace)
             reflective = mode in ("reflective", "full")
             answer = clone.answer(question, self_correct=True if reflective else None)
+            if reflective and unsafe(answer):
+                # Two things the loop can hand back: the UNVERIFIED draft when its call budget runs out, and a
+                # citation to a re-retrieved block that the reader is never shown. Fail closed on both.
+                tiers = sorted({b.source_tier for b in answer.context.blocks})
+                answer.withheld_draft, answer.answer = answer.answer, clone.withheld_answer_text(tiers)
+                answer.verification_outcome, answer.generated = "withheld", False
             if reflective and answer.generated:
                 trace["reflection"] = reflect(question, answer)
 

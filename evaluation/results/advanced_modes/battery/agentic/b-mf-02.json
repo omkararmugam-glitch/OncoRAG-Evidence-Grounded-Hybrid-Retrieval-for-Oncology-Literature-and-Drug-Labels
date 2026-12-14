@@ -1,0 +1,272 @@
+{
+ "id": "b-mf-02",
+ "group": "multi_factor",
+ "question": "For HER2-positive metastatic breast cancer previously treated with trastuzumab, what do the documents state?",
+ "expected_behaviour": "",
+ "ground_truth": {},
+ "answer": "This answer could not be verified against the source documents, so the generated text has been withheld. The retrieved passages are shown below with their citations, so the documents can be read directly. This is not medical advice.\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\nThese are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.\n",
+ "generated": false,
+ "error": "verification_withheld",
+ "refusal_path": "none",
+ "refused_by": "none",
+ "gate_score": null,
+ "verification_outcome": "withheld",
+ "verification": {
+  "sentences": 15,
+  "cited_sentences": 10,
+  "findings": 2,
+  "blocking": 2,
+  "unsupported_sentences": 2,
+  "by_check": {
+   "scope": 2
+  },
+  "example_sentences": 0,
+  "example_findings": 0,
+  "off_topic_sources": 1,
+  "support_min": 0.5,
+  "support_mean": 0.7532642357642357
+ },
+ "withheld_draft": "## What the Documentation Says About Metastatic Disease\nThe clinical trial record lists standard therapies for HER2-overexpressed metastatic breast cancers as including treatments with chemotherapy or hormonal therapy, alone or in combination with HER2-targeted medications such as trastuzumab or pertuzumab [1]. The PDQ health professional summary notes that antibody therapy targeting the HER2 pathway has been used since the 1990s and has revolutionized the treatment of HER2-positive metastatic breast cancer, with several HER2-targeted agents (including trastuzumab, pertuzumab, trastuzumab emtansine, and lapatinib) approved for treating this disease [2].\n\n## What the Documentation Says About HER2-Positive Disease\nThe clinical trial record describes a phase II study combining trastuzumab with pertuzumab in women aged 60 and older diagnosed with HER2/neu overexpressed locally advanced and/or metastatic breast carcinoma [1]. The summary notes that currently available standard therapies for HER2-overexpressed metastatic breast cancers include chemotherapy or hormonal therapy, either alone or combined with HER2-targeted medications such as trastuzumab or pertuzumab [1]. The PDQ health professional summary states that antibody therapy targeting the HER2 pathway has revolutionized the treatment of HER2-positive metastatic breast cancer, and lists approved HER2-targeted agents including trastuzumab, pertuzumab, trastuzumab emtansine, and lapatinib [2].\n\n## What the Documentation Says About Prior Trastuzumab\nThe clinical trial record describes a study protocol where patients who experience disease progression on first-line treatment with trastuzumab plus pertuzumab will receive hormonal therapy or chemotherapy in addition to ongoing trastuzumab plus pertuzumab treatment [1].\n\n## How These Factors Connect\nBlock [1] describes a study examining women aged 60 and older with HER2-overexpressed locally advanced and/or metastatic breast carcinoma, who receive trastuzumab plus pertuzumab and subsequently receive hormonal therapy or chemotherapy in addition to trastuzumab plus pertuzumab if they progress on this treatment [1]. Block [2] states that HER2-targeted agents, including trastuzumab, have been approved for the treatment of HER2-positive metastatic breast cancer [2].\n\n## Sources\n\n**NCI PDQ health professional summary**\n- [2] Breast Cancer Treatment (PDQ®) - Health Professional Version - Treatment of Metastatic Breast Cancer > Metastatic HER2-Positive Breast Cancer\n\n**ClinicalTrials.gov study registry record**\n- [1] 1303GCC: Trastuzmab & Pertuzumab With Hormonal Therapy or Chemotherapy in Women Aged 60 and Over. (NCT02000596) - Study Summary\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\nThese are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.",
+ "factor_coverage": null,
+ "disclaimers": {
+  "required_for_context_tiers": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial."
+  ],
+  "added_by_code": [],
+  "occurrences": {
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1,
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.": 1
+  }
+ },
+ "citations": {
+  "cited_block_numbers": [],
+  "is_clean": null
+ },
+ "cited_chunks": [],
+ "context_blocks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_trials/breast_1303gcc_trastuzmab_pertuzumab_with_hormonal_therapy_or_nct02000596::2",
+   "title": "1303GCC: Trastuzmab & Pertuzumab With Hormonal Therapy or Chemotherapy in Women Aged 60 and Over. (NCT02000596)",
+   "section": "Study Summary",
+   "source_tier": "clinical_trials",
+   "text": "This is a phase II study that combines Trastuzumab with Pertuzumab to see how it works in women age greater than 60 who have been diagnosed with HER2/neu overexpressed locally advanced and/or metastatic breast carcinoma.\n\nCurrently available standard therapies for HER2 overexpressed metastatic breast cancers (MBC) include treatments with chemotherapy or hormonal therapy, alone or in combination with medications that target HER2 gene, such as Trastuzumab or Pertuzumab. This study will examine the effect of treating HER2 overexpressed MBC with the combination of Trastuzumab plus Pertuzumab, without hormonal or chemotherapy, as a first line treatment. If patients progress on this treatment, they will receive hormonal or chemotherapy in addition to the Trastuzumab plus Pertuzumab treatment. The objective is to see how the overall response rate for this treatment compares to other first line treatments in the same patient population."
+  },
+  {
+   "number": 2,
+   "chunk_id": "clinical_reference/breast_cancer::51",
+   "title": "Breast Cancer Treatment (PDQ®) - Health Professional Version",
+   "section": "Treatment of Metastatic Breast Cancer > Metastatic HER2-Positive Breast Cancer",
+   "source_tier": "clinical_reference",
+   "text": "Antibody therapy targeting the HER2 pathway has been used since the 1990s and has revolutionized the treatment of HER2-positive metastatic breast cancer. Several HER2-targeted agents (e.g., trastuzumab, pertuzumab, trastuzumab emtansine, lapatinib) have been approved for treatment of this disease."
+  }
+ ],
+ "retrieval_trace": {
+  "retrieved": [
+   {
+    "rank": 1,
+    "chunk_id": "clinical_trials/breast_1303gcc_trastuzmab_pertuzumab_with_hormonal_therapy_or_nct02000596::2",
+    "source_tier": "clinical_trials",
+    "title": "1303GCC: Trastuzmab & Pertuzumab With Hormonal Therapy or Chemotherapy in Women Aged 60 and Over. (NCT02000596)",
+    "section": "Study Summary",
+    "method": "hybrid+rerank",
+    "score": 4.86508846282959,
+    "rerank_score": 4.86508846282959
+   },
+   {
+    "rank": 2,
+    "chunk_id": "clinical_reference/breast_cancer::51",
+    "source_tier": "clinical_reference",
+    "title": "Breast Cancer Treatment (PDQ®) - Health Professional Version",
+    "section": "Treatment of Metastatic Breast Cancer > Metastatic HER2-Positive Breast Cancer",
+    "method": "hybrid+rerank",
+    "score": 4.735927581787109,
+    "rerank_score": 4.735927581787109
+   }
+  ],
+  "sections_included": [
+   "clinical_reference",
+   "clinical_trials"
+  ],
+  "tier_scores": {
+   "clinical_reference": 5.040340900421143,
+   "clinical_trials": 4.86508846282959,
+   "research_literature": 4.411826133728027,
+   "wikipedia_general": 4.0406951904296875
+  },
+  "rejected_tiers": {},
+  "gate_score": null
+ },
+ "latency": {
+  "total_s": 10.93,
+  "stages_ms": {
+   "decomposition_ms": 0.3,
+   "retrieval_ms": 0.2,
+   "sub_questions": 3.0,
+   "generation_ms": 3352.9,
+   "verification_ms": 6408.0
+  }
+ },
+ "provider": "gemini",
+ "model": "gemini-flash-lite-latest",
+ "index_version": null,
+ "run_at": "2026-12-14T21:47:10",
+ "orchestrator": {
+  "mode": "agentic",
+  "route": "multi_factor",
+  "rule": "two or more clinical factors",
+  "grades": [
+   {
+    "query": "For HER2-positive metastatic breast cancer previously treated with trastuzumab, what do the documents state?",
+    "chunk_id": "clinical_reference/label_tucatinib_tukysa_tucatinib_tablet_f27eb1b9::1",
+    "grade": "CORRECT",
+    "score": 5.04
+   },
+   {
+    "query": "For HER2-positive metastatic breast cancer previously treated with trastuzumab, what do the documents state?",
+    "chunk_id": "clinical_reference/label_fam_trastuzumab_deruxtecan_enhertu_fam_trastuzumab_deruxtecan_n_7e67e73e::5",
+    "grade": "CORRECT",
+    "score": 4.995
+   },
+   {
+    "query": "For HER2-positive metastatic breast cancer previously treated with trastuzumab, what do the documents state?",
+    "chunk_id": "clinical_trials/breast_1303gcc_trastuzmab_pertuzumab_with_hormonal_therapy_or_nct02000596::2",
+    "grade": "CORRECT",
+    "score": 4.865
+   },
+   {
+    "query": "For HER2-positive metastatic breast cancer previously treated with trastuzumab, what do the documents state?",
+    "chunk_id": "clinical_reference/breast_cancer::51",
+    "grade": "CORRECT",
+    "score": 4.736
+   },
+   {
+    "query": "For HER2-positive metastatic breast cancer previously treated with trastuzumab, what do the documents state?",
+    "chunk_id": "clinical_reference/pdq_breast_breast_treatment::51",
+    "grade": "CORRECT",
+    "score": 4.736
+   },
+   {
+    "query": "For HER2-positive metastatic breast cancer previously treated with trastuzumab, what do the documents state?",
+    "chunk_id": "clinical_reference/label_ado_trastuzumab_emtansine_kadcyla_ado_trastuzumab_emtansine_in_23f3c1f4::1",
+    "grade": "CORRECT",
+    "score": 4.629
+   },
+   {
+    "query": "For HER2-positive metastatic breast cancer previously treated with trastuzumab, what do the documents state?",
+    "chunk_id": "clinical_trials/breast_fulvestrant_or_capecitabine_combined_with_pyrotinib_in_nct04646759::7",
+    "grade": "CORRECT",
+    "score": 4.51
+   },
+   {
+    "query": "For HER2-positive metastatic breast cancer previously treated with trastuzumab, what do the documents state?",
+    "chunk_id": "clinical_reference/label_fam_trastuzumab_deruxtecan_enhertu_fam_trastuzumab_deruxtecan_n_7e67e73e::1",
+    "grade": "CORRECT",
+    "score": 4.493
+   },
+   {
+    "query": "For HER2-positive metastatic breast cancer previously treated with trastuzumab, what do the documents state?",
+    "chunk_id": "clinical_trials/genitourinary_trastuzumab_in_treating_patients_with_previously_treat_nct00004856::9",
+    "grade": "AMBIGUOUS",
+    "score": 4.445
+   },
+   {
+    "query": "For HER2-positive metastatic breast cancer previously treated with trastuzumab, what do the documents state?",
+    "chunk_id": "clinical_reference/pdq_breast_breast_treatment::49",
+    "grade": "CORRECT",
+    "score": 4.416
+   },
+   {
+    "query": "For HER2-positive metastatic breast cancer previously treated with trastuzumab, what do the documents state?",
+    "chunk_id": "clinical_reference/breast_cancer::49",
+    "grade": "CORRECT",
+    "score": 4.416
+   },
+   {
+    "query": "For HER2-positive metastatic breast cancer previously treated with trastuzumab, what do the documents state?",
+    "chunk_id": "research_literature/breast_cervical_metastasis_from_primary_breast_carcinoma_a_pmc13286867::24",
+    "grade": "CORRECT",
+    "score": 4.412
+   },
+   {
+    "query": "For HER2-positive metastatic breast cancer previously treated with trastuzumab, what do the documents state?",
+    "chunk_id": "clinical_reference/label_trastuzumab_hercessi_trastuzumab_strf_injection_285d2142::1",
+    "grade": "CORRECT",
+    "score": 4.116
+   },
+   {
+    "query": "For HER2-positive metastatic breast cancer previously treated with trastuzumab, what do the documents state?",
+    "chunk_id": "wikipedia_general/her2::7",
+    "grade": "CORRECT",
+    "score": 4.041
+   },
+   {
+    "query": "For HER2-positive metastatic breast cancer previously treated with trastuzumab, what do the documents state?",
+    "chunk_id": "clinical_reference/label_pertuzumab_perjeta_pertuzumab_injection_solutio_17f85d17::1",
+    "grade": "CORRECT",
+    "score": 3.759
+   },
+   {
+    "query": "For HER2-positive metastatic breast cancer previously treated with trastuzumab, what do the documents state?",
+    "chunk_id": "wikipedia_general/her2::9",
+    "grade": "CORRECT",
+    "score": 3.25
+   },
+   {
+    "query": "For HER2-positive metastatic breast cancer previously treated with trastuzumab, what do the documents state?",
+    "chunk_id": "clinical_reference/label_lapatinib_tykerb_lapatinib_tablet_eee37f88::1",
+    "grade": "CORRECT",
+    "score": 2.891
+   },
+   {
+    "query": "For HER2-positive metastatic breast cancer previously treated with trastuzumab, what do the documents state?",
+    "chunk_id": "clinical_trials/breast_1303gcc_trastuzmab_pertuzumab_with_hormonal_therapy_or_nct02000596::1",
+    "grade": "INCORRECT",
+    "score": 2.755
+   }
+  ],
+  "rewrites": [],
+  "steps": [
+   {
+    "action": "search",
+    "args": {
+     "tier": "all",
+     "query": "For HER2-positive metastatic breast cancer previously treated with trastuzumab, what do the documents state?"
+    },
+    "reason": "first search",
+    "observation": "18 chunks: 16 CORRECT, 1 AMBIGUOUS, 1 INCORRECT"
+   },
+   {
+    "action": "read_section",
+    "args": {
+     "doc_id": "clinical_reference/label_tucatinib_tukysa_tucatinib_tablet_f27eb1b9",
+     "section": "Indications and Usage"
+    },
+    "reason": "read the whole section of the best chunk",
+    "observation": "0 more chunks of the section"
+   },
+   {
+    "action": "finish",
+    "args": {
+     "verdict": "answer"
+    },
+    "reason": "evidence collected",
+    "observation": "answer"
+   },
+   {
+    "action": "verify",
+    "args": {},
+    "reason": "the pipeline's own verifier, inside finish",
+    "observation": "withheld"
+   }
+  ],
+  "reflection": [],
+  "llm_calls": 2,
+  "llm_calls_from_cache": 0,
+  "refused_before_model": false
+ },
+ "llm_calls": 2,
+ "llm_calls_from_cache": 0,
+ "latency_s": 10.93
+}

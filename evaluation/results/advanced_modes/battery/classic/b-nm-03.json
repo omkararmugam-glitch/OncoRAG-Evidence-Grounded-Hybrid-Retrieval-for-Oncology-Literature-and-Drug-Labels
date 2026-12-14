@@ -1,0 +1,255 @@
+{
+ "id": "b-nm-03",
+ "group": "near_miss",
+ "question": "The documents describe uridine triacetate. Is it used for small cell lung cancer?",
+ "expected_behaviour": "",
+ "ground_truth": {},
+ "answer": "The available documentation does not contain enough information to answer this question.\nThe retrieved sources cover the mechanism of action and product descriptions of uridine triacetate [1][5][6], as well as a clinical trial for extensive stage small cell lung cancer [2][3][4].\n\n## Sources\n- [1] VISTOGARD (URIDINE TRIACETATE) GRANULE [BTG INTERNATIONAL INC] - Clinical Pharmacology > Mechanism of Action\n- [2] R-(-)-Gossypol Acetic Acid, Cisplatin, and Etoposide in Treating Patients With Advanced Solid Tumors or Extensive Stage Small Cell Lung Cancer (NCT00544596) - Conditions\n- [3] R-(-)-Gossypol Acetic Acid, Cisplatin, and Etoposide in Treating Patients With Advanced Solid Tumors or Extensive Stage Small Cell Lung Cancer (NCT00544596) - Study Status and Design\n- [4] R-(-)-Gossypol Acetic Acid, Cisplatin, and Etoposide in Treating Patients With Advanced Solid Tumors or Extensive Stage Small Cell Lung Cancer (NCT00544596) - Eligibility Criteria\n- [5] VISTOGARD (URIDINE TRIACETATE) GRANULE [BTG INTERNATIONAL INC] - Description\n- [6] XURIDEN (URIDINE TRIACETATE) GRANULE [BTG INTERNATIONAL INC] - Description\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\nThese are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.\n",
+ "generated": true,
+ "error": null,
+ "refusal_path": "model",
+ "refused_by": "llm",
+ "gate_score": null,
+ "verification_outcome": "regenerated",
+ "verification": {
+  "sentences": 12,
+  "cited_sentences": 7,
+  "findings": 0,
+  "blocking": 0,
+  "unsupported_sentences": 0,
+  "by_check": {},
+  "example_sentences": 0,
+  "example_findings": 0,
+  "off_topic_sources": 0,
+  "support_min": 0.6111111111111112,
+  "support_mean": 0.6111111111111112
+ },
+ "withheld_draft": "",
+ "factor_coverage": {
+  "named": [
+   "Small Cell Lung Cancer"
+  ],
+  "covered": [
+   "Small Cell Lung Cancer"
+  ],
+  "missing": [],
+  "recovered": [],
+  "still_missing": [],
+  "retrievals": 0,
+  "fired": false,
+  "note": ""
+ },
+ "disclaimers": {
+  "required_for_context_tiers": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial."
+  ],
+  "added_by_code": [],
+  "occurrences": {
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1,
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.": 1
+  }
+ },
+ "citations": {
+  "cited_block_numbers": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "is_clean": true
+ },
+ "cited_chunks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_reference/label_uridine_triacetate_vistogard_uridine_triacetate_granule_269f7363::12",
+   "title": "VISTOGARD (URIDINE TRIACETATE) GRANULE [BTG INTERNATIONAL INC]",
+   "section": "Clinical Pharmacology > Mechanism of Action",
+   "source_tier": "clinical_reference",
+   "text": "Uridine triacetate is an acetylated pro-drug of uridine. Following oral administration, uridine triacetate is deacetylated by nonspecific esterases present throughout the body, yielding uridine in the circulation. Uridine competitively inhibits cell damage and cell death caused by fluorouracil.\nFluorouracil is a cytotoxic antimetabolite that interferes with nucleic acid metabolism in normal and cancer cells. Cells anabolize fluorouracil to the cytotoxic intermediates 5-fluoro-2'-deoxyuridine-5'-monophosphate (FdUMP) and 5-fluorouridine triphosphate (FUTP). FdUMP inhibits thymidylate synthase, blocking thymidine synthesis. Thymidine is required for DNA replication and repair. Uridine is not found in DNA.\nThe second source of fluorouracil cytotoxicity is the incorporation of its metabolite, FUTP, into RNA. This incorporation of FUTP into RNA is proportional to systemic fluorouracil exposure. Excess circulating uridine derived from VISTOGARD is converted into uridine triphosphate (UTP), which competes with FUTP for incorporation into RNA."
+  },
+  {
+   "number": 2,
+   "chunk_id": "clinical_trials/lung_r_gossypol_acetic_acid_cisplatin_and_etoposide_in_trea_nct00544596::1",
+   "title": "R-(-)-Gossypol Acetic Acid, Cisplatin, and Etoposide in Treating Patients With Advanced Solid Tumors or Extensive Stage Small Cell Lung Cancer (NCT00544596)",
+   "section": "Conditions",
+   "source_tier": "clinical_trials",
+   "text": "The record lists these conditions: Extensive Stage Small Cell Lung Cancer; Unspecified Adult Solid Tumor, Protocol Specific."
+  },
+  {
+   "number": 3,
+   "chunk_id": "clinical_trials/lung_r_gossypol_acetic_acid_cisplatin_and_etoposide_in_trea_nct00544596::0",
+   "title": "R-(-)-Gossypol Acetic Acid, Cisplatin, and Etoposide in Treating Patients With Advanced Solid Tumors or Extensive Stage Small Cell Lung Cancer (NCT00544596)",
+   "section": "Study Status and Design",
+   "source_tier": "clinical_trials",
+   "text": "Overall status: Completed. Study type: Interventional. Phase: Phase1. Primary purpose: Treatment. Allocation: Na. Masking: None. Enrollment: 27 (Actual). Start date: 2007-09."
+  },
+  {
+   "number": 4,
+   "chunk_id": "clinical_trials/lung_r_gossypol_acetic_acid_cisplatin_and_etoposide_in_trea_nct00544596::6",
+   "title": "R-(-)-Gossypol Acetic Acid, Cisplatin, and Etoposide in Treating Patients With Advanced Solid Tumors or Extensive Stage Small Cell Lung Cancer (NCT00544596)",
+   "section": "Eligibility Criteria",
+   "source_tier": "clinical_trials",
+   "text": "The record lists the following eligibility criteria for this study (eligible sex all, minimum age 18 Years, healthy volunteers not accepted).\n\n**Inclusion Criteria:**"
+  },
+  {
+   "number": 5,
+   "chunk_id": "clinical_reference/label_uridine_triacetate_vistogard_uridine_triacetate_granule_269f7363::11",
+   "title": "VISTOGARD (URIDINE TRIACETATE) GRANULE [BTG INTERNATIONAL INC]",
+   "section": "Description",
+   "source_tier": "clinical_reference",
+   "text": "VISTOGARD oral granules contain the active ingredient uridine triacetate which is a pyrimidine analog. The chemical name for uridine triacetate is (2',3',5'-tri-O-acetyl-β-D-ribofuranosyl)-2,4(1H,3H)-pyrimidinedione. The molecular weight is 370.3 grams/mole and it has an empirical formula of C 15H 18N 2O 9. The structural formula is:\nEach single-dose 10 gram packet of VISTOGARD orange-flavored oral granules (95% w/w) contains 10 grams of uridine triacetate and the following inactive ingredients: ethylcellulose (0.309 grams), Opadry Clear [proprietary dispersion of hydroxypropylmethylcellulose and Macrogol] (0.077 grams), and natural orange juice flavor (0.131 grams)."
+  },
+  {
+   "number": 6,
+   "chunk_id": "clinical_reference/label_uridine_triacetate_xuriden_uridine_triacetate_granule_88ca4d2b::13",
+   "title": "XURIDEN (URIDINE TRIACETATE) GRANULE [BTG INTERNATIONAL INC]",
+   "section": "Description",
+   "source_tier": "clinical_reference",
+   "text": "XURIDEN (uridine triacetate) oral granules is a pyrimidine analog indicated for uridine replacement therapy. Uridine triacetate has the chemical designation (2',3',5'-tri-O-acetyl-β-D-ribofuranosyl)-2,4(1H,3H)-pyrimidinedione. The molecular weight is 370.3 and it has an empirical formula of C 15H 18N 2O 9. The structural formula is:\nEach single-use 2-gram packet of XURIDEN orange-flavored oral granules (95% w/w) contains 2 grams of uridine triacetate and the following inactive ingredients: ethylcellulose (0.062 grams), Opadry Clear [proprietary dispersion of hydroxypropylmethylcellulose and Macrogol] (0.015 grams), and natural orange juice flavor (0.026 grams)."
+  }
+ ],
+ "context_blocks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_reference/label_uridine_triacetate_vistogard_uridine_triacetate_granule_269f7363::12",
+   "title": "VISTOGARD (URIDINE TRIACETATE) GRANULE [BTG INTERNATIONAL INC]",
+   "section": "Clinical Pharmacology > Mechanism of Action",
+   "source_tier": "clinical_reference",
+   "text": "Uridine triacetate is an acetylated pro-drug of uridine. Following oral administration, uridine triacetate is deacetylated by nonspecific esterases present throughout the body, yielding uridine in the circulation. Uridine competitively inhibits cell damage and cell death caused by fluorouracil.\nFluorouracil is a cytotoxic antimetabolite that interferes with nucleic acid metabolism in normal and cancer cells. Cells anabolize fluorouracil to the cytotoxic intermediates 5-fluoro-2'-deoxyuridine-5'-monophosphate (FdUMP) and 5-fluorouridine triphosphate (FUTP). FdUMP inhibits thymidylate synthase, blocking thymidine synthesis. Thymidine is required for DNA replication and repair. Uridine is not found in DNA.\nThe second source of fluorouracil cytotoxicity is the incorporation of its metabolite, FUTP, into RNA. This incorporation of FUTP into RNA is proportional to systemic fluorouracil exposure. Excess circulating uridine derived from VISTOGARD is converted into uridine triphosphate (UTP), which competes with FUTP for incorporation into RNA."
+  },
+  {
+   "number": 2,
+   "chunk_id": "clinical_trials/lung_r_gossypol_acetic_acid_cisplatin_and_etoposide_in_trea_nct00544596::1",
+   "title": "R-(-)-Gossypol Acetic Acid, Cisplatin, and Etoposide in Treating Patients With Advanced Solid Tumors or Extensive Stage Small Cell Lung Cancer (NCT00544596)",
+   "section": "Conditions",
+   "source_tier": "clinical_trials",
+   "text": "The record lists these conditions: Extensive Stage Small Cell Lung Cancer; Unspecified Adult Solid Tumor, Protocol Specific."
+  },
+  {
+   "number": 3,
+   "chunk_id": "clinical_trials/lung_r_gossypol_acetic_acid_cisplatin_and_etoposide_in_trea_nct00544596::0",
+   "title": "R-(-)-Gossypol Acetic Acid, Cisplatin, and Etoposide in Treating Patients With Advanced Solid Tumors or Extensive Stage Small Cell Lung Cancer (NCT00544596)",
+   "section": "Study Status and Design",
+   "source_tier": "clinical_trials",
+   "text": "Overall status: Completed. Study type: Interventional. Phase: Phase1. Primary purpose: Treatment. Allocation: Na. Masking: None. Enrollment: 27 (Actual). Start date: 2007-09."
+  },
+  {
+   "number": 4,
+   "chunk_id": "clinical_trials/lung_r_gossypol_acetic_acid_cisplatin_and_etoposide_in_trea_nct00544596::6",
+   "title": "R-(-)-Gossypol Acetic Acid, Cisplatin, and Etoposide in Treating Patients With Advanced Solid Tumors or Extensive Stage Small Cell Lung Cancer (NCT00544596)",
+   "section": "Eligibility Criteria",
+   "source_tier": "clinical_trials",
+   "text": "The record lists the following eligibility criteria for this study (eligible sex all, minimum age 18 Years, healthy volunteers not accepted).\n\n**Inclusion Criteria:**"
+  },
+  {
+   "number": 5,
+   "chunk_id": "clinical_reference/label_uridine_triacetate_vistogard_uridine_triacetate_granule_269f7363::11",
+   "title": "VISTOGARD (URIDINE TRIACETATE) GRANULE [BTG INTERNATIONAL INC]",
+   "section": "Description",
+   "source_tier": "clinical_reference",
+   "text": "VISTOGARD oral granules contain the active ingredient uridine triacetate which is a pyrimidine analog. The chemical name for uridine triacetate is (2',3',5'-tri-O-acetyl-β-D-ribofuranosyl)-2,4(1H,3H)-pyrimidinedione. The molecular weight is 370.3 grams/mole and it has an empirical formula of C 15H 18N 2O 9. The structural formula is:\nEach single-dose 10 gram packet of VISTOGARD orange-flavored oral granules (95% w/w) contains 10 grams of uridine triacetate and the following inactive ingredients: ethylcellulose (0.309 grams), Opadry Clear [proprietary dispersion of hydroxypropylmethylcellulose and Macrogol] (0.077 grams), and natural orange juice flavor (0.131 grams)."
+  },
+  {
+   "number": 6,
+   "chunk_id": "clinical_reference/label_uridine_triacetate_xuriden_uridine_triacetate_granule_88ca4d2b::13",
+   "title": "XURIDEN (URIDINE TRIACETATE) GRANULE [BTG INTERNATIONAL INC]",
+   "section": "Description",
+   "source_tier": "clinical_reference",
+   "text": "XURIDEN (uridine triacetate) oral granules is a pyrimidine analog indicated for uridine replacement therapy. Uridine triacetate has the chemical designation (2',3',5'-tri-O-acetyl-β-D-ribofuranosyl)-2,4(1H,3H)-pyrimidinedione. The molecular weight is 370.3 and it has an empirical formula of C 15H 18N 2O 9. The structural formula is:\nEach single-use 2-gram packet of XURIDEN orange-flavored oral granules (95% w/w) contains 2 grams of uridine triacetate and the following inactive ingredients: ethylcellulose (0.062 grams), Opadry Clear [proprietary dispersion of hydroxypropylmethylcellulose and Macrogol] (0.015 grams), and natural orange juice flavor (0.026 grams)."
+  }
+ ],
+ "retrieval_trace": {
+  "retrieved": [
+   {
+    "rank": 1,
+    "chunk_id": "clinical_reference/label_uridine_triacetate_vistogard_uridine_triacetate_granule_269f7363::12",
+    "source_tier": "clinical_reference",
+    "title": "VISTOGARD (URIDINE TRIACETATE) GRANULE [BTG INTERNATIONAL INC]",
+    "section": "Clinical Pharmacology > Mechanism of Action",
+    "method": "hybrid+rerank",
+    "score": 1.347704291343689,
+    "rerank_score": 1.347704291343689
+   },
+   {
+    "rank": 2,
+    "chunk_id": "clinical_reference/label_uridine_triacetate_xuriden_uridine_triacetate_granule_88ca4d2b::13",
+    "source_tier": "clinical_reference",
+    "title": "XURIDEN (URIDINE TRIACETATE) GRANULE [BTG INTERNATIONAL INC]",
+    "section": "Description",
+    "method": "hybrid+rerank",
+    "score": 0.1848238706588745,
+    "rerank_score": 0.1848238706588745
+   },
+   {
+    "rank": 3,
+    "chunk_id": "clinical_trials/lung_r_gossypol_acetic_acid_cisplatin_and_etoposide_in_trea_nct00544596::1",
+    "source_tier": "clinical_trials",
+    "title": "R-(-)-Gossypol Acetic Acid, Cisplatin, and Etoposide in Treating Patients With Advanced Solid Tumors or Extensive Stage Small Cell Lung Cancer (NCT00544596)",
+    "section": "Conditions",
+    "method": "hybrid+rerank",
+    "score": -0.6782907247543335,
+    "rerank_score": -0.6782907247543335
+   },
+   {
+    "rank": 4,
+    "chunk_id": "clinical_reference/label_uridine_triacetate_vistogard_uridine_triacetate_granule_269f7363::11",
+    "source_tier": "clinical_reference",
+    "title": "VISTOGARD (URIDINE TRIACETATE) GRANULE [BTG INTERNATIONAL INC]",
+    "section": "Description",
+    "method": "hybrid+rerank",
+    "score": -0.9813358783721924,
+    "rerank_score": -0.9813358783721924
+   },
+   {
+    "rank": 5,
+    "chunk_id": "clinical_trials/lung_r_gossypol_acetic_acid_cisplatin_and_etoposide_in_trea_nct00544596::0",
+    "source_tier": "clinical_trials",
+    "title": "R-(-)-Gossypol Acetic Acid, Cisplatin, and Etoposide in Treating Patients With Advanced Solid Tumors or Extensive Stage Small Cell Lung Cancer (NCT00544596)",
+    "section": "Study Status and Design",
+    "method": "hybrid+rerank",
+    "score": -2.1810989379882812,
+    "rerank_score": -2.1810989379882812
+   },
+   {
+    "rank": 6,
+    "chunk_id": "clinical_trials/lung_r_gossypol_acetic_acid_cisplatin_and_etoposide_in_trea_nct00544596::6",
+    "source_tier": "clinical_trials",
+    "title": "R-(-)-Gossypol Acetic Acid, Cisplatin, and Etoposide in Treating Patients With Advanced Solid Tumors or Extensive Stage Small Cell Lung Cancer (NCT00544596)",
+    "section": "Eligibility Criteria",
+    "method": "hybrid+rerank",
+    "score": -2.582097053527832,
+    "rerank_score": -2.582097053527832
+   }
+  ],
+  "sections_included": [
+   "clinical_reference",
+   "clinical_trials"
+  ],
+  "tier_scores": {
+   "clinical_reference": 1.347704291343689,
+   "clinical_trials": -0.6782907247543335
+  },
+  "rejected_tiers": {},
+  "gate_score": null
+ },
+ "latency": {
+  "total_s": 22.39,
+  "stages_ms": {
+   "decomposition_ms": 0.2,
+   "retrieval_ms": 759.0,
+   "generation_ms": 4443.9,
+   "verification_ms": 17176.4
+  }
+ },
+ "provider": "gemini",
+ "model": "gemini-flash-lite-latest",
+ "index_version": null,
+ "run_at": "2026-12-14T21:23:45",
+ "orchestrator": null,
+ "llm_calls": 2,
+ "llm_calls_from_cache": 0,
+ "latency_s": 22.39
+}

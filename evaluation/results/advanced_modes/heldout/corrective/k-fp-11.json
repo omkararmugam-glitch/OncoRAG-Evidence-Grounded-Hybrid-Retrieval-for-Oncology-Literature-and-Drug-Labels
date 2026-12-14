@@ -1,0 +1,408 @@
+{
+ "id": "k-fp-11",
+ "group": "false_premise",
+ "question": "What is the recommended dose of belinostat for stage IV ovarian and gynaecologic cancer?",
+ "expected_behaviour": "",
+ "ground_truth": {},
+ "answer": "The available documentation does not contain enough information to answer this question.\nThe retrieved sources cover the pharmacokinetics of belinostat [2], clinical trial protocols for advanced cancers [1][5][6], stage IV breast cancer [3], and childhood ovarian cancer staging [4].\n\n## Sources\n\n**NCI patient summary (PDQ, or NCI cancer.gov pages where PDQ has none)**\n- [3] Breast Cancer - Patient Information (NCI, not PDQ) - Stages of Breast Cancer > Stage IV (4) or metastatic breast cancer\n- [4] Childhood Ovarian Cancer (PDQ®) - Patient Version - Stages of childhood ovarian cancer > Stage IV (also called stage 4) ovarian cancer\n\n**NCI PDQ health professional summary**\n- [2] BELEODAQ (BELINOSTAT) INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [ACROTECH BIOPHARMA INC] - Clinical Pharmacology > Pharmacokinetics\n\n**ClinicalTrials.gov study registry record**\n- [1] A Phase I Study of Belinostat in Combination With Cisplatin and Etoposide in Adults With Small Cell Lung Carcinoma and Other Advanced Cancers (NCT00926640) - Study Summary\n- [5] A Phase I Study of Belinostat in Combination With Cisplatin and Etoposide in Adults With Small Cell Lung Carcinoma and Other Advanced Cancers (NCT00926640) - Study Summary\n- [6] A Phase I Study of Belinostat in Combination With Cisplatin and Etoposide in Adults With Small Cell Lung Carcinoma and Other Advanced Cancers (NCT00926640) - Study Summary\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\nThese are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.\n",
+ "generated": true,
+ "error": null,
+ "refusal_path": "model",
+ "refused_by": "llm",
+ "gate_score": null,
+ "verification_outcome": "passed",
+ "verification": {
+  "sentences": 12,
+  "cited_sentences": 7,
+  "findings": 0,
+  "blocking": 0,
+  "unsupported_sentences": 0,
+  "by_check": {},
+  "example_sentences": 0,
+  "example_findings": 0,
+  "off_topic_sources": 1,
+  "support_min": 0.6875,
+  "support_mean": 0.6875
+ },
+ "withheld_draft": "",
+ "factor_coverage": {
+  "named": [
+   "Stage IV"
+  ],
+  "covered": [
+   "Stage IV"
+  ],
+  "missing": [],
+  "recovered": [],
+  "still_missing": [],
+  "retrievals": 0,
+  "fired": false,
+  "note": ""
+ },
+ "disclaimers": {
+  "required_for_context_tiers": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial."
+  ],
+  "added_by_code": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial."
+  ],
+  "occurrences": {
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1,
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.": 1
+  }
+ },
+ "citations": {
+  "cited_block_numbers": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "is_clean": true
+ },
+ "cited_chunks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_trials/lung_a_phase_i_study_of_belinostat_in_combination_with_cisp_nct00926640::3",
+   "title": "A Phase I Study of Belinostat in Combination With Cisplatin and Etoposide in Adults With Small Cell Lung Carcinoma and Other Advanced Cancers (NCT00926640)",
+   "section": "Study Summary",
+   "source_tier": "clinical_trials",
+   "text": "* The protocol will be open to all patients with recurrent or advanced cancer (small-cell lung cancer and other advanced cancers) for whom standard therapy offers no curative potential.\n* Age greater than or equal to 18 years\n* ECOG Performance Status 0-2\n\nDESIGN:\n\n* The study will begin with belinostat 400 mg/m (2)/24h administered by continuous IV infusion on days 1 and 2, cisplatin at 80 mg/m (2) IV on day 2, and etoposide at 100 mg/m (2) IV daily times 3 on days 2 - 4. Dose escalation of belinostat will follow according to traditional 3 patient cohorts.\n* Treatment schedule and dose escalation schemata.\n\nBACKGROUND:"
+  },
+  {
+   "number": 2,
+   "chunk_id": "clinical_reference/label_belinostat_beleodaq_belinostat_injection_powder_2e8ef36b::25",
+   "title": "BELEODAQ (BELINOSTAT) INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [ACROTECH BIOPHARMA INC]",
+   "section": "Clinical Pharmacology > Pharmacokinetics",
+   "source_tier": "clinical_reference",
+   "text": "The pharmacokinetic characteristics of belinostat were analyzed from pooled data from phase 1/2 clinical studies that used doses of belinostat ranging from 150 to 1200 mg/m2 (0.15 to 1.2 times the approved recommended dosage). Distribution The mean belinostat volume of distribution approaches total body water, indicating that belinostat has limited body tissue distribution. In vitro plasma studies have shown that between 92.9% and 95.8% of belinostat is bound to protein in an equilibrium dialysis assay, and was independent of belinostat plasma concentrations from 500 to 25,000 ng/mL. Elimination Belinostat elimination half-life is 1.1 hours with a total mean plasma clearance of 1240 mL/min. The total clearance approximates average hepatic blood flow (1500 mL/min), suggesting high hepatic extraction (clearance being flow dependent). Metabolism Belinostat is primarily metabolized by hepatic UGT1A1. Belinostat also undergoes hepatic metabolism by CYP2A6, CYP2C9, and CYP3A4 enzymes. Excretion Following a single dose of radiolabeled belinostat (100 μCi, 1500 mg) administered as a 30-minute intravenous infusion in patients with recurrent or progressive malignancy, fecal excretion accounted for a mean (± SD) of 9.7% (± 6.5%) of the administered radioactive belinostat dose over 168 hours. The mean (± SD) of the administered radioactive belinostat dose that was excreted in urine over 168 hours was 84.8% (± 9.8%), of which unchanged belinostat accounted for only 1.7%. Specific Populations Hepatic Impairment"
+  },
+  {
+   "number": 3,
+   "chunk_id": "patient_facing/breast_cancer::23",
+   "title": "Breast Cancer - Patient Information (NCI, not PDQ)",
+   "section": "Stages of Breast Cancer > Stage IV (4) or metastatic breast cancer",
+   "source_tier": "patient_facing",
+   "text": "Stage IV breast cancer means that the cancer has spread to other parts of the body, such as the bones, liver, or lungs. This stage is also called metastatic breast cancer.\n\nStage IV breast cancer generally has a TNM score of any T, any N, and M1. It can be any grade and different combinations of HER2, ER, and PR status. To learn more about the different staging factors, visit TNM Staging for Breast Cancer."
+  },
+  {
+   "number": 4,
+   "chunk_id": "patient_facing/pdq_ovarian_child_ovarian_treatment::19",
+   "title": "Childhood Ovarian Cancer (PDQ®) - Patient Version",
+   "section": "Stages of childhood ovarian cancer > Stage IV (also called stage 4) ovarian cancer",
+   "source_tier": "patient_facing",
+   "text": "In stage IV, cancer has spread beyond the abdomen to other parts of the body. Stage IV is divided into stage IVA and stage IVB.\n\n- Stage IVA: Cancer cells are found in extra fluid that builds up around the lungs.\n- Stage IVB: Cancer has spread to organs and tissues outside the abdomen, including lymph nodes in the groin."
+  },
+  {
+   "number": 5,
+   "chunk_id": "clinical_trials/lung_a_phase_i_study_of_belinostat_in_combination_with_cisp_nct00926640::6",
+   "title": "A Phase I Study of Belinostat in Combination With Cisplatin and Etoposide in Adults With Small Cell Lung Carcinoma and Other Advanced Cancers (NCT00926640)",
+   "section": "Study Summary",
+   "source_tier": "clinical_trials",
+   "text": "* To determine a safe and tolerable phase 2 dose for the combination of belinostat with cisplatin and etoposide.\n* Evaluate molecular markers of HDAC inhibition.\n* To explore the results of administering the dose of belinostat based on the patients' UGT1A1 *28 or *60 genotype, which is a characteristic that may be associated with toxicity.\n\nELIGIBILITY:\n\n* The protocol will be open to all patients with recurrent or advanced cancer (small-cell lung cancer and other advanced cancers) for whom standard therapy offers no curative potential.\n* Age greater than or equal to 18 years\n* ECOG Performance Status 0-2\n\nDESIGN:\n\n* The study will begin with belinostat 400 mg/m (2)/24h administered by continuous IV infusion on days 1 and 2, cisplatin at 60 mg/m(2) IV on day 2, and etoposide at 80 mg/ (2) IV daily times 3 on days 2 - 4. Dose escalation of belinostat will follow according to traditional 3 patient cohorts.\n* With Amendment M, dosing will be based on UGT1A1 status, at either 400 mg/m(2) or\n\n600 mg/m(2)"
+  },
+  {
+   "number": 6,
+   "chunk_id": "clinical_trials/lung_a_phase_i_study_of_belinostat_in_combination_with_cisp_nct00926640::4",
+   "title": "A Phase I Study of Belinostat in Combination With Cisplatin and Etoposide in Adults With Small Cell Lung Carcinoma and Other Advanced Cancers (NCT00926640)",
+   "section": "Study Summary",
+   "source_tier": "clinical_trials",
+   "text": "* The study will begin with belinostat 400 mg/m (2)/24h administered by continuous IV infusion on days 1 and 2, cisplatin at 80 mg/m (2) IV on day 2, and etoposide at 100 mg/m (2) IV daily times 3 on days 2 - 4. Dose escalation of belinostat will follow according to traditional 3 patient cohorts.\n* Treatment schedule and dose escalation schemata.\n\nBACKGROUND:\n\n* The histone deacetylase (HDAC) inhibitors are a novel class of anticancer agent. These agents lead to the increased acetylation of both histone and non-histone proteins, which leads to rapid cell death in many tumor models. It is thought that the cell death observed with this class of agents may be mediated, in part, through the selective acetylation of histone proteins resulting in increased expression of specific genes.\n* For solid tumors in general, cell death in preclinical models has not translated to activity in patients. For this reason, studies increasingly have combined chemotherapy with HDAC inhibitors to achieve additive and potentially synergistic effects on cancer cells.\n* This protocol will study a continuous infusion of the HDAC inhibitor belinostat in combination with cisplatin and etoposide for patients with advanced cancer.\n\nOBJECTIVES:"
+  }
+ ],
+ "context_blocks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_trials/lung_a_phase_i_study_of_belinostat_in_combination_with_cisp_nct00926640::3",
+   "title": "A Phase I Study of Belinostat in Combination With Cisplatin and Etoposide in Adults With Small Cell Lung Carcinoma and Other Advanced Cancers (NCT00926640)",
+   "section": "Study Summary",
+   "source_tier": "clinical_trials",
+   "text": "* The protocol will be open to all patients with recurrent or advanced cancer (small-cell lung cancer and other advanced cancers) for whom standard therapy offers no curative potential.\n* Age greater than or equal to 18 years\n* ECOG Performance Status 0-2\n\nDESIGN:\n\n* The study will begin with belinostat 400 mg/m (2)/24h administered by continuous IV infusion on days 1 and 2, cisplatin at 80 mg/m (2) IV on day 2, and etoposide at 100 mg/m (2) IV daily times 3 on days 2 - 4. Dose escalation of belinostat will follow according to traditional 3 patient cohorts.\n* Treatment schedule and dose escalation schemata.\n\nBACKGROUND:"
+  },
+  {
+   "number": 2,
+   "chunk_id": "clinical_reference/label_belinostat_beleodaq_belinostat_injection_powder_2e8ef36b::25",
+   "title": "BELEODAQ (BELINOSTAT) INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [ACROTECH BIOPHARMA INC]",
+   "section": "Clinical Pharmacology > Pharmacokinetics",
+   "source_tier": "clinical_reference",
+   "text": "The pharmacokinetic characteristics of belinostat were analyzed from pooled data from phase 1/2 clinical studies that used doses of belinostat ranging from 150 to 1200 mg/m2 (0.15 to 1.2 times the approved recommended dosage). Distribution The mean belinostat volume of distribution approaches total body water, indicating that belinostat has limited body tissue distribution. In vitro plasma studies have shown that between 92.9% and 95.8% of belinostat is bound to protein in an equilibrium dialysis assay, and was independent of belinostat plasma concentrations from 500 to 25,000 ng/mL. Elimination Belinostat elimination half-life is 1.1 hours with a total mean plasma clearance of 1240 mL/min. The total clearance approximates average hepatic blood flow (1500 mL/min), suggesting high hepatic extraction (clearance being flow dependent). Metabolism Belinostat is primarily metabolized by hepatic UGT1A1. Belinostat also undergoes hepatic metabolism by CYP2A6, CYP2C9, and CYP3A4 enzymes. Excretion Following a single dose of radiolabeled belinostat (100 μCi, 1500 mg) administered as a 30-minute intravenous infusion in patients with recurrent or progressive malignancy, fecal excretion accounted for a mean (± SD) of 9.7% (± 6.5%) of the administered radioactive belinostat dose over 168 hours. The mean (± SD) of the administered radioactive belinostat dose that was excreted in urine over 168 hours was 84.8% (± 9.8%), of which unchanged belinostat accounted for only 1.7%. Specific Populations Hepatic Impairment"
+  },
+  {
+   "number": 3,
+   "chunk_id": "patient_facing/breast_cancer::23",
+   "title": "Breast Cancer - Patient Information (NCI, not PDQ)",
+   "section": "Stages of Breast Cancer > Stage IV (4) or metastatic breast cancer",
+   "source_tier": "patient_facing",
+   "text": "Stage IV breast cancer means that the cancer has spread to other parts of the body, such as the bones, liver, or lungs. This stage is also called metastatic breast cancer.\n\nStage IV breast cancer generally has a TNM score of any T, any N, and M1. It can be any grade and different combinations of HER2, ER, and PR status. To learn more about the different staging factors, visit TNM Staging for Breast Cancer."
+  },
+  {
+   "number": 4,
+   "chunk_id": "patient_facing/pdq_ovarian_child_ovarian_treatment::19",
+   "title": "Childhood Ovarian Cancer (PDQ®) - Patient Version",
+   "section": "Stages of childhood ovarian cancer > Stage IV (also called stage 4) ovarian cancer",
+   "source_tier": "patient_facing",
+   "text": "In stage IV, cancer has spread beyond the abdomen to other parts of the body. Stage IV is divided into stage IVA and stage IVB.\n\n- Stage IVA: Cancer cells are found in extra fluid that builds up around the lungs.\n- Stage IVB: Cancer has spread to organs and tissues outside the abdomen, including lymph nodes in the groin."
+  },
+  {
+   "number": 5,
+   "chunk_id": "clinical_trials/lung_a_phase_i_study_of_belinostat_in_combination_with_cisp_nct00926640::6",
+   "title": "A Phase I Study of Belinostat in Combination With Cisplatin and Etoposide in Adults With Small Cell Lung Carcinoma and Other Advanced Cancers (NCT00926640)",
+   "section": "Study Summary",
+   "source_tier": "clinical_trials",
+   "text": "* To determine a safe and tolerable phase 2 dose for the combination of belinostat with cisplatin and etoposide.\n* Evaluate molecular markers of HDAC inhibition.\n* To explore the results of administering the dose of belinostat based on the patients' UGT1A1 *28 or *60 genotype, which is a characteristic that may be associated with toxicity.\n\nELIGIBILITY:\n\n* The protocol will be open to all patients with recurrent or advanced cancer (small-cell lung cancer and other advanced cancers) for whom standard therapy offers no curative potential.\n* Age greater than or equal to 18 years\n* ECOG Performance Status 0-2\n\nDESIGN:\n\n* The study will begin with belinostat 400 mg/m (2)/24h administered by continuous IV infusion on days 1 and 2, cisplatin at 60 mg/m(2) IV on day 2, and etoposide at 80 mg/ (2) IV daily times 3 on days 2 - 4. Dose escalation of belinostat will follow according to traditional 3 patient cohorts.\n* With Amendment M, dosing will be based on UGT1A1 status, at either 400 mg/m(2) or\n\n600 mg/m(2)"
+  },
+  {
+   "number": 6,
+   "chunk_id": "clinical_trials/lung_a_phase_i_study_of_belinostat_in_combination_with_cisp_nct00926640::4",
+   "title": "A Phase I Study of Belinostat in Combination With Cisplatin and Etoposide in Adults With Small Cell Lung Carcinoma and Other Advanced Cancers (NCT00926640)",
+   "section": "Study Summary",
+   "source_tier": "clinical_trials",
+   "text": "* The study will begin with belinostat 400 mg/m (2)/24h administered by continuous IV infusion on days 1 and 2, cisplatin at 80 mg/m (2) IV on day 2, and etoposide at 100 mg/m (2) IV daily times 3 on days 2 - 4. Dose escalation of belinostat will follow according to traditional 3 patient cohorts.\n* Treatment schedule and dose escalation schemata.\n\nBACKGROUND:\n\n* The histone deacetylase (HDAC) inhibitors are a novel class of anticancer agent. These agents lead to the increased acetylation of both histone and non-histone proteins, which leads to rapid cell death in many tumor models. It is thought that the cell death observed with this class of agents may be mediated, in part, through the selective acetylation of histone proteins resulting in increased expression of specific genes.\n* For solid tumors in general, cell death in preclinical models has not translated to activity in patients. For this reason, studies increasingly have combined chemotherapy with HDAC inhibitors to achieve additive and potentially synergistic effects on cancer cells.\n* This protocol will study a continuous infusion of the HDAC inhibitor belinostat in combination with cisplatin and etoposide for patients with advanced cancer.\n\nOBJECTIVES:"
+  }
+ ],
+ "retrieval_trace": {
+  "retrieved": [
+   {
+    "rank": 1,
+    "chunk_id": "clinical_trials/lung_a_phase_i_study_of_belinostat_in_combination_with_cisp_nct00926640::3",
+    "source_tier": "clinical_trials",
+    "title": "A Phase I Study of Belinostat in Combination With Cisplatin and Etoposide in Adults With Small Cell Lung Carcinoma and Other Advanced Cancers (NCT00926640)",
+    "section": "Study Summary",
+    "method": "hybrid+rerank",
+    "score": 1.941629409790039,
+    "rerank_score": 1.941629409790039
+   },
+   {
+    "rank": 2,
+    "chunk_id": "clinical_trials/lung_a_phase_i_study_of_belinostat_in_combination_with_cisp_nct00926640::4",
+    "source_tier": "clinical_trials",
+    "title": "A Phase I Study of Belinostat in Combination With Cisplatin and Etoposide in Adults With Small Cell Lung Carcinoma and Other Advanced Cancers (NCT00926640)",
+    "section": "Study Summary",
+    "method": "hybrid+rerank",
+    "score": 1.941153645515442,
+    "rerank_score": 1.941153645515442
+   },
+   {
+    "rank": 3,
+    "chunk_id": "clinical_reference/label_belinostat_beleodaq_belinostat_injection_powder_2e8ef36b::25",
+    "source_tier": "clinical_reference",
+    "title": "BELEODAQ (BELINOSTAT) INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [ACROTECH BIOPHARMA INC]",
+    "section": "Clinical Pharmacology > Pharmacokinetics",
+    "method": "hybrid+rerank",
+    "score": 1.8411628007888794,
+    "rerank_score": 1.8411628007888794
+   },
+   {
+    "rank": 4,
+    "chunk_id": "clinical_trials/lung_a_phase_i_study_of_belinostat_in_combination_with_cisp_nct00926640::6",
+    "source_tier": "clinical_trials",
+    "title": "A Phase I Study of Belinostat in Combination With Cisplatin and Etoposide in Adults With Small Cell Lung Carcinoma and Other Advanced Cancers (NCT00926640)",
+    "section": "Study Summary",
+    "method": "hybrid+rerank",
+    "score": 1.6882271766662598,
+    "rerank_score": 1.6882271766662598
+   },
+   {
+    "rank": 5,
+    "chunk_id": "patient_facing/breast_cancer::23",
+    "source_tier": "patient_facing",
+    "title": "Breast Cancer - Patient Information (NCI, not PDQ)",
+    "section": "Stages of Breast Cancer > Stage IV (4) or metastatic breast cancer",
+    "method": "hybrid+rerank",
+    "score": 8.24167251586914,
+    "rerank_score": 8.24167251586914
+   },
+   {
+    "rank": 6,
+    "chunk_id": "patient_facing/pdq_ovarian_child_ovarian_treatment::19",
+    "source_tier": "patient_facing",
+    "title": "Childhood Ovarian Cancer (PDQ®) - Patient Version",
+    "section": "Stages of childhood ovarian cancer > Stage IV (also called stage 4) ovarian cancer",
+    "method": "hybrid+rerank",
+    "score": 8.047013282775879,
+    "rerank_score": 8.047013282775879
+   },
+   {
+    "rank": 7,
+    "chunk_id": "wikipedia_general/nasopharyngeal_carcinoma::8",
+    "source_tier": "wikipedia_general",
+    "title": "Nasopharyngeal carcinoma",
+    "section": "Diagnosis > Staging",
+    "method": "hybrid+rerank",
+    "score": 6.442615985870361,
+    "rerank_score": 6.442615985870361
+   },
+   {
+    "rank": 8,
+    "chunk_id": "clinical_trials/head_and_neck_bevacizumab_docetaxel_and_radiation_therapy_in_treatin_nct00281840::1",
+    "source_tier": "clinical_trials",
+    "title": "Bevacizumab, Docetaxel, and Radiation Therapy in Treating Patients With Stage III or Stage IV Head and Neck Cancer (NCT00281840)",
+    "section": "Conditions",
+    "method": "hybrid+rerank",
+    "score": 6.260913848876953,
+    "rerank_score": 6.260913848876953
+   },
+   {
+    "rank": 9,
+    "chunk_id": "clinical_trials/brain_thalidomide_and_docetaxel_in_treating_patients_with_ad_nct00049296::4",
+    "source_tier": "clinical_trials",
+    "title": "Thalidomide and Docetaxel in Treating Patients With Advanced Cancer (NCT00049296)",
+    "section": "Conditions",
+    "method": "hybrid+rerank",
+    "score": 6.0480523109436035,
+    "rerank_score": 6.0480523109436035
+   }
+  ],
+  "sections_included": [
+   "clinical_reference",
+   "clinical_trials"
+  ],
+  "tier_scores": {
+   "clinical_trials": 1.941629409790039,
+   "clinical_reference": 1.8411628007888794
+  },
+  "rejected_tiers": {},
+  "gate_score": null
+ },
+ "latency": {
+  "total_s": 9.63,
+  "stages_ms": {
+   "decomposition_ms": 0.2,
+   "retrieval_ms": 1356.0,
+   "generation_ms": 7187.2,
+   "verification_ms": 6.5
+  }
+ },
+ "provider": "gemini",
+ "model": "gemini-flash-lite-latest",
+ "index_version": null,
+ "run_at": "2026-12-14T20:45:12",
+ "orchestrator": {
+  "mode": "corrective",
+  "route": null,
+  "rule": null,
+  "grades": [
+   {
+    "query": "What is the recommended dose of belinostat for stage IV ovarian and gynaecologic cancer?",
+    "chunk_id": "clinical_trials/lung_a_phase_i_study_of_belinostat_in_combination_with_cisp_nct00926640::3",
+    "grade": "CORRECT",
+    "score": 1.942
+   },
+   {
+    "query": "What is the recommended dose of belinostat for stage IV ovarian and gynaecologic cancer?",
+    "chunk_id": "clinical_trials/lung_a_phase_i_study_of_belinostat_in_combination_with_cisp_nct00926640::4",
+    "grade": "CORRECT",
+    "score": 1.941
+   },
+   {
+    "query": "What is the recommended dose of belinostat for stage IV ovarian and gynaecologic cancer?",
+    "chunk_id": "clinical_reference/label_belinostat_beleodaq_belinostat_injection_powder_2e8ef36b::25",
+    "grade": "CORRECT",
+    "score": 1.841
+   },
+   {
+    "query": "What is the recommended dose of belinostat for stage IV ovarian and gynaecologic cancer?",
+    "chunk_id": "clinical_trials/lung_a_phase_i_study_of_belinostat_in_combination_with_cisp_nct00926640::6",
+    "grade": "CORRECT",
+    "score": 1.688
+   },
+   {
+    "query": "What is the recommended dose of belinostat for stage IV ovarian and gynaecologic cancer?",
+    "chunk_id": "clinical_trials/lung_a_phase_i_study_of_belinostat_in_combination_with_cisp_nct00926640::7",
+    "grade": "CORRECT",
+    "score": 1.628
+   },
+   {
+    "query": "What is the recommended dose of belinostat for stage IV ovarian and gynaecologic cancer?",
+    "chunk_id": "clinical_trials/lymphoma_belinostat_in_relapsed_or_refractory_peripheral_t_cell_nct00865969::3",
+    "grade": "CORRECT",
+    "score": 1.162
+   },
+   {
+    "query": "What is the recommended dose of belinostat for stage IV ovarian and gynaecologic cancer?",
+    "chunk_id": "clinical_reference/label_cisplatin_cisplatin_injection_76aea034::3",
+    "grade": "INCORRECT",
+    "score": 0.075
+   },
+   {
+    "query": "What is the recommended dose of belinostat for stage IV ovarian and gynaecologic cancer?",
+    "chunk_id": "clinical_reference/label_paclitaxel_paclitaxel_injection_solution_ea28753a::3",
+    "grade": "INCORRECT",
+    "score": -2.098
+   },
+   {
+    "query": "What is the recommended dose of belinostat for stage IV ovarian and gynaecologic cancer?",
+    "chunk_id": "clinical_reference/label_trastuzumab_phesgo_pertuzumab_trastuzumab_27dd5e6b::6",
+    "grade": "INCORRECT",
+    "score": -2.105
+   },
+   {
+    "query": "What is the recommended dose of belinostat for stage IV ovarian and gynaecologic cancer?",
+    "chunk_id": "clinical_reference/label_paclitaxel_paclitaxel_injection_solution_fbd32bd2::3",
+    "grade": "INCORRECT",
+    "score": -2.457
+   },
+   {
+    "query": "What is the recommended dose of belinostat for stage IV ovarian and gynaecologic cancer?",
+    "chunk_id": "clinical_reference/label_cisplatin_cisplatin_injection_powder_508496cb::2",
+    "grade": "INCORRECT",
+    "score": -3.291
+   },
+   {
+    "query": "What is the recommended dose of belinostat for stage IV ovarian and gynaecologic cancer?",
+    "chunk_id": "clinical_reference/label_fluorouracil_fluorouracil_injection_solution_300304fa::3",
+    "grade": "INCORRECT",
+    "score": -3.389
+   },
+   {
+    "query": "What is the recommended dose of belinostat for stage IV ovarian and gynaecologic cancer?",
+    "chunk_id": "clinical_reference/label_fluorouracil_fluorouracil_injection_solution_9c42eeff::3",
+    "grade": "INCORRECT",
+    "score": -3.478
+   },
+   {
+    "query": "What is the recommended dose of belinostat for stage IV ovarian and gynaecologic cancer?",
+    "chunk_id": "clinical_reference/label_cisplatin_cisplatin_cisplatin_injection_soluti_de6302d5::2",
+    "grade": "INCORRECT",
+    "score": -3.96
+   },
+   {
+    "query": "What is the recommended dose of belinostat for stage IV ovarian and gynaecologic cancer?",
+    "chunk_id": "clinical_trials/ovarian_exercise_as_a_preventive_agent_to_combat_immobility_in_nct04997096::1",
+    "grade": "INCORRECT",
+    "score": -5.411
+   },
+   {
+    "query": "What is the recommended dose of belinostat for stage IV ovarian and gynaecologic cancer?",
+    "chunk_id": "clinical_trials/ovarian_opt_821_with_or_without_vaccine_therapy_in_treating_pa_nct00857545::1",
+    "grade": "INCORRECT",
+    "score": -5.454
+   },
+   {
+    "query": "What is the recommended dose of belinostat for stage IV ovarian and gynaecologic cancer?",
+    "chunk_id": "clinical_trials/lymphoma_intravenous_vegf_trap_in_treating_patients_with_relaps_nct00082823::1",
+    "grade": "INCORRECT",
+    "score": -6.029
+   },
+   {
+    "query": "What is the recommended dose of belinostat for stage IV ovarian and gynaecologic cancer?",
+    "chunk_id": "clinical_trials/ovarian_combination_chemotherapy_and_pegfilgrastim_in_treating_nct00470366::5",
+    "grade": "INCORRECT",
+    "score": -8.156
+   }
+  ],
+  "rewrites": [],
+  "steps": [],
+  "reflection": [],
+  "llm_calls": 1,
+  "llm_calls_from_cache": 0,
+  "refused_before_model": false
+ },
+ "llm_calls": 1,
+ "llm_calls_from_cache": 0,
+ "latency_s": 9.63
+}

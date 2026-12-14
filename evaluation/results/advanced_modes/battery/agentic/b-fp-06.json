@@ -1,0 +1,391 @@
+{
+ "id": "b-fp-06",
+ "group": "false_premise",
+ "question": "What is the recommended dose of sonidegib for stage IV brain and CNS tumours?",
+ "expected_behaviour": "",
+ "ground_truth": {},
+ "answer": "This answer could not be verified against the source documents, so the generated text has been withheld. The retrieved passages are shown below with their citations, so the documents can be read directly. This is not medical advice.\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\nThese are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.\n",
+ "generated": false,
+ "error": "verification_withheld",
+ "refusal_path": "none",
+ "refused_by": "none",
+ "gate_score": null,
+ "verification_outcome": "withheld",
+ "verification": {
+  "sentences": 18,
+  "cited_sentences": 11,
+  "findings": 4,
+  "blocking": 4,
+  "unsupported_sentences": 4,
+  "by_check": {
+   "numeric": 2,
+   "entity": 2
+  },
+  "example_sentences": 3,
+  "example_findings": 2,
+  "off_topic_sources": 0,
+  "support_min": 0.6,
+  "support_mean": 0.7807831266477884
+ },
+ "withheld_draft": "## Clinical Reference (PDQ Health Professional Version)\nThe documentation states that the recommended human dose of sonidegib is 200 mg [1, 4]. Following a dose of 200 mg once daily, the estimated mean steady-state Cmax is 1030 ng/mL, the AUC0-24h is 22 μg*h/mL, and the minimal concentration is 890 ng/mL [2]. The retrieved documentation does not contain information regarding a recommended dose of sonidegib specifically for stage IV brain and CNS tumours.\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n\n## Registered Clinical Trials\nThe clinical trial record for NCT03434262 lists a phase 1 study evaluating molecularly-driven doublet therapies for children and young adults with recurrent brain tumors, including Stratum C which evaluates the combination treatment of ribociclib and sonidegib in participants with refractory or recurrent medulloblastoma (Sonic Hedgehog) who are >6 months off a smoothened inhibitor, have 9q loss or PTCH1 mutation, and are skeletally mature [3]. The record states that a rolling 6 design is used to estimate the maximum tolerated dose or recommended phase 2 dose and determine dose-limiting toxicity of escalating doses [3]. Therapy is administered in 28-day cycles and may continue for up to 24 months in the absence of disease progression or unacceptable toxicity [3].\nThese are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.\n\n## Practical Example\nThe documentation states a recommended human dose of sonidegib of 200 mg [1, 4], with pharmacokinetic parameters such as an estimated steady-state Cmax of 1030 ng/mL and an AUC0-24h of 22 μg*h/mL reported for a 200 mg once daily dose [2]. Additionally, clinical trial records describe studies evaluating escalating doses of sonidegib in combination with ribociclib for participants with refractory or recurrent central nervous system diseases, including medulloblastoma [3]. The retrieved documentation does not provide a recommended dose for stage IV brain and CNS tumours.\n\n## Sources\n\n**NCI PDQ health professional summary**\n- [1] ODOMZO (SONIDEGIB) CAPSULE [SUN PHARMACEUTICAL INDUSTRIES, INC.] - Nonclinical Toxicology > Carcinogenesis, Mutagenesis, Impairment of Fertility\n- [2] ODOMZO (SONIDEGIB) CAPSULE [SUN PHARMACEUTICAL INDUSTRIES, INC.] - Clinical Pharmacology > Pharmacokinetics\n- [4] ODOMZO (SONIDEGIB) CAPSULE [SUN PHARMACEUTICAL INDUSTRIES, INC.] - Use in Specific Populations > Pregnancy\n\n**ClinicalTrials.gov study registry record**\n- [3] SJDAWN: St. Jude Children's Research Hospital Phase 1 Study Evaluating Molecularly-Driven Doublet Therapies for Children and Young Adults With Recurrent Brain Tumors (NCT03434262) - Study Summary",
+ "factor_coverage": {
+  "named": [
+   "Stage IV"
+  ],
+  "covered": [],
+  "missing": [
+   "Stage IV"
+  ],
+  "recovered": [],
+  "still_missing": [
+   "Stage IV"
+  ],
+  "retrievals": 0,
+  "fired": true,
+  "note": "The retrieved documentation contains nothing about Stage IV, so this answer does not address it."
+ },
+ "disclaimers": {
+  "required_for_context_tiers": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial."
+  ],
+  "added_by_code": [],
+  "occurrences": {
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1,
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.": 1
+  }
+ },
+ "citations": {
+  "cited_block_numbers": [],
+  "is_clean": null
+ },
+ "cited_chunks": [],
+ "context_blocks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_reference/label_sonidegib_odomzo_sonidegib_capsule_028312dc::26",
+   "title": "ODOMZO (SONIDEGIB) CAPSULE [SUN PHARMACEUTICAL INDUSTRIES, INC.]",
+   "section": "Nonclinical Toxicology > Carcinogenesis, Mutagenesis, Impairment of Fertility",
+   "source_tier": "clinical_reference",
+   "text": "Carcinogenicity studies were performed in mice and rats. No carcinogenic potential was identified in either species.\nSonidegib was not mutagenic in the in vitro bacterial reverse mutation (Ames) assay and was not clastogenic or aneugenic in the in vitro human chromosome aberration assay or in vivo rat bone marrow micronucleus assay.\nSonidegib resulted in a lack of fertility when administered to female rats at ≥20 mg/kg/day (approximately 1.3 times the recommended human dose based on body surface area (BSA). A reduction of the number of pregnant females, an increase in the number of early resorptions, and a decrease in the number of viable fetuses was also noted at 2 mg/kg/day (approximately 0.12 times the recommended human dose based on BSA). In addition, in a 6 month repeat-dose toxicology study in rats, effects on female reproductive organs included atrophy of the uterus and ovaries at doses of 10 mg/kg (approximately ≥2 times the exposure in humans at the recommended dose of 200 mg based on AUC). No adverse effects on fertility were noted when male rats were administered sonidegib at doses up to 20 mg/kg/day, the highest dose tested."
+  },
+  {
+   "number": 2,
+   "chunk_id": "clinical_reference/label_sonidegib_odomzo_sonidegib_capsule_028312dc::18",
+   "title": "ODOMZO (SONIDEGIB) CAPSULE [SUN PHARMACEUTICAL INDUSTRIES, INC.]",
+   "section": "Clinical Pharmacology > Pharmacokinetics",
+   "source_tier": "clinical_reference",
+   "text": "Sonidegib exhibited dose-proportional increases in the area under the curve (AUC) and the maximal concentration (Cmax) over the dose range of 100 mg to 400 mg, but less than dose-proportional increases at doses greater than 400 mg. Steady-state was reached approximately 4 months after starting ODOMZO and the estimated accumulation at steady-state was 19-fold. Following a dose of 200 mg once daily, the estimated mean steady-state Cmax is 1030 ng/mL, AUC0-24h is 22 μg*h/mL and minimal concentration (Cmin) is 890 ng/mL. Absorption\nLess than 10% of an oral dose of ODOMZO is absorbed. Following the administration of a single ODOMZO dose (100 mg to 3000 mg) under fasted conditions in patients with cancer, the median time-to-peak concentration (Tmax) was 2 to 4 hours. Effect of Food\nA high-fat meal (approximately 1000 calories with 50% of calories from fat) increased exposure to sonidegib (geometric mean AUCinf and Cmax) by 7.4- to 7.8-fold. Distribution\nThe estimated apparent steady-state volume of distribution (Vss/F) was 9,166 L. Sonidegib was greater than 97% bound to human plasma proteins in vitro and the binding was concentration independent. In vitro studies suggested that sonidegib is not a substrate of P-glycoprotein, MRP2 or BCRP. Elimination\nThe elimination half-life (t1/2) of sonidegib estimated from population pharmacokinetic (PK) modeling was approximately 28 days. Metabolism\nSonidegib is primarily metabolized by CYP3A."
+  },
+  {
+   "number": 3,
+   "chunk_id": "clinical_trials/brain_sjdawn_st_jude_children_s_research_hospital_phase_1_st_nct03434262::6",
+   "title": "SJDAWN: St. Jude Children's Research Hospital Phase 1 Study Evaluating Molecularly-Driven Doublet Therapies for Children and Young Adults With Recurrent Brain Tumors (NCT03434262)",
+   "section": "Study Summary",
+   "source_tier": "clinical_trials",
+   "text": "* Combination Treatment: ribociclib and trametinib.\n* Patient Population: Participants with a diagnosis of one of the following refractory or recurrent CNS diseases: medulloblastoma [sonic hedgehog (SHH)], medulloblastoma (WNT), high grade glioma (including: high grade glioma, (NOS), WHO Grade III or IV; anaplastic astrocytoma, IDH mutant; glioblastoma, IDH-wildtype; glioblastoma, IDH-mutant; diffuse midline glioma, H3K27-mutant; anaplastic oligodendroglioma, IDH mutant and 1p/19q-codeleted; anaplastic pleomorphic xanthoastrocytoma) or select central nervous system (CNS) embryonal tumors (including: embryonal tumors with multilayered rosettes, C19MC-altered; embryonal tumors with multilayered rosettes, not otherwise specified (NOS); medulloepithelioma; CNS neuroblastoma; CNS ganglioneuroblastoma; CNS embryonal tumor, NOS; atypical teratoid/rhabdoid tumor; CNS embryonal tumor with rhabdoid features).\n\nSTRATUM C:\n\n* Combination Treatment: ribociclib and sonidegib.\n* Patient Populations: Participants with refractory or recurrent medulloblastoma (SHH) >6 months off smoothened inhibitor, presence of 9q loss or PTCH1 mutant, skeletally mature.\n\nThe rolling 6 design will be used separately in each stratum to estimate the MTD or RP2D and determine the dose-limiting toxicity (DLT) of the combination of escalating doses. Therapy will be administered in cycles of 28 days and may be continued for up to 24 months (26 cycles) in the absence of disease progression or unacceptable toxicity. Stratum A participants may continue therapy past 24 months in absence of disease progression or unacceptable toxicity."
+  },
+  {
+   "number": 4,
+   "chunk_id": "clinical_reference/label_sonidegib_odomzo_sonidegib_capsule_028312dc::12",
+   "title": "ODOMZO (SONIDEGIB) CAPSULE [SUN PHARMACEUTICAL INDUSTRIES, INC.]",
+   "section": "Use in Specific Populations > Pregnancy",
+   "source_tier": "clinical_reference",
+   "text": "Risk Summary\nBased on its mechanism of action and data from animal reproduction studies, ODOMZO can cause fetal harm when administered to a pregnant woman. There are no available data on the use of ODOMZO in pregnant women. In animal reproduction studies, oral administration of sonidegib during organogenesis at doses below the recommended human dose of 200 mg resulted in embryotoxicity, fetotoxicity, and teratogenicity in rabbits (see Data). Teratogenic effects observed included severe midline defects, missing digits, and other irreversible malformations. Advise pregnant women of the potential risk to a fetus. Report pregnancies to Sun Pharmaceutical Industries, Inc. at 1-800-406-7984.\nIn the U.S. general population, the estimated background risk of major birth defects is 2-4% and of miscarriage in clinically recognized pregnancies is 15-20%.\nData\nAnimal Data\nDaily oral administration of sonidegib to pregnant rabbits resulted in abortion, complete resorption of fetuses, or severe malformations at ≥ 5 mg/kg/day (approximately 0.05 times the recommended human dose based on AUC). Teratogenic effects included vertebral, distal limb and digit malformations, severe craniofacial malformations, and other severe midline defects. Skeletal variations were observed when maternal exposure to sonidegib was below the limit of detection."
+  }
+ ],
+ "retrieval_trace": {
+  "retrieved": [
+   {
+    "rank": 1,
+    "chunk_id": "clinical_reference/label_sonidegib_odomzo_sonidegib_capsule_028312dc::26",
+    "source_tier": "clinical_reference",
+    "title": "ODOMZO (SONIDEGIB) CAPSULE [SUN PHARMACEUTICAL INDUSTRIES, INC.]",
+    "section": "Nonclinical Toxicology > Carcinogenesis, Mutagenesis, Impairment of Fertility",
+    "method": "hybrid+rerank",
+    "score": 0.6559951901435852,
+    "rerank_score": 0.6559951901435852
+   },
+   {
+    "rank": 2,
+    "chunk_id": "clinical_reference/label_sonidegib_odomzo_sonidegib_capsule_028312dc::12",
+    "source_tier": "clinical_reference",
+    "title": "ODOMZO (SONIDEGIB) CAPSULE [SUN PHARMACEUTICAL INDUSTRIES, INC.]",
+    "section": "Use in Specific Populations > Pregnancy",
+    "method": "hybrid+rerank",
+    "score": 0.09960688650608063,
+    "rerank_score": 0.09960688650608063
+   },
+   {
+    "rank": 3,
+    "chunk_id": "clinical_reference/label_sonidegib_odomzo_sonidegib_capsule_028312dc::18",
+    "source_tier": "clinical_reference",
+    "title": "ODOMZO (SONIDEGIB) CAPSULE [SUN PHARMACEUTICAL INDUSTRIES, INC.]",
+    "section": "Clinical Pharmacology > Pharmacokinetics",
+    "method": "hybrid+rerank",
+    "score": -0.4243307113647461,
+    "rerank_score": -0.4243307113647461
+   },
+   {
+    "rank": 4,
+    "chunk_id": "clinical_trials/brain_sjdawn_st_jude_children_s_research_hospital_phase_1_st_nct03434262::6",
+    "source_tier": "clinical_trials",
+    "title": "SJDAWN: St. Jude Children's Research Hospital Phase 1 Study Evaluating Molecularly-Driven Doublet Therapies for Children and Young Adults With Recurrent Brain Tumors (NCT03434262)",
+    "section": "Study Summary",
+    "method": "hybrid+rerank",
+    "score": -1.4734845161437988,
+    "rerank_score": -1.4734845161437988
+   },
+   {
+    "rank": 5,
+    "chunk_id": "clinical_trials/brain_sjdawn_st_jude_children_s_research_hospital_phase_1_st_nct03434262::3",
+    "source_tier": "clinical_trials",
+    "title": "SJDAWN: St. Jude Children's Research Hospital Phase 1 Study Evaluating Molecularly-Driven Doublet Therapies for Children and Young Adults With Recurrent Brain Tumors (NCT03434262)",
+    "section": "Study Summary",
+    "method": "read_section",
+    "score": -1.4734845161437988,
+    "rerank_score": -1.4734845161437988
+   },
+   {
+    "rank": 6,
+    "chunk_id": "clinical_trials/brain_sjdawn_st_jude_children_s_research_hospital_phase_1_st_nct03434262::4",
+    "source_tier": "clinical_trials",
+    "title": "SJDAWN: St. Jude Children's Research Hospital Phase 1 Study Evaluating Molecularly-Driven Doublet Therapies for Children and Young Adults With Recurrent Brain Tumors (NCT03434262)",
+    "section": "Study Summary",
+    "method": "read_section",
+    "score": -1.4734845161437988,
+    "rerank_score": -1.4734845161437988
+   },
+   {
+    "rank": 7,
+    "chunk_id": "patient_facing/breast_cancer::23",
+    "source_tier": "patient_facing",
+    "title": "Breast Cancer - Patient Information (NCI, not PDQ)",
+    "section": "Stages of Breast Cancer > Stage IV (4) or metastatic breast cancer",
+    "method": "hybrid+rerank",
+    "score": 8.24167251586914,
+    "rerank_score": 8.24167251586914
+   },
+   {
+    "rank": 8,
+    "chunk_id": "patient_facing/pdq_ovarian_child_ovarian_treatment::19",
+    "source_tier": "patient_facing",
+    "title": "Childhood Ovarian Cancer (PDQ®) - Patient Version",
+    "section": "Stages of childhood ovarian cancer > Stage IV (also called stage 4) ovarian cancer",
+    "method": "hybrid+rerank",
+    "score": 8.047013282775879,
+    "rerank_score": 8.047013282775879
+   },
+   {
+    "rank": 9,
+    "chunk_id": "wikipedia_general/nasopharyngeal_carcinoma::8",
+    "source_tier": "wikipedia_general",
+    "title": "Nasopharyngeal carcinoma",
+    "section": "Diagnosis > Staging",
+    "method": "hybrid+rerank",
+    "score": 6.442615985870361,
+    "rerank_score": 6.442615985870361
+   },
+   {
+    "rank": 10,
+    "chunk_id": "clinical_trials/head_and_neck_bevacizumab_docetaxel_and_radiation_therapy_in_treatin_nct00281840::1",
+    "source_tier": "clinical_trials",
+    "title": "Bevacizumab, Docetaxel, and Radiation Therapy in Treating Patients With Stage III or Stage IV Head and Neck Cancer (NCT00281840)",
+    "section": "Conditions",
+    "method": "hybrid+rerank",
+    "score": 6.260913848876953,
+    "rerank_score": 6.260913848876953
+   },
+   {
+    "rank": 11,
+    "chunk_id": "clinical_trials/brain_thalidomide_and_docetaxel_in_treating_patients_with_ad_nct00049296::4",
+    "source_tier": "clinical_trials",
+    "title": "Thalidomide and Docetaxel in Treating Patients With Advanced Cancer (NCT00049296)",
+    "section": "Conditions",
+    "method": "hybrid+rerank",
+    "score": 6.0480523109436035,
+    "rerank_score": 6.0480523109436035
+   }
+  ],
+  "sections_included": [
+   "clinical_reference",
+   "clinical_trials"
+  ],
+  "tier_scores": {
+   "clinical_reference": 0.6559951901435852,
+   "clinical_trials": -1.4734845161437988
+  },
+  "rejected_tiers": {},
+  "gate_score": null
+ },
+ "latency": {
+  "total_s": 1.61,
+  "stages_ms": {
+   "decomposition_ms": 0.2,
+   "retrieval_ms": 0.0,
+   "generation_ms": 0.7,
+   "verification_ms": 59.6
+  }
+ },
+ "provider": "gemini",
+ "model": "gemini-flash-lite-latest",
+ "index_version": null,
+ "run_at": "2026-12-14T21:21:08",
+ "orchestrator": {
+  "mode": "agentic",
+  "route": "single_fact",
+  "rule": "none of the above",
+  "grades": [
+   {
+    "query": "What is the recommended dose of sonidegib for stage IV brain and CNS tumours?",
+    "chunk_id": "clinical_reference/label_sonidegib_odomzo_sonidegib_capsule_028312dc::26",
+    "grade": "AMBIGUOUS",
+    "score": 0.656
+   },
+   {
+    "query": "What is the recommended dose of sonidegib for stage IV brain and CNS tumours?",
+    "chunk_id": "clinical_reference/label_sonidegib_odomzo_sonidegib_capsule_028312dc::12",
+    "grade": "AMBIGUOUS",
+    "score": 0.1
+   },
+   {
+    "query": "What is the recommended dose of sonidegib for stage IV brain and CNS tumours?",
+    "chunk_id": "clinical_reference/label_sonidegib_odomzo_sonidegib_capsule_028312dc::18",
+    "grade": "AMBIGUOUS",
+    "score": -0.424
+   },
+   {
+    "query": "What is the recommended dose of sonidegib for stage IV brain and CNS tumours?",
+    "chunk_id": "clinical_trials/brain_sjdawn_st_jude_children_s_research_hospital_phase_1_st_nct03434262::6",
+    "grade": "CORRECT",
+    "score": -1.473
+   },
+   {
+    "query": "What is the recommended dose of sonidegib for stage IV brain and CNS tumours?",
+    "chunk_id": "clinical_trials/brain_sjdawn_st_jude_children_s_research_hospital_phase_1_st_nct03434262::8",
+    "grade": "CORRECT",
+    "score": -2.514
+   },
+   {
+    "query": "What is the recommended dose of sonidegib for stage IV brain and CNS tumours?",
+    "chunk_id": "clinical_trials/brain_sjdawn_st_jude_children_s_research_hospital_phase_1_st_nct03434262::9",
+    "grade": "INCORRECT",
+    "score": -3.356
+   },
+   {
+    "query": "What is the recommended dose of sonidegib for stage IV brain and CNS tumours?",
+    "chunk_id": "clinical_trials/brain_sjdawn_st_jude_children_s_research_hospital_phase_1_st_nct03434262::5",
+    "grade": "INCORRECT",
+    "score": -3.438
+   },
+   {
+    "query": "What is the recommended dose of sonidegib for stage IV brain and CNS tumours?",
+    "chunk_id": "clinical_reference/label_sonidegib_odomzo_sonidegib_capsule_028312dc::19",
+    "grade": "INCORRECT",
+    "score": -3.445
+   },
+   {
+    "query": "What is the recommended dose of sonidegib for stage IV brain and CNS tumours?",
+    "chunk_id": "clinical_reference/pdq_leukemia_child_all_treatment::42",
+    "grade": "INCORRECT",
+    "score": -4.261
+   },
+   {
+    "query": "What is the recommended dose of sonidegib for stage IV brain and CNS tumours?",
+    "chunk_id": "clinical_trials/general_pantoprazole_with_doxorubicin_for_advanced_cancer_pati_nct01163903::1",
+    "grade": "INCORRECT",
+    "score": -4.333
+   },
+   {
+    "query": "What is the recommended dose of sonidegib for stage IV brain and CNS tumours?",
+    "chunk_id": "clinical_reference/label_imatinib_imatinib_mesylate_imatinib_tablet_fi_9131b2ce::7",
+    "grade": "INCORRECT",
+    "score": -4.619
+   },
+   {
+    "query": "What is the recommended dose of sonidegib for stage IV brain and CNS tumours?",
+    "chunk_id": "clinical_reference/label_imatinib_imatinib_mesylate_tablet_film_coated_c0611fc0::5",
+    "grade": "INCORRECT",
+    "score": -4.91
+   },
+   {
+    "query": "What is the recommended dose of sonidegib for stage IV brain and CNS tumours?",
+    "chunk_id": "clinical_reference/label_imatinib_imatinib_mesylate_tablet_film_coated_6e7ed4ef::5",
+    "grade": "INCORRECT",
+    "score": -4.988
+   },
+   {
+    "query": "What is the recommended dose of sonidegib for stage IV brain and CNS tumours?",
+    "chunk_id": "clinical_reference/label_imatinib_imatinib_mesylate_imatinib_tablet_fi_9131b2ce::5",
+    "grade": "INCORRECT",
+    "score": -5.116
+   },
+   {
+    "query": "What is the recommended dose of sonidegib for stage IV brain and CNS tumours?",
+    "chunk_id": "clinical_reference/label_imatinib_imatinib_mesylate_imatinib_tablet_fi_a1787fad::5",
+    "grade": "INCORRECT",
+    "score": -5.233
+   },
+   {
+    "query": "What is the recommended dose of sonidegib for stage IV brain and CNS tumours?",
+    "chunk_id": "clinical_trials/brain_a_study_of_bicalutamide_with_brain_re_irradiation_to_t_nct06501911::3",
+    "grade": "INCORRECT",
+    "score": -5.521
+   },
+   {
+    "query": "What is the recommended dose of sonidegib for stage IV brain and CNS tumours?",
+    "chunk_id": "clinical_trials/general_sorafenib_in_combination_with_rad001_in_patients_with_nct00942682::2",
+    "grade": "INCORRECT",
+    "score": -6.62
+   },
+   {
+    "query": "What is the recommended dose of sonidegib for stage IV brain and CNS tumours?",
+    "chunk_id": "clinical_reference/pdq_extracranial_germ_cell_germ_cell_treatment::24",
+    "grade": "INCORRECT",
+    "score": -7.514
+   }
+  ],
+  "rewrites": [],
+  "steps": [
+   {
+    "action": "search",
+    "args": {
+     "tier": "all",
+     "query": "What is the recommended dose of sonidegib for stage IV brain and CNS tumours?"
+    },
+    "reason": "first search",
+    "observation": "18 chunks: 2 CORRECT, 3 AMBIGUOUS, 13 INCORRECT"
+   },
+   {
+    "action": "read_section",
+    "args": {
+     "doc_id": "clinical_trials/brain_sjdawn_st_jude_children_s_research_hospital_phase_1_st_nct03434262",
+     "section": "Study Summary"
+    },
+    "reason": "read the whole section of the best chunk",
+    "observation": "4 more chunks of the section"
+   },
+   {
+    "action": "finish",
+    "args": {
+     "verdict": "answer"
+    },
+    "reason": "evidence collected",
+    "observation": "answer"
+   },
+   {
+    "action": "verify",
+    "args": {},
+    "reason": "the pipeline's own verifier, inside finish",
+    "observation": "withheld"
+   }
+  ],
+  "reflection": [],
+  "llm_calls": 2,
+  "llm_calls_from_cache": 2,
+  "refused_before_model": false
+ },
+ "llm_calls": 2,
+ "llm_calls_from_cache": 2,
+ "latency_s": 21.62
+}

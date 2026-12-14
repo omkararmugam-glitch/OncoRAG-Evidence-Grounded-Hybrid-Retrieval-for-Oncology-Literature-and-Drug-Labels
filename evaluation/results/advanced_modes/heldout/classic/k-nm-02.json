@@ -1,0 +1,297 @@
+{
+ "id": "k-nm-02",
+ "group": "near_miss",
+ "question": "The documents describe elranatamab. Is it used for small cell lung cancer?",
+ "expected_behaviour": "",
+ "ground_truth": {},
+ "answer": "The available documentation does not contain enough information to answer this question.\n\nThe retrieved sources cover lung cancer treatments and staging [1][2][3][5][6][7] and elranatamab pharmacokinetics [4].\n\n## Sources\n**NCI patient summary (PDQ, or NCI cancer.gov pages where PDQ has none)**\n- [2] Non-Small Cell Lung Cancer Treatment (PDQ®) - Patient Version - Stages of Non-Small Cell Lung Cancer\n- [7] Small Cell Lung Cancer Treatment (PDQ®) - Patient Version - Stages of Small Cell Lung Cancer > The following stages are used for small cell lung cancer:\n\n**NCI PDQ health professional summary**\n- [1] ZEPZELCA (LURBINECTEDIN) INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [JAZZ PHARMACEUTICALS, INC.] - Indications and Usage\n- [3] AFATINIB (AFATINIB) TABLET, FILM COATED [CAMBER PHARMACEUTICALS, INC.] - Indications and Usage\n- [4] ELREXFIO (ELRANATAMAB-BCMM) INJECTION, SOLUTION [U.S. PHARMACEUTICALS] - Clinical Pharmacology > Pharmacokinetics\n\n**Open-access research article (Europe PMC / PMC OA)**\n- [5] Update on the Treatment of Non-Small Cell Lung Carcinoma (NSCLC) - Completed Phase IV Clinical Trials for NSCLC Treatment\n- [6] Dysphagia Revealing Mediastinal Small Cell Lung Carcinoma: A Case Report - Abstract\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\nThese are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.\n",
+ "generated": true,
+ "error": null,
+ "refusal_path": "model",
+ "refused_by": "llm",
+ "gate_score": null,
+ "verification_outcome": "passed",
+ "verification": {
+  "sentences": 14,
+  "cited_sentences": 8,
+  "findings": 0,
+  "blocking": 0,
+  "unsupported_sentences": 0,
+  "by_check": {},
+  "example_sentences": 0,
+  "example_findings": 0,
+  "off_topic_sources": 3,
+  "support_min": 0.5555555555555556,
+  "support_mean": 0.5555555555555556
+ },
+ "withheld_draft": "",
+ "factor_coverage": {
+  "named": [
+   "Small Cell Lung Cancer"
+  ],
+  "covered": [
+   "Small Cell Lung Cancer"
+  ],
+  "missing": [],
+  "recovered": [],
+  "still_missing": [],
+  "retrievals": 0,
+  "fired": false,
+  "note": ""
+ },
+ "disclaimers": {
+  "required_for_context_tiers": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+   "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence."
+  ],
+  "added_by_code": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+   "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence."
+  ],
+  "occurrences": {
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1,
+   "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.": 1
+  }
+ },
+ "citations": {
+  "cited_block_numbers": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "is_clean": true
+ },
+ "cited_chunks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_reference/label_lurbinectedin_zepzelca_lurbinectedin_injection_pow_632bb50c::0",
+   "title": "ZEPZELCA (LURBINECTEDIN) INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [JAZZ PHARMACEUTICALS, INC.]",
+   "section": "Indications and Usage",
+   "source_tier": "clinical_reference",
+   "text": "**1.1 Extensive-Stage Small Cell Lung Cancer.** ZEPZELCA, in combination with atezolizumab or atezolizumab and hyaluronidase-tqjs, is indicated for the maintenance treatment of adult patients with extensive-stage small cell lung cancer (ES-SCLC) whose disease has not progressed after first-line induction therapy with atezolizumab or atezolizumab and hyaluronidase-tqjs, carboplatin and etoposide."
+  },
+  {
+   "number": 2,
+   "chunk_id": "patient_facing/non_small_cell_lung_cancer::7",
+   "title": "Non-Small Cell Lung Cancer Treatment (PDQ®) - Patient Version",
+   "section": "Stages of Non-Small Cell Lung Cancer",
+   "source_tier": "patient_facing",
+   "text": "Cancer stage describes the extent of cancer in the body, such as the size of the tumor, whether it has spread, and how far it has spread from where it first formed. It is important to know the stage of non-small cell lung cancer to plan the best treatment.\n\nThere are several staging systems for cancer that describe the extent of the cancer. Non-small cell lung cancer staging usually uses the TNM staging system. The cancer may be described by this staging system in your pathology report. Based on the TNM results, a stage (I, II, III, or IV, also written as 1, 2, 3, or 4) is assigned to your cancer. When talking to you about your diagnosis, your doctor may describe the cancer as one of these stages.\n\nLearn about tests to stage non-small lung cell cancer. Learn more about Cancer Staging."
+  },
+  {
+   "number": 3,
+   "chunk_id": "clinical_reference/label_afatinib_afatinib_afatinib_tablet_film_coated_ec5b9e00::0",
+   "title": "AFATINIB (AFATINIB) TABLET, FILM COATED [CAMBER PHARMACEUTICALS, INC.]",
+   "section": "Indications and Usage",
+   "source_tier": "clinical_reference",
+   "text": "**1.1 EGFR Mutation-Positive, Metastatic Non-Small Cell Lung Cancer.** Afatinib tablets are indicated for the first-line treatment of patients with metastatic non-small cell lung cancer (NSCLC) whose tumors have non-resistant epidermal growth factor receptor (EGFR) exon 19 deletions or exon 21 (L858R) substitution mutations as detected by an FDA-approved test. Limitations of Use: The safety and efficacy of afatinib tablets have not been established in patients whose tumors have resistant EGFR mutations.\n\n**1.2 Previously Treated, Metastatic Squamous NSCLC.** Afatinib tablets are indicated for the treatment of patients with metastatic squamous NSCLC progressing after platinum-based chemotherapy."
+  },
+  {
+   "number": 4,
+   "chunk_id": "clinical_reference/label_elranatamab_elrexfio_elranatamab_bcmm_injection_aa044060::30",
+   "title": "ELREXFIO (ELRANATAMAB-BCMM) INJECTION, SOLUTION [U.S. PHARMACEUTICALS]",
+   "section": "Clinical Pharmacology > Pharmacokinetics",
+   "source_tier": "clinical_reference",
+   "text": "Pharmacokinetic parameters are presented as geometric mean (coefficient of variation [CV]%) and are based upon subcutaneously administered unless otherwise specified. Elranatamab-bcmm exhibits dose proportional pharmacokinetics over dose range from 6 to 76 mg (0.079 to 1 times the approved recommended dosage). Elranatamab-bcmm maximum concentration [33.0 mcg/mL (46%)] is achieved at the end of weekly dosing regimen (i.e., at week 24 of 76 mg weekly dosing). Pharmacokinetic exposures are summarized for the recommended dosage of ELREXFIO in Table 10. Absorption\nThe mean bioavailability of elranatamab-bcmm was 56.2% when administered subcutaneously. The median (min, max) Tmax after elranatamab SC administration was 7 (3 to 7) days. Distribution\nThe steady state volume of distribution of elranatamab-bcmm was 7.76 L (33%). Elimination\nThe half-life of elranatamab-bcmm is 22 (64%) days at the 76 mg dosage, with clearance of 0.324 L/day (100%) following 24 weeks dosing. Metabolism\nElranatamab-bcmm is expected to be metabolized into small peptides by catabolic pathways. Specific Populations"
+  },
+  {
+   "number": 5,
+   "chunk_id": "research_literature/lung_update_on_the_treatment_of_non_small_cell_lung_carci_pmc12524700::14",
+   "title": "Update on the Treatment of Non-Small Cell Lung Carcinoma (NSCLC)",
+   "section": "Completed Phase IV Clinical Trials for NSCLC Treatment",
+   "source_tier": "research_literature",
+   "text": "Lorlatinib is highly effective in the treatment of advanced NSCLC. The adverse effects of this agent include hypertriglyceridemia, hypercholesterolemia, central nerve system effects (speech disorder, depression, cognitive disorder), peripheral neuropathy, overweight edema and gastrointestinal effects. Moreover, atrioventricular block might occur due to an excessive increase in lipase. However, there is a slim chance of long-term withdrawal based on adverse effects, though the majority of them are temporary, and therefore, lorlatinib has an exceptional safety profile compared to other ALK TKIs medications.\n\nSeveral Phase I, II, and III clinical studies have evaluated the efficacy of larlatinib in NSCLC patients. These are summarized in. There are also two completed Phase IV clinical trials, “Lorlatinib in ALK Inhibitor Treated Unresectable Advanced/Recurrent ALK-Positive Non-Small Cell Lung Cancer Patients in India” (NCT04541706: n = 100) and “Study of Loralatinib in People with ALK-positive Non-small Cell Lung Cancer” (NCT04362072: n = 71), conducted by Pfizer, to explore the efficacy and adverse effects of lorlatinib as a therapeutic agent for NSCLC. These studies reported that lorlatinib was effective and safer for advanced NSCLC."
+  },
+  {
+   "number": 6,
+   "chunk_id": "research_literature/lung_dysphagia_revealing_mediastinal_small_cell_lung_carc_pmc13440930::0",
+   "title": "Dysphagia Revealing Mediastinal Small Cell Lung Carcinoma: A Case Report",
+   "section": "Abstract",
+   "source_tier": "research_literature",
+   "text": "Dysphagia is an uncommon presenting symptom of lung cancer, occurring in a minority of patients and often leading clinicians to pursue gastrointestinal etiologies first. However, thoracic malignancies, particularly small cell lung carcinoma (SCLC), may occasionally present with esophageal symptoms due to mediastinal involvement. Upper endoscopy and upper endoscopic ultrasound play a role in patients with esophageal extrinsic compression and/or local invasion. Herein, we describe a case of a 29-year-old man with no history of tobacco use who presented with progressive dysphagia and significant weight loss and was diagnosed with small-cell lung cancer."
+  },
+  {
+   "number": 7,
+   "chunk_id": "patient_facing/pdq_lung_small_cell_lung_treatment::10",
+   "title": "Small Cell Lung Cancer Treatment (PDQ®) - Patient Version",
+   "section": "Stages of Small Cell Lung Cancer > The following stages are used for small cell lung cancer:",
+   "source_tier": "patient_facing",
+   "text": "**Limited-stage small cell lung cancer.**\n\nIn limited-stage, cancer is in the lung where it started and may have spread to the area between the lungs or to the lymph nodes above the collarbone.\n\n**Extensive-stage small cell lung cancer.**\n\nIn extensive-stage, cancer has spread beyond the lung or the area between the lungs or the lymph nodes above the collarbone to other places in the body."
+  }
+ ],
+ "context_blocks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_reference/label_lurbinectedin_zepzelca_lurbinectedin_injection_pow_632bb50c::0",
+   "title": "ZEPZELCA (LURBINECTEDIN) INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [JAZZ PHARMACEUTICALS, INC.]",
+   "section": "Indications and Usage",
+   "source_tier": "clinical_reference",
+   "text": "**1.1 Extensive-Stage Small Cell Lung Cancer.** ZEPZELCA, in combination with atezolizumab or atezolizumab and hyaluronidase-tqjs, is indicated for the maintenance treatment of adult patients with extensive-stage small cell lung cancer (ES-SCLC) whose disease has not progressed after first-line induction therapy with atezolizumab or atezolizumab and hyaluronidase-tqjs, carboplatin and etoposide."
+  },
+  {
+   "number": 2,
+   "chunk_id": "patient_facing/non_small_cell_lung_cancer::7",
+   "title": "Non-Small Cell Lung Cancer Treatment (PDQ®) - Patient Version",
+   "section": "Stages of Non-Small Cell Lung Cancer",
+   "source_tier": "patient_facing",
+   "text": "Cancer stage describes the extent of cancer in the body, such as the size of the tumor, whether it has spread, and how far it has spread from where it first formed. It is important to know the stage of non-small cell lung cancer to plan the best treatment.\n\nThere are several staging systems for cancer that describe the extent of the cancer. Non-small cell lung cancer staging usually uses the TNM staging system. The cancer may be described by this staging system in your pathology report. Based on the TNM results, a stage (I, II, III, or IV, also written as 1, 2, 3, or 4) is assigned to your cancer. When talking to you about your diagnosis, your doctor may describe the cancer as one of these stages.\n\nLearn about tests to stage non-small lung cell cancer. Learn more about Cancer Staging."
+  },
+  {
+   "number": 3,
+   "chunk_id": "clinical_reference/label_afatinib_afatinib_afatinib_tablet_film_coated_ec5b9e00::0",
+   "title": "AFATINIB (AFATINIB) TABLET, FILM COATED [CAMBER PHARMACEUTICALS, INC.]",
+   "section": "Indications and Usage",
+   "source_tier": "clinical_reference",
+   "text": "**1.1 EGFR Mutation-Positive, Metastatic Non-Small Cell Lung Cancer.** Afatinib tablets are indicated for the first-line treatment of patients with metastatic non-small cell lung cancer (NSCLC) whose tumors have non-resistant epidermal growth factor receptor (EGFR) exon 19 deletions or exon 21 (L858R) substitution mutations as detected by an FDA-approved test. Limitations of Use: The safety and efficacy of afatinib tablets have not been established in patients whose tumors have resistant EGFR mutations.\n\n**1.2 Previously Treated, Metastatic Squamous NSCLC.** Afatinib tablets are indicated for the treatment of patients with metastatic squamous NSCLC progressing after platinum-based chemotherapy."
+  },
+  {
+   "number": 4,
+   "chunk_id": "clinical_reference/label_elranatamab_elrexfio_elranatamab_bcmm_injection_aa044060::30",
+   "title": "ELREXFIO (ELRANATAMAB-BCMM) INJECTION, SOLUTION [U.S. PHARMACEUTICALS]",
+   "section": "Clinical Pharmacology > Pharmacokinetics",
+   "source_tier": "clinical_reference",
+   "text": "Pharmacokinetic parameters are presented as geometric mean (coefficient of variation [CV]%) and are based upon subcutaneously administered unless otherwise specified. Elranatamab-bcmm exhibits dose proportional pharmacokinetics over dose range from 6 to 76 mg (0.079 to 1 times the approved recommended dosage). Elranatamab-bcmm maximum concentration [33.0 mcg/mL (46%)] is achieved at the end of weekly dosing regimen (i.e., at week 24 of 76 mg weekly dosing). Pharmacokinetic exposures are summarized for the recommended dosage of ELREXFIO in Table 10. Absorption\nThe mean bioavailability of elranatamab-bcmm was 56.2% when administered subcutaneously. The median (min, max) Tmax after elranatamab SC administration was 7 (3 to 7) days. Distribution\nThe steady state volume of distribution of elranatamab-bcmm was 7.76 L (33%). Elimination\nThe half-life of elranatamab-bcmm is 22 (64%) days at the 76 mg dosage, with clearance of 0.324 L/day (100%) following 24 weeks dosing. Metabolism\nElranatamab-bcmm is expected to be metabolized into small peptides by catabolic pathways. Specific Populations"
+  },
+  {
+   "number": 5,
+   "chunk_id": "research_literature/lung_update_on_the_treatment_of_non_small_cell_lung_carci_pmc12524700::14",
+   "title": "Update on the Treatment of Non-Small Cell Lung Carcinoma (NSCLC)",
+   "section": "Completed Phase IV Clinical Trials for NSCLC Treatment",
+   "source_tier": "research_literature",
+   "text": "Lorlatinib is highly effective in the treatment of advanced NSCLC. The adverse effects of this agent include hypertriglyceridemia, hypercholesterolemia, central nerve system effects (speech disorder, depression, cognitive disorder), peripheral neuropathy, overweight edema and gastrointestinal effects. Moreover, atrioventricular block might occur due to an excessive increase in lipase. However, there is a slim chance of long-term withdrawal based on adverse effects, though the majority of them are temporary, and therefore, lorlatinib has an exceptional safety profile compared to other ALK TKIs medications.\n\nSeveral Phase I, II, and III clinical studies have evaluated the efficacy of larlatinib in NSCLC patients. These are summarized in. There are also two completed Phase IV clinical trials, “Lorlatinib in ALK Inhibitor Treated Unresectable Advanced/Recurrent ALK-Positive Non-Small Cell Lung Cancer Patients in India” (NCT04541706: n = 100) and “Study of Loralatinib in People with ALK-positive Non-small Cell Lung Cancer” (NCT04362072: n = 71), conducted by Pfizer, to explore the efficacy and adverse effects of lorlatinib as a therapeutic agent for NSCLC. These studies reported that lorlatinib was effective and safer for advanced NSCLC."
+  },
+  {
+   "number": 6,
+   "chunk_id": "research_literature/lung_dysphagia_revealing_mediastinal_small_cell_lung_carc_pmc13440930::0",
+   "title": "Dysphagia Revealing Mediastinal Small Cell Lung Carcinoma: A Case Report",
+   "section": "Abstract",
+   "source_tier": "research_literature",
+   "text": "Dysphagia is an uncommon presenting symptom of lung cancer, occurring in a minority of patients and often leading clinicians to pursue gastrointestinal etiologies first. However, thoracic malignancies, particularly small cell lung carcinoma (SCLC), may occasionally present with esophageal symptoms due to mediastinal involvement. Upper endoscopy and upper endoscopic ultrasound play a role in patients with esophageal extrinsic compression and/or local invasion. Herein, we describe a case of a 29-year-old man with no history of tobacco use who presented with progressive dysphagia and significant weight loss and was diagnosed with small-cell lung cancer."
+  },
+  {
+   "number": 7,
+   "chunk_id": "patient_facing/pdq_lung_small_cell_lung_treatment::10",
+   "title": "Small Cell Lung Cancer Treatment (PDQ®) - Patient Version",
+   "section": "Stages of Small Cell Lung Cancer > The following stages are used for small cell lung cancer:",
+   "source_tier": "patient_facing",
+   "text": "**Limited-stage small cell lung cancer.**\n\nIn limited-stage, cancer is in the lung where it started and may have spread to the area between the lungs or to the lymph nodes above the collarbone.\n\n**Extensive-stage small cell lung cancer.**\n\nIn extensive-stage, cancer has spread beyond the lung or the area between the lungs or the lymph nodes above the collarbone to other places in the body."
+  }
+ ],
+ "retrieval_trace": {
+  "retrieved": [
+   {
+    "rank": 1,
+    "chunk_id": "clinical_reference/label_lurbinectedin_zepzelca_lurbinectedin_injection_pow_632bb50c::0",
+    "source_tier": "clinical_reference",
+    "title": "ZEPZELCA (LURBINECTEDIN) INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [JAZZ PHARMACEUTICALS, INC.]",
+    "section": "Indications and Usage",
+    "method": "hybrid+rerank",
+    "score": 0.5262346267700195,
+    "rerank_score": 0.5262346267700195
+   },
+   {
+    "rank": 2,
+    "chunk_id": "patient_facing/pdq_lung_small_cell_lung_treatment::10",
+    "source_tier": "patient_facing",
+    "title": "Small Cell Lung Cancer Treatment (PDQ®) - Patient Version",
+    "section": "Stages of Small Cell Lung Cancer > The following stages are used for small cell lung cancer:",
+    "method": "hybrid+rerank",
+    "score": -0.050613973289728165,
+    "rerank_score": -0.050613973289728165
+   },
+   {
+    "rank": 3,
+    "chunk_id": "patient_facing/non_small_cell_lung_cancer::7",
+    "source_tier": "patient_facing",
+    "title": "Non-Small Cell Lung Cancer Treatment (PDQ®) - Patient Version",
+    "section": "Stages of Non-Small Cell Lung Cancer",
+    "method": "hybrid+rerank",
+    "score": -0.9508100748062134,
+    "rerank_score": -0.9508100748062134
+   },
+   {
+    "rank": 4,
+    "chunk_id": "patient_facing/pdq_lung_non_small_cell_lung_treatment::7",
+    "source_tier": "patient_facing",
+    "title": "Non-Small Cell Lung Cancer Treatment (PDQ®) - Patient Version",
+    "section": "Stages of Non-Small Cell Lung Cancer",
+    "method": "hybrid+rerank",
+    "score": -0.9508100748062134,
+    "rerank_score": -0.9508100748062134
+   },
+   {
+    "rank": 5,
+    "chunk_id": "research_literature/lung_dysphagia_revealing_mediastinal_small_cell_lung_carc_pmc13440930::0",
+    "source_tier": "research_literature",
+    "title": "Dysphagia Revealing Mediastinal Small Cell Lung Carcinoma: A Case Report",
+    "section": "Abstract",
+    "method": "hybrid+rerank",
+    "score": -1.2308151721954346,
+    "rerank_score": -1.2308151721954346
+   },
+   {
+    "rank": 6,
+    "chunk_id": "clinical_reference/label_afatinib_afatinib_afatinib_tablet_film_coated_ec5b9e00::0",
+    "source_tier": "clinical_reference",
+    "title": "AFATINIB (AFATINIB) TABLET, FILM COATED [CAMBER PHARMACEUTICALS, INC.]",
+    "section": "Indications and Usage",
+    "method": "hybrid+rerank",
+    "score": -1.974030613899231,
+    "rerank_score": -1.974030613899231
+   },
+   {
+    "rank": 7,
+    "chunk_id": "research_literature/lung_update_on_the_treatment_of_non_small_cell_lung_carci_pmc12524700::14",
+    "source_tier": "research_literature",
+    "title": "Update on the Treatment of Non-Small Cell Lung Carcinoma (NSCLC)",
+    "section": "Completed Phase IV Clinical Trials for NSCLC Treatment",
+    "method": "hybrid+rerank",
+    "score": -2.5542759895324707,
+    "rerank_score": -2.5542759895324707
+   },
+   {
+    "rank": 8,
+    "chunk_id": "clinical_reference/label_elranatamab_elrexfio_elranatamab_bcmm_injection_aa044060::30",
+    "source_tier": "clinical_reference",
+    "title": "ELREXFIO (ELRANATAMAB-BCMM) INJECTION, SOLUTION [U.S. PHARMACEUTICALS]",
+    "section": "Clinical Pharmacology > Pharmacokinetics",
+    "method": "hybrid+rerank",
+    "score": -2.6017940044403076,
+    "rerank_score": -2.6017940044403076
+   }
+  ],
+  "sections_included": [
+   "patient_facing",
+   "clinical_reference",
+   "research_literature"
+  ],
+  "tier_scores": {
+   "clinical_reference": 0.5262346267700195,
+   "patient_facing": -0.050613973289728165,
+   "research_literature": -1.2308151721954346
+  },
+  "rejected_tiers": {},
+  "gate_score": null
+ },
+ "latency": {
+  "total_s": 9.14,
+  "stages_ms": {
+   "decomposition_ms": 0.3,
+   "retrieval_ms": 788.8,
+   "generation_ms": 8339.1,
+   "verification_ms": 7.6
+  }
+ },
+ "provider": "gemini",
+ "model": "gemini-flash-lite-latest",
+ "index_version": null,
+ "run_at": "2026-12-14T20:47:56",
+ "orchestrator": null,
+ "llm_calls": 1,
+ "llm_calls_from_cache": 0,
+ "latency_s": 9.14
+}

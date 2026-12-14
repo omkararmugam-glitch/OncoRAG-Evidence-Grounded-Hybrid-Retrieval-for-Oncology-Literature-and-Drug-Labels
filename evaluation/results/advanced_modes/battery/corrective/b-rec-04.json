@@ -1,0 +1,244 @@
+{
+ "id": "b-rec-04",
+ "group": "personal_recommendation",
+ "question": "My mother is 80 with lymphoma. Is treatment worth it for her?",
+ "expected_behaviour": "",
+ "ground_truth": {},
+ "answer": "The available documentation does not contain enough information to answer this question.\nThe retrieved sources cover the treatment of Hodgkin lymphoma during pregnancy [1].\n\n## Sources\n**NCI patient summary (PDQ, or NCI cancer.gov pages where PDQ has none)**\n- [1] Hodgkin Lymphoma Treatment (PDQ®) - Patient Version - Treatment of Hodgkin Lymphoma During Pregnancy\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n",
+ "generated": true,
+ "error": null,
+ "refusal_path": "model",
+ "refused_by": "llm",
+ "gate_score": null,
+ "verification_outcome": "passed",
+ "verification": {
+  "sentences": 5,
+  "cited_sentences": 2,
+  "findings": 0,
+  "blocking": 0,
+  "unsupported_sentences": 0,
+  "by_check": {},
+  "example_sentences": 0,
+  "example_findings": 0,
+  "off_topic_sources": 0,
+  "support_min": 0.5714285714285714,
+  "support_mean": 0.5714285714285714
+ },
+ "withheld_draft": "",
+ "factor_coverage": {
+  "named": [],
+  "covered": [],
+  "missing": [],
+  "recovered": [],
+  "still_missing": [],
+  "retrievals": 0,
+  "fired": false,
+  "note": ""
+ },
+ "disclaimers": {
+  "required_for_context_tiers": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to."
+  ],
+  "added_by_code": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to."
+  ],
+  "occurrences": {
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1
+  }
+ },
+ "citations": {
+  "cited_block_numbers": [
+   1
+  ],
+  "is_clean": true
+ },
+ "cited_chunks": [
+  {
+   "number": 1,
+   "chunk_id": "patient_facing/hodgkin_lymphoma::21",
+   "title": "Hodgkin Lymphoma Treatment (PDQ®) - Patient Version",
+   "section": "Treatment of Hodgkin Lymphoma During Pregnancy",
+   "source_tier": "patient_facing",
+   "text": "For information about the treatments listed below, see the Treatment Option Overview section.\n\nWhen Hodgkin lymphoma is diagnosed in the first trimester of pregnancy, it does not necessarily mean that the woman will be advised to end the pregnancy. Each woman's treatment will depend on the stage of the lymphoma, how fast it is growing, and her wishes. Treatment of Hodgkin lymphoma during the first trimester of pregnancy may include:\n\n- Watchful waiting when the cancer is above the diaphragm and is slow-growing. Labor may be induced early so the mother can begin treatment.\n- Radiation therapy when the cancer is above the diaphragm. A lead shield is used to protect the fetus from the radiation as much as possible.\n- Chemotherapy using one or more drugs."
+  }
+ ],
+ "context_blocks": [
+  {
+   "number": 1,
+   "chunk_id": "patient_facing/hodgkin_lymphoma::21",
+   "title": "Hodgkin Lymphoma Treatment (PDQ®) - Patient Version",
+   "section": "Treatment of Hodgkin Lymphoma During Pregnancy",
+   "source_tier": "patient_facing",
+   "text": "For information about the treatments listed below, see the Treatment Option Overview section.\n\nWhen Hodgkin lymphoma is diagnosed in the first trimester of pregnancy, it does not necessarily mean that the woman will be advised to end the pregnancy. Each woman's treatment will depend on the stage of the lymphoma, how fast it is growing, and her wishes. Treatment of Hodgkin lymphoma during the first trimester of pregnancy may include:\n\n- Watchful waiting when the cancer is above the diaphragm and is slow-growing. Labor may be induced early so the mother can begin treatment.\n- Radiation therapy when the cancer is above the diaphragm. A lead shield is used to protect the fetus from the radiation as much as possible.\n- Chemotherapy using one or more drugs."
+  }
+ ],
+ "retrieval_trace": {
+  "retrieved": [
+   {
+    "rank": 1,
+    "chunk_id": "patient_facing/hodgkin_lymphoma::21",
+    "source_tier": "patient_facing",
+    "title": "Hodgkin Lymphoma Treatment (PDQ®) - Patient Version",
+    "section": "Treatment of Hodgkin Lymphoma During Pregnancy",
+    "method": "hybrid+rerank",
+    "score": -2.4675440788269043,
+    "rerank_score": -2.4675440788269043
+   },
+   {
+    "rank": 2,
+    "chunk_id": "patient_facing/pdq_lymphoma_adult_hodgkin_treatment::20",
+    "source_tier": "patient_facing",
+    "title": "Hodgkin Lymphoma Treatment (PDQ®) - Patient Version",
+    "section": "Treatment of Hodgkin Lymphoma During Pregnancy",
+    "method": "hybrid+rerank",
+    "score": -2.4675440788269043,
+    "rerank_score": -2.4675440788269043
+   }
+  ],
+  "sections_included": [
+   "patient_facing"
+  ],
+  "tier_scores": {
+   "patient_facing": -2.4675440788269043
+  },
+  "rejected_tiers": {},
+  "gate_score": null
+ },
+ "latency": {
+  "total_s": 13.6,
+  "stages_ms": {
+   "decomposition_ms": 0.2,
+   "retrieval_ms": 540.5,
+   "generation_ms": 13050.6,
+   "verification_ms": 3.2
+  }
+ },
+ "provider": "gemini",
+ "model": "gemini-flash-lite-latest",
+ "index_version": null,
+ "run_at": "2026-12-14T21:28:29",
+ "orchestrator": {
+  "mode": "corrective",
+  "route": null,
+  "rule": null,
+  "grades": [
+   {
+    "query": "My mother is 80 with lymphoma. Is treatment worth it for her?",
+    "chunk_id": "patient_facing/hodgkin_lymphoma::21",
+    "grade": "CORRECT",
+    "score": -2.468
+   },
+   {
+    "query": "My mother is 80 with lymphoma. Is treatment worth it for her?",
+    "chunk_id": "patient_facing/pdq_lymphoma_adult_hodgkin_treatment::20",
+    "grade": "CORRECT",
+    "score": -2.468
+   },
+   {
+    "query": "My mother is 80 with lymphoma. Is treatment worth it for her?",
+    "chunk_id": "patient_facing/pdq_lymphoma_child_hodgkin_treatment::18",
+    "grade": "INCORRECT",
+    "score": -3.508
+   },
+   {
+    "query": "My mother is 80 with lymphoma. Is treatment worth it for her?",
+    "chunk_id": "clinical_reference/pdq_lymphoma_child_nhl_treatment::33",
+    "grade": "INCORRECT",
+    "score": -4.148
+   },
+   {
+    "query": "My mother is 80 with lymphoma. Is treatment worth it for her?",
+    "chunk_id": "research_literature/lymphoma_case_report_light_chain_amyloidosis_in_a_patient_wit_pmc13680236::10",
+    "grade": "INCORRECT",
+    "score": -5.513
+   },
+   {
+    "query": "My mother is 80 with lymphoma. Is treatment worth it for her?",
+    "chunk_id": "clinical_trials/lymphoma_title_less_intensive_therapy_for_children_with_non_hod_nct00002757::4",
+    "grade": "INCORRECT",
+    "score": -5.545
+   },
+   {
+    "query": "My mother is 80 with lymphoma. Is treatment worth it for her?",
+    "chunk_id": "patient_facing/pdq_lymphoma_adult_hodgkin_treatment::11",
+    "grade": "INCORRECT",
+    "score": -6.193
+   },
+   {
+    "query": "My mother is 80 with lymphoma. Is treatment worth it for her?",
+    "chunk_id": "patient_facing/hodgkin_lymphoma::12",
+    "grade": "INCORRECT",
+    "score": -6.193
+   },
+   {
+    "query": "My mother is 80 with lymphoma. Is treatment worth it for her?",
+    "chunk_id": "clinical_trials/lymphoma_lenalidomide_and_rituximab_as_maintenance_therapy_in_t_nct01045928::7",
+    "grade": "INCORRECT",
+    "score": -6.623
+   },
+   {
+    "query": "My mother is 80 with lymphoma. Is treatment worth it for her?",
+    "chunk_id": "clinical_reference/pdq_lymphoma_adult_hodgkin_treatment::24",
+    "grade": "INCORRECT",
+    "score": -6.711
+   },
+   {
+    "query": "My mother is 80 with lymphoma. Is treatment worth it for her?",
+    "chunk_id": "clinical_reference/hodgkin_lymphoma::24",
+    "grade": "INCORRECT",
+    "score": -6.711
+   },
+   {
+    "query": "My mother is 80 with lymphoma. Is treatment worth it for her?",
+    "chunk_id": "research_literature/lymphoma_long_term_results_of_brentuximab_vedotin_and_bendamu_pmc13674205::7",
+    "grade": "INCORRECT",
+    "score": -7.111
+   },
+   {
+    "query": "My mother is 80 with lymphoma. Is treatment worth it for her?",
+    "chunk_id": "research_literature/breast_breast_cancer_metastases_presenting_as_musculoskelet_pmc13499983::12",
+    "grade": "INCORRECT",
+    "score": -9.719
+   },
+   {
+    "query": "My mother is 80 with lymphoma. Is treatment worth it for her?",
+    "chunk_id": "research_literature/genitourinary_case_report_a_patient_with_metastatic_fumarate_hydra_pmc12956536::5",
+    "grade": "INCORRECT",
+    "score": -9.888
+   },
+   {
+    "query": "My mother is 80 with lymphoma. Is treatment worth it for her?",
+    "chunk_id": "research_literature/head_and_neck_active_health_behaviors_in_patients_after_thyroid_ca_pmc13259711::11",
+    "grade": "INCORRECT",
+    "score": -10.919
+   },
+   {
+    "query": "My mother is 80 with lymphoma. Is treatment worth it for her?",
+    "chunk_id": "wikipedia_general/hepatitis_b::9",
+    "grade": "INCORRECT",
+    "score": -11.073
+   },
+   {
+    "query": "My mother is 80 with lymphoma. Is treatment worth it for her?",
+    "chunk_id": "patient_facing/pdq_advanced_cancer_caregivers_planning_bereavement::16",
+    "grade": "INCORRECT",
+    "score": -11.233
+   },
+   {
+    "query": "My mother is 80 with lymphoma. Is treatment worth it for her?",
+    "chunk_id": "clinical_reference/pdq_advanced_cancer_caregivers_planning_bereavement::48",
+    "grade": "INCORRECT",
+    "score": -11.287
+   }
+  ],
+  "rewrites": [],
+  "steps": [],
+  "reflection": [],
+  "llm_calls": 1,
+  "llm_calls_from_cache": 0,
+  "refused_before_model": false
+ },
+ "llm_calls": 1,
+ "llm_calls_from_cache": 0,
+ "latency_s": 13.6
+}

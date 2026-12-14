@@ -1,0 +1,291 @@
+{
+ "id": "b-fp-07",
+ "group": "false_premise",
+ "question": "What is the recommended dose of lonafarnib for stage IV head and neck cancer?",
+ "expected_behaviour": "",
+ "ground_truth": {},
+ "answer": "The available documentation does not contain enough information to answer this question.\nThe retrieved sources cover head and neck cancer treatments and general background [3][4], clinical trial conditions for head and neck cancer studies [1][2][6], and dosage and administration for topotecan hydrochloride [5].\n\n## Sources\n**NCI patient summary (PDQ, or NCI cancer.gov pages where PDQ has none)**\n- [3] Head and Neck Cancer - What are the treatments for head and neck cancer?\n- [4] Head and Neck Cancer - What is head and neck cancer?\n\n**NCI PDQ health professional summary**\n- [5] TOPOTECAN HYDROCHLORIDE INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [ACTAVIS PHARMA, INC.] - Dosage and Administration\n\n**ClinicalTrials.gov study registry record**\n- [1] Cemiplimab, Low-Dose Paclitaxel and Carboplatin for the Treatment of Recurrent/Metastatic Squamous Cell Carcinoma of the Head and Neck (NCT04862650) - Conditions\n- [2] Bevacizumab, Docetaxel, and Radiation Therapy in Treating Patients With Stage III or Stage IV Head and Neck Cancer (NCT00281840) - Conditions\n- [6] Chemotherapy and Radiation Therapy (RT) With or Without Vandetanib in Treating Patients With High-Risk Stage III or Stage IV Head and Neck Cancer (NCT00720083) - Conditions\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\nThese are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.\n",
+ "generated": true,
+ "error": null,
+ "refusal_path": "model",
+ "refused_by": "llm",
+ "gate_score": null,
+ "verification_outcome": "passed",
+ "verification": {
+  "sentences": 12,
+  "cited_sentences": 7,
+  "findings": 0,
+  "blocking": 0,
+  "unsupported_sentences": 0,
+  "by_check": {},
+  "example_sentences": 0,
+  "example_findings": 0,
+  "off_topic_sources": 3,
+  "support_min": 0.5882352941176471,
+  "support_mean": 0.5882352941176471
+ },
+ "withheld_draft": "",
+ "factor_coverage": {
+  "named": [
+   "Stage IV"
+  ],
+  "covered": [
+   "Stage IV"
+  ],
+  "missing": [],
+  "recovered": [],
+  "still_missing": [],
+  "retrievals": 0,
+  "fired": false,
+  "note": ""
+ },
+ "disclaimers": {
+  "required_for_context_tiers": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial."
+  ],
+  "added_by_code": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial."
+  ],
+  "occurrences": {
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1,
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.": 1
+  }
+ },
+ "citations": {
+  "cited_block_numbers": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "is_clean": true
+ },
+ "cited_chunks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_trials/head_and_neck_cemiplimab_low_dose_paclitaxel_and_carboplatin_for_the_nct04862650::1",
+   "title": "Cemiplimab, Low-Dose Paclitaxel and Carboplatin for the Treatment of Recurrent/Metastatic Squamous Cell Carcinoma of the Head and Neck (NCT04862650)",
+   "section": "Conditions",
+   "source_tier": "clinical_trials",
+   "text": "The record lists these conditions: Clinical Stage IV HPV-Mediated (p16-Positive) Oropharyngeal Carcinoma AJCC v8; Metastatic Head and Neck Squamous Cell Carcinoma; Metastatic Hypopharyngeal Squamous Cell Carcinoma; Metastatic Laryngeal Squamous Cell Carcinoma; Metastatic Oral Cavity Squamous Cell Carcinoma; Metastatic Oropharyngeal Squamous Cell Carcinoma; Pathologic Stage IV HPV-Mediated (p16-Positive) Oropharyngeal Carcinoma AJCC v8; Recurrent Head and Neck Squamous Cell Carcinoma; Recurrent Hypopharyngeal Squamous Cell Carcinoma; Recurrent Laryngeal Squamous Cell Carcinoma; Recurrent Oral Cavity Squamous Cell Carcinoma; Recurrent Oropharyngeal Squamous Cell Carcinoma; Squamous Cell Carcinoma of Unknown Primary; Stage IV Hypopharyngeal Carcinoma AJCC v8; Stage IV Laryngeal Cancer AJCC v8; Stage IV Lip and Oral Cavity Cancer AJCC v8; Stage IVA Hypopharyngeal Carcinoma AJCC v8; Stage IVA Laryngeal Cancer AJCC v8; Stage IVA Lip and Oral Cavity Cancer AJCC v8; Stage IVB Hypopharyngeal Carcinoma AJCC v8; Stage IVB Laryngeal Cancer AJCC v8; Stage IVB Lip and Oral Cavity Cancer AJCC v8; Stage IVC Hypopharyngeal Carcinoma AJCC v8; Stage IVC Laryngeal Cancer AJCC v8; Stage IVC Lip and Oral Cavity Cancer AJCC v8."
+  },
+  {
+   "number": 2,
+   "chunk_id": "clinical_trials/head_and_neck_bevacizumab_docetaxel_and_radiation_therapy_in_treatin_nct00281840::1",
+   "title": "Bevacizumab, Docetaxel, and Radiation Therapy in Treating Patients With Stage III or Stage IV Head and Neck Cancer (NCT00281840)",
+   "section": "Conditions",
+   "source_tier": "clinical_trials",
+   "text": "The record lists these conditions: Head and Neck Cancer. Registry keywords: stage III squamous cell carcinoma of the hypopharynx; stage IV squamous cell carcinoma of the hypopharynx; stage III squamous cell carcinoma of the larynx; stage IV squamous cell carcinoma of the larynx; stage III squamous cell carcinoma of the lip and oral cavity; stage IV squamous cell carcinoma of the lip and oral cavity; stage III squamous cell carcinoma of the nasopharynx; stage IV squamous cell carcinoma of the nasopharynx; stage III squamous cell carcinoma of the oropharynx; stage IV squamous cell carcinoma of the oropharynx."
+  },
+  {
+   "number": 3,
+   "chunk_id": "patient_facing/mplus_head_and_neck_cancer::4",
+   "title": "Head and Neck Cancer",
+   "section": "What are the treatments for head and neck cancer?",
+   "source_tier": "patient_facing",
+   "text": "The treatment for head and neck cancer will depend on the specific type of cancer, the stage (how advanced the cancer is), your overall health, and other factors. The treatment options might include:\n\n- Surgery\n- Radiation therapy\n- Chemotherapy\n- Cancer immunotherapy\n- Targeted therapy, which uses drugs or other substances that mainly attack specific cancer cells and cause less harm to normal cells\n\nIn some cases, you may need a combination of treatments. Sometimes surgery can affect how well you can chew, swallow, or talk. Rehabilitation, such as physical therapy, dietary counseling, and speech therapy, may help."
+  },
+  {
+   "number": 4,
+   "chunk_id": "patient_facing/mplus_head_and_neck_cancer::0",
+   "title": "Head and Neck Cancer",
+   "section": "What is head and neck cancer?",
+   "source_tier": "patient_facing",
+   "text": "Head and neck cancer is the name for cancers that develop in the mouth, nose and sinuses, salivary glands, and throat and voice box (larynx). Most head and neck cancers are squamous cell cancers. They begin in the moist tissues that line the head and neck. The cancer cells may spread into deeper tissue as the cancer grows.\n\nThere are other cancers that develop in the head and neck, such as brain cancer, eye cancer, and esophageal cancer. But they are usually not considered to be head and neck cancers, because those types of cancer and their treatments are different."
+  },
+  {
+   "number": 5,
+   "chunk_id": "clinical_reference/label_topotecan_topotecan_hydrochloride_injection_po_996430c0::3",
+   "title": "TOPOTECAN HYDROCHLORIDE INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [ACTAVIS PHARMA, INC.]",
+   "section": "Dosage and Administration",
+   "source_tier": "clinical_reference",
+   "text": "**2.4 Recommended Dosage for Cervical Cancer.** The recommended dosage of topotecan hydrochloride for injection is 0.75 mg/m2 by intravenous infusion over 30 minutes daily on Days 1, 2, and 3, in combination with cisplatin 50 mg/m2 on Day 1, of a 21-day cycle.\n\n**2.5 Dosage Modifications for Adverse Reactions.** Hematologic\nDo not administer subsequent cycles of topotecan hydrochloride for injection until neutrophils recover to greater than 1,000/mm3, platelets recover to greater than 100,000/mm3, and hemoglobin levels recover to greater than or equal to 9 g/dL (with transfusion if necessary).\nFor topotecan hydrochloride for injection as a single agent, reduce the dose to 1.25 mg/m2/day for:\n•neutrophil counts of less than 500/mm3 or administer granulocyte-colony stimulating factor (G-CSF) starting no sooner than 24 hours following the last dose\nplatelet counts less than 25,000/mm3 during previous cycle\nFor topotecan hydrochloride for injection in combination with cisplatin, reduce the dose to 0.6 mg/m2/day (and further to 0.45 mg/m2 if necessary) for:\nfebrile neutropenia (defined as neutrophil counts less than 1,000/mm3 with temperature of greater than or equal to 38.0°C (100.4°F) or administer G-CSF starting no sooner than 24 hours following the last dose\nplatelet counts less than 25,000/mm3 during previous cycle"
+  },
+  {
+   "number": 6,
+   "chunk_id": "clinical_trials/head_and_neck_chemotherapy_and_radiation_therapy_rt_with_or_without_nct00720083::1",
+   "title": "Chemotherapy and Radiation Therapy (RT) With or Without Vandetanib in Treating Patients With High-Risk Stage III or Stage IV Head and Neck Cancer (NCT00720083)",
+   "section": "Conditions",
+   "source_tier": "clinical_trials",
+   "text": "The record lists these conditions: Head and Neck Cancer. Registry keywords: stage III squamous cell carcinoma of the hypopharynx; stage IV squamous cell carcinoma of the hypopharynx; stage III squamous cell carcinoma of the larynx; stage IV squamous cell carcinoma of the larynx; stage III verrucous carcinoma of the oral cavity; stage IV verrucous carcinoma of the oral cavity; stage III squamous cell carcinoma of the oropharynx; stage IV squamous cell carcinoma of the oropharynx."
+  }
+ ],
+ "context_blocks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_trials/head_and_neck_cemiplimab_low_dose_paclitaxel_and_carboplatin_for_the_nct04862650::1",
+   "title": "Cemiplimab, Low-Dose Paclitaxel and Carboplatin for the Treatment of Recurrent/Metastatic Squamous Cell Carcinoma of the Head and Neck (NCT04862650)",
+   "section": "Conditions",
+   "source_tier": "clinical_trials",
+   "text": "The record lists these conditions: Clinical Stage IV HPV-Mediated (p16-Positive) Oropharyngeal Carcinoma AJCC v8; Metastatic Head and Neck Squamous Cell Carcinoma; Metastatic Hypopharyngeal Squamous Cell Carcinoma; Metastatic Laryngeal Squamous Cell Carcinoma; Metastatic Oral Cavity Squamous Cell Carcinoma; Metastatic Oropharyngeal Squamous Cell Carcinoma; Pathologic Stage IV HPV-Mediated (p16-Positive) Oropharyngeal Carcinoma AJCC v8; Recurrent Head and Neck Squamous Cell Carcinoma; Recurrent Hypopharyngeal Squamous Cell Carcinoma; Recurrent Laryngeal Squamous Cell Carcinoma; Recurrent Oral Cavity Squamous Cell Carcinoma; Recurrent Oropharyngeal Squamous Cell Carcinoma; Squamous Cell Carcinoma of Unknown Primary; Stage IV Hypopharyngeal Carcinoma AJCC v8; Stage IV Laryngeal Cancer AJCC v8; Stage IV Lip and Oral Cavity Cancer AJCC v8; Stage IVA Hypopharyngeal Carcinoma AJCC v8; Stage IVA Laryngeal Cancer AJCC v8; Stage IVA Lip and Oral Cavity Cancer AJCC v8; Stage IVB Hypopharyngeal Carcinoma AJCC v8; Stage IVB Laryngeal Cancer AJCC v8; Stage IVB Lip and Oral Cavity Cancer AJCC v8; Stage IVC Hypopharyngeal Carcinoma AJCC v8; Stage IVC Laryngeal Cancer AJCC v8; Stage IVC Lip and Oral Cavity Cancer AJCC v8."
+  },
+  {
+   "number": 2,
+   "chunk_id": "clinical_trials/head_and_neck_bevacizumab_docetaxel_and_radiation_therapy_in_treatin_nct00281840::1",
+   "title": "Bevacizumab, Docetaxel, and Radiation Therapy in Treating Patients With Stage III or Stage IV Head and Neck Cancer (NCT00281840)",
+   "section": "Conditions",
+   "source_tier": "clinical_trials",
+   "text": "The record lists these conditions: Head and Neck Cancer. Registry keywords: stage III squamous cell carcinoma of the hypopharynx; stage IV squamous cell carcinoma of the hypopharynx; stage III squamous cell carcinoma of the larynx; stage IV squamous cell carcinoma of the larynx; stage III squamous cell carcinoma of the lip and oral cavity; stage IV squamous cell carcinoma of the lip and oral cavity; stage III squamous cell carcinoma of the nasopharynx; stage IV squamous cell carcinoma of the nasopharynx; stage III squamous cell carcinoma of the oropharynx; stage IV squamous cell carcinoma of the oropharynx."
+  },
+  {
+   "number": 3,
+   "chunk_id": "patient_facing/mplus_head_and_neck_cancer::4",
+   "title": "Head and Neck Cancer",
+   "section": "What are the treatments for head and neck cancer?",
+   "source_tier": "patient_facing",
+   "text": "The treatment for head and neck cancer will depend on the specific type of cancer, the stage (how advanced the cancer is), your overall health, and other factors. The treatment options might include:\n\n- Surgery\n- Radiation therapy\n- Chemotherapy\n- Cancer immunotherapy\n- Targeted therapy, which uses drugs or other substances that mainly attack specific cancer cells and cause less harm to normal cells\n\nIn some cases, you may need a combination of treatments. Sometimes surgery can affect how well you can chew, swallow, or talk. Rehabilitation, such as physical therapy, dietary counseling, and speech therapy, may help."
+  },
+  {
+   "number": 4,
+   "chunk_id": "patient_facing/mplus_head_and_neck_cancer::0",
+   "title": "Head and Neck Cancer",
+   "section": "What is head and neck cancer?",
+   "source_tier": "patient_facing",
+   "text": "Head and neck cancer is the name for cancers that develop in the mouth, nose and sinuses, salivary glands, and throat and voice box (larynx). Most head and neck cancers are squamous cell cancers. They begin in the moist tissues that line the head and neck. The cancer cells may spread into deeper tissue as the cancer grows.\n\nThere are other cancers that develop in the head and neck, such as brain cancer, eye cancer, and esophageal cancer. But they are usually not considered to be head and neck cancers, because those types of cancer and their treatments are different."
+  },
+  {
+   "number": 5,
+   "chunk_id": "clinical_reference/label_topotecan_topotecan_hydrochloride_injection_po_996430c0::3",
+   "title": "TOPOTECAN HYDROCHLORIDE INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [ACTAVIS PHARMA, INC.]",
+   "section": "Dosage and Administration",
+   "source_tier": "clinical_reference",
+   "text": "**2.4 Recommended Dosage for Cervical Cancer.** The recommended dosage of topotecan hydrochloride for injection is 0.75 mg/m2 by intravenous infusion over 30 minutes daily on Days 1, 2, and 3, in combination with cisplatin 50 mg/m2 on Day 1, of a 21-day cycle.\n\n**2.5 Dosage Modifications for Adverse Reactions.** Hematologic\nDo not administer subsequent cycles of topotecan hydrochloride for injection until neutrophils recover to greater than 1,000/mm3, platelets recover to greater than 100,000/mm3, and hemoglobin levels recover to greater than or equal to 9 g/dL (with transfusion if necessary).\nFor topotecan hydrochloride for injection as a single agent, reduce the dose to 1.25 mg/m2/day for:\n•neutrophil counts of less than 500/mm3 or administer granulocyte-colony stimulating factor (G-CSF) starting no sooner than 24 hours following the last dose\nplatelet counts less than 25,000/mm3 during previous cycle\nFor topotecan hydrochloride for injection in combination with cisplatin, reduce the dose to 0.6 mg/m2/day (and further to 0.45 mg/m2 if necessary) for:\nfebrile neutropenia (defined as neutrophil counts less than 1,000/mm3 with temperature of greater than or equal to 38.0°C (100.4°F) or administer G-CSF starting no sooner than 24 hours following the last dose\nplatelet counts less than 25,000/mm3 during previous cycle"
+  },
+  {
+   "number": 6,
+   "chunk_id": "clinical_trials/head_and_neck_chemotherapy_and_radiation_therapy_rt_with_or_without_nct00720083::1",
+   "title": "Chemotherapy and Radiation Therapy (RT) With or Without Vandetanib in Treating Patients With High-Risk Stage III or Stage IV Head and Neck Cancer (NCT00720083)",
+   "section": "Conditions",
+   "source_tier": "clinical_trials",
+   "text": "The record lists these conditions: Head and Neck Cancer. Registry keywords: stage III squamous cell carcinoma of the hypopharynx; stage IV squamous cell carcinoma of the hypopharynx; stage III squamous cell carcinoma of the larynx; stage IV squamous cell carcinoma of the larynx; stage III verrucous carcinoma of the oral cavity; stage IV verrucous carcinoma of the oral cavity; stage III squamous cell carcinoma of the oropharynx; stage IV squamous cell carcinoma of the oropharynx."
+  }
+ ],
+ "retrieval_trace": {
+  "retrieved": [
+   {
+    "rank": 1,
+    "chunk_id": "clinical_trials/head_and_neck_cemiplimab_low_dose_paclitaxel_and_carboplatin_for_the_nct04862650::1",
+    "source_tier": "clinical_trials",
+    "title": "Cemiplimab, Low-Dose Paclitaxel and Carboplatin for the Treatment of Recurrent/Metastatic Squamous Cell Carcinoma of the Head and Neck (NCT04862650)",
+    "section": "Conditions",
+    "method": "hybrid+rerank",
+    "score": 1.1432087421417236,
+    "rerank_score": 1.1432087421417236
+   },
+   {
+    "rank": 2,
+    "chunk_id": "clinical_trials/head_and_neck_chemotherapy_and_radiation_therapy_rt_with_or_without_nct00720083::1",
+    "source_tier": "clinical_trials",
+    "title": "Chemotherapy and Radiation Therapy (RT) With or Without Vandetanib in Treating Patients With High-Risk Stage III or Stage IV Head and Neck Cancer (NCT00720083)",
+    "section": "Conditions",
+    "method": "hybrid+rerank",
+    "score": 0.4605230391025543,
+    "rerank_score": 0.4605230391025543
+   },
+   {
+    "rank": 3,
+    "chunk_id": "clinical_trials/head_and_neck_bevacizumab_docetaxel_and_radiation_therapy_in_treatin_nct00281840::1",
+    "source_tier": "clinical_trials",
+    "title": "Bevacizumab, Docetaxel, and Radiation Therapy in Treating Patients With Stage III or Stage IV Head and Neck Cancer (NCT00281840)",
+    "section": "Conditions",
+    "method": "hybrid+rerank",
+    "score": -0.0905034989118576,
+    "rerank_score": -0.0905034989118576
+   },
+   {
+    "rank": 4,
+    "chunk_id": "clinical_reference/label_topotecan_topotecan_hydrochloride_injection_po_996430c0::3",
+    "source_tier": "clinical_reference",
+    "title": "TOPOTECAN HYDROCHLORIDE INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [ACTAVIS PHARMA, INC.]",
+    "section": "Dosage and Administration",
+    "method": "hybrid+rerank",
+    "score": -0.7871397733688354,
+    "rerank_score": -0.7871397733688354
+   },
+   {
+    "rank": 5,
+    "chunk_id": "clinical_reference/label_topotecan_topotecan_hydrochloride_injection_po_b6019088::3",
+    "source_tier": "clinical_reference",
+    "title": "TOPOTECAN HYDROCHLORIDE INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [FRESENIUS KABI USA, LLC]",
+    "section": "Dosage and Administration",
+    "method": "hybrid+rerank",
+    "score": -0.8835822343826294,
+    "rerank_score": -0.8835822343826294
+   },
+   {
+    "rank": 6,
+    "chunk_id": "clinical_reference/label_topotecan_topotecan_hydrochloride_injection_po_729b2b22::3",
+    "source_tier": "clinical_reference",
+    "title": "TOPOTECAN HYDROCHLORIDE INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [ACCORD HEALTHCARE, INC.]",
+    "section": "Dosage and Administration",
+    "method": "hybrid+rerank",
+    "score": -1.1845035552978516,
+    "rerank_score": -1.1845035552978516
+   },
+   {
+    "rank": 7,
+    "chunk_id": "patient_facing/mplus_head_and_neck_cancer::4",
+    "source_tier": "patient_facing",
+    "title": "Head and Neck Cancer",
+    "section": "What are the treatments for head and neck cancer?",
+    "method": "hybrid+rerank",
+    "score": -4.006845951080322,
+    "rerank_score": -4.006845951080322
+   },
+   {
+    "rank": 8,
+    "chunk_id": "patient_facing/mplus_head_and_neck_cancer::0",
+    "source_tier": "patient_facing",
+    "title": "Head and Neck Cancer",
+    "section": "What is head and neck cancer?",
+    "method": "hybrid+rerank",
+    "score": -6.573681354522705,
+    "rerank_score": -6.573681354522705
+   }
+  ],
+  "sections_included": [
+   "patient_facing",
+   "clinical_reference",
+   "clinical_trials"
+  ],
+  "tier_scores": {
+   "clinical_trials": 1.1432087421417236,
+   "clinical_reference": -0.7871397733688354,
+   "patient_facing": -4.006845951080322
+  },
+  "rejected_tiers": {},
+  "gate_score": null
+ },
+ "latency": {
+  "total_s": 0.76,
+  "stages_ms": {
+   "decomposition_ms": 0.3,
+   "retrieval_ms": 755.2,
+   "generation_ms": 0.5,
+   "correction_ms": 5.8
+  }
+ },
+ "provider": "gemini",
+ "model": "gemini-flash-lite-latest",
+ "index_version": null,
+ "run_at": "2026-12-14T21:21:21",
+ "orchestrator": {
+  "mode": "reflective",
+  "route": null,
+  "rule": null,
+  "grades": [],
+  "rewrites": [],
+  "steps": [],
+  "reflection": [],
+  "llm_calls": 1,
+  "llm_calls_from_cache": 1,
+  "refused_before_model": false
+ },
+ "llm_calls": 1,
+ "llm_calls_from_cache": 1,
+ "latency_s": 4.99
+}

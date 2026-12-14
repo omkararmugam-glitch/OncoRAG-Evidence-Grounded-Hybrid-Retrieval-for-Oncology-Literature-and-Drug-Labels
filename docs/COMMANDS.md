@@ -18,6 +18,17 @@ python scripts/query.py "What is CAR T-cell therapy?"     # one question
 python scripts/query.py                                   # interactive; :context shows the text sent to the model
 ```
 
+## Advanced modes (experimental, opt-in)
+```powershell
+python scripts/query.py --mode agentic "What dose of imatinib is described for CML?"   # also: adaptive, corrective, full; default classic
+python scripts/check_numpy_parity.py      # only if Windows blocks the FAISS DLL: proves the numpy fallback matches FAISS
+python scripts/router_accuracy.py         # router against the 40 pre-labelled questions
+python scripts/run_advanced_modes.py      # all arms over both question sets; resumable, cached model calls
+python scripts/judge_advanced.py list 0 15  # distinct answers that still need a hand verdict; then: judge_advanced.py write
+python scripts/build_advanced_report.py   # scores every arm with score_v13.py and writes the tables
+```
+In the dashboard the Ask page has a **Mode** selector (default Classic) and shows a **Trace** panel for any other mode. The API field is `mode`.
+
 ## Run the tests
 ```powershell
 python -m pytest tests -q                 # Python: 1,344 passed (174 integration tests are deselected by default), 2 xfailed

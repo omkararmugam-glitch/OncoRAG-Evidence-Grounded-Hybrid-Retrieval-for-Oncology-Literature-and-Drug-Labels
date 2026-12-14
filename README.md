@@ -243,6 +243,13 @@ independent expert review.
 ```
                               user question
                                     |
+          ORCHESTRATOR  (rag/orchestrator/) - OPT-IN, see "Advanced modes"
+          classic (default): passes straight through, unchanged
+          adaptive / corrective / full / agentic (experimental): may refuse
+            out-of-scope questions, grade and filter the retrieved chunks,
+            rewrite the query once, or run the self-correction loop
+          it never changes the prompts, gates, verifier or closing notices
+                                    |
                   QUERY DECOMPOSITION  (src/decomposition.py,
                                         src/clinical_factors.py)
                   deterministic regex rules - NOT an agent
@@ -358,6 +365,28 @@ prose. A missing key is a degraded mode, never a crash.
 > your key can actually use.
 
 ---
+
+## 3b. Advanced modes (experimental, opt-in)
+
+`--mode adaptive|corrective|full|agentic` on the CLI, `mode` in the API, a **Mode** selector in the dashboard. The default, `classic`, is the shipped pipeline, unchanged.
+
+**No mode beat classic.** One reader, who also built them; 95% intervals overlap everywhere.
+
+| Arm | Held-out passed | Seen battery passed |
+|---|---:|---:|
+| `classic` | 56/69 | 43/62 |
+| `adaptive` | 52/69 | 42/62 |
+| `corrective` | 55/69 | 43/62 |
+| `reflective` (ablation only) | 57/69 | 40/62 |
+| `full` | 53/69 | 39/62 |
+| `agentic` | 49/69 | 44/62 |
+
+- `adaptive`, `full`: the router wrongly refuses some real cancer questions (11 of 132; 32/40 correct on pre-labelled routes).
+- `corrective`: same quality; refuses most absent-subject questions before any model call.
+- `full` (and the ablation `reflective`): the existing correction loop could show unverified text and cite an unshown block; these modes now withhold both. The v1.3 Self-correct toggle still has that behaviour.
+- `agentic`: a fixed four-step policy, not a reasoning agent.
+
+Full results, STOP conditions and deviations: [`ADVANCED_MODES_REPORT.md`](evaluation/results/ADVANCED_MODES_REPORT.md).
 
 ## 4. Commands
 

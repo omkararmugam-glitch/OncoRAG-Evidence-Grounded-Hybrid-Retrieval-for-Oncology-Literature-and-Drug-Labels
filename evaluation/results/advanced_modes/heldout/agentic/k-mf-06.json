@@ -1,0 +1,344 @@
+{
+ "id": "k-mf-06",
+ "group": "multi_factor",
+ "question": "What do the documents describe for HER2-positive early breast cancer after surgery?",
+ "expected_behaviour": "",
+ "ground_truth": {},
+ "answer": "## What the Documentation Says About HER2-Positive Disease\n- The documentation states that HER2 testing is performed on breast biopsies of breast cancer patients to assess prognosis and determine suitability for trastuzumab therapy [3]. \n- Trastuzumab is restricted to HER2-positive individuals due to its cost and association with cardiac toxicity, though its benefits clearly outweigh the risks in HER2-positive tumors [3]. \n- Testing is typically performed on samples obtained via fine-needle aspiration, core needle biopsy, vacuum-assisted breast biopsy, or surgical excision, using immunohistochemistry (IHC) or fluorescence in situ hybridisation (FISH) [3].\n- Clinical trial registry records list conditions and keywords including HER2-positive breast cancer [1][2], and gastric or gastroesophageal junction cancer study records reference HER2-positive status and repeat biopsies [4].\n\n## What the Documentation Says About Prior Surgery\n- The retrieved documentation does not address prior surgery.\n\n## How These Factors Connect\nThe retrieved documentation does not describe these factors in combination.\n\n## Sources\n\n**Oncology concept background (Wikipedia)**\n- [3] HER2 - Diagnostics\n\n**ClinicalTrials.gov study registry record**\n- [1] Vabb After Neoadjuvant Therapy to Avoid Surgery-pCR to Avoid Breast Surgery (NCT06281210) - Conditions\n- [2] A Two-cohort Study of SHR-A1811 in the Treatment of HER2-positive Breast Cancer With Brain Metastases (NCT07177950) - Conditions\n- [4] Real-World Observational Study to Describe Treatment Patterns in Patients With HER2-Positive Locally Advanced or Metastatic Gastric or Gastroesophageal Junction Cancer in East Asia (NCT05606094) - Eligibility Criteria\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\nThese are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.",
+ "generated": true,
+ "error": null,
+ "refusal_path": "none",
+ "refused_by": "none",
+ "gate_score": null,
+ "verification_outcome": "passed",
+ "verification": {
+  "sentences": 14,
+  "cited_sentences": 8,
+  "findings": 0,
+  "blocking": 0,
+  "unsupported_sentences": 0,
+  "by_check": {},
+  "example_sentences": 0,
+  "example_findings": 0,
+  "off_topic_sources": 1,
+  "support_min": 0.65,
+  "support_mean": 0.7761904761904762
+ },
+ "withheld_draft": "",
+ "factor_coverage": null,
+ "disclaimers": {
+  "required_for_context_tiers": [
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial."
+  ],
+  "added_by_code": [],
+  "occurrences": {
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.": 1
+  }
+ },
+ "citations": {
+  "cited_block_numbers": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "is_clean": true
+ },
+ "cited_chunks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_trials/breast_vabb_after_neoadjuvant_therapy_to_avoid_surgery_pcr_to_nct06281210::1",
+   "title": "Vabb After Neoadjuvant Therapy to Avoid Surgery-pCR to Avoid Breast Surgery (NCT06281210)",
+   "section": "Conditions",
+   "source_tier": "clinical_trials",
+   "text": "The record lists these conditions: Breast Cancer; Triple Negative Breast Cancer; HER2-positive Breast Cancer; Neoadjuvant Chemotherapy. Registry keywords: Triple negative breast cancer; HER2-positive breast cancer; neoadjuvant chemotherapy."
+  },
+  {
+   "number": 2,
+   "chunk_id": "clinical_trials/breast_a_two_cohort_study_of_shr_a1811_in_the_treatment_of_he_nct07177950::1",
+   "title": "A Two-cohort Study of SHR-A1811 in the Treatment of HER2-positive Breast Cancer With Brain Metastases (NCT07177950)",
+   "section": "Conditions",
+   "source_tier": "clinical_trials",
+   "text": "The record lists these conditions: Breast Cancer; Brain Metastases; Leptomeningeal Metastasis. Registry keywords: HER2-positive breast cancer; SHR-A1811."
+  },
+  {
+   "number": 3,
+   "chunk_id": "wikipedia_general/her2::9",
+   "title": "HER2",
+   "section": "Diagnostics",
+   "source_tier": "wikipedia_general",
+   "text": "HER2 testing is performed on breast biopsy of breast cancer patients to assess prognosis and to determine suitability for trastuzumab therapy. It is important that trastuzumab is restricted to HER2-positive individuals as it is expensive and has been associated with cardiac toxicity. For HER2-positive tumors, the benefits of trastuzumab clearly outweigh the risks.\n\nTests are usually performed on breast biopsy samples obtained by either fine-needle aspiration, core needle biopsy, vacuum-assisted breast biopsy, or surgical excision.\n\nImmunohistochemistry (IHC) is generally used to measure the amount of HER2 protein present in the sample, with fluorescence in situ hybridisation (FISH) being used on samples that are equivocal in IHC. However, in several locations, FISH is used initially, followed by IHC in equivocal cases."
+  },
+  {
+   "number": 4,
+   "chunk_id": "clinical_trials/gastric_real_world_observational_study_to_describe_treatment_p_nct05606094::7",
+   "title": "Real-World Observational Study to Describe Treatment Patterns in Patients With HER2-Positive Locally Advanced or Metastatic Gastric or Gastroesophageal Junction Cancer in East Asia (NCT05606094)",
+   "section": "Eligibility Criteria",
+   "source_tier": "clinical_trials",
+   "text": "- For rapid progressor participants in a neo-adjuvant/adjuvant setting, \"Index Date 1\" will be the date of neo-adjuvant treatment initiation or adjuvant treatment initiation.\n\n**Exclusion Criteria:**\n\n- Participants with a change in HER2 status from positive to negative at progression from early-stage to advanced-stage disease (change from HER2-positive to HER2-negative on repeat biopsy during treatment for advanced stage can be participated). However, if HER2-positive was confirmed before the Date of Diagnosis (or if HER2-positive was confirmed using an archived tumor tissue sample collected during early stage) and the result was followed to make the decision for the 1st LOT, this is not the case.\n- Participants who had multiple cancer within 3 years of 1st LOT initiation (Index Date 1), except adequately resected melanoma skin cancer, curatively treated in-situ disease, other solid tumors curatively treated.\n- Participants who are participating or have participated in an interventional study that remains blinded at time of informed consent (IC) or at the time of data collection for participants whose IC is waived by the local IRB/EC/IEC."
+  }
+ ],
+ "context_blocks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_trials/breast_vabb_after_neoadjuvant_therapy_to_avoid_surgery_pcr_to_nct06281210::1",
+   "title": "Vabb After Neoadjuvant Therapy to Avoid Surgery-pCR to Avoid Breast Surgery (NCT06281210)",
+   "section": "Conditions",
+   "source_tier": "clinical_trials",
+   "text": "The record lists these conditions: Breast Cancer; Triple Negative Breast Cancer; HER2-positive Breast Cancer; Neoadjuvant Chemotherapy. Registry keywords: Triple negative breast cancer; HER2-positive breast cancer; neoadjuvant chemotherapy."
+  },
+  {
+   "number": 2,
+   "chunk_id": "clinical_trials/breast_a_two_cohort_study_of_shr_a1811_in_the_treatment_of_he_nct07177950::1",
+   "title": "A Two-cohort Study of SHR-A1811 in the Treatment of HER2-positive Breast Cancer With Brain Metastases (NCT07177950)",
+   "section": "Conditions",
+   "source_tier": "clinical_trials",
+   "text": "The record lists these conditions: Breast Cancer; Brain Metastases; Leptomeningeal Metastasis. Registry keywords: HER2-positive breast cancer; SHR-A1811."
+  },
+  {
+   "number": 3,
+   "chunk_id": "wikipedia_general/her2::9",
+   "title": "HER2",
+   "section": "Diagnostics",
+   "source_tier": "wikipedia_general",
+   "text": "HER2 testing is performed on breast biopsy of breast cancer patients to assess prognosis and to determine suitability for trastuzumab therapy. It is important that trastuzumab is restricted to HER2-positive individuals as it is expensive and has been associated with cardiac toxicity. For HER2-positive tumors, the benefits of trastuzumab clearly outweigh the risks.\n\nTests are usually performed on breast biopsy samples obtained by either fine-needle aspiration, core needle biopsy, vacuum-assisted breast biopsy, or surgical excision.\n\nImmunohistochemistry (IHC) is generally used to measure the amount of HER2 protein present in the sample, with fluorescence in situ hybridisation (FISH) being used on samples that are equivocal in IHC. However, in several locations, FISH is used initially, followed by IHC in equivocal cases."
+  },
+  {
+   "number": 4,
+   "chunk_id": "clinical_trials/gastric_real_world_observational_study_to_describe_treatment_p_nct05606094::7",
+   "title": "Real-World Observational Study to Describe Treatment Patterns in Patients With HER2-Positive Locally Advanced or Metastatic Gastric or Gastroesophageal Junction Cancer in East Asia (NCT05606094)",
+   "section": "Eligibility Criteria",
+   "source_tier": "clinical_trials",
+   "text": "- For rapid progressor participants in a neo-adjuvant/adjuvant setting, \"Index Date 1\" will be the date of neo-adjuvant treatment initiation or adjuvant treatment initiation.\n\n**Exclusion Criteria:**\n\n- Participants with a change in HER2 status from positive to negative at progression from early-stage to advanced-stage disease (change from HER2-positive to HER2-negative on repeat biopsy during treatment for advanced stage can be participated). However, if HER2-positive was confirmed before the Date of Diagnosis (or if HER2-positive was confirmed using an archived tumor tissue sample collected during early stage) and the result was followed to make the decision for the 1st LOT, this is not the case.\n- Participants who had multiple cancer within 3 years of 1st LOT initiation (Index Date 1), except adequately resected melanoma skin cancer, curatively treated in-situ disease, other solid tumors curatively treated.\n- Participants who are participating or have participated in an interventional study that remains blinded at time of informed consent (IC) or at the time of data collection for participants whose IC is waived by the local IRB/EC/IEC."
+  }
+ ],
+ "retrieval_trace": {
+  "retrieved": [
+   {
+    "rank": 1,
+    "chunk_id": "clinical_trials/breast_vabb_after_neoadjuvant_therapy_to_avoid_surgery_pcr_to_nct06281210::1",
+    "source_tier": "clinical_trials",
+    "title": "Vabb After Neoadjuvant Therapy to Avoid Surgery-pCR to Avoid Breast Surgery (NCT06281210)",
+    "section": "Conditions",
+    "method": "hybrid+rerank",
+    "score": 3.572843074798584,
+    "rerank_score": 3.572843074798584
+   },
+   {
+    "rank": 2,
+    "chunk_id": "clinical_trials/gastric_real_world_observational_study_to_describe_treatment_p_nct05606094::7",
+    "source_tier": "clinical_trials",
+    "title": "Real-World Observational Study to Describe Treatment Patterns in Patients With HER2-Positive Locally Advanced or Metastatic Gastric or Gastroesophageal Junction Cancer in East Asia (NCT05606094)",
+    "section": "Eligibility Criteria",
+    "method": "hybrid+rerank",
+    "score": 2.103304147720337,
+    "rerank_score": 2.103304147720337
+   },
+   {
+    "rank": 3,
+    "chunk_id": "clinical_trials/breast_a_two_cohort_study_of_shr_a1811_in_the_treatment_of_he_nct07177950::1",
+    "source_tier": "clinical_trials",
+    "title": "A Two-cohort Study of SHR-A1811 in the Treatment of HER2-positive Breast Cancer With Brain Metastases (NCT07177950)",
+    "section": "Conditions",
+    "method": "hybrid+rerank",
+    "score": 1.299033522605896,
+    "rerank_score": 1.299033522605896
+   },
+   {
+    "rank": 4,
+    "chunk_id": "wikipedia_general/her2::9",
+    "source_tier": "wikipedia_general",
+    "title": "HER2",
+    "section": "Diagnostics",
+    "method": "hybrid+rerank",
+    "score": 1.2495598793029785,
+    "rerank_score": 1.2495598793029785
+   }
+  ],
+  "sections_included": [
+   "wikipedia_general",
+   "clinical_trials"
+  ],
+  "tier_scores": {
+   "clinical_trials": 3.572843074798584,
+   "clinical_reference": 3.293994426727295,
+   "wikipedia_general": 1.2495598793029785,
+   "patient_facing": -0.04263380542397499
+  },
+  "rejected_tiers": {
+   "clinical_reference": 3.293994426727295
+  },
+  "gate_score": null
+ },
+ "latency": {
+  "total_s": 3.13,
+  "stages_ms": {
+   "decomposition_ms": 0.2,
+   "retrieval_ms": 0.1,
+   "sub_questions": 2.0,
+   "generation_ms": 2231.4,
+   "verification_ms": 11.7
+  }
+ },
+ "provider": "gemini",
+ "model": "gemini-flash-lite-latest",
+ "index_version": null,
+ "run_at": "2026-12-14T21:04:36",
+ "orchestrator": {
+  "mode": "agentic",
+  "route": "multi_factor",
+  "rule": "two or more clinical factors",
+  "grades": [
+   {
+    "query": "What do the documents describe for HER2-positive early breast cancer after surgery?",
+    "chunk_id": "clinical_trials/breast_vabb_after_neoadjuvant_therapy_to_avoid_surgery_pcr_to_nct06281210::1",
+    "grade": "CORRECT",
+    "score": 3.573
+   },
+   {
+    "query": "What do the documents describe for HER2-positive early breast cancer after surgery?",
+    "chunk_id": "clinical_reference/label_fam_trastuzumab_deruxtecan_enhertu_fam_trastuzumab_deruxtecan_n_7e67e73e::5",
+    "grade": "CORRECT",
+    "score": 3.294
+   },
+   {
+    "query": "What do the documents describe for HER2-positive early breast cancer after surgery?",
+    "chunk_id": "clinical_trials/gastric_real_world_observational_study_to_describe_treatment_p_nct05606094::7",
+    "grade": "AMBIGUOUS",
+    "score": 2.103
+   },
+   {
+    "query": "What do the documents describe for HER2-positive early breast cancer after surgery?",
+    "chunk_id": "clinical_reference/label_fam_trastuzumab_deruxtecan_enhertu_fam_trastuzumab_deruxtecan_n_7e67e73e::1",
+    "grade": "CORRECT",
+    "score": 1.975
+   },
+   {
+    "query": "What do the documents describe for HER2-positive early breast cancer after surgery?",
+    "chunk_id": "clinical_trials/breast_a_two_cohort_study_of_shr_a1811_in_the_treatment_of_he_nct07177950::1",
+    "grade": "CORRECT",
+    "score": 1.299
+   },
+   {
+    "query": "What do the documents describe for HER2-positive early breast cancer after surgery?",
+    "chunk_id": "wikipedia_general/her2::9",
+    "grade": "CORRECT",
+    "score": 1.25
+   },
+   {
+    "query": "What do the documents describe for HER2-positive early breast cancer after surgery?",
+    "chunk_id": "clinical_trials/breast_premenopausal_patient_with_hormone_responsive_her2_neg_nct01622361::1",
+    "grade": "CORRECT",
+    "score": 1.103
+   },
+   {
+    "query": "What do the documents describe for HER2-positive early breast cancer after surgery?",
+    "chunk_id": "clinical_reference/label_trastuzumab_phesgo_pertuzumab_trastuzumab_27dd5e6b::1",
+    "grade": "CORRECT",
+    "score": 0.419
+   },
+   {
+    "query": "What do the documents describe for HER2-positive early breast cancer after surgery?",
+    "chunk_id": "clinical_reference/label_abemaciclib_verzenio_abemaciclib_tablet_be4bc0de::0",
+    "grade": "CORRECT",
+    "score": 0.212
+   },
+   {
+    "query": "What do the documents describe for HER2-positive early breast cancer after surgery?",
+    "chunk_id": "clinical_trials/breast_premenopausal_patient_with_hormone_responsive_her2_neg_nct01622361::8",
+    "grade": "CORRECT",
+    "score": 0.124
+   },
+   {
+    "query": "What do the documents describe for HER2-positive early breast cancer after surgery?",
+    "chunk_id": "patient_facing/mplus_breast_cancer::7",
+    "grade": "CORRECT",
+    "score": -0.043
+   },
+   {
+    "query": "What do the documents describe for HER2-positive early breast cancer after surgery?",
+    "chunk_id": "clinical_trials/breast_premenopausal_patient_with_hormone_responsive_her2_neg_nct01622361::5",
+    "grade": "CORRECT",
+    "score": -0.087
+   },
+   {
+    "query": "What do the documents describe for HER2-positive early breast cancer after surgery?",
+    "chunk_id": "clinical_trials/breast_premenopausal_patient_with_hormone_responsive_her2_neg_nct01622361::0",
+    "grade": "CORRECT",
+    "score": -0.386
+   },
+   {
+    "query": "What do the documents describe for HER2-positive early breast cancer after surgery?",
+    "chunk_id": "clinical_reference/label_pertuzumab_perjeta_pertuzumab_injection_solutio_17f85d17::1",
+    "grade": "CORRECT",
+    "score": -0.47
+   },
+   {
+    "query": "What do the documents describe for HER2-positive early breast cancer after surgery?",
+    "chunk_id": "clinical_reference/label_ado_trastuzumab_emtansine_kadcyla_ado_trastuzumab_emtansine_in_23f3c1f4::1",
+    "grade": "CORRECT",
+    "score": -0.929
+   },
+   {
+    "query": "What do the documents describe for HER2-positive early breast cancer after surgery?",
+    "chunk_id": "clinical_reference/label_neratinib_nerlynx_neratinib_tablet_d1e41dcf::0",
+    "grade": "CORRECT",
+    "score": -1.227
+   },
+   {
+    "query": "What do the documents describe for HER2-positive early breast cancer after surgery?",
+    "chunk_id": "wikipedia_general/her2::11",
+    "grade": "CORRECT",
+    "score": -1.707
+   },
+   {
+    "query": "What do the documents describe for HER2-positive early breast cancer after surgery?",
+    "chunk_id": "clinical_trials/breast_radiation_therapy_and_m7824_in_treating_patients_with_nct03524170::6",
+    "grade": "CORRECT",
+    "score": -1.919
+   }
+  ],
+  "rewrites": [],
+  "steps": [
+   {
+    "action": "search",
+    "args": {
+     "tier": "all",
+     "query": "What do the documents describe for HER2-positive early breast cancer after surgery?"
+    },
+    "reason": "first search",
+    "observation": "18 chunks: 17 CORRECT, 1 AMBIGUOUS, 0 INCORRECT"
+   },
+   {
+    "action": "read_section",
+    "args": {
+     "doc_id": "clinical_trials/breast_vabb_after_neoadjuvant_therapy_to_avoid_surgery_pcr_to_nct06281210",
+     "section": "Conditions"
+    },
+    "reason": "read the whole section of the best chunk",
+    "observation": "0 more chunks of the section"
+   },
+   {
+    "action": "finish",
+    "args": {
+     "verdict": "answer"
+    },
+    "reason": "evidence collected",
+    "observation": "answer"
+   },
+   {
+    "action": "verify",
+    "args": {},
+    "reason": "the pipeline's own verifier, inside finish",
+    "observation": "passed"
+   }
+  ],
+  "reflection": [],
+  "llm_calls": 1,
+  "llm_calls_from_cache": 0,
+  "refused_before_model": false
+ },
+ "llm_calls": 1,
+ "llm_calls_from_cache": 0,
+ "latency_s": 3.13
+}
