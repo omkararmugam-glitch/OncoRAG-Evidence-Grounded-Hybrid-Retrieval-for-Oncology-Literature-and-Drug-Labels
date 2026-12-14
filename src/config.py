@@ -165,6 +165,10 @@ class Config:
         default_factory=lambda: _env_float("CONVEX_ALPHA", 0.5)
     )
     use_reranker: bool = field(default_factory=lambda: _env_bool("USE_RERANKER", True))
+    # "base" (shipped) or "finetuned" (opt-in, evaluation/reranker/plan.md). It changes order only.
+    reranker: str = field(default_factory=lambda: _env_str("RERANKER", "base").lower())
+    reranker_finetuned_dir: Path = field(
+        default_factory=lambda: _env_path("RERANKER_FINETUNED_DIR", PROJECT_ROOT / "data" / "reranker" / "model"))
 
     # ---------- Answer fidelity verification (the anti-hallucination layer) --
     # Runs in code after generation, on every answer. See src/answer_verifier.py
