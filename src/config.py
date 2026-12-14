@@ -410,7 +410,7 @@ class Config:
     )
 
     # ---------------- LLM ----------------
-    # "gemini" | "anthropic" | "openai" | "none".
+    # "gemini" | "anthropic" | "openai" | "ollama" | "none".
     # Gemini is the default because it has a usable free tier, so the demo runs
     # end-to-end with one key and no billing setup. The other two stay fully
     # supported and are selected by changing this one variable.
@@ -419,6 +419,11 @@ class Config:
     anthropic_model: str = field(default_factory=lambda: _env_str("ANTHROPIC_MODEL", "claude-sonnet-5"))
     openai_model: str = field(default_factory=lambda: _env_str("OPENAI_MODEL", "gpt-4o-mini"))
     llm_max_tokens: int = field(default_factory=lambda: _env_int("LLM_MAX_TOKENS", 1200))
+    # Local model (LLM_PROVIDER=ollama, or provider=ollama on a request). No key.
+    ollama_model: str = field(default_factory=lambda: _env_str("OLLAMA_MODEL", "qwen2.5:3b"))
+    ollama_base_url: str = field(default_factory=lambda: _env_str("OLLAMA_BASE_URL", "http://localhost:11434"))
+    ollama_num_ctx: int = field(default_factory=lambda: _env_int("OLLAMA_NUM_CTX", 12288))
+    ollama_timeout: int = field(default_factory=lambda: _env_int("OLLAMA_TIMEOUT", 900))
     # Gemini 3.x models are "thinking" models: internal reasoning tokens are
     # billed against max_output_tokens before a single character of the answer
     # is emitted. Left unmanaged, the four-section answer gets truncated

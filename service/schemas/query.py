@@ -83,6 +83,10 @@ class QueryRequest(QuestionRequest):
             "afterwards if it is a successful full answer."
         ),
     )
+    provider: Literal["gemini", "ollama"] | None = Field(
+        default=None,
+        description="Which model answers. Omit for the server's configured provider. Never falls back to another.",
+    )
     self_correct: bool = Field(
         default=False,
         description=(

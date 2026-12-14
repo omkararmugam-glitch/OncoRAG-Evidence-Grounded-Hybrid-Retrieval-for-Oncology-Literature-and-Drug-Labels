@@ -1775,6 +1775,11 @@ export interface components {
              */
             bypass_cache: boolean;
             /**
+             * Provider
+             * @description Which model answers. Omit for the server's configured provider. Never falls back to another.
+             */
+            provider?: ("gemini" | "ollama") | null;
+            /**
              * Self Correct
              * @description EXPERIMENTAL. Run the bounded correction loop on this answer (at most 2 rounds, 1 targeted re-retrieval) instead of withholding it whole. Off by default. It does not change retrieval, the gate or the prompts. The result is cached separately from an ordinary answer.
              * @default false

@@ -25,11 +25,15 @@ real providers, so switching vendors cannot silently change the answer contract.
 
 from __future__ import annotations
 
+import json
 import re
 import time
-from dataclasses import dataclass
+import urllib.error
+import urllib.request
+from dataclasses import dataclass, replace
 
 from .config import CONFIG, Config
+from .llm_gateway import gated
 from .logging_config import get_logger
 
 logger = get_logger(__name__)
@@ -313,12 +317,16 @@ class LLMResponse:
     model: str
     ok: bool = True
     error: str | None = None
+    input_tokens: int | None = None
+    output_tokens: int | None = None
 
 
 class LLMProvider:
     """Interface implemented by every provider."""
 
     name = "base"
+    max_context = 0            # input tokens the model accepts
+    supports_json = False      # can be asked for JSON output
 
     @property
     def model(self) -> str:
@@ -350,6 +358,8 @@ class GeminiProvider(LLMProvider):
     """
 
     name = "gemini"
+    max_context = 1_048_576
+    supports_json = True
 
     def __init__(self, config: Config = CONFIG) -> None:
         self.config = config
@@ -484,7 +494,14 @@ class GeminiProvider(LLMProvider):
                     error=f"Empty response from Gemini ({self._describe_finish(response)})",
                 )
 
-            return LLMResponse(text=text, provider=self.name, model=self.model)
+            usage = getattr(response, "usage_metadata", None)
+            thoughts = getattr(usage, "thoughts_token_count", None) or 0
+            answered = getattr(usage, "candidates_token_count", None)
+            return LLMResponse(
+                text=text, provider=self.name, model=self.model,
+                input_tokens=getattr(usage, "prompt_token_count", None),
+                output_tokens=None if answered is None else answered + thoughts,
+            )
 
         except Exception as exc:
             detail = self._explain_error(exc)
@@ -632,6 +649,7 @@ class GeminiProvider(LLMProvider):
 
 class AnthropicProvider(LLMProvider):
     name = "anthropic"
+    max_context = 200_000
 
     def __init__(self, config: Config = CONFIG) -> None:
         self.config = config
@@ -704,6 +722,8 @@ class AnthropicProvider(LLMProvider):
 
 class OpenAIProvider(LLMProvider):
     name = "openai"
+    max_context = 128_000
+    supports_json = True
 
     def __init__(self, config: Config = CONFIG) -> None:
         self.config = config
@@ -770,6 +790,73 @@ class OpenAIProvider(LLMProvider):
             )
 
 
+class OllamaProvider(LLMProvider):
+    """A local model served by Ollama, over its HTTP API (standard library only, no SDK, no key)."""
+
+    name = "ollama"
+    supports_json = True
+
+    def __init__(self, config: Config = CONFIG) -> None:
+        self.config = config
+
+    @property
+    def model(self) -> str:
+        return self.config.ollama_model
+
+    @property
+    def max_context(self) -> int:
+        return self.config.ollama_num_ctx
+
+    def _call(self, path: str, payload: dict | None, timeout: float) -> dict:
+        request = urllib.request.Request(
+            self.config.ollama_base_url.rstrip("/") + path,
+            data=None if payload is None else json.dumps(payload).encode("utf-8"),
+            headers={"Content-Type": "application/json"},
+        )
+        with urllib.request.urlopen(request, timeout=timeout) as response:
+            return json.loads(response.read().decode("utf-8"))
+
+    def is_available(self) -> bool:
+        try:
+            models = self._call("/api/tags", None, 2.0).get("models", [])
+        except (OSError, ValueError):
+            return False
+        wanted = self.model if ":" in self.model else f"{self.model}:latest"
+        return any(entry.get("name") == wanted for entry in models)
+
+    def generate(self, system_prompt: str, user_prompt: str) -> LLMResponse:
+        payload = {
+            "model": self.model,
+            "stream": False,
+            "messages": [
+                {"role": "system", "content": system_prompt},
+                {"role": "user", "content": user_prompt},
+            ],
+            # num_ctx must be sent: Ollama's small default silently drops the start of a long prompt.
+            "options": {
+                "temperature": self.config.llm_temperature,
+                "num_ctx": self.config.ollama_num_ctx,
+                "num_predict": self.config.llm_max_tokens,
+                "seed": 0,
+            },
+        }
+        failed = dict(text="", provider=self.name, model=self.model, ok=False)
+        try:
+            data = self._call("/api/chat", payload, self.config.ollama_timeout)
+        except urllib.error.HTTPError as exc:
+            return LLMResponse(**failed, error=f"Ollama HTTP {exc.code}: {exc.reason}")
+        except (OSError, ValueError) as exc:
+            return LLMResponse(**failed, error=f"Could not reach Ollama: {type(exc).__name__}: {exc}")
+        used = data.get("prompt_eval_count")
+        if used is not None and used >= self.config.ollama_num_ctx:
+            return LLMResponse(**failed, error="Prompt was truncated: raise OLLAMA_NUM_CTX")
+        text = ((data.get("message") or {}).get("content") or "").strip()
+        if not text:
+            return LLMResponse(**failed, error="Empty response from Ollama")
+        return LLMResponse(text=text, provider=self.name, model=self.model,
+                           input_tokens=used, output_tokens=data.get("eval_count"))
+
+
 class NullProvider(LLMProvider):
     """Fallback when no API key is configured.
 
@@ -801,6 +888,32 @@ class NullProvider(LLMProvider):
         )
 
 
+# What a request or the CLI may ask for by name. LLM_PROVIDER (server configuration) accepts more.
+SELECTABLE_PROVIDERS = ("gemini", "ollama")
+_PROVIDER_CLASSES = {"gemini": GeminiProvider, "anthropic": AnthropicProvider,
+                     "openai": OpenAIProvider, "ollama": OllamaProvider}
+
+
+def _gate(provider: LLMProvider, config: Config) -> LLMProvider:
+    params = {"temperature": config.llm_temperature, "max_tokens": config.llm_max_tokens}
+    if provider.name == "gemini":
+        params.update(thinking=config.gemini_thinking_level, headroom=config.gemini_thinking_headroom)
+    if provider.name == "ollama":
+        params.update(num_ctx=config.ollama_num_ctx)
+    return gated(provider, config, params)
+
+
+def provider_by_name(name: str, config: Config = CONFIG) -> LLMProvider:
+    """Exactly the provider asked for, or a NullProvider saying why. Never a silent fallback to another one."""
+    if name not in SELECTABLE_PROVIDERS:
+        raise ValueError(f"unknown provider {name!r}; one of {', '.join(SELECTABLE_PROVIDERS)}")
+    provider = _PROVIDER_CLASSES[name](replace(config, llm_provider=name))
+    if provider.is_available():
+        return _gate(provider, config)
+    hint = "start Ollama and pull OLLAMA_MODEL" if name == "ollama" else "set GEMINI_API_KEY"
+    return NullProvider(config, reason=f"provider {name!r} is not available: {hint}")
+
+
 def get_llm_provider(config: Config = CONFIG) -> LLMProvider:
     """Select a provider from config, degrading to NullProvider rather than failing.
 
@@ -816,6 +929,11 @@ def get_llm_provider(config: Config = CONFIG) -> LLMProvider:
     if requested == "none":
         return NullProvider(config, reason="LLM_PROVIDER=none - retrieval-only mode.")
 
+    # A local model is chosen only explicitly, and nothing stands in for it: it is never part of the
+    # fallback below in either direction.
+    if requested == "ollama":
+        return provider_by_name("ollama", config)
+
     # Insertion order is the fallback preference: Gemini first, because it is
     # the one with a free tier.
     providers: dict[str, LLMProvider] = {
@@ -826,7 +944,7 @@ def get_llm_provider(config: Config = CONFIG) -> LLMProvider:
 
     preferred = providers.get(requested)
     if preferred is not None and preferred.is_available():
-        return preferred
+        return _gate(preferred, config)
 
     for name, provider in providers.items():
         if name != requested and provider.is_available():
@@ -834,12 +952,12 @@ def get_llm_provider(config: Config = CONFIG) -> LLMProvider:
                 f"[llm] LLM_PROVIDER={requested!r} has no usable key; "
                 f"falling back to {name!r}, which does."
             )
-            return provider
+            return _gate(provider, config)
 
     if requested not in providers:
         reason = (
             f"LLM_PROVIDER={requested!r} is not recognised "
-            "(expected 'gemini', 'anthropic', 'openai' or 'none')."
+            "(expected 'gemini', 'anthropic', 'openai', 'ollama' or 'none')."
         )
     else:
         reason = (

@@ -28,6 +28,7 @@ from rag import orchestrator  # noqa: E402
 from rag.orchestrator.numpy_index import load_retriever  # noqa: E402
 from src.citations import format_source_list
 from src.config import CONFIG, configure_stdout
+from src.llm_provider import SELECTABLE_PROVIDERS, provider_by_name
 from src.logging_config import setup_logging
 from src.pipeline import RAGAnswer, RAGPipeline
 
@@ -243,13 +244,16 @@ def print_help() -> None:
 
 def main() -> int:
     parser = argparse.ArgumentParser(description="Ask the knowledge base")
+    parser.add_argument("--provider", choices=SELECTABLE_PROVIDERS, default=None,
+                        help="answer with this model; default is LLM_PROVIDER")
     parser.add_argument("--mode", choices=orchestrator.API_MODES, default="classic",
                         help="classic (default) is the shipped pipeline; the others are experimental")
     parser.add_argument("question", nargs="*")
     args = parser.parse_args()
     print("\n  Loading DomainRAG (indexes + models)...")
     try:
-        pipeline = RAGPipeline(retriever=load_retriever(CONFIG), config=CONFIG)   # None unless FAISS is blocked
+        provider = provider_by_name(args.provider, CONFIG) if args.provider else None
+        pipeline = RAGPipeline(retriever=load_retriever(CONFIG), provider=provider, config=CONFIG)   # retriever None unless FAISS is blocked
     except FileNotFoundError as exc:
         print(f"\n  ERROR: {exc}")
         return 1

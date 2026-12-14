@@ -15,6 +15,7 @@ from __future__ import annotations
 
 import copy
 import re
+from contextlib import contextmanager
 from pathlib import Path
 
 from src.context_builder import build_context
@@ -28,6 +29,20 @@ API_MODES = ("classic", "adaptive", "corrective", "full", "agentic")
 MODES = API_MODES + ("reflective",)
 OUT_OF_SCOPE_TEXT = (f"{INSUFFICIENT_CONTEXT_MESSAGE}\n\nThis system covers cancer documentation only, "
                      "and the question does not name a cancer topic, drug or biomarker.")
+
+
+@contextmanager
+def with_provider(pipeline, provider):
+    """The same pipeline answering with another model, for one request. `None` means the pipeline as it is."""
+    if provider is None:
+        yield pipeline
+        return
+    clone = copy.copy(pipeline)
+    clone.provider = provider
+    try:
+        yield clone
+    finally:
+        pipeline._correction_calls_used = clone._correction_calls_used   # the session budget stays shared
 
 
 def refusal(pipeline, question: str, text: str, error: str) -> RAGAnswer:

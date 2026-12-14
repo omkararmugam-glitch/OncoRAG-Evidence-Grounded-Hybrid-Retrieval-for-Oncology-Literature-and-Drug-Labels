@@ -4391,6 +4391,22 @@
             "description": "Skip the cache for this request. The response is still cached afterwards if it is a successful full answer.",
             "default": false
           },
+          "provider": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "gemini",
+                  "ollama"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Provider",
+            "description": "Which model answers. Omit for the server's configured provider. Never falls back to another."
+          },
           "self_correct": {
             "type": "boolean",
             "title": "Self Correct",

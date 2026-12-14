@@ -29,6 +29,19 @@ python scripts/build_advanced_report.py   # scores every arm with score_v13.py a
 ```
 In the dashboard the Ask page has a **Mode** selector (default Classic) and shows a **Trace** panel for any other mode. The API field is `mode`.
 
+## Choose the model (Gemini or a local one)
+Default is Gemini (`GEMINI_API_KEY`, `LLM_PROVIDER=gemini` in `.env`). A local model needs no key:
+```powershell
+winget install Ollama.Ollama            # Windows; other systems: https://ollama.com/download
+ollama pull qwen2.5:3b                  # about 2 GB
+python scripts/query.py --provider ollama "What is CAR T-cell therapy?"
+```
+To make it the default set `LLM_PROVIDER=ollama`. Settings: `OLLAMA_MODEL` (default `qwen2.5:3b`), `OLLAMA_BASE_URL`, `OLLAMA_NUM_CTX` (12288; a smaller value silently drops prompt text, so truncation is reported as a failure), `OLLAMA_TIMEOUT` seconds. The API field is `provider` (`gemini` or `ollama` only). An unavailable provider is never replaced by another one. On CPU, expect minutes per answer.
+
+Every model call goes through one disk cache (`data/cache/llm/`, gitignored; it stores answer text). `LLM_CACHE=0` turns it off; `bypass_cache` on a request skips reading it. Batch runs also use `LLM_MIN_INTERVAL` (seconds between calls), `LLM_MAX_RETRIES` (429/503, exponential backoff with jitter) and `LLM_MAX_CALLS`. `LLM_PRICE_TABLE` points to a JSON file `{"provider/model": [usd_per_1M_input, usd_per_1M_output]}`; unlisted models cost 0.
+
+`python scripts/check_default_parity.py` (see its docstring) shows the default mode sends the same prompts and returns the same answers as `main`.
+
 ## Run the tests
 ```powershell
 python -m pytest tests -q                 # Python: 1,344 passed (174 integration tests are deselected by default), 2 xfailed

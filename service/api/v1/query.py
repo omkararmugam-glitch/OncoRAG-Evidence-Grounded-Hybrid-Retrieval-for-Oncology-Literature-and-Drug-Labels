@@ -21,6 +21,8 @@ from typing import Annotated, Any
 from fastapi import APIRouter, Depends, Request, Response
 
 from rag import orchestrator
+from src import llm_gateway
+from src.llm_provider import provider_by_name
 
 from ...core.config import Settings, get_settings
 from ...core.errors import error_responses
@@ -74,6 +76,12 @@ def post_query(
     cache = get_cache()
     request_id = get_request_id()
 
+    # A request may name its provider; everything downstream of the model is the same pipeline.
+    other, model_name = None, state.model_name
+    if payload.provider and payload.provider != state.provider_name:
+        other = provider_by_name(payload.provider, state.pipeline.config)
+        model_name = f"{other.name}/{other.model}"
+
     key = cache.build_key(
         question=payload.question,
         # An answer made with the correction loop is a different answer: it must not be served to, or
@@ -81,7 +89,7 @@ def post_query(
         config_hash=(state.config_hash + ("+self_correct" if payload.self_correct else "")
                      + ("" if payload.mode == "classic" else f"+mode:{payload.mode}")),
         prompt_hash=state.prompt_hash,
-        model=state.model_name,
+        model=model_name,
         index_version=state.index_version,
     )
     lookup = cache.get(key, bypass=payload.bypass_cache)
@@ -103,13 +111,20 @@ def post_query(
     stage_timings: dict[str, float] = {}
 
     mode_trace: dict[str, Any] = {}
+    usage: list[dict] = []
 
     def run() -> Any:
-        if payload.mode != "classic":
-            answer, trace = orchestrator.run(state.pipeline, payload.question, payload.mode)
-            mode_trace.update(trace)
-            return answer
-        return state.pipeline.answer(payload.question, self_correct=True if payload.self_correct else None)
+        # Collected inside the worker thread: the context does not cross into the executor.
+        with llm_gateway.collect(use_cache=not payload.bypass_cache) as records, \
+                orchestrator.with_provider(state.pipeline, other) as pipeline:
+            try:
+                if payload.mode != "classic":
+                    answer, trace = orchestrator.run(pipeline, payload.question, payload.mode)
+                    mode_trace.update(trace)
+                    return answer
+                return pipeline.answer(payload.question, self_correct=True if payload.self_correct else None)
+            finally:
+                usage.extend(records)
 
     rag_answer = executor.run(run)
 

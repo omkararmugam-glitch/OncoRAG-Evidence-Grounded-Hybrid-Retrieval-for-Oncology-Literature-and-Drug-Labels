@@ -7,6 +7,7 @@ import json
 import time
 from pathlib import Path
 
+from src import llm_gateway
 from src.config import CONFIG
 from src.llm_provider import LLMResponse
 
@@ -35,7 +36,10 @@ class CachedProvider:
             self.cache_hits += 1
             data = json.loads(path.read_text(encoding="utf-8"))
             self.model_seconds += data.pop("seconds", 0.0)
-            return LLMResponse(**data)
+            hit = LLMResponse(**data)
+            llm_gateway.record(hit.provider, hit.model, cache="hit", ok=True,
+                               input_tokens=hit.input_tokens, output_tokens=hit.output_tokens)
+            return hit
         started = time.perf_counter()
         response = self.inner.generate(system_prompt, user_prompt)
         seconds = time.perf_counter() - started
