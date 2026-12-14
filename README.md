@@ -383,10 +383,26 @@ prose. A missing key is a degraded mode, never a crash.
 
 - `adaptive`, `full`: the router wrongly refuses some real cancer questions (11 of 132; 32/40 correct on pre-labelled routes).
 - `corrective`: same quality; refuses most absent-subject questions before any model call.
-- `full` (and the ablation `reflective`): the existing correction loop could show unverified text and cite an unshown block; these modes now withhold both. The v1.3 Self-correct toggle still has that behaviour.
+- `full` (and the ablation `reflective`): the existing correction loop could show unverified text and cite an unshown block; these modes now withhold both. The v1.3 Self-correct toggle does not withhold them; the dashboard now labels them **Unverified draft** (the API and CLI return the text with its outcome field).
 - `agentic`: a fixed four-step policy, not a reasoning agent.
 
 Full results, STOP conditions and deviations: [`ADVANCED_MODES_REPORT.md`](evaluation/results/ADVANCED_MODES_REPORT.md).
+
+## 3c. Model providers, usage and results (feat/genai-upgrade)
+
+**Gemini is the default and the only recommended model.** A local model (`qwen2.5:3b` through Ollama) can be chosen with `--provider ollama`, the API's `provider` field or **Answered by** in the dashboard. It is **not recommended**: a documented negative result. Nothing ever falls back to it.
+
+| | Gemini | Local `qwen2.5:3b` |
+|---|---:|---:|
+| Held-out set, passed (69 common questions) | 56/69 | 29/69 |
+| Seen battery, passed (62 common questions) | 43/62 | 24/62 |
+| Format failures, held-out / battery | 0/69, 0/62 | 15/69, 11/62 |
+
+The Gemini arm is an earlier, already seen run; one reader judged. **The case that matters, b-mf-06:** the source says *"Primary KRAS mutations generally lead to a self-limiting hyperplastic or borderline lesion, but if they occur after a previous APC mutation it often progresses to cancer."* The local model wrote that KRAS mutation is associated with *"a self-limiting hyperplastic or borderline lesion if it occurs after a previous APC mutation"*, the opposite, and the verifier passed it: it checks names, numbers and entities, not meaning. Full table and every failure: [`PROVIDER_COMPARISON.md`](evaluation/results/PROVIDER_COMPARISON.md).
+
+- **Usage.** Every request records model calls, tokens, latency, retries and provider failures (no question text), shown on the **Usage** page and `GET /api/v1/usage`. Checked with four live Gemini questions: [`GEMINI_SANITY.md`](evaluation/results/GEMINI_SANITY.md). Cost is 0 unless `LLM_PRICE_TABLE` is set.
+- **Results page.** The dashboard's **Results** tab shows the committed evaluation tables and every failed answer beside the passages it cited.
+- **Demo.** `docker compose -f docker-compose.demo.yml up --build` runs 21 public-domain documents with **no key and no generated text**: cited passages only. Script: [`DEMO_SCRIPT.md`](docs/DEMO_SCRIPT.md). Hosting: [`DEPLOY.md`](docs/DEPLOY.md), untested on any host.
 
 ## 4. Commands
 
@@ -1858,6 +1874,12 @@ clinicalrag/
 ---
 
 ## 11. Known limitations
+
+**Verified does not check that a sentence preserves its source's meaning.** A word-cue scan of 3,593 distinct cited sentences from stored answers flagged 272; 3 were real reversals on reading (precision 1.1%, 95% Wilson 0.4 to 3.2), two of them by Gemini and shown to the reader. **Recall is unmeasured**, so 3 is a floor. [`VERIFIER_COVERAGE.md`](evaluation/results/VERIFIER_COVERAGE.md).
+
+- **The local model** is not recommended (section 3c).
+- **The Self-correct toggle** has shown unverified text in earlier builds. The dashboard now labels it; the API and CLI do not add a label.
+- **Not tested:** hosting on any provider; cost estimates with a real price table; the local model on CPU only.
 
 
 <!-- final-run:limitations:begin -->

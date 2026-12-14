@@ -1,10 +1,11 @@
 # The whole stack on a small public-domain corpus, with no API key.
 #
-#   docker compose -f docker-compose.demo.yml up --build                  # retrieval only: passages, no written answer
-#   docker compose -f docker-compose.demo.yml --profile llm up --build    # adds a local model (about 2 GB, first run)
+#   docker compose -f docker-compose.demo.yml up --build    # retrieval only: cited passages, nothing generated
 #   open http://localhost:8080
 #
-# To use Gemini instead: set GEMINI_API_KEY and LLM_PROVIDER=gemini in the environment or in .env.
+# The default writes no answer text, so it cannot reverse a source, even when .env holds a key or LLM_PROVIDER.
+# Optional: GEMINI_API_KEY in .env (your own), then choose "Gemini" under "Answered by", or set DEMO_LLM_PROVIDER=gemini.
+# Optional, NOT RECOMMENDED: add `--profile llm` for a local model (about 2 GB) and choose it under "Answered by".
 # A demo only: SQLite, no login, one worker. docs/DEPLOYMENT.md is the real deployment.
 
 name: oncorag-demo
@@ -25,7 +26,8 @@ services:
       CONSOLE_DATABASE_URL: sqlite+pysqlite:////app/data/console.db
       CONSOLE_CACHE_ENABLED: "false"
       CONSOLE_CORS_ORIGINS: http://localhost:8080
-      LLM_PROVIDER: ${LLM_PROVIDER:-ollama}
+      # Its own variable: compose also reads the project .env, whose LLM_PROVIDER is for the real deployment.
+      LLM_PROVIDER: ${DEMO_LLM_PROVIDER:-none}
       GEMINI_API_KEY: ${GEMINI_API_KEY:-}
       HF_HUB_OFFLINE: "1"   # both retrieval models are already in the image
       OLLAMA_BASE_URL: ${OLLAMA_BASE_URL:-http://ollama:11434}

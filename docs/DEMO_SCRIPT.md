@@ -1,5 +1,28 @@
 # Demo script
 
+## Two minutes, in the browser (the Docker demo)
+
+```powershell
+docker compose -f docker-compose.demo.yml up --build     # then open http://localhost:8080 and press "I understand"
+```
+
+The demo corpus is 21 public-domain documents. **By default nothing is generated**: you get retrieved passages with their citations, so there is no written answer that could reverse a source. Steps 3 to 5 need your own `GEMINI_API_KEY` in `.env`; without one, say so and skip them. Ask each Gemini question once before presenting: the model cache then replays the same answer until the container is recreated.
+
+| Time | Do | Say |
+|---|---|---|
+| 0:00 | **Ask**: `What does the capecitabine label say about DPD deficiency testing?` | No key, no model: these are the source passages, numbered. |
+| 0:15 | **Ask**: `How is a broken ankle treated?` | A refusal: nothing relevant was retrieved, so it declines. The gate only catches clearly off-topic questions at this corpus size (a diabetes question gets passages). |
+| 0:30 | **Mode: Corrective**, ask `How is stage IV colon cancer treated?` | The trace panel shows each passage's grade and what the mode did. |
+| 0:50 | Mode: Classic, **Answered by: Gemini**, ask `What is the recommended dose of imatinib for chronic phase CML?` | A written answer. Every citation opens its passage, and the badge says what the checks found. |
+| 1:05 | On a section of that answer choose **Small**, **Medium**, **Large** | Small is the answer as written; the longer views are built from the documents. |
+| 1:20 | **Results** tab, Failure gallery, open a withheld answer | A withheld draft beside the passages it cited: what the reader was spared, and sometimes what they lost. |
+| 1:40 | **Answered by: Local (Ollama): not recommended** | The warning stays on screen. Measured worse, and it once reversed a source without the checks noticing (`PROVIDER_COMPARISON.md`, b-mf-06). Do not present its answers. |
+
+What can differ on the day: Gemini's wording and verdict (on the first run of `How is stage IV colon cancer treated?` with Gemini the answer was withheld; that is a live example if it happens again, not a guarantee). "Verified" does not mean the meaning was checked (`evaluation/results/VERIFIER_COVERAGE.md`).
+
+## Ten minutes, in the terminal (the full index)
+
+
 Eight questions that passed on the final build (index `857e37f9dd71bb68`), then one known failure shown for what it is. About 10 minutes.
 
 **How the eight were chosen.** By a rule fixed before this file was written: the first question in battery order that passed, in each of the seven categories, plus the second passing `ordinary` question. They are the task-39 selection from the v1.0-rc battery (`evaluation/final_battery_verdicts.json`), unchanged; each was then run on the final build (`evaluation/results/v121_demo_outputs/`) and read by me, one reader, not independent. One was replaced by its pre-committed alternate after the final-build run (see the note below the list); no other was swapped. The two alternates in `evaluation/demo_selection.json` (b-nm-02, b-mf-04) were also run and also passed; they are not used here.

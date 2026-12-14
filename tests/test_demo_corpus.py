@@ -17,3 +17,9 @@ def test_demo_documents_exist_and_carry_a_public_domain_licence():
     for name in names:
         text = (ROOT / "data" / "documents" / name).read_text(encoding="utf-8")
         assert "public domain" in text[:1500].lower(), name
+
+
+def test_demo_generates_nothing_by_default():
+    # Compose reads the project .env, so the demo must not take LLM_PROVIDER from it.
+    compose = (ROOT / "docker-compose.demo.yml").read_text(encoding="utf-8")
+    assert "LLM_PROVIDER: ${DEMO_LLM_PROVIDER:-none}" in compose
