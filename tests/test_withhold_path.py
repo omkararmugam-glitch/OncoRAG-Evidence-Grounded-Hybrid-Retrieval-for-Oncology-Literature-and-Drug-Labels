@@ -23,8 +23,14 @@ from src import self_correction as sc
 from src.answer_verifier import TIER_FOLDER_NAMES, WITHHELD_NOTICE
 from src.chunking import Chunk
 from src.config import CONFIG
+from src.context_builder import build_context
 from src.hybrid_retrieval import RetrievedChunk
-from src.pipeline import ONCOLOGY_DISCLAIMER, WITHHELD_ERROR, RAGPipeline
+from src.pipeline import (
+    ONCOLOGY_DISCLAIMER,
+    TIER_DISCLAIMERS,
+    WITHHELD_ERROR,
+    RAGPipeline,
+)
 
 
 def chunk(index: int, tier: str = "patient_facing") -> Chunk:
@@ -159,3 +165,23 @@ def test_a_second_fix_adds_only_what_is_new():
     once = sc.add_citation(sentence, sentence, [1])
     twice = sc.add_citation(once, sentence, [1, 2])
     assert twice == sentence + "[1][2]"
+
+
+def test_a_regenerated_answer_keeps_lines_for_sections_with_no_blocks():
+    class Grounded(UnsupportedProvider):
+        def generate(self, system_prompt, user_prompt):
+            from src.llm_provider import LLMResponse
+
+            return LLMResponse(
+                text="The recommended dose is 8 mg/kg as a loading dose [1].\n",
+                provider="stub", model="stub-1")
+
+    pipeline = RAGPipeline(retriever=FakeRetriever([]), provider=Grounded())
+    text, _, outcome, _ = pipeline._verify_answer(
+        "What is the trastuzumab dose?", "The recommended dose is 999 mg/kg [1].",
+        build_context(retrieved("research_literature")), "system", "user", {},
+        ["patient_facing", "research_literature"])
+
+    assert outcome == "regenerated"
+    assert TIER_DISCLAIMERS["patient_facing"] in text
+    assert TIER_DISCLAIMERS["research_literature"] in text
