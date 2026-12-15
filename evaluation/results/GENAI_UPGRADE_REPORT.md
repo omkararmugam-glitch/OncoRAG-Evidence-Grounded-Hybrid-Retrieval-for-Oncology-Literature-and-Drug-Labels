@@ -40,13 +40,14 @@ Branch `feat/genai-upgrade`, based on `feat/advanced-rag-modes`. Not merged, not
   - The closing-notice drop on the regenerate path: see "Bug found and fixed" below.
   - Skipped (7): 5 in `tests/console/test_corpus_projection.py` (lines 606 to 670, "Postgres not reachable"), 2 in `tests/console/test_parity.py` (a question was not refused by the gate, so nothing deterministic to compare).
 - **Web:** Vitest 99 passed; Playwright 100 passed, 1 skipped; `tsc`, lint, build and `api:check` clean.
+- Web suites not re-run, no web code changed (after the closing-notice fix and checks; the counts above are from the final pass).
 - **Default parity against `main`:** 132 identical, 0 different (re-run in this pass). Frozen files (scorer, triage, `final_battery.json`, `v13_heldout.json`, verifier, tier selection, prompts, notices, thresholds) unchanged against `main`.
 
 ## Bug found and fixed: closing notice dropped on regenerated answers (2026-12-16, commit `5a521f2`)
 - **What:** when the verifier rejected the first draft and the regenerated draft was shown, the closing notices were rebuilt from the tiers that have passages in the context, not from the sections the answer was written for. A section can be included with no passage left (CAR-T: patient and clinical-reference sections, research and trial passages only), so the medical line ("This describes documented treatment approaches, not a recommendation…") was dropped. The API still listed it as required.
 - **Found:** seen once on `main` in the parity test, then 3 of 40 live CAR-T runs (all 3 `regenerated`; 2 of them LLM refusals). Records: `evaluation/results/notice_hunt/`.
 - **Fix:** `_verify_answer` gets the first draft's tiers (`sections_included or context_tiers(context)`) for the second draft. Verifier rules, prompts, thresholds and notice text unchanged.
-- **Live confirmation after the fix:** 50 runs with the cache bypassed (40 CAR-T, 10 questions that regenerated most in earlier battery runs). **0 of 46 missing** a required notice (shown and withheld answers checked); 4 provider failures (Gemini 503) excluded. 7 runs regenerated, 3 of them in the exact bug shape (sections without passages), all with the medical line. The API's `required` list matched the pipeline's on every shown answer, and the API text equalled the pipeline text on all 50. Records: `evaluation/results/notice_confirm/`.
+- **Live confirmation after the fix:** 50 runs with the cache bypassed (40 CAR-T, 10 questions that regenerated most in earlier battery runs). **0 of 46 missing** a required notice (shown and withheld answers checked); 4 provider failures (Gemini 503) excluded. 7 runs regenerated, 3 of them in the exact bug shape (sections without passages), all with the medical line. The API's `required` list matched the pipeline's on every shown answer, and the API text equalled the pipeline text on all 50. Records: `evaluation/results/notice_confirm/`; script: `evaluation/scripts/notice_confirm.py`.
 - **Every retry path audited:**
   - Regenerate-once (default): the bug; fixed.
   - Self-correct loop: puts back every notice the first draft carried, so the bug cannot happen there; no change.
@@ -54,6 +55,14 @@ Branch `feat/genai-upgrade`, based on `feat/advanced-rag-modes`. Not merged, not
   - Reflective-mode fail-closed (`rag/orchestrator/__init__.py:112`): builds the withheld notice from the context's passage tiers. This is the same rule as the default withheld path (`withheld_answer_text(context_tiers(...))`), which by design carries notices only for the passages still shown, and the API reports no obligation for withheld answers. Not changed; if you want withheld answers to carry the lines for empty sections too, that changes default output and is your call.
 - **Tests** (`tests/test_notice_retry_paths.py`, 7, run with a section that has no passages): regenerated answer, regenerated LLM refusal, adaptive, corrective and agentic modes on a regenerated answer (these 5 fail on the old code); the self-correct loop (fails if the loop's restore is removed); a first-draft LLM refusal (permanent guard; that path never had the bug). Plus `tests/test_withhold_path.py::test_a_regenerated_answer_keeps_lines_for_sections_with_no_blocks`.
 - **Identity check:** 132 identical, 0 different. Its stand-in model never regenerates, so the live run above is the evidence for this path, not this check.
+
+## README number check (2026-12-16)
+Every README line with a fraction, decimal, percentage or comma-separated count was matched mechanically against committed files; the 7 lines whose numbers did not all appear in one file, and the claims that come from live model runs, were checked by hand. Fixed:
+- Wikipedia tier "54% … (178,843 raw words → 82,315 clean)": in no committed file (only in the README since its first commit). Numbers removed.
+- "Answerable questions wrongly refused: 2/60, q39 by the gate (−3.18)": the committed measurement is 1/59 (q39 at −3.58; −3.18 is q50) in `gate_scores.json` and `CARRY_OVER_VERIFICATION.md`; q32's model refusal has no kept output. Corrected to 1/59, q32 not counted.
+- q32's answering chunk "passed the gate at −6.41": no committed record. Number removed.
+- Test counts "1,344" and "1,308": stale. Now 1,451 (this report).
+Limit: the mechanical match shows a number appears in a committed file, not that it means the same thing there; lines that passed it were not all read by hand.
 
 ## Not tested
 - Hosting on any provider: `DEPLOY.md` was not followed on a free host (none available here); only Docker Desktop on this laptop.
@@ -65,4 +74,4 @@ Branch `feat/genai-upgrade`, based on `feat/advanced-rag-modes`. Not merged, not
 2. The Self-correct toggle still returns the text as generated; the API, CLI and dashboard now label it. Nothing withholds it.
 3. The model-call cache stores answer text under `data/cache/llm/` by default, including in the API service (`LLM_CACHE=0` turns it off).
 4. Postgres and Qdrant tests that need those servers running (listed by name above).
-5. Whether withheld answers should also carry the notices for sections with no passages (see the audit above).
+5. Withheld answers carry notices only for tiers with shown passages; changing it would alter default output; left unchanged; open item.
