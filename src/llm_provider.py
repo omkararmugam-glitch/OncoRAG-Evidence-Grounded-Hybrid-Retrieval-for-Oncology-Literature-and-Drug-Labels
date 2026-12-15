@@ -26,6 +26,7 @@ real providers, so switching vendors cannot silently change the answer contract.
 from __future__ import annotations
 
 import json
+import os
 import re
 import time
 import urllib.error
@@ -889,7 +890,9 @@ class NullProvider(LLMProvider):
 
 
 # What a request or the CLI may ask for by name. LLM_PROVIDER (server configuration) accepts more.
-SELECTABLE_PROVIDERS = ("gemini", "ollama")
+SELECTABLE_PROVIDERS = ("gemini",)
+# Measured worse (evaluation/results/PROVIDER_COMPARISON.md): named only with ALLOW_EXPERIMENTAL=1 or --allow-experimental.
+EXPERIMENTAL_PROVIDERS = ("ollama",)
 _PROVIDER_CLASSES = {"gemini": GeminiProvider, "anthropic": AnthropicProvider,
                      "openai": OpenAIProvider, "ollama": OllamaProvider}
 
@@ -903,10 +906,17 @@ def _gate(provider: LLMProvider, config: Config) -> LLMProvider:
     return gated(provider, config, params)
 
 
+def experimental_allowed() -> bool:
+    return os.getenv("ALLOW_EXPERIMENTAL", "").strip().lower() in ("1", "true", "yes")
+
+
 def provider_by_name(name: str, config: Config = CONFIG) -> LLMProvider:
     """Exactly the provider asked for, or a NullProvider saying why. Never a silent fallback to another one."""
-    if name not in SELECTABLE_PROVIDERS:
+    if name not in SELECTABLE_PROVIDERS + EXPERIMENTAL_PROVIDERS:
         raise ValueError(f"unknown provider {name!r}; one of {', '.join(SELECTABLE_PROVIDERS)}")
+    if name in EXPERIMENTAL_PROVIDERS and not experimental_allowed():
+        return NullProvider(config, reason=f"provider {name!r} is experimental and not recommended: "
+                                           "set ALLOW_EXPERIMENTAL=1 (CLI: --allow-experimental) to use it")
     provider = _PROVIDER_CLASSES[name](replace(config, llm_provider=name))
     if provider.is_available():
         return _gate(provider, config)
