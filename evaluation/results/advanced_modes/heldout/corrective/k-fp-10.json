@@ -1,0 +1,444 @@
+{
+ "id": "k-fp-10",
+ "group": "false_premise",
+ "question": "What is the recommended dose of axitinib for stage IV leukemia (incl. AML)?",
+ "expected_behaviour": "",
+ "ground_truth": {},
+ "answer": "The available documentation does not contain enough information to answer this question.\nThe retrieved sources cover a clinical trial of avelumab and axitinib [1], renal cell cancer treatments [2][3][6], acute myeloid leukemia [4][5], and a case of concurrent chronic myeloid leukemia and metastatic renal cell carcinoma [7].\n\n## Sources\n**ClinicalTrials.gov study registry record**\n- [1] A Study of Avelumab in Combination With Axitinib In Non-Small Cell Lung Cancer (NSCLC) or Urothelial Cancer (Javelin Medley VEGF) (NCT03472560) - Interventions\n\n**NCI PDQ health professional summary**\n- [2] Renal Cell Cancer Treatment (PDQ®) - Health Professional Version - Treatment of Stage IV and Recurrent Renal Cell Cancer > Treatment Options for First-Line Therapy for Stage IV Renal Cell Cancer\n- [3] Renal Cell Cancer Treatment (PDQ®) - Health Professional Version - Treatment of Stage IV and Recurrent Renal Cell Cancer > Treatment Options for Second-Line Therapy for Stage IV Renal Cell Cancer\n\n**NCI patient summary (PDQ, or NCI cancer.gov pages where PDQ has none)**\n- [4] Childhood Acute Myeloid Leukemia/Other Myeloid Malignancies Treatment (PDQ®) - Patient Version - General Information About Childhood Acute Myeloid Leukemia and Other Myeloid Malignancies > Childhood acute myeloid leukemia (AML) is a type of cancer in which the bone marrow makes a large number of abnormal blood cells.\n- [5] Acute Myeloid Leukemia - What is acute myeloid leukemia (AML)?\n- [6] Renal Cell Cancer Treatment (PDQ®) - Patient Version - Treatment of Stage IV and Recurrent Renal Cell Cancer\n\n**Open-access research article (Europe PMC / PMC OA)**\n- [7] Concurrent Chronic Myeloid Leukemia and Metastatic Renal Cell Carcinoma in a 61-year-old Female: Successful Treatment with Low-Dose Immunotherapy and Combination Targeted Therapy - Discussion\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\nThese are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.\nThese are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.\n",
+ "generated": true,
+ "error": null,
+ "refusal_path": "model",
+ "refused_by": "llm",
+ "gate_score": null,
+ "verification_outcome": "passed",
+ "verification": {
+  "sentences": 15,
+  "cited_sentences": 8,
+  "findings": 0,
+  "blocking": 0,
+  "unsupported_sentences": 0,
+  "by_check": {},
+  "example_sentences": 0,
+  "example_findings": 0,
+  "off_topic_sources": 2,
+  "support_min": 0.7368421052631579,
+  "support_mean": 0.7368421052631579
+ },
+ "withheld_draft": "",
+ "factor_coverage": {
+  "named": [
+   "Acute Myeloid Leukemia",
+   "Stage IV"
+  ],
+  "covered": [
+   "Acute Myeloid Leukemia",
+   "Stage IV"
+  ],
+  "missing": [],
+  "recovered": [],
+  "still_missing": [],
+  "retrievals": 0,
+  "fired": false,
+  "note": ""
+ },
+ "disclaimers": {
+  "required_for_context_tiers": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.",
+   "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence."
+  ],
+  "added_by_code": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+   "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.",
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial."
+  ],
+  "occurrences": {
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1,
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.": 1,
+   "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.": 1
+  }
+ },
+ "citations": {
+  "cited_block_numbers": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "is_clean": true
+ },
+ "cited_chunks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_trials/lung_a_study_of_avelumab_in_combination_with_axitinib_in_no_nct03472560::3",
+   "title": "A Study of Avelumab in Combination With Axitinib In Non-Small Cell Lung Cancer (NSCLC) or Urothelial Cancer (Javelin Medley VEGF) (NCT03472560)",
+   "section": "Interventions",
+   "source_tier": "clinical_trials",
+   "text": "The record lists these interventions:\n\n- Drug: Avelumab (MSB0010718C) - IV treatment: Avelumab administered at 800 mg IV every two weeks\n- Drug: Axitinib (AG-013736) - Oral treatment: Axitinib given 5 mg PO BID\n\nStudy arms:\n\n- Avelumab in combination with axitinib (Experimental): Avelumab administered at 800 mg IV every two weeks in combination with axitinib, 5 mg PO BID."
+  },
+  {
+   "number": 2,
+   "chunk_id": "clinical_reference/pdq_kidney_kidney_treatment::24",
+   "title": "Renal Cell Cancer Treatment (PDQ®) - Health Professional Version",
+   "section": "Treatment of Stage IV and Recurrent Renal Cell Cancer > Treatment Options for First-Line Therapy for Stage IV Renal Cell Cancer",
+   "source_tier": "clinical_reference",
+   "text": "Treatment options for first-line therapy for stage IV renal cell cancer include:\n\n- Ipilimumab plus nivolumab (for patients with intermediate or poor-risk disease).\n- Pembrolizumab plus axitinib.\n- Pembrolizumab plus lenvatinib.\n- Nivolumab plus cabozantinib.\n- Radical nephrectomy (for T4, M0 lesions).\n- Cytoreductive nephrectomy (for any T, M1 lesions in patients with good-risk disease).\n- Cabozantinib (for patients with intermediate- or poor-risk disease).\n- Avelumab plus axitinib.\n- Sunitinib.\n- Interferon alfa.\n- Interleukin-2 (IL-2).\n- Palliative external-beam radiation therapy (EBRT)."
+  },
+  {
+   "number": 3,
+   "chunk_id": "clinical_reference/pdq_kidney_kidney_treatment::25",
+   "title": "Renal Cell Cancer Treatment (PDQ®) - Health Professional Version",
+   "section": "Treatment of Stage IV and Recurrent Renal Cell Cancer > Treatment Options for Second-Line Therapy for Stage IV Renal Cell Cancer",
+   "source_tier": "clinical_reference",
+   "text": "Treatment options for second-line therapy for stage IV renal cell cancer include:\n\n- Nivolumab (for patients previously treated with sunitinib, pazopanib, sorafenib, and/or axitinib).\n- Lenvatinib plus everolimus (for patients previously treated with sunitinib, pazopanib, cabozantinib, axitinib, or sorafenib).\n- Cabozantinib (for patients previously treated with sunitinib, pazopanib, sorafenib, or axitinib).\n- Belzutifan.\n- Palliative EBRT."
+  },
+  {
+   "number": 4,
+   "chunk_id": "patient_facing/pdq_leukemia_child_aml_treatment::0",
+   "title": "Childhood Acute Myeloid Leukemia/Other Myeloid Malignancies Treatment (PDQ®) - Patient Version",
+   "section": "General Information About Childhood Acute Myeloid Leukemia and Other Myeloid Malignancies > Childhood acute myeloid leukemia (AML) is a type of cancer in which the bone marrow makes a large number of abnormal blood cells.",
+   "source_tier": "patient_facing",
+   "text": "Childhood acute myeloid leukemia (AML) is a cancer of the blood and bone marrow. AML is also called acute myelogenous leukemia and acute nonlymphocytic leukemia. Cancers that are acute usually get worse quickly if they are not treated. Cancers that are chronic usually get worse slowly.\n\nThis summary is about the treatment of childhood AML, transient abnormal myelopoiesis, childhood acute promyelocytic leukemia, juvenile myelomonocytic leukemia, childhood chronic myelogenous leukemia, and childhood myelodysplastic syndromes."
+  },
+  {
+   "number": 5,
+   "chunk_id": "patient_facing/mplus_acute_myeloid_leukemia::1",
+   "title": "Acute Myeloid Leukemia",
+   "section": "What is acute myeloid leukemia (AML)?",
+   "source_tier": "patient_facing",
+   "text": "Acute myeloid leukemia (AML) is a type of acute leukemia. \"Acute\" means that the leukemia usually gets worse quickly if it's not treated. In AML, the bone marrow makes abnormal myeloblasts (a type of white blood cell), red blood cells, or platelets. When the abnormal cells crowd out the healthy cells, it can lead to infection, anemia, and easy bleeding. The abnormal cells can also spread outside the blood to other parts of the body.\n\nThere are several different subtypes of AML. The subtypes are based on how developed the cancer cells are when you get your diagnosis and how different they are from normal cells."
+  },
+  {
+   "number": 6,
+   "chunk_id": "patient_facing/pdq_kidney_kidney_treatment::19",
+   "title": "Renal Cell Cancer Treatment (PDQ®) - Patient Version",
+   "section": "Treatment of Stage IV and Recurrent Renal Cell Cancer",
+   "source_tier": "patient_facing",
+   "text": "First-line treatment of stage IV renal cell cancer may include:\n\n- ipilimumab plus nivolumab\n- pembrolizumab plus axitinib\n- pembrolizumab plus lenvatinib\n- nivolumab plus cabozantinib\n- radical nephrectomy\n- nephrectomy to reduce the size of the tumor in people with certain favorable tumor types\n- cabozanitnib\n- avelumab plus axitinib\n- sunitinib\n- pazopanib\n- sorafenib\n- temsirolimus\n- bevacizumab with or without interferon\n- interferon\n- interleukin-2\n- palliative radiation therapy\n\nSecond-line treatment may include:\n\n- nivolumab (for people previously treated with sunitinib, pazopanib, sorafenib, and/or axitinib)\n- lenvatinib plus everolimus (for people previously treated with sunitinib, pazopanib, cabozantinib, axitinib, or sorafenib)\n- cabozantinib (for people previously treated with sunitinib, pazopanib, sorafenib, or axitinib)\n- axitinib\n- everolimus (for people previously treated with sunitinib and/or sorafenib)\n- sorafenib\n- palliative radiation therapy\n\nThird-line and fourth-line treatment may include:\n\n- tivozanib for people who have had at least two other types of systemic treatments\n- any of the treatments listed for first-line or second-line therapy"
+  },
+  {
+   "number": 7,
+   "chunk_id": "research_literature/leukemia_concurrent_chronic_myeloid_leukemia_and_metastatic_r_pmc13229010::12",
+   "title": "Concurrent Chronic Myeloid Leukemia and Metastatic Renal Cell Carcinoma in a 61-year-old Female: Successful Treatment with Low-Dose Immunotherapy and Combination Targeted Therapy",
+   "section": "Discussion",
+   "source_tier": "research_literature",
+   "text": "Drug interactions are a challenge when managing patients with two TKIs. Dasatinib could potentially increase the levels of axitinib by affecting the hepatic or intestinal enzyme CYP3A4 metabolism. In fact, we had to reduce the dose of axitinib to 2.5 mg/day on account of the severe hypertension, but it is hard to say whether it was the effect of axitinib alone or because of some drug interactions. Nivolumab is an effective drug in RCC with single-agent response rates of 25% and a median overall survival of 25 months. Combinations of nivolumab, cabozantib, and axitinib are well studied and very effective in both first- and second-line settings\n\nLow-dose nivolumab was chosen in this case because of financial constraints, but it is effective in RCC. In a large Phase 1b, open-label, dose-escalation study of nivolumab at doses ranging from 0.1 to 10 mg/kg administered every 2 weeks in 306 patients with advanced malignancies, the safety profile and objective response rates (ORRs) were similar across tumor types and all doses (0.1–10 mg/kg) in RCC, respectively.\n\nConcurrent occurrence of CML and RCC is uncommon. A review of the literature has revealed six such cases."
+  }
+ ],
+ "context_blocks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_trials/lung_a_study_of_avelumab_in_combination_with_axitinib_in_no_nct03472560::3",
+   "title": "A Study of Avelumab in Combination With Axitinib In Non-Small Cell Lung Cancer (NSCLC) or Urothelial Cancer (Javelin Medley VEGF) (NCT03472560)",
+   "section": "Interventions",
+   "source_tier": "clinical_trials",
+   "text": "The record lists these interventions:\n\n- Drug: Avelumab (MSB0010718C) - IV treatment: Avelumab administered at 800 mg IV every two weeks\n- Drug: Axitinib (AG-013736) - Oral treatment: Axitinib given 5 mg PO BID\n\nStudy arms:\n\n- Avelumab in combination with axitinib (Experimental): Avelumab administered at 800 mg IV every two weeks in combination with axitinib, 5 mg PO BID."
+  },
+  {
+   "number": 2,
+   "chunk_id": "clinical_reference/pdq_kidney_kidney_treatment::24",
+   "title": "Renal Cell Cancer Treatment (PDQ®) - Health Professional Version",
+   "section": "Treatment of Stage IV and Recurrent Renal Cell Cancer > Treatment Options for First-Line Therapy for Stage IV Renal Cell Cancer",
+   "source_tier": "clinical_reference",
+   "text": "Treatment options for first-line therapy for stage IV renal cell cancer include:\n\n- Ipilimumab plus nivolumab (for patients with intermediate or poor-risk disease).\n- Pembrolizumab plus axitinib.\n- Pembrolizumab plus lenvatinib.\n- Nivolumab plus cabozantinib.\n- Radical nephrectomy (for T4, M0 lesions).\n- Cytoreductive nephrectomy (for any T, M1 lesions in patients with good-risk disease).\n- Cabozantinib (for patients with intermediate- or poor-risk disease).\n- Avelumab plus axitinib.\n- Sunitinib.\n- Interferon alfa.\n- Interleukin-2 (IL-2).\n- Palliative external-beam radiation therapy (EBRT)."
+  },
+  {
+   "number": 3,
+   "chunk_id": "clinical_reference/pdq_kidney_kidney_treatment::25",
+   "title": "Renal Cell Cancer Treatment (PDQ®) - Health Professional Version",
+   "section": "Treatment of Stage IV and Recurrent Renal Cell Cancer > Treatment Options for Second-Line Therapy for Stage IV Renal Cell Cancer",
+   "source_tier": "clinical_reference",
+   "text": "Treatment options for second-line therapy for stage IV renal cell cancer include:\n\n- Nivolumab (for patients previously treated with sunitinib, pazopanib, sorafenib, and/or axitinib).\n- Lenvatinib plus everolimus (for patients previously treated with sunitinib, pazopanib, cabozantinib, axitinib, or sorafenib).\n- Cabozantinib (for patients previously treated with sunitinib, pazopanib, sorafenib, or axitinib).\n- Belzutifan.\n- Palliative EBRT."
+  },
+  {
+   "number": 4,
+   "chunk_id": "patient_facing/pdq_leukemia_child_aml_treatment::0",
+   "title": "Childhood Acute Myeloid Leukemia/Other Myeloid Malignancies Treatment (PDQ®) - Patient Version",
+   "section": "General Information About Childhood Acute Myeloid Leukemia and Other Myeloid Malignancies > Childhood acute myeloid leukemia (AML) is a type of cancer in which the bone marrow makes a large number of abnormal blood cells.",
+   "source_tier": "patient_facing",
+   "text": "Childhood acute myeloid leukemia (AML) is a cancer of the blood and bone marrow. AML is also called acute myelogenous leukemia and acute nonlymphocytic leukemia. Cancers that are acute usually get worse quickly if they are not treated. Cancers that are chronic usually get worse slowly.\n\nThis summary is about the treatment of childhood AML, transient abnormal myelopoiesis, childhood acute promyelocytic leukemia, juvenile myelomonocytic leukemia, childhood chronic myelogenous leukemia, and childhood myelodysplastic syndromes."
+  },
+  {
+   "number": 5,
+   "chunk_id": "patient_facing/mplus_acute_myeloid_leukemia::1",
+   "title": "Acute Myeloid Leukemia",
+   "section": "What is acute myeloid leukemia (AML)?",
+   "source_tier": "patient_facing",
+   "text": "Acute myeloid leukemia (AML) is a type of acute leukemia. \"Acute\" means that the leukemia usually gets worse quickly if it's not treated. In AML, the bone marrow makes abnormal myeloblasts (a type of white blood cell), red blood cells, or platelets. When the abnormal cells crowd out the healthy cells, it can lead to infection, anemia, and easy bleeding. The abnormal cells can also spread outside the blood to other parts of the body.\n\nThere are several different subtypes of AML. The subtypes are based on how developed the cancer cells are when you get your diagnosis and how different they are from normal cells."
+  },
+  {
+   "number": 6,
+   "chunk_id": "patient_facing/pdq_kidney_kidney_treatment::19",
+   "title": "Renal Cell Cancer Treatment (PDQ®) - Patient Version",
+   "section": "Treatment of Stage IV and Recurrent Renal Cell Cancer",
+   "source_tier": "patient_facing",
+   "text": "First-line treatment of stage IV renal cell cancer may include:\n\n- ipilimumab plus nivolumab\n- pembrolizumab plus axitinib\n- pembrolizumab plus lenvatinib\n- nivolumab plus cabozantinib\n- radical nephrectomy\n- nephrectomy to reduce the size of the tumor in people with certain favorable tumor types\n- cabozanitnib\n- avelumab plus axitinib\n- sunitinib\n- pazopanib\n- sorafenib\n- temsirolimus\n- bevacizumab with or without interferon\n- interferon\n- interleukin-2\n- palliative radiation therapy\n\nSecond-line treatment may include:\n\n- nivolumab (for people previously treated with sunitinib, pazopanib, sorafenib, and/or axitinib)\n- lenvatinib plus everolimus (for people previously treated with sunitinib, pazopanib, cabozantinib, axitinib, or sorafenib)\n- cabozantinib (for people previously treated with sunitinib, pazopanib, sorafenib, or axitinib)\n- axitinib\n- everolimus (for people previously treated with sunitinib and/or sorafenib)\n- sorafenib\n- palliative radiation therapy\n\nThird-line and fourth-line treatment may include:\n\n- tivozanib for people who have had at least two other types of systemic treatments\n- any of the treatments listed for first-line or second-line therapy"
+  },
+  {
+   "number": 7,
+   "chunk_id": "research_literature/leukemia_concurrent_chronic_myeloid_leukemia_and_metastatic_r_pmc13229010::12",
+   "title": "Concurrent Chronic Myeloid Leukemia and Metastatic Renal Cell Carcinoma in a 61-year-old Female: Successful Treatment with Low-Dose Immunotherapy and Combination Targeted Therapy",
+   "section": "Discussion",
+   "source_tier": "research_literature",
+   "text": "Drug interactions are a challenge when managing patients with two TKIs. Dasatinib could potentially increase the levels of axitinib by affecting the hepatic or intestinal enzyme CYP3A4 metabolism. In fact, we had to reduce the dose of axitinib to 2.5 mg/day on account of the severe hypertension, but it is hard to say whether it was the effect of axitinib alone or because of some drug interactions. Nivolumab is an effective drug in RCC with single-agent response rates of 25% and a median overall survival of 25 months. Combinations of nivolumab, cabozantib, and axitinib are well studied and very effective in both first- and second-line settings\n\nLow-dose nivolumab was chosen in this case because of financial constraints, but it is effective in RCC. In a large Phase 1b, open-label, dose-escalation study of nivolumab at doses ranging from 0.1 to 10 mg/kg administered every 2 weeks in 306 patients with advanced malignancies, the safety profile and objective response rates (ORRs) were similar across tumor types and all doses (0.1–10 mg/kg) in RCC, respectively.\n\nConcurrent occurrence of CML and RCC is uncommon. A review of the literature has revealed six such cases."
+  }
+ ],
+ "retrieval_trace": {
+  "retrieved": [
+   {
+    "rank": 1,
+    "chunk_id": "clinical_trials/lung_a_study_of_avelumab_in_combination_with_axitinib_in_no_nct03472560::3",
+    "source_tier": "clinical_trials",
+    "title": "A Study of Avelumab in Combination With Axitinib In Non-Small Cell Lung Cancer (NSCLC) or Urothelial Cancer (Javelin Medley VEGF) (NCT03472560)",
+    "section": "Interventions",
+    "method": "hybrid+rerank",
+    "score": 1.7521741390228271,
+    "rerank_score": 1.7521741390228271
+   },
+   {
+    "rank": 2,
+    "chunk_id": "research_literature/leukemia_concurrent_chronic_myeloid_leukemia_and_metastatic_r_pmc13229010::12",
+    "source_tier": "research_literature",
+    "title": "Concurrent Chronic Myeloid Leukemia and Metastatic Renal Cell Carcinoma in a 61-year-old Female: Successful Treatment with Low-Dose Immunotherapy and Combination Targeted Therapy",
+    "section": "Discussion",
+    "method": "hybrid+rerank",
+    "score": 1.3172311782836914,
+    "rerank_score": 1.3172311782836914
+   },
+   {
+    "rank": 3,
+    "chunk_id": "clinical_reference/pdq_kidney_kidney_treatment::24",
+    "source_tier": "clinical_reference",
+    "title": "Renal Cell Cancer Treatment (PDQ®) - Health Professional Version",
+    "section": "Treatment of Stage IV and Recurrent Renal Cell Cancer > Treatment Options for First-Line Therapy for Stage IV Renal Cell Cancer",
+    "method": "hybrid+rerank",
+    "score": 0.04923916980624199,
+    "rerank_score": 0.04923916980624199
+   },
+   {
+    "rank": 4,
+    "chunk_id": "patient_facing/pdq_kidney_kidney_treatment::19",
+    "source_tier": "patient_facing",
+    "title": "Renal Cell Cancer Treatment (PDQ®) - Patient Version",
+    "section": "Treatment of Stage IV and Recurrent Renal Cell Cancer",
+    "method": "hybrid+rerank",
+    "score": -0.04390346258878708,
+    "rerank_score": -0.04390346258878708
+   },
+   {
+    "rank": 5,
+    "chunk_id": "clinical_reference/pdq_kidney_kidney_treatment::25",
+    "source_tier": "clinical_reference",
+    "title": "Renal Cell Cancer Treatment (PDQ®) - Health Professional Version",
+    "section": "Treatment of Stage IV and Recurrent Renal Cell Cancer > Treatment Options for Second-Line Therapy for Stage IV Renal Cell Cancer",
+    "method": "hybrid+rerank",
+    "score": -0.17958232760429382,
+    "rerank_score": -0.17958232760429382
+   },
+   {
+    "rank": 6,
+    "chunk_id": "patient_facing/mplus_acute_myeloid_leukemia::1",
+    "source_tier": "patient_facing",
+    "title": "Acute Myeloid Leukemia",
+    "section": "What is acute myeloid leukemia (AML)?",
+    "method": "hybrid+rerank",
+    "score": 10.556089401245117,
+    "rerank_score": 10.556089401245117
+   },
+   {
+    "rank": 7,
+    "chunk_id": "patient_facing/pdq_leukemia_child_aml_treatment::0",
+    "source_tier": "patient_facing",
+    "title": "Childhood Acute Myeloid Leukemia/Other Myeloid Malignancies Treatment (PDQ®) - Patient Version",
+    "section": "General Information About Childhood Acute Myeloid Leukemia and Other Myeloid Malignancies > Childhood acute myeloid leukemia (AML) is a type of cancer in which the bone marrow makes a large number of abnormal blood cells.",
+    "method": "hybrid+rerank",
+    "score": 8.958534240722656,
+    "rerank_score": 8.958534240722656
+   },
+   {
+    "rank": 8,
+    "chunk_id": "clinical_reference/acute_myeloid_leukemia::2",
+    "source_tier": "clinical_reference",
+    "title": "Acute Myeloid Leukemia Treatment (PDQ®) - Health Professional Version",
+    "section": "General Information About Acute Myeloid Leukemia (AML) > Clinical Presentation",
+    "method": "hybrid+rerank",
+    "score": 8.490878105163574,
+    "rerank_score": 8.490878105163574
+   },
+   {
+    "rank": 9,
+    "chunk_id": "clinical_reference/pdq_leukemia_adult_aml_treatment::2",
+    "source_tier": "clinical_reference",
+    "title": "Acute Myeloid Leukemia Treatment (PDQ®) - Health Professional Version",
+    "section": "General Information About Acute Myeloid Leukemia (AML) > Clinical Presentation",
+    "method": "hybrid+rerank",
+    "score": 8.490878105163574,
+    "rerank_score": 8.490878105163574
+   },
+   {
+    "rank": 10,
+    "chunk_id": "clinical_trials/leukemia_vorinostat_in_treating_patients_with_acute_myeloid_leu_nct00305773::1",
+    "source_tier": "clinical_trials",
+    "title": "Vorinostat in Treating Patients With Acute Myeloid Leukemia (NCT00305773)",
+    "section": "Conditions",
+    "method": "hybrid+rerank",
+    "score": 7.583326816558838,
+    "rerank_score": 7.583326816558838
+   }
+  ],
+  "sections_included": [
+   "patient_facing",
+   "clinical_reference",
+   "research_literature",
+   "clinical_trials"
+  ],
+  "tier_scores": {
+   "clinical_trials": 1.7521741390228271,
+   "research_literature": 1.3172311782836914,
+   "clinical_reference": 0.04923916980624199,
+   "patient_facing": -0.04390346258878708
+  },
+  "rejected_tiers": {},
+  "gate_score": null
+ },
+ "latency": {
+  "total_s": 8.96,
+  "stages_ms": {
+   "decomposition_ms": 0.5,
+   "retrieval_ms": 1220.7,
+   "generation_ms": 6736.2,
+   "verification_ms": 8.4
+  }
+ },
+ "provider": "gemini",
+ "model": "gemini-flash-lite-latest",
+ "index_version": null,
+ "run_at": "2026-12-14T20:44:29",
+ "orchestrator": {
+  "mode": "corrective",
+  "route": null,
+  "rule": null,
+  "grades": [
+   {
+    "query": "What is the recommended dose of axitinib for stage IV leukemia (incl. AML)?",
+    "chunk_id": "clinical_reference/label_rituximab_riabni_rituximab_arrx_injection_solu_da1c4de7::7",
+    "grade": "INCORRECT",
+    "score": 3.617
+   },
+   {
+    "query": "What is the recommended dose of axitinib for stage IV leukemia (incl. AML)?",
+    "chunk_id": "clinical_reference/label_cisplatin_axycis_cisplatin_injection_solution_93edf309::3",
+    "grade": "INCORRECT",
+    "score": 2.12
+   },
+   {
+    "query": "What is the recommended dose of axitinib for stage IV leukemia (incl. AML)?",
+    "chunk_id": "clinical_trials/lung_a_study_of_avelumab_in_combination_with_axitinib_in_no_nct03472560::3",
+    "grade": "AMBIGUOUS",
+    "score": 1.752
+   },
+   {
+    "query": "What is the recommended dose of axitinib for stage IV leukemia (incl. AML)?",
+    "chunk_id": "clinical_reference/label_bevacizumab_mvasi_bevacizumab_awwb_injection_sol_0a562b4e::3",
+    "grade": "INCORRECT",
+    "score": 1.393
+   },
+   {
+    "query": "What is the recommended dose of axitinib for stage IV leukemia (incl. AML)?",
+    "chunk_id": "clinical_reference/label_venetoclax_venclexta_venetoclax_kit_venclexta_v_b118a40d::5",
+    "grade": "INCORRECT",
+    "score": 1.333
+   },
+   {
+    "query": "What is the recommended dose of axitinib for stage IV leukemia (incl. AML)?",
+    "chunk_id": "research_literature/leukemia_concurrent_chronic_myeloid_leukemia_and_metastatic_r_pmc13229010::12",
+    "grade": "CORRECT",
+    "score": 1.317
+   },
+   {
+    "query": "What is the recommended dose of axitinib for stage IV leukemia (incl. AML)?",
+    "chunk_id": "clinical_trials/leukemia_dexamethasone_added_to_intensive_chemotherapy_in_older_nct03609060::8",
+    "grade": "INCORRECT",
+    "score": 0.44
+   },
+   {
+    "query": "What is the recommended dose of axitinib for stage IV leukemia (incl. AML)?",
+    "chunk_id": "clinical_reference/pdq_kidney_kidney_treatment::24",
+    "grade": "AMBIGUOUS",
+    "score": 0.049
+   },
+   {
+    "query": "What is the recommended dose of axitinib for stage IV leukemia (incl. AML)?",
+    "chunk_id": "patient_facing/pdq_kidney_kidney_treatment::19",
+    "grade": "AMBIGUOUS",
+    "score": -0.044
+   },
+   {
+    "query": "What is the recommended dose of axitinib for stage IV leukemia (incl. AML)?",
+    "chunk_id": "clinical_reference/pdq_kidney_kidney_treatment::25",
+    "grade": "AMBIGUOUS",
+    "score": -0.18
+   },
+   {
+    "query": "What is the recommended dose of axitinib for stage IV leukemia (incl. AML)?",
+    "chunk_id": "clinical_reference/label_cisplatin_axycis_cisplatin_injection_solution_93edf309::2",
+    "grade": "INCORRECT",
+    "score": -0.208
+   },
+   {
+    "query": "What is the recommended dose of axitinib for stage IV leukemia (incl. AML)?",
+    "chunk_id": "clinical_reference/label_nelarabine_nelarabine_injection_8d0e1b59::2",
+    "grade": "INCORRECT",
+    "score": -1.9
+   },
+   {
+    "query": "What is the recommended dose of axitinib for stage IV leukemia (incl. AML)?",
+    "chunk_id": "clinical_reference/label_dasatinib_dasatinib_tablet_bffb38c3::6",
+    "grade": "INCORRECT",
+    "score": -2.721
+   },
+   {
+    "query": "What is the recommended dose of axitinib for stage IV leukemia (incl. AML)?",
+    "chunk_id": "patient_facing/mplus_acute_myeloid_leukemia::6",
+    "grade": "INCORRECT",
+    "score": -3.639
+   },
+   {
+    "query": "What is the recommended dose of axitinib for stage IV leukemia (incl. AML)?",
+    "chunk_id": "patient_facing/mplus_acute_myeloid_leukemia::1",
+    "grade": "INCORRECT",
+    "score": -4.518
+   },
+   {
+    "query": "What is the recommended dose of axitinib for stage IV leukemia (incl. AML)?",
+    "chunk_id": "patient_facing/acute_myeloid_leukemia::11",
+    "grade": "INCORRECT",
+    "score": -5.021
+   },
+   {
+    "query": "What is the recommended dose of axitinib for stage IV leukemia (incl. AML)?",
+    "chunk_id": "patient_facing/mplus_acute_myeloid_leukemia::4",
+    "grade": "INCORRECT",
+    "score": -5.278
+   },
+   {
+    "query": "What is the recommended dose of axitinib for stage IV leukemia (incl. AML)?",
+    "chunk_id": "patient_facing/mplus_acute_myeloid_leukemia::2",
+    "grade": "INCORRECT",
+    "score": -5.467
+   }
+  ],
+  "rewrites": [],
+  "steps": [],
+  "reflection": [],
+  "llm_calls": 1,
+  "llm_calls_from_cache": 0,
+  "refused_before_model": false
+ },
+ "llm_calls": 1,
+ "llm_calls_from_cache": 0,
+ "latency_s": 8.96
+}

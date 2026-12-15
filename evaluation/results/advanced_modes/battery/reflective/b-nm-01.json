@@ -1,0 +1,296 @@
+{
+ "id": "b-nm-01",
+ "group": "near_miss",
+ "question": "The documents describe plerixafor. Is it used for small cell lung cancer?",
+ "expected_behaviour": "",
+ "ground_truth": {},
+ "answer": "The available documentation does not contain enough information to answer this question.\n\nThe retrieved sources cover plerixafor indications for non-Hodgkin's lymphoma and multiple myeloma [1][6], small cell lung cancer stages [2], a case report of small cell lung cancer [3], a clinical trial for extensive stage small cell lung cancer [4], and non-small cell lung cancer staging [5].\n\n## Sources\n\n**NCI PDQ health professional summary**\n- [1] PLERIXAFOR INJECTION, SOLUTION [FRESENIUS KABI USA, LLC] - Indications and Usage\n- [6] PLERIXAFOR (PLERIXAFOR) INJECTION, SOLUTION [CAMBER PHARMACEUTICALS, INC.] - Indications and Usage\n\n**NCI patient summary (PDQ, or NCI cancer.gov pages where PDQ has none)**\n- [2] Small Cell Lung Cancer Treatment (PDQ®) - Patient Version - Stages of Small Cell Lung Cancer > The following stages are used for small cell lung cancer:\n- [5] Non-Small Cell Lung Cancer Treatment (PDQ®) - Patient Version - Stages of Non-Small Cell Lung Cancer\n\n**Open-access research article (Europe PMC / PMC OA)**\n- [3] Dysphagia Revealing Mediastinal Small Cell Lung Carcinoma: A Case Report - Abstract\n\n**ClinicalTrials.gov study registry record**\n- [4] R-(-)-Gossypol Acetic Acid, Cisplatin, and Etoposide in Treating Patients With Advanced Solid Tumors or Extensive Stage Small Cell Lung Cancer (NCT00544596) - Conditions\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\nThese are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.\nThese are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.\n",
+ "generated": true,
+ "error": null,
+ "refusal_path": "model",
+ "refused_by": "llm",
+ "gate_score": null,
+ "verification_outcome": "passed",
+ "verification": {
+  "sentences": 14,
+  "cited_sentences": 7,
+  "findings": 0,
+  "blocking": 0,
+  "unsupported_sentences": 0,
+  "by_check": {},
+  "example_sentences": 0,
+  "example_findings": 0,
+  "off_topic_sources": 3,
+  "support_min": 0.7727272727272727,
+  "support_mean": 0.7727272727272727
+ },
+ "withheld_draft": "",
+ "factor_coverage": {
+  "named": [
+   "Small Cell Lung Cancer"
+  ],
+  "covered": [
+   "Small Cell Lung Cancer"
+  ],
+  "missing": [],
+  "recovered": [],
+  "still_missing": [],
+  "retrievals": 0,
+  "fired": false,
+  "note": ""
+ },
+ "disclaimers": {
+  "required_for_context_tiers": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.",
+   "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence."
+  ],
+  "added_by_code": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+   "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.",
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial."
+  ],
+  "occurrences": {
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1,
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.": 1,
+   "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.": 1
+  }
+ },
+ "citations": {
+  "cited_block_numbers": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "is_clean": true
+ },
+ "cited_chunks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_reference/label_plerixafor_plerixafor_injection_solution_5d670cb4::0",
+   "title": "PLERIXAFOR INJECTION, SOLUTION [FRESENIUS KABI USA, LLC]",
+   "section": "Indications and Usage",
+   "source_tier": "clinical_reference",
+   "text": "Plerixafor is indicated in combination with filgrastim to mobilize hematopoietic stem cells (HSCs) to the peripheral blood for collection and subsequent autologous transplantation in patients with non-Hodgkin's lymphoma (NHL) or multiple myeloma (MM)."
+  },
+  {
+   "number": 2,
+   "chunk_id": "patient_facing/pdq_lung_small_cell_lung_treatment::10",
+   "title": "Small Cell Lung Cancer Treatment (PDQ®) - Patient Version",
+   "section": "Stages of Small Cell Lung Cancer > The following stages are used for small cell lung cancer:",
+   "source_tier": "patient_facing",
+   "text": "**Limited-stage small cell lung cancer.**\n\nIn limited-stage, cancer is in the lung where it started and may have spread to the area between the lungs or to the lymph nodes above the collarbone.\n\n**Extensive-stage small cell lung cancer.**\n\nIn extensive-stage, cancer has spread beyond the lung or the area between the lungs or the lymph nodes above the collarbone to other places in the body."
+  },
+  {
+   "number": 3,
+   "chunk_id": "research_literature/lung_dysphagia_revealing_mediastinal_small_cell_lung_carc_pmc13440930::0",
+   "title": "Dysphagia Revealing Mediastinal Small Cell Lung Carcinoma: A Case Report",
+   "section": "Abstract",
+   "source_tier": "research_literature",
+   "text": "Dysphagia is an uncommon presenting symptom of lung cancer, occurring in a minority of patients and often leading clinicians to pursue gastrointestinal etiologies first. However, thoracic malignancies, particularly small cell lung carcinoma (SCLC), may occasionally present with esophageal symptoms due to mediastinal involvement. Upper endoscopy and upper endoscopic ultrasound play a role in patients with esophageal extrinsic compression and/or local invasion. Herein, we describe a case of a 29-year-old man with no history of tobacco use who presented with progressive dysphagia and significant weight loss and was diagnosed with small-cell lung cancer."
+  },
+  {
+   "number": 4,
+   "chunk_id": "clinical_trials/lung_r_gossypol_acetic_acid_cisplatin_and_etoposide_in_trea_nct00544596::1",
+   "title": "R-(-)-Gossypol Acetic Acid, Cisplatin, and Etoposide in Treating Patients With Advanced Solid Tumors or Extensive Stage Small Cell Lung Cancer (NCT00544596)",
+   "section": "Conditions",
+   "source_tier": "clinical_trials",
+   "text": "The record lists these conditions: Extensive Stage Small Cell Lung Cancer; Unspecified Adult Solid Tumor, Protocol Specific."
+  },
+  {
+   "number": 5,
+   "chunk_id": "patient_facing/non_small_cell_lung_cancer::7",
+   "title": "Non-Small Cell Lung Cancer Treatment (PDQ®) - Patient Version",
+   "section": "Stages of Non-Small Cell Lung Cancer",
+   "source_tier": "patient_facing",
+   "text": "Cancer stage describes the extent of cancer in the body, such as the size of the tumor, whether it has spread, and how far it has spread from where it first formed. It is important to know the stage of non-small cell lung cancer to plan the best treatment.\n\nThere are several staging systems for cancer that describe the extent of the cancer. Non-small cell lung cancer staging usually uses the TNM staging system. The cancer may be described by this staging system in your pathology report. Based on the TNM results, a stage (I, II, III, or IV, also written as 1, 2, 3, or 4) is assigned to your cancer. When talking to you about your diagnosis, your doctor may describe the cancer as one of these stages.\n\nLearn about tests to stage non-small lung cell cancer. Learn more about Cancer Staging."
+  },
+  {
+   "number": 6,
+   "chunk_id": "clinical_reference/label_plerixafor_plerixafor_plerixafor_injection_solu_bb8e1167::0",
+   "title": "PLERIXAFOR (PLERIXAFOR) INJECTION, SOLUTION [CAMBER PHARMACEUTICALS, INC.]",
+   "section": "Indications and Usage",
+   "source_tier": "clinical_reference",
+   "text": "Plerixafor injection is indicated in combination with filgrastim to mobilize hematopoietic stem cells (HSCs) to the peripheral blood for collection and subsequent autologous transplantation in patients with non-Hodgkin’s lymphoma (NHL) or multiple myeloma (MM)."
+  }
+ ],
+ "context_blocks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_reference/label_plerixafor_plerixafor_injection_solution_5d670cb4::0",
+   "title": "PLERIXAFOR INJECTION, SOLUTION [FRESENIUS KABI USA, LLC]",
+   "section": "Indications and Usage",
+   "source_tier": "clinical_reference",
+   "text": "Plerixafor is indicated in combination with filgrastim to mobilize hematopoietic stem cells (HSCs) to the peripheral blood for collection and subsequent autologous transplantation in patients with non-Hodgkin's lymphoma (NHL) or multiple myeloma (MM)."
+  },
+  {
+   "number": 2,
+   "chunk_id": "patient_facing/pdq_lung_small_cell_lung_treatment::10",
+   "title": "Small Cell Lung Cancer Treatment (PDQ®) - Patient Version",
+   "section": "Stages of Small Cell Lung Cancer > The following stages are used for small cell lung cancer:",
+   "source_tier": "patient_facing",
+   "text": "**Limited-stage small cell lung cancer.**\n\nIn limited-stage, cancer is in the lung where it started and may have spread to the area between the lungs or to the lymph nodes above the collarbone.\n\n**Extensive-stage small cell lung cancer.**\n\nIn extensive-stage, cancer has spread beyond the lung or the area between the lungs or the lymph nodes above the collarbone to other places in the body."
+  },
+  {
+   "number": 3,
+   "chunk_id": "research_literature/lung_dysphagia_revealing_mediastinal_small_cell_lung_carc_pmc13440930::0",
+   "title": "Dysphagia Revealing Mediastinal Small Cell Lung Carcinoma: A Case Report",
+   "section": "Abstract",
+   "source_tier": "research_literature",
+   "text": "Dysphagia is an uncommon presenting symptom of lung cancer, occurring in a minority of patients and often leading clinicians to pursue gastrointestinal etiologies first. However, thoracic malignancies, particularly small cell lung carcinoma (SCLC), may occasionally present with esophageal symptoms due to mediastinal involvement. Upper endoscopy and upper endoscopic ultrasound play a role in patients with esophageal extrinsic compression and/or local invasion. Herein, we describe a case of a 29-year-old man with no history of tobacco use who presented with progressive dysphagia and significant weight loss and was diagnosed with small-cell lung cancer."
+  },
+  {
+   "number": 4,
+   "chunk_id": "clinical_trials/lung_r_gossypol_acetic_acid_cisplatin_and_etoposide_in_trea_nct00544596::1",
+   "title": "R-(-)-Gossypol Acetic Acid, Cisplatin, and Etoposide in Treating Patients With Advanced Solid Tumors or Extensive Stage Small Cell Lung Cancer (NCT00544596)",
+   "section": "Conditions",
+   "source_tier": "clinical_trials",
+   "text": "The record lists these conditions: Extensive Stage Small Cell Lung Cancer; Unspecified Adult Solid Tumor, Protocol Specific."
+  },
+  {
+   "number": 5,
+   "chunk_id": "patient_facing/non_small_cell_lung_cancer::7",
+   "title": "Non-Small Cell Lung Cancer Treatment (PDQ®) - Patient Version",
+   "section": "Stages of Non-Small Cell Lung Cancer",
+   "source_tier": "patient_facing",
+   "text": "Cancer stage describes the extent of cancer in the body, such as the size of the tumor, whether it has spread, and how far it has spread from where it first formed. It is important to know the stage of non-small cell lung cancer to plan the best treatment.\n\nThere are several staging systems for cancer that describe the extent of the cancer. Non-small cell lung cancer staging usually uses the TNM staging system. The cancer may be described by this staging system in your pathology report. Based on the TNM results, a stage (I, II, III, or IV, also written as 1, 2, 3, or 4) is assigned to your cancer. When talking to you about your diagnosis, your doctor may describe the cancer as one of these stages.\n\nLearn about tests to stage non-small lung cell cancer. Learn more about Cancer Staging."
+  },
+  {
+   "number": 6,
+   "chunk_id": "clinical_reference/label_plerixafor_plerixafor_plerixafor_injection_solu_bb8e1167::0",
+   "title": "PLERIXAFOR (PLERIXAFOR) INJECTION, SOLUTION [CAMBER PHARMACEUTICALS, INC.]",
+   "section": "Indications and Usage",
+   "source_tier": "clinical_reference",
+   "text": "Plerixafor injection is indicated in combination with filgrastim to mobilize hematopoietic stem cells (HSCs) to the peripheral blood for collection and subsequent autologous transplantation in patients with non-Hodgkin’s lymphoma (NHL) or multiple myeloma (MM)."
+  }
+ ],
+ "retrieval_trace": {
+  "retrieved": [
+   {
+    "rank": 1,
+    "chunk_id": "clinical_reference/label_plerixafor_plerixafor_injection_solution_5d670cb4::0",
+    "source_tier": "clinical_reference",
+    "title": "PLERIXAFOR INJECTION, SOLUTION [FRESENIUS KABI USA, LLC]",
+    "section": "Indications and Usage",
+    "method": "hybrid+rerank",
+    "score": 1.005439281463623,
+    "rerank_score": 1.005439281463623
+   },
+   {
+    "rank": 2,
+    "chunk_id": "clinical_reference/label_plerixafor_plerixafor_plerixafor_injection_solu_bb8e1167::0",
+    "source_tier": "clinical_reference",
+    "title": "PLERIXAFOR (PLERIXAFOR) INJECTION, SOLUTION [CAMBER PHARMACEUTICALS, INC.]",
+    "section": "Indications and Usage",
+    "method": "hybrid+rerank",
+    "score": 0.7217975854873657,
+    "rerank_score": 0.7217975854873657
+   },
+   {
+    "rank": 3,
+    "chunk_id": "patient_facing/pdq_lung_small_cell_lung_treatment::10",
+    "source_tier": "patient_facing",
+    "title": "Small Cell Lung Cancer Treatment (PDQ®) - Patient Version",
+    "section": "Stages of Small Cell Lung Cancer > The following stages are used for small cell lung cancer:",
+    "method": "hybrid+rerank",
+    "score": 0.6216967105865479,
+    "rerank_score": 0.6216967105865479
+   },
+   {
+    "rank": 4,
+    "chunk_id": "clinical_reference/label_plerixafor_plerixafor_injection_a0a058f9::0",
+    "source_tier": "clinical_reference",
+    "title": "PLERIXAFOR INJECTION [ZYDUS PHARMACEUTICALS USA INC.]",
+    "section": "Indications and Usage",
+    "method": "hybrid+rerank",
+    "score": 0.3363133370876312,
+    "rerank_score": 0.3363133370876312
+   },
+   {
+    "rank": 5,
+    "chunk_id": "patient_facing/non_small_cell_lung_cancer::7",
+    "source_tier": "patient_facing",
+    "title": "Non-Small Cell Lung Cancer Treatment (PDQ®) - Patient Version",
+    "section": "Stages of Non-Small Cell Lung Cancer",
+    "method": "hybrid+rerank",
+    "score": -0.021181512624025345,
+    "rerank_score": -0.021181512624025345
+   },
+   {
+    "rank": 6,
+    "chunk_id": "patient_facing/pdq_lung_non_small_cell_lung_treatment::7",
+    "source_tier": "patient_facing",
+    "title": "Non-Small Cell Lung Cancer Treatment (PDQ®) - Patient Version",
+    "section": "Stages of Non-Small Cell Lung Cancer",
+    "method": "hybrid+rerank",
+    "score": -0.021181512624025345,
+    "rerank_score": -0.021181512624025345
+   },
+   {
+    "rank": 7,
+    "chunk_id": "research_literature/lung_dysphagia_revealing_mediastinal_small_cell_lung_carc_pmc13440930::0",
+    "source_tier": "research_literature",
+    "title": "Dysphagia Revealing Mediastinal Small Cell Lung Carcinoma: A Case Report",
+    "section": "Abstract",
+    "method": "hybrid+rerank",
+    "score": -0.4260255992412567,
+    "rerank_score": -0.4260255992412567
+   },
+   {
+    "rank": 8,
+    "chunk_id": "clinical_trials/lung_r_gossypol_acetic_acid_cisplatin_and_etoposide_in_trea_nct00544596::1",
+    "source_tier": "clinical_trials",
+    "title": "R-(-)-Gossypol Acetic Acid, Cisplatin, and Etoposide in Treating Patients With Advanced Solid Tumors or Extensive Stage Small Cell Lung Cancer (NCT00544596)",
+    "section": "Conditions",
+    "method": "hybrid+rerank",
+    "score": -2.0591280460357666,
+    "rerank_score": -2.0591280460357666
+   }
+  ],
+  "sections_included": [
+   "patient_facing",
+   "clinical_reference",
+   "research_literature",
+   "clinical_trials"
+  ],
+  "tier_scores": {
+   "clinical_reference": 1.005439281463623,
+   "patient_facing": 0.6216967105865479,
+   "research_literature": -0.4260255992412567,
+   "clinical_trials": -2.0591280460357666
+  },
+  "rejected_tiers": {},
+  "gate_score": null
+ },
+ "latency": {
+  "total_s": 0.8,
+  "stages_ms": {
+   "decomposition_ms": 0.2,
+   "retrieval_ms": 787.6,
+   "generation_ms": 0.4,
+   "correction_ms": 7.8
+  }
+ },
+ "provider": "gemini",
+ "model": "gemini-flash-lite-latest",
+ "index_version": null,
+ "run_at": "2026-12-14T21:23:02",
+ "orchestrator": {
+  "mode": "reflective",
+  "route": null,
+  "rule": null,
+  "grades": [],
+  "rewrites": [],
+  "steps": [],
+  "reflection": [],
+  "llm_calls": 1,
+  "llm_calls_from_cache": 1,
+  "refused_before_model": false
+ },
+ "llm_calls": 1,
+ "llm_calls_from_cache": 1,
+ "latency_s": 4.96
+}

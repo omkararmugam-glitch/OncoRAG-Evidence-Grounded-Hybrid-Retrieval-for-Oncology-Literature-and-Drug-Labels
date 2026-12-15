@@ -1,0 +1,239 @@
+{
+ "id": "k-fp-01",
+ "group": "false_premise",
+ "question": "What is the recommended dose of elacestrant for stage IV sarcoma and bone cancer?",
+ "expected_behaviour": "",
+ "ground_truth": {},
+ "answer": "The available documentation does not contain enough information to answer this question.\nThe retrieved sources cover nonclinical toxicology, pharmacokinetics, and use in specific populations for elacestrant [1][2][5], as well as clinical trial records investigating intravenous VEGF trap in solid tumors and lymphoma [3] and pazopanib for sarcomas [4].\n\n## Sources\n- [1] ORSERDU (ELACESTRANT) TABLET, FILM COATED [STEMLINE THERAPEUTICS, INC.] - Nonclinical Toxicology > Carcinogenesis, Mutagenesis, Impairment of Fertility\n- [2] ORSERDU (ELACESTRANT) TABLET, FILM COATED [STEMLINE THERAPEUTICS, INC.] - Clinical Pharmacology > Pharmacokinetics\n- [3] Intravenous VEGF Trap in Treating Patients With Relapsed or Refractory Advanced Solid Tumors or Non-Hodgkin's Lymphoma (NCT00082823) - Conditions\n- [4] Combined Modality Treatment of Sarcomas of the Extremities (NCT01985295) - Study Summary\n- [5] ORSERDU (ELACESTRANT) TABLET, FILM COATED [STEMLINE THERAPEUTICS, INC.] - Use in Specific Populations > Pregnancy\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\nThese are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.\n",
+ "generated": true,
+ "error": null,
+ "refusal_path": "model",
+ "refused_by": "llm",
+ "gate_score": null,
+ "verification_outcome": "passed",
+ "verification": {
+  "sentences": 11,
+  "cited_sentences": 6,
+  "findings": 0,
+  "blocking": 0,
+  "unsupported_sentences": 0,
+  "by_check": {},
+  "example_sentences": 0,
+  "example_findings": 0,
+  "off_topic_sources": 0,
+  "support_min": 0.7272727272727273,
+  "support_mean": 0.7272727272727273
+ },
+ "withheld_draft": "",
+ "factor_coverage": {
+  "named": [
+   "Stage IV"
+  ],
+  "covered": [
+   "Stage IV"
+  ],
+  "missing": [],
+  "recovered": [],
+  "still_missing": [],
+  "retrievals": 0,
+  "fired": false,
+  "note": ""
+ },
+ "disclaimers": {
+  "required_for_context_tiers": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial."
+  ],
+  "added_by_code": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial."
+  ],
+  "occurrences": {
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1,
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.": 1
+  }
+ },
+ "citations": {
+  "cited_block_numbers": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "is_clean": true
+ },
+ "cited_chunks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_reference/label_elacestrant_orserdu_elacestrant_tablet_film_coat_aa66ae5c::23",
+   "title": "ORSERDU (ELACESTRANT) TABLET, FILM COATED [STEMLINE THERAPEUTICS, INC.]",
+   "section": "Nonclinical Toxicology > Carcinogenesis, Mutagenesis, Impairment of Fertility",
+   "source_tier": "clinical_reference",
+   "text": "Carcinogenicity studies have not been conducted with elacestrant.\nElacestrant was not mutagenic in an in vitro bacterial reverse mutation (Ames) assay or clastogenic in either in vitro chromosome aberration assays or an in vivo rat bone marrow micronucleus assay.\nFertility studies with elacestrant in animals have not been conducted. In repeated-dose toxicity studies up to 26 weeks duration in rats and 39 weeks duration in cynomolgus monkeys, adverse reactions were observed in female reproductive organs including atrophy of the vagina, cervix, and uterus and follicular cysts in the ovary at doses ≥ 10 mg/kg/day in rats and cynomolgus monkeys (≥ 0.3 times the human AUC at the recommended dose). Decreased cellularity of Leydig cells and degeneration/atrophy of the seminiferous epithelium in the testis were observed in male rats at a dose of 50 mg/kg/day (approximately 2.6 times the human AUC at the recommended dose)."
+  },
+  {
+   "number": 2,
+   "chunk_id": "clinical_reference/label_elacestrant_orserdu_elacestrant_tablet_film_coat_aa66ae5c::18",
+   "title": "ORSERDU (ELACESTRANT) TABLET, FILM COATED [STEMLINE THERAPEUTICS, INC.]",
+   "section": "Clinical Pharmacology > Pharmacokinetics",
+   "source_tier": "clinical_reference",
+   "text": "The steady-state mean (%CV) maximum concentration (Cmax) of elacestrant is 119 ng/mL (44%) and the area under the concentration-time curve (AUC) is 2,440 ng*h/mL (44%) after administration of the recommended dosage of 345 mg once daily. The Cmax and AUC of elacestrant increase more than proportionally over a dosage range from 43 mg to 862 mg once daily (0.125 to 2.5 times the approved recommended dosage). Steady state is reached by Day 6 and the mean accumulation ratio based on AUC is 2-fold. Absorption\nThe time to achieve peak plasma concentration (tmax) ranges from 1 to 4 hours. The elacestrant oral bioavailability is approximately 10%. Effect of Food\nAdministration of ORSERDU 345 mg with a high-fat meal (800 to 1000 calories, 50% fat) increased Cmax by 42% and AUC by 22% compared to fasted administration. Distribution\nThe estimated apparent volume of distribution is 5,800 L. Plasma protein binding of elacestrant is >99% and independent of concentration. Elimination\nThe elimination half-life of elacestrant is 30 to 50 hours. The estimated mean (% CV) clearance of elacestrant is 186 L/hr (44%) and renal clearance is ≤ 0.14 L/hr. Metabolism\nElacestrant is primarily metabolized by CYP3A4 and to a lesser extent by CYP2A6 and CYP2C9. Excretion"
+  },
+  {
+   "number": 3,
+   "chunk_id": "clinical_trials/lymphoma_intravenous_vegf_trap_in_treating_patients_with_relaps_nct00082823::1",
+   "title": "Intravenous VEGF Trap in Treating Patients With Relapsed or Refractory Advanced Solid Tumors or Non-Hodgkin's Lymphoma (NCT00082823)",
+   "section": "Conditions",
+   "source_tier": "clinical_trials",
+   "text": "The record lists these conditions: Cancer. Registry keywords: recurrent grade 1 follicular lymphoma; stage IV grade 1 follicular lymphoma; recurrent grade 2 follicular lymphoma; stage IV grade 2 follicular lymphoma; recurrent grade 3 follicular lymphoma; stage IV grade 3 follicular lymphoma; recurrent adult diffuse small cleaved cell lymphoma; stage IV adult diffuse small cleaved cell lymphoma; recurrent adult diffuse large cell lymphoma; stage IV adult diffuse large cell lymphoma; recurrent adult diffuse mixed cell lymphoma; stage IV adult diffuse mixed cell lymphoma; recurrent adult immunoblastic large cell lymphoma; stage IV adult immunoblastic large cell lymphoma; recurrent adult Burkitt lymphoma; stage IV adult Burkitt lymphoma; recurrent mantle cell lymphoma; stage IV mantle cell lymphoma; recurrent adult lymphoblastic lymphoma; stage IV adult lymphoblastic lymphoma; unspecified adult solid tumor, protocol specific; recurrent adult soft tissue sarcoma; advanced adult primary liver cancer; recurrent adult primary liver cancer; recurrent cervical cancer; stage IVA cervical cancer; stage IVB cervical cancer; fallopian tube cancer; ovarian sarcoma; recurrent ovarian epithelial cancer; stage IV ovarian epithelial cancer; recurrent endometrial carcinoma; stage IV endometrial carcinoma; recurrent uterine sarcoma; stage IV uterine sarcoma; recurrent ovarian germ cell tumor; stage IV ovarian germ cell tumor; ovarian stromal cancer; recurrent vaginal cancer; stage IVA vaginal cancer; stage IVB vaginal cancer; recurrent prostate cancer; stage IV prostate cancer; recurrent penile cancer; stage IV penile"
+  },
+  {
+   "number": 4,
+   "chunk_id": "clinical_trials/sarcoma_combined_modality_treatment_of_sarcomas_of_the_extremi_nct01985295::2",
+   "title": "Combined Modality Treatment of Sarcomas of the Extremities (NCT01985295)",
+   "section": "Study Summary",
+   "source_tier": "clinical_trials",
+   "text": "In this study, we aim to define the recommended dose of a VEGFR-TKI (pazopanib) in combination with RT pre-operatively given.\n\nStudy design A dose escalation trial of Pazopanib, starting at 400mg daily, orally in combination with the standard 25 x 2Gy preoperative radiotherapy in newly diagnosed extremity sarcoma patients. Dose of pazopanib will be escalated via 600mg to maximally 800mg. Overall treatment time of pazopanib is 40 days.\n\nTreatment plan: Pazopanib Dose level Dose of pazopanib orally, once daily, # patients\n\n1. (starting) 400 mg 3\n2. 600 mg 3\n3. (maximum) 800 mg 3\n\nTreatment plan: radiotherapy RT is given during 5 weeks with a once daily fraction of 2 Gray (50 Gray in 25 daily fractions)\n\nRT planning: The dose planning should be performed by CT based Intensity Modulated RT (IMRT) or 3 Dimensional Conformal RT (3D-RT) according to the local planning protocol of the participating institute.\n\nDose specification: According to the ICRU 50/62."
+  },
+  {
+   "number": 5,
+   "chunk_id": "clinical_reference/label_elacestrant_orserdu_elacestrant_tablet_film_coat_aa66ae5c::12",
+   "title": "ORSERDU (ELACESTRANT) TABLET, FILM COATED [STEMLINE THERAPEUTICS, INC.]",
+   "section": "Use in Specific Populations > Pregnancy",
+   "source_tier": "clinical_reference",
+   "text": "In an embryo-fetal development study in pregnant rats, administration of oral doses of elacestrant up to 30 mg/kg/day during the period of organogenesis resulted in maternal toxicity (reduced body weight gain, low food consumption, red vulvar discharge) and embryo-fetal mortality (increased resorptions, post-implantation loss, and reduced number of live fetuses) at ≥ 3 mg/kg/day (approximately 0.1 times the human AUC at the recommended dose). Additional adverse effects included reduced fetal weight and external malformations of the limbs (hyperflexion, malrotation) and head (domed, misshapen, flattened) with corresponding skeletal malformations of the skull at doses ≥ 10 mg/kg/day (approximately 0.5 times the human AUC at the recommended dose)."
+  }
+ ],
+ "context_blocks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_reference/label_elacestrant_orserdu_elacestrant_tablet_film_coat_aa66ae5c::23",
+   "title": "ORSERDU (ELACESTRANT) TABLET, FILM COATED [STEMLINE THERAPEUTICS, INC.]",
+   "section": "Nonclinical Toxicology > Carcinogenesis, Mutagenesis, Impairment of Fertility",
+   "source_tier": "clinical_reference",
+   "text": "Carcinogenicity studies have not been conducted with elacestrant.\nElacestrant was not mutagenic in an in vitro bacterial reverse mutation (Ames) assay or clastogenic in either in vitro chromosome aberration assays or an in vivo rat bone marrow micronucleus assay.\nFertility studies with elacestrant in animals have not been conducted. In repeated-dose toxicity studies up to 26 weeks duration in rats and 39 weeks duration in cynomolgus monkeys, adverse reactions were observed in female reproductive organs including atrophy of the vagina, cervix, and uterus and follicular cysts in the ovary at doses ≥ 10 mg/kg/day in rats and cynomolgus monkeys (≥ 0.3 times the human AUC at the recommended dose). Decreased cellularity of Leydig cells and degeneration/atrophy of the seminiferous epithelium in the testis were observed in male rats at a dose of 50 mg/kg/day (approximately 2.6 times the human AUC at the recommended dose)."
+  },
+  {
+   "number": 2,
+   "chunk_id": "clinical_reference/label_elacestrant_orserdu_elacestrant_tablet_film_coat_aa66ae5c::18",
+   "title": "ORSERDU (ELACESTRANT) TABLET, FILM COATED [STEMLINE THERAPEUTICS, INC.]",
+   "section": "Clinical Pharmacology > Pharmacokinetics",
+   "source_tier": "clinical_reference",
+   "text": "The steady-state mean (%CV) maximum concentration (Cmax) of elacestrant is 119 ng/mL (44%) and the area under the concentration-time curve (AUC) is 2,440 ng*h/mL (44%) after administration of the recommended dosage of 345 mg once daily. The Cmax and AUC of elacestrant increase more than proportionally over a dosage range from 43 mg to 862 mg once daily (0.125 to 2.5 times the approved recommended dosage). Steady state is reached by Day 6 and the mean accumulation ratio based on AUC is 2-fold. Absorption\nThe time to achieve peak plasma concentration (tmax) ranges from 1 to 4 hours. The elacestrant oral bioavailability is approximately 10%. Effect of Food\nAdministration of ORSERDU 345 mg with a high-fat meal (800 to 1000 calories, 50% fat) increased Cmax by 42% and AUC by 22% compared to fasted administration. Distribution\nThe estimated apparent volume of distribution is 5,800 L. Plasma protein binding of elacestrant is >99% and independent of concentration. Elimination\nThe elimination half-life of elacestrant is 30 to 50 hours. The estimated mean (% CV) clearance of elacestrant is 186 L/hr (44%) and renal clearance is ≤ 0.14 L/hr. Metabolism\nElacestrant is primarily metabolized by CYP3A4 and to a lesser extent by CYP2A6 and CYP2C9. Excretion"
+  },
+  {
+   "number": 3,
+   "chunk_id": "clinical_trials/lymphoma_intravenous_vegf_trap_in_treating_patients_with_relaps_nct00082823::1",
+   "title": "Intravenous VEGF Trap in Treating Patients With Relapsed or Refractory Advanced Solid Tumors or Non-Hodgkin's Lymphoma (NCT00082823)",
+   "section": "Conditions",
+   "source_tier": "clinical_trials",
+   "text": "The record lists these conditions: Cancer. Registry keywords: recurrent grade 1 follicular lymphoma; stage IV grade 1 follicular lymphoma; recurrent grade 2 follicular lymphoma; stage IV grade 2 follicular lymphoma; recurrent grade 3 follicular lymphoma; stage IV grade 3 follicular lymphoma; recurrent adult diffuse small cleaved cell lymphoma; stage IV adult diffuse small cleaved cell lymphoma; recurrent adult diffuse large cell lymphoma; stage IV adult diffuse large cell lymphoma; recurrent adult diffuse mixed cell lymphoma; stage IV adult diffuse mixed cell lymphoma; recurrent adult immunoblastic large cell lymphoma; stage IV adult immunoblastic large cell lymphoma; recurrent adult Burkitt lymphoma; stage IV adult Burkitt lymphoma; recurrent mantle cell lymphoma; stage IV mantle cell lymphoma; recurrent adult lymphoblastic lymphoma; stage IV adult lymphoblastic lymphoma; unspecified adult solid tumor, protocol specific; recurrent adult soft tissue sarcoma; advanced adult primary liver cancer; recurrent adult primary liver cancer; recurrent cervical cancer; stage IVA cervical cancer; stage IVB cervical cancer; fallopian tube cancer; ovarian sarcoma; recurrent ovarian epithelial cancer; stage IV ovarian epithelial cancer; recurrent endometrial carcinoma; stage IV endometrial carcinoma; recurrent uterine sarcoma; stage IV uterine sarcoma; recurrent ovarian germ cell tumor; stage IV ovarian germ cell tumor; ovarian stromal cancer; recurrent vaginal cancer; stage IVA vaginal cancer; stage IVB vaginal cancer; recurrent prostate cancer; stage IV prostate cancer; recurrent penile cancer; stage IV penile"
+  },
+  {
+   "number": 4,
+   "chunk_id": "clinical_trials/sarcoma_combined_modality_treatment_of_sarcomas_of_the_extremi_nct01985295::2",
+   "title": "Combined Modality Treatment of Sarcomas of the Extremities (NCT01985295)",
+   "section": "Study Summary",
+   "source_tier": "clinical_trials",
+   "text": "In this study, we aim to define the recommended dose of a VEGFR-TKI (pazopanib) in combination with RT pre-operatively given.\n\nStudy design A dose escalation trial of Pazopanib, starting at 400mg daily, orally in combination with the standard 25 x 2Gy preoperative radiotherapy in newly diagnosed extremity sarcoma patients. Dose of pazopanib will be escalated via 600mg to maximally 800mg. Overall treatment time of pazopanib is 40 days.\n\nTreatment plan: Pazopanib Dose level Dose of pazopanib orally, once daily, # patients\n\n1. (starting) 400 mg 3\n2. 600 mg 3\n3. (maximum) 800 mg 3\n\nTreatment plan: radiotherapy RT is given during 5 weeks with a once daily fraction of 2 Gray (50 Gray in 25 daily fractions)\n\nRT planning: The dose planning should be performed by CT based Intensity Modulated RT (IMRT) or 3 Dimensional Conformal RT (3D-RT) according to the local planning protocol of the participating institute.\n\nDose specification: According to the ICRU 50/62."
+  },
+  {
+   "number": 5,
+   "chunk_id": "clinical_reference/label_elacestrant_orserdu_elacestrant_tablet_film_coat_aa66ae5c::12",
+   "title": "ORSERDU (ELACESTRANT) TABLET, FILM COATED [STEMLINE THERAPEUTICS, INC.]",
+   "section": "Use in Specific Populations > Pregnancy",
+   "source_tier": "clinical_reference",
+   "text": "In an embryo-fetal development study in pregnant rats, administration of oral doses of elacestrant up to 30 mg/kg/day during the period of organogenesis resulted in maternal toxicity (reduced body weight gain, low food consumption, red vulvar discharge) and embryo-fetal mortality (increased resorptions, post-implantation loss, and reduced number of live fetuses) at ≥ 3 mg/kg/day (approximately 0.1 times the human AUC at the recommended dose). Additional adverse effects included reduced fetal weight and external malformations of the limbs (hyperflexion, malrotation) and head (domed, misshapen, flattened) with corresponding skeletal malformations of the skull at doses ≥ 10 mg/kg/day (approximately 0.5 times the human AUC at the recommended dose)."
+  }
+ ],
+ "retrieval_trace": {
+  "retrieved": [
+   {
+    "rank": 1,
+    "chunk_id": "clinical_reference/label_elacestrant_orserdu_elacestrant_tablet_film_coat_aa66ae5c::23",
+    "source_tier": "clinical_reference",
+    "title": "ORSERDU (ELACESTRANT) TABLET, FILM COATED [STEMLINE THERAPEUTICS, INC.]",
+    "section": "Nonclinical Toxicology > Carcinogenesis, Mutagenesis, Impairment of Fertility",
+    "method": "hybrid+rerank",
+    "score": 2.381460189819336,
+    "rerank_score": 2.381460189819336
+   },
+   {
+    "rank": 2,
+    "chunk_id": "clinical_reference/label_elacestrant_orserdu_elacestrant_tablet_film_coat_aa66ae5c::12",
+    "source_tier": "clinical_reference",
+    "title": "ORSERDU (ELACESTRANT) TABLET, FILM COATED [STEMLINE THERAPEUTICS, INC.]",
+    "section": "Use in Specific Populations > Pregnancy",
+    "method": "hybrid+rerank",
+    "score": 1.5303651094436646,
+    "rerank_score": 1.5303651094436646
+   },
+   {
+    "rank": 3,
+    "chunk_id": "clinical_reference/label_elacestrant_orserdu_elacestrant_tablet_film_coat_aa66ae5c::18",
+    "source_tier": "clinical_reference",
+    "title": "ORSERDU (ELACESTRANT) TABLET, FILM COATED [STEMLINE THERAPEUTICS, INC.]",
+    "section": "Clinical Pharmacology > Pharmacokinetics",
+    "method": "hybrid+rerank",
+    "score": 1.4301774501800537,
+    "rerank_score": 1.4301774501800537
+   },
+   {
+    "rank": 4,
+    "chunk_id": "clinical_trials/sarcoma_combined_modality_treatment_of_sarcomas_of_the_extremi_nct01985295::2",
+    "source_tier": "clinical_trials",
+    "title": "Combined Modality Treatment of Sarcomas of the Extremities (NCT01985295)",
+    "section": "Study Summary",
+    "method": "hybrid+rerank",
+    "score": -0.055726319551467896,
+    "rerank_score": -0.055726319551467896
+   },
+   {
+    "rank": 5,
+    "chunk_id": "clinical_trials/lymphoma_intravenous_vegf_trap_in_treating_patients_with_relaps_nct00082823::1",
+    "source_tier": "clinical_trials",
+    "title": "Intravenous VEGF Trap in Treating Patients With Relapsed or Refractory Advanced Solid Tumors or Non-Hodgkin's Lymphoma (NCT00082823)",
+    "section": "Conditions",
+    "method": "hybrid+rerank",
+    "score": -0.12688586115837097,
+    "rerank_score": -0.12688586115837097
+   },
+   {
+    "rank": 6,
+    "chunk_id": "clinical_trials/sarcoma_combined_modality_treatment_of_sarcomas_of_the_extremi_nct01985295::3",
+    "source_tier": "clinical_trials",
+    "title": "Combined Modality Treatment of Sarcomas of the Extremities (NCT01985295)",
+    "section": "Interventions",
+    "method": "hybrid+rerank",
+    "score": -0.7470442652702332,
+    "rerank_score": -0.7470442652702332
+   }
+  ],
+  "sections_included": [
+   "clinical_reference",
+   "clinical_trials"
+  ],
+  "tier_scores": {
+   "clinical_reference": 2.381460189819336,
+   "clinical_trials": -0.055726319551467896
+  },
+  "rejected_tiers": {},
+  "gate_score": null
+ },
+ "latency": {
+  "total_s": 10.43,
+  "stages_ms": {
+   "decomposition_ms": 4.8,
+   "retrieval_ms": 1838.2,
+   "generation_ms": 8573.9,
+   "verification_ms": 10.3
+  }
+ },
+ "provider": "gemini",
+ "model": "gemini-flash-lite-latest",
+ "index_version": null,
+ "run_at": "2026-12-15T23:52:19",
+ "llm_calls": 1,
+ "llm_calls_from_cache": 0
+}

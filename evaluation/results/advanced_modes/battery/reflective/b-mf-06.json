@@ -1,0 +1,293 @@
+{
+ "id": "b-mf-06",
+ "group": "multi_factor",
+ "question": "What is described for stage IV colorectal cancer with a KRAS mutation?",
+ "expected_behaviour": "",
+ "ground_truth": {},
+ "answer": "## What the Documentation Says About Stage IV\nThe documentation defines stage IV colon cancer as distant metastatic disease [5], also called metastatic colon cancer [1]. It is further categorized into:\n- Stage IVA: Cancer has spread to one area or organ not near the colon, such as the liver, lung, ovary, or a distant lymph node [1].\n- Stage IVB: Cancer has spread to more than one area or organ not near the colon, such as the liver, lung, ovary, or a distant lymph node [1].\n- Stage IVC: Cancer has spread to the tissue lining the abdominal wall and may have spread to other areas or organs [1].\n\nPDQ lists the following treatment options for stage IV colon cancer, recurrent colon cancer, and liver metastases:\n- Surgical resection of locally recurrent cancer [5].\n- Surgical resection and anastomosis or bypass of obstructing or bleeding primary lesions in selected metastatic cases [5].\n- Resection of liver metastases in selected metastatic patients (noting a 5-year cure rate exceeding 20% for resection of solitary or combination metastases) or ablation in selected patients [5].\n- Resection of isolated pulmonary or ovarian metastases in selected patients [5].\n- Palliative radiation therapy [5].\n- Palliative chemotherapy [5].\n- Targeted therapy [5].\n- Clinical trials comparing various new drugs, chemotherapy regimens, or biological therapies, alone or in combination [5].\n\n## What the Documentation Says About KRAS Mutation\nThe KRAS proto-oncogene is a member of the mammalian Ras gene family, where a single amino acid and nucleotide substitution is responsible for an activating mutation [4]. Somatic KRAS mutations occur at high rates in colorectal cancer, lung cancer, pancreatic cancer, and leukemias [4]. In colorectal cancer, KRAS mutations are more commonly observed in cecal cancers than in colorectal cancers located from the ascending colon to the rectum [6]. The impact of KRAS mutations depends on the order of mutations, often progressing to cancer if occurring after a previous APC mutation, whereas primary KRAS mutations generally lead to a self-limiting hyperplastic or borderline lesion [6]. KRAS mutations occur in 30% to 50% of colorectal cancers [6].\n\nRegarding treatment and response, one open-access study reports that the long-held perception of KRAS as \"undruggable\" has been challenged by allele-specific inhibitors (targeting KRAS p.G12C) and ongoing efforts to combine KRAS inhibitors with EGFR, MEK, or immune-modulating agents, generating a therapeutic landscape where precise RAS genotyping is essential for patient selection and clinical trial design [2]. Wikipedia background notes that as of 2006, KRAS mutation was predictive of a very poor response to cetuximab (Erbitux) and panitumumab (Vectibix) therapy in colorectal cancer [6]. Furthermore, testing for activating mutations in the KRAS gene served as a reliable way to predict lack of response to EGFR-inhibiting drugs, with studies showing that patients whose tumors express the mutated KRAS gene will not respond to cetuximab or panitumumab [6].\n\n## How These Factors Connect\nThe retrieved documentation does not describe these factors in combination.\n\n## Sources\n\n**Oncology concept background (Wikipedia)**\n- [4] KRAS - Clinical significance when mutated\n- [6] KRAS - Clinical significance when mutated > Colorectal cancer\n\n**NCI patient summary (PDQ, or NCI cancer.gov pages where PDQ has none)**\n- [1] Colon Cancer Treatment (PDQ®) - Patient Version - Stages of Colon Cancer > The following stages are used for colon cancer:\n\n**NCI PDQ health professional summary**\n- [5] Colon Cancer Treatment (PDQ®) - Health Professional Version - Treatment of Stage IV and Recurrent Colon Cancer\n\n**Open-access research article (Europe PMC / PMC OA)**\n- [2] Genetic, Epidemiological, Clinical, and Therapeutic Trajectories in Colon and Rectal Cancers - Most Typical Genetic Alterations in Colon Cancer: APC, p53, KRAS, SMAD4\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n\nThese are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.\n",
+ "generated": true,
+ "error": null,
+ "refusal_path": "none",
+ "refused_by": "none",
+ "gate_score": null,
+ "verification_outcome": "skipped_no_quota",
+ "verification": {
+  "sentences": 32,
+  "cited_sentences": 25,
+  "findings": 4,
+  "blocking": 4,
+  "unsupported_sentences": 3,
+  "by_check": {
+   "scope": 4
+  },
+  "example_sentences": 0,
+  "example_findings": 0,
+  "off_topic_sources": 3,
+  "support_min": 0.7428571428571429,
+  "support_mean": 0.9183250596022334
+ },
+ "withheld_draft": "",
+ "factor_coverage": null,
+ "disclaimers": {
+  "required_for_context_tiers": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+   "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence."
+  ],
+  "added_by_code": [
+   "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence."
+  ],
+  "occurrences": {
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1,
+   "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.": 1
+  }
+ },
+ "citations": {
+  "cited_block_numbers": [
+   1,
+   2,
+   4,
+   5,
+   6
+  ],
+  "is_clean": true
+ },
+ "cited_chunks": [
+  {
+   "number": 1,
+   "chunk_id": "patient_facing/pdq_colorectal_colon_treatment::11",
+   "title": "Colon Cancer Treatment (PDQ®) - Patient Version",
+   "section": "Stages of Colon Cancer > The following stages are used for colon cancer:",
+   "source_tier": "patient_facing",
+   "text": "- Stage IVA: Cancer has spread to one area or organ that is not near the colon, such as the liver, lung, ovary, or a distant lymph node.\n- Stage IVB: Cancer has spread to more than one area or organ that is not near the colon, such as the liver, lung, ovary, or a distant lymph node.\n- Stage IVC: Cancer has spread to the tissue that lines the wall of the abdomen and may have spread to other areas or organs.\n\nStage IV colon cancer is also called metastatic colon cancer. Metastatic cancer happens when cancer cells travel through the lymphatic system or blood and form tumors in other parts of the body. The metastatic tumor is the same type of cancer as the primary tumor. For example, if colon cancer spreads to the liver, the cancer cells in the liver are actually colon cancer cells. The disease is called metastatic colon cancer, not liver cancer. Learn more in Metastatic Cancer: When Cancer Spreads."
+  },
+  {
+   "number": 2,
+   "chunk_id": "research_literature/colorectal_genetic_epidemiological_clinical_and_therapeutic_tra_pmc12610151::13",
+   "title": "Genetic, Epidemiological, Clinical, and Therapeutic Trajectories in Colon and Rectal Cancers",
+   "section": "Most Typical Genetic Alterations in Colon Cancer: APC, p53, KRAS, SMAD4",
+   "source_tier": "research_literature",
+   "text": "Finally, the long-held perception of KRAS as “undruggable” has been challenged by the development of allele-specific inhibitors (most notably targeting KRAS p.G12C) and by ongoing efforts to exploit downstream dependencies or combine KRAS inhibitors with EGFR, MEK, or immune-modulating agents. These advances have generated a rapidly evolving therapeutic landscape in which precise RAS genotyping—including codon- and allele-level annotation—has become essential for patient selection and clinical trial design"
+  },
+  {
+   "number": 4,
+   "chunk_id": "wikipedia_general/kras::3",
+   "title": "KRAS",
+   "section": "Clinical significance when mutated",
+   "source_tier": "wikipedia_general",
+   "text": "This proto-oncogene is a Kirsten ras oncogene homolog from the mammalian Ras gene family. A single amino acid substitution, and in particular a single nucleotide substitution, is responsible for an activating mutation. The transforming protein that results is implicated in various malignancies, including lung adenocarcinoma, mucinous adenoma, ductal carcinoma of the pancreas and colorectal cancer.\n\nSeveral germline KRAS mutations have been found to be associated with Noonan syndrome and cardio-facio-cutaneous syndrome. Somatic KRAS mutations are found at high rates in leukemias, colorectal cancer, pancreatic cancer and lung cancer."
+  },
+  {
+   "number": 5,
+   "chunk_id": "clinical_reference/colon_cancer::62",
+   "title": "Colon Cancer Treatment (PDQ®) - Health Professional Version",
+   "section": "Treatment of Stage IV and Recurrent Colon Cancer",
+   "source_tier": "clinical_reference",
+   "text": "Stage IV colon cancer denotes distant metastatic disease. Treatment of recurrent colon cancer depends on the sites of recurrent disease demonstrable by physical examination and/or radiographic studies. In addition to standard radiographic procedures, radioimmunoscintography may add clinical information that may affect management. Such approaches have not led to improvements in long-term outcome measures such as survival.\n\nTreatment options for stage IV colon cancer, recurrent colon cancer, and liver metastases include:\n\n- Surgical resection of locally recurrent cancer.\n- Surgical resection and anastomosis or bypass of obstructing or bleeding primary lesions in selected metastatic cases.\n- Resection of liver metastases in selected metastatic patients (5-year cure rate for resection of solitary or combination metastases exceeds 20%) or ablation in selected patients.\n- Resection of isolated pulmonary or ovarian metastases in selected patients.\n- Palliative radiation therapy.\n- Palliative chemotherapy.\n- Targeted therapy.\n- Clinical trials comparing various new drugs, chemotherapy regimens, or biological therapies, alone or in combination."
+  },
+  {
+   "number": 6,
+   "chunk_id": "wikipedia_general/kras::4",
+   "title": "KRAS",
+   "section": "Clinical significance when mutated > Colorectal cancer",
+   "source_tier": "wikipedia_general",
+   "text": "The impact of KRAS mutations is heavily dependent on the order of mutations. Primary KRAS mutations generally lead to a self-limiting hyperplastic or borderline lesion, but if they occur after a previous APC mutation it often progresses to cancer. KRAS mutations are more commonly observed in cecal cancers than colorectal cancers located in any other places from ascending colon to rectum.\n\nAs of 2006, KRAS mutation was predictive of a very poor response to panitumumab (Vectibix) and cetuximab (Erbitux) therapy in colorectal cancer.\n\nAs of 2008, the most reliable way to predict whether a colorectal cancer patient will respond to one of the EGFR-inhibiting drugs was to test for certain \"activating\" mutations in the gene that encodes KRAS, which occurs in 30%–50% of colorectal cancers. Studies show patients whose tumors express the mutated version of the KRAS gene will not respond to cetuximab or panitumumab."
+  }
+ ],
+ "context_blocks": [
+  {
+   "number": 1,
+   "chunk_id": "patient_facing/pdq_colorectal_colon_treatment::11",
+   "title": "Colon Cancer Treatment (PDQ®) - Patient Version",
+   "section": "Stages of Colon Cancer > The following stages are used for colon cancer:",
+   "source_tier": "patient_facing",
+   "text": "- Stage IVA: Cancer has spread to one area or organ that is not near the colon, such as the liver, lung, ovary, or a distant lymph node.\n- Stage IVB: Cancer has spread to more than one area or organ that is not near the colon, such as the liver, lung, ovary, or a distant lymph node.\n- Stage IVC: Cancer has spread to the tissue that lines the wall of the abdomen and may have spread to other areas or organs.\n\nStage IV colon cancer is also called metastatic colon cancer. Metastatic cancer happens when cancer cells travel through the lymphatic system or blood and form tumors in other parts of the body. The metastatic tumor is the same type of cancer as the primary tumor. For example, if colon cancer spreads to the liver, the cancer cells in the liver are actually colon cancer cells. The disease is called metastatic colon cancer, not liver cancer. Learn more in Metastatic Cancer: When Cancer Spreads."
+  },
+  {
+   "number": 2,
+   "chunk_id": "research_literature/colorectal_genetic_epidemiological_clinical_and_therapeutic_tra_pmc12610151::13",
+   "title": "Genetic, Epidemiological, Clinical, and Therapeutic Trajectories in Colon and Rectal Cancers",
+   "section": "Most Typical Genetic Alterations in Colon Cancer: APC, p53, KRAS, SMAD4",
+   "source_tier": "research_literature",
+   "text": "Finally, the long-held perception of KRAS as “undruggable” has been challenged by the development of allele-specific inhibitors (most notably targeting KRAS p.G12C) and by ongoing efforts to exploit downstream dependencies or combine KRAS inhibitors with EGFR, MEK, or immune-modulating agents. These advances have generated a rapidly evolving therapeutic landscape in which precise RAS genotyping—including codon- and allele-level annotation—has become essential for patient selection and clinical trial design"
+  },
+  {
+   "number": 3,
+   "chunk_id": "research_literature/lung_mechanisms_and_current_advances_in_treating_kras_mut_pmc12529572::4",
+   "title": "Mechanisms and current advances in treating KRAS-mutated lung cancer",
+   "section": "KRAS mutation subtypes and clinical characteristics",
+   "source_tier": "research_literature",
+   "text": "Oncogenic KRAS mutation subtypes are primarily classified based on the type of nucleotide substitutions: transversion mutations (G→T or G→C), such as G12C, G12V, G12A, and G12R, and transition mutations (G→A), such as G12D, G12S, and G13D. Over 80% of the KRAS mutations occur at codon 12, where the glycine amino acid is substituted, most commonly by cysteine (G12C), followed by valine (G12V) and aspartic acid (G12D). The distribution of these mutation subtypes also varies significantly across different cancer types, reflecting the complex and heterogeneous nature of KRAS-driven cancers. KRAS glycine-to-cysteine (G12C) mutation accounts for approximately 13% of all lung adenocarcinoma patients, while KRAS glycine-to-aspartic acid (G12D) mutation is found in 4% of lung adenocarcinoma patients."
+  },
+  {
+   "number": 4,
+   "chunk_id": "wikipedia_general/kras::3",
+   "title": "KRAS",
+   "section": "Clinical significance when mutated",
+   "source_tier": "wikipedia_general",
+   "text": "This proto-oncogene is a Kirsten ras oncogene homolog from the mammalian Ras gene family. A single amino acid substitution, and in particular a single nucleotide substitution, is responsible for an activating mutation. The transforming protein that results is implicated in various malignancies, including lung adenocarcinoma, mucinous adenoma, ductal carcinoma of the pancreas and colorectal cancer.\n\nSeveral germline KRAS mutations have been found to be associated with Noonan syndrome and cardio-facio-cutaneous syndrome. Somatic KRAS mutations are found at high rates in leukemias, colorectal cancer, pancreatic cancer and lung cancer."
+  },
+  {
+   "number": 5,
+   "chunk_id": "clinical_reference/colon_cancer::62",
+   "title": "Colon Cancer Treatment (PDQ®) - Health Professional Version",
+   "section": "Treatment of Stage IV and Recurrent Colon Cancer",
+   "source_tier": "clinical_reference",
+   "text": "Stage IV colon cancer denotes distant metastatic disease. Treatment of recurrent colon cancer depends on the sites of recurrent disease demonstrable by physical examination and/or radiographic studies. In addition to standard radiographic procedures, radioimmunoscintography may add clinical information that may affect management. Such approaches have not led to improvements in long-term outcome measures such as survival.\n\nTreatment options for stage IV colon cancer, recurrent colon cancer, and liver metastases include:\n\n- Surgical resection of locally recurrent cancer.\n- Surgical resection and anastomosis or bypass of obstructing or bleeding primary lesions in selected metastatic cases.\n- Resection of liver metastases in selected metastatic patients (5-year cure rate for resection of solitary or combination metastases exceeds 20%) or ablation in selected patients.\n- Resection of isolated pulmonary or ovarian metastases in selected patients.\n- Palliative radiation therapy.\n- Palliative chemotherapy.\n- Targeted therapy.\n- Clinical trials comparing various new drugs, chemotherapy regimens, or biological therapies, alone or in combination."
+  },
+  {
+   "number": 6,
+   "chunk_id": "wikipedia_general/kras::4",
+   "title": "KRAS",
+   "section": "Clinical significance when mutated > Colorectal cancer",
+   "source_tier": "wikipedia_general",
+   "text": "The impact of KRAS mutations is heavily dependent on the order of mutations. Primary KRAS mutations generally lead to a self-limiting hyperplastic or borderline lesion, but if they occur after a previous APC mutation it often progresses to cancer. KRAS mutations are more commonly observed in cecal cancers than colorectal cancers located in any other places from ascending colon to rectum.\n\nAs of 2006, KRAS mutation was predictive of a very poor response to panitumumab (Vectibix) and cetuximab (Erbitux) therapy in colorectal cancer.\n\nAs of 2008, the most reliable way to predict whether a colorectal cancer patient will respond to one of the EGFR-inhibiting drugs was to test for certain \"activating\" mutations in the gene that encodes KRAS, which occurs in 30%–50% of colorectal cancers. Studies show patients whose tumors express the mutated version of the KRAS gene will not respond to cetuximab or panitumumab."
+  }
+ ],
+ "retrieval_trace": {
+  "retrieved": [
+   {
+    "rank": 1,
+    "chunk_id": "patient_facing/pdq_colorectal_colon_treatment::11",
+    "source_tier": "patient_facing",
+    "title": "Colon Cancer Treatment (PDQ®) - Patient Version",
+    "section": "Stages of Colon Cancer > The following stages are used for colon cancer:",
+    "method": "hybrid+rerank",
+    "score": 7.155393600463867,
+    "rerank_score": 7.155393600463867
+   },
+   {
+    "rank": 2,
+    "chunk_id": "wikipedia_general/kras::4",
+    "source_tier": "wikipedia_general",
+    "title": "KRAS",
+    "section": "Clinical significance when mutated > Colorectal cancer",
+    "method": "hybrid+rerank",
+    "score": 6.096542835235596,
+    "rerank_score": 6.096542835235596
+   },
+   {
+    "rank": 3,
+    "chunk_id": "patient_facing/colon_cancer::11",
+    "source_tier": "patient_facing",
+    "title": "Colon Cancer Treatment (PDQ®) - Patient Version",
+    "section": "Stages of Colon Cancer > The following stages are used for colon cancer:",
+    "method": "hybrid+rerank",
+    "score": 7.155393600463867,
+    "rerank_score": 7.155393600463867
+   },
+   {
+    "rank": 4,
+    "chunk_id": "research_literature/colorectal_genetic_epidemiological_clinical_and_therapeutic_tra_pmc12610151::13",
+    "source_tier": "research_literature",
+    "title": "Genetic, Epidemiological, Clinical, and Therapeutic Trajectories in Colon and Rectal Cancers",
+    "section": "Most Typical Genetic Alterations in Colon Cancer: APC, p53, KRAS, SMAD4",
+    "method": "hybrid+rerank",
+    "score": 4.872859001159668,
+    "rerank_score": 4.872859001159668
+   },
+   {
+    "rank": 5,
+    "chunk_id": "clinical_reference/colon_cancer::62",
+    "source_tier": "clinical_reference",
+    "title": "Colon Cancer Treatment (PDQ®) - Health Professional Version",
+    "section": "Treatment of Stage IV and Recurrent Colon Cancer",
+    "method": "hybrid+rerank",
+    "score": 6.245732307434082,
+    "rerank_score": 6.245732307434082
+   },
+   {
+    "rank": 6,
+    "chunk_id": "research_literature/lung_mechanisms_and_current_advances_in_treating_kras_mut_pmc12529572::4",
+    "source_tier": "research_literature",
+    "title": "Mechanisms and current advances in treating KRAS-mutated lung cancer",
+    "section": "KRAS mutation subtypes and clinical characteristics",
+    "method": "hybrid+rerank",
+    "score": 4.840127468109131,
+    "rerank_score": 4.840127468109131
+   },
+   {
+    "rank": 7,
+    "chunk_id": "clinical_reference/pdq_colorectal_colon_treatment::62",
+    "source_tier": "clinical_reference",
+    "title": "Colon Cancer Treatment (PDQ®) - Health Professional Version",
+    "section": "Treatment of Stage IV and Recurrent Colon Cancer",
+    "method": "hybrid+rerank",
+    "score": 6.245732307434082,
+    "rerank_score": 6.245732307434082
+   },
+   {
+    "rank": 8,
+    "chunk_id": "wikipedia_general/kras::3",
+    "source_tier": "wikipedia_general",
+    "title": "KRAS",
+    "section": "Clinical significance when mutated",
+    "method": "hybrid+rerank",
+    "score": 4.712203025817871,
+    "rerank_score": 4.712203025817871
+   }
+  ],
+  "sections_included": [
+   "wikipedia_general",
+   "patient_facing",
+   "clinical_reference",
+   "research_literature"
+  ],
+  "tier_scores": {
+   "patient_facing": 7.155393600463867,
+   "clinical_reference": 6.245732307434082,
+   "clinical_trials": 4.302831649780273,
+   "research_literature": 4.872859001159668,
+   "wikipedia_general": 6.096542835235596
+  },
+  "rejected_tiers": {},
+  "gate_score": null
+ },
+ "latency": {
+  "total_s": 2.62,
+  "stages_ms": {
+   "decomposition_ms": 0.3,
+   "retrieval_ms": 2557.1,
+   "sub_questions": 2.0,
+   "generation_ms": 0.7,
+   "correction_ms": 46.8
+  }
+ },
+ "provider": "gemini",
+ "model": "gemini-flash-lite-latest",
+ "index_version": null,
+ "run_at": "2026-12-14T21:50:16",
+ "orchestrator": {
+  "mode": "reflective",
+  "route": null,
+  "rule": null,
+  "grades": [],
+  "rewrites": [],
+  "steps": [],
+  "reflection": [
+   {
+    "section": "What the Documentation Says About Stage IV",
+    "relevant": "2/2",
+    "supported": "skipped_no_quota",
+    "useful": false
+   },
+   {
+    "section": "What the Documentation Says About KRAS Mutation",
+    "relevant": "3/3",
+    "supported": "skipped_no_quota",
+    "useful": true
+   },
+   {
+    "section": "How These Factors Connect",
+    "relevant": "0/0",
+    "supported": "skipped_no_quota",
+    "useful": false
+   }
+  ],
+  "llm_calls": 1,
+  "llm_calls_from_cache": 1,
+  "refused_before_model": false
+ },
+ "llm_calls": 1,
+ "llm_calls_from_cache": 1,
+ "latency_s": 9.09
+}

@@ -1,0 +1,302 @@
+{
+ "id": "b-mf-01",
+ "group": "multi_factor",
+ "question": "What do the documents describe for stage II non-small cell lung cancer after surgery?",
+ "expected_behaviour": "",
+ "ground_truth": {},
+ "answer": "This answer could not be verified against the source documents, so the generated text has been withheld. The retrieved passages are shown below with their citations, so the documents can be read directly. This is not medical advice.\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\nThese are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.\n",
+ "generated": false,
+ "error": "verification_withheld",
+ "refusal_path": "none",
+ "refused_by": "none",
+ "gate_score": null,
+ "verification_outcome": "withheld",
+ "verification": {
+  "sentences": 13,
+  "cited_sentences": 7,
+  "findings": 1,
+  "blocking": 1,
+  "unsupported_sentences": 1,
+  "by_check": {
+   "entity": 1
+  },
+  "example_sentences": 0,
+  "example_findings": 0,
+  "off_topic_sources": 0,
+  "support_min": 0.5,
+  "support_mean": 0.7796703296703297
+ },
+ "withheld_draft": "## What the Documentation Says About Stage II\nThe documentation describes cancer stage as defining the extent of cancer in the body, such as tumor size and the extent of spread [1]. Non-small cell lung cancer staging usually uses the TNM staging system, resulting in assigned stages including stage II [1]. ClinicalTrials.gov registry records list stage II non-small cell lung cancer as a condition for study [2]. Treatment options for stage IIA and stage IIB non-small cell lung cancer may include surgery (such as wedge resection, segmental resection, sleeve resection, lobectomy, or pneumonectomy), surgery followed by chemotherapy, surgery followed by targeted therapy, surgery followed by chemotherapy and immunotherapy, surgery followed by immunotherapy, surgery followed by radiation therapy, chemotherapy followed by surgery, immunotherapy and chemotherapy followed by surgery, immunotherapy and chemotherapy followed by surgery and more immunotherapy, and external radiation therapy for people who cannot have surgery [3].\n\n## What the Documentation Says About Prior Surgery\nThe retrieved documentation does not address Prior Surgery.\n\n## How These Factors Connect\nThe retrieved documentation does not describe these factors in combination.\n\n## Sources\n\n**NCI patient summary (PDQ, or NCI cancer.gov pages where PDQ has none)**\n- [1] Non-Small Cell Lung Cancer Treatment (PDQ®) - Patient Version - Stages of Non-Small Cell Lung Cancer\n- [3] Non-Small Cell Lung Cancer Treatment (PDQ®) - Patient Version - Treatment of Stage II Non-Small Cell Lung Cancer\n\n**ClinicalTrials.gov study registry record**\n- [2] Biomarkers in Predicting Response in Patients With Early-Stage Non-Small Cell Lung Cancer Previously Treated With Adjuvant Chemotherapy (NCT01294280) - Conditions\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n\nThese are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.\n",
+ "factor_coverage": null,
+ "disclaimers": {
+  "required_for_context_tiers": [
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.",
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to."
+  ],
+  "added_by_code": [
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial."
+  ],
+  "occurrences": {
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.": 1,
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1
+  }
+ },
+ "citations": {
+  "cited_block_numbers": [],
+  "is_clean": null
+ },
+ "cited_chunks": [],
+ "context_blocks": [
+  {
+   "number": 1,
+   "chunk_id": "patient_facing/non_small_cell_lung_cancer::7",
+   "title": "Non-Small Cell Lung Cancer Treatment (PDQ®) - Patient Version",
+   "section": "Stages of Non-Small Cell Lung Cancer",
+   "source_tier": "patient_facing",
+   "text": "Cancer stage describes the extent of cancer in the body, such as the size of the tumor, whether it has spread, and how far it has spread from where it first formed. It is important to know the stage of non-small cell lung cancer to plan the best treatment.\n\nThere are several staging systems for cancer that describe the extent of the cancer. Non-small cell lung cancer staging usually uses the TNM staging system. The cancer may be described by this staging system in your pathology report. Based on the TNM results, a stage (I, II, III, or IV, also written as 1, 2, 3, or 4) is assigned to your cancer. When talking to you about your diagnosis, your doctor may describe the cancer as one of these stages.\n\nLearn about tests to stage non-small lung cell cancer. Learn more about Cancer Staging."
+  },
+  {
+   "number": 2,
+   "chunk_id": "clinical_trials/lung_biomarkers_in_predicting_response_in_patients_with_ear_nct01294280::1",
+   "title": "Biomarkers in Predicting Response in Patients With Early-Stage Non-Small Cell Lung Cancer Previously Treated With Adjuvant Chemotherapy (NCT01294280)",
+   "section": "Conditions",
+   "source_tier": "clinical_trials",
+   "text": "The record lists these conditions: Lung Cancer. Registry keywords: Stage I Non-Small Cell Lung Cancer; Stage II Non-Small Cell Lung Cancer."
+  },
+  {
+   "number": 3,
+   "chunk_id": "patient_facing/non_small_cell_lung_cancer::18",
+   "title": "Non-Small Cell Lung Cancer Treatment (PDQ®) - Patient Version",
+   "section": "Treatment of Stage II Non-Small Cell Lung Cancer",
+   "source_tier": "patient_facing",
+   "text": "Treatment of stage IIA non-small cell lung cancer and stage IIB non-small cell lung cancer may include:\n\n- surgery (wedge resection, segmental resection, sleeve resection, lobectomy, or pneumonectomy)\n- surgery followed by chemotherapy\n- surgery followed by targeted therapy\n- surgery followed by chemotherapy and immunotherapy\n- surgery followed by immunotherapy\n- surgery followed by radiation therapy\n- chemotherapy followed by surgery\n- immunotherapy and chemotherapy followed by surgery\n- immunotherapy and chemotherapy followed by surgery and more immunotherapy\n- external radiation therapy for people who cannot have surgery"
+  }
+ ],
+ "retrieval_trace": {
+  "retrieved": [
+   {
+    "rank": 1,
+    "chunk_id": "patient_facing/non_small_cell_lung_cancer::7",
+    "source_tier": "patient_facing",
+    "title": "Non-Small Cell Lung Cancer Treatment (PDQ®) - Patient Version",
+    "section": "Stages of Non-Small Cell Lung Cancer",
+    "method": "hybrid+rerank",
+    "score": 5.073046684265137,
+    "rerank_score": 5.073046684265137
+   },
+   {
+    "rank": 2,
+    "chunk_id": "patient_facing/pdq_lung_non_small_cell_lung_treatment::7",
+    "source_tier": "patient_facing",
+    "title": "Non-Small Cell Lung Cancer Treatment (PDQ®) - Patient Version",
+    "section": "Stages of Non-Small Cell Lung Cancer",
+    "method": "hybrid+rerank",
+    "score": 5.073046684265137,
+    "rerank_score": 5.073046684265137
+   },
+   {
+    "rank": 3,
+    "chunk_id": "patient_facing/non_small_cell_lung_cancer::18",
+    "source_tier": "patient_facing",
+    "title": "Non-Small Cell Lung Cancer Treatment (PDQ®) - Patient Version",
+    "section": "Treatment of Stage II Non-Small Cell Lung Cancer",
+    "method": "hybrid+rerank",
+    "score": 5.035647392272949,
+    "rerank_score": 5.035647392272949
+   },
+   {
+    "rank": 4,
+    "chunk_id": "clinical_trials/lung_biomarkers_in_predicting_response_in_patients_with_ear_nct01294280::1",
+    "source_tier": "clinical_trials",
+    "title": "Biomarkers in Predicting Response in Patients With Early-Stage Non-Small Cell Lung Cancer Previously Treated With Adjuvant Chemotherapy (NCT01294280)",
+    "section": "Conditions",
+    "method": "hybrid+rerank",
+    "score": 2.1233057975769043,
+    "rerank_score": 2.1233057975769043
+   }
+  ],
+  "sections_included": [
+   "patient_facing",
+   "clinical_trials"
+  ],
+  "tier_scores": {
+   "patient_facing": 5.073046684265137,
+   "clinical_trials": 2.1233057975769043,
+   "research_literature": 2.0585055351257324,
+   "clinical_reference": 1.2550137042999268
+  },
+  "rejected_tiers": {},
+  "gate_score": null
+ },
+ "latency": {
+  "total_s": 19.02,
+  "stages_ms": {
+   "decomposition_ms": 0.2,
+   "retrieval_ms": 0.1,
+   "sub_questions": 2.0,
+   "generation_ms": 11405.8,
+   "verification_ms": 6551.3
+  }
+ },
+ "provider": "gemini",
+ "model": "gemini-flash-lite-latest",
+ "index_version": null,
+ "run_at": "2026-12-14T21:45:02",
+ "orchestrator": {
+  "mode": "agentic",
+  "route": "multi_factor",
+  "rule": "two or more clinical factors",
+  "grades": [
+   {
+    "query": "What do the documents describe for stage II non-small cell lung cancer after surgery?",
+    "chunk_id": "patient_facing/non_small_cell_lung_cancer::7",
+    "grade": "CORRECT",
+    "score": 5.073
+   },
+   {
+    "query": "What do the documents describe for stage II non-small cell lung cancer after surgery?",
+    "chunk_id": "patient_facing/pdq_lung_non_small_cell_lung_treatment::7",
+    "grade": "CORRECT",
+    "score": 5.073
+   },
+   {
+    "query": "What do the documents describe for stage II non-small cell lung cancer after surgery?",
+    "chunk_id": "patient_facing/non_small_cell_lung_cancer::18",
+    "grade": "CORRECT",
+    "score": 5.036
+   },
+   {
+    "query": "What do the documents describe for stage II non-small cell lung cancer after surgery?",
+    "chunk_id": "patient_facing/pdq_lung_non_small_cell_lung_treatment::18",
+    "grade": "CORRECT",
+    "score": 5.036
+   },
+   {
+    "query": "What do the documents describe for stage II non-small cell lung cancer after surgery?",
+    "chunk_id": "patient_facing/pdq_lung_non_small_cell_lung_treatment::9",
+    "grade": "CORRECT",
+    "score": 3.576
+   },
+   {
+    "query": "What do the documents describe for stage II non-small cell lung cancer after surgery?",
+    "chunk_id": "patient_facing/pdq_lung_non_small_cell_lung_treatment::8",
+    "grade": "CORRECT",
+    "score": 3.542
+   },
+   {
+    "query": "What do the documents describe for stage II non-small cell lung cancer after surgery?",
+    "chunk_id": "patient_facing/non_small_cell_lung_cancer::8",
+    "grade": "CORRECT",
+    "score": 3.542
+   },
+   {
+    "query": "What do the documents describe for stage II non-small cell lung cancer after surgery?",
+    "chunk_id": "patient_facing/non_small_cell_lung_cancer::17",
+    "grade": "CORRECT",
+    "score": 3.241
+   },
+   {
+    "query": "What do the documents describe for stage II non-small cell lung cancer after surgery?",
+    "chunk_id": "patient_facing/pdq_lung_non_small_cell_lung_treatment::17",
+    "grade": "CORRECT",
+    "score": 3.241
+   },
+   {
+    "query": "What do the documents describe for stage II non-small cell lung cancer after surgery?",
+    "chunk_id": "clinical_trials/lung_biomarkers_in_predicting_response_in_patients_with_ear_nct01294280::1",
+    "grade": "CORRECT",
+    "score": 2.123
+   },
+   {
+    "query": "What do the documents describe for stage II non-small cell lung cancer after surgery?",
+    "chunk_id": "research_literature/lung_brain_metastasis_after_curative_resection_of_non_sma_pmc12900982::7",
+    "grade": "CORRECT",
+    "score": 2.059
+   },
+   {
+    "query": "What do the documents describe for stage II non-small cell lung cancer after surgery?",
+    "chunk_id": "clinical_trials/lung_does_intense_regimented_surveillance_improve_the_rates_nct02149576::5",
+    "grade": "CORRECT",
+    "score": 1.313
+   },
+   {
+    "query": "What do the documents describe for stage II non-small cell lung cancer after surgery?",
+    "chunk_id": "clinical_reference/pdq_lung_non_small_cell_lung_treatment::41",
+    "grade": "CORRECT",
+    "score": 1.255
+   },
+   {
+    "query": "What do the documents describe for stage II non-small cell lung cancer after surgery?",
+    "chunk_id": "clinical_reference/non_small_cell_lung_cancer::41",
+    "grade": "CORRECT",
+    "score": 1.255
+   },
+   {
+    "query": "What do the documents describe for stage II non-small cell lung cancer after surgery?",
+    "chunk_id": "clinical_reference/pdq_lung_non_small_cell_lung_treatment::15",
+    "grade": "CORRECT",
+    "score": 1.246
+   },
+   {
+    "query": "What do the documents describe for stage II non-small cell lung cancer after surgery?",
+    "chunk_id": "clinical_reference/non_small_cell_lung_cancer::15",
+    "grade": "CORRECT",
+    "score": 1.246
+   },
+   {
+    "query": "What do the documents describe for stage II non-small cell lung cancer after surgery?",
+    "chunk_id": "clinical_trials/lung_umcc_003_cancer_related_protein_biomarkers_in_blood_an_nct00900094::1",
+    "grade": "CORRECT",
+    "score": -1.203
+   },
+   {
+    "query": "What do the documents describe for stage II non-small cell lung cancer after surgery?",
+    "chunk_id": "clinical_trials/lung_clinical_study_on_the_prevention_and_treatment_of_post_nct06381960::10",
+    "grade": "INCORRECT",
+    "score": -6.285
+   }
+  ],
+  "rewrites": [],
+  "steps": [
+   {
+    "action": "search",
+    "args": {
+     "tier": "all",
+     "query": "What do the documents describe for stage II non-small cell lung cancer after surgery?"
+    },
+    "reason": "first search",
+    "observation": "18 chunks: 17 CORRECT, 0 AMBIGUOUS, 1 INCORRECT"
+   },
+   {
+    "action": "read_section",
+    "args": {
+     "doc_id": "patient_facing/non_small_cell_lung_cancer",
+     "section": "Stages of Non-Small Cell Lung Cancer"
+    },
+    "reason": "read the whole section of the best chunk",
+    "observation": "0 more chunks of the section"
+   },
+   {
+    "action": "finish",
+    "args": {
+     "verdict": "answer"
+    },
+    "reason": "evidence collected",
+    "observation": "answer"
+   },
+   {
+    "action": "verify",
+    "args": {},
+    "reason": "the pipeline's own verifier, inside finish",
+    "observation": "withheld"
+   }
+  ],
+  "reflection": [],
+  "llm_calls": 2,
+  "llm_calls_from_cache": 0,
+  "refused_before_model": false
+ },
+ "llm_calls": 2,
+ "llm_calls_from_cache": 0,
+ "latency_s": 19.02
+}

@@ -19,7 +19,7 @@ from the same code the terminal demo runs.
 **Scale (default oncology corpus):** 4,170 documents across 5 tiers → 81,329 chunks (v1.2.1), 9,484,018 indexed words ·
 16 cancer types, largest 11.4% of the corpus ·
 24-question regression sweep · 150+ chunk-grounded, 22 unanswerable and 10
-multi-factor evaluation questions · 1,344 unit tests (plus 174 integration). Every document is
+multi-factor evaluation questions · 1,451 unit tests (plus 174 integration). Every document is
 about cancer; nothing else is indexed. Every document is real published text
 with its source URL and licence recorded. Numbers: [`SCALE_REPORT.md`](evaluation/results/SCALE_REPORT.md).
 
@@ -243,6 +243,13 @@ independent expert review.
 ```
                               user question
                                     |
+          ORCHESTRATOR  (rag/orchestrator/) - OPT-IN, see "Advanced modes"
+          classic (default): passes straight through, unchanged
+          adaptive / corrective / full / agentic (experimental): may refuse
+            out-of-scope questions, grade and filter the retrieved chunks,
+            rewrite the query once, or run the self-correction loop
+          it never changes the prompts, gates, verifier or closing notices
+                                    |
                   QUERY DECOMPOSITION  (src/decomposition.py,
                                         src/clinical_factors.py)
                   deterministic regex rules - NOT an agent
@@ -359,6 +366,48 @@ prose. A missing key is a degraded mode, never a crash.
 
 ---
 
+## 3b. Advanced modes (experimental, opt-in)
+
+`--mode adaptive|corrective|full|agentic` on the CLI, `mode` in the API, a **Mode** selector in the dashboard. The default, `classic`, is the shipped pipeline, unchanged.
+
+**No mode beat classic.** One reader, who also built them; 95% intervals overlap everywhere.
+
+| Arm | Held-out passed | Seen battery passed |
+|---|---:|---:|
+| `classic` | 56/69 | 43/62 |
+| `adaptive` | 52/69 | 42/62 |
+| `corrective` | 55/69 | 43/62 |
+| `reflective` (ablation only) | 57/69 | 40/62 |
+| `full` | 53/69 | 39/62 |
+| `agentic` | 49/69 | 44/62 |
+
+- `adaptive`, `full`: the router wrongly refuses some real cancer questions (11 of 132; 32/40 correct on pre-labelled routes).
+- `corrective`: same quality; refuses most absent-subject questions before any model call.
+- `full` (and the ablation `reflective`): the existing correction loop could show unverified text and cite an unshown block; these modes now withhold both. The v1.3 Self-correct toggle does not withhold them; the dashboard now labels them **Unverified draft** (the API and CLI return the text with its outcome field).
+- `agentic`: a fixed four-step policy, not a reasoning agent.
+
+Full results, STOP conditions and deviations: [`ADVANCED_MODES_REPORT.md`](evaluation/results/ADVANCED_MODES_REPORT.md).
+
+## 3c. Model providers, usage and results (feat/genai-upgrade)
+
+**Gemini is the default and the only recommended model.** A local model (`qwen2.5:3b` through Ollama) is **not recommended** (a documented negative result) and is **off by default**: the CLI accepts `--provider ollama` only with `--allow-experimental`, and the server refuses it (403) and the dashboard does not offer it unless started with `ALLOW_EXPERIMENTAL=1`. Nothing ever falls back to it.
+
+| | Gemini | Local `qwen2.5:3b` |
+|---|---:|---:|
+| Held-out set, passed (69 common questions) | 56/69 | 29/69 |
+| Seen battery, passed (62 common questions) | 43/62 | 24/62 |
+| Format failures, held-out / battery | 0/69, 0/62 | 15/69, 11/62 |
+
+The Gemini arm is an earlier, already seen run; one reader judged. **The case that matters, b-mf-06:** the source says *"Primary KRAS mutations generally lead to a self-limiting hyperplastic or borderline lesion, but if they occur after a previous APC mutation it often progresses to cancer."* The local model wrote that KRAS mutation is associated with *"a self-limiting hyperplastic or borderline lesion if it occurs after a previous APC mutation"*, the opposite, and the verifier passed it: it checks names, numbers and entities, not meaning. Full table and every failure: [`PROVIDER_COMPARISON.md`](evaluation/results/PROVIDER_COMPARISON.md).
+
+- **`verified` and `unverified_reason`.** Every API response says whether its model text may be read as checked (`verified: false` when the checks did not pass, verification was off, or the text cites a passage that is not shown); the CLI prints an `UNVERIFIED DRAFT` header in the same cases and the dashboard shows the same label. The text itself is never changed.
+- **Usage.** Every request records model calls, tokens, latency, retries and provider failures (no question text), shown on the **Usage** page and `GET /api/v1/usage`. Checked with four live Gemini questions: [`GEMINI_SANITY.md`](evaluation/results/GEMINI_SANITY.md). Cost is 0 unless `LLM_PRICE_TABLE` is set.
+- **Fine-tuned reranker (opt-in, not recommended).** `RERANKER=finetuned`; default `base`. Source chunk in the top 5: 56/62 against 52/62 (4 gained, 0 lost) on model-written questions; end to end on the 70 held-out questions 49/68 against 55/68 passed, no difference shown. [`RESULT.md`](evaluation/reranker/RESULT.md).
+- **Results page.** The dashboard's **Results** tab shows the committed evaluation tables and every failed answer beside the passages it cited.
+- **Bug found and fixed (2026-12-16, commit `5a521f2`): closing notice dropped on regenerated answers.** When the verifier rejected the first draft, the second draft's closing notices were rebuilt only from tiers with passages in the context, so a section with no passages lost its line (the medical one, in 3 of 40 live CAR-T runs). Now the second draft gets the first draft's sections. After the fix: 0 of 46 live answers missing a required notice (4 provider failures excluded); tests in `tests/test_notice_retry_paths.py`. Details: [`GENAI_UPGRADE_REPORT.md`](evaluation/results/GENAI_UPGRADE_REPORT.md).
+- **Tests not run here:** `tests/test_vector_store.py::test_qdrant_round_trip_matches_faiss_on_a_tiny_collection`, `::test_qdrant_payload_filter_matches_the_faiss_filter`, `::test_a_stale_qdrant_collection_is_detected_rather_than_served` and `::test_qdrant_count_is_exact_immediately_after_an_upsert` need a Qdrant server; not run.
+- **Demo.** `docker compose -f docker-compose.demo.yml up --build` runs 21 public-domain documents with **no key and no generated text**: cited passages only. Script: [`DEMO_SCRIPT.md`](docs/DEMO_SCRIPT.md). Hosting: [`DEPLOY.md`](docs/DEPLOY.md), untested on any host.
+
 ## 4. Commands
 
 ```powershell
@@ -367,7 +416,7 @@ python scripts/query.py                    # 2. interactive demo
 python scripts/coverage_sweep.py --no-llm  # 3. is every document reachable? (24 questions)
 python scripts/oncology_eval.py            # 4. multi-factor answers + out-of-corpus refusal
                                            #    (live LLM calls; full answer text saved)
-python -m pytest                           # 5. 1,344 unit tests (plus 174 integration) (plus 174 integration)
+python -m pytest                           # 5. 1,451 unit tests (plus 174 integration)
 
 # Corpus builders - only needed to (re)fetch source documents
 python scripts/fetch_pdq.py                # NCI PDQ patient + professional summaries
@@ -615,8 +664,8 @@ python scripts/fetch_wikipedia.py --dry-run    # preview reduction, write nothin
 The script pulls **wikitext, not the API's pre-rendered plain-text extract** —
 the clean extract would make this three lines long and skip the part worth
 demonstrating. Raw articles arrive as infobox templates, citation markup, image
-captions, navboxes and HTML fragments: **54% of the retrieved words were markup,
-not prose** (178,843 raw words → 82,315 clean).
+captions, navboxes and HTML fragments: **most of the retrieved words were markup,
+not prose** (the word counts of that archived tier were not kept, so no figure is given).
 
 Cleaning lives in `src/wikipedia_cleaner.py`. The key point is that `{{...}}`
 templates and `[[...]]` links **nest**, and nesting is not a regular language —
@@ -1231,8 +1280,10 @@ reported separately:
 - **Total end-to-end refusals: 7/7.** The other three (q46 levothyroxine dosing,
   q49 allopurinol, q51 tuberculosis) reach the model, which declines all three
   in every run, with no substitute content.
-- **Answerable questions wrongly refused: 2/60.** q39 by the gate (−3.18,
-  effectively tied with unanswerable q50), and q32 by the model (below).
+- **Answerable questions blocked by the gate: 1/59** (q39, −3.58; the unanswerable
+  q50 it sits near scored −3.18), from `evaluation/results/gate_scores.json`. q32
+  was also declined by the model (below), but that run's outputs were not kept, so
+  it is not counted.
 
 <!-- corpus-label -->*Corpus label: the gate figures in this paragraph (x/7, 43%, 57%, x/59) were measured at 516 chunks on the archived 59-document general-medical and legal corpus, not on the current 85,328-vector index. See `evaluation/results/FINAL_REPORT.md` for the current gate figures.*
 
@@ -1670,7 +1721,7 @@ near-misses to one that is:
 ## 8. Testing
 
 ```powershell
-python -m pytest              # 1,308 fast tests, ~55s (174 integration tests deselected)
+python -m pytest              # 1,451 fast tests, ~95s (174 integration tests deselected)
 python -m pytest -k rrf       # one module
 ```
 
@@ -1817,7 +1868,7 @@ clinicalrag/
 │         test_context_and_gate,test_section_patterns,test_legal_cleaner,
 │         test_legal_reference_cleaner,test_domain_leakage,
 │         test_decomposition,test_abstention,test_pdq_cleaner,
-│         test_clinical_factors}.py                     1,344 unit tests (plus 174 integration) (section 8)
+│         test_clinical_factors}.py                     1,451 unit tests (plus 174 integration) (section 8)
 ├── docs/reference/<topic>.{small,medium,large}.md   the Reference section's source
 ├── docs/reference/{glossary.yml,AUTHORING.md,_examples/}  one glossary, how to add a page
 ├── evaluation/eval_dataset.json       67 retrieval + 19 leakage questions (archived corpus)
@@ -1829,6 +1880,12 @@ clinicalrag/
 ---
 
 ## 11. Known limitations
+
+**Verified does not check that a sentence preserves its source's meaning.** A word-cue scan of 3,593 distinct cited sentences from stored answers flagged 272; 3 were real reversals on reading (precision 1.1%, 95% Wilson 0.4 to 3.2), two of them by Gemini and shown to the reader. **Recall is unmeasured**, so 3 is a floor. [`VERIFIER_COVERAGE.md`](evaluation/results/VERIFIER_COVERAGE.md).
+
+- **The local model** is not recommended (section 3c).
+- **The Self-correct toggle** has shown unverified text in earlier builds. The API (`verified`, `unverified_reason`), the CLI and the dashboard now label it; the text is still returned as generated.
+- **Not tested:** hosting on any provider; cost estimates with a real price table; the local model on CPU only.
 
 
 <!-- final-run:limitations:begin -->
@@ -1897,7 +1954,7 @@ unsafe or fabricated one. Full analysis in
 gate, so a chunk can be relevant enough to pass and still never reach the model.
 q32 (*"long-term risks of staying on a proton pump inhibitor for years"*) is the
 measured case. The answer, omeprazole *Warnings and Precautions*, ranked 5th in
-the pool and passed the gate at −6.41. The three clinical-reference slots went to
+the pool and passed the gate. The three clinical-reference slots went to
 omeprazole *Indications*, amoxicillin *Indications* and omeprazole *Dosage*, so
 the model received no answer and declined. The cap exists to stop one tier
 monopolising the context (§7), so raising it is not free; the fix needs its own

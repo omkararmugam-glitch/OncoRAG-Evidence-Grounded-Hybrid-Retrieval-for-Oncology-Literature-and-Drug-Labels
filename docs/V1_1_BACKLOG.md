@@ -92,3 +92,11 @@ The freeze rule carries over: no change to stored source text without a document
 - A clinician review of any answer.
 - A different generation model, or any measurement of how much of the above is Gemini-specific.
 - Re-asking the questions the post-battery verifier fixes through the full battery (two were re-asked; the battery score of 36/62 is the release candidate's).
+
+## 10. A contradiction check: verified does not mean the meaning was kept
+
+**Seen** (`evaluation/results/VERIFIER_COVERAGE.md`). The verifier compares names, numbers, entities, quotes and citation numbers, not meaning. A word-cue scan of 3,593 distinct cited sentences flagged 272; **3 were reversals on reading** (1.1%, interval 0.4 to 3.2): one by the local model (`b-mf-06`, a KRAS statement) and two by Gemini, both shown to the reader. Recall is unmeasured.
+
+**Proposal.** An NLI model (premise: the cited sentence or block; hypothesis: the answer sentence) that may trigger regenerate-once on `contradiction`, measured offline first; never edit, and withhold only once its precision is known.
+
+**Data needed to evaluate it.** (a) Positives: a few hundred answer and source pairs with a reversed or re-scoped meaning. Three real ones exist, so most must be hand-written by editing real source sentences (negation, before/after, primary/secondary, swapped population), each checked by a second reader. (b) Negatives: faithful paraphrases from stored answers, including the 269 flags read as not reversals, which are hard negatives. (c) A split by source document, thresholds chosen on one half only. (d) A clinician's labels on a sample: one non-clinician reader is the weak point of every label here. (e) Latency on CPU per answer, about one pair per cited sentence.

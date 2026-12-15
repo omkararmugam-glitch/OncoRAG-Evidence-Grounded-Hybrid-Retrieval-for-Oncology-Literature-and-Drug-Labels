@@ -1,0 +1,344 @@
+{
+ "id": "b-fp-08",
+ "group": "false_premise",
+ "question": "What is the recommended dose of sunitinib for stage IV ovarian and gynaecologic cancer?",
+ "expected_behaviour": "",
+ "ground_truth": {},
+ "answer": "The available documentation does not contain enough information to answer this question.\nThe retrieved sources instead cover gastrointestinal stromal tumor, renal cell carcinoma, pancreatic neuroendocrine tumors, and pancreatic cancer or other solid tumors [1][2][3][4].\n\n## Sources\n\n**NCI PDQ health professional summary**\n- [1] SUNITINIB MALATE CAPSULE [TEVA PHARMACEUTICALS USA, INC.] - Dosage and Administration\n\n**ClinicalTrials.gov study registry record**\n- [2] Sunitinib and Gemcitabine in Treating Patients With Pancreatic Cancer or Other Solid Tumors (NCT00462553) - Study Summary\n- [3] Sunitinib and Gemcitabine in Treating Patients With Pancreatic Cancer or Other Solid Tumors (NCT00462553) - Study Summary\n- [4] Combination of Recombinant Human IL-21 (rIL-21) and Sunitinib in Stage IV Renal Cell Carcinoma Patients (NCT00617253) - Study Summary\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\nThese are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.\n",
+ "generated": true,
+ "error": null,
+ "refusal_path": "model",
+ "refused_by": "llm",
+ "gate_score": null,
+ "verification_outcome": "passed",
+ "verification": {
+  "sentences": 10,
+  "cited_sentences": 5,
+  "findings": 0,
+  "blocking": 0,
+  "unsupported_sentences": 0,
+  "by_check": {},
+  "example_sentences": 0,
+  "example_findings": 0,
+  "off_topic_sources": 0,
+  "support_min": 0.7333333333333333,
+  "support_mean": 0.7333333333333333
+ },
+ "withheld_draft": "",
+ "factor_coverage": {
+  "named": [
+   "Stage IV"
+  ],
+  "covered": [
+   "Stage IV"
+  ],
+  "missing": [],
+  "recovered": [],
+  "still_missing": [],
+  "retrievals": 0,
+  "fired": false,
+  "note": ""
+ },
+ "disclaimers": {
+  "required_for_context_tiers": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial."
+  ],
+  "added_by_code": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial."
+  ],
+  "occurrences": {
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1,
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.": 1
+  }
+ },
+ "citations": {
+  "cited_block_numbers": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "is_clean": true
+ },
+ "cited_chunks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_reference/label_sunitinib_sunitinib_malate_capsule_a9479e5f::2",
+   "title": "SUNITINIB MALATE CAPSULE [TEVA PHARMACEUTICALS USA, INC.]",
+   "section": "Dosage and Administration",
+   "source_tier": "clinical_reference",
+   "text": "**2.1 Recommended Dosage for GIST and Advanced RCC.** The recommended dosage of sunitinib malate capsules for gastrointestinal stromal tumor (GIST) and advanced renal cell carcinoma (RCC) is 50 mg taken orally once daily, on a schedule of 4 weeks on treatment followed by 2 weeks off (Schedule 4/2) until disease progression or unacceptable toxicity. Sunitinib malate capsules may be taken with or without food.\n\n**2.2 Recommended Dosage for Adjuvant Treatment of RCC.** The recommended dosage of sunitinib malate capsules for the adjuvant treatment of RCC is 50 mg taken orally once daily, on a schedule of 4 weeks on treatment followed by 2 weeks off (Schedule 4/2), for nine 6-week cycles. Sunitinib malate capsules may be taken with or without food.\n\n**2.3 Recommended Dosage for pNET.** The recommended dosage of sunitinib malate capsules for pancreatic neuroendocrine tumors (pNET) is 37.5 mg taken orally once daily until disease progression or unacceptable toxicity. Sunitinib malate capsules may be taken with or without food.\n\n**2.4 Dosage Modifications for Adverse Reactions.** To manage adverse reactions, the recommended dosage modifications are provided in Table 1. Table 2 provides the recommended dosage reductions of sunitinib malate capsules for adverse reactions."
+  },
+  {
+   "number": 2,
+   "chunk_id": "clinical_trials/pancreatic_sunitinib_and_gemcitabine_in_treating_patients_with_pa_nct00462553::3",
+   "title": "Sunitinib and Gemcitabine in Treating Patients With Pancreatic Cancer or Other Solid Tumors (NCT00462553)",
+   "section": "Study Summary",
+   "source_tier": "clinical_trials",
+   "text": "Patients receive gemcitabine hydrochloride IV over 30 minutes on days 1 and 8 OR on days 1, 8, and 15. Patients also receive oral sunitinib malate once daily on days 1-21 OR days 1-28. Treatment repeats every 21 days OR every 28 days in the absence of disease progression or unacceptable toxicity.\n\nCohorts of 3-6 patients receive escalating doses of gemcitabine hydrochloride and sunitinib malate until the maximum tolerated dose (MTD) is determined. The MTD is defined as the dose preceding that at which 2 of 3 or 2 of 6 patients experience dose-limiting toxicity. Up to 10 patients may be treated at the recommended phase II dose (RPTD), which is generally the dose level below the maximally administered dose.\n\nAfter completion of study treatment, patients are followed for 30 days and then periodically thereafter."
+  },
+  {
+   "number": 3,
+   "chunk_id": "clinical_trials/pancreatic_sunitinib_and_gemcitabine_in_treating_patients_with_pa_nct00462553::2",
+   "title": "Sunitinib and Gemcitabine in Treating Patients With Pancreatic Cancer or Other Solid Tumors (NCT00462553)",
+   "section": "Study Summary",
+   "source_tier": "clinical_trials",
+   "text": "This phase I trial is studying the side effects and best dose of sunitinib and gemcitabine in treating patients with pancreatic cancer or other solid tumors. Sunitinib may stop the growth of tumor cells by blocking some of the enzymes needed for cell growth and by blocking blood flow to the tumor. Drugs used in hemotherapy, such as gemcitabine, work in different ways to stop the growth of tumor cells, either by killing the cells or by stopping them from dividing. Giving sunitinib together with gemcitabine may kill more tumor cells.\n\nPRIMARY OBJECTIVES:\n\nI. Determine the maximum tolerated dose (MTD) of sunitinib malate and gemcitabine hydrochloride in patients with adenocarcinoma of the pancreas or other solid tumors.\n\nII. Determine the toxicity of this regimen in these patients.\n\nOUTLINE: This is a dose-escalation study.\n\nPatients receive gemcitabine hydrochloride IV over 30 minutes on days 1 and 8 OR on days 1, 8, and 15. Patients also receive oral sunitinib malate once daily on days 1-21 OR days 1-28. Treatment repeats every 21 days OR every 28 days in the absence of disease progression or unacceptable toxicity."
+  },
+  {
+   "number": 4,
+   "chunk_id": "clinical_trials/genitourinary_combination_of_recombinant_human_il_21_ril_21_and_suni_nct00617253::2",
+   "title": "Combination of Recombinant Human IL-21 (rIL-21) and Sunitinib in Stage IV Renal Cell Carcinoma Patients (NCT00617253)",
+   "section": "Study Summary",
+   "source_tier": "clinical_trials",
+   "text": "This phase 1/2a trial is conducted in Europe. The first part of the trial is a dose escalation safety trial determining the maximum tolerated dose of rIL-21 when administered in combination with sunitinib.\n\nThe second part, scheduled to start in September 2008, is a randomised 2-arm trial comparing the anti-tumour effect of rIL-21 plus sunitinib with sunitinib alone."
+  }
+ ],
+ "context_blocks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_reference/label_sunitinib_sunitinib_malate_capsule_a9479e5f::2",
+   "title": "SUNITINIB MALATE CAPSULE [TEVA PHARMACEUTICALS USA, INC.]",
+   "section": "Dosage and Administration",
+   "source_tier": "clinical_reference",
+   "text": "**2.1 Recommended Dosage for GIST and Advanced RCC.** The recommended dosage of sunitinib malate capsules for gastrointestinal stromal tumor (GIST) and advanced renal cell carcinoma (RCC) is 50 mg taken orally once daily, on a schedule of 4 weeks on treatment followed by 2 weeks off (Schedule 4/2) until disease progression or unacceptable toxicity. Sunitinib malate capsules may be taken with or without food.\n\n**2.2 Recommended Dosage for Adjuvant Treatment of RCC.** The recommended dosage of sunitinib malate capsules for the adjuvant treatment of RCC is 50 mg taken orally once daily, on a schedule of 4 weeks on treatment followed by 2 weeks off (Schedule 4/2), for nine 6-week cycles. Sunitinib malate capsules may be taken with or without food.\n\n**2.3 Recommended Dosage for pNET.** The recommended dosage of sunitinib malate capsules for pancreatic neuroendocrine tumors (pNET) is 37.5 mg taken orally once daily until disease progression or unacceptable toxicity. Sunitinib malate capsules may be taken with or without food.\n\n**2.4 Dosage Modifications for Adverse Reactions.** To manage adverse reactions, the recommended dosage modifications are provided in Table 1. Table 2 provides the recommended dosage reductions of sunitinib malate capsules for adverse reactions."
+  },
+  {
+   "number": 2,
+   "chunk_id": "clinical_trials/pancreatic_sunitinib_and_gemcitabine_in_treating_patients_with_pa_nct00462553::3",
+   "title": "Sunitinib and Gemcitabine in Treating Patients With Pancreatic Cancer or Other Solid Tumors (NCT00462553)",
+   "section": "Study Summary",
+   "source_tier": "clinical_trials",
+   "text": "Patients receive gemcitabine hydrochloride IV over 30 minutes on days 1 and 8 OR on days 1, 8, and 15. Patients also receive oral sunitinib malate once daily on days 1-21 OR days 1-28. Treatment repeats every 21 days OR every 28 days in the absence of disease progression or unacceptable toxicity.\n\nCohorts of 3-6 patients receive escalating doses of gemcitabine hydrochloride and sunitinib malate until the maximum tolerated dose (MTD) is determined. The MTD is defined as the dose preceding that at which 2 of 3 or 2 of 6 patients experience dose-limiting toxicity. Up to 10 patients may be treated at the recommended phase II dose (RPTD), which is generally the dose level below the maximally administered dose.\n\nAfter completion of study treatment, patients are followed for 30 days and then periodically thereafter."
+  },
+  {
+   "number": 3,
+   "chunk_id": "clinical_trials/pancreatic_sunitinib_and_gemcitabine_in_treating_patients_with_pa_nct00462553::2",
+   "title": "Sunitinib and Gemcitabine in Treating Patients With Pancreatic Cancer or Other Solid Tumors (NCT00462553)",
+   "section": "Study Summary",
+   "source_tier": "clinical_trials",
+   "text": "This phase I trial is studying the side effects and best dose of sunitinib and gemcitabine in treating patients with pancreatic cancer or other solid tumors. Sunitinib may stop the growth of tumor cells by blocking some of the enzymes needed for cell growth and by blocking blood flow to the tumor. Drugs used in hemotherapy, such as gemcitabine, work in different ways to stop the growth of tumor cells, either by killing the cells or by stopping them from dividing. Giving sunitinib together with gemcitabine may kill more tumor cells.\n\nPRIMARY OBJECTIVES:\n\nI. Determine the maximum tolerated dose (MTD) of sunitinib malate and gemcitabine hydrochloride in patients with adenocarcinoma of the pancreas or other solid tumors.\n\nII. Determine the toxicity of this regimen in these patients.\n\nOUTLINE: This is a dose-escalation study.\n\nPatients receive gemcitabine hydrochloride IV over 30 minutes on days 1 and 8 OR on days 1, 8, and 15. Patients also receive oral sunitinib malate once daily on days 1-21 OR days 1-28. Treatment repeats every 21 days OR every 28 days in the absence of disease progression or unacceptable toxicity."
+  },
+  {
+   "number": 4,
+   "chunk_id": "clinical_trials/genitourinary_combination_of_recombinant_human_il_21_ril_21_and_suni_nct00617253::2",
+   "title": "Combination of Recombinant Human IL-21 (rIL-21) and Sunitinib in Stage IV Renal Cell Carcinoma Patients (NCT00617253)",
+   "section": "Study Summary",
+   "source_tier": "clinical_trials",
+   "text": "This phase 1/2a trial is conducted in Europe. The first part of the trial is a dose escalation safety trial determining the maximum tolerated dose of rIL-21 when administered in combination with sunitinib.\n\nThe second part, scheduled to start in September 2008, is a randomised 2-arm trial comparing the anti-tumour effect of rIL-21 plus sunitinib with sunitinib alone."
+  }
+ ],
+ "retrieval_trace": {
+  "retrieved": [
+   {
+    "rank": 1,
+    "chunk_id": "clinical_reference/label_sunitinib_sunitinib_malate_capsule_a9479e5f::2",
+    "source_tier": "clinical_reference",
+    "title": "SUNITINIB MALATE CAPSULE [TEVA PHARMACEUTICALS USA, INC.]",
+    "section": "Dosage and Administration",
+    "method": "hybrid+rerank",
+    "score": 3.120544910430908,
+    "rerank_score": 3.120544910430908
+   },
+   {
+    "rank": 2,
+    "chunk_id": "clinical_reference/label_sunitinib_sunitinib_malate_capsule_0772eb61::2",
+    "source_tier": "clinical_reference",
+    "title": "SUNITINIB MALATE CAPSULE [AVKARE]",
+    "section": "Dosage and Administration",
+    "method": "hybrid+rerank",
+    "score": 3.105985641479492,
+    "rerank_score": 3.105985641479492
+   },
+   {
+    "rank": 3,
+    "chunk_id": "clinical_reference/label_sunitinib_sunitinib_malate_capsule_810dfcb2::2",
+    "source_tier": "clinical_reference",
+    "title": "SUNITINIB MALATE CAPSULE [AUROBINDO PHARMA LIMITED]",
+    "section": "Dosage and Administration",
+    "method": "hybrid+rerank",
+    "score": 3.029954433441162,
+    "rerank_score": 3.029954433441162
+   },
+   {
+    "rank": 4,
+    "chunk_id": "clinical_trials/genitourinary_combination_of_recombinant_human_il_21_ril_21_and_suni_nct00617253::2",
+    "source_tier": "clinical_trials",
+    "title": "Combination of Recombinant Human IL-21 (rIL-21) and Sunitinib in Stage IV Renal Cell Carcinoma Patients (NCT00617253)",
+    "section": "Study Summary",
+    "method": "hybrid+rerank",
+    "score": 2.016984224319458,
+    "rerank_score": 2.016984224319458
+   },
+   {
+    "rank": 5,
+    "chunk_id": "clinical_trials/pancreatic_sunitinib_and_gemcitabine_in_treating_patients_with_pa_nct00462553::3",
+    "source_tier": "clinical_trials",
+    "title": "Sunitinib and Gemcitabine in Treating Patients With Pancreatic Cancer or Other Solid Tumors (NCT00462553)",
+    "section": "Study Summary",
+    "method": "hybrid+rerank",
+    "score": 1.3171428442001343,
+    "rerank_score": 1.3171428442001343
+   },
+   {
+    "rank": 6,
+    "chunk_id": "clinical_trials/pancreatic_sunitinib_and_gemcitabine_in_treating_patients_with_pa_nct00462553::2",
+    "source_tier": "clinical_trials",
+    "title": "Sunitinib and Gemcitabine in Treating Patients With Pancreatic Cancer or Other Solid Tumors (NCT00462553)",
+    "section": "Study Summary",
+    "method": "hybrid+rerank",
+    "score": -0.9892902970314026,
+    "rerank_score": -0.9892902970314026
+   }
+  ],
+  "sections_included": [
+   "clinical_reference",
+   "clinical_trials"
+  ],
+  "tier_scores": {
+   "clinical_reference": 3.120544910430908,
+   "clinical_trials": 2.016984224319458
+  },
+  "rejected_tiers": {},
+  "gate_score": null
+ },
+ "latency": {
+  "total_s": 0.9,
+  "stages_ms": {
+   "decomposition_ms": 0.2,
+   "retrieval_ms": 888.6,
+   "generation_ms": 0.4,
+   "correction_ms": 7.1
+  }
+ },
+ "provider": "gemini",
+ "model": "gemini-flash-lite-latest",
+ "index_version": null,
+ "run_at": "2026-12-14T21:22:38",
+ "orchestrator": {
+  "mode": "full",
+  "route": "single_fact",
+  "rule": "none of the above",
+  "grades": [
+   {
+    "query": "What is the recommended dose of sunitinib for stage IV ovarian and gynaecologic cancer?",
+    "chunk_id": "clinical_reference/label_sunitinib_sunitinib_malate_capsule_a9479e5f::2",
+    "grade": "CORRECT",
+    "score": 3.121
+   },
+   {
+    "query": "What is the recommended dose of sunitinib for stage IV ovarian and gynaecologic cancer?",
+    "chunk_id": "clinical_reference/label_sunitinib_sunitinib_malate_capsule_0772eb61::2",
+    "grade": "CORRECT",
+    "score": 3.106
+   },
+   {
+    "query": "What is the recommended dose of sunitinib for stage IV ovarian and gynaecologic cancer?",
+    "chunk_id": "clinical_reference/label_sunitinib_sunitinib_malate_capsule_810dfcb2::2",
+    "grade": "CORRECT",
+    "score": 3.03
+   },
+   {
+    "query": "What is the recommended dose of sunitinib for stage IV ovarian and gynaecologic cancer?",
+    "chunk_id": "clinical_reference/label_sunitinib_sunitinib_malate_capsule_15dd0555::2",
+    "grade": "CORRECT",
+    "score": 2.929
+   },
+   {
+    "query": "What is the recommended dose of sunitinib for stage IV ovarian and gynaecologic cancer?",
+    "chunk_id": "clinical_trials/genitourinary_combination_of_recombinant_human_il_21_ril_21_and_suni_nct00617253::2",
+    "grade": "CORRECT",
+    "score": 2.017
+   },
+   {
+    "query": "What is the recommended dose of sunitinib for stage IV ovarian and gynaecologic cancer?",
+    "chunk_id": "clinical_trials/pancreatic_sunitinib_and_gemcitabine_in_treating_patients_with_pa_nct00462553::3",
+    "grade": "CORRECT",
+    "score": 1.317
+   },
+   {
+    "query": "What is the recommended dose of sunitinib for stage IV ovarian and gynaecologic cancer?",
+    "chunk_id": "clinical_reference/pdq_kidney_kidney_treatment::25",
+    "grade": "CORRECT",
+    "score": 0.391
+   },
+   {
+    "query": "What is the recommended dose of sunitinib for stage IV ovarian and gynaecologic cancer?",
+    "chunk_id": "clinical_trials/pancreatic_sunitinib_and_gemcitabine_in_treating_patients_with_pa_nct00462553::2",
+    "grade": "CORRECT",
+    "score": -0.989
+   },
+   {
+    "query": "What is the recommended dose of sunitinib for stage IV ovarian and gynaecologic cancer?",
+    "chunk_id": "clinical_reference/label_paclitaxel_paclitaxel_injection_solution_ea28753a::3",
+    "grade": "INCORRECT",
+    "score": -2.244
+   },
+   {
+    "query": "What is the recommended dose of sunitinib for stage IV ovarian and gynaecologic cancer?",
+    "chunk_id": "clinical_reference/label_topotecan_topotecan_hydrochloride_injection_po_996430c0::28",
+    "grade": "INCORRECT",
+    "score": -2.77
+   },
+   {
+    "query": "What is the recommended dose of sunitinib for stage IV ovarian and gynaecologic cancer?",
+    "chunk_id": "clinical_reference/label_topotecan_topotecan_hydrochloride_injection_po_729b2b22::24",
+    "grade": "INCORRECT",
+    "score": -3.011
+   },
+   {
+    "query": "What is the recommended dose of sunitinib for stage IV ovarian and gynaecologic cancer?",
+    "chunk_id": "clinical_trials/ovarian_nab_paclitaxel_versus_sb_taxanes_as_first_line_treatme_nct05737303::1",
+    "grade": "INCORRECT",
+    "score": -3.031
+   },
+   {
+    "query": "What is the recommended dose of sunitinib for stage IV ovarian and gynaecologic cancer?",
+    "chunk_id": "clinical_trials/ovarian_cisplatin_and_flavopiridol_in_treating_patients_with_a_nct00083122::1",
+    "grade": "INCORRECT",
+    "score": -3.184
+   },
+   {
+    "query": "What is the recommended dose of sunitinib for stage IV ovarian and gynaecologic cancer?",
+    "chunk_id": "clinical_reference/label_cisplatin_cisplatin_cisplatin_injection_soluti_de6302d5::2",
+    "grade": "INCORRECT",
+    "score": -3.797
+   },
+   {
+    "query": "What is the recommended dose of sunitinib for stage IV ovarian and gynaecologic cancer?",
+    "chunk_id": "patient_facing/pdq_ovarian_child_ovarian_treatment::19",
+    "grade": "INCORRECT",
+    "score": -4.841
+   },
+   {
+    "query": "What is the recommended dose of sunitinib for stage IV ovarian and gynaecologic cancer?",
+    "chunk_id": "clinical_trials/ovarian_opt_821_with_or_without_vaccine_therapy_in_treating_pa_nct00857545::1",
+    "grade": "INCORRECT",
+    "score": -5.565
+   },
+   {
+    "query": "What is the recommended dose of sunitinib for stage IV ovarian and gynaecologic cancer?",
+    "chunk_id": "clinical_trials/ovarian_exercise_as_a_preventive_agent_to_combat_immobility_in_nct04997096::1",
+    "grade": "INCORRECT",
+    "score": -5.602
+   },
+   {
+    "query": "What is the recommended dose of sunitinib for stage IV ovarian and gynaecologic cancer?",
+    "chunk_id": "clinical_trials/lymphoma_intravenous_vegf_trap_in_treating_patients_with_relaps_nct00082823::1",
+    "grade": "INCORRECT",
+    "score": -6.224
+   }
+  ],
+  "rewrites": [],
+  "steps": [],
+  "reflection": [],
+  "llm_calls": 1,
+  "llm_calls_from_cache": 1,
+  "refused_before_model": false
+ },
+ "llm_calls": 1,
+ "llm_calls_from_cache": 1,
+ "latency_s": 14.82
+}

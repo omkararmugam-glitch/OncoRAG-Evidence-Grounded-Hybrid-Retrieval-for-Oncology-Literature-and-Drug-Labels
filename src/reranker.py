@@ -21,6 +21,8 @@ interactive latency reasonable.
 
 from __future__ import annotations
 
+from pathlib import Path
+
 import re
 
 from .config import CONFIG, Config
@@ -84,6 +86,19 @@ def _shares_content_word(query: str, text: str) -> bool:
     return bool(query_terms & set(tokenize(text)))
 
 
+def reordered(base_scores: list[float], tuned_scores: list[float]) -> list[float]:
+    """The base scores, handed out in the fine-tuned model's order.
+
+    Only the order changes: the set of scores, and so the top score the relevance gate reads, stays the base
+    model's. No threshold calibrated on the base model has to move.
+    """
+    out = [0.0] * len(base_scores)
+    order = sorted(range(len(base_scores)), key=lambda i: -tuned_scores[i])
+    for score, position in zip(sorted(base_scores, reverse=True), order):
+        out[position] = score
+    return out
+
+
 class CrossEncoderReranker:
     """Re-scores retrieved chunks with a cross-encoder, best-first."""
 
@@ -91,6 +106,20 @@ class CrossEncoderReranker:
         self.config = config
         self.model_name = config.cross_encoder_model
         self._model = None
+        self._tuned = None
+
+    @property
+    def tuned_model(self):
+        """The fine-tuned cross-encoder (RERANKER=finetuned). Missing weights are an error, never the base model."""
+        if self._tuned is None:
+            from sentence_transformers import CrossEncoder
+
+            directory = Path(self.config.reranker_finetuned_dir)
+            if not (directory / "config.json").exists():
+                raise ModelLoadError(f"RERANKER=finetuned but {directory} holds no model. "
+                                     "Build it with scripts/finetune_reranker.py, or set RERANKER=base.")
+            self._tuned = CrossEncoder(str(directory))
+        return self._tuned
 
     @property
     def model(self):
@@ -145,6 +174,10 @@ class CrossEncoderReranker:
             for candidate in capped
         ]
         scores = self.model.predict(pairs)
+        if self.config.reranker == "finetuned":
+            scores = reordered([float(s) for s in scores], [float(s) for s in self.tuned_model.predict(pairs)])
+        elif self.config.reranker != "base":
+            raise ValueError(f"RERANKER must be 'base' or 'finetuned', not {self.config.reranker!r}")
 
         # A multi-intent question dilutes the cross-encoder's score for the
         # chunk that answers ONE intent precisely (see Config.section_boost for

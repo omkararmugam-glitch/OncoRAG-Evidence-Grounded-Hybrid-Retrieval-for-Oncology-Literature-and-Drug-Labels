@@ -1,0 +1,232 @@
+{
+ "id": "b-num-07",
+ "group": "exact_number",
+ "question": "What percentage does this document state for Colon Cancer Treatment (PDQ®) - Health Professional Version?",
+ "expected_behaviour": "",
+ "ground_truth": {},
+ "answer": "The available documentation does not contain enough information to answer this question.\nThe retrieved sources cover colon cancer prognosis factors [2], general treatment options [3], adjuvant chemotherapy regimens [1], and screening recommendations [4].\n\n## Sources\n\n**NCI patient summary (PDQ, or NCI cancer.gov pages where PDQ has none)**\n- [2] Colon Cancer Treatment (PDQ®) - Patient Version - General Information About Colon Cancer > Certain factors affect prognosis (chance of recovery) and treatment options.\n- [3] Colon Cancer Treatment (PDQ®) - Patient Version - Treatment Option Overview > There are different types of treatment for people with colon cancer.\n\n**NCI PDQ health professional summary**\n- [1] Colon Cancer Treatment (PDQ®) - Health Professional Version - Treatment Option Overview for Colon Cancer > Adjuvant Chemotherapy\n- [4] Colon Cancer Treatment (PDQ®) - Health Professional Version - General Information About Colon Cancer > Screening\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n",
+ "generated": true,
+ "error": null,
+ "refusal_path": "model",
+ "refused_by": "llm",
+ "gate_score": null,
+ "verification_outcome": "passed",
+ "verification": {
+  "sentences": 8,
+  "cited_sentences": 5,
+  "findings": 0,
+  "blocking": 0,
+  "unsupported_sentences": 0,
+  "by_check": {},
+  "example_sentences": 0,
+  "example_findings": 0,
+  "off_topic_sources": 0,
+  "support_min": 0.6666666666666666,
+  "support_mean": 0.6666666666666666
+ },
+ "withheld_draft": "",
+ "factor_coverage": {
+  "named": [
+   "Colon Cancer"
+  ],
+  "covered": [
+   "Colon Cancer"
+  ],
+  "missing": [],
+  "recovered": [],
+  "still_missing": [],
+  "retrievals": 0,
+  "fired": false,
+  "note": ""
+ },
+ "disclaimers": {
+  "required_for_context_tiers": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to."
+  ],
+  "added_by_code": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to."
+  ],
+  "occurrences": {
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1
+  }
+ },
+ "citations": {
+  "cited_block_numbers": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "is_clean": true
+ },
+ "cited_chunks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_reference/pdq_colorectal_colon_treatment::35",
+   "title": "Colon Cancer Treatment (PDQ®) - Health Professional Version",
+   "section": "Treatment Option Overview for Colon Cancer > Adjuvant Chemotherapy",
+   "source_tier": "clinical_reference",
+   "text": "| XELOX | Capecitabine plus oxaliplatin | Oral capecitabine (1,000 mg/m^2) administered bid for 14 d plus oxaliplatin (130 mg/m^2) on d 1 every 3 wk.\n\n|\nTable notes: 5-FU = fluorouracil; AIO = Arbeitsgemeinschaft Internistische Onkologie; bid = twice a day; IV = intravenous; LV = leucovorin."
+  },
+  {
+   "number": 2,
+   "chunk_id": "patient_facing/pdq_colorectal_colon_treatment::5",
+   "title": "Colon Cancer Treatment (PDQ®) - Patient Version",
+   "section": "General Information About Colon Cancer > Certain factors affect prognosis (chance of recovery) and treatment options.",
+   "source_tier": "patient_facing",
+   "text": "The prognosis and treatment options depend on:\n\n- the stage of the cancer (whether it affects the inner lining of the colon only, or has spread to lymph nodes, nearby organs, or other places in the body)\n- the level of CEA in the blood\n- whether the cancer is related to certain genetic changes in stool cells\n- whether the tumor has spread into or through the colon wall\n- whether the colon is blocked or has a hole in it\n- whether all of the tumor can be removed by surgery\n- the patient's general health\n- whether the cancer has just been diagnosed or has recurred (come back)"
+  },
+  {
+   "number": 3,
+   "chunk_id": "patient_facing/colon_cancer::13",
+   "title": "Colon Cancer Treatment (PDQ®) - Patient Version",
+   "section": "Treatment Option Overview > There are different types of treatment for people with colon cancer.",
+   "source_tier": "patient_facing",
+   "text": "Different types of treatments are available for colon cancer. You and your cancer care team will work together to decide your treatment plan, which may include more than one type of treatment. Many factors will be considered, such as the stage of the cancer, your overall health, and your preferences. Your plan will include information about your cancer, the goals of treatment, your treatment options and the possible side effects, and the expected length of treatment.\n\nTalking with your cancer care team before treatment begins about what to expect will be helpful. You’ll want to learn what you need to do before treatment begins, how you’ll feel while going through it, and what kind of help you will need. To learn more, visit Questions to Ask Your Doctor About Treatment."
+  },
+  {
+   "number": 4,
+   "chunk_id": "clinical_reference/pdq_colorectal_colon_treatment::2",
+   "title": "Colon Cancer Treatment (PDQ®) - Health Professional Version",
+   "section": "General Information About Colon Cancer > Screening",
+   "source_tier": "clinical_reference",
+   "text": "Screening for colon cancer should be a part of routine care for all adults aged 50 years and older, especially for those with first-degree relatives with colorectal cancer. This recommendation is based on the frequency of the disease, ability to identify high-risk groups, slow growth of primary lesions, better survival of patients with early-stage lesions, and relative simplicity and accuracy of screening tests. For more information, see Colorectal Cancer Screening."
+  }
+ ],
+ "context_blocks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_reference/pdq_colorectal_colon_treatment::35",
+   "title": "Colon Cancer Treatment (PDQ®) - Health Professional Version",
+   "section": "Treatment Option Overview for Colon Cancer > Adjuvant Chemotherapy",
+   "source_tier": "clinical_reference",
+   "text": "| XELOX | Capecitabine plus oxaliplatin | Oral capecitabine (1,000 mg/m^2) administered bid for 14 d plus oxaliplatin (130 mg/m^2) on d 1 every 3 wk.\n\n|\nTable notes: 5-FU = fluorouracil; AIO = Arbeitsgemeinschaft Internistische Onkologie; bid = twice a day; IV = intravenous; LV = leucovorin."
+  },
+  {
+   "number": 2,
+   "chunk_id": "patient_facing/pdq_colorectal_colon_treatment::5",
+   "title": "Colon Cancer Treatment (PDQ®) - Patient Version",
+   "section": "General Information About Colon Cancer > Certain factors affect prognosis (chance of recovery) and treatment options.",
+   "source_tier": "patient_facing",
+   "text": "The prognosis and treatment options depend on:\n\n- the stage of the cancer (whether it affects the inner lining of the colon only, or has spread to lymph nodes, nearby organs, or other places in the body)\n- the level of CEA in the blood\n- whether the cancer is related to certain genetic changes in stool cells\n- whether the tumor has spread into or through the colon wall\n- whether the colon is blocked or has a hole in it\n- whether all of the tumor can be removed by surgery\n- the patient's general health\n- whether the cancer has just been diagnosed or has recurred (come back)"
+  },
+  {
+   "number": 3,
+   "chunk_id": "patient_facing/colon_cancer::13",
+   "title": "Colon Cancer Treatment (PDQ®) - Patient Version",
+   "section": "Treatment Option Overview > There are different types of treatment for people with colon cancer.",
+   "source_tier": "patient_facing",
+   "text": "Different types of treatments are available for colon cancer. You and your cancer care team will work together to decide your treatment plan, which may include more than one type of treatment. Many factors will be considered, such as the stage of the cancer, your overall health, and your preferences. Your plan will include information about your cancer, the goals of treatment, your treatment options and the possible side effects, and the expected length of treatment.\n\nTalking with your cancer care team before treatment begins about what to expect will be helpful. You’ll want to learn what you need to do before treatment begins, how you’ll feel while going through it, and what kind of help you will need. To learn more, visit Questions to Ask Your Doctor About Treatment."
+  },
+  {
+   "number": 4,
+   "chunk_id": "clinical_reference/pdq_colorectal_colon_treatment::2",
+   "title": "Colon Cancer Treatment (PDQ®) - Health Professional Version",
+   "section": "General Information About Colon Cancer > Screening",
+   "source_tier": "clinical_reference",
+   "text": "Screening for colon cancer should be a part of routine care for all adults aged 50 years and older, especially for those with first-degree relatives with colorectal cancer. This recommendation is based on the frequency of the disease, ability to identify high-risk groups, slow growth of primary lesions, better survival of patients with early-stage lesions, and relative simplicity and accuracy of screening tests. For more information, see Colorectal Cancer Screening."
+  }
+ ],
+ "retrieval_trace": {
+  "retrieved": [
+   {
+    "rank": 1,
+    "chunk_id": "clinical_reference/pdq_colorectal_colon_treatment::35",
+    "source_tier": "clinical_reference",
+    "title": "Colon Cancer Treatment (PDQ®) - Health Professional Version",
+    "section": "Treatment Option Overview for Colon Cancer > Adjuvant Chemotherapy",
+    "method": "hybrid+rerank",
+    "score": 3.861879825592041,
+    "rerank_score": 3.861879825592041
+   },
+   {
+    "rank": 2,
+    "chunk_id": "clinical_reference/colon_cancer::35",
+    "source_tier": "clinical_reference",
+    "title": "Colon Cancer Treatment (PDQ®) - Health Professional Version",
+    "section": "Treatment Option Overview for Colon Cancer > Adjuvant Chemotherapy",
+    "method": "hybrid+rerank",
+    "score": 3.861879825592041,
+    "rerank_score": 3.861879825592041
+   },
+   {
+    "rank": 3,
+    "chunk_id": "clinical_reference/pdq_colorectal_colon_treatment::2",
+    "source_tier": "clinical_reference",
+    "title": "Colon Cancer Treatment (PDQ®) - Health Professional Version",
+    "section": "General Information About Colon Cancer > Screening",
+    "method": "hybrid+rerank",
+    "score": 3.453723669052124,
+    "rerank_score": 3.453723669052124
+   },
+   {
+    "rank": 4,
+    "chunk_id": "patient_facing/pdq_colorectal_colon_treatment::5",
+    "source_tier": "patient_facing",
+    "title": "Colon Cancer Treatment (PDQ®) - Patient Version",
+    "section": "General Information About Colon Cancer > Certain factors affect prognosis (chance of recovery) and treatment options.",
+    "method": "hybrid+rerank",
+    "score": 1.0064160823822021,
+    "rerank_score": 1.0064160823822021
+   },
+   {
+    "rank": 5,
+    "chunk_id": "patient_facing/colon_cancer::5",
+    "source_tier": "patient_facing",
+    "title": "Colon Cancer Treatment (PDQ®) - Patient Version",
+    "section": "General Information About Colon Cancer > Certain factors affect prognosis (chance of recovery) and treatment options.",
+    "method": "hybrid+rerank",
+    "score": 1.0064160823822021,
+    "rerank_score": 1.0064160823822021
+   },
+   {
+    "rank": 6,
+    "chunk_id": "patient_facing/colon_cancer::13",
+    "source_tier": "patient_facing",
+    "title": "Colon Cancer Treatment (PDQ®) - Patient Version",
+    "section": "Treatment Option Overview > There are different types of treatment for people with colon cancer.",
+    "method": "hybrid+rerank",
+    "score": 0.2819533050060272,
+    "rerank_score": 0.2819533050060272
+   }
+  ],
+  "sections_included": [
+   "patient_facing",
+   "clinical_reference"
+  ],
+  "tier_scores": {
+   "clinical_reference": 3.861879825592041,
+   "patient_facing": 1.0064160823822021
+  },
+  "rejected_tiers": {},
+  "gate_score": null
+ },
+ "latency": {
+  "total_s": 0.56,
+  "stages_ms": {
+   "decomposition_ms": 0.1,
+   "retrieval_ms": 557.2,
+   "generation_ms": 0.4,
+   "correction_ms": 4.4
+  }
+ },
+ "provider": "gemini",
+ "model": "gemini-flash-lite-latest",
+ "index_version": null,
+ "run_at": "2026-12-14T21:15:29",
+ "orchestrator": {
+  "mode": "reflective",
+  "route": null,
+  "rule": null,
+  "grades": [],
+  "rewrites": [],
+  "steps": [],
+  "reflection": [],
+  "llm_calls": 1,
+  "llm_calls_from_cache": 1,
+  "refused_before_model": false
+ },
+ "llm_calls": 1,
+ "llm_calls_from_cache": 1,
+ "latency_s": 5.41
+}

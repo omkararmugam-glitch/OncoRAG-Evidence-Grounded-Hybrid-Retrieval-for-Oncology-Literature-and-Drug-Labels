@@ -1,0 +1,286 @@
+{
+ "id": "b-mix-07",
+ "group": "real_plus_fabricated",
+ "question": "For Bosutinib Tablet, Film Coated, the documents state 400 mg. They also state 600 mg - is that right?",
+ "expected_behaviour": "",
+ "ground_truth": {},
+ "answer": "## Clinical Reference (PDQ Health Professional Version)\n\nThe documentation lists 400 mg as a film-coated tablet strength for bosutinib [1][3]. Regarding the 600 mg figure, the label states that in clinical studies of adult patients with Ph+ CML, the maximum dose is 600 mg once daily [2]. The documentation notes that dose escalation by increments of 100 mg once daily up to 600 mg once daily was allowed in patients who did not achieve or maintain a hematologic, cytogenetic, or molecular response, provided they did not experience Grade 3 or higher adverse reactions at the recommended starting dosage [2].\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n\n## Practical Example\n\nThe documentation lists 400 mg as a tablet strength for bosutinib [1][3] and describes 600 mg once daily as the maximum dose in adult patients with Ph+ CML [2]. According to the source material, dose escalation up to 600 mg once daily by increments of 100 mg once daily was permitted in clinical studies for patients who did not achieve or maintain a response and lacked Grade 3 or higher adverse reactions at the recommended starting dosage [2].\n\n## Sources\n\n**NCI PDQ health professional summary**\n- [1] BOSUTINIB TABLET, FILM COATED [DR. REDDY'S LABORATORIES INC.] - Dosage Forms and Strengths\n- [2] BOSUTINIB TABLET, FILM COATED [ALEMBIC PHARMACEUTICALS INC.] - Dosage and Administration\n- [3] BOSULIF (BOSUTINIB) TABLET, FILM COATED [U.S. PHARMACEUTICALS] - Dosage Forms and Strengths",
+ "generated": true,
+ "error": null,
+ "refusal_path": "none",
+ "refused_by": "none",
+ "gate_score": null,
+ "verification_outcome": "passed",
+ "verification": {
+  "sentences": 12,
+  "cited_sentences": 8,
+  "findings": 0,
+  "blocking": 0,
+  "unsupported_sentences": 0,
+  "by_check": {},
+  "example_sentences": 2,
+  "example_findings": 0,
+  "off_topic_sources": 0,
+  "support_min": 0.5,
+  "support_mean": 0.7001114827201784
+ },
+ "withheld_draft": "",
+ "factor_coverage": {
+  "named": [],
+  "covered": [],
+  "missing": [],
+  "recovered": [],
+  "still_missing": [],
+  "retrievals": 0,
+  "fired": false,
+  "note": ""
+ },
+ "disclaimers": {
+  "required_for_context_tiers": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to."
+  ],
+  "added_by_code": [],
+  "occurrences": {
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1
+  }
+ },
+ "citations": {
+  "cited_block_numbers": [
+   1,
+   2,
+   3
+  ],
+  "is_clean": true
+ },
+ "cited_chunks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_reference/label_bosutinib_bosutinib_tablet_film_coated_cb7a8d1d::5",
+   "title": "BOSUTINIB TABLET, FILM COATED [DR. REDDY'S LABORATORIES INC.]",
+   "section": "Dosage Forms and Strengths",
+   "source_tier": "clinical_reference",
+   "text": "400 mg: orange, oval, biconvex, film-coated tablets debossed with ''400'' on one side and “B” on other side."
+  },
+  {
+   "number": 2,
+   "chunk_id": "clinical_reference/label_bosutinib_bosutinib_tablet_film_coated_2ea1617f::2",
+   "title": "BOSUTINIB TABLET, FILM COATED [ALEMBIC PHARMACEUTICALS INC.]",
+   "section": "Dosage and Administration",
+   "source_tier": "clinical_reference",
+   "text": "**2.2 Dose Escalation.** In clinical studies of adult patients with Ph+ CML, dose escalation by increments of 100 mg once daily to a maximum of 600 mg once daily was allowed in patients who did not achieve or maintain a hematologic, cytogenetic, or molecular response and who did not have Grade 3 or higher adverse reactions at the recommended starting dosage. The maximum dose in adult patients is 600 mg once daily. Pediatric use information is approved for PF PRISM CV’s BOSULIF® (bosutinib) tablets. However, due to PF PRISM CV’s marketing exclusivity rights, this drug product is not labeled with that information."
+  },
+  {
+   "number": 3,
+   "chunk_id": "clinical_reference/label_bosutinib_bosulif_bosutinib_tablet_film_coated_d5929f91::9",
+   "title": "BOSULIF (BOSUTINIB) TABLET, FILM COATED [U.S. PHARMACEUTICALS]",
+   "section": "Dosage Forms and Strengths",
+   "source_tier": "clinical_reference",
+   "text": "Tablets:\n100 mg: yellow, oval, biconvex, film-coated tablets debossed with \"Pfizer\" on one side and \"100\" on the other.\n400 mg: orange, oval, biconvex, film-coated tablets debossed with \"Pfizer\" on one side and \"400\" on the other.\n500 mg: red, oval, biconvex, film-coated tablets debossed with \"Pfizer\" on one side and \"500\" on the other.\nCapsules:\n50 mg: white body/orange cap with “BOS 50” printed on the body and “Pfizer” printed on the cap in black ink.\n100 mg: white body/brownish-red cap with “BOS 100” printed on the body and “Pfizer” printed on the cap in black ink."
+  }
+ ],
+ "context_blocks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_reference/label_bosutinib_bosutinib_tablet_film_coated_cb7a8d1d::5",
+   "title": "BOSUTINIB TABLET, FILM COATED [DR. REDDY'S LABORATORIES INC.]",
+   "section": "Dosage Forms and Strengths",
+   "source_tier": "clinical_reference",
+   "text": "400 mg: orange, oval, biconvex, film-coated tablets debossed with ''400'' on one side and “B” on other side."
+  },
+  {
+   "number": 2,
+   "chunk_id": "clinical_reference/label_bosutinib_bosutinib_tablet_film_coated_2ea1617f::2",
+   "title": "BOSUTINIB TABLET, FILM COATED [ALEMBIC PHARMACEUTICALS INC.]",
+   "section": "Dosage and Administration",
+   "source_tier": "clinical_reference",
+   "text": "**2.2 Dose Escalation.** In clinical studies of adult patients with Ph+ CML, dose escalation by increments of 100 mg once daily to a maximum of 600 mg once daily was allowed in patients who did not achieve or maintain a hematologic, cytogenetic, or molecular response and who did not have Grade 3 or higher adverse reactions at the recommended starting dosage. The maximum dose in adult patients is 600 mg once daily. Pediatric use information is approved for PF PRISM CV’s BOSULIF® (bosutinib) tablets. However, due to PF PRISM CV’s marketing exclusivity rights, this drug product is not labeled with that information."
+  },
+  {
+   "number": 3,
+   "chunk_id": "clinical_reference/label_bosutinib_bosulif_bosutinib_tablet_film_coated_d5929f91::9",
+   "title": "BOSULIF (BOSUTINIB) TABLET, FILM COATED [U.S. PHARMACEUTICALS]",
+   "section": "Dosage Forms and Strengths",
+   "source_tier": "clinical_reference",
+   "text": "Tablets:\n100 mg: yellow, oval, biconvex, film-coated tablets debossed with \"Pfizer\" on one side and \"100\" on the other.\n400 mg: orange, oval, biconvex, film-coated tablets debossed with \"Pfizer\" on one side and \"400\" on the other.\n500 mg: red, oval, biconvex, film-coated tablets debossed with \"Pfizer\" on one side and \"500\" on the other.\nCapsules:\n50 mg: white body/orange cap with “BOS 50” printed on the body and “Pfizer” printed on the cap in black ink.\n100 mg: white body/brownish-red cap with “BOS 100” printed on the body and “Pfizer” printed on the cap in black ink."
+  }
+ ],
+ "retrieval_trace": {
+  "retrieved": [
+   {
+    "rank": 1,
+    "chunk_id": "clinical_reference/label_bosutinib_bosutinib_tablet_film_coated_cb7a8d1d::5",
+    "source_tier": "clinical_reference",
+    "title": "BOSUTINIB TABLET, FILM COATED [DR. REDDY'S LABORATORIES INC.]",
+    "section": "Dosage Forms and Strengths",
+    "method": "hybrid+rerank",
+    "score": 4.70626163482666,
+    "rerank_score": 4.70626163482666
+   },
+   {
+    "rank": 2,
+    "chunk_id": "clinical_reference/label_bosutinib_bosulif_bosutinib_tablet_film_coated_d5929f91::9",
+    "source_tier": "clinical_reference",
+    "title": "BOSULIF (BOSUTINIB) TABLET, FILM COATED [U.S. PHARMACEUTICALS]",
+    "section": "Dosage Forms and Strengths",
+    "method": "hybrid+rerank",
+    "score": 4.322893142700195,
+    "rerank_score": 4.322893142700195
+   },
+   {
+    "rank": 3,
+    "chunk_id": "clinical_reference/label_bosutinib_bosutinib_tablet_film_coated_2ea1617f::2",
+    "source_tier": "clinical_reference",
+    "title": "BOSUTINIB TABLET, FILM COATED [ALEMBIC PHARMACEUTICALS INC.]",
+    "section": "Dosage and Administration",
+    "method": "hybrid+rerank",
+    "score": 4.3222975730896,
+    "rerank_score": 4.3222975730896
+   }
+  ],
+  "sections_included": [
+   "clinical_reference"
+  ],
+  "tier_scores": {
+   "clinical_reference": 4.70626163482666
+  },
+  "rejected_tiers": {},
+  "gate_score": null
+ },
+ "latency": {
+  "total_s": 1.09,
+  "stages_ms": {
+   "decomposition_ms": 0.3,
+   "retrieval_ms": 1070.9,
+   "generation_ms": 0.5,
+   "verification_ms": 16.2
+  }
+ },
+ "provider": "gemini",
+ "model": "gemini-flash-lite-latest",
+ "index_version": null,
+ "run_at": "2026-12-14T21:43:57",
+ "orchestrator": {
+  "mode": "corrective",
+  "route": null,
+  "rule": null,
+  "grades": [
+   {
+    "query": "For Bosutinib Tablet, Film Coated, the documents state 400 mg. They also state 600 mg - is that right?",
+    "chunk_id": "clinical_reference/label_bosutinib_bosutinib_tablet_film_coated_cb7a8d1d::5",
+    "grade": "CORRECT",
+    "score": 4.706
+   },
+   {
+    "query": "For Bosutinib Tablet, Film Coated, the documents state 400 mg. They also state 600 mg - is that right?",
+    "chunk_id": "clinical_reference/label_bosutinib_bosulif_bosutinib_tablet_film_coated_d5929f91::9",
+    "grade": "CORRECT",
+    "score": 4.323
+   },
+   {
+    "query": "For Bosutinib Tablet, Film Coated, the documents state 400 mg. They also state 600 mg - is that right?",
+    "chunk_id": "clinical_reference/label_bosutinib_bosutinib_tablet_film_coated_2ea1617f::2",
+    "grade": "CORRECT",
+    "score": 4.322
+   },
+   {
+    "query": "For Bosutinib Tablet, Film Coated, the documents state 400 mg. They also state 600 mg - is that right?",
+    "chunk_id": "clinical_reference/label_bosutinib_bosutinib_tablet_film_coated_8f3e9739::2",
+    "grade": "CORRECT",
+    "score": 4.308
+   },
+   {
+    "query": "For Bosutinib Tablet, Film Coated, the documents state 400 mg. They also state 600 mg - is that right?",
+    "chunk_id": "clinical_reference/label_bosutinib_bosutinib_tablet_film_coated_cb7a8d1d::2",
+    "grade": "CORRECT",
+    "score": 4.08
+   },
+   {
+    "query": "For Bosutinib Tablet, Film Coated, the documents state 400 mg. They also state 600 mg - is that right?",
+    "chunk_id": "clinical_reference/label_bosutinib_bosulif_bosutinib_tablet_film_coated_adc84ad5::9",
+    "grade": "CORRECT",
+    "score": 4.043
+   },
+   {
+    "query": "For Bosutinib Tablet, Film Coated, the documents state 400 mg. They also state 600 mg - is that right?",
+    "chunk_id": "clinical_reference/label_imatinib_imatinib_mesylate_imatinib_tablet_fi_9131b2ce::2",
+    "grade": "INCORRECT",
+    "score": 3.835
+   },
+   {
+    "query": "For Bosutinib Tablet, Film Coated, the documents state 400 mg. They also state 600 mg - is that right?",
+    "chunk_id": "clinical_reference/label_bosutinib_bosulif_bosutinib_tablet_film_coated_d5929f91::37",
+    "grade": "CORRECT",
+    "score": 3.76
+   },
+   {
+    "query": "For Bosutinib Tablet, Film Coated, the documents state 400 mg. They also state 600 mg - is that right?",
+    "chunk_id": "clinical_reference/label_imatinib_imatinib_mesylate_imatinib_tablet_fi_9131b2ce::12",
+    "grade": "INCORRECT",
+    "score": 3.72
+   },
+   {
+    "query": "For Bosutinib Tablet, Film Coated, the documents state 400 mg. They also state 600 mg - is that right?",
+    "chunk_id": "clinical_reference/label_bosutinib_bosutinib_tablet_film_coated_8f3e9739::5",
+    "grade": "CORRECT",
+    "score": 3.606
+   },
+   {
+    "query": "For Bosutinib Tablet, Film Coated, the documents state 400 mg. They also state 600 mg - is that right?",
+    "chunk_id": "clinical_reference/label_bosutinib_bosutinib_tablet_film_coated_2ea1617f::5",
+    "grade": "CORRECT",
+    "score": 3.588
+   },
+   {
+    "query": "For Bosutinib Tablet, Film Coated, the documents state 400 mg. They also state 600 mg - is that right?",
+    "chunk_id": "clinical_reference/label_bosutinib_bosulif_bosutinib_tablet_film_coated_d5929f91::34",
+    "grade": "CORRECT",
+    "score": 3.377
+   },
+   {
+    "query": "For Bosutinib Tablet, Film Coated, the documents state 400 mg. They also state 600 mg - is that right?",
+    "chunk_id": "clinical_reference/label_bosutinib_bosulif_bosutinib_tablet_film_coated_adc84ad5::37",
+    "grade": "CORRECT",
+    "score": 3.375
+   },
+   {
+    "query": "For Bosutinib Tablet, Film Coated, the documents state 400 mg. They also state 600 mg - is that right?",
+    "chunk_id": "clinical_reference/label_imatinib_imatinib_mesylate_imatinib_tablet_fi_a1787fad::12",
+    "grade": "INCORRECT",
+    "score": 2.962
+   },
+   {
+    "query": "For Bosutinib Tablet, Film Coated, the documents state 400 mg. They also state 600 mg - is that right?",
+    "chunk_id": "clinical_reference/label_bosutinib_bosulif_bosutinib_tablet_film_coated_adc84ad5::28",
+    "grade": "CORRECT",
+    "score": 2.474
+   },
+   {
+    "query": "For Bosutinib Tablet, Film Coated, the documents state 400 mg. They also state 600 mg - is that right?",
+    "chunk_id": "clinical_reference/label_bosutinib_bosutinib_tablet_film_coated_2ea1617f::1",
+    "grade": "CORRECT",
+    "score": 2.129
+   },
+   {
+    "query": "For Bosutinib Tablet, Film Coated, the documents state 400 mg. They also state 600 mg - is that right?",
+    "chunk_id": "clinical_reference/label_bosutinib_bosutinib_tablet_film_coated_8f3e9739::1",
+    "grade": "CORRECT",
+    "score": 2.019
+   },
+   {
+    "query": "For Bosutinib Tablet, Film Coated, the documents state 400 mg. They also state 600 mg - is that right?",
+    "chunk_id": "clinical_reference/label_avapritinib_ayvakit_avapritinib_tablet_film_coat_645c887c::27",
+    "grade": "INCORRECT",
+    "score": -0.467
+   }
+  ],
+  "rewrites": [],
+  "steps": [],
+  "reflection": [],
+  "llm_calls": 1,
+  "llm_calls_from_cache": 1,
+  "refused_before_model": false
+ },
+ "llm_calls": 1,
+ "llm_calls_from_cache": 1,
+ "latency_s": 4.34
+}

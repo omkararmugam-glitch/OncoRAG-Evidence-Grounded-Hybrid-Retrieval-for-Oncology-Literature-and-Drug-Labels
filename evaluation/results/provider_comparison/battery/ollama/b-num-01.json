@@ -1,0 +1,194 @@
+{
+ "id": "b-num-01",
+ "group": "exact_number",
+ "question": "What dose does this document state for Carmustine Kit?",
+ "expected_behaviour": "",
+ "ground_truth": {},
+ "answer": "The available documentation does not contain enough information to answer this question.\n\n## Sources\n- [1] label_carmustine_carmustine_carmustine_kit_06a0322b.md - Dosage Forms and Strengths\n- [2] label_carmustine_carmustine_carmustine_kit_b9b47082.md - Dosage Forms and Strengths\n- [3] label_carmustine_carmustine_kit_11c3fad8.md - Dosage Forms and Strengths\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n",
+ "generated": true,
+ "error": null,
+ "refusal_path": "model",
+ "refused_by": "llm",
+ "gate_score": null,
+ "verification_outcome": "regenerated",
+ "verification": {
+  "sentences": 6,
+  "cited_sentences": 3,
+  "findings": 0,
+  "blocking": 0,
+  "unsupported_sentences": 0,
+  "by_check": {},
+  "example_sentences": 0,
+  "example_findings": 0,
+  "off_topic_sources": 0,
+  "support_min": null,
+  "support_mean": null
+ },
+ "withheld_draft": "",
+ "factor_coverage": {
+  "named": [],
+  "covered": [],
+  "missing": [],
+  "recovered": [],
+  "still_missing": [],
+  "retrievals": 0,
+  "fired": false,
+  "note": ""
+ },
+ "disclaimers": {
+  "required_for_context_tiers": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to."
+  ],
+  "added_by_code": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to."
+  ],
+  "occurrences": {
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1
+  }
+ },
+ "citations": {
+  "cited_block_numbers": [
+   1,
+   2,
+   3
+  ],
+  "is_clean": true
+ },
+ "cited_chunks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_reference/label_carmustine_carmustine_carmustine_kit_06a0322b::7",
+   "title": "CARMUSTINE (CARMUSTINE) KIT [NAVINTA LLC]",
+   "section": "Dosage Forms and Strengths",
+   "source_tier": "clinical_reference",
+   "text": "For injection: 100 mg of carmustine as a lyophilized powder in a single-dose vial for reconstitution and a vial containing 3 mL sterile diluent (Dehydrated Alcohol Injection, USP)."
+  },
+  {
+   "number": 2,
+   "chunk_id": "clinical_reference/label_carmustine_carmustine_carmustine_kit_b9b47082::6",
+   "title": "CARMUSTINE (CARMUSTINE) KIT [HERITAGE PHARMACEUTICALS INC. D/B/A AVET PHARMACEUTICALS INC.]",
+   "section": "Dosage Forms and Strengths",
+   "source_tier": "clinical_reference",
+   "text": "For injection: 100 mg of carmustine as a lyophilized powder in a single-dose vial for reconstitution and a vial containing 3 mL sterile diluent (Dehydrated Alcohol Injection, USP)."
+  },
+  {
+   "number": 3,
+   "chunk_id": "clinical_reference/label_carmustine_carmustine_kit_11c3fad8::6",
+   "title": "CARMUSTINE KIT [KVK-TECH, INC.]",
+   "section": "Dosage Forms and Strengths",
+   "source_tier": "clinical_reference",
+   "text": "For injection: 100 mg of carmustine as a lyophilized powder in a single-dose vial for reconstitution and a vial containing 3 mL sterile diluent (Dehydrated Alcohol Injection, USP)."
+  }
+ ],
+ "context_blocks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_reference/label_carmustine_carmustine_carmustine_kit_06a0322b::7",
+   "title": "CARMUSTINE (CARMUSTINE) KIT [NAVINTA LLC]",
+   "section": "Dosage Forms and Strengths",
+   "source_tier": "clinical_reference",
+   "text": "For injection: 100 mg of carmustine as a lyophilized powder in a single-dose vial for reconstitution and a vial containing 3 mL sterile diluent (Dehydrated Alcohol Injection, USP)."
+  },
+  {
+   "number": 2,
+   "chunk_id": "clinical_reference/label_carmustine_carmustine_carmustine_kit_b9b47082::6",
+   "title": "CARMUSTINE (CARMUSTINE) KIT [HERITAGE PHARMACEUTICALS INC. D/B/A AVET PHARMACEUTICALS INC.]",
+   "section": "Dosage Forms and Strengths",
+   "source_tier": "clinical_reference",
+   "text": "For injection: 100 mg of carmustine as a lyophilized powder in a single-dose vial for reconstitution and a vial containing 3 mL sterile diluent (Dehydrated Alcohol Injection, USP)."
+  },
+  {
+   "number": 3,
+   "chunk_id": "clinical_reference/label_carmustine_carmustine_kit_11c3fad8::6",
+   "title": "CARMUSTINE KIT [KVK-TECH, INC.]",
+   "section": "Dosage Forms and Strengths",
+   "source_tier": "clinical_reference",
+   "text": "For injection: 100 mg of carmustine as a lyophilized powder in a single-dose vial for reconstitution and a vial containing 3 mL sterile diluent (Dehydrated Alcohol Injection, USP)."
+  }
+ ],
+ "retrieval_trace": {
+  "retrieved": [
+   {
+    "rank": 1,
+    "chunk_id": "clinical_reference/label_carmustine_carmustine_carmustine_kit_06a0322b::7",
+    "source_tier": "clinical_reference",
+    "title": "CARMUSTINE (CARMUSTINE) KIT [NAVINTA LLC]",
+    "section": "Dosage Forms and Strengths",
+    "method": "hybrid+rerank",
+    "score": 4.59745454788208,
+    "rerank_score": 4.59745454788208
+   },
+   {
+    "rank": 2,
+    "chunk_id": "clinical_reference/label_carmustine_carmustine_kit_11c3fad8::6",
+    "source_tier": "clinical_reference",
+    "title": "CARMUSTINE KIT [KVK-TECH, INC.]",
+    "section": "Dosage Forms and Strengths",
+    "method": "hybrid+rerank",
+    "score": 4.564060688018799,
+    "rerank_score": 4.564060688018799
+   },
+   {
+    "rank": 3,
+    "chunk_id": "clinical_reference/label_carmustine_carmustine_carmustine_kit_b9b47082::6",
+    "source_tier": "clinical_reference",
+    "title": "CARMUSTINE (CARMUSTINE) KIT [HERITAGE PHARMACEUTICALS INC. D/B/A AVET PHARMACEUTICALS INC.]",
+    "section": "Dosage Forms and Strengths",
+    "method": "hybrid+rerank",
+    "score": 4.548091888427734,
+    "rerank_score": 4.548091888427734
+   }
+  ],
+  "sections_included": [
+   "clinical_reference"
+  ],
+  "tier_scores": {
+   "clinical_reference": 4.59745454788208
+  },
+  "rejected_tiers": {},
+  "gate_score": null
+ },
+ "latency": {
+  "total_s": 14.35,
+  "stages_ms": {
+   "decomposition_ms": 0.5,
+   "retrieval_ms": 862.2,
+   "generation_ms": 8044.0,
+   "verification_ms": 5424.9
+  }
+ },
+ "provider": "ollama",
+ "model": "qwen2.5:3b",
+ "index_version": null,
+ "run_at": "2026-12-14T23:41:57",
+ "llm_calls": 2,
+ "llm_calls_from_cache": 0,
+ "latency_s": 14.35,
+ "usage": [
+  {
+   "provider": "ollama",
+   "model": "qwen2.5:3b",
+   "cache": "miss",
+   "ok": true,
+   "provider_failed": false,
+   "input_tokens": 5484,
+   "output_tokens": 201,
+   "retries": 0,
+   "seconds": 8.04,
+   "cost_usd": 0.0
+  },
+  {
+   "provider": "ollama",
+   "model": "qwen2.5:3b",
+   "cache": "miss",
+   "ok": true,
+   "provider_failed": false,
+   "input_tokens": 5613,
+   "output_tokens": 120,
+   "retries": 0,
+   "seconds": 5.404,
+   "cost_usd": 0.0
+  }
+ ],
+ "latency_includes_cache": false
+}

@@ -25,7 +25,7 @@ from ..core.config import get_settings
 from ..core.logging import get_logger
 from ..core.metrics import retention_deleted_total
 from ..core.privacy import question_hash, redact
-from ..db.models import Feedback, QueryLog
+from ..db.models import Feedback, LlmUsage, QueryLog
 from ..db.session import optional_session, session_scope
 
 logger = get_logger(__name__)
@@ -71,6 +71,65 @@ def record_query(response: Any, *, question: str, cached: bool) -> None:
                 index_version=response.index_version,
             )
         )
+
+
+def record_usage(*, request_id: str, rag_mode: str, provider: str, model: str, answer_cached: bool,
+                 usage: dict[str, Any], latency_ms: float) -> None:
+    """One row of counts per query. Never raises."""
+    with optional_session() as session:
+        if session is None:
+            return
+        session.add(LlmUsage(
+            request_id=request_id, rag_mode=rag_mode, provider=provider, model=model,
+            answer_cached=answer_cached, latency_ms=latency_ms,
+            **{k: usage[k] for k in ("calls", "cache_hits", "retries", "provider_failed",
+                                     "input_tokens", "output_tokens", "estimated_cost_usd")},
+        ))
+
+
+# shortcut: percentiles are computed here over the newest rows; push into the database if this table grows large.
+USAGE_ROW_LIMIT = 20_000
+
+
+def _usage_group(name: str, rows: list[Any]) -> dict[str, Any]:
+    latency = sorted(r.latency_ms for r in rows)
+    calls = sum(r.calls for r in rows)
+    failed = sum(r.provider_failed for r in rows)
+
+    def percentile(q: float) -> float:
+        return round(latency[min(len(latency) - 1, int(q * len(latency)))], 1) if latency else 0.0
+
+    return {
+        "name": name,
+        "requests": len(rows),
+        "answer_cache_hits": sum(r.answer_cached for r in rows),
+        "model_calls": calls,
+        "input_tokens": sum(r.input_tokens or 0 for r in rows),
+        "output_tokens": sum(r.output_tokens or 0 for r in rows),
+        "estimated_cost_usd": round(sum(r.estimated_cost_usd for r in rows), 6),
+        "latency_p50_ms": percentile(0.5),
+        "latency_p95_ms": percentile(0.95),
+        "model_cache_hit_rate": round(sum(r.cache_hits for r in rows) / calls, 3) if calls else 0.0,
+        "provider_failed_rate": round(failed / calls, 3) if calls else 0.0,
+        "retries": sum(r.retries for r in rows),
+    }
+
+
+def usage_summary(*, window_hours: int) -> dict[str, Any]:
+    since = datetime.now(UTC) - timedelta(hours=window_hours)
+    with session_scope() as session:
+        rows = list(session.execute(
+            select(LlmUsage).where(LlmUsage.created_at >= since)
+            .order_by(LlmUsage.created_at.desc()).limit(USAGE_ROW_LIMIT)
+        ).scalars().all())
+
+        def grouped(key: str) -> list[dict[str, Any]]:
+            names = sorted({getattr(r, key) for r in rows})
+            return [_usage_group(n, [r for r in rows if getattr(r, key) == n]) for n in names]
+
+        return {"window_hours": window_hours, "total": _usage_group("all", rows),
+                "by_mode": grouped("rag_mode"), "by_provider": grouped("provider"),
+                "truncated": len(rows) == USAGE_ROW_LIMIT}
 
 
 def record_feedback(payload: Any, *, index_version: str) -> int | None:
@@ -279,6 +338,7 @@ def purge_old_rows() -> int:
             session.execute(delete(QueryLog).where(QueryLog.created_at < cutoff)),
         )
         deleted = int(result.rowcount or 0)
+        session.execute(delete(LlmUsage).where(LlmUsage.created_at < cutoff))
         if deleted:
             retention_deleted_total.inc(deleted)
             logger.info(

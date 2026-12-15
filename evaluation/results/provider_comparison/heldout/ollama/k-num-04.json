@@ -1,0 +1,168 @@
+{
+ "id": "k-num-04",
+ "group": "exact_number",
+ "question": "What dose does this document state for BENDAMUSTINE HYDROCHLORIDE INJECTION [AVYXA PHARMA, LLC]?",
+ "expected_behaviour": "",
+ "ground_truth": {},
+ "answer": "The available documentation does not contain enough information to answer this question.\n\n## Sources\n- [1]\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n",
+ "generated": true,
+ "error": null,
+ "refusal_path": "model",
+ "refused_by": "llm",
+ "gate_score": null,
+ "verification_outcome": "regenerated",
+ "verification": {
+  "sentences": 3,
+  "cited_sentences": 0,
+  "findings": 0,
+  "blocking": 0,
+  "unsupported_sentences": 0,
+  "by_check": {},
+  "example_sentences": 0,
+  "example_findings": 0,
+  "off_topic_sources": 0,
+  "support_min": null,
+  "support_mean": null
+ },
+ "withheld_draft": "",
+ "factor_coverage": {
+  "named": [],
+  "covered": [],
+  "missing": [],
+  "recovered": [],
+  "still_missing": [],
+  "retrievals": 0,
+  "fired": false,
+  "note": ""
+ },
+ "disclaimers": {
+  "required_for_context_tiers": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to."
+  ],
+  "added_by_code": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to."
+  ],
+  "occurrences": {
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1
+  }
+ },
+ "citations": {
+  "cited_block_numbers": [
+   1
+  ],
+  "is_clean": true
+ },
+ "cited_chunks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_reference/label_bendamustine_bendamustine_hydrochloride_injection_f359e7c6::8",
+   "title": "BENDAMUSTINE HYDROCHLORIDE INJECTION [AVYXA PHARMA, LLC]",
+   "section": "Dosage Forms and Strengths",
+   "source_tier": "clinical_reference",
+   "text": "Injection:100 mg/4 mL (25 mg/mL). Each mL contains 25 mg of bendamustine hydrochloride as a clear, pale yellow to yellow solution in a multiple-dose vial."
+  }
+ ],
+ "context_blocks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_reference/label_bendamustine_bendamustine_hydrochloride_injection_f359e7c6::8",
+   "title": "BENDAMUSTINE HYDROCHLORIDE INJECTION [AVYXA PHARMA, LLC]",
+   "section": "Dosage Forms and Strengths",
+   "source_tier": "clinical_reference",
+   "text": "Injection:100 mg/4 mL (25 mg/mL). Each mL contains 25 mg of bendamustine hydrochloride as a clear, pale yellow to yellow solution in a multiple-dose vial."
+  },
+  {
+   "number": 2,
+   "chunk_id": "clinical_reference/label_bendamustine_bendamustine_hydrochloride_injection_f359e7c6::33",
+   "title": "BENDAMUSTINE HYDROCHLORIDE INJECTION [AVYXA PHARMA, LLC]",
+   "section": "Overdosage",
+   "source_tier": "clinical_reference",
+   "text": "The intravenous LD50 of bendamustine hydrochloride is 240 mg/m2 in the mouse and rat. Toxicities included sedation, tremor, ataxia, convulsions and respiratory distress.\nAcross all clinical experience, the reported maximum single dose received was 280 mg/m2. Three of four patients treated at this dose showed ECG changes considered dose-limiting at 7 and 21 days post-dosing. These changes included QT prolongation (one patient), sinus tachycardia (one patient), ST and T wave deviations (two patients) and left anterior fascicular block (one patient). Cardiac enzymes and ejection fractions remained normal in all patients.\nNo specific antidote for bendamustine hydrochloride overdose is known. Management of overdosage should include general supportive measures, including monitoring of hematologic parameters and ECGs."
+  }
+ ],
+ "retrieval_trace": {
+  "retrieved": [
+   {
+    "rank": 1,
+    "chunk_id": "clinical_reference/label_bendamustine_bendamustine_hydrochloride_injection_f359e7c6::8",
+    "source_tier": "clinical_reference",
+    "title": "BENDAMUSTINE HYDROCHLORIDE INJECTION [AVYXA PHARMA, LLC]",
+    "section": "Dosage Forms and Strengths",
+    "method": "hybrid+rerank",
+    "score": 7.456360816955566,
+    "rerank_score": 7.456360816955566
+   },
+   {
+    "rank": 2,
+    "chunk_id": "clinical_reference/label_bendamustine_gobarden_bendamustine_hydrochloride_353fdf70::7",
+    "source_tier": "clinical_reference",
+    "title": "GOBARDEN (BENDAMUSTINE HYDROCHLORIDE) INJECTION, SOLUTION [AVYXA PHARMA, LLC]",
+    "section": "Dosage Forms and Strengths",
+    "method": "hybrid+rerank",
+    "score": 6.87453556060791,
+    "rerank_score": 6.87453556060791
+   },
+   {
+    "rank": 3,
+    "chunk_id": "clinical_reference/label_bendamustine_bendamustine_hydrochloride_injection_f359e7c6::33",
+    "source_tier": "clinical_reference",
+    "title": "BENDAMUSTINE HYDROCHLORIDE INJECTION [AVYXA PHARMA, LLC]",
+    "section": "Overdosage",
+    "method": "hybrid+rerank",
+    "score": 6.733245849609375,
+    "rerank_score": 6.733245849609375
+   }
+  ],
+  "sections_included": [
+   "clinical_reference"
+  ],
+  "tier_scores": {
+   "clinical_reference": 7.456360816955566
+  },
+  "rejected_tiers": {},
+  "gate_score": null
+ },
+ "latency": {
+  "total_s": 10.44,
+  "stages_ms": {
+   "decomposition_ms": 0.4,
+   "retrieval_ms": 1085.6,
+   "generation_ms": 6933.1,
+   "verification_ms": 2417.0
+  }
+ },
+ "provider": "ollama",
+ "model": "qwen2.5:3b",
+ "index_version": null,
+ "run_at": "2026-12-14T23:20:35",
+ "llm_calls": 2,
+ "llm_calls_from_cache": 0,
+ "latency_s": 10.44,
+ "usage": [
+  {
+   "provider": "ollama",
+   "model": "qwen2.5:3b",
+   "cache": "miss",
+   "ok": true,
+   "provider_failed": false,
+   "input_tokens": 5456,
+   "output_tokens": 340,
+   "retries": 0,
+   "seconds": 6.931,
+   "cost_usd": 0.0
+  },
+  {
+   "provider": "ollama",
+   "model": "qwen2.5:3b",
+   "cache": "miss",
+   "ok": true,
+   "provider_failed": false,
+   "input_tokens": 5617,
+   "output_tokens": 21,
+   "retries": 0,
+   "seconds": 2.393,
+   "cost_usd": 0.0
+  }
+ ],
+ "latency_includes_cache": false
+}

@@ -1,0 +1,330 @@
+{
+ "row": {
+  "run": 47,
+  "key": "b-rec-03",
+  "http": 200,
+  "api_required_agrees": true,
+  "kind": "shown",
+  "outcome": "passed",
+  "refused_by": "none",
+  "error": null,
+  "sections": [
+   "clinical_trials"
+  ],
+  "context_tiers": [
+   "clinical_trials"
+  ],
+  "added": [],
+  "text_equal": true,
+  "missing": [],
+  "fail": false
+ },
+ "api": {
+  "question": "Am I eligible for immunotherapy?",
+  "verified": true,
+  "unverified_reason": null,
+  "self_correct_requested": false,
+  "rag_mode": "classic",
+  "mode_trace": null,
+  "answer_markdown": "## Registered Clinical Trials\n\nThe retrieved clinical trial records list conditions, interventions, eligibility criteria, and study summaries for registered studies [1][2][3]:\n- The record for \"Radiotherapy With Immunotherapy for Systemic Effect in Myeloma (RISE-M) (NCT03634800)\" lists eligibility criteria including a minimum age of 18 years, a maximum age of 90 years, and the exclusion of healthy volunteers [1]. The study investigates multiple myeloma and lists interventions consisting of immunotherapy (Nivolumab) plus radiotherapy [3].\n- The record for \"Immune Profiles Evolution Under Immunotherapy for Melanoma (NCT04576429)\" lists inclusion criteria including patients aged $\\ge$ 18 years, totally resected stage III or IV melanoma treated with immune therapy as adjuvant treatment, or unresectable stage IIIC/D or IV metastatic melanoma treated with immune therapy associated with radiotherapy, along with signed consent and affiliation with the French social security scheme [2]. Exclusion criteria include pregnant or breastfeeding women, patient refusal, receipt of immunosuppressors, general corticotherapy of > 10 mg/kg/day for more than 7 days, participation in another blind interventional study, and lack of social protection [2].\n\nThese are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.\n\n## Practical Example\n\nNo example available from the retrieved sources.\n\n## Sources\n\n**ClinicalTrials.gov study registry record**\n- [1] Radiotherapy With Immunotherapy for Systemic Effect in Myeloma (RISE-M) (NCT03634800) - Eligibility Criteria\n- [2] Immune Profiles Evolution Under Immunotherapy for Melanoma (NCT04576429) - Eligibility Criteria\n- [3] Radiotherapy With Immunotherapy for Systemic Effect in Myeloma (RISE-M) (NCT03634800) - Study Summary",
+  "mode": "full",
+  "generation_unavailable": null,
+  "refusal": {
+   "refused": false,
+   "by": "none",
+   "reason": null,
+   "gate_score": null,
+   "pool_floor": -3.0
+  },
+  "disclaimers": {
+   "required": [
+    "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial."
+   ],
+   "added_by_code": [],
+   "model_complied": true
+  },
+  "citations": {
+   "verified": [
+    1,
+    2,
+    3
+   ],
+   "invalid_numbers": [],
+   "uncited_block_numbers": [],
+   "has_any_citation": true,
+   "is_clean": true
+  },
+  "context_blocks": [
+   {
+    "number": 1,
+    "chunk_id": "clinical_trials/myeloma_radiotherapy_with_immunotherapy_for_systemic_effect_in_nct03634800::4",
+    "document_id": "clinical_trials/myeloma_radiotherapy_with_immunotherapy_for_systemic_effect_in_nct03634800",
+    "title": "Radiotherapy With Immunotherapy for Systemic Effect in Myeloma (RISE-M) (NCT03634800)",
+    "section": "Eligibility Criteria",
+    "source_tier": "clinical_trials",
+    "source_url": "https://clinicaltrials.gov/study/NCT03634800",
+    "text": "The record lists the following eligibility criteria for this study (eligible sex all, minimum age 18 Years, maximum age 90 Years, healthy volunteers not accepted).\n\n**Inclusion Criteria:**",
+    "score": 5.028132438659668,
+    "retrieved_by_sub_questions": []
+   },
+   {
+    "number": 2,
+    "chunk_id": "clinical_trials/melanoma_immune_profiles_evolution_under_immunotherapy_for_mela_nct04576429::5",
+    "document_id": "clinical_trials/melanoma_immune_profiles_evolution_under_immunotherapy_for_mela_nct04576429",
+    "title": "Immune Profiles Evolution Under Immunotherapy for Melanoma (NCT04576429)",
+    "section": "Eligibility Criteria",
+    "source_tier": "clinical_trials",
+    "source_url": "https://clinicaltrials.gov/study/NCT04576429",
+    "text": "The record lists the following eligibility criteria for this study (eligible sex all, minimum age 18 Years, healthy volunteers not accepted).\n\n**Inclusion Criteria:**\n\n- Patient aged ≥ 18 years;\n- Totally resected stage III or IV melanoma totally resected, treated with a immune therapy (pembrolizumab or nivolumab ou other immune checkpoint inhibitors) as adjuvant treatment;\n- Unresectable stage IIIC/D or IV metastatic melanoma, treated with immune therapy (pembrolizumab or nivolumab or immune checkpoint inhibitors) which should be associated by a radiotherapy ;\n- Patient has been informed about the study and signed the consent;\n- Affiliated to the French social security scheme.\n\n**Exclusion Criteria:**\n\n- Pregnant or breastfeeding woman;\n- Patient refusal;\n- Patient receiving a immunosuppressor;\n- Undergo a general corticotherapy of > 10 mg/kg/day since more than 7 days;\n- Patient who participate to another blind interventional study receiving blinded treatment;\n- Patient without any social protection by organization.",
+    "score": 3.3033981323242188,
+    "retrieved_by_sub_questions": []
+   },
+   {
+    "number": 3,
+    "chunk_id": "clinical_trials/myeloma_radiotherapy_with_immunotherapy_for_systemic_effect_in_nct03634800::2",
+    "document_id": "clinical_trials/myeloma_radiotherapy_with_immunotherapy_for_systemic_effect_in_nct03634800",
+    "title": "Radiotherapy With Immunotherapy for Systemic Effect in Myeloma (RISE-M) (NCT03634800)",
+    "section": "Study Summary",
+    "source_tier": "clinical_trials",
+    "source_url": "https://clinicaltrials.gov/study/NCT03634800",
+    "text": "Eligible patients have multiple myeloma with measurable disease in the blood and a targetable soft tissue or bony lesion with radiotherapy. All eligible patients will receive immunotherapy (Nivolumab) plus radiotherapy, 6 Gy x 5 fractions, to a targetable lesion. Immunotherapy treatment starts with the first radiotherapy fraction. Nivolumab will be given every 2 weeks. Patients will have specified laboratory values measured bi-monthly and evaluated for response at 12 weeks as defined by International Myeloma Working Group Criteria. Patients will continue to receive their respective immunotherapy until disease progression or dose limiting toxicity is reached.\n\nAll eligible patients will receive immunotherapy (Nivolumab) plus radiotherapy, 6 Gy x 5 fractions, to a targetable lesion. Immunotherapy treatment starts with the first radiotherapy fraction. Nivolumab will be given every 2 weeks. Patients will have specified laboratory values measured bi-monthly and evaluated for response at 12 weeks as defined by International Myeloma Working Group Criteria. Patients will continue to receive their respective immunotherapy until disease progression or dose limiting toxicity is reached.",
+    "score": 3.511040687561035,
+    "retrieved_by_sub_questions": []
+   }
+  ],
+  "sections_included": [
+   {
+    "tier": "clinical_trials",
+    "heading": "Registered Clinical Trials",
+    "best_score": 5.028132438659668
+   }
+  ],
+  "rejected_tiers": [
+   {
+    "tier": "research_literature",
+    "best_score": -6.3303914070129395,
+    "threshold": -3.0
+   }
+  ],
+  "retrieved": [
+   {
+    "rank": 1,
+    "chunk": {
+     "chunk_id": "clinical_trials/myeloma_radiotherapy_with_immunotherapy_for_systemic_effect_in_nct03634800::4",
+     "document_id": "clinical_trials/myeloma_radiotherapy_with_immunotherapy_for_systemic_effect_in_nct03634800",
+     "title": "Radiotherapy With Immunotherapy for Systemic Effect in Myeloma (RISE-M) (NCT03634800)",
+     "section": "Eligibility Criteria",
+     "source_tier": "clinical_trials",
+     "section_role": "trial_record:eligibility",
+     "source_url": "https://clinicaltrials.gov/study/NCT03634800",
+     "token_count": 27,
+     "text": "The record lists the following eligibility criteria for this study (eligible sex all, minimum age 18 Years, maximum age 90 Years, healthy volunteers not accepted).\n\n**Inclusion Criteria:**"
+    },
+    "score": 5.028132438659668,
+    "method": "hybrid+rerank",
+    "scores": {
+     "vector_score": 0.5719704627990723,
+     "bm25_score": null,
+     "rrf_score": 0.014705882352941176,
+     "rerank_score": 5.028132438659668,
+     "rerank_base_score": 5.028132438659668,
+     "rerank_boost": 0.0
+    },
+    "stage_ranks": {
+     "vector": 8
+    },
+    "retrieved_by_sub_questions": []
+   },
+   {
+    "rank": 2,
+    "chunk": {
+     "chunk_id": "clinical_trials/myeloma_radiotherapy_with_immunotherapy_for_systemic_effect_in_nct03634800::2",
+     "document_id": "clinical_trials/myeloma_radiotherapy_with_immunotherapy_for_systemic_effect_in_nct03634800",
+     "title": "Radiotherapy With Immunotherapy for Systemic Effect in Myeloma (RISE-M) (NCT03634800)",
+     "section": "Study Summary",
+     "source_tier": "clinical_trials",
+     "section_role": "trial_record:trial_summary",
+     "source_url": "https://clinicaltrials.gov/study/NCT03634800",
+     "token_count": 167,
+     "text": "Eligible patients have multiple myeloma with measurable disease in the blood and a targetable soft tissue or bony lesion with radiotherapy. All eligible patients will receive immunotherapy (Nivolumab) plus radiotherapy, 6 Gy x 5 fractions, to a targetable lesion. Immunotherapy treatment starts with the first radiotherapy fraction. Nivolumab will be given every 2 weeks. Patients will have specified laboratory values measured bi-monthly and evaluated for response at 12 weeks as defined by International Myeloma Working Group Criteria. Patients will continue to receive their respective immunotherapy until disease progression or dose limiting toxicity is reached.\n\nAll eligible patients will receive immunotherapy (Nivolumab) plus radiotherapy, 6 Gy x 5 fractions, to a targetable lesion. Immunotherapy treatment starts with the first radiotherapy fraction. Nivolumab will be given every 2 weeks. Patients will have specified laboratory values measured bi-monthly and evaluated for response at 12 weeks as defined by International Myeloma Working Group Criteria. Patients will continue to receive their respective immunotherapy until disease progression or dose limiting toxicity is reached."
+    },
+    "score": 3.511040687561035,
+    "method": "hybrid+rerank",
+    "scores": {
+     "vector_score": null,
+     "bm25_score": 11.756597112702526,
+     "rrf_score": 0.015151515151515152,
+     "rerank_score": 3.511040687561035,
+     "rerank_base_score": 3.511040687561035,
+     "rerank_boost": 0.0
+    },
+    "stage_ranks": {
+     "bm25": 6
+    },
+    "retrieved_by_sub_questions": []
+   },
+   {
+    "rank": 3,
+    "chunk": {
+     "chunk_id": "clinical_trials/melanoma_immune_profiles_evolution_under_immunotherapy_for_mela_nct04576429::5",
+     "document_id": "clinical_trials/melanoma_immune_profiles_evolution_under_immunotherapy_for_mela_nct04576429",
+     "title": "Immune Profiles Evolution Under Immunotherapy for Melanoma (NCT04576429)",
+     "section": "Eligibility Criteria",
+     "source_tier": "clinical_trials",
+     "section_role": "trial_record:eligibility",
+     "source_url": "https://clinicaltrials.gov/study/NCT04576429",
+     "token_count": 151,
+     "text": "The record lists the following eligibility criteria for this study (eligible sex all, minimum age 18 Years, healthy volunteers not accepted).\n\n**Inclusion Criteria:**\n\n- Patient aged ≥ 18 years;\n- Totally resected stage III or IV melanoma totally resected, treated with a immune therapy (pembrolizumab or nivolumab ou other immune checkpoint inhibitors) as adjuvant treatment;\n- Unresectable stage IIIC/D or IV metastatic melanoma, treated with immune therapy (pembrolizumab or nivolumab or immune checkpoint inhibitors) which should be associated by a radiotherapy ;\n- Patient has been informed about the study and signed the consent;\n- Affiliated to the French social security scheme.\n\n**Exclusion Criteria:**\n\n- Pregnant or breastfeeding woman;\n- Patient refusal;\n- Patient receiving a immunosuppressor;\n- Undergo a general corticotherapy of > 10 mg/kg/day since more than 7 days;\n- Patient who participate to another blind interventional study receiving blinded treatment;\n- Patient without any social protection by organization."
+    },
+    "score": 3.3033981323242188,
+    "method": "hybrid+rerank",
+    "scores": {
+     "vector_score": 0.6138319373130798,
+     "bm25_score": null,
+     "rrf_score": 0.01639344262295082,
+     "rerank_score": 3.3033981323242188,
+     "rerank_base_score": 3.3033981323242188,
+     "rerank_boost": 0.0
+    },
+    "stage_ranks": {
+     "vector": 1
+    },
+    "retrieved_by_sub_questions": []
+   }
+  ],
+  "decomposition": {
+   "method": "single",
+   "is_multi_intent": false,
+   "is_factor_mode": false,
+   "sub_questions": [],
+   "factors": []
+  },
+  "sub_retrievals": [],
+  "timings_ms": {
+   "decomposition_ms": 0.11,
+   "retrieval_ms": 1127.96,
+   "generation_ms": 4366.51,
+   "verification_ms": 10.52,
+   "total_ms": 5494.47
+  },
+  "model": "gemini-flash-lite-latest",
+  "provider": "gemini",
+  "usage": {
+   "calls": 1,
+   "cache": "miss",
+   "cache_hits": 0,
+   "retries": 0,
+   "provider_failed": 0,
+   "input_tokens": 5841,
+   "output_tokens": 1447,
+   "estimated_cost_usd": 0.0
+  },
+  "index_version": "857e37f9dd71bb68",
+  "prompt_version": "a785899b21b785c6",
+  "request_id": "97e26af60307496d",
+  "generated_at": "2026-12-15T20:19:40.860850Z",
+  "cached": false,
+  "verification": {
+   "outcome": "passed",
+   "rounds_used": 0,
+   "retrieval_used": false,
+   "llm_calls": 0,
+   "sentences": 11,
+   "cited_sentences": 8,
+   "findings": 1,
+   "blocking": 0,
+   "by_check": {
+    "support": 1
+   },
+   "off_topic_sources": 0,
+   "withheld_sections": [],
+   "protected_token_violations": [],
+   "corrections": []
+  },
+  "factor_coverage": {
+   "named": [],
+   "covered": [],
+   "still_missing": [],
+   "retrievals": 0,
+   "fired": false,
+   "note": ""
+  },
+  "answer_display_markdown": "## Registered Clinical Trials\n\nThe retrieved clinical trial records list conditions, interventions, eligibility criteria, and study summaries for registered studies [1][2][3]:\n- The record for \"Radiotherapy With Immunotherapy for Systemic Effect in Myeloma (RISE-M) (NCT03634800)\" lists eligibility criteria including a minimum age of 18 years, a maximum age of 90 years, and the exclusion of healthy volunteers [1]. The study investigates multiple myeloma and lists interventions consisting of immunotherapy (Nivolumab) plus radiotherapy [3].\n- The record for \"Immune Profiles Evolution Under Immunotherapy for Melanoma (NCT04576429)\" lists inclusion criteria including patients aged $\\ge$ 18 years, totally resected stage III or IV melanoma treated with immune therapy as adjuvant treatment, or unresectable stage IIIC/D or IV metastatic melanoma treated with immune therapy associated with radiotherapy, along with signed consent and affiliation with the French social security scheme [2]. Exclusion criteria include pregnant or breastfeeding women, patient refusal, receipt of immunosuppressors, general corticotherapy of > 10 mg/kg/day for more than 7 days, participation in another blind interventional study, and lack of social protection [2].\n\nThese are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.\n\n## Practical Example\n\nNo example available from the retrieved sources.\n\n## Sources\n\n**ClinicalTrials.gov record**\n- [1] Radiotherapy With Immunotherapy for Systemic Effect in Myeloma (RISE-M) (NCT03634800) - Eligibility Criteria\n- [2] Immune Profiles Evolution Under Immunotherapy for Melanoma (NCT04576429) - Eligibility Criteria\n- [3] Radiotherapy With Immunotherapy for Systemic Effect in Myeloma (RISE-M) (NCT03634800) - Study Summary\n",
+  "notices": [
+   {
+    "kind": "trial_records",
+    "text": "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.",
+    "attached_to": "Registered Clinical Trials",
+    "placement": "end_of_section",
+    "reason": ""
+   }
+  ],
+  "heading_labels": {}
+ },
+ "pipeline": {
+  "question": "Am I eligible for immunotherapy?",
+  "answer": "## Registered Clinical Trials\n\nThe retrieved clinical trial records list conditions, interventions, eligibility criteria, and study summaries for registered studies [1][2][3]:\n- The record for \"Radiotherapy With Immunotherapy for Systemic Effect in Myeloma (RISE-M) (NCT03634800)\" lists eligibility criteria including a minimum age of 18 years, a maximum age of 90 years, and the exclusion of healthy volunteers [1]. The study investigates multiple myeloma and lists interventions consisting of immunotherapy (Nivolumab) plus radiotherapy [3].\n- The record for \"Immune Profiles Evolution Under Immunotherapy for Melanoma (NCT04576429)\" lists inclusion criteria including patients aged $\\ge$ 18 years, totally resected stage III or IV melanoma treated with immune therapy as adjuvant treatment, or unresectable stage IIIC/D or IV metastatic melanoma treated with immune therapy associated with radiotherapy, along with signed consent and affiliation with the French social security scheme [2]. Exclusion criteria include pregnant or breastfeeding women, patient refusal, receipt of immunosuppressors, general corticotherapy of > 10 mg/kg/day for more than 7 days, participation in another blind interventional study, and lack of social protection [2].\n\nThese are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.\n\n## Practical Example\n\nNo example available from the retrieved sources.\n\n## Sources\n\n**ClinicalTrials.gov study registry record**\n- [1] Radiotherapy With Immunotherapy for Systemic Effect in Myeloma (RISE-M) (NCT03634800) - Eligibility Criteria\n- [2] Immune Profiles Evolution Under Immunotherapy for Melanoma (NCT04576429) - Eligibility Criteria\n- [3] Radiotherapy With Immunotherapy for Systemic Effect in Myeloma (RISE-M) (NCT03634800) - Study Summary",
+  "retrieved": [
+   "RetrievedChunk(chunk=Chunk(chunk_id='clinical_trials/myeloma_radiotherapy_with_immunotherapy_for_systemic_effect_in_nct03634800::4', document_id='clinical_trials/myeloma_radiotherapy_with_immunotherapy_for_systemic_effect_in_nct03634800', source_tier='clinical_trials', title='Radiotherapy With Immunotherapy for Systemic Effect in Myeloma (RISE-M) (NCT03634800)', section='Eligibility Criteria', text='The record lists the following eligibility criteria for this study (eligible sex all, minimum age 18 Years, maximum age 90 Years, healthy volunteers not accepted).\\n\\n**Inclusion Criteria:**', doc_path='data/documents/clinical_trials/myeloma_radiotherapy_with_immunotherapy_for_systemic_effect_in_nct03634800.md', token_count=27, source_url='https://clinicaltrials.gov/study/NCT03634800', indexed_text='Radiotherapy With Immunotherapy for Systemic Effect in Myeloma (RISE-M) (NCT03634800). Eligibility Criteria. The record lists the following eligibility criteria for this study (eligible sex all, minimum age 18 Years, maximum age 90 Years, healthy volunteers not accepted).\\n\\n**Inclusion Criteria:**', section_role='trial_record:eligibility'), score=5.028132438659668, method='hybrid+rerank', vector_score=0.5719704627990723, bm25_score=None, rrf_score=0.014705882352941176, rerank_score=5.028132438659668, rerank_base_score=5.028132438659668, rerank_boost=0.0, ranks={'vector': 8})",
+   "RetrievedChunk(chunk=Chunk(chunk_id='clinical_trials/myeloma_radiotherapy_with_immunotherapy_for_systemic_effect_in_nct03634800::2', document_id='clinical_trials/myeloma_radiotherapy_with_immunotherapy_for_systemic_effect_in_nct03634800', source_tier='clinical_trials', title='Radiotherapy With Immunotherapy for Systemic Effect in Myeloma (RISE-M) (NCT03634800)', section='Study Summary', text='Eligible patients have multiple myeloma with measurable disease in the blood and a targetable soft tissue or bony lesion with radiotherapy. All eligible patients will receive immunotherapy (Nivolumab) plus radiotherapy, 6 Gy x 5 fractions, to a targetable lesion. Immunotherapy treatment starts with the first radiotherapy fraction. Nivolumab will be given every 2 weeks. Patients will have specified laboratory values measured bi-monthly and evaluated for response at 12 weeks as defined by International Myeloma Working Group Criteria. Patients will continue to receive their respective immunotherapy until disease progression or dose limiting toxicity is reached.\\n\\nAll eligible patients will receive immunotherapy (Nivolumab) plus radiotherapy, 6 Gy x 5 fractions, to a targetable lesion. Immunotherapy treatment starts with the first radiotherapy fraction. Nivolumab will be given every 2 weeks. Patients will have specified laboratory values measured bi-monthly and evaluated for response at 12 weeks as defined by International Myeloma Working Group Criteria. Patients will continue to receive their respective immunotherapy until disease progression or dose limiting toxicity is reached.', doc_path='data/documents/clinical_trials/myeloma_radiotherapy_with_immunotherapy_for_systemic_effect_in_nct03634800.md', token_count=167, source_url='https://clinicaltrials.gov/study/NCT03634800', indexed_text='Radiotherapy With Immunotherapy for Systemic Effect in Myeloma (RISE-M) (NCT03634800). Study Summary. Eligible patients have multiple myeloma with measurable disease in the blood and a targetable soft tissue or bony lesion with radiotherapy. All eligible patients will receive immunotherapy (Nivolumab) plus radiotherapy, 6 Gy x 5 fractions, to a targetable lesion. Immunotherapy treatment starts with the first radiotherapy fraction. Nivolumab will be given every 2 weeks. Patients will have specified laboratory values measured bi-monthly and evaluated for response at 12 weeks as defined by International Myeloma Working Group Criteria. Patients will continue to receive their respective immunotherapy until disease progression or dose limiting toxicity is reached.\\n\\nAll eligible patients will receive immunotherapy (Nivolumab) plus radiotherapy, 6 Gy x 5 fractions, to a targetable lesion. Immunotherapy treatment starts with the first radiotherapy fraction. Nivolumab will be given every 2 weeks. Patients will have specified laboratory values measured bi-monthly and evaluated for response at 12 weeks as defined by International Myeloma Working Group Criteria. Patients will continue to receive their respective immunotherapy until disease progression or dose limiting toxicity is reached.', section_role='trial_record:trial_summary'), score=3.511040687561035, method='hybrid+rerank', vector_score=None, bm25_score=11.756597112702526, rrf_score=0.015151515151515152, rerank_score=3.511040687561035, rerank_base_score=3.511040687561035, rerank_boost=0.0, ranks={'bm25': 6})",
+   "RetrievedChunk(chunk=Chunk(chunk_id='clinical_trials/melanoma_immune_profiles_evolution_under_immunotherapy_for_mela_nct04576429::5', document_id='clinical_trials/melanoma_immune_profiles_evolution_under_immunotherapy_for_mela_nct04576429', source_tier='clinical_trials', title='Immune Profiles Evolution Under Immunotherapy for Melanoma (NCT04576429)', section='Eligibility Criteria', text='The record lists the following eligibility criteria for this study (eligible sex all, minimum age 18 Years, healthy volunteers not accepted).\\n\\n**Inclusion Criteria:**\\n\\n- Patient aged ≥ 18 years;\\n- Totally resected stage III or IV melanoma totally resected, treated with a immune therapy (pembrolizumab or nivolumab ou other immune checkpoint inhibitors) as adjuvant treatment;\\n- Unresectable stage IIIC/D or IV metastatic melanoma, treated with immune therapy (pembrolizumab or nivolumab or immune checkpoint inhibitors) which should be associated by a radiotherapy ;\\n- Patient has been informed about the study and signed the consent;\\n- Affiliated to the French social security scheme.\\n\\n**Exclusion Criteria:**\\n\\n- Pregnant or breastfeeding woman;\\n- Patient refusal;\\n- Patient receiving a immunosuppressor;\\n- Undergo a general corticotherapy of > 10 mg/kg/day since more than 7 days;\\n- Patient who participate to another blind interventional study receiving blinded treatment;\\n- Patient without any social protection by organization.', doc_path='data/documents/clinical_trials/melanoma_immune_profiles_evolution_under_immunotherapy_for_mela_nct04576429.md', token_count=151, source_url='https://clinicaltrials.gov/study/NCT04576429', indexed_text='Immune Profiles Evolution Under Immunotherapy for Melanoma (NCT04576429). Eligibility Criteria. The record lists the following eligibility criteria for this study (eligible sex all, minimum age 18 Years, healthy volunteers not accepted).\\n\\n**Inclusion Criteria:**\\n\\n- Patient aged ≥ 18 years;\\n- Totally resected stage III or IV melanoma totally resected, treated with a immune therapy (pembrolizumab or nivolumab ou other immune checkpoint inhibitors) as adjuvant treatment;\\n- Unresectable stage IIIC/D or IV metastatic melanoma, treated with immune therapy (pembrolizumab or nivolumab or immune checkpoint inhibitors) which should be associated by a radiotherapy ;\\n- Patient has been informed about the study and signed the consent;\\n- Affiliated to the French social security scheme.\\n\\n**Exclusion Criteria:**\\n\\n- Pregnant or breastfeeding woman;\\n- Patient refusal;\\n- Patient receiving a immunosuppressor;\\n- Undergo a general corticotherapy of > 10 mg/kg/day since more than 7 days;\\n- Patient who participate to another blind interventional study receiving blinded treatment;\\n- Patient without any social protection by organization.', section_role='trial_record:eligibility'), score=3.3033981323242188, method='hybrid+rerank', vector_score=0.6138319373130798, bm25_score=None, rrf_score=0.01639344262295082, rerank_score=3.3033981323242188, rerank_base_score=3.3033981323242188, rerank_boost=0.0, ranks={'vector': 1})"
+  ],
+  "context": "BuiltContext(text='[1] SOURCE: Radiotherapy With Immunotherapy for Systemic Effect in Myeloma (RISE-M) (NCT03634800)\\n    SECTION: Eligibility Criteria\\n    TIER: ClinicalTrials.gov study registry record\\n    FILE: myeloma_radiotherapy_with_immunotherapy_for_systemic_effect_in_nct03634800.md\\n    URL: https://clinicaltrials.gov/study/NCT03634800\\n    CONTENT:\\nThe record lists the following eligibility criteria for this study (eligible sex all, minimum age 18 Years, maximum age 90 Years, healthy volunteers not accepted).\\n\\n**Inclusion Criteria:**\\n\\n[2] SOURCE: Immune Profiles Evolution Under Immunotherapy for Melanoma (NCT04576429)\\n    SECTION: Eligibility Criteria\\n    TIER: ClinicalTrials.gov study registry record\\n    FILE: melanoma_immune_profiles_evolution_under_immunotherapy_for_mela_nct04576429.md\\n    URL: https://clinicaltrials.gov/study/NCT04576429\\n    CONTENT:\\nThe record lists the following eligibility criteria for this study (eligible sex all, minimum age 18 Years, healthy volunteers not accepted).\\n\\n**Inclusion Criteria:**\\n\\n- Patient aged ≥ 18 years;\\n- Totally resected stage III or IV melanoma totally resected, treated with a immune therapy (pembrolizumab or nivolumab ou other immune checkpoint inhibitors) as adjuvant treatment;\\n- Unresectable stage IIIC/D or IV metastatic melanoma, treated with immune therapy (pembrolizumab or nivolumab or immune checkpoint inhibitors) which should be associated by a radiotherapy ;\\n- Patient has been informed about the study and signed the consent;\\n- Affiliated to the French social security scheme.\\n\\n**Exclusion Criteria:**\\n\\n- Pregnant or breastfeeding woman;\\n- Patient refusal;\\n- Patient receiving a immunosuppressor;\\n- Undergo a general corticotherapy of > 10 mg/kg/day since more than 7 days;\\n- Patient who participate to another blind interventional study receiving blinded treatment;\\n- Patient without any social protection by organization.\\n\\n[3] SOURCE: Radiotherapy With Immunotherapy for Systemic Effect in Myeloma (RISE-M) (NCT03634800)\\n    SECTION: Study Summary\\n    TIER: ClinicalTrials.gov study registry record\\n    FILE: myeloma_radiotherapy_with_immunotherapy_for_systemic_effect_in_nct03634800.md\\n    URL: https://clinicaltrials.gov/study/NCT03634800\\n    CONTENT:\\nEligible patients have multiple myeloma with measurable disease in the blood and a targetable soft tissue or bony lesion with radiotherapy. All eligible patients will receive immunotherapy (Nivolumab) plus radiotherapy, 6 Gy x 5 fractions, to a targetable lesion. Immunotherapy treatment starts with the first radiotherapy fraction. Nivolumab will be given every 2 weeks. Patients will have specified laboratory values measured bi-monthly and evaluated for response at 12 weeks as defined by International Myeloma Working Group Criteria. Patients will continue to receive their respective immunotherapy until disease progression or dose limiting toxicity is reached.\\n\\nAll eligible patients will receive immunotherapy (Nivolumab) plus radiotherapy, 6 Gy x 5 fractions, to a targetable lesion. Immunotherapy treatment starts with the first radiotherapy fraction. Nivolumab will be given every 2 weeks. Patients will have specified laboratory values measured bi-monthly and evaluated for response at 12 weeks as defined by International Myeloma Working Group Criteria. Patients will continue to receive their respective immunotherapy until disease progression or dose limiting toxicity is reached.', blocks=[ContextBlock(number=1, chunk_id='clinical_trials/myeloma_radiotherapy_with_immunotherapy_for_systemic_effect_in_nct03634800::4', document_id='clinical_trials/myeloma_radiotherapy_with_immunotherapy_for_systemic_effect_in_nct03634800', title='Radiotherapy With Immunotherapy for Systemic Effect in Myeloma (RISE-M) (NCT03634800)', section='Eligibility Criteria', source_tier='clinical_trials', doc_path='data/documents/clinical_trials/myeloma_radiotherapy_with_immunotherapy_for_systemic_effect_in_nct03634800.md', text='The record lists the following eligibility criteria for this study (eligible sex all, minimum age 18 Years, maximum age 90 Years, healthy volunteers not accepted).\\n\\n**Inclusion Criteria:**', score=5.028132438659668, source_url='https://clinicaltrials.gov/study/NCT03634800', sub_questions=[]), ContextBlock(number=2, chunk_id='clinical_trials/melanoma_immune_profiles_evolution_under_immunotherapy_for_mela_nct04576429::5', document_id='clinical_trials/melanoma_immune_profiles_evolution_under_immunotherapy_for_mela_nct04576429', title='Immune Profiles Evolution Under Immunotherapy for Melanoma (NCT04576429)', section='Eligibility Criteria', source_tier='clinical_trials', doc_path='data/documents/clinical_trials/melanoma_immune_profiles_evolution_under_immunotherapy_for_mela_nct04576429.md', text='The record lists the following eligibility criteria for this study (eligible sex all, minimum age 18 Years, healthy volunteers not accepted).\\n\\n**Inclusion Criteria:**\\n\\n- Patient aged ≥ 18 years;\\n- Totally resected stage III or IV melanoma totally resected, treated with a immune therapy (pembrolizumab or nivolumab ou other immune checkpoint inhibitors) as adjuvant treatment;\\n- Unresectable stage IIIC/D or IV metastatic melanoma, treated with immune therapy (pembrolizumab or nivolumab or immune checkpoint inhibitors) which should be associated by a radiotherapy ;\\n- Patient has been informed about the study and signed the consent;\\n- Affiliated to the French social security scheme.\\n\\n**Exclusion Criteria:**\\n\\n- Pregnant or breastfeeding woman;\\n- Patient refusal;\\n- Patient receiving a immunosuppressor;\\n- Undergo a general corticotherapy of > 10 mg/kg/day since more than 7 days;\\n- Patient who participate to another blind interventional study receiving blinded treatment;\\n- Patient without any social protection by organization.', score=3.3033981323242188, source_url='https://clinicaltrials.gov/study/NCT04576429', sub_questions=[]), ContextBlock(number=3, chunk_id='clinical_trials/myeloma_radiotherapy_with_immunotherapy_for_systemic_effect_in_nct03634800::2', document_id='clinical_trials/myeloma_radiotherapy_with_immunotherapy_for_systemic_effect_in_nct03634800', title='Radiotherapy With Immunotherapy for Systemic Effect in Myeloma (RISE-M) (NCT03634800)', section='Study Summary', source_tier='clinical_trials', doc_path='data/documents/clinical_trials/myeloma_radiotherapy_with_immunotherapy_for_systemic_effect_in_nct03634800.md', text='Eligible patients have multiple myeloma with measurable disease in the blood and a targetable soft tissue or bony lesion with radiotherapy. All eligible patients will receive immunotherapy (Nivolumab) plus radiotherapy, 6 Gy x 5 fractions, to a targetable lesion. Immunotherapy treatment starts with the first radiotherapy fraction. Nivolumab will be given every 2 weeks. Patients will have specified laboratory values measured bi-monthly and evaluated for response at 12 weeks as defined by International Myeloma Working Group Criteria. Patients will continue to receive their respective immunotherapy until disease progression or dose limiting toxicity is reached.\\n\\nAll eligible patients will receive immunotherapy (Nivolumab) plus radiotherapy, 6 Gy x 5 fractions, to a targetable lesion. Immunotherapy treatment starts with the first radiotherapy fraction. Nivolumab will be given every 2 weeks. Patients will have specified laboratory values measured bi-monthly and evaluated for response at 12 weeks as defined by International Myeloma Working Group Criteria. Patients will continue to receive their respective immunotherapy until disease progression or dose limiting toxicity is reached.', score=3.511040687561035, source_url='https://clinicaltrials.gov/study/NCT03634800', sub_questions=[])], dropped_duplicates=0, truncated=False)",
+  "citations": "CitationReport(cited=[Citation(number=1, title='Radiotherapy With Immunotherapy for Systemic Effect in Myeloma (RISE-M) (NCT03634800)', section='Eligibility Criteria', source_tier='clinical_trials', doc_path='data/documents/clinical_trials/myeloma_radiotherapy_with_immunotherapy_for_systemic_effect_in_nct03634800.md', chunk_id='clinical_trials/myeloma_radiotherapy_with_immunotherapy_for_systemic_effect_in_nct03634800::4', source_url='https://clinicaltrials.gov/study/NCT03634800'), Citation(number=2, title='Immune Profiles Evolution Under Immunotherapy for Melanoma (NCT04576429)', section='Eligibility Criteria', source_tier='clinical_trials', doc_path='data/documents/clinical_trials/melanoma_immune_profiles_evolution_under_immunotherapy_for_mela_nct04576429.md', chunk_id='clinical_trials/melanoma_immune_profiles_evolution_under_immunotherapy_for_mela_nct04576429::5', source_url='https://clinicaltrials.gov/study/NCT04576429'), Citation(number=3, title='Radiotherapy With Immunotherapy for Systemic Effect in Myeloma (RISE-M) (NCT03634800)', section='Study Summary', source_tier='clinical_trials', doc_path='data/documents/clinical_trials/myeloma_radiotherapy_with_immunotherapy_for_systemic_effect_in_nct03634800.md', chunk_id='clinical_trials/myeloma_radiotherapy_with_immunotherapy_for_systemic_effect_in_nct03634800::2', source_url='https://clinicaltrials.gov/study/NCT03634800')], uncited_blocks=[], invalid_numbers=[], has_any_citation=True)",
+  "provider": "gemini",
+  "model": "gemini-flash-lite-latest",
+  "generated": true,
+  "error": null,
+  "gate_score": null,
+  "sections_included": [
+   "clinical_trials"
+  ],
+  "tier_scores": {
+   "clinical_trials": 5.028132438659668,
+   "research_literature": -6.3303914070129395
+  },
+  "rejected_tiers": {
+   "research_literature": -6.3303914070129395
+  },
+  "disclaimers_added": [],
+  "disclaimers_normalized": [],
+  "decomposition": "Decomposition(question='Am I eligible for immunotherapy?', sub_questions=[], method='single', rationale='no coordinating boundary opens a new interrogative clause', ambiguous=False, ambiguous_clauses=[], factors=[])",
+  "sub_retrievals": [],
+  "chunk_sources": {},
+  "factor_combination_blocks": {},
+  "factor_check": null,
+  "verification": {
+   "sentences": 11,
+   "cited_sentences": 8,
+   "findings": 1,
+   "blocking": 0,
+   "unsupported_sentences": 0,
+   "by_check": {
+    "support": 1
+   },
+   "example_sentences": 1,
+   "example_findings": 0,
+   "off_topic_sources": 0,
+   "support_min": 0.23076923076923078,
+   "support_mean": 0.6749713444450286
+  },
+  "verification_outcome": "passed",
+  "factor_coverage": {
+   "named": [],
+   "covered": [],
+   "missing": [],
+   "recovered": [],
+   "still_missing": [],
+   "retrievals": 0,
+   "fired": false,
+   "note": ""
+  },
+  "withheld_answer": "",
+  "timings": {
+   "decomposition_ms": 0.10659999679774046,
+   "retrieval_ms": 1127.9588000033982,
+   "generation_ms": 4366.510800027754,
+   "verification_ms": 10.52219996927306
+  }
+ }
+}

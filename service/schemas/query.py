@@ -21,9 +21,11 @@ renders it as markdown.
 from __future__ import annotations
 
 from datetime import datetime
-from typing import Literal
+from typing import Any, Literal
 
-from pydantic import ConfigDict, Field, field_validator
+from pydantic import ConfigDict, Field, field_validator, model_validator
+
+from src.answer_status import unverified_reason
 
 from .common import ApiModel
 
@@ -83,6 +85,12 @@ class QueryRequest(QuestionRequest):
             "afterwards if it is a successful full answer."
         ),
     )
+    provider: Literal["gemini", "ollama"] | None = Field(
+        default=None,
+        description=("Which model answers. Omit for the server's configured provider. Never falls back to another. "
+                     "`ollama` (a local model) is NOT RECOMMENDED and refused with 403 unless the server sets "
+                     "ALLOW_EXPERIMENTAL=1: see evaluation/results/PROVIDER_COMPARISON.md."),
+    )
     self_correct: bool = Field(
         default=False,
         description=(
@@ -91,6 +99,19 @@ class QueryRequest(QuestionRequest):
             "gate or the prompts. The result is cached separately from an ordinary answer."
         ),
     )
+    mode: Literal["classic", "adaptive", "corrective", "full", "agentic"] = Field(
+        default="classic",
+        description=(
+            "`classic` is the shipped pipeline. The others are EXPERIMENTAL opt-in modes (rag/orchestrator); "
+            "see evaluation/results/ADVANCED_MODES_REPORT.md for what was measured."
+        ),
+    )
+
+    @model_validator(mode="after")
+    def _one_experiment_at_a_time(self) -> "QueryRequest":
+        if self.self_correct and self.mode != "classic":
+            raise ValueError("self_correct applies to classic mode only; `full` already includes the correction loop")
+        return self
 
 
 class RetrieveRequest(QuestionRequest):
@@ -387,6 +408,47 @@ class NoticePlacement(ApiModel):
     reason: str = ""
 
 
+class Usage(ApiModel):
+    """What the model cost for this request."""
+
+    calls: int = Field(description="Model calls, including ones answered from the model cache.")
+    cache: Literal["hit", "miss", "partial", "none", "answer_cache"] = Field(
+        description="`answer_cache`: the whole answer was cached. `none`: no model call (refused in code, or no model)."
+    )
+    cache_hits: int = 0
+    retries: int = 0
+    provider_failed: int = Field(default=0, description="Calls lost to 429, 503, timeouts or an unreachable server.")
+    input_tokens: int | None = Field(default=None, description="Null when the provider did not report it.")
+    output_tokens: int | None = None
+    estimated_cost_usd: float = Field(default=0.0, description="From LLM_PRICE_TABLE; 0 for free tier and local.")
+
+
+class UsageGroup(ApiModel):
+    name: str
+    requests: int
+    answer_cache_hits: int
+    model_calls: int
+    input_tokens: int
+    output_tokens: int
+    estimated_cost_usd: float
+    latency_p50_ms: float
+    latency_p95_ms: float
+    model_cache_hit_rate: float
+    provider_failed_rate: float
+    retries: int
+
+
+class UsageResponse(ApiModel):
+    """GET /usage. Counts only; no question text."""
+
+    window_hours: int
+    total: UsageGroup
+    by_mode: list[UsageGroup]
+    by_provider: list[UsageGroup]
+    truncated: bool
+    request_id: str
+
+
 class QueryResponse(ApiModel):
     """POST /query.
 
@@ -395,9 +457,21 @@ class QueryResponse(ApiModel):
     """
 
     question: str = Field(description="The question as normalized by the API.")
+    verified: bool = Field(
+        default=True,
+        description=("False when the model's text must not be read as checked: the checks did not pass, verification was off, "
+                     "or the text cites a passage that is not shown. `unverified_reason` says which. True when no model text "
+                     "was returned (retrieval-only, refusal by the gate, withheld). Computed by the server; never edits the text."),
+    )
+    unverified_reason: str | None = Field(default=None, description="Why `verified` is false; null otherwise.")
     self_correct_requested: bool = Field(
         default=False,
         description="True when this answer was produced with the experimental correction loop switched on.",
+    )
+    rag_mode: str = Field(default="classic", description="The request's `mode`: which retrieval strategy produced this answer.")
+    mode_trace: dict[str, Any] | None = Field(
+        default=None,
+        description="Null for classic. Otherwise the route, chunk grades, query rewrites, controller steps and reflection record.",
     )
     answer_markdown: str = Field(
         description=(
@@ -434,6 +508,7 @@ class QueryResponse(ApiModel):
     )
     model: str
     provider: str
+    usage: Usage | None = None
     index_version: str
     prompt_version: str
     request_id: str
@@ -470,6 +545,16 @@ class QueryResponse(ApiModel):
     heading_labels: dict[str, str] = Field(
         default_factory=dict, description="Heading as generated -> heading as displayed."
     )
+
+    @model_validator(mode="after")
+    def _label_unverified_text(self) -> "QueryResponse":
+        # Derived, never supplied: a cached response from before this field existed is labelled the same way.
+        v = self.verification
+        reason = unverified_reason(
+            generated=self.mode == "full", outcome=v.outcome if v else None, blocking=v.blocking if v else None,
+            answer_text=self.answer_markdown, shown_numbers={b.number for b in self.context_blocks})
+        self.verified, self.unverified_reason = reason is None, reason
+        return self
 
 
 # --------------------------------------------------------------------------

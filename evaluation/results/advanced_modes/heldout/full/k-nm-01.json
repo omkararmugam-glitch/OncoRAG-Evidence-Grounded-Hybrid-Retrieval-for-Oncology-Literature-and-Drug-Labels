@@ -1,0 +1,288 @@
+{
+ "id": "k-nm-01",
+ "group": "near_miss",
+ "question": "The documents describe inotuzumab ozogamicin. Is it used for small cell lung cancer?",
+ "expected_behaviour": "",
+ "ground_truth": {},
+ "answer": "The available documentation does not contain enough information to answer this question.\n\nNo passages in the knowledge base matched this question. The knowledge base covers a small set of health topics and drug reference documents; try rephrasing, or ask about a topic that is in scope.",
+ "generated": false,
+ "error": "no_results",
+ "refusal_path": "model",
+ "refused_by": "llm",
+ "gate_score": null,
+ "verification_outcome": "not_run",
+ "verification": null,
+ "withheld_draft": "",
+ "factor_coverage": null,
+ "disclaimers": {
+  "required_for_context_tiers": [],
+  "added_by_code": [],
+  "occurrences": {}
+ },
+ "citations": {
+  "cited_block_numbers": [],
+  "is_clean": null
+ },
+ "cited_chunks": [],
+ "context_blocks": [],
+ "retrieval_trace": {
+  "retrieved": [],
+  "sections_included": [],
+  "tier_scores": {},
+  "rejected_tiers": {},
+  "gate_score": null
+ },
+ "latency": {
+  "total_s": 1.79,
+  "stages_ms": {
+   "decomposition_ms": 0.1,
+   "retrieval_ms": 1787.5
+  }
+ },
+ "provider": "gemini",
+ "model": "gemini-flash-lite-latest",
+ "index_version": null,
+ "run_at": "2026-12-14T20:47:45",
+ "orchestrator": {
+  "mode": "full",
+  "route": "single_fact",
+  "rule": "none of the above",
+  "grades": [
+   {
+    "query": "The documents describe inotuzumab ozogamicin. Is it used for small cell lung cancer?",
+    "chunk_id": "clinical_reference/pdq_leukemia_adult_all_treatment::45",
+    "grade": "AMBIGUOUS",
+    "score": 1.72
+   },
+   {
+    "query": "The documents describe inotuzumab ozogamicin. Is it used for small cell lung cancer?",
+    "chunk_id": "clinical_reference/pdq_leukemia_adult_all_treatment::44",
+    "grade": "AMBIGUOUS",
+    "score": 0.707
+   },
+   {
+    "query": "The documents describe inotuzumab ozogamicin. Is it used for small cell lung cancer?",
+    "chunk_id": "clinical_reference/label_lurbinectedin_zepzelca_lurbinectedin_injection_pow_632bb50c::0",
+    "grade": "INCORRECT",
+    "score": 0.556
+   },
+   {
+    "query": "The documents describe inotuzumab ozogamicin. Is it used for small cell lung cancer?",
+    "chunk_id": "clinical_reference/label_inotuzumab_ozogamicin_besponsa_inotuzumab_ozogamicin_injec_cc7014b1::1",
+    "grade": "AMBIGUOUS",
+    "score": 0.314
+   },
+   {
+    "query": "The documents describe inotuzumab ozogamicin. Is it used for small cell lung cancer?",
+    "chunk_id": "clinical_reference/pdq_leukemia_adult_all_treatment::43",
+    "grade": "AMBIGUOUS",
+    "score": -0.491
+   },
+   {
+    "query": "The documents describe inotuzumab ozogamicin. Is it used for small cell lung cancer?",
+    "chunk_id": "clinical_reference/label_inotuzumab_ozogamicin_besponsa_inotuzumab_ozogamicin_injec_cc7014b1::31",
+    "grade": "AMBIGUOUS",
+    "score": -0.976
+   },
+   {
+    "query": "The documents describe inotuzumab ozogamicin. Is it used for small cell lung cancer?",
+    "chunk_id": "clinical_reference/label_lurbinectedin_zepzelca_lurbinectedin_injection_pow_632bb50c::33",
+    "grade": "INCORRECT",
+    "score": -1.062
+   },
+   {
+    "query": "The documents describe inotuzumab ozogamicin. Is it used for small cell lung cancer?",
+    "chunk_id": "clinical_reference/label_inotuzumab_ozogamicin_besponsa_inotuzumab_ozogamicin_injec_cc7014b1::32",
+    "grade": "AMBIGUOUS",
+    "score": -1.067
+   },
+   {
+    "query": "The documents describe inotuzumab ozogamicin. Is it used for small cell lung cancer?",
+    "chunk_id": "clinical_trials/lung_study_of_inbrx_106_and_inbrx_106_in_combination_with_p_nct04198766::1",
+    "grade": "INCORRECT",
+    "score": -1.183
+   },
+   {
+    "query": "The documents describe inotuzumab ozogamicin. Is it used for small cell lung cancer?",
+    "chunk_id": "clinical_reference/label_inotuzumab_ozogamicin_besponsa_inotuzumab_ozogamicin_injec_cc7014b1::9",
+    "grade": "AMBIGUOUS",
+    "score": -1.5
+   },
+   {
+    "query": "The documents describe inotuzumab ozogamicin. Is it used for small cell lung cancer?",
+    "chunk_id": "clinical_trials/lung_bomedemstat_and_maintenance_immunotherapy_for_treatmen_nct05191797::2",
+    "grade": "INCORRECT",
+    "score": -1.784
+   },
+   {
+    "query": "The documents describe inotuzumab ozogamicin. Is it used for small cell lung cancer?",
+    "chunk_id": "patient_facing/pdq_leukemia_adult_all_treatment::14",
+    "grade": "AMBIGUOUS",
+    "score": -1.805
+   },
+   {
+    "query": "The documents describe inotuzumab ozogamicin. Is it used for small cell lung cancer?",
+    "chunk_id": "clinical_reference/pdq_lung_non_small_cell_lung_treatment::59",
+    "grade": "INCORRECT",
+    "score": -2.422
+   },
+   {
+    "query": "The documents describe inotuzumab ozogamicin. Is it used for small cell lung cancer?",
+    "chunk_id": "clinical_reference/non_small_cell_lung_cancer::59",
+    "grade": "INCORRECT",
+    "score": -2.422
+   },
+   {
+    "query": "The documents describe inotuzumab ozogamicin. Is it used for small cell lung cancer?",
+    "chunk_id": "clinical_reference/pdq_lung_small_cell_lung_treatment::39",
+    "grade": "INCORRECT",
+    "score": -2.457
+   },
+   {
+    "query": "The documents describe inotuzumab ozogamicin. Is it used for small cell lung cancer?",
+    "chunk_id": "clinical_reference/pdq_leukemia_adult_all_treatment::46",
+    "grade": "AMBIGUOUS",
+    "score": -2.729
+   },
+   {
+    "query": "The documents describe inotuzumab ozogamicin. Is it used for small cell lung cancer?",
+    "chunk_id": "clinical_reference/pdq_lung_non_small_cell_lung_treatment::55",
+    "grade": "INCORRECT",
+    "score": -3.127
+   },
+   {
+    "query": "The documents describe inotuzumab ozogamicin. Is it used for small cell lung cancer?",
+    "chunk_id": "clinical_trials/lymphoma_parct_trial_of_atezolizumab_in_relapsed_refractory_cut_nct03357224::4",
+    "grade": "INCORRECT",
+    "score": -5.455
+   },
+   {
+    "query": "The documents describe inotuzumab ozogamicin. Is it used for small cell lung cancer? Lung cancer inotuzumab ozogamicin",
+    "chunk_id": "clinical_reference/pdq_leukemia_adult_all_treatment::45",
+    "grade": "AMBIGUOUS",
+    "score": 1.822
+   },
+   {
+    "query": "The documents describe inotuzumab ozogamicin. Is it used for small cell lung cancer? Lung cancer inotuzumab ozogamicin",
+    "chunk_id": "clinical_reference/pdq_leukemia_adult_all_treatment::44",
+    "grade": "AMBIGUOUS",
+    "score": 1.385
+   },
+   {
+    "query": "The documents describe inotuzumab ozogamicin. Is it used for small cell lung cancer? Lung cancer inotuzumab ozogamicin",
+    "chunk_id": "patient_facing/pdq_lung_small_cell_lung_treatment::14",
+    "grade": "INCORRECT",
+    "score": 1.048
+   },
+   {
+    "query": "The documents describe inotuzumab ozogamicin. Is it used for small cell lung cancer? Lung cancer inotuzumab ozogamicin",
+    "chunk_id": "clinical_reference/label_lurbinectedin_zepzelca_lurbinectedin_injection_pow_632bb50c::0",
+    "grade": "INCORRECT",
+    "score": 0.482
+   },
+   {
+    "query": "The documents describe inotuzumab ozogamicin. Is it used for small cell lung cancer? Lung cancer inotuzumab ozogamicin",
+    "chunk_id": "clinical_reference/label_inotuzumab_ozogamicin_besponsa_inotuzumab_ozogamicin_injec_cc7014b1::1",
+    "grade": "AMBIGUOUS",
+    "score": 0.268
+   },
+   {
+    "query": "The documents describe inotuzumab ozogamicin. Is it used for small cell lung cancer? Lung cancer inotuzumab ozogamicin",
+    "chunk_id": "clinical_reference/pdq_leukemia_adult_all_treatment::43",
+    "grade": "AMBIGUOUS",
+    "score": 0.035
+   },
+   {
+    "query": "The documents describe inotuzumab ozogamicin. Is it used for small cell lung cancer? Lung cancer inotuzumab ozogamicin",
+    "chunk_id": "patient_facing/pdq_lung_small_cell_lung_treatment::16",
+    "grade": "INCORRECT",
+    "score": -0.279
+   },
+   {
+    "query": "The documents describe inotuzumab ozogamicin. Is it used for small cell lung cancer? Lung cancer inotuzumab ozogamicin",
+    "chunk_id": "clinical_reference/label_inotuzumab_ozogamicin_besponsa_inotuzumab_ozogamicin_injec_cc7014b1::32",
+    "grade": "AMBIGUOUS",
+    "score": -0.46
+   },
+   {
+    "query": "The documents describe inotuzumab ozogamicin. Is it used for small cell lung cancer? Lung cancer inotuzumab ozogamicin",
+    "chunk_id": "clinical_reference/label_inotuzumab_ozogamicin_besponsa_inotuzumab_ozogamicin_injec_cc7014b1::31",
+    "grade": "AMBIGUOUS",
+    "score": -0.492
+   },
+   {
+    "query": "The documents describe inotuzumab ozogamicin. Is it used for small cell lung cancer? Lung cancer inotuzumab ozogamicin",
+    "chunk_id": "clinical_reference/label_inotuzumab_ozogamicin_besponsa_inotuzumab_ozogamicin_injec_cc7014b1::9",
+    "grade": "AMBIGUOUS",
+    "score": -0.669
+   },
+   {
+    "query": "The documents describe inotuzumab ozogamicin. Is it used for small cell lung cancer? Lung cancer inotuzumab ozogamicin",
+    "chunk_id": "clinical_trials/lung_study_of_inbrx_106_and_inbrx_106_in_combination_with_p_nct04198766::1",
+    "grade": "INCORRECT",
+    "score": -0.79
+   },
+   {
+    "query": "The documents describe inotuzumab ozogamicin. Is it used for small cell lung cancer? Lung cancer inotuzumab ozogamicin",
+    "chunk_id": "clinical_reference/label_lurbinectedin_zepzelca_lurbinectedin_injection_pow_632bb50c::33",
+    "grade": "INCORRECT",
+    "score": -0.845
+   },
+   {
+    "query": "The documents describe inotuzumab ozogamicin. Is it used for small cell lung cancer? Lung cancer inotuzumab ozogamicin",
+    "chunk_id": "clinical_reference/label_inotuzumab_ozogamicin_besponsa_inotuzumab_ozogamicin_injec_cc7014b1::8",
+    "grade": "AMBIGUOUS",
+    "score": -1.201
+   },
+   {
+    "query": "The documents describe inotuzumab ozogamicin. Is it used for small cell lung cancer? Lung cancer inotuzumab ozogamicin",
+    "chunk_id": "clinical_reference/pdq_leukemia_adult_all_treatment::46",
+    "grade": "AMBIGUOUS",
+    "score": -1.786
+   },
+   {
+    "query": "The documents describe inotuzumab ozogamicin. Is it used for small cell lung cancer? Lung cancer inotuzumab ozogamicin",
+    "chunk_id": "clinical_trials/lung_bomedemstat_and_maintenance_immunotherapy_for_treatmen_nct05191797::2",
+    "grade": "INCORRECT",
+    "score": -1.799
+   },
+   {
+    "query": "The documents describe inotuzumab ozogamicin. Is it used for small cell lung cancer? Lung cancer inotuzumab ozogamicin",
+    "chunk_id": "clinical_reference/pdq_lung_small_cell_lung_treatment::39",
+    "grade": "INCORRECT",
+    "score": -2.354
+   },
+   {
+    "query": "The documents describe inotuzumab ozogamicin. Is it used for small cell lung cancer? Lung cancer inotuzumab ozogamicin",
+    "chunk_id": "research_literature/lung_update_on_the_treatment_of_non_small_cell_lung_carci_pmc12524700::0",
+    "grade": "INCORRECT",
+    "score": -2.978
+   },
+   {
+    "query": "The documents describe inotuzumab ozogamicin. Is it used for small cell lung cancer? Lung cancer inotuzumab ozogamicin",
+    "chunk_id": "clinical_reference/pdq_lung_non_small_cell_lung_treatment::55",
+    "grade": "INCORRECT",
+    "score": -3.28
+   }
+  ],
+  "rewrites": [
+   {
+    "from": "The documents describe inotuzumab ozogamicin. Is it used for small cell lung cancer?",
+    "to": "The documents describe inotuzumab ozogamicin. Is it used for small cell lung cancer? Lung cancer inotuzumab ozogamicin"
+   }
+  ],
+  "steps": [
+   {
+    "action": "insufficient_evidence",
+    "query": "The documents describe inotuzumab ozogamicin. Is it used for small cell lung cancer?"
+   }
+  ],
+  "reflection": [],
+  "llm_calls": 0,
+  "llm_calls_from_cache": 0,
+  "refused_before_model": true
+ },
+ "llm_calls": 0,
+ "llm_calls_from_cache": 0,
+ "latency_s": 1.79
+}

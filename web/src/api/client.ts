@@ -41,6 +41,8 @@ export type ExplainResponse = components["schemas"]["ExplainResponse"];
 export type ExplainPassage = components["schemas"]["ExplainPassage"];
 export type GlossaryList = components["schemas"]["GlossaryList"];
 export type GlossaryTerm = components["schemas"]["GlossaryTerm"];
+export type UsageResponse = components["schemas"]["UsageResponse"];
+export type UsageGroup = components["schemas"]["UsageGroup"];
 export type RetrievalMethod = "bm25" | "vector" | "hybrid" | "hybrid_rerank";
 
 const BASE = "/api/v1";
@@ -241,6 +243,9 @@ export const api = {
 
   getAdminFeedback: (params: { limit?: number }) =>
     request<AdminFeedback>(`/admin/feedback${queryString(params)}`),
+
+  getUsage: (params: { window_hours?: number }) =>
+    request<UsageResponse>(`/usage${queryString(params)}`),
 
   getAdminRuntime: () => request<Record<string, unknown>>("/admin/runtime"),
 

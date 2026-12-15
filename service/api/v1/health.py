@@ -31,6 +31,7 @@ from ...core.config import get_settings
 from ...core.metrics import readiness, render
 from ...schemas.common import ComponentStatus, HealthResponse, ReadinessResponse
 from ...services.pipeline import MANAGER
+from src.llm_provider import EXPERIMENTAL_PROVIDERS, experimental_allowed
 from ...state import get_cache, uptime_seconds
 
 router = APIRouter(tags=["operations"])
@@ -137,6 +138,7 @@ def readyz(response: Response) -> ReadinessResponse:
         ready=ready,
         index_version=index_version,
         components=components,
+        experimental_providers=list(EXPERIMENTAL_PROVIDERS) if experimental_allowed() else [],
         mode=mode,  # type: ignore[arg-type]
     )
 

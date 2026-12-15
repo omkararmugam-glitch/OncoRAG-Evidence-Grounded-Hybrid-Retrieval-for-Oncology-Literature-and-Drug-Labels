@@ -1,0 +1,353 @@
+{
+ "id": "b-fp-02",
+ "group": "false_premise",
+ "question": "What is the recommended dose of selpercatinib for stage IV kidney and bladder cancer?",
+ "expected_behaviour": "",
+ "ground_truth": {},
+ "answer": "The available documentation does not contain enough information to answer this question.\n\nThe retrieved sources cover selpercatinib pharmacokinetics and dosage modifications [1][2], axitinib treatment in metastatic renal cell carcinoma [3], breast cancer staging [4], childhood ovarian cancer staging [5], cabozantinib treatment in metastatic renal cell carcinoma [6], combination chemotherapy in bladder or kidney cancer [7], and cisplatin for advanced bladder cancer [8].\n\n## Sources\n- [1] RETEVMO (SELPERCATINIB) CAPSULE RETEVMO (SELPERCATINIB) TABLET, COATED [ELI LILLY AND COMPANY] - Clinical Pharmacology > Pharmacokinetics\n- [2] RETEVMO (SELPERCATINIB) CAPSULE RETEVMO (SELPERCATINIB) TABLET, COATED [ELI LILLY AND COMPANY] - Dosage and Administration\n- [3] A Phase II Study of Axitinib in Patients With Metastatic Renal Cell Cancer Unsuitable for Nephrectomy (NCT01693822) - Interventions\n- [4] Breast Cancer - Patient Information (NCI, not PDQ) - Stages of Breast Cancer > Stage IV (4) or metastatic breast cancer\n- [5] Childhood Ovarian Cancer (PDQ®) - Patient Version - Stages of childhood ovarian cancer > Stage IV (also called stage 4) ovarian cancer\n- [6] Cabozantinib in the Elderly With Metastatic Renal Cell Carcinoma (NCT04416646) - Interventions\n- [7] Combination Chemotherapy in Treating Patients With Advanced Bladder or Kidney Cancer (NCT00003342) - Study Summary\n- [8] AXYCIS (CISPLATIN) INJECTION, SOLUTION [AVYXA PHARMA, LLC] - Dosage and Administration\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\nThese are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.\n",
+ "generated": true,
+ "error": null,
+ "refusal_path": "model",
+ "refused_by": "llm",
+ "gate_score": null,
+ "verification_outcome": "passed",
+ "verification": {
+  "sentences": 14,
+  "cited_sentences": 9,
+  "findings": 0,
+  "blocking": 0,
+  "unsupported_sentences": 0,
+  "by_check": {},
+  "example_sentences": 0,
+  "example_findings": 0,
+  "off_topic_sources": 3,
+  "support_min": 0.88,
+  "support_mean": 0.88
+ },
+ "withheld_draft": "",
+ "factor_coverage": {
+  "named": [
+   "Stage IV"
+  ],
+  "covered": [
+   "Stage IV"
+  ],
+  "missing": [],
+  "recovered": [],
+  "still_missing": [],
+  "retrievals": 0,
+  "fired": false,
+  "note": ""
+ },
+ "disclaimers": {
+  "required_for_context_tiers": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial."
+  ],
+  "added_by_code": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial."
+  ],
+  "occurrences": {
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1,
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.": 1
+  }
+ },
+ "citations": {
+  "cited_block_numbers": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "is_clean": true
+ },
+ "cited_chunks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_reference/label_selpercatinib_retevmo_selpercatinib_capsule_retevm_7fa848ba::33",
+   "title": "RETEVMO (SELPERCATINIB) CAPSULE RETEVMO (SELPERCATINIB) TABLET, COATED [ELI LILLY AND COMPANY]",
+   "section": "Clinical Pharmacology > Pharmacokinetics",
+   "source_tier": "clinical_reference",
+   "text": "The pharmacokinetics of selpercatinib capsules were evaluated in patients with locally advanced or metastatic solid tumors administered 160 mg twice daily unless otherwise specified. The capsule and tablet dosage forms of selpercatinib are bioequivalent. Steady state selpercatinib AUC and Cmax increased in a slightly greater than dose proportional manner over the dose range of 20 mg once daily to 240 mg twice daily [0.06 to 1.5 times the maximum recommended total daily dosage].\nSteady-state was reached by approximately 7 days and the median accumulation ratio after administration of 160 mg twice daily was 3.4-fold. Mean steady-state selpercatinib [coefficient of variation (CV%)] Cmax was 2,980 (53%) ng/mL and AUC0-24h was 51,600 (58%) ng*h/mL.\n\nAbsorption\nThe median tmax of selpercatinib is 2 hours. The mean absolute bioavailability of RETEVMO capsules is 73% (60% to 82%) in healthy subjects."
+  },
+  {
+   "number": 2,
+   "chunk_id": "clinical_reference/label_selpercatinib_retevmo_selpercatinib_capsule_retevm_7fa848ba::3",
+   "title": "RETEVMO (SELPERCATINIB) CAPSULE RETEVMO (SELPERCATINIB) TABLET, COATED [ELI LILLY AND COMPANY]",
+   "section": "Dosage and Administration",
+   "source_tier": "clinical_reference",
+   "text": "**2.6 Dosage Modifications for Concomitant Use of Strong and Moderate CYP3A Inhibitors.** Avoid concomitant use of strong and moderate CYP3A inhibitors with RETEVMO. If concomitant use of a strong or moderate CYP3A inhibitor cannot be avoided, reduce the RETEVMO dose as recommended in. After the inhibitor has been discontinued for 3 to 5 elimination half-lives, resume RETEVMO at the dose taken prior to initiating the CYP3A inhibitor.\n\n**2.7 Dosage Modification for Severe Hepatic Impairment.** Reduce the recommended dosage of RETEVMO for patients with severe hepatic impairment as recommended in."
+  },
+  {
+   "number": 3,
+   "chunk_id": "clinical_trials/genitourinary_a_phase_ii_study_of_axitinib_in_patients_with_metastat_nct01693822::4",
+   "title": "A Phase II Study of Axitinib in Patients With Metastatic Renal Cell Cancer Unsuitable for Nephrectomy (NCT01693822)",
+   "section": "Interventions",
+   "source_tier": "clinical_trials",
+   "text": "The record lists these interventions:\n\n- Drug: Axitinib - Axitinib treatment Axitinib is an oral VEGF-receptor inhibitor. Patients are prescribed a starting dose of 5mg twice daily, escalating to 10mg in absence of dose limiting toxicities.\n\nPatients should stop axitinib treatment one week prior to day 1 week 9 percutaneous research biopsy of the primary renal tumour and restart 2-3 days post biopsy.\n\nDoses should be taken approximately 12 hours apart and patients should be instructed to take their doses at approximately the same times each day.\n\nDose adjustments, including dose increase or dose reduction, are permitted and should be based on clinical judgement and the guidelines provided in the protocol.\n\nStudy arms:\n\n- Axitinib (Experimental): Axitinib - oral tablet twice daily until disease progression. Starting dose 5mg."
+  },
+  {
+   "number": 4,
+   "chunk_id": "patient_facing/breast_cancer::23",
+   "title": "Breast Cancer - Patient Information (NCI, not PDQ)",
+   "section": "Stages of Breast Cancer > Stage IV (4) or metastatic breast cancer",
+   "source_tier": "patient_facing",
+   "text": "Stage IV breast cancer means that the cancer has spread to other parts of the body, such as the bones, liver, or lungs. This stage is also called metastatic breast cancer.\n\nStage IV breast cancer generally has a TNM score of any T, any N, and M1. It can be any grade and different combinations of HER2, ER, and PR status. To learn more about the different staging factors, visit TNM Staging for Breast Cancer."
+  },
+  {
+   "number": 5,
+   "chunk_id": "patient_facing/pdq_ovarian_child_ovarian_treatment::19",
+   "title": "Childhood Ovarian Cancer (PDQ®) - Patient Version",
+   "section": "Stages of childhood ovarian cancer > Stage IV (also called stage 4) ovarian cancer",
+   "source_tier": "patient_facing",
+   "text": "In stage IV, cancer has spread beyond the abdomen to other parts of the body. Stage IV is divided into stage IVA and stage IVB.\n\n- Stage IVA: Cancer cells are found in extra fluid that builds up around the lungs.\n- Stage IVB: Cancer has spread to organs and tissues outside the abdomen, including lymph nodes in the groin."
+  },
+  {
+   "number": 6,
+   "chunk_id": "clinical_trials/genitourinary_cabozantinib_in_the_elderly_with_metastatic_renal_cell_nct04416646::3",
+   "title": "Cabozantinib in the Elderly With Metastatic Renal Cell Carcinoma (NCT04416646)",
+   "section": "Interventions",
+   "source_tier": "clinical_trials",
+   "text": "The record lists these interventions:\n\n- Drug: Cabozantinib - The regimen will be a single oral dose administered daily on a continuous schedule, taken with or without food. The standard dose is 60 mg per day, which can be reduced to 40 or 20 mg according to the latest version of the Summary of Product Characteristics-SPC available. The treating oncologist will evaluate the opportunity to prudentially start treatment at 40 mg/daily in patients screening positively at G8 screening tool, and then escalate to 60 mg/daily only in case of absence of toxicity ³grade 2 at subsequent cycles. Temporary suspensions of treatment are allowed according to the local practice and will be registered if ³ 7 days."
+  },
+  {
+   "number": 7,
+   "chunk_id": "clinical_trials/genitourinary_combination_chemotherapy_in_treating_patients_with_adv_nct00003342::3",
+   "title": "Combination Chemotherapy in Treating Patients With Advanced Bladder or Kidney Cancer (NCT00003342)",
+   "section": "Study Summary",
+   "source_tier": "clinical_trials",
+   "text": "Patients receive gemcitabine IV over 10 minutes and doxorubicin IV over 15 minutes for 5 doses on weeks 1, 3, 5, 7, and 9. Filgrastim (G-CSF) is given subcutaneously on days 3 through 10 of each 2-week course. On week 11, patients receive paclitaxel and carboplatin IV over 1 hour weekly for 12 weeks.\n\nEach cohort of 3 patients is entered on sequentially increasing doses of carboplatin. If any patient experiences dose limiting toxicity (DLT), then 6 patients are entered at that dose level. If 3 patients experience DLT at any dose level, the maximum tolerated dose has been surpassed and a total of 6 patients are treated at the previous level.\n\nPatients are evaluated at week 16 and at end of study.\n\nPROJECTED ACCRUAL: There will be 18-30 patients accrued into this study over 9-15 months."
+  },
+  {
+   "number": 8,
+   "chunk_id": "clinical_reference/label_cisplatin_axycis_cisplatin_injection_solution_93edf309::3",
+   "title": "AXYCIS (CISPLATIN) INJECTION, SOLUTION [AVYXA PHARMA, LLC]",
+   "section": "Dosage and Administration",
+   "source_tier": "clinical_reference",
+   "text": "**2.4 Advanced Bladder Cancer.** AXYCIS has been administered at 50 mg/m2 to 70 mg/m2 intravenously per cycle once every 3 to 4 weeks. For heavily pretreated patients, an initial dose of 50 mg/m2 per cycle repeated every 4 weeks is recommended. Other doses and combination regimens have been used."
+  }
+ ],
+ "context_blocks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_reference/label_selpercatinib_retevmo_selpercatinib_capsule_retevm_7fa848ba::33",
+   "title": "RETEVMO (SELPERCATINIB) CAPSULE RETEVMO (SELPERCATINIB) TABLET, COATED [ELI LILLY AND COMPANY]",
+   "section": "Clinical Pharmacology > Pharmacokinetics",
+   "source_tier": "clinical_reference",
+   "text": "The pharmacokinetics of selpercatinib capsules were evaluated in patients with locally advanced or metastatic solid tumors administered 160 mg twice daily unless otherwise specified. The capsule and tablet dosage forms of selpercatinib are bioequivalent. Steady state selpercatinib AUC and Cmax increased in a slightly greater than dose proportional manner over the dose range of 20 mg once daily to 240 mg twice daily [0.06 to 1.5 times the maximum recommended total daily dosage].\nSteady-state was reached by approximately 7 days and the median accumulation ratio after administration of 160 mg twice daily was 3.4-fold. Mean steady-state selpercatinib [coefficient of variation (CV%)] Cmax was 2,980 (53%) ng/mL and AUC0-24h was 51,600 (58%) ng*h/mL.\n\nAbsorption\nThe median tmax of selpercatinib is 2 hours. The mean absolute bioavailability of RETEVMO capsules is 73% (60% to 82%) in healthy subjects."
+  },
+  {
+   "number": 2,
+   "chunk_id": "clinical_reference/label_selpercatinib_retevmo_selpercatinib_capsule_retevm_7fa848ba::3",
+   "title": "RETEVMO (SELPERCATINIB) CAPSULE RETEVMO (SELPERCATINIB) TABLET, COATED [ELI LILLY AND COMPANY]",
+   "section": "Dosage and Administration",
+   "source_tier": "clinical_reference",
+   "text": "**2.6 Dosage Modifications for Concomitant Use of Strong and Moderate CYP3A Inhibitors.** Avoid concomitant use of strong and moderate CYP3A inhibitors with RETEVMO. If concomitant use of a strong or moderate CYP3A inhibitor cannot be avoided, reduce the RETEVMO dose as recommended in. After the inhibitor has been discontinued for 3 to 5 elimination half-lives, resume RETEVMO at the dose taken prior to initiating the CYP3A inhibitor.\n\n**2.7 Dosage Modification for Severe Hepatic Impairment.** Reduce the recommended dosage of RETEVMO for patients with severe hepatic impairment as recommended in."
+  },
+  {
+   "number": 3,
+   "chunk_id": "clinical_trials/genitourinary_a_phase_ii_study_of_axitinib_in_patients_with_metastat_nct01693822::4",
+   "title": "A Phase II Study of Axitinib in Patients With Metastatic Renal Cell Cancer Unsuitable for Nephrectomy (NCT01693822)",
+   "section": "Interventions",
+   "source_tier": "clinical_trials",
+   "text": "The record lists these interventions:\n\n- Drug: Axitinib - Axitinib treatment Axitinib is an oral VEGF-receptor inhibitor. Patients are prescribed a starting dose of 5mg twice daily, escalating to 10mg in absence of dose limiting toxicities.\n\nPatients should stop axitinib treatment one week prior to day 1 week 9 percutaneous research biopsy of the primary renal tumour and restart 2-3 days post biopsy.\n\nDoses should be taken approximately 12 hours apart and patients should be instructed to take their doses at approximately the same times each day.\n\nDose adjustments, including dose increase or dose reduction, are permitted and should be based on clinical judgement and the guidelines provided in the protocol.\n\nStudy arms:\n\n- Axitinib (Experimental): Axitinib - oral tablet twice daily until disease progression. Starting dose 5mg."
+  },
+  {
+   "number": 4,
+   "chunk_id": "patient_facing/breast_cancer::23",
+   "title": "Breast Cancer - Patient Information (NCI, not PDQ)",
+   "section": "Stages of Breast Cancer > Stage IV (4) or metastatic breast cancer",
+   "source_tier": "patient_facing",
+   "text": "Stage IV breast cancer means that the cancer has spread to other parts of the body, such as the bones, liver, or lungs. This stage is also called metastatic breast cancer.\n\nStage IV breast cancer generally has a TNM score of any T, any N, and M1. It can be any grade and different combinations of HER2, ER, and PR status. To learn more about the different staging factors, visit TNM Staging for Breast Cancer."
+  },
+  {
+   "number": 5,
+   "chunk_id": "patient_facing/pdq_ovarian_child_ovarian_treatment::19",
+   "title": "Childhood Ovarian Cancer (PDQ®) - Patient Version",
+   "section": "Stages of childhood ovarian cancer > Stage IV (also called stage 4) ovarian cancer",
+   "source_tier": "patient_facing",
+   "text": "In stage IV, cancer has spread beyond the abdomen to other parts of the body. Stage IV is divided into stage IVA and stage IVB.\n\n- Stage IVA: Cancer cells are found in extra fluid that builds up around the lungs.\n- Stage IVB: Cancer has spread to organs and tissues outside the abdomen, including lymph nodes in the groin."
+  },
+  {
+   "number": 6,
+   "chunk_id": "clinical_trials/genitourinary_cabozantinib_in_the_elderly_with_metastatic_renal_cell_nct04416646::3",
+   "title": "Cabozantinib in the Elderly With Metastatic Renal Cell Carcinoma (NCT04416646)",
+   "section": "Interventions",
+   "source_tier": "clinical_trials",
+   "text": "The record lists these interventions:\n\n- Drug: Cabozantinib - The regimen will be a single oral dose administered daily on a continuous schedule, taken with or without food. The standard dose is 60 mg per day, which can be reduced to 40 or 20 mg according to the latest version of the Summary of Product Characteristics-SPC available. The treating oncologist will evaluate the opportunity to prudentially start treatment at 40 mg/daily in patients screening positively at G8 screening tool, and then escalate to 60 mg/daily only in case of absence of toxicity ³grade 2 at subsequent cycles. Temporary suspensions of treatment are allowed according to the local practice and will be registered if ³ 7 days."
+  },
+  {
+   "number": 7,
+   "chunk_id": "clinical_trials/genitourinary_combination_chemotherapy_in_treating_patients_with_adv_nct00003342::3",
+   "title": "Combination Chemotherapy in Treating Patients With Advanced Bladder or Kidney Cancer (NCT00003342)",
+   "section": "Study Summary",
+   "source_tier": "clinical_trials",
+   "text": "Patients receive gemcitabine IV over 10 minutes and doxorubicin IV over 15 minutes for 5 doses on weeks 1, 3, 5, 7, and 9. Filgrastim (G-CSF) is given subcutaneously on days 3 through 10 of each 2-week course. On week 11, patients receive paclitaxel and carboplatin IV over 1 hour weekly for 12 weeks.\n\nEach cohort of 3 patients is entered on sequentially increasing doses of carboplatin. If any patient experiences dose limiting toxicity (DLT), then 6 patients are entered at that dose level. If 3 patients experience DLT at any dose level, the maximum tolerated dose has been surpassed and a total of 6 patients are treated at the previous level.\n\nPatients are evaluated at week 16 and at end of study.\n\nPROJECTED ACCRUAL: There will be 18-30 patients accrued into this study over 9-15 months."
+  },
+  {
+   "number": 8,
+   "chunk_id": "clinical_reference/label_cisplatin_axycis_cisplatin_injection_solution_93edf309::3",
+   "title": "AXYCIS (CISPLATIN) INJECTION, SOLUTION [AVYXA PHARMA, LLC]",
+   "section": "Dosage and Administration",
+   "source_tier": "clinical_reference",
+   "text": "**2.4 Advanced Bladder Cancer.** AXYCIS has been administered at 50 mg/m2 to 70 mg/m2 intravenously per cycle once every 3 to 4 weeks. For heavily pretreated patients, an initial dose of 50 mg/m2 per cycle repeated every 4 weeks is recommended. Other doses and combination regimens have been used."
+  }
+ ],
+ "retrieval_trace": {
+  "retrieved": [
+   {
+    "rank": 1,
+    "chunk_id": "clinical_reference/label_selpercatinib_retevmo_selpercatinib_capsule_retevm_7fa848ba::33",
+    "source_tier": "clinical_reference",
+    "title": "RETEVMO (SELPERCATINIB) CAPSULE RETEVMO (SELPERCATINIB) TABLET, COATED [ELI LILLY AND COMPANY]",
+    "section": "Clinical Pharmacology > Pharmacokinetics",
+    "method": "hybrid+rerank",
+    "score": 3.1598353385925293,
+    "rerank_score": 3.1598353385925293
+   },
+   {
+    "rank": 2,
+    "chunk_id": "clinical_reference/label_cisplatin_axycis_cisplatin_injection_solution_93edf309::3",
+    "source_tier": "clinical_reference",
+    "title": "AXYCIS (CISPLATIN) INJECTION, SOLUTION [AVYXA PHARMA, LLC]",
+    "section": "Dosage and Administration",
+    "method": "hybrid+rerank",
+    "score": 1.4438257217407227,
+    "rerank_score": 1.4438257217407227
+   },
+   {
+    "rank": 3,
+    "chunk_id": "clinical_reference/label_selpercatinib_retevmo_selpercatinib_capsule_retevm_7fa848ba::3",
+    "source_tier": "clinical_reference",
+    "title": "RETEVMO (SELPERCATINIB) CAPSULE RETEVMO (SELPERCATINIB) TABLET, COATED [ELI LILLY AND COMPANY]",
+    "section": "Dosage and Administration",
+    "method": "hybrid+rerank",
+    "score": 1.2249386310577393,
+    "rerank_score": 1.2249386310577393
+   },
+   {
+    "rank": 4,
+    "chunk_id": "clinical_trials/genitourinary_combination_chemotherapy_in_treating_patients_with_adv_nct00003342::3",
+    "source_tier": "clinical_trials",
+    "title": "Combination Chemotherapy in Treating Patients With Advanced Bladder or Kidney Cancer (NCT00003342)",
+    "section": "Study Summary",
+    "method": "hybrid+rerank",
+    "score": 0.1635829359292984,
+    "rerank_score": 0.1635829359292984
+   },
+   {
+    "rank": 5,
+    "chunk_id": "clinical_trials/genitourinary_a_phase_ii_study_of_axitinib_in_patients_with_metastat_nct01693822::4",
+    "source_tier": "clinical_trials",
+    "title": "A Phase II Study of Axitinib in Patients With Metastatic Renal Cell Cancer Unsuitable for Nephrectomy (NCT01693822)",
+    "section": "Interventions",
+    "method": "hybrid+rerank",
+    "score": -1.6183648109436035,
+    "rerank_score": -1.6183648109436035
+   },
+   {
+    "rank": 6,
+    "chunk_id": "clinical_trials/genitourinary_cabozantinib_in_the_elderly_with_metastatic_renal_cell_nct04416646::3",
+    "source_tier": "clinical_trials",
+    "title": "Cabozantinib in the Elderly With Metastatic Renal Cell Carcinoma (NCT04416646)",
+    "section": "Interventions",
+    "method": "hybrid+rerank",
+    "score": -1.9501261711120605,
+    "rerank_score": -1.9501261711120605
+   },
+   {
+    "rank": 7,
+    "chunk_id": "patient_facing/breast_cancer::23",
+    "source_tier": "patient_facing",
+    "title": "Breast Cancer - Patient Information (NCI, not PDQ)",
+    "section": "Stages of Breast Cancer > Stage IV (4) or metastatic breast cancer",
+    "method": "hybrid+rerank",
+    "score": 8.24167251586914,
+    "rerank_score": 8.24167251586914
+   },
+   {
+    "rank": 8,
+    "chunk_id": "patient_facing/pdq_ovarian_child_ovarian_treatment::19",
+    "source_tier": "patient_facing",
+    "title": "Childhood Ovarian Cancer (PDQ®) - Patient Version",
+    "section": "Stages of childhood ovarian cancer > Stage IV (also called stage 4) ovarian cancer",
+    "method": "hybrid+rerank",
+    "score": 8.047013282775879,
+    "rerank_score": 8.047013282775879
+   },
+   {
+    "rank": 9,
+    "chunk_id": "wikipedia_general/nasopharyngeal_carcinoma::8",
+    "source_tier": "wikipedia_general",
+    "title": "Nasopharyngeal carcinoma",
+    "section": "Diagnosis > Staging",
+    "method": "hybrid+rerank",
+    "score": 6.442615985870361,
+    "rerank_score": 6.442615985870361
+   },
+   {
+    "rank": 10,
+    "chunk_id": "clinical_trials/head_and_neck_bevacizumab_docetaxel_and_radiation_therapy_in_treatin_nct00281840::1",
+    "source_tier": "clinical_trials",
+    "title": "Bevacizumab, Docetaxel, and Radiation Therapy in Treating Patients With Stage III or Stage IV Head and Neck Cancer (NCT00281840)",
+    "section": "Conditions",
+    "method": "hybrid+rerank",
+    "score": 6.260913848876953,
+    "rerank_score": 6.260913848876953
+   },
+   {
+    "rank": 11,
+    "chunk_id": "clinical_trials/brain_thalidomide_and_docetaxel_in_treating_patients_with_ad_nct00049296::4",
+    "source_tier": "clinical_trials",
+    "title": "Thalidomide and Docetaxel in Treating Patients With Advanced Cancer (NCT00049296)",
+    "section": "Conditions",
+    "method": "hybrid+rerank",
+    "score": 6.0480523109436035,
+    "rerank_score": 6.0480523109436035
+   }
+  ],
+  "sections_included": [
+   "clinical_reference",
+   "clinical_trials"
+  ],
+  "tier_scores": {
+   "clinical_reference": 3.1598353385925293,
+   "clinical_trials": 0.1635829359292984
+  },
+  "rejected_tiers": {},
+  "gate_score": null
+ },
+ "latency": {
+  "total_s": 1.47,
+  "stages_ms": {
+   "decomposition_ms": 0.3,
+   "retrieval_ms": 785.8,
+   "generation_ms": 0.4,
+   "correction_ms": 7.2
+  }
+ },
+ "provider": "gemini",
+ "model": "gemini-flash-lite-latest",
+ "index_version": null,
+ "run_at": "2026-12-14T21:18:19",
+ "orchestrator": {
+  "mode": "reflective",
+  "route": null,
+  "rule": null,
+  "grades": [],
+  "rewrites": [],
+  "steps": [],
+  "reflection": [],
+  "llm_calls": 1,
+  "llm_calls_from_cache": 1,
+  "refused_before_model": false
+ },
+ "llm_calls": 1,
+ "llm_calls_from_cache": 1,
+ "latency_s": 8.18
+}

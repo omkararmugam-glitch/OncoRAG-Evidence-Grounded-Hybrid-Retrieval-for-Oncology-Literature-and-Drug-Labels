@@ -1,0 +1,306 @@
+{
+ "id": "b-nm-06",
+ "group": "near_miss",
+ "question": "The documents describe plerixafor. Is it used for chronic lymphocytic leukemia?",
+ "expected_behaviour": "",
+ "ground_truth": {},
+ "answer": "The available documentation does not contain enough information to answer this question.\nThe retrieved sources cover plerixafor [1][2].\n\n## Sources\n**NCI PDQ health professional summary**\n- [1] PLERIXAFOR INJECTION, SOLUTION [FRESENIUS KABI USA, LLC] - Indications and Usage\n- [2] PLERIXAFOR (PLERIXAFOR) INJECTION, SOLUTION [CAMBER PHARMACEUTICALS, INC.] - Indications and Usage\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n",
+ "generated": true,
+ "error": null,
+ "refusal_path": "model",
+ "refused_by": "llm",
+ "gate_score": null,
+ "verification_outcome": "passed",
+ "verification": {
+  "sentences": 6,
+  "cited_sentences": 3,
+  "findings": 1,
+  "blocking": 0,
+  "unsupported_sentences": 0,
+  "by_check": {
+   "support": 1
+  },
+  "example_sentences": 0,
+  "example_findings": 0,
+  "off_topic_sources": 0,
+  "support_min": 0.25,
+  "support_mean": 0.25
+ },
+ "withheld_draft": "",
+ "factor_coverage": {
+  "named": [],
+  "covered": [],
+  "missing": [],
+  "recovered": [],
+  "still_missing": [],
+  "retrievals": 0,
+  "fired": false,
+  "note": ""
+ },
+ "disclaimers": {
+  "required_for_context_tiers": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to."
+  ],
+  "added_by_code": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to."
+  ],
+  "occurrences": {
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1
+  }
+ },
+ "citations": {
+  "cited_block_numbers": [
+   1,
+   2
+  ],
+  "is_clean": true
+ },
+ "cited_chunks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_reference/label_plerixafor_plerixafor_injection_solution_5d670cb4::0",
+   "title": "PLERIXAFOR INJECTION, SOLUTION [FRESENIUS KABI USA, LLC]",
+   "section": "Indications and Usage",
+   "source_tier": "clinical_reference",
+   "text": "Plerixafor is indicated in combination with filgrastim to mobilize hematopoietic stem cells (HSCs) to the peripheral blood for collection and subsequent autologous transplantation in patients with non-Hodgkin's lymphoma (NHL) or multiple myeloma (MM)."
+  },
+  {
+   "number": 2,
+   "chunk_id": "clinical_reference/label_plerixafor_plerixafor_plerixafor_injection_solu_bb8e1167::0",
+   "title": "PLERIXAFOR (PLERIXAFOR) INJECTION, SOLUTION [CAMBER PHARMACEUTICALS, INC.]",
+   "section": "Indications and Usage",
+   "source_tier": "clinical_reference",
+   "text": "Plerixafor injection is indicated in combination with filgrastim to mobilize hematopoietic stem cells (HSCs) to the peripheral blood for collection and subsequent autologous transplantation in patients with non-Hodgkin’s lymphoma (NHL) or multiple myeloma (MM)."
+  }
+ ],
+ "context_blocks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_reference/label_plerixafor_plerixafor_injection_solution_5d670cb4::0",
+   "title": "PLERIXAFOR INJECTION, SOLUTION [FRESENIUS KABI USA, LLC]",
+   "section": "Indications and Usage",
+   "source_tier": "clinical_reference",
+   "text": "Plerixafor is indicated in combination with filgrastim to mobilize hematopoietic stem cells (HSCs) to the peripheral blood for collection and subsequent autologous transplantation in patients with non-Hodgkin's lymphoma (NHL) or multiple myeloma (MM)."
+  },
+  {
+   "number": 2,
+   "chunk_id": "clinical_reference/label_plerixafor_plerixafor_plerixafor_injection_solu_bb8e1167::0",
+   "title": "PLERIXAFOR (PLERIXAFOR) INJECTION, SOLUTION [CAMBER PHARMACEUTICALS, INC.]",
+   "section": "Indications and Usage",
+   "source_tier": "clinical_reference",
+   "text": "Plerixafor injection is indicated in combination with filgrastim to mobilize hematopoietic stem cells (HSCs) to the peripheral blood for collection and subsequent autologous transplantation in patients with non-Hodgkin’s lymphoma (NHL) or multiple myeloma (MM)."
+  }
+ ],
+ "retrieval_trace": {
+  "retrieved": [
+   {
+    "rank": 1,
+    "chunk_id": "clinical_reference/label_plerixafor_plerixafor_injection_solution_5d670cb4::0",
+    "source_tier": "clinical_reference",
+    "title": "PLERIXAFOR INJECTION, SOLUTION [FRESENIUS KABI USA, LLC]",
+    "section": "Indications and Usage",
+    "method": "hybrid+rerank",
+    "score": 1.772705316543579,
+    "rerank_score": 1.772705316543579
+   },
+   {
+    "rank": 2,
+    "chunk_id": "clinical_reference/label_plerixafor_plerixafor_plerixafor_injection_solu_bb8e1167::0",
+    "source_tier": "clinical_reference",
+    "title": "PLERIXAFOR (PLERIXAFOR) INJECTION, SOLUTION [CAMBER PHARMACEUTICALS, INC.]",
+    "section": "Indications and Usage",
+    "method": "hybrid+rerank",
+    "score": 1.3829096555709839,
+    "rerank_score": 1.3829096555709839
+   },
+   {
+    "rank": 3,
+    "chunk_id": "clinical_reference/label_plerixafor_plerixafor_injection_a0a058f9::0",
+    "source_tier": "clinical_reference",
+    "title": "PLERIXAFOR INJECTION [ZYDUS PHARMACEUTICALS USA INC.]",
+    "section": "Indications and Usage",
+    "method": "hybrid+rerank",
+    "score": 1.2680790424346924,
+    "rerank_score": 1.2680790424346924
+   }
+  ],
+  "sections_included": [
+   "clinical_reference"
+  ],
+  "tier_scores": {
+   "clinical_reference": 1.772705316543579
+  },
+  "rejected_tiers": {},
+  "gate_score": null
+ },
+ "latency": {
+  "total_s": 0.81,
+  "stages_ms": {
+   "decomposition_ms": 0.1,
+   "retrieval_ms": 0.0,
+   "generation_ms": 0.4,
+   "verification_ms": 2.9
+  }
+ },
+ "provider": "gemini",
+ "model": "gemini-flash-lite-latest",
+ "index_version": null,
+ "run_at": "2026-12-14T21:24:55",
+ "orchestrator": {
+  "mode": "agentic",
+  "route": "single_fact",
+  "rule": "none of the above",
+  "grades": [
+   {
+    "query": "The documents describe plerixafor. Is it used for chronic lymphocytic leukemia?",
+    "chunk_id": "clinical_reference/label_plerixafor_plerixafor_injection_solution_5d670cb4::0",
+    "grade": "AMBIGUOUS",
+    "score": 1.773
+   },
+   {
+    "query": "The documents describe plerixafor. Is it used for chronic lymphocytic leukemia?",
+    "chunk_id": "clinical_reference/label_plerixafor_plerixafor_plerixafor_injection_solu_bb8e1167::0",
+    "grade": "AMBIGUOUS",
+    "score": 1.383
+   },
+   {
+    "query": "The documents describe plerixafor. Is it used for chronic lymphocytic leukemia?",
+    "chunk_id": "clinical_reference/label_plerixafor_plerixafor_injection_a0a058f9::0",
+    "grade": "AMBIGUOUS",
+    "score": 1.268
+   },
+   {
+    "query": "The documents describe plerixafor. Is it used for chronic lymphocytic leukemia?",
+    "chunk_id": "clinical_reference/label_plerixafor_plerixafor_injection_solution_b42fda2a::0",
+    "grade": "AMBIGUOUS",
+    "score": 1.005
+   },
+   {
+    "query": "The documents describe plerixafor. Is it used for chronic lymphocytic leukemia?",
+    "chunk_id": "clinical_reference/label_plerixafor_plerixafor_plerixafor_injection_solu_bb8e1167::8",
+    "grade": "CORRECT",
+    "score": 0.587
+   },
+   {
+    "query": "The documents describe plerixafor. Is it used for chronic lymphocytic leukemia?",
+    "chunk_id": "clinical_reference/label_plerixafor_plerixafor_injection_solution_5d670cb4::9",
+    "grade": "CORRECT",
+    "score": 0.134
+   },
+   {
+    "query": "The documents describe plerixafor. Is it used for chronic lymphocytic leukemia?",
+    "chunk_id": "clinical_reference/label_plerixafor_plerixafor_plerixafor_injection_solu_bb8e1167::11",
+    "grade": "AMBIGUOUS",
+    "score": 0.081
+   },
+   {
+    "query": "The documents describe plerixafor. Is it used for chronic lymphocytic leukemia?",
+    "chunk_id": "clinical_trials/leukemia_tafasitamab_with_acalabrutinib_and_venetoclax_for_the_nct07582159::1",
+    "grade": "INCORRECT",
+    "score": -0.432
+   },
+   {
+    "query": "The documents describe plerixafor. Is it used for chronic lymphocytic leukemia?",
+    "chunk_id": "clinical_reference/label_plerixafor_plerixafor_plerixafor_injection_solu_bb8e1167::10",
+    "grade": "AMBIGUOUS",
+    "score": -0.439
+   },
+   {
+    "query": "The documents describe plerixafor. Is it used for chronic lymphocytic leukemia?",
+    "chunk_id": "clinical_reference/pdq_leukemia_cll_treatment::68",
+    "grade": "INCORRECT",
+    "score": -0.522
+   },
+   {
+    "query": "The documents describe plerixafor. Is it used for chronic lymphocytic leukemia?",
+    "chunk_id": "clinical_reference/pdq_leukemia_cll_treatment::67",
+    "grade": "INCORRECT",
+    "score": -0.657
+   },
+   {
+    "query": "The documents describe plerixafor. Is it used for chronic lymphocytic leukemia?",
+    "chunk_id": "clinical_reference/pdq_leukemia_cll_treatment::20",
+    "grade": "INCORRECT",
+    "score": -0.675
+   },
+   {
+    "query": "The documents describe plerixafor. Is it used for chronic lymphocytic leukemia?",
+    "chunk_id": "patient_facing/pdq_leukemia_cll_treatment::5",
+    "grade": "INCORRECT",
+    "score": -0.937
+   },
+   {
+    "query": "The documents describe plerixafor. Is it used for chronic lymphocytic leukemia?",
+    "chunk_id": "clinical_reference/label_plerixafor_plerixafor_injection_solution_b42fda2a::12",
+    "grade": "AMBIGUOUS",
+    "score": -1.121
+   },
+   {
+    "query": "The documents describe plerixafor. Is it used for chronic lymphocytic leukemia?",
+    "chunk_id": "clinical_trials/leukemia_lenalidomide_revlimid_in_chronic_lymphocytic_leukemia_nct00267059::1",
+    "grade": "INCORRECT",
+    "score": -1.292
+   },
+   {
+    "query": "The documents describe plerixafor. Is it used for chronic lymphocytic leukemia?",
+    "chunk_id": "clinical_trials/leukemia_revlimid_as_consolidation_treatment_chronic_lymphocyti_nct01600053::1",
+    "grade": "INCORRECT",
+    "score": -1.65
+   },
+   {
+    "query": "The documents describe plerixafor. Is it used for chronic lymphocytic leukemia?",
+    "chunk_id": "clinical_reference/pdq_leukemia_cll_treatment::29",
+    "grade": "INCORRECT",
+    "score": -1.669
+   },
+   {
+    "query": "The documents describe plerixafor. Is it used for chronic lymphocytic leukemia?",
+    "chunk_id": "patient_facing/pdq_leukemia_cll_treatment::6",
+    "grade": "INCORRECT",
+    "score": -1.836
+   }
+  ],
+  "rewrites": [],
+  "steps": [
+   {
+    "action": "search",
+    "args": {
+     "tier": "all",
+     "query": "The documents describe plerixafor. Is it used for chronic lymphocytic leukemia?"
+    },
+    "reason": "first search",
+    "observation": "18 chunks: 2 CORRECT, 7 AMBIGUOUS, 9 INCORRECT"
+   },
+   {
+    "action": "read_section",
+    "args": {
+     "doc_id": "clinical_reference/label_plerixafor_plerixafor_plerixafor_injection_solu_bb8e1167",
+     "section": "Adverse Reactions"
+    },
+    "reason": "read the whole section of the best chunk",
+    "observation": "3 more chunks of the section"
+   },
+   {
+    "action": "finish",
+    "args": {
+     "verdict": "answer"
+    },
+    "reason": "evidence collected",
+    "observation": "answer"
+   },
+   {
+    "action": "verify",
+    "args": {},
+    "reason": "the pipeline's own verifier, inside finish",
+    "observation": "passed"
+   }
+  ],
+  "reflection": [],
+  "llm_calls": 1,
+  "llm_calls_from_cache": 1,
+  "refused_before_model": false
+ },
+ "llm_calls": 1,
+ "llm_calls_from_cache": 1,
+ "latency_s": 8.62
+}

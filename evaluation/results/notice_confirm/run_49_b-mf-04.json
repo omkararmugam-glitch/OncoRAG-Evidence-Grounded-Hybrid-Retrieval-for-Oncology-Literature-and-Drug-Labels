@@ -1,0 +1,621 @@
+{
+ "row": {
+  "run": 49,
+  "key": "b-mf-04",
+  "http": 200,
+  "api_required_agrees": true,
+  "kind": "shown",
+  "outcome": "passed",
+  "refused_by": "none",
+  "error": null,
+  "sections": [
+   "clinical_reference",
+   "research_literature",
+   "clinical_trials"
+  ],
+  "context_tiers": [
+   "clinical_reference",
+   "clinical_trials",
+   "research_literature"
+  ],
+  "added": [
+   "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence."
+  ],
+  "text_equal": true,
+  "missing": [],
+  "fail": false
+ },
+ "api": {
+  "question": "What do the documents say about EGFR-mutated metastatic non-small cell lung cancer as first-line treatment?",
+  "verified": true,
+  "unverified_reason": null,
+  "self_correct_requested": false,
+  "rag_mode": "classic",
+  "mode_trace": null,
+  "answer_markdown": "## What the Documentation Says About Metastatic Disease\nThe documentation notes that treatment options for patients with newly diagnosed stage IV, relapsed, and recurrent non-small cell lung cancer (NSCLC) include various approaches [1]. For patients with progressive stage IV, relapsed, and recurrent NSCLC (second-line therapy and beyond), options include chemotherapy (such as docetaxel, docetaxel plus ramucirumab, datopotamab deruxtecan, and pemetrexed) and EGFR-directed therapy (such as erlotinib, gefitinib, and afatinib after first-line chemotherapy for patients with EGFR-sensitizing variants) [5]. The documentation states that the use of chemotherapy has produced objective responses and small improvements in survival for patients with metastatic disease (Level of evidence A1) [5]. Additionally, the source material notes that while diverse treatment modalities are available in advanced stages—such as targeted therapy, immunotherapy, chemotherapy, and radiotherapy—some patients opt for best supportive care (BSC) alone [4].\n\n## What the Documentation Says About EGFR Mutation\nThe trial record describes a real-world study investigating dacomitinib as a first-line treatment for EGFR+ NSCLC [2]. The study's inclusion criteria list adult patients with histology-confirmed advanced NSCLC (TNM stage IIIB-IV), the presence of any EGFR-activating mutation (exon 19 deletion or exon 21 L858R substitution) or other uncommon EGFR mutations prior to anti-cancer treatment, and initiating dacomitinib as first-line treatment after confirmation of EGFR-mutation status without prior treatment with other EGFR TKIs or systemic therapy [3]. Furthermore, the documentation indicates that advanced NSCLC containing characteristic EGFR variants (most commonly EGFR exon 19 deletions or EGFR L858R variants) is highly sensitive to EGFR TKIs, and the standard approach to decide whether to use an EGFR TKI is to analyze the tumor for the presence or absence of an EGFR driver variant [5]. The clinical study record also outlines a longitudinal case-series study of adults with EGFR mutation-positive advanced NSCLC receiving dacomitinib as first-line therapy [6].\n\n## How These Factors Connect\nThe documentation indicates that advanced NSCLC containing characteristic EGFR variants (most commonly EGFR exon 19 deletions or EGFR L858R variants) is highly sensitive to EGFR TKIs, and the standard approach to decide whether to use an EGFR TKI for treatment is to analyze the tumor for the presence or absence of an EGFR driver variant [5].\n\n## Sources\n\n**NCI PDQ health professional summary**\n- [1] Non-Small Cell Lung Cancer Treatment (PDQ®) - Health Professional Version - Treatment of Newly Diagnosed Stage IV, Relapsed, and Recurrent NSCLC > Treatment Options for Newly Diagnosed Stage IV, Relapsed, and Recurrent NSCLC (First-Line Therapy)\n- [5] Non-Small Cell Lung Cancer Treatment (PDQ®) - Health Professional Version - Treatment of Progressive Stage IV, Relapsed, and Recurrent NSCLC > Treatment Options for Progressive Stage IV, Relapsed, and Recurrent NSCLC (Second-Line Therapy)\n\n**Open-access research article (Europe PMC / PMC OA)**\n- [4] Prognostic Factors of Chinese Non-small Cell Lung Cancer Patients Receiving Best Supportive Care - Introduction\n\n**ClinicalTrials.gov study registry record**\n- [2] Real World Utilization and Outcomes With Dacomitinib First Line Treatment for EGFR Mutation-positive Advanced Non Small Cell Lung Cancer Among Asian Patients - A Multi Center Chart Review (NCT04609319) - Interventions\n- [3] Real World Utilization and Outcomes With Dacomitinib First Line Treatment for EGFR Mutation-positive Advanced Non Small Cell Lung Cancer Among Asian Patients - A Multi Center Chart Review (NCT04609319) - Eligibility Criteria\n- [6] Real World Utilization and Outcomes With Dacomitinib First Line Treatment for EGFR Mutation-positive Advanced Non Small Cell Lung Cancer Among Asian Patients - A Multi Center Chart Review (NCT04609319) - Study Summary\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\nThese are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.\n\nThese are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.\n",
+  "mode": "full",
+  "generation_unavailable": null,
+  "refusal": {
+   "refused": false,
+   "by": "none",
+   "reason": null,
+   "gate_score": null,
+   "pool_floor": -3.0
+  },
+  "disclaimers": {
+   "required": [
+    "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+    "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.",
+    "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial."
+   ],
+   "added_by_code": [
+    "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence."
+   ],
+   "model_complied": false
+  },
+  "citations": {
+   "verified": [
+    1,
+    5,
+    4,
+    2,
+    3,
+    6
+   ],
+   "invalid_numbers": [],
+   "uncited_block_numbers": [],
+   "has_any_citation": true,
+   "is_clean": true
+  },
+  "context_blocks": [
+   {
+    "number": 1,
+    "chunk_id": "clinical_reference/non_small_cell_lung_cancer::53",
+    "document_id": "clinical_reference/non_small_cell_lung_cancer",
+    "title": "Non-Small Cell Lung Cancer Treatment (PDQ®) - Health Professional Version",
+    "section": "Treatment of Newly Diagnosed Stage IV, Relapsed, and Recurrent NSCLC > Treatment Options for Newly Diagnosed Stage IV, Relapsed, and Recurrent NSCLC (First-Line Therapy)",
+    "source_tier": "clinical_reference",
+    "source_url": "https://www.cancer.gov/types/lung/hp/non-small-cell-lung-treatment-pdq",
+    "text": "Treatment options for patients with newly diagnosed stage IV, relapsed, and recurrent disease include:",
+    "score": 6.777369022369385,
+    "retrieved_by_sub_questions": [
+     "Metastatic Disease"
+    ]
+   },
+   {
+    "number": 2,
+    "chunk_id": "clinical_trials/lung_real_world_utilization_and_outcomes_with_dacomitinib_f_nct04609319::3",
+    "document_id": "clinical_trials/lung_real_world_utilization_and_outcomes_with_dacomitinib_f_nct04609319",
+    "title": "Real World Utilization and Outcomes With Dacomitinib First Line Treatment for EGFR Mutation-positive Advanced Non Small Cell Lung Cancer Among Asian Patients - A Multi Center Chart Review (NCT04609319)",
+    "section": "Interventions",
+    "source_tier": "clinical_trials",
+    "source_url": "https://clinicaltrials.gov/study/NCT04609319",
+    "text": "The record lists these interventions:\n\n- Drug: Dacomitinib - This is a non-interventional, real world study of Asian patients being treated with dacomitinib as first-line treatment for EGFR+ NSCLC\n\nStudy arms:\n\n- Cohort 1",
+    "score": 9.175165176391602,
+    "retrieved_by_sub_questions": [
+     "EGFR Mutation"
+    ]
+   },
+   {
+    "number": 3,
+    "chunk_id": "clinical_trials/lung_real_world_utilization_and_outcomes_with_dacomitinib_f_nct04609319::4",
+    "document_id": "clinical_trials/lung_real_world_utilization_and_outcomes_with_dacomitinib_f_nct04609319",
+    "title": "Real World Utilization and Outcomes With Dacomitinib First Line Treatment for EGFR Mutation-positive Advanced Non Small Cell Lung Cancer Among Asian Patients - A Multi Center Chart Review (NCT04609319)",
+    "section": "Eligibility Criteria",
+    "source_tier": "clinical_trials",
+    "source_url": "https://clinicaltrials.gov/study/NCT04609319",
+    "text": "The record lists the following eligibility criteria for this study (eligible sex all, minimum age 18 Years, healthy volunteers not accepted).\n\n**Inclusion Criteria:**\n\n- Adult (aged ≥18 years) with histology-confirmed advanced NSCLC (TNM stage IIIB-IV);\n- Presence of any EGFR-activating mutation (exon 19 deletion or exon 21 L858R substitution) or other uncommon EGFR mutations prior to anti-cancer treatment;\n- Initiating dacomitinib as first-line treatment after confirmation of EGFR-mutation status (ie, no prior treatment with other EGFR TKI or systemic therapy);\n\n**Exclusion Criteria:**\n\n- Enrolled in any interventional clinical study or trial (however, patients enrolled in non-interventional, real world study may still be included).",
+    "score": 8.814947128295898,
+    "retrieved_by_sub_questions": [
+     "EGFR Mutation"
+    ]
+   },
+   {
+    "number": 4,
+    "chunk_id": "research_literature/lung_prognostic_factors_of_chinese_non_small_cell_lung_ca_pmc13309261::3",
+    "document_id": "research_literature/lung_prognostic_factors_of_chinese_non_small_cell_lung_ca_pmc13309261",
+    "title": "Prognostic Factors of Chinese Non-small Cell Lung Cancer Patients Receiving Best Supportive Care",
+    "section": "Introduction",
+    "source_tier": "research_literature",
+    "source_url": "https://europepmc.org/article/PMC/PMC13309261",
+    "text": "Non-small cell lung cancer (NSCLC) has the highest incidence and mortality rates of malignancies worldwide and in the Hong Kong region. Multiple personalized treatment modalities are available, depending on patient status and tumor characteristics, such as staging, histology, molecular status, PD-L1 expression, etc.. In the early stage, radical treatments typically involve surgery and radiotherapy, with or without adjuvant systemic therapy. In advanced stages, treatment options include targeted therapy, immunotherapy, chemotherapy, and radiotherapy. While diverse treatment modalities are available, some patients still opt for best supportive care (BSC) alone.\n\nPrevious prognostic systems for NSCLC usually focused on early stages. However, around 70% of the patients present with stage III to IV disease. Many of the prognostic systems for advanced disease are centered on first-line treatment response. Age, gender, performance status, nutritional parameters, smoking history, comorbidities, tumor, nodes, metastasis (TNM) staging, histopathology, tumor molecular profiles, gene signature, and tumor metabolic activity in fluorodeoxyglucose (FDG) positron emission tomography (PET) and CT were among many potential prognostic factors under investigation.",
+    "score": 3.670072555541992,
+    "retrieved_by_sub_questions": [
+     "Metastatic Disease"
+    ]
+   },
+   {
+    "number": 5,
+    "chunk_id": "clinical_reference/non_small_cell_lung_cancer::56",
+    "document_id": "clinical_reference/non_small_cell_lung_cancer",
+    "title": "Non-Small Cell Lung Cancer Treatment (PDQ®) - Health Professional Version",
+    "section": "Treatment of Progressive Stage IV, Relapsed, and Recurrent NSCLC > Treatment Options for Progressive Stage IV, Relapsed, and Recurrent NSCLC (Second-Line Therapy)",
+    "source_tier": "clinical_reference",
+    "source_url": "https://www.cancer.gov/types/lung/hp/non-small-cell-lung-treatment-pdq",
+    "text": "Treatment options for patients with progressive stage IV, relapsed, and recurrent non-small cell lung cancer (NSCLC) (second-line therapy and beyond) include:\n\n- Chemotherapy.\n  - Docetaxel.\n  - Docetaxel plus ramucirumab.\n  - Datopotamab deruxtecan.\n  - Pemetrexed.\n- EGFR-directed therapy.\n  - EGFR-directed therapy after first-line chemotherapy (for patients with EGFR-sensitizing variants).\n    - Erlotinib.\n    - Gefitinib.\n    - Afatinib.\n- ...\n\n**Chemotherapy.**\n\nThe use of chemotherapy has produced objective responses and small improvement in survival for patients with metastatic disease.(Level of evidence A1) In studies that have examined symptomatic response, improvement in subjective symptoms has been reported to occur more frequently than objective response.\n\n**EGFR-directed therapy.**\n\nAdvanced NSCLC that contains characteristic EGFR variants (most commonly EGFR exon 19 deletions or EGFR L858R variants) is highly sensitive to EGFR TKIs. The standard approach to decide whether to use an EGFR TKI for the treatment of a patient with advanced NSCLC is to analyze the tumor for the presence or absence of an EGFR driver variant.\n\n**BRAF V600E and MEK inhibitors (for patients with BRAF V600E variants).**\n\nBRAF V600E variants occur in 1% to 2% of lung adenocarcinomas.\n\n**ROS1-directed therapy.**",
+    "score": 6.585342884063721,
+    "retrieved_by_sub_questions": [
+     "Metastatic Disease"
+    ]
+   },
+   {
+    "number": 6,
+    "chunk_id": "clinical_trials/lung_real_world_utilization_and_outcomes_with_dacomitinib_f_nct04609319::2",
+    "document_id": "clinical_trials/lung_real_world_utilization_and_outcomes_with_dacomitinib_f_nct04609319",
+    "title": "Real World Utilization and Outcomes With Dacomitinib First Line Treatment for EGFR Mutation-positive Advanced Non Small Cell Lung Cancer Among Asian Patients - A Multi Center Chart Review (NCT04609319)",
+    "section": "Study Summary",
+    "source_tier": "clinical_trials",
+    "source_url": "https://clinicaltrials.gov/study/NCT04609319",
+    "text": "This is a longitudinal, consecutive case-series, multi-center study with mixed prospective and retrospective data collection. Data will be collected from eligible adults with EGFR mutation-positive advanced non-small cell lung cancer (NSCLC) treated with dacomitinib as first-line therapy from the date of advanced NSCLC diagnosis to the date of death, lost to follow-up, withdrawal of consent or end of study, whichever occurs first.",
+    "score": 9.867406845092773,
+    "retrieved_by_sub_questions": [
+     "EGFR Mutation"
+    ]
+   }
+  ],
+  "sections_included": [
+   {
+    "tier": "clinical_reference",
+    "heading": "Clinical Reference (PDQ Health Professional Version)",
+    "best_score": 8.34341049194336
+   },
+   {
+    "tier": "research_literature",
+    "heading": "What the Research Literature Reports",
+    "best_score": 8.001482963562012
+   },
+   {
+    "tier": "clinical_trials",
+    "heading": "Registered Clinical Trials",
+    "best_score": 9.867406845092773
+   }
+  ],
+  "rejected_tiers": [],
+  "retrieved": [
+   {
+    "rank": 1,
+    "chunk": {
+     "chunk_id": "clinical_reference/non_small_cell_lung_cancer::53",
+     "document_id": "clinical_reference/non_small_cell_lung_cancer",
+     "title": "Non-Small Cell Lung Cancer Treatment (PDQ®) - Health Professional Version",
+     "section": "Treatment of Newly Diagnosed Stage IV, Relapsed, and Recurrent NSCLC > Treatment Options for Newly Diagnosed Stage IV, Relapsed, and Recurrent NSCLC (First-Line Therapy)",
+     "source_tier": "clinical_reference",
+     "section_role": "medical:management",
+     "source_url": "https://www.cancer.gov/types/lung/hp/non-small-cell-lung-treatment-pdq",
+     "token_count": 14,
+     "text": "Treatment options for patients with newly diagnosed stage IV, relapsed, and recurrent disease include:"
+    },
+    "score": 6.777369022369385,
+    "method": "hybrid+rerank",
+    "scores": {
+     "vector_score": null,
+     "bm25_score": 30.607397903597658,
+     "rrf_score": 0.015151515151515152,
+     "rerank_score": 6.777369022369385,
+     "rerank_base_score": 6.777369022369385,
+     "rerank_boost": 0.0
+    },
+    "stage_ranks": {
+     "bm25": 6
+    },
+    "retrieved_by_sub_questions": [
+     "Metastatic Disease"
+    ]
+   },
+   {
+    "rank": 2,
+    "chunk": {
+     "chunk_id": "clinical_trials/lung_real_world_utilization_and_outcomes_with_dacomitinib_f_nct04609319::2",
+     "document_id": "clinical_trials/lung_real_world_utilization_and_outcomes_with_dacomitinib_f_nct04609319",
+     "title": "Real World Utilization and Outcomes With Dacomitinib First Line Treatment for EGFR Mutation-positive Advanced Non Small Cell Lung Cancer Among Asian Patients - A Multi Center Chart Review (NCT04609319)",
+     "section": "Study Summary",
+     "source_tier": "clinical_trials",
+     "section_role": "trial_record:trial_summary",
+     "source_url": "https://clinicaltrials.gov/study/NCT04609319",
+     "token_count": 62,
+     "text": "This is a longitudinal, consecutive case-series, multi-center study with mixed prospective and retrospective data collection. Data will be collected from eligible adults with EGFR mutation-positive advanced non-small cell lung cancer (NSCLC) treated with dacomitinib as first-line therapy from the date of advanced NSCLC diagnosis to the date of death, lost to follow-up, withdrawal of consent or end of study, whichever occurs first."
+    },
+    "score": 9.867406845092773,
+    "method": "hybrid+rerank",
+    "scores": {
+     "vector_score": 0.729168176651001,
+     "bm25_score": 35.75509285974928,
+     "rrf_score": 0.031099324975891997,
+     "rerank_score": 9.867406845092773,
+     "rerank_base_score": 9.867406845092773,
+     "rerank_boost": 0.0
+    },
+    "stage_ranks": {
+     "vector": 8,
+     "bm25": 1
+    },
+    "retrieved_by_sub_questions": [
+     "EGFR Mutation"
+    ]
+   },
+   {
+    "rank": 3,
+    "chunk": {
+     "chunk_id": "clinical_reference/pdq_lung_non_small_cell_lung_treatment::53",
+     "document_id": "clinical_reference/pdq_lung_non_small_cell_lung_treatment",
+     "title": "Non-Small Cell Lung Cancer Treatment (PDQ®) - Health Professional Version",
+     "section": "Treatment of Newly Diagnosed Stage IV, Relapsed, and Recurrent NSCLC > Treatment Options for Newly Diagnosed Stage IV, Relapsed, and Recurrent NSCLC (First-Line Therapy)",
+     "source_tier": "clinical_reference",
+     "section_role": "medical:management",
+     "source_url": "https://www.cancer.gov/types/lung/hp/non-small-cell-lung-treatment-pdq",
+     "token_count": 14,
+     "text": "Treatment options for patients with newly diagnosed stage IV, relapsed, and recurrent disease include:"
+    },
+    "score": 6.777369022369385,
+    "method": "hybrid+rerank",
+    "scores": {
+     "vector_score": null,
+     "bm25_score": 30.607397903597658,
+     "rrf_score": 0.014925373134328358,
+     "rerank_score": 6.777369022369385,
+     "rerank_base_score": 6.777369022369385,
+     "rerank_boost": 0.0
+    },
+    "stage_ranks": {
+     "bm25": 7
+    },
+    "retrieved_by_sub_questions": [
+     "Metastatic Disease"
+    ]
+   },
+   {
+    "rank": 4,
+    "chunk": {
+     "chunk_id": "clinical_trials/lung_real_world_utilization_and_outcomes_with_dacomitinib_f_nct04609319::3",
+     "document_id": "clinical_trials/lung_real_world_utilization_and_outcomes_with_dacomitinib_f_nct04609319",
+     "title": "Real World Utilization and Outcomes With Dacomitinib First Line Treatment for EGFR Mutation-positive Advanced Non Small Cell Lung Cancer Among Asian Patients - A Multi Center Chart Review (NCT04609319)",
+     "section": "Interventions",
+     "source_tier": "clinical_trials",
+     "section_role": "trial_record:interventions",
+     "source_url": "https://clinicaltrials.gov/study/NCT04609319",
+     "token_count": 34,
+     "text": "The record lists these interventions:\n\n- Drug: Dacomitinib - This is a non-interventional, real world study of Asian patients being treated with dacomitinib as first-line treatment for EGFR+ NSCLC\n\nStudy arms:\n\n- Cohort 1"
+    },
+    "score": 9.175165176391602,
+    "method": "hybrid+rerank",
+    "scores": {
+     "vector_score": null,
+     "bm25_score": 34.419227382878844,
+     "rrf_score": 0.015873015873015872,
+     "rerank_score": 9.175165176391602,
+     "rerank_base_score": 9.175165176391602,
+     "rerank_boost": 0.0
+    },
+    "stage_ranks": {
+     "bm25": 3
+    },
+    "retrieved_by_sub_questions": [
+     "EGFR Mutation"
+    ]
+   },
+   {
+    "rank": 5,
+    "chunk": {
+     "chunk_id": "clinical_reference/non_small_cell_lung_cancer::56",
+     "document_id": "clinical_reference/non_small_cell_lung_cancer",
+     "title": "Non-Small Cell Lung Cancer Treatment (PDQ®) - Health Professional Version",
+     "section": "Treatment of Progressive Stage IV, Relapsed, and Recurrent NSCLC > Treatment Options for Progressive Stage IV, Relapsed, and Recurrent NSCLC (Second-Line Therapy)",
+     "source_tier": "clinical_reference",
+     "section_role": "medical:management",
+     "source_url": "https://www.cancer.gov/types/lung/hp/non-small-cell-lung-treatment-pdq",
+     "token_count": 183,
+     "text": "Treatment options for patients with progressive stage IV, relapsed, and recurrent non-small cell lung cancer (NSCLC) (second-line therapy and beyond) include:\n\n- Chemotherapy.\n  - Docetaxel.\n  - Docetaxel plus ramucirumab.\n  - Datopotamab deruxtecan.\n  - Pemetrexed.\n- EGFR-directed therapy.\n  - EGFR-directed therapy after first-line chemotherapy (for patients with EGFR-sensitizing variants).\n    - Erlotinib.\n    - Gefitinib.\n    - Afatinib.\n- ...\n\n**Chemotherapy.**\n\nThe use of chemotherapy has produced objective responses and small improvement in survival for patients with metastatic disease.(Level of evidence A1) In studies that have examined symptomatic response, improvement in subjective symptoms has been reported to occur more frequently than objective response.\n\n**EGFR-directed therapy.**\n\nAdvanced NSCLC that contains characteristic EGFR variants (most commonly EGFR exon 19 deletions or EGFR L858R variants) is highly sensitive to EGFR TKIs. The standard approach to decide whether to use an EGFR TKI for the treatment of a patient with advanced NSCLC is to analyze the tumor for the presence or absence of an EGFR driver variant.\n\n**BRAF V600E and MEK inhibitors (for patients with BRAF V600E variants).**\n\nBRAF V600E variants occur in 1% to 2% of lung adenocarcinomas.\n\n**ROS1-directed therapy.**"
+    },
+    "score": 6.585342884063721,
+    "method": "hybrid+rerank",
+    "scores": {
+     "vector_score": 0.6320244669914246,
+     "bm25_score": 29.07772938660658,
+     "rrf_score": 0.028790389395194696,
+     "rerank_score": 6.585342884063721,
+     "rerank_base_score": 6.585342884063721,
+     "rerank_boost": 0.0
+    },
+    "stage_ranks": {
+     "vector": 11,
+     "bm25": 8
+    },
+    "retrieved_by_sub_questions": [
+     "Metastatic Disease"
+    ]
+   },
+   {
+    "rank": 6,
+    "chunk": {
+     "chunk_id": "clinical_trials/lung_real_world_utilization_and_outcomes_with_dacomitinib_f_nct04609319::4",
+     "document_id": "clinical_trials/lung_real_world_utilization_and_outcomes_with_dacomitinib_f_nct04609319",
+     "title": "Real World Utilization and Outcomes With Dacomitinib First Line Treatment for EGFR Mutation-positive Advanced Non Small Cell Lung Cancer Among Asian Patients - A Multi Center Chart Review (NCT04609319)",
+     "section": "Eligibility Criteria",
+     "source_tier": "clinical_trials",
+     "section_role": "trial_record:eligibility",
+     "source_url": "https://clinicaltrials.gov/study/NCT04609319",
+     "token_count": 103,
+     "text": "The record lists the following eligibility criteria for this study (eligible sex all, minimum age 18 Years, healthy volunteers not accepted).\n\n**Inclusion Criteria:**\n\n- Adult (aged ≥18 years) with histology-confirmed advanced NSCLC (TNM stage IIIB-IV);\n- Presence of any EGFR-activating mutation (exon 19 deletion or exon 21 L858R substitution) or other uncommon EGFR mutations prior to anti-cancer treatment;\n- Initiating dacomitinib as first-line treatment after confirmation of EGFR-mutation status (ie, no prior treatment with other EGFR TKI or systemic therapy);\n\n**Exclusion Criteria:**\n\n- Enrolled in any interventional clinical study or trial (however, patients enrolled in non-interventional, real world study may still be included)."
+    },
+    "score": 8.814947128295898,
+    "method": "hybrid+rerank",
+    "scores": {
+     "vector_score": null,
+     "bm25_score": 31.843472793656744,
+     "rrf_score": 0.014705882352941176,
+     "rerank_score": 8.814947128295898,
+     "rerank_base_score": 8.814947128295898,
+     "rerank_boost": 0.0
+    },
+    "stage_ranks": {
+     "bm25": 8
+    },
+    "retrieved_by_sub_questions": [
+     "EGFR Mutation"
+    ]
+   },
+   {
+    "rank": 7,
+    "chunk": {
+     "chunk_id": "research_literature/lung_prognostic_factors_of_chinese_non_small_cell_lung_ca_pmc13309261::3",
+     "document_id": "research_literature/lung_prognostic_factors_of_chinese_non_small_cell_lung_ca_pmc13309261",
+     "title": "Prognostic Factors of Chinese Non-small Cell Lung Cancer Patients Receiving Best Supportive Care",
+     "section": "Introduction",
+     "source_tier": "research_literature",
+     "section_role": "research:introduction",
+     "source_url": "https://europepmc.org/article/PMC/PMC13309261",
+     "token_count": 166,
+     "text": "Non-small cell lung cancer (NSCLC) has the highest incidence and mortality rates of malignancies worldwide and in the Hong Kong region. Multiple personalized treatment modalities are available, depending on patient status and tumor characteristics, such as staging, histology, molecular status, PD-L1 expression, etc.. In the early stage, radical treatments typically involve surgery and radiotherapy, with or without adjuvant systemic therapy. In advanced stages, treatment options include targeted therapy, immunotherapy, chemotherapy, and radiotherapy. While diverse treatment modalities are available, some patients still opt for best supportive care (BSC) alone.\n\nPrevious prognostic systems for NSCLC usually focused on early stages. However, around 70% of the patients present with stage III to IV disease. Many of the prognostic systems for advanced disease are centered on first-line treatment response. Age, gender, performance status, nutritional parameters, smoking history, comorbidities, tumor, nodes, metastasis (TNM) staging, histopathology, tumor molecular profiles, gene signature, and tumor metabolic activity in fluorodeoxyglucose (FDG) positron emission tomography (PET) and CT were among many potential prognostic factors under investigation."
+    },
+    "score": 3.670072555541992,
+    "method": "hybrid+rerank",
+    "scores": {
+     "vector_score": 0.6683539748191833,
+     "bm25_score": null,
+     "rrf_score": 0.015384615384615385,
+     "rerank_score": 3.670072555541992,
+     "rerank_base_score": 3.670072555541992,
+     "rerank_boost": 0.0
+    },
+    "stage_ranks": {
+     "vector": 5
+    },
+    "retrieved_by_sub_questions": [
+     "Metastatic Disease"
+    ]
+   },
+   {
+    "rank": 8,
+    "chunk": {
+     "chunk_id": "research_literature/lung_comparison_of_erlotinib_vs_osimertinib_for_advanced_pmc12153769::1",
+     "document_id": "research_literature/lung_comparison_of_erlotinib_vs_osimertinib_for_advanced_pmc12153769",
+     "title": "Comparison of Erlotinib vs. Osimertinib for Advanced or Metastatic EGFR Mutation-Positive Non-Small-Cell Lung Cancer Without Prior Treatment: A Network Meta-Analysis",
+     "section": "Introduction",
+     "source_tier": "research_literature",
+     "section_role": "research:introduction",
+     "source_url": "https://europepmc.org/article/PMC/PMC12153769",
+     "token_count": 204,
+     "text": "According to the most recent global cancer statistics, lung cancer remains the leading cause of cancer-related mortality worldwide, underscoring the critical need for effective treatments. Non-small cell lung cancer (NSCLC) accounts for approximately 85% of all lung cancer cases worldwide, with a substantial proportion diagnosed at advanced or metastatic stages, contributing to a poor five-year survival rate estimated at around 26%. In patients with advanced non-squamous NSCLC, activating mutations in the epidermal growth factor receptor (EGFR)—particularly exon 19 deletions and exon 21 L858R substitutions—constitute key therapeutic targets. These alterations are present in approximately 10–15% of Western populations and up to 40–60% of Asian populations and have driven the development of tyrosine kinase inhibitors (TKIs), which have revolutionized the first-line treatment of this malignancy. In Perú, EGFR mutations occur in 32% to 39% of patients among all subtypes.\n\nErlotinib, a first-generation TKI, has shown significant clinical benefit over standard chemotherapy in patients harboring sensitizing EGFR mutations. However, its efficacy is limited by the emergence of acquired resistance, most notably the T790M mutation. In response, osimertinib—a third-generation TKI—has emerged as a highly effective and well-tolerated alternative, both in pretreated patients and as a first-line therapy, with favorable outcomes reported in trials such as FLAURA and FLAURA-2."
+    },
+    "score": 8.001482963562012,
+    "method": "hybrid+rerank",
+    "scores": {
+     "vector_score": 0.7612210512161255,
+     "bm25_score": 30.589404663856175,
+     "rrf_score": 0.03021353930031804,
+     "rerank_score": 8.001482963562012,
+     "rerank_base_score": 8.001482963562012,
+     "rerank_boost": 0.0
+    },
+    "stage_ranks": {
+     "vector": 2,
+     "bm25": 11
+    },
+    "retrieved_by_sub_questions": [
+     "EGFR Mutation"
+    ]
+   }
+  ],
+  "decomposition": {
+   "method": "factor",
+   "is_multi_intent": true,
+   "is_factor_mode": true,
+   "sub_questions": [
+    "metastatic stage IV non-small cell lung cancer as first-line treatment",
+    "EGFR mutation non-small cell lung cancer as first-line treatment"
+   ],
+   "factors": [
+    "Non-Small Cell Lung Cancer",
+    "Metastatic Disease",
+    "EGFR Mutation"
+   ]
+  },
+  "sub_retrievals": [
+   {
+    "label": "Metastatic Disease",
+    "query": "metastatic stage IV non-small cell lung cancer as first-line treatment",
+    "top_score": 6.777369022369385,
+    "kept": 7,
+    "gated_out": false
+   },
+   {
+    "label": "EGFR Mutation",
+    "query": "EGFR mutation non-small cell lung cancer as first-line treatment",
+    "top_score": 9.867406845092773,
+    "kept": 5,
+    "gated_out": false
+   }
+  ],
+  "timings_ms": {
+   "decomposition_ms": 0.28,
+   "retrieval_ms": 4572.92,
+   "sub_questions": 2.0,
+   "generation_ms": 3313.02,
+   "verification_ms": 21.46,
+   "total_ms": 7885.94
+  },
+  "model": "gemini-flash-lite-latest",
+  "provider": "gemini",
+  "usage": {
+   "calls": 1,
+   "cache": "miss",
+   "cache_hits": 0,
+   "retries": 0,
+   "provider_failed": 0,
+   "input_tokens": 6009,
+   "output_tokens": 953,
+   "estimated_cost_usd": 0.0
+  },
+  "index_version": "857e37f9dd71bb68",
+  "prompt_version": "a785899b21b785c6",
+  "request_id": "55dc7d842ea1493f",
+  "generated_at": "2026-12-15T20:19:52.980268Z",
+  "cached": false,
+  "verification": {
+   "outcome": "passed",
+   "rounds_used": 0,
+   "retrieval_used": false,
+   "llm_calls": 0,
+   "sentences": 21,
+   "cited_sentences": 15,
+   "findings": 0,
+   "blocking": 0,
+   "by_check": {},
+   "off_topic_sources": 3,
+   "withheld_sections": [],
+   "protected_token_violations": [],
+   "corrections": []
+  },
+  "factor_coverage": null,
+  "answer_display_markdown": "## What the Documentation Says About Metastatic Disease\nThe documentation notes that treatment options for patients with newly diagnosed stage IV, relapsed, and recurrent non-small cell lung cancer (NSCLC) include various approaches [1]. For patients with progressive stage IV, relapsed, and recurrent NSCLC (second-line therapy and beyond), options include chemotherapy (such as docetaxel, docetaxel plus ramucirumab, datopotamab deruxtecan, and pemetrexed) and EGFR-directed therapy (such as erlotinib, gefitinib, and afatinib after first-line chemotherapy for patients with EGFR-sensitizing variants) [5]. The documentation states that the use of chemotherapy has produced objective responses and small improvements in survival for patients with metastatic disease (Level of evidence A1) [5]. Additionally, the source material notes that while diverse treatment modalities are available in advanced stages—such as targeted therapy, immunotherapy, chemotherapy, and radiotherapy—some patients opt for best supportive care (BSC) alone [4].\n\n## What the Documentation Says About EGFR Mutation\nThe trial record describes a real-world study investigating dacomitinib as a first-line treatment for EGFR+ NSCLC [2]. The study's inclusion criteria list adult patients with histology-confirmed advanced NSCLC (TNM stage IIIB-IV), the presence of any EGFR-activating mutation (exon 19 deletion or exon 21 L858R substitution) or other uncommon EGFR mutations prior to anti-cancer treatment, and initiating dacomitinib as first-line treatment after confirmation of EGFR-mutation status without prior treatment with other EGFR TKIs or systemic therapy [3]. Furthermore, the documentation indicates that advanced NSCLC containing characteristic EGFR variants (most commonly EGFR exon 19 deletions or EGFR L858R variants) is highly sensitive to EGFR TKIs, and the standard approach to decide whether to use an EGFR TKI is to analyze the tumor for the presence or absence of an EGFR driver variant [5]. The clinical study record also outlines a longitudinal case-series study of adults with EGFR mutation-positive advanced NSCLC receiving dacomitinib as first-line therapy [6].\n\n## How These Factors Connect\nThe documentation indicates that advanced NSCLC containing characteristic EGFR variants (most commonly EGFR exon 19 deletions or EGFR L858R variants) is highly sensitive to EGFR TKIs, and the standard approach to decide whether to use an EGFR TKI for treatment is to analyze the tumor for the presence or absence of an EGFR driver variant [5].\n\nThese are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.\n\nThese are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n\n## Sources\n\n**NCI PDQ**\n- [1] Non-Small Cell Lung Cancer Treatment (PDQ®) - Health Professional Version - Treatment of Newly Diagnosed Stage IV, Relapsed, and Recurrent NSCLC > Treatment Options for Newly Diagnosed Stage IV, Relapsed, and Recurrent NSCLC (First-Line Therapy)\n- [5] Non-Small Cell Lung Cancer Treatment (PDQ®) - Health Professional Version - Treatment of Progressive Stage IV, Relapsed, and Recurrent NSCLC > Treatment Options for Progressive Stage IV, Relapsed, and Recurrent NSCLC (Second-Line Therapy)\n\n**Europe PMC article**\n- [4] Prognostic Factors of Chinese Non-small Cell Lung Cancer Patients Receiving Best Supportive Care - Introduction\n\n**ClinicalTrials.gov record**\n- [2] Real World Utilization and Outcomes With Dacomitinib First Line Treatment for EGFR Mutation-positive Advanced Non Small Cell Lung Cancer Among Asian Patients - A Multi Center Chart Review (NCT04609319) - Interventions\n- [3] Real World Utilization and Outcomes With Dacomitinib First Line Treatment for EGFR Mutation-positive Advanced Non Small Cell Lung Cancer Among Asian Patients - A Multi Center Chart Review (NCT04609319) - Eligibility Criteria\n- [6] Real World Utilization and Outcomes With Dacomitinib First Line Treatment for EGFR Mutation-positive Advanced Non Small Cell Lung Cancer Among Asian Patients - A Multi Center Chart Review (NCT04609319) - Study Summary\n",
+  "notices": [
+   {
+    "kind": "treatment",
+    "text": "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+    "attached_to": null,
+    "placement": "before_sources",
+    "reason": "no section of its own"
+   },
+   {
+    "kind": "research",
+    "text": "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.",
+    "attached_to": null,
+    "placement": "before_sources",
+    "reason": "no section of its own"
+   },
+   {
+    "kind": "trial_records",
+    "text": "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.",
+    "attached_to": null,
+    "placement": "before_sources",
+    "reason": "no section of its own"
+   }
+  ],
+  "heading_labels": {}
+ },
+ "pipeline": {
+  "question": "What do the documents say about EGFR-mutated metastatic non-small cell lung cancer as first-line treatment?",
+  "answer": "## What the Documentation Says About Metastatic Disease\nThe documentation notes that treatment options for patients with newly diagnosed stage IV, relapsed, and recurrent non-small cell lung cancer (NSCLC) include various approaches [1]. For patients with progressive stage IV, relapsed, and recurrent NSCLC (second-line therapy and beyond), options include chemotherapy (such as docetaxel, docetaxel plus ramucirumab, datopotamab deruxtecan, and pemetrexed) and EGFR-directed therapy (such as erlotinib, gefitinib, and afatinib after first-line chemotherapy for patients with EGFR-sensitizing variants) [5]. The documentation states that the use of chemotherapy has produced objective responses and small improvements in survival for patients with metastatic disease (Level of evidence A1) [5]. Additionally, the source material notes that while diverse treatment modalities are available in advanced stages—such as targeted therapy, immunotherapy, chemotherapy, and radiotherapy—some patients opt for best supportive care (BSC) alone [4].\n\n## What the Documentation Says About EGFR Mutation\nThe trial record describes a real-world study investigating dacomitinib as a first-line treatment for EGFR+ NSCLC [2]. The study's inclusion criteria list adult patients with histology-confirmed advanced NSCLC (TNM stage IIIB-IV), the presence of any EGFR-activating mutation (exon 19 deletion or exon 21 L858R substitution) or other uncommon EGFR mutations prior to anti-cancer treatment, and initiating dacomitinib as first-line treatment after confirmation of EGFR-mutation status without prior treatment with other EGFR TKIs or systemic therapy [3]. Furthermore, the documentation indicates that advanced NSCLC containing characteristic EGFR variants (most commonly EGFR exon 19 deletions or EGFR L858R variants) is highly sensitive to EGFR TKIs, and the standard approach to decide whether to use an EGFR TKI is to analyze the tumor for the presence or absence of an EGFR driver variant [5]. The clinical study record also outlines a longitudinal case-series study of adults with EGFR mutation-positive advanced NSCLC receiving dacomitinib as first-line therapy [6].\n\n## How These Factors Connect\nThe documentation indicates that advanced NSCLC containing characteristic EGFR variants (most commonly EGFR exon 19 deletions or EGFR L858R variants) is highly sensitive to EGFR TKIs, and the standard approach to decide whether to use an EGFR TKI for treatment is to analyze the tumor for the presence or absence of an EGFR driver variant [5].\n\n## Sources\n\n**NCI PDQ health professional summary**\n- [1] Non-Small Cell Lung Cancer Treatment (PDQ®) - Health Professional Version - Treatment of Newly Diagnosed Stage IV, Relapsed, and Recurrent NSCLC > Treatment Options for Newly Diagnosed Stage IV, Relapsed, and Recurrent NSCLC (First-Line Therapy)\n- [5] Non-Small Cell Lung Cancer Treatment (PDQ®) - Health Professional Version - Treatment of Progressive Stage IV, Relapsed, and Recurrent NSCLC > Treatment Options for Progressive Stage IV, Relapsed, and Recurrent NSCLC (Second-Line Therapy)\n\n**Open-access research article (Europe PMC / PMC OA)**\n- [4] Prognostic Factors of Chinese Non-small Cell Lung Cancer Patients Receiving Best Supportive Care - Introduction\n\n**ClinicalTrials.gov study registry record**\n- [2] Real World Utilization and Outcomes With Dacomitinib First Line Treatment for EGFR Mutation-positive Advanced Non Small Cell Lung Cancer Among Asian Patients - A Multi Center Chart Review (NCT04609319) - Interventions\n- [3] Real World Utilization and Outcomes With Dacomitinib First Line Treatment for EGFR Mutation-positive Advanced Non Small Cell Lung Cancer Among Asian Patients - A Multi Center Chart Review (NCT04609319) - Eligibility Criteria\n- [6] Real World Utilization and Outcomes With Dacomitinib First Line Treatment for EGFR Mutation-positive Advanced Non Small Cell Lung Cancer Among Asian Patients - A Multi Center Chart Review (NCT04609319) - Study Summary\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\nThese are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.\n\nThese are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.\n",
+  "retrieved": [
+   "RetrievedChunk(chunk=Chunk(chunk_id='clinical_reference/non_small_cell_lung_cancer::53', document_id='clinical_reference/non_small_cell_lung_cancer', source_tier='clinical_reference', title='Non-Small Cell Lung Cancer Treatment (PDQ®) - Health Professional Version', section='Treatment of Newly Diagnosed Stage IV, Relapsed, and Recurrent NSCLC > Treatment Options for Newly Diagnosed Stage IV, Relapsed, and Recurrent NSCLC (First-Line Therapy)', text='Treatment options for patients with newly diagnosed stage IV, relapsed, and recurrent disease include:', doc_path='data/documents/clinical_reference/non_small_cell_lung_cancer.md', token_count=14, source_url='https://www.cancer.gov/types/lung/hp/non-small-cell-lung-treatment-pdq', indexed_text='Non-Small Cell Lung Cancer Treatment (PDQ®) - Health Professional Version. Treatment of Newly Diagnosed Stage IV, Relapsed, and Recurrent NSCLC > Treatment Options for Newly Diagnosed Stage IV, Relapsed, and Recurrent NSCLC (First-Line Therapy). Treatment options for patients with newly diagnosed stage IV, relapsed, and recurrent disease include:', section_role='medical:management'), score=6.777369022369385, method='hybrid+rerank', vector_score=None, bm25_score=30.607397903597658, rrf_score=0.015151515151515152, rerank_score=6.777369022369385, rerank_base_score=6.777369022369385, rerank_boost=0.0, ranks={'bm25': 6})",
+   "RetrievedChunk(chunk=Chunk(chunk_id='clinical_trials/lung_real_world_utilization_and_outcomes_with_dacomitinib_f_nct04609319::2', document_id='clinical_trials/lung_real_world_utilization_and_outcomes_with_dacomitinib_f_nct04609319', source_tier='clinical_trials', title='Real World Utilization and Outcomes With Dacomitinib First Line Treatment for EGFR Mutation-positive Advanced Non Small Cell Lung Cancer Among Asian Patients - A Multi Center Chart Review (NCT04609319)', section='Study Summary', text='This is a longitudinal, consecutive case-series, multi-center study with mixed prospective and retrospective data collection. Data will be collected from eligible adults with EGFR mutation-positive advanced non-small cell lung cancer (NSCLC) treated with dacomitinib as first-line therapy from the date of advanced NSCLC diagnosis to the date of death, lost to follow-up, withdrawal of consent or end of study, whichever occurs first.', doc_path='data/documents/clinical_trials/lung_real_world_utilization_and_outcomes_with_dacomitinib_f_nct04609319.md', token_count=62, source_url='https://clinicaltrials.gov/study/NCT04609319', indexed_text='Real World Utilization and Outcomes With Dacomitinib First Line Treatment for EGFR Mutation-positive Advanced Non Small Cell Lung Cancer Among Asian Patients - A Multi Center Chart Review (NCT04609319). Study Summary. This is a longitudinal, consecutive case-series, multi-center study with mixed prospective and retrospective data collection. Data will be collected from eligible adults with EGFR mutation-positive advanced non-small cell lung cancer (NSCLC) treated with dacomitinib as first-line therapy from the date of advanced NSCLC diagnosis to the date of death, lost to follow-up, withdrawal of consent or end of study, whichever occurs first.', section_role='trial_record:trial_summary'), score=9.867406845092773, method='hybrid+rerank', vector_score=0.729168176651001, bm25_score=35.75509285974928, rrf_score=0.031099324975891997, rerank_score=9.867406845092773, rerank_base_score=9.867406845092773, rerank_boost=0.0, ranks={'vector': 8, 'bm25': 1})",
+   "RetrievedChunk(chunk=Chunk(chunk_id='clinical_reference/pdq_lung_non_small_cell_lung_treatment::53', document_id='clinical_reference/pdq_lung_non_small_cell_lung_treatment', source_tier='clinical_reference', title='Non-Small Cell Lung Cancer Treatment (PDQ®) - Health Professional Version', section='Treatment of Newly Diagnosed Stage IV, Relapsed, and Recurrent NSCLC > Treatment Options for Newly Diagnosed Stage IV, Relapsed, and Recurrent NSCLC (First-Line Therapy)', text='Treatment options for patients with newly diagnosed stage IV, relapsed, and recurrent disease include:', doc_path='data/documents/clinical_reference/pdq_lung_non_small_cell_lung_treatment.md', token_count=14, source_url='https://www.cancer.gov/types/lung/hp/non-small-cell-lung-treatment-pdq', indexed_text='Non-Small Cell Lung Cancer Treatment (PDQ®) - Health Professional Version. Treatment of Newly Diagnosed Stage IV, Relapsed, and Recurrent NSCLC > Treatment Options for Newly Diagnosed Stage IV, Relapsed, and Recurrent NSCLC (First-Line Therapy). Treatment options for patients with newly diagnosed stage IV, relapsed, and recurrent disease include:', section_role='medical:management'), score=6.777369022369385, method='hybrid+rerank', vector_score=None, bm25_score=30.607397903597658, rrf_score=0.014925373134328358, rerank_score=6.777369022369385, rerank_base_score=6.777369022369385, rerank_boost=0.0, ranks={'bm25': 7})",
+   "RetrievedChunk(chunk=Chunk(chunk_id='clinical_trials/lung_real_world_utilization_and_outcomes_with_dacomitinib_f_nct04609319::3', document_id='clinical_trials/lung_real_world_utilization_and_outcomes_with_dacomitinib_f_nct04609319', source_tier='clinical_trials', title='Real World Utilization and Outcomes With Dacomitinib First Line Treatment for EGFR Mutation-positive Advanced Non Small Cell Lung Cancer Among Asian Patients - A Multi Center Chart Review (NCT04609319)', section='Interventions', text='The record lists these interventions:\\n\\n- Drug: Dacomitinib - This is a non-interventional, real world study of Asian patients being treated with dacomitinib as first-line treatment for EGFR+ NSCLC\\n\\nStudy arms:\\n\\n- Cohort 1', doc_path='data/documents/clinical_trials/lung_real_world_utilization_and_outcomes_with_dacomitinib_f_nct04609319.md', token_count=34, source_url='https://clinicaltrials.gov/study/NCT04609319', indexed_text='Real World Utilization and Outcomes With Dacomitinib First Line Treatment for EGFR Mutation-positive Advanced Non Small Cell Lung Cancer Among Asian Patients - A Multi Center Chart Review (NCT04609319). Interventions. The record lists these interventions:\\n\\n- Drug: Dacomitinib - This is a non-interventional, real world study of Asian patients being treated with dacomitinib as first-line treatment for EGFR+ NSCLC\\n\\nStudy arms:\\n\\n- Cohort 1', section_role='trial_record:interventions'), score=9.175165176391602, method='hybrid+rerank', vector_score=None, bm25_score=34.419227382878844, rrf_score=0.015873015873015872, rerank_score=9.175165176391602, rerank_base_score=9.175165176391602, rerank_boost=0.0, ranks={'bm25': 3})",
+   "RetrievedChunk(chunk=Chunk(chunk_id='clinical_reference/non_small_cell_lung_cancer::56', document_id='clinical_reference/non_small_cell_lung_cancer', source_tier='clinical_reference', title='Non-Small Cell Lung Cancer Treatment (PDQ®) - Health Professional Version', section='Treatment of Progressive Stage IV, Relapsed, and Recurrent NSCLC > Treatment Options for Progressive Stage IV, Relapsed, and Recurrent NSCLC (Second-Line Therapy)', text='Treatment options for patients with progressive stage IV, relapsed, and recurrent non-small cell lung cancer (NSCLC) (second-line therapy and beyond) include:\\n\\n- Chemotherapy.\\n  - Docetaxel.\\n  - Docetaxel plus ramucirumab.\\n  - Datopotamab deruxtecan.\\n  - Pemetrexed.\\n- EGFR-directed therapy.\\n  - EGFR-directed therapy after first-line chemotherapy (for patients with EGFR-sensitizing variants).\\n    - Erlotinib.\\n    - Gefitinib.\\n    - Afatinib.\\n- ...\\n\\n**Chemotherapy.**\\n\\nThe use of chemotherapy has produced objective responses and small improvement in survival for patients with metastatic disease.(Level of evidence A1) In studies that have examined symptomatic response, improvement in subjective symptoms has been reported to occur more frequently than objective response.\\n\\n**EGFR-directed therapy.**\\n\\nAdvanced NSCLC that contains characteristic EGFR variants (most commonly EGFR exon 19 deletions or EGFR L858R variants) is highly sensitive to EGFR TKIs. The standard approach to decide whether to use an EGFR TKI for the treatment of a patient with advanced NSCLC is to analyze the tumor for the presence or absence of an EGFR driver variant.\\n\\n**BRAF V600E and MEK inhibitors (for patients with BRAF V600E variants).**\\n\\nBRAF V600E variants occur in 1% to 2% of lung adenocarcinomas.\\n\\n**ROS1-directed therapy.**', doc_path='data/documents/clinical_reference/non_small_cell_lung_cancer.md', token_count=183, source_url='https://www.cancer.gov/types/lung/hp/non-small-cell-lung-treatment-pdq', indexed_text='Non-Small Cell Lung Cancer Treatment (PDQ®) - Health Professional Version. Treatment of Progressive Stage IV, Relapsed, and Recurrent NSCLC > Treatment Options for Progressive Stage IV, Relapsed, and Recurrent NSCLC (Second-Line Therapy). Treatment options for patients with progressive stage IV, relapsed, and recurrent non-small cell lung cancer (NSCLC) (second-line therapy and beyond) include:\\n\\n- Chemotherapy.\\n  - Docetaxel.\\n  - Docetaxel plus ramucirumab.\\n  - Datopotamab deruxtecan.\\n  - Pemetrexed.\\n- EGFR-directed therapy.\\n  - EGFR-directed therapy after first-line chemotherapy (for patients with EGFR-sensitizing variants).\\n    - Erlotinib.\\n    - Gefitinib.\\n    - Afatinib.\\n- ...\\n\\n**Chemotherapy.**\\n\\nThe use of chemotherapy has produced objective responses and small improvement in survival for patients with metastatic disease.(Level of evidence A1) In studies that have examined symptomatic response, improvement in subjective symptoms has been reported to occur more frequently than objective response.\\n\\n**EGFR-directed therapy.**\\n\\nAdvanced NSCLC that contains characteristic EGFR variants (most commonly EGFR exon 19 deletions or EGFR L858R variants) is highly sensitive to EGFR TKIs. The standard approach to decide whether to use an EGFR TKI for the treatment of a patient with advanced NSCLC is to analyze the tumor for the presence or absence of an EGFR driver variant.\\n\\n**BRAF V600E and MEK inhibitors (for patients with BRAF V600E variants).**\\n\\nBRAF V600E variants occur in 1% to 2% of lung adenocarcinomas.\\n\\n**ROS1-directed therapy.**', section_role='medical:management'), score=6.585342884063721, method='hybrid+rerank', vector_score=0.6320244669914246, bm25_score=29.07772938660658, rrf_score=0.028790389395194696, rerank_score=6.585342884063721, rerank_base_score=6.585342884063721, rerank_boost=0.0, ranks={'vector': 11, 'bm25': 8})",
+   "RetrievedChunk(chunk=Chunk(chunk_id='clinical_trials/lung_real_world_utilization_and_outcomes_with_dacomitinib_f_nct04609319::4', document_id='clinical_trials/lung_real_world_utilization_and_outcomes_with_dacomitinib_f_nct04609319', source_tier='clinical_trials', title='Real World Utilization and Outcomes With Dacomitinib First Line Treatment for EGFR Mutation-positive Advanced Non Small Cell Lung Cancer Among Asian Patients - A Multi Center Chart Review (NCT04609319)', section='Eligibility Criteria', text='The record lists the following eligibility criteria for this study (eligible sex all, minimum age 18 Years, healthy volunteers not accepted).\\n\\n**Inclusion Criteria:**\\n\\n- Adult (aged ≥18 years) with histology-confirmed advanced NSCLC (TNM stage IIIB-IV);\\n- Presence of any EGFR-activating mutation (exon 19 deletion or exon 21 L858R substitution) or other uncommon EGFR mutations prior to anti-cancer treatment;\\n- Initiating dacomitinib as first-line treatment after confirmation of EGFR-mutation status (ie, no prior treatment with other EGFR TKI or systemic therapy);\\n\\n**Exclusion Criteria:**\\n\\n- Enrolled in any interventional clinical study or trial (however, patients enrolled in non-interventional, real world study may still be included).', doc_path='data/documents/clinical_trials/lung_real_world_utilization_and_outcomes_with_dacomitinib_f_nct04609319.md', token_count=103, source_url='https://clinicaltrials.gov/study/NCT04609319', indexed_text='Real World Utilization and Outcomes With Dacomitinib First Line Treatment for EGFR Mutation-positive Advanced Non Small Cell Lung Cancer Among Asian Patients - A Multi Center Chart Review (NCT04609319). Eligibility Criteria. The record lists the following eligibility criteria for this study (eligible sex all, minimum age 18 Years, healthy volunteers not accepted).\\n\\n**Inclusion Criteria:**\\n\\n- Adult (aged ≥18 years) with histology-confirmed advanced NSCLC (TNM stage IIIB-IV);\\n- Presence of any EGFR-activating mutation (exon 19 deletion or exon 21 L858R substitution) or other uncommon EGFR mutations prior to anti-cancer treatment;\\n- Initiating dacomitinib as first-line treatment after confirmation of EGFR-mutation status (ie, no prior treatment with other EGFR TKI or systemic therapy);\\n\\n**Exclusion Criteria:**\\n\\n- Enrolled in any interventional clinical study or trial (however, patients enrolled in non-interventional, real world study may still be included).', section_role='trial_record:eligibility'), score=8.814947128295898, method='hybrid+rerank', vector_score=None, bm25_score=31.843472793656744, rrf_score=0.014705882352941176, rerank_score=8.814947128295898, rerank_base_score=8.814947128295898, rerank_boost=0.0, ranks={'bm25': 8})",
+   "RetrievedChunk(chunk=Chunk(chunk_id='research_literature/lung_prognostic_factors_of_chinese_non_small_cell_lung_ca_pmc13309261::3', document_id='research_literature/lung_prognostic_factors_of_chinese_non_small_cell_lung_ca_pmc13309261', source_tier='research_literature', title='Prognostic Factors of Chinese Non-small Cell Lung Cancer Patients Receiving Best Supportive Care', section='Introduction', text='Non-small cell lung cancer (NSCLC) has the highest incidence and mortality rates of malignancies worldwide and in the Hong Kong region. Multiple personalized treatment modalities are available, depending on patient status and tumor characteristics, such as staging, histology, molecular status, PD-L1 expression, etc.. In the early stage, radical treatments typically involve surgery and radiotherapy, with or without adjuvant systemic therapy. In advanced stages, treatment options include targeted therapy, immunotherapy, chemotherapy, and radiotherapy. While diverse treatment modalities are available, some patients still opt for best supportive care (BSC) alone.\\n\\nPrevious prognostic systems for NSCLC usually focused on early stages. However, around 70% of the patients present with stage III to IV disease. Many of the prognostic systems for advanced disease are centered on first-line treatment response. Age, gender, performance status, nutritional parameters, smoking history, comorbidities, tumor, nodes, metastasis (TNM) staging, histopathology, tumor molecular profiles, gene signature, and tumor metabolic activity in fluorodeoxyglucose (FDG) positron emission tomography (PET) and CT were among many potential prognostic factors under investigation.', doc_path='data/documents/research_literature/lung_prognostic_factors_of_chinese_non_small_cell_lung_ca_pmc13309261.md', token_count=166, source_url='https://europepmc.org/article/PMC/PMC13309261', indexed_text='Prognostic Factors of Chinese Non-small Cell Lung Cancer Patients Receiving Best Supportive Care. Introduction. Non-small cell lung cancer (NSCLC) has the highest incidence and mortality rates of malignancies worldwide and in the Hong Kong region. Multiple personalized treatment modalities are available, depending on patient status and tumor characteristics, such as staging, histology, molecular status, PD-L1 expression, etc.. In the early stage, radical treatments typically involve surgery and radiotherapy, with or without adjuvant systemic therapy. In advanced stages, treatment options include targeted therapy, immunotherapy, chemotherapy, and radiotherapy. While diverse treatment modalities are available, some patients still opt for best supportive care (BSC) alone.\\n\\nPrevious prognostic systems for NSCLC usually focused on early stages. However, around 70% of the patients present with stage III to IV disease. Many of the prognostic systems for advanced disease are centered on first-line treatment response. Age, gender, performance status, nutritional parameters, smoking history, comorbidities, tumor, nodes, metastasis (TNM) staging, histopathology, tumor molecular profiles, gene signature, and tumor metabolic activity in fluorodeoxyglucose (FDG) positron emission tomography (PET) and CT were among many potential prognostic factors under investigation.', section_role='research:introduction'), score=3.670072555541992, method='hybrid+rerank', vector_score=0.6683539748191833, bm25_score=None, rrf_score=0.015384615384615385, rerank_score=3.670072555541992, rerank_base_score=3.670072555541992, rerank_boost=0.0, ranks={'vector': 5})",
+   "RetrievedChunk(chunk=Chunk(chunk_id='research_literature/lung_comparison_of_erlotinib_vs_osimertinib_for_advanced_pmc12153769::1', document_id='research_literature/lung_comparison_of_erlotinib_vs_osimertinib_for_advanced_pmc12153769', source_tier='research_literature', title='Comparison of Erlotinib vs. Osimertinib for Advanced or Metastatic EGFR Mutation-Positive Non-Small-Cell Lung Cancer Without Prior Treatment: A Network Meta-Analysis', section='Introduction', text='According to the most recent global cancer statistics, lung cancer remains the leading cause of cancer-related mortality worldwide, underscoring the critical need for effective treatments. Non-small cell lung cancer (NSCLC) accounts for approximately 85% of all lung cancer cases worldwide, with a substantial proportion diagnosed at advanced or metastatic stages, contributing to a poor five-year survival rate estimated at around 26%. In patients with advanced non-squamous NSCLC, activating mutations in the epidermal growth factor receptor (EGFR)—particularly exon 19 deletions and exon 21 L858R substitutions—constitute key therapeutic targets. These alterations are present in approximately 10–15% of Western populations and up to 40–60% of Asian populations and have driven the development of tyrosine kinase inhibitors (TKIs), which have revolutionized the first-line treatment of this malignancy. In Perú, EGFR mutations occur in 32% to 39% of patients among all subtypes.\\n\\nErlotinib, a first-generation TKI, has shown significant clinical benefit over standard chemotherapy in patients harboring sensitizing EGFR mutations. However, its efficacy is limited by the emergence of acquired resistance, most notably the T790M mutation. In response, osimertinib—a third-generation TKI—has emerged as a highly effective and well-tolerated alternative, both in pretreated patients and as a first-line therapy, with favorable outcomes reported in trials such as FLAURA and FLAURA-2.', doc_path='data/documents/research_literature/lung_comparison_of_erlotinib_vs_osimertinib_for_advanced_pmc12153769.md', token_count=204, source_url='https://europepmc.org/article/PMC/PMC12153769', indexed_text='Comparison of Erlotinib vs. Osimertinib for Advanced or Metastatic EGFR Mutation-Positive Non-Small-Cell Lung Cancer Without Prior Treatment: A Network Meta-Analysis. Introduction. According to the most recent global cancer statistics, lung cancer remains the leading cause of cancer-related mortality worldwide, underscoring the critical need for effective treatments. Non-small cell lung cancer (NSCLC) accounts for approximately 85% of all lung cancer cases worldwide, with a substantial proportion diagnosed at advanced or metastatic stages, contributing to a poor five-year survival rate estimated at around 26%. In patients with advanced non-squamous NSCLC, activating mutations in the epidermal growth factor receptor (EGFR)—particularly exon 19 deletions and exon 21 L858R substitutions—constitute key therapeutic targets. These alterations are present in approximately 10–15% of Western populations and up to 40–60% of Asian populations and have driven the development of tyrosine kinase inhibitors (TKIs), which have revolutionized the first-line treatment of this malignancy. In Perú, EGFR mutations occur in 32% to 39% of patients among all subtypes.\\n\\nErlotinib, a first-generation TKI, has shown significant clinical benefit over standard chemotherapy in patients harboring sensitizing EGFR mutations. However, its efficacy is limited by the emergence of acquired resistance, most notably the T790M mutation. In response, osimertinib—a third-generation TKI—has emerged as a highly effective and well-tolerated alternative, both in pretreated patients and as a first-line therapy, with favorable outcomes reported in trials such as FLAURA and FLAURA-2.', section_role='research:introduction'), score=8.001482963562012, method='hybrid+rerank', vector_score=0.7612210512161255, bm25_score=30.589404663856175, rrf_score=0.03021353930031804, rerank_score=8.001482963562012, rerank_base_score=8.001482963562012, rerank_boost=0.0, ranks={'vector': 2, 'bm25': 11})"
+  ],
+  "context": "BuiltContext(text='[1] SOURCE: Non-Small Cell Lung Cancer Treatment (PDQ®) - Health Professional Version\\n    SECTION: Treatment of Newly Diagnosed Stage IV, Relapsed, and Recurrent NSCLC > Treatment Options for Newly Diagnosed Stage IV, Relapsed, and Recurrent NSCLC (First-Line Therapy)\\n    TIER: NCI PDQ health professional summary\\n    FILE: non_small_cell_lung_cancer.md\\n    URL: https://www.cancer.gov/types/lung/hp/non-small-cell-lung-treatment-pdq\\n    ANSWERS: Metastatic Disease\\n    CONTENT:\\nTreatment options for patients with newly diagnosed stage IV, relapsed, and recurrent disease include:\\n\\n[2] SOURCE: Real World Utilization and Outcomes With Dacomitinib First Line Treatment for EGFR Mutation-positive Advanced Non Small Cell Lung Cancer Among Asian Patients - A Multi Center Chart Review (NCT04609319)\\n    SECTION: Interventions\\n    TIER: ClinicalTrials.gov study registry record\\n    FILE: lung_real_world_utilization_and_outcomes_with_dacomitinib_f_nct04609319.md\\n    URL: https://clinicaltrials.gov/study/NCT04609319\\n    ANSWERS: EGFR Mutation\\n    CONTENT:\\nThe record lists these interventions:\\n\\n- Drug: Dacomitinib - This is a non-interventional, real world study of Asian patients being treated with dacomitinib as first-line treatment for EGFR+ NSCLC\\n\\nStudy arms:\\n\\n- Cohort 1\\n\\n[3] SOURCE: Real World Utilization and Outcomes With Dacomitinib First Line Treatment for EGFR Mutation-positive Advanced Non Small Cell Lung Cancer Among Asian Patients - A Multi Center Chart Review (NCT04609319)\\n    SECTION: Eligibility Criteria\\n    TIER: ClinicalTrials.gov study registry record\\n    FILE: lung_real_world_utilization_and_outcomes_with_dacomitinib_f_nct04609319.md\\n    URL: https://clinicaltrials.gov/study/NCT04609319\\n    ANSWERS: EGFR Mutation\\n    CONTENT:\\nThe record lists the following eligibility criteria for this study (eligible sex all, minimum age 18 Years, healthy volunteers not accepted).\\n\\n**Inclusion Criteria:**\\n\\n- Adult (aged ≥18 years) with histology-confirmed advanced NSCLC (TNM stage IIIB-IV);\\n- Presence of any EGFR-activating mutation (exon 19 deletion or exon 21 L858R substitution) or other uncommon EGFR mutations prior to anti-cancer treatment;\\n- Initiating dacomitinib as first-line treatment after confirmation of EGFR-mutation status (ie, no prior treatment with other EGFR TKI or systemic therapy);\\n\\n**Exclusion Criteria:**\\n\\n- Enrolled in any interventional clinical study or trial (however, patients enrolled in non-interventional, real world study may still be included).\\n\\n[4] SOURCE: Prognostic Factors of Chinese Non-small Cell Lung Cancer Patients Receiving Best Supportive Care\\n    SECTION: Introduction\\n    TIER: Open-access research article (Europe PMC / PMC OA)\\n    FILE: lung_prognostic_factors_of_chinese_non_small_cell_lung_ca_pmc13309261.md\\n    URL: https://europepmc.org/article/PMC/PMC13309261\\n    ANSWERS: Metastatic Disease\\n    CONTENT:\\nNon-small cell lung cancer (NSCLC) has the highest incidence and mortality rates of malignancies worldwide and in the Hong Kong region. Multiple personalized treatment modalities are available, depending on patient status and tumor characteristics, such as staging, histology, molecular status, PD-L1 expression, etc.. In the early stage, radical treatments typically involve surgery and radiotherapy, with or without adjuvant systemic therapy. In advanced stages, treatment options include targeted therapy, immunotherapy, chemotherapy, and radiotherapy. While diverse treatment modalities are available, some patients still opt for best supportive care (BSC) alone.\\n\\nPrevious prognostic systems for NSCLC usually focused on early stages. However, around 70% of the patients present with stage III to IV disease. Many of the prognostic systems for advanced disease are centered on first-line treatment response. Age, gender, performance status, nutritional parameters, smoking history, comorbidities, tumor, nodes, metastasis (TNM) staging, histopathology, tumor molecular profiles, gene signature, and tumor metabolic activity in fluorodeoxyglucose (FDG) positron emission tomography (PET) and CT were among many potential prognostic factors under investigation.\\n\\n[5] SOURCE: Non-Small Cell Lung Cancer Treatment (PDQ®) - Health Professional Version\\n    SECTION: Treatment of Progressive Stage IV, Relapsed, and Recurrent NSCLC > Treatment Options for Progressive Stage IV, Relapsed, and Recurrent NSCLC (Second-Line Therapy)\\n    TIER: NCI PDQ health professional summary\\n    FILE: non_small_cell_lung_cancer.md\\n    URL: https://www.cancer.gov/types/lung/hp/non-small-cell-lung-treatment-pdq\\n    ANSWERS: Metastatic Disease\\n    CONTENT:\\nTreatment options for patients with progressive stage IV, relapsed, and recurrent non-small cell lung cancer (NSCLC) (second-line therapy and beyond) include:\\n\\n- Chemotherapy.\\n  - Docetaxel.\\n  - Docetaxel plus ramucirumab.\\n  - Datopotamab deruxtecan.\\n  - Pemetrexed.\\n- EGFR-directed therapy.\\n  - EGFR-directed therapy after first-line chemotherapy (for patients with EGFR-sensitizing variants).\\n    - Erlotinib.\\n    - Gefitinib.\\n    - Afatinib.\\n- ...\\n\\n**Chemotherapy.**\\n\\nThe use of chemotherapy has produced objective responses and small improvement in survival for patients with metastatic disease.(Level of evidence A1) In studies that have examined symptomatic response, improvement in subjective symptoms has been reported to occur more frequently than objective response.\\n\\n**EGFR-directed therapy.**\\n\\nAdvanced NSCLC that contains characteristic EGFR variants (most commonly EGFR exon 19 deletions or EGFR L858R variants) is highly sensitive to EGFR TKIs. The standard approach to decide whether to use an EGFR TKI for the treatment of a patient with advanced NSCLC is to analyze the tumor for the presence or absence of an EGFR driver variant.\\n\\n**BRAF V600E and MEK inhibitors (for patients with BRAF V600E variants).**\\n\\nBRAF V600E variants occur in 1% to 2% of lung adenocarcinomas.\\n\\n**ROS1-directed therapy.**\\n\\n[6] SOURCE: Real World Utilization and Outcomes With Dacomitinib First Line Treatment for EGFR Mutation-positive Advanced Non Small Cell Lung Cancer Among Asian Patients - A Multi Center Chart Review (NCT04609319)\\n    SECTION: Study Summary\\n    TIER: ClinicalTrials.gov study registry record\\n    FILE: lung_real_world_utilization_and_outcomes_with_dacomitinib_f_nct04609319.md\\n    URL: https://clinicaltrials.gov/study/NCT04609319\\n    ANSWERS: EGFR Mutation\\n    CONTENT:\\nThis is a longitudinal, consecutive case-series, multi-center study with mixed prospective and retrospective data collection. Data will be collected from eligible adults with EGFR mutation-positive advanced non-small cell lung cancer (NSCLC) treated with dacomitinib as first-line therapy from the date of advanced NSCLC diagnosis to the date of death, lost to follow-up, withdrawal of consent or end of study, whichever occurs first.', blocks=[ContextBlock(number=1, chunk_id='clinical_reference/non_small_cell_lung_cancer::53', document_id='clinical_reference/non_small_cell_lung_cancer', title='Non-Small Cell Lung Cancer Treatment (PDQ®) - Health Professional Version', section='Treatment of Newly Diagnosed Stage IV, Relapsed, and Recurrent NSCLC > Treatment Options for Newly Diagnosed Stage IV, Relapsed, and Recurrent NSCLC (First-Line Therapy)', source_tier='clinical_reference', doc_path='data/documents/clinical_reference/non_small_cell_lung_cancer.md', text='Treatment options for patients with newly diagnosed stage IV, relapsed, and recurrent disease include:', score=6.777369022369385, source_url='https://www.cancer.gov/types/lung/hp/non-small-cell-lung-treatment-pdq', sub_questions=['Metastatic Disease']), ContextBlock(number=2, chunk_id='clinical_trials/lung_real_world_utilization_and_outcomes_with_dacomitinib_f_nct04609319::3', document_id='clinical_trials/lung_real_world_utilization_and_outcomes_with_dacomitinib_f_nct04609319', title='Real World Utilization and Outcomes With Dacomitinib First Line Treatment for EGFR Mutation-positive Advanced Non Small Cell Lung Cancer Among Asian Patients - A Multi Center Chart Review (NCT04609319)', section='Interventions', source_tier='clinical_trials', doc_path='data/documents/clinical_trials/lung_real_world_utilization_and_outcomes_with_dacomitinib_f_nct04609319.md', text='The record lists these interventions:\\n\\n- Drug: Dacomitinib - This is a non-interventional, real world study of Asian patients being treated with dacomitinib as first-line treatment for EGFR+ NSCLC\\n\\nStudy arms:\\n\\n- Cohort 1', score=9.175165176391602, source_url='https://clinicaltrials.gov/study/NCT04609319', sub_questions=['EGFR Mutation']), ContextBlock(number=3, chunk_id='clinical_trials/lung_real_world_utilization_and_outcomes_with_dacomitinib_f_nct04609319::4', document_id='clinical_trials/lung_real_world_utilization_and_outcomes_with_dacomitinib_f_nct04609319', title='Real World Utilization and Outcomes With Dacomitinib First Line Treatment for EGFR Mutation-positive Advanced Non Small Cell Lung Cancer Among Asian Patients - A Multi Center Chart Review (NCT04609319)', section='Eligibility Criteria', source_tier='clinical_trials', doc_path='data/documents/clinical_trials/lung_real_world_utilization_and_outcomes_with_dacomitinib_f_nct04609319.md', text='The record lists the following eligibility criteria for this study (eligible sex all, minimum age 18 Years, healthy volunteers not accepted).\\n\\n**Inclusion Criteria:**\\n\\n- Adult (aged ≥18 years) with histology-confirmed advanced NSCLC (TNM stage IIIB-IV);\\n- Presence of any EGFR-activating mutation (exon 19 deletion or exon 21 L858R substitution) or other uncommon EGFR mutations prior to anti-cancer treatment;\\n- Initiating dacomitinib as first-line treatment after confirmation of EGFR-mutation status (ie, no prior treatment with other EGFR TKI or systemic therapy);\\n\\n**Exclusion Criteria:**\\n\\n- Enrolled in any interventional clinical study or trial (however, patients enrolled in non-interventional, real world study may still be included).', score=8.814947128295898, source_url='https://clinicaltrials.gov/study/NCT04609319', sub_questions=['EGFR Mutation']), ContextBlock(number=4, chunk_id='research_literature/lung_prognostic_factors_of_chinese_non_small_cell_lung_ca_pmc13309261::3', document_id='research_literature/lung_prognostic_factors_of_chinese_non_small_cell_lung_ca_pmc13309261', title='Prognostic Factors of Chinese Non-small Cell Lung Cancer Patients Receiving Best Supportive Care', section='Introduction', source_tier='research_literature', doc_path='data/documents/research_literature/lung_prognostic_factors_of_chinese_non_small_cell_lung_ca_pmc13309261.md', text='Non-small cell lung cancer (NSCLC) has the highest incidence and mortality rates of malignancies worldwide and in the Hong Kong region. Multiple personalized treatment modalities are available, depending on patient status and tumor characteristics, such as staging, histology, molecular status, PD-L1 expression, etc.. In the early stage, radical treatments typically involve surgery and radiotherapy, with or without adjuvant systemic therapy. In advanced stages, treatment options include targeted therapy, immunotherapy, chemotherapy, and radiotherapy. While diverse treatment modalities are available, some patients still opt for best supportive care (BSC) alone.\\n\\nPrevious prognostic systems for NSCLC usually focused on early stages. However, around 70% of the patients present with stage III to IV disease. Many of the prognostic systems for advanced disease are centered on first-line treatment response. Age, gender, performance status, nutritional parameters, smoking history, comorbidities, tumor, nodes, metastasis (TNM) staging, histopathology, tumor molecular profiles, gene signature, and tumor metabolic activity in fluorodeoxyglucose (FDG) positron emission tomography (PET) and CT were among many potential prognostic factors under investigation.', score=3.670072555541992, source_url='https://europepmc.org/article/PMC/PMC13309261', sub_questions=['Metastatic Disease']), ContextBlock(number=5, chunk_id='clinical_reference/non_small_cell_lung_cancer::56', document_id='clinical_reference/non_small_cell_lung_cancer', title='Non-Small Cell Lung Cancer Treatment (PDQ®) - Health Professional Version', section='Treatment of Progressive Stage IV, Relapsed, and Recurrent NSCLC > Treatment Options for Progressive Stage IV, Relapsed, and Recurrent NSCLC (Second-Line Therapy)', source_tier='clinical_reference', doc_path='data/documents/clinical_reference/non_small_cell_lung_cancer.md', text='Treatment options for patients with progressive stage IV, relapsed, and recurrent non-small cell lung cancer (NSCLC) (second-line therapy and beyond) include:\\n\\n- Chemotherapy.\\n  - Docetaxel.\\n  - Docetaxel plus ramucirumab.\\n  - Datopotamab deruxtecan.\\n  - Pemetrexed.\\n- EGFR-directed therapy.\\n  - EGFR-directed therapy after first-line chemotherapy (for patients with EGFR-sensitizing variants).\\n    - Erlotinib.\\n    - Gefitinib.\\n    - Afatinib.\\n- ...\\n\\n**Chemotherapy.**\\n\\nThe use of chemotherapy has produced objective responses and small improvement in survival for patients with metastatic disease.(Level of evidence A1) In studies that have examined symptomatic response, improvement in subjective symptoms has been reported to occur more frequently than objective response.\\n\\n**EGFR-directed therapy.**\\n\\nAdvanced NSCLC that contains characteristic EGFR variants (most commonly EGFR exon 19 deletions or EGFR L858R variants) is highly sensitive to EGFR TKIs. The standard approach to decide whether to use an EGFR TKI for the treatment of a patient with advanced NSCLC is to analyze the tumor for the presence or absence of an EGFR driver variant.\\n\\n**BRAF V600E and MEK inhibitors (for patients with BRAF V600E variants).**\\n\\nBRAF V600E variants occur in 1% to 2% of lung adenocarcinomas.\\n\\n**ROS1-directed therapy.**', score=6.585342884063721, source_url='https://www.cancer.gov/types/lung/hp/non-small-cell-lung-treatment-pdq', sub_questions=['Metastatic Disease']), ContextBlock(number=6, chunk_id='clinical_trials/lung_real_world_utilization_and_outcomes_with_dacomitinib_f_nct04609319::2', document_id='clinical_trials/lung_real_world_utilization_and_outcomes_with_dacomitinib_f_nct04609319', title='Real World Utilization and Outcomes With Dacomitinib First Line Treatment for EGFR Mutation-positive Advanced Non Small Cell Lung Cancer Among Asian Patients - A Multi Center Chart Review (NCT04609319)', section='Study Summary', source_tier='clinical_trials', doc_path='data/documents/clinical_trials/lung_real_world_utilization_and_outcomes_with_dacomitinib_f_nct04609319.md', text='This is a longitudinal, consecutive case-series, multi-center study with mixed prospective and retrospective data collection. Data will be collected from eligible adults with EGFR mutation-positive advanced non-small cell lung cancer (NSCLC) treated with dacomitinib as first-line therapy from the date of advanced NSCLC diagnosis to the date of death, lost to follow-up, withdrawal of consent or end of study, whichever occurs first.', score=9.867406845092773, source_url='https://clinicaltrials.gov/study/NCT04609319', sub_questions=['EGFR Mutation'])], dropped_duplicates=1, truncated=True)",
+  "citations": "CitationReport(cited=[Citation(number=1, title='Non-Small Cell Lung Cancer Treatment (PDQ®) - Health Professional Version', section='Treatment of Newly Diagnosed Stage IV, Relapsed, and Recurrent NSCLC > Treatment Options for Newly Diagnosed Stage IV, Relapsed, and Recurrent NSCLC (First-Line Therapy)', source_tier='clinical_reference', doc_path='data/documents/clinical_reference/non_small_cell_lung_cancer.md', chunk_id='clinical_reference/non_small_cell_lung_cancer::53', source_url='https://www.cancer.gov/types/lung/hp/non-small-cell-lung-treatment-pdq'), Citation(number=5, title='Non-Small Cell Lung Cancer Treatment (PDQ®) - Health Professional Version', section='Treatment of Progressive Stage IV, Relapsed, and Recurrent NSCLC > Treatment Options for Progressive Stage IV, Relapsed, and Recurrent NSCLC (Second-Line Therapy)', source_tier='clinical_reference', doc_path='data/documents/clinical_reference/non_small_cell_lung_cancer.md', chunk_id='clinical_reference/non_small_cell_lung_cancer::56', source_url='https://www.cancer.gov/types/lung/hp/non-small-cell-lung-treatment-pdq'), Citation(number=4, title='Prognostic Factors of Chinese Non-small Cell Lung Cancer Patients Receiving Best Supportive Care', section='Introduction', source_tier='research_literature', doc_path='data/documents/research_literature/lung_prognostic_factors_of_chinese_non_small_cell_lung_ca_pmc13309261.md', chunk_id='research_literature/lung_prognostic_factors_of_chinese_non_small_cell_lung_ca_pmc13309261::3', source_url='https://europepmc.org/article/PMC/PMC13309261'), Citation(number=2, title='Real World Utilization and Outcomes With Dacomitinib First Line Treatment for EGFR Mutation-positive Advanced Non Small Cell Lung Cancer Among Asian Patients - A Multi Center Chart Review (NCT04609319)', section='Interventions', source_tier='clinical_trials', doc_path='data/documents/clinical_trials/lung_real_world_utilization_and_outcomes_with_dacomitinib_f_nct04609319.md', chunk_id='clinical_trials/lung_real_world_utilization_and_outcomes_with_dacomitinib_f_nct04609319::3', source_url='https://clinicaltrials.gov/study/NCT04609319'), Citation(number=3, title='Real World Utilization and Outcomes With Dacomitinib First Line Treatment for EGFR Mutation-positive Advanced Non Small Cell Lung Cancer Among Asian Patients - A Multi Center Chart Review (NCT04609319)', section='Eligibility Criteria', source_tier='clinical_trials', doc_path='data/documents/clinical_trials/lung_real_world_utilization_and_outcomes_with_dacomitinib_f_nct04609319.md', chunk_id='clinical_trials/lung_real_world_utilization_and_outcomes_with_dacomitinib_f_nct04609319::4', source_url='https://clinicaltrials.gov/study/NCT04609319'), Citation(number=6, title='Real World Utilization and Outcomes With Dacomitinib First Line Treatment for EGFR Mutation-positive Advanced Non Small Cell Lung Cancer Among Asian Patients - A Multi Center Chart Review (NCT04609319)', section='Study Summary', source_tier='clinical_trials', doc_path='data/documents/clinical_trials/lung_real_world_utilization_and_outcomes_with_dacomitinib_f_nct04609319.md', chunk_id='clinical_trials/lung_real_world_utilization_and_outcomes_with_dacomitinib_f_nct04609319::2', source_url='https://clinicaltrials.gov/study/NCT04609319')], uncited_blocks=[], invalid_numbers=[], has_any_citation=True)",
+  "provider": "gemini",
+  "model": "gemini-flash-lite-latest",
+  "generated": true,
+  "error": null,
+  "gate_score": null,
+  "sections_included": [
+   "clinical_reference",
+   "research_literature",
+   "clinical_trials"
+  ],
+  "tier_scores": {
+   "clinical_reference": 8.34341049194336,
+   "research_literature": 8.001482963562012,
+   "clinical_trials": 9.867406845092773
+  },
+  "rejected_tiers": {},
+  "disclaimers_added": [
+   "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence."
+  ],
+  "disclaimers_normalized": [],
+  "decomposition": "Decomposition(question='What do the documents say about EGFR-mutated metastatic non-small cell lung cancer as first-line treatment?', sub_questions=[SubQuestion(index=0, text='Metastatic Disease', source_span='metastatic', retrieval_text='metastatic stage IV non-small cell lung cancer as first-line treatment', anchor='', factor=ClinicalFactor(kind='stage', label='Metastatic Disease', span='metastatic', query_phrase='metastatic stage IV', block_pattern='metasta|\\\\bstage IV\\\\b')), SubQuestion(index=1, text='EGFR Mutation', source_span='EGFR-mutated', retrieval_text='EGFR mutation non-small cell lung cancer as first-line treatment', anchor='', factor=ClinicalFactor(kind='biomarker', label='EGFR Mutation', span='EGFR-mutated', query_phrase='EGFR mutation', block_pattern='\\\\bEGFR\\\\b'))], method='factor', rationale='2 clinical factors named: cancer_type=Non-Small Cell Lung Cancer, stage=Metastatic Disease, biomarker=EGFR Mutation', ambiguous=False, ambiguous_clauses=[], factors=[ClinicalFactor(kind='cancer_type', label='Non-Small Cell Lung Cancer', span='non-small cell lung cancer', query_phrase='non-small cell lung cancer', block_pattern='\\\\bnon[- ]?small[- ]cell(?:\\\\s+lung)?(?:\\\\s+cancer)?\\\\b|\\\\bNSCLC\\\\b|\\\\blung(?:\\\\s+cancer)?\\\\b'), ClinicalFactor(kind='stage', label='Metastatic Disease', span='metastatic', query_phrase='metastatic stage IV', block_pattern='metasta|\\\\bstage IV\\\\b'), ClinicalFactor(kind='biomarker', label='EGFR Mutation', span='EGFR-mutated', query_phrase='EGFR mutation', block_pattern='\\\\bEGFR\\\\b')])",
+  "sub_retrievals": [
+   "SubRetrieval(sub_question=SubQuestion(index=0, text='Metastatic Disease', source_span='metastatic', retrieval_text='metastatic stage IV non-small cell lung cancer as first-line treatment', anchor='', factor=ClinicalFactor(kind='stage', label='Metastatic Disease', span='metastatic', query_phrase='metastatic stage IV', block_pattern='metasta|\\\\bstage IV\\\\b')), selected=[RetrievedChunk(chunk=Chunk(chunk_id='clinical_reference/non_small_cell_lung_cancer::53', document_id='clinical_reference/non_small_cell_lung_cancer', source_tier='clinical_reference', title='Non-Small Cell Lung Cancer Treatment (PDQ®) - Health Professional Version', section='Treatment of Newly Diagnosed Stage IV, Relapsed, and Recurrent NSCLC > Treatment Options for Newly Diagnosed Stage IV, Relapsed, and Recurrent NSCLC (First-Line Therapy)', text='Treatment options for patients with newly diagnosed stage IV, relapsed, and recurrent disease include:', doc_path='data/documents/clinical_reference/non_small_cell_lung_cancer.md', token_count=14, source_url='https://www.cancer.gov/types/lung/hp/non-small-cell-lung-treatment-pdq', indexed_text='Non-Small Cell Lung Cancer Treatment (PDQ®) - Health Professional Version. Treatment of Newly Diagnosed Stage IV, Relapsed, and Recurrent NSCLC > Treatment Options for Newly Diagnosed Stage IV, Relapsed, and Recurrent NSCLC (First-Line Therapy). Treatment options for patients with newly diagnosed stage IV, relapsed, and recurrent disease include:', section_role='medical:management'), score=6.777369022369385, method='hybrid+rerank', vector_score=None, bm25_score=30.607397903597658, rrf_score=0.015151515151515152, rerank_score=6.777369022369385, rerank_base_score=6.777369022369385, rerank_boost=0.0, ranks={'bm25': 6}), RetrievedChunk(chunk=Chunk(chunk_id='clinical_reference/pdq_lung_non_small_cell_lung_treatment::53', document_id='clinical_reference/pdq_lung_non_small_cell_lung_treatment', source_tier='clinical_reference', title='Non-Small Cell Lung Cancer Treatment (PDQ®) - Health Professional Version', section='Treatment of Newly Diagnosed Stage IV, Relapsed, and Recurrent NSCLC > Treatment Options for Newly Diagnosed Stage IV, Relapsed, and Recurrent NSCLC (First-Line Therapy)', text='Treatment options for patients with newly diagnosed stage IV, relapsed, and recurrent disease include:', doc_path='data/documents/clinical_reference/pdq_lung_non_small_cell_lung_treatment.md', token_count=14, source_url='https://www.cancer.gov/types/lung/hp/non-small-cell-lung-treatment-pdq', indexed_text='Non-Small Cell Lung Cancer Treatment (PDQ®) - Health Professional Version. Treatment of Newly Diagnosed Stage IV, Relapsed, and Recurrent NSCLC > Treatment Options for Newly Diagnosed Stage IV, Relapsed, and Recurrent NSCLC (First-Line Therapy). Treatment options for patients with newly diagnosed stage IV, relapsed, and recurrent disease include:', section_role='medical:management'), score=6.777369022369385, method='hybrid+rerank', vector_score=None, bm25_score=30.607397903597658, rrf_score=0.014925373134328358, rerank_score=6.777369022369385, rerank_base_score=6.777369022369385, rerank_boost=0.0, ranks={'bm25': 7}), RetrievedChunk(chunk=Chunk(chunk_id='clinical_reference/non_small_cell_lung_cancer::56', document_id='clinical_reference/non_small_cell_lung_cancer', source_tier='clinical_reference', title='Non-Small Cell Lung Cancer Treatment (PDQ®) - Health Professional Version', section='Treatment of Progressive Stage IV, Relapsed, and Recurrent NSCLC > Treatment Options for Progressive Stage IV, Relapsed, and Recurrent NSCLC (Second-Line Therapy)', text='Treatment options for patients with progressive stage IV, relapsed, and recurrent non-small cell lung cancer (NSCLC) (second-line therapy and beyond) include:\\n\\n- Chemotherapy.\\n  - Docetaxel.\\n  - Docetaxel plus ramucirumab.\\n  - Datopotamab deruxtecan.\\n  - Pemetrexed.\\n- EGFR-directed therapy.\\n  - EGFR-directed therapy after first-line chemotherapy (for patients with EGFR-sensitizing variants).\\n    - Erlotinib.\\n    - Gefitinib.\\n    - Afatinib.\\n- ...\\n\\n**Chemotherapy.**\\n\\nThe use of chemotherapy has produced objective responses and small improvement in survival for patients with metastatic disease.(Level of evidence A1) In studies that have examined symptomatic response, improvement in subjective symptoms has been reported to occur more frequently than objective response.\\n\\n**EGFR-directed therapy.**\\n\\nAdvanced NSCLC that contains characteristic EGFR variants (most commonly EGFR exon 19 deletions or EGFR L858R variants) is highly sensitive to EGFR TKIs. The standard approach to decide whether to use an EGFR TKI for the treatment of a patient with advanced NSCLC is to analyze the tumor for the presence or absence of an EGFR driver variant.\\n\\n**BRAF V600E and MEK inhibitors (for patients with BRAF V600E variants).**\\n\\nBRAF V600E variants occur in 1% to 2% of lung adenocarcinomas.\\n\\n**ROS1-directed therapy.**', doc_path='data/documents/clinical_reference/non_small_cell_lung_cancer.md', token_count=183, source_url='https://www.cancer.gov/types/lung/hp/non-small-cell-lung-treatment-pdq', indexed_text='Non-Small Cell Lung Cancer Treatment (PDQ®) - Health Professional Version. Treatment of Progressive Stage IV, Relapsed, and Recurrent NSCLC > Treatment Options for Progressive Stage IV, Relapsed, and Recurrent NSCLC (Second-Line Therapy). Treatment options for patients with progressive stage IV, relapsed, and recurrent non-small cell lung cancer (NSCLC) (second-line therapy and beyond) include:\\n\\n- Chemotherapy.\\n  - Docetaxel.\\n  - Docetaxel plus ramucirumab.\\n  - Datopotamab deruxtecan.\\n  - Pemetrexed.\\n- EGFR-directed therapy.\\n  - EGFR-directed therapy after first-line chemotherapy (for patients with EGFR-sensitizing variants).\\n    - Erlotinib.\\n    - Gefitinib.\\n    - Afatinib.\\n- ...\\n\\n**Chemotherapy.**\\n\\nThe use of chemotherapy has produced objective responses and small improvement in survival for patients with metastatic disease.(Level of evidence A1) In studies that have examined symptomatic response, improvement in subjective symptoms has been reported to occur more frequently than objective response.\\n\\n**EGFR-directed therapy.**\\n\\nAdvanced NSCLC that contains characteristic EGFR variants (most commonly EGFR exon 19 deletions or EGFR L858R variants) is highly sensitive to EGFR TKIs. The standard approach to decide whether to use an EGFR TKI for the treatment of a patient with advanced NSCLC is to analyze the tumor for the presence or absence of an EGFR driver variant.\\n\\n**BRAF V600E and MEK inhibitors (for patients with BRAF V600E variants).**\\n\\nBRAF V600E variants occur in 1% to 2% of lung adenocarcinomas.\\n\\n**ROS1-directed therapy.**', section_role='medical:management'), score=6.585342884063721, method='hybrid+rerank', vector_score=0.6320244669914246, bm25_score=29.07772938660658, rrf_score=0.028790389395194696, rerank_score=6.585342884063721, rerank_base_score=6.585342884063721, rerank_boost=0.0, ranks={'vector': 11, 'bm25': 8}), RetrievedChunk(chunk=Chunk(chunk_id='research_literature/lung_prognostic_factors_of_chinese_non_small_cell_lung_ca_pmc13309261::3', document_id='research_literature/lung_prognostic_factors_of_chinese_non_small_cell_lung_ca_pmc13309261', source_tier='research_literature', title='Prognostic Factors of Chinese Non-small Cell Lung Cancer Patients Receiving Best Supportive Care', section='Introduction', text='Non-small cell lung cancer (NSCLC) has the highest incidence and mortality rates of malignancies worldwide and in the Hong Kong region. Multiple personalized treatment modalities are available, depending on patient status and tumor characteristics, such as staging, histology, molecular status, PD-L1 expression, etc.. In the early stage, radical treatments typically involve surgery and radiotherapy, with or without adjuvant systemic therapy. In advanced stages, treatment options include targeted therapy, immunotherapy, chemotherapy, and radiotherapy. While diverse treatment modalities are available, some patients still opt for best supportive care (BSC) alone.\\n\\nPrevious prognostic systems for NSCLC usually focused on early stages. However, around 70% of the patients present with stage III to IV disease. Many of the prognostic systems for advanced disease are centered on first-line treatment response. Age, gender, performance status, nutritional parameters, smoking history, comorbidities, tumor, nodes, metastasis (TNM) staging, histopathology, tumor molecular profiles, gene signature, and tumor metabolic activity in fluorodeoxyglucose (FDG) positron emission tomography (PET) and CT were among many potential prognostic factors under investigation.', doc_path='data/documents/research_literature/lung_prognostic_factors_of_chinese_non_small_cell_lung_ca_pmc13309261.md', token_count=166, source_url='https://europepmc.org/article/PMC/PMC13309261', indexed_text='Prognostic Factors of Chinese Non-small Cell Lung Cancer Patients Receiving Best Supportive Care. Introduction. Non-small cell lung cancer (NSCLC) has the highest incidence and mortality rates of malignancies worldwide and in the Hong Kong region. Multiple personalized treatment modalities are available, depending on patient status and tumor characteristics, such as staging, histology, molecular status, PD-L1 expression, etc.. In the early stage, radical treatments typically involve surgery and radiotherapy, with or without adjuvant systemic therapy. In advanced stages, treatment options include targeted therapy, immunotherapy, chemotherapy, and radiotherapy. While diverse treatment modalities are available, some patients still opt for best supportive care (BSC) alone.\\n\\nPrevious prognostic systems for NSCLC usually focused on early stages. However, around 70% of the patients present with stage III to IV disease. Many of the prognostic systems for advanced disease are centered on first-line treatment response. Age, gender, performance status, nutritional parameters, smoking history, comorbidities, tumor, nodes, metastasis (TNM) staging, histopathology, tumor molecular profiles, gene signature, and tumor metabolic activity in fluorodeoxyglucose (FDG) positron emission tomography (PET) and CT were among many potential prognostic factors under investigation.', section_role='research:introduction'), score=3.670072555541992, method='hybrid+rerank', vector_score=0.6683539748191833, bm25_score=None, rrf_score=0.015384615384615385, rerank_score=3.670072555541992, rerank_base_score=3.670072555541992, rerank_boost=0.0, ranks={'vector': 5}), RetrievedChunk(chunk=Chunk(chunk_id='clinical_trials/lung_efficacy_study_of_avastin_with_pemetrexed_carboplatin_nct00976456::1', document_id='clinical_trials/lung_efficacy_study_of_avastin_with_pemetrexed_carboplatin_nct00976456', source_tier='clinical_trials', title='Efficacy Study of Avastin® With Pemetrexed +/- Carboplatin to Treat Elderly Patients With Non-small Cell Lung Cancer (NCT00976456)', section='Conditions', text='The record lists these conditions: Non-squamous Non-small Cell Lung Cancer. Registry keywords: lung cancer; NSCLC; elderly; non-squamous; Elderly patients at least 65 years old; first line therapy; non-squamous non-small cell lung cancer stage IIIb or IV.', doc_path='data/documents/clinical_trials/lung_efficacy_study_of_avastin_with_pemetrexed_carboplatin_nct00976456.md', token_count=36, source_url='https://clinicaltrials.gov/study/NCT00976456', indexed_text='Efficacy Study of Avastin® With Pemetrexed +/- Carboplatin to Treat Elderly Patients With Non-small Cell Lung Cancer (NCT00976456). Conditions. The record lists these conditions: Non-squamous Non-small Cell Lung Cancer. Registry keywords: lung cancer; NSCLC; elderly; non-squamous; Elderly patients at least 65 years old; first line therapy; non-squamous non-small cell lung cancer stage IIIb or IV.', section_role='trial_record:conditions'), score=2.6618409156799316, method='hybrid+rerank', vector_score=None, bm25_score=31.274657297643294, rrf_score=0.015384615384615385, rerank_score=2.6618409156799316, rerank_base_score=2.6618409156799316, rerank_boost=0.0, ranks={'bm25': 5}), RetrievedChunk(chunk=Chunk(chunk_id='research_literature/lung_re_evaluating_the_role_of_whole_brain_radiotherapy_f_pmc13396687::1', document_id='research_literature/lung_re_evaluating_the_role_of_whole_brain_radiotherapy_f_pmc13396687', source_tier='research_literature', title='Re-evaluating the Role of Whole Brain Radiotherapy for Brain Metastases From Non-small Cell Lung Cancer in the Immunotherapy Era: A Retrospective Cohort Study', section='Introduction', text='Non-small cell lung cancer (NSCLC) accounts for approximately 80-85% of all lung cancer diagnoses and remains a leading cause of cancer-related mortality worldwide. A significant proportion of patients with NSCLC develop metastatic disease, with the brain representing one of the most common sites. It is estimated that up to 40% of patients will develop brain metastases over the course of their illness, which are associated with a substantial increase in both morbidity and mortality. The presence of intracranial disease often results in neurological deficits, reduced functional status, and a poorer overall prognosis. The management of metastatic NSCLC is complex and requires a multidisciplinary approach. Treatment decisions are influenced by several factors, including the number and location of metastases, tumor histology and molecular profile, patient performance status, and individual preferences. Current treatment modalities include systemic therapies such as chemotherapy, targeted therapy, and immunotherapy, alongside local treatments including surgery and radiotherapy. In patients with brain metastases, corticosteroids are frequently used for symptomatic relief by reducing edema and improving neurological symptoms.', doc_path='data/documents/research_literature/lung_re_evaluating_the_role_of_whole_brain_radiotherapy_f_pmc13396687.md', token_count=168, source_url='https://europepmc.org/article/PMC/PMC13396687', indexed_text='Re-evaluating the Role of Whole Brain Radiotherapy for Brain Metastases From Non-small Cell Lung Cancer in the Immunotherapy Era: A Retrospective Cohort Study. Introduction. Non-small cell lung cancer (NSCLC) accounts for approximately 80-85% of all lung cancer diagnoses and remains a leading cause of cancer-related mortality worldwide. A significant proportion of patients with NSCLC develop metastatic disease, with the brain representing one of the most common sites. It is estimated that up to 40% of patients will develop brain metastases over the course of their illness, which are associated with a substantial increase in both morbidity and mortality. The presence of intracranial disease often results in neurological deficits, reduced functional status, and a poorer overall prognosis. The management of metastatic NSCLC is complex and requires a multidisciplinary approach. Treatment decisions are influenced by several factors, including the number and location of metastases, tumor histology and molecular profile, patient performance status, and individual preferences. Current treatment modalities include systemic therapies such as chemotherapy, targeted therapy, and immunotherapy, alongside local treatments including surgery and radiotherapy. In patients with brain metastases, corticosteroids are frequently used for symptomatic relief by reducing edema and improving neurological symptoms.', section_role='research:introduction'), score=2.447962999343872, method='hybrid+rerank', vector_score=0.6443156599998474, bm25_score=None, rrf_score=0.014705882352941176, rerank_score=2.447962999343872, rerank_base_score=2.447962999343872, rerank_boost=0.0, ranks={'vector': 8}), RetrievedChunk(chunk=Chunk(chunk_id='research_literature/lung_brain_metastasis_after_curative_resection_of_non_sma_pmc12900982::2', document_id='research_literature/lung_brain_metastasis_after_curative_resection_of_non_sma_pmc12900982', source_tier='research_literature', title='Brain Metastasis After Curative Resection of Non-small Cell Lung Cancer: A Systematic Review and Meta-Analysis', section='Introduction', text='Non-small cell lung cancer (NSCLC) accounts for approximately 80-85% of all lung malignancies and remains the leading cause of cancer-related mortality worldwide despite advances in diagnostic and therapeutic strategies. Surgical resection is the standard curative modality for patients with early-stage NSCLC, and improved radiological techniques - including low-dose computed tomography (LDCT) - have contributed to increasing detection rates of early-stage disease and prolonged survival. Recent evidence from screening trials, including the SUMMIT study, has further emphasized the mortality benefit of early diagnosis through LDCT, underscoring the growing importance of postoperative management in surgically treated populations.', doc_path='data/documents/research_literature/lung_brain_metastasis_after_curative_resection_of_non_sma_pmc12900982.md', token_count=95, source_url='https://europepmc.org/article/PMC/PMC12900982', indexed_text='Brain Metastasis After Curative Resection of Non-small Cell Lung Cancer: A Systematic Review and Meta-Analysis. Introduction. Non-small cell lung cancer (NSCLC) accounts for approximately 80-85% of all lung malignancies and remains the leading cause of cancer-related mortality worldwide despite advances in diagnostic and therapeutic strategies. Surgical resection is the standard curative modality for patients with early-stage NSCLC, and improved radiological techniques - including low-dose computed tomography (LDCT) - have contributed to increasing detection rates of early-stage disease and prolonged survival. Recent evidence from screening trials, including the SUMMIT study, has further emphasized the mortality benefit of early diagnosis through LDCT, underscoring the growing importance of postoperative management in surgically treated populations.', section_role='research:introduction'), score=2.2743330001831055, method='hybrid+rerank', vector_score=0.6393259763717651, bm25_score=None, rrf_score=0.014492753623188406, rerank_score=2.2743330001831055, rerank_base_score=2.2743330001831055, rerank_boost=0.0, ranks={'vector': 9})], sections_included=['clinical_reference', 'research_literature', 'clinical_trials'], tier_scores={'clinical_reference': 6.777369022369385, 'research_literature': 3.670072555541992, 'clinical_trials': 2.6618409156799316}, rejected_tiers={}, top_score=6.777369022369385, gated_out=False)",
+   "SubRetrieval(sub_question=SubQuestion(index=1, text='EGFR Mutation', source_span='EGFR-mutated', retrieval_text='EGFR mutation non-small cell lung cancer as first-line treatment', anchor='', factor=ClinicalFactor(kind='biomarker', label='EGFR Mutation', span='EGFR-mutated', query_phrase='EGFR mutation', block_pattern='\\\\bEGFR\\\\b')), selected=[RetrievedChunk(chunk=Chunk(chunk_id='clinical_trials/lung_real_world_utilization_and_outcomes_with_dacomitinib_f_nct04609319::2', document_id='clinical_trials/lung_real_world_utilization_and_outcomes_with_dacomitinib_f_nct04609319', source_tier='clinical_trials', title='Real World Utilization and Outcomes With Dacomitinib First Line Treatment for EGFR Mutation-positive Advanced Non Small Cell Lung Cancer Among Asian Patients - A Multi Center Chart Review (NCT04609319)', section='Study Summary', text='This is a longitudinal, consecutive case-series, multi-center study with mixed prospective and retrospective data collection. Data will be collected from eligible adults with EGFR mutation-positive advanced non-small cell lung cancer (NSCLC) treated with dacomitinib as first-line therapy from the date of advanced NSCLC diagnosis to the date of death, lost to follow-up, withdrawal of consent or end of study, whichever occurs first.', doc_path='data/documents/clinical_trials/lung_real_world_utilization_and_outcomes_with_dacomitinib_f_nct04609319.md', token_count=62, source_url='https://clinicaltrials.gov/study/NCT04609319', indexed_text='Real World Utilization and Outcomes With Dacomitinib First Line Treatment for EGFR Mutation-positive Advanced Non Small Cell Lung Cancer Among Asian Patients - A Multi Center Chart Review (NCT04609319). Study Summary. This is a longitudinal, consecutive case-series, multi-center study with mixed prospective and retrospective data collection. Data will be collected from eligible adults with EGFR mutation-positive advanced non-small cell lung cancer (NSCLC) treated with dacomitinib as first-line therapy from the date of advanced NSCLC diagnosis to the date of death, lost to follow-up, withdrawal of consent or end of study, whichever occurs first.', section_role='trial_record:trial_summary'), score=9.867406845092773, method='hybrid+rerank', vector_score=0.729168176651001, bm25_score=35.75509285974928, rrf_score=0.031099324975891997, rerank_score=9.867406845092773, rerank_base_score=9.867406845092773, rerank_boost=0.0, ranks={'vector': 8, 'bm25': 1}), RetrievedChunk(chunk=Chunk(chunk_id='clinical_trials/lung_real_world_utilization_and_outcomes_with_dacomitinib_f_nct04609319::3', document_id='clinical_trials/lung_real_world_utilization_and_outcomes_with_dacomitinib_f_nct04609319', source_tier='clinical_trials', title='Real World Utilization and Outcomes With Dacomitinib First Line Treatment for EGFR Mutation-positive Advanced Non Small Cell Lung Cancer Among Asian Patients - A Multi Center Chart Review (NCT04609319)', section='Interventions', text='The record lists these interventions:\\n\\n- Drug: Dacomitinib - This is a non-interventional, real world study of Asian patients being treated with dacomitinib as first-line treatment for EGFR+ NSCLC\\n\\nStudy arms:\\n\\n- Cohort 1', doc_path='data/documents/clinical_trials/lung_real_world_utilization_and_outcomes_with_dacomitinib_f_nct04609319.md', token_count=34, source_url='https://clinicaltrials.gov/study/NCT04609319', indexed_text='Real World Utilization and Outcomes With Dacomitinib First Line Treatment for EGFR Mutation-positive Advanced Non Small Cell Lung Cancer Among Asian Patients - A Multi Center Chart Review (NCT04609319). Interventions. The record lists these interventions:\\n\\n- Drug: Dacomitinib - This is a non-interventional, real world study of Asian patients being treated with dacomitinib as first-line treatment for EGFR+ NSCLC\\n\\nStudy arms:\\n\\n- Cohort 1', section_role='trial_record:interventions'), score=9.175165176391602, method='hybrid+rerank', vector_score=None, bm25_score=34.419227382878844, rrf_score=0.015873015873015872, rerank_score=9.175165176391602, rerank_base_score=9.175165176391602, rerank_boost=0.0, ranks={'bm25': 3}), RetrievedChunk(chunk=Chunk(chunk_id='clinical_trials/lung_real_world_utilization_and_outcomes_with_dacomitinib_f_nct04609319::4', document_id='clinical_trials/lung_real_world_utilization_and_outcomes_with_dacomitinib_f_nct04609319', source_tier='clinical_trials', title='Real World Utilization and Outcomes With Dacomitinib First Line Treatment for EGFR Mutation-positive Advanced Non Small Cell Lung Cancer Among Asian Patients - A Multi Center Chart Review (NCT04609319)', section='Eligibility Criteria', text='The record lists the following eligibility criteria for this study (eligible sex all, minimum age 18 Years, healthy volunteers not accepted).\\n\\n**Inclusion Criteria:**\\n\\n- Adult (aged ≥18 years) with histology-confirmed advanced NSCLC (TNM stage IIIB-IV);\\n- Presence of any EGFR-activating mutation (exon 19 deletion or exon 21 L858R substitution) or other uncommon EGFR mutations prior to anti-cancer treatment;\\n- Initiating dacomitinib as first-line treatment after confirmation of EGFR-mutation status (ie, no prior treatment with other EGFR TKI or systemic therapy);\\n\\n**Exclusion Criteria:**\\n\\n- Enrolled in any interventional clinical study or trial (however, patients enrolled in non-interventional, real world study may still be included).', doc_path='data/documents/clinical_trials/lung_real_world_utilization_and_outcomes_with_dacomitinib_f_nct04609319.md', token_count=103, source_url='https://clinicaltrials.gov/study/NCT04609319', indexed_text='Real World Utilization and Outcomes With Dacomitinib First Line Treatment for EGFR Mutation-positive Advanced Non Small Cell Lung Cancer Among Asian Patients - A Multi Center Chart Review (NCT04609319). Eligibility Criteria. The record lists the following eligibility criteria for this study (eligible sex all, minimum age 18 Years, healthy volunteers not accepted).\\n\\n**Inclusion Criteria:**\\n\\n- Adult (aged ≥18 years) with histology-confirmed advanced NSCLC (TNM stage IIIB-IV);\\n- Presence of any EGFR-activating mutation (exon 19 deletion or exon 21 L858R substitution) or other uncommon EGFR mutations prior to anti-cancer treatment;\\n- Initiating dacomitinib as first-line treatment after confirmation of EGFR-mutation status (ie, no prior treatment with other EGFR TKI or systemic therapy);\\n\\n**Exclusion Criteria:**\\n\\n- Enrolled in any interventional clinical study or trial (however, patients enrolled in non-interventional, real world study may still be included).', section_role='trial_record:eligibility'), score=8.814947128295898, method='hybrid+rerank', vector_score=None, bm25_score=31.843472793656744, rrf_score=0.014705882352941176, rerank_score=8.814947128295898, rerank_base_score=8.814947128295898, rerank_boost=0.0, ranks={'bm25': 8}), RetrievedChunk(chunk=Chunk(chunk_id='research_literature/lung_comparison_of_erlotinib_vs_osimertinib_for_advanced_pmc12153769::1', document_id='research_literature/lung_comparison_of_erlotinib_vs_osimertinib_for_advanced_pmc12153769', source_tier='research_literature', title='Comparison of Erlotinib vs. Osimertinib for Advanced or Metastatic EGFR Mutation-Positive Non-Small-Cell Lung Cancer Without Prior Treatment: A Network Meta-Analysis', section='Introduction', text='According to the most recent global cancer statistics, lung cancer remains the leading cause of cancer-related mortality worldwide, underscoring the critical need for effective treatments. Non-small cell lung cancer (NSCLC) accounts for approximately 85% of all lung cancer cases worldwide, with a substantial proportion diagnosed at advanced or metastatic stages, contributing to a poor five-year survival rate estimated at around 26%. In patients with advanced non-squamous NSCLC, activating mutations in the epidermal growth factor receptor (EGFR)—particularly exon 19 deletions and exon 21 L858R substitutions—constitute key therapeutic targets. These alterations are present in approximately 10–15% of Western populations and up to 40–60% of Asian populations and have driven the development of tyrosine kinase inhibitors (TKIs), which have revolutionized the first-line treatment of this malignancy. In Perú, EGFR mutations occur in 32% to 39% of patients among all subtypes.\\n\\nErlotinib, a first-generation TKI, has shown significant clinical benefit over standard chemotherapy in patients harboring sensitizing EGFR mutations. However, its efficacy is limited by the emergence of acquired resistance, most notably the T790M mutation. In response, osimertinib—a third-generation TKI—has emerged as a highly effective and well-tolerated alternative, both in pretreated patients and as a first-line therapy, with favorable outcomes reported in trials such as FLAURA and FLAURA-2.', doc_path='data/documents/research_literature/lung_comparison_of_erlotinib_vs_osimertinib_for_advanced_pmc12153769.md', token_count=204, source_url='https://europepmc.org/article/PMC/PMC12153769', indexed_text='Comparison of Erlotinib vs. Osimertinib for Advanced or Metastatic EGFR Mutation-Positive Non-Small-Cell Lung Cancer Without Prior Treatment: A Network Meta-Analysis. Introduction. According to the most recent global cancer statistics, lung cancer remains the leading cause of cancer-related mortality worldwide, underscoring the critical need for effective treatments. Non-small cell lung cancer (NSCLC) accounts for approximately 85% of all lung cancer cases worldwide, with a substantial proportion diagnosed at advanced or metastatic stages, contributing to a poor five-year survival rate estimated at around 26%. In patients with advanced non-squamous NSCLC, activating mutations in the epidermal growth factor receptor (EGFR)—particularly exon 19 deletions and exon 21 L858R substitutions—constitute key therapeutic targets. These alterations are present in approximately 10–15% of Western populations and up to 40–60% of Asian populations and have driven the development of tyrosine kinase inhibitors (TKIs), which have revolutionized the first-line treatment of this malignancy. In Perú, EGFR mutations occur in 32% to 39% of patients among all subtypes.\\n\\nErlotinib, a first-generation TKI, has shown significant clinical benefit over standard chemotherapy in patients harboring sensitizing EGFR mutations. However, its efficacy is limited by the emergence of acquired resistance, most notably the T790M mutation. In response, osimertinib—a third-generation TKI—has emerged as a highly effective and well-tolerated alternative, both in pretreated patients and as a first-line therapy, with favorable outcomes reported in trials such as FLAURA and FLAURA-2.', section_role='research:introduction'), score=8.001482963562012, method='hybrid+rerank', vector_score=0.7612210512161255, bm25_score=30.589404663856175, rrf_score=0.03021353930031804, rerank_score=8.001482963562012, rerank_base_score=8.001482963562012, rerank_boost=0.0, ranks={'vector': 2, 'bm25': 11}), RetrievedChunk(chunk=Chunk(chunk_id='research_literature/lung_molecular_profiling_in_non_squamous_non_small_cell_l_pmc9605324::2', document_id='research_literature/lung_molecular_profiling_in_non_squamous_non_small_cell_l_pmc9605324', source_tier='research_literature', title='Molecular Profiling in Non-Squamous Non-Small Cell Lung Carcinoma: Towards a Switch to Next-Generation Sequencing Reflex Testing', section='Introduction', text='Personalized medicine revolutionized NS-NSCLC in 2004, with the discovery that specific mutations in the epidermal growth factor receptor (EGFR) sensitized tumors to a targeted treatment with the tyrosine kinase inhibitors (TKI) erlotinib and gefitinib. Following approvals in a later treatment setting, the first-line administration of EGFR TKIs became standard in 2009 with the approval of gefitinib, in patients with NS-NSCLC harboring an EGFR deletion 19 or L858R substitution, followed by the approval of erlotinib and afatinib.\\n\\nDespite durable responses with the administration of EGFR-TKIs, resistance systematically occurs, and the occurrence of the EGFR T790M resistance mutation has been described as a major driver of resistance. This led to the development and approval of third-generation EGFR TKIs like osimertinib, which are currently recommended for first-line use in patients with EGFR mutant NS-NSCLC with exon 19 deletion or L858R mutation. However, resistance remains a major challenge in this setting, with increasingly complex and diverse resistance mechanisms. As an example, C797S mutations, which confer resistance to osimertinib treatment, are currently being targeted with the development of fourth-generation TKIs.', doc_path='data/documents/research_literature/lung_molecular_profiling_in_non_squamous_non_small_cell_l_pmc9605324.md', token_count=175, source_url='https://europepmc.org/article/PMC/PMC9605324', indexed_text='Molecular Profiling in Non-Squamous Non-Small Cell Lung Carcinoma: Towards a Switch to Next-Generation Sequencing Reflex Testing. Introduction. Personalized medicine revolutionized NS-NSCLC in 2004, with the discovery that specific mutations in the epidermal growth factor receptor (EGFR) sensitized tumors to a targeted treatment with the tyrosine kinase inhibitors (TKI) erlotinib and gefitinib. Following approvals in a later treatment setting, the first-line administration of EGFR TKIs became standard in 2009 with the approval of gefitinib, in patients with NS-NSCLC harboring an EGFR deletion 19 or L858R substitution, followed by the approval of erlotinib and afatinib.\\n\\nDespite durable responses with the administration of EGFR-TKIs, resistance systematically occurs, and the occurrence of the EGFR T790M resistance mutation has been described as a major driver of resistance. This led to the development and approval of third-generation EGFR TKIs like osimertinib, which are currently recommended for first-line use in patients with EGFR mutant NS-NSCLC with exon 19 deletion or L858R mutation. However, resistance remains a major challenge in this setting, with increasingly complex and diverse resistance mechanisms. As an example, C797S mutations, which confer resistance to osimertinib treatment, are currently being targeted with the development of fourth-generation TKIs.', section_role='research:introduction'), score=7.764411926269531, method='hybrid+rerank', vector_score=0.7236895561218262, bm25_score=29.44935971604608, rrf_score=0.027598020555767037, rerank_score=7.764411926269531, rerank_base_score=7.764411926269531, rerank_boost=0.0, ranks={'vector': 11, 'bm25': 14})], sections_included=['clinical_reference', 'research_literature', 'clinical_trials'], tier_scores={'clinical_trials': 9.867406845092773, 'clinical_reference': 8.34341049194336, 'research_literature': 8.001482963562012}, rejected_tiers={}, top_score=9.867406845092773, gated_out=False)"
+  ],
+  "chunk_sources": {
+   "clinical_reference/non_small_cell_lung_cancer::53": [
+    "Metastatic Disease"
+   ],
+   "clinical_trials/lung_real_world_utilization_and_outcomes_with_dacomitinib_f_nct04609319::2": [
+    "EGFR Mutation"
+   ],
+   "clinical_reference/pdq_lung_non_small_cell_lung_treatment::53": [
+    "Metastatic Disease"
+   ],
+   "clinical_trials/lung_real_world_utilization_and_outcomes_with_dacomitinib_f_nct04609319::3": [
+    "EGFR Mutation"
+   ],
+   "clinical_reference/non_small_cell_lung_cancer::56": [
+    "Metastatic Disease"
+   ],
+   "clinical_trials/lung_real_world_utilization_and_outcomes_with_dacomitinib_f_nct04609319::4": [
+    "EGFR Mutation"
+   ],
+   "research_literature/lung_prognostic_factors_of_chinese_non_small_cell_lung_ca_pmc13309261::3": [
+    "Metastatic Disease"
+   ],
+   "research_literature/lung_comparison_of_erlotinib_vs_osimertinib_for_advanced_pmc12153769::1": [
+    "EGFR Mutation"
+   ]
+  },
+  "factor_combination_blocks": {
+   "5": [
+    "Metastatic Disease",
+    "EGFR Mutation"
+   ]
+  },
+  "factor_check": {
+   "section_present": true,
+   "cited": [
+    5
+   ],
+   "outside_allowed": [],
+   "states_no_combination": false,
+   "compliant": true
+  },
+  "verification": {
+   "sentences": 21,
+   "cited_sentences": 15,
+   "findings": 0,
+   "blocking": 0,
+   "unsupported_sentences": 0,
+   "by_check": {},
+   "example_sentences": 0,
+   "example_findings": 0,
+   "off_topic_sources": 3,
+   "support_min": 0.6363636363636364,
+   "support_mean": 0.8215449764469374
+  },
+  "verification_outcome": "passed",
+  "factor_coverage": null,
+  "withheld_answer": "",
+  "timings": {
+   "decomposition_ms": 0.2812000457197428,
+   "retrieval_ms": 4572.920800012071,
+   "sub_questions": 2.0,
+   "generation_ms": 3313.016999978572,
+   "verification_ms": 21.45970001583919
+  }
+ }
+}

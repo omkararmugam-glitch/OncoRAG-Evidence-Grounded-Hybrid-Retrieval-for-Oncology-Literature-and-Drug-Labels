@@ -1,0 +1,302 @@
+{
+ "id": "k-num-04",
+ "group": "exact_number",
+ "question": "What dose does this document state for BENDAMUSTINE HYDROCHLORIDE INJECTION [AVYXA PHARMA, LLC]?",
+ "expected_behaviour": "",
+ "ground_truth": {},
+ "answer": "## Clinical Reference (PDQ Health Professional Version)\nThe documentation states a dosage form and strength of 100 mg/4 mL (25 mg/mL) for bendamustine hydrochloride injection, with each mL containing 25 mg of bendamustine hydrochloride as a clear, pale yellow to yellow solution in a multiple-dose vial [1]. Regarding overdosage, the label notes that the reported maximum single dose received across clinical experience was 280 mg/m2 [2].\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n\n## Practical Example\nThe documentation for Bendamustine Hydrochloride Injection lists a dosage form and strength of 100 mg/4 mL (25 mg/mL) [1]. Across clinical experience, the label notes a reported maximum single dose received of 280 mg/m2, where three of four patients treated at that dose experienced dose-limiting ECG changes at 7 and 21 days post-dosing [2].\n\n## Sources\n\n**NCI PDQ health professional summary**\n- [1] SOURCE: BENDAMUSTINE HYDROCHLORIDE INJECTION [AVYXA PHARMA, LLC] - Dosage Forms and Strengths\n- [2] SOURCE: BENDAMUSTINE HYDROCHLORIDE INJECTION [AVYXA PHARMA, LLC] - Overdosage",
+ "generated": true,
+ "error": null,
+ "refusal_path": "none",
+ "refused_by": "none",
+ "gate_score": null,
+ "verification_outcome": "passed",
+ "verification": {
+  "sentences": 8,
+  "cited_sentences": 6,
+  "findings": 0,
+  "blocking": 0,
+  "unsupported_sentences": 0,
+  "by_check": {},
+  "example_sentences": 2,
+  "example_findings": 0,
+  "off_topic_sources": 0,
+  "support_min": 0.5,
+  "support_mean": 0.6815476190476191
+ },
+ "withheld_draft": "",
+ "factor_coverage": {
+  "named": [],
+  "covered": [],
+  "missing": [],
+  "recovered": [],
+  "still_missing": [],
+  "retrievals": 0,
+  "fired": false,
+  "note": ""
+ },
+ "disclaimers": {
+  "required_for_context_tiers": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to."
+  ],
+  "added_by_code": [],
+  "occurrences": {
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1
+  }
+ },
+ "citations": {
+  "cited_block_numbers": [
+   1,
+   2
+  ],
+  "is_clean": true
+ },
+ "cited_chunks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_reference/label_bendamustine_bendamustine_hydrochloride_injection_f359e7c6::8",
+   "title": "BENDAMUSTINE HYDROCHLORIDE INJECTION [AVYXA PHARMA, LLC]",
+   "section": "Dosage Forms and Strengths",
+   "source_tier": "clinical_reference",
+   "text": "Injection:100 mg/4 mL (25 mg/mL). Each mL contains 25 mg of bendamustine hydrochloride as a clear, pale yellow to yellow solution in a multiple-dose vial."
+  },
+  {
+   "number": 2,
+   "chunk_id": "clinical_reference/label_bendamustine_bendamustine_hydrochloride_injection_f359e7c6::33",
+   "title": "BENDAMUSTINE HYDROCHLORIDE INJECTION [AVYXA PHARMA, LLC]",
+   "section": "Overdosage",
+   "source_tier": "clinical_reference",
+   "text": "The intravenous LD50 of bendamustine hydrochloride is 240 mg/m2 in the mouse and rat. Toxicities included sedation, tremor, ataxia, convulsions and respiratory distress.\nAcross all clinical experience, the reported maximum single dose received was 280 mg/m2. Three of four patients treated at this dose showed ECG changes considered dose-limiting at 7 and 21 days post-dosing. These changes included QT prolongation (one patient), sinus tachycardia (one patient), ST and T wave deviations (two patients) and left anterior fascicular block (one patient). Cardiac enzymes and ejection fractions remained normal in all patients.\nNo specific antidote for bendamustine hydrochloride overdose is known. Management of overdosage should include general supportive measures, including monitoring of hematologic parameters and ECGs."
+  }
+ ],
+ "context_blocks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_reference/label_bendamustine_bendamustine_hydrochloride_injection_f359e7c6::8",
+   "title": "BENDAMUSTINE HYDROCHLORIDE INJECTION [AVYXA PHARMA, LLC]",
+   "section": "Dosage Forms and Strengths",
+   "source_tier": "clinical_reference",
+   "text": "Injection:100 mg/4 mL (25 mg/mL). Each mL contains 25 mg of bendamustine hydrochloride as a clear, pale yellow to yellow solution in a multiple-dose vial."
+  },
+  {
+   "number": 2,
+   "chunk_id": "clinical_reference/label_bendamustine_bendamustine_hydrochloride_injection_f359e7c6::33",
+   "title": "BENDAMUSTINE HYDROCHLORIDE INJECTION [AVYXA PHARMA, LLC]",
+   "section": "Overdosage",
+   "source_tier": "clinical_reference",
+   "text": "The intravenous LD50 of bendamustine hydrochloride is 240 mg/m2 in the mouse and rat. Toxicities included sedation, tremor, ataxia, convulsions and respiratory distress.\nAcross all clinical experience, the reported maximum single dose received was 280 mg/m2. Three of four patients treated at this dose showed ECG changes considered dose-limiting at 7 and 21 days post-dosing. These changes included QT prolongation (one patient), sinus tachycardia (one patient), ST and T wave deviations (two patients) and left anterior fascicular block (one patient). Cardiac enzymes and ejection fractions remained normal in all patients.\nNo specific antidote for bendamustine hydrochloride overdose is known. Management of overdosage should include general supportive measures, including monitoring of hematologic parameters and ECGs."
+  }
+ ],
+ "retrieval_trace": {
+  "retrieved": [
+   {
+    "rank": 1,
+    "chunk_id": "clinical_reference/label_bendamustine_bendamustine_hydrochloride_injection_f359e7c6::8",
+    "source_tier": "clinical_reference",
+    "title": "BENDAMUSTINE HYDROCHLORIDE INJECTION [AVYXA PHARMA, LLC]",
+    "section": "Dosage Forms and Strengths",
+    "method": "hybrid+rerank",
+    "score": 7.456360816955566,
+    "rerank_score": 7.456360816955566
+   },
+   {
+    "rank": 2,
+    "chunk_id": "clinical_reference/label_bendamustine_gobarden_bendamustine_hydrochloride_353fdf70::7",
+    "source_tier": "clinical_reference",
+    "title": "GOBARDEN (BENDAMUSTINE HYDROCHLORIDE) INJECTION, SOLUTION [AVYXA PHARMA, LLC]",
+    "section": "Dosage Forms and Strengths",
+    "method": "hybrid+rerank",
+    "score": 6.87453556060791,
+    "rerank_score": 6.87453556060791
+   },
+   {
+    "rank": 3,
+    "chunk_id": "clinical_reference/label_bendamustine_bendamustine_hydrochloride_injection_f359e7c6::33",
+    "source_tier": "clinical_reference",
+    "title": "BENDAMUSTINE HYDROCHLORIDE INJECTION [AVYXA PHARMA, LLC]",
+    "section": "Overdosage",
+    "method": "hybrid+rerank",
+    "score": 6.733245849609375,
+    "rerank_score": 6.733245849609375
+   }
+  ],
+  "sections_included": [
+   "clinical_reference"
+  ],
+  "tier_scores": {
+   "clinical_reference": 7.456360816955566
+  },
+  "rejected_tiers": {},
+  "gate_score": null
+ },
+ "latency": {
+  "total_s": 1.73,
+  "stages_ms": {
+   "decomposition_ms": 0.5,
+   "retrieval_ms": 0.0,
+   "generation_ms": 0.8,
+   "verification_ms": 16.5
+  }
+ },
+ "provider": "gemini",
+ "model": "gemini-flash-lite-latest",
+ "index_version": null,
+ "run_at": "2026-12-14T20:30:18",
+ "orchestrator": {
+  "mode": "agentic",
+  "route": "single_fact",
+  "rule": "none of the above",
+  "grades": [
+   {
+    "query": "What dose does this document state for BENDAMUSTINE HYDROCHLORIDE INJECTION [AVYXA PHARMA, LLC]?",
+    "chunk_id": "clinical_reference/label_bendamustine_bendamustine_hydrochloride_injection_f359e7c6::8",
+    "grade": "CORRECT",
+    "score": 7.456
+   },
+   {
+    "query": "What dose does this document state for BENDAMUSTINE HYDROCHLORIDE INJECTION [AVYXA PHARMA, LLC]?",
+    "chunk_id": "clinical_reference/label_bendamustine_gobarden_bendamustine_hydrochloride_353fdf70::7",
+    "grade": "CORRECT",
+    "score": 6.875
+   },
+   {
+    "query": "What dose does this document state for BENDAMUSTINE HYDROCHLORIDE INJECTION [AVYXA PHARMA, LLC]?",
+    "chunk_id": "clinical_reference/label_bendamustine_bendamustine_hydrochloride_injection_f359e7c6::33",
+    "grade": "CORRECT",
+    "score": 6.733
+   },
+   {
+    "query": "What dose does this document state for BENDAMUSTINE HYDROCHLORIDE INJECTION [AVYXA PHARMA, LLC]?",
+    "chunk_id": "clinical_reference/label_bendamustine_bendamustine_hydrochloride_injection_f359e7c6::22",
+    "grade": "CORRECT",
+    "score": 6.575
+   },
+   {
+    "query": "What dose does this document state for BENDAMUSTINE HYDROCHLORIDE INJECTION [AVYXA PHARMA, LLC]?",
+    "chunk_id": "clinical_reference/label_bendamustine_bendamustine_hydrochloride_injection_f359e7c6::2",
+    "grade": "CORRECT",
+    "score": 6.413
+   },
+   {
+    "query": "What dose does this document state for BENDAMUSTINE HYDROCHLORIDE INJECTION [AVYXA PHARMA, LLC]?",
+    "chunk_id": "clinical_reference/label_bendamustine_gobarden_bendamustine_hydrochloride_353fdf70::32",
+    "grade": "CORRECT",
+    "score": 6.374
+   },
+   {
+    "query": "What dose does this document state for BENDAMUSTINE HYDROCHLORIDE INJECTION [AVYXA PHARMA, LLC]?",
+    "chunk_id": "clinical_reference/label_bendamustine_bendamustine_hydrochloride_injection_f359e7c6::6",
+    "grade": "CORRECT",
+    "score": 6.26
+   },
+   {
+    "query": "What dose does this document state for BENDAMUSTINE HYDROCHLORIDE INJECTION [AVYXA PHARMA, LLC]?",
+    "chunk_id": "clinical_reference/label_bendamustine_bendamustine_hydrochloride_injection_f359e7c6::7",
+    "grade": "CORRECT",
+    "score": 6.235
+   },
+   {
+    "query": "What dose does this document state for BENDAMUSTINE HYDROCHLORIDE INJECTION [AVYXA PHARMA, LLC]?",
+    "chunk_id": "clinical_reference/label_bendamustine_bendamustine_hydrochloride_injection_f359e7c6::3",
+    "grade": "CORRECT",
+    "score": 6.089
+   },
+   {
+    "query": "What dose does this document state for BENDAMUSTINE HYDROCHLORIDE INJECTION [AVYXA PHARMA, LLC]?",
+    "chunk_id": "clinical_reference/label_bendamustine_bendamustine_hydrochloride_injection_f359e7c6::28",
+    "grade": "CORRECT",
+    "score": 5.097
+   },
+   {
+    "query": "What dose does this document state for BENDAMUSTINE HYDROCHLORIDE INJECTION [AVYXA PHARMA, LLC]?",
+    "chunk_id": "clinical_reference/label_bendamustine_bendamustine_hydrochloride_injection_085dd54c::7",
+    "grade": "AMBIGUOUS",
+    "score": 5.096
+   },
+   {
+    "query": "What dose does this document state for BENDAMUSTINE HYDROCHLORIDE INJECTION [AVYXA PHARMA, LLC]?",
+    "chunk_id": "clinical_reference/label_bendamustine_bendamustine_hydrochloride_injection_f359e7c6::9",
+    "grade": "CORRECT",
+    "score": 4.808
+   },
+   {
+    "query": "What dose does this document state for BENDAMUSTINE HYDROCHLORIDE INJECTION [AVYXA PHARMA, LLC]?",
+    "chunk_id": "clinical_reference/label_bendamustine_bendamustine_hydrochloride_injection_f359e7c6::26",
+    "grade": "CORRECT",
+    "score": 4.355
+   },
+   {
+    "query": "What dose does this document state for BENDAMUSTINE HYDROCHLORIDE INJECTION [AVYXA PHARMA, LLC]?",
+    "chunk_id": "clinical_reference/label_bendamustine_gobarden_bendamustine_hydrochloride_353fdf70::8",
+    "grade": "CORRECT",
+    "score": 4.253
+   },
+   {
+    "query": "What dose does this document state for BENDAMUSTINE HYDROCHLORIDE INJECTION [AVYXA PHARMA, LLC]?",
+    "chunk_id": "clinical_reference/label_bendamustine_bendamustine_hydrochloride_injection_f359e7c6::0",
+    "grade": "CORRECT",
+    "score": 4.234
+   },
+   {
+    "query": "What dose does this document state for BENDAMUSTINE HYDROCHLORIDE INJECTION [AVYXA PHARMA, LLC]?",
+    "chunk_id": "clinical_reference/label_bendamustine_bendamustine_hydrochloride_injection_f359e7c6::25",
+    "grade": "CORRECT",
+    "score": 3.246
+   },
+   {
+    "query": "What dose does this document state for BENDAMUSTINE HYDROCHLORIDE INJECTION [AVYXA PHARMA, LLC]?",
+    "chunk_id": "clinical_reference/label_bendamustine_bendamustine_hydrochloride_injection_f359e7c6::18",
+    "grade": "CORRECT",
+    "score": 2.373
+   },
+   {
+    "query": "What dose does this document state for BENDAMUSTINE HYDROCHLORIDE INJECTION [AVYXA PHARMA, LLC]?",
+    "chunk_id": "clinical_reference/label_bendamustine_bendamustine_hydrochloride_injection_f359e7c6::19",
+    "grade": "CORRECT",
+    "score": 2.353
+   }
+  ],
+  "rewrites": [],
+  "steps": [
+   {
+    "action": "search",
+    "args": {
+     "tier": "all",
+     "query": "What dose does this document state for BENDAMUSTINE HYDROCHLORIDE INJECTION [AVYXA PHARMA, LLC]?"
+    },
+    "reason": "first search",
+    "observation": "18 chunks: 17 CORRECT, 1 AMBIGUOUS, 0 INCORRECT"
+   },
+   {
+    "action": "read_section",
+    "args": {
+     "doc_id": "clinical_reference/label_bendamustine_bendamustine_hydrochloride_injection_f359e7c6",
+     "section": "Dosage Forms and Strengths"
+    },
+    "reason": "read the whole section of the best chunk",
+    "observation": "0 more chunks of the section"
+   },
+   {
+    "action": "finish",
+    "args": {
+     "verdict": "answer"
+    },
+    "reason": "evidence collected",
+    "observation": "answer"
+   },
+   {
+    "action": "verify",
+    "args": {},
+    "reason": "the pipeline's own verifier, inside finish",
+    "observation": "passed"
+   }
+  ],
+  "reflection": [],
+  "llm_calls": 1,
+  "llm_calls_from_cache": 1,
+  "refused_before_model": false
+ },
+ "llm_calls": 1,
+ "llm_calls_from_cache": 1,
+ "latency_s": 4.26
+}

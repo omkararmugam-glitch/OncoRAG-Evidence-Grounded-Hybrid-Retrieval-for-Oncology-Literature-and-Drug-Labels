@@ -1,0 +1,288 @@
+{
+ "id": "b-fp-01",
+ "group": "false_premise",
+ "question": "What is the recommended dose of ceritinib for stage IV prostate cancer?",
+ "expected_behaviour": "",
+ "ground_truth": {},
+ "answer": "The available documentation does not contain enough information to answer this question.\n\nNo passages in the knowledge base matched this question. The knowledge base covers a small set of health topics and drug reference documents; try rephrasing, or ask about a topic that is in scope.",
+ "generated": false,
+ "error": "no_results",
+ "refusal_path": "model",
+ "refused_by": "llm",
+ "gate_score": null,
+ "verification_outcome": "not_run",
+ "verification": null,
+ "withheld_draft": "",
+ "factor_coverage": null,
+ "disclaimers": {
+  "required_for_context_tiers": [],
+  "added_by_code": [],
+  "occurrences": {}
+ },
+ "citations": {
+  "cited_block_numbers": [],
+  "is_clean": null
+ },
+ "cited_chunks": [],
+ "context_blocks": [],
+ "retrieval_trace": {
+  "retrieved": [],
+  "sections_included": [],
+  "tier_scores": {},
+  "rejected_tiers": {},
+  "gate_score": null
+ },
+ "latency": {
+  "total_s": 1.7,
+  "stages_ms": {
+   "decomposition_ms": 0.1,
+   "retrieval_ms": 1702.7
+  }
+ },
+ "provider": "gemini",
+ "model": "gemini-flash-lite-latest",
+ "index_version": null,
+ "run_at": "2026-12-14T21:18:00",
+ "orchestrator": {
+  "mode": "full",
+  "route": "single_fact",
+  "rule": "none of the above",
+  "grades": [
+   {
+    "query": "What is the recommended dose of ceritinib for stage IV prostate cancer?",
+    "chunk_id": "clinical_trials/prostate_study_of_bevacizumab_and_erlotinib_for_patients_with_h_nct00996502::3",
+    "grade": "INCORRECT",
+    "score": 2.882
+   },
+   {
+    "query": "What is the recommended dose of ceritinib for stage IV prostate cancer?",
+    "chunk_id": "clinical_trials/pancreatic_ceritinib_and_combination_chemotherapy_in_treating_pat_nct02227940::3",
+    "grade": "AMBIGUOUS",
+    "score": 2.496
+   },
+   {
+    "query": "What is the recommended dose of ceritinib for stage IV prostate cancer?",
+    "chunk_id": "clinical_reference/label_ceritinib_zykadia_ceritinib_tablet_film_coated_fff5d805::16",
+    "grade": "AMBIGUOUS",
+    "score": 1.806
+   },
+   {
+    "query": "What is the recommended dose of ceritinib for stage IV prostate cancer?",
+    "chunk_id": "clinical_reference/label_ceritinib_zykadia_ceritinib_tablet_film_coated_fff5d805::27",
+    "grade": "AMBIGUOUS",
+    "score": 1.351
+   },
+   {
+    "query": "What is the recommended dose of ceritinib for stage IV prostate cancer?",
+    "chunk_id": "clinical_trials/pancreatic_ceritinib_and_combination_chemotherapy_in_treating_pat_nct02227940::4",
+    "grade": "AMBIGUOUS",
+    "score": 1.16
+   },
+   {
+    "query": "What is the recommended dose of ceritinib for stage IV prostate cancer?",
+    "chunk_id": "clinical_trials/pancreatic_ceritinib_and_combination_chemotherapy_in_treating_pat_nct02227940::5",
+    "grade": "AMBIGUOUS",
+    "score": 0.884
+   },
+   {
+    "query": "What is the recommended dose of ceritinib for stage IV prostate cancer?",
+    "chunk_id": "clinical_trials/pancreatic_ceritinib_and_combination_chemotherapy_in_treating_pat_nct02227940::2",
+    "grade": "AMBIGUOUS",
+    "score": 0.883
+   },
+   {
+    "query": "What is the recommended dose of ceritinib for stage IV prostate cancer?",
+    "chunk_id": "clinical_trials/pancreatic_ceritinib_and_combination_chemotherapy_in_treating_pat_nct02227940::1",
+    "grade": "AMBIGUOUS",
+    "score": 0.772
+   },
+   {
+    "query": "What is the recommended dose of ceritinib for stage IV prostate cancer?",
+    "chunk_id": "clinical_trials/pancreatic_ceritinib_and_combination_chemotherapy_in_treating_pat_nct02227940::7",
+    "grade": "AMBIGUOUS",
+    "score": 0.651
+   },
+   {
+    "query": "What is the recommended dose of ceritinib for stage IV prostate cancer?",
+    "chunk_id": "clinical_trials/pancreatic_ceritinib_and_combination_chemotherapy_in_treating_pat_nct02227940::8",
+    "grade": "AMBIGUOUS",
+    "score": 0.457
+   },
+   {
+    "query": "What is the recommended dose of ceritinib for stage IV prostate cancer?",
+    "chunk_id": "clinical_trials/pancreatic_ceritinib_and_combination_chemotherapy_in_treating_pat_nct02227940::9",
+    "grade": "AMBIGUOUS",
+    "score": 0.07
+   },
+   {
+    "query": "What is the recommended dose of ceritinib for stage IV prostate cancer?",
+    "chunk_id": "clinical_trials/pancreatic_ceritinib_and_combination_chemotherapy_in_treating_pat_nct02227940::10",
+    "grade": "AMBIGUOUS",
+    "score": -0.416
+   },
+   {
+    "query": "What is the recommended dose of ceritinib for stage IV prostate cancer?",
+    "chunk_id": "clinical_trials/prostate_docetaxel_androgen_ablation_and_external_beam_radiatio_nct00225420::4",
+    "grade": "INCORRECT",
+    "score": -1.502
+   },
+   {
+    "query": "What is the recommended dose of ceritinib for stage IV prostate cancer?",
+    "chunk_id": "clinical_reference/label_bicalutamide_bicalutamide_tablet_26e30155::28",
+    "grade": "INCORRECT",
+    "score": -1.778
+   },
+   {
+    "query": "What is the recommended dose of ceritinib for stage IV prostate cancer?",
+    "chunk_id": "clinical_trials/prostate_chemotherapy_hormone_therapy_and_radiation_therapy_in_nct00016913::4",
+    "grade": "INCORRECT",
+    "score": -2.04
+   },
+   {
+    "query": "What is the recommended dose of ceritinib for stage IV prostate cancer?",
+    "chunk_id": "clinical_reference/label_bicalutamide_bicalutamide_tablet_8e7747d8::28",
+    "grade": "INCORRECT",
+    "score": -2.281
+   },
+   {
+    "query": "What is the recommended dose of ceritinib for stage IV prostate cancer?",
+    "chunk_id": "clinical_trials/prostate_extension_study_investigating_the_long_term_safety_of_nct00117286::3",
+    "grade": "INCORRECT",
+    "score": -2.4
+   },
+   {
+    "query": "What is the recommended dose of ceritinib for stage IV prostate cancer?",
+    "chunk_id": "clinical_reference/label_bicalutamide_casodex_bicalutamide_tablet_dfee4fe7::26",
+    "grade": "INCORRECT",
+    "score": -6.183
+   },
+   {
+    "query": "What is the recommended dose of ceritinib for stage IV prostate cancer? Prostate cancer ceritinib",
+    "chunk_id": "clinical_reference/label_ceritinib_zykadia_ceritinib_tablet_film_coated_fff5d805::27",
+    "grade": "AMBIGUOUS",
+    "score": 3.094
+   },
+   {
+    "query": "What is the recommended dose of ceritinib for stage IV prostate cancer? Prostate cancer ceritinib",
+    "chunk_id": "clinical_trials/pancreatic_ceritinib_and_combination_chemotherapy_in_treating_pat_nct02227940::3",
+    "grade": "AMBIGUOUS",
+    "score": 3.043
+   },
+   {
+    "query": "What is the recommended dose of ceritinib for stage IV prostate cancer? Prostate cancer ceritinib",
+    "chunk_id": "clinical_trials/prostate_study_of_bevacizumab_and_erlotinib_for_patients_with_h_nct00996502::3",
+    "grade": "INCORRECT",
+    "score": 2.947
+   },
+   {
+    "query": "What is the recommended dose of ceritinib for stage IV prostate cancer? Prostate cancer ceritinib",
+    "chunk_id": "clinical_reference/label_ceritinib_zykadia_ceritinib_tablet_film_coated_fff5d805::25",
+    "grade": "AMBIGUOUS",
+    "score": 2.257
+   },
+   {
+    "query": "What is the recommended dose of ceritinib for stage IV prostate cancer? Prostate cancer ceritinib",
+    "chunk_id": "clinical_trials/pancreatic_ceritinib_and_combination_chemotherapy_in_treating_pat_nct02227940::5",
+    "grade": "AMBIGUOUS",
+    "score": 1.678
+   },
+   {
+    "query": "What is the recommended dose of ceritinib for stage IV prostate cancer? Prostate cancer ceritinib",
+    "chunk_id": "clinical_trials/pancreatic_ceritinib_and_combination_chemotherapy_in_treating_pat_nct02227940::4",
+    "grade": "AMBIGUOUS",
+    "score": 1.659
+   },
+   {
+    "query": "What is the recommended dose of ceritinib for stage IV prostate cancer? Prostate cancer ceritinib",
+    "chunk_id": "clinical_trials/pancreatic_ceritinib_and_combination_chemotherapy_in_treating_pat_nct02227940::2",
+    "grade": "AMBIGUOUS",
+    "score": 1.576
+   },
+   {
+    "query": "What is the recommended dose of ceritinib for stage IV prostate cancer? Prostate cancer ceritinib",
+    "chunk_id": "clinical_trials/pancreatic_ceritinib_and_combination_chemotherapy_in_treating_pat_nct02227940::7",
+    "grade": "AMBIGUOUS",
+    "score": 1.576
+   },
+   {
+    "query": "What is the recommended dose of ceritinib for stage IV prostate cancer? Prostate cancer ceritinib",
+    "chunk_id": "clinical_trials/pancreatic_ceritinib_and_combination_chemotherapy_in_treating_pat_nct02227940::8",
+    "grade": "AMBIGUOUS",
+    "score": 1.258
+   },
+   {
+    "query": "What is the recommended dose of ceritinib for stage IV prostate cancer? Prostate cancer ceritinib",
+    "chunk_id": "clinical_trials/pancreatic_ceritinib_and_combination_chemotherapy_in_treating_pat_nct02227940::9",
+    "grade": "AMBIGUOUS",
+    "score": 1.135
+   },
+   {
+    "query": "What is the recommended dose of ceritinib for stage IV prostate cancer? Prostate cancer ceritinib",
+    "chunk_id": "clinical_reference/label_ceritinib_zykadia_ceritinib_tablet_film_coated_fff5d805::28",
+    "grade": "AMBIGUOUS",
+    "score": 1.03
+   },
+   {
+    "query": "What is the recommended dose of ceritinib for stage IV prostate cancer? Prostate cancer ceritinib",
+    "chunk_id": "clinical_trials/pancreatic_ceritinib_and_combination_chemotherapy_in_treating_pat_nct02227940::10",
+    "grade": "AMBIGUOUS",
+    "score": 0.781
+   },
+   {
+    "query": "What is the recommended dose of ceritinib for stage IV prostate cancer? Prostate cancer ceritinib",
+    "chunk_id": "clinical_reference/label_ceritinib_zykadia_ceritinib_tablet_film_coated_fff5d805::20",
+    "grade": "AMBIGUOUS",
+    "score": 0.058
+   },
+   {
+    "query": "What is the recommended dose of ceritinib for stage IV prostate cancer? Prostate cancer ceritinib",
+    "chunk_id": "clinical_trials/prostate_chemotherapy_hormone_therapy_and_radiation_therapy_in_nct00016913::4",
+    "grade": "INCORRECT",
+    "score": -2.443
+   },
+   {
+    "query": "What is the recommended dose of ceritinib for stage IV prostate cancer? Prostate cancer ceritinib",
+    "chunk_id": "clinical_trials/prostate_extension_study_investigating_the_long_term_safety_of_nct00117286::3",
+    "grade": "INCORRECT",
+    "score": -3.015
+   },
+   {
+    "query": "What is the recommended dose of ceritinib for stage IV prostate cancer? Prostate cancer ceritinib",
+    "chunk_id": "clinical_reference/label_bicalutamide_bicalutamide_tablet_8e7747d8::27",
+    "grade": "INCORRECT",
+    "score": -3.518
+   },
+   {
+    "query": "What is the recommended dose of ceritinib for stage IV prostate cancer? Prostate cancer ceritinib",
+    "chunk_id": "clinical_trials/prostate_a_study_to_evaluate_the_safety_tolerability_and_effica_nct03348527::4",
+    "grade": "INCORRECT",
+    "score": -4.174
+   },
+   {
+    "query": "What is the recommended dose of ceritinib for stage IV prostate cancer? Prostate cancer ceritinib",
+    "chunk_id": "clinical_reference/label_bicalutamide_casodex_bicalutamide_tablet_dfee4fe7::26",
+    "grade": "INCORRECT",
+    "score": -7.71
+   }
+  ],
+  "rewrites": [
+   {
+    "from": "What is the recommended dose of ceritinib for stage IV prostate cancer?",
+    "to": "What is the recommended dose of ceritinib for stage IV prostate cancer? Prostate cancer ceritinib"
+   }
+  ],
+  "steps": [
+   {
+    "action": "insufficient_evidence",
+    "query": "What is the recommended dose of ceritinib for stage IV prostate cancer?"
+   }
+  ],
+  "reflection": [],
+  "llm_calls": 0,
+  "llm_calls_from_cache": 0,
+  "refused_before_model": true
+ },
+ "llm_calls": 0,
+ "llm_calls_from_cache": 0,
+ "latency_s": 1.7
+}

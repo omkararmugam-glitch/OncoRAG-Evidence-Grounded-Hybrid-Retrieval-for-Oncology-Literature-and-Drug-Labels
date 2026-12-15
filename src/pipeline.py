@@ -594,6 +594,7 @@ class RAGPipeline:
 
         answer_text, verification, outcome, withheld = self._verify_answer(
             question, answer_text, context, system_prompt, user_prompt, timings,
+            sections_included or list(context_tiers(context)),
         )
         if outcome == "withheld":
             citations = None
@@ -894,6 +895,7 @@ class RAGPipeline:
         # that could not be verified. Sentences are never edited or removed.
         answer_text, verification, outcome, withheld = self._verify_answer(
             question, answer_text, context, system_prompt, user_prompt, timings,
+            sections_included or list(context_tiers(context)),
         )
         if outcome == "withheld":
             citations = None
@@ -937,6 +939,7 @@ class RAGPipeline:
         system_prompt: str,
         user_prompt: str,
         timings: dict[str, float],
+        tiers: list[str] | None = None,
     ) -> tuple[str, VerificationReport, str, str]:
         """Part 4's failure policy. Returns (text, report, outcome, withheld).
 
@@ -978,9 +981,10 @@ class RAGPipeline:
             retry = self.provider.generate(system_prompt, retry_prompt)
             if retry.ok and retry.text:
                 retry_text, _ = self._normalize_closing_lines(retry.text)
+                # The first draft's tiers: a section with no blocks still
+                # obliges its closing line.
                 second_text, _ = self._ensure_disclaimers(
-                    retry_text, list(context_tiers(context))
-                )
+                    retry_text, tiers or list(context_tiers(context)))
                 second = verify_answer(
                     second_text, context.blocks, question=question,
                     support_floor=CONFIG.verify_support_floor,

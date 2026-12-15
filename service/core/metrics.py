@@ -223,6 +223,55 @@ def record_answer_metrics(
             retrieval_stage_duration.labels(stage=name).observe(milliseconds / 1000.0)
 
 
+llm_tokens_total = Counter(
+    "console_llm_tokens_total",
+    "Tokens reported by the provider, by direction (input, output). Cache hits are not counted again.",
+    ["provider", "model", "direction"],
+    registry=REGISTRY,
+)
+
+llm_cost_usd_total = Counter(
+    "console_llm_cost_usd_total",
+    "Estimated model cost from the configured price table (0 for free tier and local).",
+    ["provider", "model"],
+    registry=REGISTRY,
+)
+
+llm_cache_total = Counter(
+    "console_llm_cache_total", "Model calls by model-cache result: hit, miss, off.", ["provider", "result"], registry=REGISTRY
+)
+
+llm_retries_total = Counter("console_llm_retries_total", "Retries after 429/503.", ["provider"], registry=REGISTRY)
+
+llm_provider_failed_total = Counter(
+    "console_llm_provider_failed_total", "Calls lost to the provider.", ["provider"], registry=REGISTRY
+)
+
+llm_call_seconds = Histogram(
+    "console_llm_call_seconds",
+    "Duration of one real model call, retries included.",
+    ["provider"],
+    buckets=(0.5, 1.0, 2.0, 5.0, 10.0, 20.0, 30.0, 60.0, 120.0, 300.0, 900.0),
+    registry=REGISTRY,
+)
+
+
+def record_usage_metrics(records: list[dict]) -> None:
+    for r in records:
+        llm_cache_total.labels(provider=r["provider"], result=r["cache"]).inc()
+        if r["cache"] == "hit":
+            continue
+        for direction in ("input", "output"):
+            if r[f"{direction}_tokens"]:
+                llm_tokens_total.labels(provider=r["provider"], model=r["model"], direction=direction).inc(
+                    r[f"{direction}_tokens"])
+        llm_cost_usd_total.labels(provider=r["provider"], model=r["model"]).inc(r["cost_usd"])
+        llm_retries_total.labels(provider=r["provider"]).inc(r["retries"])
+        if r["provider_failed"]:
+            llm_provider_failed_total.labels(provider=r["provider"]).inc()
+        llm_call_seconds.labels(provider=r["provider"]).observe(r["seconds"])
+
+
 def render() -> tuple[bytes, str]:
     """The /metrics body and its content type."""
     return generate_latest(REGISTRY), "text/plain; version=0.0.4; charset=utf-8"

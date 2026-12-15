@@ -1,0 +1,316 @@
+{
+ "id": "k-nm-08",
+ "group": "near_miss",
+ "question": "The documents describe nilutamide. Is it used for Hodgkin lymphoma?",
+ "expected_behaviour": "",
+ "ground_truth": {},
+ "answer": "The available documentation does not contain enough information to answer this question.\n\nNo passages in the knowledge base matched this question. The knowledge base covers a small set of health topics and drug reference documents; try rephrasing, or ask about a topic that is in scope.",
+ "generated": false,
+ "error": "no_results",
+ "refusal_path": "model",
+ "refused_by": "llm",
+ "gate_score": null,
+ "verification_outcome": "not_run",
+ "verification": null,
+ "withheld_draft": "",
+ "factor_coverage": null,
+ "disclaimers": {
+  "required_for_context_tiers": [],
+  "added_by_code": [],
+  "occurrences": {}
+ },
+ "citations": {
+  "cited_block_numbers": [],
+  "is_clean": null
+ },
+ "cited_chunks": [],
+ "context_blocks": [],
+ "retrieval_trace": {
+  "retrieved": [],
+  "sections_included": [],
+  "tier_scores": {},
+  "rejected_tiers": {},
+  "gate_score": null
+ },
+ "latency": {
+  "total_s": 1.27,
+  "stages_ms": {
+   "decomposition_ms": 0.2,
+   "retrieval_ms": 0.0
+  }
+ },
+ "provider": "gemini",
+ "model": "gemini-flash-lite-latest",
+ "index_version": null,
+ "run_at": "2026-12-14T20:50:26",
+ "orchestrator": {
+  "mode": "agentic",
+  "route": "single_fact",
+  "rule": "none of the above",
+  "grades": [
+   {
+    "query": "The documents describe nilutamide. Is it used for Hodgkin lymphoma?",
+    "chunk_id": "clinical_trials/lymphoma_etoposide_in_treating_patients_with_relapsed_non_hodgk_nct00002880::2",
+    "grade": "INCORRECT",
+    "score": -1.771
+   },
+   {
+    "query": "The documents describe nilutamide. Is it used for Hodgkin lymphoma?",
+    "chunk_id": "clinical_reference/hodgkin_lymphoma::36",
+    "grade": "INCORRECT",
+    "score": -2.397
+   },
+   {
+    "query": "The documents describe nilutamide. Is it used for Hodgkin lymphoma?",
+    "chunk_id": "clinical_reference/pdq_lymphoma_indolent_b_cell_lymphoma_treatment::16",
+    "grade": "INCORRECT",
+    "score": -2.596
+   },
+   {
+    "query": "The documents describe nilutamide. Is it used for Hodgkin lymphoma?",
+    "chunk_id": "clinical_trials/lymphoma_lenalidomide_and_rituximab_as_maintenance_therapy_in_t_nct01045928::13",
+    "grade": "INCORRECT",
+    "score": -2.83
+   },
+   {
+    "query": "The documents describe nilutamide. Is it used for Hodgkin lymphoma?",
+    "chunk_id": "clinical_reference/pdq_lymphoma_aggressive_b_cell_lymphoma_treatment::16",
+    "grade": "INCORRECT",
+    "score": -2.98
+   },
+   {
+    "query": "The documents describe nilutamide. Is it used for Hodgkin lymphoma?",
+    "chunk_id": "patient_facing/pdq_lymphoma_child_hodgkin_treatment::11",
+    "grade": "INCORRECT",
+    "score": -3.109
+   },
+   {
+    "query": "The documents describe nilutamide. Is it used for Hodgkin lymphoma?",
+    "chunk_id": "research_literature/lymphoma_primary_gastric_hodgkin_lymphoma_a_case_report_pmc13150683::1",
+    "grade": "INCORRECT",
+    "score": -3.19
+   },
+   {
+    "query": "The documents describe nilutamide. Is it used for Hodgkin lymphoma?",
+    "chunk_id": "patient_facing/pdq_lymphoma_adult_hodgkin_treatment::19",
+    "grade": "INCORRECT",
+    "score": -3.308
+   },
+   {
+    "query": "The documents describe nilutamide. Is it used for Hodgkin lymphoma?",
+    "chunk_id": "patient_facing/hodgkin_lymphoma::20",
+    "grade": "INCORRECT",
+    "score": -3.308
+   },
+   {
+    "query": "The documents describe nilutamide. Is it used for Hodgkin lymphoma?",
+    "chunk_id": "clinical_trials/lymphoma_etoposide_in_treating_patients_with_relapsed_non_hodgk_nct00002880::0",
+    "grade": "INCORRECT",
+    "score": -3.549
+   },
+   {
+    "query": "The documents describe nilutamide. Is it used for Hodgkin lymphoma?",
+    "chunk_id": "clinical_reference/label_nilutamide_nilutamide_tablet_d5740b8f::4",
+    "grade": "INCORRECT",
+    "score": -3.617
+   },
+   {
+    "query": "The documents describe nilutamide. Is it used for Hodgkin lymphoma?",
+    "chunk_id": "patient_facing/pdq_lymphoma_adult_nhl_treatment::8",
+    "grade": "INCORRECT",
+    "score": -4.224
+   },
+   {
+    "query": "The documents describe nilutamide. Is it used for Hodgkin lymphoma?",
+    "chunk_id": "clinical_trials/lymphoma_lenalidomide_and_rituximab_as_maintenance_therapy_in_t_nct01045928::0",
+    "grade": "INCORRECT",
+    "score": -4.384
+   },
+   {
+    "query": "The documents describe nilutamide. Is it used for Hodgkin lymphoma?",
+    "chunk_id": "research_literature/lymphoma_plasmablastic_non_hodgkin_s_lymphoma_a_case_report_a_pmc13700387::0",
+    "grade": "INCORRECT",
+    "score": -4.756
+   },
+   {
+    "query": "The documents describe nilutamide. Is it used for Hodgkin lymphoma?",
+    "chunk_id": "patient_facing/pdq_lymphoma_primary_cns_lymphoma_treatment::18",
+    "grade": "INCORRECT",
+    "score": -4.795
+   },
+   {
+    "query": "The documents describe nilutamide. Is it used for Hodgkin lymphoma?",
+    "chunk_id": "clinical_reference/pdq_lymphoma_child_hodgkin_treatment::28",
+    "grade": "INCORRECT",
+    "score": -5.05
+   },
+   {
+    "query": "The documents describe nilutamide. Is it used for Hodgkin lymphoma?",
+    "chunk_id": "patient_facing/pdq_head_and_neck_adult_hypopharyngeal_treatment::16",
+    "grade": "INCORRECT",
+    "score": -9.102
+   },
+   {
+    "query": "The documents describe nilutamide. Is it used for Hodgkin lymphoma?",
+    "chunk_id": "clinical_reference/pdq_thymus_cancer_child_thymoma_treatment::0",
+    "grade": "INCORRECT",
+    "score": -9.266
+   },
+   {
+    "query": "The documents describe nilutamide. Is it used for Hodgkin lymphoma? Lymphoma nilutamide",
+    "chunk_id": "clinical_reference/label_nilutamide_nilutamide_tablet_d5740b8f::14",
+    "grade": "AMBIGUOUS",
+    "score": -0.523
+   },
+   {
+    "query": "The documents describe nilutamide. Is it used for Hodgkin lymphoma? Lymphoma nilutamide",
+    "chunk_id": "clinical_reference/label_nilutamide_nilutamide_tablet_d5740b8f::1",
+    "grade": "AMBIGUOUS",
+    "score": -0.779
+   },
+   {
+    "query": "The documents describe nilutamide. Is it used for Hodgkin lymphoma? Lymphoma nilutamide",
+    "chunk_id": "clinical_reference/label_nilutamide_nilutamide_tablet_d5740b8f::4",
+    "grade": "AMBIGUOUS",
+    "score": -1.727
+   },
+   {
+    "query": "The documents describe nilutamide. Is it used for Hodgkin lymphoma? Lymphoma nilutamide",
+    "chunk_id": "clinical_reference/label_nilutamide_nilutamide_tablet_d5740b8f::11",
+    "grade": "AMBIGUOUS",
+    "score": -1.802
+   },
+   {
+    "query": "The documents describe nilutamide. Is it used for Hodgkin lymphoma? Lymphoma nilutamide",
+    "chunk_id": "clinical_reference/label_nilutamide_nilutamide_tablet_d5740b8f::19",
+    "grade": "AMBIGUOUS",
+    "score": -2.075
+   },
+   {
+    "query": "The documents describe nilutamide. Is it used for Hodgkin lymphoma? Lymphoma nilutamide",
+    "chunk_id": "clinical_reference/label_nilutamide_nilutamide_tablet_d5740b8f::3",
+    "grade": "AMBIGUOUS",
+    "score": -2.598
+   },
+   {
+    "query": "The documents describe nilutamide. Is it used for Hodgkin lymphoma? Lymphoma nilutamide",
+    "chunk_id": "clinical_reference/label_nilutamide_nilutamide_tablet_d5740b8f::20",
+    "grade": "AMBIGUOUS",
+    "score": -2.75
+   },
+   {
+    "query": "The documents describe nilutamide. Is it used for Hodgkin lymphoma? Lymphoma nilutamide",
+    "chunk_id": "clinical_reference/label_nilutamide_nilutamide_tablet_d5740b8f::6",
+    "grade": "INCORRECT",
+    "score": -3.052
+   },
+   {
+    "query": "The documents describe nilutamide. Is it used for Hodgkin lymphoma? Lymphoma nilutamide",
+    "chunk_id": "clinical_reference/pdq_lymphoma_adult_hodgkin_treatment::59",
+    "grade": "INCORRECT",
+    "score": -3.198
+   },
+   {
+    "query": "The documents describe nilutamide. Is it used for Hodgkin lymphoma? Lymphoma nilutamide",
+    "chunk_id": "clinical_reference/hodgkin_lymphoma::61",
+    "grade": "INCORRECT",
+    "score": -3.198
+   },
+   {
+    "query": "The documents describe nilutamide. Is it used for Hodgkin lymphoma? Lymphoma nilutamide",
+    "chunk_id": "clinical_reference/hodgkin_lymphoma::36",
+    "grade": "INCORRECT",
+    "score": -3.263
+   },
+   {
+    "query": "The documents describe nilutamide. Is it used for Hodgkin lymphoma? Lymphoma nilutamide",
+    "chunk_id": "clinical_trials/lymphoma_lenalidomide_and_rituximab_as_maintenance_therapy_in_t_nct01045928::13",
+    "grade": "INCORRECT",
+    "score": -3.371
+   },
+   {
+    "query": "The documents describe nilutamide. Is it used for Hodgkin lymphoma? Lymphoma nilutamide",
+    "chunk_id": "clinical_trials/lymphoma_lenalidomide_and_rituximab_as_maintenance_therapy_in_t_nct01045928::8",
+    "grade": "INCORRECT",
+    "score": -3.946
+   },
+   {
+    "query": "The documents describe nilutamide. Is it used for Hodgkin lymphoma? Lymphoma nilutamide",
+    "chunk_id": "patient_facing/pdq_lymphoma_adult_hodgkin_treatment::19",
+    "grade": "INCORRECT",
+    "score": -4.015
+   },
+   {
+    "query": "The documents describe nilutamide. Is it used for Hodgkin lymphoma? Lymphoma nilutamide",
+    "chunk_id": "patient_facing/hodgkin_lymphoma::20",
+    "grade": "INCORRECT",
+    "score": -4.015
+   },
+   {
+    "query": "The documents describe nilutamide. Is it used for Hodgkin lymphoma? Lymphoma nilutamide",
+    "chunk_id": "clinical_reference/label_nilutamide_nilutamide_tablet_d5740b8f::5",
+    "grade": "INCORRECT",
+    "score": -4.342
+   },
+   {
+    "query": "The documents describe nilutamide. Is it used for Hodgkin lymphoma? Lymphoma nilutamide",
+    "chunk_id": "patient_facing/pdq_lymphoma_primary_cns_lymphoma_treatment::18",
+    "grade": "INCORRECT",
+    "score": -5.188
+   },
+   {
+    "query": "The documents describe nilutamide. Is it used for Hodgkin lymphoma? Lymphoma nilutamide",
+    "chunk_id": "clinical_reference/pdq_lymphoma_child_hodgkin_treatment::28",
+    "grade": "INCORRECT",
+    "score": -5.464
+   }
+  ],
+  "rewrites": [
+   {
+    "from": "The documents describe nilutamide. Is it used for Hodgkin lymphoma?",
+    "to": "The documents describe nilutamide. Is it used for Hodgkin lymphoma? Lymphoma nilutamide"
+   }
+  ],
+  "steps": [
+   {
+    "action": "search",
+    "args": {
+     "tier": "all",
+     "query": "The documents describe nilutamide. Is it used for Hodgkin lymphoma?"
+    },
+    "reason": "first search",
+    "observation": "18 chunks: 0 CORRECT, 0 AMBIGUOUS, 18 INCORRECT"
+   },
+   {
+    "action": "search",
+    "args": {
+     "tier": "all",
+     "query": "The documents describe nilutamide. Is it used for Hodgkin lymphoma? Lymphoma nilutamide"
+    },
+    "reason": "no chunk graded CORRECT",
+    "observation": "18 chunks: 0 CORRECT, 7 AMBIGUOUS, 11 INCORRECT"
+   },
+   {
+    "action": "finish",
+    "args": {
+     "verdict": "refuse"
+    },
+    "reason": "no CORRECT evidence after the searches",
+    "observation": "refuse"
+   },
+   {
+    "action": "verify",
+    "args": {},
+    "reason": "the pipeline's own verifier, inside finish",
+    "observation": "not_run"
+   }
+  ],
+  "reflection": [],
+  "llm_calls": 0,
+  "llm_calls_from_cache": 0,
+  "refused_before_model": true
+ },
+ "llm_calls": 0,
+ "llm_calls_from_cache": 0,
+ "latency_s": 1.27
+}

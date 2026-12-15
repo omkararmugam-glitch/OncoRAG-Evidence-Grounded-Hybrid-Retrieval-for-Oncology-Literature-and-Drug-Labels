@@ -238,6 +238,20 @@ def test_citations_match(results, kind, question):
 @pytest.mark.parametrize("kind,question", PARITY_QUESTIONS, ids=_ids())
 def test_disclaimers_match_and_are_present_in_the_text(results, kind, question):
     api, pipeline_answer = results[question]
+    if pipeline_answer.verification_outcome == "withheld":
+        # A withheld answer (generated=False) returns the code-written notice and none of the model's text. The pipeline
+        # still holds `disclaimers_added` from the DISCARDED draft; it describes text the reader never sees, so it is stale
+        # and the API correctly reports no model compliance to measure. Comparing it with the API (below, for answers that
+        # were shown) failed whenever Gemini's draft was withheld, which is why this test flickered between runs.
+        from src.answer_verifier import WITHHELD_NOTICE
+
+        assert pipeline_answer.generated is False
+        assert WITHHELD_NOTICE in api["answer_markdown"]
+        draft = (pipeline_answer.withheld_answer or "").strip()
+        assert draft and draft not in api["answer_markdown"]
+        assert api["disclaimers"]["added_by_code"] == []
+        assert api["disclaimers"]["required"] == [] and api["disclaimers"]["model_complied"] is True
+        return
     assert api["disclaimers"]["added_by_code"] == list(
         pipeline_answer.disclaimers_added or []
     )

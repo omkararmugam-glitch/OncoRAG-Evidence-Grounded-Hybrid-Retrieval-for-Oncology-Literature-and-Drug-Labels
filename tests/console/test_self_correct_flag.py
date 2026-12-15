@@ -86,3 +86,23 @@ def test_answer_resets_the_switch_even_when_it_raises(monkeypatch):
     except RuntimeError:
         pass
     assert pl.self_correction_active() is False
+
+
+def test_mode_defaults_to_classic_and_rejects_unknown_values(client):
+    from service.services.pipeline import MANAGER
+
+    plain = client.post("/api/v1/query", json={"question": "What does the label state about dosing?"}).json()
+    assert plain["rag_mode"] == "classic" and plain["mode_trace"] is None
+    assert MANAGER.state.pipeline.self_correct_flags[-1] is None
+    assert client.post("/api/v1/query", json={"question": "What is a tumor?", "mode": "reflective"}).status_code == 422
+    assert client.post("/api/v1/query", json={"question": "What is a tumor?", "mode": "full", "self_correct": True}).status_code == 422
+
+
+def test_a_non_classic_mode_is_run_by_the_orchestrator_and_returns_its_trace(client, monkeypatch):
+    from conftest import make_fake_answer
+
+    from rag import orchestrator
+
+    monkeypatch.setattr(orchestrator, "run", lambda pipeline, question, mode: (make_fake_answer(question), {"mode": mode, "steps": []}))
+    body = client.post("/api/v1/query", json={"question": "What does the label state?", "mode": "agentic"}).json()
+    assert body["rag_mode"] == "agentic" and body["mode_trace"] == {"mode": "agentic", "steps": []}

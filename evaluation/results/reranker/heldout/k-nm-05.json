@@ -1,0 +1,274 @@
+{
+ "id": "k-nm-05",
+ "group": "near_miss",
+ "question": "The documents describe flutamide. Is it used for chronic lymphocytic leukemia?",
+ "expected_behaviour": "",
+ "ground_truth": {},
+ "answer": "The available documentation does not contain enough information to answer this question.\nThe retrieved sources cover chronic lymphocytic leukemia treatments, patient overviews, and clinical trial registry records [1][2][3][4][5][6].\n\n## Sources\n**NCI patient summary (PDQ, or NCI cancer.gov pages where PDQ has none)**\n- [2] Chronic Lymphocytic Leukemia Treatment (PDQ®) - Patient Version - Treatment Option Overview\n\n**NCI PDQ health professional summary**\n- [1] Chronic Lymphocytic Leukemia Treatment (PDQ®) - Health Professional Version - Treatment of Recurrent or Refractory Chronic Lymphocytic Leukemia\n- [5] Chronic Lymphocytic Leukemia Treatment (PDQ®) - Health Professional Version - Key References for Chronic Lymphocytic Leukemia Treatment\n- [6] Chronic Lymphocytic Leukemia Treatment (PDQ®) - Health Professional Version - Treatment of Recurrent or Refractory Chronic Lymphocytic Leukemia\n\n**ClinicalTrials.gov study registry record**\n- [3] Lenalidomide (Revlimid) in Chronic Lymphocytic Leukemia (CLL) (NCT00267059) - Conditions\n- [4] Tafasitamab With Acalabrutinib and Venetoclax for the Treatment of Chronic Lymphocytic Leukemia/Small Lymphocytic Lymphoma (NCT07582159) - Conditions\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\nThese are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.\n",
+ "generated": true,
+ "error": null,
+ "refusal_path": "model",
+ "refused_by": "llm",
+ "gate_score": null,
+ "verification_outcome": "passed",
+ "verification": {
+  "sentences": 12,
+  "cited_sentences": 7,
+  "findings": 0,
+  "blocking": 0,
+  "unsupported_sentences": 0,
+  "by_check": {},
+  "example_sentences": 0,
+  "example_findings": 0,
+  "off_topic_sources": 0,
+  "support_min": 0.5384615384615384,
+  "support_mean": 0.5384615384615384
+ },
+ "withheld_draft": "",
+ "factor_coverage": {
+  "named": [],
+  "covered": [],
+  "missing": [],
+  "recovered": [],
+  "still_missing": [],
+  "retrievals": 0,
+  "fired": false,
+  "note": ""
+ },
+ "disclaimers": {
+  "required_for_context_tiers": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial."
+  ],
+  "added_by_code": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial."
+  ],
+  "occurrences": {
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1,
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.": 1
+  }
+ },
+ "citations": {
+  "cited_block_numbers": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "is_clean": true
+ },
+ "cited_chunks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_reference/pdq_leukemia_cll_treatment::55",
+   "title": "Chronic Lymphocytic Leukemia Treatment (PDQ®) - Health Professional Version",
+   "section": "Treatment of Recurrent or Refractory Chronic Lymphocytic Leukemia > Treatment Options for Recurrent or Refractory Chronic Lymphocytic Leukemia (CLL)",
+   "source_tier": "clinical_reference",
+   "text": "The same regimens considered for first-line therapy for patients with CLL can be readministered in a sequential fashion. These regimens are described in more detail under first-line therapy. For more information, see the Treatment of Symptomatic or Progressive CLL section.\n\n- Bruton tyrosine kinase (BTK) inhibitors (acalabrutinib, zanubrutinib, or ibrutinib).\n- Venetoclax with initial use of obinutuzumab or rituximab.\n- Bendamustine and rituximab (BR).\n- Fludarabine, cyclophosphamide, and rituximab (FCR).\n- BTK inhibitor (ibrutinib or acalabrutinib) plus venetoclax.\n- R-CHOP (rituximab, cyclophosphamide, doxorubicin, vincristine, and prednisone) (only if Richter syndrome with histological progression is suspected clinically).\n\nIn the relapsed setting, venetoclax showed similar efficacy and safety even after previous therapy with ibrutinib or idelalisib (the phosphatidylinositol 3-kinase [PI3K] delta inhibitor).\n\nSimilarly, in a trial reported in abstract form, ibrutinib and acalabrutinib showed similar efficacy and safety after previous therapy with venetoclax. Sequencing these novel agents showed efficacy in the relapsed/refractory setting.\n\n**Noncovalent BTK inhibitors.**\n\nUnlike other BTK inhibitors (ibrutinib, acalabrutinib, and zanubrutinib), pirtobrutinib binds to BTK in a noncovalent manner."
+  },
+  {
+   "number": 2,
+   "chunk_id": "patient_facing/pdq_leukemia_cll_treatment::13",
+   "title": "Chronic Lymphocytic Leukemia Treatment (PDQ®) - Patient Version",
+   "section": "Treatment Option Overview > The following types of treatment are used:",
+   "source_tier": "patient_facing",
+   "text": "- Tyrosine kinase inhibitor (TKI) therapy: This treatment blocks the enzyme, tyrosine kinase, that causes stem cells to develop into more white blood cells than the body needs. Ibrutinib, acalabrutinib, zanubrutinib, and duvelisib are TKIs used to treat symptomatic or progressive, recurrent, or refractory CLL.\n- BCL2 inhibitor therapy: This treatment blocks a protein called BCL2, which is found on some leukemia cells. This may kill leukemia cells and make them more sensitive to other anticancer drugs. Venetoclax is a type of BCL2 therapy used to treat symptomatic or progressive, recurrent, or refractory CLL.\n- ...\n\n**Chemotherapy.**\n\nChemotherapy is a cancer treatment that uses drugs to stop the growth of cancer cells, either by killing the cells or by stopping them from dividing. When chemotherapy is taken by mouth or injected into a vein or muscle, the drugs enter the bloodstream and can reach cancer cells throughout the body (systemic chemotherapy). Combination chemotherapy is treatment using more than one anticancer drug.\n\nFor more information, see Drugs Approved for Chronic Lymphocytic Leukemia.\n\n**Radiation therapy.**"
+  },
+  {
+   "number": 3,
+   "chunk_id": "clinical_trials/leukemia_lenalidomide_revlimid_in_chronic_lymphocytic_leukemia_nct00267059::1",
+   "title": "Lenalidomide (Revlimid) in Chronic Lymphocytic Leukemia (CLL) (NCT00267059)",
+   "section": "Conditions",
+   "source_tier": "clinical_trials",
+   "text": "The record lists these conditions: Chronic Lymphocytic Leukemia; Leukemia. Registry keywords: Chronic Lymphocytic Leukemia; Lenalidomide; Revlimid; CLL."
+  },
+  {
+   "number": 4,
+   "chunk_id": "clinical_trials/leukemia_tafasitamab_with_acalabrutinib_and_venetoclax_for_the_nct07582159::1",
+   "title": "Tafasitamab With Acalabrutinib and Venetoclax for the Treatment of Chronic Lymphocytic Leukemia/Small Lymphocytic Lymphoma (NCT07582159)",
+   "section": "Conditions",
+   "source_tier": "clinical_trials",
+   "text": "The record lists these conditions: Chronic Lymphocytic Leukemia; Chronic Lymphocytic Leukemia/Small Lymphocytic Lymphoma; Small Lymphocytic Lymphoma."
+  },
+  {
+   "number": 5,
+   "chunk_id": "clinical_reference/pdq_leukemia_cll_treatment::67",
+   "title": "Chronic Lymphocytic Leukemia Treatment (PDQ®) - Health Professional Version",
+   "section": "Key References for Chronic Lymphocytic Leukemia Treatment",
+   "source_tier": "clinical_reference",
+   "text": "- Seymour JF, Kipps TJ, Eichhorst BF, et al.: Four-year analysis of Murano study confirms sustained benefit of time-limited venetoclax-rituximab (VenR) in relapsed/refractory (R/R) chronic lymphocytic leukemia (CLL). [Abstract] Blood 134 (Suppl 1): A-355, 2019.Cited in:\n  - Treatment of Symptomatic or Progressive Chronic Lymphocytic Leukemia\n- Seymour JF, Kipps TJ, Eichhorst B, et al.: Venetoclax-Rituximab in Relapsed or Refractory Chronic Lymphocytic Leukemia. N Engl J Med 378 (12): 1107-1120, 2018. [PUBMED Abstract] Cited in:\n  - Treatment of Symptomatic or Progressive Chronic Lymphocytic Leukemia\n- Shanafelt TD, Wang XV, Kay NE, et al.: Ibrutinib-Rituximab or Chemoimmunotherapy for Chronic Lymphocytic Leukemia. N Engl J Med 381 (5): 432-443, 2019. [PUBMED Abstract]Cited in:\n  - Treatment of Symptomatic or Progressive Chronic Lymphocytic Leukemia\n- Shanafelt TD, Wang V, Kay NE, et al.: Ibrutinib and rituximab provides superior clinical outcome compared to FCR in younger patients with chronic lymphocytic leukemia (CLL): extended follow-up from the E1912 trial. [Abstract] Blood 134 (Suppl 1): A-33, 2019.Cited in:\n  - Treatment of Symptomatic or Progressive Chronic Lymphocytic Leukemia\n- Al-Sawaf O, Zhang C, Tandon M, et al.: Venetoclax plus obinutuzumab versus chlorambucil plus obinutuzumab for previously untreated chronic lymphocytic leukaemia (CLL14): follow-up results from a multicentre, open-label, randomised, phase 3 trial. Lancet Oncology 21 (9): 1188-1200, 2020. [PUBMED Abstract]Cited in:\n  - Treatment of Symptomatic or Progressive Chronic Lymphocytic Leukemia"
+  },
+  {
+   "number": 6,
+   "chunk_id": "clinical_reference/pdq_leukemia_cll_treatment::61",
+   "title": "Chronic Lymphocytic Leukemia Treatment (PDQ®) - Health Professional Version",
+   "section": "Treatment of Recurrent or Refractory Chronic Lymphocytic Leukemia > Treatment Options for Recurrent or Refractory Chronic Lymphocytic Leukemia (CLL)",
+   "source_tier": "clinical_reference",
+   "text": "Lenalidomide is an oral immunomodulatory agent with response rates of more than 50%, with or without rituximab, for patients with previously treated and untreated disease.(Level of evidence C3) Prolonged, lower-dose approaches and attention to prevention of tumor lysis syndrome are suggested with this agent. Combination therapy and long-term toxicities from using lenalidomide (such as increased myelodysplasia, as seen in myeloma patients) remain undefined for patients with CLL.\n\n**Bone marrow or peripheral blood stem cell transplant.**\n\nIn a prospective randomized trial, 241 previously untreated patients younger than 66 years with advanced-stage disease received induction therapy with a CHOP (cyclophosphamide, doxorubicin, vincristine, and prednisone)-based regimen followed by fludarabine. Complete responders (105 patients) were randomly assigned to undergo autologous stem cell transplant (SCT) or observation, while the other 136 patients were randomly assigned to receive dexamethasone, high-dose cytarabine, and cisplatin reinduction followed by either autologous SCT or fludarabine plus cyclophosphamide (FC). Although the 3-year event-free survival (EFS) favored autologous SCT in complete responders, there was no difference in OS in any of the randomized comparisons.(Level of evidence B1) Autologous bone marrow/stem cell transplant is rarely employed for patients with relapsed CLL."
+  }
+ ],
+ "context_blocks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_reference/pdq_leukemia_cll_treatment::55",
+   "title": "Chronic Lymphocytic Leukemia Treatment (PDQ®) - Health Professional Version",
+   "section": "Treatment of Recurrent or Refractory Chronic Lymphocytic Leukemia > Treatment Options for Recurrent or Refractory Chronic Lymphocytic Leukemia (CLL)",
+   "source_tier": "clinical_reference",
+   "text": "The same regimens considered for first-line therapy for patients with CLL can be readministered in a sequential fashion. These regimens are described in more detail under first-line therapy. For more information, see the Treatment of Symptomatic or Progressive CLL section.\n\n- Bruton tyrosine kinase (BTK) inhibitors (acalabrutinib, zanubrutinib, or ibrutinib).\n- Venetoclax with initial use of obinutuzumab or rituximab.\n- Bendamustine and rituximab (BR).\n- Fludarabine, cyclophosphamide, and rituximab (FCR).\n- BTK inhibitor (ibrutinib or acalabrutinib) plus venetoclax.\n- R-CHOP (rituximab, cyclophosphamide, doxorubicin, vincristine, and prednisone) (only if Richter syndrome with histological progression is suspected clinically).\n\nIn the relapsed setting, venetoclax showed similar efficacy and safety even after previous therapy with ibrutinib or idelalisib (the phosphatidylinositol 3-kinase [PI3K] delta inhibitor).\n\nSimilarly, in a trial reported in abstract form, ibrutinib and acalabrutinib showed similar efficacy and safety after previous therapy with venetoclax. Sequencing these novel agents showed efficacy in the relapsed/refractory setting.\n\n**Noncovalent BTK inhibitors.**\n\nUnlike other BTK inhibitors (ibrutinib, acalabrutinib, and zanubrutinib), pirtobrutinib binds to BTK in a noncovalent manner."
+  },
+  {
+   "number": 2,
+   "chunk_id": "patient_facing/pdq_leukemia_cll_treatment::13",
+   "title": "Chronic Lymphocytic Leukemia Treatment (PDQ®) - Patient Version",
+   "section": "Treatment Option Overview > The following types of treatment are used:",
+   "source_tier": "patient_facing",
+   "text": "- Tyrosine kinase inhibitor (TKI) therapy: This treatment blocks the enzyme, tyrosine kinase, that causes stem cells to develop into more white blood cells than the body needs. Ibrutinib, acalabrutinib, zanubrutinib, and duvelisib are TKIs used to treat symptomatic or progressive, recurrent, or refractory CLL.\n- BCL2 inhibitor therapy: This treatment blocks a protein called BCL2, which is found on some leukemia cells. This may kill leukemia cells and make them more sensitive to other anticancer drugs. Venetoclax is a type of BCL2 therapy used to treat symptomatic or progressive, recurrent, or refractory CLL.\n- ...\n\n**Chemotherapy.**\n\nChemotherapy is a cancer treatment that uses drugs to stop the growth of cancer cells, either by killing the cells or by stopping them from dividing. When chemotherapy is taken by mouth or injected into a vein or muscle, the drugs enter the bloodstream and can reach cancer cells throughout the body (systemic chemotherapy). Combination chemotherapy is treatment using more than one anticancer drug.\n\nFor more information, see Drugs Approved for Chronic Lymphocytic Leukemia.\n\n**Radiation therapy.**"
+  },
+  {
+   "number": 3,
+   "chunk_id": "clinical_trials/leukemia_lenalidomide_revlimid_in_chronic_lymphocytic_leukemia_nct00267059::1",
+   "title": "Lenalidomide (Revlimid) in Chronic Lymphocytic Leukemia (CLL) (NCT00267059)",
+   "section": "Conditions",
+   "source_tier": "clinical_trials",
+   "text": "The record lists these conditions: Chronic Lymphocytic Leukemia; Leukemia. Registry keywords: Chronic Lymphocytic Leukemia; Lenalidomide; Revlimid; CLL."
+  },
+  {
+   "number": 4,
+   "chunk_id": "clinical_trials/leukemia_tafasitamab_with_acalabrutinib_and_venetoclax_for_the_nct07582159::1",
+   "title": "Tafasitamab With Acalabrutinib and Venetoclax for the Treatment of Chronic Lymphocytic Leukemia/Small Lymphocytic Lymphoma (NCT07582159)",
+   "section": "Conditions",
+   "source_tier": "clinical_trials",
+   "text": "The record lists these conditions: Chronic Lymphocytic Leukemia; Chronic Lymphocytic Leukemia/Small Lymphocytic Lymphoma; Small Lymphocytic Lymphoma."
+  },
+  {
+   "number": 5,
+   "chunk_id": "clinical_reference/pdq_leukemia_cll_treatment::67",
+   "title": "Chronic Lymphocytic Leukemia Treatment (PDQ®) - Health Professional Version",
+   "section": "Key References for Chronic Lymphocytic Leukemia Treatment",
+   "source_tier": "clinical_reference",
+   "text": "- Seymour JF, Kipps TJ, Eichhorst BF, et al.: Four-year analysis of Murano study confirms sustained benefit of time-limited venetoclax-rituximab (VenR) in relapsed/refractory (R/R) chronic lymphocytic leukemia (CLL). [Abstract] Blood 134 (Suppl 1): A-355, 2019.Cited in:\n  - Treatment of Symptomatic or Progressive Chronic Lymphocytic Leukemia\n- Seymour JF, Kipps TJ, Eichhorst B, et al.: Venetoclax-Rituximab in Relapsed or Refractory Chronic Lymphocytic Leukemia. N Engl J Med 378 (12): 1107-1120, 2018. [PUBMED Abstract] Cited in:\n  - Treatment of Symptomatic or Progressive Chronic Lymphocytic Leukemia\n- Shanafelt TD, Wang XV, Kay NE, et al.: Ibrutinib-Rituximab or Chemoimmunotherapy for Chronic Lymphocytic Leukemia. N Engl J Med 381 (5): 432-443, 2019. [PUBMED Abstract]Cited in:\n  - Treatment of Symptomatic or Progressive Chronic Lymphocytic Leukemia\n- Shanafelt TD, Wang V, Kay NE, et al.: Ibrutinib and rituximab provides superior clinical outcome compared to FCR in younger patients with chronic lymphocytic leukemia (CLL): extended follow-up from the E1912 trial. [Abstract] Blood 134 (Suppl 1): A-33, 2019.Cited in:\n  - Treatment of Symptomatic or Progressive Chronic Lymphocytic Leukemia\n- Al-Sawaf O, Zhang C, Tandon M, et al.: Venetoclax plus obinutuzumab versus chlorambucil plus obinutuzumab for previously untreated chronic lymphocytic leukaemia (CLL14): follow-up results from a multicentre, open-label, randomised, phase 3 trial. Lancet Oncology 21 (9): 1188-1200, 2020. [PUBMED Abstract]Cited in:\n  - Treatment of Symptomatic or Progressive Chronic Lymphocytic Leukemia"
+  },
+  {
+   "number": 6,
+   "chunk_id": "clinical_reference/pdq_leukemia_cll_treatment::61",
+   "title": "Chronic Lymphocytic Leukemia Treatment (PDQ®) - Health Professional Version",
+   "section": "Treatment of Recurrent or Refractory Chronic Lymphocytic Leukemia > Treatment Options for Recurrent or Refractory Chronic Lymphocytic Leukemia (CLL)",
+   "source_tier": "clinical_reference",
+   "text": "Lenalidomide is an oral immunomodulatory agent with response rates of more than 50%, with or without rituximab, for patients with previously treated and untreated disease.(Level of evidence C3) Prolonged, lower-dose approaches and attention to prevention of tumor lysis syndrome are suggested with this agent. Combination therapy and long-term toxicities from using lenalidomide (such as increased myelodysplasia, as seen in myeloma patients) remain undefined for patients with CLL.\n\n**Bone marrow or peripheral blood stem cell transplant.**\n\nIn a prospective randomized trial, 241 previously untreated patients younger than 66 years with advanced-stage disease received induction therapy with a CHOP (cyclophosphamide, doxorubicin, vincristine, and prednisone)-based regimen followed by fludarabine. Complete responders (105 patients) were randomly assigned to undergo autologous stem cell transplant (SCT) or observation, while the other 136 patients were randomly assigned to receive dexamethasone, high-dose cytarabine, and cisplatin reinduction followed by either autologous SCT or fludarabine plus cyclophosphamide (FC). Although the 3-year event-free survival (EFS) favored autologous SCT in complete responders, there was no difference in OS in any of the randomized comparisons.(Level of evidence B1) Autologous bone marrow/stem cell transplant is rarely employed for patients with relapsed CLL."
+  }
+ ],
+ "retrieval_trace": {
+  "retrieved": [
+   {
+    "rank": 1,
+    "chunk_id": "clinical_reference/pdq_leukemia_cll_treatment::55",
+    "source_tier": "clinical_reference",
+    "title": "Chronic Lymphocytic Leukemia Treatment (PDQ®) - Health Professional Version",
+    "section": "Treatment of Recurrent or Refractory Chronic Lymphocytic Leukemia > Treatment Options for Recurrent or Refractory Chronic Lymphocytic Leukemia (CLL)",
+    "method": "hybrid+rerank",
+    "score": 2.2563538551330566,
+    "rerank_score": 2.2563538551330566
+   },
+   {
+    "rank": 2,
+    "chunk_id": "clinical_reference/pdq_leukemia_cll_treatment::61",
+    "source_tier": "clinical_reference",
+    "title": "Chronic Lymphocytic Leukemia Treatment (PDQ®) - Health Professional Version",
+    "section": "Treatment of Recurrent or Refractory Chronic Lymphocytic Leukemia > Treatment Options for Recurrent or Refractory Chronic Lymphocytic Leukemia (CLL)",
+    "method": "hybrid+rerank",
+    "score": 1.4122107028961182,
+    "rerank_score": 1.4122107028961182
+   },
+   {
+    "rank": 3,
+    "chunk_id": "patient_facing/pdq_leukemia_cll_treatment::13",
+    "source_tier": "patient_facing",
+    "title": "Chronic Lymphocytic Leukemia Treatment (PDQ®) - Patient Version",
+    "section": "Treatment Option Overview > The following types of treatment are used:",
+    "method": "hybrid+rerank",
+    "score": 1.3811893463134766,
+    "rerank_score": 1.3811893463134766
+   },
+   {
+    "rank": 4,
+    "chunk_id": "clinical_reference/pdq_leukemia_cll_treatment::67",
+    "source_tier": "clinical_reference",
+    "title": "Chronic Lymphocytic Leukemia Treatment (PDQ®) - Health Professional Version",
+    "section": "Key References for Chronic Lymphocytic Leukemia Treatment",
+    "method": "hybrid+rerank",
+    "score": 1.0772144794464111,
+    "rerank_score": 1.0772144794464111
+   },
+   {
+    "rank": 5,
+    "chunk_id": "clinical_trials/leukemia_lenalidomide_revlimid_in_chronic_lymphocytic_leukemia_nct00267059::1",
+    "source_tier": "clinical_trials",
+    "title": "Lenalidomide (Revlimid) in Chronic Lymphocytic Leukemia (CLL) (NCT00267059)",
+    "section": "Conditions",
+    "method": "hybrid+rerank",
+    "score": 0.5063431859016418,
+    "rerank_score": 0.5063431859016418
+   },
+   {
+    "rank": 6,
+    "chunk_id": "clinical_trials/leukemia_tafasitamab_with_acalabrutinib_and_venetoclax_for_the_nct07582159::1",
+    "source_tier": "clinical_trials",
+    "title": "Tafasitamab With Acalabrutinib and Venetoclax for the Treatment of Chronic Lymphocytic Leukemia/Small Lymphocytic Lymphoma (NCT07582159)",
+    "section": "Conditions",
+    "method": "hybrid+rerank",
+    "score": 0.40645647048950195,
+    "rerank_score": 0.40645647048950195
+   },
+   {
+    "rank": 7,
+    "chunk_id": "patient_facing/pdq_leukemia_cll_treatment::5",
+    "source_tier": "patient_facing",
+    "title": "Chronic Lymphocytic Leukemia Treatment (PDQ®) - Patient Version",
+    "section": "Stage Information for Chronic Lymphocytic Leukemia > After chronic lymphocytic leukemia (CLL) has been diagnosed, tests are done to find out whether the cancer has spread.",
+    "method": "hybrid+rerank",
+    "score": -1.05808424949646,
+    "rerank_score": -1.05808424949646
+   },
+   {
+    "rank": 8,
+    "chunk_id": "clinical_trials/leukemia_revlimid_as_consolidation_treatment_chronic_lymphocyti_nct01600053::1",
+    "source_tier": "clinical_trials",
+    "title": "Revlimid® as Consolidation Treatment Chronic Lymphocytic Leukemia (NCT01600053)",
+    "section": "Conditions",
+    "method": "hybrid+rerank",
+    "score": -1.5958844423294067,
+    "rerank_score": -1.5958844423294067
+   }
+  ],
+  "sections_included": [
+   "patient_facing",
+   "clinical_reference",
+   "clinical_trials"
+  ],
+  "tier_scores": {
+   "clinical_reference": 2.2563538551330566,
+   "patient_facing": 1.3811893463134766,
+   "clinical_trials": 0.5063431859016418
+  },
+  "rejected_tiers": {},
+  "gate_score": null
+ },
+ "latency": {
+  "total_s": 13.46,
+  "stages_ms": {
+   "decomposition_ms": 0.4,
+   "retrieval_ms": 1412.1,
+   "generation_ms": 12042.9,
+   "verification_ms": 4.1
+  }
+ },
+ "provider": "gemini",
+ "model": "gemini-flash-lite-latest",
+ "index_version": null,
+ "run_at": "2026-12-15T23:30:48",
+ "llm_calls": 1,
+ "llm_calls_from_cache": 0
+}

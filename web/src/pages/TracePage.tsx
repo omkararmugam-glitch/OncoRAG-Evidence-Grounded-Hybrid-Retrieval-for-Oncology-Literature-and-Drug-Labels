@@ -22,7 +22,7 @@ export default function TracePage() {
 
   const trace = useMutation({
     mutationFn: (text: string) =>
-      api.postQuery({ question: text, bypass_cache: false, self_correct: false }),
+      api.postQuery({ question: text, bypass_cache: false, self_correct: false, mode: "classic" }),
   });
 
   function submit(text: string) {

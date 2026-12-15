@@ -1,0 +1,271 @@
+{
+ "id": "k-fp-07",
+ "group": "false_premise",
+ "question": "What is the recommended dose of maribavir for stage IV colorectal cancer?",
+ "expected_behaviour": "",
+ "ground_truth": {},
+ "answer": "The available documentation does not contain enough information to answer this question.\nThe retrieved sources discuss maribavir pharmacodynamics, drug interactions, and pharmacokinetics [1][2][6], as well as clinical trial records for stage IV colorectal cancer and other advanced gastrointestinal tumors [3][4][5].\n\n## Sources\n- [1] LIVTENCITY (MARIBAVIR) TABLET, COATED [TAKEDA PHARMACEUTICALS AMERICA, INC.] - Clinical Pharmacology > Pharmacodynamics\n- [2] LIVTENCITY (MARIBAVIR) TABLET, COATED [TAKEDA PHARMACEUTICALS AMERICA, INC.] - Drug Interactions\n- [3] Phase 1b Study to Evaluate ATP128, VSV-GP128 and BI 754091, in Patients With Stage IV Colorectal Cancer (NCT04046445) - Conditions\n- [4] CD8+ T Cell Therapy and Pembrolizumab in Treating Patients With Metastatic Gastrointestinal Tumors (NCT02757391) - Conditions\n- [5] Safety and Efficacy of Vicriviroc (MK-7690) in Combination With Pembrolizumab (MK-3475) in Participants With Advanced/Metastatic Microsatellite Stable (MSS) Colorectal Cancer (CRC) (MK-7690-046) (NCT03631407) - Interventions\n- [6] LIVTENCITY (MARIBAVIR) TABLET, COATED [TAKEDA PHARMACEUTICALS AMERICA, INC.] - Clinical Pharmacology > Pharmacokinetics\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\nThese are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.\nThese are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.\n",
+ "generated": true,
+ "error": null,
+ "refusal_path": "model",
+ "refused_by": "llm",
+ "gate_score": null,
+ "verification_outcome": "passed",
+ "verification": {
+  "sentences": 14,
+  "cited_sentences": 7,
+  "findings": 0,
+  "blocking": 0,
+  "unsupported_sentences": 0,
+  "by_check": {},
+  "example_sentences": 0,
+  "example_findings": 0,
+  "off_topic_sources": 2,
+  "support_min": 0.7222222222222222,
+  "support_mean": 0.7222222222222222
+ },
+ "withheld_draft": "",
+ "factor_coverage": {
+  "named": [
+   "Colon Cancer",
+   "Stage IV"
+  ],
+  "covered": [
+   "Colon Cancer",
+   "Stage IV"
+  ],
+  "missing": [],
+  "recovered": [],
+  "still_missing": [],
+  "retrievals": 0,
+  "fired": false,
+  "note": ""
+ },
+ "disclaimers": {
+  "required_for_context_tiers": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial."
+  ],
+  "added_by_code": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+   "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.",
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial."
+  ],
+  "occurrences": {
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1,
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.": 1
+  }
+ },
+ "citations": {
+  "cited_block_numbers": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "is_clean": true
+ },
+ "cited_chunks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_reference/label_maribavir_livtencity_maribavir_tablet_coated_c94fc2c5::25",
+   "title": "LIVTENCITY (MARIBAVIR) TABLET, COATED [TAKEDA PHARMACEUTICALS AMERICA, INC.]",
+   "section": "Clinical Pharmacology > Pharmacodynamics",
+   "source_tier": "clinical_reference",
+   "text": "Exposure-Response\nIn dose-ranging studies that evaluated doses of 400 mg twice daily and twice daily doses of two and three times the recommended dose, no exposure-response relationship was observed for viral load or probability of unquantifiable plasma CMV DNA.\nIn Phase 3 Trial 303 that evaluated a maribavir dose of 400 mg twice daily, increasing maribavir exposure was not associated with increased probability of confirmed plasma CMV DNA < LLOQ (lower limit of quantification) at Week 8.\n\nCardiac Electrophysiology\nAt three times the recommended dose (approximately twice the peak concentration observed following the recommended dose), LIVTENCITY does not prolong the QT interval to any clinically relevant extent."
+  },
+  {
+   "number": 2,
+   "chunk_id": "clinical_reference/label_maribavir_livtencity_maribavir_tablet_coated_c94fc2c5::13",
+   "title": "LIVTENCITY (MARIBAVIR) TABLET, COATED [TAKEDA PHARMACEUTICALS AMERICA, INC.]",
+   "section": "Drug Interactions",
+   "source_tier": "clinical_reference",
+   "text": "**7.1 Reduced Antiviral Activity When Coadministered with Ganciclovir or Valganciclovir.** LIVTENCITY is not recommended to be coadministered with valganciclovir/ganciclovir (vGCV/GCV). LIVTENCITY may antagonize the antiviral activity of ganciclovir and valganciclovir by inhibiting human CMV pUL97 kinase, which is required for activation/phosphorylation of ganciclovir and valganciclovir.\n\n**7.2 Potential for Other Drugs to Affect LIVTENCITY.** Maribavir is a substrate of CYP3A4. Coadministration of LIVTENCITY with strong inducers of CYP3A4 is not recommended, except with a dose adjustment when coadministered with selected anticonvulsants (carbamazepine and phenytoin). With the moderate CYP3A4 inducers, rifabutin (antimycobacterial) and phenobarbital (anticonvulsant), a dose adjustment is recommended. For other moderate CYP3A4 inducers, the appropriate maribavir dose adjustment has not been determined.\n\n**7.3 Potential for LIVTENCITY to Affect Other Drugs.** Maribavir is an inhibitor of P-gp and breast cancer resistance protein (BCRP). Coadministration of LIVTENCITY with drugs that are substrates of P-gp and/or BCRP where minimal concentration changes may lead to serious adverse events may result in a clinically relevant increase in plasma concentrations of these substrates. Table 4 provides a list of established or potentially clinically significant drug interactions, based on either clinical drug interaction studies or predicted interactions due to the expected magnitude of interaction and potential for serious adverse events or decrease in efficacy."
+  },
+  {
+   "number": 3,
+   "chunk_id": "clinical_trials/colorectal_phase_1b_study_to_evaluate_atp128_vsv_gp128_and_bi_754_nct04046445::1",
+   "title": "Phase 1b Study to Evaluate ATP128, VSV-GP128 and BI 754091, in Patients With Stage IV Colorectal Cancer (NCT04046445)",
+   "section": "Conditions",
+   "source_tier": "clinical_trials",
+   "text": "The record lists these conditions: Colorectal Cancer; MSS; Stage IV Colon Cancer; Stage IV Rectal Cancer; Metastatic Colorectal Cancer; Liver Metastasis Colon Cancer. Registry keywords: CRC; Colorectal Cancer; MSS; Metastatic Colorectal Cancer; Liver Metastasis Colon Cancer; Stage IV Colon Cancer; Stage IV Rectal Cancer; KISIMA-01; ATP128; BI 754091 (Ezabenlimab); MMRp; VSV-GP128; Therapeutic viral vaccine; Heterologous prime-boost; Maintenance setting."
+  },
+  {
+   "number": 4,
+   "chunk_id": "clinical_trials/gastric_cd8_t_cell_therapy_and_pembrolizumab_in_treating_patie_nct02757391::1",
+   "title": "CD8+ T Cell Therapy and Pembrolizumab in Treating Patients With Metastatic Gastrointestinal Tumors (NCT02757391)",
+   "section": "Conditions",
+   "source_tier": "clinical_trials",
+   "text": "The record lists these conditions: Colorectal Adenocarcinoma; Metastatic Cholangiocarcinoma; Metastatic Colorectal Carcinoma; Metastatic Digestive System Carcinoma; Metastatic Esophageal Carcinoma; Metastatic Gastric Carcinoma; Metastatic Pancreatic Adenocarcinoma; Stage IV Colorectal Cancer AJCC v7; Stage IV Esophageal Cancer AJCC v7; Stage IV Gastric Cancer AJCC v7; Stage IV Pancreatic Cancer AJCC v6 and v7; Stage IVA Colorectal Cancer AJCC v7; Stage IVB Colorectal Cancer AJCC v7."
+  },
+  {
+   "number": 5,
+   "chunk_id": "clinical_trials/colorectal_safety_and_efficacy_of_vicriviroc_mk_7690_in_combinati_nct03631407::3",
+   "title": "Safety and Efficacy of Vicriviroc (MK-7690) in Combination With Pembrolizumab (MK-3475) in Participants With Advanced/Metastatic Microsatellite Stable (MSS) Colorectal Cancer (CRC) (MK-7690-046) (NCT03631407)",
+   "section": "Interventions",
+   "source_tier": "clinical_trials",
+   "text": "The record lists these interventions:\n\n- Drug: Vicriviroc - Vicriviroc tablets administered orally, QD at dose level 1 or 2.\n- Biological: Pembrolizumab - Pembrolizumab administered by IV infusion at 200 mg every 3 weeks (Q3W), given on cycle day 1.\n\nStudy arms:\n\n- Vicriviroc QD at Dose Level 1 (150 mg) + Pembrolizumab (200 mg) (Experimental): Participants receive vicriviroc 150 mg tablets per os (PO) every day (QD) of each 21-day cycle up to 35 cycles and pembrolizumab 200 mg as a 30-minute intravenous (IV) infusion on Day 1 of each 21 day cycle up to 35 cycles (cycle length: 21 days).\n- Vicriviroc QD at Dose Level 2 (250 mg) + Pembrolizumab (200 mg) (Experimental): Participants receive vicriviroc 250 mg tablets PO QD of each 21-day cycle up to 35 cycles and pembrolizumab 200 mg as a 30-minute IV infusion on Day 1 of each 21 day cycle up to 35 cycles (cycle length: 21 days)."
+  },
+  {
+   "number": 6,
+   "chunk_id": "clinical_reference/label_maribavir_livtencity_maribavir_tablet_coated_c94fc2c5::26",
+   "title": "LIVTENCITY (MARIBAVIR) TABLET, COATED [TAKEDA PHARMACEUTICALS AMERICA, INC.]",
+   "section": "Clinical Pharmacology > Pharmacokinetics",
+   "source_tier": "clinical_reference",
+   "text": "LIVTENCITY pharmacological activity is due to the parent drug. Following oral administration, plasma maribavir exposure (Cmax and AUC) increased approximately dose-proportionally following a single dose of 50 to 1600 mg (0.125 to four times the recommended dose) and multiple doses up to 2400 mg per day (three times the recommended daily dose). Maribavir PK is time-independent. With twice-daily dosing, steady state is reached within 2 days, with mean accumulation ratios of Cmax and AUC ranging from 1.37 to 1.47.\nThe pharmacokinetic properties of maribavir following administration of LIVTENCITY are displayed in Table 5. The multiple-dose pharmacokinetic parameters are provided in Table 6.\n\nSpecific Populations\nThere were no clinically significant differences in the pharmacokinetics of maribavir based on age (18-79 years), gender, race (Caucasian, Black, Asian, or others), ethnicity (Hispanic/Latino or non-Hispanic/Latino), body weight (36 to 141 kg), transplant type, mild to severe renal impairment (measured creatinine clearance ranging from 12 to 70 mL/min), or mild to moderate hepatic impairment (Child-Pugh Class A or B).\n\nPediatric Patients\nThe pharmacokinetics of maribavir in patients less than 18 years of age have not been evaluated.\nUsing modeling and simulation, the recommended dosing regimen is expected to result in comparable steady-state plasma exposures of maribavir in patients 12 years of age and older and weighing at least 35 kg as observed in adults."
+  }
+ ],
+ "context_blocks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_reference/label_maribavir_livtencity_maribavir_tablet_coated_c94fc2c5::25",
+   "title": "LIVTENCITY (MARIBAVIR) TABLET, COATED [TAKEDA PHARMACEUTICALS AMERICA, INC.]",
+   "section": "Clinical Pharmacology > Pharmacodynamics",
+   "source_tier": "clinical_reference",
+   "text": "Exposure-Response\nIn dose-ranging studies that evaluated doses of 400 mg twice daily and twice daily doses of two and three times the recommended dose, no exposure-response relationship was observed for viral load or probability of unquantifiable plasma CMV DNA.\nIn Phase 3 Trial 303 that evaluated a maribavir dose of 400 mg twice daily, increasing maribavir exposure was not associated with increased probability of confirmed plasma CMV DNA < LLOQ (lower limit of quantification) at Week 8.\n\nCardiac Electrophysiology\nAt three times the recommended dose (approximately twice the peak concentration observed following the recommended dose), LIVTENCITY does not prolong the QT interval to any clinically relevant extent."
+  },
+  {
+   "number": 2,
+   "chunk_id": "clinical_reference/label_maribavir_livtencity_maribavir_tablet_coated_c94fc2c5::13",
+   "title": "LIVTENCITY (MARIBAVIR) TABLET, COATED [TAKEDA PHARMACEUTICALS AMERICA, INC.]",
+   "section": "Drug Interactions",
+   "source_tier": "clinical_reference",
+   "text": "**7.1 Reduced Antiviral Activity When Coadministered with Ganciclovir or Valganciclovir.** LIVTENCITY is not recommended to be coadministered with valganciclovir/ganciclovir (vGCV/GCV). LIVTENCITY may antagonize the antiviral activity of ganciclovir and valganciclovir by inhibiting human CMV pUL97 kinase, which is required for activation/phosphorylation of ganciclovir and valganciclovir.\n\n**7.2 Potential for Other Drugs to Affect LIVTENCITY.** Maribavir is a substrate of CYP3A4. Coadministration of LIVTENCITY with strong inducers of CYP3A4 is not recommended, except with a dose adjustment when coadministered with selected anticonvulsants (carbamazepine and phenytoin). With the moderate CYP3A4 inducers, rifabutin (antimycobacterial) and phenobarbital (anticonvulsant), a dose adjustment is recommended. For other moderate CYP3A4 inducers, the appropriate maribavir dose adjustment has not been determined.\n\n**7.3 Potential for LIVTENCITY to Affect Other Drugs.** Maribavir is an inhibitor of P-gp and breast cancer resistance protein (BCRP). Coadministration of LIVTENCITY with drugs that are substrates of P-gp and/or BCRP where minimal concentration changes may lead to serious adverse events may result in a clinically relevant increase in plasma concentrations of these substrates. Table 4 provides a list of established or potentially clinically significant drug interactions, based on either clinical drug interaction studies or predicted interactions due to the expected magnitude of interaction and potential for serious adverse events or decrease in efficacy."
+  },
+  {
+   "number": 3,
+   "chunk_id": "clinical_trials/colorectal_phase_1b_study_to_evaluate_atp128_vsv_gp128_and_bi_754_nct04046445::1",
+   "title": "Phase 1b Study to Evaluate ATP128, VSV-GP128 and BI 754091, in Patients With Stage IV Colorectal Cancer (NCT04046445)",
+   "section": "Conditions",
+   "source_tier": "clinical_trials",
+   "text": "The record lists these conditions: Colorectal Cancer; MSS; Stage IV Colon Cancer; Stage IV Rectal Cancer; Metastatic Colorectal Cancer; Liver Metastasis Colon Cancer. Registry keywords: CRC; Colorectal Cancer; MSS; Metastatic Colorectal Cancer; Liver Metastasis Colon Cancer; Stage IV Colon Cancer; Stage IV Rectal Cancer; KISIMA-01; ATP128; BI 754091 (Ezabenlimab); MMRp; VSV-GP128; Therapeutic viral vaccine; Heterologous prime-boost; Maintenance setting."
+  },
+  {
+   "number": 4,
+   "chunk_id": "clinical_trials/gastric_cd8_t_cell_therapy_and_pembrolizumab_in_treating_patie_nct02757391::1",
+   "title": "CD8+ T Cell Therapy and Pembrolizumab in Treating Patients With Metastatic Gastrointestinal Tumors (NCT02757391)",
+   "section": "Conditions",
+   "source_tier": "clinical_trials",
+   "text": "The record lists these conditions: Colorectal Adenocarcinoma; Metastatic Cholangiocarcinoma; Metastatic Colorectal Carcinoma; Metastatic Digestive System Carcinoma; Metastatic Esophageal Carcinoma; Metastatic Gastric Carcinoma; Metastatic Pancreatic Adenocarcinoma; Stage IV Colorectal Cancer AJCC v7; Stage IV Esophageal Cancer AJCC v7; Stage IV Gastric Cancer AJCC v7; Stage IV Pancreatic Cancer AJCC v6 and v7; Stage IVA Colorectal Cancer AJCC v7; Stage IVB Colorectal Cancer AJCC v7."
+  },
+  {
+   "number": 5,
+   "chunk_id": "clinical_trials/colorectal_safety_and_efficacy_of_vicriviroc_mk_7690_in_combinati_nct03631407::3",
+   "title": "Safety and Efficacy of Vicriviroc (MK-7690) in Combination With Pembrolizumab (MK-3475) in Participants With Advanced/Metastatic Microsatellite Stable (MSS) Colorectal Cancer (CRC) (MK-7690-046) (NCT03631407)",
+   "section": "Interventions",
+   "source_tier": "clinical_trials",
+   "text": "The record lists these interventions:\n\n- Drug: Vicriviroc - Vicriviroc tablets administered orally, QD at dose level 1 or 2.\n- Biological: Pembrolizumab - Pembrolizumab administered by IV infusion at 200 mg every 3 weeks (Q3W), given on cycle day 1.\n\nStudy arms:\n\n- Vicriviroc QD at Dose Level 1 (150 mg) + Pembrolizumab (200 mg) (Experimental): Participants receive vicriviroc 150 mg tablets per os (PO) every day (QD) of each 21-day cycle up to 35 cycles and pembrolizumab 200 mg as a 30-minute intravenous (IV) infusion on Day 1 of each 21 day cycle up to 35 cycles (cycle length: 21 days).\n- Vicriviroc QD at Dose Level 2 (250 mg) + Pembrolizumab (200 mg) (Experimental): Participants receive vicriviroc 250 mg tablets PO QD of each 21-day cycle up to 35 cycles and pembrolizumab 200 mg as a 30-minute IV infusion on Day 1 of each 21 day cycle up to 35 cycles (cycle length: 21 days)."
+  },
+  {
+   "number": 6,
+   "chunk_id": "clinical_reference/label_maribavir_livtencity_maribavir_tablet_coated_c94fc2c5::26",
+   "title": "LIVTENCITY (MARIBAVIR) TABLET, COATED [TAKEDA PHARMACEUTICALS AMERICA, INC.]",
+   "section": "Clinical Pharmacology > Pharmacokinetics",
+   "source_tier": "clinical_reference",
+   "text": "LIVTENCITY pharmacological activity is due to the parent drug. Following oral administration, plasma maribavir exposure (Cmax and AUC) increased approximately dose-proportionally following a single dose of 50 to 1600 mg (0.125 to four times the recommended dose) and multiple doses up to 2400 mg per day (three times the recommended daily dose). Maribavir PK is time-independent. With twice-daily dosing, steady state is reached within 2 days, with mean accumulation ratios of Cmax and AUC ranging from 1.37 to 1.47.\nThe pharmacokinetic properties of maribavir following administration of LIVTENCITY are displayed in Table 5. The multiple-dose pharmacokinetic parameters are provided in Table 6.\n\nSpecific Populations\nThere were no clinically significant differences in the pharmacokinetics of maribavir based on age (18-79 years), gender, race (Caucasian, Black, Asian, or others), ethnicity (Hispanic/Latino or non-Hispanic/Latino), body weight (36 to 141 kg), transplant type, mild to severe renal impairment (measured creatinine clearance ranging from 12 to 70 mL/min), or mild to moderate hepatic impairment (Child-Pugh Class A or B).\n\nPediatric Patients\nThe pharmacokinetics of maribavir in patients less than 18 years of age have not been evaluated.\nUsing modeling and simulation, the recommended dosing regimen is expected to result in comparable steady-state plasma exposures of maribavir in patients 12 years of age and older and weighing at least 35 kg as observed in adults."
+  }
+ ],
+ "retrieval_trace": {
+  "retrieved": [
+   {
+    "rank": 1,
+    "chunk_id": "clinical_reference/label_maribavir_livtencity_maribavir_tablet_coated_c94fc2c5::25",
+    "source_tier": "clinical_reference",
+    "title": "LIVTENCITY (MARIBAVIR) TABLET, COATED [TAKEDA PHARMACEUTICALS AMERICA, INC.]",
+    "section": "Clinical Pharmacology > Pharmacodynamics",
+    "method": "hybrid+rerank",
+    "score": 3.781886100769043,
+    "rerank_score": 3.781886100769043
+   },
+   {
+    "rank": 2,
+    "chunk_id": "clinical_reference/label_maribavir_livtencity_maribavir_tablet_coated_c94fc2c5::26",
+    "source_tier": "clinical_reference",
+    "title": "LIVTENCITY (MARIBAVIR) TABLET, COATED [TAKEDA PHARMACEUTICALS AMERICA, INC.]",
+    "section": "Clinical Pharmacology > Pharmacokinetics",
+    "method": "hybrid+rerank",
+    "score": 3.415822744369507,
+    "rerank_score": 3.415822744369507
+   },
+   {
+    "rank": 3,
+    "chunk_id": "clinical_reference/label_maribavir_livtencity_maribavir_tablet_coated_c94fc2c5::13",
+    "source_tier": "clinical_reference",
+    "title": "LIVTENCITY (MARIBAVIR) TABLET, COATED [TAKEDA PHARMACEUTICALS AMERICA, INC.]",
+    "section": "Drug Interactions",
+    "method": "hybrid+rerank",
+    "score": 2.302386522293091,
+    "rerank_score": 2.302386522293091
+   },
+   {
+    "rank": 4,
+    "chunk_id": "clinical_trials/colorectal_safety_and_efficacy_of_vicriviroc_mk_7690_in_combinati_nct03631407::3",
+    "source_tier": "clinical_trials",
+    "title": "Safety and Efficacy of Vicriviroc (MK-7690) in Combination With Pembrolizumab (MK-3475) in Participants With Advanced/Metastatic Microsatellite Stable (MSS) Colorectal Cancer (CRC) (MK-7690-046) (NCT03631407)",
+    "section": "Interventions",
+    "method": "hybrid+rerank",
+    "score": 1.5376473665237427,
+    "rerank_score": 1.5376473665237427
+   },
+   {
+    "rank": 5,
+    "chunk_id": "clinical_trials/colorectal_phase_1b_study_to_evaluate_atp128_vsv_gp128_and_bi_754_nct04046445::1",
+    "source_tier": "clinical_trials",
+    "title": "Phase 1b Study to Evaluate ATP128, VSV-GP128 and BI 754091, in Patients With Stage IV Colorectal Cancer (NCT04046445)",
+    "section": "Conditions",
+    "method": "hybrid+rerank",
+    "score": 0.17659014463424683,
+    "rerank_score": 0.17659014463424683
+   },
+   {
+    "rank": 6,
+    "chunk_id": "clinical_trials/gastric_cd8_t_cell_therapy_and_pembrolizumab_in_treating_patie_nct02757391::1",
+    "source_tier": "clinical_trials",
+    "title": "CD8+ T Cell Therapy and Pembrolizumab in Treating Patients With Metastatic Gastrointestinal Tumors (NCT02757391)",
+    "section": "Conditions",
+    "method": "hybrid+rerank",
+    "score": -2.538853168487549,
+    "rerank_score": -2.538853168487549
+   },
+   {
+    "rank": 7,
+    "chunk_id": "research_literature/colorectal_report_from_the_27th_annual_western_canadian_gastroi_pmc13408683::7",
+    "source_tier": "research_literature",
+    "title": "Report from the 27th Annual Western Canadian Gastrointestinal Cancer Consensus Conference on Colorectal Cancer, Calgary, Alberta, 26–27 September 2025: Advances in Colon and Rectal Cancer",
+    "section": "Question(s) 2a—What Is the Optimal Testing Strategy for Screening for PI3K Alterations? What Alternative Testing Strategies Can Be Considered?",
+    "method": "hybrid+rerank",
+    "score": -5.050749778747559,
+    "rerank_score": -5.050749778747559
+   }
+  ],
+  "sections_included": [
+   "clinical_reference",
+   "research_literature",
+   "clinical_trials"
+  ],
+  "tier_scores": {
+   "clinical_reference": 3.781886100769043,
+   "clinical_trials": 1.5376473665237427,
+   "research_literature": -5.050749778747559
+  },
+  "rejected_tiers": {},
+  "gate_score": null
+ },
+ "latency": {
+  "total_s": 10.69,
+  "stages_ms": {
+   "decomposition_ms": 0.3,
+   "retrieval_ms": 1218.8,
+   "generation_ms": 9463.1,
+   "verification_ms": 8.9
+  }
+ },
+ "provider": "gemini",
+ "model": "gemini-flash-lite-latest",
+ "index_version": null,
+ "run_at": "2026-12-15T23:27:21",
+ "llm_calls": 1,
+ "llm_calls_from_cache": 0
+}

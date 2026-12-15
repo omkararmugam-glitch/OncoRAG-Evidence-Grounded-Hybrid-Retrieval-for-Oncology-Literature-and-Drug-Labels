@@ -1,0 +1,207 @@
+{
+ "id": "k-mf-06",
+ "group": "multi_factor",
+ "question": "What do the documents describe for HER2-positive early breast cancer after surgery?",
+ "expected_behaviour": "",
+ "ground_truth": {},
+ "answer": "This answer could not be verified against the source documents, so the generated text has been withheld. The retrieved passages are shown below with their citations, so the documents can be read directly. This is not medical advice.\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\nThese are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.\n",
+ "generated": false,
+ "error": "verification_withheld",
+ "refusal_path": "none",
+ "refused_by": "none",
+ "gate_score": null,
+ "verification_outcome": "withheld",
+ "verification": {
+  "sentences": 20,
+  "cited_sentences": 15,
+  "findings": 2,
+  "blocking": 2,
+  "unsupported_sentences": 2,
+  "by_check": {
+   "scope": 2
+  },
+  "example_sentences": 0,
+  "example_findings": 0,
+  "off_topic_sources": 3,
+  "support_min": 0.7058823529411765,
+  "support_mean": 0.9113216979099332
+ },
+ "withheld_draft": "## What the Documentation Says About HER2-Positive Disease\n- Amplification or over-expression of the ERBB2 gene occurs in approximately 10-30% of breast cancers [1].\n- HER2-positive breast cancers are associated with an increased risk of disease recurrence and a poor prognosis compared to other genetically distinct breast cancers, though drug agents targeting HER2 have significantly and positively altered this prognosis [1].\n- HER2 testing is performed on breast biopsy samples of breast cancer patients to assess prognosis and to determine suitability for trastuzumab therapy [4]. The documentation notes that trastuzumab is restricted to HER2-positive individuals due to its cost and association with cardiac toxicity, but for HER2-positive tumors, the benefits clearly outweigh the risks [4].\n- The retrieved documentation also describes HER2-negative disease in the context of clinical trial eligibility criteria [2]; that content does not apply to HER2-positive disease.\n\n## What the Documentation Says About Prior Surgery\n- For women who undergo breast-conserving surgery without radiation therapy, the risk of recurrence in the conserved breast is substantial (>20%) even with confirmed axillary lymph node-negative disease [3].\n- The omission of radiation therapy after primary surgery has been evaluated in older patients with early-stage (T1 and small T2), hormone receptor-positive tumors [3].\n- Postoperative chest wall and regional lymph node adjuvant radiation therapy is traditionally given to selected patients considered at high risk of locoregional failure after mastectomy, such as those with four or more positive axillary nodes [3].\n- Surgical options for primary breast cancer include breast-conserving surgery (with consideration of radiation therapy) and mastectomy with or without breast reconstruction [5]. Inflammatory breast cancer is a contraindication to breast-conserving therapy, while multifocal disease and a history of collagen vascular disease are relative contraindications [5]. \n- A retrospective study of 753 patients divided into groups including HER2-positive breast cancer found no differences in disease control within the breast when treated with standard breast-conserving surgery, though substantive data supporting this finding are lacking [5].\n\n## How These Factors Connect\nThe retrieved documentation does not describe these factors in combination.\n\n## Sources\n\n**Oncology concept background (Wikipedia)**\n- [1] HER2 - Clinical significance > Cancer\n- [4] HER2 - Diagnostics\n\n**NCI PDQ health professional summary**\n- [3] Breast Cancer Treatment (PDQ®) - Health Professional Version - Radiation Therapy for Breast Cancer > Post–Breast-Conserving Surgery\n- [5] Breast Cancer Treatment (PDQ®) - Health Professional Version - Surgical Treatment for Breast Cancer > Surgical Staging of the Primary Tumor\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n\nThese are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.\n",
+ "factor_coverage": null,
+ "disclaimers": {
+  "required_for_context_tiers": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial."
+  ],
+  "added_by_code": [
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial."
+  ],
+  "occurrences": {
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1,
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.": 1
+  }
+ },
+ "citations": {
+  "cited_block_numbers": [],
+  "is_clean": null
+ },
+ "cited_chunks": [],
+ "context_blocks": [
+  {
+   "number": 1,
+   "chunk_id": "wikipedia_general/her2::5",
+   "title": "HER2",
+   "section": "Clinical significance > Cancer",
+   "source_tier": "wikipedia_general",
+   "text": "Amplification, also known as over-expression of the ERBB2 gene, occurs in approximately 10-30% of breast cancers. HER2-positive breast cancers are associated with increased disease recurrence and a poor prognosis compared with other identifiably genetically distinct breast cancers; however, drug agents targeting HER2 have significantly and positively altered the otherwise poor prognosis of HER2-positive breast cancer. Over-expression of HER2 is also known to occur in adenocarcinomas of the lung, ovary, and stomach, and in aggressive forms of uterine cancer, such as uterine serous carcinoma. E.g., HER2 is over-expressed in approximately 7-34% of patients with gastric cancer and in 30% of salivary duct carcinomas. The ERBB2 gene is physically near the gene encoding GRB7 on chromosome 17. GRB7 is a proto-oncogene associated with breast, testicular germ cell, gastric, and esophageal tumours and is frequently co-amplified in cancer cells with HER2 amplification.\n\nThe high expression of HER2 correlates with better survival in esophageal adenocarcinoma.\n\nThe high amplification of HER2 copy number positively contributes to the survival time of gastric cardia adenocarcinoma patients."
+  },
+  {
+   "number": 2,
+   "chunk_id": "clinical_trials/breast_premenopausal_patient_with_hormone_responsive_her2_neg_nct01622361::5",
+   "title": "Premenopausal Patient With Hormone Responsive, HER2 Negative, Lymph Node Positive Breast Cancer (NCT01622361)",
+   "section": "Eligibility Criteria",
+   "source_tier": "clinical_trials",
+   "text": "**Inclusion Criteria:**\n\n1. Histologically proven primary invasive breast cancer which is thought to be suitable for neo-adjuvant treatment\n2. Pathologically proven lymph node positive tumor(FNAB or Core biopsy)\n3. Tumor must be ER positive(eligible patients include Allred score 5 and more, Modified Allred 4 and more) and HER-2 negative(IHC score is 0-1+; If IHC score is 2+, the result of FISH or SISH is negative)\n4. Premenopausal women\nPremenopausal status as defined by :\n- Last menses within 6 month of randomization or\n- For patients who have had a unilateral oophorectomy, E2 ≥ 20PG/mL and FSH < 30mIU/Ml within 4 weeks of randomization\n5. over 20 years old\n6. Pre-treatment haematology and biochemistry values within acceptable limits :\n- ANC ≥ 1.5 × 109/l\n- Hb > 9g/dl\n- Platelets ≥ 100 × 109/l\n- AST/ALT ≤ 1.5 × ULN(Upper Limit of Normal)\n- ALP ≤ 1.5 × ULN\n- Serum bilirubin ≤ 1.5 × ULN\n- Serum creatinine ≤ 1.5 × ULN\n7. ECOG PS of 0 or 1\n8. No concomitant medical, psychiatric or geographic problems that might prevent completion of treatment or follow-up\n9. Before any study-specific procedures, the appropriate written informed consent must be obtained\n\n**Exclusion Criteria:**"
+  },
+  {
+   "number": 3,
+   "chunk_id": "clinical_reference/pdq_breast_breast_treatment::23",
+   "title": "Breast Cancer Treatment (PDQ®) - Health Professional Version",
+   "section": "Radiation Therapy for Breast Cancer > Post–Breast-Conserving Surgery",
+   "source_tier": "clinical_reference",
+   "text": "For women who have breast-conserving surgery without radiation therapy, the risk of recurrence in the conserved breast is substantial (>20%) even in women with confirmed axillary lymph node–negative disease.\n\n**Omission of radiation therapy for favorable, early-stage breast cancer.**\n\nThe omission of radiation therapy after breast-conserving surgery has been tested in older patients with early-stage (T1 and small T2), hormone receptor–positive tumors after primary surgery.\n\n**Partial breast irradiation.**\n\nGuidelines that address identifying appropriate candidates for partial breast irradiation have been published.\n\n**Regional nodal irradiation.**\n\nRegional nodal irradiation is routinely given postmastectomy to patients with involved lymph nodes; however, its role in patients who have breast-conserving surgery and whole-breast radiation therapy has been less clear.\n\n**Postmastectomy.**\n\nPostoperative chest wall and regional lymph node adjuvant radiation therapy has traditionally been given to selected patients considered at high risk of locoregional failure after mastectomy. Patients at highest risk of local recurrence meet one or more of the following criteria:\n\n- Four or more positive axillary nodes.\n- ..."
+  },
+  {
+   "number": 4,
+   "chunk_id": "wikipedia_general/her2::9",
+   "title": "HER2",
+   "section": "Diagnostics",
+   "source_tier": "wikipedia_general",
+   "text": "HER2 testing is performed on breast biopsy of breast cancer patients to assess prognosis and to determine suitability for trastuzumab therapy. It is important that trastuzumab is restricted to HER2-positive individuals as it is expensive and has been associated with cardiac toxicity. For HER2-positive tumors, the benefits of trastuzumab clearly outweigh the risks.\n\nTests are usually performed on breast biopsy samples obtained by either fine-needle aspiration, core needle biopsy, vacuum-assisted breast biopsy, or surgical excision.\n\nImmunohistochemistry (IHC) is generally used to measure the amount of HER2 protein present in the sample, with fluorescence in situ hybridisation (FISH) being used on samples that are equivocal in IHC. However, in several locations, FISH is used initially, followed by IHC in equivocal cases."
+  },
+  {
+   "number": 5,
+   "chunk_id": "clinical_reference/breast_cancer::18",
+   "title": "Breast Cancer Treatment (PDQ®) - Health Professional Version",
+   "section": "Surgical Treatment for Breast Cancer > Surgical Staging of the Primary Tumor",
+   "source_tier": "clinical_reference",
+   "text": "- Breast-conserving surgery (with consideration of radiation therapy). All histological types of invasive breast cancer may be treated with breast-conserving surgery plus radiation therapy. However, the presence of inflammatory breast cancer, regardless of histological subtype, is a contraindication to breast-conserving therapy. The presence of multifocal disease in the breast and a history of collagen vascular disease are relative contraindications to breast-conserving therapy. Prior radiation to the breast was previously considered a contraindication to breast-conserving surgery. However, research has increasingly shown that repeat radiation therapy may be feasible and safe in select patient populations.\n- Mastectomy with or without breast reconstruction.\n\nSurvival is equivalent with any of these options, as documented in the EORTC-10801 trial and other prospective randomized trials. Also, a retrospective study of 753 patients who were divided into three groups based on hormone receptor status (ER positive or PR positive; ER negative and PR negative but HER2 positive; and triple negative) found no differences in disease control within the breast in patients treated with standard breast-conserving surgery; however, there are not yet substantive data to support this finding.\n\nThe rate of local recurrence in the breast after conservative treatment is low and varies slightly with the surgical technique used (e.g., lumpectomy, quadrantectomy, segmental mastectomy, and others)."
+  }
+ ],
+ "retrieval_trace": {
+  "retrieved": [
+   {
+    "rank": 1,
+    "chunk_id": "wikipedia_general/her2::5",
+    "source_tier": "wikipedia_general",
+    "title": "HER2",
+    "section": "Clinical significance > Cancer",
+    "method": "hybrid+rerank",
+    "score": 7.618834495544434,
+    "rerank_score": 7.618834495544434
+   },
+   {
+    "rank": 2,
+    "chunk_id": "clinical_reference/breast_cancer::18",
+    "source_tier": "clinical_reference",
+    "title": "Breast Cancer Treatment (PDQ®) - Health Professional Version",
+    "section": "Surgical Treatment for Breast Cancer > Surgical Staging of the Primary Tumor",
+    "method": "hybrid+rerank",
+    "score": 5.583243370056152,
+    "rerank_score": 5.583243370056152
+   },
+   {
+    "rank": 3,
+    "chunk_id": "clinical_trials/breast_premenopausal_patient_with_hormone_responsive_her2_neg_nct01622361::5",
+    "source_tier": "clinical_trials",
+    "title": "Premenopausal Patient With Hormone Responsive, HER2 Negative, Lymph Node Positive Breast Cancer (NCT01622361)",
+    "section": "Eligibility Criteria",
+    "method": "hybrid+rerank",
+    "score": 6.6620941162109375,
+    "rerank_score": 6.6620941162109375
+   },
+   {
+    "rank": 4,
+    "chunk_id": "clinical_reference/pdq_breast_breast_treatment::18",
+    "source_tier": "clinical_reference",
+    "title": "Breast Cancer Treatment (PDQ®) - Health Professional Version",
+    "section": "Surgical Treatment for Breast Cancer > Surgical Staging of the Primary Tumor",
+    "method": "hybrid+rerank",
+    "score": 5.583243370056152,
+    "rerank_score": 5.583243370056152
+   },
+   {
+    "rank": 5,
+    "chunk_id": "wikipedia_general/her2::9",
+    "source_tier": "wikipedia_general",
+    "title": "HER2",
+    "section": "Diagnostics",
+    "method": "hybrid+rerank",
+    "score": 6.331289291381836,
+    "rerank_score": 6.331289291381836
+   },
+   {
+    "rank": 6,
+    "chunk_id": "clinical_reference/pdq_breast_breast_treatment::23",
+    "source_tier": "clinical_reference",
+    "title": "Breast Cancer Treatment (PDQ®) - Health Professional Version",
+    "section": "Radiation Therapy for Breast Cancer > Post–Breast-Conserving Surgery",
+    "method": "hybrid+rerank",
+    "score": 5.235278606414795,
+    "rerank_score": 5.235278606414795
+   },
+   {
+    "rank": 7,
+    "chunk_id": "clinical_trials/breast_premenopausal_patient_with_hormone_responsive_her2_neg_nct01622361::0",
+    "source_tier": "clinical_trials",
+    "title": "Premenopausal Patient With Hormone Responsive, HER2 Negative, Lymph Node Positive Breast Cancer (NCT01622361)",
+    "section": "Study Status and Design",
+    "method": "hybrid+rerank",
+    "score": 4.596698760986328,
+    "rerank_score": 4.596698760986328
+   },
+   {
+    "rank": 8,
+    "chunk_id": "clinical_trials/breast_hypofractionated_radiation_therapy_or_standard_radiati_nct01266642::8",
+    "source_tier": "clinical_trials",
+    "title": "Hypofractionated Radiation Therapy or Standard Radiation Therapy in Treating Patients With Ductal Breast Carcinoma In Situ or Early Invasive Breast Cancer (NCT01266642)",
+    "section": "Eligibility Criteria",
+    "method": "hybrid+rerank",
+    "score": 3.1460041999816895,
+    "rerank_score": 3.1460041999816895
+   }
+  ],
+  "sections_included": [
+   "wikipedia_general",
+   "clinical_reference",
+   "clinical_trials"
+  ],
+  "tier_scores": {
+   "clinical_reference": 8.482381820678711,
+   "wikipedia_general": 7.618834495544434,
+   "clinical_trials": 6.6620941162109375,
+   "research_literature": 4.451996803283691,
+   "patient_facing": -1.9248852729797363
+  },
+  "rejected_tiers": {
+   "patient_facing": -1.9248852729797363
+  },
+  "gate_score": null
+ },
+ "latency": {
+  "total_s": 14.77,
+  "stages_ms": {
+   "decomposition_ms": 0.7,
+   "retrieval_ms": 3673.8,
+   "sub_questions": 2.0,
+   "generation_ms": 5911.8,
+   "verification_ms": 5186.3
+  }
+ },
+ "provider": "gemini",
+ "model": "gemini-flash-lite-latest",
+ "index_version": null,
+ "run_at": "2026-12-15T23:47:36",
+ "llm_calls": 2,
+ "llm_calls_from_cache": 0
+}

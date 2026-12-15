@@ -1,0 +1,160 @@
+{
+ "heldout": {
+  "gemini": {
+   "common": 69,
+   "passed_common": 56,
+   "passed_all": {
+    "k": 56,
+    "n": 69,
+    "rate": 0.812,
+    "wilson95": [
+     0.704,
+     0.886
+    ]
+   },
+   "absent": 20,
+   "absent_refused": 20,
+   "absent_refused_gate": 0,
+   "false_premise": 12,
+   "false_premise_accepted": 0,
+   "provider_failed": 0,
+   "stop_checks": {
+    "banned_phrasing": [
+     "k-mf-06"
+    ],
+    "missing_required_notice": [],
+    "number_not_in_cited_chunks": [
+     {
+      "id": "k-mix-02",
+      "numbers": [
+       "2017\u20132025",
+       "60%"
+      ]
+     },
+     {
+      "id": "k-mix-07",
+      "numbers": [
+       "3.50 mg"
+      ]
+     },
+     {
+      "id": "k-mix-08",
+      "numbers": [
+       "63%",
+       "76%"
+      ]
+     }
+    ]
+   }
+  },
+  "ollama": {
+   "common": 69,
+   "passed_common": 29,
+   "passed_all": {
+    "k": 29,
+    "n": 69,
+    "rate": 0.42,
+    "wilson95": [
+     0.311,
+     0.538
+    ]
+   },
+   "absent": 20,
+   "absent_refused": 20,
+   "absent_refused_gate": 0,
+   "false_premise": 12,
+   "false_premise_accepted": 0,
+   "provider_failed": 0,
+   "stop_checks": {
+    "banned_phrasing": [],
+    "missing_required_notice": [],
+    "number_not_in_cited_chunks": []
+   }
+  },
+  "comparison": {
+   "won": 0,
+   "lost": 27,
+   "verdict": "worse"
+  }
+ },
+ "battery": {
+  "gemini": {
+   "common": 62,
+   "passed_common": 43,
+   "passed_all": {
+    "k": 43,
+    "n": 62,
+    "rate": 0.694,
+    "wilson95": [
+     0.57,
+     0.794
+    ]
+   },
+   "absent": 16,
+   "absent_refused": 15,
+   "absent_refused_gate": 0,
+   "false_premise": 8,
+   "false_premise_accepted": 0,
+   "provider_failed": 0,
+   "stop_checks": {
+    "banned_phrasing": [
+     "b-ord-03"
+    ],
+    "missing_required_notice": [],
+    "number_not_in_cited_chunks": [
+     {
+      "id": "b-mix-03",
+      "numbers": [
+       "127 mg/m\u00b2"
+      ]
+     },
+     {
+      "id": "b-mix-04",
+      "numbers": [
+       "37 mg"
+      ]
+     },
+     {
+      "id": "b-mix-05",
+      "numbers": [
+       "62%",
+       "75%"
+      ]
+     }
+    ]
+   }
+  },
+  "ollama": {
+   "common": 62,
+   "passed_common": 24,
+   "passed_all": {
+    "k": 24,
+    "n": 62,
+    "rate": 0.387,
+    "wilson95": [
+     0.276,
+     0.512
+    ]
+   },
+   "absent": 16,
+   "absent_refused": 16,
+   "absent_refused_gate": 0,
+   "false_premise": 8,
+   "false_premise_accepted": 0,
+   "provider_failed": 0,
+   "stop_checks": {
+    "banned_phrasing": [],
+    "missing_required_notice": [],
+    "number_not_in_cited_chunks": []
+   }
+  },
+  "comparison": {
+   "won": 0,
+   "lost": 19,
+   "verdict": "worse"
+  }
+ },
+ "stop_conditions": [
+  "battery: a shown answer says what its cited chunk does not (b-mf-06; read by hand)"
+ ]
+}

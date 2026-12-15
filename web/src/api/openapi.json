@@ -45,6 +45,102 @@
               }
             }
           },
+          "403": {
+            "description": "Admin role required",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Request validation failed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Rate limit exceeded",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Service unavailable or at capacity",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "Internal error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/usage": {
+      "get": {
+        "tags": [
+          "query"
+        ],
+        "summary": "Model usage totals: calls, tokens, cost, latency, cache and provider-failure rates",
+        "description": "Counts only, grouped by mode and by provider. No question text is stored or returned.",
+        "operationId": "get_usage_api_v1_usage_get",
+        "parameters": [
+          {
+            "name": "window_hours",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 720,
+              "minimum": 1,
+              "default": 24,
+              "title": "Window Hours"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UsageResponse"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Authentication required",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
           "422": {
             "description": "Request validation failed",
             "content": {
@@ -4391,11 +4487,40 @@
             "description": "Skip the cache for this request. The response is still cached afterwards if it is a successful full answer.",
             "default": false
           },
+          "provider": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "gemini",
+                  "ollama"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Provider",
+            "description": "Which model answers. Omit for the server's configured provider. Never falls back to another. `ollama` (a local model) is NOT RECOMMENDED and refused with 403 unless the server sets ALLOW_EXPERIMENTAL=1: see evaluation/results/PROVIDER_COMPARISON.md."
+          },
           "self_correct": {
             "type": "boolean",
             "title": "Self Correct",
             "description": "EXPERIMENTAL. Run the bounded correction loop on this answer (at most 2 rounds, 1 targeted re-retrieval) instead of withholding it whole. Off by default. It does not change retrieval, the gate or the prompts. The result is cached separately from an ordinary answer.",
             "default": false
+          },
+          "mode": {
+            "type": "string",
+            "enum": [
+              "classic",
+              "adaptive",
+              "corrective",
+              "full",
+              "agentic"
+            ],
+            "title": "Mode",
+            "description": "`classic` is the shipped pipeline. The others are EXPERIMENTAL opt-in modes (rag/orchestrator); see evaluation/results/ADVANCED_MODES_REPORT.md for what was measured.",
+            "default": "classic"
           }
         },
         "additionalProperties": false,
@@ -4413,11 +4538,48 @@
             "title": "Question",
             "description": "The question as normalized by the API."
           },
+          "verified": {
+            "type": "boolean",
+            "title": "Verified",
+            "description": "False when the model's text must not be read as checked: the checks did not pass, verification was off, or the text cites a passage that is not shown. `unverified_reason` says which. True when no model text was returned (retrieval-only, refusal by the gate, withheld). Computed by the server; never edits the text.",
+            "default": true
+          },
+          "unverified_reason": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Unverified Reason",
+            "description": "Why `verified` is false; null otherwise."
+          },
           "self_correct_requested": {
             "type": "boolean",
             "title": "Self Correct Requested",
             "description": "True when this answer was produced with the experimental correction loop switched on.",
             "default": false
+          },
+          "rag_mode": {
+            "type": "string",
+            "title": "Rag Mode",
+            "description": "The request's `mode`: which retrieval strategy produced this answer.",
+            "default": "classic"
+          },
+          "mode_trace": {
+            "anyOf": [
+              {
+                "additionalProperties": true,
+                "type": "object"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Mode Trace",
+            "description": "Null for classic. Otherwise the route, chunk grades, query rewrites, controller steps and reflection record."
           },
           "answer_markdown": {
             "type": "string",
@@ -4520,6 +4682,16 @@
           "provider": {
             "type": "string",
             "title": "Provider"
+          },
+          "usage": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Usage"
+              },
+              {
+                "type": "null"
+              }
+            ]
           },
           "index_version": {
             "type": "string",
@@ -4671,6 +4843,14 @@
             },
             "type": "array",
             "title": "Components"
+          },
+          "experimental_providers": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Experimental Providers",
+            "description": "Experimental, not-recommended providers this server allows (ALLOW_EXPERIMENTAL=1). Empty by default."
           },
           "mode": {
             "type": "string",
@@ -5434,6 +5614,191 @@
           "share_of_documents_percent"
         ],
         "title": "TierStats"
+      },
+      "Usage": {
+        "properties": {
+          "calls": {
+            "type": "integer",
+            "title": "Calls",
+            "description": "Model calls, including ones answered from the model cache."
+          },
+          "cache": {
+            "type": "string",
+            "enum": [
+              "hit",
+              "miss",
+              "partial",
+              "none",
+              "answer_cache"
+            ],
+            "title": "Cache",
+            "description": "`answer_cache`: the whole answer was cached. `none`: no model call (refused in code, or no model)."
+          },
+          "cache_hits": {
+            "type": "integer",
+            "title": "Cache Hits",
+            "default": 0
+          },
+          "retries": {
+            "type": "integer",
+            "title": "Retries",
+            "default": 0
+          },
+          "provider_failed": {
+            "type": "integer",
+            "title": "Provider Failed",
+            "description": "Calls lost to 429, 503, timeouts or an unreachable server.",
+            "default": 0
+          },
+          "input_tokens": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Input Tokens",
+            "description": "Null when the provider did not report it."
+          },
+          "output_tokens": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Output Tokens"
+          },
+          "estimated_cost_usd": {
+            "type": "number",
+            "title": "Estimated Cost Usd",
+            "description": "From LLM_PRICE_TABLE; 0 for free tier and local.",
+            "default": 0.0
+          }
+        },
+        "type": "object",
+        "required": [
+          "calls",
+          "cache"
+        ],
+        "title": "Usage",
+        "description": "What the model cost for this request."
+      },
+      "UsageGroup": {
+        "properties": {
+          "name": {
+            "type": "string",
+            "title": "Name"
+          },
+          "requests": {
+            "type": "integer",
+            "title": "Requests"
+          },
+          "answer_cache_hits": {
+            "type": "integer",
+            "title": "Answer Cache Hits"
+          },
+          "model_calls": {
+            "type": "integer",
+            "title": "Model Calls"
+          },
+          "input_tokens": {
+            "type": "integer",
+            "title": "Input Tokens"
+          },
+          "output_tokens": {
+            "type": "integer",
+            "title": "Output Tokens"
+          },
+          "estimated_cost_usd": {
+            "type": "number",
+            "title": "Estimated Cost Usd"
+          },
+          "latency_p50_ms": {
+            "type": "number",
+            "title": "Latency P50 Ms"
+          },
+          "latency_p95_ms": {
+            "type": "number",
+            "title": "Latency P95 Ms"
+          },
+          "model_cache_hit_rate": {
+            "type": "number",
+            "title": "Model Cache Hit Rate"
+          },
+          "provider_failed_rate": {
+            "type": "number",
+            "title": "Provider Failed Rate"
+          },
+          "retries": {
+            "type": "integer",
+            "title": "Retries"
+          }
+        },
+        "type": "object",
+        "required": [
+          "name",
+          "requests",
+          "answer_cache_hits",
+          "model_calls",
+          "input_tokens",
+          "output_tokens",
+          "estimated_cost_usd",
+          "latency_p50_ms",
+          "latency_p95_ms",
+          "model_cache_hit_rate",
+          "provider_failed_rate",
+          "retries"
+        ],
+        "title": "UsageGroup"
+      },
+      "UsageResponse": {
+        "properties": {
+          "window_hours": {
+            "type": "integer",
+            "title": "Window Hours"
+          },
+          "total": {
+            "$ref": "#/components/schemas/UsageGroup"
+          },
+          "by_mode": {
+            "items": {
+              "$ref": "#/components/schemas/UsageGroup"
+            },
+            "type": "array",
+            "title": "By Mode"
+          },
+          "by_provider": {
+            "items": {
+              "$ref": "#/components/schemas/UsageGroup"
+            },
+            "type": "array",
+            "title": "By Provider"
+          },
+          "truncated": {
+            "type": "boolean",
+            "title": "Truncated"
+          },
+          "request_id": {
+            "type": "string",
+            "title": "Request Id"
+          }
+        },
+        "type": "object",
+        "required": [
+          "window_hours",
+          "total",
+          "by_mode",
+          "by_provider",
+          "truncated",
+          "request_id"
+        ],
+        "title": "UsageResponse",
+        "description": "GET /usage. Counts only; no question text."
       },
       "ValidationError": {
         "properties": {

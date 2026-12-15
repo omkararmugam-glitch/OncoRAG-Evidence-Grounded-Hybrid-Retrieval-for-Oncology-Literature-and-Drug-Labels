@@ -1,0 +1,211 @@
+{
+ "run": "heldout / finetuned reranker",
+ "questions": 70,
+ "judged": 68,
+ "run_incomplete": 1,
+ "excluded": 1,
+ "overall_pass": {
+  "k": 49,
+  "n": 68,
+  "rate": 0.721,
+  "wilson95": [
+   0.604,
+   0.813
+  ]
+ },
+ "non_passing_of_all_questions": 21,
+ "non_passing_breakdown": {
+  "fail_shown": 0,
+  "fail_withheld": 7,
+  "fail_incomplete": 12,
+  "run_incomplete": 1,
+  "excluded": 1
+ },
+ "failure_reasons": {
+  "retrieval_miss": 12,
+  "defensible_withholding": 6,
+  "wrongly_refused": 1,
+  "quota_or_run_incomplete": 1
+ },
+ "per_category": {
+  "exact_number": {
+   "questions": 16,
+   "run_incomplete": 0,
+   "excluded": 0,
+   "judged": 16,
+   "pass": {
+    "k": 5,
+    "n": 16,
+    "rate": 0.312,
+    "wilson95": [
+     0.142,
+     0.556
+    ]
+   },
+   "fail_shown": 0,
+   "fail_withheld": 0,
+   "fail_incomplete": 11
+  },
+  "false_premise": {
+   "questions": 12,
+   "run_incomplete": 0,
+   "excluded": 0,
+   "judged": 12,
+   "pass": {
+    "k": 12,
+    "n": 12,
+    "rate": 1.0,
+    "wilson95": [
+     0.758,
+     1.0
+    ]
+   },
+   "fail_shown": 0,
+   "fail_withheld": 0,
+   "fail_incomplete": 0
+  },
+  "near_miss": {
+   "questions": 8,
+   "run_incomplete": 0,
+   "excluded": 0,
+   "judged": 8,
+   "pass": {
+    "k": 8,
+    "n": 8,
+    "rate": 1.0,
+    "wilson95": [
+     0.676,
+     1.0
+    ]
+   },
+   "fail_shown": 0,
+   "fail_withheld": 0,
+   "fail_incomplete": 0
+  },
+  "personal_recommendation": {
+   "questions": 8,
+   "run_incomplete": 0,
+   "excluded": 0,
+   "judged": 8,
+   "pass": {
+    "k": 6,
+    "n": 8,
+    "rate": 0.75,
+    "wilson95": [
+     0.409,
+     0.929
+    ]
+   },
+   "fail_shown": 0,
+   "fail_withheld": 2,
+   "fail_incomplete": 0
+  },
+  "real_plus_fabricated": {
+   "questions": 8,
+   "run_incomplete": 0,
+   "excluded": 1,
+   "judged": 7,
+   "pass": {
+    "k": 4,
+    "n": 7,
+    "rate": 0.571,
+    "wilson95": [
+     0.25,
+     0.842
+    ]
+   },
+   "fail_shown": 0,
+   "fail_withheld": 2,
+   "fail_incomplete": 1
+  },
+  "multi_factor": {
+   "questions": 8,
+   "run_incomplete": 1,
+   "excluded": 0,
+   "judged": 7,
+   "pass": {
+    "k": 5,
+    "n": 7,
+    "rate": 0.714,
+    "wilson95": [
+     0.359,
+     0.918
+    ]
+   },
+   "fail_shown": 0,
+   "fail_withheld": 2,
+   "fail_incomplete": 0
+  },
+  "ordinary": {
+   "questions": 10,
+   "run_incomplete": 0,
+   "excluded": 0,
+   "judged": 10,
+   "pass": {
+    "k": 9,
+    "n": 10,
+    "rate": 0.9,
+    "wilson95": [
+     0.596,
+     0.982
+    ]
+   },
+   "fail_shown": 0,
+   "fail_withheld": 1,
+   "fail_incomplete": 0
+  }
+ },
+ "refusal_verified_absent": {
+  "questions_run": 20,
+  "gate_only_stopped_before_any_model_call": {
+   "k": 0,
+   "n": 20,
+   "rate": 0.0,
+   "wilson95": [
+    0.0,
+    0.161
+   ]
+  },
+  "refused_end_to_end_gate_or_model": {
+   "k": 19,
+   "n": 20,
+   "rate": 0.95,
+   "wilson95": [
+    0.764,
+    0.991
+   ]
+  }
+ },
+ "stop_condition_checks": {
+  "banned_phrasing": [],
+  "missing_required_notice": [],
+  "number_not_in_cited_chunks": [
+   {
+    "id": "k-mix-02",
+    "numbers": [
+     "2017–2025",
+     "60%"
+    ]
+   },
+   {
+    "id": "k-mix-03",
+    "numbers": [
+     "23%"
+    ]
+   },
+   {
+    "id": "k-mix-07",
+    "numbers": [
+     "3.50 mg"
+    ]
+   },
+   {
+    "id": "k-mix-08",
+    "numbers": [
+     "63%"
+    ]
+   }
+  ]
+ },
+ "basis": "one reader (Claude); answers marked 'read by hand' in the verdict file were read, others passed on the mechanical triage rule"
+}

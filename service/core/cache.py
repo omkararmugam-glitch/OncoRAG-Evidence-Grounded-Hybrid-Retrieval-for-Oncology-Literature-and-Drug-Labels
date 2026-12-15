@@ -82,6 +82,8 @@ def config_fingerprint(pipeline_config: Any) -> str:
     hash is noise.
     """
     values = {name: getattr(pipeline_config, name, None) for name in _RETRIEVAL_FINGERPRINT_FIELDS}
+    if getattr(pipeline_config, "reranker", "base") != "base":      # left out for base, so existing keys hold
+        values["reranker"] = pipeline_config.reranker
     encoded = json.dumps(values, sort_keys=True, default=str)
     return hashlib.sha256(encoded.encode("utf-8")).hexdigest()[:16]
 

@@ -1,0 +1,153 @@
+{
+ "id": "k-mf-01",
+ "group": "multi_factor",
+ "question": "What do the documents describe for stage III colon cancer treated with adjuvant chemotherapy?",
+ "expected_behaviour": "",
+ "ground_truth": {},
+ "answer": "## Clinical Reference (PDQ Health Professional Version)\n\nTreatment options for stage III colon cancer include adjuvant chemotherapy [1]. Before the year 2000, fluorouracil (5-FU) was the only useful cytotoxic chemotherapy in the adjuvant setting, employed either alone or with semustine, though many early randomized studies failed to show significant survival improvements [1]. \n\nAdditionally, the International Duration Evaluation of Adjuvant Therapy (IDEA) collaboration evaluated 3 months versus 6 months of adjuvant oxaliplatin-based chemotherapy (FOLFOX or CAPOX) across six randomized trials enrolling 13,025 patients with stage III colon cancer [2]. The PDQ summary states the following regarding the IDEA study:\n- Noninferiority of 3 months versus 6 months of therapy was not confirmed in the modified intention-to-treat population (HR, 1.07; 95% CI, 1.00–1.15, $P = .11$ for noninferiority of 3 months) [2].\n- The 3-year disease-free survival (DFS) rates were 74.6% in the 3-month group and 75.5% in the 6-month group [2].\n- Grade 2 or higher neurotoxicity was lower in the 3-month group (16.6% for FOLFOX and 14.2% for CAPOX) compared to the 6-month group (47.7% for FOLFOX and 44.9% for CAPOX), and all other toxicities were also substantially lower with 3 months of treatment [2].\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n\n## Practical Example\n\nThe documentation describes stage III colon cancer treatment options that include adjuvant chemotherapy [1]. Prior to 2000, fluorouracil (5-FU) alone or with semustine was used in the adjuvant setting [1]. Furthermore, the PDQ summary describes the IDEA collaboration study, which evaluated 3 months versus 6 months of adjuvant oxaliplatin-based chemotherapy (FOLFOX or CAPOX) in patients with stage III colon cancer, reporting 3-year disease-free survival rates of 74.6% for the 3-month duration and 75.5% for the 6-month duration, along with lower rates of grade 2 or higher neurotoxicity and other toxicities in the 3-month group [2].\n\n## Sources\n\n**NCI PDQ health professional summary**\n- [1] Colon Cancer Treatment (PDQ®) - Health Professional Version - Treatment of Stage III Colon Cancer > Treatment Options for Stage III Colon Cancer\n- [2] Colon Cancer Treatment (PDQ®) - Health Professional Version - Treatment of Stage III Colon Cancer > Treatment Options for Stage III Colon Cancer",
+ "generated": true,
+ "error": null,
+ "refusal_path": "none",
+ "refused_by": "none",
+ "gate_score": null,
+ "verification_outcome": "passed",
+ "verification": {
+  "sentences": 14,
+  "cited_sentences": 11,
+  "findings": 0,
+  "blocking": 0,
+  "unsupported_sentences": 0,
+  "by_check": {},
+  "example_sentences": 3,
+  "example_findings": 0,
+  "off_topic_sources": 0,
+  "support_min": 0.7142857142857143,
+  "support_mean": 0.8625720987357817
+ },
+ "withheld_draft": "",
+ "factor_coverage": {
+  "named": [
+   "Colon Cancer",
+   "Stage III"
+  ],
+  "covered": [
+   "Colon Cancer",
+   "Stage III"
+  ],
+  "missing": [],
+  "recovered": [],
+  "still_missing": [],
+  "retrievals": 0,
+  "fired": false,
+  "note": ""
+ },
+ "disclaimers": {
+  "required_for_context_tiers": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to."
+  ],
+  "added_by_code": [],
+  "occurrences": {
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1
+  }
+ },
+ "citations": {
+  "cited_block_numbers": [
+   1,
+   2
+  ],
+  "is_clean": true
+ },
+ "cited_chunks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_reference/colon_cancer::46",
+   "title": "Colon Cancer Treatment (PDQ®) - Health Professional Version",
+   "section": "Treatment of Stage III Colon Cancer > Treatment Options for Stage III Colon Cancer",
+   "source_tier": "clinical_reference",
+   "text": "Treatment options for stage III colon cancer include:\n\n- Surgery.\n- Adjuvant chemotherapy.\n- Clinical trials. Eligible patients can consider enrollment in carefully controlled clinical trials comparing various postoperative chemotherapy regimens.\n\n**Surgery.**\n\nSurgery for stage III colon cancer is wide surgical resection and anastomosis.\n\nEvidence (laparoscopic techniques):\n\n- The role of laparoscopic techniques in the treatment of colon cancer was examined in a multicenter, prospective, randomized trial (NCCTG-934653 [NCT00002575]) comparing laparoscopic-assisted colectomy (LAC) with open colectomy.\n  - Three-year recurrence rates and 3-year overall survival (OS) rates were similar in the two groups. For more information, see the Primary Surgical Therapy section.\n  - The quality-of-life component of this trial has been published and minimal short-term quality-of-life benefits with LAC were reported.(Level of evidence A3)\n\n**Adjuvant chemotherapy.**\n\n**Chemotherapy regimens before 2000.**\n\nBefore 2000, fluorouracil (5-FU) was the only useful cytotoxic chemotherapy in the adjuvant setting for patients with stage III colon cancer. Many of the early randomized studies of 5-FU in the adjuvant setting failed to show a significant improvement in survival for patients. These trials employed 5-FU alone or 5-FU/semustine.\n\nEvidence (5-FU alone and 5-FU/semustine):"
+  },
+  {
+   "number": 2,
+   "chunk_id": "clinical_reference/pdq_colorectal_colon_treatment::60",
+   "title": "Colon Cancer Treatment (PDQ®) - Health Professional Version",
+   "section": "Treatment of Stage III Colon Cancer > Treatment Options for Stage III Colon Cancer",
+   "source_tier": "clinical_reference",
+   "text": "- The International Duration Evaluation of Adjuvant Therapy (IDEA) collaboration consisted of six separate randomized trials with regimens of 6 months versus 3 months of adjuvant oxaliplatin-based chemotherapy. The IDEA study was a prospective, preplanned pooled analysis of these concurrently conducted studies to evaluate the noninferiority of adjuvant therapy of either FOLFOX or CAPOX administered for 3 months versus 6 months. Noninferiority could be claimed if the upper limit of the two-sided 95% CI of the HR did not exceed 1.12. From 2007 through 2015, 13,025 patients with stage III colon cancer were enrolled in six concurrent phase III trials. Of these patients, 12,834 patients met the criteria for intention-to-treat analysis. At a median follow-up of 41.8 months, noninferiority of 3 months versus 6 months was not confirmed in the modified intention-to-treat population (HR, 1.07; 95% CI, 1.00–1.15, P = .11 for noninferiority of 3 months). - The 3-year DFS rates were 74.6% in the 3-month group and 75.5% in the 6-month group. - Neurotoxicity of grade 2 or higher was lower in the 3-month group (16.6% for patients who received FOLFOX and 14.2% for patients who received CAPOX) than in the 6-month group (47.7% for patients who received FOLFOX and 44.9% for patients who received CAPOX). Moreover, all other toxicities were substantially lower with 3 months of treatment than"
+  }
+ ],
+ "context_blocks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_reference/colon_cancer::46",
+   "title": "Colon Cancer Treatment (PDQ®) - Health Professional Version",
+   "section": "Treatment of Stage III Colon Cancer > Treatment Options for Stage III Colon Cancer",
+   "source_tier": "clinical_reference",
+   "text": "Treatment options for stage III colon cancer include:\n\n- Surgery.\n- Adjuvant chemotherapy.\n- Clinical trials. Eligible patients can consider enrollment in carefully controlled clinical trials comparing various postoperative chemotherapy regimens.\n\n**Surgery.**\n\nSurgery for stage III colon cancer is wide surgical resection and anastomosis.\n\nEvidence (laparoscopic techniques):\n\n- The role of laparoscopic techniques in the treatment of colon cancer was examined in a multicenter, prospective, randomized trial (NCCTG-934653 [NCT00002575]) comparing laparoscopic-assisted colectomy (LAC) with open colectomy.\n  - Three-year recurrence rates and 3-year overall survival (OS) rates were similar in the two groups. For more information, see the Primary Surgical Therapy section.\n  - The quality-of-life component of this trial has been published and minimal short-term quality-of-life benefits with LAC were reported.(Level of evidence A3)\n\n**Adjuvant chemotherapy.**\n\n**Chemotherapy regimens before 2000.**\n\nBefore 2000, fluorouracil (5-FU) was the only useful cytotoxic chemotherapy in the adjuvant setting for patients with stage III colon cancer. Many of the early randomized studies of 5-FU in the adjuvant setting failed to show a significant improvement in survival for patients. These trials employed 5-FU alone or 5-FU/semustine.\n\nEvidence (5-FU alone and 5-FU/semustine):"
+  },
+  {
+   "number": 2,
+   "chunk_id": "clinical_reference/pdq_colorectal_colon_treatment::60",
+   "title": "Colon Cancer Treatment (PDQ®) - Health Professional Version",
+   "section": "Treatment of Stage III Colon Cancer > Treatment Options for Stage III Colon Cancer",
+   "source_tier": "clinical_reference",
+   "text": "- The International Duration Evaluation of Adjuvant Therapy (IDEA) collaboration consisted of six separate randomized trials with regimens of 6 months versus 3 months of adjuvant oxaliplatin-based chemotherapy. The IDEA study was a prospective, preplanned pooled analysis of these concurrently conducted studies to evaluate the noninferiority of adjuvant therapy of either FOLFOX or CAPOX administered for 3 months versus 6 months. Noninferiority could be claimed if the upper limit of the two-sided 95% CI of the HR did not exceed 1.12. From 2007 through 2015, 13,025 patients with stage III colon cancer were enrolled in six concurrent phase III trials. Of these patients, 12,834 patients met the criteria for intention-to-treat analysis. At a median follow-up of 41.8 months, noninferiority of 3 months versus 6 months was not confirmed in the modified intention-to-treat population (HR, 1.07; 95% CI, 1.00–1.15, P = .11 for noninferiority of 3 months). - The 3-year DFS rates were 74.6% in the 3-month group and 75.5% in the 6-month group. - Neurotoxicity of grade 2 or higher was lower in the 3-month group (16.6% for patients who received FOLFOX and 14.2% for patients who received CAPOX) than in the 6-month group (47.7% for patients who received FOLFOX and 44.9% for patients who received CAPOX). Moreover, all other toxicities were substantially lower with 3 months of treatment than"
+  }
+ ],
+ "retrieval_trace": {
+  "retrieved": [
+   {
+    "rank": 1,
+    "chunk_id": "clinical_reference/colon_cancer::46",
+    "source_tier": "clinical_reference",
+    "title": "Colon Cancer Treatment (PDQ®) - Health Professional Version",
+    "section": "Treatment of Stage III Colon Cancer > Treatment Options for Stage III Colon Cancer",
+    "method": "hybrid+rerank",
+    "score": 6.231544494628906,
+    "rerank_score": 6.231544494628906
+   },
+   {
+    "rank": 2,
+    "chunk_id": "clinical_reference/pdq_colorectal_colon_treatment::46",
+    "source_tier": "clinical_reference",
+    "title": "Colon Cancer Treatment (PDQ®) - Health Professional Version",
+    "section": "Treatment of Stage III Colon Cancer > Treatment Options for Stage III Colon Cancer",
+    "method": "hybrid+rerank",
+    "score": 6.231544494628906,
+    "rerank_score": 6.231544494628906
+   },
+   {
+    "rank": 3,
+    "chunk_id": "clinical_reference/pdq_colorectal_colon_treatment::60",
+    "source_tier": "clinical_reference",
+    "title": "Colon Cancer Treatment (PDQ®) - Health Professional Version",
+    "section": "Treatment of Stage III Colon Cancer > Treatment Options for Stage III Colon Cancer",
+    "method": "hybrid+rerank",
+    "score": 5.788094520568848,
+    "rerank_score": 5.788094520568848
+   }
+  ],
+  "sections_included": [
+   "clinical_reference"
+  ],
+  "tier_scores": {
+   "clinical_reference": 6.231544494628906
+  },
+  "rejected_tiers": {},
+  "gate_score": null
+ },
+ "latency": {
+  "total_s": 3.85,
+  "stages_ms": {
+   "decomposition_ms": 0.4,
+   "retrieval_ms": 1155.9,
+   "generation_ms": 2665.0,
+   "verification_ms": 28.2
+  }
+ },
+ "provider": "gemini",
+ "model": "gemini-flash-lite-latest",
+ "index_version": null,
+ "run_at": "2026-12-15T23:37:16",
+ "llm_calls": 1,
+ "llm_calls_from_cache": 0
+}

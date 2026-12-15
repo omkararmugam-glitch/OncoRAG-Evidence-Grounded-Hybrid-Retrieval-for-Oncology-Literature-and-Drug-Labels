@@ -1,0 +1,621 @@
+{
+ "id": "k-mf-06",
+ "group": "multi_factor",
+ "question": "What do the documents describe for HER2-positive early breast cancer after surgery?",
+ "expected_behaviour": "",
+ "ground_truth": {},
+ "answer": "## What the Documentation Says About HER2-Positive Disease\n\n- Amplification or overexpression of the ERBB2 gene occurs in approximately 10-30% of breast cancers [1]. HER2-positive breast cancers are associated with increased disease recurrence and a poor prognosis compared with other genetically distinct breast cancers, though drug agents targeting HER2 have significantly and positively altered this prognosis [1].\n- One case report describes a patient with right breast HER2-positive cancer treated initially with neoadjuvant chemotherapy, lumpectomy, and axillary lymph node dissection followed by radiotherapy, and later with bilateral mastectomies and left axillary lymph node dissection, adjuvant chemotherapy, immunotherapy, and maintenance trastuzumab and pertuzumab following a diagnosis of stage 4 breast cancer with metastasis [4].\n\n## What the Documentation Says About Prior Surgery\n\nThe documentation does not contain enough information to support this part of the answer.\n\n## How These Factors Connect\n\nThe retrieved documentation does not describe these factors in combination.\n\n## Sources\n\n**Oncology concept background (Wikipedia)**\n- [1] HER2 - Clinical significance > Cancer\n\n**ClinicalTrials.gov study registry record**\n- [2] Premenopausal Patient With Hormone Responsive, HER2 Negative, Lymph Node Positive Breast Cancer (NCT01622361) - Conditions\n\n**NCI PDQ health professional summary**\n- [3] Breast Cancer Treatment (PDQ®) - Health Professional Version - Surgical Treatment for Breast Cancer > Surgical Staging of the Primary Tumor\n- [6] Breast Cancer Treatment (PDQ®) - Health Professional Version - Systemic Therapy for Stages I, II, and III Breast Cancer\n\n**Open-access research article (Europe PMC / PMC OA)**\n- [4] Duodenal metastasis from breast carcinoma presenting with refractory nausea and vomiting: a case report - Case report\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n\nThese are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.\nThese are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.\n",
+ "generated": true,
+ "error": null,
+ "refusal_path": "none",
+ "refused_by": "none",
+ "gate_score": null,
+ "verification_outcome": "partially_withheld",
+ "verification": {
+  "sentences": 16,
+  "cited_sentences": 8,
+  "findings": 0,
+  "blocking": 0,
+  "unsupported_sentences": 0,
+  "by_check": {},
+  "example_sentences": 0,
+  "example_findings": 0,
+  "off_topic_sources": 3,
+  "support_min": 0.7941176470588235,
+  "support_mean": 0.8730392156862745
+ },
+ "withheld_draft": "",
+ "factor_coverage": null,
+ "disclaimers": {
+  "required_for_context_tiers": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.",
+   "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence."
+  ],
+  "added_by_code": [
+   "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.",
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial."
+  ],
+  "occurrences": {
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1,
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.": 1,
+   "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.": 1
+  }
+ },
+ "citations": {
+  "cited_block_numbers": [
+   1,
+   2,
+   3,
+   4,
+   6
+  ],
+  "is_clean": true
+ },
+ "cited_chunks": [
+  {
+   "number": 1,
+   "chunk_id": "wikipedia_general/her2::5",
+   "title": "HER2",
+   "section": "Clinical significance > Cancer",
+   "source_tier": "wikipedia_general",
+   "text": "Amplification, also known as over-expression of the ERBB2 gene, occurs in approximately 10-30% of breast cancers. HER2-positive breast cancers are associated with increased disease recurrence and a poor prognosis compared with other identifiably genetically distinct breast cancers; however, drug agents targeting HER2 have significantly and positively altered the otherwise poor prognosis of HER2-positive breast cancer. Over-expression of HER2 is also known to occur in adenocarcinomas of the lung, ovary, and stomach, and in aggressive forms of uterine cancer, such as uterine serous carcinoma. E.g., HER2 is over-expressed in approximately 7-34% of patients with gastric cancer and in 30% of salivary duct carcinomas. The ERBB2 gene is physically near the gene encoding GRB7 on chromosome 17. GRB7 is a proto-oncogene associated with breast, testicular germ cell, gastric, and esophageal tumours and is frequently co-amplified in cancer cells with HER2 amplification.\n\nThe high expression of HER2 correlates with better survival in esophageal adenocarcinoma.\n\nThe high amplification of HER2 copy number positively contributes to the survival time of gastric cardia adenocarcinoma patients."
+  },
+  {
+   "number": 2,
+   "chunk_id": "clinical_trials/breast_premenopausal_patient_with_hormone_responsive_her2_neg_nct01622361::1",
+   "title": "Premenopausal Patient With Hormone Responsive, HER2 Negative, Lymph Node Positive Breast Cancer (NCT01622361)",
+   "section": "Conditions",
+   "source_tier": "clinical_trials",
+   "text": "The record lists these conditions: Breast Cancer. Registry keywords: Neoadjuvant; endocrine therapy; premenopausal; hormone responsive; HER2 negative; lymph node positive."
+  },
+  {
+   "number": 3,
+   "chunk_id": "clinical_reference/breast_cancer::18",
+   "title": "Breast Cancer Treatment (PDQ®) - Health Professional Version",
+   "section": "Surgical Treatment for Breast Cancer > Surgical Staging of the Primary Tumor",
+   "source_tier": "clinical_reference",
+   "text": "- Breast-conserving surgery (with consideration of radiation therapy). All histological types of invasive breast cancer may be treated with breast-conserving surgery plus radiation therapy. However, the presence of inflammatory breast cancer, regardless of histological subtype, is a contraindication to breast-conserving therapy. The presence of multifocal disease in the breast and a history of collagen vascular disease are relative contraindications to breast-conserving therapy. Prior radiation to the breast was previously considered a contraindication to breast-conserving surgery. However, research has increasingly shown that repeat radiation therapy may be feasible and safe in select patient populations.\n- Mastectomy with or without breast reconstruction.\n\nSurvival is equivalent with any of these options, as documented in the EORTC-10801 trial and other prospective randomized trials. Also, a retrospective study of 753 patients who were divided into three groups based on hormone receptor status (ER positive or PR positive; ER negative and PR negative but HER2 positive; and triple negative) found no differences in disease control within the breast in patients treated with standard breast-conserving surgery; however, there are not yet substantive data to support this finding.\n\nThe rate of local recurrence in the breast after conservative treatment is low and varies slightly with the surgical technique used (e.g., lumpectomy, quadrantectomy, segmental mastectomy, and others)."
+  },
+  {
+   "number": 4,
+   "chunk_id": "research_literature/breast_duodenal_metastasis_from_breast_carcinoma_presenting_pmc13033147::2",
+   "title": "Duodenal metastasis from breast carcinoma presenting with refractory nausea and vomiting: a case report",
+   "section": "Case report",
+   "source_tier": "research_literature",
+   "text": "A woman in her fifties was referred by her oncologist with refractory nausea and vomiting limiting her oral intake. She had complex breast cancer history; she was first diagnosed with right breast human epidermal growth factor receptor 2 (HER2) positive cancer which was treated with neoadjuvant chemotherapy, lumpectomy, and axillary lymph node dissection followed by radiotherapy in 2007. In 2011, she developed bilateral breast cancer with different hormone receptor status: left breast invasive ductal carcinoma (IDC) estrogen receptor (ER) positive, progesterone receptor (PR) positive, HER2 negative, and right breast IDC with HER2 positive. She then underwent bilateral mastectomies and left axillary lymph node dissection followed by adjuvant chemotherapy and immunotherapy. In 2015, she was diagnosed with stage 4 breast cancer with metastasis in mediastinum and inguinal lymph nodes. She was then treated again with chemotherapy and immunotherapy followed by maintenance trastuzumab and pertuzumab as she achieved complete radiological response. She had a background of autoimmune disease which includes Raynaud’s syndrome and respiratory problem."
+  },
+  {
+   "number": 6,
+   "chunk_id": "clinical_reference/pdq_breast_breast_treatment::26",
+   "title": "Breast Cancer Treatment (PDQ®) - Health Professional Version",
+   "section": "Systemic Therapy for Stages I, II, and III Breast Cancer",
+   "source_tier": "clinical_reference",
+   "text": "The first decision about the use of systemic therapy in patients with stages I, II and III breast cancer is whether it should be given before or after surgery. This section outlines factors to consider when making this decision. Information about the treatment of locally advanced or inflammatory breast cancer is also included in this section.\n\nPreoperative chemotherapy, also known as primary or neoadjuvant chemotherapy, has traditionally been given to patients with locally advanced breast cancer to reduce tumor volume and allow for definitive surgery. Treatment with preoperative chemotherapy can also allow for breast conservation therapy in patients who are not candidates for breast conservation at initial presentation."
+  }
+ ],
+ "context_blocks": [
+  {
+   "number": 1,
+   "chunk_id": "wikipedia_general/her2::5",
+   "title": "HER2",
+   "section": "Clinical significance > Cancer",
+   "source_tier": "wikipedia_general",
+   "text": "Amplification, also known as over-expression of the ERBB2 gene, occurs in approximately 10-30% of breast cancers. HER2-positive breast cancers are associated with increased disease recurrence and a poor prognosis compared with other identifiably genetically distinct breast cancers; however, drug agents targeting HER2 have significantly and positively altered the otherwise poor prognosis of HER2-positive breast cancer. Over-expression of HER2 is also known to occur in adenocarcinomas of the lung, ovary, and stomach, and in aggressive forms of uterine cancer, such as uterine serous carcinoma. E.g., HER2 is over-expressed in approximately 7-34% of patients with gastric cancer and in 30% of salivary duct carcinomas. The ERBB2 gene is physically near the gene encoding GRB7 on chromosome 17. GRB7 is a proto-oncogene associated with breast, testicular germ cell, gastric, and esophageal tumours and is frequently co-amplified in cancer cells with HER2 amplification.\n\nThe high expression of HER2 correlates with better survival in esophageal adenocarcinoma.\n\nThe high amplification of HER2 copy number positively contributes to the survival time of gastric cardia adenocarcinoma patients."
+  },
+  {
+   "number": 2,
+   "chunk_id": "clinical_trials/breast_premenopausal_patient_with_hormone_responsive_her2_neg_nct01622361::1",
+   "title": "Premenopausal Patient With Hormone Responsive, HER2 Negative, Lymph Node Positive Breast Cancer (NCT01622361)",
+   "section": "Conditions",
+   "source_tier": "clinical_trials",
+   "text": "The record lists these conditions: Breast Cancer. Registry keywords: Neoadjuvant; endocrine therapy; premenopausal; hormone responsive; HER2 negative; lymph node positive."
+  },
+  {
+   "number": 3,
+   "chunk_id": "clinical_reference/breast_cancer::18",
+   "title": "Breast Cancer Treatment (PDQ®) - Health Professional Version",
+   "section": "Surgical Treatment for Breast Cancer > Surgical Staging of the Primary Tumor",
+   "source_tier": "clinical_reference",
+   "text": "- Breast-conserving surgery (with consideration of radiation therapy). All histological types of invasive breast cancer may be treated with breast-conserving surgery plus radiation therapy. However, the presence of inflammatory breast cancer, regardless of histological subtype, is a contraindication to breast-conserving therapy. The presence of multifocal disease in the breast and a history of collagen vascular disease are relative contraindications to breast-conserving therapy. Prior radiation to the breast was previously considered a contraindication to breast-conserving surgery. However, research has increasingly shown that repeat radiation therapy may be feasible and safe in select patient populations.\n- Mastectomy with or without breast reconstruction.\n\nSurvival is equivalent with any of these options, as documented in the EORTC-10801 trial and other prospective randomized trials. Also, a retrospective study of 753 patients who were divided into three groups based on hormone receptor status (ER positive or PR positive; ER negative and PR negative but HER2 positive; and triple negative) found no differences in disease control within the breast in patients treated with standard breast-conserving surgery; however, there are not yet substantive data to support this finding.\n\nThe rate of local recurrence in the breast after conservative treatment is low and varies slightly with the surgical technique used (e.g., lumpectomy, quadrantectomy, segmental mastectomy, and others)."
+  },
+  {
+   "number": 4,
+   "chunk_id": "research_literature/breast_duodenal_metastasis_from_breast_carcinoma_presenting_pmc13033147::2",
+   "title": "Duodenal metastasis from breast carcinoma presenting with refractory nausea and vomiting: a case report",
+   "section": "Case report",
+   "source_tier": "research_literature",
+   "text": "A woman in her fifties was referred by her oncologist with refractory nausea and vomiting limiting her oral intake. She had complex breast cancer history; she was first diagnosed with right breast human epidermal growth factor receptor 2 (HER2) positive cancer which was treated with neoadjuvant chemotherapy, lumpectomy, and axillary lymph node dissection followed by radiotherapy in 2007. In 2011, she developed bilateral breast cancer with different hormone receptor status: left breast invasive ductal carcinoma (IDC) estrogen receptor (ER) positive, progesterone receptor (PR) positive, HER2 negative, and right breast IDC with HER2 positive. She then underwent bilateral mastectomies and left axillary lymph node dissection followed by adjuvant chemotherapy and immunotherapy. In 2015, she was diagnosed with stage 4 breast cancer with metastasis in mediastinum and inguinal lymph nodes. She was then treated again with chemotherapy and immunotherapy followed by maintenance trastuzumab and pertuzumab as she achieved complete radiological response. She had a background of autoimmune disease which includes Raynaud’s syndrome and respiratory problem."
+  },
+  {
+   "number": 5,
+   "chunk_id": "clinical_trials/breast_premenopausal_patient_with_hormone_responsive_her2_neg_nct01622361::0",
+   "title": "Premenopausal Patient With Hormone Responsive, HER2 Negative, Lymph Node Positive Breast Cancer (NCT01622361)",
+   "section": "Study Status and Design",
+   "source_tier": "clinical_trials",
+   "text": "Overall status: Unknown. Study type: Interventional. Phase: Phase3. Primary purpose: Treatment. Allocation: Randomized. Masking: None. Enrollment: 290 (Estimated). Start date: 2012-06. Completion date: 2016-02."
+  },
+  {
+   "number": 6,
+   "chunk_id": "clinical_reference/pdq_breast_breast_treatment::26",
+   "title": "Breast Cancer Treatment (PDQ®) - Health Professional Version",
+   "section": "Systemic Therapy for Stages I, II, and III Breast Cancer",
+   "source_tier": "clinical_reference",
+   "text": "The first decision about the use of systemic therapy in patients with stages I, II and III breast cancer is whether it should be given before or after surgery. This section outlines factors to consider when making this decision. Information about the treatment of locally advanced or inflammatory breast cancer is also included in this section.\n\nPreoperative chemotherapy, also known as primary or neoadjuvant chemotherapy, has traditionally been given to patients with locally advanced breast cancer to reduce tumor volume and allow for definitive surgery. Treatment with preoperative chemotherapy can also allow for breast conservation therapy in patients who are not candidates for breast conservation at initial presentation."
+  }
+ ],
+ "retrieval_trace": {
+  "retrieved": [
+   {
+    "rank": 1,
+    "chunk_id": "wikipedia_general/her2::5",
+    "source_tier": "wikipedia_general",
+    "title": "HER2",
+    "section": "Clinical significance > Cancer",
+    "method": "hybrid+rerank",
+    "score": 6.35481071472168,
+    "rerank_score": 6.35481071472168
+   },
+   {
+    "rank": 2,
+    "chunk_id": "clinical_reference/pdq_breast_breast_treatment::26",
+    "source_tier": "clinical_reference",
+    "title": "Breast Cancer Treatment (PDQ®) - Health Professional Version",
+    "section": "Systemic Therapy for Stages I, II, and III Breast Cancer",
+    "method": "hybrid+rerank",
+    "score": 5.583243370056152,
+    "rerank_score": 5.583243370056152
+   },
+   {
+    "rank": 3,
+    "chunk_id": "clinical_trials/breast_premenopausal_patient_with_hormone_responsive_her2_neg_nct01622361::1",
+    "source_tier": "clinical_trials",
+    "title": "Premenopausal Patient With Hormone Responsive, HER2 Negative, Lymph Node Positive Breast Cancer (NCT01622361)",
+    "section": "Conditions",
+    "method": "hybrid+rerank",
+    "score": 4.596698760986328,
+    "rerank_score": 4.596698760986328
+   },
+   {
+    "rank": 4,
+    "chunk_id": "clinical_reference/breast_cancer::26",
+    "source_tier": "clinical_reference",
+    "title": "Breast Cancer Treatment (PDQ®) - Health Professional Version",
+    "section": "Systemic Therapy for Stages I, II, and III Breast Cancer",
+    "method": "hybrid+rerank",
+    "score": 5.583243370056152,
+    "rerank_score": 5.583243370056152
+   },
+   {
+    "rank": 5,
+    "chunk_id": "clinical_trials/breast_premenopausal_patient_with_hormone_responsive_her2_neg_nct01622361::0",
+    "source_tier": "clinical_trials",
+    "title": "Premenopausal Patient With Hormone Responsive, HER2 Negative, Lymph Node Positive Breast Cancer (NCT01622361)",
+    "section": "Study Status and Design",
+    "method": "hybrid+rerank",
+    "score": 4.451996803283691,
+    "rerank_score": 4.451996803283691
+   },
+   {
+    "rank": 6,
+    "chunk_id": "clinical_reference/breast_cancer::18",
+    "source_tier": "clinical_reference",
+    "title": "Breast Cancer Treatment (PDQ®) - Health Professional Version",
+    "section": "Surgical Treatment for Breast Cancer > Surgical Staging of the Primary Tumor",
+    "method": "hybrid+rerank",
+    "score": 5.235278606414795,
+    "rerank_score": 5.235278606414795
+   },
+   {
+    "rank": 7,
+    "chunk_id": "research_literature/breast_duodenal_metastasis_from_breast_carcinoma_presenting_pmc13033147::2",
+    "source_tier": "research_literature",
+    "title": "Duodenal metastasis from breast carcinoma presenting with refractory nausea and vomiting: a case report",
+    "section": "Case report",
+    "method": "hybrid+rerank",
+    "score": 4.3679280281066895,
+    "rerank_score": 4.3679280281066895
+   },
+   {
+    "rank": 8,
+    "chunk_id": "clinical_trials/breast_hypofractionated_radiation_therapy_or_standard_radiati_nct01266642::8",
+    "source_tier": "clinical_trials",
+    "title": "Hypofractionated Radiation Therapy or Standard Radiation Therapy in Treating Patients With Ductal Breast Carcinoma In Situ or Early Invasive Breast Cancer (NCT01266642)",
+    "section": "Eligibility Criteria",
+    "method": "hybrid+rerank",
+    "score": 2.8764443397521973,
+    "rerank_score": 2.8764443397521973
+   }
+  ],
+  "sections_included": [
+   "wikipedia_general",
+   "clinical_reference",
+   "research_literature",
+   "clinical_trials"
+  ],
+  "tier_scores": {
+   "clinical_reference": 8.482381820678711,
+   "wikipedia_general": 6.35481071472168,
+   "clinical_trials": 4.596698760986328,
+   "research_literature": 4.3679280281066895,
+   "patient_facing": -1.0620070695877075
+  },
+  "rejected_tiers": {
+   "patient_facing": -1.0620070695877075
+  },
+  "gate_score": null
+ },
+ "latency": {
+  "total_s": 3.08,
+  "stages_ms": {
+   "decomposition_ms": 0.1,
+   "retrieval_ms": 2146.6,
+   "sub_questions": 2.0,
+   "generation_ms": 0.7,
+   "correction_ms": 925.2
+  }
+ },
+ "provider": "gemini",
+ "model": "gemini-flash-lite-latest",
+ "index_version": null,
+ "run_at": "2026-12-14T21:04:32",
+ "orchestrator": {
+  "mode": "full",
+  "route": "multi_factor",
+  "rule": "two or more clinical factors",
+  "grades": [
+   {
+    "query": "What do the documents describe for HER2-positive early breast cancer after surgery?",
+    "chunk_id": "clinical_trials/breast_vabb_after_neoadjuvant_therapy_to_avoid_surgery_pcr_to_nct06281210::1",
+    "grade": "CORRECT",
+    "score": 3.573
+   },
+   {
+    "query": "What do the documents describe for HER2-positive early breast cancer after surgery?",
+    "chunk_id": "clinical_reference/label_fam_trastuzumab_deruxtecan_enhertu_fam_trastuzumab_deruxtecan_n_7e67e73e::5",
+    "grade": "CORRECT",
+    "score": 3.294
+   },
+   {
+    "query": "What do the documents describe for HER2-positive early breast cancer after surgery?",
+    "chunk_id": "clinical_trials/gastric_real_world_observational_study_to_describe_treatment_p_nct05606094::7",
+    "grade": "AMBIGUOUS",
+    "score": 2.103
+   },
+   {
+    "query": "What do the documents describe for HER2-positive early breast cancer after surgery?",
+    "chunk_id": "clinical_reference/label_fam_trastuzumab_deruxtecan_enhertu_fam_trastuzumab_deruxtecan_n_7e67e73e::1",
+    "grade": "CORRECT",
+    "score": 1.975
+   },
+   {
+    "query": "What do the documents describe for HER2-positive early breast cancer after surgery?",
+    "chunk_id": "clinical_trials/breast_a_two_cohort_study_of_shr_a1811_in_the_treatment_of_he_nct07177950::1",
+    "grade": "CORRECT",
+    "score": 1.299
+   },
+   {
+    "query": "What do the documents describe for HER2-positive early breast cancer after surgery?",
+    "chunk_id": "wikipedia_general/her2::9",
+    "grade": "CORRECT",
+    "score": 1.25
+   },
+   {
+    "query": "What do the documents describe for HER2-positive early breast cancer after surgery?",
+    "chunk_id": "clinical_trials/breast_premenopausal_patient_with_hormone_responsive_her2_neg_nct01622361::1",
+    "grade": "CORRECT",
+    "score": 1.103
+   },
+   {
+    "query": "What do the documents describe for HER2-positive early breast cancer after surgery?",
+    "chunk_id": "clinical_reference/label_trastuzumab_phesgo_pertuzumab_trastuzumab_27dd5e6b::1",
+    "grade": "CORRECT",
+    "score": 0.419
+   },
+   {
+    "query": "What do the documents describe for HER2-positive early breast cancer after surgery?",
+    "chunk_id": "clinical_reference/label_abemaciclib_verzenio_abemaciclib_tablet_be4bc0de::0",
+    "grade": "CORRECT",
+    "score": 0.212
+   },
+   {
+    "query": "What do the documents describe for HER2-positive early breast cancer after surgery?",
+    "chunk_id": "clinical_trials/breast_premenopausal_patient_with_hormone_responsive_her2_neg_nct01622361::8",
+    "grade": "CORRECT",
+    "score": 0.124
+   },
+   {
+    "query": "What do the documents describe for HER2-positive early breast cancer after surgery?",
+    "chunk_id": "patient_facing/mplus_breast_cancer::7",
+    "grade": "CORRECT",
+    "score": -0.043
+   },
+   {
+    "query": "What do the documents describe for HER2-positive early breast cancer after surgery?",
+    "chunk_id": "clinical_trials/breast_premenopausal_patient_with_hormone_responsive_her2_neg_nct01622361::5",
+    "grade": "CORRECT",
+    "score": -0.087
+   },
+   {
+    "query": "What do the documents describe for HER2-positive early breast cancer after surgery?",
+    "chunk_id": "clinical_trials/breast_premenopausal_patient_with_hormone_responsive_her2_neg_nct01622361::0",
+    "grade": "CORRECT",
+    "score": -0.386
+   },
+   {
+    "query": "What do the documents describe for HER2-positive early breast cancer after surgery?",
+    "chunk_id": "clinical_reference/label_pertuzumab_perjeta_pertuzumab_injection_solutio_17f85d17::1",
+    "grade": "CORRECT",
+    "score": -0.47
+   },
+   {
+    "query": "What do the documents describe for HER2-positive early breast cancer after surgery?",
+    "chunk_id": "clinical_reference/label_ado_trastuzumab_emtansine_kadcyla_ado_trastuzumab_emtansine_in_23f3c1f4::1",
+    "grade": "CORRECT",
+    "score": -0.929
+   },
+   {
+    "query": "What do the documents describe for HER2-positive early breast cancer after surgery?",
+    "chunk_id": "clinical_reference/label_neratinib_nerlynx_neratinib_tablet_d1e41dcf::0",
+    "grade": "CORRECT",
+    "score": -1.227
+   },
+   {
+    "query": "What do the documents describe for HER2-positive early breast cancer after surgery?",
+    "chunk_id": "wikipedia_general/her2::11",
+    "grade": "CORRECT",
+    "score": -1.707
+   },
+   {
+    "query": "What do the documents describe for HER2-positive early breast cancer after surgery?",
+    "chunk_id": "clinical_trials/breast_radiation_therapy_and_m7824_in_treating_patients_with_nct03524170::6",
+    "grade": "CORRECT",
+    "score": -1.919
+   },
+   {
+    "query": "HER2-positive breast cancer early",
+    "chunk_id": "clinical_reference/label_fam_trastuzumab_deruxtecan_enhertu_fam_trastuzumab_deruxtecan_n_7e67e73e::5",
+    "grade": "CORRECT",
+    "score": 8.482
+   },
+   {
+    "query": "HER2-positive breast cancer early",
+    "chunk_id": "clinical_reference/label_trastuzumab_phesgo_pertuzumab_trastuzumab_27dd5e6b::1",
+    "grade": "CORRECT",
+    "score": 7.75
+   },
+   {
+    "query": "HER2-positive breast cancer early",
+    "chunk_id": "clinical_reference/label_fam_trastuzumab_deruxtecan_enhertu_fam_trastuzumab_deruxtecan_n_7e67e73e::1",
+    "grade": "CORRECT",
+    "score": 7.619
+   },
+   {
+    "query": "HER2-positive breast cancer early",
+    "chunk_id": "clinical_reference/label_abemaciclib_verzenio_abemaciclib_tablet_be4bc0de::0",
+    "grade": "CORRECT",
+    "score": 6.662
+   },
+   {
+    "query": "HER2-positive breast cancer early",
+    "chunk_id": "wikipedia_general/her2::5",
+    "grade": "CORRECT",
+    "score": 6.355
+   },
+   {
+    "query": "HER2-positive breast cancer early",
+    "chunk_id": "clinical_reference/label_pertuzumab_perjeta_pertuzumab_injection_solutio_17f85d17::1",
+    "grade": "CORRECT",
+    "score": 6.331
+   },
+   {
+    "query": "HER2-positive breast cancer early",
+    "chunk_id": "clinical_reference/label_ribociclib_kisqali_ribociclib_tablet_film_coate_aaeaef94::0",
+    "grade": "CORRECT",
+    "score": 6.088
+   },
+   {
+    "query": "HER2-positive breast cancer early",
+    "chunk_id": "clinical_reference/label_neratinib_nerlynx_neratinib_tablet_d1e41dcf::0",
+    "grade": "CORRECT",
+    "score": 5.837
+   },
+   {
+    "query": "HER2-positive breast cancer early",
+    "chunk_id": "clinical_trials/breast_premenopausal_patient_with_hormone_responsive_her2_neg_nct01622361::1",
+    "grade": "CORRECT",
+    "score": 4.597
+   },
+   {
+    "query": "HER2-positive breast cancer early",
+    "chunk_id": "clinical_trials/breast_premenopausal_patient_with_hormone_responsive_her2_neg_nct01622361::0",
+    "grade": "CORRECT",
+    "score": 4.452
+   },
+   {
+    "query": "HER2-positive breast cancer early",
+    "chunk_id": "research_literature/breast_duodenal_metastasis_from_breast_carcinoma_presenting_pmc13033147::2",
+    "grade": "CORRECT",
+    "score": 4.368
+   },
+   {
+    "query": "HER2-positive breast cancer early",
+    "chunk_id": "research_literature/breast_receptor_status_changes_her2_low_discordance_and_tnb_pmc13705225::6",
+    "grade": "CORRECT",
+    "score": 4.347
+   },
+   {
+    "query": "HER2-positive breast cancer early",
+    "chunk_id": "wikipedia_general/her2::9",
+    "grade": "CORRECT",
+    "score": 4.322
+   },
+   {
+    "query": "HER2-positive breast cancer early",
+    "chunk_id": "clinical_trials/breast_a_two_cohort_study_of_shr_a1811_in_the_treatment_of_he_nct07177950::1",
+    "grade": "CORRECT",
+    "score": 4.052
+   },
+   {
+    "query": "HER2-positive breast cancer early",
+    "chunk_id": "clinical_trials/breast_premenopausal_patient_with_hormone_responsive_her2_neg_nct01622361::5",
+    "grade": "CORRECT",
+    "score": 4.052
+   },
+   {
+    "query": "HER2-positive breast cancer early",
+    "chunk_id": "research_literature/breast_metaplastic_breast_cancer_a_clinicopathological_anal_pmc13612262::8",
+    "grade": "CORRECT",
+    "score": 3.79
+   },
+   {
+    "query": "HER2-positive breast cancer early",
+    "chunk_id": "clinical_reference/breast_cancer::32",
+    "grade": "CORRECT",
+    "score": 3.537
+   },
+   {
+    "query": "HER2-positive breast cancer early",
+    "chunk_id": "clinical_reference/pdq_breast_breast_treatment::32",
+    "grade": "CORRECT",
+    "score": 3.537
+   },
+   {
+    "query": "previously treated with surgery breast cancer early",
+    "chunk_id": "clinical_reference/pdq_breast_breast_treatment::26",
+    "grade": "AMBIGUOUS",
+    "score": 5.583
+   },
+   {
+    "query": "previously treated with surgery breast cancer early",
+    "chunk_id": "clinical_reference/breast_cancer::26",
+    "grade": "AMBIGUOUS",
+    "score": 5.583
+   },
+   {
+    "query": "previously treated with surgery breast cancer early",
+    "chunk_id": "clinical_reference/breast_cancer::18",
+    "grade": "CORRECT",
+    "score": 5.235
+   },
+   {
+    "query": "previously treated with surgery breast cancer early",
+    "chunk_id": "clinical_reference/pdq_breast_breast_treatment::18",
+    "grade": "CORRECT",
+    "score": 5.235
+   },
+   {
+    "query": "previously treated with surgery breast cancer early",
+    "chunk_id": "clinical_reference/pdq_breast_pregnancy_breast_treatment::8",
+    "grade": "AMBIGUOUS",
+    "score": 4.997
+   },
+   {
+    "query": "previously treated with surgery breast cancer early",
+    "chunk_id": "clinical_reference/breast_cancer::17",
+    "grade": "AMBIGUOUS",
+    "score": 4.736
+   },
+   {
+    "query": "previously treated with surgery breast cancer early",
+    "chunk_id": "clinical_reference/pdq_breast_breast_treatment::17",
+    "grade": "AMBIGUOUS",
+    "score": 4.736
+   },
+   {
+    "query": "previously treated with surgery breast cancer early",
+    "chunk_id": "clinical_reference/pdq_breast_breast_treatment::23",
+    "grade": "AMBIGUOUS",
+    "score": 4.099
+   },
+   {
+    "query": "previously treated with surgery breast cancer early",
+    "chunk_id": "clinical_reference/pdq_breast_breast_treatment::24",
+    "grade": "AMBIGUOUS",
+    "score": 3.496
+   },
+   {
+    "query": "previously treated with surgery breast cancer early",
+    "chunk_id": "clinical_reference/breast_cancer::24",
+    "grade": "AMBIGUOUS",
+    "score": 3.496
+   },
+   {
+    "query": "previously treated with surgery breast cancer early",
+    "chunk_id": "clinical_reference/pdq_breast_breast_treatment::28",
+    "grade": "CORRECT",
+    "score": 3.146
+   },
+   {
+    "query": "previously treated with surgery breast cancer early",
+    "chunk_id": "clinical_reference/breast_cancer::28",
+    "grade": "CORRECT",
+    "score": 3.146
+   },
+   {
+    "query": "previously treated with surgery breast cancer early",
+    "chunk_id": "clinical_trials/breast_hypofractionated_radiation_therapy_or_standard_radiati_nct01266642::8",
+    "grade": "AMBIGUOUS",
+    "score": 2.876
+   },
+   {
+    "query": "previously treated with surgery breast cancer early",
+    "chunk_id": "clinical_reference/pdq_breast_breast_treatment::27",
+    "grade": "CORRECT",
+    "score": 2.092
+   },
+   {
+    "query": "previously treated with surgery breast cancer early",
+    "chunk_id": "clinical_reference/breast_cancer::27",
+    "grade": "CORRECT",
+    "score": 2.092
+   },
+   {
+    "query": "previously treated with surgery breast cancer early",
+    "chunk_id": "research_literature/breast_the_hippo_pathway_in_metaplastic_breast_carcinoma_pr_pmc12732205::14",
+    "grade": "AMBIGUOUS",
+    "score": 0.803
+   },
+   {
+    "query": "previously treated with surgery breast cancer early",
+    "chunk_id": "patient_facing/pdq_gestational_trophoblastic_gtd_treatment::22",
+    "grade": "AMBIGUOUS",
+    "score": -1.062
+   },
+   {
+    "query": "previously treated with surgery breast cancer early",
+    "chunk_id": "research_literature/breast_early_onset_rectal_metastasis_from_invasive_lobular_pmc13419091::2",
+    "grade": "AMBIGUOUS",
+    "score": -1.925
+   }
+  ],
+  "rewrites": [],
+  "steps": [],
+  "reflection": [
+   {
+    "section": "What the Documentation Says About HER2-Positive Disease",
+    "relevant": "2/2",
+    "supported": "partially_withheld",
+    "useful": true
+   },
+   {
+    "section": "What the Documentation Says About Prior Surgery",
+    "relevant": "0/0",
+    "supported": "partially_withheld",
+    "useful": false
+   },
+   {
+    "section": "How These Factors Connect",
+    "relevant": "0/0",
+    "supported": "partially_withheld",
+    "useful": false
+   }
+  ],
+  "llm_calls": 4,
+  "llm_calls_from_cache": 4,
+  "refused_before_model": false
+ },
+ "llm_calls": 4,
+ "llm_calls_from_cache": 4,
+ "latency_s": 27.23
+}

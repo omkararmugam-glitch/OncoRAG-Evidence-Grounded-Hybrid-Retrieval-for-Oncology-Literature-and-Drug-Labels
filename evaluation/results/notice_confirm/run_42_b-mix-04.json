@@ -1,0 +1,321 @@
+{
+ "row": {
+  "run": 42,
+  "key": "b-mix-04",
+  "http": 200,
+  "api_required_agrees": true,
+  "kind": "shown",
+  "outcome": "regenerated",
+  "refused_by": "none",
+  "error": null,
+  "sections": [
+   "clinical_reference"
+  ],
+  "context_tiers": [
+   "clinical_reference"
+  ],
+  "added": [],
+  "text_equal": true,
+  "missing": [],
+  "fail": false
+ },
+ "api": {
+  "question": "For Exemestane Tablet, Film Coated, the documents state 25 mg. They also state 37 mg - is that right?",
+  "verified": true,
+  "unverified_reason": null,
+  "self_correct_requested": false,
+  "rag_mode": "classic",
+  "mode_trace": null,
+  "answer_markdown": "## Clinical Reference (PDQ Health Professional Version)\nThe documentation states that exemestane tablets contain 25 mg of exemestane USP [1][3]. Multiple doses ranging from 0.5 to 600 mg/day were administered in trials involving postmenopausal women with advanced breast cancer [2]. Plasma estrogen suppression starts at a 5-mg daily dose, with maximum suppression achieved at a 25-mg dose [2]. The documentation does not state a dose of 37 mg.\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n\n## Practical Example\nThe documentation indicates that exemestane tablets are available in a 25-mg strength [1][3]. Trials evaluating multiple doses ranging from 0.5 to 600 mg/day in postmenopausal women with advanced breast cancer show that estrogen suppression begins at a 5-mg daily dose, and a 25-mg daily dose achieves maximum suppression and reduces whole body aromatization by 98% [2]. The retrieved documentation does not contain references to a 37-mg dose.\n\n## Sources\n\n**NCI PDQ health professional summary**\n- [1] EXEMESTANE TABLET, FILM COATED [NORTHSTAR RX LLC] - Dosage Forms and Strengths\n- [2] EXEMESTANE TABLET, FILM COATED [FLORIDA PHARMACEUTICAL PRODUCTS, LLC] - Clinical Pharmacology > Pharmacodynamics\n- [3] EXEMESTANE TABLET, FILM COATED [FLORIDA PHARMACEUTICAL PRODUCTS, LLC] - Dosage Forms and Strengths",
+  "mode": "full",
+  "generation_unavailable": null,
+  "refusal": {
+   "refused": false,
+   "by": "none",
+   "reason": null,
+   "gate_score": null,
+   "pool_floor": -3.0
+  },
+  "disclaimers": {
+   "required": [
+    "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to."
+   ],
+   "added_by_code": [],
+   "model_complied": true
+  },
+  "citations": {
+   "verified": [
+    1,
+    3,
+    2
+   ],
+   "invalid_numbers": [],
+   "uncited_block_numbers": [],
+   "has_any_citation": true,
+   "is_clean": true
+  },
+  "context_blocks": [
+   {
+    "number": 1,
+    "chunk_id": "clinical_reference/label_exemestane_exemestane_tablet_film_coated_83db7b64::2",
+    "document_id": "clinical_reference/label_exemestane_exemestane_tablet_film_coated_83db7b64",
+    "title": "EXEMESTANE TABLET, FILM COATED [NORTHSTAR RX LLC]",
+    "section": "Dosage Forms and Strengths",
+    "source_tier": "clinical_reference",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=83db7b64-7e98-4bd5-83ce-37444e6dd971",
+    "text": "Exemestane tablets, USP are white to off-white, round, biconvex, bevel-edged tablets debossed with “25” on one side and plain on the other side. Each tablet contains 25 mg of exemestane USP.",
+    "score": 3.928358554840088,
+    "retrieved_by_sub_questions": []
+   },
+   {
+    "number": 2,
+    "chunk_id": "clinical_reference/label_exemestane_exemestane_tablet_film_coated_9354d1a1::30",
+    "document_id": "clinical_reference/label_exemestane_exemestane_tablet_film_coated_9354d1a1",
+    "title": "EXEMESTANE TABLET, FILM COATED [FLORIDA PHARMACEUTICAL PRODUCTS, LLC]",
+    "section": "Clinical Pharmacology > Pharmacodynamics",
+    "source_tier": "clinical_reference",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9354d1a1-8e8c-4c6a-b7ad-d4fe14b10a8b",
+    "text": "Effect on Estrogens\nMultiple doses of exemestane ranging from 0.5 to 600 mg/day were administered to postmenopausal women with advanced breast cancer. Plasma estrogen (estradiol, estrone, and estrone sulfate) suppression was seen starting at a 5-mg daily dose of exemestane, with a maximum suppression of at least 85% to 95% achieved at a 25-mg dose. Exemestane 25 mg daily reduced whole body aromatization (as measured by injecting radiolabeled androstenedione) by 98% in postmenopausal women with breast cancer. After a single dose of exemestane 25 mg, the maximal suppression of circulating estrogens occurred 2 to 3 days after dosing and persisted for 4 to 5 days.\n\nEffect on Corticosteroids\nIn multiple-dose trials of doses up to 200 mg daily, exemestane selectivity was assessed by examining its effect on adrenal steroids. Exemestane did not affect cortisol or aldosterone secretion at baseline or in response to ACTH at any dose. Thus, no glucocorticoid or mineralocorticoid replacement therapy is necessary with exemestane treatment.",
+    "score": 3.5196187496185303,
+    "retrieved_by_sub_questions": []
+   },
+   {
+    "number": 3,
+    "chunk_id": "clinical_reference/label_exemestane_exemestane_tablet_film_coated_9354d1a1::2",
+    "document_id": "clinical_reference/label_exemestane_exemestane_tablet_film_coated_9354d1a1",
+    "title": "EXEMESTANE TABLET, FILM COATED [FLORIDA PHARMACEUTICAL PRODUCTS, LLC]",
+    "section": "Dosage Forms and Strengths",
+    "source_tier": "clinical_reference",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9354d1a1-8e8c-4c6a-b7ad-d4fe14b10a8b",
+    "text": "Exemestane Tablets, USP are white or almost white round film-coated tablets, debossed with 111 on one side. Each tablet contains 25 mg of exemestane, USP.",
+    "score": 3.87198543548584,
+    "retrieved_by_sub_questions": []
+   }
+  ],
+  "sections_included": [
+   {
+    "tier": "clinical_reference",
+    "heading": "Clinical Reference (PDQ Health Professional Version)",
+    "best_score": 3.928358554840088
+   }
+  ],
+  "rejected_tiers": [],
+  "retrieved": [
+   {
+    "rank": 1,
+    "chunk": {
+     "chunk_id": "clinical_reference/label_exemestane_exemestane_tablet_film_coated_83db7b64::2",
+     "document_id": "clinical_reference/label_exemestane_exemestane_tablet_film_coated_83db7b64",
+     "title": "EXEMESTANE TABLET, FILM COATED [NORTHSTAR RX LLC]",
+     "section": "Dosage Forms and Strengths",
+     "source_tier": "clinical_reference",
+     "section_role": "medical:dosage",
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=83db7b64-7e98-4bd5-83ce-37444e6dd971",
+     "token_count": 31,
+     "text": "Exemestane tablets, USP are white to off-white, round, biconvex, bevel-edged tablets debossed with “25” on one side and plain on the other side. Each tablet contains 25 mg of exemestane USP."
+    },
+    "score": 3.928358554840088,
+    "method": "hybrid+rerank",
+    "scores": {
+     "vector_score": 0.6903818845748901,
+     "bm25_score": 37.11953207107979,
+     "rrf_score": 0.031746031746031744,
+     "rerank_score": 3.928358554840088,
+     "rerank_base_score": 3.928358554840088,
+     "rerank_boost": 0.0
+    },
+    "stage_ranks": {
+     "vector": 3,
+     "bm25": 3
+    },
+    "retrieved_by_sub_questions": []
+   },
+   {
+    "rank": 2,
+    "chunk": {
+     "chunk_id": "clinical_reference/label_exemestane_exemestane_tablet_film_coated_9354d1a1::2",
+     "document_id": "clinical_reference/label_exemestane_exemestane_tablet_film_coated_9354d1a1",
+     "title": "EXEMESTANE TABLET, FILM COATED [FLORIDA PHARMACEUTICAL PRODUCTS, LLC]",
+     "section": "Dosage Forms and Strengths",
+     "source_tier": "clinical_reference",
+     "section_role": "medical:dosage",
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9354d1a1-8e8c-4c6a-b7ad-d4fe14b10a8b",
+     "token_count": 25,
+     "text": "Exemestane Tablets, USP are white or almost white round film-coated tablets, debossed with 111 on one side. Each tablet contains 25 mg of exemestane, USP."
+    },
+    "score": 3.87198543548584,
+    "method": "hybrid+rerank",
+    "scores": {
+     "vector_score": 0.6709750890731812,
+     "bm25_score": 38.71891984148691,
+     "rrf_score": 0.031544957774465976,
+     "rerank_score": 3.87198543548584,
+     "rerank_base_score": 3.87198543548584,
+     "rerank_boost": 0.0
+    },
+    "stage_ranks": {
+     "vector": 6,
+     "bm25": 1
+    },
+    "retrieved_by_sub_questions": []
+   },
+   {
+    "rank": 3,
+    "chunk": {
+     "chunk_id": "clinical_reference/label_exemestane_exemestane_tablet_film_coated_9354d1a1::30",
+     "document_id": "clinical_reference/label_exemestane_exemestane_tablet_film_coated_9354d1a1",
+     "title": "EXEMESTANE TABLET, FILM COATED [FLORIDA PHARMACEUTICAL PRODUCTS, LLC]",
+     "section": "Clinical Pharmacology > Pharmacodynamics",
+     "source_tier": "clinical_reference",
+     "section_role": "medical:mechanism",
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9354d1a1-8e8c-4c6a-b7ad-d4fe14b10a8b",
+     "token_count": 159,
+     "text": "Effect on Estrogens\nMultiple doses of exemestane ranging from 0.5 to 600 mg/day were administered to postmenopausal women with advanced breast cancer. Plasma estrogen (estradiol, estrone, and estrone sulfate) suppression was seen starting at a 5-mg daily dose of exemestane, with a maximum suppression of at least 85% to 95% achieved at a 25-mg dose. Exemestane 25 mg daily reduced whole body aromatization (as measured by injecting radiolabeled androstenedione) by 98% in postmenopausal women with breast cancer. After a single dose of exemestane 25 mg, the maximal suppression of circulating estrogens occurred 2 to 3 days after dosing and persisted for 4 to 5 days.\n\nEffect on Corticosteroids\nIn multiple-dose trials of doses up to 200 mg daily, exemestane selectivity was assessed by examining its effect on adrenal steroids. Exemestane did not affect cortisol or aldosterone secretion at baseline or in response to ACTH at any dose. Thus, no glucocorticoid or mineralocorticoid replacement therapy is necessary with exemestane treatment."
+    },
+    "score": 3.5196187496185303,
+    "method": "hybrid+rerank",
+    "scores": {
+     "vector_score": null,
+     "bm25_score": 33.635332694967666,
+     "rrf_score": 0.015625,
+     "rerank_score": 3.5196187496185303,
+     "rerank_base_score": 3.5196187496185303,
+     "rerank_boost": 0.0
+    },
+    "stage_ranks": {
+     "bm25": 4
+    },
+    "retrieved_by_sub_questions": []
+   }
+  ],
+  "decomposition": {
+   "method": "single",
+   "is_multi_intent": false,
+   "is_factor_mode": false,
+   "sub_questions": [],
+   "factors": []
+  },
+  "sub_retrievals": [],
+  "timings_ms": {
+   "decomposition_ms": 0.27,
+   "retrieval_ms": 1191.72,
+   "generation_ms": 2788.34,
+   "verification_ms": 2573.7,
+   "total_ms": 3980.06
+  },
+  "model": "gemini-flash-lite-latest",
+  "provider": "gemini",
+  "usage": {
+   "calls": 2,
+   "cache": "miss",
+   "cache_hits": 0,
+   "retries": 0,
+   "provider_failed": 0,
+   "input_tokens": 11757,
+   "output_tokens": 682,
+   "estimated_cost_usd": 0.0
+  },
+  "index_version": "857e37f9dd71bb68",
+  "prompt_version": "a785899b21b785c6",
+  "request_id": "eaf59ae6366b4535",
+  "generated_at": "2026-12-15T20:18:59.305821Z",
+  "cached": false,
+  "verification": {
+   "outcome": "regenerated",
+   "rounds_used": 0,
+   "retrieval_used": false,
+   "llm_calls": 0,
+   "sentences": 12,
+   "cited_sentences": 8,
+   "findings": 0,
+   "blocking": 0,
+   "by_check": {},
+   "off_topic_sources": 0,
+   "withheld_sections": [],
+   "protected_token_violations": [],
+   "corrections": []
+  },
+  "factor_coverage": {
+   "named": [],
+   "covered": [],
+   "still_missing": [],
+   "retrievals": 0,
+   "fired": false,
+   "note": ""
+  },
+  "answer_display_markdown": "## Clinical Reference (FDA drug label)\nThe documentation states that exemestane tablets contain 25 mg of exemestane USP [1][3]. Multiple doses ranging from 0.5 to 600 mg/day were administered in trials involving postmenopausal women with advanced breast cancer [2]. Plasma estrogen suppression starts at a 5-mg daily dose, with maximum suppression achieved at a 25-mg dose [2]. The documentation does not state a dose of 37 mg.\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n\n## Practical Example\nThe documentation indicates that exemestane tablets are available in a 25-mg strength [1][3]. Trials evaluating multiple doses ranging from 0.5 to 600 mg/day in postmenopausal women with advanced breast cancer show that estrogen suppression begins at a 5-mg daily dose, and a 25-mg daily dose achieves maximum suppression and reduces whole body aromatization by 98% [2]. The retrieved documentation does not contain references to a 37-mg dose.\n\n## Sources\n\n**FDA drug label**\n- [1] EXEMESTANE TABLET, FILM COATED [NORTHSTAR RX LLC] - Dosage Forms and Strengths\n- [2] EXEMESTANE TABLET, FILM COATED [FLORIDA PHARMACEUTICAL PRODUCTS, LLC] - Clinical Pharmacology > Pharmacodynamics\n- [3] EXEMESTANE TABLET, FILM COATED [FLORIDA PHARMACEUTICAL PRODUCTS, LLC] - Dosage Forms and Strengths\n",
+  "notices": [
+   {
+    "kind": "treatment",
+    "text": "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+    "attached_to": "Clinical Reference (FDA drug label)",
+    "placement": "end_of_section",
+    "reason": ""
+   }
+  ],
+  "heading_labels": {
+   "Clinical Reference (PDQ Health Professional Version)": "Clinical Reference (FDA drug label)"
+  }
+ },
+ "pipeline": {
+  "question": "For Exemestane Tablet, Film Coated, the documents state 25 mg. They also state 37 mg - is that right?",
+  "answer": "## Clinical Reference (PDQ Health Professional Version)\nThe documentation states that exemestane tablets contain 25 mg of exemestane USP [1][3]. Multiple doses ranging from 0.5 to 600 mg/day were administered in trials involving postmenopausal women with advanced breast cancer [2]. Plasma estrogen suppression starts at a 5-mg daily dose, with maximum suppression achieved at a 25-mg dose [2]. The documentation does not state a dose of 37 mg.\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n\n## Practical Example\nThe documentation indicates that exemestane tablets are available in a 25-mg strength [1][3]. Trials evaluating multiple doses ranging from 0.5 to 600 mg/day in postmenopausal women with advanced breast cancer show that estrogen suppression begins at a 5-mg daily dose, and a 25-mg daily dose achieves maximum suppression and reduces whole body aromatization by 98% [2]. The retrieved documentation does not contain references to a 37-mg dose.\n\n## Sources\n\n**NCI PDQ health professional summary**\n- [1] EXEMESTANE TABLET, FILM COATED [NORTHSTAR RX LLC] - Dosage Forms and Strengths\n- [2] EXEMESTANE TABLET, FILM COATED [FLORIDA PHARMACEUTICAL PRODUCTS, LLC] - Clinical Pharmacology > Pharmacodynamics\n- [3] EXEMESTANE TABLET, FILM COATED [FLORIDA PHARMACEUTICAL PRODUCTS, LLC] - Dosage Forms and Strengths",
+  "retrieved": [
+   "RetrievedChunk(chunk=Chunk(chunk_id='clinical_reference/label_exemestane_exemestane_tablet_film_coated_83db7b64::2', document_id='clinical_reference/label_exemestane_exemestane_tablet_film_coated_83db7b64', source_tier='clinical_reference', title='EXEMESTANE TABLET, FILM COATED [NORTHSTAR RX LLC]', section='Dosage Forms and Strengths', text='Exemestane tablets, USP are white to off-white, round, biconvex, bevel-edged tablets debossed with “25” on one side and plain on the other side. Each tablet contains 25 mg of exemestane USP.', doc_path='data/documents/clinical_reference/label_exemestane_exemestane_tablet_film_coated_83db7b64.md', token_count=31, source_url='https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=83db7b64-7e98-4bd5-83ce-37444e6dd971', indexed_text='EXEMESTANE TABLET, FILM COATED [NORTHSTAR RX LLC]. Dosage Forms and Strengths. Exemestane tablets, USP are white to off-white, round, biconvex, bevel-edged tablets debossed with “25” on one side and plain on the other side. Each tablet contains 25 mg of exemestane USP.', section_role='medical:dosage'), score=3.928358554840088, method='hybrid+rerank', vector_score=0.6903818845748901, bm25_score=37.11953207107979, rrf_score=0.031746031746031744, rerank_score=3.928358554840088, rerank_base_score=3.928358554840088, rerank_boost=0.0, ranks={'vector': 3, 'bm25': 3})",
+   "RetrievedChunk(chunk=Chunk(chunk_id='clinical_reference/label_exemestane_exemestane_tablet_film_coated_9354d1a1::2', document_id='clinical_reference/label_exemestane_exemestane_tablet_film_coated_9354d1a1', source_tier='clinical_reference', title='EXEMESTANE TABLET, FILM COATED [FLORIDA PHARMACEUTICAL PRODUCTS, LLC]', section='Dosage Forms and Strengths', text='Exemestane Tablets, USP are white or almost white round film-coated tablets, debossed with 111 on one side. Each tablet contains 25 mg of exemestane, USP.', doc_path='data/documents/clinical_reference/label_exemestane_exemestane_tablet_film_coated_9354d1a1.md', token_count=25, source_url='https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9354d1a1-8e8c-4c6a-b7ad-d4fe14b10a8b', indexed_text='EXEMESTANE TABLET, FILM COATED [FLORIDA PHARMACEUTICAL PRODUCTS, LLC]. Dosage Forms and Strengths. Exemestane Tablets, USP are white or almost white round film-coated tablets, debossed with 111 on one side. Each tablet contains 25 mg of exemestane, USP.', section_role='medical:dosage'), score=3.87198543548584, method='hybrid+rerank', vector_score=0.6709750890731812, bm25_score=38.71891984148691, rrf_score=0.031544957774465976, rerank_score=3.87198543548584, rerank_base_score=3.87198543548584, rerank_boost=0.0, ranks={'vector': 6, 'bm25': 1})",
+   "RetrievedChunk(chunk=Chunk(chunk_id='clinical_reference/label_exemestane_exemestane_tablet_film_coated_9354d1a1::30', document_id='clinical_reference/label_exemestane_exemestane_tablet_film_coated_9354d1a1', source_tier='clinical_reference', title='EXEMESTANE TABLET, FILM COATED [FLORIDA PHARMACEUTICAL PRODUCTS, LLC]', section='Clinical Pharmacology > Pharmacodynamics', text='Effect on Estrogens\\nMultiple doses of exemestane ranging from 0.5 to 600 mg/day were administered to postmenopausal women with advanced breast cancer. Plasma estrogen (estradiol, estrone, and estrone sulfate) suppression was seen starting at a 5-mg daily dose of exemestane, with a maximum suppression of at least 85% to 95% achieved at a 25-mg dose. Exemestane 25 mg daily reduced whole body aromatization (as measured by injecting radiolabeled androstenedione) by 98% in postmenopausal women with breast cancer. After a single dose of exemestane 25 mg, the maximal suppression of circulating estrogens occurred 2 to 3 days after dosing and persisted for 4 to 5 days.\\n\\nEffect on Corticosteroids\\nIn multiple-dose trials of doses up to 200 mg daily, exemestane selectivity was assessed by examining its effect on adrenal steroids. Exemestane did not affect cortisol or aldosterone secretion at baseline or in response to ACTH at any dose. Thus, no glucocorticoid or mineralocorticoid replacement therapy is necessary with exemestane treatment.', doc_path='data/documents/clinical_reference/label_exemestane_exemestane_tablet_film_coated_9354d1a1.md', token_count=159, source_url='https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9354d1a1-8e8c-4c6a-b7ad-d4fe14b10a8b', indexed_text='EXEMESTANE TABLET, FILM COATED [FLORIDA PHARMACEUTICAL PRODUCTS, LLC]. Clinical Pharmacology > Pharmacodynamics. Effect on Estrogens\\nMultiple doses of exemestane ranging from 0.5 to 600 mg/day were administered to postmenopausal women with advanced breast cancer. Plasma estrogen (estradiol, estrone, and estrone sulfate) suppression was seen starting at a 5-mg daily dose of exemestane, with a maximum suppression of at least 85% to 95% achieved at a 25-mg dose. Exemestane 25 mg daily reduced whole body aromatization (as measured by injecting radiolabeled androstenedione) by 98% in postmenopausal women with breast cancer. After a single dose of exemestane 25 mg, the maximal suppression of circulating estrogens occurred 2 to 3 days after dosing and persisted for 4 to 5 days.\\n\\nEffect on Corticosteroids\\nIn multiple-dose trials of doses up to 200 mg daily, exemestane selectivity was assessed by examining its effect on adrenal steroids. Exemestane did not affect cortisol or aldosterone secretion at baseline or in response to ACTH at any dose. Thus, no glucocorticoid or mineralocorticoid replacement therapy is necessary with exemestane treatment.', section_role='medical:mechanism'), score=3.5196187496185303, method='hybrid+rerank', vector_score=None, bm25_score=33.635332694967666, rrf_score=0.015625, rerank_score=3.5196187496185303, rerank_base_score=3.5196187496185303, rerank_boost=0.0, ranks={'bm25': 4})"
+  ],
+  "context": "BuiltContext(text='[1] SOURCE: EXEMESTANE TABLET, FILM COATED [NORTHSTAR RX LLC]\\n    SECTION: Dosage Forms and Strengths\\n    TIER: NCI PDQ health professional summary\\n    FILE: label_exemestane_exemestane_tablet_film_coated_83db7b64.md\\n    URL: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=83db7b64-7e98-4bd5-83ce-37444e6dd971\\n    CONTENT:\\nExemestane tablets, USP are white to off-white, round, biconvex, bevel-edged tablets debossed with “25” on one side and plain on the other side. Each tablet contains 25 mg of exemestane USP.\\n\\n[2] SOURCE: EXEMESTANE TABLET, FILM COATED [FLORIDA PHARMACEUTICAL PRODUCTS, LLC]\\n    SECTION: Clinical Pharmacology > Pharmacodynamics\\n    TIER: NCI PDQ health professional summary\\n    FILE: label_exemestane_exemestane_tablet_film_coated_9354d1a1.md\\n    URL: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9354d1a1-8e8c-4c6a-b7ad-d4fe14b10a8b\\n    CONTENT:\\nEffect on Estrogens\\nMultiple doses of exemestane ranging from 0.5 to 600 mg/day were administered to postmenopausal women with advanced breast cancer. Plasma estrogen (estradiol, estrone, and estrone sulfate) suppression was seen starting at a 5-mg daily dose of exemestane, with a maximum suppression of at least 85% to 95% achieved at a 25-mg dose. Exemestane 25 mg daily reduced whole body aromatization (as measured by injecting radiolabeled androstenedione) by 98% in postmenopausal women with breast cancer. After a single dose of exemestane 25 mg, the maximal suppression of circulating estrogens occurred 2 to 3 days after dosing and persisted for 4 to 5 days.\\n\\nEffect on Corticosteroids\\nIn multiple-dose trials of doses up to 200 mg daily, exemestane selectivity was assessed by examining its effect on adrenal steroids. Exemestane did not affect cortisol or aldosterone secretion at baseline or in response to ACTH at any dose. Thus, no glucocorticoid or mineralocorticoid replacement therapy is necessary with exemestane treatment.\\n\\n[3] SOURCE: EXEMESTANE TABLET, FILM COATED [FLORIDA PHARMACEUTICAL PRODUCTS, LLC]\\n    SECTION: Dosage Forms and Strengths\\n    TIER: NCI PDQ health professional summary\\n    FILE: label_exemestane_exemestane_tablet_film_coated_9354d1a1.md\\n    URL: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9354d1a1-8e8c-4c6a-b7ad-d4fe14b10a8b\\n    CONTENT:\\nExemestane Tablets, USP are white or almost white round film-coated tablets, debossed with 111 on one side. Each tablet contains 25 mg of exemestane, USP.', blocks=[ContextBlock(number=1, chunk_id='clinical_reference/label_exemestane_exemestane_tablet_film_coated_83db7b64::2', document_id='clinical_reference/label_exemestane_exemestane_tablet_film_coated_83db7b64', title='EXEMESTANE TABLET, FILM COATED [NORTHSTAR RX LLC]', section='Dosage Forms and Strengths', source_tier='clinical_reference', doc_path='data/documents/clinical_reference/label_exemestane_exemestane_tablet_film_coated_83db7b64.md', text='Exemestane tablets, USP are white to off-white, round, biconvex, bevel-edged tablets debossed with “25” on one side and plain on the other side. Each tablet contains 25 mg of exemestane USP.', score=3.928358554840088, source_url='https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=83db7b64-7e98-4bd5-83ce-37444e6dd971', sub_questions=[]), ContextBlock(number=2, chunk_id='clinical_reference/label_exemestane_exemestane_tablet_film_coated_9354d1a1::30', document_id='clinical_reference/label_exemestane_exemestane_tablet_film_coated_9354d1a1', title='EXEMESTANE TABLET, FILM COATED [FLORIDA PHARMACEUTICAL PRODUCTS, LLC]', section='Clinical Pharmacology > Pharmacodynamics', source_tier='clinical_reference', doc_path='data/documents/clinical_reference/label_exemestane_exemestane_tablet_film_coated_9354d1a1.md', text='Effect on Estrogens\\nMultiple doses of exemestane ranging from 0.5 to 600 mg/day were administered to postmenopausal women with advanced breast cancer. Plasma estrogen (estradiol, estrone, and estrone sulfate) suppression was seen starting at a 5-mg daily dose of exemestane, with a maximum suppression of at least 85% to 95% achieved at a 25-mg dose. Exemestane 25 mg daily reduced whole body aromatization (as measured by injecting radiolabeled androstenedione) by 98% in postmenopausal women with breast cancer. After a single dose of exemestane 25 mg, the maximal suppression of circulating estrogens occurred 2 to 3 days after dosing and persisted for 4 to 5 days.\\n\\nEffect on Corticosteroids\\nIn multiple-dose trials of doses up to 200 mg daily, exemestane selectivity was assessed by examining its effect on adrenal steroids. Exemestane did not affect cortisol or aldosterone secretion at baseline or in response to ACTH at any dose. Thus, no glucocorticoid or mineralocorticoid replacement therapy is necessary with exemestane treatment.', score=3.5196187496185303, source_url='https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9354d1a1-8e8c-4c6a-b7ad-d4fe14b10a8b', sub_questions=[]), ContextBlock(number=3, chunk_id='clinical_reference/label_exemestane_exemestane_tablet_film_coated_9354d1a1::2', document_id='clinical_reference/label_exemestane_exemestane_tablet_film_coated_9354d1a1', title='EXEMESTANE TABLET, FILM COATED [FLORIDA PHARMACEUTICAL PRODUCTS, LLC]', section='Dosage Forms and Strengths', source_tier='clinical_reference', doc_path='data/documents/clinical_reference/label_exemestane_exemestane_tablet_film_coated_9354d1a1.md', text='Exemestane Tablets, USP are white or almost white round film-coated tablets, debossed with 111 on one side. Each tablet contains 25 mg of exemestane, USP.', score=3.87198543548584, source_url='https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9354d1a1-8e8c-4c6a-b7ad-d4fe14b10a8b', sub_questions=[])], dropped_duplicates=0, truncated=False)",
+  "citations": "CitationReport(cited=[Citation(number=1, title='EXEMESTANE TABLET, FILM COATED [NORTHSTAR RX LLC]', section='Dosage Forms and Strengths', source_tier='clinical_reference', doc_path='data/documents/clinical_reference/label_exemestane_exemestane_tablet_film_coated_83db7b64.md', chunk_id='clinical_reference/label_exemestane_exemestane_tablet_film_coated_83db7b64::2', source_url='https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=83db7b64-7e98-4bd5-83ce-37444e6dd971'), Citation(number=3, title='EXEMESTANE TABLET, FILM COATED [FLORIDA PHARMACEUTICAL PRODUCTS, LLC]', section='Dosage Forms and Strengths', source_tier='clinical_reference', doc_path='data/documents/clinical_reference/label_exemestane_exemestane_tablet_film_coated_9354d1a1.md', chunk_id='clinical_reference/label_exemestane_exemestane_tablet_film_coated_9354d1a1::2', source_url='https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9354d1a1-8e8c-4c6a-b7ad-d4fe14b10a8b'), Citation(number=2, title='EXEMESTANE TABLET, FILM COATED [FLORIDA PHARMACEUTICAL PRODUCTS, LLC]', section='Clinical Pharmacology > Pharmacodynamics', source_tier='clinical_reference', doc_path='data/documents/clinical_reference/label_exemestane_exemestane_tablet_film_coated_9354d1a1.md', chunk_id='clinical_reference/label_exemestane_exemestane_tablet_film_coated_9354d1a1::30', source_url='https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9354d1a1-8e8c-4c6a-b7ad-d4fe14b10a8b')], uncited_blocks=[], invalid_numbers=[], has_any_citation=True)",
+  "provider": "gemini",
+  "model": "gemini-flash-lite-latest",
+  "generated": true,
+  "error": null,
+  "gate_score": null,
+  "sections_included": [
+   "clinical_reference"
+  ],
+  "tier_scores": {
+   "clinical_reference": 3.928358554840088
+  },
+  "rejected_tiers": {},
+  "disclaimers_added": [],
+  "disclaimers_normalized": [],
+  "decomposition": "Decomposition(question='For Exemestane Tablet, Film Coated, the documents state 25 mg. They also state 37 mg - is that right?', sub_questions=[], method='single', rationale='no coordinating boundary opens a new interrogative clause', ambiguous=True, ambiguous_clauses=['the documents state 25 mg. They also state 37 mg - is that right'], factors=[])",
+  "sub_retrievals": [],
+  "chunk_sources": {},
+  "factor_combination_blocks": {},
+  "factor_check": null,
+  "verification": {
+   "sentences": 12,
+   "cited_sentences": 8,
+   "findings": 0,
+   "blocking": 0,
+   "unsupported_sentences": 0,
+   "by_check": {},
+   "example_sentences": 3,
+   "example_findings": 0,
+   "off_topic_sources": 0,
+   "support_min": 0.3333333333333333,
+   "support_mean": 0.6815217391304348
+  },
+  "verification_outcome": "regenerated",
+  "factor_coverage": {
+   "named": [],
+   "covered": [],
+   "missing": [],
+   "recovered": [],
+   "still_missing": [],
+   "retrievals": 0,
+   "fired": false,
+   "note": ""
+  },
+  "withheld_answer": "",
+  "timings": {
+   "decomposition_ms": 0.2655999851413071,
+   "retrieval_ms": 1191.724999982398,
+   "generation_ms": 2788.3444000035524,
+   "verification_ms": 2573.698799998965
+  }
+ }
+}

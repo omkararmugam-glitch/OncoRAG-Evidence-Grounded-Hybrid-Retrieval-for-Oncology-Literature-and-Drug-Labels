@@ -1,0 +1,71 @@
+# The whole stack on a small public-domain corpus, with no API key.
+#
+#   docker compose -f docker-compose.demo.yml up --build    # retrieval only: cited passages, nothing generated
+#   open http://localhost:8080
+#
+# The default writes no answer text, so it cannot reverse a source, even when .env holds a key or LLM_PROVIDER.
+# Optional: GEMINI_API_KEY in .env (your own), then choose "Gemini" under "Answered by", or set DEMO_LLM_PROVIDER=gemini.
+# Optional, NOT RECOMMENDED: ALLOW_EXPERIMENTAL=1 and `--profile llm` (about 2 GB) offer a local model under "Answered by".
+# A demo only: SQLite, no login, one worker. docs/DEPLOYMENT.md is the real deployment.
+
+name: oncorag-demo
+
+services:
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile.api
+      target: demo
+    image: oncorag-demo-api
+    depends_on:
+      ollama-pull:
+        condition: service_completed_successfully
+        required: false
+    environment:
+      CONSOLE_ENVIRONMENT: development
+      CONSOLE_DATABASE_URL: sqlite+pysqlite:////app/data/console.db
+      CONSOLE_CACHE_ENABLED: "false"
+      CONSOLE_CORS_ORIGINS: http://localhost:8080
+      # Its own variable: compose also reads the project .env, whose LLM_PROVIDER is for the real deployment.
+      LLM_PROVIDER: ${DEMO_LLM_PROVIDER:-none}
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      ALLOW_EXPERIMENTAL: ${ALLOW_EXPERIMENTAL:-}   # empty: the local model is not offered
+      HF_HUB_OFFLINE: "1"   # both retrieval models are already in the image
+      OLLAMA_BASE_URL: ${OLLAMA_BASE_URL:-http://ollama:11434}
+      OLLAMA_MODEL: ${OLLAMA_MODEL:-qwen2.5:3b}
+    expose:
+      - "8000"
+
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile.web
+    image: oncorag-demo-web
+    depends_on:
+      - api
+    ports:
+      - "127.0.0.1:${WEB_PORT:-8080}:8080"
+
+  ollama:
+    image: ollama/ollama
+    profiles: [llm]
+    volumes:
+      - ollama_models:/root/.ollama
+    healthcheck:
+      test: ["CMD", "ollama", "list"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  ollama-pull:
+    image: ollama/ollama
+    profiles: [llm]
+    depends_on:
+      ollama:
+        condition: service_healthy
+    environment:
+      OLLAMA_HOST: http://ollama:11434
+    entrypoint: ["ollama", "pull", "${OLLAMA_MODEL:-qwen2.5:3b}"]
+
+volumes:
+  ollama_models:

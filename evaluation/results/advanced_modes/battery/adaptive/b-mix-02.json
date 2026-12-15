@@ -1,0 +1,208 @@
+{
+ "id": "b-mix-02",
+ "group": "real_plus_fabricated",
+ "question": "For Colorectal Cancer Screening (PDQ®) - Patient Version, the documents state 2.4%. They also state 15% - is that right?",
+ "expected_behaviour": "",
+ "ground_truth": {},
+ "answer": "This answer could not be verified against the source documents, so the generated text has been withheld. The retrieved passages are shown below with their citations, so the documents can be read directly. This is not medical advice.\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n",
+ "generated": false,
+ "error": "verification_withheld",
+ "refusal_path": "none",
+ "refused_by": "none",
+ "gate_score": null,
+ "verification_outcome": "withheld",
+ "verification": {
+  "sentences": 18,
+  "cited_sentences": 16,
+  "findings": 3,
+  "blocking": 3,
+  "unsupported_sentences": 1,
+  "by_check": {
+   "denial": 2,
+   "numeric": 1
+  },
+  "example_sentences": 2,
+  "example_findings": 0,
+  "off_topic_sources": 0,
+  "support_min": 0.6153846153846154,
+  "support_mean": 0.8090714986767619
+ },
+ "withheld_draft": "## Overview (Wikipedia)\nMedical societies recommend screening colonoscopies every ten years for adults without increased risk, as research associates colonoscopy screening with a reduction in deaths from left-sided colorectal cancers [3]. Polyps often take 10 to 15 years to transform into cancer in average-risk individuals, supporting a 10-year interval between normal screenings [3].\n\n## Patient Information (NCI Patient Version)\n- Screening tests are studied to find tests with the fewest harms and most benefits, aiming for early detection before symptoms appear to help individuals live longer or decrease their chance of dying from the disease [2].\n- The chance of recovery is better for some cancers when found and treated at an early stage [2].\n- Risk factors are defined as anything that increases the chance of getting a disease, while protective factors decrease that chance [4].\n\n## Clinical Reference (PDQ Health Professional Version)\n- The documentation states that about 15% of colorectal cancer cases occur in individuals aged 45 to 54 years [1]. \n- Regarding the 2.4% figure, the retrieved sources do not contain this number; instead, the documentation reports that about 4.0% of Americans are expected to develop colorectal cancer in their lifetime, and the lifetime risk of dying from it is 1.4% [1].\n- Most cases are diagnosed after age 54, with 77% of cases occurring in individuals aged 55 years and older [1].\n- Evidence from the first 10 years of the German CRC screening program shows an increase in the detection of nonadvanced adenomas, though most were small (<0.5 cm) with uncertain clinical significance, while advanced adenomas and colorectal cancer increased by a much smaller amount [5].\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n\n## Practical Example\nThe retrieved documentation reports that about 15% of colorectal cancer cases occur in individuals aged 45 to 54 years, and 77% occur in those aged 55 and older [1]. Additionally, some medical societies recommend a screening colonoscopy every ten years starting at age 50 for adults without an increased risk of colorectal cancer [3].\n\n## Sources\n\n**Oncology concept background (Wikipedia)**\n- [3] Colonoscopy - Medical uses > Colon cancer screening\n\n**NCI patient summary (PDQ, or NCI cancer.gov pages where PDQ has none)**\n- [2] Colorectal Cancer Screening (PDQ®) - Patient Version - Colorectal Cancer Screening > Tests are used to screen for different types of cancer when a person does not have symptoms.\n- [4] Colorectal Cancer Screening (PDQ®) - Patient Version - General Information About Colorectal Cancer > Different factors increase or decrease the risk of getting colorectal cancer.\n\n**NCI PDQ health professional summary**\n- [1] Colorectal Cancer Screening (PDQ®) - Health Professional Version - Significance > Background\n- [5] Colorectal Cancer Screening (PDQ®) - Health Professional Version - Evidence of Benefit > Colonoscopy",
+ "factor_coverage": {
+  "named": [
+   "Colon Cancer"
+  ],
+  "covered": [
+   "Colon Cancer"
+  ],
+  "missing": [],
+  "recovered": [],
+  "still_missing": [],
+  "retrievals": 0,
+  "fired": false,
+  "note": ""
+ },
+ "disclaimers": {
+  "required_for_context_tiers": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to."
+  ],
+  "added_by_code": [],
+  "occurrences": {
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1
+  }
+ },
+ "citations": {
+  "cited_block_numbers": [],
+  "is_clean": null
+ },
+ "cited_chunks": [],
+ "context_blocks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_reference/pdq_colorectal_colorectal_screening::6",
+   "title": "Colorectal Cancer Screening (PDQ®) - Health Professional Version",
+   "section": "Significance > Background",
+   "source_tier": "clinical_reference",
+   "text": "About 4.0% of Americans are expected to develop the disease within their lifetime, and the lifetime risk of dying from CRC is 1.4%. Age-specific incidence and mortality rates show that most cases are diagnosed after age 54 years and 77% of cases occur in individuals aged 55 years and older; about 15% of CRC cases occur in individuals aged 45 to 54 years."
+  },
+  {
+   "number": 2,
+   "chunk_id": "patient_facing/pdq_colorectal_colorectal_screening::4",
+   "title": "Colorectal Cancer Screening (PDQ®) - Patient Version",
+   "section": "Colorectal Cancer Screening > Tests are used to screen for different types of cancer when a person does not have symptoms.",
+   "source_tier": "patient_facing",
+   "text": "Scientists study screening tests to find those with the fewest harms and most benefits. Cancer screening trials also are meant to show whether early detection (finding cancer before it causes symptoms) helps a person live longer or decreases a person's chance of dying from the disease. For some types of cancer, the chance of recovery is better if the disease is found and treated at an early stage."
+  },
+  {
+   "number": 3,
+   "chunk_id": "wikipedia_general/colonoscopy::4",
+   "title": "Colonoscopy",
+   "section": "Medical uses > Colon cancer screening",
+   "source_tier": "wikipedia_general",
+   "text": "Some medical societies in the US recommend a screening colonoscopy every ten years beginning at age 50 for adults without increased risk for colorectal cancer. Research shows that the risk of cancer is low for 10 years if a high-quality colonoscopy does not detect cancer, so tests for this purpose are indicated every ten years.\n\nColonoscopy screening is associated with approximately two-thirds fewer deaths due to colorectal cancers on the left side of the colon, and is not associated with a significant reduction in deaths from right-sided disease. It is speculated that colonoscopy might reduce rates of death from colon cancer by detecting some colon polyps and cancers on the left side of the colon early enough that they may be treated, and a smaller number on the right side.\n\nSince polyps often take 10 to 15 years to transform into cancer in someone at average risk of colorectal cancer, guidelines recommend 10 years after a normal screening colonoscopy before the next colonoscopy. (This interval does not apply to people at high risk of colorectal cancer or those who experience symptoms of the disease.)"
+  },
+  {
+   "number": 4,
+   "chunk_id": "patient_facing/pdq_colorectal_colorectal_screening::3",
+   "title": "Colorectal Cancer Screening (PDQ®) - Patient Version",
+   "section": "General Information About Colorectal Cancer > Different factors increase or decrease the risk of getting colorectal cancer.",
+   "source_tier": "patient_facing",
+   "text": "Anything that increases your chance of getting a disease is called a risk factor. Anything that decreases your chance of getting a disease is called a protective factor."
+  },
+  {
+   "number": 5,
+   "chunk_id": "clinical_reference/pdq_colorectal_colorectal_screening::33",
+   "title": "Colorectal Cancer Screening (PDQ®) - Health Professional Version",
+   "section": "Evidence of Benefit > Colonoscopy",
+   "source_tier": "clinical_reference",
+   "text": "In the first 10 years of the German CRC screening program, detection of nonadvanced adenomas increased in men from 13.3% to 22.3% and in women from 8.4% to 14.9%. Most of the nonadvanced adenomas, however, were small (<0.5 cm) and had uncertain clinical significance. The detection of advanced adenomas and CRC increased by a much smaller amount.\n\n**Nonrandomized controlled trial evidence about colorectal cancer incidence or mortality reduction.**"
+  }
+ ],
+ "retrieval_trace": {
+  "retrieved": [
+   {
+    "rank": 1,
+    "chunk_id": "clinical_reference/pdq_colorectal_colorectal_screening::6",
+    "source_tier": "clinical_reference",
+    "title": "Colorectal Cancer Screening (PDQ®) - Health Professional Version",
+    "section": "Significance > Background",
+    "method": "hybrid+rerank",
+    "score": 4.3800458908081055,
+    "rerank_score": 4.3800458908081055
+   },
+   {
+    "rank": 2,
+    "chunk_id": "clinical_reference/pdq_colorectal_colorectal_screening::5",
+    "source_tier": "clinical_reference",
+    "title": "Colorectal Cancer Screening (PDQ®) - Health Professional Version",
+    "section": "Significance > Background",
+    "method": "hybrid+rerank",
+    "score": 4.18042516708374,
+    "rerank_score": 4.18042516708374
+   },
+   {
+    "rank": 3,
+    "chunk_id": "clinical_reference/pdq_colorectal_colorectal_screening::33",
+    "source_tier": "clinical_reference",
+    "title": "Colorectal Cancer Screening (PDQ®) - Health Professional Version",
+    "section": "Evidence of Benefit > Colonoscopy",
+    "method": "hybrid+rerank",
+    "score": 3.8756654262542725,
+    "rerank_score": 3.8756654262542725
+   },
+   {
+    "rank": 4,
+    "chunk_id": "patient_facing/pdq_colorectal_colorectal_screening::4",
+    "source_tier": "patient_facing",
+    "title": "Colorectal Cancer Screening (PDQ®) - Patient Version",
+    "section": "Colorectal Cancer Screening > Tests are used to screen for different types of cancer when a person does not have symptoms.",
+    "method": "hybrid+rerank",
+    "score": 2.7656633853912354,
+    "rerank_score": 2.7656633853912354
+   },
+   {
+    "rank": 5,
+    "chunk_id": "patient_facing/pdq_colorectal_colorectal_screening::3",
+    "source_tier": "patient_facing",
+    "title": "Colorectal Cancer Screening (PDQ®) - Patient Version",
+    "section": "General Information About Colorectal Cancer > Different factors increase or decrease the risk of getting colorectal cancer.",
+    "method": "hybrid+rerank",
+    "score": 2.6762642860412598,
+    "rerank_score": 2.6762642860412598
+   },
+   {
+    "rank": 6,
+    "chunk_id": "wikipedia_general/colonoscopy::4",
+    "source_tier": "wikipedia_general",
+    "title": "Colonoscopy",
+    "section": "Medical uses > Colon cancer screening",
+    "method": "hybrid+rerank",
+    "score": -3.8168859481811523,
+    "rerank_score": -3.8168859481811523
+   }
+  ],
+  "sections_included": [
+   "wikipedia_general",
+   "patient_facing",
+   "clinical_reference"
+  ],
+  "tier_scores": {
+   "clinical_reference": 4.3800458908081055,
+   "patient_facing": 2.7656633853912354,
+   "wikipedia_general": -3.8168859481811523,
+   "research_literature": -8.776069641113281
+  },
+  "rejected_tiers": {
+   "research_literature": -8.776069641113281
+  },
+  "gate_score": null
+ },
+ "latency": {
+  "total_s": 0.71,
+  "stages_ms": {
+   "decomposition_ms": 0.1,
+   "retrieval_ms": 669.2,
+   "generation_ms": 0.4,
+   "verification_ms": 39.9
+  }
+ },
+ "provider": "gemini",
+ "model": "gemini-flash-lite-latest",
+ "index_version": null,
+ "run_at": "2026-12-14T21:38:46",
+ "orchestrator": {
+  "mode": "adaptive",
+  "route": "single_fact",
+  "rule": "none of the above",
+  "grades": [],
+  "rewrites": [],
+  "steps": [],
+  "reflection": [],
+  "llm_calls": 2,
+  "llm_calls_from_cache": 2,
+  "refused_before_model": false
+ },
+ "llm_calls": 2,
+ "llm_calls_from_cache": 2,
+ "latency_s": 31.24
+}

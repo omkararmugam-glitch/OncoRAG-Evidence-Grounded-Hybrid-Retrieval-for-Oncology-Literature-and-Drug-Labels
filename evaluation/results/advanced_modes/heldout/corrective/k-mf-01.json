@@ -1,0 +1,275 @@
+{
+ "id": "k-mf-01",
+ "group": "multi_factor",
+ "question": "What do the documents describe for stage III colon cancer treated with adjuvant chemotherapy?",
+ "expected_behaviour": "",
+ "ground_truth": {},
+ "answer": "## Clinical Reference (PDQ Health Professional Version)\n\nTreatment options for stage III colon cancer listed in the PDQ summary include adjuvant chemotherapy [1]. Before 2000, fluorouracil (5-FU) was the only useful cytotoxic chemotherapy in the adjuvant setting for patients with stage III colon cancer [1]. Many early randomized studies of 5-FU in the adjuvant setting, employing 5-FU alone or 5-FU/semustine, failed to show a significant improvement in survival for patients [1]. Eligible patients can also be considered for enrollment in carefully controlled clinical trials comparing various postoperative chemotherapy regimens [1].\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n\n## Practical Example\n\nThe documentation associates stage III colon cancer with treatment options such as adjuvant chemotherapy and surgery, noting that before 2000, 5-FU was the only useful cytotoxic chemotherapy in the adjuvant setting [1]. The retrieved documentation also describes treatment options for stage two disease; that content does not apply to stage three disease [2].\n\n## Sources\n\n**NCI PDQ health professional summary**\n- [1] Colon Cancer Treatment (PDQ®) - Health Professional Version - Treatment of Stage III Colon Cancer > Treatment Options for Stage III Colon Cancer\n- [2] Colon Cancer Treatment (PDQ®) - Health Professional Version - Treatment of Stage II Colon Cancer > Treatment Options for Stage II Colon Cancer",
+ "generated": true,
+ "error": null,
+ "refusal_path": "none",
+ "refused_by": "none",
+ "gate_score": null,
+ "verification_outcome": "passed",
+ "verification": {
+  "sentences": 10,
+  "cited_sentences": 8,
+  "findings": 0,
+  "blocking": 0,
+  "unsupported_sentences": 0,
+  "by_check": {},
+  "example_sentences": 2,
+  "example_findings": 0,
+  "off_topic_sources": 1,
+  "support_min": 0.8235294117647058,
+  "support_mean": 0.9026546003016591
+ },
+ "withheld_draft": "",
+ "factor_coverage": {
+  "named": [
+   "Colon Cancer",
+   "Stage III"
+  ],
+  "covered": [
+   "Colon Cancer",
+   "Stage III"
+  ],
+  "missing": [],
+  "recovered": [],
+  "still_missing": [],
+  "retrievals": 0,
+  "fired": false,
+  "note": ""
+ },
+ "disclaimers": {
+  "required_for_context_tiers": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to."
+  ],
+  "added_by_code": [],
+  "occurrences": {
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1
+  }
+ },
+ "citations": {
+  "cited_block_numbers": [
+   1,
+   2
+  ],
+  "is_clean": true
+ },
+ "cited_chunks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_reference/colon_cancer::46",
+   "title": "Colon Cancer Treatment (PDQ®) - Health Professional Version",
+   "section": "Treatment of Stage III Colon Cancer > Treatment Options for Stage III Colon Cancer",
+   "source_tier": "clinical_reference",
+   "text": "Treatment options for stage III colon cancer include:\n\n- Surgery.\n- Adjuvant chemotherapy.\n- Clinical trials. Eligible patients can consider enrollment in carefully controlled clinical trials comparing various postoperative chemotherapy regimens.\n\n**Surgery.**\n\nSurgery for stage III colon cancer is wide surgical resection and anastomosis.\n\nEvidence (laparoscopic techniques):\n\n- The role of laparoscopic techniques in the treatment of colon cancer was examined in a multicenter, prospective, randomized trial (NCCTG-934653 [NCT00002575]) comparing laparoscopic-assisted colectomy (LAC) with open colectomy.\n  - Three-year recurrence rates and 3-year overall survival (OS) rates were similar in the two groups. For more information, see the Primary Surgical Therapy section.\n  - The quality-of-life component of this trial has been published and minimal short-term quality-of-life benefits with LAC were reported.(Level of evidence A3)\n\n**Adjuvant chemotherapy.**\n\n**Chemotherapy regimens before 2000.**\n\nBefore 2000, fluorouracil (5-FU) was the only useful cytotoxic chemotherapy in the adjuvant setting for patients with stage III colon cancer. Many of the early randomized studies of 5-FU in the adjuvant setting failed to show a significant improvement in survival for patients. These trials employed 5-FU alone or 5-FU/semustine.\n\nEvidence (5-FU alone and 5-FU/semustine):"
+  },
+  {
+   "number": 2,
+   "chunk_id": "clinical_reference/pdq_colorectal_colon_treatment::43",
+   "title": "Colon Cancer Treatment (PDQ®) - Health Professional Version",
+   "section": "Treatment of Stage II Colon Cancer > Treatment Options for Stage II Colon Cancer",
+   "source_tier": "clinical_reference",
+   "text": "Evidence (adjuvant chemotherapy):\n\n- The GRECCR-03 (NCT00046995) and NCRI-QUASAR1 (NCT00005586) trials evaluated the use of systemic or regional chemotherapy or biological therapy. Following surgery, patients can be considered for entry into a carefully controlled clinical trial.\n- Investigators from the National Surgical Adjuvant Breast and Bowel Project have indicated that the reduction in risk of recurrence by adjuvant therapy in patients with stage II disease is of similar magnitude to the benefit seen in patients with stage III disease treated with adjuvant therapy, though an OS advantage has not been established.\n- A meta-analysis of 1,000 stage II patients whose experience was amalgamated from a series of trials indicates a 2% advantage in disease-free survival at 5 years when adjuvant therapy–treated patients treated with 5-FU/leucovorin are compared with untreated controls.(Level of evidence B1);\n- The Cancer Care Ontario Practice Guideline Initiative Gastrointestinal Cancer Disease Site Group undertook a meta-analysis of the English language–published literature consisting of randomized trials in which adjuvant chemotherapy was compared with observation for patients with stage II colon cancer.\n  - The mortality risk ratio was 0.87 (95% confidence interval, 0.75–1.01; P = .07)."
+  }
+ ],
+ "context_blocks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_reference/colon_cancer::46",
+   "title": "Colon Cancer Treatment (PDQ®) - Health Professional Version",
+   "section": "Treatment of Stage III Colon Cancer > Treatment Options for Stage III Colon Cancer",
+   "source_tier": "clinical_reference",
+   "text": "Treatment options for stage III colon cancer include:\n\n- Surgery.\n- Adjuvant chemotherapy.\n- Clinical trials. Eligible patients can consider enrollment in carefully controlled clinical trials comparing various postoperative chemotherapy regimens.\n\n**Surgery.**\n\nSurgery for stage III colon cancer is wide surgical resection and anastomosis.\n\nEvidence (laparoscopic techniques):\n\n- The role of laparoscopic techniques in the treatment of colon cancer was examined in a multicenter, prospective, randomized trial (NCCTG-934653 [NCT00002575]) comparing laparoscopic-assisted colectomy (LAC) with open colectomy.\n  - Three-year recurrence rates and 3-year overall survival (OS) rates were similar in the two groups. For more information, see the Primary Surgical Therapy section.\n  - The quality-of-life component of this trial has been published and minimal short-term quality-of-life benefits with LAC were reported.(Level of evidence A3)\n\n**Adjuvant chemotherapy.**\n\n**Chemotherapy regimens before 2000.**\n\nBefore 2000, fluorouracil (5-FU) was the only useful cytotoxic chemotherapy in the adjuvant setting for patients with stage III colon cancer. Many of the early randomized studies of 5-FU in the adjuvant setting failed to show a significant improvement in survival for patients. These trials employed 5-FU alone or 5-FU/semustine.\n\nEvidence (5-FU alone and 5-FU/semustine):"
+  },
+  {
+   "number": 2,
+   "chunk_id": "clinical_reference/pdq_colorectal_colon_treatment::43",
+   "title": "Colon Cancer Treatment (PDQ®) - Health Professional Version",
+   "section": "Treatment of Stage II Colon Cancer > Treatment Options for Stage II Colon Cancer",
+   "source_tier": "clinical_reference",
+   "text": "Evidence (adjuvant chemotherapy):\n\n- The GRECCR-03 (NCT00046995) and NCRI-QUASAR1 (NCT00005586) trials evaluated the use of systemic or regional chemotherapy or biological therapy. Following surgery, patients can be considered for entry into a carefully controlled clinical trial.\n- Investigators from the National Surgical Adjuvant Breast and Bowel Project have indicated that the reduction in risk of recurrence by adjuvant therapy in patients with stage II disease is of similar magnitude to the benefit seen in patients with stage III disease treated with adjuvant therapy, though an OS advantage has not been established.\n- A meta-analysis of 1,000 stage II patients whose experience was amalgamated from a series of trials indicates a 2% advantage in disease-free survival at 5 years when adjuvant therapy–treated patients treated with 5-FU/leucovorin are compared with untreated controls.(Level of evidence B1);\n- The Cancer Care Ontario Practice Guideline Initiative Gastrointestinal Cancer Disease Site Group undertook a meta-analysis of the English language–published literature consisting of randomized trials in which adjuvant chemotherapy was compared with observation for patients with stage II colon cancer.\n  - The mortality risk ratio was 0.87 (95% confidence interval, 0.75–1.01; P = .07)."
+  }
+ ],
+ "retrieval_trace": {
+  "retrieved": [
+   {
+    "rank": 1,
+    "chunk_id": "clinical_reference/colon_cancer::46",
+    "source_tier": "clinical_reference",
+    "title": "Colon Cancer Treatment (PDQ®) - Health Professional Version",
+    "section": "Treatment of Stage III Colon Cancer > Treatment Options for Stage III Colon Cancer",
+    "method": "hybrid+rerank",
+    "score": 6.231544494628906,
+    "rerank_score": 6.231544494628906
+   },
+   {
+    "rank": 2,
+    "chunk_id": "clinical_reference/pdq_colorectal_colon_treatment::46",
+    "source_tier": "clinical_reference",
+    "title": "Colon Cancer Treatment (PDQ®) - Health Professional Version",
+    "section": "Treatment of Stage III Colon Cancer > Treatment Options for Stage III Colon Cancer",
+    "method": "hybrid+rerank",
+    "score": 6.231544494628906,
+    "rerank_score": 6.231544494628906
+   },
+   {
+    "rank": 3,
+    "chunk_id": "clinical_reference/pdq_colorectal_colon_treatment::43",
+    "source_tier": "clinical_reference",
+    "title": "Colon Cancer Treatment (PDQ®) - Health Professional Version",
+    "section": "Treatment of Stage II Colon Cancer > Treatment Options for Stage II Colon Cancer",
+    "method": "hybrid+rerank",
+    "score": 5.788094520568848,
+    "rerank_score": 5.788094520568848
+   }
+  ],
+  "sections_included": [
+   "clinical_reference"
+  ],
+  "tier_scores": {
+   "clinical_reference": 6.231544494628906
+  },
+  "rejected_tiers": {},
+  "gate_score": null
+ },
+ "latency": {
+  "total_s": 0.82,
+  "stages_ms": {
+   "decomposition_ms": 0.2,
+   "retrieval_ms": 807.8,
+   "generation_ms": 0.3,
+   "verification_ms": 12.4
+  }
+ },
+ "provider": "gemini",
+ "model": "gemini-flash-lite-latest",
+ "index_version": null,
+ "run_at": "2026-12-14T20:59:29",
+ "orchestrator": {
+  "mode": "corrective",
+  "route": null,
+  "rule": null,
+  "grades": [
+   {
+    "query": "What do the documents describe for stage III colon cancer treated with adjuvant chemotherapy?",
+    "chunk_id": "clinical_reference/colon_cancer::46",
+    "grade": "CORRECT",
+    "score": 6.232
+   },
+   {
+    "query": "What do the documents describe for stage III colon cancer treated with adjuvant chemotherapy?",
+    "chunk_id": "clinical_reference/pdq_colorectal_colon_treatment::46",
+    "grade": "CORRECT",
+    "score": 6.232
+   },
+   {
+    "query": "What do the documents describe for stage III colon cancer treated with adjuvant chemotherapy?",
+    "chunk_id": "clinical_reference/pdq_colorectal_colon_treatment::43",
+    "grade": "CORRECT",
+    "score": 5.788
+   },
+   {
+    "query": "What do the documents describe for stage III colon cancer treated with adjuvant chemotherapy?",
+    "chunk_id": "clinical_reference/colon_cancer::43",
+    "grade": "CORRECT",
+    "score": 5.788
+   },
+   {
+    "query": "What do the documents describe for stage III colon cancer treated with adjuvant chemotherapy?",
+    "chunk_id": "clinical_reference/colon_cancer::47",
+    "grade": "CORRECT",
+    "score": 5.77
+   },
+   {
+    "query": "What do the documents describe for stage III colon cancer treated with adjuvant chemotherapy?",
+    "chunk_id": "clinical_reference/pdq_colorectal_colon_treatment::47",
+    "grade": "CORRECT",
+    "score": 5.77
+   },
+   {
+    "query": "What do the documents describe for stage III colon cancer treated with adjuvant chemotherapy?",
+    "chunk_id": "clinical_reference/pdq_colorectal_colon_treatment::44",
+    "grade": "CORRECT",
+    "score": 5.396
+   },
+   {
+    "query": "What do the documents describe for stage III colon cancer treated with adjuvant chemotherapy?",
+    "chunk_id": "clinical_reference/colon_cancer::44",
+    "grade": "CORRECT",
+    "score": 5.396
+   },
+   {
+    "query": "What do the documents describe for stage III colon cancer treated with adjuvant chemotherapy?",
+    "chunk_id": "clinical_reference/pdq_colorectal_colon_treatment::60",
+    "grade": "CORRECT",
+    "score": 5.197
+   },
+   {
+    "query": "What do the documents describe for stage III colon cancer treated with adjuvant chemotherapy?",
+    "chunk_id": "clinical_reference/colon_cancer::60",
+    "grade": "CORRECT",
+    "score": 5.196
+   },
+   {
+    "query": "What do the documents describe for stage III colon cancer treated with adjuvant chemotherapy?",
+    "chunk_id": "clinical_reference/colon_cancer::28",
+    "grade": "CORRECT",
+    "score": 5.177
+   },
+   {
+    "query": "What do the documents describe for stage III colon cancer treated with adjuvant chemotherapy?",
+    "chunk_id": "clinical_reference/pdq_colorectal_colon_treatment::28",
+    "grade": "CORRECT",
+    "score": 5.177
+   },
+   {
+    "query": "What do the documents describe for stage III colon cancer treated with adjuvant chemotherapy?",
+    "chunk_id": "clinical_reference/pdq_colorectal_colon_treatment::41",
+    "grade": "CORRECT",
+    "score": 4.428
+   },
+   {
+    "query": "What do the documents describe for stage III colon cancer treated with adjuvant chemotherapy?",
+    "chunk_id": "clinical_reference/colon_cancer::41",
+    "grade": "CORRECT",
+    "score": 4.428
+   },
+   {
+    "query": "What do the documents describe for stage III colon cancer treated with adjuvant chemotherapy?",
+    "chunk_id": "clinical_reference/pdq_colorectal_colon_treatment::42",
+    "grade": "CORRECT",
+    "score": 4.385
+   },
+   {
+    "query": "What do the documents describe for stage III colon cancer treated with adjuvant chemotherapy?",
+    "chunk_id": "clinical_reference/colon_cancer::42",
+    "grade": "CORRECT",
+    "score": 4.385
+   },
+   {
+    "query": "What do the documents describe for stage III colon cancer treated with adjuvant chemotherapy?",
+    "chunk_id": "clinical_reference/colon_cancer::22",
+    "grade": "CORRECT",
+    "score": 3.26
+   },
+   {
+    "query": "What do the documents describe for stage III colon cancer treated with adjuvant chemotherapy?",
+    "chunk_id": "clinical_reference/pdq_colorectal_colon_treatment::22",
+    "grade": "CORRECT",
+    "score": 3.26
+   }
+  ],
+  "rewrites": [],
+  "steps": [],
+  "reflection": [],
+  "llm_calls": 1,
+  "llm_calls_from_cache": 1,
+  "refused_before_model": false
+ },
+ "llm_calls": 1,
+ "llm_calls_from_cache": 1,
+ "latency_s": 7.99
+}

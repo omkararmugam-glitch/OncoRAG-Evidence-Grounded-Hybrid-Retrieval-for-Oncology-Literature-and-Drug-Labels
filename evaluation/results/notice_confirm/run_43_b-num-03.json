@@ -1,0 +1,321 @@
+{
+ "row": {
+  "run": 43,
+  "key": "b-num-03",
+  "http": 200,
+  "api_required_agrees": true,
+  "kind": "shown",
+  "outcome": "regenerated",
+  "refused_by": "none",
+  "error": null,
+  "sections": [
+   "clinical_reference"
+  ],
+  "context_tiers": [
+   "clinical_reference"
+  ],
+  "added": [],
+  "text_equal": true,
+  "missing": [],
+  "fail": false
+ },
+ "api": {
+  "question": "What dose does this document state for Pemazyre (Pemigatinib) Tablet?",
+  "verified": true,
+  "unverified_reason": null,
+  "self_correct_requested": false,
+  "rag_mode": "classic",
+  "mode_trace": null,
+  "answer_markdown": "## Clinical Reference (PDQ Health Professional Version)\nThe label for Pemazyre (pemigatinib) states a clinical dose of 13.5 mg orally once daily [1]. The documentation notes that steady-state pemigatinib concentrations increased proportionally over the dose range of 1 to 20 mg, which is 0.07 to 1.5 times the recommended dose [1]. The estimated apparent volume of distribution was reported as 235 L following a 13.5 mg oral dose [1]. Additionally, animal studies in pregnant rats describe administration at a clinical dose of 13.5 mg for comparison of human exposure based on AUC [2]. Pemazyre is supplied in tablet strengths of 4.5 mg, 9 mg, and 13.5 mg [3].\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n\n## Practical Example\nThe documentation for Pemazyre (pemigatinib) lists a clinical dose of 13.5 mg orally once daily, with steady-state concentrations increasing proportionally over a dose range of 1 to 20 mg [1]. The label describes available tablet strengths including 4.5 mg, 9 mg, and 13.5 mg [3], and notes that administration with a high-fat and high-calorie meal had no clinically significant effect on pharmacokinetics [1].\n\n## Sources\n\n**NCI PDQ health professional summary**\n- [1] SOURCE: PEMAZYRE (PEMIGATINIB) TABLET [INCYTE CORPORATION] - Clinical Pharmacology > Pharmacokinetics\n- [2] SOURCE: PEMAZYRE (PEMIGATINIB) TABLET [INCYTE CORPORATION] - Use in Specific Populations > Pregnancy\n- [3] SOURCE: PEMAZYRE (PEMIGATINIB) TABLET [INCYTE CORPORATION] - Dosage Forms and Strengths",
+  "mode": "full",
+  "generation_unavailable": null,
+  "refusal": {
+   "refused": false,
+   "by": "none",
+   "reason": null,
+   "gate_score": null,
+   "pool_floor": -3.0
+  },
+  "disclaimers": {
+   "required": [
+    "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to."
+   ],
+   "added_by_code": [],
+   "model_complied": true
+  },
+  "citations": {
+   "verified": [
+    1,
+    3,
+    2
+   ],
+   "invalid_numbers": [],
+   "uncited_block_numbers": [],
+   "has_any_citation": true,
+   "is_clean": true
+  },
+  "context_blocks": [
+   {
+    "number": 1,
+    "chunk_id": "clinical_reference/label_pemigatinib_pemazyre_pemigatinib_tablet_9e1f2222::27",
+    "document_id": "clinical_reference/label_pemigatinib_pemazyre_pemigatinib_tablet_9e1f2222",
+    "title": "PEMAZYRE (PEMIGATINIB) TABLET [INCYTE CORPORATION]",
+    "section": "Clinical Pharmacology > Pharmacokinetics",
+    "source_tier": "clinical_reference",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9e1f2222-1d89-4e63-989c-ccebe2ab1eb4",
+    "text": "The geometric mean (CV%) steady-state pemigatinib AUC0-24h was 2620 nM·h (54%) and Cmax was 236 nM (56%) for 13.5 mg orally once daily. Steady state pemigatinib concentrations increased proportionally over the dose range of 1 to 20 mg (0.07 to 1.5 times the recommended dose). Steady-state was achieved within 4 days and pemigatinib accumulated with a median accumulation ratio of 1.63 (range 0.63 to 3.28) following repeated once daily dosing. Absorption\nThe median time to achieve peak pemigatinib plasma concentration (Tmax) was 1.13 (0.50‑6.00) hours. Effect of Food\nAdministration of PEMAZYRE with a high-fat and high-calorie meal (approximately 1000 calories with 150 calories from protein, 250 calories from carbohydrate, and 500‑600 calories from fat) had no clinically significant effect on pemigatinib pharmacokinetics. Distribution\nThe estimated apparent volume of distribution was 235 L (60.8%) following a 13.5 mg oral dose. Protein binding of pemigatinib was 90.6% and was independent of concentration in vitro. Elimination\nThe geometric mean (%CV) elimination half-life (t½) of pemigatinib was 15.4 (51.6%) hours and the geometric mean apparent clearance (CL/F) was 10.6 L/h (54%). Metabolism\nPemigatinib is predominantly metabolized by CYP3A4 in vitro. The major drug-related moiety in plasma was unchanged pemigatinib. Excretion",
+    "score": 5.8793439865112305,
+    "retrieved_by_sub_questions": []
+   },
+   {
+    "number": 2,
+    "chunk_id": "clinical_reference/label_pemigatinib_pemazyre_pemigatinib_tablet_9e1f2222::21",
+    "document_id": "clinical_reference/label_pemigatinib_pemazyre_pemigatinib_tablet_9e1f2222",
+    "title": "PEMAZYRE (PEMIGATINIB) TABLET [INCYTE CORPORATION]",
+    "section": "Use in Specific Populations > Pregnancy",
+    "source_tier": "clinical_reference",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9e1f2222-1d89-4e63-989c-ccebe2ab1eb4",
+    "text": "Once daily oral administration of pemigatinib to pregnant rats during the period of organogenesis resulted in 100% embryofetal mortality due to post-implantation loss at doses ≥ 0.3 mg/kg (approximately 0.6 times the human exposure based on AUC at the clinical dose of 13.5 mg). Fetal survival was unaffected at 0.1 mg/kg per day; however, once daily oral administration of pemigatinib at the 0.1 mg/kg dose level (approximately 0.2 times the human exposure based on AUC at the clinical dose of 13.5 mg) resulted in reduced mean fetal body weight and an increase in fetal skeletal and visceral malformations, major blood vessel variations, and reduced ossification.",
+    "score": 5.534180641174316,
+    "retrieved_by_sub_questions": []
+   },
+   {
+    "number": 3,
+    "chunk_id": "clinical_reference/label_pemigatinib_pemazyre_pemigatinib_tablet_9e1f2222::4",
+    "document_id": "clinical_reference/label_pemigatinib_pemazyre_pemigatinib_tablet_9e1f2222",
+    "title": "PEMAZYRE (PEMIGATINIB) TABLET [INCYTE CORPORATION]",
+    "section": "Dosage Forms and Strengths",
+    "source_tier": "clinical_reference",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9e1f2222-1d89-4e63-989c-ccebe2ab1eb4",
+    "text": "Tablets:\n4.5 mg: round, white to off-white tablet debossed on one side with \"I\" and \"4.5\" on the other side.\n9 mg: oval, white to off-white tablet debossed on one side with \"I\" and \"9\" on the other side.\n13.5 mg: round, white to off-white tablet debossed on one side with \"I\" and \"13.5\" on the other side.",
+    "score": 5.6651482582092285,
+    "retrieved_by_sub_questions": []
+   }
+  ],
+  "sections_included": [
+   {
+    "tier": "clinical_reference",
+    "heading": "Clinical Reference (PDQ Health Professional Version)",
+    "best_score": 5.8793439865112305
+   }
+  ],
+  "rejected_tiers": [],
+  "retrieved": [
+   {
+    "rank": 1,
+    "chunk": {
+     "chunk_id": "clinical_reference/label_pemigatinib_pemazyre_pemigatinib_tablet_9e1f2222::27",
+     "document_id": "clinical_reference/label_pemigatinib_pemazyre_pemigatinib_tablet_9e1f2222",
+     "title": "PEMAZYRE (PEMIGATINIB) TABLET [INCYTE CORPORATION]",
+     "section": "Clinical Pharmacology > Pharmacokinetics",
+     "source_tier": "clinical_reference",
+     "section_role": "medical:mechanism",
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9e1f2222-1d89-4e63-989c-ccebe2ab1eb4",
+     "token_count": 196,
+     "text": "The geometric mean (CV%) steady-state pemigatinib AUC0-24h was 2620 nM·h (54%) and Cmax was 236 nM (56%) for 13.5 mg orally once daily. Steady state pemigatinib concentrations increased proportionally over the dose range of 1 to 20 mg (0.07 to 1.5 times the recommended dose). Steady-state was achieved within 4 days and pemigatinib accumulated with a median accumulation ratio of 1.63 (range 0.63 to 3.28) following repeated once daily dosing. Absorption\nThe median time to achieve peak pemigatinib plasma concentration (Tmax) was 1.13 (0.50‑6.00) hours. Effect of Food\nAdministration of PEMAZYRE with a high-fat and high-calorie meal (approximately 1000 calories with 150 calories from protein, 250 calories from carbohydrate, and 500‑600 calories from fat) had no clinically significant effect on pemigatinib pharmacokinetics. Distribution\nThe estimated apparent volume of distribution was 235 L (60.8%) following a 13.5 mg oral dose. Protein binding of pemigatinib was 90.6% and was independent of concentration in vitro. Elimination\nThe geometric mean (%CV) elimination half-life (t½) of pemigatinib was 15.4 (51.6%) hours and the geometric mean apparent clearance (CL/F) was 10.6 L/h (54%). Metabolism\nPemigatinib is predominantly metabolized by CYP3A4 in vitro. The major drug-related moiety in plasma was unchanged pemigatinib. Excretion"
+    },
+    "score": 5.8793439865112305,
+    "method": "hybrid+rerank",
+    "scores": {
+     "vector_score": 0.5876288414001465,
+     "bm25_score": 34.91944529873294,
+     "rrf_score": 0.03131881575727918,
+     "rerank_score": 5.8793439865112305,
+     "rerank_base_score": 5.8793439865112305,
+     "rerank_boost": 0.0
+    },
+    "stage_ranks": {
+     "vector": 7,
+     "bm25": 1
+    },
+    "retrieved_by_sub_questions": []
+   },
+   {
+    "rank": 2,
+    "chunk": {
+     "chunk_id": "clinical_reference/label_pemigatinib_pemazyre_pemigatinib_tablet_9e1f2222::4",
+     "document_id": "clinical_reference/label_pemigatinib_pemazyre_pemigatinib_tablet_9e1f2222",
+     "title": "PEMAZYRE (PEMIGATINIB) TABLET [INCYTE CORPORATION]",
+     "section": "Dosage Forms and Strengths",
+     "source_tier": "clinical_reference",
+     "section_role": "medical:dosage",
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9e1f2222-1d89-4e63-989c-ccebe2ab1eb4",
+     "token_count": 58,
+     "text": "Tablets:\n4.5 mg: round, white to off-white tablet debossed on one side with \"I\" and \"4.5\" on the other side.\n9 mg: oval, white to off-white tablet debossed on one side with \"I\" and \"9\" on the other side.\n13.5 mg: round, white to off-white tablet debossed on one side with \"I\" and \"13.5\" on the other side."
+    },
+    "score": 5.6651482582092285,
+    "method": "hybrid+rerank",
+    "scores": {
+     "vector_score": 0.7717918157577515,
+     "bm25_score": null,
+     "rrf_score": 0.016129032258064516,
+     "rerank_score": 5.6651482582092285,
+     "rerank_base_score": 5.6651482582092285,
+     "rerank_boost": 0.0
+    },
+    "stage_ranks": {
+     "vector": 2
+    },
+    "retrieved_by_sub_questions": []
+   },
+   {
+    "rank": 3,
+    "chunk": {
+     "chunk_id": "clinical_reference/label_pemigatinib_pemazyre_pemigatinib_tablet_9e1f2222::21",
+     "document_id": "clinical_reference/label_pemigatinib_pemazyre_pemigatinib_tablet_9e1f2222",
+     "title": "PEMAZYRE (PEMIGATINIB) TABLET [INCYTE CORPORATION]",
+     "section": "Use in Specific Populations > Pregnancy",
+     "source_tier": "clinical_reference",
+     "section_role": "medical:populations",
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9e1f2222-1d89-4e63-989c-ccebe2ab1eb4",
+     "token_count": 105,
+     "text": "Once daily oral administration of pemigatinib to pregnant rats during the period of organogenesis resulted in 100% embryofetal mortality due to post-implantation loss at doses ≥ 0.3 mg/kg (approximately 0.6 times the human exposure based on AUC at the clinical dose of 13.5 mg). Fetal survival was unaffected at 0.1 mg/kg per day; however, once daily oral administration of pemigatinib at the 0.1 mg/kg dose level (approximately 0.2 times the human exposure based on AUC at the clinical dose of 13.5 mg) resulted in reduced mean fetal body weight and an increase in fetal skeletal and visceral malformations, major blood vessel variations, and reduced ossification."
+    },
+    "score": 5.534180641174316,
+    "method": "hybrid+rerank",
+    "scores": {
+     "vector_score": 0.5611847639083862,
+     "bm25_score": 27.079454908487556,
+     "rrf_score": 0.026856524873828405,
+     "rerank_score": 5.534180641174316,
+     "rerank_base_score": 5.534180641174316,
+     "rerank_boost": 0.0
+    },
+    "stage_ranks": {
+     "vector": 13,
+     "bm25": 16
+    },
+    "retrieved_by_sub_questions": []
+   }
+  ],
+  "decomposition": {
+   "method": "single",
+   "is_multi_intent": false,
+   "is_factor_mode": false,
+   "sub_questions": [],
+   "factors": []
+  },
+  "sub_retrievals": [],
+  "timings_ms": {
+   "decomposition_ms": 0.15,
+   "retrieval_ms": 997.27,
+   "generation_ms": 1591.89,
+   "verification_ms": 2310.79,
+   "total_ms": 2589.16
+  },
+  "model": "gemini-flash-lite-latest",
+  "provider": "gemini",
+  "usage": {
+   "calls": 2,
+   "cache": "miss",
+   "cache_hits": 0,
+   "retries": 0,
+   "provider_failed": 0,
+   "input_tokens": 12267,
+   "output_tokens": 835,
+   "estimated_cost_usd": 0.0
+  },
+  "index_version": "857e37f9dd71bb68",
+  "prompt_version": "a785899b21b785c6",
+  "request_id": "82200d331c4e4d40",
+  "generated_at": "2026-12-15T20:19:04.212604Z",
+  "cached": false,
+  "verification": {
+   "outcome": "regenerated",
+   "rounds_used": 0,
+   "retrieval_used": false,
+   "llm_calls": 0,
+   "sentences": 12,
+   "cited_sentences": 10,
+   "findings": 0,
+   "blocking": 0,
+   "by_check": {},
+   "off_topic_sources": 0,
+   "withheld_sections": [],
+   "protected_token_violations": [],
+   "corrections": []
+  },
+  "factor_coverage": {
+   "named": [],
+   "covered": [],
+   "still_missing": [],
+   "retrievals": 0,
+   "fired": false,
+   "note": ""
+  },
+  "answer_display_markdown": "## Clinical Reference (FDA drug label)\nThe label for Pemazyre (pemigatinib) states a clinical dose of 13.5 mg orally once daily [1]. The documentation notes that steady-state pemigatinib concentrations increased proportionally over the dose range of 1 to 20 mg, which is 0.07 to 1.5 times the recommended dose [1]. The estimated apparent volume of distribution was reported as 235 L following a 13.5 mg oral dose [1]. Additionally, animal studies in pregnant rats describe administration at a clinical dose of 13.5 mg for comparison of human exposure based on AUC [2]. Pemazyre is supplied in tablet strengths of 4.5 mg, 9 mg, and 13.5 mg [3].\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n\n## Practical Example\nThe documentation for Pemazyre (pemigatinib) lists a clinical dose of 13.5 mg orally once daily, with steady-state concentrations increasing proportionally over a dose range of 1 to 20 mg [1]. The label describes available tablet strengths including 4.5 mg, 9 mg, and 13.5 mg [3], and notes that administration with a high-fat and high-calorie meal had no clinically significant effect on pharmacokinetics [1].\n\n## Sources\n\n**FDA drug label**\n- [1] SOURCE: PEMAZYRE (PEMIGATINIB) TABLET [INCYTE CORPORATION] - Clinical Pharmacology > Pharmacokinetics\n- [2] SOURCE: PEMAZYRE (PEMIGATINIB) TABLET [INCYTE CORPORATION] - Use in Specific Populations > Pregnancy\n- [3] SOURCE: PEMAZYRE (PEMIGATINIB) TABLET [INCYTE CORPORATION] - Dosage Forms and Strengths\n",
+  "notices": [
+   {
+    "kind": "treatment",
+    "text": "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+    "attached_to": "Clinical Reference (FDA drug label)",
+    "placement": "end_of_section",
+    "reason": ""
+   }
+  ],
+  "heading_labels": {
+   "Clinical Reference (PDQ Health Professional Version)": "Clinical Reference (FDA drug label)"
+  }
+ },
+ "pipeline": {
+  "question": "What dose does this document state for Pemazyre (Pemigatinib) Tablet?",
+  "answer": "## Clinical Reference (PDQ Health Professional Version)\nThe label for Pemazyre (pemigatinib) states a clinical dose of 13.5 mg orally once daily [1]. The documentation notes that steady-state pemigatinib concentrations increased proportionally over the dose range of 1 to 20 mg, which is 0.07 to 1.5 times the recommended dose [1]. The estimated apparent volume of distribution was reported as 235 L following a 13.5 mg oral dose [1]. Additionally, animal studies in pregnant rats describe administration at a clinical dose of 13.5 mg for comparison of human exposure based on AUC [2]. Pemazyre is supplied in tablet strengths of 4.5 mg, 9 mg, and 13.5 mg [3].\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n\n## Practical Example\nThe documentation for Pemazyre (pemigatinib) lists a clinical dose of 13.5 mg orally once daily, with steady-state concentrations increasing proportionally over a dose range of 1 to 20 mg [1]. The label describes available tablet strengths including 4.5 mg, 9 mg, and 13.5 mg [3], and notes that administration with a high-fat and high-calorie meal had no clinically significant effect on pharmacokinetics [1].\n\n## Sources\n\n**NCI PDQ health professional summary**\n- [1] SOURCE: PEMAZYRE (PEMIGATINIB) TABLET [INCYTE CORPORATION] - Clinical Pharmacology > Pharmacokinetics\n- [2] SOURCE: PEMAZYRE (PEMIGATINIB) TABLET [INCYTE CORPORATION] - Use in Specific Populations > Pregnancy\n- [3] SOURCE: PEMAZYRE (PEMIGATINIB) TABLET [INCYTE CORPORATION] - Dosage Forms and Strengths",
+  "retrieved": [
+   "RetrievedChunk(chunk=Chunk(chunk_id='clinical_reference/label_pemigatinib_pemazyre_pemigatinib_tablet_9e1f2222::27', document_id='clinical_reference/label_pemigatinib_pemazyre_pemigatinib_tablet_9e1f2222', source_tier='clinical_reference', title='PEMAZYRE (PEMIGATINIB) TABLET [INCYTE CORPORATION]', section='Clinical Pharmacology > Pharmacokinetics', text='The geometric mean (CV%) steady-state pemigatinib AUC0-24h was 2620 nM·h (54%) and Cmax was 236 nM (56%) for 13.5 mg orally once daily. Steady state pemigatinib concentrations increased proportionally over the dose range of 1 to 20 mg (0.07 to 1.5 times the recommended dose). Steady-state was achieved within 4 days and pemigatinib accumulated with a median accumulation ratio of 1.63 (range 0.63 to 3.28) following repeated once daily dosing. Absorption\\nThe median time to achieve peak pemigatinib plasma concentration (Tmax) was 1.13 (0.50‑6.00) hours. Effect of Food\\nAdministration of PEMAZYRE with a high-fat and high-calorie meal (approximately 1000 calories with 150 calories from protein, 250 calories from carbohydrate, and 500‑600 calories from fat) had no clinically significant effect on pemigatinib pharmacokinetics. Distribution\\nThe estimated apparent volume of distribution was 235 L (60.8%) following a 13.5 mg oral dose. Protein binding of pemigatinib was 90.6% and was independent of concentration in vitro. Elimination\\nThe geometric mean (%CV) elimination half-life (t½) of pemigatinib was 15.4 (51.6%) hours and the geometric mean apparent clearance (CL/F) was 10.6 L/h (54%). Metabolism\\nPemigatinib is predominantly metabolized by CYP3A4 in vitro. The major drug-related moiety in plasma was unchanged pemigatinib. Excretion', doc_path='data/documents/clinical_reference/label_pemigatinib_pemazyre_pemigatinib_tablet_9e1f2222.md', token_count=196, source_url='https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9e1f2222-1d89-4e63-989c-ccebe2ab1eb4', indexed_text='PEMAZYRE (PEMIGATINIB) TABLET [INCYTE CORPORATION]. Clinical Pharmacology > Pharmacokinetics. The geometric mean (CV%) steady-state pemigatinib AUC0-24h was 2620 nM·h (54%) and Cmax was 236 nM (56%) for 13.5 mg orally once daily. Steady state pemigatinib concentrations increased proportionally over the dose range of 1 to 20 mg (0.07 to 1.5 times the recommended dose). Steady-state was achieved within 4 days and pemigatinib accumulated with a median accumulation ratio of 1.63 (range 0.63 to 3.28) following repeated once daily dosing. Absorption\\nThe median time to achieve peak pemigatinib plasma concentration (Tmax) was 1.13 (0.50‑6.00) hours. Effect of Food\\nAdministration of PEMAZYRE with a high-fat and high-calorie meal (approximately 1000 calories with 150 calories from protein, 250 calories from carbohydrate, and 500‑600 calories from fat) had no clinically significant effect on pemigatinib pharmacokinetics. Distribution\\nThe estimated apparent volume of distribution was 235 L (60.8%) following a 13.5 mg oral dose. Protein binding of pemigatinib was 90.6% and was independent of concentration in vitro. Elimination\\nThe geometric mean (%CV) elimination half-life (t½) of pemigatinib was 15.4 (51.6%) hours and the geometric mean apparent clearance (CL/F) was 10.6 L/h (54%). Metabolism\\nPemigatinib is predominantly metabolized by CYP3A4 in vitro. The major drug-related moiety in plasma was unchanged pemigatinib. Excretion', section_role='medical:mechanism'), score=5.8793439865112305, method='hybrid+rerank', vector_score=0.5876288414001465, bm25_score=34.91944529873294, rrf_score=0.03131881575727918, rerank_score=5.8793439865112305, rerank_base_score=5.8793439865112305, rerank_boost=0.0, ranks={'vector': 7, 'bm25': 1})",
+   "RetrievedChunk(chunk=Chunk(chunk_id='clinical_reference/label_pemigatinib_pemazyre_pemigatinib_tablet_9e1f2222::4', document_id='clinical_reference/label_pemigatinib_pemazyre_pemigatinib_tablet_9e1f2222', source_tier='clinical_reference', title='PEMAZYRE (PEMIGATINIB) TABLET [INCYTE CORPORATION]', section='Dosage Forms and Strengths', text='Tablets:\\n4.5 mg: round, white to off-white tablet debossed on one side with \"I\" and \"4.5\" on the other side.\\n9 mg: oval, white to off-white tablet debossed on one side with \"I\" and \"9\" on the other side.\\n13.5 mg: round, white to off-white tablet debossed on one side with \"I\" and \"13.5\" on the other side.', doc_path='data/documents/clinical_reference/label_pemigatinib_pemazyre_pemigatinib_tablet_9e1f2222.md', token_count=58, source_url='https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9e1f2222-1d89-4e63-989c-ccebe2ab1eb4', indexed_text='PEMAZYRE (PEMIGATINIB) TABLET [INCYTE CORPORATION]. Dosage Forms and Strengths. Tablets:\\n4.5 mg: round, white to off-white tablet debossed on one side with \"I\" and \"4.5\" on the other side.\\n9 mg: oval, white to off-white tablet debossed on one side with \"I\" and \"9\" on the other side.\\n13.5 mg: round, white to off-white tablet debossed on one side with \"I\" and \"13.5\" on the other side.', section_role='medical:dosage'), score=5.6651482582092285, method='hybrid+rerank', vector_score=0.7717918157577515, bm25_score=None, rrf_score=0.016129032258064516, rerank_score=5.6651482582092285, rerank_base_score=5.6651482582092285, rerank_boost=0.0, ranks={'vector': 2})",
+   "RetrievedChunk(chunk=Chunk(chunk_id='clinical_reference/label_pemigatinib_pemazyre_pemigatinib_tablet_9e1f2222::21', document_id='clinical_reference/label_pemigatinib_pemazyre_pemigatinib_tablet_9e1f2222', source_tier='clinical_reference', title='PEMAZYRE (PEMIGATINIB) TABLET [INCYTE CORPORATION]', section='Use in Specific Populations > Pregnancy', text='Once daily oral administration of pemigatinib to pregnant rats during the period of organogenesis resulted in 100% embryofetal mortality due to post-implantation loss at doses ≥ 0.3 mg/kg (approximately 0.6 times the human exposure based on AUC at the clinical dose of 13.5 mg). Fetal survival was unaffected at 0.1 mg/kg per day; however, once daily oral administration of pemigatinib at the 0.1 mg/kg dose level (approximately 0.2 times the human exposure based on AUC at the clinical dose of 13.5 mg) resulted in reduced mean fetal body weight and an increase in fetal skeletal and visceral malformations, major blood vessel variations, and reduced ossification.', doc_path='data/documents/clinical_reference/label_pemigatinib_pemazyre_pemigatinib_tablet_9e1f2222.md', token_count=105, source_url='https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9e1f2222-1d89-4e63-989c-ccebe2ab1eb4', indexed_text='PEMAZYRE (PEMIGATINIB) TABLET [INCYTE CORPORATION]. Use in Specific Populations > Pregnancy. Once daily oral administration of pemigatinib to pregnant rats during the period of organogenesis resulted in 100% embryofetal mortality due to post-implantation loss at doses ≥ 0.3 mg/kg (approximately 0.6 times the human exposure based on AUC at the clinical dose of 13.5 mg). Fetal survival was unaffected at 0.1 mg/kg per day; however, once daily oral administration of pemigatinib at the 0.1 mg/kg dose level (approximately 0.2 times the human exposure based on AUC at the clinical dose of 13.5 mg) resulted in reduced mean fetal body weight and an increase in fetal skeletal and visceral malformations, major blood vessel variations, and reduced ossification.', section_role='medical:populations'), score=5.534180641174316, method='hybrid+rerank', vector_score=0.5611847639083862, bm25_score=27.079454908487556, rrf_score=0.026856524873828405, rerank_score=5.534180641174316, rerank_base_score=5.534180641174316, rerank_boost=0.0, ranks={'vector': 13, 'bm25': 16})"
+  ],
+  "context": "BuiltContext(text='[1] SOURCE: PEMAZYRE (PEMIGATINIB) TABLET [INCYTE CORPORATION]\\n    SECTION: Clinical Pharmacology > Pharmacokinetics\\n    TIER: NCI PDQ health professional summary\\n    FILE: label_pemigatinib_pemazyre_pemigatinib_tablet_9e1f2222.md\\n    URL: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9e1f2222-1d89-4e63-989c-ccebe2ab1eb4\\n    CONTENT:\\nThe geometric mean (CV%) steady-state pemigatinib AUC0-24h was 2620 nM·h (54%) and Cmax was 236 nM (56%) for 13.5 mg orally once daily. Steady state pemigatinib concentrations increased proportionally over the dose range of 1 to 20 mg (0.07 to 1.5 times the recommended dose). Steady-state was achieved within 4 days and pemigatinib accumulated with a median accumulation ratio of 1.63 (range 0.63 to 3.28) following repeated once daily dosing. Absorption\\nThe median time to achieve peak pemigatinib plasma concentration (Tmax) was 1.13 (0.50‑6.00) hours. Effect of Food\\nAdministration of PEMAZYRE with a high-fat and high-calorie meal (approximately 1000 calories with 150 calories from protein, 250 calories from carbohydrate, and 500‑600 calories from fat) had no clinically significant effect on pemigatinib pharmacokinetics. Distribution\\nThe estimated apparent volume of distribution was 235 L (60.8%) following a 13.5 mg oral dose. Protein binding of pemigatinib was 90.6% and was independent of concentration in vitro. Elimination\\nThe geometric mean (%CV) elimination half-life (t½) of pemigatinib was 15.4 (51.6%) hours and the geometric mean apparent clearance (CL/F) was 10.6 L/h (54%). Metabolism\\nPemigatinib is predominantly metabolized by CYP3A4 in vitro. The major drug-related moiety in plasma was unchanged pemigatinib. Excretion\\n\\n[2] SOURCE: PEMAZYRE (PEMIGATINIB) TABLET [INCYTE CORPORATION]\\n    SECTION: Use in Specific Populations > Pregnancy\\n    TIER: NCI PDQ health professional summary\\n    FILE: label_pemigatinib_pemazyre_pemigatinib_tablet_9e1f2222.md\\n    URL: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9e1f2222-1d89-4e63-989c-ccebe2ab1eb4\\n    CONTENT:\\nOnce daily oral administration of pemigatinib to pregnant rats during the period of organogenesis resulted in 100% embryofetal mortality due to post-implantation loss at doses ≥ 0.3 mg/kg (approximately 0.6 times the human exposure based on AUC at the clinical dose of 13.5 mg). Fetal survival was unaffected at 0.1 mg/kg per day; however, once daily oral administration of pemigatinib at the 0.1 mg/kg dose level (approximately 0.2 times the human exposure based on AUC at the clinical dose of 13.5 mg) resulted in reduced mean fetal body weight and an increase in fetal skeletal and visceral malformations, major blood vessel variations, and reduced ossification.\\n\\n[3] SOURCE: PEMAZYRE (PEMIGATINIB) TABLET [INCYTE CORPORATION]\\n    SECTION: Dosage Forms and Strengths\\n    TIER: NCI PDQ health professional summary\\n    FILE: label_pemigatinib_pemazyre_pemigatinib_tablet_9e1f2222.md\\n    URL: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9e1f2222-1d89-4e63-989c-ccebe2ab1eb4\\n    CONTENT:\\nTablets:\\n4.5 mg: round, white to off-white tablet debossed on one side with \"I\" and \"4.5\" on the other side.\\n9 mg: oval, white to off-white tablet debossed on one side with \"I\" and \"9\" on the other side.\\n13.5 mg: round, white to off-white tablet debossed on one side with \"I\" and \"13.5\" on the other side.', blocks=[ContextBlock(number=1, chunk_id='clinical_reference/label_pemigatinib_pemazyre_pemigatinib_tablet_9e1f2222::27', document_id='clinical_reference/label_pemigatinib_pemazyre_pemigatinib_tablet_9e1f2222', title='PEMAZYRE (PEMIGATINIB) TABLET [INCYTE CORPORATION]', section='Clinical Pharmacology > Pharmacokinetics', source_tier='clinical_reference', doc_path='data/documents/clinical_reference/label_pemigatinib_pemazyre_pemigatinib_tablet_9e1f2222.md', text='The geometric mean (CV%) steady-state pemigatinib AUC0-24h was 2620 nM·h (54%) and Cmax was 236 nM (56%) for 13.5 mg orally once daily. Steady state pemigatinib concentrations increased proportionally over the dose range of 1 to 20 mg (0.07 to 1.5 times the recommended dose). Steady-state was achieved within 4 days and pemigatinib accumulated with a median accumulation ratio of 1.63 (range 0.63 to 3.28) following repeated once daily dosing. Absorption\\nThe median time to achieve peak pemigatinib plasma concentration (Tmax) was 1.13 (0.50‑6.00) hours. Effect of Food\\nAdministration of PEMAZYRE with a high-fat and high-calorie meal (approximately 1000 calories with 150 calories from protein, 250 calories from carbohydrate, and 500‑600 calories from fat) had no clinically significant effect on pemigatinib pharmacokinetics. Distribution\\nThe estimated apparent volume of distribution was 235 L (60.8%) following a 13.5 mg oral dose. Protein binding of pemigatinib was 90.6% and was independent of concentration in vitro. Elimination\\nThe geometric mean (%CV) elimination half-life (t½) of pemigatinib was 15.4 (51.6%) hours and the geometric mean apparent clearance (CL/F) was 10.6 L/h (54%). Metabolism\\nPemigatinib is predominantly metabolized by CYP3A4 in vitro. The major drug-related moiety in plasma was unchanged pemigatinib. Excretion', score=5.8793439865112305, source_url='https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9e1f2222-1d89-4e63-989c-ccebe2ab1eb4', sub_questions=[]), ContextBlock(number=2, chunk_id='clinical_reference/label_pemigatinib_pemazyre_pemigatinib_tablet_9e1f2222::21', document_id='clinical_reference/label_pemigatinib_pemazyre_pemigatinib_tablet_9e1f2222', title='PEMAZYRE (PEMIGATINIB) TABLET [INCYTE CORPORATION]', section='Use in Specific Populations > Pregnancy', source_tier='clinical_reference', doc_path='data/documents/clinical_reference/label_pemigatinib_pemazyre_pemigatinib_tablet_9e1f2222.md', text='Once daily oral administration of pemigatinib to pregnant rats during the period of organogenesis resulted in 100% embryofetal mortality due to post-implantation loss at doses ≥ 0.3 mg/kg (approximately 0.6 times the human exposure based on AUC at the clinical dose of 13.5 mg). Fetal survival was unaffected at 0.1 mg/kg per day; however, once daily oral administration of pemigatinib at the 0.1 mg/kg dose level (approximately 0.2 times the human exposure based on AUC at the clinical dose of 13.5 mg) resulted in reduced mean fetal body weight and an increase in fetal skeletal and visceral malformations, major blood vessel variations, and reduced ossification.', score=5.534180641174316, source_url='https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9e1f2222-1d89-4e63-989c-ccebe2ab1eb4', sub_questions=[]), ContextBlock(number=3, chunk_id='clinical_reference/label_pemigatinib_pemazyre_pemigatinib_tablet_9e1f2222::4', document_id='clinical_reference/label_pemigatinib_pemazyre_pemigatinib_tablet_9e1f2222', title='PEMAZYRE (PEMIGATINIB) TABLET [INCYTE CORPORATION]', section='Dosage Forms and Strengths', source_tier='clinical_reference', doc_path='data/documents/clinical_reference/label_pemigatinib_pemazyre_pemigatinib_tablet_9e1f2222.md', text='Tablets:\\n4.5 mg: round, white to off-white tablet debossed on one side with \"I\" and \"4.5\" on the other side.\\n9 mg: oval, white to off-white tablet debossed on one side with \"I\" and \"9\" on the other side.\\n13.5 mg: round, white to off-white tablet debossed on one side with \"I\" and \"13.5\" on the other side.', score=5.6651482582092285, source_url='https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9e1f2222-1d89-4e63-989c-ccebe2ab1eb4', sub_questions=[])], dropped_duplicates=0, truncated=False)",
+  "citations": "CitationReport(cited=[Citation(number=1, title='PEMAZYRE (PEMIGATINIB) TABLET [INCYTE CORPORATION]', section='Clinical Pharmacology > Pharmacokinetics', source_tier='clinical_reference', doc_path='data/documents/clinical_reference/label_pemigatinib_pemazyre_pemigatinib_tablet_9e1f2222.md', chunk_id='clinical_reference/label_pemigatinib_pemazyre_pemigatinib_tablet_9e1f2222::27', source_url='https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9e1f2222-1d89-4e63-989c-ccebe2ab1eb4'), Citation(number=3, title='PEMAZYRE (PEMIGATINIB) TABLET [INCYTE CORPORATION]', section='Dosage Forms and Strengths', source_tier='clinical_reference', doc_path='data/documents/clinical_reference/label_pemigatinib_pemazyre_pemigatinib_tablet_9e1f2222.md', chunk_id='clinical_reference/label_pemigatinib_pemazyre_pemigatinib_tablet_9e1f2222::4', source_url='https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9e1f2222-1d89-4e63-989c-ccebe2ab1eb4'), Citation(number=2, title='PEMAZYRE (PEMIGATINIB) TABLET [INCYTE CORPORATION]', section='Use in Specific Populations > Pregnancy', source_tier='clinical_reference', doc_path='data/documents/clinical_reference/label_pemigatinib_pemazyre_pemigatinib_tablet_9e1f2222.md', chunk_id='clinical_reference/label_pemigatinib_pemazyre_pemigatinib_tablet_9e1f2222::21', source_url='https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9e1f2222-1d89-4e63-989c-ccebe2ab1eb4')], uncited_blocks=[], invalid_numbers=[], has_any_citation=True)",
+  "provider": "gemini",
+  "model": "gemini-flash-lite-latest",
+  "generated": true,
+  "error": null,
+  "gate_score": null,
+  "sections_included": [
+   "clinical_reference"
+  ],
+  "tier_scores": {
+   "clinical_reference": 5.8793439865112305
+  },
+  "rejected_tiers": {},
+  "disclaimers_added": [],
+  "disclaimers_normalized": [],
+  "decomposition": "Decomposition(question='What dose does this document state for Pemazyre (Pemigatinib) Tablet?', sub_questions=[], method='single', rationale='no coordinating boundary opens a new interrogative clause', ambiguous=False, ambiguous_clauses=[], factors=[])",
+  "sub_retrievals": [],
+  "chunk_sources": {},
+  "factor_combination_blocks": {},
+  "factor_check": null,
+  "verification": {
+   "sentences": 12,
+   "cited_sentences": 10,
+   "findings": 0,
+   "blocking": 0,
+   "unsupported_sentences": 0,
+   "by_check": {},
+   "example_sentences": 2,
+   "example_findings": 0,
+   "off_topic_sources": 0,
+   "support_min": 0.6428571428571429,
+   "support_mean": 0.7594568130282416
+  },
+  "verification_outcome": "regenerated",
+  "factor_coverage": {
+   "named": [],
+   "covered": [],
+   "missing": [],
+   "recovered": [],
+   "still_missing": [],
+   "retrievals": 0,
+   "fired": false,
+   "note": ""
+  },
+  "withheld_answer": "",
+  "timings": {
+   "decomposition_ms": 0.14540000120177865,
+   "retrieval_ms": 997.2703999956138,
+   "generation_ms": 1591.885200003162,
+   "verification_ms": 2310.7852999819443
+  }
+ }
+}

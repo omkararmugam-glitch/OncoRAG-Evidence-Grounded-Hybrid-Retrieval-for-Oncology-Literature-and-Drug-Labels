@@ -36,6 +36,8 @@ const PAGES = [
   { path: "/corpus", name: "Corpus" },
   { path: "/evaluation", name: "Evaluation" },
   { path: "/operations", name: "Operations" },
+  { path: "/usage", name: "Usage" },
+  { path: "/results", name: "Results" },
 ];
 
 async function expectNoAxeViolations(page: Page) {

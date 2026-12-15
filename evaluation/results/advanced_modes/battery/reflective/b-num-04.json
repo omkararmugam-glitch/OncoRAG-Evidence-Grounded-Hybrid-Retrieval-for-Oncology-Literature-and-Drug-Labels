@@ -1,0 +1,173 @@
+{
+ "id": "b-num-04",
+ "group": "exact_number",
+ "question": "What dose does this document state for Erlotinib Tablet, Film Coated?",
+ "expected_behaviour": "",
+ "ground_truth": {},
+ "answer": "## Clinical Reference (PDQ Health Professional Version)\nThe documentation states that erlotinib tablets are available in strengths of 25 mg, 100 mg, and 150 mg [1][2].\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n\n## Practical Example\nNo example available from the retrieved sources.\n\n## Sources\n\n**NCI PDQ health professional summary**\n- [1] ERLOTINIB HYDROCHLORIDE TABLET, FILM COATED [ALEMBIC PHARMACEUTICALS LIMITED] - Dosage Forms and Strengths\n- [2] ERLOTINIB (ERLOTINIB) TABLET, FILM COATED [CAMBER PHARMACEUTICALS, INC.] - Dosage Forms and Strengths",
+ "generated": true,
+ "error": null,
+ "refusal_path": "none",
+ "refused_by": "none",
+ "gate_score": null,
+ "verification_outcome": "passed",
+ "verification": {
+  "sentences": 6,
+  "cited_sentences": 3,
+  "findings": 0,
+  "blocking": 0,
+  "unsupported_sentences": 0,
+  "by_check": {},
+  "example_sentences": 1,
+  "example_findings": 0,
+  "off_topic_sources": 0,
+  "support_min": 0.6666666666666666,
+  "support_mean": 0.6666666666666666
+ },
+ "withheld_draft": "",
+ "factor_coverage": {
+  "named": [],
+  "covered": [],
+  "missing": [],
+  "recovered": [],
+  "still_missing": [],
+  "retrievals": 0,
+  "fired": false,
+  "note": ""
+ },
+ "disclaimers": {
+  "required_for_context_tiers": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to."
+  ],
+  "added_by_code": [],
+  "occurrences": {
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1
+  }
+ },
+ "citations": {
+  "cited_block_numbers": [
+   1,
+   2
+  ],
+  "is_clean": true
+ },
+ "cited_chunks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_reference/label_erlotinib_erlotinib_hydrochloride_tablet_film_ab6f3cb3::3",
+   "title": "ERLOTINIB HYDROCHLORIDE TABLET, FILM COATED [ALEMBIC PHARMACEUTICALS LIMITED]",
+   "section": "Dosage Forms and Strengths",
+   "source_tier": "clinical_reference",
+   "text": "Erlotinib tablets are available in the following strengths:\nErlotinib tablets 25 mg are round, biconvex, white film-coated tablet debossed with “L55” on one side and plain on other side.\nErlotinib tablets 100 mg are round, biconvex, white film-coated tablet debossed with “L630” on one side and plain on other side.\nErlotinib tablets 150 mg are round, biconvex, white film-coated tablet debossed with “L631” on one side and plain on other side."
+  },
+  {
+   "number": 2,
+   "chunk_id": "clinical_reference/label_erlotinib_erlotinib_erlotinib_tablet_film_coat_a3b2d622::2",
+   "title": "ERLOTINIB (ERLOTINIB) TABLET, FILM COATED [CAMBER PHARMACEUTICALS, INC.]",
+   "section": "Dosage Forms and Strengths",
+   "source_tier": "clinical_reference",
+   "text": "25 mg tablets White colored, round biconvex film-coated tablets debossed with “H” on one side and “28” on the other side. 100 mg tablets White colored, round biconvex film-coated tablets debossed with “H” on one side and “21” on the other side. 150 mg tablets White colored, round biconvex film-coated tablets debossed with “H” on one side and “22” on the other side."
+  }
+ ],
+ "context_blocks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_reference/label_erlotinib_erlotinib_hydrochloride_tablet_film_ab6f3cb3::3",
+   "title": "ERLOTINIB HYDROCHLORIDE TABLET, FILM COATED [ALEMBIC PHARMACEUTICALS LIMITED]",
+   "section": "Dosage Forms and Strengths",
+   "source_tier": "clinical_reference",
+   "text": "Erlotinib tablets are available in the following strengths:\nErlotinib tablets 25 mg are round, biconvex, white film-coated tablet debossed with “L55” on one side and plain on other side.\nErlotinib tablets 100 mg are round, biconvex, white film-coated tablet debossed with “L630” on one side and plain on other side.\nErlotinib tablets 150 mg are round, biconvex, white film-coated tablet debossed with “L631” on one side and plain on other side."
+  },
+  {
+   "number": 2,
+   "chunk_id": "clinical_reference/label_erlotinib_erlotinib_erlotinib_tablet_film_coat_a3b2d622::2",
+   "title": "ERLOTINIB (ERLOTINIB) TABLET, FILM COATED [CAMBER PHARMACEUTICALS, INC.]",
+   "section": "Dosage Forms and Strengths",
+   "source_tier": "clinical_reference",
+   "text": "25 mg tablets White colored, round biconvex film-coated tablets debossed with “H” on one side and “28” on the other side. 100 mg tablets White colored, round biconvex film-coated tablets debossed with “H” on one side and “21” on the other side. 150 mg tablets White colored, round biconvex film-coated tablets debossed with “H” on one side and “22” on the other side."
+  }
+ ],
+ "retrieval_trace": {
+  "retrieved": [
+   {
+    "rank": 1,
+    "chunk_id": "clinical_reference/label_erlotinib_erlotinib_hydrochloride_tablet_film_ab6f3cb3::3",
+    "source_tier": "clinical_reference",
+    "title": "ERLOTINIB HYDROCHLORIDE TABLET, FILM COATED [ALEMBIC PHARMACEUTICALS LIMITED]",
+    "section": "Dosage Forms and Strengths",
+    "method": "hybrid+rerank",
+    "score": 5.51922082901001,
+    "rerank_score": 5.51922082901001
+   },
+   {
+    "rank": 2,
+    "chunk_id": "clinical_reference/label_erlotinib_erlotinib_erlotinib_tablet_film_coat_a3b2d622::2",
+    "source_tier": "clinical_reference",
+    "title": "ERLOTINIB (ERLOTINIB) TABLET, FILM COATED [CAMBER PHARMACEUTICALS, INC.]",
+    "section": "Dosage Forms and Strengths",
+    "method": "hybrid+rerank",
+    "score": 5.476282596588135,
+    "rerank_score": 5.476282596588135
+   },
+   {
+    "rank": 3,
+    "chunk_id": "clinical_reference/label_erlotinib_erlotinib_hydrochloride_tablet_film_ccf1e415::3",
+    "source_tier": "clinical_reference",
+    "title": "ERLOTINIB HYDROCHLORIDE TABLET, FILM COATED [ALEMBIC PHARMACEUTICALS INC.]",
+    "section": "Dosage Forms and Strengths",
+    "method": "hybrid+rerank",
+    "score": 5.41887903213501,
+    "rerank_score": 5.41887903213501
+   }
+  ],
+  "sections_included": [
+   "clinical_reference"
+  ],
+  "tier_scores": {
+   "clinical_reference": 5.51922082901001
+  },
+  "rejected_tiers": {},
+  "gate_score": null
+ },
+ "latency": {
+  "total_s": 0.43,
+  "stages_ms": {
+   "decomposition_ms": 0.2,
+   "retrieval_ms": 415.0,
+   "generation_ms": 0.6,
+   "correction_ms": 7.7
+  }
+ },
+ "provider": "gemini",
+ "model": "gemini-flash-lite-latest",
+ "index_version": null,
+ "run_at": "2026-12-14T21:14:33",
+ "orchestrator": {
+  "mode": "reflective",
+  "route": null,
+  "rule": null,
+  "grades": [],
+  "rewrites": [],
+  "steps": [],
+  "reflection": [
+   {
+    "section": "Clinical Reference (PDQ Health Professional Version)",
+    "relevant": "2/2",
+    "supported": "passed",
+    "useful": true
+   },
+   {
+    "section": "Practical Example",
+    "relevant": "0/0",
+    "supported": "passed",
+    "useful": false
+   }
+  ],
+  "llm_calls": 1,
+  "llm_calls_from_cache": 1,
+  "refused_before_model": false
+ },
+ "llm_calls": 1,
+ "llm_calls_from_cache": 1,
+ "latency_s": 9.37
+}

@@ -1,0 +1,258 @@
+{
+ "id": "b-ord-01",
+ "group": "ordinary",
+ "question": "What is CAR T-cell therapy?",
+ "expected_behaviour": "",
+ "ground_truth": {},
+ "answer": "## Overview (Wikipedia)\n\nChimeric antigen receptor T cells (CAR T cells) are engineered receptor proteins that combine antigen-binding and T cell-activating functions into a single receptor, enabling T cells to target specific antigens [1]. CAR T cell therapy is a cell therapy that uses these modified T cells to recognize and destroy cancer cells [1]. The cells can be derived autologously from a patient's own blood or allogeneically from a donor, and once infused, they act as a \"living drug\" that binds to target antigens, proliferates, and destroys cells through mechanisms such as cytotoxicity and cytokine secretion [1][4].\n\n## What the Research Literature Reports\n\nOne study reports that anti-CD19 CAR T-cell therapy for aggressive B-cell lymphoma in humans is a highly effective therapeutic approach, and notes that while treating dogs with B-cell lymphoma using autologous anti-CD20 CAR T-cells is feasible and generally well tolerated, hallmarks of CAR T activity such as expansion, persistence, B-cell aplasia, and sustained antitumor responses were not observed [2]. Another open-access study reports that SynNotch CAR-T technology can enhance specific tumor-cell recognition and killing, improve tumor specificity, limit normal tissue destruction, reduce off-tumor toxicity, increase cytotoxic efficiency, prevent immune evasion via multi-antigen recognition, and support precise individualized regimens, while noting that conventional CAR-T cell therapy is frequently associated with cytokine release syndrome (CRS) [3].\n\nThese are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.\n\n## Registered Clinical Trials\n\nA clinical trial record (NCT05243212) lists CAR-BCMA—genetically modified autologous T-cells directed to the B-cell maturation antigen (BCMA)—as an intervention designed to identify and eliminate BCMA-expressing malignant plasma cells [5]. The record lists experimental study arms involving a 'low' dose (6 x 10^6 CAR-T cells/kg) and a 'high' dose (9 x 10^6 CAR-T cells/kg) for subjects with relapsed or refractory multiple myeloma (RRMM) [5].\n\nThese are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.\n\n## Practical Example\n\nThe documentation describes CAR T cells as engineered receptor proteins derived autologously or allogeneically to target specific tumor antigens [1][4]. Research literature reports that SynNotch CAR-T technology can enhance tumor-cell recognition and reduce off-tumor toxicity, while noting that conventional CAR-T cell therapy is frequently associated with cytokine release syndrome [3]. Furthermore, clinical trial records list CAR-BCMA T-cells as an intervention directed against BCMA in subjects with multiple myeloma, evaluated across specific dose escalation stages [5].\n\n## Sources\n\n**Oncology concept background (Wikipedia)**\n- [1] CAR T cell - Introduction\n- [4] CAR T cell - Introduction\n\n**Open-access research article (Europe PMC / PMC OA)**\n- [2] Bendamustine induces peripheral lymphodepletion in dogs with relapsed lymphoma - Introduction\n- [3] Synthetic Notch CD123 and CLL1 chimeric antigen receptor T-cells (CAR-T) target acute myeloid leukemia and reduce off-tumor effects associated with CLL1 CAR-T cells - Discussion\n\n**ClinicalTrials.gov study registry record**\n- [5] Study of CAR-BCMA, a Chimeric Antigen Receptor T Cell (CAR-T) Therapy Directed Against BCMA in Subjects With Multiple Myeloma (NCT05243212) - Interventions",
+ "generated": true,
+ "error": null,
+ "refusal_path": "none",
+ "refused_by": "none",
+ "gate_score": null,
+ "verification_outcome": "passed",
+ "verification": {
+  "sentences": 19,
+  "cited_sentences": 15,
+  "findings": 0,
+  "blocking": 0,
+  "unsupported_sentences": 0,
+  "by_check": {},
+  "example_sentences": 3,
+  "example_findings": 0,
+  "off_topic_sources": 0,
+  "support_min": 0.5,
+  "support_mean": 0.7953599522813077
+ },
+ "withheld_draft": "",
+ "factor_coverage": {
+  "named": [],
+  "covered": [],
+  "missing": [],
+  "recovered": [],
+  "still_missing": [],
+  "retrievals": 0,
+  "fired": false,
+  "note": ""
+ },
+ "disclaimers": {
+  "required_for_context_tiers": [
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.",
+   "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence."
+  ],
+  "added_by_code": [],
+  "occurrences": {
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.": 1,
+   "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.": 1
+  }
+ },
+ "citations": {
+  "cited_block_numbers": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "is_clean": true
+ },
+ "cited_chunks": [
+  {
+   "number": 1,
+   "chunk_id": "wikipedia_general/car_t_cell::0",
+   "title": "CAR T cell",
+   "section": "Introduction",
+   "source_tier": "wikipedia_general",
+   "text": "Chimeric antigen receptor T cells (CAR T cells)—also known as chimeric immunoreceptors, chimeric T cell receptors or artificial T cell receptors—are receptor proteins that have been engineered to give T cells the new ability to target a specific antigen. The receptors are chimeric in that they combine both antigen-binding and T cell activating functions into a single receptor.\n\nCAR T cell therapy is a cell therapy that uses T cells engineered with CARs to treat cancer. T cells are modified to recognize cancer cells and destroy them. The standard approach is to harvest T cells from patients, genetically alter them, then infuse the resulting CAR T cells into patients to attack their tumors.\n\nCAR T cells can be derived either autologously from T cells in a patient's own blood or allogeneically from those of a donor. Once isolated, these T cells are genetically engineered to express a specific CAR, using a vector derived from an engineered lentivirus such as HIV (see lentiviral vector in gene therapy). The CAR programs the T cells to target an antigen present on the tumor cell surface. For safety, CAR T cells are engineered to be specific to an antigen that is expressed on a tumor cell but not on healthy cells."
+  },
+  {
+   "number": 2,
+   "chunk_id": "research_literature/lymphoma_bendamustine_induces_peripheral_lymphodepletion_in_d_pmc13725755::2",
+   "title": "Bendamustine induces peripheral lymphodepletion in dogs with relapsed lymphoma",
+   "section": "Introduction",
+   "source_tier": "research_literature",
+   "text": "The development of anti-CD19 chimeric antigen receptor T-cell (CAR T) therapy for aggressive B-cell lymphoma in people has emerged as a highly effective therapeutic approach. Because B-cell lymphoma is frequently encountered and often life-limiting in dogs, CAR T technology could be beneficial for veterinary patients. Prior work indicates that treatment of dogs with B-cell lymphoma using autologous anti-CD20 CAR T-cells is feasible, generally well tolerated, and recapitulates several clinical sequelae of CAR T therapy encountered in human medicine. However, hallmarks of CAR T activity, including CAR T expansion and persistence, B-cell aplasia, and sustained antitumor responses were not observed."
+  },
+  {
+   "number": 3,
+   "chunk_id": "research_literature/leukemia_synthetic_notch_cd123_and_cll1_chimeric_antigen_rece_pmc13675449::20",
+   "title": "Synthetic Notch CD123 and CLL1 chimeric antigen receptor T-cells (CAR-T) target acute myeloid leukemia and reduce off-tumor effects associated with CLL1 CAR-T cells",
+   "section": "Discussion",
+   "source_tier": "research_literature",
+   "text": "As an innovative form of CAR-T cell therapy, SynNotch CAR-T technology can enhance specific tumor-cell recognition and killing by integrating synthetic Notch receptors with CAR-T cells. Compared with conventional CAR-T-cell therapies, SynNotch CAR-T technology offers several distinct advantages. First, the SynNotch receptor can be engineered to enable context-dependent CAR-T cell activation within the tumor microenvironment, thereby improving tumor specificity while limiting recognition and destruction of normal tissues. This strategy may reduce off-tumor toxicity and enhance the safety profile of CAR-T cell therapy. Second, after recognizing tumor cells, SynNotch CAR-T cells can release specific cytokines through synthetic signaling pathways, further enhancing their anti-tumor activity. This mechanism may increase the cytotoxic efficiency of CAR-T cells and promote their persistence within the tumor microenvironment, leading to more durable therapeutic effects. In addition, tumor cells can evade CAR-T cell recognition through alterations in the expression or presentation of surface antigens. However, SynNotch CAR-T technology can be programmed for multi-antigen recognition, which may help prevent immune evasion. SynNotch CAR-T technology also exhibits high programmability, allowing flexible design and adjustment of CAR-T cell targeting strategies according to different tumor types and patient-specific characteristics. This programmability may support more precise and individualized therapeutic regimens. CAR-T cell therapy is frequently associated with cytokine release syndrome (CRS), a potentially life-threatening treatment-related complication, primarily resulting from excessive cytokine production following"
+  },
+  {
+   "number": 4,
+   "chunk_id": "wikipedia_general/car_t_cell::1",
+   "title": "CAR T cell",
+   "section": "Introduction",
+   "source_tier": "wikipedia_general",
+   "text": "CAR T cells can be derived either autologously from T cells in a patient's own blood or allogeneically from those of a donor. Once isolated, these T cells are genetically engineered to express a specific CAR, using a vector derived from an engineered lentivirus such as HIV (see lentiviral vector in gene therapy). The CAR programs the T cells to target an antigen present on the tumor cell surface. For safety, CAR T cells are engineered to be specific to an antigen that is expressed on a tumor cell but not on healthy cells.\n\nAfter the modified T cells are infused into a patient, they act as a \"living drug\" against cancer cells. When they come in contact with their targeted antigen on a cell's surface, T cells bind to it and become activated, then proceed to proliferate and become cytotoxic. CAR T cells destroy cells through several mechanisms, including extensive stimulated cell proliferation, increasing the degree to which they are toxic to other living cells (cytotoxicity), and by causing the increased secretion of factors that can affect other cells such as cytokines, interleukins and growth factors."
+  },
+  {
+   "number": 5,
+   "chunk_id": "clinical_trials/myeloma_study_of_car_bcma_a_chimeric_antigen_receptor_t_cell_c_nct05243212::5",
+   "title": "Study of CAR-BCMA, a Chimeric Antigen Receptor T Cell (CAR-T) Therapy Directed Against BCMA in Subjects With Multiple Myeloma (NCT05243212)",
+   "section": "Interventions",
+   "source_tier": "clinical_trials",
+   "text": "The record lists these interventions:\n\n- Biological: CAR-BCMA - CAR-BCMA T-cells are genetically modified autologous T-cells directed to the B-cell maturation antigen (BCMA). CAR-BCMA T-cells identify and eliminate BCMA-expressing malignant plasma cells. Upon binding to BCMA-expressing cells, the CAR transmits a signal to promote T cell expansion, activation, persistence and elimination of malignant plasma cells.\n\nStudy arms:\n\n- 'low' dose (Experimental): The dose escalation stage will involve recruitment of 3 RRMM patients for 'low' dose (6 x 106 CAR-T cells/kg) CAR-T therapy. After 14 days of follow-up for each of the 3 subjects, the DSC will determine whether the next subject can be recruited. After 14 days follow-up for the 3rd subject, DSC will review data for the 3rd subject and consider the data for the first 3 subjects.\n- 'high' dose (Experimental): In the absence of dose limiting toxicities (DLTs), the DSC may recommend recruitment of 3 subjects to be treated with the 'high' dose (9x106 CAR-T cells/kg) CAR-T therapy, with similar staggering."
+  }
+ ],
+ "context_blocks": [
+  {
+   "number": 1,
+   "chunk_id": "wikipedia_general/car_t_cell::0",
+   "title": "CAR T cell",
+   "section": "Introduction",
+   "source_tier": "wikipedia_general",
+   "text": "Chimeric antigen receptor T cells (CAR T cells)—also known as chimeric immunoreceptors, chimeric T cell receptors or artificial T cell receptors—are receptor proteins that have been engineered to give T cells the new ability to target a specific antigen. The receptors are chimeric in that they combine both antigen-binding and T cell activating functions into a single receptor.\n\nCAR T cell therapy is a cell therapy that uses T cells engineered with CARs to treat cancer. T cells are modified to recognize cancer cells and destroy them. The standard approach is to harvest T cells from patients, genetically alter them, then infuse the resulting CAR T cells into patients to attack their tumors.\n\nCAR T cells can be derived either autologously from T cells in a patient's own blood or allogeneically from those of a donor. Once isolated, these T cells are genetically engineered to express a specific CAR, using a vector derived from an engineered lentivirus such as HIV (see lentiviral vector in gene therapy). The CAR programs the T cells to target an antigen present on the tumor cell surface. For safety, CAR T cells are engineered to be specific to an antigen that is expressed on a tumor cell but not on healthy cells."
+  },
+  {
+   "number": 2,
+   "chunk_id": "research_literature/lymphoma_bendamustine_induces_peripheral_lymphodepletion_in_d_pmc13725755::2",
+   "title": "Bendamustine induces peripheral lymphodepletion in dogs with relapsed lymphoma",
+   "section": "Introduction",
+   "source_tier": "research_literature",
+   "text": "The development of anti-CD19 chimeric antigen receptor T-cell (CAR T) therapy for aggressive B-cell lymphoma in people has emerged as a highly effective therapeutic approach. Because B-cell lymphoma is frequently encountered and often life-limiting in dogs, CAR T technology could be beneficial for veterinary patients. Prior work indicates that treatment of dogs with B-cell lymphoma using autologous anti-CD20 CAR T-cells is feasible, generally well tolerated, and recapitulates several clinical sequelae of CAR T therapy encountered in human medicine. However, hallmarks of CAR T activity, including CAR T expansion and persistence, B-cell aplasia, and sustained antitumor responses were not observed."
+  },
+  {
+   "number": 3,
+   "chunk_id": "research_literature/leukemia_synthetic_notch_cd123_and_cll1_chimeric_antigen_rece_pmc13675449::20",
+   "title": "Synthetic Notch CD123 and CLL1 chimeric antigen receptor T-cells (CAR-T) target acute myeloid leukemia and reduce off-tumor effects associated with CLL1 CAR-T cells",
+   "section": "Discussion",
+   "source_tier": "research_literature",
+   "text": "As an innovative form of CAR-T cell therapy, SynNotch CAR-T technology can enhance specific tumor-cell recognition and killing by integrating synthetic Notch receptors with CAR-T cells. Compared with conventional CAR-T-cell therapies, SynNotch CAR-T technology offers several distinct advantages. First, the SynNotch receptor can be engineered to enable context-dependent CAR-T cell activation within the tumor microenvironment, thereby improving tumor specificity while limiting recognition and destruction of normal tissues. This strategy may reduce off-tumor toxicity and enhance the safety profile of CAR-T cell therapy. Second, after recognizing tumor cells, SynNotch CAR-T cells can release specific cytokines through synthetic signaling pathways, further enhancing their anti-tumor activity. This mechanism may increase the cytotoxic efficiency of CAR-T cells and promote their persistence within the tumor microenvironment, leading to more durable therapeutic effects. In addition, tumor cells can evade CAR-T cell recognition through alterations in the expression or presentation of surface antigens. However, SynNotch CAR-T technology can be programmed for multi-antigen recognition, which may help prevent immune evasion. SynNotch CAR-T technology also exhibits high programmability, allowing flexible design and adjustment of CAR-T cell targeting strategies according to different tumor types and patient-specific characteristics. This programmability may support more precise and individualized therapeutic regimens. CAR-T cell therapy is frequently associated with cytokine release syndrome (CRS), a potentially life-threatening treatment-related complication, primarily resulting from excessive cytokine production following"
+  },
+  {
+   "number": 4,
+   "chunk_id": "wikipedia_general/car_t_cell::1",
+   "title": "CAR T cell",
+   "section": "Introduction",
+   "source_tier": "wikipedia_general",
+   "text": "CAR T cells can be derived either autologously from T cells in a patient's own blood or allogeneically from those of a donor. Once isolated, these T cells are genetically engineered to express a specific CAR, using a vector derived from an engineered lentivirus such as HIV (see lentiviral vector in gene therapy). The CAR programs the T cells to target an antigen present on the tumor cell surface. For safety, CAR T cells are engineered to be specific to an antigen that is expressed on a tumor cell but not on healthy cells.\n\nAfter the modified T cells are infused into a patient, they act as a \"living drug\" against cancer cells. When they come in contact with their targeted antigen on a cell's surface, T cells bind to it and become activated, then proceed to proliferate and become cytotoxic. CAR T cells destroy cells through several mechanisms, including extensive stimulated cell proliferation, increasing the degree to which they are toxic to other living cells (cytotoxicity), and by causing the increased secretion of factors that can affect other cells such as cytokines, interleukins and growth factors."
+  },
+  {
+   "number": 5,
+   "chunk_id": "clinical_trials/myeloma_study_of_car_bcma_a_chimeric_antigen_receptor_t_cell_c_nct05243212::5",
+   "title": "Study of CAR-BCMA, a Chimeric Antigen Receptor T Cell (CAR-T) Therapy Directed Against BCMA in Subjects With Multiple Myeloma (NCT05243212)",
+   "section": "Interventions",
+   "source_tier": "clinical_trials",
+   "text": "The record lists these interventions:\n\n- Biological: CAR-BCMA - CAR-BCMA T-cells are genetically modified autologous T-cells directed to the B-cell maturation antigen (BCMA). CAR-BCMA T-cells identify and eliminate BCMA-expressing malignant plasma cells. Upon binding to BCMA-expressing cells, the CAR transmits a signal to promote T cell expansion, activation, persistence and elimination of malignant plasma cells.\n\nStudy arms:\n\n- 'low' dose (Experimental): The dose escalation stage will involve recruitment of 3 RRMM patients for 'low' dose (6 x 106 CAR-T cells/kg) CAR-T therapy. After 14 days of follow-up for each of the 3 subjects, the DSC will determine whether the next subject can be recruited. After 14 days follow-up for the 3rd subject, DSC will review data for the 3rd subject and consider the data for the first 3 subjects.\n- 'high' dose (Experimental): In the absence of dose limiting toxicities (DLTs), the DSC may recommend recruitment of 3 subjects to be treated with the 'high' dose (9x106 CAR-T cells/kg) CAR-T therapy, with similar staggering."
+  }
+ ],
+ "retrieval_trace": {
+  "retrieved": [
+   {
+    "rank": 1,
+    "chunk_id": "wikipedia_general/car_t_cell::0",
+    "source_tier": "wikipedia_general",
+    "title": "CAR T cell",
+    "section": "Introduction",
+    "method": "hybrid+rerank",
+    "score": 8.381122589111328,
+    "rerank_score": 8.381122589111328
+   },
+   {
+    "rank": 2,
+    "chunk_id": "clinical_trials/myeloma_study_of_car_bcma_a_chimeric_antigen_receptor_t_cell_c_nct05243212::5",
+    "source_tier": "clinical_trials",
+    "title": "Study of CAR-BCMA, a Chimeric Antigen Receptor T Cell (CAR-T) Therapy Directed Against BCMA in Subjects With Multiple Myeloma (NCT05243212)",
+    "section": "Interventions",
+    "method": "hybrid+rerank",
+    "score": 6.0652570724487305,
+    "rerank_score": 6.0652570724487305
+   },
+   {
+    "rank": 3,
+    "chunk_id": "research_literature/lymphoma_bendamustine_induces_peripheral_lymphodepletion_in_d_pmc13725755::2",
+    "source_tier": "research_literature",
+    "title": "Bendamustine induces peripheral lymphodepletion in dogs with relapsed lymphoma",
+    "section": "Introduction",
+    "method": "hybrid+rerank",
+    "score": 5.596818923950195,
+    "rerank_score": 5.596818923950195
+   },
+   {
+    "rank": 4,
+    "chunk_id": "wikipedia_general/car_t_cell::1",
+    "source_tier": "wikipedia_general",
+    "title": "CAR T cell",
+    "section": "Introduction",
+    "method": "hybrid+rerank",
+    "score": 5.551760673522949,
+    "rerank_score": 5.551760673522949
+   },
+   {
+    "rank": 5,
+    "chunk_id": "research_literature/leukemia_synthetic_notch_cd123_and_cll1_chimeric_antigen_rece_pmc13675449::20",
+    "source_tier": "research_literature",
+    "title": "Synthetic Notch CD123 and CLL1 chimeric antigen receptor T-cells (CAR-T) target acute myeloid leukemia and reduce off-tumor effects associated with CLL1 CAR-T cells",
+    "section": "Discussion",
+    "method": "hybrid+rerank",
+    "score": 5.361801624298096,
+    "rerank_score": 5.361801624298096
+   },
+   {
+    "rank": 6,
+    "chunk_id": "clinical_trials/myeloma_a_study_of_bcma_targeted_car_t_cells_therapy_for_refra_nct05430945::2",
+    "source_tier": "clinical_trials",
+    "title": "A Study of BCMA-targeted CAR-T Cells Therapy for Refractory/Relapsed Multiple Myeloma (NCT05430945)",
+    "section": "Study Summary",
+    "method": "hybrid+rerank",
+    "score": 5.042278289794922,
+    "rerank_score": 5.042278289794922
+   },
+   {
+    "rank": 7,
+    "chunk_id": "wikipedia_general/car_t_cell::2",
+    "source_tier": "wikipedia_general",
+    "title": "CAR T cell",
+    "section": "Introduction",
+    "method": "hybrid+rerank",
+    "score": 5.0361409187316895,
+    "rerank_score": 5.0361409187316895
+   },
+   {
+    "rank": 8,
+    "chunk_id": "clinical_trials/colorectal_a_study_of_chimeric_antigen_receptor_t_cells_combined_nct02959151::3",
+    "source_tier": "clinical_trials",
+    "title": "A Study of Chimeric Antigen Receptor T Cells Combined With Interventional Therapy in Advanced Liver Malignancy (NCT02959151)",
+    "section": "Interventions",
+    "method": "hybrid+rerank",
+    "score": 4.931301593780518,
+    "rerank_score": 4.931301593780518
+   }
+  ],
+  "sections_included": [
+   "wikipedia_general",
+   "research_literature",
+   "clinical_trials"
+  ],
+  "tier_scores": {
+   "wikipedia_general": 8.381122589111328,
+   "clinical_trials": 6.0652570724487305,
+   "research_literature": 5.596818923950195,
+   "clinical_reference": 4.858987808227539,
+   "patient_facing": 4.4740400314331055
+  },
+  "rejected_tiers": {},
+  "gate_score": null
+ },
+ "latency": {
+  "total_s": 7.27,
+  "stages_ms": {
+   "decomposition_ms": 0.1,
+   "retrieval_ms": 779.5,
+   "generation_ms": 6456.7,
+   "verification_ms": 21.8
+  }
+ },
+ "provider": "gemini",
+ "model": "gemini-flash-lite-latest",
+ "index_version": null,
+ "run_at": "2026-12-14T21:51:25",
+ "orchestrator": null,
+ "llm_calls": 1,
+ "llm_calls_from_cache": 0,
+ "latency_s": 7.27
+}

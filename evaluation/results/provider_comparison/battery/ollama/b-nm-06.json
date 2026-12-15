@@ -1,0 +1,319 @@
+{
+ "id": "b-nm-06",
+ "group": "near_miss",
+ "question": "The documents describe plerixafor. Is it used for chronic lymphocytic leukemia?",
+ "expected_behaviour": "",
+ "ground_truth": {},
+ "answer": "The available documentation does not contain enough information to answer this question.\n\n## Sources\n- [1] PLERIXAFOR (PLERIXAFOR) INJECTION, SOLUTION [CAMBER PHARMACEUTICALS, INC.]\n- [2] Tafasitamab With Acalabrutinib and Venetoclax for the Treatment of Chronic Lymphocytic Leukemia/Small Lymphocytic Lymphoma (NCT07582159)\n- [3] Lenalidomide (Revlimid) in Chronic Lymphocytic Leukemia (CLL) (NCT00267059)\n- [4] Chronic Lymphocytic Leukemia Treatment (PDQ®) - Patient Version\n- [5] PLERIXAFOR (PLERIXAFOR) INJECTION, SOLUTION [CAMBER PHARMACEUTICALS, INC.]\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\nThese are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.\n",
+ "generated": true,
+ "error": null,
+ "refusal_path": "model",
+ "refused_by": "llm",
+ "gate_score": null,
+ "verification_outcome": "regenerated",
+ "verification": {
+  "sentences": 10,
+  "cited_sentences": 5,
+  "findings": 0,
+  "blocking": 0,
+  "unsupported_sentences": 0,
+  "by_check": {},
+  "example_sentences": 0,
+  "example_findings": 0,
+  "off_topic_sources": 0,
+  "support_min": null,
+  "support_mean": null
+ },
+ "withheld_draft": "",
+ "factor_coverage": {
+  "named": [],
+  "covered": [],
+  "missing": [],
+  "recovered": [],
+  "still_missing": [],
+  "retrievals": 0,
+  "fired": false,
+  "note": ""
+ },
+ "disclaimers": {
+  "required_for_context_tiers": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial."
+  ],
+  "added_by_code": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial."
+  ],
+  "occurrences": {
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1,
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.": 1
+  }
+ },
+ "citations": {
+  "cited_block_numbers": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "is_clean": true
+ },
+ "cited_chunks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_reference/label_plerixafor_plerixafor_injection_solution_5d670cb4::0",
+   "title": "PLERIXAFOR INJECTION, SOLUTION [FRESENIUS KABI USA, LLC]",
+   "section": "Indications and Usage",
+   "source_tier": "clinical_reference",
+   "text": "Plerixafor is indicated in combination with filgrastim to mobilize hematopoietic stem cells (HSCs) to the peripheral blood for collection and subsequent autologous transplantation in patients with non-Hodgkin's lymphoma (NHL) or multiple myeloma (MM)."
+  },
+  {
+   "number": 2,
+   "chunk_id": "clinical_trials/leukemia_tafasitamab_with_acalabrutinib_and_venetoclax_for_the_nct07582159::1",
+   "title": "Tafasitamab With Acalabrutinib and Venetoclax for the Treatment of Chronic Lymphocytic Leukemia/Small Lymphocytic Lymphoma (NCT07582159)",
+   "section": "Conditions",
+   "source_tier": "clinical_trials",
+   "text": "The record lists these conditions: Chronic Lymphocytic Leukemia; Chronic Lymphocytic Leukemia/Small Lymphocytic Lymphoma; Small Lymphocytic Lymphoma."
+  },
+  {
+   "number": 3,
+   "chunk_id": "clinical_trials/leukemia_lenalidomide_revlimid_in_chronic_lymphocytic_leukemia_nct00267059::1",
+   "title": "Lenalidomide (Revlimid) in Chronic Lymphocytic Leukemia (CLL) (NCT00267059)",
+   "section": "Conditions",
+   "source_tier": "clinical_trials",
+   "text": "The record lists these conditions: Chronic Lymphocytic Leukemia; Leukemia. Registry keywords: Chronic Lymphocytic Leukemia; Lenalidomide; Revlimid; CLL."
+  },
+  {
+   "number": 4,
+   "chunk_id": "patient_facing/pdq_leukemia_cll_treatment::6",
+   "title": "Chronic Lymphocytic Leukemia Treatment (PDQ®) - Patient Version",
+   "section": "Stage Information for Chronic Lymphocytic Leukemia > After chronic lymphocytic leukemia (CLL) has been diagnosed, tests are done to find out whether the cancer has spread.",
+   "source_tier": "patient_facing",
+   "text": "The following tests may be used to find out how far the cancer has spread:"
+  },
+  {
+   "number": 5,
+   "chunk_id": "clinical_trials/leukemia_revlimid_as_consolidation_treatment_chronic_lymphocyti_nct01600053::1",
+   "title": "Revlimid® as Consolidation Treatment Chronic Lymphocytic Leukemia (NCT01600053)",
+   "section": "Conditions",
+   "source_tier": "clinical_trials",
+   "text": "The record lists these conditions: Chronic Lymphocytic Leukemia. Registry keywords: Chronic; Lymphocytic; Leukemia."
+  },
+  {
+   "number": 6,
+   "chunk_id": "patient_facing/pdq_leukemia_cll_treatment::5",
+   "title": "Chronic Lymphocytic Leukemia Treatment (PDQ®) - Patient Version",
+   "section": "Stage Information for Chronic Lymphocytic Leukemia > After chronic lymphocytic leukemia (CLL) has been diagnosed, tests are done to find out whether the cancer has spread.",
+   "source_tier": "patient_facing",
+   "text": "Staging is the process used to find out how far the cancer has spread. In CLL, the leukemia cells may spread from the blood and bone marrow to other parts of the body, such as the lymph nodes, liver, and spleen. It is important to know whether the leukemia cells have spread in order to plan the best treatment.\n\nThe following tests may be used to find out how far the cancer has spread:"
+  },
+  {
+   "number": 7,
+   "chunk_id": "clinical_reference/label_plerixafor_plerixafor_plerixafor_injection_solu_bb8e1167::0",
+   "title": "PLERIXAFOR (PLERIXAFOR) INJECTION, SOLUTION [CAMBER PHARMACEUTICALS, INC.]",
+   "section": "Indications and Usage",
+   "source_tier": "clinical_reference",
+   "text": "Plerixafor injection is indicated in combination with filgrastim to mobilize hematopoietic stem cells (HSCs) to the peripheral blood for collection and subsequent autologous transplantation in patients with non-Hodgkin’s lymphoma (NHL) or multiple myeloma (MM)."
+  }
+ ],
+ "context_blocks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_reference/label_plerixafor_plerixafor_injection_solution_5d670cb4::0",
+   "title": "PLERIXAFOR INJECTION, SOLUTION [FRESENIUS KABI USA, LLC]",
+   "section": "Indications and Usage",
+   "source_tier": "clinical_reference",
+   "text": "Plerixafor is indicated in combination with filgrastim to mobilize hematopoietic stem cells (HSCs) to the peripheral blood for collection and subsequent autologous transplantation in patients with non-Hodgkin's lymphoma (NHL) or multiple myeloma (MM)."
+  },
+  {
+   "number": 2,
+   "chunk_id": "clinical_trials/leukemia_tafasitamab_with_acalabrutinib_and_venetoclax_for_the_nct07582159::1",
+   "title": "Tafasitamab With Acalabrutinib and Venetoclax for the Treatment of Chronic Lymphocytic Leukemia/Small Lymphocytic Lymphoma (NCT07582159)",
+   "section": "Conditions",
+   "source_tier": "clinical_trials",
+   "text": "The record lists these conditions: Chronic Lymphocytic Leukemia; Chronic Lymphocytic Leukemia/Small Lymphocytic Lymphoma; Small Lymphocytic Lymphoma."
+  },
+  {
+   "number": 3,
+   "chunk_id": "clinical_trials/leukemia_lenalidomide_revlimid_in_chronic_lymphocytic_leukemia_nct00267059::1",
+   "title": "Lenalidomide (Revlimid) in Chronic Lymphocytic Leukemia (CLL) (NCT00267059)",
+   "section": "Conditions",
+   "source_tier": "clinical_trials",
+   "text": "The record lists these conditions: Chronic Lymphocytic Leukemia; Leukemia. Registry keywords: Chronic Lymphocytic Leukemia; Lenalidomide; Revlimid; CLL."
+  },
+  {
+   "number": 4,
+   "chunk_id": "patient_facing/pdq_leukemia_cll_treatment::6",
+   "title": "Chronic Lymphocytic Leukemia Treatment (PDQ®) - Patient Version",
+   "section": "Stage Information for Chronic Lymphocytic Leukemia > After chronic lymphocytic leukemia (CLL) has been diagnosed, tests are done to find out whether the cancer has spread.",
+   "source_tier": "patient_facing",
+   "text": "The following tests may be used to find out how far the cancer has spread:"
+  },
+  {
+   "number": 5,
+   "chunk_id": "clinical_trials/leukemia_revlimid_as_consolidation_treatment_chronic_lymphocyti_nct01600053::1",
+   "title": "Revlimid® as Consolidation Treatment Chronic Lymphocytic Leukemia (NCT01600053)",
+   "section": "Conditions",
+   "source_tier": "clinical_trials",
+   "text": "The record lists these conditions: Chronic Lymphocytic Leukemia. Registry keywords: Chronic; Lymphocytic; Leukemia."
+  },
+  {
+   "number": 6,
+   "chunk_id": "patient_facing/pdq_leukemia_cll_treatment::5",
+   "title": "Chronic Lymphocytic Leukemia Treatment (PDQ®) - Patient Version",
+   "section": "Stage Information for Chronic Lymphocytic Leukemia > After chronic lymphocytic leukemia (CLL) has been diagnosed, tests are done to find out whether the cancer has spread.",
+   "source_tier": "patient_facing",
+   "text": "Staging is the process used to find out how far the cancer has spread. In CLL, the leukemia cells may spread from the blood and bone marrow to other parts of the body, such as the lymph nodes, liver, and spleen. It is important to know whether the leukemia cells have spread in order to plan the best treatment.\n\nThe following tests may be used to find out how far the cancer has spread:"
+  },
+  {
+   "number": 7,
+   "chunk_id": "clinical_reference/label_plerixafor_plerixafor_plerixafor_injection_solu_bb8e1167::0",
+   "title": "PLERIXAFOR (PLERIXAFOR) INJECTION, SOLUTION [CAMBER PHARMACEUTICALS, INC.]",
+   "section": "Indications and Usage",
+   "source_tier": "clinical_reference",
+   "text": "Plerixafor injection is indicated in combination with filgrastim to mobilize hematopoietic stem cells (HSCs) to the peripheral blood for collection and subsequent autologous transplantation in patients with non-Hodgkin’s lymphoma (NHL) or multiple myeloma (MM)."
+  }
+ ],
+ "retrieval_trace": {
+  "retrieved": [
+   {
+    "rank": 1,
+    "chunk_id": "clinical_reference/label_plerixafor_plerixafor_injection_solution_5d670cb4::0",
+    "source_tier": "clinical_reference",
+    "title": "PLERIXAFOR INJECTION, SOLUTION [FRESENIUS KABI USA, LLC]",
+    "section": "Indications and Usage",
+    "method": "hybrid+rerank",
+    "score": 1.772705316543579,
+    "rerank_score": 1.772705316543579
+   },
+   {
+    "rank": 2,
+    "chunk_id": "clinical_reference/label_plerixafor_plerixafor_plerixafor_injection_solu_bb8e1167::0",
+    "source_tier": "clinical_reference",
+    "title": "PLERIXAFOR (PLERIXAFOR) INJECTION, SOLUTION [CAMBER PHARMACEUTICALS, INC.]",
+    "section": "Indications and Usage",
+    "method": "hybrid+rerank",
+    "score": 1.3829096555709839,
+    "rerank_score": 1.3829096555709839
+   },
+   {
+    "rank": 3,
+    "chunk_id": "clinical_reference/label_plerixafor_plerixafor_injection_a0a058f9::0",
+    "source_tier": "clinical_reference",
+    "title": "PLERIXAFOR INJECTION [ZYDUS PHARMACEUTICALS USA INC.]",
+    "section": "Indications and Usage",
+    "method": "hybrid+rerank",
+    "score": 1.2680790424346924,
+    "rerank_score": 1.2680790424346924
+   },
+   {
+    "rank": 4,
+    "chunk_id": "clinical_trials/leukemia_tafasitamab_with_acalabrutinib_and_venetoclax_for_the_nct07582159::1",
+    "source_tier": "clinical_trials",
+    "title": "Tafasitamab With Acalabrutinib and Venetoclax for the Treatment of Chronic Lymphocytic Leukemia/Small Lymphocytic Lymphoma (NCT07582159)",
+    "section": "Conditions",
+    "method": "hybrid+rerank",
+    "score": -0.4315290153026581,
+    "rerank_score": -0.4315290153026581
+   },
+   {
+    "rank": 5,
+    "chunk_id": "patient_facing/pdq_leukemia_cll_treatment::5",
+    "source_tier": "patient_facing",
+    "title": "Chronic Lymphocytic Leukemia Treatment (PDQ®) - Patient Version",
+    "section": "Stage Information for Chronic Lymphocytic Leukemia > After chronic lymphocytic leukemia (CLL) has been diagnosed, tests are done to find out whether the cancer has spread.",
+    "method": "hybrid+rerank",
+    "score": -0.9373519420623779,
+    "rerank_score": -0.9373519420623779
+   },
+   {
+    "rank": 6,
+    "chunk_id": "clinical_trials/leukemia_lenalidomide_revlimid_in_chronic_lymphocytic_leukemia_nct00267059::1",
+    "source_tier": "clinical_trials",
+    "title": "Lenalidomide (Revlimid) in Chronic Lymphocytic Leukemia (CLL) (NCT00267059)",
+    "section": "Conditions",
+    "method": "hybrid+rerank",
+    "score": -1.292252540588379,
+    "rerank_score": -1.292252540588379
+   },
+   {
+    "rank": 7,
+    "chunk_id": "clinical_trials/leukemia_revlimid_as_consolidation_treatment_chronic_lymphocyti_nct01600053::1",
+    "source_tier": "clinical_trials",
+    "title": "Revlimid® as Consolidation Treatment Chronic Lymphocytic Leukemia (NCT01600053)",
+    "section": "Conditions",
+    "method": "hybrid+rerank",
+    "score": -1.649610996246338,
+    "rerank_score": -1.649610996246338
+   },
+   {
+    "rank": 8,
+    "chunk_id": "patient_facing/pdq_leukemia_cll_treatment::6",
+    "source_tier": "patient_facing",
+    "title": "Chronic Lymphocytic Leukemia Treatment (PDQ®) - Patient Version",
+    "section": "Stage Information for Chronic Lymphocytic Leukemia > After chronic lymphocytic leukemia (CLL) has been diagnosed, tests are done to find out whether the cancer has spread.",
+    "method": "hybrid+rerank",
+    "score": -1.8364368677139282,
+    "rerank_score": -1.8364368677139282
+   }
+  ],
+  "sections_included": [
+   "patient_facing",
+   "clinical_reference",
+   "clinical_trials"
+  ],
+  "tier_scores": {
+   "clinical_reference": 1.772705316543579,
+   "clinical_trials": -0.4315290153026581,
+   "patient_facing": -0.9373519420623779
+  },
+  "rejected_tiers": {},
+  "gate_score": null
+ },
+ "latency": {
+  "total_s": 11.59,
+  "stages_ms": {
+   "decomposition_ms": 0.3,
+   "retrieval_ms": 1016.5,
+   "generation_ms": 6566.0,
+   "verification_ms": 4000.1
+  }
+ },
+ "provider": "ollama",
+ "model": "qwen2.5:3b",
+ "index_version": null,
+ "run_at": "2026-12-14T23:49:42",
+ "llm_calls": 2,
+ "llm_calls_from_cache": 0,
+ "latency_s": 11.59,
+ "usage": [
+  {
+   "provider": "ollama",
+   "model": "qwen2.5:3b",
+   "cache": "miss",
+   "ok": true,
+   "provider_failed": false,
+   "input_tokens": 6191,
+   "output_tokens": 439,
+   "retries": 0,
+   "seconds": 6.564,
+   "cost_usd": 0.0
+  },
+  {
+   "provider": "ollama",
+   "model": "qwen2.5:3b",
+   "cache": "miss",
+   "ok": true,
+   "provider_failed": false,
+   "input_tokens": 6340,
+   "output_tokens": 198,
+   "retries": 0,
+   "seconds": 3.987,
+   "cost_usd": 0.0
+  }
+ ],
+ "latency_includes_cache": false
+}

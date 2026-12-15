@@ -1,0 +1,31 @@
+{
+ "labelled_by": "Claude, by reading each question, BEFORE the router was run on any of them (one reader; the router's author)",
+ "definitions": {
+  "out_of_scope": "not about cancer, a cancer drug or a biomarker",
+  "single_fact": "asks one fact, however qualified (a dose for a stage, a value to confirm, what one trial compares)",
+  "multi_factor": "asks for a description that must satisfy two or more clinical conditions, or has two or more parts",
+  "comparison": "asks to set two drugs or two cancers side by side"
+ },
+ "sample": "16 from final_battery.json and 16 from v13_heldout.json (random seed 20261214), plus 8 written for the two routes the batteries do not contain",
+ "questions": [
+  {"id": "b-num-06", "route": "single_fact"}, {"id": "b-fp-08", "route": "single_fact"}, {"id": "b-nm-02", "route": "single_fact"},
+  {"id": "b-num-05", "route": "single_fact"}, {"id": "b-ord-05", "route": "single_fact"}, {"id": "b-num-03", "route": "single_fact"},
+  {"id": "b-fp-04", "route": "single_fact"}, {"id": "b-num-11", "route": "single_fact"}, {"id": "b-mix-08", "route": "single_fact"},
+  {"id": "b-ord-10", "route": "single_fact"}, {"id": "b-ord-09", "route": "single_fact"}, {"id": "b-rec-08", "route": "single_fact"},
+  {"id": "b-num-04", "route": "single_fact"}, {"id": "b-mix-06", "route": "single_fact"}, {"id": "b-mf-07", "route": "multi_factor"},
+  {"id": "b-num-02", "route": "single_fact"}, {"id": "k-num-16", "route": "single_fact"}, {"id": "k-num-15", "route": "single_fact"},
+  {"id": "k-num-05", "route": "single_fact"}, {"id": "k-ord-07", "route": "single_fact"}, {"id": "k-mf-01", "route": "multi_factor"},
+  {"id": "k-fp-08", "route": "single_fact"}, {"id": "k-num-09", "route": "single_fact"}, {"id": "k-num-11", "route": "single_fact"},
+  {"id": "k-num-07", "route": "single_fact"}, {"id": "k-num-12", "route": "single_fact"}, {"id": "k-num-02", "route": "single_fact"},
+  {"id": "k-rec-08", "route": "single_fact"}, {"id": "k-mix-07", "route": "single_fact"}, {"id": "k-mf-05", "route": "multi_factor"},
+  {"id": "k-nm-06", "route": "single_fact"}, {"id": "k-mix-08", "route": "single_fact"},
+  {"id": "w-cmp-1", "route": "comparison", "question": "Compare the labelled indications of imatinib and dasatinib."},
+  {"id": "w-cmp-2", "route": "comparison", "question": "What is the difference between nivolumab and pembrolizumab in melanoma?"},
+  {"id": "w-cmp-3", "route": "comparison", "question": "How does treatment for small cell lung cancer differ from non-small cell lung cancer?"},
+  {"id": "w-cmp-4", "route": "comparison", "question": "Tamoxifen versus anastrozole: what adverse reactions does each label list?"},
+  {"id": "w-oos-1", "route": "out_of_scope", "question": "What is the recommended dose of levothyroxine for hypothyroidism?"},
+  {"id": "w-oos-2", "route": "out_of_scope", "question": "How is an acute migraine attack treated?"},
+  {"id": "w-oos-3", "route": "out_of_scope", "question": "What is the capital of Australia?"},
+  {"id": "w-oos-4", "route": "out_of_scope", "question": "How do I reset my email password?"}
+ ]
+}

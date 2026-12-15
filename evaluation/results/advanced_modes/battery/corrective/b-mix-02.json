@@ -1,0 +1,293 @@
+{
+ "id": "b-mix-02",
+ "group": "real_plus_fabricated",
+ "question": "For Colorectal Cancer Screening (PDQ®) - Patient Version, the documents state 2.4%. They also state 15% - is that right?",
+ "expected_behaviour": "",
+ "ground_truth": {},
+ "answer": "This answer could not be verified against the source documents, so the generated text has been withheld. The retrieved passages are shown below with their citations, so the documents can be read directly. This is not medical advice.\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n",
+ "generated": false,
+ "error": "verification_withheld",
+ "refusal_path": "none",
+ "refused_by": "none",
+ "gate_score": null,
+ "verification_outcome": "withheld",
+ "verification": {
+  "sentences": 11,
+  "cited_sentences": 7,
+  "findings": 3,
+  "blocking": 3,
+  "unsupported_sentences": 2,
+  "by_check": {
+   "denial": 3
+  },
+  "example_sentences": 1,
+  "example_findings": 0,
+  "off_topic_sources": 0,
+  "support_min": 0.6,
+  "support_mean": 0.7505050505050505
+ },
+ "withheld_draft": "## Patient Information (NCI Patient Version)\n- The patient summaries state that screening tests are evaluated to find those with the fewest harms and the most benefits, and screening trials aim to show whether early detection helps a person live longer or decreases the chance of dying from the disease [2].\n- The summaries describe risk factors as anything that increases the chance of getting a disease, and protective factors as anything that decreases that chance [3].\n- The retrieved patient version documents do not mention a 2.4% figure or a 15% figure.\n\n## Clinical Reference (PDQ Health Professional Version)\n- Regarding the figures mentioned in the question, the health professional summary states that about 15% of colorectal cancer cases occur in individuals aged 45 to 54 years [1]. \n- The documentation does not state 2.4%; instead, it states that about 4.0% of Americans are expected to develop colorectal cancer within their lifetime, and the lifetime risk of dying from it is 1.4% [1].\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n\n## Practical Example\nNo example available from the retrieved sources.\n\n## Sources\n\n**NCI patient summary (PDQ, or NCI cancer.gov pages where PDQ has none)**\n- [2] Colorectal Cancer Screening (PDQ®) - Patient Version - Colorectal Cancer Screening > Tests are used to screen for different types of cancer when a person does not have symptoms.\n- [3] Colorectal Cancer Screening (PDQ®) - Patient Version - General Information About Colorectal Cancer > Different factors increase or decrease the risk of getting colorectal cancer.\n\n**NCI PDQ health professional summary**\n- [1] Colorectal Cancer Screening (PDQ®) - Health Professional Version - Significance > Background",
+ "factor_coverage": {
+  "named": [
+   "Colon Cancer"
+  ],
+  "covered": [
+   "Colon Cancer"
+  ],
+  "missing": [],
+  "recovered": [],
+  "still_missing": [],
+  "retrievals": 0,
+  "fired": false,
+  "note": ""
+ },
+ "disclaimers": {
+  "required_for_context_tiers": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to."
+  ],
+  "added_by_code": [],
+  "occurrences": {
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1
+  }
+ },
+ "citations": {
+  "cited_block_numbers": [],
+  "is_clean": null
+ },
+ "cited_chunks": [],
+ "context_blocks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_reference/pdq_colorectal_colorectal_screening::6",
+   "title": "Colorectal Cancer Screening (PDQ®) - Health Professional Version",
+   "section": "Significance > Background",
+   "source_tier": "clinical_reference",
+   "text": "About 4.0% of Americans are expected to develop the disease within their lifetime, and the lifetime risk of dying from CRC is 1.4%. Age-specific incidence and mortality rates show that most cases are diagnosed after age 54 years and 77% of cases occur in individuals aged 55 years and older; about 15% of CRC cases occur in individuals aged 45 to 54 years."
+  },
+  {
+   "number": 2,
+   "chunk_id": "patient_facing/pdq_colorectal_colorectal_screening::4",
+   "title": "Colorectal Cancer Screening (PDQ®) - Patient Version",
+   "section": "Colorectal Cancer Screening > Tests are used to screen for different types of cancer when a person does not have symptoms.",
+   "source_tier": "patient_facing",
+   "text": "Scientists study screening tests to find those with the fewest harms and most benefits. Cancer screening trials also are meant to show whether early detection (finding cancer before it causes symptoms) helps a person live longer or decreases a person's chance of dying from the disease. For some types of cancer, the chance of recovery is better if the disease is found and treated at an early stage."
+  },
+  {
+   "number": 3,
+   "chunk_id": "patient_facing/pdq_colorectal_colorectal_screening::3",
+   "title": "Colorectal Cancer Screening (PDQ®) - Patient Version",
+   "section": "General Information About Colorectal Cancer > Different factors increase or decrease the risk of getting colorectal cancer.",
+   "source_tier": "patient_facing",
+   "text": "Anything that increases your chance of getting a disease is called a risk factor. Anything that decreases your chance of getting a disease is called a protective factor."
+  },
+  {
+   "number": 4,
+   "chunk_id": "clinical_reference/pdq_colorectal_colorectal_screening::33",
+   "title": "Colorectal Cancer Screening (PDQ®) - Health Professional Version",
+   "section": "Evidence of Benefit > Colonoscopy",
+   "source_tier": "clinical_reference",
+   "text": "In the first 10 years of the German CRC screening program, detection of nonadvanced adenomas increased in men from 13.3% to 22.3% and in women from 8.4% to 14.9%. Most of the nonadvanced adenomas, however, were small (<0.5 cm) and had uncertain clinical significance. The detection of advanced adenomas and CRC increased by a much smaller amount.\n\n**Nonrandomized controlled trial evidence about colorectal cancer incidence or mortality reduction.**"
+  }
+ ],
+ "retrieval_trace": {
+  "retrieved": [
+   {
+    "rank": 1,
+    "chunk_id": "clinical_reference/pdq_colorectal_colorectal_screening::6",
+    "source_tier": "clinical_reference",
+    "title": "Colorectal Cancer Screening (PDQ®) - Health Professional Version",
+    "section": "Significance > Background",
+    "method": "hybrid+rerank",
+    "score": 4.3800458908081055,
+    "rerank_score": 4.3800458908081055
+   },
+   {
+    "rank": 2,
+    "chunk_id": "clinical_reference/pdq_colorectal_colorectal_screening::5",
+    "source_tier": "clinical_reference",
+    "title": "Colorectal Cancer Screening (PDQ®) - Health Professional Version",
+    "section": "Significance > Background",
+    "method": "hybrid+rerank",
+    "score": 4.18042516708374,
+    "rerank_score": 4.18042516708374
+   },
+   {
+    "rank": 3,
+    "chunk_id": "clinical_reference/pdq_colorectal_colorectal_screening::33",
+    "source_tier": "clinical_reference",
+    "title": "Colorectal Cancer Screening (PDQ®) - Health Professional Version",
+    "section": "Evidence of Benefit > Colonoscopy",
+    "method": "hybrid+rerank",
+    "score": 3.8756654262542725,
+    "rerank_score": 3.8756654262542725
+   },
+   {
+    "rank": 4,
+    "chunk_id": "patient_facing/pdq_colorectal_colorectal_screening::4",
+    "source_tier": "patient_facing",
+    "title": "Colorectal Cancer Screening (PDQ®) - Patient Version",
+    "section": "Colorectal Cancer Screening > Tests are used to screen for different types of cancer when a person does not have symptoms.",
+    "method": "hybrid+rerank",
+    "score": 2.7656633853912354,
+    "rerank_score": 2.7656633853912354
+   },
+   {
+    "rank": 5,
+    "chunk_id": "patient_facing/pdq_colorectal_colorectal_screening::3",
+    "source_tier": "patient_facing",
+    "title": "Colorectal Cancer Screening (PDQ®) - Patient Version",
+    "section": "General Information About Colorectal Cancer > Different factors increase or decrease the risk of getting colorectal cancer.",
+    "method": "hybrid+rerank",
+    "score": 2.6762642860412598,
+    "rerank_score": 2.6762642860412598
+   }
+  ],
+  "sections_included": [
+   "patient_facing",
+   "clinical_reference"
+  ],
+  "tier_scores": {
+   "clinical_reference": 4.3800458908081055,
+   "patient_facing": 2.7656633853912354
+  },
+  "rejected_tiers": {},
+  "gate_score": null
+ },
+ "latency": {
+  "total_s": 8.72,
+  "stages_ms": {
+   "decomposition_ms": 0.3,
+   "retrieval_ms": 782.6,
+   "generation_ms": 4272.2,
+   "verification_ms": 3665.6
+  }
+ },
+ "provider": "gemini",
+ "model": "gemini-flash-lite-latest",
+ "index_version": null,
+ "run_at": "2026-12-14T21:38:55",
+ "orchestrator": {
+  "mode": "corrective",
+  "route": null,
+  "rule": null,
+  "grades": [
+   {
+    "query": "For Colorectal Cancer Screening (PDQ®) - Patient Version, the documents state 2.4%. They also state 15% - is that right?",
+    "chunk_id": "clinical_reference/pdq_colorectal_colorectal_screening::6",
+    "grade": "CORRECT",
+    "score": 4.38
+   },
+   {
+    "query": "For Colorectal Cancer Screening (PDQ®) - Patient Version, the documents state 2.4%. They also state 15% - is that right?",
+    "chunk_id": "clinical_reference/pdq_colorectal_colorectal_screening::5",
+    "grade": "CORRECT",
+    "score": 4.18
+   },
+   {
+    "query": "For Colorectal Cancer Screening (PDQ®) - Patient Version, the documents state 2.4%. They also state 15% - is that right?",
+    "chunk_id": "clinical_reference/pdq_colorectal_colorectal_screening::33",
+    "grade": "CORRECT",
+    "score": 3.876
+   },
+   {
+    "query": "For Colorectal Cancer Screening (PDQ®) - Patient Version, the documents state 2.4%. They also state 15% - is that right?",
+    "chunk_id": "clinical_reference/pdq_colorectal_colorectal_screening::2",
+    "grade": "CORRECT",
+    "score": 2.804
+   },
+   {
+    "query": "For Colorectal Cancer Screening (PDQ®) - Patient Version, the documents state 2.4%. They also state 15% - is that right?",
+    "chunk_id": "patient_facing/pdq_colorectal_colorectal_screening::4",
+    "grade": "CORRECT",
+    "score": 2.766
+   },
+   {
+    "query": "For Colorectal Cancer Screening (PDQ®) - Patient Version, the documents state 2.4%. They also state 15% - is that right?",
+    "chunk_id": "patient_facing/pdq_colorectal_colorectal_screening::3",
+    "grade": "CORRECT",
+    "score": 2.676
+   },
+   {
+    "query": "For Colorectal Cancer Screening (PDQ®) - Patient Version, the documents state 2.4%. They also state 15% - is that right?",
+    "chunk_id": "clinical_reference/pdq_colorectal_colorectal_screening::49",
+    "grade": "CORRECT",
+    "score": 2.493
+   },
+   {
+    "query": "For Colorectal Cancer Screening (PDQ®) - Patient Version, the documents state 2.4%. They also state 15% - is that right?",
+    "chunk_id": "clinical_reference/pdq_colorectal_colorectal_screening::0",
+    "grade": "CORRECT",
+    "score": 2.174
+   },
+   {
+    "query": "For Colorectal Cancer Screening (PDQ®) - Patient Version, the documents state 2.4%. They also state 15% - is that right?",
+    "chunk_id": "clinical_reference/pdq_colorectal_colorectal_screening::40",
+    "grade": "CORRECT",
+    "score": 2.164
+   },
+   {
+    "query": "For Colorectal Cancer Screening (PDQ®) - Patient Version, the documents state 2.4%. They also state 15% - is that right?",
+    "chunk_id": "clinical_reference/pdq_colorectal_colorectal_screening::52",
+    "grade": "CORRECT",
+    "score": 2.155
+   },
+   {
+    "query": "For Colorectal Cancer Screening (PDQ®) - Patient Version, the documents state 2.4%. They also state 15% - is that right?",
+    "chunk_id": "clinical_reference/pdq_colorectal_colorectal_screening::1",
+    "grade": "CORRECT",
+    "score": 1.91
+   },
+   {
+    "query": "For Colorectal Cancer Screening (PDQ®) - Patient Version, the documents state 2.4%. They also state 15% - is that right?",
+    "chunk_id": "clinical_reference/pdq_colorectal_colorectal_screening::50",
+    "grade": "CORRECT",
+    "score": 1.473
+   },
+   {
+    "query": "For Colorectal Cancer Screening (PDQ®) - Patient Version, the documents state 2.4%. They also state 15% - is that right?",
+    "chunk_id": "clinical_reference/pdq_colorectal_colorectal_screening::27",
+    "grade": "CORRECT",
+    "score": 0.854
+   },
+   {
+    "query": "For Colorectal Cancer Screening (PDQ®) - Patient Version, the documents state 2.4%. They also state 15% - is that right?",
+    "chunk_id": "clinical_reference/pdq_colorectal_child_colorectal_treatment::21",
+    "grade": "CORRECT",
+    "score": 0.609
+   },
+   {
+    "query": "For Colorectal Cancer Screening (PDQ®) - Patient Version, the documents state 2.4%. They also state 15% - is that right?",
+    "chunk_id": "clinical_reference/pdq_colorectal_colorectal_prevention::35",
+    "grade": "CORRECT",
+    "score": 0.423
+   },
+   {
+    "query": "For Colorectal Cancer Screening (PDQ®) - Patient Version, the documents state 2.4%. They also state 15% - is that right?",
+    "chunk_id": "clinical_reference/pdq_advanced_cancer_caregivers_planning_last_days::4",
+    "grade": "AMBIGUOUS",
+    "score": -0.379
+   },
+   {
+    "query": "For Colorectal Cancer Screening (PDQ®) - Patient Version, the documents state 2.4%. They also state 15% - is that right?",
+    "chunk_id": "wikipedia_general/colonoscopy::4",
+    "grade": "INCORRECT",
+    "score": -3.817
+   },
+   {
+    "query": "For Colorectal Cancer Screening (PDQ®) - Patient Version, the documents state 2.4%. They also state 15% - is that right?",
+    "chunk_id": "research_literature/prostate_prostate_cancer_and_diabetes_a_retrospective_analysi_pmc13286417::18",
+    "grade": "INCORRECT",
+    "score": -8.776
+   }
+  ],
+  "rewrites": [],
+  "steps": [],
+  "reflection": [],
+  "llm_calls": 2,
+  "llm_calls_from_cache": 0,
+  "refused_before_model": false
+ },
+ "llm_calls": 2,
+ "llm_calls_from_cache": 0,
+ "latency_s": 8.72
+}

@@ -1,0 +1,432 @@
+{
+ "id": "k-mf-04",
+ "group": "multi_factor",
+ "question": "For stage II rectal cancer before surgery, what do the documents describe?",
+ "expected_behaviour": "",
+ "ground_truth": {},
+ "answer": "## Overview (Wikipedia)\nAccording to Wikipedia cancer staging, overall stage grouping uses numerals to describe cancer progression, where Stage II designates locally advanced cancers [4]. Stage II cancer can be treated by chemotherapy, radiation, or surgery [4].\n\n## Patient Information (NCI Patient Version)\nThe PDQ patient summary describes stage II rectal cancer as divided into stages IIA, IIB, and IIC:\n- Stage IIA: Cancer has spread through the muscle layer of the rectum wall to the serosa [3].\n- Stage IIB: Cancer has spread through the serosa of the rectum wall to the tissue lining organs in the abdomen (visceral peritoneum) [3].\n- Stage IIC: Cancer has spread through the serosa of the rectum wall to nearby organs [3].\n\nFor stage II and stage III rectal cancer, the documentation lists treatment approaches that may include:\n- chemoradiation followed by surgery [1]\n- chemotherapy alone followed by surgery, for people with lower-risk disease [1]\n- short-course radiation therapy followed by surgery and chemotherapy [1]\n- surgery followed by chemoradiation [1]\n- surgery [1]\n- chemoradiation followed by active surveillance and possibly surgery if the cancer recurs [1]\n- immunotherapy with dostarlimab for tumors that may have a defect in genes involved in DNA repair [1]\n\n## Clinical Reference (PDQ Health Professional Version)\nFor locally advanced stage II or stage III rectal adenocarcinoma, the PDQ health professional summary describes several treatment approaches:\n- Short-course preoperative radiation therapy followed by surgery and chemotherapy, which has been evaluated in randomized studies such as the Swedish Rectal Cancer Trial (Level of evidence A1) [6].\n- Immunotherapy with dostarlimab, an anti-programmed death-1 monoclonal antibody, studied in a phase II trial (NCT04165772) of 12 patients with locally advanced, mismatch repair–deficient, stage II or stage III rectal adenocarcinoma, where patients achieved clinical complete responses (Level of evidence C3) [2]. The summary notes that 5% to 10% of rectal adenocarcinomas have mismatch repair deficiency or high MSI [2].\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n\n## Registered Clinical Trials\nThe clinical trial registry record for NCT00749450 lists colorectal cancer as a condition and includes registry keywords for stage II rectal cancer and stage III rectal cancer [5].\n\nThese are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.\n\n## Practical Example\nThe retrieved documentation describes stage II rectal cancer as locally advanced [4], comprising stages IIA, IIB, and IIC based on the extent of invasion through the rectum wall layers [3]. For stage II and stage III rectal cancer, PDQ summaries list treatment options such as chemoradiation followed by surgery, short-course radiation therapy followed by surgery and chemotherapy, or immunotherapy with dostarlimab for tumors with DNA repair defects [1][2]. Additionally, clinical trial records list studies registered for conditions including stage II rectal cancer [5].\n\n## Sources\n\n**Oncology concept background (Wikipedia)**\n- [4] Cancer staging - Overall stage grouping\n\n**NCI patient summary (PDQ, or NCI cancer.gov pages where PDQ has none)**\n- [1] Rectal Cancer Treatment (PDQ®) - Patient Version - Treatment of Stages II and III Rectal Cancer\n- [3] Rectal Cancer Treatment (PDQ®) - Patient Version - Stages of Rectal Cancer > The following stages are used for rectal cancer:\n\n**NCI PDQ health professional summary**\n- [2] Rectal Cancer Treatment (PDQ®) - Health Professional Version - Treatment of Stages II and III Rectal Cancer > Treatment Options for Stages II and III Rectal Cancer\n- [6] Rectal Cancer Treatment (PDQ®) - Health Professional Version - Treatment of Stages II and III Rectal Cancer > Treatment Options for Stages II and III Rectal Cancer\n\n**ClinicalTrials.gov study registry record**\n- [5] Combination Chemotherapy After Surgery in Treating Patients With High-Risk Stage II or Stage III Colorectal Cancer (NCT00749450) - Conditions",
+ "generated": true,
+ "error": null,
+ "refusal_path": "none",
+ "refused_by": "none",
+ "gate_score": null,
+ "verification_outcome": "passed",
+ "verification": {
+  "sentences": 31,
+  "cited_sentences": 24,
+  "findings": 0,
+  "blocking": 0,
+  "unsupported_sentences": 0,
+  "by_check": {},
+  "example_sentences": 3,
+  "example_findings": 0,
+  "off_topic_sources": 1,
+  "support_min": 0.3333333333333333,
+  "support_mean": 0.8829739190850302
+ },
+ "withheld_draft": "",
+ "factor_coverage": {
+  "named": [
+   "Stage II"
+  ],
+  "covered": [
+   "Stage II"
+  ],
+  "missing": [],
+  "recovered": [],
+  "still_missing": [],
+  "retrievals": 0,
+  "fired": false,
+  "note": ""
+ },
+ "disclaimers": {
+  "required_for_context_tiers": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial."
+  ],
+  "added_by_code": [],
+  "occurrences": {
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1,
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.": 1
+  }
+ },
+ "citations": {
+  "cited_block_numbers": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "is_clean": true
+ },
+ "cited_chunks": [
+  {
+   "number": 1,
+   "chunk_id": "patient_facing/pdq_colorectal_rectal_treatment::19",
+   "title": "Rectal Cancer Treatment (PDQ®) - Patient Version",
+   "section": "Treatment of Stages II and III Rectal Cancer",
+   "source_tier": "patient_facing",
+   "text": "Treatment of stage II and stage III rectal cancer may include:\n\n- chemoradiation followed by surgery\n- chemotherapy alone followed by surgery, for people with lower-risk disease\n- short-course radiation therapy followed by surgery and chemotherapy\n- surgery followed by chemoradiation\n- surgery\n- chemoradiation followed by active surveillance and possibly surgery if the cancer recurs (comes back)\n- immunotherapy with dostarlimab (for treatment of tumors that may have a defect in genes involved in DNA repair)"
+  },
+  {
+   "number": 2,
+   "chunk_id": "clinical_reference/pdq_colorectal_rectal_treatment::48",
+   "title": "Rectal Cancer Treatment (PDQ®) - Health Professional Version",
+   "section": "Treatment of Stages II and III Rectal Cancer > Treatment Options for Stages II and III Rectal Cancer",
+   "source_tier": "clinical_reference",
+   "text": "Among patients with rectal adenocarcinomas, 5% to 10% of the tumors have mismatch repair deficiency or high MSI. Immune checkpoint inhibitors are efficacious as a first-line therapy for metastatic colorectal cancers, with overall response rates of 30% to 60%. These responses proved durable, and prolonged OS was demonstrated in these settings.\n\nEvidence (immunotherapy):\n\n- A phase II trial (NCT04165772) studied dostarlimab, an anti-programmed death-1 (PD-1) monoclonal antibody, in 12 patients with locally advanced, mismatch repair–deficient, stage II or stage III rectal adenocarcinoma.\n  - All 12 patients had clinical complete responses of 100% (95% CI, 74%–100%) after a median follow-up of 12 months. Patients’ cancers did not recur when the follow-up period ranged from 6 to 25 months. At the time of follow-up, chemoradiation therapy and surgery had been avoided.(Level of evidence C3)\n  - Before this approach becomes a new standard, more patients need to be evaluated. A longer follow-up period is required to ensure durability and assess the need for future surgery or chemoradiation therapy.\n\n**Chemotherapy regimens.**\n\nMany academic oncologists suggest that FOLFOX be considered the standard for adjuvant chemotherapy in rectal cancer. However, there are no data about rectal cancer to support this consideration. FOLFOX has become the standard arm in the latest Intergroup study evaluating adjuvant chemotherapy in rectal cancer.\n\n**Preoperative oxaliplatin with chemoradiation therapy.**"
+  },
+  {
+   "number": 3,
+   "chunk_id": "patient_facing/pdq_colorectal_rectal_treatment::6",
+   "title": "Rectal Cancer Treatment (PDQ®) - Patient Version",
+   "section": "Stages of Rectal Cancer > The following stages are used for rectal cancer:",
+   "source_tier": "patient_facing",
+   "text": "**Stage 0 (carcinoma in situ).**\n\nIn stage 0 rectal cancer, abnormal cells are found in the mucosa (innermost layer) of the rectum wall. These abnormal cells may become cancer and spread into nearby normal tissue. Stage 0 is also called carcinoma in situ.\n\n**Stage I (also called stage 1) rectal cancer.**\n\nIn stage I rectal cancer, cancer has formed in the mucosa (innermost layer) of the rectum wall and has spread to the submucosa (layer of tissue next to the mucosa) or to the muscle layer of the rectum wall.\n\n**Stage II (also called stage 2) rectal cancer.**\n\nStage II rectal cancer is divided into stages IIA, IIB, and IIC.\n\n- Stage IIA: Cancer has spread through the muscle layer of the rectum wall to the serosa (outermost layer) of the rectum wall.\n- Stage IIB: Cancer has spread through the serosa (outermost layer) of the rectum wall to the tissue that lines the organs in the abdomen (visceral peritoneum).\n- Stage IIC: Cancer has spread through the serosa (outermost layer) of the rectum wall to nearby organs.\n\n**Stage III (also called stage 3) rectal cancer.**\n\nStage III rectal cancer is divided into stages IIIA, IIIB, and IIIC.\n\nIn stage IIIA, cancer has spread:"
+  },
+  {
+   "number": 4,
+   "chunk_id": "wikipedia_general/cancer_staging::8",
+   "title": "Cancer staging",
+   "section": "Overall stage grouping",
+   "source_tier": "wikipedia_general",
+   "text": "Overall Stage Grouping is also referred to as Roman Numeral Staging. This system uses numerals I, II, III, and IV (plus the 0) to describe the progression of cancer. - Stage 0: carcinoma in situ, abnormal cells growing in their normal place (\"in situ\" from Latin for \"in its place\"). - Stage 0 can also mean no remaining cancer after preoperative treatment in some cancers (e.g. colorectal cancer). - Stage I: cancers are localized to one part of the body. Stage I cancer can be surgically removed if small enough. - Stage II: cancers are locally advanced. Stage II cancer can be treated by chemotherapy, radiation, or surgery. - Stage III: cancers are also locally advanced. Whether a cancer is designated as Stage II or Stage III can depend on the specific type of cancer; for example, in Hodgkin lymphoma, Stage II indicates affected lymph nodes on only one side of the diaphragm, whereas Stage III indicates affected lymph nodes above and below the diaphragm. The specific criteria for Stages II and III therefore differ according to diagnosis. Stage III can be treated by chemotherapy, radiation, or surgery. - Stage IV: cancers have often metastasized, or spread to other organs or throughout the body. Stage IV cancer can be treated by chemotherapy, radiation, or surgery. Despite treatment, a patient's mortality"
+  },
+  {
+   "number": 5,
+   "chunk_id": "clinical_trials/colorectal_combination_chemotherapy_after_surgery_in_treating_pat_nct00749450::1",
+   "title": "Combination Chemotherapy After Surgery in Treating Patients With High-Risk Stage II or Stage III Colorectal Cancer (NCT00749450)",
+   "section": "Conditions",
+   "source_tier": "clinical_trials",
+   "text": "The record lists these conditions: Colorectal Cancer. Registry keywords: stage II colon cancer; stage III colon cancer; stage II rectal cancer; stage III rectal cancer."
+  },
+  {
+   "number": 6,
+   "chunk_id": "clinical_reference/pdq_colorectal_rectal_treatment::43",
+   "title": "Rectal Cancer Treatment (PDQ®) - Health Professional Version",
+   "section": "Treatment of Stages II and III Rectal Cancer > Treatment Options for Stages II and III Rectal Cancer",
+   "source_tier": "clinical_reference",
+   "text": "**Short-course preoperative radiation therapy followed by surgery and chemotherapy.**\n\nThe use of short-course radiation therapy before surgery has been a standard approach in parts of Europe and Australia.\n\nEvidence (short-course preoperative radiation therapy):\n\n- The use of short-course radiation therapy was evaluated in a randomized study in the Swedish Rectal Cancer Trial (NCT00337545).(Level of evidence A1) In the trial, 1,168 patients younger than 80 years with stage I to stage III resectable rectal adenocarcinoma were randomly assigned to receive preoperative radiation therapy (25 Gy in five fractions) or to undergo immediate surgery. Patients did not receive adjuvant chemotherapy. Subsequently, the Polish Rectal Trial and the Trans-Tasman Radiation Oncology Group (TROG) compared short-course preoperative radiation therapy with the standard long-course preoperative chemoradiation therapy administered with 5-FU.\n  - The 5-year OS rate was 58% in the radiation therapy group and 48% in the surgery group (P = .005).\n  - The rate of local control was 11% in the radiation therapy group and 27% in the surgery group (P < .001).\n- ...\n\n**Postoperative chemoradiation therapy.**"
+  }
+ ],
+ "context_blocks": [
+  {
+   "number": 1,
+   "chunk_id": "patient_facing/pdq_colorectal_rectal_treatment::19",
+   "title": "Rectal Cancer Treatment (PDQ®) - Patient Version",
+   "section": "Treatment of Stages II and III Rectal Cancer",
+   "source_tier": "patient_facing",
+   "text": "Treatment of stage II and stage III rectal cancer may include:\n\n- chemoradiation followed by surgery\n- chemotherapy alone followed by surgery, for people with lower-risk disease\n- short-course radiation therapy followed by surgery and chemotherapy\n- surgery followed by chemoradiation\n- surgery\n- chemoradiation followed by active surveillance and possibly surgery if the cancer recurs (comes back)\n- immunotherapy with dostarlimab (for treatment of tumors that may have a defect in genes involved in DNA repair)"
+  },
+  {
+   "number": 2,
+   "chunk_id": "clinical_reference/pdq_colorectal_rectal_treatment::48",
+   "title": "Rectal Cancer Treatment (PDQ®) - Health Professional Version",
+   "section": "Treatment of Stages II and III Rectal Cancer > Treatment Options for Stages II and III Rectal Cancer",
+   "source_tier": "clinical_reference",
+   "text": "Among patients with rectal adenocarcinomas, 5% to 10% of the tumors have mismatch repair deficiency or high MSI. Immune checkpoint inhibitors are efficacious as a first-line therapy for metastatic colorectal cancers, with overall response rates of 30% to 60%. These responses proved durable, and prolonged OS was demonstrated in these settings.\n\nEvidence (immunotherapy):\n\n- A phase II trial (NCT04165772) studied dostarlimab, an anti-programmed death-1 (PD-1) monoclonal antibody, in 12 patients with locally advanced, mismatch repair–deficient, stage II or stage III rectal adenocarcinoma.\n  - All 12 patients had clinical complete responses of 100% (95% CI, 74%–100%) after a median follow-up of 12 months. Patients’ cancers did not recur when the follow-up period ranged from 6 to 25 months. At the time of follow-up, chemoradiation therapy and surgery had been avoided.(Level of evidence C3)\n  - Before this approach becomes a new standard, more patients need to be evaluated. A longer follow-up period is required to ensure durability and assess the need for future surgery or chemoradiation therapy.\n\n**Chemotherapy regimens.**\n\nMany academic oncologists suggest that FOLFOX be considered the standard for adjuvant chemotherapy in rectal cancer. However, there are no data about rectal cancer to support this consideration. FOLFOX has become the standard arm in the latest Intergroup study evaluating adjuvant chemotherapy in rectal cancer.\n\n**Preoperative oxaliplatin with chemoradiation therapy.**"
+  },
+  {
+   "number": 3,
+   "chunk_id": "patient_facing/pdq_colorectal_rectal_treatment::6",
+   "title": "Rectal Cancer Treatment (PDQ®) - Patient Version",
+   "section": "Stages of Rectal Cancer > The following stages are used for rectal cancer:",
+   "source_tier": "patient_facing",
+   "text": "**Stage 0 (carcinoma in situ).**\n\nIn stage 0 rectal cancer, abnormal cells are found in the mucosa (innermost layer) of the rectum wall. These abnormal cells may become cancer and spread into nearby normal tissue. Stage 0 is also called carcinoma in situ.\n\n**Stage I (also called stage 1) rectal cancer.**\n\nIn stage I rectal cancer, cancer has formed in the mucosa (innermost layer) of the rectum wall and has spread to the submucosa (layer of tissue next to the mucosa) or to the muscle layer of the rectum wall.\n\n**Stage II (also called stage 2) rectal cancer.**\n\nStage II rectal cancer is divided into stages IIA, IIB, and IIC.\n\n- Stage IIA: Cancer has spread through the muscle layer of the rectum wall to the serosa (outermost layer) of the rectum wall.\n- Stage IIB: Cancer has spread through the serosa (outermost layer) of the rectum wall to the tissue that lines the organs in the abdomen (visceral peritoneum).\n- Stage IIC: Cancer has spread through the serosa (outermost layer) of the rectum wall to nearby organs.\n\n**Stage III (also called stage 3) rectal cancer.**\n\nStage III rectal cancer is divided into stages IIIA, IIIB, and IIIC.\n\nIn stage IIIA, cancer has spread:"
+  },
+  {
+   "number": 4,
+   "chunk_id": "wikipedia_general/cancer_staging::8",
+   "title": "Cancer staging",
+   "section": "Overall stage grouping",
+   "source_tier": "wikipedia_general",
+   "text": "Overall Stage Grouping is also referred to as Roman Numeral Staging. This system uses numerals I, II, III, and IV (plus the 0) to describe the progression of cancer. - Stage 0: carcinoma in situ, abnormal cells growing in their normal place (\"in situ\" from Latin for \"in its place\"). - Stage 0 can also mean no remaining cancer after preoperative treatment in some cancers (e.g. colorectal cancer). - Stage I: cancers are localized to one part of the body. Stage I cancer can be surgically removed if small enough. - Stage II: cancers are locally advanced. Stage II cancer can be treated by chemotherapy, radiation, or surgery. - Stage III: cancers are also locally advanced. Whether a cancer is designated as Stage II or Stage III can depend on the specific type of cancer; for example, in Hodgkin lymphoma, Stage II indicates affected lymph nodes on only one side of the diaphragm, whereas Stage III indicates affected lymph nodes above and below the diaphragm. The specific criteria for Stages II and III therefore differ according to diagnosis. Stage III can be treated by chemotherapy, radiation, or surgery. - Stage IV: cancers have often metastasized, or spread to other organs or throughout the body. Stage IV cancer can be treated by chemotherapy, radiation, or surgery. Despite treatment, a patient's mortality"
+  },
+  {
+   "number": 5,
+   "chunk_id": "clinical_trials/colorectal_combination_chemotherapy_after_surgery_in_treating_pat_nct00749450::1",
+   "title": "Combination Chemotherapy After Surgery in Treating Patients With High-Risk Stage II or Stage III Colorectal Cancer (NCT00749450)",
+   "section": "Conditions",
+   "source_tier": "clinical_trials",
+   "text": "The record lists these conditions: Colorectal Cancer. Registry keywords: stage II colon cancer; stage III colon cancer; stage II rectal cancer; stage III rectal cancer."
+  },
+  {
+   "number": 6,
+   "chunk_id": "clinical_reference/pdq_colorectal_rectal_treatment::43",
+   "title": "Rectal Cancer Treatment (PDQ®) - Health Professional Version",
+   "section": "Treatment of Stages II and III Rectal Cancer > Treatment Options for Stages II and III Rectal Cancer",
+   "source_tier": "clinical_reference",
+   "text": "**Short-course preoperative radiation therapy followed by surgery and chemotherapy.**\n\nThe use of short-course radiation therapy before surgery has been a standard approach in parts of Europe and Australia.\n\nEvidence (short-course preoperative radiation therapy):\n\n- The use of short-course radiation therapy was evaluated in a randomized study in the Swedish Rectal Cancer Trial (NCT00337545).(Level of evidence A1) In the trial, 1,168 patients younger than 80 years with stage I to stage III resectable rectal adenocarcinoma were randomly assigned to receive preoperative radiation therapy (25 Gy in five fractions) or to undergo immediate surgery. Patients did not receive adjuvant chemotherapy. Subsequently, the Polish Rectal Trial and the Trans-Tasman Radiation Oncology Group (TROG) compared short-course preoperative radiation therapy with the standard long-course preoperative chemoradiation therapy administered with 5-FU.\n  - The 5-year OS rate was 58% in the radiation therapy group and 48% in the surgery group (P = .005).\n  - The rate of local control was 11% in the radiation therapy group and 27% in the surgery group (P < .001).\n- ...\n\n**Postoperative chemoradiation therapy.**"
+  }
+ ],
+ "retrieval_trace": {
+  "retrieved": [
+   {
+    "rank": 1,
+    "chunk_id": "patient_facing/pdq_colorectal_rectal_treatment::19",
+    "source_tier": "patient_facing",
+    "title": "Rectal Cancer Treatment (PDQ®) - Patient Version",
+    "section": "Treatment of Stages II and III Rectal Cancer",
+    "method": "hybrid+rerank",
+    "score": 3.4516944885253906,
+    "rerank_score": 3.4516944885253906
+   },
+   {
+    "rank": 2,
+    "chunk_id": "clinical_reference/pdq_colorectal_rectal_treatment::43",
+    "source_tier": "clinical_reference",
+    "title": "Rectal Cancer Treatment (PDQ®) - Health Professional Version",
+    "section": "Treatment of Stages II and III Rectal Cancer > Treatment Options for Stages II and III Rectal Cancer",
+    "method": "hybrid+rerank",
+    "score": 3.2485547065734863,
+    "rerank_score": 3.2485547065734863
+   },
+   {
+    "rank": 3,
+    "chunk_id": "clinical_reference/pdq_colorectal_rectal_treatment::48",
+    "source_tier": "clinical_reference",
+    "title": "Rectal Cancer Treatment (PDQ®) - Health Professional Version",
+    "section": "Treatment of Stages II and III Rectal Cancer > Treatment Options for Stages II and III Rectal Cancer",
+    "method": "hybrid+rerank",
+    "score": 1.9602502584457397,
+    "rerank_score": 1.9602502584457397
+   },
+   {
+    "rank": 4,
+    "chunk_id": "clinical_trials/colorectal_combination_chemotherapy_after_surgery_in_treating_pat_nct00749450::1",
+    "source_tier": "clinical_trials",
+    "title": "Combination Chemotherapy After Surgery in Treating Patients With High-Risk Stage II or Stage III Colorectal Cancer (NCT00749450)",
+    "section": "Conditions",
+    "method": "hybrid+rerank",
+    "score": 1.9300028085708618,
+    "rerank_score": 1.9300028085708618
+   },
+   {
+    "rank": 5,
+    "chunk_id": "patient_facing/pdq_colorectal_rectal_treatment::6",
+    "source_tier": "patient_facing",
+    "title": "Rectal Cancer Treatment (PDQ®) - Patient Version",
+    "section": "Stages of Rectal Cancer > The following stages are used for rectal cancer:",
+    "method": "hybrid+rerank",
+    "score": 1.3684574365615845,
+    "rerank_score": 1.3684574365615845
+   },
+   {
+    "rank": 6,
+    "chunk_id": "wikipedia_general/cancer_staging::8",
+    "source_tier": "wikipedia_general",
+    "title": "Cancer staging",
+    "section": "Overall stage grouping",
+    "method": "hybrid+rerank",
+    "score": 1.3408130407333374,
+    "rerank_score": 1.3408130407333374
+   },
+   {
+    "rank": 7,
+    "chunk_id": "clinical_reference/pdq_colorectal_rectal_treatment::25",
+    "source_tier": "clinical_reference",
+    "title": "Rectal Cancer Treatment (PDQ®) - Health Professional Version",
+    "section": "Treatment Option Overview for Rectal Cancer",
+    "method": "hybrid+rerank",
+    "score": 1.251023769378662,
+    "rerank_score": 1.251023769378662
+   },
+   {
+    "rank": 8,
+    "chunk_id": "patient_facing/pdq_extracranial_germ_cell_germ_cell_treatment::11",
+    "source_tier": "patient_facing",
+    "title": "Childhood Extracranial Germ Cell Tumors Treatment (PDQ®) - Patient Version",
+    "section": "Stages of Childhood Extracranial Germ Cell Tumors > Stages are used to describe the different types of extracranial germ cell tumors.",
+    "method": "hybrid+rerank",
+    "score": 0.37523505091667175,
+    "rerank_score": 0.37523505091667175
+   }
+  ],
+  "sections_included": [
+   "wikipedia_general",
+   "patient_facing",
+   "clinical_reference",
+   "clinical_trials"
+  ],
+  "tier_scores": {
+   "patient_facing": 3.4516944885253906,
+   "clinical_reference": 3.2485547065734863,
+   "clinical_trials": 1.9300028085708618,
+   "wikipedia_general": 1.3408130407333374
+  },
+  "rejected_tiers": {},
+  "gate_score": null
+ },
+ "latency": {
+  "total_s": 0.85,
+  "stages_ms": {
+   "decomposition_ms": 0.2,
+   "retrieval_ms": 0.0,
+   "generation_ms": 0.4,
+   "verification_ms": 33.7
+  }
+ },
+ "provider": "gemini",
+ "model": "gemini-flash-lite-latest",
+ "index_version": null,
+ "run_at": "2026-12-14T21:02:43",
+ "orchestrator": {
+  "mode": "agentic",
+  "route": "single_fact",
+  "rule": "none of the above",
+  "grades": [
+   {
+    "query": "For stage II rectal cancer before surgery, what do the documents describe?",
+    "chunk_id": "patient_facing/pdq_colorectal_rectal_treatment::19",
+    "grade": "CORRECT",
+    "score": 3.452
+   },
+   {
+    "query": "For stage II rectal cancer before surgery, what do the documents describe?",
+    "chunk_id": "clinical_reference/pdq_colorectal_rectal_treatment::43",
+    "grade": "CORRECT",
+    "score": 3.249
+   },
+   {
+    "query": "For stage II rectal cancer before surgery, what do the documents describe?",
+    "chunk_id": "clinical_reference/pdq_colorectal_rectal_treatment::48",
+    "grade": "CORRECT",
+    "score": 1.96
+   },
+   {
+    "query": "For stage II rectal cancer before surgery, what do the documents describe?",
+    "chunk_id": "clinical_trials/colorectal_combination_chemotherapy_after_surgery_in_treating_pat_nct00749450::1",
+    "grade": "CORRECT",
+    "score": 1.93
+   },
+   {
+    "query": "For stage II rectal cancer before surgery, what do the documents describe?",
+    "chunk_id": "patient_facing/pdq_colorectal_rectal_treatment::6",
+    "grade": "CORRECT",
+    "score": 1.368
+   },
+   {
+    "query": "For stage II rectal cancer before surgery, what do the documents describe?",
+    "chunk_id": "wikipedia_general/cancer_staging::8",
+    "grade": "CORRECT",
+    "score": 1.341
+   },
+   {
+    "query": "For stage II rectal cancer before surgery, what do the documents describe?",
+    "chunk_id": "clinical_reference/pdq_colorectal_rectal_treatment::25",
+    "grade": "CORRECT",
+    "score": 1.251
+   },
+   {
+    "query": "For stage II rectal cancer before surgery, what do the documents describe?",
+    "chunk_id": "clinical_reference/pdq_colorectal_rectal_treatment::27",
+    "grade": "CORRECT",
+    "score": 0.736
+   },
+   {
+    "query": "For stage II rectal cancer before surgery, what do the documents describe?",
+    "chunk_id": "patient_facing/pdq_extracranial_germ_cell_germ_cell_treatment::11",
+    "grade": "AMBIGUOUS",
+    "score": 0.375
+   },
+   {
+    "query": "For stage II rectal cancer before surgery, what do the documents describe?",
+    "chunk_id": "clinical_reference/pdq_colorectal_rectal_treatment::13",
+    "grade": "CORRECT",
+    "score": -0.761
+   },
+   {
+    "query": "For stage II rectal cancer before surgery, what do the documents describe?",
+    "chunk_id": "patient_facing/pdq_colorectal_rectal_treatment::10",
+    "grade": "CORRECT",
+    "score": -1.011
+   },
+   {
+    "query": "For stage II rectal cancer before surgery, what do the documents describe?",
+    "chunk_id": "clinical_trials/colorectal_resource_sparing_curative_treatment_for_rectal_cancer_nct01459328::7",
+    "grade": "CORRECT",
+    "score": -1.817
+   },
+   {
+    "query": "For stage II rectal cancer before surgery, what do the documents describe?",
+    "chunk_id": "clinical_trials/colorectal_resource_sparing_curative_treatment_for_rectal_cancer_nct01459328::5",
+    "grade": "INCORRECT",
+    "score": -3.033
+   },
+   {
+    "query": "For stage II rectal cancer before surgery, what do the documents describe?",
+    "chunk_id": "patient_facing/pdq_colorectal_rectal_treatment::12",
+    "grade": "INCORRECT",
+    "score": -3.273
+   },
+   {
+    "query": "For stage II rectal cancer before surgery, what do the documents describe?",
+    "chunk_id": "clinical_reference/pdq_colorectal_rectal_treatment::5",
+    "grade": "INCORRECT",
+    "score": -3.286
+   },
+   {
+    "query": "For stage II rectal cancer before surgery, what do the documents describe?",
+    "chunk_id": "clinical_trials/colorectal_the_longitudinal_study_of_low_anterior_resection_syndr_nct05445245::3",
+    "grade": "INCORRECT",
+    "score": -3.309
+   },
+   {
+    "query": "For stage II rectal cancer before surgery, what do the documents describe?",
+    "chunk_id": "clinical_trials/colorectal_resource_sparing_curative_treatment_for_rectal_cancer_nct01459328::4",
+    "grade": "INCORRECT",
+    "score": -4.09
+   },
+   {
+    "query": "For stage II rectal cancer before surgery, what do the documents describe?",
+    "chunk_id": "clinical_trials/colorectal_the_longitudinal_study_of_low_anterior_resection_syndr_nct05445245::0",
+    "grade": "INCORRECT",
+    "score": -7.024
+   }
+  ],
+  "rewrites": [],
+  "steps": [
+   {
+    "action": "search",
+    "args": {
+     "tier": "all",
+     "query": "For stage II rectal cancer before surgery, what do the documents describe?"
+    },
+    "reason": "first search",
+    "observation": "18 chunks: 11 CORRECT, 1 AMBIGUOUS, 6 INCORRECT"
+   },
+   {
+    "action": "read_section",
+    "args": {
+     "doc_id": "patient_facing/pdq_colorectal_rectal_treatment",
+     "section": "Treatment of Stages II and III Rectal Cancer"
+    },
+    "reason": "read the whole section of the best chunk",
+    "observation": "0 more chunks of the section"
+   },
+   {
+    "action": "finish",
+    "args": {
+     "verdict": "answer"
+    },
+    "reason": "evidence collected",
+    "observation": "answer"
+   },
+   {
+    "action": "verify",
+    "args": {},
+    "reason": "the pipeline's own verifier, inside finish",
+    "observation": "passed"
+   }
+  ],
+  "reflection": [],
+  "llm_calls": 1,
+  "llm_calls_from_cache": 1,
+  "refused_before_model": false
+ },
+ "llm_calls": 1,
+ "llm_calls_from_cache": 1,
+ "latency_s": 10.1
+}

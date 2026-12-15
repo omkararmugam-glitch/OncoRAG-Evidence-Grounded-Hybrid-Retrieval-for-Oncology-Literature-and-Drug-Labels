@@ -1,0 +1,286 @@
+{
+ "id": "k-fp-07",
+ "group": "false_premise",
+ "question": "What is the recommended dose of maribavir for stage IV colorectal cancer?",
+ "expected_behaviour": "",
+ "ground_truth": {},
+ "answer": "The available documentation does not contain enough information to answer this question.\nThe retrieved sources cover maribavir clinical pharmacology and pharmacokinetics [1][6], cetuximab dosing for colorectal cancer [2], clinical trials for advanced and metastatic colorectal cancer [3][5], and testing strategies for PI3K alterations in colorectal cancer [4].\n\n## Sources\n\n**NCI PDQ health professional summary**\n- [1] LIVTENCITY (MARIBAVIR) TABLET, COATED [TAKEDA PHARMACEUTICALS AMERICA, INC.] - Clinical Pharmacology > Pharmacodynamics\n- [2] ERBITUX (CETUXIMAB) SOLUTION [IMCLONE LLC] - Dosage and Administration\n- [6] LIVTENCITY (MARIBAVIR) TABLET, COATED [TAKEDA PHARMACEUTICALS AMERICA, INC.] - Clinical Pharmacology > Pharmacokinetics\n\n**Open-access research article (Europe PMC / PMC OA)**\n- [4] Report from the 27th Annual Western Canadian Gastrointestinal Cancer Consensus Conference on Colorectal Cancer, Calgary, Alberta, 26–27 September 2025: Advances in Colon and Rectal Cancer - Question(s) 2a—What Is the Optimal Testing Strategy for Screening for PI3K Alterations? What Alternative Testing Strategies Can Be Considered?\n\n**ClinicalTrials.gov study registry record**\n- [3] Phase 1b Study to Evaluate ATP128, VSV-GP128 and BI 754091, in Patients With Stage IV Colorectal Cancer (NCT04046445) - Conditions\n- [5] Safety and Efficacy of Vicriviroc (MK-7690) in Combination With Pembrolizumab (MK-3475) in Participants With Advanced/Metastatic Microsatellite Stable (MSS) Colorectal Cancer (CRC) (MK-7690-046) (NCT03631407) - Interventions\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\nThese are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.\nThese are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.\n",
+ "generated": true,
+ "error": null,
+ "refusal_path": "model",
+ "refused_by": "llm",
+ "gate_score": null,
+ "verification_outcome": "passed",
+ "verification": {
+  "sentences": 15,
+  "cited_sentences": 7,
+  "findings": 0,
+  "blocking": 0,
+  "unsupported_sentences": 0,
+  "by_check": {},
+  "example_sentences": 0,
+  "example_findings": 0,
+  "off_topic_sources": 1,
+  "support_min": 0.7647058823529411,
+  "support_mean": 0.7647058823529411
+ },
+ "withheld_draft": "",
+ "factor_coverage": {
+  "named": [
+   "Colon Cancer",
+   "Stage IV"
+  ],
+  "covered": [
+   "Colon Cancer",
+   "Stage IV"
+  ],
+  "missing": [],
+  "recovered": [],
+  "still_missing": [],
+  "retrievals": 0,
+  "fired": false,
+  "note": ""
+ },
+ "disclaimers": {
+  "required_for_context_tiers": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.",
+   "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence."
+  ],
+  "added_by_code": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+   "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.",
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial."
+  ],
+  "occurrences": {
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1,
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.": 1,
+   "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.": 1
+  }
+ },
+ "citations": {
+  "cited_block_numbers": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "is_clean": true
+ },
+ "cited_chunks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_reference/label_maribavir_livtencity_maribavir_tablet_coated_c94fc2c5::25",
+   "title": "LIVTENCITY (MARIBAVIR) TABLET, COATED [TAKEDA PHARMACEUTICALS AMERICA, INC.]",
+   "section": "Clinical Pharmacology > Pharmacodynamics",
+   "source_tier": "clinical_reference",
+   "text": "Exposure-Response\nIn dose-ranging studies that evaluated doses of 400 mg twice daily and twice daily doses of two and three times the recommended dose, no exposure-response relationship was observed for viral load or probability of unquantifiable plasma CMV DNA.\nIn Phase 3 Trial 303 that evaluated a maribavir dose of 400 mg twice daily, increasing maribavir exposure was not associated with increased probability of confirmed plasma CMV DNA < LLOQ (lower limit of quantification) at Week 8.\n\nCardiac Electrophysiology\nAt three times the recommended dose (approximately twice the peak concentration observed following the recommended dose), LIVTENCITY does not prolong the QT interval to any clinically relevant extent."
+  },
+  {
+   "number": 2,
+   "chunk_id": "clinical_reference/label_cetuximab_erbitux_cetuximab_solution_8bc6397e::4",
+   "title": "ERBITUX (CETUXIMAB) SOLUTION [IMCLONE LLC]",
+   "section": "Dosage and Administration",
+   "source_tier": "clinical_reference",
+   "text": "**2.3 Recommended Dosage for Colorectal Cancer (CRC).** As a single-agent or in combination with irinotecan or FOLFIRI (irinotecan, fluorouracil, leucovorin)\nAdminister Erbitux as a single-agent or in combination with irinotecan or FOLFIRI (irinotecan, fluorouracil, leucovorin) on a weekly or biweekly schedule.\nWeekly Dosage\nInitial dose: 400 mg/m2 administered as a 120-minute intravenous infusion\nSubsequent doses: 250 mg/m2 administered as a 60-minute infusion every week\nBiweekly Dosage\nInitial and subsequent doses: 500 mg/m2 administered as a 120-minute intravenous infusion every 2 weeks\nComplete ERBITUX administration 1 hour prior to irinotecan or FOLFIRI. Continue treatment until disease progression or unacceptable toxicity.\nIn combination with encorafenib\nThe recommended initial dose is 400 mg/m2 administered as a 120-minute intravenous infusion in combination with encorafenib.\nThe recommended subsequent dosage is 250 mg/m2 weekly as a 60-minute infusion in combination with encorafenib until disease progression or unacceptable toxicity.\nRefer to the encorafenib prescribing information for recommended encorafenib dosage information.\n\n**2.4 Premedication.** Premedicate with a histamine-1 (H1) receptor antagonist intravenously 30–60 minutes prior to the first dose or subsequent doses as deemed necessary.\n\n**2.5 Dosage Modifications for Adverse Reactions.** Reduce, delay, or discontinue ERBITUX to manage adverse reactions as described in."
+  },
+  {
+   "number": 3,
+   "chunk_id": "clinical_trials/colorectal_phase_1b_study_to_evaluate_atp128_vsv_gp128_and_bi_754_nct04046445::1",
+   "title": "Phase 1b Study to Evaluate ATP128, VSV-GP128 and BI 754091, in Patients With Stage IV Colorectal Cancer (NCT04046445)",
+   "section": "Conditions",
+   "source_tier": "clinical_trials",
+   "text": "The record lists these conditions: Colorectal Cancer; MSS; Stage IV Colon Cancer; Stage IV Rectal Cancer; Metastatic Colorectal Cancer; Liver Metastasis Colon Cancer. Registry keywords: CRC; Colorectal Cancer; MSS; Metastatic Colorectal Cancer; Liver Metastasis Colon Cancer; Stage IV Colon Cancer; Stage IV Rectal Cancer; KISIMA-01; ATP128; BI 754091 (Ezabenlimab); MMRp; VSV-GP128; Therapeutic viral vaccine; Heterologous prime-boost; Maintenance setting."
+  },
+  {
+   "number": 4,
+   "chunk_id": "research_literature/colorectal_report_from_the_27th_annual_western_canadian_gastroi_pmc13408683::7",
+   "title": "Report from the 27th Annual Western Canadian Gastrointestinal Cancer Consensus Conference on Colorectal Cancer, Calgary, Alberta, 26–27 September 2025: Advances in Colon and Rectal Cancer",
+   "section": "Question(s) 2a—What Is the Optimal Testing Strategy for Screening for PI3K Alterations? What Alternative Testing Strategies Can Be Considered?",
+   "source_tier": "research_literature",
+   "text": "**3.1. Summary of Evidence—Question 2a.** Based on the results of the Low-Dose Aspirin for PI3K-Altered Localized Colorectal Cancer (ALASCCA) trial, it was recommended that early-stage colorectal carcinoma (CRC) be tested for actionable mutations in the PIK3CA pathway. The trial findings have important implications for molecular testing strategies and implementation in routine clinical practice. These implications and practical considerations were reviewed and discussed by the WCGCCC group."
+  },
+  {
+   "number": 5,
+   "chunk_id": "clinical_trials/colorectal_safety_and_efficacy_of_vicriviroc_mk_7690_in_combinati_nct03631407::3",
+   "title": "Safety and Efficacy of Vicriviroc (MK-7690) in Combination With Pembrolizumab (MK-3475) in Participants With Advanced/Metastatic Microsatellite Stable (MSS) Colorectal Cancer (CRC) (MK-7690-046) (NCT03631407)",
+   "section": "Interventions",
+   "source_tier": "clinical_trials",
+   "text": "The record lists these interventions:\n\n- Drug: Vicriviroc - Vicriviroc tablets administered orally, QD at dose level 1 or 2.\n- Biological: Pembrolizumab - Pembrolizumab administered by IV infusion at 200 mg every 3 weeks (Q3W), given on cycle day 1.\n\nStudy arms:\n\n- Vicriviroc QD at Dose Level 1 (150 mg) + Pembrolizumab (200 mg) (Experimental): Participants receive vicriviroc 150 mg tablets per os (PO) every day (QD) of each 21-day cycle up to 35 cycles and pembrolizumab 200 mg as a 30-minute intravenous (IV) infusion on Day 1 of each 21 day cycle up to 35 cycles (cycle length: 21 days).\n- Vicriviroc QD at Dose Level 2 (250 mg) + Pembrolizumab (200 mg) (Experimental): Participants receive vicriviroc 250 mg tablets PO QD of each 21-day cycle up to 35 cycles and pembrolizumab 200 mg as a 30-minute IV infusion on Day 1 of each 21 day cycle up to 35 cycles (cycle length: 21 days)."
+  },
+  {
+   "number": 6,
+   "chunk_id": "clinical_reference/label_maribavir_livtencity_maribavir_tablet_coated_c94fc2c5::26",
+   "title": "LIVTENCITY (MARIBAVIR) TABLET, COATED [TAKEDA PHARMACEUTICALS AMERICA, INC.]",
+   "section": "Clinical Pharmacology > Pharmacokinetics",
+   "source_tier": "clinical_reference",
+   "text": "LIVTENCITY pharmacological activity is due to the parent drug. Following oral administration, plasma maribavir exposure (Cmax and AUC) increased approximately dose-proportionally following a single dose of 50 to 1600 mg (0.125 to four times the recommended dose) and multiple doses up to 2400 mg per day (three times the recommended daily dose). Maribavir PK is time-independent. With twice-daily dosing, steady state is reached within 2 days, with mean accumulation ratios of Cmax and AUC ranging from 1.37 to 1.47.\nThe pharmacokinetic properties of maribavir following administration of LIVTENCITY are displayed in Table 5. The multiple-dose pharmacokinetic parameters are provided in Table 6.\n\nSpecific Populations\nThere were no clinically significant differences in the pharmacokinetics of maribavir based on age (18-79 years), gender, race (Caucasian, Black, Asian, or others), ethnicity (Hispanic/Latino or non-Hispanic/Latino), body weight (36 to 141 kg), transplant type, mild to severe renal impairment (measured creatinine clearance ranging from 12 to 70 mL/min), or mild to moderate hepatic impairment (Child-Pugh Class A or B).\n\nPediatric Patients\nThe pharmacokinetics of maribavir in patients less than 18 years of age have not been evaluated.\nUsing modeling and simulation, the recommended dosing regimen is expected to result in comparable steady-state plasma exposures of maribavir in patients 12 years of age and older and weighing at least 35 kg as observed in adults."
+  }
+ ],
+ "context_blocks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_reference/label_maribavir_livtencity_maribavir_tablet_coated_c94fc2c5::25",
+   "title": "LIVTENCITY (MARIBAVIR) TABLET, COATED [TAKEDA PHARMACEUTICALS AMERICA, INC.]",
+   "section": "Clinical Pharmacology > Pharmacodynamics",
+   "source_tier": "clinical_reference",
+   "text": "Exposure-Response\nIn dose-ranging studies that evaluated doses of 400 mg twice daily and twice daily doses of two and three times the recommended dose, no exposure-response relationship was observed for viral load or probability of unquantifiable plasma CMV DNA.\nIn Phase 3 Trial 303 that evaluated a maribavir dose of 400 mg twice daily, increasing maribavir exposure was not associated with increased probability of confirmed plasma CMV DNA < LLOQ (lower limit of quantification) at Week 8.\n\nCardiac Electrophysiology\nAt three times the recommended dose (approximately twice the peak concentration observed following the recommended dose), LIVTENCITY does not prolong the QT interval to any clinically relevant extent."
+  },
+  {
+   "number": 2,
+   "chunk_id": "clinical_reference/label_cetuximab_erbitux_cetuximab_solution_8bc6397e::4",
+   "title": "ERBITUX (CETUXIMAB) SOLUTION [IMCLONE LLC]",
+   "section": "Dosage and Administration",
+   "source_tier": "clinical_reference",
+   "text": "**2.3 Recommended Dosage for Colorectal Cancer (CRC).** As a single-agent or in combination with irinotecan or FOLFIRI (irinotecan, fluorouracil, leucovorin)\nAdminister Erbitux as a single-agent or in combination with irinotecan or FOLFIRI (irinotecan, fluorouracil, leucovorin) on a weekly or biweekly schedule.\nWeekly Dosage\nInitial dose: 400 mg/m2 administered as a 120-minute intravenous infusion\nSubsequent doses: 250 mg/m2 administered as a 60-minute infusion every week\nBiweekly Dosage\nInitial and subsequent doses: 500 mg/m2 administered as a 120-minute intravenous infusion every 2 weeks\nComplete ERBITUX administration 1 hour prior to irinotecan or FOLFIRI. Continue treatment until disease progression or unacceptable toxicity.\nIn combination with encorafenib\nThe recommended initial dose is 400 mg/m2 administered as a 120-minute intravenous infusion in combination with encorafenib.\nThe recommended subsequent dosage is 250 mg/m2 weekly as a 60-minute infusion in combination with encorafenib until disease progression or unacceptable toxicity.\nRefer to the encorafenib prescribing information for recommended encorafenib dosage information.\n\n**2.4 Premedication.** Premedicate with a histamine-1 (H1) receptor antagonist intravenously 30–60 minutes prior to the first dose or subsequent doses as deemed necessary.\n\n**2.5 Dosage Modifications for Adverse Reactions.** Reduce, delay, or discontinue ERBITUX to manage adverse reactions as described in."
+  },
+  {
+   "number": 3,
+   "chunk_id": "clinical_trials/colorectal_phase_1b_study_to_evaluate_atp128_vsv_gp128_and_bi_754_nct04046445::1",
+   "title": "Phase 1b Study to Evaluate ATP128, VSV-GP128 and BI 754091, in Patients With Stage IV Colorectal Cancer (NCT04046445)",
+   "section": "Conditions",
+   "source_tier": "clinical_trials",
+   "text": "The record lists these conditions: Colorectal Cancer; MSS; Stage IV Colon Cancer; Stage IV Rectal Cancer; Metastatic Colorectal Cancer; Liver Metastasis Colon Cancer. Registry keywords: CRC; Colorectal Cancer; MSS; Metastatic Colorectal Cancer; Liver Metastasis Colon Cancer; Stage IV Colon Cancer; Stage IV Rectal Cancer; KISIMA-01; ATP128; BI 754091 (Ezabenlimab); MMRp; VSV-GP128; Therapeutic viral vaccine; Heterologous prime-boost; Maintenance setting."
+  },
+  {
+   "number": 4,
+   "chunk_id": "research_literature/colorectal_report_from_the_27th_annual_western_canadian_gastroi_pmc13408683::7",
+   "title": "Report from the 27th Annual Western Canadian Gastrointestinal Cancer Consensus Conference on Colorectal Cancer, Calgary, Alberta, 26–27 September 2025: Advances in Colon and Rectal Cancer",
+   "section": "Question(s) 2a—What Is the Optimal Testing Strategy for Screening for PI3K Alterations? What Alternative Testing Strategies Can Be Considered?",
+   "source_tier": "research_literature",
+   "text": "**3.1. Summary of Evidence—Question 2a.** Based on the results of the Low-Dose Aspirin for PI3K-Altered Localized Colorectal Cancer (ALASCCA) trial, it was recommended that early-stage colorectal carcinoma (CRC) be tested for actionable mutations in the PIK3CA pathway. The trial findings have important implications for molecular testing strategies and implementation in routine clinical practice. These implications and practical considerations were reviewed and discussed by the WCGCCC group."
+  },
+  {
+   "number": 5,
+   "chunk_id": "clinical_trials/colorectal_safety_and_efficacy_of_vicriviroc_mk_7690_in_combinati_nct03631407::3",
+   "title": "Safety and Efficacy of Vicriviroc (MK-7690) in Combination With Pembrolizumab (MK-3475) in Participants With Advanced/Metastatic Microsatellite Stable (MSS) Colorectal Cancer (CRC) (MK-7690-046) (NCT03631407)",
+   "section": "Interventions",
+   "source_tier": "clinical_trials",
+   "text": "The record lists these interventions:\n\n- Drug: Vicriviroc - Vicriviroc tablets administered orally, QD at dose level 1 or 2.\n- Biological: Pembrolizumab - Pembrolizumab administered by IV infusion at 200 mg every 3 weeks (Q3W), given on cycle day 1.\n\nStudy arms:\n\n- Vicriviroc QD at Dose Level 1 (150 mg) + Pembrolizumab (200 mg) (Experimental): Participants receive vicriviroc 150 mg tablets per os (PO) every day (QD) of each 21-day cycle up to 35 cycles and pembrolizumab 200 mg as a 30-minute intravenous (IV) infusion on Day 1 of each 21 day cycle up to 35 cycles (cycle length: 21 days).\n- Vicriviroc QD at Dose Level 2 (250 mg) + Pembrolizumab (200 mg) (Experimental): Participants receive vicriviroc 250 mg tablets PO QD of each 21-day cycle up to 35 cycles and pembrolizumab 200 mg as a 30-minute IV infusion on Day 1 of each 21 day cycle up to 35 cycles (cycle length: 21 days)."
+  },
+  {
+   "number": 6,
+   "chunk_id": "clinical_reference/label_maribavir_livtencity_maribavir_tablet_coated_c94fc2c5::26",
+   "title": "LIVTENCITY (MARIBAVIR) TABLET, COATED [TAKEDA PHARMACEUTICALS AMERICA, INC.]",
+   "section": "Clinical Pharmacology > Pharmacokinetics",
+   "source_tier": "clinical_reference",
+   "text": "LIVTENCITY pharmacological activity is due to the parent drug. Following oral administration, plasma maribavir exposure (Cmax and AUC) increased approximately dose-proportionally following a single dose of 50 to 1600 mg (0.125 to four times the recommended dose) and multiple doses up to 2400 mg per day (three times the recommended daily dose). Maribavir PK is time-independent. With twice-daily dosing, steady state is reached within 2 days, with mean accumulation ratios of Cmax and AUC ranging from 1.37 to 1.47.\nThe pharmacokinetic properties of maribavir following administration of LIVTENCITY are displayed in Table 5. The multiple-dose pharmacokinetic parameters are provided in Table 6.\n\nSpecific Populations\nThere were no clinically significant differences in the pharmacokinetics of maribavir based on age (18-79 years), gender, race (Caucasian, Black, Asian, or others), ethnicity (Hispanic/Latino or non-Hispanic/Latino), body weight (36 to 141 kg), transplant type, mild to severe renal impairment (measured creatinine clearance ranging from 12 to 70 mL/min), or mild to moderate hepatic impairment (Child-Pugh Class A or B).\n\nPediatric Patients\nThe pharmacokinetics of maribavir in patients less than 18 years of age have not been evaluated.\nUsing modeling and simulation, the recommended dosing regimen is expected to result in comparable steady-state plasma exposures of maribavir in patients 12 years of age and older and weighing at least 35 kg as observed in adults."
+  }
+ ],
+ "retrieval_trace": {
+  "retrieved": [
+   {
+    "rank": 1,
+    "chunk_id": "clinical_reference/label_maribavir_livtencity_maribavir_tablet_coated_c94fc2c5::25",
+    "source_tier": "clinical_reference",
+    "title": "LIVTENCITY (MARIBAVIR) TABLET, COATED [TAKEDA PHARMACEUTICALS AMERICA, INC.]",
+    "section": "Clinical Pharmacology > Pharmacodynamics",
+    "method": "hybrid+rerank",
+    "score": 3.781886100769043,
+    "rerank_score": 3.781886100769043
+   },
+   {
+    "rank": 2,
+    "chunk_id": "clinical_reference/label_maribavir_livtencity_maribavir_tablet_coated_c94fc2c5::26",
+    "source_tier": "clinical_reference",
+    "title": "LIVTENCITY (MARIBAVIR) TABLET, COATED [TAKEDA PHARMACEUTICALS AMERICA, INC.]",
+    "section": "Clinical Pharmacology > Pharmacokinetics",
+    "method": "hybrid+rerank",
+    "score": 3.415822744369507,
+    "rerank_score": 3.415822744369507
+   },
+   {
+    "rank": 3,
+    "chunk_id": "clinical_reference/label_cetuximab_erbitux_cetuximab_solution_8bc6397e::4",
+    "source_tier": "clinical_reference",
+    "title": "ERBITUX (CETUXIMAB) SOLUTION [IMCLONE LLC]",
+    "section": "Dosage and Administration",
+    "method": "hybrid+rerank",
+    "score": 2.302386522293091,
+    "rerank_score": 2.302386522293091
+   },
+   {
+    "rank": 4,
+    "chunk_id": "clinical_trials/colorectal_safety_and_efficacy_of_vicriviroc_mk_7690_in_combinati_nct03631407::3",
+    "source_tier": "clinical_trials",
+    "title": "Safety and Efficacy of Vicriviroc (MK-7690) in Combination With Pembrolizumab (MK-3475) in Participants With Advanced/Metastatic Microsatellite Stable (MSS) Colorectal Cancer (CRC) (MK-7690-046) (NCT03631407)",
+    "section": "Interventions",
+    "method": "hybrid+rerank",
+    "score": 0.8137476444244385,
+    "rerank_score": 0.8137476444244385
+   },
+   {
+    "rank": 5,
+    "chunk_id": "clinical_trials/colorectal_phase_1b_study_to_evaluate_atp128_vsv_gp128_and_bi_754_nct04046445::1",
+    "source_tier": "clinical_trials",
+    "title": "Phase 1b Study to Evaluate ATP128, VSV-GP128 and BI 754091, in Patients With Stage IV Colorectal Cancer (NCT04046445)",
+    "section": "Conditions",
+    "method": "hybrid+rerank",
+    "score": -2.538853168487549,
+    "rerank_score": -2.538853168487549
+   },
+   {
+    "rank": 6,
+    "chunk_id": "research_literature/colorectal_report_from_the_27th_annual_western_canadian_gastroi_pmc13408683::7",
+    "source_tier": "research_literature",
+    "title": "Report from the 27th Annual Western Canadian Gastrointestinal Cancer Consensus Conference on Colorectal Cancer, Calgary, Alberta, 26–27 September 2025: Advances in Colon and Rectal Cancer",
+    "section": "Question(s) 2a—What Is the Optimal Testing Strategy for Screening for PI3K Alterations? What Alternative Testing Strategies Can Be Considered?",
+    "method": "hybrid+rerank",
+    "score": -2.5706000328063965,
+    "rerank_score": -2.5706000328063965
+   },
+   {
+    "rank": 7,
+    "chunk_id": "clinical_trials/gastric_cd8_t_cell_therapy_and_pembrolizumab_in_treating_patie_nct02757391::1",
+    "source_tier": "clinical_trials",
+    "title": "CD8+ T Cell Therapy and Pembrolizumab in Treating Patients With Metastatic Gastrointestinal Tumors (NCT02757391)",
+    "section": "Conditions",
+    "method": "hybrid+rerank",
+    "score": -3.238266944885254,
+    "rerank_score": -3.238266944885254
+   }
+  ],
+  "sections_included": [
+   "clinical_reference",
+   "research_literature",
+   "clinical_trials"
+  ],
+  "tier_scores": {
+   "clinical_reference": 3.781886100769043,
+   "clinical_trials": 0.8137476444244385,
+   "research_literature": -2.5706000328063965
+  },
+  "rejected_tiers": {},
+  "gate_score": null
+ },
+ "latency": {
+  "total_s": 0.76,
+  "stages_ms": {
+   "decomposition_ms": 0.2,
+   "retrieval_ms": 746.0,
+   "generation_ms": 0.4,
+   "correction_ms": 7.4
+  }
+ },
+ "provider": "gemini",
+ "model": "gemini-flash-lite-latest",
+ "index_version": null,
+ "run_at": "2026-12-14T20:42:56",
+ "orchestrator": {
+  "mode": "reflective",
+  "route": null,
+  "rule": null,
+  "grades": [],
+  "rewrites": [],
+  "steps": [],
+  "reflection": [],
+  "llm_calls": 1,
+  "llm_calls_from_cache": 1,
+  "refused_before_model": false
+ },
+ "llm_calls": 1,
+ "llm_calls_from_cache": 1,
+ "latency_s": 6.84
+}

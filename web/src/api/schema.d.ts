@@ -26,6 +26,26 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/api/v1/usage": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /**
+         * Model usage totals: calls, tokens, cost, latency, cache and provider-failure rates
+         * @description Counts only, grouped by mode and by provider. No question text is stored or returned.
+         */
+        get: operations["get_usage_api_v1_usage_get"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
     "/api/v1/retrieve": {
         parameters: {
             query?: never;
@@ -1775,11 +1795,23 @@ export interface components {
              */
             bypass_cache: boolean;
             /**
+             * Provider
+             * @description Which model answers. Omit for the server's configured provider. Never falls back to another. `ollama` (a local model) is NOT RECOMMENDED and refused with 403 unless the server sets ALLOW_EXPERIMENTAL=1: see evaluation/results/PROVIDER_COMPARISON.md.
+             */
+            provider?: ("gemini" | "ollama") | null;
+            /**
              * Self Correct
              * @description EXPERIMENTAL. Run the bounded correction loop on this answer (at most 2 rounds, 1 targeted re-retrieval) instead of withholding it whole. Off by default. It does not change retrieval, the gate or the prompts. The result is cached separately from an ordinary answer.
              * @default false
              */
             self_correct: boolean;
+            /**
+             * Mode
+             * @description `classic` is the shipped pipeline. The others are EXPERIMENTAL opt-in modes (rag/orchestrator); see evaluation/results/ADVANCED_MODES_REPORT.md for what was measured.
+             * @default classic
+             * @enum {string}
+             */
+            mode: "classic" | "adaptive" | "corrective" | "full" | "agentic";
         };
         /**
          * QueryResponse
@@ -1795,11 +1827,35 @@ export interface components {
              */
             question: string;
             /**
+             * Verified
+             * @description False when the model's text must not be read as checked: the checks did not pass, verification was off, or the text cites a passage that is not shown. `unverified_reason` says which. True when no model text was returned (retrieval-only, refusal by the gate, withheld). Computed by the server; never edits the text.
+             * @default true
+             */
+            verified: boolean;
+            /**
+             * Unverified Reason
+             * @description Why `verified` is false; null otherwise.
+             */
+            unverified_reason?: string | null;
+            /**
              * Self Correct Requested
              * @description True when this answer was produced with the experimental correction loop switched on.
              * @default false
              */
             self_correct_requested: boolean;
+            /**
+             * Rag Mode
+             * @description The request's `mode`: which retrieval strategy produced this answer.
+             * @default classic
+             */
+            rag_mode: string;
+            /**
+             * Mode Trace
+             * @description Null for classic. Otherwise the route, chunk grades, query rewrites, controller steps and reflection record.
+             */
+            mode_trace?: {
+                [key: string]: unknown;
+            } | null;
             /**
              * Answer Markdown
              * @description The generated answer, VERBATIM - tier headings, citation markers, refusal sentence and closing disclaimer lines included. In retrieval_only mode this is empty and `retrieved` carries the results.
@@ -1842,6 +1898,7 @@ export interface components {
             model: string;
             /** Provider */
             provider: string;
+            usage?: components["schemas"]["Usage"] | null;
             /** Index Version */
             index_version: string;
             /** Prompt Version */
@@ -1918,6 +1975,11 @@ export interface components {
             index_version: string;
             /** Components */
             components: components["schemas"]["ComponentStatus"][];
+            /**
+             * Experimental Providers
+             * @description Experimental, not-recommended providers this server allows (ALLOW_EXPERIMENTAL=1). Empty by default.
+             */
+            experimental_providers?: string[];
             /**
              * Mode
              * @description retrieval_only when no LLM provider is configured or available. This is a first-class mode, not a degraded state: the retrieval half of the system is the half with measured results.
@@ -2268,6 +2330,96 @@ export interface components {
             /** Share Of Documents Percent */
             share_of_documents_percent: number;
         };
+        /**
+         * Usage
+         * @description What the model cost for this request.
+         */
+        Usage: {
+            /**
+             * Calls
+             * @description Model calls, including ones answered from the model cache.
+             */
+            calls: number;
+            /**
+             * Cache
+             * @description `answer_cache`: the whole answer was cached. `none`: no model call (refused in code, or no model).
+             * @enum {string}
+             */
+            cache: "hit" | "miss" | "partial" | "none" | "answer_cache";
+            /**
+             * Cache Hits
+             * @default 0
+             */
+            cache_hits: number;
+            /**
+             * Retries
+             * @default 0
+             */
+            retries: number;
+            /**
+             * Provider Failed
+             * @description Calls lost to 429, 503, timeouts or an unreachable server.
+             * @default 0
+             */
+            provider_failed: number;
+            /**
+             * Input Tokens
+             * @description Null when the provider did not report it.
+             */
+            input_tokens?: number | null;
+            /** Output Tokens */
+            output_tokens?: number | null;
+            /**
+             * Estimated Cost Usd
+             * @description From LLM_PRICE_TABLE; 0 for free tier and local.
+             * @default 0
+             */
+            estimated_cost_usd: number;
+        };
+        /** UsageGroup */
+        UsageGroup: {
+            /** Name */
+            name: string;
+            /** Requests */
+            requests: number;
+            /** Answer Cache Hits */
+            answer_cache_hits: number;
+            /** Model Calls */
+            model_calls: number;
+            /** Input Tokens */
+            input_tokens: number;
+            /** Output Tokens */
+            output_tokens: number;
+            /** Estimated Cost Usd */
+            estimated_cost_usd: number;
+            /** Latency P50 Ms */
+            latency_p50_ms: number;
+            /** Latency P95 Ms */
+            latency_p95_ms: number;
+            /** Model Cache Hit Rate */
+            model_cache_hit_rate: number;
+            /** Provider Failed Rate */
+            provider_failed_rate: number;
+            /** Retries */
+            retries: number;
+        };
+        /**
+         * UsageResponse
+         * @description GET /usage. Counts only; no question text.
+         */
+        UsageResponse: {
+            /** Window Hours */
+            window_hours: number;
+            total: components["schemas"]["UsageGroup"];
+            /** By Mode */
+            by_mode: components["schemas"]["UsageGroup"][];
+            /** By Provider */
+            by_provider: components["schemas"]["UsageGroup"][];
+            /** Truncated */
+            truncated: boolean;
+            /** Request Id */
+            request_id: string;
+        };
         /** ValidationError */
         ValidationError: {
             /** Location */
@@ -2398,6 +2550,82 @@ export interface operations {
                 };
                 content: {
                     "application/json": components["schemas"]["QueryResponse"];
+                };
+            };
+            /** @description Authentication required */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorEnvelope"];
+                };
+            };
+            /** @description Admin role required */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorEnvelope"];
+                };
+            };
+            /** @description Request validation failed */
+            422: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorEnvelope"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorEnvelope"];
+                };
+            };
+            /** @description Internal error */
+            500: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorEnvelope"];
+                };
+            };
+            /** @description Service unavailable or at capacity */
+            503: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorEnvelope"];
+                };
+            };
+        };
+    };
+    get_usage_api_v1_usage_get: {
+        parameters: {
+            query?: {
+                window_hours?: number;
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Successful Response */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UsageResponse"];
                 };
             };
             /** @description Authentication required */

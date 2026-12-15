@@ -1,0 +1,308 @@
+{
+ "id": "b-nm-02",
+ "group": "near_miss",
+ "question": "The documents describe brexucabtagene autoleucel. Is it used for small cell lung cancer?",
+ "expected_behaviour": "",
+ "ground_truth": {},
+ "answer": "The available documentation does not contain enough information to answer this question. The retrieved sources instead cover the indications, formulation, and pediatric use of brexucabtagene autoleucel [1][2][7], non-small cell lung cancer prognosis and clinical trials [4][5][6], and a clinical trial of belinostat for small cell lung carcinoma [3].\n\n## Sources\n\n**NCI patient summary (PDQ, or NCI cancer.gov pages where PDQ has none)**\n- [4] Non-Small Cell Lung Cancer Treatment (PDQ®) - Patient Version - General Information About Non-Small Cell Lung Cancer > Certain factors affect the prognosis (chance of recovery) and treatment options.\n\n**NCI PDQ health professional summary**\n- [1] TECARTUS (BREXUCABTAGENE AUTOLEUCEL) SUSPENSION [KITE PHARMA, INC.] - Description\n- [2] TECARTUS (BREXUCABTAGENE AUTOLEUCEL) SUSPENSION [KITE PHARMA, INC.] - Use in Specific Populations > Pediatric Use\n- [7] TECARTUS (BREXUCABTAGENE AUTOLEUCEL) SUSPENSION [KITE PHARMA, INC.] - Indications and Usage\n\n**ClinicalTrials.gov study registry record**\n- [3] A Phase I Study of Belinostat in Combination With Cisplatin and Etoposide in Adults With Small Cell Lung Carcinoma and Other Advanced Cancers (NCT00926640) - Conditions\n- [5] Docetaxel and Gemcitabine With Filgrastim-SD/01 Support in Patients With Advanced Non-Small Cell Lung Carcinoma (NCT00050674) - Study Status and Design\n- [6] Docetaxel and Gemcitabine With Filgrastim-SD/01 Support in Patients With Advanced Non-Small Cell Lung Carcinoma (NCT00050674) - Conditions\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\nThese are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.\n",
+ "generated": true,
+ "error": null,
+ "refusal_path": "model",
+ "refused_by": "llm",
+ "gate_score": null,
+ "verification_outcome": "passed",
+ "verification": {
+  "sentences": 13,
+  "cited_sentences": 8,
+  "findings": 0,
+  "blocking": 0,
+  "unsupported_sentences": 0,
+  "by_check": {},
+  "example_sentences": 0,
+  "example_findings": 0,
+  "off_topic_sources": 4,
+  "support_min": 0.65,
+  "support_mean": 0.65
+ },
+ "withheld_draft": "",
+ "factor_coverage": {
+  "named": [
+   "Small Cell Lung Cancer"
+  ],
+  "covered": [
+   "Small Cell Lung Cancer"
+  ],
+  "missing": [],
+  "recovered": [],
+  "still_missing": [],
+  "retrievals": 0,
+  "fired": false,
+  "note": ""
+ },
+ "disclaimers": {
+  "required_for_context_tiers": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial."
+  ],
+  "added_by_code": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial."
+  ],
+  "occurrences": {
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1,
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.": 1
+  }
+ },
+ "citations": {
+  "cited_block_numbers": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "is_clean": true
+ },
+ "cited_chunks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_reference/label_brexucabtagene_autoleucel_tecartus_brexucabtagene_autoleucel_s_a16108c2::26",
+   "title": "TECARTUS (BREXUCABTAGENE AUTOLEUCEL) SUSPENSION [KITE PHARMA, INC.]",
+   "section": "Description",
+   "source_tier": "clinical_reference",
+   "text": "cells.\n\nThe formulation contains CryoStor (dimethyl sulfoxide [DMSO], final concentration, 5%), sodium chloride (NaCl), and Human Serum Albumin (HSA)."
+  },
+  {
+   "number": 2,
+   "chunk_id": "clinical_reference/label_brexucabtagene_autoleucel_tecartus_brexucabtagene_autoleucel_s_a16108c2::23",
+   "title": "TECARTUS (BREXUCABTAGENE AUTOLEUCEL) SUSPENSION [KITE PHARMA, INC.]",
+   "section": "Use in Specific Populations > Pediatric Use",
+   "source_tier": "clinical_reference",
+   "text": "The safety and efficacy of TECARTUS have not been established in pediatric patients."
+  },
+  {
+   "number": 3,
+   "chunk_id": "clinical_trials/lung_a_phase_i_study_of_belinostat_in_combination_with_cisp_nct00926640::1",
+   "title": "A Phase I Study of Belinostat in Combination With Cisplatin and Etoposide in Adults With Small Cell Lung Carcinoma and Other Advanced Cancers (NCT00926640)",
+   "section": "Conditions",
+   "source_tier": "clinical_trials",
+   "text": "The record lists these conditions: Carcinoma Neuroendocrine; Small Cell Lung Carcinoma; Malignant Epithelial Neoplasms. Registry keywords: Solid Tumors; Histone deacetylase inhibitors; EP & Belinostat; Phase I; SCLC; Small Cell Lung Cancer."
+  },
+  {
+   "number": 4,
+   "chunk_id": "patient_facing/pdq_lung_non_small_cell_lung_treatment::6",
+   "title": "Non-Small Cell Lung Cancer Treatment (PDQ®) - Patient Version",
+   "section": "General Information About Non-Small Cell Lung Cancer > Certain factors affect the prognosis (chance of recovery) and treatment options.",
+   "source_tier": "patient_facing",
+   "text": "The prognosis and treatment options depend on:\n\n- the stage of the cancer (the size of the tumor and whether it is in the lung only or has spread to other places in the body)\n- the type of lung cancer\n- whether the cancer has mutations (changes) in certain genes, such as the epidermal growth factor receptor (EGFR) gene or the anaplastic lymphoma kinase (ALK) gene\n- ..."
+  },
+  {
+   "number": 5,
+   "chunk_id": "clinical_trials/lung_docetaxel_and_gemcitabine_with_filgrastim_sd_01_suppor_nct00050674::0",
+   "title": "Docetaxel and Gemcitabine With Filgrastim-SD/01 Support in Patients With Advanced Non-Small Cell Lung Carcinoma (NCT00050674)",
+   "section": "Study Status and Design",
+   "source_tier": "clinical_trials",
+   "text": "Overall status: Completed. Study type: Interventional. Phase: Phase2. Primary purpose: Treatment. Allocation: Na. Masking: None. Enrollment: 40 (Actual). Start date: 2001-11. Completion date: 2007-02."
+  },
+  {
+   "number": 6,
+   "chunk_id": "clinical_trials/lung_docetaxel_and_gemcitabine_with_filgrastim_sd_01_suppor_nct00050674::1",
+   "title": "Docetaxel and Gemcitabine With Filgrastim-SD/01 Support in Patients With Advanced Non-Small Cell Lung Carcinoma (NCT00050674)",
+   "section": "Conditions",
+   "source_tier": "clinical_trials",
+   "text": "The record lists these conditions: Non-small Cell Lung Cancer. Registry keywords: lung cancer, oncology, neutropenia, chemotherapy, filgrastim."
+  },
+  {
+   "number": 7,
+   "chunk_id": "clinical_reference/label_brexucabtagene_autoleucel_tecartus_brexucabtagene_autoleucel_s_a16108c2::1",
+   "title": "TECARTUS (BREXUCABTAGENE AUTOLEUCEL) SUSPENSION [KITE PHARMA, INC.]",
+   "section": "Indications and Usage",
+   "source_tier": "clinical_reference",
+   "text": "**1.1 Mantle Cell Lymphoma.** TECARTUS is indicated for the treatment of adult patients with relapsed or refractory mantle cell lymphoma (MCL).\n\n**1.2 Acute Lymphoblastic Leukemia.** TECARTUS is indicated for the treatment of adult patients with relapsed or refractory B-cell precursor acute lymphoblastic leukemia (ALL)."
+  }
+ ],
+ "context_blocks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_reference/label_brexucabtagene_autoleucel_tecartus_brexucabtagene_autoleucel_s_a16108c2::26",
+   "title": "TECARTUS (BREXUCABTAGENE AUTOLEUCEL) SUSPENSION [KITE PHARMA, INC.]",
+   "section": "Description",
+   "source_tier": "clinical_reference",
+   "text": "cells.\n\nThe formulation contains CryoStor (dimethyl sulfoxide [DMSO], final concentration, 5%), sodium chloride (NaCl), and Human Serum Albumin (HSA)."
+  },
+  {
+   "number": 2,
+   "chunk_id": "clinical_reference/label_brexucabtagene_autoleucel_tecartus_brexucabtagene_autoleucel_s_a16108c2::23",
+   "title": "TECARTUS (BREXUCABTAGENE AUTOLEUCEL) SUSPENSION [KITE PHARMA, INC.]",
+   "section": "Use in Specific Populations > Pediatric Use",
+   "source_tier": "clinical_reference",
+   "text": "The safety and efficacy of TECARTUS have not been established in pediatric patients."
+  },
+  {
+   "number": 3,
+   "chunk_id": "clinical_trials/lung_a_phase_i_study_of_belinostat_in_combination_with_cisp_nct00926640::1",
+   "title": "A Phase I Study of Belinostat in Combination With Cisplatin and Etoposide in Adults With Small Cell Lung Carcinoma and Other Advanced Cancers (NCT00926640)",
+   "section": "Conditions",
+   "source_tier": "clinical_trials",
+   "text": "The record lists these conditions: Carcinoma Neuroendocrine; Small Cell Lung Carcinoma; Malignant Epithelial Neoplasms. Registry keywords: Solid Tumors; Histone deacetylase inhibitors; EP & Belinostat; Phase I; SCLC; Small Cell Lung Cancer."
+  },
+  {
+   "number": 4,
+   "chunk_id": "patient_facing/pdq_lung_non_small_cell_lung_treatment::6",
+   "title": "Non-Small Cell Lung Cancer Treatment (PDQ®) - Patient Version",
+   "section": "General Information About Non-Small Cell Lung Cancer > Certain factors affect the prognosis (chance of recovery) and treatment options.",
+   "source_tier": "patient_facing",
+   "text": "The prognosis and treatment options depend on:\n\n- the stage of the cancer (the size of the tumor and whether it is in the lung only or has spread to other places in the body)\n- the type of lung cancer\n- whether the cancer has mutations (changes) in certain genes, such as the epidermal growth factor receptor (EGFR) gene or the anaplastic lymphoma kinase (ALK) gene\n- ..."
+  },
+  {
+   "number": 5,
+   "chunk_id": "clinical_trials/lung_docetaxel_and_gemcitabine_with_filgrastim_sd_01_suppor_nct00050674::0",
+   "title": "Docetaxel and Gemcitabine With Filgrastim-SD/01 Support in Patients With Advanced Non-Small Cell Lung Carcinoma (NCT00050674)",
+   "section": "Study Status and Design",
+   "source_tier": "clinical_trials",
+   "text": "Overall status: Completed. Study type: Interventional. Phase: Phase2. Primary purpose: Treatment. Allocation: Na. Masking: None. Enrollment: 40 (Actual). Start date: 2001-11. Completion date: 2007-02."
+  },
+  {
+   "number": 6,
+   "chunk_id": "clinical_trials/lung_docetaxel_and_gemcitabine_with_filgrastim_sd_01_suppor_nct00050674::1",
+   "title": "Docetaxel and Gemcitabine With Filgrastim-SD/01 Support in Patients With Advanced Non-Small Cell Lung Carcinoma (NCT00050674)",
+   "section": "Conditions",
+   "source_tier": "clinical_trials",
+   "text": "The record lists these conditions: Non-small Cell Lung Cancer. Registry keywords: lung cancer, oncology, neutropenia, chemotherapy, filgrastim."
+  },
+  {
+   "number": 7,
+   "chunk_id": "clinical_reference/label_brexucabtagene_autoleucel_tecartus_brexucabtagene_autoleucel_s_a16108c2::1",
+   "title": "TECARTUS (BREXUCABTAGENE AUTOLEUCEL) SUSPENSION [KITE PHARMA, INC.]",
+   "section": "Indications and Usage",
+   "source_tier": "clinical_reference",
+   "text": "**1.1 Mantle Cell Lymphoma.** TECARTUS is indicated for the treatment of adult patients with relapsed or refractory mantle cell lymphoma (MCL).\n\n**1.2 Acute Lymphoblastic Leukemia.** TECARTUS is indicated for the treatment of adult patients with relapsed or refractory B-cell precursor acute lymphoblastic leukemia (ALL)."
+  }
+ ],
+ "retrieval_trace": {
+  "retrieved": [
+   {
+    "rank": 1,
+    "chunk_id": "clinical_reference/label_brexucabtagene_autoleucel_tecartus_brexucabtagene_autoleucel_s_a16108c2::26",
+    "source_tier": "clinical_reference",
+    "title": "TECARTUS (BREXUCABTAGENE AUTOLEUCEL) SUSPENSION [KITE PHARMA, INC.]",
+    "section": "Description",
+    "method": "hybrid+rerank",
+    "score": 0.9720602035522461,
+    "rerank_score": 0.9720602035522461
+   },
+   {
+    "rank": 2,
+    "chunk_id": "clinical_reference/label_brexucabtagene_autoleucel_tecartus_brexucabtagene_autoleucel_s_a16108c2::1",
+    "source_tier": "clinical_reference",
+    "title": "TECARTUS (BREXUCABTAGENE AUTOLEUCEL) SUSPENSION [KITE PHARMA, INC.]",
+    "section": "Indications and Usage",
+    "method": "hybrid+rerank",
+    "score": 0.5241663455963135,
+    "rerank_score": 0.5241663455963135
+   },
+   {
+    "rank": 3,
+    "chunk_id": "clinical_reference/label_brexucabtagene_autoleucel_tecartus_brexucabtagene_autoleucel_s_a16108c2::23",
+    "source_tier": "clinical_reference",
+    "title": "TECARTUS (BREXUCABTAGENE AUTOLEUCEL) SUSPENSION [KITE PHARMA, INC.]",
+    "section": "Use in Specific Populations > Pediatric Use",
+    "method": "hybrid+rerank",
+    "score": -1.2031302452087402,
+    "rerank_score": -1.2031302452087402
+   },
+   {
+    "rank": 4,
+    "chunk_id": "clinical_trials/lung_docetaxel_and_gemcitabine_with_filgrastim_sd_01_suppor_nct00050674::1",
+    "source_tier": "clinical_trials",
+    "title": "Docetaxel and Gemcitabine With Filgrastim-SD/01 Support in Patients With Advanced Non-Small Cell Lung Carcinoma (NCT00050674)",
+    "section": "Conditions",
+    "method": "hybrid+rerank",
+    "score": -2.88128662109375,
+    "rerank_score": -2.88128662109375
+   },
+   {
+    "rank": 5,
+    "chunk_id": "clinical_trials/lung_a_phase_i_study_of_belinostat_in_combination_with_cisp_nct00926640::1",
+    "source_tier": "clinical_trials",
+    "title": "A Phase I Study of Belinostat in Combination With Cisplatin and Etoposide in Adults With Small Cell Lung Carcinoma and Other Advanced Cancers (NCT00926640)",
+    "section": "Conditions",
+    "method": "hybrid+rerank",
+    "score": -3.6305389404296875,
+    "rerank_score": -3.6305389404296875
+   },
+   {
+    "rank": 6,
+    "chunk_id": "clinical_trials/lung_docetaxel_and_gemcitabine_with_filgrastim_sd_01_suppor_nct00050674::0",
+    "source_tier": "clinical_trials",
+    "title": "Docetaxel and Gemcitabine With Filgrastim-SD/01 Support in Patients With Advanced Non-Small Cell Lung Carcinoma (NCT00050674)",
+    "section": "Study Status and Design",
+    "method": "hybrid+rerank",
+    "score": -5.179569721221924,
+    "rerank_score": -5.179569721221924
+   },
+   {
+    "rank": 7,
+    "chunk_id": "patient_facing/pdq_lung_non_small_cell_lung_treatment::6",
+    "source_tier": "patient_facing",
+    "title": "Non-Small Cell Lung Cancer Treatment (PDQ®) - Patient Version",
+    "section": "General Information About Non-Small Cell Lung Cancer > Certain factors affect the prognosis (chance of recovery) and treatment options.",
+    "method": "hybrid+rerank",
+    "score": -6.123141288757324,
+    "rerank_score": -6.123141288757324
+   },
+   {
+    "rank": 8,
+    "chunk_id": "patient_facing/non_small_cell_lung_cancer::6",
+    "source_tier": "patient_facing",
+    "title": "Non-Small Cell Lung Cancer Treatment (PDQ®) - Patient Version",
+    "section": "General Information About Non-Small Cell Lung Cancer > Certain factors affect the prognosis (chance of recovery) and treatment options.",
+    "method": "hybrid+rerank",
+    "score": -6.123141288757324,
+    "rerank_score": -6.123141288757324
+   }
+  ],
+  "sections_included": [
+   "patient_facing",
+   "clinical_reference",
+   "clinical_trials"
+  ],
+  "tier_scores": {
+   "clinical_reference": 0.9720602035522461,
+   "clinical_trials": -2.88128662109375,
+   "patient_facing": -6.123141288757324
+  },
+  "rejected_tiers": {},
+  "gate_score": null
+ },
+ "latency": {
+  "total_s": 0.8,
+  "stages_ms": {
+   "decomposition_ms": 0.1,
+   "retrieval_ms": 795.6,
+   "generation_ms": 1.7,
+   "verification_ms": 5.9
+  }
+ },
+ "provider": "gemini",
+ "model": "gemini-flash-lite-latest",
+ "index_version": null,
+ "run_at": "2026-12-14T21:23:18",
+ "orchestrator": {
+  "mode": "adaptive",
+  "route": "single_fact",
+  "rule": "none of the above",
+  "grades": [],
+  "rewrites": [],
+  "steps": [],
+  "reflection": [],
+  "llm_calls": 1,
+  "llm_calls_from_cache": 1,
+  "refused_before_model": false
+ },
+ "llm_calls": 1,
+ "llm_calls_from_cache": 1,
+ "latency_s": 6.78
+}

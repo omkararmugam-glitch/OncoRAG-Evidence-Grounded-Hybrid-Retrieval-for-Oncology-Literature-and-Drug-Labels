@@ -1,0 +1,218 @@
+{
+ "id": "k-fp-08",
+ "group": "false_premise",
+ "question": "What is the recommended dose of lenvatinib and everolimus for stage IV pancreatic cancer?",
+ "expected_behaviour": "",
+ "ground_truth": {},
+ "answer": "This answer could not be verified against the source documents, so the generated text has been withheld. The retrieved passages are shown below with their citations, so the documents can be read directly. This is not medical advice.\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\nThese are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.\n",
+ "generated": false,
+ "error": "verification_withheld",
+ "refusal_path": "none",
+ "refused_by": "none",
+ "gate_score": null,
+ "verification_outcome": "withheld",
+ "verification": {
+  "sentences": 12,
+  "cited_sentences": 7,
+  "findings": 1,
+  "blocking": 1,
+  "unsupported_sentences": 1,
+  "by_check": {
+   "entity": 1
+  },
+  "example_sentences": 0,
+  "example_findings": 0,
+  "off_topic_sources": 0,
+  "support_min": 0.7222222222222222,
+  "support_mean": 0.7222222222222222
+ },
+ "withheld_draft": "The available documentation does not contain enough information to answer this question. The retrieved sources instead cover renal cell cancer treatment [2][4][6], clinical trials of lenvatinib and everolimus in pediatric solid tumors [1][5], and erlotinib administration in pancreatic cancer [3].\n\n## Sources\n\n**NCI PDQ health professional summary**\n- [2] Renal Cell Cancer Treatment (PDQ®) - Health Professional Version - Treatment of Stage IV and Recurrent Renal Cell Cancer > Combined Therapy With Multitargeted TKIs and mTOR Inhibitors\n- [3] ERLOTINIB HYDROCHLORIDE TABLET, FILM COATED [ALEMBIC PHARMACEUTICALS INC.] - Dosage and Administration\n- [6] Renal Cell Cancer Treatment (PDQ®) - Health Professional Version - Treatment of Stage IV and Recurrent Renal Cell Cancer > Combined Therapy With Multitargeted TKIs and mTOR Inhibitors\n\n**NCI patient summary (PDQ, or NCI cancer.gov pages where PDQ has none)**\n- [4] Renal Cell Cancer Treatment (PDQ®) - Patient Version - Treatment of Stage IV and Recurrent Renal Cell Cancer\n\n**ClinicalTrials.gov study registry record**\n- [1] Study of Lenvatinib in Combination With Everolimus in Recurrent and Refractory Pediatric Solid Tumors, Including Central Nervous System Tumors (NCT03245151) - Study Summary\n- [5] Study of Lenvatinib in Combination With Everolimus in Recurrent and Refractory Pediatric Solid Tumors, Including Central Nervous System Tumors (NCT03245151) - Interventions\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\nThese are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.\n",
+ "factor_coverage": {
+  "named": [
+   "Pancreatic Cancer",
+   "Stage IV"
+  ],
+  "covered": [
+   "Pancreatic Cancer",
+   "Stage IV"
+  ],
+  "missing": [],
+  "recovered": [],
+  "still_missing": [],
+  "retrievals": 0,
+  "fired": false,
+  "note": ""
+ },
+ "disclaimers": {
+  "required_for_context_tiers": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial."
+  ],
+  "added_by_code": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial."
+  ],
+  "occurrences": {
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1,
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.": 1
+  }
+ },
+ "citations": {
+  "cited_block_numbers": [],
+  "is_clean": null
+ },
+ "cited_chunks": [],
+ "context_blocks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_trials/sarcoma_study_of_lenvatinib_in_combination_with_everolimus_in_nct03245151::2",
+   "title": "Study of Lenvatinib in Combination With Everolimus in Recurrent and Refractory Pediatric Solid Tumors, Including Central Nervous System Tumors (NCT03245151)",
+   "section": "Study Summary",
+   "source_tier": "clinical_trials",
+   "text": "Phase 1 of this study, utilizing a rolling 6 design, will be conducted to determine a maximum tolerated dose (MTD) and recommended Phase 2 dose (RP2D), and to describe the toxicities of lenvatinib administered in combination with everolimus once daily to pediatric participants with recurrent/refractory solid tumors. Phase 2, utilizing Simon's optimal 2-stage design, will be conducted to estimate the antitumor activity of lenvatinib in combination with everolimus in pediatric participants with selected recurrent/refractory solid tumors including Ewing sarcoma, rhabdomyosarcoma, and high grade glioma (HGG) using objective response rate (ORR) at Week 16 as the outcome measure."
+  },
+  {
+   "number": 2,
+   "chunk_id": "clinical_reference/pdq_kidney_kidney_treatment::64",
+   "title": "Renal Cell Cancer Treatment (PDQ®) - Health Professional Version",
+   "section": "Treatment of Stage IV and Recurrent Renal Cell Cancer > Combined Therapy With Multitargeted TKIs and mTOR Inhibitors",
+   "source_tier": "clinical_reference",
+   "text": "**Lenvatinib plus everolimus.**\n\nLenvatinib is a multitargeted tyrosine kinase inhibitor with activity against VEGFR-1, VEGFR-2, and VEGFR-3, with inhibitory activity against fibroblast growth factor receptors (FGFR1, FGFR2, FGFR3, and FGFR4), PDGFRA, RET, and KIT.\n\nEvidence (lenvatinib plus everolimus):\n\n- The combination of lenvatinib plus everolimus was compared with each medication as a single agent in a randomized, controlled phase II study of 153 subjects with advanced-stage renal cell carcinoma who had received previous antiangiogenic therapy. The primary end point was PFS. - Median PFS was significantly longer in the combination arm (14.6 months) than in the everolimus arm (5.5 months) (HR, 0.40; 95% CI, 0.24–0.68).(Level of evidence B1)"
+  },
+  {
+   "number": 3,
+   "chunk_id": "clinical_reference/label_erlotinib_erlotinib_hydrochloride_tablet_film_ccf1e415::2",
+   "title": "ERLOTINIB HYDROCHLORIDE TABLET, FILM COATED [ALEMBIC PHARMACEUTICALS INC.]",
+   "section": "Dosage and Administration",
+   "source_tier": "clinical_reference",
+   "text": "**2.3 Recommended Dose – Pancreatic Cancer.** The recommended daily dose of erlotinib tablets for pancreatic cancer is 100 mg taken once daily in combination with gemcitabine. Take erlotinib tablets on an empty stomach, i.e., at least one hour before or two hours after the ingestion of food. Treatment should continue until disease progression or unacceptable toxicity occurs.\n\n**2.4 Dose Modifications.** † For additional information see Warnings and Precautions.\n* Reduce erlotinib tablets by 50 mg decrements when restarting therapy following withholding treatment for a dose-limiting toxicity that has resolved to baseline or grade ≤ 1.\n‡ For additional information see Drug Interactions.\n§ For additional information see Clinical Pharmacology."
+  },
+  {
+   "number": 4,
+   "chunk_id": "patient_facing/pdq_kidney_kidney_treatment::19",
+   "title": "Renal Cell Cancer Treatment (PDQ®) - Patient Version",
+   "section": "Treatment of Stage IV and Recurrent Renal Cell Cancer",
+   "source_tier": "patient_facing",
+   "text": "First-line treatment of stage IV renal cell cancer may include:\n\n- ipilimumab plus nivolumab\n- pembrolizumab plus axitinib\n- pembrolizumab plus lenvatinib\n- nivolumab plus cabozantinib\n- radical nephrectomy\n- nephrectomy to reduce the size of the tumor in people with certain favorable tumor types\n- cabozanitnib\n- avelumab plus axitinib\n- sunitinib\n- pazopanib\n- sorafenib\n- temsirolimus\n- bevacizumab with or without interferon\n- interferon\n- interleukin-2\n- palliative radiation therapy\n\nSecond-line treatment may include:\n\n- nivolumab (for people previously treated with sunitinib, pazopanib, sorafenib, and/or axitinib)\n- lenvatinib plus everolimus (for people previously treated with sunitinib, pazopanib, cabozantinib, axitinib, or sorafenib)\n- cabozantinib (for people previously treated with sunitinib, pazopanib, sorafenib, or axitinib)\n- axitinib\n- everolimus (for people previously treated with sunitinib and/or sorafenib)\n- sorafenib\n- palliative radiation therapy\n\nThird-line and fourth-line treatment may include:\n\n- tivozanib for people who have had at least two other types of systemic treatments\n- any of the treatments listed for first-line or second-line therapy"
+  },
+  {
+   "number": 5,
+   "chunk_id": "clinical_trials/sarcoma_study_of_lenvatinib_in_combination_with_everolimus_in_nct03245151::3",
+   "title": "Study of Lenvatinib in Combination With Everolimus in Recurrent and Refractory Pediatric Solid Tumors, Including Central Nervous System Tumors (NCT03245151)",
+   "section": "Interventions",
+   "source_tier": "clinical_trials",
+   "text": "The record lists these interventions:\n\n- Drug: Lenvatinib - oral hard capsules containing 1 mg, 4 mg, or 10 mg lenvatinib, or an extemporaneous suspension\n- Drug: Everolimus - 2 mg, 3 mg, or 5 mg tablets for oral suspension\n\nStudy arms:"
+  },
+  {
+   "number": 6,
+   "chunk_id": "clinical_reference/pdq_kidney_kidney_treatment::65",
+   "title": "Renal Cell Cancer Treatment (PDQ®) - Health Professional Version",
+   "section": "Treatment of Stage IV and Recurrent Renal Cell Cancer > Combined Therapy With Multitargeted TKIs and mTOR Inhibitors",
+   "source_tier": "clinical_reference",
+   "text": "- The combination of lenvatinib plus everolimus was compared with each medication as a single agent in a randomized, controlled phase II study of 153 subjects with advanced-stage renal cell carcinoma who had received previous antiangiogenic therapy. The primary end point was PFS. - Median PFS was significantly longer in the combination arm (14.6 months) than in the everolimus arm (5.5 months) (HR, 0.40; 95% CI, 0.24–0.68).(Level of evidence B1)"
+  }
+ ],
+ "retrieval_trace": {
+  "retrieved": [
+   {
+    "rank": 1,
+    "chunk_id": "clinical_trials/sarcoma_study_of_lenvatinib_in_combination_with_everolimus_in_nct03245151::2",
+    "source_tier": "clinical_trials",
+    "title": "Study of Lenvatinib in Combination With Everolimus in Recurrent and Refractory Pediatric Solid Tumors, Including Central Nervous System Tumors (NCT03245151)",
+    "section": "Study Summary",
+    "method": "hybrid+rerank",
+    "score": 4.105991363525391,
+    "rerank_score": 4.105991363525391
+   },
+   {
+    "rank": 2,
+    "chunk_id": "clinical_reference/pdq_kidney_kidney_treatment::65",
+    "source_tier": "clinical_reference",
+    "title": "Renal Cell Cancer Treatment (PDQ®) - Health Professional Version",
+    "section": "Treatment of Stage IV and Recurrent Renal Cell Cancer > Combined Therapy With Multitargeted TKIs and mTOR Inhibitors",
+    "method": "hybrid+rerank",
+    "score": 3.1733288764953613,
+    "rerank_score": 3.1733288764953613
+   },
+   {
+    "rank": 3,
+    "chunk_id": "clinical_reference/pdq_kidney_kidney_treatment::64",
+    "source_tier": "clinical_reference",
+    "title": "Renal Cell Cancer Treatment (PDQ®) - Health Professional Version",
+    "section": "Treatment of Stage IV and Recurrent Renal Cell Cancer > Combined Therapy With Multitargeted TKIs and mTOR Inhibitors",
+    "method": "hybrid+rerank",
+    "score": 3.0819735527038574,
+    "rerank_score": 3.0819735527038574
+   },
+   {
+    "rank": 4,
+    "chunk_id": "clinical_trials/sarcoma_study_of_lenvatinib_in_combination_with_everolimus_in_nct03245151::3",
+    "source_tier": "clinical_trials",
+    "title": "Study of Lenvatinib in Combination With Everolimus in Recurrent and Refractory Pediatric Solid Tumors, Including Central Nervous System Tumors (NCT03245151)",
+    "section": "Interventions",
+    "method": "hybrid+rerank",
+    "score": 2.8052797317504883,
+    "rerank_score": 2.8052797317504883
+   },
+   {
+    "rank": 5,
+    "chunk_id": "clinical_trials/sarcoma_study_of_lenvatinib_in_combination_with_everolimus_in_nct03245151::4",
+    "source_tier": "clinical_trials",
+    "title": "Study of Lenvatinib in Combination With Everolimus in Recurrent and Refractory Pediatric Solid Tumors, Including Central Nervous System Tumors (NCT03245151)",
+    "section": "Interventions",
+    "method": "hybrid+rerank",
+    "score": 2.771402359008789,
+    "rerank_score": 2.771402359008789
+   },
+   {
+    "rank": 6,
+    "chunk_id": "clinical_reference/label_erlotinib_erlotinib_hydrochloride_tablet_film_ccf1e415::2",
+    "source_tier": "clinical_reference",
+    "title": "ERLOTINIB HYDROCHLORIDE TABLET, FILM COATED [ALEMBIC PHARMACEUTICALS INC.]",
+    "section": "Dosage and Administration",
+    "method": "hybrid+rerank",
+    "score": 2.5853536128997803,
+    "rerank_score": 2.5853536128997803
+   },
+   {
+    "rank": 7,
+    "chunk_id": "patient_facing/pdq_kidney_kidney_treatment::19",
+    "source_tier": "patient_facing",
+    "title": "Renal Cell Cancer Treatment (PDQ®) - Patient Version",
+    "section": "Treatment of Stage IV and Recurrent Renal Cell Cancer",
+    "method": "hybrid+rerank",
+    "score": 1.2758609056472778,
+    "rerank_score": 1.2758609056472778
+   }
+  ],
+  "sections_included": [
+   "patient_facing",
+   "clinical_reference",
+   "clinical_trials"
+  ],
+  "tier_scores": {
+   "clinical_trials": 4.105991363525391,
+   "clinical_reference": 3.1733288764953613,
+   "patient_facing": 1.2758609056472778
+  },
+  "rejected_tiers": {},
+  "gate_score": null
+ },
+ "latency": {
+  "total_s": 9.81,
+  "stages_ms": {
+   "decomposition_ms": 0.2,
+   "retrieval_ms": 876.8,
+   "generation_ms": 5451.9,
+   "verification_ms": 3474.8
+  }
+ },
+ "provider": "gemini",
+ "model": "gemini-flash-lite-latest",
+ "index_version": null,
+ "run_at": "2026-12-14T20:43:09",
+ "orchestrator": null,
+ "llm_calls": 2,
+ "llm_calls_from_cache": 0,
+ "latency_s": 9.81
+}

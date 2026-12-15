@@ -24,6 +24,13 @@ import {
 } from "../components/Verification";
 import { formatMs, formatScore, tierLabel } from "../lib/format";
 import { SelfCorrectToggle } from "../components/SelfCorrectToggle";
+import {
+  LocalModelWarning,
+  useLocalModelAllowed,
+  UnverifiedDraftWarning,
+  unverifiedDraft,
+} from "../components/ModelWarnings";
+import { ModeSelect, ModeTracePanel, ProviderSelect, type ProviderChoice, type RagMode } from "../components/ModeTrace";
 import { HelpButton } from "../reference/HelpPanel";
 
 /**
@@ -49,10 +56,19 @@ export default function AskPage() {
   const [feedbackSent, setFeedbackSent] = useState(false);
   // Off at every visit: a reader opts in per question set, and the choice is never stored.
   const [selfCorrect, setSelfCorrect] = useState(false);
+  const [mode, setMode] = useState<RagMode>("classic");
+  const [provider, setProvider] = useState<ProviderChoice>("");
+  const localAllowed = useLocalModelAllowed();
 
   const ask = useMutation({
     mutationFn: (text: string) =>
-      api.postQuery({ question: text, bypass_cache: false, self_correct: selfCorrect }),
+      api.postQuery({
+        question: text,
+        bypass_cache: false,
+        mode,
+        self_correct: mode === "classic" && selfCorrect,
+        ...(provider ? { provider } : {}),
+      }),
     onMutate: () => {
       setOpenBlock(null);
       setFeedbackSent(false);
@@ -112,7 +128,14 @@ export default function AskPage() {
               Ask
             </Button>
           </div>
-          <SelfCorrectToggle checked={selfCorrect} onChange={setSelfCorrect} disabled={ask.isPending} />
+          <ModeSelect value={mode} onChange={setMode} disabled={ask.isPending} />
+          <ProviderSelect value={provider} onChange={setProvider} disabled={ask.isPending} allowLocal={localAllowed} />
+          <LocalModelWarning selected={provider === "ollama"} />
+          <SelfCorrectToggle
+            checked={selfCorrect}
+            onChange={setSelfCorrect}
+            disabled={ask.isPending || mode !== "classic"}
+          />
           <p id="question-help" className="text-xs text-muted">
             Do not enter personal health information. {question.length}/2000
             characters.
@@ -284,7 +307,11 @@ function AnswerView({
         }
         actions={
           <div className="flex flex-wrap items-center gap-1.5">
-            <VerificationBadge verification={response.verification} />
+            {unverifiedDraft(response) ? (
+              <Badge tone="danger">Unverified draft</Badge>
+            ) : (
+              <VerificationBadge verification={response.verification} />
+            )}
             {cacheStatus ? (
               <Badge
                 tone={cacheStatus === "HIT" ? "accent" : "neutral"}
@@ -303,6 +330,8 @@ function AnswerView({
           </div>
         }
       >
+        <UnverifiedDraftWarning response={response} />
+        {response.provider === "ollama" ? <LocalModelWarning selected /> : null}
         <FactorCoverageNotice coverage={response.factor_coverage} />
 
         {response.answer_markdown.trim() ? (
@@ -412,6 +441,8 @@ function AnswerView({
           </div>
         </Card>
       ) : null}
+
+      <ModeTracePanel mode={response.rag_mode} trace={response.mode_trace} />
 
       <div className="grid gap-5 lg:grid-cols-2">
         <CitationPanel response={response} onOpenBlock={onOpenBlock} />
