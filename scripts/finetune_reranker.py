@@ -13,6 +13,7 @@ import copy
 import dataclasses
 import hashlib
 import json
+import os
 import random
 import re
 import sys
@@ -123,6 +124,7 @@ def data() -> int:
 
     retriever = load_retriever(CONFIG) or HybridRetriever.load(CONFIG)
     items = evaluation_items()
+    os.environ["ALLOW_EXPERIMENTAL"] = "1"      # this script exists to use the local model
     provider = provider_by_name("ollama", CONFIG)
     if provider.name != "ollama":
         raise SystemExit(provider.reason)

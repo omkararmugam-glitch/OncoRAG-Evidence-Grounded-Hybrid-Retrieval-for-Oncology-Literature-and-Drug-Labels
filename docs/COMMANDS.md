@@ -30,11 +30,11 @@ python scripts/build_advanced_report.py   # scores every arm with score_v13.py a
 In the dashboard the Ask page has a **Mode** selector (default Classic) and shows a **Trace** panel for any other mode. The API field is `mode`.
 
 ## Choose the model (Gemini or a local one)
-Default is Gemini (`GEMINI_API_KEY`, `LLM_PROVIDER=gemini` in `.env`). A local model needs no key, but it is **not recommended**: it passed far fewer questions and showed one reversed claim ([`PROVIDER_COMPARISON.md`](../evaluation/results/PROVIDER_COMPARISON.md)).
+Default is Gemini (`GEMINI_API_KEY`, `LLM_PROVIDER=gemini` in `.env`). A local model needs no key, but it is **not recommended** and needs `--allow-experimental` (CLI) or `ALLOW_EXPERIMENTAL=1` (server, then the dashboard offers it): it passed far fewer questions and showed one reversed claim ([`PROVIDER_COMPARISON.md`](../evaluation/results/PROVIDER_COMPARISON.md)).
 ```powershell
 winget install Ollama.Ollama            # Windows; other systems: https://ollama.com/download
 ollama pull qwen2.5:3b                  # about 2 GB
-python scripts/query.py --provider ollama "What is CAR T-cell therapy?"
+python scripts/query.py --allow-experimental --provider ollama "What is CAR T-cell therapy?"   # not recommended
 ```
 To make it the default set `LLM_PROVIDER=ollama`. Settings: `OLLAMA_MODEL` (default `qwen2.5:3b`), `OLLAMA_BASE_URL`, `OLLAMA_NUM_CTX` (12288; a smaller value silently drops prompt text, so truncation is reported as a failure), `OLLAMA_TIMEOUT` seconds. The API field is `provider` (`gemini` or `ollama` only). An unavailable provider is never replaced by another one. On CPU, expect minutes per answer.
 

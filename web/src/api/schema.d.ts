@@ -1796,7 +1796,7 @@ export interface components {
             bypass_cache: boolean;
             /**
              * Provider
-             * @description Which model answers. Omit for the server's configured provider. Never falls back to another. `ollama` (a local model) is NOT RECOMMENDED: see evaluation/results/PROVIDER_COMPARISON.md.
+             * @description Which model answers. Omit for the server's configured provider. Never falls back to another. `ollama` (a local model) is NOT RECOMMENDED and refused with 403 unless the server sets ALLOW_EXPERIMENTAL=1: see evaluation/results/PROVIDER_COMPARISON.md.
              */
             provider?: ("gemini" | "ollama") | null;
             /**
@@ -1826,6 +1826,17 @@ export interface components {
              * @description The question as normalized by the API.
              */
             question: string;
+            /**
+             * Verified
+             * @description False when the model's text must not be read as checked: the checks did not pass, verification was off, or the text cites a passage that is not shown. `unverified_reason` says which. True when no model text was returned (retrieval-only, refusal by the gate, withheld). Computed by the server; never edits the text.
+             * @default true
+             */
+            verified: boolean;
+            /**
+             * Unverified Reason
+             * @description Why `verified` is false; null otherwise.
+             */
+            unverified_reason?: string | null;
             /**
              * Self Correct Requested
              * @description True when this answer was produced with the experimental correction loop switched on.
@@ -1964,6 +1975,11 @@ export interface components {
             index_version: string;
             /** Components */
             components: components["schemas"]["ComponentStatus"][];
+            /**
+             * Experimental Providers
+             * @description Experimental, not-recommended providers this server allows (ALLOW_EXPERIMENTAL=1). Empty by default.
+             */
+            experimental_providers?: string[];
             /**
              * Mode
              * @description retrieval_only when no LLM provider is configured or available. This is a first-class mode, not a degraded state: the retrieval half of the system is the half with measured results.
@@ -2538,6 +2554,15 @@ export interface operations {
             };
             /** @description Authentication required */
             401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorEnvelope"];
+                };
+            };
+            /** @description Admin role required */
+            403: {
                 headers: {
                     [name: string]: unknown;
                 };

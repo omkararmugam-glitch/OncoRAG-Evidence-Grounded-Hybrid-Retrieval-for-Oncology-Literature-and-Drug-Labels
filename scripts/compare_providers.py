@@ -72,6 +72,7 @@ def run(provider_name: str, max_calls: int, dry_run: bool, max_failures: int = 1
     from src.llm_provider import provider_by_name
     from src.pipeline import RAGPipeline
 
+    os.environ["ALLOW_EXPERIMENTAL"] = "1"      # the comparison exists to run the local model
     provider = provider_by_name(provider_name, CONFIG)
     if provider.name != provider_name:
         raise SystemExit(provider.reason)

@@ -16,7 +16,7 @@ The demo corpus is 21 public-domain documents. **By default nothing is generated
 | 0:50 | Mode: Classic, **Answered by: Gemini**, ask `What is the recommended dose of imatinib for chronic phase CML?` | A written answer. Every citation opens its passage, and the badge says what the checks found. |
 | 1:05 | On a section of that answer choose **Small**, **Medium**, **Large** | Small is the answer as written; the longer views are built from the documents. |
 | 1:20 | **Results** tab, Failure gallery, open a withheld answer | A withheld draft beside the passages it cited: what the reader was spared, and sometimes what they lost. |
-| 1:40 | **Answered by: Local (Ollama): not recommended** | The warning stays on screen. Measured worse, and it once reversed a source without the checks noticing (`PROVIDER_COMPARISON.md`, b-mf-06). Do not present its answers. |
+| 1:40 | Only if you started the stack with `ALLOW_EXPERIMENTAL=1` and `--profile llm`: **Answered by: Local (Ollama): not recommended** | The option is not offered otherwise. The warning stays on screen. Measured worse, and it once reversed a source without the checks noticing (`PROVIDER_COMPARISON.md`, b-mf-06). Do not present its answers. |
 
 What can differ on the day: Gemini's wording and verdict (on the first run of `How is stage IV colon cancer treated?` with Gemini the answer was withheld; that is a live example if it happens again, not a guarantee). "Verified" does not mean the meaning was checked (`evaluation/results/VERIFIER_COVERAGE.md`).
 

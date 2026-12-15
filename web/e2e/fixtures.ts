@@ -128,6 +128,8 @@ export async function mockApi(
   options: {
     queryResponse?: unknown;
     adminAuthorized?: boolean;
+    /** The server started with ALLOW_EXPERIMENTAL=1: the local model is offered. */
+    experimental?: boolean;
     explainStatus?: number;
     /** Replace the expansion a spec gets for a request; return undefined to use the fixture. */
     explainResponse?: (body: { depth?: string; summary?: boolean; term?: string }) => unknown;
@@ -135,7 +137,9 @@ export async function mockApi(
 ): Promise<void> {
   const queryBody = options.queryResponse ?? ANSWER_RESPONSE;
 
-  await page.route("**/readyz", (route) => json(route, readyz));
+  await page.route("**/readyz", (route) =>
+    json(route, options.experimental ? { ...readyz, experimental_providers: ["ollama"] } : readyz),
+  );
   await page.route("**/healthz", (route) => json(route, { status: "ok" }));
   await page.route("**/api/v1/query", (route) => json(route, queryBody));
   await page.route("**/api/v1/retrieve", (route) => json(route, retrieveAll));

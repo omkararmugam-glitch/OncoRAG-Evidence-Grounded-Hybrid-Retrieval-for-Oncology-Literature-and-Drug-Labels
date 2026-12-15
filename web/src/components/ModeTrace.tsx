@@ -17,10 +17,13 @@ export function ProviderSelect({
   value,
   onChange,
   disabled,
+  allowLocal = false,
 }: {
   value: ProviderChoice;
   onChange: (provider: ProviderChoice) => void;
   disabled?: boolean;
+  /** Offered only when the server allows experimental providers. */
+  allowLocal?: boolean;
 }) {
   return (
     <div className="flex flex-wrap items-center gap-2 text-sm">
@@ -36,7 +39,7 @@ export function ProviderSelect({
       >
         <option value="">Server default</option>
         <option value="gemini">Gemini</option>
-        <option value="ollama">Local (Ollama): not recommended</option>
+        {allowLocal ? <option value="ollama">Local (Ollama): not recommended</option> : null}
       </select>
     </div>
   );

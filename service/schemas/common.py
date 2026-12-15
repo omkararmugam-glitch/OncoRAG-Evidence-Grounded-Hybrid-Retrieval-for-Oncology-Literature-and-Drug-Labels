@@ -168,6 +168,10 @@ class ReadinessResponse(ApiModel):
     ready: bool
     index_version: str
     components: list[ComponentStatus]
+    experimental_providers: list[str] = Field(
+        default_factory=list,
+        description="Experimental, not-recommended providers this server allows (ALLOW_EXPERIMENTAL=1). Empty by default.",
+    )
     mode: Literal["full", "retrieval_only"] = Field(
         description=(
             "retrieval_only when no LLM provider is configured or available. "

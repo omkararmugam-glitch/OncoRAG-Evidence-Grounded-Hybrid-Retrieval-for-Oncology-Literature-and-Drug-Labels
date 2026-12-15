@@ -23,10 +23,10 @@ from fastapi import APIRouter, Depends, Query, Request, Response
 
 from rag import orchestrator
 from src import llm_gateway
-from src.llm_provider import provider_by_name
+from src.llm_provider import EXPERIMENTAL_PROVIDERS, experimental_allowed, provider_by_name
 
 from ...core.config import Settings, get_settings
-from ...core.errors import error_responses
+from ...core.errors import ForbiddenError, error_responses
 from ...core.logging import get_logger, get_request_id
 from ...core.metrics import llm_calls_total, llm_errors_total, record_answer_metrics, record_usage_metrics
 from ...core.security import Principal, get_rate_limiter, require_viewer
@@ -53,7 +53,7 @@ router = APIRouter(tags=["query"])
 @router.post(
     "/query",
     response_model=QueryResponse,
-    responses=error_responses(401, 422, 429, 503, 500),
+    responses=error_responses(401, 403, 422, 429, 503, 500),
     summary="Answer a question with the full pipeline",
     description=(
         "Runs retrieval and, when a language model is available, generates a "
@@ -81,6 +81,8 @@ def post_query(
 
     # A request may name its provider; everything downstream of the model is the same pipeline.
     other, model_name = None, state.model_name
+    if payload.provider in EXPERIMENTAL_PROVIDERS and not experimental_allowed():
+        raise ForbiddenError(f"Provider {payload.provider!r} is experimental and not recommended; the server does not allow it.")
     if payload.provider and payload.provider != state.provider_name:
         other = provider_by_name(payload.provider, state.pipeline.config)
         model_name = f"{other.name}/{other.model}"

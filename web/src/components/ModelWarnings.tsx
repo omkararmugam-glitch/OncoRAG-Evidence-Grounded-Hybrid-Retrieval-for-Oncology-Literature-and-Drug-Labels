@@ -22,6 +22,12 @@ function Warning({ title, children }: { title: string; children: string }) {
   );
 }
 
+/** True only when the server was started with ALLOW_EXPERIMENTAL=1: the local model is not offered otherwise. */
+export function useLocalModelAllowed(): boolean {
+  const readiness = useQuery({ queryKey: ["readiness"], queryFn: () => api.getReadiness(), staleTime: 15_000 });
+  return (readiness.data?.data.experimental_providers ?? []).includes("ollama");
+}
+
 export function LocalModelWarning({ selected }: { selected: boolean }) {
   // The server's own default may be the local model, so ask it as well as the selector.
   const readiness = useQuery({ queryKey: ["readiness"], queryFn: () => api.getReadiness(), staleTime: 15_000 });
@@ -37,24 +43,16 @@ export function LocalModelWarning({ selected }: { selected: boolean }) {
   );
 }
 
-/** True when a Self-correct answer must not be read as checked. */
+/** The server decides (`verified`); the dashboard only repeats it, so the API, CLI and page agree. */
 export function unverifiedDraft(response: QueryResponse): boolean {
-  const v = response.verification;
-  if (!response.self_correct_requested || !v || v.outcome === "withheld") return false;
-  const shown = new Set(response.context_blocks.map((b) => b.number));
-  const body = response.answer_markdown.split(/^## Sources/m)[0] ?? "";
-  const unseen = [...body.matchAll(/\[(\d+)\]/g)].some((m) => !shown.has(Number(m[1])));
-  return (
-    v.outcome === "skipped_no_quota" || v.outcome === "failed_not_withheld" || (v.blocking ?? 0) > 0 || unseen
-  );
+  return response.verified === false;
 }
 
 export function UnverifiedDraftWarning({ response }: { response: QueryResponse }) {
   if (!unverifiedDraft(response)) return null;
   return (
     <Warning title="Unverified draft">
-      Self-correct ended without this text passing its checks, or it cites a passage that is not shown here. Do not treat
-      it as verified.
+      {`${response.unverified_reason ?? "Its checks did not pass."} Do not treat it as verified.`}
     </Warning>
   );
 }

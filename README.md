@@ -390,7 +390,7 @@ Full results, STOP conditions and deviations: [`ADVANCED_MODES_REPORT.md`](evalu
 
 ## 3c. Model providers, usage and results (feat/genai-upgrade)
 
-**Gemini is the default and the only recommended model.** A local model (`qwen2.5:3b` through Ollama) can be chosen with `--provider ollama`, the API's `provider` field or **Answered by** in the dashboard. It is **not recommended**: a documented negative result. Nothing ever falls back to it.
+**Gemini is the default and the only recommended model.** A local model (`qwen2.5:3b` through Ollama) is **not recommended** (a documented negative result) and is **off by default**: the CLI accepts `--provider ollama` only with `--allow-experimental`, and the server refuses it (403) and the dashboard does not offer it unless started with `ALLOW_EXPERIMENTAL=1`. Nothing ever falls back to it.
 
 | | Gemini | Local `qwen2.5:3b` |
 |---|---:|---:|
@@ -400,6 +400,7 @@ Full results, STOP conditions and deviations: [`ADVANCED_MODES_REPORT.md`](evalu
 
 The Gemini arm is an earlier, already seen run; one reader judged. **The case that matters, b-mf-06:** the source says *"Primary KRAS mutations generally lead to a self-limiting hyperplastic or borderline lesion, but if they occur after a previous APC mutation it often progresses to cancer."* The local model wrote that KRAS mutation is associated with *"a self-limiting hyperplastic or borderline lesion if it occurs after a previous APC mutation"*, the opposite, and the verifier passed it: it checks names, numbers and entities, not meaning. Full table and every failure: [`PROVIDER_COMPARISON.md`](evaluation/results/PROVIDER_COMPARISON.md).
 
+- **`verified` and `unverified_reason`.** Every API response says whether its model text may be read as checked (`verified: false` when the checks did not pass, verification was off, or the text cites a passage that is not shown); the CLI prints an `UNVERIFIED DRAFT` header in the same cases and the dashboard shows the same label. The text itself is never changed.
 - **Usage.** Every request records model calls, tokens, latency, retries and provider failures (no question text), shown on the **Usage** page and `GET /api/v1/usage`. Checked with four live Gemini questions: [`GEMINI_SANITY.md`](evaluation/results/GEMINI_SANITY.md). Cost is 0 unless `LLM_PRICE_TABLE` is set.
 - **Fine-tuned reranker (opt-in, not recommended).** `RERANKER=finetuned`; default `base`. Source chunk in the top 5: 56/62 against 52/62 (4 gained, 0 lost) on model-written questions; end to end on the 70 held-out questions 49/68 against 55/68 passed, no difference shown. [`RESULT.md`](evaluation/reranker/RESULT.md).
 - **Results page.** The dashboard's **Results** tab shows the committed evaluation tables and every failed answer beside the passages it cited.
@@ -1879,7 +1880,7 @@ clinicalrag/
 **Verified does not check that a sentence preserves its source's meaning.** A word-cue scan of 3,593 distinct cited sentences from stored answers flagged 272; 3 were real reversals on reading (precision 1.1%, 95% Wilson 0.4 to 3.2), two of them by Gemini and shown to the reader. **Recall is unmeasured**, so 3 is a floor. [`VERIFIER_COVERAGE.md`](evaluation/results/VERIFIER_COVERAGE.md).
 
 - **The local model** is not recommended (section 3c).
-- **The Self-correct toggle** has shown unverified text in earlier builds. The dashboard now labels it; the API and CLI do not add a label.
+- **The Self-correct toggle** has shown unverified text in earlier builds. The API (`verified`, `unverified_reason`), the CLI and the dashboard now label it; the text is still returned as generated.
 - **Not tested:** hosting on any provider; cost estimates with a real price table; the local model on CPU only.
 
 

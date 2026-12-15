@@ -25,6 +25,8 @@ from typing import Any, Literal
 
 from pydantic import ConfigDict, Field, field_validator, model_validator
 
+from src.answer_status import unverified_reason
+
 from .common import ApiModel
 
 RetrievalMethod = Literal["bm25", "vector", "hybrid", "hybrid_rerank"]
@@ -86,7 +88,8 @@ class QueryRequest(QuestionRequest):
     provider: Literal["gemini", "ollama"] | None = Field(
         default=None,
         description=("Which model answers. Omit for the server's configured provider. Never falls back to another. "
-                     "`ollama` (a local model) is NOT RECOMMENDED: see evaluation/results/PROVIDER_COMPARISON.md."),
+                     "`ollama` (a local model) is NOT RECOMMENDED and refused with 403 unless the server sets "
+                     "ALLOW_EXPERIMENTAL=1: see evaluation/results/PROVIDER_COMPARISON.md."),
     )
     self_correct: bool = Field(
         default=False,
@@ -454,6 +457,13 @@ class QueryResponse(ApiModel):
     """
 
     question: str = Field(description="The question as normalized by the API.")
+    verified: bool = Field(
+        default=True,
+        description=("False when the model's text must not be read as checked: the checks did not pass, verification was off, "
+                     "or the text cites a passage that is not shown. `unverified_reason` says which. True when no model text "
+                     "was returned (retrieval-only, refusal by the gate, withheld). Computed by the server; never edits the text."),
+    )
+    unverified_reason: str | None = Field(default=None, description="Why `verified` is false; null otherwise.")
     self_correct_requested: bool = Field(
         default=False,
         description="True when this answer was produced with the experimental correction loop switched on.",
@@ -535,6 +545,16 @@ class QueryResponse(ApiModel):
     heading_labels: dict[str, str] = Field(
         default_factory=dict, description="Heading as generated -> heading as displayed."
     )
+
+    @model_validator(mode="after")
+    def _label_unverified_text(self) -> "QueryResponse":
+        # Derived, never supplied: a cached response from before this field existed is labelled the same way.
+        v = self.verification
+        reason = unverified_reason(
+            generated=self.mode == "full", outcome=v.outcome if v else None, blocking=v.blocking if v else None,
+            answer_text=self.answer_markdown, shown_numbers={b.number for b in self.context_blocks})
+        self.verified, self.unverified_reason = reason is None, reason
+        return self
 
 
 # --------------------------------------------------------------------------

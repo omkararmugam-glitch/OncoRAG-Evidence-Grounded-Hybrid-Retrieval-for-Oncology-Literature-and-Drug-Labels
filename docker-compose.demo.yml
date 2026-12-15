@@ -5,7 +5,7 @@
 #
 # The default writes no answer text, so it cannot reverse a source, even when .env holds a key or LLM_PROVIDER.
 # Optional: GEMINI_API_KEY in .env (your own), then choose "Gemini" under "Answered by", or set DEMO_LLM_PROVIDER=gemini.
-# Optional, NOT RECOMMENDED: add `--profile llm` for a local model (about 2 GB) and choose it under "Answered by".
+# Optional, NOT RECOMMENDED: ALLOW_EXPERIMENTAL=1 and `--profile llm` (about 2 GB) offer a local model under "Answered by".
 # A demo only: SQLite, no login, one worker. docs/DEPLOYMENT.md is the real deployment.
 
 name: oncorag-demo
@@ -29,6 +29,7 @@ services:
       # Its own variable: compose also reads the project .env, whose LLM_PROVIDER is for the real deployment.
       LLM_PROVIDER: ${DEMO_LLM_PROVIDER:-none}
       GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      ALLOW_EXPERIMENTAL: ${ALLOW_EXPERIMENTAL:-}   # empty: the local model is not offered
       HF_HUB_OFFLINE: "1"   # both retrieval models are already in the image
       OLLAMA_BASE_URL: ${OLLAMA_BASE_URL:-http://ollama:11434}
       OLLAMA_MODEL: ${OLLAMA_MODEL:-qwen2.5:3b}

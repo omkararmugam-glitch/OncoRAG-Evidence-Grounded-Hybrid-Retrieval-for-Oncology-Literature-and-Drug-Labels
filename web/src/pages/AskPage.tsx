@@ -26,6 +26,7 @@ import { formatMs, formatScore, tierLabel } from "../lib/format";
 import { SelfCorrectToggle } from "../components/SelfCorrectToggle";
 import {
   LocalModelWarning,
+  useLocalModelAllowed,
   UnverifiedDraftWarning,
   unverifiedDraft,
 } from "../components/ModelWarnings";
@@ -57,6 +58,7 @@ export default function AskPage() {
   const [selfCorrect, setSelfCorrect] = useState(false);
   const [mode, setMode] = useState<RagMode>("classic");
   const [provider, setProvider] = useState<ProviderChoice>("");
+  const localAllowed = useLocalModelAllowed();
 
   const ask = useMutation({
     mutationFn: (text: string) =>
@@ -127,7 +129,7 @@ export default function AskPage() {
             </Button>
           </div>
           <ModeSelect value={mode} onChange={setMode} disabled={ask.isPending} />
-          <ProviderSelect value={provider} onChange={setProvider} disabled={ask.isPending} />
+          <ProviderSelect value={provider} onChange={setProvider} disabled={ask.isPending} allowLocal={localAllowed} />
           <LocalModelWarning selected={provider === "ollama"} />
           <SelfCorrectToggle
             checked={selfCorrect}

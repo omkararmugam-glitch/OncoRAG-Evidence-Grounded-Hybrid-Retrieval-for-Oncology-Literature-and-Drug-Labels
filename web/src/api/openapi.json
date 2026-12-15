@@ -45,6 +45,16 @@
               }
             }
           },
+          "403": {
+            "description": "Admin role required",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorEnvelope"
+                }
+              }
+            }
+          },
           "422": {
             "description": "Request validation failed",
             "content": {
@@ -4491,7 +4501,7 @@
               }
             ],
             "title": "Provider",
-            "description": "Which model answers. Omit for the server's configured provider. Never falls back to another. `ollama` (a local model) is NOT RECOMMENDED: see evaluation/results/PROVIDER_COMPARISON.md."
+            "description": "Which model answers. Omit for the server's configured provider. Never falls back to another. `ollama` (a local model) is NOT RECOMMENDED and refused with 403 unless the server sets ALLOW_EXPERIMENTAL=1: see evaluation/results/PROVIDER_COMPARISON.md."
           },
           "self_correct": {
             "type": "boolean",
@@ -4527,6 +4537,24 @@
             "type": "string",
             "title": "Question",
             "description": "The question as normalized by the API."
+          },
+          "verified": {
+            "type": "boolean",
+            "title": "Verified",
+            "description": "False when the model's text must not be read as checked: the checks did not pass, verification was off, or the text cites a passage that is not shown. `unverified_reason` says which. True when no model text was returned (retrieval-only, refusal by the gate, withheld). Computed by the server; never edits the text.",
+            "default": true
+          },
+          "unverified_reason": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Unverified Reason",
+            "description": "Why `verified` is false; null otherwise."
           },
           "self_correct_requested": {
             "type": "boolean",
@@ -4815,6 +4843,14 @@
             },
             "type": "array",
             "title": "Components"
+          },
+          "experimental_providers": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Experimental Providers",
+            "description": "Experimental, not-recommended providers this server allows (ALLOW_EXPERIMENTAL=1). Empty by default."
           },
           "mode": {
             "type": "string",

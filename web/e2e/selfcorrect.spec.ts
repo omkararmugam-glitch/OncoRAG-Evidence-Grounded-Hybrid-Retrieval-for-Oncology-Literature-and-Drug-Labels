@@ -72,17 +72,19 @@ test.describe("Self-correct (experimental)", () => {
   });
 });
 
-test.describe("Self-correct never shows unverified text as verified", () => {
-  const draft = (verification: Record<string, unknown>, markdown?: string) => ({
+test.describe("Text the API marks unverified is never shown as verified", () => {
+  // `verified` and `unverified_reason` come from the server; the page only repeats them.
+  const draft = (verified: boolean, reason: string | null, verification: Record<string, unknown> = {}) => ({
     ...(ANSWER_RESPONSE as unknown as Record<string, unknown>),
-    ...(markdown ? { answer_markdown: markdown, answer_display_markdown: markdown } : {}),
     self_correct_requested: true,
+    verified,
+    unverified_reason: reason,
     verification: { outcome: "corrected", corrections: [], ...verification },
   });
   const cases: [string, Record<string, unknown>][] = [
-    ["no budget left to check", draft({ outcome: "skipped_no_quota" })],
-    ["checks still failing", draft({ outcome: "corrected", blocking: 2 })],
-    ["cites a passage that is not shown", draft({ blocking: 0 }, "## Direct Answer\nA claim [99].")],
+    ["no budget left to check", draft(false, "the correction loop ran out of model calls before the checks passed", { outcome: "skipped_no_quota" })],
+    ["checks still failing", draft(false, "2 blocking check finding(s) remain on the text shown", { blocking: 2 })],
+    ["cites a passage that is not shown", draft(false, "cites passage(s) [99] that are not shown")],
   ];
   for (const [name, body] of cases) {
     test(`labels the text an unverified draft: ${name}`, async ({ page }) => {
@@ -90,16 +92,34 @@ test.describe("Self-correct never shows unverified text as verified", () => {
       await page.goto("/ask");
       await page.getByLabel("Your question").fill("What does the label state about dosing?");
       await page.getByRole("button", { name: "Ask" }).click();
-      await expect(page.getByRole("alert").filter({ hasText: "Unverified draft" })).toBeVisible();
+      const alert = page.getByRole("alert").filter({ hasText: "Unverified draft" });
+      await expect(alert).toBeVisible();
+      await expect(alert).toContainText(String(body.unverified_reason));
       await expect(page.getByText("Corrected", { exact: true })).toHaveCount(0);
       await expect(page.getByText("Verified", { exact: true })).toHaveCount(0);
     });
   }
+
+  test("follows the API field, not its own reading of the text", async ({ page }) => {
+    await mockApi(page, { queryResponse: draft(true, null, { outcome: "corrected", blocking: 3 }) });
+    await page.goto("/ask");
+    await page.getByLabel("Your question").fill("What does the label state about dosing?");
+    await page.getByRole("button", { name: "Ask" }).click();
+    await expect(page.getByText("Corrected", { exact: true })).toBeVisible();
+    await expect(page.getByRole("alert").filter({ hasText: "Unverified draft" })).toHaveCount(0);
+  });
 });
 
 test.describe("The local model", () => {
-  test("carries a warning as soon as it is chosen, and the page passes axe", async ({ page }) => {
+  test("is not offered unless the server allows experimental providers", async ({ page }) => {
     await mockApi(page);
+    await page.goto("/ask");
+    await expect(page.getByLabel("Answered by")).toBeVisible();
+    await expect(page.getByLabel("Answered by").locator("option")).toHaveText(["Server default", "Gemini"]);
+  });
+
+  test("carries a warning as soon as it is chosen, and the page passes axe", async ({ page }) => {
+    await mockApi(page, { experimental: true });
     await page.goto("/ask");
     await expect(page.getByText("Local model: not recommended", { exact: true })).toHaveCount(0);
     await page.getByLabel("Answered by").selectOption("ollama");
@@ -111,7 +131,7 @@ test.describe("The local model", () => {
 
 test.describe("Model provider", () => {
   test("is left to the server unless the reader picks one", async ({ page }) => {
-    await mockApi(page);
+    await mockApi(page, { experimental: true });
     const bodies = await captureQueryBodies(page);
     await page.goto("/ask");
     await page.getByLabel("Your question").fill("What does the label state about dosing?");

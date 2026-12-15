@@ -141,3 +141,55 @@ def test_the_gateway_does_not_change_what_the_model_is_sent_or_returns(gate):
     a = plain.generate("system prompt", "user prompt")
     b = wrap(through, temperature=0.1).generate("system prompt", "user prompt")
     assert vars(a) == vars(b) and plain.seen == through.seen
+
+
+def test_the_local_model_needs_an_explicit_flag(monkeypatch):
+    monkeypatch.delenv("ALLOW_EXPERIMENTAL", raising=False)
+    off = provider_by_name("ollama")
+    assert isinstance(off, NullProvider) and "experimental" in off.reason
+    monkeypatch.setenv("ALLOW_EXPERIMENTAL", "1")
+    on = provider_by_name("ollama", replace(CONFIG, ollama_base_url="http://127.0.0.1:1"))
+    assert isinstance(on, NullProvider) and "experimental" not in on.reason      # allowed; only unreachable here
+
+
+def test_the_cli_offers_only_gemini_unless_asked(monkeypatch, capsys):
+    import sys
+    sys.path.insert(0, "scripts")
+    import query
+    monkeypatch.delenv("ALLOW_EXPERIMENTAL", raising=False)
+    for argv, shown in ((["query.py", "--help"], False), (["query.py", "--allow-experimental", "--help"], True)):
+        monkeypatch.setattr(sys, "argv", argv)
+        with pytest.raises(SystemExit):
+            query.main()
+        assert ("ollama" in capsys.readouterr().out.split("--provider")[1].split("--mode")[0]) is shown
+    monkeypatch.setattr(sys, "argv", ["query.py", "--provider", "ollama", "x"])
+    with pytest.raises(SystemExit) as refused:
+        query.main()
+    assert refused.value.code == 2
+
+
+def test_unverified_text_is_labelled_in_the_cli(capsys):
+    import sys
+    sys.path.insert(0, "scripts")
+    import query
+    from types import SimpleNamespace as NS
+    base = dict(generated=True, answer="A claim [1].", verification={"blocking": 0}, verification_outcome="passed",
+                context=NS(blocks=[NS(number=1)]))
+    for changes, flagged in (({}, False), ({"verification_outcome": "skipped_no_quota"}, True),
+                             ({"verification": {"blocking": 2}}, True), ({"answer": "A claim [9]."}, True)):
+        assert bool(query.draft_reason(NS(**{**base, **changes}))) is flagged
+
+
+def test_the_cli_prints_the_unverified_header_and_leaves_the_text_alone(capsys):
+    import sys
+    sys.path.insert(0, "scripts")
+    import query
+    from types import SimpleNamespace as NS
+    answer = NS(question="q", generated=True, answer="A claim [9].", verification={"blocking": 0}, verification_outcome="passed",
+                context=NS(blocks=[NS(number=1)]), was_decomposed=False, sections_included=[], citations=None, error=None,
+                gate_score=None, rejected_tiers=[], tier_scores={})
+    query.print_answer(answer, show_trace=False)
+    out = capsys.readouterr().out
+    assert "UNVERIFIED DRAFT" in out and "[9]" in out and out.index("UNVERIFIED DRAFT") < out.index("A claim [9].")
+    query.print_answer(NS(**{**vars(answer), "answer": "A claim [1]."}), show_trace=False)
+    assert "UNVERIFIED DRAFT" not in capsys.readouterr().out

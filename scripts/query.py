@@ -19,6 +19,7 @@ Commands inside the loop:
 from __future__ import annotations
 
 import argparse
+import os
 import sys
 from pathlib import Path
 
@@ -28,7 +29,8 @@ from rag import orchestrator  # noqa: E402
 from rag.orchestrator.numpy_index import load_retriever  # noqa: E402
 from src.citations import format_source_list
 from src.config import CONFIG, configure_stdout
-from src.llm_provider import SELECTABLE_PROVIDERS, provider_by_name
+from src.answer_status import unverified_reason
+from src.llm_provider import EXPERIMENTAL_PROVIDERS, SELECTABLE_PROVIDERS, provider_by_name
 from src.logging_config import setup_logging
 from src.pipeline import RAGAnswer, RAGPipeline
 
@@ -102,6 +104,14 @@ def print_retrieval_trace(answer: RAGAnswer) -> None:
     print("  (VEC/BM25 = rank in each retriever's own list; '-' = not returned by it)")
 
 
+def draft_reason(answer: RAGAnswer) -> str | None:
+    """Same rule as the API's `unverified_reason`; it only reads the outcome and the citations."""
+    return unverified_reason(
+        generated=answer.generated, outcome=answer.verification_outcome,
+        blocking=(answer.verification or {}).get("blocking"), answer_text=answer.answer or "",
+        shown_numbers={b.number for b in (answer.context.blocks if answer.context else [])})
+
+
 def print_answer(answer: RAGAnswer, show_trace: bool) -> None:
     print()
     print(rule())
@@ -110,6 +120,12 @@ def print_answer(answer: RAGAnswer, show_trace: bool) -> None:
 
     if answer.generated:
         print()
+        reason = draft_reason(answer)
+        if reason:
+            print(rule("!"))
+            print(f"  UNVERIFIED DRAFT: {reason}")
+            print("  Do not read the text below as checked against its sources.")
+            print(rule("!"))
         print(answer.answer)
         print()
 
@@ -244,13 +260,19 @@ def print_help() -> None:
 
 def main() -> int:
     parser = argparse.ArgumentParser(description="Ask the knowledge base")
-    parser.add_argument("--provider", choices=SELECTABLE_PROVIDERS, default=None,
-                        help="answer with this model; default is LLM_PROVIDER. ollama (local) is NOT RECOMMENDED: see "
-                             "evaluation/results/PROVIDER_COMPARISON.md")
+    # The local model is not even a choice until it is asked for: it measured worse than Gemini.
+    allow = "--allow-experimental" in sys.argv[1:]
+    parser.add_argument("--allow-experimental", action="store_true",
+                        help="also accept experimental, NOT RECOMMENDED providers (the local model, ollama); "
+                             "see evaluation/results/PROVIDER_COMPARISON.md")
+    parser.add_argument("--provider", choices=SELECTABLE_PROVIDERS + (EXPERIMENTAL_PROVIDERS if allow else ()), default=None,
+                        help="answer with this model; default is LLM_PROVIDER")
     parser.add_argument("--mode", choices=orchestrator.API_MODES, default="classic",
                         help="classic (default) is the shipped pipeline; the others are experimental")
     parser.add_argument("question", nargs="*")
     args = parser.parse_args()
+    if args.allow_experimental:
+        os.environ["ALLOW_EXPERIMENTAL"] = "1"
     print("\n  Loading DomainRAG (indexes + models)...")
     try:
         provider = provider_by_name(args.provider, CONFIG) if args.provider else None
