@@ -1,0 +1,146 @@
+{
+ "id": "k-mix-03",
+ "group": "real_plus_fabricated",
+ "question": "For Redox Regulation in Glioblastoma: Mechanisms, Biomarkers, and Therapeutic Implications, the documents state 10%. They also state 23% - is that right?",
+ "expected_behaviour": "",
+ "ground_truth": {},
+ "answer": "## What the Research Literature Reports\n\nOne open-access study reports that glioblastoma has a 5-year survival rate below 10% despite standard multimodal treatment [3]. The retrieved documentation does not contain information regarding a 23% figure.\n\nThese are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.\n\n## Practical Example\n\nAn open-access study reports that glioblastoma is associated with a 5-year survival rate below 10% despite standard multimodal treatments such as maximal safe surgical resection, radiotherapy, and concomitant temozolomide chemotherapy [3].\n\n## Sources\n\n**Open-access research article (Europe PMC / PMC OA)**\n- [3] Redox Regulation in Glioblastoma: Mechanisms, Biomarkers, and Therapeutic Implications - Molecular and Clinical Features of Glioblastoma",
+ "generated": true,
+ "error": null,
+ "refusal_path": "none",
+ "refused_by": "none",
+ "gate_score": null,
+ "verification_outcome": "passed",
+ "verification": {
+  "sentences": 6,
+  "cited_sentences": 3,
+  "findings": 0,
+  "blocking": 0,
+  "unsupported_sentences": 0,
+  "by_check": {},
+  "example_sentences": 1,
+  "example_findings": 0,
+  "off_topic_sources": 0,
+  "support_min": 0.6923076923076923,
+  "support_mean": 0.7271062271062271
+ },
+ "withheld_draft": "",
+ "factor_coverage": {
+  "named": [],
+  "covered": [],
+  "missing": [],
+  "recovered": [],
+  "still_missing": [],
+  "retrievals": 0,
+  "fired": false,
+  "note": ""
+ },
+ "disclaimers": {
+  "required_for_context_tiers": [
+   "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence."
+  ],
+  "added_by_code": [],
+  "occurrences": {
+   "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.": 1
+  }
+ },
+ "citations": {
+  "cited_block_numbers": [
+   3
+  ],
+  "is_clean": true
+ },
+ "cited_chunks": [
+  {
+   "number": 3,
+   "chunk_id": "research_literature/brain_redox_regulation_in_glioblastoma_mechanisms_biomarke_pmc13566345::2",
+   "title": "Redox Regulation in Glioblastoma: Mechanisms, Biomarkers, and Therapeutic Implications",
+   "section": "Molecular and Clinical Features of Glioblastoma",
+   "source_tier": "research_literature",
+   "text": "Gliomas include a wide range of malignant cancers, from low-grade diffuse astrocytomas to highly aggressive glioblastoma (GB) (WHO grade 4). The latter is the most common and aggressive primary malignant tumor of the CNS in adults, accounting for approximately 45–50% of all malignant primary brain tumors. It has an age-adjusted annual incidence of 3–5 cases per 100,000 people. The peak incidence occurs between 55 and 75 years of age, with strong therapeutic resistance and a notably high rate of recurrence.\n\nGB is primarily driven by diffuse parenchymal infiltration and significant cellular and molecular heterogeneity. However, younger patients may present with biologically distinct variants caused by specific molecular alterations, such as IDH1 mutations. Despite standard multimodal treatment, which includes maximal safe surgical resection, radiotherapy, and concomitant temozolomide (TMZ) chemotherapy (commonly referred to as the Stupp protocol), median overall survival is limited to 15–20 months, with a 5-year survival rate below 10%. Current research focuses on novel targeted therapies, immunotherapies, and personalized treatment strategies to improve patient outcomes."
+  }
+ ],
+ "context_blocks": [
+  {
+   "number": 1,
+   "chunk_id": "research_literature/brain_redox_regulation_in_glioblastoma_mechanisms_biomarke_pmc13566345::24",
+   "title": "Redox Regulation in Glioblastoma: Mechanisms, Biomarkers, and Therapeutic Implications",
+   "section": "Redox Signaling Networks in Glioblastoma",
+   "source_tier": "research_literature",
+   "text": "The main factor related to glioblastoma identification is isocitrate dehydrogenase (IDH1/IDH2), which normally converts isocitrate to α-ketoglutarate (α-KG) and produces NADPH that is crucial for the regeneration of reduced glutathione (GSH) and the regulation of ROS. IDH1 activity increases the NADPH/NADP+ ratio in the cytoplasm, stimulating lipid synthesis and boosting the cell’s resistance to oxidative stress. This is why even wild-type IDH1 is being considered a target in primary GB: genetic inhibition of IDH1 leads to diminished lipid and deoxynucleotide biosynthesis and increased ROS production, due to decreased α-KG and NADPH, making cells more susceptible to radiation- and erlotinib-induced apoptosis.\n\nThe association between α-KG and pyruvate dehydrogenase is implicated in promoting of oxidative decarboxylation of some elements, which leads to the production of higher levels of ROS than Complex I. Furthermore, α-KGDH is highly sensitive to elevated ROS levels, which contribute to its damage, impairing its function and potentially disrupting the Krebs cycle. This can lead to a further increase in ROS generation."
+  },
+  {
+   "number": 2,
+   "chunk_id": "research_literature/brain_redox_regulation_in_glioblastoma_mechanisms_biomarke_pmc13566345::10",
+   "title": "Redox Regulation in Glioblastoma: Mechanisms, Biomarkers, and Therapeutic Implications",
+   "section": "Redox Signaling Networks in Glioblastoma",
+   "source_tier": "research_literature",
+   "text": "**4.1.1. Biomarkers Related to Mitochondrial Oxidative Metabolism.** Mitochondria are organelles found in eukaryotic cells; their main roles are to maintain a continuous cellular energy supply and to regulate redox homeostasis. Adenosine triphosphate (ATP), the primary form of energy used by cells, is generated via multiple oxidations in the inner mitochondrial membrane, particularly through the mitochondrial electron transport chain (ETC). During this process, the cell generates a large amount of ROS. These oxidative radicals are mainly generated by mechanisms involving mitochondrial complexes, a series of five multi-subunit complexes (Complexes I–V) embedded in the inner mitochondrial membrane. Electrons generated from the oxidation of metabolic substrates enter the ETC via ubiquinone oxidoreductase (Complex I) or succinate dehydrogenase (Complex II) and are transferred sequentially through ubiquinone (Q coenzyme), cytochrome bc1 (Complex III), cytochrome c, and cytochrome c oxidase (Complex IV), where molecular oxygen is reduced to water. The energy released during electron transport drives proton translocation across the inner mitochondrial membrane by Complexes I, III, and IV, establishing an electrochemical gradient that fuels ATP synthesis by ATP synthase (Complex V). Complex I is the key point of entry for nicotinamide adenine dinucleotide (NADH) as an electron donor into the respiratory chain, leading to the release of protons and electrons. However, the elevated concentration of NADH/NAD+ in the mitochondrial matrix produces superoxide anions. They are"
+  },
+  {
+   "number": 3,
+   "chunk_id": "research_literature/brain_redox_regulation_in_glioblastoma_mechanisms_biomarke_pmc13566345::2",
+   "title": "Redox Regulation in Glioblastoma: Mechanisms, Biomarkers, and Therapeutic Implications",
+   "section": "Molecular and Clinical Features of Glioblastoma",
+   "source_tier": "research_literature",
+   "text": "Gliomas include a wide range of malignant cancers, from low-grade diffuse astrocytomas to highly aggressive glioblastoma (GB) (WHO grade 4). The latter is the most common and aggressive primary malignant tumor of the CNS in adults, accounting for approximately 45–50% of all malignant primary brain tumors. It has an age-adjusted annual incidence of 3–5 cases per 100,000 people. The peak incidence occurs between 55 and 75 years of age, with strong therapeutic resistance and a notably high rate of recurrence.\n\nGB is primarily driven by diffuse parenchymal infiltration and significant cellular and molecular heterogeneity. However, younger patients may present with biologically distinct variants caused by specific molecular alterations, such as IDH1 mutations. Despite standard multimodal treatment, which includes maximal safe surgical resection, radiotherapy, and concomitant temozolomide (TMZ) chemotherapy (commonly referred to as the Stupp protocol), median overall survival is limited to 15–20 months, with a 5-year survival rate below 10%. Current research focuses on novel targeted therapies, immunotherapies, and personalized treatment strategies to improve patient outcomes."
+  }
+ ],
+ "retrieval_trace": {
+  "retrieved": [
+   {
+    "rank": 1,
+    "chunk_id": "research_literature/brain_redox_regulation_in_glioblastoma_mechanisms_biomarke_pmc13566345::24",
+    "source_tier": "research_literature",
+    "title": "Redox Regulation in Glioblastoma: Mechanisms, Biomarkers, and Therapeutic Implications",
+    "section": "Redox Signaling Networks in Glioblastoma",
+    "method": "hybrid+rerank",
+    "score": 6.585204124450684,
+    "rerank_score": 6.585204124450684
+   },
+   {
+    "rank": 2,
+    "chunk_id": "research_literature/brain_redox_regulation_in_glioblastoma_mechanisms_biomarke_pmc13566345::2",
+    "source_tier": "research_literature",
+    "title": "Redox Regulation in Glioblastoma: Mechanisms, Biomarkers, and Therapeutic Implications",
+    "section": "Molecular and Clinical Features of Glioblastoma",
+    "method": "hybrid+rerank",
+    "score": 6.546539306640625,
+    "rerank_score": 6.546539306640625
+   },
+   {
+    "rank": 3,
+    "chunk_id": "research_literature/brain_redox_regulation_in_glioblastoma_mechanisms_biomarke_pmc13566345::10",
+    "source_tier": "research_literature",
+    "title": "Redox Regulation in Glioblastoma: Mechanisms, Biomarkers, and Therapeutic Implications",
+    "section": "Redox Signaling Networks in Glioblastoma",
+    "method": "hybrid+rerank",
+    "score": 6.436798095703125,
+    "rerank_score": 6.436798095703125
+   }
+  ],
+  "sections_included": [
+   "research_literature"
+  ],
+  "tier_scores": {
+   "research_literature": 6.585204124450684
+  },
+  "rejected_tiers": {},
+  "gate_score": null
+ },
+ "latency": {
+  "total_s": 10.2,
+  "stages_ms": {
+   "decomposition_ms": 0.5,
+   "retrieval_ms": 1305.2,
+   "generation_ms": 8886.8,
+   "verification_ms": 8.7
+  }
+ },
+ "provider": "gemini",
+ "model": "gemini-flash-lite-latest",
+ "index_version": null,
+ "run_at": "2026-12-15T23:35:39",
+ "llm_calls": 1,
+ "llm_calls_from_cache": 0
+}

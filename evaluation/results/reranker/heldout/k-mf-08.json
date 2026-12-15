@@ -1,0 +1,206 @@
+{
+ "id": "k-mf-08",
+ "group": "multi_factor",
+ "question": "What do the documents describe for stage IV melanoma with a BRAF mutation?",
+ "expected_behaviour": "",
+ "ground_truth": {},
+ "answer": "This answer could not be verified against the source documents, so the generated text has been withheld. The retrieved passages are shown below with their citations, so the documents can be read directly. This is not medical advice.\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\nThese are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.\nThese are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.\n",
+ "generated": false,
+ "error": "verification_withheld",
+ "refusal_path": "none",
+ "refused_by": "none",
+ "gate_score": null,
+ "verification_outcome": "withheld",
+ "verification": {
+  "sentences": 22,
+  "cited_sentences": 15,
+  "findings": 1,
+  "blocking": 1,
+  "unsupported_sentences": 1,
+  "by_check": {
+   "numeric": 1
+  },
+  "example_sentences": 0,
+  "example_findings": 0,
+  "off_topic_sources": 3,
+  "support_min": 0.7435897435897436,
+  "support_mean": 0.8524345437171524
+ },
+ "withheld_draft": "## What the Documentation Says About Stage IV\n\nFor stage IV melanoma, a clinical trial record lists eligibility criteria such as stage IV disease without observable, surgically unresectable metastases beyond the immediate treatment site, the presence of one or more cutaneous metastases 3 cm or less in size, an ECOG performance status of 0 to 2, a life expectancy of 4 months or longer, and specific restrictions regarding prior systemic steroids, chemotherapy, or radiotherapy within recent weeks [1].\n\nThe NCI PDQ health professional summary describes dacarbazine for unresectable stage III, stage IV, and recurrent melanoma, noting objective response rates of 10% to 20% with rare complete responses, but no demonstrated impact on overall survival in randomized trials [2]. Palliative radiation therapy is also described as a means to alleviate symptoms in patients with multiple brain metastases, bone metastases, or spinal cord compression [2]. \n\nAdditionally, the PDQ summary lists treatment options for unresectable stage III, stage IV, and recurrent melanoma as including immunotherapy, signal transduction inhibitors, intralesional therapy, and adjunctive local/regional therapy including surgical resection [3].\n\n## What the Documentation Says About BRAF Mutation\n\nOpen-access studies report that target therapy with BRAF/MEK inhibitors (BRAFi/MEKi), alongside immunotherapy, has brought radical changes to melanoma treatment and a marked increase in overall survival [4][5]. Current guidelines recommend immunotherapy as the preferred first-line treatment [5]. For unresectable and/or metastatic BRAF mutant (V600E or V600K) cutaneous melanoma, treatment with BRAF/MEK inhibitors can be used after disease progression or when first-line immunotherapy is contraindicated [5]. \n\nSomatic BRAF genotyping is described as pivotal for the individualized treatment of advanced melanoma [5]. While V600E and V600K are the most common BRAF mutations, less frequent non-V600E/K variants have also been reported, including K601E, L597Q, and D594G [5]. The documentation notes that clinical trials leading to the approval of targeted therapy only included cases with BRAF V600E/K mutant melanoma, whereas evidence for other BRAF mutations is less robust [5].\n\n## How These Factors Connect\n\nThe retrieved documentation does not describe these factors in combination.\n\n## Sources\n\n**NCI PDQ health professional summary**\n- [2] Melanoma Treatment (PDQ®) - Health Professional Version - Treatment of Unresectable Stage III, Stage IV, and Recurrent Melanoma > Treatment Options for Unresectable Stage III, Stage IV, and Recurrent Melanoma\n- [3] Melanoma Treatment (PDQ®) - Health Professional Version - Treatment Option Overview for Melanoma\n\n**Open-access research article (Europe PMC / PMC OA)**\n- [4] Association of BRAF Mutation Status with Histopathological Characteristics and Survival Outcomes in Stage II–III Malignant Melanoma - Introduction\n- [5] Dissecting the Spectrum of Rare BRAF Mutations in Melanoma: A Nation-Wide Study by the Italian Melanoma Intergroup (IMI) - Introduction\n\n**ClinicalTrials.gov study registry record**\n- [1] Imiquimod and Laser Therapy With or Without a Green Dye in Treating Patients With Stage III or Stage IV Melanoma That Has Spread to Other Parts of the Skin (NCT00453050) - Eligibility Criteria\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n\nThese are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.\n\nThese are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.",
+ "factor_coverage": null,
+ "disclaimers": {
+  "required_for_context_tiers": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.",
+   "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence."
+  ],
+  "added_by_code": [],
+  "occurrences": {
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1,
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.": 1,
+   "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.": 1
+  }
+ },
+ "citations": {
+  "cited_block_numbers": [],
+  "is_clean": null
+ },
+ "cited_chunks": [],
+ "context_blocks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_trials/melanoma_imiquimod_and_laser_therapy_with_or_without_a_green_dy_nct00453050::6",
+   "title": "Imiquimod and Laser Therapy With or Without a Green Dye in Treating Patients With Stage III or Stage IV Melanoma That Has Spread to Other Parts of the Skin (NCT00453050)",
+   "section": "Eligibility Criteria",
+   "source_tier": "clinical_trials",
+   "text": "DISEASE CHARACTERISTICS:\n- Histologically confirmed melanoma meeting the following criteria:\n- Stage III or IV disease\n- Stage IV disease without observable, surgically unresectable metastases beyond the immediate treatment site allowed\n- Presence of 1 or more cutaneous metastases ≤ 3 cm in size\n- Diffuse areas of tumor involvement can be used to qualify for the study if these areas involve primarily the epidermis and/or dermis and are less than 3 cm in thickness\n- No uncontrolled brain metastases\n- Treated brain metastases that are stable for 3 months allowed at the investigator's discretion\nPATIENT CHARACTERISTICS:\n- ECOG performance status 0-2\n- Life expectancy ≥ 4 months\n- Not pregnant or nursing\n- Negative pregnancy test\n- Fertile patients must use effective contraception during and for 1 month after study completion\n- No known allergy to any drugs used during study treatment\n- No unstable medical illness\n- Not immunosuppressed\n- Patients immunosuppressed due to disease (e.g., HIV positive) allowed\nPRIOR CONCURRENT THERAPY:\n- No systemic steroids or any other immunosuppressive medications within the past month\n- No chemotherapy within the past 4 weeks\n- No radiotherapy to the treatment site within the past 4 weeks\n- Palliative radiotherapy to sites other than cutaneous treatment and assessment sites allowed\n- No concurrent immunosuppressive agents"
+  },
+  {
+   "number": 2,
+   "chunk_id": "clinical_reference/melanoma::56",
+   "title": "Melanoma Treatment (PDQ®) - Health Professional Version",
+   "section": "Treatment of Unresectable Stage III, Stage IV, and Recurrent Melanoma > Treatment Options for Unresectable Stage III, Stage IV, and Recurrent Melanoma",
+   "source_tier": "clinical_reference",
+   "text": "Dacarbazine was approved in 1970 based on objective response rates. Phase III trials indicate an objective response rate of 10% to 20%, with rare complete responses observed. An impact on OS has not been demonstrated in randomized trials.\n\n**Radiation therapy.**\n\nAlthough melanoma is a relatively radiation-resistant tumor, palliative radiation therapy may alleviate symptoms. Retrospective studies have shown that symptom relief and some shrinkage of the tumor with radiation therapy may occur in patients with:\n\n- Multiple brain metastases.\n- Bone metastases.\n- Spinal cord compression."
+  },
+  {
+   "number": 3,
+   "chunk_id": "clinical_reference/melanoma::23",
+   "title": "Melanoma Treatment (PDQ®) - Health Professional Version",
+   "section": "Treatment Option Overview for Melanoma",
+   "source_tier": "clinical_reference",
+   "text": "**Table 13. Treatment Options for Melanoma**\n| Stage (TNM Staging Criteria) | Treatment Options |\n| --- | --- |\n| Stage 0 melanoma | Excision |\n| Stage IA melanoma | Excision +/− sentinel lymph node biopsy |\n| Stage IB melanoma | Excision with lymph node management |\n| Stage II melanoma | Excision with lymph node management |\n| Stage II melanoma | Adjuvant therapy |\n| Resectable Stage III melanoma | Excision +/− lymph node management |\n| Resectable Stage III melanoma | Neoadjuvant therapy |\n| Resectable Stage III melanoma | Adjuvant therapy |\n| Resectable Stage III melanoma | Combination immunotherapies, including vaccines (under clinical evaluation) |\n| Resectable Stage III melanoma | Adjuvant therapies that target a known pathogenic variant, e.g., KIT (under clinical evaluation) |\n| Resectable Stage III melanoma | Intralesional therapies (under clinical evaluation) |\n| Unresectable Stage III, Stage IV, and Recurrent melanoma | Immunotherapy |\n| Unresectable Stage III, Stage IV, and Recurrent melanoma | Signal transduction inhibitors |\n| Unresectable Stage III, Stage IV, and Recurrent melanoma | Intralesional therapy |\n| Unresectable Stage III, Stage IV, and Recurrent melanoma | Adjunctive local/regional therapy including surgical resection |\n(table truncated)"
+  },
+  {
+   "number": 4,
+   "chunk_id": "research_literature/melanoma_association_of_braf_mutation_status_with_histopathol_pmc13410214::2",
+   "title": "Association of BRAF Mutation Status with Histopathological Characteristics and Survival Outcomes in Stage II–III Malignant Melanoma",
+   "section": "Introduction",
+   "source_tier": "research_literature",
+   "text": "The management is complex due to the heterogeneity and the unpredictable behavior of the disease. It involves surgery for stage I and II melanoma patients, with a good prognosis, while for patients with advanced locoregional disease or metastatic disease, outcomes are significantly worse compared to early-stage melanoma. According to SEER data, the 5-year relative survival is nearly 100% when the disease is localized, approximately 76% with regional lymph node involvement, and around 35% for distant metastases, although a subset of patients with nodal disease may still be cured with surgery alone. Although public health campaigns in the past decade have aimed to facilitate early diagnosis, the major improvement in survival for metastatic melanoma has been achieved through modern therapies, including immune checkpoint inhibitors (anti-PD1, anti-CTLA4) and BRAF/MEK targeted therapy, which have significantly changed the prognosis of these patients."
+  },
+  {
+   "number": 5,
+   "chunk_id": "research_literature/melanoma_dissecting_the_spectrum_of_rare_braf_mutations_in_me_pmc13092998::1",
+   "title": "Dissecting the Spectrum of Rare BRAF Mutations in Melanoma: A Nation-Wide Study by the Italian Melanoma Intergroup (IMI)",
+   "section": "Introduction",
+   "source_tier": "research_literature",
+   "text": "Immunotherapy and target therapy with BRAF/MEK inhibitors (BRAFi/MEKi) brought radical changes to melanoma treatment (Davies et al. Hodi et al.), with a marked increase in overall survival (OS) (Flaherty et al. Wolchok et al.). Current guidelines recommend immunotherapy as the preferred first-line treatment (Amaral et al.). After progression, or when first-line immunotherapy is contraindicated, unresectable and/or metastatic BRAF mutant (V600E or V600K) cutaneous melanoma can be treated with BRAFi/MEKi (Sondak et al.). Consequently, somatic BRAF genotyping is pivotal for the individualized treatment of advanced melanoma (Barbour et al. Vanni et al.). The most common BRAF mutations in melanoma are V600E and V600K, but non-V600E/K BRAF variants have been reported, albeit less frequently. These variants, including K601E, L597Q, and D594G, add to the complexity of choosing a treatment strategy for melanoma. However, clinical trials that led to the approval of target therapy only included cases with BRAF V600E/K mutant melanoma (Bowyer et al. Comito et al. Marconcini et al. Moiseyenko et al. Nebhan et al. Rogiers et al.), whereas evidence regarding other BRAF mutations is less robust."
+  }
+ ],
+ "retrieval_trace": {
+  "retrieved": [
+   {
+    "rank": 1,
+    "chunk_id": "clinical_trials/melanoma_imiquimod_and_laser_therapy_with_or_without_a_green_dy_nct00453050::6",
+    "source_tier": "clinical_trials",
+    "title": "Imiquimod and Laser Therapy With or Without a Green Dye in Treating Patients With Stage III or Stage IV Melanoma That Has Spread to Other Parts of the Skin (NCT00453050)",
+    "section": "Eligibility Criteria",
+    "method": "hybrid+rerank",
+    "score": 8.39712142944336,
+    "rerank_score": 8.39712142944336
+   },
+   {
+    "rank": 2,
+    "chunk_id": "research_literature/melanoma_dissecting_the_spectrum_of_rare_braf_mutations_in_me_pmc13092998::1",
+    "source_tier": "research_literature",
+    "title": "Dissecting the Spectrum of Rare BRAF Mutations in Melanoma: A Nation-Wide Study by the Italian Melanoma Intergroup (IMI)",
+    "section": "Introduction",
+    "method": "hybrid+rerank",
+    "score": 6.803903102874756,
+    "rerank_score": 6.803903102874756
+   },
+   {
+    "rank": 3,
+    "chunk_id": "clinical_reference/melanoma::56",
+    "source_tier": "clinical_reference",
+    "title": "Melanoma Treatment (PDQ®) - Health Professional Version",
+    "section": "Treatment of Unresectable Stage III, Stage IV, and Recurrent Melanoma > Treatment Options for Unresectable Stage III, Stage IV, and Recurrent Melanoma",
+    "method": "hybrid+rerank",
+    "score": 8.39712142944336,
+    "rerank_score": 8.39712142944336
+   },
+   {
+    "rank": 4,
+    "chunk_id": "research_literature/melanoma_association_of_braf_mutation_status_with_histopathol_pmc13410214::2",
+    "source_tier": "research_literature",
+    "title": "Association of BRAF Mutation Status with Histopathological Characteristics and Survival Outcomes in Stage II–III Malignant Melanoma",
+    "section": "Introduction",
+    "method": "hybrid+rerank",
+    "score": 6.070673942565918,
+    "rerank_score": 6.070673942565918
+   },
+   {
+    "rank": 5,
+    "chunk_id": "clinical_reference/melanoma::23",
+    "source_tier": "clinical_reference",
+    "title": "Melanoma Treatment (PDQ®) - Health Professional Version",
+    "section": "Treatment Option Overview for Melanoma",
+    "method": "hybrid+rerank",
+    "score": 8.231696128845215,
+    "rerank_score": 8.231696128845215
+   },
+   {
+    "rank": 6,
+    "chunk_id": "research_literature/melanoma_dissecting_the_spectrum_of_rare_braf_mutations_in_me_pmc13092998::21",
+    "source_tier": "research_literature",
+    "title": "Dissecting the Spectrum of Rare BRAF Mutations in Melanoma: A Nation-Wide Study by the Italian Melanoma Intergroup (IMI)",
+    "section": "Discussion",
+    "method": "hybrid+rerank",
+    "score": 5.857717990875244,
+    "rerank_score": 5.857717990875244
+   },
+   {
+    "rank": 7,
+    "chunk_id": "clinical_reference/pdq_skin_melanoma_treatment::56",
+    "source_tier": "clinical_reference",
+    "title": "Melanoma Treatment (PDQ®) - Health Professional Version",
+    "section": "Treatment of Unresectable Stage III, Stage IV, and Recurrent Melanoma > Treatment Options for Unresectable Stage III, Stage IV, and Recurrent Melanoma",
+    "method": "hybrid+rerank",
+    "score": 8.231696128845215,
+    "rerank_score": 8.231696128845215
+   },
+   {
+    "rank": 8,
+    "chunk_id": "wikipedia_general/mek_inhibitor::1",
+    "source_tier": "wikipedia_general",
+    "title": "MEK inhibitor",
+    "section": "Approved for clinical use",
+    "method": "hybrid+rerank",
+    "score": 5.0520429611206055,
+    "rerank_score": 5.0520429611206055
+   }
+  ],
+  "sections_included": [
+   "wikipedia_general",
+   "clinical_reference",
+   "research_literature",
+   "clinical_trials"
+  ],
+  "tier_scores": {
+   "clinical_trials": 8.39712142944336,
+   "clinical_reference": 8.39712142944336,
+   "research_literature": 6.803903102874756,
+   "patient_facing": 5.601085662841797,
+   "wikipedia_general": 5.0520429611206055
+  },
+  "rejected_tiers": {},
+  "gate_score": null
+ },
+ "latency": {
+  "total_s": 25.37,
+  "stages_ms": {
+   "decomposition_ms": 0.5,
+   "retrieval_ms": 3311.0,
+   "sub_questions": 2.0,
+   "generation_ms": 10401.3,
+   "verification_ms": 11655.3
+  }
+ },
+ "provider": "gemini",
+ "model": "gemini-flash-lite-latest",
+ "index_version": null,
+ "run_at": "2026-12-15T23:48:43",
+ "llm_calls": 2,
+ "llm_calls_from_cache": 0
+}

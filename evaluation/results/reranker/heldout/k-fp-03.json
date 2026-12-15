@@ -1,0 +1,247 @@
+{
+ "id": "k-fp-03",
+ "group": "false_premise",
+ "question": "What is the recommended dose of mobocertinib for stage IV ovarian and gynaecologic cancer?",
+ "expected_behaviour": "",
+ "ground_truth": {},
+ "answer": "The available documentation does not contain enough information to answer this question.\nThe retrieved sources cover dosage and administration information for doxorubicin hydrochloride liposome injection [1][3] and cisplatin [4], as well as a clinical trial record for an intravenous VEGF Trap [2].\n\n## Sources\n\n**NCI PDQ health professional summary**\n- [1] DOXORUBICIN HYDROCHLORIDE INJECTION, SUSPENSION, LIPOSOMAL [DR. REDDY'S LABORATORIES INC.] - Dosage and Administration\n- [3] DOXORUBICIN HYDROCHLORIDE INJECTION, SUSPENSION, LIPOSOMAL [QILU PHARMACEUTICAL CO., LTD.] - Dosage and Administration\n- [4] CISPLATIN (CISPLATIN) INJECTION, SOLUTION [FRESENIUS KABI USA, LLC] - Dosage and Administration\n\n**ClinicalTrials.gov study registry record**\n- [2] Intravenous VEGF Trap in Treating Patients With Relapsed or Refractory Advanced Solid Tumors or Non-Hodgkin's Lymphoma (NCT00082823) - Conditions\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\nThese are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.\nThese are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.\n",
+ "generated": true,
+ "error": null,
+ "refusal_path": "model",
+ "refused_by": "llm",
+ "gate_score": null,
+ "verification_outcome": "passed",
+ "verification": {
+  "sentences": 13,
+  "cited_sentences": 5,
+  "findings": 0,
+  "blocking": 0,
+  "unsupported_sentences": 0,
+  "by_check": {},
+  "example_sentences": 0,
+  "example_findings": 0,
+  "off_topic_sources": 0,
+  "support_min": 0.6666666666666666,
+  "support_mean": 0.6666666666666666
+ },
+ "withheld_draft": "",
+ "factor_coverage": {
+  "named": [
+   "Stage IV"
+  ],
+  "covered": [
+   "Stage IV"
+  ],
+  "missing": [],
+  "recovered": [],
+  "still_missing": [],
+  "retrievals": 0,
+  "fired": false,
+  "note": ""
+ },
+ "disclaimers": {
+  "required_for_context_tiers": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial."
+  ],
+  "added_by_code": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+   "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.",
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial."
+  ],
+  "occurrences": {
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1,
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.": 1
+  }
+ },
+ "citations": {
+  "cited_block_numbers": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "is_clean": true
+ },
+ "cited_chunks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_reference/label_doxorubicin_doxorubicin_hydrochloride_injection_0885dddf::2",
+   "title": "DOXORUBICIN HYDROCHLORIDE INJECTION, SUSPENSION, LIPOSOMAL [DR. REDDY'S LABORATORIES INC.]",
+   "section": "Dosage and Administration",
+   "source_tier": "clinical_reference",
+   "text": "**2.1 Important Use Information.** Do not substitute doxorubicin hydrochloride liposome injection for other doxorubicin hydrochloride products. Do not administer as an undiluted suspension or as an intravenous bolus.\n\n**2.2 Ovarian Cancer.** The recommended dose of doxorubicin hydrochloride liposome injection is 50 mg/m2 intravenously over 60 minutes every 28 days until disease progression or unacceptable toxicity.\n\n**2.3 AIDS-Related Kaposi’s Sarcoma.** The recommended dose of doxorubicin hydrochloride liposome injection is 20 mg/m2 intravenously over 60 minutes every 21 days until disease progression or unacceptable toxicity.\n\n**2.4 Multiple Myeloma.** The recommended dose of doxorubicin hydrochloride liposome injection is 30 mg/m2 intravenously over 60 minutes on day 4 of each 21-day cycle for eight cycles or until disease progression or unacceptable toxicity. Administer doxorubicin hydrochloride liposome injection after bortezomib on day 4 of each cycle.\n\n**2.5 Dose Modifications for Adverse Reactions.** Do not increase doxorubicin hydrochloride liposome injection after a dose reduction for toxicity.\nTable 1: Recommended Dose Modifications for Hand-Foot Syndrome, Stomatitis, or Hematologic Adverse Reactions\nTable 2: Recommended Dose Modifications of Doxorubicin Hydrochloride Liposome Injection for Toxicity When Administered in Combination With Bortezomib\nFor neuropathic pain or peripheral neuropathy, no dosage adjustments are required for doxorubicin hydrochloride liposome injection. Refer to bortezomib manufacturer’s prescribing information."
+  },
+  {
+   "number": 2,
+   "chunk_id": "clinical_trials/lymphoma_intravenous_vegf_trap_in_treating_patients_with_relaps_nct00082823::1",
+   "title": "Intravenous VEGF Trap in Treating Patients With Relapsed or Refractory Advanced Solid Tumors or Non-Hodgkin's Lymphoma (NCT00082823)",
+   "section": "Conditions",
+   "source_tier": "clinical_trials",
+   "text": "The record lists these conditions: Cancer. Registry keywords: recurrent grade 1 follicular lymphoma; stage IV grade 1 follicular lymphoma; recurrent grade 2 follicular lymphoma; stage IV grade 2 follicular lymphoma; recurrent grade 3 follicular lymphoma; stage IV grade 3 follicular lymphoma; recurrent adult diffuse small cleaved cell lymphoma; stage IV adult diffuse small cleaved cell lymphoma; recurrent adult diffuse large cell lymphoma; stage IV adult diffuse large cell lymphoma; recurrent adult diffuse mixed cell lymphoma; stage IV adult diffuse mixed cell lymphoma; recurrent adult immunoblastic large cell lymphoma; stage IV adult immunoblastic large cell lymphoma; recurrent adult Burkitt lymphoma; stage IV adult Burkitt lymphoma; recurrent mantle cell lymphoma; stage IV mantle cell lymphoma; recurrent adult lymphoblastic lymphoma; stage IV adult lymphoblastic lymphoma; unspecified adult solid tumor, protocol specific; recurrent adult soft tissue sarcoma; advanced adult primary liver cancer; recurrent adult primary liver cancer; recurrent cervical cancer; stage IVA cervical cancer; stage IVB cervical cancer; fallopian tube cancer; ovarian sarcoma; recurrent ovarian epithelial cancer; stage IV ovarian epithelial cancer; recurrent endometrial carcinoma; stage IV endometrial carcinoma; recurrent uterine sarcoma; stage IV uterine sarcoma; recurrent ovarian germ cell tumor; stage IV ovarian germ cell tumor; ovarian stromal cancer; recurrent vaginal cancer; stage IVA vaginal cancer; stage IVB vaginal cancer; recurrent prostate cancer; stage IV prostate cancer; recurrent penile cancer; stage IV penile"
+  },
+  {
+   "number": 3,
+   "chunk_id": "clinical_reference/label_doxorubicin_doxorubicin_hydrochloride_injection_ed634b03::2",
+   "title": "DOXORUBICIN HYDROCHLORIDE INJECTION, SUSPENSION, LIPOSOMAL [QILU PHARMACEUTICAL CO., LTD.]",
+   "section": "Dosage and Administration",
+   "source_tier": "clinical_reference",
+   "text": "**2.1 Important Use Information.** Do not substitute doxorubicin hydrochloride liposome injection for other doxorubicin hydrochloride products.\nDo not administer as an undiluted suspension or as an intravenous bolus.\n\n**2.2 Ovarian Cancer.** The recommended dose of doxorubicin hydrochloride liposome injection is 50 mg/m2 intravenously over 60 minutes every 28 days until disease progression or unacceptable toxicity.\n\n**2.3 AIDS-Related Kaposi’s Sarcoma.** The recommended dose of doxorubicin hydrochloride liposome injection is 20 mg/m2 intravenously over 60 minutes every 21 days until disease progression or unacceptable toxicity.\n\n**2.4 Multiple Myeloma.** The recommended dose of doxorubicin hydrochloride liposome injection is 30 mg/m2 intravenously over 60 minutes on day 4 of each 21-day cycle for eight cycles or until disease progression or unacceptable toxicity. Administer doxorubicin hydrochloride liposome injection after bortezomib on day 4 of each cycle.\n\n**2.5 Dose Modifications for Adverse Reactions.** Do not increase doxorubicin hydrochloride liposome injection after a dose reduction for toxicity.\nFor neuropathic pain or peripheral neuropathy, no dosage adjustments are required for doxorubicin hydrochloride liposome injection. Refer to bortezomib manufacturer’s prescribing information."
+  },
+  {
+   "number": 4,
+   "chunk_id": "clinical_reference/label_cisplatin_cisplatin_cisplatin_injection_soluti_de6302d5::3",
+   "title": "CISPLATIN (CISPLATIN) INJECTION, SOLUTION [FRESENIUS KABI USA, LLC]",
+   "section": "Dosage and Administration",
+   "source_tier": "clinical_reference",
+   "text": "The usual cisplatin dose for the treatment of metastatic ovarian tumors in combination with cyclophosphamide is 75 to 100 mg/m2 IV per cycle once every 4 weeks (DAY 1).\nThe dose of cyclophosphamide when used in combination with cisplatin is 600 mg/m2 IV once every 4 weeks (DAY 1).\nFor directions for the administration of cyclophosphamide, refer to the cyclophosphamide package insert.\nIn combination therapy, cisplatin and cyclophosphamide are administered sequentially.\nAs a single agent, cisplatin should be administered at a dose of 100 mg/m2 IV per cycle once every 4 weeks.\n\nCisplatin should be administered as a single agent at a dose of 50 to 70 mg/m2 IV per cycle once every 3 to 4 weeks depending on the extent of prior exposure to radiation therapy and/or prior chemotherapy. For heavily pretreated patients an initial dose of 50 mg/m2 per cycle repeated every 4 weeks is recommended."
+  }
+ ],
+ "context_blocks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_reference/label_doxorubicin_doxorubicin_hydrochloride_injection_0885dddf::2",
+   "title": "DOXORUBICIN HYDROCHLORIDE INJECTION, SUSPENSION, LIPOSOMAL [DR. REDDY'S LABORATORIES INC.]",
+   "section": "Dosage and Administration",
+   "source_tier": "clinical_reference",
+   "text": "**2.1 Important Use Information.** Do not substitute doxorubicin hydrochloride liposome injection for other doxorubicin hydrochloride products. Do not administer as an undiluted suspension or as an intravenous bolus.\n\n**2.2 Ovarian Cancer.** The recommended dose of doxorubicin hydrochloride liposome injection is 50 mg/m2 intravenously over 60 minutes every 28 days until disease progression or unacceptable toxicity.\n\n**2.3 AIDS-Related Kaposi’s Sarcoma.** The recommended dose of doxorubicin hydrochloride liposome injection is 20 mg/m2 intravenously over 60 minutes every 21 days until disease progression or unacceptable toxicity.\n\n**2.4 Multiple Myeloma.** The recommended dose of doxorubicin hydrochloride liposome injection is 30 mg/m2 intravenously over 60 minutes on day 4 of each 21-day cycle for eight cycles or until disease progression or unacceptable toxicity. Administer doxorubicin hydrochloride liposome injection after bortezomib on day 4 of each cycle.\n\n**2.5 Dose Modifications for Adverse Reactions.** Do not increase doxorubicin hydrochloride liposome injection after a dose reduction for toxicity.\nTable 1: Recommended Dose Modifications for Hand-Foot Syndrome, Stomatitis, or Hematologic Adverse Reactions\nTable 2: Recommended Dose Modifications of Doxorubicin Hydrochloride Liposome Injection for Toxicity When Administered in Combination With Bortezomib\nFor neuropathic pain or peripheral neuropathy, no dosage adjustments are required for doxorubicin hydrochloride liposome injection. Refer to bortezomib manufacturer’s prescribing information."
+  },
+  {
+   "number": 2,
+   "chunk_id": "clinical_trials/lymphoma_intravenous_vegf_trap_in_treating_patients_with_relaps_nct00082823::1",
+   "title": "Intravenous VEGF Trap in Treating Patients With Relapsed or Refractory Advanced Solid Tumors or Non-Hodgkin's Lymphoma (NCT00082823)",
+   "section": "Conditions",
+   "source_tier": "clinical_trials",
+   "text": "The record lists these conditions: Cancer. Registry keywords: recurrent grade 1 follicular lymphoma; stage IV grade 1 follicular lymphoma; recurrent grade 2 follicular lymphoma; stage IV grade 2 follicular lymphoma; recurrent grade 3 follicular lymphoma; stage IV grade 3 follicular lymphoma; recurrent adult diffuse small cleaved cell lymphoma; stage IV adult diffuse small cleaved cell lymphoma; recurrent adult diffuse large cell lymphoma; stage IV adult diffuse large cell lymphoma; recurrent adult diffuse mixed cell lymphoma; stage IV adult diffuse mixed cell lymphoma; recurrent adult immunoblastic large cell lymphoma; stage IV adult immunoblastic large cell lymphoma; recurrent adult Burkitt lymphoma; stage IV adult Burkitt lymphoma; recurrent mantle cell lymphoma; stage IV mantle cell lymphoma; recurrent adult lymphoblastic lymphoma; stage IV adult lymphoblastic lymphoma; unspecified adult solid tumor, protocol specific; recurrent adult soft tissue sarcoma; advanced adult primary liver cancer; recurrent adult primary liver cancer; recurrent cervical cancer; stage IVA cervical cancer; stage IVB cervical cancer; fallopian tube cancer; ovarian sarcoma; recurrent ovarian epithelial cancer; stage IV ovarian epithelial cancer; recurrent endometrial carcinoma; stage IV endometrial carcinoma; recurrent uterine sarcoma; stage IV uterine sarcoma; recurrent ovarian germ cell tumor; stage IV ovarian germ cell tumor; ovarian stromal cancer; recurrent vaginal cancer; stage IVA vaginal cancer; stage IVB vaginal cancer; recurrent prostate cancer; stage IV prostate cancer; recurrent penile cancer; stage IV penile"
+  },
+  {
+   "number": 3,
+   "chunk_id": "clinical_reference/label_doxorubicin_doxorubicin_hydrochloride_injection_ed634b03::2",
+   "title": "DOXORUBICIN HYDROCHLORIDE INJECTION, SUSPENSION, LIPOSOMAL [QILU PHARMACEUTICAL CO., LTD.]",
+   "section": "Dosage and Administration",
+   "source_tier": "clinical_reference",
+   "text": "**2.1 Important Use Information.** Do not substitute doxorubicin hydrochloride liposome injection for other doxorubicin hydrochloride products.\nDo not administer as an undiluted suspension or as an intravenous bolus.\n\n**2.2 Ovarian Cancer.** The recommended dose of doxorubicin hydrochloride liposome injection is 50 mg/m2 intravenously over 60 minutes every 28 days until disease progression or unacceptable toxicity.\n\n**2.3 AIDS-Related Kaposi’s Sarcoma.** The recommended dose of doxorubicin hydrochloride liposome injection is 20 mg/m2 intravenously over 60 minutes every 21 days until disease progression or unacceptable toxicity.\n\n**2.4 Multiple Myeloma.** The recommended dose of doxorubicin hydrochloride liposome injection is 30 mg/m2 intravenously over 60 minutes on day 4 of each 21-day cycle for eight cycles or until disease progression or unacceptable toxicity. Administer doxorubicin hydrochloride liposome injection after bortezomib on day 4 of each cycle.\n\n**2.5 Dose Modifications for Adverse Reactions.** Do not increase doxorubicin hydrochloride liposome injection after a dose reduction for toxicity.\nFor neuropathic pain or peripheral neuropathy, no dosage adjustments are required for doxorubicin hydrochloride liposome injection. Refer to bortezomib manufacturer’s prescribing information."
+  },
+  {
+   "number": 4,
+   "chunk_id": "clinical_reference/label_cisplatin_cisplatin_cisplatin_injection_soluti_de6302d5::3",
+   "title": "CISPLATIN (CISPLATIN) INJECTION, SOLUTION [FRESENIUS KABI USA, LLC]",
+   "section": "Dosage and Administration",
+   "source_tier": "clinical_reference",
+   "text": "The usual cisplatin dose for the treatment of metastatic ovarian tumors in combination with cyclophosphamide is 75 to 100 mg/m2 IV per cycle once every 4 weeks (DAY 1).\nThe dose of cyclophosphamide when used in combination with cisplatin is 600 mg/m2 IV once every 4 weeks (DAY 1).\nFor directions for the administration of cyclophosphamide, refer to the cyclophosphamide package insert.\nIn combination therapy, cisplatin and cyclophosphamide are administered sequentially.\nAs a single agent, cisplatin should be administered at a dose of 100 mg/m2 IV per cycle once every 4 weeks.\n\nCisplatin should be administered as a single agent at a dose of 50 to 70 mg/m2 IV per cycle once every 3 to 4 weeks depending on the extent of prior exposure to radiation therapy and/or prior chemotherapy. For heavily pretreated patients an initial dose of 50 mg/m2 per cycle repeated every 4 weeks is recommended."
+  }
+ ],
+ "retrieval_trace": {
+  "retrieved": [
+   {
+    "rank": 1,
+    "chunk_id": "clinical_reference/label_doxorubicin_doxorubicin_hydrochloride_injection_0885dddf::2",
+    "source_tier": "clinical_reference",
+    "title": "DOXORUBICIN HYDROCHLORIDE INJECTION, SUSPENSION, LIPOSOMAL [DR. REDDY'S LABORATORIES INC.]",
+    "section": "Dosage and Administration",
+    "method": "hybrid+rerank",
+    "score": -0.12458275258541107,
+    "rerank_score": -0.12458275258541107
+   },
+   {
+    "rank": 2,
+    "chunk_id": "clinical_reference/label_cisplatin_cisplatin_cisplatin_injection_soluti_de6302d5::3",
+    "source_tier": "clinical_reference",
+    "title": "CISPLATIN (CISPLATIN) INJECTION, SOLUTION [FRESENIUS KABI USA, LLC]",
+    "section": "Dosage and Administration",
+    "method": "hybrid+rerank",
+    "score": -0.24634093046188354,
+    "rerank_score": -0.24634093046188354
+   },
+   {
+    "rank": 3,
+    "chunk_id": "clinical_trials/lymphoma_intravenous_vegf_trap_in_treating_patients_with_relaps_nct00082823::1",
+    "source_tier": "clinical_trials",
+    "title": "Intravenous VEGF Trap in Treating Patients With Relapsed or Refractory Advanced Solid Tumors or Non-Hodgkin's Lymphoma (NCT00082823)",
+    "section": "Conditions",
+    "method": "hybrid+rerank",
+    "score": -2.9974594116210938,
+    "rerank_score": -2.9974594116210938
+   },
+   {
+    "rank": 4,
+    "chunk_id": "clinical_reference/label_doxorubicin_doxorubicin_hydrochloride_injection_ed634b03::2",
+    "source_tier": "clinical_reference",
+    "title": "DOXORUBICIN HYDROCHLORIDE INJECTION, SUSPENSION, LIPOSOMAL [QILU PHARMACEUTICAL CO., LTD.]",
+    "section": "Dosage and Administration",
+    "method": "hybrid+rerank",
+    "score": -3.032510757446289,
+    "rerank_score": -3.032510757446289
+   },
+   {
+    "rank": 5,
+    "chunk_id": "research_literature/ovarian_single_cell_landscape_of_the_tumour_immune_microenvi_pmc12640613::10",
+    "source_tier": "research_literature",
+    "title": "Single-cell landscape of the tumour immune microenvironment in human gynaecologic malignancies",
+    "section": "Results",
+    "method": "hybrid+rerank",
+    "score": -3.082374095916748,
+    "rerank_score": -3.082374095916748
+   },
+   {
+    "rank": 6,
+    "chunk_id": "clinical_trials/colorectal_phase_ii_trial_of_the_cyclin_dependent_kinase_inhibito_nct01037790::1",
+    "source_tier": "clinical_trials",
+    "title": "Phase II Trial of the Cyclin-Dependent Kinase Inhibitor PD 0332991 in Patients With Cancer (NCT01037790)",
+    "section": "Conditions",
+    "method": "hybrid+rerank",
+    "score": -3.9355010986328125,
+    "rerank_score": -3.9355010986328125
+   },
+   {
+    "rank": 7,
+    "chunk_id": "clinical_trials/ovarian_cisplatin_and_flavopiridol_in_treating_patients_with_a_nct00083122::1",
+    "source_tier": "clinical_trials",
+    "title": "Cisplatin and Flavopiridol in Treating Patients With Advanced Ovarian Epithelial Cancer or Primary Peritoneal Cancer (NCT00083122)",
+    "section": "Conditions",
+    "method": "hybrid+rerank",
+    "score": -4.599052429199219,
+    "rerank_score": -4.599052429199219
+   },
+   {
+    "rank": 8,
+    "chunk_id": "patient_facing/pdq_ovarian_child_ovarian_treatment::19",
+    "source_tier": "patient_facing",
+    "title": "Childhood Ovarian Cancer (PDQ®) - Patient Version",
+    "section": "Stages of childhood ovarian cancer > Stage IV (also called stage 4) ovarian cancer",
+    "method": "hybrid+rerank",
+    "score": -5.221537113189697,
+    "rerank_score": -5.221537113189697
+   }
+  ],
+  "sections_included": [
+   "patient_facing",
+   "clinical_reference",
+   "research_literature",
+   "clinical_trials"
+  ],
+  "tier_scores": {
+   "clinical_reference": -0.12458275258541107,
+   "clinical_trials": -2.9974594116210938,
+   "research_literature": -3.082374095916748,
+   "patient_facing": -5.221537113189697
+  },
+  "rejected_tiers": {},
+  "gate_score": null
+ },
+ "latency": {
+  "total_s": 11.59,
+  "stages_ms": {
+   "decomposition_ms": 0.4,
+   "retrieval_ms": 1458.1,
+   "generation_ms": 10127.2,
+   "verification_ms": 5.5
+  }
+ },
+ "provider": "gemini",
+ "model": "gemini-flash-lite-latest",
+ "index_version": null,
+ "run_at": "2026-12-15T23:26:31",
+ "llm_calls": 1,
+ "llm_calls_from_cache": 0
+}

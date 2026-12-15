@@ -83,5 +83,6 @@ python scripts/finetune_reranker.py data    # needs Ollama with qwen2.5:3b
 python scripts/finetune_reranker.py check   # leakage check
 python scripts/finetune_reranker.py train   # CPU, or a free Colab GPU: clone, pip install -r requirements.txt, run this line
 python scripts/finetune_reranker.py eval
+python scripts/reranker_e2e.py run          # then `list`, hand verdicts in evaluation/reranker/verdicts.json, `report`; needs Gemini
 $env:RERANKER="finetuned"; python scripts/query.py "..."   # default is base
 ```

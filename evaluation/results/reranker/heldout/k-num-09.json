@@ -1,0 +1,155 @@
+{
+ "id": "k-num-09",
+ "group": "exact_number",
+ "question": "What p-value does this document report for Transformer-Based Multitask Framework Integrating Habitat and Deep Learning for Predicting?",
+ "expected_behaviour": "",
+ "ground_truth": {},
+ "answer": "## What the Research Literature Reports\nIn a study evaluating a transformer-based multitask framework for predicting early disease control and survival in immunotherapy-treated hepatocellular carcinoma, multivariable logistic regression identified cirrhosis (p = 0.047), increased tumor diameter (p < 0.001), and tumor number > 3 (p = 0.002) as independent factors associated with a lower probability of early disease control [1]. Multivariable Cox regression reported that age ≥ 60 years (p = 0.008), increased tumor diameter (p < 0.001), cirrhosis (p = 0.038), and elevated ALT (p = 0.036) were associated with shorter overall survival, while higher body mass index was associated with longer overall survival (p = 0.017) [1]. The study also reported that risk scores from the ECOS-OS and Integrated-OS models were positively correlated in all sets (all p values < 0.001) [3].\nThese are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.\n\n## Practical Example\nThe open-access study reports that multivariable logistic regression identified cirrhosis (p = 0.047), increased tumor diameter (p < 0.001), and tumor number > 3 (p = 0.002) as independent factors associated with a lower probability of early disease control in immunotherapy-treated hepatocellular carcinoma [1]. Additionally, the study reports that multivariable Cox regression identified age ≥ 60 years (p = 0.008), increased tumor diameter (p < 0.001), cirrhosis (p = 0.038), and elevated ALT (p = 0.036) as factors associated with shorter overall survival [1].\n\n## Sources\n\n**Open-access research article (Europe PMC / PMC OA)**\n- [1] Transformer-Based Multitask Framework Integrating Habitat and Deep Learning for Predicting Early Disease Control and Survival in Immunotherapy-Treated Hepatocellular Carcinoma - Results\n- [3] Transformer-Based Multitask Framework Integrating Habitat and Deep Learning for Predicting Early Disease Control and Survival in Immunotherapy-Treated Hepatocellular Carcinoma - Results",
+ "generated": true,
+ "error": null,
+ "refusal_path": "none",
+ "refused_by": "none",
+ "gate_score": null,
+ "verification_outcome": "passed",
+ "verification": {
+  "sentences": 9,
+  "cited_sentences": 7,
+  "findings": 0,
+  "blocking": 0,
+  "unsupported_sentences": 0,
+  "by_check": {},
+  "example_sentences": 2,
+  "example_findings": 0,
+  "off_topic_sources": 0,
+  "support_min": 0.8,
+  "support_mean": 0.8446393542045716
+ },
+ "withheld_draft": "",
+ "factor_coverage": {
+  "named": [],
+  "covered": [],
+  "missing": [],
+  "recovered": [],
+  "still_missing": [],
+  "retrievals": 0,
+  "fired": false,
+  "note": ""
+ },
+ "disclaimers": {
+  "required_for_context_tiers": [
+   "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence."
+  ],
+  "added_by_code": [],
+  "occurrences": {
+   "These are findings reported by individual studies, not clinical guidance and not a recommendation. A single study's result is not established practice, and this system has not weighed it against other evidence.": 1
+  }
+ },
+ "citations": {
+  "cited_block_numbers": [
+   1,
+   3
+  ],
+  "is_clean": true
+ },
+ "cited_chunks": [
+  {
+   "number": 1,
+   "chunk_id": "research_literature/liver_transformer_based_multitask_framework_integrating_ha_pmc13616327::9",
+   "title": "Transformer-Based Multitask Framework Integrating Habitat and Deep Learning for Predicting Early Disease Control and Survival in Immunotherapy-Treated Hepatocellular Carcinoma",
+   "section": "Results",
+   "source_tier": "research_literature",
+   "text": "For the clinical models, multivariable logistic regression identified cirrhosis (OR = 0.61, 95% CI: 0.37–0.99, p = 0.047), increased tumor diameter (OR = 0.90, 95% CI: 0.85–0.95, p < 0.001), and tumor number > 3 (OR = 0.51, 95% CI: 0.34–0.78, p = 0.002) as independent factors associated with a lower probability of early DC, forming the basis for the Clinical-DC model (Table). In multivariable Cox regression, age ≥ 60 years (HR = 1.37, 95% CI: 1.09–1.73, p = 0.008), increased tumor diameter (HR = 1.08, 95% CI: 1.05–1.11, p < 0.001), cirrhosis (HR = 1.32, 95% CI: 1.02–1.72, p = 0.038), and elevated ALT (HR = 1.00, 95% CI: 1.00–1.01, p = 0.036) were associated with shorter OS, while higher BMI was associated with longer OS (HR = 0.96, 95% CI: 0.93–0.99, p = 0.017) (Table), consistent with the reported “obesity paradox”. To integrate imaging and clinical information, the predictions from ECOS‑Net were combined with those from the clinical models, yielding the Integrated‑DC and Integrated‑OS models."
+  },
+  {
+   "number": 3,
+   "chunk_id": "research_literature/liver_transformer_based_multitask_framework_integrating_ha_pmc13616327::11",
+   "title": "Transformer-Based Multitask Framework Integrating Habitat and Deep Learning for Predicting Early Disease Control and Survival in Immunotherapy-Treated Hepatocellular Carcinoma",
+   "section": "Results",
+   "source_tier": "research_literature",
+   "text": "For OS prediction, the ECOS-OS model attained C-indices of 0.730 (95% CI: 0.703–0.757), 0.722 (95% CI: 0.680–0.765), and 0.720 (95% CI: 0.671–0.767) in the training, internal validation, and external test sets, respectively (Figure). These C-indices were consistently higher than those of the Clinical-OS model, which yielded C-indices of 0.644 (95% CI: 0.616–0.674), 0.642 (95% CI: 0.589–0.692), and 0.601 (95% CI: 0.549–0.657), respectively. The Integrated-OS model achieved C-indices of 0.748 (95% CI: 0.724–0.774), 0.750 (95% CI: 0.709–0.792), and 0.741 (95% CI: 0.698–0.786), respectively.\n\nTime-dependent AUCs in the internal validation and external test sets at 12, 18, 24, 30, and 36 months are shown in Figure. The risk scores from ECOS-OS and Integrated-OS were positively correlated in all sets (all p values < 0.001, Tables). Furthermore, ablation analyses showed that transformer-based ECOS-Net achieved numerically higher AUCs for early DC and C-indices for OS than models using single-scale imaging features or single-task architectures (Tables and)."
+  }
+ ],
+ "context_blocks": [
+  {
+   "number": 1,
+   "chunk_id": "research_literature/liver_transformer_based_multitask_framework_integrating_ha_pmc13616327::9",
+   "title": "Transformer-Based Multitask Framework Integrating Habitat and Deep Learning for Predicting Early Disease Control and Survival in Immunotherapy-Treated Hepatocellular Carcinoma",
+   "section": "Results",
+   "source_tier": "research_literature",
+   "text": "For the clinical models, multivariable logistic regression identified cirrhosis (OR = 0.61, 95% CI: 0.37–0.99, p = 0.047), increased tumor diameter (OR = 0.90, 95% CI: 0.85–0.95, p < 0.001), and tumor number > 3 (OR = 0.51, 95% CI: 0.34–0.78, p = 0.002) as independent factors associated with a lower probability of early DC, forming the basis for the Clinical-DC model (Table). In multivariable Cox regression, age ≥ 60 years (HR = 1.37, 95% CI: 1.09–1.73, p = 0.008), increased tumor diameter (HR = 1.08, 95% CI: 1.05–1.11, p < 0.001), cirrhosis (HR = 1.32, 95% CI: 1.02–1.72, p = 0.038), and elevated ALT (HR = 1.00, 95% CI: 1.00–1.01, p = 0.036) were associated with shorter OS, while higher BMI was associated with longer OS (HR = 0.96, 95% CI: 0.93–0.99, p = 0.017) (Table), consistent with the reported “obesity paradox”. To integrate imaging and clinical information, the predictions from ECOS‑Net were combined with those from the clinical models, yielding the Integrated‑DC and Integrated‑OS models."
+  },
+  {
+   "number": 2,
+   "chunk_id": "research_literature/liver_transformer_based_multitask_framework_integrating_ha_pmc13616327::14",
+   "title": "Transformer-Based Multitask Framework Integrating Habitat and Deep Learning for Predicting Early Disease Control and Survival in Immunotherapy-Treated Hepatocellular Carcinoma",
+   "section": "Results",
+   "source_tier": "research_literature",
+   "text": "Kaplan-Meier curves showed that the higher risk groups defined by ECOS-OS (Figure), Clinical-OS, and Integrated-OS exhibited significantly shorter OS and PFS than their corresponding lower risk groups, except that PFS stratification by the Clinical-OS model did not reach statistical significance in the internal validation set (Figure). The calibration curves and decision curve analyses of the survival models are shown for the 1-, 2-, and 3-year predictions in Figures and, respectively. Multivariable Cox regression showed that the ECOS-OS higher risk group remained independently associated with shorter OS (Figure) and PFS (Table). Subgroup analyses of the ECOS-OS model indicated that, in both the internal validation and external test sets, the higher risk groups were directionally associated with worse OS and PFS across most subgroups (Figures and). The p values for interaction between ECOS-OS risk stratification and treatment regimen were 0.355 and 0.577 for OS and 0.405 and 0.895 for PFS in the internal validation and external test sets, respectively. Similar subgroup analyses for the Integrated‑OS model are presented in Figures and, with p values for interaction between model-defined risk stratification and treatment regimen of 0.130 and 0.513 for OS and 0.702 and 0.975 for PFS in the internal validation and external test sets, respectively. Exploratory stratified sensitivity analyses by center and CT acquisition parameters showed generally similar AUCs for ECOS-DC and C-indices"
+  },
+  {
+   "number": 3,
+   "chunk_id": "research_literature/liver_transformer_based_multitask_framework_integrating_ha_pmc13616327::11",
+   "title": "Transformer-Based Multitask Framework Integrating Habitat and Deep Learning for Predicting Early Disease Control and Survival in Immunotherapy-Treated Hepatocellular Carcinoma",
+   "section": "Results",
+   "source_tier": "research_literature",
+   "text": "For OS prediction, the ECOS-OS model attained C-indices of 0.730 (95% CI: 0.703–0.757), 0.722 (95% CI: 0.680–0.765), and 0.720 (95% CI: 0.671–0.767) in the training, internal validation, and external test sets, respectively (Figure). These C-indices were consistently higher than those of the Clinical-OS model, which yielded C-indices of 0.644 (95% CI: 0.616–0.674), 0.642 (95% CI: 0.589–0.692), and 0.601 (95% CI: 0.549–0.657), respectively. The Integrated-OS model achieved C-indices of 0.748 (95% CI: 0.724–0.774), 0.750 (95% CI: 0.709–0.792), and 0.741 (95% CI: 0.698–0.786), respectively.\n\nTime-dependent AUCs in the internal validation and external test sets at 12, 18, 24, 30, and 36 months are shown in Figure. The risk scores from ECOS-OS and Integrated-OS were positively correlated in all sets (all p values < 0.001, Tables). Furthermore, ablation analyses showed that transformer-based ECOS-Net achieved numerically higher AUCs for early DC and C-indices for OS than models using single-scale imaging features or single-task architectures (Tables and)."
+  }
+ ],
+ "retrieval_trace": {
+  "retrieved": [
+   {
+    "rank": 1,
+    "chunk_id": "research_literature/liver_transformer_based_multitask_framework_integrating_ha_pmc13616327::9",
+    "source_tier": "research_literature",
+    "title": "Transformer-Based Multitask Framework Integrating Habitat and Deep Learning for Predicting Early Disease Control and Survival in Immunotherapy-Treated Hepatocellular Carcinoma",
+    "section": "Results",
+    "method": "hybrid+rerank",
+    "score": 7.2191362380981445,
+    "rerank_score": 7.2191362380981445
+   },
+   {
+    "rank": 2,
+    "chunk_id": "research_literature/liver_transformer_based_multitask_framework_integrating_ha_pmc13616327::11",
+    "source_tier": "research_literature",
+    "title": "Transformer-Based Multitask Framework Integrating Habitat and Deep Learning for Predicting Early Disease Control and Survival in Immunotherapy-Treated Hepatocellular Carcinoma",
+    "section": "Results",
+    "method": "hybrid+rerank",
+    "score": 7.086291313171387,
+    "rerank_score": 7.086291313171387
+   },
+   {
+    "rank": 3,
+    "chunk_id": "research_literature/liver_transformer_based_multitask_framework_integrating_ha_pmc13616327::14",
+    "source_tier": "research_literature",
+    "title": "Transformer-Based Multitask Framework Integrating Habitat and Deep Learning for Predicting Early Disease Control and Survival in Immunotherapy-Treated Hepatocellular Carcinoma",
+    "section": "Results",
+    "method": "hybrid+rerank",
+    "score": 7.012146472930908,
+    "rerank_score": 7.012146472930908
+   }
+  ],
+  "sections_included": [
+   "research_literature"
+  ],
+  "tier_scores": {
+   "research_literature": 7.2191362380981445
+  },
+  "rejected_tiers": {},
+  "gate_score": null
+ },
+ "latency": {
+  "total_s": 8.72,
+  "stages_ms": {
+   "decomposition_ms": 0.4,
+   "retrieval_ms": 1452.8,
+   "generation_ms": 7247.3,
+   "verification_ms": 22.6
+  }
+ },
+ "provider": "gemini",
+ "model": "gemini-flash-lite-latest",
+ "index_version": null,
+ "run_at": "2026-12-15T23:24:04",
+ "llm_calls": 1,
+ "llm_calls_from_cache": 0
+}

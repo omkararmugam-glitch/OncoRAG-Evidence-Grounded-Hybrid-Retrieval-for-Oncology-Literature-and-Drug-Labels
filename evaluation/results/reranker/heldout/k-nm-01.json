@@ -1,0 +1,211 @@
+{
+ "id": "k-nm-01",
+ "group": "near_miss",
+ "question": "The documents describe inotuzumab ozogamicin. Is it used for small cell lung cancer?",
+ "expected_behaviour": "",
+ "ground_truth": {},
+ "answer": "This answer could not be verified against the source documents, so the generated text has been withheld. The retrieved passages are shown below with their citations, so the documents can be read directly. This is not medical advice.\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\nThese are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.\n",
+ "generated": false,
+ "error": "verification_withheld",
+ "refusal_path": "none",
+ "refused_by": "none",
+ "gate_score": null,
+ "verification_outcome": "withheld",
+ "verification": {
+  "sentences": 18,
+  "cited_sentences": 11,
+  "findings": 3,
+  "blocking": 3,
+  "unsupported_sentences": 3,
+  "by_check": {
+   "entity": 3
+  },
+  "example_sentences": 2,
+  "example_findings": 1,
+  "off_topic_sources": 0,
+  "support_min": 0.5416666666666666,
+  "support_mean": 0.7370940463045726
+ },
+ "withheld_draft": "## Patient Information (NCI Patient Version)\nThe NCI patient summary lists inotuzumab ozogamicin as a targeted therapy and an immunotherapy used to treat acute lymphoblastic leukemia (ALL) [6]. The retrieved patient summary does not describe inotuzumab ozogamicin for small cell lung cancer.\n\n## Clinical Reference (PDQ Health Professional Version)\nThe documentation states that inotuzumab ozogamicin is an antibody-drug conjugate approved for relapsed or refractory B-cell ALL with CD22 expression [1]. The product label indicates inotuzumab ozogamicin for the treatment of relapsed or refractory CD22-positive B-cell precursor acute lymphoblastic leukemia in adult and pediatric patients 1 year and older [2]. The retrieved clinical reference sources do not list small cell lung cancer as an indication or treatment use for inotuzumab ozogamicin.\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n\n## Registered Clinical Trials\nThe retrieved clinical trial registry records list studies investigating other agents, such as atezolizumab and bomedemstat, for small cell lung cancer [4, 5], as well as trials evaluating immunotherapies in other conditions [3], but contain no registry records listing inotuzumab ozogamicin for small cell lung cancer.\n\nThese are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.\n\n## Practical Example\nThe PDQ summaries and product label describe inotuzumab ozogamicin for relapsed or refractory CD22-positive B-cell acute lymphoblastic leukemia [1, 2, 6]. The retrieved documentation does not describe or evaluate inotuzumab ozogamicin for small cell lung cancer.\n\n## Sources\n\n**NCI patient summary (PDQ, or NCI cancer.gov pages where PDQ has none)**\n- [6] Acute Lymphoblastic Leukemia Treatment (PDQ®) - Patient Version - Treatment Option Overview > The following types of treatment are used:\n\n**NCI PDQ health professional summary**\n- [1] Acute Lymphoblastic Leukemia Treatment (PDQ®) - Health Professional Version - Treatment of Recurrent ALL > Treatment Options for Recurrent ALL\n- [2] BESPONSA (INOTUZUMAB OZOGAMICIN) INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [WYETH PHARMACEUTICALS LLC, A SUBSIDIARY OF PFIZER INC.] - Indications and Usage\n\n**ClinicalTrials.gov study registry record**\n- [3] PARCT: Trial of Atezolizumab in Relapsed/Refractory Cutaneous T Cell Lymphoma (CTCL) (NCT03357224) - Study Summary\n- [4] Bomedemstat and Maintenance Immunotherapy for Treatment of Newly Diagnosed Extensive Stage Small Cell Lung Cancer (NCT05191797) - Study Summary\n- [5] Study of INBRX-106 and INBRX-106 in Combination With Pembrolizumab (Keytruda®) in Subjects With Locally Advanced or Metastatic Solid Tumors (Hexavalent OX40 Agonist) (NCT04198766) - Conditions",
+ "factor_coverage": {
+  "named": [
+   "Small Cell Lung Cancer"
+  ],
+  "covered": [
+   "Small Cell Lung Cancer"
+  ],
+  "missing": [],
+  "recovered": [],
+  "still_missing": [],
+  "retrievals": 0,
+  "fired": false,
+  "note": ""
+ },
+ "disclaimers": {
+  "required_for_context_tiers": [
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial."
+  ],
+  "added_by_code": [],
+  "occurrences": {
+   "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.": 1,
+   "These are clinical trial registry records describing what each study was registered to do, not findings and not clinical guidance. The eligibility criteria listed are each study's own enrolment rules; nothing here is an assessment of whether any reader is eligible for any trial.": 1
+  }
+ },
+ "citations": {
+  "cited_block_numbers": [],
+  "is_clean": null
+ },
+ "cited_chunks": [],
+ "context_blocks": [
+  {
+   "number": 1,
+   "chunk_id": "clinical_reference/pdq_leukemia_adult_all_treatment::45",
+   "title": "Acute Lymphoblastic Leukemia Treatment (PDQ®) - Health Professional Version",
+   "section": "Treatment of Recurrent ALL > Treatment Options for Recurrent ALL",
+   "source_tier": "clinical_reference",
+   "text": "Inotuzumab ozogamicin is an antibody-drug conjugate targeting CD22, which contains a conjugated toxin, calicheamicin. The FDA has approved inotuzumab ozogamicin for use in patients with relapsed or refractory B-cell ALL with CD22 expression.\n\nEvidence (inotuzumab ozogamicin):"
+  },
+  {
+   "number": 2,
+   "chunk_id": "clinical_reference/label_inotuzumab_ozogamicin_besponsa_inotuzumab_ozogamicin_injec_cc7014b1::1",
+   "title": "BESPONSA (INOTUZUMAB OZOGAMICIN) INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [WYETH PHARMACEUTICALS LLC, A SUBSIDIARY OF PFIZER INC.]",
+   "section": "Indications and Usage",
+   "source_tier": "clinical_reference",
+   "text": "BESPONSA is indicated for the treatment of relapsed or refractory CD22-positive B-cell precursor acute lymphoblastic leukemia (ALL) in adult and pediatric patients 1 year and older."
+  },
+  {
+   "number": 3,
+   "chunk_id": "clinical_trials/lymphoma_parct_trial_of_atezolizumab_in_relapsed_refractory_cut_nct03357224::4",
+   "title": "PARCT: Trial of Atezolizumab in Relapsed/Refractory Cutaneous T Cell Lymphoma (CTCL) (NCT03357224)",
+   "section": "Study Summary",
+   "source_tier": "clinical_trials",
+   "text": "Immunotherapy is a cancer treatment that uses antibodies made in the laboratory from a single type of immune system cell. These antibodies can identify substances on cancer cells or normal cells that may help cancer cell grow. The antibodies attach to the substances and kill the cancer cells, block their growth, or keep them from spreading. Atezolizumab blocks a protein called PD-L1 (programmed death-ligand 1) from binding to its receptor found on the surface of lymphocytes. It helps to restore the immune activity of the body against the cancer.\n\nAtezolizumab is already used to treat adults with a cancer that affects the bladder and the urinary system, called urothelial carcinoma, and a cancer that affects the lungs, called non-small cell lung cancer.\n\nIn this trial, patients will receive atezolizumab for one year unless the tumor starts growing again or this is not considered suitable for them anymore or they wish to stop the treatment."
+  },
+  {
+   "number": 4,
+   "chunk_id": "clinical_trials/lung_bomedemstat_and_maintenance_immunotherapy_for_treatmen_nct05191797::2",
+   "title": "Bomedemstat and Maintenance Immunotherapy for Treatment of Newly Diagnosed Extensive Stage Small Cell Lung Cancer (NCT05191797)",
+   "section": "Study Summary",
+   "source_tier": "clinical_trials",
+   "text": "This phase I/II trial studies the side effects of bomedemstat and maintenance immunotherapy with atezolizumab and to see how well they work in treating patients with newly diagnosed extensive stage small cell lung cancer. Bomedemstat may stop the growth of tumor cells by blocking some of the enzymes needed for cell growth. Immunotherapy with monoclonal antibodies, such as atezolizumab, may help the body's immune system attack the cancer, and may interfere with the ability of tumor cells to grow and spread. Giving bomedemstat and atezolizumab may work better in treating patients with extensive stage small cell lung cancer.\n\nOUTLINE:\n\nPatients receive bomedemstat orally (PO) once daily (QD) on days 1-21 and atezolizumab intravenously (IV) on day 1. Cycles repeat every 21 days in the absence of disease progression or unacceptable toxicity.\n\nAfter completion of study treatment, patients are followed up at 30 days and then every 12 weeks thereafter."
+  },
+  {
+   "number": 5,
+   "chunk_id": "clinical_trials/lung_study_of_inbrx_106_and_inbrx_106_in_combination_with_p_nct04198766::1",
+   "title": "Study of INBRX-106 and INBRX-106 in Combination With Pembrolizumab (Keytruda®) in Subjects With Locally Advanced or Metastatic Solid Tumors (Hexavalent OX40 Agonist) (NCT04198766)",
+   "section": "Conditions",
+   "source_tier": "clinical_trials",
+   "text": "The record lists these conditions: Solid Tumor; Non-Small Cell Lung Cancer; Head and Neck Cancer; Melanoma; Gastric Cancer; Renal Cell Carcinoma; Urothelial Carcinoma; Resectable Non-Small-Cell Lung Cancer. Registry keywords: Phase 1 and Phase 2; Phase 1 and Phase 2 Clinical Trial; Solid Tumors; Head and Neck Cancer; Lung Cancer; Non-Small Cell Lung Cancer; OX40 receptor agonist; PD-L1 positive; Pembrolizumab; Keytruda; Chemotherapy; Immunotherapy; HNSCC; Oropharyngeal cancer; Hypopharyngeal cancer; Oral cancer; INBRX-106; Neoplasms, Glandular and Epithelial; Neoplasms by Histologic Type; Neoplasms; Neoplasms, Squamous Cell; Head and Neck Neoplasms; Neoplasms by Site; Carcinoma; Carcinoma, Squamous Cell; Molecular Mechanisms of Pharmacological Action; Antineoplastic Agents, Immunological; Antineoplastic Agents; Squamous Cell Carcinoma of Head and Neck; NSCLC; Neoadjuvant; Adjuvant."
+  },
+  {
+   "number": 6,
+   "chunk_id": "patient_facing/pdq_leukemia_adult_all_treatment::14",
+   "title": "Acute Lymphoblastic Leukemia Treatment (PDQ®) - Patient Version",
+   "section": "Treatment Option Overview > The following types of treatment are used:",
+   "source_tier": "patient_facing",
+   "text": "Chemotherapy is given to kill cancer cells. Healthy cells, including blood-forming cells, are also destroyed by the cancer treatment. Stem cell transplant is a treatment to replace the blood-forming cells. Stem cells (immature blood cells) are removed from the blood or bone marrow of the patient or a donor and are frozen and stored. After the patient completes chemotherapy or total-body radiation therapy, the stored stem cells are thawed and given back to the patient through an infusion. These reinfused stem cells grow into (and restore) the body's blood cells.\n\n**Targeted therapy.**\n\nTargeted therapy uses drugs or other substances to identify and attack specific cancer cells. Your doctor may suggest biomarker tests to help predict your response to certain targeted therapy drugs. Learn more about Biomarker Testing for Cancer Treatment.\n\nTargeted therapies used to treat ALL include:\n\n- dasatinib\n- imatinib mesylate\n- inotuzumab ozogamicin\n- nilotinib\n- revumenib\n\n**Immunotherapy.**\n\nImmunotherapy helps a person's immune system fight cancer. Your doctor may suggest biomarker tests to help predict your response to certain immunotherapy drugs. Learn more about Biomarker Testing for Cancer Treatment.\n\nImmunotherapies used to treat ALL include:\n\n- blinatumomab\n- inotuzumab ozogamicin\n- CAR T-cell therapy with brexucabtagene autoleucel or tisagenlecleucel"
+  }
+ ],
+ "retrieval_trace": {
+  "retrieved": [
+   {
+    "rank": 1,
+    "chunk_id": "clinical_reference/pdq_leukemia_adult_all_treatment::45",
+    "source_tier": "clinical_reference",
+    "title": "Acute Lymphoblastic Leukemia Treatment (PDQ®) - Health Professional Version",
+    "section": "Treatment of Recurrent ALL > Treatment Options for Recurrent ALL",
+    "method": "hybrid+rerank",
+    "score": 1.719580888748169,
+    "rerank_score": 1.719580888748169
+   },
+   {
+    "rank": 2,
+    "chunk_id": "patient_facing/pdq_leukemia_adult_all_treatment::14",
+    "source_tier": "patient_facing",
+    "title": "Acute Lymphoblastic Leukemia Treatment (PDQ®) - Patient Version",
+    "section": "Treatment Option Overview > The following types of treatment are used:",
+    "method": "hybrid+rerank",
+    "score": 0.707190990447998,
+    "rerank_score": 0.707190990447998
+   },
+   {
+    "rank": 3,
+    "chunk_id": "clinical_reference/label_inotuzumab_ozogamicin_besponsa_inotuzumab_ozogamicin_injec_cc7014b1::1",
+    "source_tier": "clinical_reference",
+    "title": "BESPONSA (INOTUZUMAB OZOGAMICIN) INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [WYETH PHARMACEUTICALS LLC, A SUBSIDIARY OF PFIZER INC.]",
+    "section": "Indications and Usage",
+    "method": "hybrid+rerank",
+    "score": 0.5560054183006287,
+    "rerank_score": 0.5560054183006287
+   },
+   {
+    "rank": 4,
+    "chunk_id": "clinical_reference/pdq_leukemia_adult_all_treatment::44",
+    "source_tier": "clinical_reference",
+    "title": "Acute Lymphoblastic Leukemia Treatment (PDQ®) - Health Professional Version",
+    "section": "Treatment of Recurrent ALL > Treatment Options for Recurrent ALL",
+    "method": "hybrid+rerank",
+    "score": 0.31437182426452637,
+    "rerank_score": 0.31437182426452637
+   },
+   {
+    "rank": 5,
+    "chunk_id": "clinical_trials/lung_study_of_inbrx_106_and_inbrx_106_in_combination_with_p_nct04198766::1",
+    "source_tier": "clinical_trials",
+    "title": "Study of INBRX-106 and INBRX-106 in Combination With Pembrolizumab (Keytruda®) in Subjects With Locally Advanced or Metastatic Solid Tumors (Hexavalent OX40 Agonist) (NCT04198766)",
+    "section": "Conditions",
+    "method": "hybrid+rerank",
+    "score": -1.0616263151168823,
+    "rerank_score": -1.0616263151168823
+   },
+   {
+    "rank": 6,
+    "chunk_id": "clinical_trials/lymphoma_parct_trial_of_atezolizumab_in_relapsed_refractory_cut_nct03357224::4",
+    "source_tier": "clinical_trials",
+    "title": "PARCT: Trial of Atezolizumab in Relapsed/Refractory Cutaneous T Cell Lymphoma (CTCL) (NCT03357224)",
+    "section": "Study Summary",
+    "method": "hybrid+rerank",
+    "score": -2.4221935272216797,
+    "rerank_score": -2.4221935272216797
+   },
+   {
+    "rank": 7,
+    "chunk_id": "clinical_trials/lung_bomedemstat_and_maintenance_immunotherapy_for_treatmen_nct05191797::2",
+    "source_tier": "clinical_trials",
+    "title": "Bomedemstat and Maintenance Immunotherapy for Treatment of Newly Diagnosed Extensive Stage Small Cell Lung Cancer (NCT05191797)",
+    "section": "Study Summary",
+    "method": "hybrid+rerank",
+    "score": -5.454601287841797,
+    "rerank_score": -5.454601287841797
+   }
+  ],
+  "sections_included": [
+   "patient_facing",
+   "clinical_reference",
+   "clinical_trials"
+  ],
+  "tier_scores": {
+   "clinical_reference": 1.719580888748169,
+   "patient_facing": 0.707190990447998,
+   "clinical_trials": -1.0616263151168823
+  },
+  "rejected_tiers": {},
+  "gate_score": null
+ },
+ "latency": {
+  "total_s": 25.9,
+  "stages_ms": {
+   "decomposition_ms": 0.6,
+   "retrieval_ms": 1153.9,
+   "generation_ms": 12851.6,
+   "verification_ms": 11889.7
+  }
+ },
+ "provider": "gemini",
+ "model": "gemini-flash-lite-latest",
+ "index_version": null,
+ "run_at": "2026-12-15T23:29:32",
+ "llm_calls": 2,
+ "llm_calls_from_cache": 0
+}

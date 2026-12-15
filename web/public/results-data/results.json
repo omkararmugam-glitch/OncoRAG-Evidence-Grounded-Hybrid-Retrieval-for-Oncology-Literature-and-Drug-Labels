@@ -455,6 +455,43 @@
    ]
   },
   {
+   "title": "Fine-tuned reranker, retrieval",
+   "note": "Test half of the chunk-grounded questions. Top 5: won 4, lost 0 (better); reciprocal rank: won 13, lost 5 (no difference shown).",
+   "columns": [
+    "Reranker",
+    "Source chunk in top 5",
+    "MRR"
+   ],
+   "rows": [
+    {
+     "label": "base",
+     "cells": [
+      {
+       "text": "52/62 [72.8, 91.0]",
+       "source": "evaluation/reranker/retrieval_results.json"
+      },
+      {
+       "text": "0.696",
+       "source": "evaluation/reranker/retrieval_results.json"
+      }
+     ]
+    },
+    {
+     "label": "finetuned",
+     "cells": [
+      {
+       "text": "56/62 [80.5, 95.5]",
+       "source": "evaluation/reranker/retrieval_results.json"
+      },
+      {
+       "text": "0.732",
+       "source": "evaluation/reranker/retrieval_results.json"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "title": "Self-correction, before and after",
    "note": "Each row is a separate run over its own stored answers.",
    "columns": [
@@ -3514,7 +3551,7 @@
    "file": "sources/evaluation__results__v13_rerun_scores.json"
   },
   "evaluation/results/provider_comparison/summary.json": {
-   "date": "not committed",
+   "date": "2026-12-15",
    "index_id": "857e37f9dd71bb68",
    "file": "sources/evaluation__results__provider_comparison__summary.json"
   },
@@ -3522,6 +3559,11 @@
    "date": "2026-12-14",
    "index_id": "857e37f9dd71bb68",
    "file": "sources/evaluation__results__advanced_modes__summary.json"
+  },
+  "evaluation/reranker/retrieval_results.json": {
+   "date": "not committed",
+   "index_id": "857e37f9dd71bb68",
+   "file": "sources/evaluation__reranker__retrieval_results.json"
   },
   "evaluation/results/self_correction_ab.json": {
    "date": "2026-11-14",
@@ -3549,12 +3591,12 @@
    "file": "sources/evaluation__v13_rerun_verdicts.json"
   },
   "evaluation/results/provider_comparison/verdicts/heldout_ollama.json": {
-   "date": "not committed",
+   "date": "2026-12-15",
    "index_id": "not recorded",
    "file": "sources/evaluation__results__provider_comparison__verdicts__heldout_ollama.json"
   },
   "evaluation/results/provider_comparison/verdicts/battery_ollama.json": {
-   "date": "not committed",
+   "date": "2026-12-15",
    "index_id": "not recorded",
    "file": "sources/evaluation__results__provider_comparison__verdicts__battery_ollama.json"
   }
