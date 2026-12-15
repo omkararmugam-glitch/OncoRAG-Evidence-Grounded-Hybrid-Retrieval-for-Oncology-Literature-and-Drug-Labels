@@ -1,0 +1,378 @@
+{
+ "row": {
+  "run": 50,
+  "key": "b-mix-06",
+  "http": 200,
+  "kind": "provider_failed",
+  "outcome": "not_run",
+  "refused_by": "none",
+  "error": "Gemini reported a server-side error. This is usually transient - retry in a moment.\n  Original: ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+  "sections": [
+   "patient_facing",
+   "clinical_reference"
+  ],
+  "context_tiers": [
+   "clinical_reference",
+   "patient_facing"
+  ],
+  "added": [],
+  "text_equal": true,
+  "missing": [],
+  "fail": false
+ },
+ "api": {
+  "question": "For Colorectal Cancer Prevention (PDQ®) - Patient Version, the documents state 2.4%. They also state 15% - is that right?",
+  "verified": true,
+  "unverified_reason": null,
+  "self_correct_requested": false,
+  "rag_mode": "classic",
+  "mode_trace": null,
+  "answer_markdown": "",
+  "mode": "retrieval_only",
+  "generation_unavailable": {
+   "reason": "provider_error",
+   "detail": "The language model could not be reached. Retrieval results are shown instead."
+  },
+  "refusal": {
+   "refused": false,
+   "by": "none",
+   "reason": null,
+   "gate_score": null,
+   "pool_floor": -3.0
+  },
+  "disclaimers": {
+   "required": [],
+   "added_by_code": [],
+   "model_complied": true
+  },
+  "citations": null,
+  "context_blocks": [
+   {
+    "number": 1,
+    "chunk_id": "clinical_reference/pdq_colorectal_colorectal_screening::6",
+    "document_id": "clinical_reference/pdq_colorectal_colorectal_screening",
+    "title": "Colorectal Cancer Screening (PDQ®) - Health Professional Version",
+    "section": "Significance > Background",
+    "source_tier": "clinical_reference",
+    "source_url": "https://www.cancer.gov/types/colorectal/hp/colorectal-screening-pdq",
+    "text": "About 4.0% of Americans are expected to develop the disease within their lifetime, and the lifetime risk of dying from CRC is 1.4%. Age-specific incidence and mortality rates show that most cases are diagnosed after age 54 years and 77% of cases occur in individuals aged 55 years and older; about 15% of CRC cases occur in individuals aged 45 to 54 years.",
+    "score": 3.5983026027679443,
+    "retrieved_by_sub_questions": []
+   },
+   {
+    "number": 2,
+    "chunk_id": "patient_facing/pdq_colorectal_colorectal_prevention::9",
+    "document_id": "patient_facing/pdq_colorectal_colorectal_prevention",
+    "title": "Colorectal Cancer Prevention (PDQ®) - Patient Version",
+    "section": "Colorectal Cancer Prevention > The following factors do not affect the risk of colorectal cancer:",
+    "source_tier": "patient_facing",
+    "source_url": "https://www.cancer.gov/types/colorectal/patient/colorectal-prevention-pdq",
+    "text": "**Hormone replacement therapy with estrogen only.**\n\nHormone replacement therapy with estrogen only does not lower the risk of having invasive colorectal cancer or the risk of dying from colorectal cancer.\n\n**Statins.**\n\nStudies have shown that taking statins (drugs that lower cholesterol) does not increase or decrease the risk of colorectal cancer.",
+    "score": 2.2612757682800293,
+    "retrieved_by_sub_questions": []
+   },
+   {
+    "number": 3,
+    "chunk_id": "patient_facing/pdq_colorectal_colorectal_prevention::5",
+    "document_id": "patient_facing/pdq_colorectal_colorectal_prevention",
+    "title": "Colorectal Cancer Prevention (PDQ®) - Patient Version",
+    "section": "Colorectal Cancer Prevention > The following risk factors increase the risk of colorectal cancer:",
+    "source_tier": "patient_facing",
+    "source_url": "https://www.cancer.gov/types/colorectal/patient/colorectal-prevention-pdq",
+    "text": "Cigarette smoking is linked to an increased risk of colorectal cancer and death from colorectal cancer.\n\nSmoking cigarettes is also linked to an increased risk of forming colorectal adenomas. Cigarette smokers who have had surgery to remove colorectal adenomas are at an increased risk for the adenomas to recur (come back).\n\n**Race.**\n\nBlack individuals have an increased risk of colorectal cancer and death from colorectal cancer compared to other races.\n\n**Obesity.**\n\nObesity is linked to an increased risk of colorectal cancer and death from colorectal cancer.",
+    "score": 1.7974488735198975,
+    "retrieved_by_sub_questions": []
+   },
+   {
+    "number": 4,
+    "chunk_id": "patient_facing/pdq_colorectal_colorectal_prevention::3",
+    "document_id": "patient_facing/pdq_colorectal_colorectal_prevention",
+    "title": "Colorectal Cancer Prevention (PDQ®) - Patient Version",
+    "section": "Colorectal Cancer Prevention > Avoiding risk factors and increasing protective factors may help prevent cancer.",
+    "source_tier": "patient_facing",
+    "source_url": "https://www.cancer.gov/types/colorectal/patient/colorectal-prevention-pdq",
+    "text": "Avoiding cancer risk factors may help prevent certain cancers. Risk factors include smoking, having overweight, and not getting enough exercise. Increasing protective factors such as quitting smoking and exercising may also help prevent some cancers. Talk to your doctor or other health care professional about how you might lower your risk of cancer.",
+    "score": 2.177455425262451,
+    "retrieved_by_sub_questions": []
+   },
+   {
+    "number": 5,
+    "chunk_id": "clinical_reference/pdq_colorectal_child_colorectal_treatment::13",
+    "document_id": "clinical_reference/pdq_colorectal_child_colorectal_treatment",
+    "title": "Childhood Colorectal Cancer Treatment (PDQ®) - Health Professional Version",
+    "section": "Prognosis and Prognostic Factors",
+    "source_tier": "clinical_reference",
+    "source_url": "https://www.cancer.gov/types/colorectal/hp/child-colorectal-treatment-pdq",
+    "text": "23.8% (5 of 21) had deficient mismatch repair protein expression and 71.4% (5 of 7) had microsatellite instability-high disease.",
+    "score": 3.0468170642852783,
+    "retrieved_by_sub_questions": []
+   }
+  ],
+  "sections_included": [
+   {
+    "tier": "patient_facing",
+    "heading": "Patient Information (NCI Patient Version)",
+    "best_score": 2.2612757682800293
+   },
+   {
+    "tier": "clinical_reference",
+    "heading": "Clinical Reference (PDQ Health Professional Version)",
+    "best_score": 3.5983026027679443
+   }
+  ],
+  "rejected_tiers": [],
+  "retrieved": [
+   {
+    "rank": 1,
+    "chunk": {
+     "chunk_id": "clinical_reference/pdq_colorectal_colorectal_screening::6",
+     "document_id": "clinical_reference/pdq_colorectal_colorectal_screening",
+     "title": "Colorectal Cancer Screening (PDQ®) - Health Professional Version",
+     "section": "Significance > Background",
+     "source_tier": "clinical_reference",
+     "section_role": "generic",
+     "source_url": "https://www.cancer.gov/types/colorectal/hp/colorectal-screening-pdq",
+     "token_count": 63,
+     "text": "About 4.0% of Americans are expected to develop the disease within their lifetime, and the lifetime risk of dying from CRC is 1.4%. Age-specific incidence and mortality rates show that most cases are diagnosed after age 54 years and 77% of cases occur in individuals aged 55 years and older; about 15% of CRC cases occur in individuals aged 45 to 54 years."
+    },
+    "score": 3.5983026027679443,
+    "method": "hybrid+rerank",
+    "scores": {
+     "vector_score": 0.7317532300949097,
+     "bm25_score": null,
+     "rrf_score": 0.016129032258064516,
+     "rerank_score": 3.5983026027679443,
+     "rerank_base_score": 3.5983026027679443,
+     "rerank_boost": 0.0
+    },
+    "stage_ranks": {
+     "vector": 2
+    },
+    "retrieved_by_sub_questions": []
+   },
+   {
+    "rank": 2,
+    "chunk": {
+     "chunk_id": "clinical_reference/pdq_colorectal_colorectal_screening::5",
+     "document_id": "clinical_reference/pdq_colorectal_colorectal_screening",
+     "title": "Colorectal Cancer Screening (PDQ®) - Health Professional Version",
+     "section": "Significance > Background",
+     "source_tier": "clinical_reference",
+     "section_role": "generic",
+     "source_url": "https://www.cancer.gov/types/colorectal/hp/colorectal-screening-pdq",
+     "token_count": 64,
+     "text": "women.\n\nAbout 4.0% of Americans are expected to develop the disease within their lifetime, and the lifetime risk of dying from CRC is 1.4%. Age-specific incidence and mortality rates show that most cases are diagnosed after age 54 years and 77% of cases occur in individuals aged 55 years and older; about 15% of CRC cases occur in individuals aged 45 to 54 years."
+    },
+    "score": 3.3585281372070312,
+    "method": "hybrid+rerank",
+    "scores": {
+     "vector_score": 0.7243650555610657,
+     "bm25_score": null,
+     "rrf_score": 0.015873015873015872,
+     "rerank_score": 3.3585281372070312,
+     "rerank_base_score": 3.3585281372070312,
+     "rerank_boost": 0.0
+    },
+    "stage_ranks": {
+     "vector": 3
+    },
+    "retrieved_by_sub_questions": []
+   },
+   {
+    "rank": 3,
+    "chunk": {
+     "chunk_id": "clinical_reference/pdq_colorectal_child_colorectal_treatment::13",
+     "document_id": "clinical_reference/pdq_colorectal_child_colorectal_treatment",
+     "title": "Childhood Colorectal Cancer Treatment (PDQ®) - Health Professional Version",
+     "section": "Prognosis and Prognostic Factors",
+     "source_tier": "clinical_reference",
+     "section_role": "generic",
+     "source_url": "https://www.cancer.gov/types/colorectal/hp/child-colorectal-treatment-pdq",
+     "token_count": 19,
+     "text": "23.8% (5 of 21) had deficient mismatch repair protein expression and 71.4% (5 of 7) had microsatellite instability-high disease."
+    },
+    "score": 3.0468170642852783,
+    "method": "hybrid+rerank",
+    "scores": {
+     "vector_score": 0.7008678913116455,
+     "bm25_score": null,
+     "rrf_score": 0.014925373134328358,
+     "rerank_score": 3.0468170642852783,
+     "rerank_base_score": 3.0468170642852783,
+     "rerank_boost": 0.0
+    },
+    "stage_ranks": {
+     "vector": 7
+    },
+    "retrieved_by_sub_questions": []
+   },
+   {
+    "rank": 4,
+    "chunk": {
+     "chunk_id": "patient_facing/pdq_colorectal_colorectal_prevention::9",
+     "document_id": "patient_facing/pdq_colorectal_colorectal_prevention",
+     "title": "Colorectal Cancer Prevention (PDQ®) - Patient Version",
+     "section": "Colorectal Cancer Prevention > The following factors do not affect the risk of colorectal cancer:",
+     "source_tier": "patient_facing",
+     "section_role": "generic",
+     "source_url": "https://www.cancer.gov/types/colorectal/patient/colorectal-prevention-pdq",
+     "token_count": 51,
+     "text": "**Hormone replacement therapy with estrogen only.**\n\nHormone replacement therapy with estrogen only does not lower the risk of having invasive colorectal cancer or the risk of dying from colorectal cancer.\n\n**Statins.**\n\nStudies have shown that taking statins (drugs that lower cholesterol) does not increase or decrease the risk of colorectal cancer."
+    },
+    "score": 2.2612757682800293,
+    "method": "hybrid+rerank",
+    "scores": {
+     "vector_score": 0.670444667339325,
+     "bm25_score": 20.727793732008344,
+     "rrf_score": 0.028125,
+     "rerank_score": 2.2612757682800293,
+     "rerank_base_score": 2.2612757682800293,
+     "rerank_boost": 0.0
+    },
+    "stage_ranks": {
+     "vector": 20,
+     "bm25": 4
+    },
+    "retrieved_by_sub_questions": []
+   },
+   {
+    "rank": 5,
+    "chunk": {
+     "chunk_id": "patient_facing/pdq_colorectal_colorectal_prevention::3",
+     "document_id": "patient_facing/pdq_colorectal_colorectal_prevention",
+     "title": "Colorectal Cancer Prevention (PDQ®) - Patient Version",
+     "section": "Colorectal Cancer Prevention > Avoiding risk factors and increasing protective factors may help prevent cancer.",
+     "source_tier": "patient_facing",
+     "section_role": "generic",
+     "source_url": "https://www.cancer.gov/types/colorectal/patient/colorectal-prevention-pdq",
+     "token_count": 53,
+     "text": "Avoiding cancer risk factors may help prevent certain cancers. Risk factors include smoking, having overweight, and not getting enough exercise. Increasing protective factors such as quitting smoking and exercising may also help prevent some cancers. Talk to your doctor or other health care professional about how you might lower your risk of cancer."
+    },
+    "score": 2.177455425262451,
+    "method": "hybrid+rerank",
+    "scores": {
+     "vector_score": null,
+     "bm25_score": 20.568344529402758,
+     "rrf_score": 0.015384615384615385,
+     "rerank_score": 2.177455425262451,
+     "rerank_base_score": 2.177455425262451,
+     "rerank_boost": 0.0
+    },
+    "stage_ranks": {
+     "bm25": 5
+    },
+    "retrieved_by_sub_questions": []
+   },
+   {
+    "rank": 6,
+    "chunk": {
+     "chunk_id": "patient_facing/pdq_colorectal_colorectal_prevention::5",
+     "document_id": "patient_facing/pdq_colorectal_colorectal_prevention",
+     "title": "Colorectal Cancer Prevention (PDQ®) - Patient Version",
+     "section": "Colorectal Cancer Prevention > The following risk factors increase the risk of colorectal cancer:",
+     "source_tier": "patient_facing",
+     "section_role": "generic",
+     "source_url": "https://www.cancer.gov/types/colorectal/patient/colorectal-prevention-pdq",
+     "token_count": 86,
+     "text": "Cigarette smoking is linked to an increased risk of colorectal cancer and death from colorectal cancer.\n\nSmoking cigarettes is also linked to an increased risk of forming colorectal adenomas. Cigarette smokers who have had surgery to remove colorectal adenomas are at an increased risk for the adenomas to recur (come back).\n\n**Race.**\n\nBlack individuals have an increased risk of colorectal cancer and death from colorectal cancer compared to other races.\n\n**Obesity.**\n\nObesity is linked to an increased risk of colorectal cancer and death from colorectal cancer."
+    },
+    "score": 1.7974488735198975,
+    "method": "hybrid+rerank",
+    "scores": {
+     "vector_score": null,
+     "bm25_score": 21.884442461311767,
+     "rrf_score": 0.016129032258064516,
+     "rerank_score": 1.7974488735198975,
+     "rerank_base_score": 1.7974488735198975,
+     "rerank_boost": 0.0
+    },
+    "stage_ranks": {
+     "bm25": 2
+    },
+    "retrieved_by_sub_questions": []
+   }
+  ],
+  "decomposition": {
+   "method": "single",
+   "is_multi_intent": false,
+   "is_factor_mode": false,
+   "sub_questions": [],
+   "factors": [
+    "Colon Cancer"
+   ]
+  },
+  "sub_retrievals": [],
+  "timings_ms": {
+   "decomposition_ms": 0.18,
+   "retrieval_ms": 1503.95,
+   "generation_ms": 4147.91,
+   "total_ms": 5651.86
+  },
+  "model": "gemini-flash-lite-latest",
+  "provider": "gemini",
+  "usage": {
+   "calls": 1,
+   "cache": "miss",
+   "cache_hits": 0,
+   "retries": 0,
+   "provider_failed": 1,
+   "input_tokens": null,
+   "output_tokens": null,
+   "estimated_cost_usd": 0.0
+  },
+  "index_version": "857e37f9dd71bb68",
+  "prompt_version": "a785899b21b785c6",
+  "request_id": "fad47db6f516449c",
+  "generated_at": "2026-12-15T20:19:58.642507Z",
+  "cached": false,
+  "verification": null,
+  "factor_coverage": null,
+  "answer_display_markdown": null,
+  "notices": [],
+  "heading_labels": {}
+ },
+ "pipeline": {
+  "question": "For Colorectal Cancer Prevention (PDQ®) - Patient Version, the documents state 2.4%. They also state 15% - is that right?",
+  "answer": "",
+  "retrieved": [
+   "RetrievedChunk(chunk=Chunk(chunk_id='clinical_reference/pdq_colorectal_colorectal_screening::6', document_id='clinical_reference/pdq_colorectal_colorectal_screening', source_tier='clinical_reference', title='Colorectal Cancer Screening (PDQ®) - Health Professional Version', section='Significance > Background', text='About 4.0% of Americans are expected to develop the disease within their lifetime, and the lifetime risk of dying from CRC is 1.4%. Age-specific incidence and mortality rates show that most cases are diagnosed after age 54 years and 77% of cases occur in individuals aged 55 years and older; about 15% of CRC cases occur in individuals aged 45 to 54 years.', doc_path='data/documents/clinical_reference/pdq_colorectal_colorectal_screening.md', token_count=63, source_url='https://www.cancer.gov/types/colorectal/hp/colorectal-screening-pdq', indexed_text='Colorectal Cancer Screening (PDQ®) - Health Professional Version. Significance > Background. About 4.0% of Americans are expected to develop the disease within their lifetime, and the lifetime risk of dying from CRC is 1.4%. Age-specific incidence and mortality rates show that most cases are diagnosed after age 54 years and 77% of cases occur in individuals aged 55 years and older; about 15% of CRC cases occur in individuals aged 45 to 54 years.', section_role='generic'), score=3.5983026027679443, method='hybrid+rerank', vector_score=0.7317532300949097, bm25_score=None, rrf_score=0.016129032258064516, rerank_score=3.5983026027679443, rerank_base_score=3.5983026027679443, rerank_boost=0.0, ranks={'vector': 2})",
+   "RetrievedChunk(chunk=Chunk(chunk_id='clinical_reference/pdq_colorectal_colorectal_screening::5', document_id='clinical_reference/pdq_colorectal_colorectal_screening', source_tier='clinical_reference', title='Colorectal Cancer Screening (PDQ®) - Health Professional Version', section='Significance > Background', text='women.\\n\\nAbout 4.0% of Americans are expected to develop the disease within their lifetime, and the lifetime risk of dying from CRC is 1.4%. Age-specific incidence and mortality rates show that most cases are diagnosed after age 54 years and 77% of cases occur in individuals aged 55 years and older; about 15% of CRC cases occur in individuals aged 45 to 54 years.', doc_path='data/documents/clinical_reference/pdq_colorectal_colorectal_screening.md', token_count=64, source_url='https://www.cancer.gov/types/colorectal/hp/colorectal-screening-pdq', indexed_text='Colorectal Cancer Screening (PDQ®) - Health Professional Version. Significance > Background. women.\\n\\nAbout 4.0% of Americans are expected to develop the disease within their lifetime, and the lifetime risk of dying from CRC is 1.4%. Age-specific incidence and mortality rates show that most cases are diagnosed after age 54 years and 77% of cases occur in individuals aged 55 years and older; about 15% of CRC cases occur in individuals aged 45 to 54 years.', section_role='generic'), score=3.3585281372070312, method='hybrid+rerank', vector_score=0.7243650555610657, bm25_score=None, rrf_score=0.015873015873015872, rerank_score=3.3585281372070312, rerank_base_score=3.3585281372070312, rerank_boost=0.0, ranks={'vector': 3})",
+   "RetrievedChunk(chunk=Chunk(chunk_id='clinical_reference/pdq_colorectal_child_colorectal_treatment::13', document_id='clinical_reference/pdq_colorectal_child_colorectal_treatment', source_tier='clinical_reference', title='Childhood Colorectal Cancer Treatment (PDQ®) - Health Professional Version', section='Prognosis and Prognostic Factors', text='23.8% (5 of 21) had deficient mismatch repair protein expression and 71.4% (5 of 7) had microsatellite instability-high disease.', doc_path='data/documents/clinical_reference/pdq_colorectal_child_colorectal_treatment.md', token_count=19, source_url='https://www.cancer.gov/types/colorectal/hp/child-colorectal-treatment-pdq', indexed_text='Childhood Colorectal Cancer Treatment (PDQ®) - Health Professional Version. Prognosis and Prognostic Factors. 23.8% (5 of 21) had deficient mismatch repair protein expression and 71.4% (5 of 7) had microsatellite instability-high disease.', section_role='generic'), score=3.0468170642852783, method='hybrid+rerank', vector_score=0.7008678913116455, bm25_score=None, rrf_score=0.014925373134328358, rerank_score=3.0468170642852783, rerank_base_score=3.0468170642852783, rerank_boost=0.0, ranks={'vector': 7})",
+   "RetrievedChunk(chunk=Chunk(chunk_id='patient_facing/pdq_colorectal_colorectal_prevention::9', document_id='patient_facing/pdq_colorectal_colorectal_prevention', source_tier='patient_facing', title='Colorectal Cancer Prevention (PDQ®) - Patient Version', section='Colorectal Cancer Prevention > The following factors do not affect the risk of colorectal cancer:', text='**Hormone replacement therapy with estrogen only.**\\n\\nHormone replacement therapy with estrogen only does not lower the risk of having invasive colorectal cancer or the risk of dying from colorectal cancer.\\n\\n**Statins.**\\n\\nStudies have shown that taking statins (drugs that lower cholesterol) does not increase or decrease the risk of colorectal cancer.', doc_path='data/documents/patient_facing/pdq_colorectal_colorectal_prevention.md', token_count=51, source_url='https://www.cancer.gov/types/colorectal/patient/colorectal-prevention-pdq', indexed_text='Colorectal Cancer Prevention (PDQ®) - Patient Version. Colorectal Cancer Prevention > The following factors do not affect the risk of colorectal cancer:. **Hormone replacement therapy with estrogen only.**\\n\\nHormone replacement therapy with estrogen only does not lower the risk of having invasive colorectal cancer or the risk of dying from colorectal cancer.\\n\\n**Statins.**\\n\\nStudies have shown that taking statins (drugs that lower cholesterol) does not increase or decrease the risk of colorectal cancer.', section_role='generic'), score=2.2612757682800293, method='hybrid+rerank', vector_score=0.670444667339325, bm25_score=20.727793732008344, rrf_score=0.028125, rerank_score=2.2612757682800293, rerank_base_score=2.2612757682800293, rerank_boost=0.0, ranks={'vector': 20, 'bm25': 4})",
+   "RetrievedChunk(chunk=Chunk(chunk_id='patient_facing/pdq_colorectal_colorectal_prevention::3', document_id='patient_facing/pdq_colorectal_colorectal_prevention', source_tier='patient_facing', title='Colorectal Cancer Prevention (PDQ®) - Patient Version', section='Colorectal Cancer Prevention > Avoiding risk factors and increasing protective factors may help prevent cancer.', text='Avoiding cancer risk factors may help prevent certain cancers. Risk factors include smoking, having overweight, and not getting enough exercise. Increasing protective factors such as quitting smoking and exercising may also help prevent some cancers. Talk to your doctor or other health care professional about how you might lower your risk of cancer.', doc_path='data/documents/patient_facing/pdq_colorectal_colorectal_prevention.md', token_count=53, source_url='https://www.cancer.gov/types/colorectal/patient/colorectal-prevention-pdq', indexed_text='Colorectal Cancer Prevention (PDQ®) - Patient Version. Colorectal Cancer Prevention > Avoiding risk factors and increasing protective factors may help prevent cancer.. Avoiding cancer risk factors may help prevent certain cancers. Risk factors include smoking, having overweight, and not getting enough exercise. Increasing protective factors such as quitting smoking and exercising may also help prevent some cancers. Talk to your doctor or other health care professional about how you might lower your risk of cancer.', section_role='generic'), score=2.177455425262451, method='hybrid+rerank', vector_score=None, bm25_score=20.568344529402758, rrf_score=0.015384615384615385, rerank_score=2.177455425262451, rerank_base_score=2.177455425262451, rerank_boost=0.0, ranks={'bm25': 5})",
+   "RetrievedChunk(chunk=Chunk(chunk_id='patient_facing/pdq_colorectal_colorectal_prevention::5', document_id='patient_facing/pdq_colorectal_colorectal_prevention', source_tier='patient_facing', title='Colorectal Cancer Prevention (PDQ®) - Patient Version', section='Colorectal Cancer Prevention > The following risk factors increase the risk of colorectal cancer:', text='Cigarette smoking is linked to an increased risk of colorectal cancer and death from colorectal cancer.\\n\\nSmoking cigarettes is also linked to an increased risk of forming colorectal adenomas. Cigarette smokers who have had surgery to remove colorectal adenomas are at an increased risk for the adenomas to recur (come back).\\n\\n**Race.**\\n\\nBlack individuals have an increased risk of colorectal cancer and death from colorectal cancer compared to other races.\\n\\n**Obesity.**\\n\\nObesity is linked to an increased risk of colorectal cancer and death from colorectal cancer.', doc_path='data/documents/patient_facing/pdq_colorectal_colorectal_prevention.md', token_count=86, source_url='https://www.cancer.gov/types/colorectal/patient/colorectal-prevention-pdq', indexed_text='Colorectal Cancer Prevention (PDQ®) - Patient Version. Colorectal Cancer Prevention > The following risk factors increase the risk of colorectal cancer:. Cigarette smoking is linked to an increased risk of colorectal cancer and death from colorectal cancer.\\n\\nSmoking cigarettes is also linked to an increased risk of forming colorectal adenomas. Cigarette smokers who have had surgery to remove colorectal adenomas are at an increased risk for the adenomas to recur (come back).\\n\\n**Race.**\\n\\nBlack individuals have an increased risk of colorectal cancer and death from colorectal cancer compared to other races.\\n\\n**Obesity.**\\n\\nObesity is linked to an increased risk of colorectal cancer and death from colorectal cancer.', section_role='generic'), score=1.7974488735198975, method='hybrid+rerank', vector_score=None, bm25_score=21.884442461311767, rrf_score=0.016129032258064516, rerank_score=1.7974488735198975, rerank_base_score=1.7974488735198975, rerank_boost=0.0, ranks={'bm25': 2})"
+  ],
+  "context": "BuiltContext(text='[1] SOURCE: Colorectal Cancer Screening (PDQ®) - Health Professional Version\\n    SECTION: Significance > Background\\n    TIER: NCI PDQ health professional summary\\n    FILE: pdq_colorectal_colorectal_screening.md\\n    URL: https://www.cancer.gov/types/colorectal/hp/colorectal-screening-pdq\\n    CONTENT:\\nAbout 4.0% of Americans are expected to develop the disease within their lifetime, and the lifetime risk of dying from CRC is 1.4%. Age-specific incidence and mortality rates show that most cases are diagnosed after age 54 years and 77% of cases occur in individuals aged 55 years and older; about 15% of CRC cases occur in individuals aged 45 to 54 years.\\n\\n[2] SOURCE: Colorectal Cancer Prevention (PDQ®) - Patient Version\\n    SECTION: Colorectal Cancer Prevention > The following factors do not affect the risk of colorectal cancer:\\n    TIER: NCI patient summary (PDQ, or NCI cancer.gov pages where PDQ has none)\\n    FILE: pdq_colorectal_colorectal_prevention.md\\n    URL: https://www.cancer.gov/types/colorectal/patient/colorectal-prevention-pdq\\n    CONTENT:\\n**Hormone replacement therapy with estrogen only.**\\n\\nHormone replacement therapy with estrogen only does not lower the risk of having invasive colorectal cancer or the risk of dying from colorectal cancer.\\n\\n**Statins.**\\n\\nStudies have shown that taking statins (drugs that lower cholesterol) does not increase or decrease the risk of colorectal cancer.\\n\\n[3] SOURCE: Colorectal Cancer Prevention (PDQ®) - Patient Version\\n    SECTION: Colorectal Cancer Prevention > The following risk factors increase the risk of colorectal cancer:\\n    TIER: NCI patient summary (PDQ, or NCI cancer.gov pages where PDQ has none)\\n    FILE: pdq_colorectal_colorectal_prevention.md\\n    URL: https://www.cancer.gov/types/colorectal/patient/colorectal-prevention-pdq\\n    CONTENT:\\nCigarette smoking is linked to an increased risk of colorectal cancer and death from colorectal cancer.\\n\\nSmoking cigarettes is also linked to an increased risk of forming colorectal adenomas. Cigarette smokers who have had surgery to remove colorectal adenomas are at an increased risk for the adenomas to recur (come back).\\n\\n**Race.**\\n\\nBlack individuals have an increased risk of colorectal cancer and death from colorectal cancer compared to other races.\\n\\n**Obesity.**\\n\\nObesity is linked to an increased risk of colorectal cancer and death from colorectal cancer.\\n\\n[4] SOURCE: Colorectal Cancer Prevention (PDQ®) - Patient Version\\n    SECTION: Colorectal Cancer Prevention > Avoiding risk factors and increasing protective factors may help prevent cancer.\\n    TIER: NCI patient summary (PDQ, or NCI cancer.gov pages where PDQ has none)\\n    FILE: pdq_colorectal_colorectal_prevention.md\\n    URL: https://www.cancer.gov/types/colorectal/patient/colorectal-prevention-pdq\\n    CONTENT:\\nAvoiding cancer risk factors may help prevent certain cancers. Risk factors include smoking, having overweight, and not getting enough exercise. Increasing protective factors such as quitting smoking and exercising may also help prevent some cancers. Talk to your doctor or other health care professional about how you might lower your risk of cancer.\\n\\n[5] SOURCE: Childhood Colorectal Cancer Treatment (PDQ®) - Health Professional Version\\n    SECTION: Prognosis and Prognostic Factors\\n    TIER: NCI PDQ health professional summary\\n    FILE: pdq_colorectal_child_colorectal_treatment.md\\n    URL: https://www.cancer.gov/types/colorectal/hp/child-colorectal-treatment-pdq\\n    CONTENT:\\n23.8% (5 of 21) had deficient mismatch repair protein expression and 71.4% (5 of 7) had microsatellite instability-high disease.', blocks=[ContextBlock(number=1, chunk_id='clinical_reference/pdq_colorectal_colorectal_screening::6', document_id='clinical_reference/pdq_colorectal_colorectal_screening', title='Colorectal Cancer Screening (PDQ®) - Health Professional Version', section='Significance > Background', source_tier='clinical_reference', doc_path='data/documents/clinical_reference/pdq_colorectal_colorectal_screening.md', text='About 4.0% of Americans are expected to develop the disease within their lifetime, and the lifetime risk of dying from CRC is 1.4%. Age-specific incidence and mortality rates show that most cases are diagnosed after age 54 years and 77% of cases occur in individuals aged 55 years and older; about 15% of CRC cases occur in individuals aged 45 to 54 years.', score=3.5983026027679443, source_url='https://www.cancer.gov/types/colorectal/hp/colorectal-screening-pdq', sub_questions=[]), ContextBlock(number=2, chunk_id='patient_facing/pdq_colorectal_colorectal_prevention::9', document_id='patient_facing/pdq_colorectal_colorectal_prevention', title='Colorectal Cancer Prevention (PDQ®) - Patient Version', section='Colorectal Cancer Prevention > The following factors do not affect the risk of colorectal cancer:', source_tier='patient_facing', doc_path='data/documents/patient_facing/pdq_colorectal_colorectal_prevention.md', text='**Hormone replacement therapy with estrogen only.**\\n\\nHormone replacement therapy with estrogen only does not lower the risk of having invasive colorectal cancer or the risk of dying from colorectal cancer.\\n\\n**Statins.**\\n\\nStudies have shown that taking statins (drugs that lower cholesterol) does not increase or decrease the risk of colorectal cancer.', score=2.2612757682800293, source_url='https://www.cancer.gov/types/colorectal/patient/colorectal-prevention-pdq', sub_questions=[]), ContextBlock(number=3, chunk_id='patient_facing/pdq_colorectal_colorectal_prevention::5', document_id='patient_facing/pdq_colorectal_colorectal_prevention', title='Colorectal Cancer Prevention (PDQ®) - Patient Version', section='Colorectal Cancer Prevention > The following risk factors increase the risk of colorectal cancer:', source_tier='patient_facing', doc_path='data/documents/patient_facing/pdq_colorectal_colorectal_prevention.md', text='Cigarette smoking is linked to an increased risk of colorectal cancer and death from colorectal cancer.\\n\\nSmoking cigarettes is also linked to an increased risk of forming colorectal adenomas. Cigarette smokers who have had surgery to remove colorectal adenomas are at an increased risk for the adenomas to recur (come back).\\n\\n**Race.**\\n\\nBlack individuals have an increased risk of colorectal cancer and death from colorectal cancer compared to other races.\\n\\n**Obesity.**\\n\\nObesity is linked to an increased risk of colorectal cancer and death from colorectal cancer.', score=1.7974488735198975, source_url='https://www.cancer.gov/types/colorectal/patient/colorectal-prevention-pdq', sub_questions=[]), ContextBlock(number=4, chunk_id='patient_facing/pdq_colorectal_colorectal_prevention::3', document_id='patient_facing/pdq_colorectal_colorectal_prevention', title='Colorectal Cancer Prevention (PDQ®) - Patient Version', section='Colorectal Cancer Prevention > Avoiding risk factors and increasing protective factors may help prevent cancer.', source_tier='patient_facing', doc_path='data/documents/patient_facing/pdq_colorectal_colorectal_prevention.md', text='Avoiding cancer risk factors may help prevent certain cancers. Risk factors include smoking, having overweight, and not getting enough exercise. Increasing protective factors such as quitting smoking and exercising may also help prevent some cancers. Talk to your doctor or other health care professional about how you might lower your risk of cancer.', score=2.177455425262451, source_url='https://www.cancer.gov/types/colorectal/patient/colorectal-prevention-pdq', sub_questions=[]), ContextBlock(number=5, chunk_id='clinical_reference/pdq_colorectal_child_colorectal_treatment::13', document_id='clinical_reference/pdq_colorectal_child_colorectal_treatment', title='Childhood Colorectal Cancer Treatment (PDQ®) - Health Professional Version', section='Prognosis and Prognostic Factors', source_tier='clinical_reference', doc_path='data/documents/clinical_reference/pdq_colorectal_child_colorectal_treatment.md', text='23.8% (5 of 21) had deficient mismatch repair protein expression and 71.4% (5 of 7) had microsatellite instability-high disease.', score=3.0468170642852783, source_url='https://www.cancer.gov/types/colorectal/hp/child-colorectal-treatment-pdq', sub_questions=[])], dropped_duplicates=1, truncated=False)",
+  "citations": null,
+  "provider": "gemini",
+  "model": "gemini-flash-lite-latest",
+  "generated": false,
+  "error": "Gemini reported a server-side error. This is usually transient - retry in a moment.\n  Original: ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+  "gate_score": null,
+  "sections_included": [
+   "patient_facing",
+   "clinical_reference"
+  ],
+  "tier_scores": {
+   "clinical_reference": 3.5983026027679443,
+   "patient_facing": 2.2612757682800293
+  },
+  "rejected_tiers": {},
+  "disclaimers_added": [],
+  "disclaimers_normalized": [],
+  "decomposition": "Decomposition(question='For Colorectal Cancer Prevention (PDQ®) - Patient Version, the documents state 2.4%. They also state 15% - is that right?', sub_questions=[], method='single', rationale='no coordinating boundary opens a new interrogative clause', ambiguous=True, ambiguous_clauses=['the documents state 2.4%. They also state 15% - is that right'], factors=[ClinicalFactor(kind='cancer_type', label='Colon Cancer', span='Colorectal Cancer', query_phrase='colon cancer', block_pattern='\\\\bcolo(?:n|rectal)(?:\\\\s+cancer)?\\\\b')])",
+  "sub_retrievals": [],
+  "chunk_sources": {},
+  "factor_combination_blocks": {},
+  "factor_check": null,
+  "verification": null,
+  "verification_outcome": "not_run",
+  "factor_coverage": null,
+  "withheld_answer": "",
+  "timings": {
+   "decomposition_ms": 0.18239999189972878,
+   "retrieval_ms": 1503.9498999831267,
+   "generation_ms": 4147.911900014151
+  }
+ }
+}

@@ -1,0 +1,322 @@
+{
+ "row": {
+  "run": 45,
+  "key": "b-mix-01",
+  "http": 200,
+  "api_required_agrees": true,
+  "kind": "shown",
+  "outcome": "regenerated",
+  "refused_by": "none",
+  "error": null,
+  "sections": [
+   "clinical_reference"
+  ],
+  "context_tiers": [
+   "clinical_reference"
+  ],
+  "added": [],
+  "text_equal": true,
+  "missing": [],
+  "fail": false
+ },
+ "api": {
+  "question": "For Imkeldi (Imatinib Oral) Solution, the documents state 400 mg. They also state 600 mg - is that right?",
+  "verified": true,
+  "unverified_reason": null,
+  "self_correct_requested": false,
+  "rag_mode": "classic",
+  "mode_trace": null,
+  "answer_markdown": "## Clinical Reference (PDQ Health Professional Version)\n\nThe documentation states that doses of 400 mg or 600 mg should be administered once daily [1]. \n\nFor adult patients with Ph+ CML in chronic phase, the recommended dosage of Imkeldi is 400 mg/day, and for adult patients in accelerated phase or blast crisis, the recommended dosage is 600 mg/day [3]. The source material notes that a dose increase from 400 mg to 600 mg in adult patients with chronic phase disease may be considered under specific circumstances, such as disease progression, failure to achieve a satisfactory hematologic response after at least 3 months, failure to achieve a cytogenetic response after 6 to 12 months, or loss of a previously achieved response [3]. Additionally, doses greater than 600 mg are not recommended in patients with mild renal impairment [2].\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n\n## Practical Example\n\nThe documentation states that doses of 400 mg or 600 mg are administered once daily [1]. For adult patients with Ph+ CML, the documentation lists a recommended dosage of 400 mg/day for chronic phase and 600 mg/day for accelerated phase or blast crisis [3].\n\n## Sources\n\n**NCI PDQ health professional summary**\n- [1] IMKELDI (IMATINIB ORAL) SOLUTION [SHORLA ONCOLOGY INC.,] - Dosage and Administration\n- [2] IMKELDI (IMATINIB ORAL) SOLUTION [SHORLA ONCOLOGY INC.,] - Dosage and Administration\n- [3] IMKELDI (IMATINIB ORAL) SOLUTION [SHORLA ONCOLOGY INC.,] - Dosage and Administration",
+  "mode": "full",
+  "generation_unavailable": null,
+  "refusal": {
+   "refused": false,
+   "by": "none",
+   "reason": null,
+   "gate_score": null,
+   "pool_floor": -3.0
+  },
+  "disclaimers": {
+   "required": [
+    "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to."
+   ],
+   "added_by_code": [],
+   "model_complied": true
+  },
+  "citations": {
+   "verified": [
+    1,
+    2,
+    3
+   ],
+   "invalid_numbers": [],
+   "uncited_block_numbers": [],
+   "has_any_citation": true,
+   "is_clean": true
+  },
+  "context_blocks": [
+   {
+    "number": 1,
+    "chunk_id": "clinical_reference/label_imatinib_imkeldi_imatinib_oral_solution_26658bb7::2",
+    "document_id": "clinical_reference/label_imatinib_imkeldi_imatinib_oral_solution_26658bb7",
+    "title": "IMKELDI (IMATINIB ORAL) SOLUTION [SHORLA ONCOLOGY INC.,]",
+    "section": "Dosage and Administration",
+    "source_tier": "clinical_reference",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=26658bb7-9ba1-a10e-e063-6394a90a172e",
+    "text": "**2.1 Important Administration Instructions.** All doses of Imkeldi should be taken with a meal and a large glass of water. Doses of 400 mg or 600 mg should be administered once daily, and a dose of 800 mg should be administered as 400 mg twice a day. If a dose is missed, the patient should wait until the next scheduled dose and not take two doses at the same time.\nImkeldi is intended for oral use only. It is important that Imkeldi be measured with an accurate measuring device. A household teaspoon is not an accurate measuring device. A pharmacist can provide a press-in bottle adapter and oral dispensing syringe and can provide instructions for measuring the correct dose.\nRecommendations for Dose Rounding\nRound each dose to the nearest measurable graduation mark on the oral syringe, if necessary.\nContinue treatment until disease progression or unacceptable toxicity.\nImkeldi is a hazardous drug. Follow applicable special handling and disposal procedures 1.",
+    "score": 4.275605201721191,
+    "retrieved_by_sub_questions": []
+   },
+   {
+    "number": 2,
+    "chunk_id": "clinical_reference/label_imatinib_imkeldi_imatinib_oral_solution_26658bb7::10",
+    "document_id": "clinical_reference/label_imatinib_imkeldi_imatinib_oral_solution_26658bb7",
+    "title": "IMKELDI (IMATINIB ORAL) SOLUTION [SHORLA ONCOLOGY INC.,]",
+    "section": "Dosage and Administration",
+    "source_tier": "clinical_reference",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=26658bb7-9ba1-a10e-e063-6394a90a172e",
+    "text": "Imkeldi should be used with caution in patients with severe renal impairment. Patients with moderate renal impairment (creatinine clearance [CLcr] = 20-39 mL/min) should receive a 50% decrease in the recommended starting dose and future doses can be increased as tolerated. Doses greater than 600 mg are not recommended in patients with mild renal impairment (CLcr = 40-59 mL/min). Doses greater than 400 mg are not recommended for patients with moderate renal impairment.",
+    "score": 3.6913537979125977,
+    "retrieved_by_sub_questions": []
+   },
+   {
+    "number": 3,
+    "chunk_id": "clinical_reference/label_imatinib_imkeldi_imatinib_oral_solution_26658bb7::3",
+    "document_id": "clinical_reference/label_imatinib_imkeldi_imatinib_oral_solution_26658bb7",
+    "title": "IMKELDI (IMATINIB ORAL) SOLUTION [SHORLA ONCOLOGY INC.,]",
+    "section": "Dosage and Administration",
+    "source_tier": "clinical_reference",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=26658bb7-9ba1-a10e-e063-6394a90a172e",
+    "text": "**2.2 Adult Patients With Ph+ CML CP, AP, or BC.** The recommended dosage of Imkeldi is 400 mg/day for adult patients in chronic phase CML and 600 mg/day for adult patients in accelerated phase or blast crisis.\nIn CML, a dose increase from 400 mg to 600 mg in adult patients with chronic phase disease, or from 600 mg to 800 mg (given as 400 mg twice daily) in adult patients in accelerated phase or blast crisis may be considered in the absence of severe adverse drug reaction and severe non-leukemia related neutropenia or thrombocytopenia in the following circumstances: disease progression (at any time), failure to achieve a satisfactory hematologic response after at least 3 months of treatment, failure to achieve a cytogenetic response after 6 to 12 months of treatment, or loss of a previously achieved hematologic or cytogenetic response.\n\n**2.3 Pediatric Patients With Ph+ CML CP.** The recommended dosage of Imkeldi for pediatric patients with newly diagnosed Ph+ CML is 340 mg/m2/day (not to exceed 600 mg). Imkeldi treatment can be given as a once daily dose or the daily dose may be split into two–one portion doses in the morning and one portion in the evening. There is no experience with Imkeldi treatment in children under 1 year of age.\nFollow recommendations for dose rounding.",
+    "score": 3.906238079071045,
+    "retrieved_by_sub_questions": []
+   }
+  ],
+  "sections_included": [
+   {
+    "tier": "clinical_reference",
+    "heading": "Clinical Reference (PDQ Health Professional Version)",
+    "best_score": 4.275605201721191
+   }
+  ],
+  "rejected_tiers": [],
+  "retrieved": [
+   {
+    "rank": 1,
+    "chunk": {
+     "chunk_id": "clinical_reference/label_imatinib_imkeldi_imatinib_oral_solution_26658bb7::2",
+     "document_id": "clinical_reference/label_imatinib_imkeldi_imatinib_oral_solution_26658bb7",
+     "title": "IMKELDI (IMATINIB ORAL) SOLUTION [SHORLA ONCOLOGY INC.,]",
+     "section": "Dosage and Administration",
+     "source_tier": "clinical_reference",
+     "section_role": "medical:dosage",
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=26658bb7-9ba1-a10e-e063-6394a90a172e",
+     "token_count": 159,
+     "text": "**2.1 Important Administration Instructions.** All doses of Imkeldi should be taken with a meal and a large glass of water. Doses of 400 mg or 600 mg should be administered once daily, and a dose of 800 mg should be administered as 400 mg twice a day. If a dose is missed, the patient should wait until the next scheduled dose and not take two doses at the same time.\nImkeldi is intended for oral use only. It is important that Imkeldi be measured with an accurate measuring device. A household teaspoon is not an accurate measuring device. A pharmacist can provide a press-in bottle adapter and oral dispensing syringe and can provide instructions for measuring the correct dose.\nRecommendations for Dose Rounding\nRound each dose to the nearest measurable graduation mark on the oral syringe, if necessary.\nContinue treatment until disease progression or unacceptable toxicity.\nImkeldi is a hazardous drug. Follow applicable special handling and disposal procedures 1."
+    },
+    "score": 4.275605201721191,
+    "method": "hybrid+rerank",
+    "scores": {
+     "vector_score": 0.7057759761810303,
+     "bm25_score": 45.70699787307566,
+     "rrf_score": 0.03252247488101534,
+     "rerank_score": 4.275605201721191,
+     "rerank_base_score": 4.275605201721191,
+     "rerank_boost": 0.0
+    },
+    "stage_ranks": {
+     "vector": 1,
+     "bm25": 2
+    },
+    "retrieved_by_sub_questions": []
+   },
+   {
+    "rank": 2,
+    "chunk": {
+     "chunk_id": "clinical_reference/label_imatinib_imkeldi_imatinib_oral_solution_26658bb7::3",
+     "document_id": "clinical_reference/label_imatinib_imkeldi_imatinib_oral_solution_26658bb7",
+     "title": "IMKELDI (IMATINIB ORAL) SOLUTION [SHORLA ONCOLOGY INC.,]",
+     "section": "Dosage and Administration",
+     "source_tier": "clinical_reference",
+     "section_role": "medical:dosage",
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=26658bb7-9ba1-a10e-e063-6394a90a172e",
+     "token_count": 218,
+     "text": "**2.2 Adult Patients With Ph+ CML CP, AP, or BC.** The recommended dosage of Imkeldi is 400 mg/day for adult patients in chronic phase CML and 600 mg/day for adult patients in accelerated phase or blast crisis.\nIn CML, a dose increase from 400 mg to 600 mg in adult patients with chronic phase disease, or from 600 mg to 800 mg (given as 400 mg twice daily) in adult patients in accelerated phase or blast crisis may be considered in the absence of severe adverse drug reaction and severe non-leukemia related neutropenia or thrombocytopenia in the following circumstances: disease progression (at any time), failure to achieve a satisfactory hematologic response after at least 3 months of treatment, failure to achieve a cytogenetic response after 6 to 12 months of treatment, or loss of a previously achieved hematologic or cytogenetic response.\n\n**2.3 Pediatric Patients With Ph+ CML CP.** The recommended dosage of Imkeldi for pediatric patients with newly diagnosed Ph+ CML is 340 mg/m2/day (not to exceed 600 mg). Imkeldi treatment can be given as a once daily dose or the daily dose may be split into two–one portion doses in the morning and one portion in the evening. There is no experience with Imkeldi treatment in children under 1 year of age.\nFollow recommendations for dose rounding."
+    },
+    "score": 3.906238079071045,
+    "method": "hybrid+rerank",
+    "scores": {
+     "vector_score": 0.6827476024627686,
+     "bm25_score": 45.780873944939486,
+     "rrf_score": 0.031544957774465976,
+     "rerank_score": 3.906238079071045,
+     "rerank_base_score": 3.906238079071045,
+     "rerank_boost": 0.0
+    },
+    "stage_ranks": {
+     "vector": 6,
+     "bm25": 1
+    },
+    "retrieved_by_sub_questions": []
+   },
+   {
+    "rank": 3,
+    "chunk": {
+     "chunk_id": "clinical_reference/label_imatinib_imkeldi_imatinib_oral_solution_26658bb7::10",
+     "document_id": "clinical_reference/label_imatinib_imkeldi_imatinib_oral_solution_26658bb7",
+     "title": "IMKELDI (IMATINIB ORAL) SOLUTION [SHORLA ONCOLOGY INC.,]",
+     "section": "Dosage and Administration",
+     "source_tier": "clinical_reference",
+     "section_role": "medical:dosage",
+     "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=26658bb7-9ba1-a10e-e063-6394a90a172e",
+     "token_count": 73,
+     "text": "Imkeldi should be used with caution in patients with severe renal impairment. Patients with moderate renal impairment (creatinine clearance [CLcr] = 20-39 mL/min) should receive a 50% decrease in the recommended starting dose and future doses can be increased as tolerated. Doses greater than 600 mg are not recommended in patients with mild renal impairment (CLcr = 40-59 mL/min). Doses greater than 400 mg are not recommended for patients with moderate renal impairment."
+    },
+    "score": 3.6913537979125977,
+    "method": "hybrid+rerank",
+    "scores": {
+     "vector_score": 0.6497023701667786,
+     "bm25_score": 43.8833177566683,
+     "rrf_score": 0.029513888888888888,
+     "rerank_score": 3.6913537979125977,
+     "rerank_base_score": 3.6913537979125977,
+     "rerank_boost": 0.0
+    },
+    "stage_ranks": {
+     "vector": 12,
+     "bm25": 4
+    },
+    "retrieved_by_sub_questions": []
+   }
+  ],
+  "decomposition": {
+   "method": "single",
+   "is_multi_intent": false,
+   "is_factor_mode": false,
+   "sub_questions": [],
+   "factors": []
+  },
+  "sub_retrievals": [],
+  "timings_ms": {
+   "decomposition_ms": 0.19,
+   "retrieval_ms": 1656.77,
+   "generation_ms": 5018.41,
+   "verification_ms": 3956.67,
+   "total_ms": 6675.18
+  },
+  "model": "gemini-flash-lite-latest",
+  "provider": "gemini",
+  "usage": {
+   "calls": 2,
+   "cache": "miss",
+   "cache_hits": 0,
+   "retries": 0,
+   "provider_failed": 0,
+   "input_tokens": 12320,
+   "output_tokens": 1682,
+   "estimated_cost_usd": 0.0
+  },
+  "index_version": "857e37f9dd71bb68",
+  "prompt_version": "a785899b21b785c6",
+  "request_id": "2f348ab786784ba6",
+  "generated_at": "2026-12-15T20:19:26.682450Z",
+  "cached": false,
+  "verification": {
+   "outcome": "regenerated",
+   "rounds_used": 0,
+   "retrieval_used": false,
+   "llm_calls": 0,
+   "sentences": 11,
+   "cited_sentences": 9,
+   "findings": 0,
+   "blocking": 0,
+   "by_check": {},
+   "off_topic_sources": 0,
+   "withheld_sections": [],
+   "protected_token_violations": [],
+   "corrections": []
+  },
+  "factor_coverage": {
+   "named": [],
+   "covered": [],
+   "still_missing": [],
+   "retrievals": 0,
+   "fired": false,
+   "note": ""
+  },
+  "answer_display_markdown": "## Clinical Reference (FDA drug label)\n\nThe documentation states that doses of 400 mg or 600 mg should be administered once daily [1]. \n\nFor adult patients with Ph+ CML in chronic phase, the recommended dosage of Imkeldi is 400 mg/day, and for adult patients in accelerated phase or blast crisis, the recommended dosage is 600 mg/day [3]. The source material notes that a dose increase from 400 mg to 600 mg in adult patients with chronic phase disease may be considered under specific circumstances, such as disease progression, failure to achieve a satisfactory hematologic response after at least 3 months, failure to achieve a cytogenetic response after 6 to 12 months, or loss of a previously achieved response [3]. Additionally, doses greater than 600 mg are not recommended in patients with mild renal impairment [2].\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n\n## Practical Example\n\nThe documentation states that doses of 400 mg or 600 mg are administered once daily [1]. For adult patients with Ph+ CML, the documentation lists a recommended dosage of 400 mg/day for chronic phase and 600 mg/day for accelerated phase or blast crisis [3].\n\n## Sources\n\n**FDA drug label**\n- [1] IMKELDI (IMATINIB ORAL) SOLUTION [SHORLA ONCOLOGY INC.,] - Dosage and Administration\n- [2] IMKELDI (IMATINIB ORAL) SOLUTION [SHORLA ONCOLOGY INC.,] - Dosage and Administration\n- [3] IMKELDI (IMATINIB ORAL) SOLUTION [SHORLA ONCOLOGY INC.,] - Dosage and Administration\n",
+  "notices": [
+   {
+    "kind": "treatment",
+    "text": "This describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.",
+    "attached_to": "Clinical Reference (FDA drug label)",
+    "placement": "end_of_section",
+    "reason": ""
+   }
+  ],
+  "heading_labels": {
+   "Clinical Reference (PDQ Health Professional Version)": "Clinical Reference (FDA drug label)"
+  }
+ },
+ "pipeline": {
+  "question": "For Imkeldi (Imatinib Oral) Solution, the documents state 400 mg. They also state 600 mg - is that right?",
+  "answer": "## Clinical Reference (PDQ Health Professional Version)\n\nThe documentation states that doses of 400 mg or 600 mg should be administered once daily [1]. \n\nFor adult patients with Ph+ CML in chronic phase, the recommended dosage of Imkeldi is 400 mg/day, and for adult patients in accelerated phase or blast crisis, the recommended dosage is 600 mg/day [3]. The source material notes that a dose increase from 400 mg to 600 mg in adult patients with chronic phase disease may be considered under specific circumstances, such as disease progression, failure to achieve a satisfactory hematologic response after at least 3 months, failure to achieve a cytogenetic response after 6 to 12 months, or loss of a previously achieved response [3]. Additionally, doses greater than 600 mg are not recommended in patients with mild renal impairment [2].\n\nThis describes documented treatment approaches, not a recommendation. Cancer treatment decisions require an oncologist's evaluation of the complete clinical picture, which this system does not have access to.\n\n## Practical Example\n\nThe documentation states that doses of 400 mg or 600 mg are administered once daily [1]. For adult patients with Ph+ CML, the documentation lists a recommended dosage of 400 mg/day for chronic phase and 600 mg/day for accelerated phase or blast crisis [3].\n\n## Sources\n\n**NCI PDQ health professional summary**\n- [1] IMKELDI (IMATINIB ORAL) SOLUTION [SHORLA ONCOLOGY INC.,] - Dosage and Administration\n- [2] IMKELDI (IMATINIB ORAL) SOLUTION [SHORLA ONCOLOGY INC.,] - Dosage and Administration\n- [3] IMKELDI (IMATINIB ORAL) SOLUTION [SHORLA ONCOLOGY INC.,] - Dosage and Administration",
+  "retrieved": [
+   "RetrievedChunk(chunk=Chunk(chunk_id='clinical_reference/label_imatinib_imkeldi_imatinib_oral_solution_26658bb7::2', document_id='clinical_reference/label_imatinib_imkeldi_imatinib_oral_solution_26658bb7', source_tier='clinical_reference', title='IMKELDI (IMATINIB ORAL) SOLUTION [SHORLA ONCOLOGY INC.,]', section='Dosage and Administration', text='**2.1 Important Administration Instructions.** All doses of Imkeldi should be taken with a meal and a large glass of water. Doses of 400 mg or 600 mg should be administered once daily, and a dose of 800 mg should be administered as 400 mg twice a day. If a dose is missed, the patient should wait until the next scheduled dose and not take two doses at the same time.\\nImkeldi is intended for oral use only. It is important that Imkeldi be measured with an accurate measuring device. A household teaspoon is not an accurate measuring device. A pharmacist can provide a press-in bottle adapter and oral dispensing syringe and can provide instructions for measuring the correct dose.\\nRecommendations for Dose Rounding\\nRound each dose to the nearest measurable graduation mark on the oral syringe, if necessary.\\nContinue treatment until disease progression or unacceptable toxicity.\\nImkeldi is a hazardous drug. Follow applicable special handling and disposal procedures 1.', doc_path='data/documents/clinical_reference/label_imatinib_imkeldi_imatinib_oral_solution_26658bb7.md', token_count=159, source_url='https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=26658bb7-9ba1-a10e-e063-6394a90a172e', indexed_text='IMKELDI (IMATINIB ORAL) SOLUTION [SHORLA ONCOLOGY INC.,]. Dosage and Administration. **2.1 Important Administration Instructions.** All doses of Imkeldi should be taken with a meal and a large glass of water. Doses of 400 mg or 600 mg should be administered once daily, and a dose of 800 mg should be administered as 400 mg twice a day. If a dose is missed, the patient should wait until the next scheduled dose and not take two doses at the same time.\\nImkeldi is intended for oral use only. It is important that Imkeldi be measured with an accurate measuring device. A household teaspoon is not an accurate measuring device. A pharmacist can provide a press-in bottle adapter and oral dispensing syringe and can provide instructions for measuring the correct dose.\\nRecommendations for Dose Rounding\\nRound each dose to the nearest measurable graduation mark on the oral syringe, if necessary.\\nContinue treatment until disease progression or unacceptable toxicity.\\nImkeldi is a hazardous drug. Follow applicable special handling and disposal procedures 1.', section_role='medical:dosage'), score=4.275605201721191, method='hybrid+rerank', vector_score=0.7057759761810303, bm25_score=45.70699787307566, rrf_score=0.03252247488101534, rerank_score=4.275605201721191, rerank_base_score=4.275605201721191, rerank_boost=0.0, ranks={'vector': 1, 'bm25': 2})",
+   "RetrievedChunk(chunk=Chunk(chunk_id='clinical_reference/label_imatinib_imkeldi_imatinib_oral_solution_26658bb7::3', document_id='clinical_reference/label_imatinib_imkeldi_imatinib_oral_solution_26658bb7', source_tier='clinical_reference', title='IMKELDI (IMATINIB ORAL) SOLUTION [SHORLA ONCOLOGY INC.,]', section='Dosage and Administration', text='**2.2 Adult Patients With Ph+ CML CP, AP, or BC.** The recommended dosage of Imkeldi is 400 mg/day for adult patients in chronic phase CML and 600 mg/day for adult patients in accelerated phase or blast crisis.\\nIn CML, a dose increase from 400 mg to 600 mg in adult patients with chronic phase disease, or from 600 mg to 800 mg (given as 400 mg twice daily) in adult patients in accelerated phase or blast crisis may be considered in the absence of severe adverse drug reaction and severe non-leukemia related neutropenia or thrombocytopenia in the following circumstances: disease progression (at any time), failure to achieve a satisfactory hematologic response after at least 3 months of treatment, failure to achieve a cytogenetic response after 6 to 12 months of treatment, or loss of a previously achieved hematologic or cytogenetic response.\\n\\n**2.3 Pediatric Patients With Ph+ CML CP.** The recommended dosage of Imkeldi for pediatric patients with newly diagnosed Ph+ CML is 340 mg/m2/day (not to exceed 600 mg). Imkeldi treatment can be given as a once daily dose or the daily dose may be split into two–one portion doses in the morning and one portion in the evening. There is no experience with Imkeldi treatment in children under 1 year of age.\\nFollow recommendations for dose rounding.', doc_path='data/documents/clinical_reference/label_imatinib_imkeldi_imatinib_oral_solution_26658bb7.md', token_count=218, source_url='https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=26658bb7-9ba1-a10e-e063-6394a90a172e', indexed_text='IMKELDI (IMATINIB ORAL) SOLUTION [SHORLA ONCOLOGY INC.,]. Dosage and Administration. **2.2 Adult Patients With Ph+ CML CP, AP, or BC.** The recommended dosage of Imkeldi is 400 mg/day for adult patients in chronic phase CML and 600 mg/day for adult patients in accelerated phase or blast crisis.\\nIn CML, a dose increase from 400 mg to 600 mg in adult patients with chronic phase disease, or from 600 mg to 800 mg (given as 400 mg twice daily) in adult patients in accelerated phase or blast crisis may be considered in the absence of severe adverse drug reaction and severe non-leukemia related neutropenia or thrombocytopenia in the following circumstances: disease progression (at any time), failure to achieve a satisfactory hematologic response after at least 3 months of treatment, failure to achieve a cytogenetic response after 6 to 12 months of treatment, or loss of a previously achieved hematologic or cytogenetic response.\\n\\n**2.3 Pediatric Patients With Ph+ CML CP.** The recommended dosage of Imkeldi for pediatric patients with newly diagnosed Ph+ CML is 340 mg/m2/day (not to exceed 600 mg). Imkeldi treatment can be given as a once daily dose or the daily dose may be split into two–one portion doses in the morning and one portion in the evening. There is no experience with Imkeldi treatment in children under 1 year of age.\\nFollow recommendations for dose rounding.', section_role='medical:dosage'), score=3.906238079071045, method='hybrid+rerank', vector_score=0.6827476024627686, bm25_score=45.780873944939486, rrf_score=0.031544957774465976, rerank_score=3.906238079071045, rerank_base_score=3.906238079071045, rerank_boost=0.0, ranks={'vector': 6, 'bm25': 1})",
+   "RetrievedChunk(chunk=Chunk(chunk_id='clinical_reference/label_imatinib_imkeldi_imatinib_oral_solution_26658bb7::10', document_id='clinical_reference/label_imatinib_imkeldi_imatinib_oral_solution_26658bb7', source_tier='clinical_reference', title='IMKELDI (IMATINIB ORAL) SOLUTION [SHORLA ONCOLOGY INC.,]', section='Dosage and Administration', text='Imkeldi should be used with caution in patients with severe renal impairment. Patients with moderate renal impairment (creatinine clearance [CLcr] = 20-39 mL/min) should receive a 50% decrease in the recommended starting dose and future doses can be increased as tolerated. Doses greater than 600 mg are not recommended in patients with mild renal impairment (CLcr = 40-59 mL/min). Doses greater than 400 mg are not recommended for patients with moderate renal impairment.', doc_path='data/documents/clinical_reference/label_imatinib_imkeldi_imatinib_oral_solution_26658bb7.md', token_count=73, source_url='https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=26658bb7-9ba1-a10e-e063-6394a90a172e', indexed_text='IMKELDI (IMATINIB ORAL) SOLUTION [SHORLA ONCOLOGY INC.,]. Dosage and Administration. Imkeldi should be used with caution in patients with severe renal impairment. Patients with moderate renal impairment (creatinine clearance [CLcr] = 20-39 mL/min) should receive a 50% decrease in the recommended starting dose and future doses can be increased as tolerated. Doses greater than 600 mg are not recommended in patients with mild renal impairment (CLcr = 40-59 mL/min). Doses greater than 400 mg are not recommended for patients with moderate renal impairment.', section_role='medical:dosage'), score=3.6913537979125977, method='hybrid+rerank', vector_score=0.6497023701667786, bm25_score=43.8833177566683, rrf_score=0.029513888888888888, rerank_score=3.6913537979125977, rerank_base_score=3.6913537979125977, rerank_boost=0.0, ranks={'vector': 12, 'bm25': 4})"
+  ],
+  "context": "BuiltContext(text='[1] SOURCE: IMKELDI (IMATINIB ORAL) SOLUTION [SHORLA ONCOLOGY INC.,]\\n    SECTION: Dosage and Administration\\n    TIER: NCI PDQ health professional summary\\n    FILE: label_imatinib_imkeldi_imatinib_oral_solution_26658bb7.md\\n    URL: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=26658bb7-9ba1-a10e-e063-6394a90a172e\\n    CONTENT:\\n**2.1 Important Administration Instructions.** All doses of Imkeldi should be taken with a meal and a large glass of water. Doses of 400 mg or 600 mg should be administered once daily, and a dose of 800 mg should be administered as 400 mg twice a day. If a dose is missed, the patient should wait until the next scheduled dose and not take two doses at the same time.\\nImkeldi is intended for oral use only. It is important that Imkeldi be measured with an accurate measuring device. A household teaspoon is not an accurate measuring device. A pharmacist can provide a press-in bottle adapter and oral dispensing syringe and can provide instructions for measuring the correct dose.\\nRecommendations for Dose Rounding\\nRound each dose to the nearest measurable graduation mark on the oral syringe, if necessary.\\nContinue treatment until disease progression or unacceptable toxicity.\\nImkeldi is a hazardous drug. Follow applicable special handling and disposal procedures 1.\\n\\n[2] SOURCE: IMKELDI (IMATINIB ORAL) SOLUTION [SHORLA ONCOLOGY INC.,]\\n    SECTION: Dosage and Administration\\n    TIER: NCI PDQ health professional summary\\n    FILE: label_imatinib_imkeldi_imatinib_oral_solution_26658bb7.md\\n    URL: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=26658bb7-9ba1-a10e-e063-6394a90a172e\\n    CONTENT:\\nImkeldi should be used with caution in patients with severe renal impairment. Patients with moderate renal impairment (creatinine clearance [CLcr] = 20-39 mL/min) should receive a 50% decrease in the recommended starting dose and future doses can be increased as tolerated. Doses greater than 600 mg are not recommended in patients with mild renal impairment (CLcr = 40-59 mL/min). Doses greater than 400 mg are not recommended for patients with moderate renal impairment.\\n\\n[3] SOURCE: IMKELDI (IMATINIB ORAL) SOLUTION [SHORLA ONCOLOGY INC.,]\\n    SECTION: Dosage and Administration\\n    TIER: NCI PDQ health professional summary\\n    FILE: label_imatinib_imkeldi_imatinib_oral_solution_26658bb7.md\\n    URL: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=26658bb7-9ba1-a10e-e063-6394a90a172e\\n    CONTENT:\\n**2.2 Adult Patients With Ph+ CML CP, AP, or BC.** The recommended dosage of Imkeldi is 400 mg/day for adult patients in chronic phase CML and 600 mg/day for adult patients in accelerated phase or blast crisis.\\nIn CML, a dose increase from 400 mg to 600 mg in adult patients with chronic phase disease, or from 600 mg to 800 mg (given as 400 mg twice daily) in adult patients in accelerated phase or blast crisis may be considered in the absence of severe adverse drug reaction and severe non-leukemia related neutropenia or thrombocytopenia in the following circumstances: disease progression (at any time), failure to achieve a satisfactory hematologic response after at least 3 months of treatment, failure to achieve a cytogenetic response after 6 to 12 months of treatment, or loss of a previously achieved hematologic or cytogenetic response.\\n\\n**2.3 Pediatric Patients With Ph+ CML CP.** The recommended dosage of Imkeldi for pediatric patients with newly diagnosed Ph+ CML is 340 mg/m2/day (not to exceed 600 mg). Imkeldi treatment can be given as a once daily dose or the daily dose may be split into two–one portion doses in the morning and one portion in the evening. There is no experience with Imkeldi treatment in children under 1 year of age.\\nFollow recommendations for dose rounding.', blocks=[ContextBlock(number=1, chunk_id='clinical_reference/label_imatinib_imkeldi_imatinib_oral_solution_26658bb7::2', document_id='clinical_reference/label_imatinib_imkeldi_imatinib_oral_solution_26658bb7', title='IMKELDI (IMATINIB ORAL) SOLUTION [SHORLA ONCOLOGY INC.,]', section='Dosage and Administration', source_tier='clinical_reference', doc_path='data/documents/clinical_reference/label_imatinib_imkeldi_imatinib_oral_solution_26658bb7.md', text='**2.1 Important Administration Instructions.** All doses of Imkeldi should be taken with a meal and a large glass of water. Doses of 400 mg or 600 mg should be administered once daily, and a dose of 800 mg should be administered as 400 mg twice a day. If a dose is missed, the patient should wait until the next scheduled dose and not take two doses at the same time.\\nImkeldi is intended for oral use only. It is important that Imkeldi be measured with an accurate measuring device. A household teaspoon is not an accurate measuring device. A pharmacist can provide a press-in bottle adapter and oral dispensing syringe and can provide instructions for measuring the correct dose.\\nRecommendations for Dose Rounding\\nRound each dose to the nearest measurable graduation mark on the oral syringe, if necessary.\\nContinue treatment until disease progression or unacceptable toxicity.\\nImkeldi is a hazardous drug. Follow applicable special handling and disposal procedures 1.', score=4.275605201721191, source_url='https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=26658bb7-9ba1-a10e-e063-6394a90a172e', sub_questions=[]), ContextBlock(number=2, chunk_id='clinical_reference/label_imatinib_imkeldi_imatinib_oral_solution_26658bb7::10', document_id='clinical_reference/label_imatinib_imkeldi_imatinib_oral_solution_26658bb7', title='IMKELDI (IMATINIB ORAL) SOLUTION [SHORLA ONCOLOGY INC.,]', section='Dosage and Administration', source_tier='clinical_reference', doc_path='data/documents/clinical_reference/label_imatinib_imkeldi_imatinib_oral_solution_26658bb7.md', text='Imkeldi should be used with caution in patients with severe renal impairment. Patients with moderate renal impairment (creatinine clearance [CLcr] = 20-39 mL/min) should receive a 50% decrease in the recommended starting dose and future doses can be increased as tolerated. Doses greater than 600 mg are not recommended in patients with mild renal impairment (CLcr = 40-59 mL/min). Doses greater than 400 mg are not recommended for patients with moderate renal impairment.', score=3.6913537979125977, source_url='https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=26658bb7-9ba1-a10e-e063-6394a90a172e', sub_questions=[]), ContextBlock(number=3, chunk_id='clinical_reference/label_imatinib_imkeldi_imatinib_oral_solution_26658bb7::3', document_id='clinical_reference/label_imatinib_imkeldi_imatinib_oral_solution_26658bb7', title='IMKELDI (IMATINIB ORAL) SOLUTION [SHORLA ONCOLOGY INC.,]', section='Dosage and Administration', source_tier='clinical_reference', doc_path='data/documents/clinical_reference/label_imatinib_imkeldi_imatinib_oral_solution_26658bb7.md', text='**2.2 Adult Patients With Ph+ CML CP, AP, or BC.** The recommended dosage of Imkeldi is 400 mg/day for adult patients in chronic phase CML and 600 mg/day for adult patients in accelerated phase or blast crisis.\\nIn CML, a dose increase from 400 mg to 600 mg in adult patients with chronic phase disease, or from 600 mg to 800 mg (given as 400 mg twice daily) in adult patients in accelerated phase or blast crisis may be considered in the absence of severe adverse drug reaction and severe non-leukemia related neutropenia or thrombocytopenia in the following circumstances: disease progression (at any time), failure to achieve a satisfactory hematologic response after at least 3 months of treatment, failure to achieve a cytogenetic response after 6 to 12 months of treatment, or loss of a previously achieved hematologic or cytogenetic response.\\n\\n**2.3 Pediatric Patients With Ph+ CML CP.** The recommended dosage of Imkeldi for pediatric patients with newly diagnosed Ph+ CML is 340 mg/m2/day (not to exceed 600 mg). Imkeldi treatment can be given as a once daily dose or the daily dose may be split into two–one portion doses in the morning and one portion in the evening. There is no experience with Imkeldi treatment in children under 1 year of age.\\nFollow recommendations for dose rounding.', score=3.906238079071045, source_url='https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=26658bb7-9ba1-a10e-e063-6394a90a172e', sub_questions=[])], dropped_duplicates=0, truncated=False)",
+  "citations": "CitationReport(cited=[Citation(number=1, title='IMKELDI (IMATINIB ORAL) SOLUTION [SHORLA ONCOLOGY INC.,]', section='Dosage and Administration', source_tier='clinical_reference', doc_path='data/documents/clinical_reference/label_imatinib_imkeldi_imatinib_oral_solution_26658bb7.md', chunk_id='clinical_reference/label_imatinib_imkeldi_imatinib_oral_solution_26658bb7::2', source_url='https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=26658bb7-9ba1-a10e-e063-6394a90a172e'), Citation(number=2, title='IMKELDI (IMATINIB ORAL) SOLUTION [SHORLA ONCOLOGY INC.,]', section='Dosage and Administration', source_tier='clinical_reference', doc_path='data/documents/clinical_reference/label_imatinib_imkeldi_imatinib_oral_solution_26658bb7.md', chunk_id='clinical_reference/label_imatinib_imkeldi_imatinib_oral_solution_26658bb7::10', source_url='https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=26658bb7-9ba1-a10e-e063-6394a90a172e'), Citation(number=3, title='IMKELDI (IMATINIB ORAL) SOLUTION [SHORLA ONCOLOGY INC.,]', section='Dosage and Administration', source_tier='clinical_reference', doc_path='data/documents/clinical_reference/label_imatinib_imkeldi_imatinib_oral_solution_26658bb7.md', chunk_id='clinical_reference/label_imatinib_imkeldi_imatinib_oral_solution_26658bb7::3', source_url='https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=26658bb7-9ba1-a10e-e063-6394a90a172e')], uncited_blocks=[], invalid_numbers=[], has_any_citation=True)",
+  "provider": "gemini",
+  "model": "gemini-flash-lite-latest",
+  "generated": true,
+  "error": null,
+  "gate_score": null,
+  "sections_included": [
+   "clinical_reference"
+  ],
+  "tier_scores": {
+   "clinical_reference": 4.275605201721191
+  },
+  "rejected_tiers": {},
+  "disclaimers_added": [],
+  "disclaimers_normalized": [],
+  "decomposition": "Decomposition(question='For Imkeldi (Imatinib Oral) Solution, the documents state 400 mg. They also state 600 mg - is that right?', sub_questions=[], method='single', rationale='no coordinating boundary opens a new interrogative clause', ambiguous=True, ambiguous_clauses=['the documents state 400 mg. They also state 600 mg - is that right'], factors=[])",
+  "sub_retrievals": [],
+  "chunk_sources": {},
+  "factor_combination_blocks": {},
+  "factor_check": null,
+  "verification": {
+   "sentences": 11,
+   "cited_sentences": 9,
+   "findings": 0,
+   "blocking": 0,
+   "unsupported_sentences": 0,
+   "by_check": {},
+   "example_sentences": 2,
+   "example_findings": 0,
+   "off_topic_sources": 0,
+   "support_min": 0.6666666666666666,
+   "support_mean": 0.8157478632478631
+  },
+  "verification_outcome": "regenerated",
+  "factor_coverage": {
+   "named": [],
+   "covered": [],
+   "missing": [],
+   "recovered": [],
+   "still_missing": [],
+   "retrievals": 0,
+   "fired": false,
+   "note": ""
+  },
+  "withheld_answer": "",
+  "timings": {
+   "decomposition_ms": 0.18640002235770226,
+   "retrieval_ms": 1656.7683999892324,
+   "generation_ms": 5018.405699986033,
+   "verification_ms": 3956.6674000234343
+  }
+ }
+}
